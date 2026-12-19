@@ -1,0 +1,1389 @@
+/* The account and admin pages (/account, /account/history, /admin, and
+   /admin/test-users), after Dataslope's dashboard but in the book's own
+   look: Inter on the page background, with no cards, panels, or fills, and
+   as few borders as will do. Sections and label rows are set apart by
+   space alone; only rows of a list or table, form fields, and outlined
+   buttons have a line, and it is very faint. States are said in colored
+   text rather than tinted pills. */
+
+/* The faint lines: --dash-rule between rows, --dash-field around fields
+   and outlined buttons (a little stronger, so they read as controls), and
+   --dash-field-hover on hover. Global, since dialogs render outside the
+   page's own markup. */
+:global(:root) {
+  --dash-rule: color-mix(in srgb, var(--ifm-font-color-base) 6%, transparent);
+  --dash-field: color-mix(in srgb, var(--ifm-font-color-base) 12%, transparent);
+  --dash-field-hover: color-mix(in srgb, var(--ifm-font-color-base) 28%, transparent);
+}
+
+:global([data-theme="dark"]) {
+  --dash-rule: color-mix(in srgb, var(--ifm-font-color-base) 8%, transparent);
+  --dash-field: color-mix(in srgb, var(--ifm-font-color-base) 15%, transparent);
+  --dash-field-hover: color-mix(in srgb, var(--ifm-font-color-base) 32%, transparent);
+}
+
+.shell {
+  display: grid;
+  grid-template-columns: 12rem minmax(0, 1fr);
+  gap: 3.5rem;
+  width: 100%;
+  max-width: 78rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 5rem;
+  font-family: var(--ifm-font-family-base);
+}
+
+/* The page list on the left, like the book's sidebar: quiet gray links,
+   the current page in the link color, no backgrounds. */
+.nav {
+  position: sticky;
+  top: calc(var(--ifm-navbar-height) + 2.5rem);
+  align-self: start;
+}
+
+.navList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.4rem 0;
+  color: var(--ifm-menu-color);
+  font-size: 0.875rem;
+  font-weight: 450;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.navLink:hover {
+  color: var(--ifm-font-color-base);
+  text-decoration: none;
+}
+
+[data-theme="dark"] .navLink:hover {
+  color: #ffffff;
+}
+
+.navCurrent,
+.navCurrent:hover,
+[data-theme="dark"] .navCurrent:hover {
+  color: var(--ifm-link-color);
+}
+
+.navGroup {
+  margin: 1.25rem 0 0.25rem;
+  color: var(--ifm-font-color-base);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.main {
+  min-width: 0;
+  max-width: 46rem;
+}
+
+.mainWide {
+  max-width: none;
+}
+
+/* Phones and narrow windows: the pages become a row of tabs over the page,
+   like the practice pages' section tabs. */
+@media (max-width: 996px) {
+  .shell {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding: 1.25rem 1.25rem 4rem;
+  }
+
+  .nav {
+    position: static;
+    display: flex;
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .navList {
+    flex-direction: row;
+    gap: 1.25rem;
+  }
+
+  .navGroup {
+    display: none;
+  }
+
+  .navAdmin {
+    padding-left: 1.25rem;
+  }
+
+  .navLink {
+    padding: 0.5rem 0 0.6rem;
+    border-bottom: 2px solid transparent;
+  }
+
+  .navCurrent {
+    border-bottom-color: var(--cpab-link-accent);
+  }
+}
+
+/* Page heading */
+
+.header {
+  margin-bottom: 2rem;
+}
+
+.title {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.lead {
+  margin: 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Sections, set apart by space */
+
+.section {
+  margin-top: 3.5rem;
+}
+
+.sectionHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.sectionTitle {
+  margin: 0 0 0.25rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.sectionLead {
+  margin: 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+.danger {
+  color: var(--cpab-wrong);
+}
+
+.quiet {
+  color: var(--ifm-color-emphasis-700);
+}
+
+.small {
+  font-size: 0.8125rem;
+}
+
+.mono {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.8125rem;
+}
+
+/* The profile at the top of the account page */
+
+.profile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.profileText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.profileName {
+  overflow: hidden;
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.profileEmail {
+  overflow: hidden;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.9375rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.avatar {
+  display: block;
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 9999px;
+  object-fit: cover;
+}
+
+.avatarInitial {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--cpab-link-accent);
+  color: var(--cpab-on-green);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.avatarLarge {
+  width: 3.5rem;
+  height: 3.5rem;
+  font-size: 1.375rem;
+}
+
+/* Label and value rows, with no rules: the labels' gray sets them apart */
+
+.rows {
+  margin: 1.5rem 0 0;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding: 0.6rem 0;
+  font-size: 0.9375rem;
+}
+
+.rowLabel {
+  margin: 0;
+  color: var(--ifm-color-emphasis-700);
+  font-weight: 400;
+}
+
+.rowValue {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 0.25rem 0.75rem;
+  margin: 0;
+  font-weight: 500;
+  text-align: right;
+}
+
+.yes {
+  color: var(--cpab-right);
+}
+
+.no {
+  color: var(--cpab-wrong);
+}
+
+/* Sign-in methods and other rows with an icon, text, and an action */
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin: 0;
+  padding: 0.85rem 0;
+}
+
+.item + .item {
+  border-top: 1px solid var(--dash-rule);
+}
+
+.itemIcon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--ifm-font-color-base);
+}
+
+.itemIcon svg {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.itemText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 10rem;
+}
+
+.itemTitle {
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.itemMeta {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+}
+
+.itemActions {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.75rem;
+  margin-left: auto;
+}
+
+/* Buttons. None takes a fill on hover except the round icon buttons, which
+   match the navbar's. */
+
+.button,
+.buttonPrimary,
+.buttonDanger,
+.buttonDangerSolid {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  height: 2.125rem;
+  padding: 0 0.875rem;
+  border: 1px solid var(--dash-field);
+  border-radius: 0.375rem;
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    color 0.15s,
+    background-color 0.15s;
+}
+
+.button:hover:not(:disabled) {
+  border-color: var(--dash-field-hover);
+  color: var(--ifm-font-color-base);
+  text-decoration: none;
+}
+
+.buttonPrimary {
+  border-color: var(--cpab-link-accent);
+  background: var(--cpab-link-accent);
+  color: var(--cpab-on-green);
+}
+
+.buttonPrimary:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--cpab-link-accent) 88%, #000000);
+  color: var(--cpab-on-green);
+  text-decoration: none;
+}
+
+.buttonDanger {
+  border-color: color-mix(in srgb, var(--cpab-wrong-accent) 25%, transparent);
+  color: var(--cpab-wrong);
+}
+
+.buttonDanger:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--cpab-wrong-accent) 55%, transparent);
+}
+
+.buttonDangerSolid {
+  border-color: var(--cpab-wrong-solid, var(--cpab-wrong));
+  background: var(--cpab-wrong-solid, var(--cpab-wrong));
+  color: #ffffff;
+}
+
+[data-theme="dark"] .buttonDangerSolid {
+  border-color: var(--cpab-wrong-accent);
+  background: var(--cpab-wrong-accent);
+  color: var(--cpab-on-accent);
+}
+
+.buttonDangerSolid:hover:not(:disabled) {
+  filter: brightness(0.94);
+}
+
+.button:disabled,
+.buttonPrimary:disabled,
+.buttonDanger:disabled,
+.buttonDangerSolid:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* A text button: an icon and a label, no box. */
+.textButton {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0;
+  border: 0;
+  background: none;
+  color: var(--ifm-color-emphasis-700);
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+
+.textButton:hover:not(:disabled) {
+  color: var(--ifm-font-color-base);
+  text-decoration: none;
+}
+
+.textButton:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.textButtonDanger,
+.textButtonDanger:hover:not(:disabled) {
+  color: var(--cpab-wrong);
+}
+
+.textButtonLink,
+.textButtonLink:hover:not(:disabled) {
+  color: var(--ifm-link-color);
+}
+
+.iconButton {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 0;
+  border-radius: 9999px;
+  background: transparent;
+  color: var(--ifm-color-emphasis-700);
+  cursor: pointer;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+}
+
+.iconButton:hover:not(:disabled) {
+  background: var(--ifm-color-emphasis-200);
+  color: var(--ifm-font-color-base);
+}
+
+.iconButton:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.spin {
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Form fields: outlined, on the page background */
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.stackForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 26rem;
+  margin-top: 1.25rem;
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.25rem 0 0;
+}
+
+.stackForm .buttonRow {
+  margin-top: 0.25rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  min-width: 0;
+}
+
+.fieldGrow {
+  flex: 1;
+  min-width: 12rem;
+}
+
+.label {
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.labelNote {
+  color: var(--ifm-color-emphasis-600);
+  font-weight: 400;
+}
+
+.input {
+  width: 100%;
+  height: 2.125rem;
+  padding: 0 0.75rem;
+  border: 1px solid var(--dash-field);
+  border-radius: 0.375rem;
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  font-family: inherit;
+  /* 16px on phones, so iOS does not zoom into the field */
+  font-size: 1rem;
+  outline: none;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+
+@media (min-width: 768px) {
+  .input {
+    font-size: 0.875rem;
+  }
+}
+
+.input::placeholder {
+  color: var(--ifm-color-emphasis-500);
+}
+
+.input:focus-visible {
+  border-color: var(--cpab-link-accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--cpab-link-accent) 30%, transparent);
+}
+
+.input:disabled {
+  opacity: 0.6;
+}
+
+.inputNumber {
+  width: 5rem;
+}
+
+.inputAffix {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.875rem;
+}
+
+.search {
+  position: relative;
+  flex: 1;
+  min-width: 14rem;
+}
+
+.search svg {
+  position: absolute;
+  top: 50%;
+  left: 0.7rem;
+  color: var(--ifm-color-emphasis-600);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.search .input {
+  padding-left: 2.1rem;
+}
+
+/* Messages: colored text after an icon, with no box */
+
+.message {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.message svg {
+  flex-shrink: 0;
+  margin-top: 0.15em;
+}
+
+.messageError {
+  color: var(--cpab-wrong);
+}
+
+.messageOk {
+  color: var(--cpab-right);
+}
+
+.messageInfo {
+  color: var(--ifm-font-color-base);
+}
+
+.messageInfo svg {
+  color: var(--cpab-note);
+}
+
+/* While an admin browses as a reader: a line of text over the page, with
+   Stop impersonating at its end. */
+.impersonating {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin: 0 0 2rem;
+  font-size: 0.875rem;
+}
+
+.impersonating svg {
+  flex-shrink: 0;
+}
+
+/* Tabs over a list: the current one in the link color over a 2px rule,
+   with no line under the others */
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+}
+
+.tab {
+  padding: 0.5rem 0 0.6rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--ifm-color-emphasis-700);
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.tab:hover {
+  color: var(--ifm-font-color-base);
+}
+
+.tabCurrent,
+.tabCurrent:hover {
+  border-bottom-color: var(--cpab-link-accent);
+  color: var(--ifm-link-color);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.toolbarEnd {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  margin-left: auto;
+}
+
+.spaced {
+  margin-top: 1.5rem;
+}
+
+.count {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+}
+
+/* Tables: faint rules between rows, no fills, stripes, or outer lines. Infima styles every
+   table, so these undo its borders, stripes, and block display. */
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.table thead,
+.table thead tr,
+.table tr,
+.table tr:nth-child(2n),
+.table th,
+.table td {
+  border: 0;
+  background: none;
+}
+
+.table th,
+.table td {
+  padding: 0.75rem 0.625rem;
+  border: 0;
+  border-bottom: 1px solid var(--dash-rule);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.table th {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  color: var(--ifm-color-emphasis-700);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.table th:first-child,
+.table td:first-child {
+  padding-left: 0;
+}
+
+.table th:last-child,
+.table td:last-child {
+  padding-right: 0;
+}
+
+.alignRight {
+  text-align: right !important;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.numeric {
+  font-variant-numeric: tabular-nums;
+}
+
+.who {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.whoText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+  min-width: 0;
+}
+
+.whoName {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.5rem;
+  font-weight: 500;
+}
+
+.whoEmail {
+  overflow: hidden;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tag {
+  color: var(--ifm-color-emphasis-600);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.tagNote {
+  color: var(--cpab-note);
+}
+
+.tagWarn {
+  color: var(--cpab-warning);
+}
+
+.methods {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--ifm-font-color-base);
+}
+
+.methods svg {
+  width: 0.9375rem;
+  height: 0.9375rem;
+}
+
+.role {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  white-space: nowrap;
+}
+
+.roleAdmin {
+  color: var(--ifm-link-color);
+  font-weight: 500;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  white-space: nowrap;
+}
+
+.statusBanned {
+  color: var(--cpab-wrong);
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.25rem 1rem;
+}
+
+/* Wide tables show on desktop; phones get a list of rows instead. */
+.desktopOnly {
+  display: block;
+}
+
+.phoneOnly {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .desktopOnly {
+    display: none;
+  }
+
+  .phoneOnly {
+    display: block;
+  }
+}
+
+.phoneList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.phoneRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 1rem 0;
+  font-size: 0.875rem;
+}
+
+.phoneRow + .phoneRow {
+  border-top: 1px solid var(--dash-rule);
+}
+
+.phoneMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 1rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+}
+
+.phoneRow .actions {
+  justify-content: flex-start;
+}
+
+.empty {
+  margin: 0;
+  padding: 3rem 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.9375rem;
+  text-align: center;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 3rem 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.875rem;
+}
+
+/* Held in place while the account loads */
+.skeleton {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.skeletonCircle,
+.skeletonLine {
+  display: block;
+  border-radius: 9999px;
+  background: var(--ifm-color-emphasis-100);
+}
+
+.skeletonCircle {
+  width: 3.5rem;
+  height: 3.5rem;
+}
+
+.skeletonLine {
+  width: 12rem;
+  height: 0.875rem;
+}
+
+.skeletonLine + .skeletonLine {
+  width: 16rem;
+  margin-top: 0.6rem;
+}
+
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.pagerButtons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.footnote {
+  margin: 1.5rem 0 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+.footnote strong {
+  color: var(--ifm-font-color-base);
+  font-weight: 500;
+}
+
+/* A switch, like the reader settings' */
+
+.switchRow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+  width: 2.25rem;
+  height: 1.25rem;
+  padding: 0;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--ifm-color-emphasis-300);
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.switch[aria-checked="true"] {
+  background: var(--cpab-link-accent);
+}
+
+.switch::after {
+  content: "";
+  position: absolute;
+  top: 0.125rem;
+  left: 0.125rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 9999px;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.2);
+  transition: transform 0.15s;
+}
+
+.switch[aria-checked="true"]::after {
+  transform: translateX(1rem);
+}
+
+.switch:focus-visible {
+  outline: 2px solid var(--ifm-link-color);
+  outline-offset: 2px;
+}
+
+.switch:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* Reading history: entries by day */
+
+.day + .day {
+  margin-top: 2rem;
+}
+
+.dayTitle {
+  margin: 0 0 0.25rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.entry {
+  display: grid;
+  grid-template-columns: 4.75rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.25rem 1rem;
+  margin: 0;
+  padding: 0.7rem 0;
+}
+
+.entry + .entry {
+  border-top: 1px solid var(--dash-rule);
+}
+
+.entryTime {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.entryText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.entryTitle {
+  overflow: hidden;
+  color: var(--ifm-font-color-base);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.entryTitle:hover {
+  color: var(--ifm-link-color);
+  text-decoration: none;
+}
+
+.entryMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.5rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+}
+
+.exam {
+  font-weight: 600;
+}
+
+.exam[data-exam="far"] {
+  color: var(--sec-far);
+}
+
+.exam[data-exam="aud"] {
+  color: var(--sec-aud);
+}
+
+.exam[data-exam="reg"] {
+  color: var(--sec-reg);
+}
+
+.exam[data-exam="bar"] {
+  color: var(--sec-bar);
+}
+
+.exam[data-exam="isc"] {
+  color: var(--sec-isc);
+}
+
+.exam[data-exam="tcp"] {
+  color: var(--sec-tcp);
+}
+
+/* The remove button shows on hover or focus where there is a mouse, and
+   always on touch screens. */
+@media (hover: hover) {
+  .entry .iconButton {
+    opacity: 0;
+  }
+
+  .entry:hover .iconButton,
+  .entry .iconButton:focus-visible {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .entry {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .entryTime {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .entryText {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .entry .iconButton {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+}
+
+/* Test accounts' credentials, once created: plain text, set apart by
+   space. */
+.credentials {
+  margin: 1.75rem 0 0;
+}
+
+.credentialsHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.credentials pre {
+  margin: 0.75rem 0;
+  padding: 0;
+  overflow-x: auto;
+  background: none;
+  color: var(--ifm-font-color-base);
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+
+/* Confirmation dialogs (Base UI Dialog). A dialog has to sit over the page,
+   so it is the one surface here: the page color with a hairline and a soft
+   shadow, like the navbar's menus. */
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: calc(var(--ifm-z-index-fixed) + 20);
+  background: rgb(0 0 0 / 0.4);
+  transition: opacity 0.15s;
+}
+
+.backdrop[data-starting-style],
+.backdrop[data-ending-style] {
+  opacity: 0;
+}
+
+.dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  z-index: calc(var(--ifm-z-index-fixed) + 21);
+  width: min(28rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  padding: 1.5rem;
+  overflow-y: auto;
+  border: 1px solid var(--dash-rule);
+  border-radius: 0.75rem;
+  background: var(--cpab-page-background);
+  box-shadow:
+    0 20px 25px -5px rgb(0 0 0 / 0.1),
+    0 8px 10px -6px rgb(0 0 0 / 0.1);
+  color: var(--ifm-font-color-base);
+  font-family: var(--ifm-font-family-base);
+  outline: none;
+  transform: translate(-50%, -50%);
+  transition:
+    opacity 0.15s,
+    transform 0.15s;
+}
+
+[data-theme="dark"] .dialog {
+  box-shadow:
+    0 20px 25px -5px rgb(0 0 0 / 0.5),
+    0 8px 10px -6px rgb(0 0 0 / 0.5);
+}
+
+.dialog[data-starting-style],
+.dialog[data-ending-style] {
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.96);
+}
+
+.dialogTitle {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+
+.dialogBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+  color: var(--ifm-color-emphasis-800);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+.dialogBody p {
+  margin: 0;
+}
+
+.dialogActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+/* The bar at the foot of every page while an admin browses as a reader */
+
+.impersonationBar {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: calc(var(--ifm-z-index-fixed) + 5);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: calc(100vw - 2rem);
+  padding: 0.5rem 0.5rem 0.5rem 0.875rem;
+  border-radius: 9999px;
+  background: var(--cpab-highlight);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.15);
+  color: var(--cpab-highlight-text);
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.8125rem;
+}
+
+.impersonationBar span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.impersonationStop {
+  flex-shrink: 0;
+  padding: 0.3rem 0.75rem;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--cpab-highlight-text);
+  color: var(--cpab-highlight);
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.impersonationStop:disabled {
+  opacity: 0.6;
+}
+
+@media (max-width: 996px) {
+  .impersonationBar {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spin {
+    animation-duration: 2s;
+  }
+
+  .switch,
+  .switch::after,
+  .backdrop,
+  .dialog {
+    transition: none;
+  }
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* A line of detail under a reader's name and email, lined up with the text
+   rather than the avatar. */
+.whoMeta {
+  padding-left: 2.75rem;
+}

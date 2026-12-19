@@ -1,5 +1,7 @@
 import { themes as prismThemes } from "prism-react-renderer";
 import { existsSync } from "node:fs";
+import { readdir, rm, stat } from "node:fs/promises";
+import { join } from "node:path";
 import type { Config, PluginConfig } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
 import remarkMath from "remark-math";
@@ -7,6 +9,7 @@ import rehypeKatex from "rehype-katex";
 import bookRefs from "./plugins/book-refs";
 import homeContent from "./plugins/home-content";
 import practicePages from "./plugins/practice-pages";
+import flashcards from "./plugins/flashcards";
 import bearGallery from "./plugins/bear-gallery";
 import illustrationStyles from "./plugins/illustration-styles";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
@@ -188,6 +191,7 @@ const config: Config = {
   clientModules: [
     "./src/clientModules/tableLayout.ts",
     "./src/clientModules/sidebarScroll.ts",
+    "./src/clientModules/history.ts",
   ],
 
   plugins: [
@@ -200,12 +204,52 @@ const config: Config = {
     homeContent,
     // /practice and /practice/<section>, which the Practice menu opens.
     practicePages,
+    // /flashcards and a deck for each chapter (a prototype; see "Flashcards"
+    // in AGENTS.md).
+    flashcards,
     // /dev/bears: the illustrations in brand/bears, for browsing while working
     // on the book.
     bearGallery,
     // /dev/illustration-styles: sample illustration styles, for choosing one
     // for the book's pictures.
     illustrationStyles,
+    // Keep Rspack's persistent cache in .docusaurus/rspack-cache instead of
+    // node_modules/.cache/rspack, outside node_modules, which
+    // `npm clean-install` deletes, so a CI cache restored before the install
+    // (GitHub Actions here; Cloudflare's, if it ever saves this project's
+    // build output) survives it. See "Build time and caches" in AGENTS.md.
+    (context) => {
+      const folder = join(context.generatedFilesDir, "rspack-cache");
+      const started = Date.now();
+      return {
+        name: "rspack-cache-folder",
+        configureWebpack(config) {
+          // webpack's types do not know Rspack's persistent cache.
+          const cache = (config.experiments as { cache?: unknown } | undefined)?.cache;
+          if (cache && typeof cache === "object" && "type" in cache && cache.type === "persistent") {
+            Object.assign(cache, { storage: { type: "filesystem", directory: folder } });
+          }
+          return {};
+        },
+        // In CI (Workers Builds and GitHub Actions set CI), delete the caches
+        // this build did not write, which an earlier Docusaurus version or
+        // set of swizzled components left behind (Rspack starts a new folder
+        // for each), so the saved cache does not grow. Each build rewrites
+        // its folders' storage_meta. Local builds keep the dev server's.
+        async postBuild() {
+          if (!process.env.CI) return;
+          const entries = await readdir(folder, { withFileTypes: true }).catch(() => []);
+          for (const entry of entries) {
+            if (!entry.isDirectory() || entry.name.startsWith(".")) continue;
+            const meta = await stat(join(folder, entry.name, "storage_meta")).catch(() => null);
+            if (!meta || meta.mtimeMs < started) {
+              await rm(join(folder, entry.name), { recursive: true, force: true });
+              console.log(`[rspack cache] Deleted unused cache ${entry.name}`);
+            }
+          }
+        },
+      };
+    },
     // During `npm run start`, send /api (Ask AI and sign-in) to the Worker
     // running under `npx wrangler dev` on port 8787, and /ask-ai-context
     // (the book's text for Ask AI, from the last build), which only the
