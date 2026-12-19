@@ -1,8 +1,7 @@
 import { themes as prismThemes } from "prism-react-renderer";
-import { existsSync, statSync } from "node:fs";
+import { existsSync } from "node:fs";
 import { readdir, rm, stat } from "node:fs/promises";
-import { homedir } from "node:os";
-import { dirname, join } from "node:path";
+import { join } from "node:path";
 import type { Config, PluginConfig } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
 import remarkMath from "remark-math";
@@ -25,50 +24,6 @@ import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 // in refs.json.
 const bookVersion = getBookVersion();
 const repository = "https://github.com/cpabear/cpabear";
-
-// Docusaurus minifies each page's HTML with @swc/html where its native addon
-// loads, and otherwise with html-minifier-terser, which takes about 6 seconds
-// longer and leaves the pages about 7% larger. The addon unpacks itself into
-// a cache folder and refuses one that another user could write to, or that
-// sits under such a folder. On Cloudflare's build machines another user owns
-// `/`, so it never loads there, and the build log says why. See "Build time
-// and caches" in AGENTS.md.
-function swcHtmlMinifierLoads(): boolean {
-  try {
-    require("@swc/html");
-    return true;
-  } catch (error) {
-    // Docusaurus reads the config more than once; warn the first time.
-    if (!process.env.CPABEAR_SWC_HTML_WARNED) {
-      process.env.CPABEAR_SWC_HTML_WARNED = "1";
-      const folder =
-        process.env.SWC_NATIVE_BINDING_CACHE || process.env.XDG_CACHE_HOME || join(homedir(), ".cache");
-      console.warn(
-        `[swc html] The SWC HTML minifier did not load, so pages are minified with html-minifier-terser: ${(error as Error).message}. ${openFolderAbove(folder)}`,
-      );
-    }
-    return false;
-  }
-}
-
-// Names the first folder at or above `folder` that another user could write
-// to, the check that keeps the SWC addon from loading, for the warning above.
-function openFolderAbove(folder: string): string {
-  const uid = process.getuid?.() ?? -1;
-  for (let dir = folder; ; dir = dirname(dir)) {
-    try {
-      const { mode, uid: owner } = statSync(dir);
-      const sticky = (mode & 0o1000) !== 0 && owner === 0;
-      const open = (mode & 0o022) !== 0 || (owner !== uid && owner !== 0);
-      if (open && !sticky) {
-        return `${dir} is mode ${(mode & 0o7777).toString(8)} and owned by uid ${owner}; the build runs as uid ${uid}.`;
-      }
-    } catch {
-      // A folder that does not exist yet, or cannot be read, is skipped.
-    }
-    if (dirname(dir) === dir) return `No folder above ${folder} looks writable by another user.`;
-  }
-}
 
 // The practice sets: multiple-choice questions kept apart from the book,
 // one set for each chapter, in practice/ with the same paths as the
@@ -102,10 +57,13 @@ const config: Config = {
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
-    // The v4 flag turns on every Docusaurus Faster option. The SWC HTML
-    // minifier stays on only where it loads (see swcHtmlMinifierLoads).
+    // The v4 flag turns on every Docusaurus Faster option except the one
+    // turned off here. The SWC HTML minifier's native addon must unpack itself
+    // into a cache folder that no other user can write to, a check that fails
+    // on Cloudflare's build machines. Docusaurus falls back to
+    // html-minifier-terser.
     faster: {
-      swcHtmlMinimizer: swcHtmlMinifierLoads(),
+      swcHtmlMinimizer: false,
     },
   },
 
