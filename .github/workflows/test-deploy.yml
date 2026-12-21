@@ -22,13 +22,14 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
-      # Rspack's persistent cache, so later runs on the same pull request skip
-      # the modules that did not change (see "Build time and caches" in
-      # AGENTS.md)
+      # Rspack's persistent cache, so later runs skip the modules that did not
+      # change. It is restored after `npm ci`, which deletes node_modules, and
+      # keyed on the lockfile, so a dependency change starts a fresh one (see
+      # "Build time and caches" in AGENTS.md)
       - uses: actions/cache@v4
         with:
-          path: .docusaurus/rspack-cache
-          key: rspack-${{ runner.os }}-${{ github.sha }}
-          restore-keys: rspack-${{ runner.os }}-
+          path: node_modules/.cache/rspack
+          key: rspack-${{ runner.os }}-${{ hashFiles('package-lock.json') }}-${{ github.sha }}
+          restore-keys: rspack-${{ runner.os }}-${{ hashFiles('package-lock.json') }}-
       - name: Test build website
         run: npm run build
