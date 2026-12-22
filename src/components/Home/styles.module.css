@@ -1458,19 +1458,21 @@
   }
 }
 
+/* The rule under the tabs is a shadow inside the bar, so the current tab's
+   underline covers it from within. A tab that hung over a border instead
+   would give the bar, which scrolls sideways, a vertical scrollbar too. */
 .tbsExhibitTabs {
   display: flex;
   gap: 0.25rem;
   padding: 0.25rem 0.75rem 0;
   overflow-x: auto;
-  border-bottom: 1px solid var(--home-hairline);
+  box-shadow: inset 0 -1px 0 var(--home-hairline);
 }
 
 .tbsExhibitTab {
   display: inline-flex;
   align-items: center;
   gap: 0.375rem;
-  margin-bottom: -1px;
   padding: 0.5rem 0.75rem;
   border: 0;
   border-bottom: 2px solid transparent;
