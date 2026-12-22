@@ -6,13 +6,12 @@ import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 import JournalEntry from "@site/src/components/JournalEntry";
 import FinancialStatement from "@site/src/components/FinancialStatement";
-import styles from "./styles.module.css";
+import styles from "./study.module.css";
 
 // A card's text, in the book's Markdown: tables, math between single dollar
 // signs (an escaped \$ is a dollar sign, as in the chapters), and `journal`
 // and `statement` fences drawn with the book's own components. The text takes
-// the chapters' styles (.markdown) at the size of the part of the card it is
-// in, which `className` sets on the wrapper.
+// the chapters' styles (.markdown), in one of three settings (settingOf).
 
 function codeOf(children: ReactNode): { lang: string | null; text: string } {
   const child = Array.isArray(children) ? children[0] : children;
@@ -50,24 +49,28 @@ const components: Components = {
   },
 };
 
-export default function CardText({
-  text,
-  className,
-}: {
-  text: string;
-  className?: string;
-}): React.JSX.Element {
+type Setting = "large" | "figure" | "prose";
+
+/** Most cards are a few lines, set large and centered. One with an entry, a
+ *  table, or a formula of its own is a "figure": at the chapters' size, still
+ *  centered. A list or long text reads as in a chapter: at its size, from the
+ *  left. */
+function settingOf(text: string): Setting {
+  const words = text.replace(/^```[\s\S]*?^```/gm, "").replace(/^\s*\|.*$/gm, "");
+  if (words.length > 420 || /^\s*([-*]|\d+\.)\s/m.test(words)) return "prose";
+  return words !== text || text.includes("$$") ? "figure" : "large";
+}
+
+export default function CardText({ text }: { text: string }): React.JSX.Element {
   return (
-    <div className={className}>
-      <div className={clsx("markdown", styles.text)}>
-        <Markdown
-          remarkPlugins={[remarkGfm, remarkMath]}
-          rehypePlugins={[rehypeKatex]}
-          components={components}
-        >
-          {text}
-        </Markdown>
-      </div>
+    <div className={clsx("markdown", styles.text)} data-setting={settingOf(text)}>
+      <Markdown
+        remarkPlugins={[remarkGfm, remarkMath]}
+        rehypePlugins={[rehypeKatex]}
+        components={components}
+      >
+        {text}
+      </Markdown>
     </div>
   );
 }

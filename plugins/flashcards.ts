@@ -1,35 +1,42 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
+import { practiceAnswers, questionText } from "./ask-ai-context";
 import { plainText } from "./book-refs";
 import { findQuestions, sectionOf } from "./question-ids";
 
-// Flashcards (a prototype): /flashcards lists the chapters' decks, and
-// /flashcards/<chapter's path> studies one. Every card has a front and a back.
-// A chapter's deck holds:
+// Flashcards (a prototype): /flashcards picks what to study, and
+// /flashcards/study studies it: every card of an exam section, of the
+// chapters picked, or of one chapter. Every card has a front and a back. A
+// chapter's cards are:
 //
 // - the key ideas written for it in flashcards/, at the chapter's own path
 //   (flashcards/far/assets/inventory.md for docs/far/assets/inventory.md).
-// - its open-ended practice questions, with their answers on the back. Their
-//   text is not copied here: the deck lists their IDs, and the page reads
-//   them from the files the build already writes for Ask AI
-//   (ask-ai-context/questions/).
+// - its open-ended practice questions, with their answers on the back, read
+//   from the chapter itself.
 //
 // Multiple-choice questions are not flashcards: they stay in the chapters and
-// the practice sets. A chapter with neither kind of card has no deck.
+// the practice sets. A chapter with neither kind of card is not listed.
 //
 // A deck file has the chapter's uid in its front matter, then one card per
-// "## <card-id>" heading: a "title:" line that names the card in the deck's
-// outline, an optional "section: <heading-id>" line naming the part of the
-// chapter it tests, the front, a line of "???", and the back, both in the
-// book's Markdown. A card's ID names it for good: it is the card's address
-// (/flashcards/far/assets/inventory?card=lifo-liquidation), so a link to it
+// "## <card-id>" heading: a "title:" line that names the card in the outline
+// and over the progress bar, an optional "section: <heading-id>" line naming
+// the part of the chapter it tests, the front, a line of "???", and the back,
+// both in the book's Markdown. A card's ID names it for good: it is part of
+// the card's address (card=far-inventory.lifo-liquidation), so a link to it
 // keeps working when its wording changes. The build fails on a deck whose
 // chapter, card IDs, titles, sections, or sides are wrong.
+//
+// The cards reach the browser in three kinds of file, as generated data that
+// src/components/Flashcards/data.ts imports when it needs them: the catalog
+// (every chapter and its number of cards, on both pages), an outline for each
+// exam section (its cards' titles), and a file for each chapter (its cards'
+// text). So a whole section opens on its outline alone, and each chapter's
+// text follows as the reader gets to it.
 
 export const FLASHCARDS_DIR = "flashcards";
 
-export type RecallCard = {
+type RecallCard = {
   /** Unique within its deck: lowercase words joined by hyphens. */
   id: string;
   /** Names the card in the outline, without giving away its answer. */
@@ -40,44 +47,43 @@ export type RecallCard = {
   section: string | null;
 };
 
-export type DeckSummary = {
-  /** The chapter's uid, which names the deck. */
+export type FlashcardChapter = {
   uid: string;
   title: string;
-  exam: string;
-  part: string;
-  /** The deck's page. */
+  /** The chapter's page in the book. */
   url: string;
-  /** The chapter's page. */
-  chapterUrl: string;
-  /** Key ideas written for the deck. */
-  recall: number;
-  /** Open-ended practice questions with their answers. */
-  problems: number;
+  /** How many cards it has. */
+  cards: number;
 };
+export type FlashcardPart = { label: string; chapters: FlashcardChapter[] };
+export type FlashcardSection = { id: string; parts: FlashcardPart[] };
+/** Every chapter with cards, by exam section and part, in the book's order. */
+export type FlashcardCatalog = FlashcardSection[];
 
-export type Deck = DeckSummary & {
-  /** The open-ended questions' IDs, in the book's order. */
-  problemIds: string[];
-  cards: RecallCard[];
-  /** The headings its cards test, by ID. */
-  sections: Record<string, SectionHeading>;
+/** A card in an outline: its ID, its title, and which of its chapter's
+ *  headings (by position in `groups`) it is listed under. */
+export type OutlineCard = [id: string, title: string, group: number];
+export type ChapterOutline = { groups: string[]; cards: OutlineCard[] };
+/** An exam section's outline: each chapter's, by uid. */
+export type SectionOutline = Record<string, ChapterOutline>;
+
+export type CardText = {
+  front: string;
+  back: string;
+  /** The heading of the chapter it tests, by ID and text, for the link to
+   *  the book. */
+  section?: [id: string, text: string];
 };
+/** A chapter's cards' text, by card ID. */
+export type ChapterCards = Record<string, CardText>;
 
-export type SectionHeading = {
+type SectionHeading = {
   /** Its text, for the card's link to the book. */
   text: string;
   /** The text of the chapter's main (##) heading it is under, or its own,
    *  which groups the cards in the outline. */
   group: string;
 };
-
-export type FlashcardSection = { id: string; parts: { label: string; decks: DeckSummary[] }[] };
-
-/** Props of /flashcards. */
-export type FlashcardsIndexProps = { sections: FlashcardSection[] };
-/** Props of /flashcards/<chapter>. */
-export type DeckPageProps = { deck: Deck };
 
 type Doc = {
   id: string;
@@ -128,10 +134,28 @@ function headings(lines: string[]): Record<string, SectionHeading> {
   return found;
 }
 
-function problemIdsOf(lines: string[]): string[] {
-  return findQuestions(lines)
-    .filter((q) => q.kind === "problem" && q.id)
-    .map((q) => q.id as string);
+const PROBLEMS_GROUP = "Open-ended questions";
+
+/** A question and its answer are written as items of a numbered list
+ *  ("1. ..." or "**1.** ..."); a card shows them alone. */
+const unnumber = (text: string) => text.replace(/^\s*(?:\d+\.|\*\*\d+\.\*\*)\s+/, "");
+
+/** A question's opening words, without Markdown, for the outline. */
+function opening(text: string): string {
+  const words = plainText(text.split(/\n\s*\n/)[0]).replace(/\\(.)/g, "$1").split(/\s+/);
+  return words.length > 10 ? `${words.slice(0, 9).join(" ").replace(/[,;:.]$/, "")}...` : words.join(" ");
+}
+
+/** A chapter's open-ended practice questions that have an answer. */
+function problemCards(lines: string[]): { id: string; title: string; text: CardText }[] {
+  const problems = findQuestions(lines).filter((q) => q.kind === "problem");
+  const answers = practiceAnswers(lines, problems);
+  return problems.flatMap((question) => {
+    const { text, answer } = questionText(question, lines, new Map(), answers);
+    if (!question.id || typeof text !== "string" || typeof answer !== "string") return [];
+    const front = unnumber(text);
+    return [{ id: question.id, title: opening(front), text: { front, back: unnumber(answer) } }];
+  });
 }
 
 /** Reads a deck file: its chapter's uid and its cards. Problems go in
@@ -204,9 +228,13 @@ export function parseDeck(
   return { chapter, cards };
 }
 
+const PLUGIN = "flashcards";
+/** Where the generated data is, as routes and imports name it. */
+const DATA = `@generated/${PLUGIN}/default`;
+
 export default function flashcards(context: LoadContext): Plugin {
   return {
-    name: "flashcards",
+    name: PLUGIN,
 
     getPathsToWatch() {
       return [path.join(context.siteDir, FLASHCARDS_DIR, "**/*.md")];
@@ -219,10 +247,11 @@ export default function flashcards(context: LoadContext): Plugin {
       const docs = new Map(version.docs.map((doc) => [doc.id, doc]));
       const fileOf = (doc: Doc) => path.join(context.siteDir, doc.source.replace(/^@site\//, ""));
       const errors: string[] = [];
-
-      const decks: Deck[] = [];
       const used = new Set<string>();
-      const deckOf = (id: string, exam: string, part: string): Deck | null => {
+
+      const chapterOf = (
+        id: string,
+      ): { chapter: FlashcardChapter; outline: ChapterOutline; cards: ChapterCards } | null => {
         const doc = docs.get(id);
         if (!doc || id.endsWith("/index")) return null;
         const file = fileOf(doc);
@@ -231,69 +260,73 @@ export default function flashcards(context: LoadContext): Plugin {
         const uid = doc.frontMatter.uid;
         if (typeof uid !== "string") return null;
         const lines = readFileSync(file, "utf8").split("\n");
-        const problemIds = problemIdsOf(lines);
+        const heads = headings(lines);
+
+        const outline: ChapterOutline = { groups: [], cards: [] };
+        const cards: ChapterCards = {};
+        const add = (cardId: string, title: string, group: string, text: CardText) => {
+          let at = outline.groups.indexOf(group);
+          if (at < 0) at = outline.groups.push(group) - 1;
+          outline.cards.push([cardId, title, at]);
+          cards[cardId] = text;
+        };
 
         const deckFile = path.join(
           context.siteDir,
           FLASHCARDS_DIR,
           relative.replace(/\.mdx?$/, ".md"),
         );
-        const chapter = headings(lines);
-        let cards: RecallCard[] = [];
         if (existsSync(deckFile)) {
           used.add(deckFile);
           const shown = path.relative(context.siteDir, deckFile);
-          const parsed = parseDeck(shown, readFileSync(deckFile, "utf8"), errors);
-          if (parsed.chapter && parsed.chapter !== uid) {
-            errors.push(`${shown}: its chapter is "${parsed.chapter}", but the chapter at this path is "${uid}"`);
+          const deck = parseDeck(shown, readFileSync(deckFile, "utf8"), errors);
+          if (deck.chapter && deck.chapter !== uid) {
+            errors.push(`${shown}: its chapter is "${deck.chapter}", but the chapter at this path is "${uid}"`);
           }
-          for (const card of parsed.cards) {
-            if (card.section && !chapter[card.section]) {
-              errors.push(`${shown}, card ${card.id}: no heading "${card.section}" in ${uid}`);
+          for (const { id: cardId, title, front, back, section } of deck.cards) {
+            const heading = section ? heads[section] : undefined;
+            if (section && !heading) {
+              errors.push(`${shown}, card ${cardId}: no heading "${section}" in ${uid}`);
             }
-          }
-          cards = parsed.cards;
-        }
-        if (cards.length === 0 && problemIds.length === 0) return null;
-        // Only the headings its cards test go to the page.
-        const sections: Deck["sections"] = {};
-        for (const { section } of cards) {
-          if (section && chapter[section]) sections[section] = chapter[section];
-        }
-        return {
-          uid,
-          title: doc.title,
-          exam,
-          part,
-          url: `/flashcards${doc.permalink}`,
-          chapterUrl: doc.permalink,
-          recall: cards.length,
-          problems: problemIds.length,
-          problemIds,
-          cards,
-          sections,
-        };
-      };
-
-      const sections: FlashcardSection[] = SECTIONS.map((exam) => {
-        const sidebar = version.sidebars[`${exam}Sidebar`] ?? [];
-        const parts: FlashcardSection["parts"] = [];
-        for (const item of sidebar) {
-          if (item.type !== "category") continue;
-          const label = item.label as string;
-          const found = docIds(item.items as SidebarItem[])
-            .map((id) => deckOf(id, exam, label))
-            .filter((deck): deck is Deck => deck !== null);
-          decks.push(...found);
-          if (found.length > 0) {
-            parts.push({
-              label,
-              decks: found.map(({ problemIds: _p, cards: _c, sections: _h, ...summary }) => summary),
+            add(cardId, title, heading?.group ?? doc.title, {
+              front,
+              back,
+              ...(section && heading ? { section: [section, heading.text] } : {}),
             });
           }
         }
-        return { id: exam, parts };
-      });
+        for (const { id: cardId, title, text } of problemCards(lines)) {
+          add(cardId, title, PROBLEMS_GROUP, text);
+        }
+        if (outline.cards.length === 0) return null;
+        return {
+          chapter: { uid, title: doc.title, url: doc.permalink, cards: outline.cards.length },
+          outline,
+          cards,
+        };
+      };
+
+      const catalog: FlashcardCatalog = [];
+      const files: [name: string, data: unknown][] = [];
+      for (const exam of SECTIONS) {
+        const parts: FlashcardPart[] = [];
+        const outlines: SectionOutline = {};
+        for (const item of version.sidebars[`${exam}Sidebar`] ?? []) {
+          if (item.type !== "category") continue;
+          const chapters: FlashcardChapter[] = [];
+          for (const id of docIds(item.items as SidebarItem[])) {
+            const found = chapterOf(id);
+            if (!found) continue;
+            chapters.push(found.chapter);
+            outlines[found.chapter.uid] = found.outline;
+            files.push([`chapters/${found.chapter.uid}.json`, found.cards]);
+          }
+          if (chapters.length > 0) parts.push({ label: item.label as string, chapters });
+        }
+        catalog.push({ id: exam, parts });
+        files.push([`outlines/${exam}.json`, outlines]);
+      }
+      files.push(["catalog.json", catalog]);
 
       // A deck file at a path with no chapter.
       const root = path.join(context.siteDir, FLASHCARDS_DIR);
@@ -313,18 +346,16 @@ export default function flashcards(context: LoadContext): Plugin {
         console.warn(message);
       }
 
-      actions.addRoute({
-        path: "/flashcards",
-        component: "@site/src/components/Flashcards/FlashcardsIndex.tsx",
-        exact: true,
-        props: { sections } satisfies FlashcardsIndexProps,
-      });
-      for (const deck of decks) {
+      await Promise.all(files.map(([name, data]) => actions.createData(name, JSON.stringify(data))));
+      for (const [route, component] of [
+        ["/flashcards", "PickerPage"],
+        ["/flashcards/study", "StudyPage"],
+      ]) {
         actions.addRoute({
-          path: deck.url,
-          component: "@site/src/components/Flashcards/DeckPage.tsx",
+          path: route,
+          component: `@site/src/components/Flashcards/${component}.tsx`,
           exact: true,
-          props: { deck } satisfies DeckPageProps,
+          modules: { catalog: `${DATA}/catalog.json` },
         });
       }
     },
