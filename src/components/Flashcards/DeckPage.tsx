@@ -6,9 +6,7 @@ import Link from "@docusaurus/Link";
 import {
   ArrowLeft,
   BookOpen,
-  Check,
   Lightbulb,
-  ListChecks,
   NotebookPen,
   RotateCcw,
   Undo2,
@@ -37,12 +35,11 @@ import styles from "./styles.module.css";
  * /flashcards/<chapter> (a prototype): study one chapter's deck.
  *
  * The start screen counts the deck's new, due, and learned cards and keeps
- * the reader's options. A session then shows one card at a time: a key idea
- * or an open-ended question flips to its answer, and a multiple-choice
- * question is answered by picking a choice, as in the book. After each card
- * the reader grades their recall (Again, Hard, Good, Easy), which sets when
- * it comes back (schedule.ts); a card graded Again comes back a few cards
- * later. On phones a revealed card can be swiped: right for Good, left for
+ * the reader's options. A session then shows one card at a time, a key idea
+ * or an open-ended question, which flips to its answer. After each card the
+ * reader grades their recall (Again, Hard, Good, Easy), which sets when it
+ * comes back (schedule.ts); a card graded Again comes back a few cards later.
+ * On phones a revealed card can be swiped: right for Good, left for
  * Again. The end screen sums up the session.
  */
 
@@ -50,7 +47,7 @@ type Options = { kinds: Record<CardKind, boolean>; newLimit: number; shuffle: bo
 
 const OPTIONS_KEY = "cpabear-flashcards-options";
 const DEFAULT_OPTIONS: Options = {
-  kinds: { recall: true, problem: true, question: true },
+  kinds: { recall: true, problem: true },
   newLimit: 20,
   shuffle: false,
 };
@@ -60,25 +57,21 @@ const NEW_LIMITS = [10, 20, 50, 0];
 const AGAIN_GAP = 3;
 /** How far a card is swiped, in pixels, before letting go grades it. */
 const SWIPE = 90;
-const KINDS: CardKind[] = ["recall", "problem", "question"];
+const KINDS: CardKind[] = ["recall", "problem"];
 const KIND_ICONS: Record<CardKind, LucideIcon> = {
   recall: Lightbulb,
   problem: NotebookPen,
-  question: ListChecks,
 };
 const KIND_NAMES: Record<CardKind, string> = {
   recall: "Key idea",
   problem: "Open-ended question",
-  question: "Multiple choice",
 };
 
 type Snapshot = {
   queue: StudyCard[];
   pos: number;
   revealed: boolean;
-  picked: number | null;
   first: Record<string, Grade>;
-  firstRight: Record<string, boolean>;
   key: string;
   prev: CardState | undefined;
 };
@@ -87,12 +80,8 @@ type Session = {
   queue: StudyCard[];
   pos: number;
   revealed: boolean;
-  /** The choice picked on a multiple-choice card. */
-  picked: number | null;
   /** Each card's first grade this session. */
   first: Record<string, Grade>;
-  /** Whether each multiple-choice card was answered right the first time. */
-  firstRight: Record<string, boolean>;
   undo: Snapshot[];
 };
 
@@ -101,7 +90,7 @@ function loadOptions(): Options {
     const saved = JSON.parse(window.localStorage.getItem(OPTIONS_KEY) ?? "null") as Partial<Options> | null;
     if (saved) {
       return {
-        kinds: { ...DEFAULT_OPTIONS.kinds, ...saved.kinds },
+        kinds: { recall: saved.kinds?.recall !== false, problem: saved.kinds?.problem !== false },
         newLimit: NEW_LIMITS.includes(saved.newLimit ?? -1) ? (saved.newLimit as number) : DEFAULT_OPTIONS.newLimit,
         shuffle: saved.shuffle === true,
       };
@@ -140,6 +129,9 @@ function ignoreKey(event: KeyboardEvent): boolean {
   return !!target?.closest("input, textarea, select, [contenteditable='true']");
 }
 
+const hasBothKinds = (cards: StudyCard[]) =>
+  KINDS.every((kind) => cards.some((card) => card.kind === kind));
+
 export default function DeckPage({ deck }: DeckPageProps): React.JSX.Element {
   const { code } = examSection(deck.exam);
   const [cards, setCards] = useState<StudyCard[] | null>(null);
@@ -171,10 +163,12 @@ export default function DeckPage({ deck }: DeckPageProps): React.JSX.Element {
     }
   };
 
-  const eligible = useMemo(
-    () => (cards ?? []).filter((card) => options.kinds[card.kind]),
-    [cards, options.kinds],
-  );
+  // The option to leave out a kind of card applies only to a deck with both,
+  // so it never empties a deck that has one.
+  const eligible = useMemo(() => {
+    const all = cards ?? [];
+    return hasBothKinds(all) ? all.filter((card) => options.kinds[card.kind]) : all;
+  }, [cards, options.kinds]);
   const counts = useMemo(() => {
     const due: StudyCard[] = [];
     const fresh: StudyCard[] = [];
@@ -191,7 +185,7 @@ export default function DeckPage({ deck }: DeckPageProps): React.JSX.Element {
 
   const start = (queue: StudyCard[]) => {
     if (queue.length === 0) return;
-    setSession({ queue, pos: 0, revealed: false, picked: null, first: {}, firstRight: {}, undo: [] });
+    setSession({ queue, pos: 0, revealed: false, first: {}, undo: [] });
     setPhase("study");
     window.scrollTo({ top: 0 });
   };
@@ -330,28 +324,28 @@ function StartScreen({
       ) : null}
 
       <section className={styles.options} aria-label="Options">
-        <fieldset className={styles.option}>
-          <legend>Cards</legend>
-          {KINDS.map((kind) => {
-            const count = kindCount(kind);
-            const Icon = KIND_ICONS[kind];
-            return (
-              <label key={kind} className={styles.check} data-empty={count === 0 || undefined}>
-                <input
-                  type="checkbox"
-                  checked={options.kinds[kind] && count > 0}
-                  disabled={count === 0}
-                  onChange={(event) =>
-                    onOptions({ ...options, kinds: { ...options.kinds, [kind]: event.target.checked } })
-                  }
-                />
-                <Icon size={16} aria-hidden className={styles.checkIcon} />
-                <span className={styles.checkLabel}>{KIND_LABELS[kind]}</span>
-                <span className={styles.checkCount}>{number(count)}</span>
-              </label>
-            );
-          })}
-        </fieldset>
+        {hasBothKinds(cards) ? (
+          <fieldset className={styles.option}>
+            <legend>Cards</legend>
+            {KINDS.map((kind) => {
+              const Icon = KIND_ICONS[kind];
+              return (
+                <label key={kind} className={styles.check}>
+                  <input
+                    type="checkbox"
+                    checked={options.kinds[kind]}
+                    onChange={(event) =>
+                      onOptions({ ...options, kinds: { ...options.kinds, [kind]: event.target.checked } })
+                    }
+                  />
+                  <Icon size={16} aria-hidden className={styles.checkIcon} />
+                  <span className={styles.checkLabel}>{KIND_LABELS[kind]}</span>
+                  <span className={styles.checkCount}>{number(kindCount(kind))}</span>
+                </label>
+              );
+            })}
+          </fieldset>
+        ) : null}
 
         <div className={styles.option}>
           <span className={styles.optionLabel} id="new-cards">
@@ -393,8 +387,7 @@ function StartScreen({
 
 /** Where a card is taught or asked in the book. */
 function bookLink(deck: DeckPageProps["deck"], card: StudyCard): string {
-  if (card.kind === "question" && card.inSet) return `/practice${deck.chapterUrl}#${card.id}`;
-  if (card.kind !== "recall") return `${deck.chapterUrl}#${card.id}`;
+  if (card.kind === "problem") return `${deck.chapterUrl}#${card.id}`;
   return card.section ? `${deck.chapterUrl}#${card.section}` : deck.chapterUrl;
 }
 
@@ -416,17 +409,11 @@ function Study({
   const reduced = useReducedMotion();
   const card = session.queue[session.pos];
   const state = store.cards[card.key];
-  const suggested: Grade =
-    card.kind === "question" && session.picked !== null
-      ? card.choices[session.picked]?.correct
-        ? "good"
-        : "again"
-      : "good";
 
   // Handlers read the latest state through refs, so the key listener,
   // added once, never acts on a stale card.
-  const ref = useRef({ session, store, card, suggested, onFinish, busy: false });
-  ref.current = { ...ref.current, session, store, card, suggested, onFinish };
+  const ref = useRef({ session, store, card, onFinish, busy: false });
+  ref.current = { ...ref.current, session, store, card, onFinish };
   const end = useCallback(() => ref.current.onFinish(ref.current.session), []);
 
   const reveal = useCallback(() => {
@@ -435,23 +422,12 @@ function Study({
     setSession({ ...s, revealed: true });
   }, [setSession]);
 
-  const pick = useCallback(
-    (index: number) => {
-      const { session: s, card: c } = ref.current;
-      if (c.kind !== "question" || s.picked !== null || !c.choices[index]) return;
-      const firstRight =
-        c.key in s.firstRight ? s.firstRight : { ...s.firstRight, [c.key]: c.choices[index].correct };
-      setSession({ ...s, picked: index, revealed: true, firstRight });
-    },
-    [setSession],
-  );
-
   const grade = useCallback(
     (g: Grade) => {
       const { session: s, store: st, card: c, busy } = ref.current;
       if (!s.revealed || busy) return;
       const prev = st.cards[c.key];
-      const next: Store = { ...st, cards: { ...st.cards, [c.key]: schedule(prev, g, deck.uid) } };
+      const next: Store = { ...st, cards: { ...st.cards, [c.key]: schedule(prev, g) } };
       saveStore(next);
       setStore(next);
       const queue = [...s.queue];
@@ -460,9 +436,7 @@ function Study({
         queue: s.queue,
         pos: s.pos,
         revealed: s.revealed,
-        picked: s.picked,
         first: s.first,
-        firstRight: s.firstRight,
         key: c.key,
         prev,
       };
@@ -470,15 +444,13 @@ function Study({
         queue,
         pos: s.pos + 1,
         revealed: false,
-        picked: null,
         first: c.key in s.first ? s.first : { ...s.first, [c.key]: g },
-        firstRight: s.firstRight,
         undo: [...s.undo, snapshot],
       };
       setSession(after);
       if (after.pos >= queue.length) ref.current.onFinish(after);
     },
-    [deck.uid, setSession, setStore],
+    [setSession, setStore],
   );
 
   const undo = useCallback(() => {
@@ -495,28 +467,22 @@ function Study({
     setSession({ ...restored, undo: s.undo.slice(0, -1) });
   }, [setSession, setStore]);
 
-  // Keys: Space or Enter shows the answer, then takes the suggested grade;
-  // 1 to 4 (or A to D) pick a choice, then grade; Z or U undoes; Escape ends.
+  // Keys: Space or Enter shows the answer, then grades it Good; 1 to 4
+  // grade; Z or U undoes; Escape ends.
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if (ignoreKey(event)) return;
-      const { session: s, card: c, suggested: g } = ref.current;
+      const { session: s } = ref.current;
       const key = event.key.toLowerCase();
       const onControl = !!(event.target as HTMLElement | null)?.closest("button, a, summary");
       if (key === " " || key === "enter") {
         if (onControl) return;
         event.preventDefault();
-        if (!s.revealed) {
-          if (c.kind !== "question") reveal();
-        } else grade(g);
+        if (s.revealed) grade("good");
+        else reveal();
       } else if (/^[1-4]$/.test(key)) {
         event.preventDefault();
-        const n = Number(key) - 1;
-        if (c.kind === "question" && s.picked === null) pick(n);
-        else if (s.revealed) grade(GRADES[n].grade);
-      } else if (/^[a-d]$/.test(key) && c.kind === "question" && s.picked === null) {
-        event.preventDefault();
-        pick(key.charCodeAt(0) - 97);
+        if (s.revealed) grade(GRADES[Number(key) - 1].grade);
       } else if (key === "z" || key === "u") {
         event.preventDefault();
         undo();
@@ -526,7 +492,7 @@ function Study({
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [end, grade, pick, reveal, undo]);
+  }, [end, grade, reveal, undo]);
 
   // Each new card takes focus, so keyboard and screen reader users start
   // from its top; on a phone the page scrolls back up to it.
@@ -598,7 +564,7 @@ function Study({
   };
 
   const onCardClick = (event: React.MouseEvent) => {
-    if (dragged.current || session.revealed || card.kind === "question") return;
+    if (dragged.current || session.revealed) return;
     if ((event.target as HTMLElement).closest("a, button")) return;
     reveal();
   };
@@ -610,6 +576,7 @@ function Study({
       ? `translateX(${dx}px) rotate(${dx / 24}deg)`
       : undefined;
   const Icon = KIND_ICONS[card.kind];
+  const id = card.kind === "problem" ? card.id : null;
   const status = !state ? "New" : state.ivl === 0 ? "Learning" : "Review";
 
   return (
@@ -674,54 +641,34 @@ function Study({
         >
           {swipe >= 0 ? "Good" : "Again"}
         </span>
-        <div className={styles.flipper} data-flipped={card.kind !== "question" && session.revealed}>
-          {card.kind === "question" ? (
-            <div className={styles.face}>
-              <CardMeta icon={Icon} kind={card.kind} id={card.id} status={status} />
-              <QuestionCard
-                card={card}
-                picked={session.picked}
-                onPick={pick}
-                bookUrl={bookLink(deck, card)}
-              />
-            </div>
-          ) : (
-            <>
-              <div className={clsx(styles.face, styles.front)} inert={session.revealed}>
-                <CardMeta icon={Icon} kind={card.kind} id={card.kind === "problem" ? card.id : null} status={status} />
-                <CardText
-                  text={card.front}
-                  className={clsx(styles.frontText, card.kind === "recall" && styles.frontLarge)}
-                />
-              </div>
-              <div className={clsx(styles.face, styles.back)} inert={!session.revealed}>
-                <CardMeta icon={Icon} kind={card.kind} id={card.kind === "problem" ? card.id : null} status={status} />
-                <CardText text={card.front} className={styles.echo} />
-                <CardText text={card.back} className={styles.answer} />
-                <BookLink
-                  to={bookLink(deck, card)}
-                  section={card.kind === "recall" && card.section ? deck.sections[card.section] : null}
-                />
-              </div>
-            </>
-          )}
+        <div className={styles.flipper} data-flipped={session.revealed}>
+          <div className={clsx(styles.face, styles.front)} inert={session.revealed}>
+            <CardMeta icon={Icon} kind={card.kind} id={id} status={status} />
+            <CardText
+              text={card.front}
+              className={clsx(styles.frontText, card.kind === "recall" && styles.frontLarge)}
+            />
+          </div>
+          <div className={clsx(styles.face, styles.back)} inert={!session.revealed}>
+            <CardMeta icon={Icon} kind={card.kind} id={id} status={status} />
+            <CardText text={card.front} className={styles.echo} />
+            <CardText text={card.back} className={styles.answer} />
+            <BookLink
+              to={bookLink(deck, card)}
+              section={card.kind === "recall" && card.section ? deck.sections[card.section] : null}
+            />
+          </div>
         </div>
       </div>
 
       <div className={styles.actions}>
         {!session.revealed ? (
-          card.kind === "question" ? (
-            <p className={styles.hint}>
-              Pick a choice<span className={styles.keys}>, or press 1 to 4</span>.
-            </p>
-          ) : (
-            <>
-              <button type="button" className={clsx(styles.primary, styles.showAnswer)} onClick={reveal}>
-                Show answer
-              </button>
-              <p className={clsx(styles.hint, styles.keys)}>Space shows the answer.</p>
-            </>
-          )
+          <>
+            <button type="button" className={clsx(styles.primary, styles.showAnswer)} onClick={reveal}>
+              Show answer
+            </button>
+            <p className={clsx(styles.hint, styles.keys)}>Space shows the answer.</p>
+          </>
         ) : (
           <>
             <p className={styles.hint}>
@@ -735,7 +682,6 @@ function Study({
                   type="button"
                   className={styles.grade}
                   data-grade={g}
-                  data-suggested={g === suggested || undefined}
                   onClick={() => grade(g)}
                   aria-label={`${label}, back in ${preview(state, g)}`}
                 >
@@ -745,7 +691,7 @@ function Study({
               ))}
             </div>
             <p className={clsx(styles.hint, styles.keys)}>
-              {suggested === "good" ? "Space for Good" : "Space for Again"}, 1 to 4 to grade, Z to undo.
+              Space for Good, 1 to 4 to grade, Z to undo.
             </p>
           </>
         )}
@@ -788,76 +734,6 @@ function BookLink({ to, section }: { to: string; section: string | null }) {
   );
 }
 
-function QuestionCard({
-  card,
-  picked,
-  onPick,
-  bookUrl,
-}: {
-  card: Extract<StudyCard, { kind: "question" }>;
-  picked: number | null;
-  onPick: (index: number) => void;
-  bookUrl: string;
-}) {
-  const answered = picked !== null;
-  const right = answered && card.choices[picked].correct;
-  return (
-    <div className={styles.question}>
-      <CardText text={card.stem} className={styles.stem} />
-      <ul className={styles.choices}>
-        {card.choices.map((choice, index) => {
-          const verdict = !answered
-            ? null
-            : index === picked
-              ? choice.correct
-                ? "right"
-                : "wrong"
-              : choice.correct
-                ? "missed"
-                : "other";
-          return (
-            <li key={index} className={styles.choiceRow} data-verdict={verdict ?? undefined}>
-              <button
-                type="button"
-                className={styles.choice}
-                aria-disabled={answered || undefined}
-                aria-pressed={index === picked}
-                onClick={() => !answered && onPick(index)}
-              >
-                <span className={styles.choiceMark} aria-hidden>
-                  {verdict === "right" || verdict === "missed" ? (
-                    <Check size={11} strokeWidth={3.5} />
-                  ) : verdict === "wrong" ? (
-                    <X size={11} strokeWidth={3.5} />
-                  ) : null}
-                </span>
-                <CardText text={choice.text} className={styles.choiceText} />
-              </button>
-              {answered ? (
-                <div className={styles.choiceNote}>
-                  {index === picked ? (
-                    <p className={styles.verdict} data-right={right || undefined}>
-                      {right ? "Correct!" : "Not quite"}
-                    </p>
-                  ) : null}
-                  <CardText text={choice.note} />
-                </div>
-              ) : null}
-            </li>
-          );
-        })}
-      </ul>
-      {answered ? (
-        <div className={styles.explanation}>
-          <p className={styles.explanationLabel}>Explanation</p>
-          <CardText text={card.explanation} />
-          <BookLink to={bookUrl} section={null} />
-        </div>
-      ) : null}
-    </div>
-  );
-}
-
 function Done({
   deck,
   session,
@@ -873,26 +749,22 @@ function Done({
 }) {
   const firsts = Object.values(session.first);
   const tally = (g: Grade) => firsts.filter((f) => f === g).length;
-  const asked = Object.values(session.firstRight);
-  const right = asked.filter(Boolean).length;
   const byKey = new Map(session.queue.map((card) => [card.key, card]));
   const missed = Object.entries(session.first)
-    .filter(([key, g]) => g === "again" || session.firstRight[key] === false)
+    .filter(([, g]) => g === "again")
     .map(([key]) => byKey.get(key))
     .filter((card): card is StudyCard => card !== undefined);
   const now = Date.now();
-  const upcoming = Object.values(store.cards)
-    .filter((state) => state.deck === deck.uid && state.due > now)
-    .reduce((soonest, state) => Math.min(soonest, state.due), Infinity);
+  const upcoming = deck.keys
+    .map((key) => store.cards[key]?.due ?? 0)
+    .filter((due) => due > now)
+    .reduce((soonest, due) => Math.min(soonest, due), Infinity);
 
   return (
     <div className={styles.done}>
       <h1 className={styles.title}>Session done</h1>
       <p className={styles.lead}>
         You studied {plural(firsts.length, "card")} from {deck.title}.
-        {asked.length > 0
-          ? ` You answered ${number(right)} of ${plural(asked.length, "multiple-choice question")} right the first time.`
-          : ""}
         {Number.isFinite(upcoming) ? ` The next card is due ${whenDue(upcoming, now)}.` : ""}
       </p>
       <dl className={styles.stats}>

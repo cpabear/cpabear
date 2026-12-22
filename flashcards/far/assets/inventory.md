@@ -150,7 +150,10 @@ Define net realizable value.
 The estimated selling price in the ordinary course of business, less reasonably predictable costs of completion, disposal, and transportation.
 
 $$
-\text{NRV} = \text{Estimated selling price} - \text{Costs to complete and sell}
+\begin{aligned}
+& \text{NRV} = \text{Estimated selling price} \\
+& \quad - \text{Costs to complete and sell}
+\end{aligned}
 $$
 
 ## write-down-entry

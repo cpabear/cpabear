@@ -15,8 +15,6 @@ export const GRADES: { grade: Grade; label: string; key: string }[] = [
 ];
 
 export type CardState = {
-  /** The deck (chapter uid) the card was last studied in. */
-  deck: string;
   /** When it is next due, in milliseconds since the epoch. */
   due: number;
   /** Days until it is due after its last review; 0 while relearning. */
@@ -77,14 +75,12 @@ function nextInterval(prev: CardState | undefined, grade: Grade): number {
 export function schedule(
   prev: CardState | undefined,
   grade: Grade,
-  deck: string,
   now = Date.now(),
 ): CardState {
   const ease = prev?.ease ?? START_EASE;
   const change = { again: -0.2, hard: -0.15, good: 0, easy: 0.15 }[grade];
   const ivl = nextInterval(prev, grade);
   return {
-    deck,
     ivl,
     ease: Math.min(MAX_EASE, Math.max(MIN_EASE, ease + change)),
     due: ivl === 0 ? now + RELEARN_MINUTES * MINUTE : now + ivl * DAY,
@@ -110,16 +106,18 @@ export function isDue(state: CardState | undefined, now = Date.now()): boolean {
   return state !== undefined && (state.ivl === 0 || state.due <= now);
 }
 
-/** A deck's progress from the store alone: cards studied, and due now. */
+/** A deck's progress: its cards studied, and due now. Only the cards it has
+ *  today count, so progress on a card since removed is left out. */
 export function deckProgress(
   store: Store,
-  deck: string,
+  keys: string[],
   now = Date.now(),
 ): { studied: number; due: number } {
   let studied = 0;
   let due = 0;
-  for (const state of Object.values(store.cards)) {
-    if (state.deck !== deck) continue;
+  for (const key of keys) {
+    const state = store.cards[key];
+    if (!state) continue;
     studied++;
     if (isDue(state, now)) due++;
   }

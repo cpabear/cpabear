@@ -11,7 +11,6 @@
   --fc-field-hover: color-mix(in srgb, var(--ifm-font-color-base) 28%, transparent);
   --fc-surface: var(--cpab-page-background);
   --fc-shadow: 0 1px 2px rgb(15 23 42 / 4%), 0 6px 24px rgb(15 23 42 / 7%);
-  --fc-ring: #9ca3af;
   --fc-text: calc(var(--cpab-text-base) * var(--cpab-text-scale));
 
   width: 100%;
@@ -27,7 +26,6 @@
   --fc-field-hover: color-mix(in srgb, var(--ifm-font-color-base) 32%, transparent);
   --fc-surface: color-mix(in srgb, #ffffff 4%, var(--cpab-page-background));
   --fc-shadow: 0 8px 28px rgb(0 0 0 / 35%);
-  --fc-ring: #6e6e6e;
 }
 
 .deckPage {
@@ -376,11 +374,6 @@
   cursor: inherit;
 }
 
-.check[data-empty] {
-  opacity: 0.5;
-  cursor: default;
-}
-
 .checkIcon {
   flex-shrink: 0;
   color: var(--ifm-color-emphasis-600);
@@ -501,6 +494,11 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* The deck's title gives way to the count, which stays on one line. */
+.progressText > :last-child {
+  flex: none;
+}
+
 .progressTitle {
   overflow: hidden;
   font-weight: 500;
@@ -545,8 +543,11 @@
   transition: none;
 }
 
+/* The column keeps the card's width, so wide content, such as a journal entry
+   on a phone, wraps or scrolls inside the card rather than widening it. */
 .flipper {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   transform-style: preserve-3d;
   transition: transform 0.5s cubic-bezier(0.3, 0.7, 0.2, 1);
 }
@@ -681,176 +682,6 @@
   font-weight: 500;
 }
 
-/* A multiple-choice card, set like the book's questions: Inter, a little
-   smaller than chapter text, with choices as rows that turn green or red. */
-.question .text:global(.markdown) {
-  font-family: var(--ifm-font-family-base);
-}
-
-.stem {
-  font-size: calc(var(--fc-text) * 0.86);
-}
-
-.choices {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  margin: 1rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.choiceRow {
-  margin: 0 -0.75rem;
-  border-radius: 0.5rem;
-}
-
-.choiceRow[data-verdict="right"],
-.choiceRow[data-verdict="missed"] {
-  background: color-mix(in srgb, var(--cpab-right-fill) 55%, var(--fc-surface));
-}
-
-.choiceRow[data-verdict="wrong"] {
-  background: color-mix(in srgb, var(--cpab-wrong-fill) 55%, var(--fc-surface));
-}
-
-:global([data-theme="dark"]) .choiceRow[data-verdict="right"],
-:global([data-theme="dark"]) .choiceRow[data-verdict="missed"] {
-  background: color-mix(in srgb, var(--cpab-right-solid) 9%, transparent);
-}
-
-:global([data-theme="dark"]) .choiceRow[data-verdict="wrong"] {
-  background: color-mix(in srgb, var(--cpab-wrong-solid) 9%, transparent);
-}
-
-.choice {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  width: 100%;
-  padding: 0.7rem 0.75rem;
-  border: 0;
-  border-radius: inherit;
-  background: none;
-  color: var(--ifm-font-color-base);
-  font: inherit;
-  text-align: left;
-  cursor: pointer;
-}
-
-.choice[aria-disabled] {
-  cursor: default;
-}
-
-.choiceText {
-  flex: 1;
-  min-width: 0;
-  font-size: calc(var(--fc-text) * 0.83);
-  line-height: 1.55;
-  transition: color 0.12s;
-}
-
-/* The radio: an empty ring, which becomes a mark once the reader answers. */
-.choiceMark {
-  display: flex;
-  flex-shrink: 0;
-  align-items: center;
-  justify-content: center;
-  width: 18px;
-  height: 18px;
-  margin-top: 0.2em;
-  border-radius: 50%;
-  box-shadow: inset 0 0 0 1.5px var(--fc-ring);
-  transition: box-shadow 0.12s;
-}
-
-@media (hover: hover) {
-  .choiceRow:not([data-verdict]) .choice:hover .choiceMark {
-    box-shadow: inset 0 0 0 1.5px var(--cpab-link-accent);
-  }
-
-  .choiceRow:not([data-verdict]) .choice:hover .choiceText {
-    color: var(--ifm-link-color);
-  }
-}
-
-.choiceRow[data-verdict="right"] .choiceMark {
-  background: var(--cpab-right-accent);
-  box-shadow: none;
-  color: var(--cpab-on-green);
-}
-
-.choiceRow[data-verdict="wrong"] .choiceMark {
-  background: var(--cpab-wrong-accent);
-  box-shadow: none;
-  color: var(--cpab-on-accent);
-}
-
-.choiceRow[data-verdict="missed"] .choiceMark {
-  background: #c8f6d0;
-  box-shadow: none;
-  color: #006e30;
-}
-
-:global([data-theme="dark"]) .choiceRow[data-verdict="missed"] .choiceMark {
-  background: color-mix(in srgb, var(--cpab-right-solid) 25%, transparent);
-  color: var(--cpab-right);
-}
-
-.choiceRow[data-verdict="other"] .choiceMark {
-  opacity: 0.6;
-}
-
-/* Each choice's explanation, under it, with a 2px bar from the radio's
-   middle: green or red on the picked and right choices, gray otherwise. */
-.choiceNote {
-  --fc-bar: var(--fc-field);
-  position: relative;
-  padding: 0 0.75rem 0.75rem calc(0.75rem + 28px);
-  font-size: calc(var(--fc-text) * 0.78);
-}
-
-.choiceNote::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  bottom: 0.75rem;
-  left: calc(0.75rem + 8px);
-  width: 2px;
-  background: var(--fc-bar);
-}
-
-.choiceRow[data-verdict="right"] .choiceNote,
-.choiceRow[data-verdict="missed"] .choiceNote {
-  --fc-bar: var(--cpab-right-accent);
-}
-
-.choiceRow[data-verdict="wrong"] .choiceNote {
-  --fc-bar: var(--cpab-wrong-accent);
-}
-
-.verdict {
-  margin: 0 0 0.25em;
-  color: var(--cpab-wrong);
-  font-weight: 600;
-}
-
-.verdict[data-right] {
-  color: var(--cpab-right);
-}
-
-.explanation {
-  margin-top: 1.5rem;
-  font-size: calc(var(--fc-text) * 0.83);
-}
-
-.explanationLabel {
-  margin: 0 0 0.35rem;
-  color: var(--ifm-color-emphasis-700);
-  font-size: 0.8125rem;
-  font-weight: 600;
-}
-
 /* The label that shows which way a swipe will grade. */
 .swipeLabel {
   position: absolute;
@@ -944,25 +775,15 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* The grade the card suggests (Good, or Again after a wrong pick) is
-   filled, so Space or a quick tap takes it. */
-.grade[data-suggested] {
+/* Good is filled: Space gives it. */
+.grade[data-grade="good"] {
   border-color: transparent;
   background: var(--cpab-link-accent);
 }
 
-.grade[data-suggested] .gradeLabel,
-.grade[data-suggested] .gradeWhen {
+.grade[data-grade="good"] .gradeLabel,
+.grade[data-grade="good"] .gradeWhen {
   color: var(--cpab-on-green);
-}
-
-.grade[data-suggested][data-grade="again"] {
-  background: var(--cpab-wrong-accent);
-}
-
-.grade[data-suggested][data-grade="again"] .gradeLabel,
-.grade[data-suggested][data-grade="again"] .gradeWhen {
-  color: var(--cpab-on-accent);
 }
 
 /* Keyboard hints show only where there is a mouse, and the swipe hint only
@@ -1001,23 +822,6 @@
   .face {
     min-height: 15rem;
     padding: 1rem 1.1rem 1.25rem;
-  }
-
-  .choiceRow {
-    margin: 0 -0.5rem;
-  }
-
-  .choice {
-    padding-inline: 0.5rem;
-  }
-
-  .choiceNote {
-    padding-inline: 0.5rem;
-    padding-left: calc(0.5rem + 28px);
-  }
-
-  .choiceNote::before {
-    left: calc(0.5rem + 8px);
   }
 }
 

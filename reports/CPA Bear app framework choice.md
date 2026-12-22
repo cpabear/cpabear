@@ -46,7 +46,7 @@ What to look for is the swipe rather than the flip. The flip is a CSS transition
 | Stable IDs | Done: page uids, heading IDs, question IDs, and flashcard keys (`far-inventory/fob-destination`) |
 | Question text as static JSON | Done: `/ask-ai-context/questions/<shard>.json` has each stem, choices, notes, explanation, and hash. The web flashcards read it already |
 | Scheduling | Mostly done: `schedule()`, `preview()`, and `isDue()` in [schedule.ts](../src/components/Flashcards/schedule.ts) are plain TypeScript. Only loading and saving use the browser |
-| Key idea cards as static JSON | Missing: [flashcards.ts](../plugins/flashcards.ts) puts them in the page's props. One deck exists so far (Inventory, 23 cards) |
+| Key idea cards as static JSON | Missing: [flashcards.ts](../plugins/flashcards.ts) puts them in the page's props. Every FAR chapter has a deck; the other sections have none yet |
 | Chapters as static HTML | Missing |
 | A manifest of file hashes | Missing. `refs.json` has source hashes but is 3.6 MB, too large to check on every launch |
 | Saved attempts and card progress on the server | Missing: flashcard progress is only in `localStorage`, and answers in chapters are not saved. Reading history is saved, but only 60 days and 1,000 entries |

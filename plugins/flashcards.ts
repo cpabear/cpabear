@@ -3,17 +3,19 @@ import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
 import { findQuestions, sectionOf } from "./question-ids";
 
-// Flashcards (a prototype): /flashcards lists a deck for every chapter, and
-// /flashcards/<chapter's path> studies one. A chapter's deck holds:
+// Flashcards (a prototype): /flashcards lists the chapters' decks, and
+// /flashcards/<chapter's path> studies one. Every card has a front and a back.
+// A chapter's deck holds:
 //
-// - its multiple-choice questions, in the chapter and in its practice set,
-//   as question cards: pick a choice, then see why. Their text is not copied
-//   here: the deck lists their IDs, and the page reads them from the files
-//   the build already writes for Ask AI (ask-ai-context/questions/).
-// - its open-ended practice questions, the same way, as recall cards with
-//   their answers on the back.
-// - the recall cards written for it in flashcards/, at the chapter's own
-//   path (flashcards/far/assets/inventory.md for docs/far/assets/inventory.md).
+// - the key ideas written for it in flashcards/, at the chapter's own path
+//   (flashcards/far/assets/inventory.md for docs/far/assets/inventory.md).
+// - its open-ended practice questions, with their answers on the back. Their
+//   text is not copied here: the deck lists their IDs, and the page reads
+//   them from the files the build already writes for Ask AI
+//   (ask-ai-context/questions/).
+//
+// Multiple-choice questions are not flashcards: they stay in the chapters and
+// the practice sets. A chapter with neither kind of card has no deck.
 //
 // A deck file has the chapter's uid in its front matter, then one card per
 // "## <card-id>" heading: an optional "section: <heading-id>" line naming the
@@ -43,19 +45,18 @@ export type DeckSummary = {
   url: string;
   /** The chapter's page. */
   chapterUrl: string;
-  /** Multiple-choice questions, in the chapter and in its practice set. */
-  questions: number;
+  /** Key ideas written for the deck. */
+  recall: number;
   /** Open-ended practice questions with their answers. */
   problems: number;
-  /** Recall cards written for the deck. */
-  recall: number;
+  /** Every card's key in the reader's progress: a key idea's deck and ID
+   *  (far-inventory/consignment), or an open-ended question's ID. */
+  keys: string[];
 };
 
 export type Deck = DeckSummary & {
-  /** The question and problem IDs, in the book's order. */
-  questionIds: string[];
-  /** Which of them are in the chapter's practice set, not the chapter. */
-  setIds: string[];
+  /** The open-ended questions' IDs, in the book's order. */
+  problemIds: string[];
   cards: RecallCard[];
   /** The chapter's headings, by ID, for the "Read in the book" links. */
   sections: Record<string, string>;
@@ -111,9 +112,9 @@ function headings(lines: string[]): Record<string, string> {
   return found;
 }
 
-function questionIds(lines: string[]): string[] {
+function problemIdsOf(lines: string[]): string[] {
   return findQuestions(lines)
-    .filter((q) => (q.kind === "multiple-choice" || q.kind === "problem") && q.id)
+    .filter((q) => q.kind === "problem" && q.id)
     .map((q) => q.id as string);
 }
 
@@ -194,15 +195,6 @@ export default function flashcards(context: LoadContext): Plugin {
       const fileOf = (doc: Doc) => path.join(context.siteDir, doc.source.replace(/^@site\//, ""));
       const errors: string[] = [];
 
-      // Each chapter's practice set, by the chapter's uid.
-      const sets = new Map<string, string[]>();
-      const practice = (plugins?.practice as DocsContent | undefined)?.loadedVersions[0];
-      for (const doc of practice?.docs ?? []) {
-        const chapter = doc.frontMatter.chapter;
-        if (typeof chapter !== "string") continue;
-        sets.set(chapter, questionIds(readFileSync(fileOf(doc), "utf8").split("\n")));
-      }
-
       const decks: Deck[] = [];
       const used = new Set<string>();
       const deckOf = (id: string, exam: string, part: string): Deck | null => {
@@ -214,9 +206,7 @@ export default function flashcards(context: LoadContext): Plugin {
         const uid = doc.frontMatter.uid;
         if (typeof uid !== "string") return null;
         const lines = readFileSync(file, "utf8").split("\n");
-        const own = questionIds(lines);
-        const setIds = sets.get(uid) ?? [];
-        const ids = [...own, ...setIds];
+        const problemIds = problemIdsOf(lines);
 
         const deckFile = path.join(
           context.siteDir,
@@ -239,6 +229,7 @@ export default function flashcards(context: LoadContext): Plugin {
           }
           cards = parsed.cards;
         }
+        if (cards.length === 0 && problemIds.length === 0) return null;
         return {
           uid,
           title: doc.title,
@@ -246,11 +237,10 @@ export default function flashcards(context: LoadContext): Plugin {
           part,
           url: `/flashcards${doc.permalink}`,
           chapterUrl: doc.permalink,
-          questions: ids.filter((q) => q.startsWith("MCQ-")).length,
-          problems: ids.filter((q) => q.startsWith("PRB-")).length,
           recall: cards.length,
-          questionIds: ids,
-          setIds,
+          problems: problemIds.length,
+          keys: [...cards.map((card) => `${uid}/${card.id}`), ...problemIds],
+          problemIds,
           cards,
           sections,
         };
@@ -269,9 +259,7 @@ export default function flashcards(context: LoadContext): Plugin {
           if (found.length > 0) {
             parts.push({
               label,
-              decks: found.map(
-                ({ questionIds: _q, setIds: _s, cards: _c, sections: _h, ...summary }) => summary,
-              ),
+              decks: found.map(({ problemIds: _p, cards: _c, sections: _h, ...summary }) => summary),
             });
           }
         }

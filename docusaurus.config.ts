@@ -202,8 +202,8 @@ const config: Config = {
     homeContent,
     // /practice and /practice/<section>, which the Practice menu opens.
     practicePages,
-    // /flashcards and a deck for each chapter (a prototype; see "Flashcards"
-    // in AGENTS.md).
+    // /flashcards and a page for each deck (a prototype; see "Flashcards" in
+    // AGENTS.md).
     flashcards,
     // /dev/bears: the illustrations in brand/bears, for browsing while working
     // on the book.
