@@ -1,0 +1,397 @@
+---
+chapter: isc-mitigation
+---
+
+## segmentation-techniques
+title: Choosing a segmentation technique
+section: segmentation-and-isolation
+
+Which network segmentation technique fits each need: (a) web servers that face the internet, (b) an industrial control system that must touch no other network, (c) guest Wi-Fi sharing the office's physical network?
+
+???
+
+(a) **DMZ:** a perimeter network between the internet and the internal network.
+
+(b) **Air gap:** complete physical isolation.
+
+(c) **VLAN:** logical separation of traffic on the same physical network.
+
+All three limit lateral movement, an attacker's spread from one zone to another.
+
+## vpn-types-split-tunneling
+title: VPN types and split tunneling
+section: virtual-private-networks-vpns
+
+How does a remote access VPN differ from a site-to-site VPN, and why is split tunneling a risk?
+
+???
+
+**Remote access:** connects one user, such as an employee at home, to the network. **Site-to-site:** connects two whole networks, such as headquarters and a branch.
+
+**Split tunneling** lets a connected device reach the internet directly, **bypassing corporate defenses**.
+
+## weak-wireless-measures
+title: Weak wireless protections
+section: wireless-network-security
+
+Which two common wireless security measures are easily defeated and should never be the main control?
+
+???
+
+**Hidden network names (SSIDs)** and **MAC address filtering.** They add only obscurity, and device addresses can be spoofed.
+
+The strong measures are WPA3 encryption, 802.1X authentication of each user or device, and a separate guest network.
+
+## system-hardening
+title: System hardening
+section: system-hardening
+
+What does system hardening do, and what are three typical steps?
+
+???
+
+It **shrinks a system's attack surface** by removing everything the system does not need. Typical steps:
+
+- Disable unused services and ports.
+- Remove default accounts and change default passwords.
+- Uninstall unneeded software.
+
+Restricting administrator rights and applying a secure configuration baseline count too. Hardening is a preventive control.
+
+## ids-vs-ips
+title: IDS vs. IPS
+section: intrusion-detection-and-prevention
+
+An attack is in progress. What does an intrusion detection system (IDS) do about it, and what does an intrusion prevention system (IPS) do?
+
+???
+
+**IDS:** detects and **alerts**. It passively watches a copy of the traffic, so it is a detective control.
+
+**IPS:** detects and **blocks**. It sits inline in the traffic path, so it is a preventive control. Its main risk is blocking legitimate traffic.
+
+## signature-vs-anomaly
+title: Signature vs. anomaly detection
+section: intrusion-detection-and-prevention
+
+Which detection method can catch some zero-day attacks, signature-based or anomaly-based, and what does it cost?
+
+???
+
+**Anomaly-based.** It learns normal behavior and flags departures from it, at the cost of **more false positives**.
+
+Signature-based detection compares traffic with known attack patterns, so it works well only against known threats.
+
+## packet-filter-vs-stateful
+title: Packet-filtering vs. stateful firewalls
+section: firewall-types
+
+What can a stateful inspection firewall do that a packet-filtering firewall cannot, and what can neither do?
+
+???
+
+A **stateful** firewall tracks the state of each connection, so it can admit replies to connections started from inside while refusing unsolicited traffic. A packet filter checks each packet's header by itself.
+
+**Neither reads the content** of the traffic.
+
+## web-application-firewall
+title: Firewall for a web form attack
+section: firewall-types
+
+An attacker types database commands into Koala Co.'s public order form, and the network firewall lets the traffic through. Which type of firewall could stop it, and why?
+
+???
+
+**A web application firewall (WAF).** It reads the content of web requests, so it can block SQL injection and cross-site scripting.
+
+The network firewall must leave the web server's port open to customers, and the attack looks like ordinary web traffic.
+
+## vulnerability-management-cycle
+title: Vulnerability management cycle
+section: vulnerability-management
+
+What are the five steps of the vulnerability management cycle, in order?
+
+???
+
+1. **Discover** the assets.
+2. **Scan** them for known vulnerabilities.
+3. **Assess and prioritize** by severity and the importance of the system.
+4. **Remediate** by patching, reconfiguring, or adding a compensating control.
+5. **Verify** the fix, then start again.
+
+You cannot scan what you do not know about, so discovery comes first.
+
+## scan-vs-penetration-test
+title: Vulnerability scan vs. penetration test
+section: vulnerability-management
+
+How does a vulnerability scan differ from a penetration test in method and in frequency?
+
+???
+
+**Scan:** automated and non-intrusive. It lists potential weaknesses and runs often, such as weekly or monthly.
+
+**Penetration test:** skilled testers try to **exploit** weaknesses as a real attacker would. It is intrusive and periodic, such as annual.
+
+## cve-vs-cvss
+title: CVE vs. CVSS
+section: vulnerability-management
+
+What does a CVE tell you about a vulnerability, and what does a CVSS score tell you? How severe is a score of 7.4?
+
+???
+
+**CVE** is a standard **identifier** for a publicly known vulnerability. **CVSS** rates its **severity** from 0.0 to 10.0.
+
+A 7.4 is **High**: Low is 0.1-3.9, Medium 4.0-6.9, High 7.0-8.9, and Critical 9.0-10.0.
+
+## credentialed-scan
+title: Two types of vulnerability scan
+section: credentialed-and-uncredentialed-scans
+
+Which type of vulnerability scan finds missing patches in desktop software, and which shows what an outside attacker would see?
+
+???
+
+A **credentialed** scan signs in, so it reads installed software, patch levels, and settings. It finds far more and gives fewer false positives.
+
+An **uncredentialed** scan probes from outside, seeing open ports and the services on them.
+
+The scanner's account is privileged and needs that level of protection.
+
+## defense-in-depth
+title: Defense in depth
+section: layered-security-and-defense-in-depth
+
+Bear Co. installs a second firewall from the same vendor with the same rules. Why does this add little defense in depth?
+
+???
+
+Defense in depth needs layers of **different** controls, so that if one fails, others still protect the asset. Two identical firewalls fail in the same way.
+
+A firewall plus encryption plus monitoring adds much more.
+
+## control-type-classification
+title: Physical, technical, or administrative
+section: layered-security-and-defense-in-depth
+
+Classify each control as physical, technical, or administrative: (a) background checks, (b) a badge reader on a server room, (c) anti-malware software, (d) segregation of duties.
+
+???
+
+(a) **Administrative**
+
+(b) **Physical**
+
+(c) **Technical** (also called logical)
+
+(d) **Administrative**
+
+Administrative controls are policies, procedures, and controls over people, so background checks and segregation of duties belong there.
+
+## least-privilege-vs-need-to-know
+title: Two principles that limit access
+section: least-privilege-zero-trust-allowlisting-and-need-to-know
+
+Which principle limits a payables clerk to entering invoices but not approving payments, and which keeps an accountant from seeing clients' files outside the accountant's work?
+
+???
+
+**Least privilege** limits the clerk: it restricts the **level** of access (read, change, approve).
+
+**Need to know** limits the accountant: it restricts **which information** a person can see.
+
+## allowlist-vs-denylist
+title: Allowlist vs. denylist
+section: least-privilege-zero-trust-allowlisting-and-need-to-know
+
+Which can stop malware that no one has ever seen before, an allowlist or a denylist, and why?
+
+???
+
+**An allowlist.** Only approved items may run, so anything new is blocked by default.
+
+A denylist blocks known-bad items and lets everything else through, including malware it has never seen.
+
+## zero-trust-ideas
+title: Zero trust
+section: zero-trust
+
+What three ideas does zero trust rest on?
+
+???
+
+1. **Verify explicitly:** authenticate and authorize every request.
+2. **Use least privilege:** minimum access for the minimum time.
+3. **Assume breach:** design as if an attacker is already inside.
+
+No user, device, or location is trusted by default, so an employee at headquarters is checked like one at home. It is an approach, not a product.
+
+## byod-containerization
+title: Containerization on personal phones
+section: byod-and-mobile-devices
+
+Under a bring your own device (BYOD) policy, what does containerization do, and what does it allow when an employee leaves?
+
+???
+
+It keeps work data in a **separate, managed space** on the personal device.
+
+That makes a **selective wipe** possible: the organization erases the work container and leaves the owner's photos, messages, and apps alone, which answers the main privacy objection to enrolling the phone.
+
+## coso-cyber-erm-components
+title: COSO ERM applied to cyber risk
+section: coso-frameworks-for-cyber-risk
+
+COSO's guide on managing cyber risk applies the five components of its enterprise risk management (ERM) framework. What are they?
+
+???
+
+1. **Governance and culture** (board oversight)
+2. **Strategy and objective-setting** (risk appetite)
+3. **Performance** (identify, assess, prioritize, respond)
+4. **Review and revision**
+5. **Information, communication, and reporting**
+
+Do not mix these up with the five components of COSO's *internal control* framework, such as control environment and control activities.
+
+## coso-risk-responses
+title: COSO risk responses
+section: choosing-a-risk-response
+
+Name COSO ERM's five risk responses. Which one is buying cyber insurance?
+
+???
+
+**Accept, avoid, pursue, reduce, and share.** Buying insurance is **share**.
+
+Sharing moves part of the financial consequences, not the responsibility. "Pursue" means taking on more risk for better performance. Many IT policies omit it and call reduce and share "mitigate" and "transfer."
+
+## control-timing-classification
+title: Preventive, detective, or corrective
+section: preventive-detective-and-corrective-controls
+
+Give the primary classification of each control as preventive, detective, or corrective: (a) log analysis, (b) patches, (c) encryption, (d) virus quarantining, (e) security awareness training.
+
+???
+
+(a) **Detective**
+
+(b) **Corrective**
+
+(c) **Preventive**
+
+(d) **Corrective**
+
+(e) **Preventive**
+
+Patches are the trap: they are corrective because they fix a known flaw, though one applied before an attack also prevents it.
+
+## siem-correlation
+title: What a SIEM system adds
+section: log-analysis-and-siem
+
+What does a security information and event management (SIEM) system do that separate system logs cannot?
+
+???
+
+It gathers logs from many sources and **correlates** them, linking events that look routine on their own into one pattern that raises an alert.
+
+It is a **detective** control, and works as one only if someone, or something, acts on the alerts. A log no one reads detects nothing.
+
+## mfa-different-categories
+title: What counts as multi-factor
+section: identification-and-authentication
+
+Which is multi-factor authentication: (a) a password and a PIN, (b) a smart card and a PIN, or (c) a fingerprint and an iris scan?
+
+???
+
+**Only (b).** The factors must come from **different categories**: something you know, something you have, or something you are.
+
+A password and a PIN are both something you know. A fingerprint and an iris scan are both something you are.
+
+## single-sign-on
+title: Single sign-on trade-off
+section: identification-and-authentication
+
+What does single sign-on (SSO) give users, what new risk does it create, and what should it be paired with?
+
+???
+
+One authentication opens many applications, so users have **fewer passwords** to manage. The risk is that **one stolen login exposes everything**, so SSO should be paired with multi-factor authentication.
+
+## biometric-error-rates
+title: Biometric error rates
+section: identification-and-authentication
+
+A fingerprint reader wrongly admits 10 of 1,000 unauthorized attempts and wrongly refuses 20 of 500 authorized ones. What are its false acceptance and false rejection rates, and what is the crossover error rate?
+
+???
+
+**False acceptance rate:** 10 ÷ 1,000 = **1%**.
+
+**False rejection rate:** 20 ÷ 500 = **4%**.
+
+The **crossover error rate** is the point where the two rates are equal. The lower it is, the more accurate the system.
+
+## shared-accounts
+title: Shared accounts
+section: unique-user-ids-and-accountability
+
+Four employees post entries under one shared user ID. Which link in the access control chain does this break, and what is the fix?
+
+???
+
+**Accountability:** the log cannot tie an action to the person who took it. The fix is one ID per person.
+
+Where a system requires a shared account, keep its password in a vault, have each person check it out under his or her own ID, and change it after each use.
+
+## phishing-resistant-mfa
+title: Phishing-resistant MFA
+section: phishing-resistant-mfa
+
+Which second factors resist a fake sign-in page: text message codes, authenticator app codes, push approvals, FIDO2 security keys, or PKI smart cards?
+
+???
+
+**FIDO2 security keys and PKI smart cards.** They use public key cryptography that answers only the genuine site or server, so there is nothing for a tricked user to hand over.
+
+A user can type a code into a fake page, and repeated push requests can wear a user down (**MFA fatigue**).
+
+## dac-rbac-mac
+title: DAC, RBAC, and MAC
+section: authorization-models
+
+Who or what decides access under discretionary (DAC), role-based (RBAC), and mandatory (MAC) access control?
+
+???
+
+- **DAC:** the resource's **owner**. Most flexible, least controlled.
+- **RBAC:** the user's **job role**. The most common in business systems, and useful for enforcing segregation of duties.
+- **MAC:** the **system**, comparing labels on users (clearances) and data (classifications). Used in the military and government.
+
+## role-based-vs-rule-based
+title: Role-based vs. rule-based access
+section: rule-based-and-attribute-based-access-control
+
+No one, whatever their job, may sign in to the payroll system on weekends. Is this role-based or rule-based access control?
+
+???
+
+**Rule-based.** An administrator's rule applies to every request, whoever makes it, as a firewall's rule list does.
+
+Role-based control depends on the user's job. Both are sometimes abbreviated RBAC, so read the scenario, not the acronym.
+
+## attribute-based-access
+title: Access model for invoice approvals
+section: rule-based-and-attribute-based-access-control
+
+A manager may approve an invoice only for the manager's own department, under a set limit, from a company-managed device. Which access control model fits, and why not role-based?
+
+???
+
+**Attribute-based access control (ABAC).** One policy weighs attributes of the user, the resource, the action, and the environment.
+
+Role-based control would need a separate role for every combination of department and limit. ABAC's price is complexity: its policies are harder to write, test, and review.

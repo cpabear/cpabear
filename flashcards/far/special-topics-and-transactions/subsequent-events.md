@@ -3,6 +3,7 @@ chapter: far-subsequent-events
 ---
 
 ## evaluation-end-date
+title: Evaluation end date
 section: the-evaluation-period
 
 Through what date does an SEC filer evaluate subsequent events, and through what date does an entity that is not an SEC filer?
@@ -13,6 +14,7 @@ Through what date does an SEC filer evaluate subsequent events, and through what
 - **Not an SEC filer:** generally the date the statements are **available to be issued**.
 
 ## available-to-be-issued
+title: "Available to be issued"
 section: the-evaluation-period
 
 What two things must be true for financial statements to be available to be issued?
@@ -23,6 +25,7 @@ What two things must be true for financial statements to be available to be issu
 2. **All approvals** necessary for issuance have been obtained.
 
 ## evaluation-date-disclosure
+title: Evaluation date disclosure
 section: the-evaluation-period
 
 Which entities must disclose the date through which they evaluated subsequent events?
@@ -32,6 +35,7 @@ Which entities must disclose the date through which they evaluated subsequent ev
 Entities that are **not SEC filers**. They also disclose whether that date is the date the statements were issued or the date they were available to be issued. An SEC filer need not disclose the date.
 
 ## government-evaluation-period
+title: Government evaluation period
 section: the-evaluation-period
 
 Under GASB rules, through what date does a state or local government evaluate subsequent events, and does it disclose that date?
@@ -41,6 +45,7 @@ Under GASB rules, through what date does a state or local government evaluate su
 Through the date the statements are **available to be issued**, and **yes**, it discloses the date.
 
 ## recognized-vs-nonrecognized
+title: Recognized vs. nonrecognized
 section: type-i-recognized-subsequent-events
 
 What test separates a recognized (Type I) subsequent event from a nonrecognized (Type II) one, and what happens to the statements in each case?
@@ -53,6 +58,7 @@ What test separates a recognized (Type I) subsequent event from a nonrecognized 
 - **Type II:** the condition **arose afterward**. Do not adjust. Disclose the event if omitting it would make the statements misleading.
 
 ## lawsuit-settlement-adjustment
+title: Lawsuit settled before issuance
 section: type-i-recognized-subsequent-events
 
 Bear Co. accrued \$90,000 at year-end for a suit over an accident during the year. Before the statements are issued, it settles for \$140,000. What does it record at year-end?
@@ -69,6 +75,7 @@ Cr. Estimated liability[l] 50,000
 The settlement is evidence about an obligation that existed at the balance sheet date.
 
 ## suit-filed-after-year-end
+title: Suit filed after year-end
 section: type-i-recognized-subsequent-events
 
 An accident happens in December, and the injured party sues in January, before the company's December 31 statements are issued. Which type of subsequent event is the suit?
@@ -78,6 +85,7 @@ An accident happens in December, and the injured party sues in January, before t
 **Type I.** What matters is when the event behind the claim happened, not when the suit was filed. A January suit over a January accident is Type II.
 
 ## inventory-sale-vs-investment-decline
+title: Inventory sale vs. investment decline
 section: type-ii-nonrecognized-subsequent-events
 
 After year-end, a company sells inventory below cost, and the market value of its investments falls. Which event adjusts the year-end statements?
@@ -89,6 +97,7 @@ After year-end, a company sells inventory below cost, and the market value of it
 The fall in the investments' value reflects new market conditions, so it is Type II and at most disclosed.
 
 ## type-ii-disclosure
+title: Type II disclosure
 section: type-ii-nonrecognized-subsequent-events
 
 A fire destroys an uninsured warehouse after year-end but before the statements are issued. What two things does the note tell readers?
@@ -100,6 +109,7 @@ The **nature of the event** and an **estimate of its financial effect**, or a st
 The year-end statements still report the warehouse. The loss belongs to the new year.
 
 ## customer-bankruptcy
+title: Customer bankruptcy
 section: type-ii-nonrecognized-subsequent-events
 
 A customer goes bankrupt after year-end but before the statements are issued. When does the company adjust its year-end allowance, and when does it only disclose?
@@ -112,6 +122,7 @@ Ask **why** the customer failed.
 - **Disclose only:** the cause, such as a January fire, arose afterward.
 
 ## income-tax-exception
+title: Tax settlement after year-end
 section: type-ii-nonrecognized-subsequent-events
 
 After year-end but before the statements are issued, a company settles a dispute with the tax authority about a prior-year position. Is the settlement recognized in the year-end statements?
@@ -123,6 +134,7 @@ After year-end but before the statements are issued, a company settles a dispute
 The same goes for a tax rate enacted after year-end.
 
 ## pro-forma-data
+title: Pro forma data
 section: pro-forma-financial-data
 
 Bear Co. has \$3,000,000 of liabilities at December 31, then issues \$2,000,000 of bonds in January. What total liabilities appear on its December 31 balance sheet, and in pro forma data?
@@ -134,6 +146,7 @@ Bear Co. has \$3,000,000 of liabilities at December 31, then issues \$2,000,000 
 Pro forma data sit alongside the historical statements, not in place of them. They suit only an event too significant to judge without numbers.
 
 ## stock-dividend-after-year-end
+title: Stock dividend after year-end
 section: classifying-events-in-practice
 
 Panda Industries declares a 10% stock dividend after year-end but before issuing its statements. Which number in those statements changes?
@@ -145,6 +158,7 @@ Panda Industries declares a 10% stock dividend after year-end but before issuing
 The declaration is otherwise a Type II event, which is disclosed.
 
 ## gain-settled-after-year-end
+title: Gain settled after year-end
 section: gain-contingencies-resolved-after-year-end
 
 Grizzly Inc. is the plaintiff in a Year 1 patent suit. On February 5, Year 2, before its Year 1 statements are issued, the defendant settles for \$450,000. What does Grizzly report in Year 1?
@@ -156,6 +170,7 @@ Grizzly Inc. is the plaintiff in a Year 1 patent suit. On February 5, Year 2, be
 Had Grizzly been the **defendant**, it would have adjusted its Year 1 accrual.
 
 ## cash-dividend-after-year-end
+title: Cash dividend after year-end
 section: cash-dividends-declared-after-year-end
 
 Bear Co. has 100,000 shares. It declares a \$0.50 dividend on December 18, Year 1, payable January 12, and another \$0.50 on January 28, Year 2, before its statements are issued. What are dividends payable at December 31, Year 1?
@@ -167,6 +182,7 @@ Bear Co. has 100,000 shares. It declares a \$0.50 dividend on December 18, Year 
 Unlike a stock dividend, it does not restate earnings per share.
 
 ## sale-plan-after-year-end
+title: Plan to sell after year-end
 section: plans-to-sell-an-asset-after-year-end
 
 A warehouse first meets the held-for-sale criteria after year-end but before the statements are issued. How is it reported in the year-end balance sheet?
@@ -178,6 +194,7 @@ As **held and used**. It stays in property, plant, and equipment, is depreciated
 The notes describe the planned sale. The asset is reclassified in the period the criteria are met.
 
 ## reissued-statements
+title: Reissued statements
 section: reissued-and-revised-financial-statements
 
 When statements are reissued, are events between the original issuance date and the reissuance date recognized in them?
@@ -187,6 +204,7 @@ When statements are reissued, are events between the original issuance date and 
 **No**, unless GAAP or regulatory requirements call for the adjustment.
 
 ## revised-statement-dates
+title: Revised statement dates
 section: reissued-and-revised-financial-statements
 
 An entity that is not an SEC filer revises its statements to correct an error. Which two evaluation dates does it disclose in the revised statements?

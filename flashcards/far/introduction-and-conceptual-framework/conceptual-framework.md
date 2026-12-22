@@ -3,6 +3,7 @@ chapter: far-conceptual-framework
 ---
 
 ## concepts-statements-authority
+title: Authority of the Concepts Statements
 section: the-concepts-statements
 
 Are the FASB's Concepts Statements authoritative GAAP?
@@ -12,6 +13,7 @@ Are the FASB's Concepts Statements authoritative GAAP?
 **No.** They guide standard setting. When no Codification topic addresses a transaction, an entity looks first to guidance on similar transactions within authoritative GAAP, and only then to nonauthoritative sources such as the Concepts Statements.
 
 ## objective-and-primary-users
+title: Objective and primary users
 section: objective-of-general-purpose-financial-reporting
 
 What is the objective of general purpose financial reporting, and who are its primary users?
@@ -23,6 +25,7 @@ To provide financial information about the reporting entity that is **useful for
 Managers, regulators, and the general public are common wrong answers.
 
 ## reports-do-not-show-entity-value
+title: Financial reports and entity value
 section: limits-of-general-purpose-reports
 
 Are general purpose financial reports designed to show the value of the reporting entity?
@@ -34,6 +37,7 @@ Are general purpose financial reports designed to show the value of the reportin
 So a gap between equity and the market value of the shares is not a sign of an error.
 
 ## fundamental-characteristics
+title: Fundamental characteristics
 section: qualitative-characteristics-of-useful-information
 
 What are the two fundamental qualitative characteristics, and what three parts go with each?
@@ -47,6 +51,7 @@ What are the two fundamental qualitative characteristics, and what three parts g
 Information without both characteristics is not useful.
 
 ## predictive-vs-confirmatory
+title: Predictive vs. confirmatory
 section: relevance
 
 What is the difference between predictive value and confirmatory value?
@@ -58,6 +63,7 @@ What is the difference between predictive value and confirmatory value?
 Information is relevant if it has either one or both.
 
 ## materiality-test
+title: Materiality test
 section: relevance
 
 Under the conceptual framework, when is an omission or misstatement material?
@@ -69,6 +75,7 @@ When, in light of the surrounding circumstances, its size makes it **probable th
 Materiality is entity specific, so there is no universal dollar threshold.
 
 ## free-from-error-estimates
+title: Free from error estimates
 section: faithful-representation
 
 Can an estimate be "free from error"?
@@ -78,6 +85,7 @@ Can an estimate be "free from error"?
 **Yes**, if it is clearly described as an estimate and the process used to make it was applied without error. Free from error does not mean perfectly precise.
 
 ## conservatism-and-neutrality
+title: Recording extra to be safe
 section: neutrality-and-conservatism
 
 Grizzly Inc.'s best estimate of its warranty obligation is \$70,000, but its controller records \$90,000 "to be safe." Does the conceptual framework support this, and what does it do to income?
@@ -89,6 +97,7 @@ Grizzly Inc.'s best estimate of its warranty obligation is \$70,000, but its con
 This year's income is understated by \$20,000, and a later year's income is overstated by \$20,000 when the excess is not needed.
 
 ## enhancing-characteristics-list
+title: Enhancing characteristics
 section: enhancing-characteristics
 
 What are the four enhancing qualitative characteristics?
@@ -101,6 +110,7 @@ What are the four enhancing qualitative characteristics?
 4. **Understandability:** it is classified, characterized, and presented clearly and concisely.
 
 ## comparability-vs-consistency
+title: Comparability vs. consistency
 section: comparability-and-consistency
 
 What is the difference between comparability and consistency?
@@ -112,6 +122,7 @@ What is the difference between comparability and consistency?
 Comparability is not uniformity: forcing unlike items into one method makes different things look alike.
 
 ## cost-constraint
+title: Cost constraint
 section: the-cost-constraint
 
 What is the cost constraint, and is it a qualitative characteristic?
@@ -121,6 +132,7 @@ What is the cost constraint, and is it a qualitative characteristic?
 The benefits of reporting information should justify the costs of providing and using it. It is **a constraint** on useful financial reporting, not a qualitative characteristic.
 
 ## asset-and-liability-definitions
+title: Asset and liability definitions
 section: balance-sheet-elements
 
 How does the current conceptual framework define an asset and a liability?
@@ -134,6 +146,7 @@ How does the current conceptual framework define an asset and a liability?
 The older definitions, which spoke of "probable" future benefits and sacrifices, have been replaced.
 
 ## present-obligation-test
+title: Budget vs. customer deposit
 section: when-an-obligation-is-present
 
 At December 31, Year 1, Polar Co. has a \$90,000 repair budget for Year 2, approved by the board, and holds a \$15,000 customer deposit for goods to ship in January. Which is a liability?
@@ -145,6 +158,7 @@ At December 31, Year 1, Polar Co. has a \$90,000 repair budget for Year 2, appro
 The obligation need not be due yet, and its amount can be an estimate, but it must exist at the balance sheet date.
 
 ## revenue-vs-gain
+title: Revenue vs. gain
 section: income-statement-elements
 
 What decides whether an increase in net assets from a sale is revenue or a gain?
@@ -154,6 +168,7 @@ What decides whether an increase in net assets from a sale is revenue or a gain?
 **The nature of the activity**, not the effect on net assets. For a retailer, selling merchandise produces revenue, while selling a delivery truck at a profit produces a gain.
 
 ## comprehensive-income-from-equity
+title: Comprehensive income from equity
 section: other-elements
 
 Kodiak Partners' equity rose \$90,000 during the year. Owners invested \$50,000 and received \$20,000 of distributions. What was comprehensive income?
@@ -165,6 +180,7 @@ Kodiak Partners' equity rose \$90,000 during the year. Owners invested \$50,000 
 Comprehensive income is the change in equity from **nonowner** sources, so take out investments by owners and add back distributions to owners.
 
 ## recognition-criteria
+title: Recognition criteria
 section: recognition-and-derecognition
 
 What three criteria must an item meet to be recognized in the financial statements?
@@ -178,6 +194,7 @@ What three criteria must an item meet to be recognized in the financial statemen
 All three are subject to the cost constraint and materiality. Relevance is no longer a separate criterion.
 
 ## recognition-vs-disclosure
+title: Recognition vs. disclosure
 section: recognition-and-derecognition
 
 What does it mean to recognize an item, and does disclosing its amount in the notes count?
@@ -189,6 +206,7 @@ Recognition depicts the item in the statements **in both words and numbers, with
 Derecognition is the reverse: an item comes off the statements when it fails any one of the three recognition criteria.
 
 ## entry-vs-exit-price
+title: Entry vs. exit price
 section: measurement
 
 What is the difference between an entry price and an exit price?
@@ -200,6 +218,7 @@ What is the difference between an entry price and an exit price?
 **Exit price:** received to sell an asset, or paid to transfer or settle a liability.
 
 ## entry-and-exit-price-systems
+title: Entry and exit price systems
 section: measurement
 
 Both the entry price system and the exit price system start at cost. What does each do at later reporting dates?
@@ -211,6 +230,7 @@ Both the entry price system and the exit price system start at cost. What does e
 **Exit price system:** remeasures the item to its current exit price, as with trading debt securities and equity securities at fair value.
 
 ## measurement-attributes
+title: Measurement attributes
 section: measurement
 
 Which measurement attribute goes with each item: equipment at acquisition, equity securities, accounts receivable, and bonds payable at issuance?
@@ -225,6 +245,7 @@ Which measurement attribute goes with each item: equipment at acquisition, equit
 | Bonds payable at issuance | Present value of future cash flows |
 
 ## four-assumptions
+title: Four assumptions
 section: underlying-assumptions
 
 What four assumptions underlie financial reporting under GAAP?
@@ -237,6 +258,7 @@ What four assumptions underlie financial reporting under GAAP?
 4. **Periodicity:** its life can be divided into artificial time periods.
 
 ## going-concern-disclosure
+title: Going concern disclosure
 section: underlying-assumptions
 
 Substantial doubt exists, but management's plans alleviate it. Is disclosure still required?
@@ -246,6 +268,7 @@ Substantial doubt exists, but management's plans alleviate it. Is disclosure sti
 **Yes.** The entity discloses the conditions and the plans. If the plans do not alleviate the doubt, it must also state that there is substantial doubt about its ability to continue as a going concern.
 
 ## substantial-doubt-threshold
+title: Substantial doubt threshold
 section: evaluating-substantial-doubt
 
 When does substantial doubt about an entity's ability to continue as a going concern exist?
@@ -257,6 +280,7 @@ When conditions and events, taken together, indicate it is **probable** that the
 Management evaluates this for every annual and interim period.
 
 ## going-concern-look-forward
+title: Going concern look-forward period
 section: evaluating-substantial-doubt
 
 Bear Co.'s December 31, Year 1, statements are issued on April 10, Year 2. A large loan matures on March 31, Year 3. Does the loan fall inside the going concern look-forward period?
@@ -266,6 +290,7 @@ Bear Co.'s December 31, Year 1, statements are issued on April 10, Year 2. A lar
 **Yes.** The year runs from the **issuance date**, so management looks ahead through April 10, Year 3. Counting from the balance sheet date is the trap.
 
 ## management-plans-test
+title: Management's plans
 section: evaluating-substantial-doubt
 
 What two things must both be probable before management's plans can alleviate substantial doubt?
@@ -278,6 +303,7 @@ What two things must both be probable before management's plans can alleviate su
 Generally, a plan must have been approved before the statements are issued, so a hoped-for stock offering does not count.
 
 ## liquidation-basis-trigger
+title: Liquidation basis trigger
 section: evaluating-substantial-doubt
 
 Does substantial doubt move an entity to the liquidation basis of accounting?
@@ -287,6 +313,7 @@ Does substantial doubt move an entity to the liquidation basis of accounting?
 **No.** The statements stay on the going concern basis. An entity switches to the liquidation basis only when **liquidation becomes imminent**.
 
 ## sole-proprietor-personal-costs
+title: Sole proprietor's personal costs
 section: economic-entity-versus-legal-entity
 
 A sole proprietorship earns \$200,000 of revenue and incurs \$130,000 of business expenses. It also pays \$10,000 on the owner's personal car loan. What is its net income?
@@ -298,6 +325,7 @@ A sole proprietorship earns \$200,000 of revenue and incurs \$130,000 of busines
 The business is a separate economic entity from its owner, even though a sole proprietorship has no separate legal existence.
 
 ## expense-recognition-approaches
+title: Expense recognition approaches
 section: expense-recognition-matching
 
 What are the three approaches to recognizing expenses, and what is an example of each?
@@ -309,6 +337,7 @@ What are the three approaches to recognizing expenses, and what is an example of
 3. **Immediate recognition**, when there is no future benefit or no reasonable way to allocate it: advertising, the CEO's salary.
 
 ## cash-to-accrual-revenue
+title: Cash-to-accrual revenue
 section: accrual-basis-vs-cash-basis
 
 Sloth Security collected \$200,000 from customers this year. Accounts receivable rose \$12,000, and unearned revenue rose \$4,000. What is accrual-basis revenue?
@@ -320,6 +349,7 @@ Sloth Security collected \$200,000 from customers this year. Accounts receivable
 Add an increase in receivables (earned, not yet collected). Subtract an increase in unearned revenue (collected, not yet earned). Decreases work the opposite way.
 
 ## cash-to-accrual-expense
+title: Cash-to-accrual expense
 section: accrual-basis-vs-cash-basis
 
 Panda Industries paid \$90,000 for operating costs this year. Accrued liabilities fell \$6,000, and prepaid expenses rose \$3,000. What is accrual-basis expense?

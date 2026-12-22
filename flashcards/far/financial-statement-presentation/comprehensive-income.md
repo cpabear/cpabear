@@ -3,6 +3,7 @@ chapter: far-comprehensive-income
 ---
 
 ## pufi
+title: PUFI memory aid
 section: what-goes-in-oci
 
 What does PUFI stand for, the items that go in other comprehensive income (OCI)?
@@ -17,6 +18,7 @@ What does PUFI stand for, the items that go in other comprehensive income (OCI)?
 An item not on the list goes through net income.
 
 ## pension-items-in-oci
+title: Pension items in OCI
 section: what-goes-in-oci
 
 Which two pension amounts are recognized first in OCI rather than in pension expense?
@@ -29,6 +31,7 @@ Which two pension amounts are recognized first in OCI rather than in pension exp
 Both are later amortized from accumulated OCI into pension expense.
 
 ## securities-oci-or-net-income
+title: Securities: OCI or net income
 section: what-goes-in-oci
 
 Where do fair value changes go for AFS debt securities, trading debt securities, and equity securities with readily determinable fair values?
@@ -44,6 +47,7 @@ Where do fair value changes go for AFS debt securities, trading debt securities,
 Of the three, only AFS **debt** securities use OCI.
 
 ## afs-credit-losses
+title: AFS decline below amortized cost
 section: what-goes-in-oci
 
 An AFS debt security's fair value falls below its amortized cost. Which part of the unrealized loss goes to net income rather than OCI?
@@ -53,6 +57,7 @@ An AFS debt security's fair value falls below its amortized cost. Which part of 
 The part that is a **credit loss**. It goes to net income through an allowance. The rest of the unrealized loss goes to OCI.
 
 ## cash-flow-hedge
+title: Cash flow hedge
 section: what-goes-in-oci
 
 For a cash flow hedge, where does the hedging instrument's gain or loss included in the assessment of effectiveness go first, and when does it reach earnings?
@@ -62,6 +67,7 @@ For a cash flow hedge, where does the hedging instrument's gain or loss included
 First to **OCI**. It is reclassified to earnings **when the hedged transaction affects earnings**.
 
 ## translation-vs-transaction
+title: Translation vs. transaction
 section: what-goes-in-oci
 
 Of foreign currency translation adjustments, remeasurement gains and losses, and transaction gains and losses, which go to OCI?
@@ -73,6 +79,7 @@ Of foreign currency translation adjustments, remeasurement gains and losses, and
 Remeasurement (used when the subsidiary's functional currency is the parent's currency) and transactions on receivables and payables both go to net income.
 
 ## instrument-specific-credit-risk
+title: Fair value option for own bonds
 section: what-goes-in-oci
 
 An entity elects the fair value option for its own bonds payable. Which part of the change in their fair value goes to OCI?
@@ -82,6 +89,7 @@ An entity elects the fair value option for its own bonds payable. Which part of 
 The part caused by a change in the **entity's own credit risk** (instrument-specific credit risk). The rest of the change goes to net income.
 
 ## afs-gain-with-tax
+title: AFS gain with tax
 section: recording-an-oci-item
 
 Polar Co. holds AFS debt securities with an amortized cost of \$300,000 and a year-end fair value of \$340,000, its first adjustment. The tax rate is 25%. Record the unrealized gain and its tax effect.
@@ -101,6 +109,7 @@ Cr. Deferred tax liability[l] 10,000
 The gain adds \$30,000 to equity, net of tax. The tax is charged to OCI, not to income tax expense.
 
 ## investee-oci-entry
+title: Investee OCI entry
 section: an-equity-method-investees-oci
 
 Kodiak Corp. owns 40% of Koala Co. under the equity method. Koala reports net income of \$100,000 and OCI of \$20,000. Ignoring taxes, record Kodiak's share.
@@ -118,6 +127,7 @@ Cr. Share of investee's OCI[oci] 8,000
 Dividends from Koala are neither. They reduce the investment account.
 
 ## oci-vs-aoci
+title: OCI vs. AOCI
 section: accumulated-other-comprehensive-income
 
 What is the difference between OCI and accumulated other comprehensive income (AOCI)?
@@ -129,6 +139,7 @@ What is the difference between OCI and accumulated other comprehensive income (A
 OCI flows into AOCI the way net income flows into retained earnings.
 
 ## aoci-rollforward
+title: AOCI rollforward
 section: accumulated-other-comprehensive-income
 
 Beginning AOCI is a \$30,000 credit balance. Current OCI is a \$12,000 loss, and a \$5,000 gain is reclassified into net income, all net of tax. What is ending AOCI?
@@ -140,6 +151,7 @@ Beginning AOCI is a \$30,000 credit balance. Current OCI is a \$12,000 loss, and
 Reclassifying a gain takes it out of AOCI, so it reduces a credit balance.
 
 ## comprehensive-income-definition
+title: Comprehensive income definition
 section: comprehensive-income-and-the-change-in-equity
 
 Define comprehensive income in terms of the change in equity, and give its formula.
@@ -156,6 +168,7 @@ $$
 $$
 
 ## comprehensive-income-from-equity
+title: Comprehensive income from equity
 section: comprehensive-income-and-the-change-in-equity
 
 Total equity rose from \$400,000 to \$500,000. During the year the company issued stock for \$60,000, bought treasury stock for \$10,000, and declared cash dividends of \$30,000. What is comprehensive income?
@@ -167,6 +180,7 @@ Total equity rose from \$400,000 to \$500,000. During the year the company issue
 Start with the change in equity and remove the owner transactions: subtract what owners put in and add back what they took out. Stock dividends and splits do not enter, because total equity does not change.
 
 ## opening-adjustments-excluded
+title: Equity changes outside comprehensive income
 section: comprehensive-income-and-the-change-in-equity
 
 Besides owner transactions, which two adjustments change equity without being part of the current period's comprehensive income?
@@ -179,6 +193,7 @@ Besides owner transactions, which two adjustments change equity without being pa
 Both adjust beginning retained earnings.
 
 ## two-presentation-formats
+title: Two presentation formats
 section: presenting-comprehensive-income
 
 What two formats does GAAP allow for presenting comprehensive income?
@@ -191,6 +206,7 @@ What two formats does GAAP allow for presenting comprehensive income?
 Presenting OCI only in the statement of changes in stockholders' equity is not allowed.
 
 ## who-is-exempt
+title: Exemption from reporting comprehensive income
 section: presenting-comprehensive-income
 
 Which two kinds of entities are not required to report comprehensive income?
@@ -201,6 +217,7 @@ Which two kinds of entities are not required to report comprehensive income?
 2. **Not-for-profit** entities.
 
 ## oci-tax-presentation
+title: OCI tax presentation
 section: presenting-comprehensive-income
 
 What are the two ways to present OCI components and their income taxes?
@@ -213,6 +230,7 @@ What are the two ways to present OCI components and their income taxes?
 Either way, the tax effect of each component is shown on the face of the statement or disclosed in the notes.
 
 ## nci-share-of-comprehensive-income
+title: NCI's share of comprehensive income
 section: noncontrolling-interest
 
 Bear Co. owns 75% of Grizzly Inc. Grizzly has net income of \$80,000 and OCI of \$20,000, and Bear has \$30,000 of OCI of its own. With no intra-entity transactions, how much comprehensive income is attributable to the noncontrolling interest?
@@ -224,6 +242,7 @@ Bear Co. owns 75% of Grizzly Inc. Grizzly has net income of \$80,000 and OCI of 
 The noncontrolling interest shares only in the subsidiary whose shares it holds. Bear's own OCI belongs entirely to Bear.
 
 ## nci-not-an-expense
+title: NCI's share on the income statement
 section: noncontrolling-interest
 
 Is the noncontrolling interest's share of income an expense in computing consolidated comprehensive income?
@@ -233,6 +252,7 @@ Is the noncontrolling interest's share of income an expense in computing consoli
 **No.** Consolidated net income and consolidated comprehensive income include the noncontrolling interest's share. The statement only divides each total between the parent and the noncontrolling interest afterward.
 
 ## why-reclassify
+title: Purpose of reclassification
 section: reclassification-adjustments
 
 Why is a reclassification adjustment needed when an OCI item is realized?
@@ -242,6 +262,7 @@ Why is a reclassification adjustment needed when an OCI item is realized?
 To avoid **counting the gain or loss twice** in comprehensive income. It was in OCI when it arose, and realization puts it in net income, so the same amount comes out of OCI in the same period.
 
 ## afs-sale-reclassification
+title: AFS sale reclassification
 section: reclassification-adjustments
 
 Panda Industries carries AFS debt securities at \$58,000, including an \$8,000 unrealized gain recorded in OCI in an earlier year. It sells them for \$58,000. Ignoring taxes, record the reclassification and give the effect on this year's comprehensive income.
@@ -256,6 +277,7 @@ Cr. Fair value adjustment (AFS)[a] 8,000
 **No effect.** Net income includes the \$8,000 realized gain, and OCI falls by \$8,000.
 
 ## prior-service-cost-amortization
+title: Prior service cost amortization
 section: reclassifying-pension-amounts
 
 Amortizing prior service cost has what effect on net income, OCI, and comprehensive income?
@@ -267,6 +289,7 @@ Amortizing prior service cost has what effect on net income, OCI, and comprehens
 - **Comprehensive income:** no change. The cost was included in the year it arose.
 
 ## pension-oci-for-the-year
+title: Pension OCI for the year
 section: reclassifying-pension-amounts
 
 In Year 2, Bear Co. amortizes \$9,000 of prior service cost into pension expense and has a new net actuarial loss of \$15,000. Ignoring taxes, what is its Year 2 pension OCI?

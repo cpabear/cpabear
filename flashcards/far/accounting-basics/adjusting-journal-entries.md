@@ -3,6 +3,7 @@ chapter: far-adjusting-journal-entries
 ---
 
 ## accrual-vs-deferral
+title: Accrual vs. deferral
 section: the-four-types-of-adjustment
 
 What is the difference between an accrual and a deferral?
@@ -16,6 +17,7 @@ It depends on which came first, performance or cash.
 **Deferral:** cash came first. Reduce an unearned revenue liability or a prepaid asset as it is earned or used.
 
 ## accrued-revenue-entry
+title: Services not yet billed
 section: accrued-revenue
 
 Sloth Security performs \$5,000 of services in December and will bill the client in January. What does it record on December 31?
@@ -30,6 +32,7 @@ Cr. Service revenue[r] 5,000
 The revenue is earned in December, even though the client has not been billed and has not paid.
 
 ## accrued-wages-partial-week
+title: Accruing part of a week's wages
 section: accrued-expense
 
 Panda Industries pays \$10,000 each Friday for that five-day workweek. December 31 falls on a Wednesday. Record the year-end accrual.
@@ -44,6 +47,7 @@ Cr. Wages payable[l] 6,000
 ```
 
 ## accrued-interest-entry
+title: Accrued interest entry
 section: interest-on-a-note
 
 On October 1, Bear Co. borrows \$40,000 on a one-year, 6% note, with principal and interest due at maturity. What does it record on December 31?
@@ -60,6 +64,7 @@ Cr. Interest payable[l] 600
 Count months from the signing date or the last interest payment to the balance sheet date.
 
 ## note-rate-is-annual
+title: Interest on a short-term note
 section: interest-on-a-note
 
 What is the total interest on a \$50,000, six-month, 8% note?
@@ -71,6 +76,7 @@ What is the total interest on a \$50,000, six-month, 8% note?
 The stated rate is an **annual** rate even when the note runs for less than a year. Using the full 8% gives \$4,000, the common mistake.
 
 ## deferred-revenue-entry
+title: Deferred revenue entry
 section: deferred-revenue
 
 On September 1, Cub Entertainment collects \$24,000 for a 12-month subscription and credits Unearned revenue. What is the December 31 adjusting entry?
@@ -87,6 +93,7 @@ Cr. Subscription revenue[r] 8,000
 The other \$16,000 stays in the liability.
 
 ## deferred-expense-entry
+title: Prepaid expense entry
 section: deferred-expense
 
 On May 1, Polar Co. pays \$6,000 for one year of insurance and debits Prepaid insurance. What is the December 31 adjusting entry?
@@ -103,6 +110,7 @@ Cr. Prepaid insurance[a] 4,000
 The unused \$2,000 stays in the asset.
 
 ## depreciation-adjustment
+title: Depreciation adjustment
 section: depreciation
 
 On July 1, Bear Co. buys equipment for \$44,000 with a \$4,000 salvage value and an eight-year life. It uses the straight-line method. Record the December 31 adjustment.
@@ -119,6 +127,7 @@ Cr. Accumulated depreciation[ca] 2,500
 The carrying amount is \$44,000 - \$2,500 = \$41,500.
 
 ## depreciation-vs-prepaid
+title: Depreciation vs. prepaid adjustments
 section: depreciation
 
 What two things differ between the depreciation adjustment and the adjustment for a prepaid expense?
@@ -129,6 +138,7 @@ What two things differ between the depreciation adjustment and the adjustment fo
 2. The credit goes to **accumulated depreciation**, a contra-asset, rather than to the asset itself, so the balance sheet keeps showing the original cost.
 
 ## balance-sheet-direction
+title: Adjustments and balance sheet accounts
 section: summary-of-effects
 
 Do accrual adjustments increase or decrease balance sheet accounts? What about deferral adjustments?
@@ -142,6 +152,7 @@ Do accrual adjustments increase or decrease balance sheet accounts? What about d
 All four adjustments increase a revenue or an expense.
 
 ## missed-prepaid-adjustment
+title: A prepaid adjustment is missed
 section: why-adjusting-entries-matter
 
 A company forgets to expense the \$5,000 used portion of a prepaid asset at year-end. What is misstated, and in which direction?
@@ -153,6 +164,7 @@ Prepaid assets are **overstated** \$5,000, expense is **understated** \$5,000, a
 Each adjustment touches both statements, so a missing one misstates both.
 
 ## missed-unearned-revenue-adjustment
+title: An unearned revenue adjustment is missed
 section: why-adjusting-entries-matter
 
 A company credited customer advances to Unearned revenue and forgets to adjust for the \$7,000 earned by year-end. What is misstated, and in which direction?
@@ -162,6 +174,7 @@ A company credited customer advances to Unearned revenue and forgets to adjust f
 Liabilities are **overstated** \$7,000, and revenue and pretax income are **understated** \$7,000.
 
 ## prepayment-recorded-as-expense
+title: Prepayment first recorded as an expense
 section: why-adjusting-entries-matter
 
 On November 1, Polar Co. pays \$12,000 for a one-year insurance policy and debits the full amount to Insurance expense. What is the December 31 adjusting entry?
@@ -178,6 +191,7 @@ Cr. Insurance expense[x] 10,000
 The adjusted balances match those of a company that debited Prepaid insurance at the start.
 
 ## missed-adjustment-when-expensed
+title: Missed adjustment on an expensed prepayment
 section: why-adjusting-entries-matter
 
 A prepayment was debited straight to expense, and the year-end adjustment is missed. Is pretax income overstated or understated?
@@ -189,6 +203,7 @@ A prepayment was debited straight to expense, and the year-end adjustment is mis
 This is the opposite of the effect when the payment was first recorded as an asset.
 
 ## counterbalancing-error
+title: Counterbalancing error
 section: counterbalancing-errors
 
 What is a counterbalancing error?
@@ -198,6 +213,7 @@ What is a counterbalancing error?
 One that misstates one year's income and then **reverses in the next year**, so retained earnings are right again at the end of the second year. A missed accrual or deferral is the usual example.
 
 ## missed-wage-accrual-two-years
+title: Missed wage accrual over two years
 section: counterbalancing-errors
 
 Panda Industries fails to accrue \$9,000 of wages at the end of Year 1 and expenses them when paid in Year 2. Year 2 accruals are correct. How are net income and ending retained earnings misstated each year? Ignore taxes.
@@ -212,6 +228,7 @@ Panda Industries fails to accrue \$9,000 of wages at the end of Year 1 and expen
 Wages payable are also understated \$9,000 at the end of Year 1.
 
 ## missed-depreciation-does-not-reverse
+title: Missed depreciation in later years
 section: counterbalancing-errors
 
 Does a missed depreciation entry counterbalance in the next year?
@@ -221,6 +238,7 @@ Does a missed depreciation entry counterbalance in the next year?
 **No.** Nothing in the next year's routine entries brings it back. Accumulated depreciation stays understated and retained earnings overstated until the error is corrected or the asset is retired.
 
 ## adjusting-vs-correcting
+title: Adjusting vs. correcting
 section: correcting-entries-are-different
 
 How do adjusting entries differ from correcting entries?

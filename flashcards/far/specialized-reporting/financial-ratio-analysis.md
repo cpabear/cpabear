@@ -3,6 +3,7 @@ chapter: far-financial-ratio-analysis
 ---
 
 ## current-ratio-paying-payables
+title: Paying payables: current ratio
 section: current-ratio
 
 Bear Co. has current assets of \$300,000 and current liabilities of \$200,000. It pays \$100,000 of accounts payable in cash. What happens to its current ratio and its working capital?
@@ -14,6 +15,7 @@ Bear Co. has current assets of \$300,000 and current liabilities of \$200,000. I
 Paying a current liability with cash raises a current ratio that is above 1.0.
 
 ## current-ratio-below-one
+title: Paying payables: ratio below 1
 section: current-ratio
 
 A company's current ratio is 0.8. Which way does the ratio move if it pays accounts payable with cash, and if it borrows short-term cash?
@@ -23,6 +25,7 @@ A company's current ratio is 0.8. Which way does the ratio move if it pays accou
 **Paying payables lowers it; short-term borrowing raises it.** Both are the reverse of what happens when the ratio is above 1.0. Working capital does not change either way.
 
 ## quick-ratio
+title: Quick ratio
 section: quick-ratio-acid-test-ratio
 
 What goes in the numerator of the quick (acid-test) ratio, and which two current assets are left out?
@@ -32,6 +35,7 @@ What goes in the numerator of the quick (acid-test) ratio, and which two current
 **Cash + marketable securities + net accounts receivable**, over current liabilities. **Inventory and prepaid expenses** are left out.
 
 ## operating-cash-flow-ratio
+title: Operating cash flow ratio
 section: operating-cash-flow-ratio
 
 What is the operating cash flow ratio, and does it use average or ending current liabilities?
@@ -45,6 +49,7 @@ $$
 **Ending**, because it asks about paying the obligations that exist right now.
 
 ## cash-ratio
+title: Cash ratio
 section: cash-ratio
 
 Polar Co. has cash of \$30,000, marketable securities of \$20,000, net receivables of \$70,000, inventory of \$90,000, and current liabilities of \$100,000. What are its quick ratio and its cash ratio?
@@ -57,6 +62,7 @@ Polar Co. has cash of \$30,000, marketable securities of \$20,000, net receivabl
 The cash ratio, the strictest liquidity test, also leaves out receivables.
 
 ## receivable-turnover
+title: Receivable turnover
 section: accounts-receivable-turnover
 
 What is the formula for accounts receivable turnover?
@@ -70,6 +76,7 @@ $$
 Use net **credit** sales, unless the question gives only net sales. A higher number means faster collection.
 
 ## days-sales-outstanding
+title: Days sales outstanding
 section: days-sales-outstanding-dso
 
 Net credit sales are \$900,000. Net accounts receivable were \$80,000 at the beginning of the year and \$100,000 at the end. What is days sales outstanding (DSO)?
@@ -79,6 +86,7 @@ Net credit sales are \$900,000. Net accounts receivable were \$80,000 at the beg
 **36.5 days.** Turnover is \$900,000 ÷ \$90,000 of average receivables = 10.0 times, and DSO = 365 ÷ turnover. Lower is better.
 
 ## days-in-inventory
+title: Days in inventory
 section: days-in-inventory-dii
 
 Sales are \$800,000 and cost of goods sold is \$500,000. Inventory was \$90,000 at the beginning of the year and \$110,000 at the end. What are inventory turnover and days in inventory?
@@ -91,6 +99,7 @@ Sales are \$800,000 and cost of goods sold is \$500,000. Inventory was \$90,000 
 Inventory turnover uses **cost of goods sold** over **average** inventory. Sales is the trap.
 
 ## days-payables-outstanding
+title: Days payables outstanding
 section: days-payables-outstanding-dpo
 
 Cost of goods sold for the year is \$365,000, and accounts payable at year-end are \$40,000. What is days payables outstanding (DPO)?
@@ -102,6 +111,7 @@ Cost of goods sold for the year is \$365,000, and accounts payable at year-end a
 DPO uses **ending** accounts payable over daily cost of goods sold. Some texts use average payables, or purchases instead of cost of goods sold; if a question gives those amounts, use them.
 
 ## cash-conversion-cycle
+title: Cash conversion cycle
 section: cash-conversion-cycle-ccc
 
 Days in inventory are 70, days sales outstanding 40, and days payables outstanding 35. What is the cash conversion cycle?
@@ -113,6 +123,7 @@ Days in inventory are 70, days sales outstanding 40, and days payables outstandi
 It runs from paying suppliers to collecting from customers, so the days the company takes to pay are **subtracted**. Shorter is better.
 
 ## asset-turnover-ratios
+title: Asset turnover ratios
 section: fixed-asset-turnover
 
 How do total asset turnover and fixed asset turnover differ?
@@ -127,6 +138,7 @@ Both divide **net sales** by an average balance:
 A low fixed asset turnover may mean too much invested in plant or underused capacity.
 
 ## lifo-effect-on-ratios
+title: LIFO effect on ratios
 section: inventory-methods-and-the-ratios
 
 When prices are rising and inventory quantities are not falling, ignoring taxes, how do LIFO's inventory turnover, current ratio, and gross profit margin compare with FIFO's?
@@ -140,6 +152,7 @@ When prices are rising and inventory quantities are not falling, ignoring taxes,
 The faster turnover comes from the cost flow assumption, not from better inventory management.
 
 ## lifo-to-fifo-turnover
+title: LIFO to FIFO turnover
 section: inventory-methods-and-the-ratios
 
 A LIFO company has cost of goods sold of \$610,000 and average inventory of \$80,000. Its LIFO reserve rose from \$10,000 to \$30,000. What is inventory turnover at FIFO?
@@ -152,6 +165,7 @@ A LIFO company has cost of goods sold of \$610,000 and average inventory of \$80
 - FIFO average inventory: \$80,000 + \$20,000 **average** reserve
 
 ## debt-ratios
+title: Debt ratios
 section: debt-to-equity-ratio
 
 Total assets are \$1,000,000 and total equity is \$250,000. What are the debt-to-assets ratio and the debt-to-equity ratio?
@@ -166,6 +180,7 @@ Total liabilities are \$750,000, so:
 Both use **total liabilities**, not only borrowings.
 
 ## equity-multiplier
+title: Equity multiplier
 section: equity-multiplier
 
 What is the equity multiplier, and what does a higher one mean?
@@ -179,6 +194,7 @@ $$
 A higher multiplier means **more leverage**: more of the assets are financed by debt.
 
 ## times-interest-earned
+title: Times interest earned
 section: times-interest-earned-tie-ratio
 
 Net income is \$140,000, interest expense \$30,000, and income tax expense \$40,000. What is times interest earned?
@@ -190,6 +206,7 @@ Net income is \$140,000, interest expense \$30,000, and income tax expense \$40,
 The numerator is **EBIT**, not net income: \$140,000 + \$30,000 + \$40,000 = \$210,000.
 
 ## profit-margins
+title: Profit margins
 section: net-profit-margin
 
 How do gross profit margin and net profit margin differ?
@@ -200,6 +217,7 @@ How do gross profit margin and net profit margin differ?
 - **Net profit margin** (return on sales): net income ÷ net sales, after **all** expenses
 
 ## roa-and-roe
+title: ROA and ROE
 section: return-on-equity-roe
 
 What are the formulas for return on assets (ROA) and return on equity (ROE)?
@@ -217,6 +235,7 @@ $$
 $$
 
 ## return-on-common-equity
+title: Return on common equity
 section: return-on-common-equity
 
 Net income is \$230,000, preferred dividends \$30,000, and common dividends \$50,000. Average total equity is \$1,500,000, including \$500,000 of preferred stock. What is return on common equity?
@@ -228,6 +247,7 @@ Net income is \$230,000, preferred dividends \$30,000, and common dividends \$50
 Preferred dividends come out of income, and preferred stock comes out of equity. Common dividends are not subtracted.
 
 ## dupont-components
+title: DuPont components
 section: dupont-analysis
 
 Into what three ratios does the DuPont model break return on equity?
@@ -239,6 +259,7 @@ ROE = **net profit margin × total asset turnover × equity multiplier**
 They stand for profitability, asset efficiency, and leverage.
 
 ## dupont-computation
+title: DuPont computation
 section: dupont-analysis
 
 Net income is \$60,000, net sales \$1,200,000, average total assets \$600,000, and average total equity \$240,000. What are the three DuPont components and return on equity?
@@ -252,6 +273,7 @@ Net income is \$60,000, net sales \$1,200,000, average total assets \$600,000, a
 **ROE = 5% × 2.0 × 2.5 = 25%**, which ties to \$60,000 ÷ \$240,000.
 
 ## dupont-buyback
+title: DuPont effect of a buyback
 section: dupont-analysis
 
 A company borrows to buy back its own shares, with no change in total assets. Ignoring the added interest, which DuPont component changes, and what happens to return on equity?
@@ -261,6 +283,7 @@ A company borrows to buy back its own shares, with no change in total assets. Ig
 The **equity multiplier rises**, because equity is lower, so **ROE rises**. The increase comes from leverage, not from better operations.
 
 ## ebitda
+title: EBITDA computation
 section: ebitda
 
 Net income is \$90,000, interest \$20,000, income taxes \$30,000, and depreciation and amortization \$35,000. What is EBITDA?
@@ -270,6 +293,7 @@ Net income is \$90,000, interest \$20,000, income taxes \$30,000, and depreciati
 **\$175,000**, the sum of all four. Equivalently, EBIT of \$140,000 plus \$35,000 of depreciation and amortization. EBITDA is not a GAAP measure.
 
 ## debt-to-ebitda
+title: Debt to EBITDA
 section: debt-to-ebitda
 
 At year-end, a company has accounts payable of \$60,000, a current portion of long-term debt of \$50,000, and other long-term debt of \$350,000. EBITDA is \$200,000. What is debt-to-EBITDA?
@@ -281,6 +305,7 @@ At year-end, a company has accounts payable of \$60,000, a current portion of lo
 The numerator is **interest-bearing debt**, including the current portion. Accounts payable and accrued expenses are left out. Lower is safer.
 
 ## price-earnings-ratio
+title: Price-earnings ratio
 section: price-to-earnings-pe-ratio
 
 What is the price-to-earnings (P/E) ratio, and what does a high one usually signal?
@@ -294,6 +319,7 @@ $$
 A high P/E usually signals that the market **expects strong growth**.
 
 ## payout-vs-yield
+title: Payout vs. yield
 section: dividend-yield
 
 A stock trades at \$50, with EPS of \$5.00 and common dividends of \$2.00 per share. What are its dividend payout ratio and its dividend yield?
@@ -306,6 +332,7 @@ A stock trades at \$50, with EPS of \$5.00 and common dividends of \$2.00 per sh
 Same numerator, different denominators.
 
 ## new-lease-effect
+title: Effect of a new lease
 section: leases-and-the-ratios
 
 A company with a debt-to-assets ratio of 0.50 and a current ratio of 1.5 signs a five-year office lease. Which way does each ratio move?
@@ -315,6 +342,7 @@ A company with a debt-to-assets ratio of 0.50 and a current ratio of 1.5 signs a
 **Debt-to-assets rises, and the current ratio falls.** The lease adds the same amount to assets and liabilities, whether it is an operating or a finance lease. The liability due within a year is current, but the right-of-use asset is noncurrent.
 
 ## lease-type-and-ebitda
+title: Lease type and EBITDA
 section: leases-and-the-ratios
 
 Which lease classification gives a lessee the higher EBITDA, and why?
@@ -324,6 +352,7 @@ Which lease classification gives a lessee the higher EBITDA, and why?
 A **finance lease**. Its cost is amortization and interest, and EBITDA adds both back. An operating lease has a single straight-line lease cost in operating expenses, and all of it reduces EBITDA.
 
 ## variance-direction
+title: Variance direction
 section: variance-analysis-actual-vs-plan
 
 When is a budget variance favorable for revenue, and when for a cost?
@@ -336,6 +365,7 @@ When is a budget variance favorable for revenue, and when for a cost?
 Favorable means only that the variance makes income higher than planned, not that the result is good.
 
 ## variance-computation
+title: Variance computation
 section: example-budget-variance-analysis
 
 Revenue was budgeted at \$400,000 and came in at \$430,000. Costs were budgeted at \$320,000 and came in at \$360,000. What are the revenue, cost, and operating income variances?

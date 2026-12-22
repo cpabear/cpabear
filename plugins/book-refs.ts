@@ -194,7 +194,8 @@ function parseHeadings(lines: string[]): Heading[] {
   return headings;
 }
 
-function plainText(markdown: string): string {
+/** A heading or a title without its Markdown. */
+export function plainText(markdown: string): string {
   return markdown
     .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
     .replace(/<[^>]+>/g, "")
