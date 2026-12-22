@@ -56,7 +56,7 @@ It **shrinks a system's attack surface** by removing everything the system does 
 - Remove default accounts and change default passwords.
 - Uninstall unneeded software.
 
-Restricting administrator rights and applying a secure configuration baseline count too. Hardening is a preventive control.
+Hardening is a **preventive** control.
 
 ## ids-vs-ips
 title: IDS vs. IPS
@@ -105,6 +105,16 @@ An attacker types database commands into Koala Co.'s public order form, and the 
 **A web application firewall (WAF).** It reads the content of web requests, so it can block SQL injection and cross-site scripting.
 
 The network firewall must leave the web server's port open to customers, and the attack looks like ordinary web traffic.
+
+## patching-behind-an-ips
+title: Patching behind an IPS
+section: intrusion-detection-and-prevention
+
+Bear Co. has an intrusion prevention system (IPS) that blocks attacks. Why does prompt patching still matter?
+
+???
+
+An IPS **may miss an exploit it has no signature for**. A patch fixes the weakness itself.
 
 ## vulnerability-management-cycle
 title: Vulnerability management cycle
@@ -159,6 +169,17 @@ A **credentialed** scan signs in, so it reads installed software, patch levels, 
 An **uncredentialed** scan probes from outside, seeing open ports and the services on them.
 
 The scanner's account is privileged and needs that level of protection.
+
+## unpatched-critical-flaw
+title: Breach through a known flaw
+section: vulnerability-management
+
+An attacker exploits a known flaw (CVSS 9.2) whose patch had been available for 45 days. The IT director says the intrusion detection system (IDS) should have prevented it. What two problems does this show?
+
+???
+
+1. **Vulnerability and patch management failed:** a critical flaw went unpatched for 45 days.
+2. **The IT director misunderstands the IDS:** it alerts but does not block. Blocking takes an intrusion **prevention** system.
 
 ## defense-in-depth
 title: Defense in depth
@@ -223,10 +244,30 @@ What three ideas does zero trust rest on?
 ???
 
 1. **Verify explicitly:** authenticate and authorize every request.
-2. **Use least privilege:** minimum access for the minimum time.
+2. **Use least privilege:** grant the minimum access for the minimum time.
 3. **Assume breach:** design as if an attacker is already inside.
 
-No user, device, or location is trusted by default, so an employee at headquarters is checked like one at home. It is an approach, not a product.
+## zero-trust-vs-castle-and-moat
+title: Zero trust vs. castle and moat
+section: zero-trust
+
+How does zero trust differ from the traditional "castle and moat" approach to security?
+
+???
+
+**Castle and moat** trusts everyone inside the network perimeter.
+
+**Zero trust** trusts no location. An employee at headquarters is verified as carefully as one working from home, with checks on identity and device and only the minimum access granted.
+
+## zero-trust-for-sale
+title: Buying zero trust
+section: zero-trust
+
+A vendor tells Kingfisher Industries that buying its software will give the company zero trust. What is wrong with that claim?
+
+???
+
+Zero trust is an **approach to architecture**, not a product a company can buy. The company has to design its systems to verify every request, wherever it comes from.
 
 ## byod-containerization
 title: Containerization on personal phones
@@ -254,7 +295,23 @@ COSO's guide on managing cyber risk applies the five components of its enterpris
 4. **Review and revision**
 5. **Information, communication, and reporting**
 
-Do not mix these up with the five components of COSO's *internal control* framework, such as control environment and control activities.
+## erm-or-internal-control
+title: Components of two COSO frameworks
+section: coso-frameworks-for-cyber-risk
+
+Does each component belong to COSO's enterprise risk management (ERM) framework or to its internal control framework?
+
+1. Strategy and objective-setting
+2. Control activities
+3. Governance and culture
+4. Control environment
+
+???
+
+1. **ERM**
+2. **Internal control**
+3. **ERM**
+4. **Internal control**
 
 ## coso-risk-responses
 title: COSO risk responses
@@ -395,3 +452,24 @@ A manager may approve an invoice only for the manager's own department, under a 
 **Attribute-based access control (ABAC).** One policy weighs attributes of the user, the resource, the action, and the environment.
 
 Role-based control would need a separate role for every combination of department and limit. ABAC's price is complexity: its policies are harder to write, test, and review.
+
+## access-model-for-an-erp
+title: Access model for an ERP system
+section: authorization-models
+
+Bear Co. is setting up an ERP system for 200 users in 15 departments, each with defined job functions. Which authorization model fits best, and why?
+
+???
+
+**Role-based access control (RBAC).** Bear Co. can attach permissions to roles, such as AP Clerk and Payroll Specialist, instead of to each of 200 individuals.
+
+## segregation-through-roles
+title: Segregation of duties through roles
+section: authorization-models
+
+A company uses role-based access control. What two things should it do to enforce segregation of duties?
+
+???
+
+1. Design roles so that **no single role holds conflicting permissions**, such as creating a vendor and approving payments to vendors.
+2. Check that **no user is assigned two conflicting roles**.

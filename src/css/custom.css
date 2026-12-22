@@ -713,6 +713,16 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   }
 }
 
+/* When something above the reader's place grows, such as a diagram drawn after
+   the page loads, the browser scrolls to keep the text where it was. It takes
+   the first thing in view as its mark, though, which on desktop was the
+   sidebar's column, as tall as the page, so the text moved, and a link to a
+   heading ended up somewhere above it. Without the sidebar to pick, it marks
+   the text. */
+.theme-doc-sidebar-container {
+  overflow-anchor: none;
+}
+
 /* Desktop sidebar scrollbar: a thin rounded thumb in a quiet gray on a clear
    track, with no arrow buttons. It widens and darkens while hovered or
    dragged, and its 10px gutter stays the grab area. Infima's thin-scrollbar

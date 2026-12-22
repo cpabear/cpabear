@@ -107,13 +107,23 @@ A SOC 2® Type 2 report gives opinions on the description, design, and operating
 title: Intentional misstatement
 section: intentional-misstatements
 
-Management deletes a system incident from the draft description to protect contract renewals. How does intent change the service auditor's evaluation?
+Management deletes a system incident from the draft description to protect contract renewals. How does intent affect whether the omission is material?
 
 ???
 
-The omission is **more likely to be material** than the same omission made by oversight.
+It makes the omission **more likely to be material** than the same omission made by oversight, because the description was shaped to influence the users who rely on it.
 
-It also raises doubt about **management's integrity**, so the service auditor reconsiders its reliance on representations and other evidence from management, and considers extending its procedures or, if the doubt is serious enough, withdrawing.
+## deliberate-omission-response
+title: Response to a deliberate omission
+section: intentional-misstatements
+
+Management deliberately left an incident out of its system description. Beyond the omission itself, what does the service auditor reconsider, and what further steps might it take?
+
+???
+
+How far it can **rely on management's representations** and other evidence from management, whose integrity is now in doubt.
+
+It considers **extending its procedures** or, if the doubt is serious enough, **withdrawing** where law or regulation permits.
 
 ## scope-limitation-vs-misstatement
 title: Lost records behind a disclosure
@@ -139,6 +149,30 @@ Before a SOC 2® Type 2 report is issued, management corrects an omission in the
 **The deviations.** The results of tests describe what happened during the period, and a later fix does not change that.
 
 The corrected omission leaves no trace, because the opinion addresses the description as finally presented.
+
+## overstated-backup-frequency
+title: Overstated backup frequency
+section: comparing-the-description-to-the-criteria
+
+A draft description says customer data is backed up hourly. Backups actually run every 24 hours. What kind of description misstatement is this, and is it likely to be material?
+
+???
+
+**A misstatement of fact:** the description says a control operates in a way it does not.
+
+It is **likely material**, because backup frequency determines how much data customers could lose.
+
+## refusal-to-correct-backups
+title: Refusal to correct the description
+section: materiality-and-the-effect-on-the-report
+
+Management will not correct a material misstatement about how often backups run. The rest of its SOC 2® description is accurate. Which opinion is modified, and what does the service auditor evaluate separately?
+
+???
+
+The opinion on the **description**, usually **qualified** because the problem is confined to backups.
+
+Separately, the service auditor evaluates whether the backups as they really run meet the availability commitments.
 
 ## missed-commitment-and-dc2
 title: Missed commitment and DC2

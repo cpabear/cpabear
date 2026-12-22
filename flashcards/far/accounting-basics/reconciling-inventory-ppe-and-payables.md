@@ -125,6 +125,16 @@ Dr. Loss on inventory write-down[lo] 700
 Cr. Inventory[a] 700
 ```
 
+## sold-goods-in-transit
+title: Sold goods still in transit
+section: review-findings-2
+
+A year-end count leaves out \$2,000 of goods sold FOB destination that are on their way to the customer. Should they be added to the company's inventory?
+
+???
+
+**Yes.** Goods sold FOB destination still belong to the **seller** while they are in transit, even though they have left the warehouse.
+
 ## reconcile-ppe-gross
 title: Reconciling PPE at gross cost
 section: review-findings-3
@@ -141,16 +151,18 @@ Reconcile each asset class separately too.
 title: Fixed asset register error
 section: review-findings-3
 
-The ledger has \$48,000 of equipment that the fixed asset register omits. It went into service July 1, with an eight-year straight-line life and no salvage value. The ledger takes its depreciation from the register. What December 31 ledger entry is needed?
+The ledger has \$48,000 of equipment that the fixed asset register, its source for depreciation, omits. It went into service July 1, with an eight-year straight-line life and no salvage value. What December 31 entry is needed?
 
 ???
 
-Correct the register's cost directly. The ledger's cost is right, but it missed six months of depreciation: \$48,000 ÷ 8 × 6/12 = \$3,000.
+The ledger missed six months of depreciation: \$48,000 ÷ 8 × 6/12.
 
 ```journal
 Dr. Depreciation expense[x] 3,000
 Cr. Accumulated depreciation[ca] 3,000
 ```
+
+The ledger's cost is right, so add the cost to the register only.
 
 ## disposal-uses-sale-date-balance
 title: Gain or loss on a machine
@@ -214,7 +226,7 @@ On April 1, a company capitalized \$10,000 of routine servicing and depreciated 
 title: Finished project left in CIP
 section: construction-in-progress
 
-A \$120,000 packing line began operating on September 1 but is still in construction in progress at December 31. It has a 10-year straight-line life and no salvage value. What does the company record?
+A \$120,000 packing line began operating on September 1 but is still in construction in progress at December 31. What entry reclassifies its cost?
 
 ???
 
@@ -223,12 +235,19 @@ Dr. Equipment[a] 120,000
 Cr. Construction in progress[a] 120,000
 ```
 
-```journal
-Dr. Depreciation expense[x] 4,000
-Cr. Accumulated depreciation[ca] 4,000
-```
+The error is easy to miss, because total cost is right. The missing depreciation needs its own entry.
 
-Depreciation is \$120,000 ÷ 10 × 4/12. It starts when the asset is **placed in service**. The error is easy to miss, because total cost is right.
+## depreciation-from-placed-in-service
+title: When depreciation starts
+section: construction-in-progress
+
+A \$120,000 packing line has a 10-year straight-line life and no salvage value. It began operating on September 1, but its cost is still in construction in progress. How much depreciation is missing at December 31?
+
+???
+
+**\$4,000**: \$120,000 ÷ 10 × 4/12.
+
+Depreciation starts when the asset is **placed in service**, even if the books have not yet moved its cost.
 
 ## cash-paid-for-ppe
 title: Cash paid for PPE
@@ -266,17 +285,27 @@ A PP&E rollforward removes \$70,000 of cost and \$45,000 of accumulated deprecia
 
 Report it separately from purchases of PP&E, never netted.
 
+## accumulated-depreciation-removed
+title: Accumulated depreciation of an asset sold
+section: corrected-rollforward-and-entries
+
+An asset that cost \$50,000 is sold when its book value is \$10,000. How much does the sale take out of the accumulated depreciation rollforward?
+
+???
+
+**\$40,000**, the depreciation recorded on that asset to the date of sale: \$50,000 cost - \$10,000 book value.
+
 ## vendor-statement-differences
 title: Vendor statement differences
 section: review-findings-4
 
-A vendor's December 31 statement exceeds the company's subledger. Three items explain it: a check mailed December 30, a recorded return the vendor has not credited, and an unrecorded invoice for goods shipped FOB shipping point December 29. Which needs an entry?
+A vendor's statement is higher than the payables subledger because of a check in the mail, a return the vendor has not credited, and an unrecorded invoice for goods shipped FOB shipping point before year-end. Which needs an entry?
 
 ???
 
 **Only the unrecorded invoice.** The company owned the goods, and owed for them, once they shipped.
 
-The check in transit is a timing difference, and the return is the vendor's to record. Ask the vendor for its credit memo.
+The check is a timing difference. The return is the vendor's to record, so ask for its credit memo.
 
 ## grni-cutoff
 title: Cutoff for goods received not invoiced
@@ -355,6 +384,52 @@ A company reasonably accrued \$10,000 for December utilities, and the invoice is
 **Before issuance: the year just ended.** It is a recognized subsequent event, so the accrual is raised to \$11,500.
 
 **After issuance: the new year.** It is a change in estimate, with no restatement. Only an accrual that ignored available information, or contained an arithmetic mistake, is an error.
+
+## payables-errors-in-one-record
+title: Payables errors in one record
+section: review-findings-4
+
+A \$2,000 invoice was posted to the payables ledger twice but to the subledger once. A valid \$1,000 vendor credit memo was posted to the ledger but not the subledger. Which error needs a ledger entry?
+
+???
+
+**Only the duplicate invoice.** Reverse it with a \$2,000 debit to accounts payable.
+
+The ledger already has the credit memo, so enter it in the subledger.
+
+## early-invoice-in-both-records
+title: Early invoice in both records
+section: review-findings-4
+
+A \$4,000 invoice for goods shipped FOB destination and received January 3 is in both the payables ledger and the subledger at December 31. Will reconciling the two find the error?
+
+???
+
+**No.** Both records are wrong by the same amount, so they agree.
+
+It is a cutoff error: the company did not own the goods until January 3. Reverse the invoice out of **both** records.
+
+## january-payments-and-accruals
+title: January payments and year-end accruals
+section: review-findings-4
+
+In January, Polar Co. pays \$8,000 for inventory received December 28 and not yet recorded, and \$4,000 on an invoice already in December's payables. How much do these add to its December 31 accruals?
+
+???
+
+**\$8,000**, for goods it owned at year-end. The \$4,000 is already in payables, so accruing it would count it twice.
+
+## goods-shipped-in-january
+title: Goods shipped after year-end
+section: review-findings-4
+
+A company pays \$6,000 on January 12 for goods shipped to it FOB shipping point on January 3, and gets a \$2,500 invoice on January 15 for repairs done in December. Which belongs in December's payables?
+
+???
+
+**The \$2,500 for the repairs**, which were performed in December.
+
+The goods are a January purchase, because title passed when they shipped on January 3.
 
 ## checks-held-at-year-end
 title: Checks held at year-end

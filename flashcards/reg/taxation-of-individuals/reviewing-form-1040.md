@@ -62,15 +62,21 @@ Comparing the total with last year's would show nothing wrong. Only **tracing ea
 title: When a correction raises AGI
 section: solution
 
-A correction raises an itemizer's AGI by \$40,000. The year's charitable gifts are far below the percentage-of-AGI limits. What happens to the medical deduction, the charitable deduction, and, for MAGI above the phase-down threshold, the SALT deduction?
+A correction raises an itemizer's AGI. The year's gifts are far below the percentage-of-AGI limits. What happens to the medical and charitable deductions?
 
 ???
 
-**Each can only shrink or stay the same.**
+**Each can only shrink or stay the same**, because its floor rises: 7.5% of AGI for medical expenses and 0.5% of AGI for charitable gifts.
 
-- Medical: the 7.5%-of-AGI floor rises.
-- Charitable: the 0.5%-of-AGI floor rises.
-- SALT: the cap falls by 30% of the added MAGI, but not below its \$10,000 floor.
+## agi-change-salt-cap
+title: SALT cap after an AGI correction
+section: solution
+
+A joint return's MAGI is already above the SALT phase-down threshold. A correction raises it by \$40,000. How does the SALT cap change?
+
+???
+
+It falls by **\$12,000**, or 30% of the added MAGI, but never below the **\$10,000** floor.
 
 ## wash-sale-code-w
 title: Wash sale reported by the broker

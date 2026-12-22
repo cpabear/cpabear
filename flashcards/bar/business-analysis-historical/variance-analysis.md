@@ -63,6 +63,20 @@ A department budgets \$5 a unit plus supervision of \$10,000 up to 4,000 units a
 
 Using \$10,000 of supervision would charge the manager for a cost the plan itself called for at that volume.
 
+## flexible-budget-variance-parts
+title: Parts of the flexible budget variance
+section: worked-example-polar-inc
+
+Bear Co. sold 5,400 units at \$78, with variable cost of \$51 a unit and fixed costs of \$98,000. It had budgeted \$80, \$50, and \$100,000. What is its flexible budget variance in operating income?
+
+???
+
+**\$14,200 U.**
+
+- Sales price: 5,400 × \$2 = \$10,800 U
+- Variable cost: 5,400 × \$1 = \$5,400 U
+- Fixed cost: \$2,000 F
+
 ## attainable-vs-ideal-standards
 title: Attainable vs. ideal standards
 section: standard-costs
@@ -256,10 +270,10 @@ Starting from the four overhead variances, which ones combine in a three-way ana
 
 ???
 
-- **Three-way:** variable and fixed **spending** combine. Efficiency and volume stay separate.
-- **Two-way:** both spending variances and efficiency combine into the **budget (controllable)** variance. Volume stays separate.
+- **Three-way:** variable and fixed **spending** combine.
+- **Two-way:** both spending variances and **efficiency** combine into the budget (controllable) variance.
 
-The volume variance is the same in every version, and each version adds up to total over- or underapplied overhead.
+The volume variance stays separate, and unchanged, in every version.
 
 ## two-way-budget-variance
 title: Two-way budget variance
@@ -310,3 +324,49 @@ Setups are budgeted at 4 hours per batch of 300 units and \$50 an hour. The plan
 - **Spending:** \$2,400 - (46 × \$50) = **\$100 U**
 
 Smaller batches than planned raise setup hours, so check the batch size before blaming the setup crew.
+
+## price-variance-both-timings
+title: Price variance under both timings
+section: direct-materials-variances
+
+Sun Bear Co. bought 10,000 pounds at \$3.10 and used 9,200. The standard price is \$3.00. What is the materials price variance if measured at purchase, and if measured at use?
+
+???
+
+- **At purchase:** 10,000 × \$0.10 = **\$1,000 U**
+- **At use:** 9,200 × \$0.10 = **\$920 U**
+
+The \$80 difference is the price variance on the 800 pounds still in inventory.
+
+## rate-variance-from-payroll
+title: Labor rate variance from total payroll
+section: direct-labor-variances
+
+A crew worked 3,900 hours, and total payroll was \$79,950. The standard rate is \$20 an hour, and 4,000 hours are allowed for actual output. What is the labor rate variance?
+
+???
+
+**\$1,950 U** = \$79,950 - (3,900 × \$20). Actual hours at the standard rate would cost \$78,000. The 4,000 hours allowed matter only for the efficiency variance.
+
+## underapplied-fixed-overhead
+title: Explaining underapplied fixed overhead
+section: fixed-overhead-variances
+
+Fixed overhead is budgeted at \$60,000 on 12,000 machine hours. Actual fixed overhead is \$61,200, and 11,000 hours are allowed for actual output. How much is underapplied, and which variances explain it?
+
+???
+
+**\$6,200** = \$61,200 - (11,000 × \$5 applied).
+
+- Spending: \$61,200 - \$60,000 = \$1,200 U
+- Production volume: 1,000 hours × \$5 = \$5,000 U
+
+## fixed-overhead-responsibility
+title: Responsibility for fixed overhead variances
+section: fixed-overhead-variances
+
+Both fixed overhead variances are unfavorable. Which one should the production manager answer for, and why not the other?
+
+???
+
+The **spending variance**. The production volume variance reflects how much of the plant's capacity was used, which usually depends on demand and scheduling decisions made above the production manager.

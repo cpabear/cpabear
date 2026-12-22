@@ -49,10 +49,8 @@ Who or what can make a governmental fund's fund balance restricted?
 
 ???
 
-- **Outside parties:** creditors (through debt covenants), grantors, contributors, or the laws of other governments.
-- **Constitutional provisions or enabling legislation:** a law that both authorizes a revenue and legally requires its use for a specific purpose that outsiders can enforce.
-
-The government cannot remove the constraint on its own.
+- **Outside parties:** creditors (through debt covenants), grantors, contributors, or laws of other governments.
+- **The constitution or enabling legislation:** a law that authorizes a revenue and legally requires its use for a specific purpose.
 
 ## committed-requirements
 title: Committed fund balance
@@ -206,11 +204,9 @@ A county's policy requires General Fund fund balance of at least \$3,000,000. Ho
 title: Year-end reclassification entry
 section: adjusting-classifications-at-year-end
 
-A General Fund began the year with \$40,000 nonspendable for supplies and \$200,000 committed to a trail. It spent \$80,000 on the trail, and supplies are now \$55,000. All activity was closed to unassigned. What entry adjusts the classifications?
+All of a General Fund's activity was closed to unassigned. Nonspendable fund balance must now rise \$15,000, and committed must fall \$80,000. What entry adjusts the classifications?
 
 ???
-
-Bring each balance to its year-end amount: nonspendable up \$15,000, committed down \$80,000.
 
 ```journal
 Dr. Fund Balance (Committed)[e] 80,000
@@ -220,25 +216,28 @@ Cr. Fund Balance (Unassigned)[e] 65,000
 
 Total fund balance does not change.
 
+## changes-in-classifications
+title: Year-end changes in classifications
+section: adjusting-classifications-at-year-end
+
+A General Fund began the year with \$40,000 nonspendable for supplies and \$200,000 committed to a trail. It spent \$80,000 on the trail, and supplies are now \$55,000. How does each classification change?
+
+???
+
+- **Nonspendable: up \$15,000**, to \$55,000
+- **Committed: down \$80,000**, to \$120,000
+
+Bring each balance to its year-end amount.
+
 ## classifying-a-general-fund
 title: Computing unassigned fund balance
 section: comprehensive-example
 
-A General Fund's total fund balance is \$1,000,000. What is unassigned?
-
-| Item | Amount |
-|---|---:|
-| Inventory and prepaid items | \$30,000 |
-| Unspent state grant | 150,000 |
-| Set aside by council ordinance | 300,000 |
-| Earmarked by authorized finance director | 70,000 |
-| Informal rainy day amount | 100,000 |
+A General Fund has fund balance of \$1,000,000, including \$30,000 for inventory, \$150,000 of an unspent state grant, \$300,000 set aside by ordinance, and \$70,000 assigned by the finance director. How much is unassigned?
 
 ???
 
-**\$450,000** = \$1,000,000 - \$30,000 nonspendable - \$150,000 restricted - \$300,000 committed - \$70,000 assigned.
-
-The \$100,000 informal rainy day amount stays in unassigned.
+**\$450,000**, what is left after \$30,000 nonspendable, \$150,000 restricted, \$300,000 committed, and \$70,000 assigned.
 
 ## nonspendable-in-net-position
 title: Nonspendable amounts in net position

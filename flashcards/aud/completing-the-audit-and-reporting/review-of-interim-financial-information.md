@@ -22,9 +22,19 @@ For a nonissuer's interim review to fall under the AICPA's auditing standards, w
 
 ???
 
-1. The **latest annual statements were audited**, by the auditor or a predecessor.
-2. The auditor is **engaged to audit the current year**, or audited the latest year and no other auditor's appointment for the current year takes effect before the interim period begins.
-3. The interim information uses the **same financial reporting framework** as the annual statements.
+1. The latest annual statements were **audited**.
+2. The CPA is the **current auditor**, or audited the latest year and has not been replaced before the interim period begins.
+3. The interim information uses the **same framework** as the annual statements.
+
+## review-before-reappointment
+title: Reviewer not yet reappointed
+section: the-standards-and-when-they-apply
+
+A CPA audited a nonissuer's Year 1 statements but has not been engaged for Year 2. When can its review of the first quarter of Year 2 still follow the AICPA's auditing standards?
+
+???
+
+When **no other auditor's appointment** for Year 2 takes effect before the quarter begins, and the interim information uses the same framework as the annual statements.
 
 ## form-10-q-review-timing
 title: Form 10-Q review requirement

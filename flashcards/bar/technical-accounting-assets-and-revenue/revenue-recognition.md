@@ -6,15 +6,15 @@ chapter: bar-revenue-recognition
 title: Cash when there is no contract
 section: arrangements-that-fail-step-1
 
-An arrangement fails the contract criteria, and the seller has collected nonrefundable cash. What three events, any one of which is enough, let the seller recognize that cash as revenue?
+An arrangement fails the contract criteria, but the seller has collected nonrefundable cash. Any one of what three events lets it recognize that cash as revenue?
 
 ???
 
-1. The seller has no obligations left, and **substantially all** of the consideration has been received.
+1. It has no obligations left and has received **substantially all** of the consideration.
 2. The contract has been **terminated**.
-3. The seller has transferred what the cash relates to, has **stopped** transferring, and has no obligation to transfer more.
+3. It has transferred what the cash relates to, has **stopped** transferring, and has no obligation to transfer more.
 
-In every case, the cash must be **nonrefundable**. Until then, it is a liability.
+Until then, the cash is a liability.
 
 ## customer-credit-deteriorates
 title: Customer's credit deteriorates
@@ -163,14 +163,24 @@ The \$30,000 is expensed as incurred. It transfers nothing to the customer.
 title: Uninstalled materials
 section: costs-that-do-not-depict-progress
 
-A \$2,000,000 renovation, one performance obligation, has expected costs of \$1,600,000, including \$600,000 for elevators bought from a manufacturer. The customer controls the elevators, delivered long before installation. Other costs to date are \$250,000. What is revenue to date under cost-to-cost?
+A renovation is one performance obligation. The customer takes control of costly elevators, bought from a manufacturer, long before the seller installs them. How does the seller recognize revenue on them under cost-to-cost?
 
 ???
 
-**\$950,000.** Recognize the elevators at **cost, with no margin**, and measure progress without them:
+At **cost, with no margin**. The seller then measures progress on the rest of the contract **without** the elevators. Counting their full cost at delivery would overstate progress.
 
-- Rest of contract: \$250,000 ÷ \$1,000,000 = 25%, × \$1,400,000 = \$350,000
-- Elevators: \$600,000
+## uninstalled-materials-computation
+title: Revenue with uninstalled materials
+section: costs-that-do-not-depict-progress
+
+A \$2,000,000 contract has expected costs of \$1,600,000, including \$600,000 for delivered elevators that qualify as uninstalled materials. Other costs to date are \$250,000. What is revenue to date under cost-to-cost?
+
+???
+
+**\$950,000:**
+
+- Elevators, at cost: \$600,000
+- Rest of the contract: \$250,000 ÷ \$1,000,000 = 25%, and 25% × \$1,400,000 = \$350,000
 
 ## acceptance-clause
 title: Customer acceptance clause
@@ -339,13 +349,21 @@ If the documents support the recorded revenue, no adjustment is needed.
 title: Credit memos after year-end
 section: reading-credit-memos-after-year-end
 
-January credit memos cover December sales: \$50,000 of goods the customer never ordered, \$20,000 of returns within the year-end estimate, and \$10,000 of goods damaged in the customer's own warehouse in January. How much December revenue is reversed?
+January credit memos cover two December shipments: \$50,000 of goods the customer never ordered, and \$20,000 of returns within the year-end estimate. How much December revenue is reversed?
 
 ???
 
-**\$50,000.** With no order, there was no contract.
+**\$50,000.** With no order, there was no contract. The \$20,000 was already covered by the estimate.
 
-The \$20,000 was already covered by the estimate, and the \$10,000 arises from a problem that first occurred in January.
+## damage-after-year-end
+title: Goods damaged after year-end
+section: reading-credit-memos-after-year-end
+
+In January, a customer damages goods in its own warehouse that it bought in December, and the seller gives a \$10,000 credit. Does the credit reverse December revenue?
+
+???
+
+**No.** The problem first occurred in January, so it says nothing about the December sale.
 
 ## side-agreement-returns
 title: Side agreement on returns

@@ -2,34 +2,37 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
 import { plainText } from "./book-refs";
-import { findQuestions, sectionOf } from "./question-ids";
+import { sectionOf } from "./question-ids";
 
-// Flashcards (a prototype): /flashcards lists the chapters' decks, and
-// /flashcards/<chapter's path> studies one. Every card has a front and a back.
-// A chapter's deck holds:
-//
-// - the key ideas written for it in flashcards/, at the chapter's own path
-//   (flashcards/far/assets/inventory.md for docs/far/assets/inventory.md).
-// - its open-ended practice questions, with their answers on the back. Their
-//   text is not copied here: the deck lists their IDs, and the page reads
-//   them from the files the build already writes for Ask AI
-//   (ask-ai-context/questions/).
-//
-// Multiple-choice questions are not flashcards: they stay in the chapters and
-// the practice sets. A chapter with neither kind of card has no deck.
+// Flashcards (a prototype): /flashcards picks what to study, and
+// /flashcards/study studies it: every card of an exam section, of the
+// chapters picked, or of one chapter. Every card has a front and a back,
+// written for it in flashcards/, at the chapter's own path
+// (flashcards/far/assets/inventory.md for docs/far/assets/inventory.md). The
+// book's practice questions are not flashcards: they stay in the chapters and
+// the practice sets, since a card is far shorter. A chapter without a deck is
+// not listed.
 //
 // A deck file has the chapter's uid in its front matter, then one card per
-// "## <card-id>" heading: a "title:" line that names the card in the deck's
-// outline, an optional "section: <heading-id>" line naming the part of the
-// chapter it tests, the front, a line of "???", and the back, both in the
-// book's Markdown. A card's ID names it for good: it is the card's address
-// (/flashcards/far/assets/inventory?card=lifo-liquidation), so a link to it
+// "## <card-id>" heading: a "title:" line that names the card in the outline
+// and over the progress bar, a "section: <heading-id>" line naming the part of
+// the chapter it tests, the front, a line of "???", and the back,
+// both in the book's Markdown. A card's ID names it for good: it is part of
+// the card's address (card=far-inventory.lifo-liquidation), so a link to it
 // keeps working when its wording changes. The build fails on a deck whose
-// chapter, card IDs, titles, sections, or sides are wrong.
+// chapter, card IDs, titles, sections, or sides are wrong, and on a card that
+// is too long (tooLong).
+//
+// The cards reach the browser in three kinds of file, as generated data that
+// src/components/Flashcards/data.ts imports when it needs them: the catalog
+// (every chapter and its number of cards, on both pages), an outline for each
+// exam section (its cards' titles), and a file for each chapter (its cards'
+// text). So a whole section opens on its outline alone, and each chapter's
+// text follows as the reader gets to it.
 
 export const FLASHCARDS_DIR = "flashcards";
 
-export type RecallCard = {
+type DeckCard = {
   /** Unique within its deck: lowercase words joined by hyphens. */
   id: string;
   /** Names the card in the outline, without giving away its answer. */
@@ -37,47 +40,46 @@ export type RecallCard = {
   front: string;
   back: string;
   /** The heading ID of the part of the chapter it tests. */
-  section: string | null;
+  section: string;
 };
 
-export type DeckSummary = {
-  /** The chapter's uid, which names the deck. */
+export type FlashcardChapter = {
   uid: string;
   title: string;
-  exam: string;
-  part: string;
-  /** The deck's page. */
+  /** The chapter's page in the book. */
   url: string;
-  /** The chapter's page. */
-  chapterUrl: string;
-  /** Key ideas written for the deck. */
-  recall: number;
-  /** Open-ended practice questions with their answers. */
-  problems: number;
+  /** How many cards it has. */
+  cards: number;
 };
+export type FlashcardPart = { label: string; chapters: FlashcardChapter[] };
+export type FlashcardSection = { id: string; parts: FlashcardPart[] };
+/** Every chapter with cards, by exam section and part, in the book's order. */
+export type FlashcardCatalog = FlashcardSection[];
 
-export type Deck = DeckSummary & {
-  /** The open-ended questions' IDs, in the book's order. */
-  problemIds: string[];
-  cards: RecallCard[];
-  /** The headings its cards test, by ID. */
-  sections: Record<string, SectionHeading>;
+/** A card in an outline: its ID, its title, and which of its chapter's
+ *  headings (by position in `groups`) it is listed under. */
+export type OutlineCard = [id: string, title: string, group: number];
+export type ChapterOutline = { groups: string[]; cards: OutlineCard[] };
+/** An exam section's outline: each chapter's, by uid. */
+export type SectionOutline = Record<string, ChapterOutline>;
+
+export type CardText = {
+  front: string;
+  back: string;
+  /** The heading of the chapter it tests, by ID and text, for the link to
+   *  the book. */
+  section: [id: string, text: string];
 };
+/** A chapter's cards' text, by card ID. */
+export type ChapterCards = Record<string, CardText>;
 
-export type SectionHeading = {
+type SectionHeading = {
   /** Its text, for the card's link to the book. */
   text: string;
   /** The text of the chapter's main (##) heading it is under, or its own,
    *  which groups the cards in the outline. */
   group: string;
 };
-
-export type FlashcardSection = { id: string; parts: { label: string; decks: DeckSummary[] }[] };
-
-/** Props of /flashcards. */
-export type FlashcardsIndexProps = { sections: FlashcardSection[] };
-/** Props of /flashcards/<chapter>. */
-export type DeckPageProps = { deck: Deck };
 
 type Doc = {
   id: string;
@@ -128,10 +130,65 @@ function headings(lines: string[]): Record<string, SectionHeading> {
   return found;
 }
 
-function problemIdsOf(lines: string[]): string[] {
-  return findQuestions(lines)
-    .filter((q) => q.kind === "problem" && q.id)
-    .map((q) => q.id as string);
+// A card is read at a glance, whole, on a phone. These limits keep its question
+// and answer, which show together once it is turned, to about one screen.
+/** The most characters a front and a back may have, as read. */
+const FRONT_LIMIT = 240;
+const BACK_LIMIT = 320;
+/** A row of a table, an entry, or a query, or a formula of its own, takes the
+ *  room of about this many characters, and a card with any may have this many
+ *  in all, both sides together. */
+const ROW = 45;
+const FIGURE_LIMIT = 640;
+
+/** The length of one side of a card: the characters of its words, without
+ *  Markdown, and its rows of tables, entries, queries, and formulas. */
+function measure(text: string): { characters: number; rows: number } {
+  const words: string[] = [];
+  let rows = 0;
+  let fence = false;
+  let math = false;
+  for (const line of text.split("\n")) {
+    if (FENCE.test(line)) {
+      fence = !fence;
+    } else if (!fence && line.trim() === "$$") {
+      math = !math;
+      if (math) rows += 1;
+    } else if (fence || math) {
+      if (fence && line.trim()) rows += 1;
+    } else if (/^\s*\|/.test(line)) {
+      if (!/^\s*\|[\s:|-]+\|?\s*$/.test(line)) rows += 1;
+    } else if (/^\s*\$\$/.test(line)) {
+      rows += 1;
+    } else {
+      words.push(line);
+    }
+  }
+  const read = words
+    .join(" ")
+    .replace(/\]\([^)]*\)/g, "")
+    .replace(/\\[a-zA-Z]+/g, " ")
+    .replace(/[*`\\[\]{}$]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  return { characters: read.length, rows };
+}
+
+/** What makes a card too long, if anything does. */
+function tooLong(front: string, back: string): string | null {
+  const [f, b] = [measure(front), measure(back)];
+  if (f.characters > FRONT_LIMIT) {
+    return `the front has ${f.characters} characters, over the limit of ${FRONT_LIMIT}`;
+  }
+  if (b.characters > BACK_LIMIT) {
+    return `the back has ${b.characters} characters, over the limit of ${BACK_LIMIT}`;
+  }
+  const rows = f.rows + b.rows;
+  const size = f.characters + b.characters + rows * ROW;
+  if (rows > 0 && size > FIGURE_LIMIT) {
+    return `its words and ${rows} rows come to ${size}, over the limit of ${FIGURE_LIMIT} (a row counts as ${ROW} characters)`;
+  }
+  return null;
 }
 
 /** Reads a deck file: its chapter's uid and its cards. Problems go in
@@ -140,7 +197,7 @@ export function parseDeck(
   file: string,
   text: string,
   errors: string[],
-): { chapter: string | null; cards: RecallCard[] } {
+): { chapter: string | null; cards: DeckCard[] } {
   const lines = text.replace(/\r\n/g, "\n").split("\n");
   let start = 0;
   let chapter: string | null = null;
@@ -154,7 +211,7 @@ export function parseDeck(
   }
   if (!chapter) errors.push(`${file}: no "chapter:" in its front matter`);
 
-  const cards: RecallCard[] = [];
+  const cards: DeckCard[] = [];
   let current: { id: string; title: string; section: string | null; lines: string[] } | null = null;
   let fence = false;
   const finish = () => {
@@ -162,6 +219,7 @@ export function parseDeck(
     const at = `${file}, card ${current.id}`;
     const { id, title, section } = current;
     if (!title) errors.push(`${at}: no "title:" line`);
+    if (!section) errors.push(`${at}: no "section:" line`);
     if (title && cards.some((card) => card.title === title)) {
       errors.push(`${at}: the title "${title}" is used twice`);
     }
@@ -173,7 +231,9 @@ export function parseDeck(
       const back = current.lines.slice(divider + 1).join("\n").trim();
       if (!front) errors.push(`${at}: the front is empty`);
       if (!back) errors.push(`${at}: the back is empty`);
-      cards.push({ id, title, front, back, section });
+      const long = tooLong(front, back);
+      if (long) errors.push(`${at}: ${long}`);
+      cards.push({ id, title, front, back, section: section ?? "" });
     }
     current = null;
   };
@@ -204,9 +264,13 @@ export function parseDeck(
   return { chapter, cards };
 }
 
+const PLUGIN = "flashcards";
+/** Where the generated data is, as routes and imports name it. */
+const DATA = `@generated/${PLUGIN}/default`;
+
 export default function flashcards(context: LoadContext): Plugin {
   return {
-    name: "flashcards",
+    name: PLUGIN,
 
     getPathsToWatch() {
       return [path.join(context.siteDir, FLASHCARDS_DIR, "**/*.md")];
@@ -219,10 +283,11 @@ export default function flashcards(context: LoadContext): Plugin {
       const docs = new Map(version.docs.map((doc) => [doc.id, doc]));
       const fileOf = (doc: Doc) => path.join(context.siteDir, doc.source.replace(/^@site\//, ""));
       const errors: string[] = [];
-
-      const decks: Deck[] = [];
       const used = new Set<string>();
-      const deckOf = (id: string, exam: string, part: string): Deck | null => {
+
+      const chapterOf = (
+        id: string,
+      ): { chapter: FlashcardChapter; outline: ChapterOutline; cards: ChapterCards } | null => {
         const doc = docs.get(id);
         if (!doc || id.endsWith("/index")) return null;
         const file = fileOf(doc);
@@ -231,69 +296,64 @@ export default function flashcards(context: LoadContext): Plugin {
         const uid = doc.frontMatter.uid;
         if (typeof uid !== "string") return null;
         const lines = readFileSync(file, "utf8").split("\n");
-        const problemIds = problemIdsOf(lines);
+        const heads = headings(lines);
+
+        const outline: ChapterOutline = { groups: [], cards: [] };
+        const cards: ChapterCards = {};
 
         const deckFile = path.join(
           context.siteDir,
           FLASHCARDS_DIR,
           relative.replace(/\.mdx?$/, ".md"),
         );
-        const chapter = headings(lines);
-        let cards: RecallCard[] = [];
         if (existsSync(deckFile)) {
           used.add(deckFile);
           const shown = path.relative(context.siteDir, deckFile);
-          const parsed = parseDeck(shown, readFileSync(deckFile, "utf8"), errors);
-          if (parsed.chapter && parsed.chapter !== uid) {
-            errors.push(`${shown}: its chapter is "${parsed.chapter}", but the chapter at this path is "${uid}"`);
+          const deck = parseDeck(shown, readFileSync(deckFile, "utf8"), errors);
+          if (deck.chapter && deck.chapter !== uid) {
+            errors.push(`${shown}: its chapter is "${deck.chapter}", but the chapter at this path is "${uid}"`);
           }
-          for (const card of parsed.cards) {
-            if (card.section && !chapter[card.section]) {
-              errors.push(`${shown}, card ${card.id}: no heading "${card.section}" in ${uid}`);
+          for (const { id: cardId, title, front, back, section } of deck.cards) {
+            const heading = heads[section];
+            if (section && !heading) {
+              errors.push(`${shown}, card ${cardId}: no heading "${section}" in ${uid}`);
             }
+            const { text, group } = heading ?? { text: doc.title, group: doc.title };
+            let at = outline.groups.indexOf(group);
+            if (at < 0) at = outline.groups.push(group) - 1;
+            outline.cards.push([cardId, title, at]);
+            cards[cardId] = { front, back, section: [section, text] };
           }
-          cards = parsed.cards;
         }
-        if (cards.length === 0 && problemIds.length === 0) return null;
-        // Only the headings its cards test go to the page.
-        const sections: Deck["sections"] = {};
-        for (const { section } of cards) {
-          if (section && chapter[section]) sections[section] = chapter[section];
-        }
+        if (outline.cards.length === 0) return null;
         return {
-          uid,
-          title: doc.title,
-          exam,
-          part,
-          url: `/flashcards${doc.permalink}`,
-          chapterUrl: doc.permalink,
-          recall: cards.length,
-          problems: problemIds.length,
-          problemIds,
+          chapter: { uid, title: doc.title, url: doc.permalink, cards: outline.cards.length },
+          outline,
           cards,
-          sections,
         };
       };
 
-      const sections: FlashcardSection[] = SECTIONS.map((exam) => {
-        const sidebar = version.sidebars[`${exam}Sidebar`] ?? [];
-        const parts: FlashcardSection["parts"] = [];
-        for (const item of sidebar) {
+      const catalog: FlashcardCatalog = [];
+      const files: [name: string, data: unknown][] = [];
+      for (const exam of SECTIONS) {
+        const parts: FlashcardPart[] = [];
+        const outlines: SectionOutline = {};
+        for (const item of version.sidebars[`${exam}Sidebar`] ?? []) {
           if (item.type !== "category") continue;
-          const label = item.label as string;
-          const found = docIds(item.items as SidebarItem[])
-            .map((id) => deckOf(id, exam, label))
-            .filter((deck): deck is Deck => deck !== null);
-          decks.push(...found);
-          if (found.length > 0) {
-            parts.push({
-              label,
-              decks: found.map(({ problemIds: _p, cards: _c, sections: _h, ...summary }) => summary),
-            });
+          const chapters: FlashcardChapter[] = [];
+          for (const id of docIds(item.items as SidebarItem[])) {
+            const found = chapterOf(id);
+            if (!found) continue;
+            chapters.push(found.chapter);
+            outlines[found.chapter.uid] = found.outline;
+            files.push([`chapters/${found.chapter.uid}.json`, found.cards]);
           }
+          if (chapters.length > 0) parts.push({ label: item.label as string, chapters });
         }
-        return { id: exam, parts };
-      });
+        catalog.push({ id: exam, parts });
+        files.push([`outlines/${exam}.json`, outlines]);
+      }
+      files.push(["catalog.json", catalog]);
 
       // A deck file at a path with no chapter.
       const root = path.join(context.siteDir, FLASHCARDS_DIR);
@@ -313,18 +373,16 @@ export default function flashcards(context: LoadContext): Plugin {
         console.warn(message);
       }
 
-      actions.addRoute({
-        path: "/flashcards",
-        component: "@site/src/components/Flashcards/FlashcardsIndex.tsx",
-        exact: true,
-        props: { sections } satisfies FlashcardsIndexProps,
-      });
-      for (const deck of decks) {
+      await Promise.all(files.map(([name, data]) => actions.createData(name, JSON.stringify(data))));
+      for (const [route, component] of [
+        ["/flashcards", "PickerPage"],
+        ["/flashcards/study", "StudyPage"],
+      ]) {
         actions.addRoute({
-          path: deck.url,
-          component: "@site/src/components/Flashcards/DeckPage.tsx",
+          path: route,
+          component: `@site/src/components/Flashcards/${component}.tsx`,
           exact: true,
-          props: { deck } satisfies DeckPageProps,
+          modules: { catalog: `${DATA}/catalog.json` },
         });
       }
     },

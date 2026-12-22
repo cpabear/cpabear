@@ -231,11 +231,11 @@ Basis never falls below zero. Because distributions come before losses, a large 
 title: Loss after a distribution
 section: stock-basis-ordering
 
-An S corporation's sole shareholder starts the year with stock basis of \$20,000 and no debt basis. For the year there is \$5,000 of tax-exempt interest, an \$18,000 ordinary loss, and a \$15,000 distribution. How much of the loss passes the basis limit?
+An S corporation's sole shareholder has stock basis of \$20,000 and no debt basis. The year brings an \$18,000 ordinary loss and a \$15,000 distribution. How much of the loss passes the basis limit?
 
 ???
 
-**\$10,000.** Basis goes up to \$25,000 for the tax-exempt interest, then down to \$10,000 for the distribution, and only then is the loss applied. The other \$8,000 is suspended.
+**\$5,000.** The **distribution comes off first**, leaving \$5,000 of basis for the loss. The other \$13,000 is suspended.
 
 ## debt-basis-sources
 title: What creates debt basis
@@ -250,16 +250,24 @@ Only **loans the shareholder makes directly to the corporation**. A bank loan to
 A partner's outside basis, by contrast, includes a share of the partnership's debts to outsiders.
 
 ## guarantee-and-back-to-back-loan
-title: Guarantees and re-lent money
+title: Guaranteed loan vs. re-lent money
 section: payments-on-a-guarantee-and-back-to-back-loans
 
-An S corporation shareholder guarantees the corporation's \$50,000 bank loan and has paid \$5,000 to the bank on that guarantee. The shareholder also borrowed \$20,000 personally and lent it to the corporation. What is the shareholder's debt basis?
+Which gives an S corporation shareholder debt basis: guaranteeing the corporation's bank loan, or borrowing from a bank personally and lending the money to the corporation?
 
 ???
 
-**\$25,000** = \$5,000 paid on the guarantee + \$20,000 lent.
+**Lending the borrowed money.** What matters is **to whom the corporation owes the debt**, not where the cash came from. Signing a guarantee creates no basis.
 
-What matters is **to whom the corporation owes the money**, not where the money came from. Signing the guarantee creates nothing, so the unpaid \$45,000 adds no basis.
+## payment-on-a-guarantee
+title: Paying on a guarantee
+section: payments-on-a-guarantee-and-back-to-back-loans
+
+An S corporation shareholder guarantees the corporation's \$50,000 bank loan and later pays the bank \$5,000 on the guarantee. How much debt basis results?
+
+???
+
+**\$5,000**, the amount actually paid, because the corporation now owes that much to the shareholder. The unpaid \$45,000 adds nothing.
 
 ## debt-basis-restoration
 title: Reducing and restoring debt basis

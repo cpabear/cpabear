@@ -246,17 +246,34 @@ What two facts must a government's notes give for each unusual or infrequent ite
 2. Whether it was **within management's control**.
 
 ## government-subsequent-events
-title: Recognized vs. nonrecognized events
+title: Recognized subsequent event
 section: other-required-disclosures
 
-After a county's year-end, but before its statements are available to be issued, (1) a customer's bankruptcy shows a receivable was already doubtful and (2) the county issues significant new bonds. How is each treated?
+After a county's year-end, but before its statements are available to be issued, a customer's bankruptcy shows that a receivable was already doubtful. What does the county do?
 
 ???
 
-1. **Recognized event:** adjust the estimates in the statements, because it gives evidence about conditions at the statement date.
-2. **Nonrecognized event:** do not record it. The notes describe it and estimate its effect, or explain why no estimate can be made.
+It **adjusts the estimates in the statements**. This is a recognized event, because it gives evidence about conditions that existed at the statement date.
 
-The notes also disclose the date through which events were evaluated.
+## nonrecognized-subsequent-event
+title: Bonds issued after year-end
+section: other-required-disclosures
+
+After its year-end, but before its statements are available to be issued, a county issues significant new bonds. What does it report in the statements for the year just ended?
+
+???
+
+It is a **nonrecognized event**, so nothing is recorded. The **notes** describe it and estimate its effect, or explain why no estimate can be made.
+
+## subsequent-events-date
+title: Date to disclose for subsequent events
+section: other-required-disclosures
+
+What date must a government's notes disclose about its subsequent events?
+
+???
+
+The date **through which subsequent events were evaluated**.
 
 ## tax-abatement-definition
 title: Tax abatement defined

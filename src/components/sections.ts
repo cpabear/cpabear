@@ -9,8 +9,8 @@ import {
 } from "lucide-react";
 
 // The six exam sections as the site's menus and pickers show them: the
-// navbar's Textbook and Practice menus, the practice pages, and the home
-// page's section pickers. The practice pages also show each section's lucide
+// navbar's Textbook, Practice, and Flashcards menus, the practice and
+// flashcards pages, and the home page's section pickers. The practice pages also show each section's lucide
 // icon, which matches its 3D bear in the home page's beam diagram: FAR
 // writes in a ledger, AUD looks through a magnifying glass, REG holds a
 // gavel, BAR points at a rising bar chart, ISC works beside a padlock, and
@@ -27,6 +27,8 @@ export interface ExamSection {
   textbook: string;
   /** The section's practice page (plugins/practice-pages.ts). */
   practice: string;
+  /** The section's chapters on the flashcards page (plugins/flashcards.ts). */
+  flashcards: string;
 }
 
 const section = (
@@ -40,6 +42,7 @@ const section = (
   icon,
   textbook: `/${id}`,
   practice: `/practice/${id}`,
+  flashcards: `/flashcards?section=${id}`,
 });
 
 export const EXAM_SECTIONS: ExamSection[] = [

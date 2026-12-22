@@ -107,7 +107,15 @@ A client who has not paid asks for its records back. Under Circular 230, what mu
 - **Return:** the client's own records needed to comply with federal tax obligations.
 - **Withhold:** the practitioner's own work product, such as a return it prepared but has not delivered.
 
-If state law lets the practitioner keep records, it must still return those the client must attach to its return and allow access to the rest.
+## records-kept-under-state-law
+title: Keeping records under state law
+section: fees-records-and-advertising
+
+State law lets a practitioner keep an unpaid client's records. What does Circular 230 still require the practitioner to do?
+
+???
+
+Return the records the client must **attach to its return**, and give the client **reasonable access** to review and copy the rest.
 
 ## published-fee-commitment
 title: Honoring a published fee
@@ -139,10 +147,20 @@ What four sanctions may the IRS Office of Professional Responsibility impose und
 
 ???
 
-1. **Censure:** a public reprimand; the right to practice continues.
-2. **Suspension:** loss of the right to practice for a set period.
-3. **Disbarment:** loss of the right to practice; reinstatement may be requested after **5 years**.
-4. **Monetary penalty:** up to the gross income derived from the conduct, alone or with another sanction.
+1. **Censure:** a public reprimand, with no loss of practice
+2. **Suspension:** no practice for a set period
+3. **Disbarment:** no practice, but reinstatement may be requested after 5 years
+4. **Monetary penalty**
+
+## circular-230-monetary-penalty
+title: Circular 230 monetary penalty
+section: sanctions
+
+What is the most a Circular 230 monetary penalty can be, and can it be combined with another sanction, such as suspension?
+
+???
+
+Up to the **gross income derived from the conduct**. It can be imposed alone or **in addition to** another sanction, on the practitioner, the firm, or both.
 
 ## preparer-definition
 title: Tax return preparer

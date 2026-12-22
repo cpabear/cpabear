@@ -10,11 +10,11 @@ What three inherent risk factors does the auditor consider when assessing an acc
 
 ???
 
-1. **Estimation uncertainty:** how precisely the amount can be measured at all.
-2. **Complexity:** how complicated the method or data is.
-3. **Subjectivity:** how much judgment the method, assumptions, and data require.
+1. **Estimation uncertainty:** how precisely the amount can be measured.
+2. **Complexity** of the method or data.
+3. **Subjectivity:** how much judgment it requires.
 
-The higher these factors, the higher the inherent risk, and the more susceptible the estimate is to management bias.
+The higher they are, the higher the inherent risk and the chance of management bias.
 
 ## control-risk-untested
 title: Risk when controls are not tested
@@ -164,13 +164,23 @@ If the customer had been sliding toward bankruptcy all year, its failure would c
 title: Estimation uncertainty not addressed
 section: when-management-has-not-addressed-estimation-uncertainty
 
-Management has not addressed the estimation uncertainty in an estimate. For a nonissuer, what does the auditor do first, and what if that is not enough?
+Management has not addressed the uncertainty in an estimate. For a nonissuer, what does the auditor do first, and what if that is not enough?
 
 ???
 
-First, **ask management** to do more: perform further procedures, reconsider its point estimate, or consider more disclosure.
+First, **ask management** to do more, such as reconsider its point estimate or its disclosure.
 
-Only to the extent the response still falls short, **develop the auditor's own point estimate or range**, where possible. The auditor also evaluates whether the failure is a deficiency in internal control.
+To the extent the response still falls short, **develop the auditor's own point estimate or range**, where possible.
+
+## ignored-uncertainty-and-controls
+title: Ignored uncertainty and internal control
+section: when-management-has-not-addressed-estimation-uncertainty
+
+A nonissuer's management books the number its model produces and never considers how uncertain it is. What does the auditor evaluate about internal control?
+
+???
+
+Whether management's failure is a **deficiency in internal control**. If it is, the auditor communicates it as the standards require.
 
 ## outside-a-point-estimate
 title: Misstatement measured from a point estimate

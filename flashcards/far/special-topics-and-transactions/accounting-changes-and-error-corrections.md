@@ -153,11 +153,19 @@ In what three situations is retrospective application considered impracticable?
 
 ???
 
-1. The company cannot apply the new principle after making every reasonable effort.
-2. It would require assumptions about management's intent in a prior period that cannot be independently substantiated.
-3. It would require significant estimates of past amounts, and what was known then cannot be objectively separated from what was learned later.
+1. The company cannot do it after **every reasonable effort**.
+2. It needs assumptions about management's **past intent** that cannot be independently substantiated.
+3. It needs significant **estimates** of past amounts, and what was known then cannot be objectively separated from later information.
 
-Cost or inconvenience alone is not enough.
+## cost-of-retrospective-application
+title: Cost of retrospective application
+section: when-retrospective-application-is-impracticable
+
+A company says that applying a new accounting principle to prior years would be expensive and inconvenient. Does that make retrospective application impracticable?
+
+???
+
+**No.** Cost or inconvenience alone is not enough.
 
 ## impracticable-treatment
 title: Impracticable treatment

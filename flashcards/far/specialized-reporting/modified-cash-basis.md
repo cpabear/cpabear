@@ -71,13 +71,13 @@ What are the five most common modifications to the cash basis?
 title: Modified cash income
 section: example-preparing-modified-cash-basis-statements
 
-A firm on the modified cash basis capitalizes equipment and records loans as liabilities. It collects \$180,000 from clients, pays \$110,000 of wages and rent, buys \$40,000 of equipment on January 1 (5-year life, straight-line, no residual value), and borrows \$25,000. What is its excess of revenues over expenses?
+A firm's modified cash basis capitalizes equipment and records loans as liabilities. It collects \$180,000 of fees, pays \$110,000 of expenses, borrows \$25,000, and buys equipment for \$40,000. Depreciation is \$8,000. What income does it report?
 
 ???
 
-**\$62,000** = \$180,000 - \$110,000 - \$8,000 of depreciation (\$40,000 ÷ 5).
+**\$62,000**: \$180,000 - \$110,000 - \$8,000.
 
-The equipment is an asset, not an expense, and the loan is a liability, not revenue.
+The loan is a liability, not revenue. The equipment is an asset, so only its depreciation is an expense.
 
 ## cash-to-accrual-signs
 title: Cash-to-accrual signs
@@ -200,11 +200,11 @@ Do income tax basis statements leave out municipal bond interest and fines, whic
 title: GAAP to tax basis
 section: income-tax-basis
 
-Panda Industries files its tax return on the accrual method. Its GAAP pretax income is \$200,000. Depreciation is \$30,000 under GAAP and \$50,000 for tax. Credit loss expense is \$8,000, and write-offs are \$3,000. What is income before income taxes on the income tax basis?
+Panda Industries' GAAP pretax income is \$200,000, after \$30,000 of depreciation and \$8,000 of credit loss expense. Its accrual-method tax return deducts \$50,000 of depreciation and \$3,000 of write-offs. What is pretax income on the tax basis?
 
 ???
 
-**\$185,000** = \$200,000 - \$20,000 of extra tax depreciation + \$5,000 of credit loss expense not yet deductible.
+**\$185,000**: \$200,000 - \$20,000 of extra tax depreciation + \$5,000 of credit loss expense not yet deductible.
 
 ## advance-rent-tax-basis
 title: Tax basis: advance rent

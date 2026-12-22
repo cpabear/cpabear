@@ -156,13 +156,21 @@ No single factor decides the question.
 title: Contract that labels the worker
 section: the-common-law-control-test
 
-A signed contract calls a worker an "independent contractor." The business sets the worker's hours, trains the worker in its methods, supplies all tools, and pays an hourly wage with benefits. How is the worker classified for employment taxes?
+A contract calls a worker an independent contractor, but the business sets the hours, supplies the tools, and pays an hourly wage with benefits. How is the worker classified for employment taxes?
 
 ???
 
-**Likely an employee.** The label in a contract does not control when the facts show otherwise, and these facts point to a right to control how the work is done.
+**Likely an employee.** The label does not control when the facts show that the business has the right to control how the work is done.
 
-Either side can ask the IRS to decide on Form SS-8.
+## worker-status-determination
+title: IRS determination of worker status
+section: the-common-law-control-test
+
+A business and its worker disagree about whether the worker is an employee for employment taxes. Who can ask the IRS to decide, and how?
+
+???
+
+**Either one**, on **Form SS-8**.
 
 ## statutory-employee-taxes
 title: Taxes on a statutory employee
@@ -265,13 +273,31 @@ At 25 full-time equivalents, nothing is left.
 title: FCPA anti-bribery rule
 section: anti-bribery-provisions
 
-What payments do the FCPA's anti-bribery provisions prohibit?
+What do the FCPA's anti-bribery provisions prohibit?
 
 ???
 
 **Corruptly** paying, offering, or promising **anything of value** to a **foreign official**, foreign political party, or candidate for foreign office to **obtain or keep business** or win preferential treatment.
 
-An offer alone is enough, and payments through intermediaries count when the payer knows some of the money will go to a bribe.
+## fcpa-refused-offer
+title: Bribe offer that is refused
+section: anti-bribery-provisions
+
+A U.S. company corruptly offers a foreign official money for a government contract. The official refuses it. Has the company violated the FCPA?
+
+???
+
+**Yes.** An **offer or promise** is enough. Nothing has to be paid.
+
+## fcpa-intermediary
+title: Payment through a consultant
+section: anti-bribery-provisions
+
+A U.S. company pays a local consultant, knowing that part of the fee will go to a foreign official to win a contract. Does the FCPA reach the payment?
+
+???
+
+**Yes.** A payment through an **intermediary** counts when the payer **knows** that some of the money will be passed on as a bribe.
 
 ## facilitating-payment
 title: Facilitating payment

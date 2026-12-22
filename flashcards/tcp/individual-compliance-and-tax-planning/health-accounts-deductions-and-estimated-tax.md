@@ -10,21 +10,33 @@ When can an employee spend a health FSA election, and what happens to money left
 
 ???
 
-The **full annual election is available from the first day** of the plan year. Unspent amounts are generally **forfeited** at year end, although a plan may allow a limited carryover or a grace period of up to two and a half months.
+The **full annual election is available from the first day** of the plan year.
 
-An HSA balance, by contrast, carries over indefinitely, can be invested, and stays with the employee after a job change.
+Unspent amounts are generally **forfeited** at year end, although a plan may allow a limited carryover or a grace period of up to two and a half months.
+
+## fsa-vs-hsa-balance
+title: FSA balance vs. HSA balance
+section: flexible-spending-accounts
+
+An employee changes jobs with money left in both a health FSA and an HSA. How do the two accounts differ in what happens to an unspent balance?
+
+???
+
+**HSA:** the balance stays with the employee after a job change, carries over **indefinitely**, and can be invested.
+
+**Health FSA:** unspent money is generally **forfeited**.
 
 ## dependent-care-fsa-credit
 title: Dependent care FSA and the credit
 section: flexible-spending-accounts
 
-A couple with two children pays \$9,000 for day care and excludes \$4,000 of it through a dependent care FSA. The credit's expense cap is \$6,000 for two dependents, and the couple's credit rate is 20%. What is the child and dependent care credit?
+A couple with two children pays \$9,000 for day care and excludes \$4,000 of it through a dependent care FSA. The credit's expense cap is \$6,000, and their credit rate is 20%. What is the child and dependent care credit?
 
 ???
 
-**\$400.** The FSA exclusion comes off the cap itself, dollar for dollar: \$6,000 - \$4,000 = \$2,000, × 20%.
+**\$400**, or 20% × \$2,000. The FSA exclusion comes off the **cap** itself, dollar for dollar: \$6,000 - \$4,000 = \$2,000.
 
-The \$5,000 of day care paid outside the FSA does not matter, because it is over the reduced cap.
+The \$5,000 paid outside the FSA does not all count, because it is over the reduced cap.
 
 ## hsa-triple-advantage
 title: HSA tax advantages
@@ -84,9 +96,19 @@ A person contributes the full annual HSA amount under the last-month rule, then 
 
 ???
 
-The contributions that **only the last-month rule allowed** are included in gross income for the year eligibility ends, plus a **10% additional tax** on them. The contributions the person's months of coverage supported are not affected.
+The contributions that **only the last-month rule allowed** are included in gross income for the year eligibility ends, plus a **10% additional tax** on them.
 
-The money itself stays in the HSA. Losing eligibility through death or disability has no such cost.
+Contributions the person's own months of coverage supported are not affected.
+
+## hsa-testing-period-exceptions
+title: Leaving HDHP coverage without a cost
+section: partial-year-eligibility-and-the-last-month-rule
+
+After using the HSA last-month rule, for what two reasons can a person lose eligibility during the testing period with no income or additional tax?
+
+???
+
+**Death or disability.** For any other reason, the extra contributions become taxable, though the money itself stays in the HSA.
 
 ## temporary-deductions-list
 title: Temporary deductions for 2025-2028
@@ -205,16 +227,24 @@ A couple has \$111,000 of itemized deductions. Their taxable income plus itemize
 It holds the value of a deduction to about 35 cents per dollar and applies after every other limit.
 
 ## bunching-deductions
-title: Bunching charitable gifts
+title: Bunching itemized deductions
 section: standard-deduction-or-itemize-bunching
 
-What is bunching, and what can a client who does not itemize still deduct for charitable gifts from 2026?
+A client's itemized deductions fall a little short of the standard deduction every year. What is bunching, and how does it help?
 
 ???
 
-Bunching concentrates **two or more years of discretionary deductions into one year**, so the client itemizes that year and takes the standard deduction in the others.
+It concentrates **two or more years of discretionary deductions**, such as charitable gifts, **into one year**. The client itemizes that year and takes the standard deduction in the others.
 
-A non-itemizer can deduct up to **\$1,000 (\$2,000 joint)** of cash gifts to public charities, on top of the standard deduction. Gifts to donor-advised funds do not count.
+## non-itemizer-charitable-deduction
+title: Charitable gifts of a non-itemizer
+section: standard-deduction-or-itemize-bunching
+
+From 2026, what can a client who takes the standard deduction still deduct for charitable gifts?
+
+???
+
+Up to **\$1,000 (\$2,000 on a joint return)** of **cash** gifts to **public charities**, on top of the standard deduction. Gifts to donor-advised funds do not count.
 
 ## required-annual-payment
 title: Underpayment penalty safe harbors

@@ -97,7 +97,16 @@ What three things must be true for a security interest to attach?
 2. The debtor has **rights in the collateral**.
 3. The debtor has **signed a security agreement** describing the collateral, or the secured party has possession or control of it.
 
-Attachment makes the interest enforceable against the **debtor**. Perfection makes it effective against **third parties**.
+## attachment-vs-perfection
+title: Attachment vs. perfection
+section: perfection
+
+Against whom does attachment make a security interest effective, and against whom does perfection?
+
+???
+
+- **Attachment:** the **debtor**.
+- **Perfection:** **third parties**, such as other creditors and a bankruptcy trustee.
 
 ## security-interest-in-proceeds
 title: Security interest in proceeds
@@ -293,13 +302,32 @@ Name six kinds of debt that a bankruptcy discharge does not wipe out.
 ???
 
 1. Domestic support obligations
-2. Most student loans, unless repaying them would impose an undue hardship
-3. Recent income taxes, and taxes with no return or a fraudulent one
+2. Most student loans, unless repaying them would be an undue hardship
+3. Certain income taxes
 4. Debts obtained by fraud
 5. Debts for willful and malicious injury
 6. Government fines and penalties
 
-Debts the debtor failed to list also survive.
+## taxes-that-survive-discharge
+title: Income taxes in bankruptcy
+section: discharge
+
+Which income taxes survive a bankruptcy discharge?
+
+???
+
+- **Recent** taxes, generally those whose return was due within **3 years** before filing.
+- Taxes for which the debtor filed **no return** or a **fraudulent** one.
+
+## unlisted-debt
+title: Debt left off the schedules
+section: discharge
+
+A debtor fails to list a debt in the bankruptcy schedules. Does the discharge release the debtor from it?
+
+???
+
+**No.** A debt that the debtor failed to list is not dischargeable, so the debtor still owes it after the case.
 
 ## reaffirmation-rescission
 title: Rescinding a reaffirmation agreement

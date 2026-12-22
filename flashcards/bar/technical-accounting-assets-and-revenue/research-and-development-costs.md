@@ -53,13 +53,14 @@ When the company can use it in **other R&D projects or in its regular operations
 title: R&D equipment computation
 section: materials-equipment-facilities-and-purchased-intangibles
 
-In January, Polar Inc. buys two machines for R&D. Machine A costs \$120,000, will last 4 years, and works only for the current project. Machine B costs \$200,000, will last 5 years with no residual value, and can be used on later projects. What is Year 1 R&D expense?
+In January, Polar Inc. buys two R&D machines: one for \$120,000 (4-year life) that only the current project can use, and one for \$200,000 (5-year life, no residual value) that later projects can use. What is Year 1 R&D expense?
 
 ???
 
-**\$160,000:** the full \$120,000 of Machine A, which has no alternative future use, plus \$40,000 of depreciation on Machine B (\$200,000 ÷ 5).
+**\$160,000:**
 
-Machine A's 4-year life does not matter.
+- No alternative future use: the full **\$120,000**. Its 4-year life does not matter.
+- Usable on later projects: depreciation of **\$40,000** (\$200,000 ÷ 5)
 
 ## rd-indirect-costs
 title: Indirect costs in R&D
@@ -131,13 +132,13 @@ A company pays lawyers to prepare the patent application for a product that came
 title: Computing R&D expense
 section: example-bear-co-computes-rd-expense
 
-Bear Co.'s Year 1 costs: lab salaries \$200,000; materials used in experiments \$50,000; a testing lab's fees \$30,000; market research \$40,000; and equipment for R&D, usable on later projects, \$100,000 (10-year life, no residual value, in use all year). What is R&D expense?
+In Year 1, Bear Co. spends \$200,000 on lab salaries, \$50,000 on materials used in experiments, \$30,000 on an outside lab's testing for its project, and \$40,000 on market research. What is R&D expense?
 
 ???
 
-**\$290,000:** \$200,000 + \$50,000 + \$30,000 + \$10,000 of depreciation.
+**\$280,000** = \$200,000 + \$50,000 + \$30,000.
 
-The equipment has an alternative future use, so only its depreciation counts. Market research is never R&D.
+An outside lab's work on the company's own project counts. Market research is never R&D.
 
 ## rd-for-others
 title: R&D performed for a client
@@ -168,12 +169,20 @@ An R&D funding agreement requires repayment only if the project succeeds. What f
 
 ???
 
-1. The company has **indicated it intends** to repay all or part of the funds regardless of the outcome.
+1. It has **indicated it intends** to repay regardless of the outcome.
 2. It would suffer a **severe economic penalty** if it did not.
-3. It has a **significant related party relationship** with the funders when it enters the arrangement.
+3. It has a **significant related party relationship** with the funders.
 4. It had **essentially completed the project** beforehand.
 
-Only substantial evidence to the contrary overcomes the presumption.
+## overcoming-repayment-presumption
+title: Overcoming the presumption of repayment
+section: when-repayment-is-presumed
+
+A company is presumed to have an obligation to repay the investors who funded its R&D. What can overcome the presumption, and what is recorded if nothing does?
+
+???
+
+Only **substantial evidence to the contrary**. Otherwise the funds are a **borrowing**: the company records a liability and expenses its R&D costs as incurred.
 
 ## related-party-funding
 title: R&D funded by a related party

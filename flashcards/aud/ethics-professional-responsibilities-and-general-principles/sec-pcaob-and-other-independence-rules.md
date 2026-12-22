@@ -36,12 +36,20 @@ Under the SEC's rules, what four groups are covered persons in the firm?
 
 ???
 
-1. The **audit engagement team**, including those it consults.
-2. The **chain of command** over the audit, up to the firm's chief executive.
-3. Other partners and managerial employees who have provided, or expect to provide on a recurring basis, **ten or more hours of nonaudit services** to the client.
-4. Other partners, principals, and shareholders in the **office where the lead partner primarily practices**.
+1. The **audit engagement team**, including those it consults
+2. The **chain of command** over the audit
+3. Partners and managers who provide **ten or more hours of nonaudit services** to the client, or regularly expect to
+4. Partners, principals, and shareholders in the **lead partner's office**
 
-They and their immediate families may hold no direct investment in the client.
+## sec-direct-investment-ban
+title: Spouse's investment in an issuer client
+section: covered-persons-and-their-families
+
+Under the SEC's rules, a covered person's spouse owns two shares of the audit client. Is that allowed?
+
+???
+
+**No.** Covered persons and their **immediate family** (spouse, spousal equivalent, and dependents) may hold **no direct investment** in the client, however small.
 
 ## lead-office-stockholders
 title: Client stock in the lead partner's office
@@ -176,7 +184,27 @@ An audit team member leaves to become controller of the issuer client. What cool
 
 The individual must not have participated in the audit during the **one-year period before audit procedures began** for the fiscal period that includes the hire date.
 
-Team members with 10 or fewer hours in that year are excluded, except the lead and engagement quality review partners. The AICPA Code, by contrast, has no fixed waiting period.
+## cooling-off-hours-exclusion
+title: Hours that count for cooling off
+section: employment-cooling-off
+
+The SEC's one-year cooling-off rule excludes audit team members who did little work for the issuer. How little, and which two partners are never excluded?
+
+???
+
+**10 or fewer hours** of audit, review, or attest services during the period.
+
+The **lead partner** and the **engagement quality review partner** are covered however few hours they worked.
+
+## cooling-off-aicpa
+title: AICPA view of cooling off
+section: employment-cooling-off
+
+Does the AICPA Code, like the SEC's rules, set a fixed waiting period before an audit team member may join the client as controller?
+
+???
+
+**No.** It looks instead at the amounts the firm owes the individual, continuing ties to the firm, and the familiarity threat.
 
 ## former-partner-financial-ties
 title: Former partner's ties to the firm
@@ -194,14 +222,24 @@ A former partner who never worked on the audit becomes controller of an issuer c
 title: Aggressive tax position transactions
 section: pcaob-rules-on-tax-services
 
-Under PCAOB rules, a firm may not market an aggressive tax position transaction to an issuer audit client. What two kinds of transaction count as one?
+Under PCAOB rules, what two kinds of transaction are aggressive tax position transactions?
 
 ???
 
-1. A **listed transaction**, one the IRS has identified as tax avoidance.
-2. One the **firm initially recommended** with a **significant purpose of tax avoidance**, unless the proposed treatment is at least **more likely than not** to be allowed.
+1. A **listed transaction**, one the IRS has identified as tax avoidance
+2. One the **firm initially recommended** with a significant purpose of tax avoidance, unless its tax treatment is at least **more likely than not** to be allowed
 
-Planning one or giving an opinion in favor of its tax treatment is barred too, and so are confidential transactions.
+## barred-tax-transaction-work
+title: Barred work on tax transactions
+section: pcaob-rules-on-tax-services
+
+Under PCAOB rules, what three things may a firm not do for an issuer audit client with a confidential transaction or an aggressive tax position transaction?
+
+???
+
+1. **Market** it
+2. **Plan** it
+3. Give an **opinion in favor** of its tax treatment
 
 ## personal-tax-services
 title: Personal tax returns for client executives

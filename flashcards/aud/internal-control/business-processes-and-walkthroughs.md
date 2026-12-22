@@ -140,10 +140,18 @@ For a nonissuer, which four groups of controls must the auditor identify within 
 
 1. Controls over **significant risks**
 2. Controls over **journal entries** and other adjustments
-3. Controls whose **operating effectiveness** the auditor plans to test, including those over risks that substantive procedures alone cannot address
+3. Controls whose **operating effectiveness** the auditor plans to test
 4. **Others** the auditor judges appropriate
 
-The related IT applications and general IT controls follow from these.
+## substantive-alone-controls
+title: When testing a control is unavoidable
+section: what-the-standards-require
+
+For a nonissuer, substantive procedures alone cannot address the risk in a high-volume electronic process. What does this mean for the controls over that risk?
+
+???
+
+The auditor plans to **test their operating effectiveness**, so they are among the controls the auditor must identify. The auditor then identifies the related IT applications and general IT controls.
 
 ## design-and-implementation
 title: Design and implementation
@@ -266,6 +274,36 @@ When data moves from an old system to a new one, what four controls typically gu
 3. Clear the exception reports from the data load.
 4. Have someone independent of the project approve the results before the old system is retired.
 
+## explanation-of-a-control
+title: Supervisor's account of a control
+section: what-the-standards-require
+
+A supervisor explains in detail how she investigates every invoice the three-way match rejects, and the auditor writes it up. Has the auditor determined that the control is implemented?
+
+???
+
+**No.** Inquiry alone does not establish implementation. The auditor must corroborate it, for example by **inspecting** a recently investigated rejection or **observing** her clear one.
+
+## automated-check-in-a-walkthrough
+title: Duplicate check seen in a walkthrough
+section: what-a-walkthrough-can-and-cannot-show
+
+In a nonissuer's walkthrough, the auditor inspects the ERP's setup and watches it reject a duplicate invoice. General IT controls were tested and are effective for the year. Can this serve as the test of operating effectiveness?
+
+???
+
+**Yes**, if the procedures meet the requirements of a test of controls. The control is **automated**, and the general IT controls provide for its consistent operation.
+
+## manual-review-in-a-walkthrough
+title: Monthly review seen in a walkthrough
+section: what-a-walkthrough-can-and-cannot-show
+
+In a nonissuer's walkthrough, the auditor watches a supervisor review one month's vendor statement reconciliations. Is that enough evidence that the review operated effectively all year?
+
+???
+
+**No.** Seeing a **manual** control performed once says nothing about the other months. The auditor would test a **sample of months**.
+
 ## where-misstatements-arise
 title: Points where misstatements can arise
 section: what-could-go-wrong
@@ -313,3 +351,33 @@ Grizzly Inc. has strong automated controls over sales, and this year it sold its
 The **review of the sale agreement and the proposed journal entry** by someone with the expertise and independence to challenge it.
 
 The controls over routine sales never touch the building sale, which is usually recorded by a manual entry in the financial close.
+
+## unreviewed-override
+title: Clerk who can release blocked invoices
+section: what-could-go-wrong
+
+An automated three-way match blocks invoices that do not match, but an AP clerk can release them by entering a reason code. No one reviews the releases. Is the control effectively designed?
+
+???
+
+**No.** An unreviewed override can bypass the match. A sound design limits overrides to a **supervisor** and has **someone independent review** an override report.
+
+## override-assertions
+title: Assertions at risk from an override
+section: what-could-go-wrong
+
+An AP clerk can release invoices that fail the three-way match, with no review. What could go wrong, and which two assertions about purchases are affected?
+
+???
+
+The clerk could release payment for goods never received, at the wrong price, or twice. That affects **occurrence** and **accuracy**, and it opens a door to theft.
+
+## matched-status-data
+title: What a matched status proves
+section: what-could-go-wrong
+
+An ERP marks invoices as "matched," but a clerk can release invoices that failed the match, and no one reviews the releases. Can the auditor rely on the "matched" status as data?
+
+???
+
+**No.** With an unreviewed override, the status no longer means that the invoice matched. A weakness in a process control also weakens the **data the process produces**.

@@ -126,10 +126,21 @@ What happens at each stage of extract, transform, load (ETL)?
 ???
 
 - **Extract:** pull the data from the source system.
-- **Transform:** clean and convert it: remove duplicates, standardize dates and names, handle blanks, join tables.
+- **Transform:** clean and convert it, such as removing duplicates, standardizing dates, and joining tables.
 - **Load:** import it into the analysis tool.
 
-Document every transformation, and confirm that the prepared data still reconcile to the source totals, because cleaning can silently drop records.
+## reconciling-prepared-data
+title: Checking data after cleaning
+section: transforming-data
+
+An auditor cleans a client's data file before analyzing it. What two things should the auditor do about the cleaning, and why?
+
+???
+
+1. **Document** every transformation.
+2. Confirm that the prepared data still **reconcile to the source totals**.
+
+Cleaning can silently drop records.
 
 ## structured-vs-unstructured
 title: Structured vs. unstructured data

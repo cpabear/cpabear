@@ -42,10 +42,10 @@ What four features must preferred stock have to be left out of the 80% vote and 
 
 ???
 
-1. It cannot vote.
-2. It is limited and preferred as to dividends and does not share significantly in corporate growth.
-3. Its redemption and liquidation rights do not exceed its issue price plus a reasonable premium.
-4. It is not convertible into another class of stock.
+1. No vote.
+2. Limited and preferred dividends, with no significant share in corporate growth.
+3. Redemption and liquidation rights no higher than issue price plus a reasonable premium.
+4. Not convertible into another class.
 
 Preferred stock that fails any one counts like common stock.
 
@@ -68,13 +68,13 @@ Which corporations are not includible in a consolidated return, even if the pare
 title: Form 851 vs. Form 1122
 section: the-election-and-what-it-commits-the-group-to
 
-When is Form 851 attached to a consolidated return, and when is Form 1122?
+What is each form for, and when is it attached to a consolidated return: Form 851 and Form 1122?
 
 ???
 
-**Form 851**, Affiliations Schedule: **every year**. It lists each member, its ownership, and its share of the estimated tax payments.
+**Form 851**, the Affiliations Schedule: **every year**. It lists each member, its ownership, and its share of the estimated tax payments.
 
-**Form 1122**, a subsidiary's consent: only in the group's **first** consolidated year. A subsidiary that joins in a later year is included without one, because the group filed a consolidated return for the year before.
+**Form 1122**, a subsidiary's consent: only in the group's **first** consolidated year.
 
 ## consolidated-election-binding
 title: Making and ending the election
@@ -149,13 +149,23 @@ Membership changes at the **end of the day** ownership changes, and each part of
 title: Consequences of leaving a group
 section: members-joining-and-leaving
 
-What three consequences follow when a subsidiary leaves a consolidated group, besides the split of its tax year?
+A subsidiary leaves a consolidated group. What happens to its deferred intercompany items, and to the unused group losses attributable to it?
 
 ???
 
-1. Its **deferred intercompany items** come due, on the group's return, immediately before it leaves.
-2. It takes with it the **consolidated NOLs and capital losses** attributable to it that the group did not use by the end of that year.
-3. It generally **cannot rejoin** the group's return until the 61st month beginning after the end of the tax year in which it left.
+**Deferred intercompany items** come due on the group's return, immediately before it leaves.
+
+**Its share of the consolidated NOLs and capital losses** goes with it, to the extent the group did not use them by the end of that year.
+
+## rejoining-a-group
+title: Rejoining a consolidated group
+section: members-joining-and-leaving
+
+A subsidiary leaves a consolidated group. How long must it generally wait before it can be included in that group's return again?
+
+???
+
+Until the **61st month** beginning after the end of the tax year in which it left, unless the IRS waives the rule.
 
 ## ratable-allocation
 title: Allocating a departure year ratably
@@ -169,6 +179,38 @@ Cub Supply leaves a group at the end of day 100 of a 365-day year, and the parti
 
 - Ordinary income: \$730,000 ÷ 365 = \$2,000 a day × 100 days = \$200,000.
 - The §1231 gain is an **extraordinary item**, never spread, so all \$40,000 goes on the return for the day it occurred.
+
+## choosing-eligible-members
+title: Which subsidiaries can join
+section: the-affiliated-group
+
+Grizzly Inc. owns 90% of the vote and value of Den Builders, 75% of Honey Supply, and 100% of a German corporation. Which of them can join Grizzly in a consolidated return?
+
+???
+
+**Only Den Builders.** Grizzly directly owns at least 80% of its vote and value.
+
+Honey Supply is below 80%, and a foreign corporation is not includible even when wholly owned.
+
+## first-consolidated-return-due-date
+title: Due date of the first return
+section: the-election-and-what-it-commits-the-group-to
+
+Bear Co., a calendar-year parent, wants its group to file a consolidated return for the first time for 2026. By when must the return be filed?
+
+???
+
+By **April 15, 2027**, or **October 15, 2027** if extended. The election is made by filing the return by the parent's due date, including extensions.
+
+## forms-in-the-second-year
+title: Forms for a subsidiary added later
+section: the-election-and-what-it-commits-the-group-to
+
+A group filed its first consolidated return for 2026. In 2027, it buys all the stock of another domestic C corporation. Does the new subsidiary need to file Form 1122 with the 2027 return?
+
+???
+
+**No.** The group filed a consolidated return for the year before, so the new subsidiary is included without a consent. The 2027 return needs only **Form 851**.
 
 ## separate-taxable-income-exclusions
 title: Items left out of separate taxable income
@@ -234,13 +276,45 @@ One member of a consolidated group buys used equipment from another member. Can 
 title: Business interest limit for a group
 section: the-business-interest-limit
 
-A consolidated group subject to the business interest limit has \$1,000,000 of adjusted taxable income (ATI). Its members pay \$350,000 of business interest to banks and \$60,000 to each other, and earn \$10,000 of business interest from customers. How much interest can the group deduct?
+A consolidated group has \$1,000,000 of adjusted taxable income (ATI), pays \$350,000 of business interest to banks, and earns \$10,000 of business interest from customers. If the limit applies, how much interest can it deduct?
 
 ???
 
-**\$310,000**: business interest income of \$10,000 plus 30% × \$1,000,000 of ATI. The other \$40,000 of bank interest carries forward indefinitely.
+**\$310,000**: business interest income of \$10,000 plus 30% × \$1,000,000 of ATI.
 
-Interest between members is ignored on both sides. The gross receipts test for the small business exemption also combines all members.
+The other \$40,000 of bank interest carries forward indefinitely.
+
+## intercompany-interest-and-the-limit
+title: Members' loans and the interest limit
+section: the-business-interest-limit
+
+For the business interest limit, how does a consolidated group treat interest on loans between members, and whose gross receipts count for the small business exemption?
+
+???
+
+Interest between members is **ignored on both sides**: it is neither business interest expense nor business interest income.
+
+The gross receipts of **all members are combined**, so small subsidiaries cannot escape the limit on their own.
+
+## charitable-cap-for-a-group
+title: Group gifts above the 10% cap
+section: items-computed-for-the-group-as-a-whole
+
+A consolidated group has \$2,000,000 of adjusted consolidated taxable income in 2026. The parent gives \$150,000 to charity and a subsidiary gives \$80,000. What is the group's charitable deduction?
+
+???
+
+**\$180,000.** Total gifts of \$230,000 exceed the 10% cap of \$200,000, so start from the cap and subtract the 1% floor: \$200,000 - \$20,000.
+
+## charitable-carryforward-for-a-group
+title: Charitable carryforward above the cap
+section: items-computed-for-the-group-as-a-whole
+
+A consolidated group gives \$230,000 to charity in 2026. Its 10% cap is \$200,000, and its 1% floor is \$20,000. How much carries forward?
+
+???
+
+**\$50,000**: the \$30,000 above the cap plus the \$20,000 below the floor. The amount below the floor carries forward only because the **cap was exceeded**.
 
 ## cnol-attribution
 title: Splitting a consolidated NOL
@@ -261,13 +335,13 @@ The parent, with income, gets no share. The split matters when a member leaves, 
 title: SRLY limit on an acquired NOL
 section: losses-brought-into-the-group-srly-and-382
 
-A subsidiary joins a group with a \$500,000 post-2017 NOL, without an ownership change. In its first year, the group's consolidated taxable income (CTI) before NOLs is \$800,000, of which the subsidiary contributes \$200,000. How much of its NOL can the group deduct?
+A subsidiary with a \$500,000 post-2017 NOL joins a group without an ownership change. The group's first-year income before NOLs is \$800,000, of which the subsidiary contributes \$200,000. How much of its NOL is deductible?
 
 ???
 
-**\$160,000.** Under the separate return limitation year (SRLY) rule, the loss is usable only against the loss member's own cumulative contribution to CTI, and the 80% limit applies to that contribution: 80% × \$200,000.
+**\$160,000**, or 80% × \$200,000.
 
-The group's own 80% limit, \$640,000, is not the constraint.
+Under the separate return limitation year (SRLY) rule, the loss is usable only against the loss member's **own** cumulative contribution to consolidated taxable income, and the 80% limit applies to that contribution.
 
 ## srly-vs-section-382
 title: SRLY limit vs. Section 382
@@ -292,3 +366,27 @@ A subsidiary joins a group, without an ownership change, with a \$30,000 net cap
 **\$10,000.** The SRLY rule limits the carryover to the loss member's **own** contribution to capital gain net income. The parent's gain cannot absorb it.
 
 The 80% limit plays no part, because it applies to NOLs. The other \$20,000 keeps its 5-year carryforward period.
+
+## cnol-deduction-computation
+title: Deducting a consolidated NOL
+section: the-cnol-and-the-80-limit
+
+A consolidated group carries a \$500,000 net operating loss from 2024 into 2026, when its income before the NOL deduction is \$450,000. What are its consolidated taxable income, its tax, and its NOL carryforward?
+
+???
+
+**Income \$90,000; tax \$18,900; carryforward \$140,000.**
+
+The deduction is limited to 80% × \$450,000 = \$360,000, and 21% × \$90,000 = \$18,900.
+
+## section-382-in-a-group
+title: NOL of a newly purchased subsidiary
+section: losses-brought-into-the-group-srly-and-382
+
+Bear Co. buys all of Sloth Security's stock, worth \$2,000,000, when the long-term tax-exempt rate is 3.5%. Sloth has a \$600,000 NOL. Next year, Sloth earns \$300,000 of the group's \$500,000 income. How much NOL is deductible?
+
+???
+
+**\$70,000**, the Section 382 limit: \$2,000,000 × 3.5%.
+
+Sloth joined the group within six months of the ownership change, so the SRLY limit is turned off. The group's own 80% limit, \$400,000, is higher.

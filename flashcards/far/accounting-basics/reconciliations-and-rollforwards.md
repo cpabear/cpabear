@@ -54,16 +54,16 @@ Cash sales, loan proceeds, and proceeds from selling assets never pass through r
 title: Subledger and ledger disagree
 section: reconciling-a-subledger-to-the-general-ledger
 
-The receivables ledger shows \$83,000 and the subledger \$80,000. A \$2,000 credit memo is in the subledger but not the ledger, and a \$1,000 credit sale is in the ledger but not the subledger. What is the correct balance, and which item needs an entry?
+The receivables ledger shows \$83,000 and the subledger \$80,000. The ledger is missing a \$2,000 credit memo, and the subledger a \$1,000 credit sale. What is the correct balance, and which item needs an entry?
 
 ???
 
-**\$81,000.** Correct each side for its own errors:
+**\$81,000**, and only the **credit memo** needs an entry.
 
 - Ledger: \$83,000 - \$2,000 = \$81,000
 - Subledger: \$80,000 + \$1,000 = \$81,000
 
-Only the **credit memo** needs a journal entry. The sale is simply added to the subledger.
+The sale is simply added to the subledger.
 
 ## agreement-is-not-proof
 title: When subledger and control account agree
@@ -130,13 +130,13 @@ Each column must reconcile on its own, so a difference shows up in the column, a
 title: Deposits in transit rollforward
 section: proof-of-cash
 
-Deposits in transit were \$6,000 at November 30. December receipts per books are \$90,000. December bank deposits are \$88,000, including a \$3,000 note the bank collected and the company has not recorded. What are deposits in transit at December 31?
+Deposits in transit began December at \$6,000. The books show receipts of \$90,000. The bank shows deposits of \$88,000, including a \$3,000 note it collected that is not in the books. What are ending deposits in transit?
 
 ???
 
-**\$11,000.** The company's own deposits credited by the bank are \$88,000 - \$3,000 = \$85,000, so \$6,000 + \$90,000 - \$85,000 = \$11,000.
+**\$11,000**: \$6,000 + \$90,000 - \$85,000.
 
-Leave out items that start at the bank, such as collected notes and interest.
+The \$85,000 is the company's own deposits, \$88,000 - \$3,000. Leave out items that start at the bank, such as collected notes and interest.
 
 ## intercompany-cash-in-transit
 title: Intercompany cash in transit
@@ -154,6 +154,70 @@ Cr. Receivable from subsidiary[a] 8,000
 ```
 
 Both balances are now \$42,000, which is eliminated **in full**, whatever Bear's ownership percentage.
+
+## adjusted-balances-do-not-agree
+title: Adjusted cash balances that disagree
+section: investigating-an-unexplained-difference
+
+Bruin Co.'s adjusted book balance is \$1,260 higher than its adjusted bank balance. The only deposit in transit is \$630. What is the likely cause?
+
+???
+
+**A sign error.** The \$630 deposit in transit was subtracted from the balance per bank instead of added, which throws the total off by twice the deposit.
+
+## error-in-the-reconciliation-itself
+title: Error in the reconciliation itself
+section: investigating-an-unexplained-difference
+
+A sign error in a bank reconciliation leaves a \$1,260 difference, though the books are right. What would charging the \$1,260 to miscellaneous expense do?
+
+???
+
+It would put cash **\$1,260 below its true balance**, to cover an error that is not in the books at all. Fix the reconciliation instead.
+
+## ending-receivables-from-rollforward
+title: Ending receivables from a rollforward
+section: the-rollforward-identity
+
+Receivables began at \$80,000. The year had credit sales of \$500,000, collections of \$470,000, accounts reinstated of \$500, credit memos of \$6,000, and write-offs of \$3,000. What ending balance does the rollforward support?
+
+???
+
+**\$101,500**: \$80,000 + \$500,000 + \$500 - \$470,000 - \$6,000 - \$3,000.
+
+## ledger-above-the-rollforward
+title: Ledger above the rollforward
+section: investigating-an-unexplained-difference
+
+The receivables ledger is \$2,500 higher than the rollforward supports. What should the reviewer do before proposing an adjustment?
+
+???
+
+**Investigate.** Compare the ledger's postings with each source total, such as credit memos and write-offs, and look for manual entries to the control account.
+
+Adjust only for a ledger error found that way.
+
+## difference-that-grows-each-month
+title: Difference that grows each month
+section: investigating-an-unexplained-difference
+
+An unexplained receivables difference has grown every month, from \$200 in January to \$4,800 in June, always with the ledger above the subledger. What does the pattern suggest?
+
+???
+
+**Something is failing systematically**, such as a batch of transactions that reaches the ledger but not the subledger, or manual entries to the control account.
+
+It could also be a sign of **lapping** or another misappropriation.
+
+## growing-difference-below-materiality
+title: Growing difference below materiality
+section: investigating-an-unexplained-difference
+
+An unexplained receivables difference grows every month but is still far below materiality. May the controller just write it off?
+
+???
+
+**No.** Its size does not settle the matter. Find when and how it arises, starting with the first month, and correct the record that is wrong. Treat the failure as a **control deficiency** to fix and report.
 
 ## adjusted-bank-balance
 title: Adjusted bank balance
@@ -264,6 +328,18 @@ For a transfer between two of a company's accounts, the books record the receipt
 
 Either way, record the late side in the right period.
 
+## book-balance-before-adjustment
+title: Book balance before adjustment
+section: review-findings
+
+A company's adjusted cash balance is \$27,500. Its books have not yet recorded a \$2,000 note the bank collected, a \$30 service charge, or a \$900 NSF check. What was the book balance before adjustment?
+
+???
+
+**\$26,430.** Work backward from the adjusted balance: \$27,500 - \$2,000 + \$30 + \$900.
+
+To undo the adjustments, subtract the note and add back the charge and the NSF check.
+
 ## sale-missing-from-both-records
 title: Shipped in December, invoiced in January
 section: review-findings-1
@@ -285,23 +361,30 @@ The sale is in neither the ledger nor the subledger, so no reconciliation finds 
 title: A recovery in the rollforward
 section: review-findings-1
 
-A customer whose account was written off last year pays \$700. How does the recovery run through receivables?
+A customer whose account was written off last year pays \$700. Which two lines does this add to the receivables rollforward?
 
 ???
 
-Reinstate the account, then record the collection:
+**An increase of \$700** for the account reinstated, and **a decrease of \$700** for the cash collected.
+
+Leave out the reinstatement, and the rollforward comes out \$700 too low.
+
+## reinstating-an-account
+title: Entry to reinstate an account
+section: review-findings-1
+
+A customer pays \$700 on an account that was written off last year. What entry comes before the one that records the cash?
+
+???
+
+Reinstate the account:
 
 ```journal
 Dr. Accounts receivable[a] 700
 Cr. Allowance for credit losses[ca] 700
 ```
 
-```journal
-Dr. Cash[a] 700
-Cr. Accounts receivable[a] 700
-```
-
-The rollforward needs **both** lines. Leaving out the reinstatement makes it \$700 too low.
+Then record the collection as usual: debit cash and credit accounts receivable.
 
 ## aging-run-after-year-end
 title: Aging run after year-end

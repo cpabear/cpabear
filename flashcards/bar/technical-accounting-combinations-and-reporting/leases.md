@@ -11,10 +11,20 @@ A lessor classifies a lease as sales-type if any one of five criteria is met. Wh
 ???
 
 1. **Ownership** transfers by the end of the term.
-2. A purchase option the lessee is **reasonably certain** to exercise.
-3. The term is a **major part** of the remaining economic life (75% is a common benchmark).
-4. The present value of the payments plus any **lessee-guaranteed** residual is **substantially all** of fair value (90% is a common benchmark).
-5. The asset is **specialized**, with no alternative use to the lessor.
+2. A purchase option is **reasonably certain** to be used.
+3. The term is a **major part** of remaining economic life.
+4. The present value of payments plus any lessee-guaranteed residual is **substantially all** of fair value.
+5. The asset has **no alternative use** to the lessor.
+
+## lease-classification-benchmarks
+title: Benchmarks in lease classification
+section: step-1-the-five-sales-type-criteria
+
+In classifying a lease, what percentages are common benchmarks for a major part of the economic life and for substantially all of the fair value? Are they bright lines?
+
+???
+
+**75%** of the remaining economic life and **90%** of fair value. They are not bright lines. ASC 842 calls them one reasonable approach.
 
 ## direct-financing-test
 title: Direct financing test
@@ -33,11 +43,11 @@ If either fails, the lease is operating.
 title: Lease with an insured residual
 section: step-2-the-direct-financing-test
 
-A lease does not meet the ownership, purchase option, lease term, or specialized asset criterion. The payments have a present value of 70% of fair value. An unrelated insurer guarantees the residual, which brings the total to 96%, and collection is probable. How does the lessor classify it?
+A lease's payments have a present value of 70% of fair value. An unrelated insurer's residual guarantee brings that to 96%. No other sales-type criterion is met, and collection is probable. How does the lessor classify the lease?
 
 ???
 
-**Direct financing.** A third-party guarantee counts in the direct financing test but not in the sales-type present value test, so the 70% fails the first and the 96% passes the second.
+**Direct financing.** A third party's guarantee counts in the direct financing test (96%) but not in the sales-type present value test (70%).
 
 ## variable-payments-selling-loss
 title: Variable payments and a selling loss

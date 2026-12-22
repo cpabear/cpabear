@@ -67,7 +67,17 @@ Define professional judgment in an audit.
 
 Applying relevant **training, knowledge, and experience**, within the context of auditing, accounting, and ethical **standards**, to make informed decisions about the appropriate course of action in the engagement's **circumstances**.
 
-A decision not grounded in the facts, consistent with the standards, and documented is a deficiency, not a judgment.
+## supported-judgment
+title: Support for a professional judgment
+section: professional-judgment
+
+What three things make an auditor's decision a supported professional judgment rather than a deficiency?
+
+???
+
+1. It is **grounded in the facts** of the engagement.
+2. It is **consistent with the standards**.
+3. It is **documented** well enough for an experienced auditor with no connection to the engagement to understand its basis.
 
 ## judging-with-hindsight
 title: Evaluating a past judgment
@@ -115,9 +125,8 @@ How does confirmation bias differ from anchoring bias?
 
 ???
 
-**Confirmation bias:** seeking or favoring evidence that supports what you already believe, such as explaining away odd credit memos because inventory is expected to be fine.
-
-**Anchoring bias:** relying too heavily on a starting point, such as adjusting last year's allowance too little when customers' credit has changed sharply.
+- **Confirmation bias:** favoring evidence that supports what you **already believe**, such as explaining away odd credit memos.
+- **Anchoring bias:** relying too heavily on a **starting point**, such as adjusting last year's allowance too little.
 
 ## overconfidence-vs-automation-bias
 title: Overconfidence vs. automation bias
@@ -127,9 +136,8 @@ How does overconfidence bias differ from automation bias?
 
 ???
 
-**Overconfidence bias:** overestimating your **own** knowledge or accuracy, such as skipping a planned walkthrough because you know the client well.
-
-**Automation bias:** over-relying on output from **systems, analytics, or AI tools**, such as accepting an AI-generated reconciliation without checking that it used the complete population.
+- **Overconfidence bias:** overestimating your **own** knowledge, such as skipping a planned walkthrough because you know the client.
+- **Automation bias:** over-relying on **systems, analytics, or AI tools**, such as accepting an AI reconciliation unchecked.
 
 ## name-the-bias
 title: Matching facts to biases
@@ -137,9 +145,9 @@ section: unconscious-biases
 
 Name the bias:
 
-1. After news of a fraud at a retailer, an auditor overrates fraud risk at an unrelated utility.
-2. An auditor starts from last year's obsolescence reserve and barely adjusts it, though demand has collapsed.
-3. An auditor accepts a data analytics exception report without testing its inputs.
+1. News of a retailer's fraud leads an auditor to overrate fraud risk at a utility.
+2. An auditor barely adjusts last year's reserve, though demand collapsed.
+3. An auditor accepts a data tool's report without testing it.
 
 ???
 
@@ -179,9 +187,17 @@ Under the AICPA's quality management standards, how does a firm use pay and prom
 
 ???
 
-It holds personnel **accountable, or recognizes them, for their commitment to quality** through timely evaluations, compensation, promotion, and other incentives. Paying partners only for billings and client retention rewards behavior that erodes skepticism.
+It holds personnel **accountable, or recognizes them, for their commitment to quality**. Paying partners only for billings and client retention rewards behavior that erodes skepticism.
 
-The firm's financial and operational priorities must also reflect the importance of quality.
+## budgets-and-quality
+title: Audit budgets and firm priorities
+section: how-the-firm-addresses-incentives
+
+A firm sets every audit budget at last year's hours less a discount, whatever has changed at the client. What is wrong with this under the AICPA's quality management standards?
+
+???
+
+The firm's **financial and operational priorities** must reflect the importance of quality. Here they drive the work instead. Budgets should reflect each client's assessed risks.
 
 ## judgment-shortcuts
 title: Judgment-making shortcuts

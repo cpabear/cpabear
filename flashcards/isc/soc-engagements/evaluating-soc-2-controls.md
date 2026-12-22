@@ -90,6 +90,50 @@ That **no emergency changes occurred, and the control's operating effectiveness 
 
 Management's word is only inquiry, so the service auditor corroborates it from the system's records for the whole period.
 
+## encryption-off-images-unscanned
+title: Encryption gap and scanning gap
+section: telling-them-apart
+
+Design deficiency or operating deviation: (a) required backup encryption was turned off for 6 weeks during a tool upgrade, (b) the vulnerability scanning procedure leaves out the container images the platform runs on?
+
+???
+
+(a) **Operating deviation:** the control is suitably designed but was switched off for part of the period.
+
+(b) **Design deficiency:** even performed perfectly, the procedure would leave the container images unscanned.
+
+## customer-skipped-its-cuec
+title: Customer that skipped its control
+section: telling-them-apart
+
+A customer never removed its departed bookkeeper's access to Polar Inc.'s platform, a step Polar's SOC 2® description lists as a CUEC. Is this a design deficiency or an operating deviation for Polar?
+
+???
+
+**Neither.** The CUEC is the **customer's** control, outside the examination. The opinion is already conditioned on user entities performing it.
+
+## backups-in-the-same-region
+title: Backups in the same region
+section: suitability-of-design
+
+Panda Industries commits to recovering from the loss of a cloud region within 4 hours, but copies its backups only within the same region as production. What is the finding under A1.2, and why?
+
+???
+
+**A design deficiency.** A regional outage would take the backups down with production, so even perfectly run backups could not support recovery within 4 hours.
+
+## design-finding-in-a-type-1
+title: Design finding in Type 1
+section: type-1-and-type-2-engagements
+
+In a SOC 2® Type 1 examination, a design deficiency leaves one criterion unmet. Which opinion on the controls is modified, and how?
+
+???
+
+The opinion on **suitability of design**. It is **qualified** if the problem is confined to that criterion.
+
+A Type 1 report has no tests of operation, so there is no opinion on operating effectiveness.
+
 ## fraud-deviation
 title: Deviation caused by fraud
 section: investigating-deviations
@@ -111,7 +155,15 @@ How does the service auditor's next step differ for an isolated deviation and a 
 - **Isolated** (a one-time cause): extend the sample. Finding nothing more helps confirm it.
 - **Systematic** (a cause that affects every item it touches, such as a broken interface): identify **every affected item**, since more sampling adds little.
 
-Deviations that cluster in one month, location, or employee point to a systematic cause.
+## clustered-deviations
+title: Deviations that cluster
+section: isolated-or-systematic
+
+All the deviations in a service auditor's sample come from one location in one month. Does that point to an isolated or a systematic cause?
+
+???
+
+**Systematic.** Deviations that cluster in one month, location, or employee point to a cause that affects every item it touches.
 
 ## relying-on-another-control
 title: Relying on another control
@@ -148,6 +200,18 @@ The service auditor's sample of 25 is clean, but an internal audit report shows 
 **Yes.** They are known deviations. A clean sample estimates failures not yet seen; it cannot cancel one already known.
 
 The service auditor investigates them, weighs them in its conclusion, and reports them with how they were found.
+
+## late-only-overnight
+title: Tickets late only overnight
+section: isolated-or-systematic
+
+Security tickets must be escalated within 1 hour, but no one watches the queue overnight, and two sampled tickets were late. What does the cause suggest, and what does the service auditor do?
+
+???
+
+It is **systematic**: every overnight ticket would be late. The service auditor identifies **all overnight tickets** rather than extending the sample.
+
+It also considers whether this is really a **design deficiency**, since the control has no overnight coverage.
 
 ## sample-size-factors
 title: Factors that set the sample size
@@ -203,7 +267,17 @@ When can a single test of each condition support a conclusion on an automated co
 
 When the **general IT controls** around it operated effectively all period: changes to its settings or code were authorized, tested, and approved, and only authorized people could make them.
 
-If they did not, a test of one shows only that the control worked **on the day it was tested**, and the service auditor needs direct evidence about the rest of the period.
+## test-of-one-falls-short
+title: When one test falls short
+section: testing-automated-controls
+
+The general IT controls around an automated control did not operate effectively during the period. What does one successful test of the automated control show, and what more is needed?
+
+???
+
+Only that the control worked **on the day it was tested**.
+
+The service auditor needs **direct evidence about the rest of the period**, such as the system's record of changes to the setting.
 
 ## population-completeness
 title: Completeness of the population
@@ -224,6 +298,18 @@ Management offers 25 well-documented change tickets for the service auditor to t
 ???
 
 They show **only the items management chose to show**. The service auditor selects the items, from the whole population for the whole period, by a method that gives every item a chance of selection and that the service organization cannot predict.
+
+## two-deviations-in-forty
+title: Two missed days in a sample
+section: tolerable-deviations-and-sample-sizes
+
+A firm's method supports a daily control only if a sample of 40 has at most 1 deviation. The service auditor finds 2. What is the sample deviation rate, and did the control operate effectively?
+
+???
+
+**5%** (2 ÷ 40), and the control **did not operate effectively**.
+
+At 90% confidence, 2 in 40 leaves open a population rate as high as 12.8%, above the tolerable 10%.
 
 ## contents-of-an-exception
 title: Reporting a deviation in the results
@@ -273,6 +359,28 @@ The service auditor used internal audit's work in a SOC 2® Type 2 engagement. W
 The **description of tests and results** describes internal audit's work and the service auditor's own procedures on it.
 
 The **opinion** never mentions it. Internal auditors are not independent of the service organization, and the service auditor alone is responsible for the opinion.
+
+## failed-review-with-backup-alerts
+title: Opinion after a failed daily review
+section: when-the-opinion-is-modified
+
+A daily review of failed sign-ins (CC7.2) did not operate effectively. When can the SOC 2® opinion still be unmodified, and what is it otherwise?
+
+???
+
+**Unmodified** if other tested controls meet CC7.2 in time, such as automated alerts on repeated failed sign-ins.
+
+Otherwise, it is **qualified** for CC7.2. Either way, the results report the deviations.
+
+## late-escalation-results-entry
+title: Results entry for late escalations
+section: writing-the-test-result
+
+Security tickets must be escalated within 1 hour. Of 25 sampled, 2 took 3 and 5 hours. The support manager says both came overnight, when no one watches the queue. Write the results entry.
+
+???
+
+"Exception noted. For 2 of the 25 tickets sampled, the ticket was escalated to the security team 3 hours and 5 hours after it was submitted. Inquiry of the support manager indicated that both were submitted overnight, when the support queue is not monitored."
 
 ## failure-at-a-vendor
 title: Control failure at a vendor

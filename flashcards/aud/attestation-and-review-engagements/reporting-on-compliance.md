@@ -87,11 +87,13 @@ A covenant violation at year-end makes Bear Co.'s \$2,000,000 loan callable. \$2
 title: Violation with a waiver
 section: when-the-auditor-finds-noncompliance
 
-A covenant violation at year-end makes Grizzly Inc.'s \$1,500,000 loan callable. \$100,000 of principal is due next year. Before the statements are issued, the bank waives its right to call the loan for 15 months from the balance sheet date. How much is current?
+A covenant violation at year-end makes Grizzly Inc.'s \$1,500,000 loan callable. \$100,000 is due next year. Before the statements are issued, the bank waives its right to call the loan for 15 months from year-end. How much is current?
 
 ???
 
-**\$100,000.** The waiver runs for **more than one year from the balance sheet date**, so only the principal due within the year is current. The violation is still described in the auditor's report on compliance.
+**\$100,000.** The waiver runs for **more than one year from the balance sheet date**, so only the principal due within the year is current.
+
+The auditor's report on compliance still describes the violation.
 
 ## compliance-attestation-services
 title: Compliance attestation services
@@ -173,12 +175,23 @@ A single audit includes a GAGAS report on compliance and a report on compliance 
 title: Audit risk of noncompliance
 section: assessing-the-risk-of-material-noncompliance
 
-In a compliance audit, what makes up the risk of material noncompliance, and what third risk completes audit risk of noncompliance?
+In a compliance audit, on which two risks does audit risk of noncompliance depend?
 
 ???
 
-- **Risk of material noncompliance** combines **inherent risk** (susceptibility before considering controls) and **control risk** (internal control over compliance will not prevent, or detect and correct, the noncompliance on a timely basis).
-- **Detection risk** is the third: the auditor's procedures will not detect material noncompliance that exists.
+1. The **risk of material noncompliance** by the entity.
+2. **Detection risk:** the auditor's procedures will not detect material noncompliance that exists.
+
+## inherent-and-control-noncompliance-risk
+title: Risk of material noncompliance
+section: assessing-the-risk-of-material-noncompliance
+
+In a compliance audit, which two risks combine into the risk of material noncompliance?
+
+???
+
+- **Inherent risk:** how susceptible a compliance requirement is to material noncompliance before considering controls.
+- **Control risk:** internal control over compliance will not prevent, or detect and correct, the noncompliance on a timely basis.
 
 ## noncompliance-risk-response
 title: Response to high noncompliance risk

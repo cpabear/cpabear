@@ -131,6 +131,39 @@ Every customer pays in exactly 30 days, but sales in the last month of the year 
 
 In a seasonal business, compare receivables with the **recent sales that produced them**. An aging schedule also shows slow payers sooner.
 
+## face-amount-of-loan
+title: Face amount of a discounted loan
+section: financing-with-receivables-factoring-versus-a-line-of-credit
+
+Polar Inc. needs \$100,000 to use for one year. Its bank offers a discounted loan at 8% with a 10% compensating balance. What face amount must Polar borrow, and what is the effective rate?
+
+???
+
+- **Face amount:** \$100,000 ÷ (1 - 8% - 10%) = **\$121,951**
+- **Effective rate:** 8% ÷ 82% = **9.76%**
+
+The bank keeps back the interest and the balance, so Polar can use only 82% of the loan.
+
+## investment-in-added-receivables
+title: Investment in added receivables
+section: analyzing-a-change-in-credit-policy
+
+Looser credit standards would raise receivables by \$160,000. The contribution margin ratio is 25%, and the company requires a 12% return on its investment in receivables. What is the annual carrying cost?
+
+???
+
+**\$14,400.** The investment is the variable cost of the new receivables: \$160,000 × 75% = \$120,000, times 12%. A question may instead apply the 12% to the full \$160,000, for \$19,200.
+
+## loosen-credit-decision
+title: Deciding whether to loosen credit
+section: analyzing-a-change-in-credit-policy
+
+Looser credit adds \$600,000 of sales at a 25% contribution margin. Bad debts are 4% of the new sales, and carrying the added receivables costs \$14,400 a year. Should the company loosen its standards?
+
+???
+
+**Yes, for a gain of \$111,600 a year.** Contribution margin of \$150,000, less bad debts of \$24,000 and the carrying cost of \$14,400.
+
 ## eoq-computation
 title: Economic order quantity
 section: economic-order-quantity
@@ -223,13 +256,44 @@ Item X costs \$500 and sells 200 units a year. Item Y costs \$10 and sells 50,00
 title: Three ways to borrow on inventory
 section: financing-with-inventory
 
-How do a blanket lien, a trust receipt, and a warehouse receipt differ in the lender's control of the inventory?
+How do a blanket lien, a trust receipt, and a warehouse receipt differ in what the lender has a claim on or controls?
 
 ???
 
-- **Blanket (floating) lien:** a claim on all inventory, which the borrower may sell freely. Least protection for the lender.
-- **Trust receipt (floor planning):** specific items, by serial number, held in trust and repaid as each one sells.
-- **Warehouse receipt:** a third party holds the goods and releases them only with the lender's approval. Most protection.
+- **Blanket (floating) lien:** a claim on all inventory.
+- **Trust receipt (floor planning):** specific items, by serial number, repaid as each one sells.
+- **Warehouse receipt:** goods held by a third party until the lender approves their release.
+
+## inventory-loan-protection
+title: Lender protection in inventory loans
+section: financing-with-inventory
+
+Among a blanket lien, a trust receipt, and a warehouse receipt, which gives an inventory lender the least protection, which the most, and why?
+
+???
+
+- **Least: the blanket lien.** The borrower may sell the inventory freely.
+- **Most: the warehouse receipt.** A third party holds the goods and releases them only with the lender's approval.
+
+## orders-per-year
+title: Orders and costs at the EOQ
+section: economic-order-quantity
+
+Annual demand is 18,000 units, and the economic order quantity is 600. Each order costs \$40, and holding a unit for a year costs \$4. How many orders are placed a year, and what do ordering and holding cost?
+
+???
+
+**30 orders** (18,000 ÷ 600). Ordering costs 30 × \$40 = **\$1,200**. Holding costs the average inventory of 300 units × \$4 = **\$1,200**. At the EOQ, the two are equal.
+
+## reorder-point-from-annual-demand
+title: Reorder point from annual demand
+section: reorder-point-and-safety-stock
+
+Grizzly Inc. uses 18,000 units a year, evenly over 360 days. Lead time is 6 days, and safety stock is 150 units. What is the reorder point?
+
+???
+
+**450 units.** Daily usage is 18,000 ÷ 360 = 50 units, so 50 × 6 = 300 units cover the lead time, plus 150 of safety stock.
 
 ## cost-of-skipping-discount
 title: Cost of skipping a trade discount
@@ -312,3 +376,26 @@ What does a clean-up period on a line of credit require, and what does it show?
 ???
 
 The borrower must pay the balance down **to zero for 30 to 60 days each year**. It shows that the line finances **seasonal** needs, which turn back into cash, rather than permanent ones.
+
+## discount-or-bank-line
+title: Trade discount or bank line
+section: the-cost-of-skipping-a-trade-discount
+
+Terms are 1/15, net 45. Kodiak Partners can borrow at 7% with a 15% compensating balance it would not otherwise keep. Should it borrow to take the discount? Use a 365-day year.
+
+???
+
+**Yes.**
+
+- Skipping the discount: (0.01 ÷ 0.99) × (365 ÷ 30) = **12.29%** a year
+- Borrowing: 7% ÷ 85% = **8.24%**
+
+## factoring-to-take-discount
+title: Factoring to take a trade discount
+section: the-cost-of-skipping-a-trade-discount
+
+A supplier offers 2/10, net 30, and a company's only source of funds is factoring at an effective 9.57% a year. Should it still take the discount?
+
+???
+
+**Yes.** Skipping the discount costs **37.24% a year**, far more than factoring. The company should raise the money and pay on day 10.

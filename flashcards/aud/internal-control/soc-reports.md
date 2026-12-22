@@ -16,16 +16,24 @@ Koala Co. outsources payroll to PayBear Inc. Honeycomb & Hollow audits Koala, an
 - Fir & Birch CPAs: the **service auditor**
 
 ## degree-of-interaction
-title: Degree of interaction
+title: Interaction with an investment manager
 section: degree-of-interaction
 
-Panda Industries approves every payroll change and reviews each payroll register from its processor. Its investment manager buys and sells securities at the manager's own discretion. In which case is the degree of interaction low, and what follows?
+Panda Industries' investment manager buys and sells securities at its own discretion. Is the degree of interaction between the two high or low, and where are the controls that matter to Panda's audit?
 
 ???
 
-**The investment manager.** It initiates and records the transactions itself, so Panda may have no practical way to check the work. The controls that matter sit mostly **at the service organization**.
+**Low.** The manager initiates and records the transactions itself, so Panda may have no practical way to check the work. The controls that matter sit mostly **at the service organization**.
 
-With high interaction, as in payroll, Panda can apply effective controls of its own.
+## high-degree-of-interaction
+title: Interaction with a payroll processor
+section: degree-of-interaction
+
+Panda Industries approves every payroll change before sending it to its processor and reviews each payroll register that comes back. Is the degree of interaction high or low, and what does that allow?
+
+???
+
+**High.** Panda authorizes the transactions and can check what comes back, so it can apply **effective controls of its own** over the processing.
 
 ## bank-clearing-checks
 title: Bank that clears a company's checks

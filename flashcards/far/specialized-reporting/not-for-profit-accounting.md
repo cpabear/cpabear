@@ -357,13 +357,23 @@ Scholarships that require no service reduce tuition revenue (a scholarship allow
 title: Patient-service revenue
 section: industry-notes-colleges-and-health-care
 
-A not-for-profit hospital has gross charges of \$2,000,000, contractual adjustments of \$500,000, and \$100,000 it does not expect to collect at the time of service. It also gave charity care worth \$150,000 at standard rates, not included in gross charges. What is patient service revenue?
+A not-for-profit hospital has gross charges of \$2,000,000 and contractual adjustments of \$500,000. At the time of service, it does not expect to collect another \$100,000. What is patient service revenue?
 
 ???
 
-**\$1,400,000** = \$2,000,000 - \$500,000 - \$100,000.
+**\$1,400,000**: \$2,000,000 - \$500,000 - \$100,000.
 
-The \$100,000 is an **implicit price concession**, which reduces revenue, not bad debt expense. Charity care is never revenue; its cost is disclosed in the notes.
+The \$100,000 is an **implicit price concession**, which reduces revenue. It is not bad debt expense.
+
+## charity-care-reporting
+title: Reporting charity care
+section: industry-notes-colleges-and-health-care
+
+A not-for-profit hospital gives charity care worth \$150,000 at its standard rates. How does it report the care?
+
+???
+
+**Never as revenue.** The hospital discloses the **cost** of the care in the notes.
 
 ## change-in-each-class
 title: Change in each net asset class

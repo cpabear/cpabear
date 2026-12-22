@@ -54,18 +54,24 @@ The parts are measured by **FMV** (\$80,000 ÷ \$100,000), not basis.
 title: Sharing partnership liabilities
 section: partnership-liabilities-and-partner-loans
 
-Kim (general partner) and Pat (limited partner) share profits 60/40. The partnership borrows \$50,000 with recourse to Kim, \$100,000 on a nonrecourse mortgage, and \$20,000 from Pat. By how much does each partner's outside basis rise?
+Kim (general partner) and Pat (limited partner) share profits 60/40. The partnership borrows \$50,000 with recourse to Kim and \$100,000 on a nonrecourse mortgage. By how much does each partner's outside basis rise?
 
 ???
 
-| Loan | Kim | Pat |
-|---|---:|---:|
-| Recourse | \$50,000 | \$0 |
-| Nonrecourse, 60/40 | \$60,000 | \$40,000 |
-| From Pat | \$0 | \$20,000 |
-| **Total** | **\$110,000** | **\$60,000** |
+**Kim \$110,000; Pat \$40,000.**
 
-Recourse debt goes to the partner at risk, nonrecourse debt generally follows profit shares, and a partner's own loan goes entirely to the lender.
+- Recourse debt goes to the partner at risk: all \$50,000 to Kim.
+- Nonrecourse debt generally follows profit shares: \$60,000 to Kim and \$40,000 to Pat.
+
+## partners-own-loan
+title: Loan made by a partner
+section: partnership-liabilities-and-partner-loans
+
+Pat, a limited partner with a 40% share of profits, lends the partnership \$20,000. How is that liability shared among the partners for outside basis?
+
+???
+
+**All \$20,000 goes to Pat.** A partner's own loan is allocated entirely to the partner who made it, because that partner loses the money if the partnership cannot pay.
 
 ## required-tax-year
 title: Required tax year of a partnership
@@ -79,7 +85,16 @@ What three tests set a partnership's required tax year, in order?
 2. **Principal partners:** the year of all partners who own 5% or more.
 3. **Least aggregate deferral** of income to the partners.
 
-A different year needs a business purpose or a Section 444 election, which allows no more than 3 months of deferral and requires a payment.
+## section-444-election
+title: Choosing a different tax year
+section: tax-year
+
+A partnership wants a tax year other than its required one. What are the two ways to get it, and what limits apply to the one made by election?
+
+???
+
+1. Show a **business purpose**, such as a natural business year.
+2. Make a **Section 444 election**, which allows no more than **3 months** of deferral and requires a payment that roughly offsets the benefit.
 
 ## section-754-transfers-vs-distributions
 title: Adjustments under a Section 754 election
@@ -106,13 +121,24 @@ Once a partnership makes a Section 754 election for one sale of an interest, whi
 title: Mandatory basis adjustment
 section: optional-basis-adjustment-754
 
-A partnership has no Section 754 election in effect. What built-in loss in its property makes a basis adjustment mandatory when an interest is transferred?
+A partnership has no Section 754 election. What built-in loss in its property makes a basis adjustment mandatory when an interest is transferred?
 
 ???
 
-A **substantial built-in loss** at the time of the transfer: the inside basis of the property exceeds its FMV by **more than \$250,000**, or the buyer would be allocated a loss of more than \$250,000 if the property were sold at FMV.
+A **substantial built-in loss** at the time of the transfer, which means either:
 
-A distribution also forces an adjustment when it causes a substantial basis reduction (decreases above \$250,000).
+- inside basis exceeds the property's FMV by **more than \$250,000**, or
+- the buyer would be allocated a loss of more than \$250,000 if the property were sold at FMV.
+
+## substantial-basis-reduction
+title: Mandatory adjustment after a distribution
+section: optional-basis-adjustment-754
+
+A partnership has no Section 754 election. When does a distribution to a partner still force it to adjust the basis of its remaining property?
+
+???
+
+When the distribution causes a **substantial basis reduction**: decreases of **more than \$250,000**.
 
 ## audit-regime-election-out
 title: Electing out of centralized audits
@@ -281,10 +307,10 @@ Alex sells a 30% interest to Dana on June 30. The partnership earns \$60,000 thr
 If the partners agree, they may use proration instead, which spreads the full year's results evenly by day.
 
 ## retroactive-allocation
-title: Loss share of a partner who joins midyear
+title: Loss share after joining midyear
 section: a-new-partners-share-of-the-year
 
-On October 1, Pat joins a calendar-year partnership for a 20% interest. It loses \$90,000 through September 30 and \$30,000 after, and uses an interim closing. The agreement gives Pat 20% of the full year's loss. How much is allocated to Pat for tax?
+Pat joins a calendar-year partnership on October 1 for 20%. By interim closing, it loses \$90,000 before then and \$30,000 after. The agreement gives Pat 20% of the full year's loss. How much is allocated to Pat for tax?
 
 ???
 
@@ -318,10 +344,22 @@ It is allocated among the assets by the built-in gain or loss in each, first bet
 title: Termination of a partnership
 section: when-a-partnership-terminates
 
-Two partners sell a combined 70% of a partnership to a new partner. Does the partnership terminate?
+Two partners sell a combined 70% of a partnership to a new partner, and the business goes on. Does the partnership terminate?
 
 ???
 
-**No.** It terminates only when **no part of its business continues** to be carried on by any partner in a partnership, as when it winds up or one owner is left. The old "technical termination" on a sale of 50% or more within 12 months was repealed.
+**No.** It terminates only when **no part of its business continues** to be carried on by any partner in a partnership, as when it winds up or one owner is left.
 
-The year closes only for the partners whose **whole interest** ends. Elections and depreciation continue.
+The old "technical termination" on a sale of 50% or more within 12 months was repealed.
+
+## year-closes-for-departing-partners
+title: Tax year after interests are sold
+section: when-a-partnership-terminates
+
+Several partners sell their interests, but the partnership's business continues. For which partners does its tax year close, and do its elections and depreciation schedules restart?
+
+???
+
+The year closes only for the partners whose **whole interest** ends.
+
+The partnership's elections and depreciation **continue** as before.

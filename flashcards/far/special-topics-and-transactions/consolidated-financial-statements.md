@@ -22,9 +22,19 @@ When does a parent **not** consolidate a majority-owned subsidiary?
 
 ???
 
-When **control does not rest with the majority owner**: for example, the subsidiary is in legal reorganization or bankruptcy, or faces foreign exchange or government restrictions so severe that they cast significant doubt on the parent's control.
+When **control does not rest with the majority owner**.
 
-A different line of business, a large or negative NCI, or a plan to sell the subsidiary is not a reason to leave it out.
+Examples are a subsidiary in legal reorganization or bankruptcy, or one under foreign exchange or government restrictions so severe that they cast significant doubt on the parent's control.
+
+## reasons-that-do-not-count
+title: Reasons to leave a subsidiary out
+section: when-consolidation-is-required
+
+A parent controls a subsidiary that is in a different line of business, has a large NCI, and will be sold next year. May the parent leave it out of the consolidated statements?
+
+???
+
+**No.** None of these is a reason to leave out a subsidiary the parent controls. Neither is a negative NCI balance.
 
 ## full-consolidation
 title: Consolidating a partly owned subsidiary
@@ -74,9 +84,17 @@ In its own books, a parent may carry a subsidiary at cost or by the equity metho
 
 ???
 
-**It does not.** Under the equity method, the worksheet eliminates the equity in the subsidiary's earnings along with the investment account, and puts all of the subsidiary's revenues and expenses in their place.
+**It does not.** Under the equity method, the worksheet removes the investment account and the equity in the subsidiary's earnings, and puts all of the subsidiary's revenues and expenses in their place.
 
-A useful check: with no intercompany profits, the parent's own equity-method net income equals consolidated net income attributable to the parent.
+## equity-method-income-check
+title: Parent's equity method net income
+section: when-the-parent-uses-the-equity-method
+
+A parent uses the equity method for its subsidiary in its own books, and there are no intercompany profits. What consolidated amount should its own net income equal?
+
+???
+
+Consolidated net income **attributable to the parent**. Comparing the two is a useful check.
 
 ## upstream-vs-downstream
 title: Upstream vs. downstream

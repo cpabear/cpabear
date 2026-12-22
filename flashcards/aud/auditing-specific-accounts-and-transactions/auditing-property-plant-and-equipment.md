@@ -136,16 +136,16 @@ Unrecorded disposals overstate PP&E.
 title: Expected depreciation for a class
 section: testing-depreciation
 
-Equipment at the start of the year cost \$1,000,000, of which \$200,000 is fully depreciated but in use. The client buys \$120,000 more on July 1. All equipment has a 10-year straight-line life, no salvage value, and is depreciated by month. What expense does the auditor expect?
+Equipment cost \$1,000,000 at the start of the year, including \$200,000 already fully depreciated. A \$120,000 machine is added July 1. Lives are 10 years, straight-line by month, with no salvage value. What expense does the auditor expect?
 
 ???
 
 **\$86,000.**
 
-- Existing: (\$1,000,000 - \$200,000) ÷ 10 = \$80,000.
-- New: \$120,000 ÷ 10 × 6/12 = \$6,000.
+- Existing: (\$1,000,000 - \$200,000) ÷ 10 = \$80,000
+- New: \$120,000 ÷ 10 × 6/12 = \$6,000
 
-Leave fully depreciated assets out of the base, and prorate additions.
+Leave out fully depreciated assets, and prorate additions.
 
 ## depreciation-above-expectation
 title: Depreciation above expectation

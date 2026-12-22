@@ -64,15 +64,26 @@ A new tax rate is enacted in February, and an exchange rate moves sharply in Jan
 The later changes are nonrecognized events, disclosed if material.
 
 ## securities-vs-obsolete-inventory
-title: Later drops in two asset values
+title: Securities that fall after year-end
 section: prices-and-rates-that-change-after-year-end
 
-At December 31, Polar Co. holds equity securities with a fair value of \$300,000 and obsolete inventory that cost \$50,000. In January, the securities fall to \$260,000 in a market decline, and the inventory sells for \$35,000, net of selling costs. At what amounts are they reported at December 31?
+At December 31, Polar Co. holds equity securities with a fair value of \$300,000. In January, a market decline cuts them to \$260,000. At what amount are they reported at December 31?
 
 ???
 
-- **Securities: \$300,000.** The decline is a new condition, disclosed if material.
-- **Inventory: \$35,000.** The sale shows what goods already obsolete at year-end were worth, so it is a recognized event.
+**\$300,000.** The decline is a new condition, so it is a nonrecognized event, disclosed if material.
+
+## obsolete-inventory-sale
+title: Obsolete inventory sold after year-end
+section: prices-and-rates-that-change-after-year-end
+
+At December 31, Polar Co. holds obsolete inventory that cost \$50,000. In January, it sells for \$35,000, net of selling costs. At what amount is the inventory reported at December 31?
+
+???
+
+**\$35,000.** The goods were already obsolete at year-end, and the sale shows what they were worth then, so it is a recognized event.
+
+If something new in January had cut the price, there would be no write-down.
 
 ## nonrecognized-event-note
 title: Note for a nonrecognized event

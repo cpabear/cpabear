@@ -304,10 +304,20 @@ At the rates that would apply **if the excluded income were still included**, no
 title: Foreign housing exclusion
 section: the-foreign-housing-exclusion
 
-An employee abroad all year, in a city with no higher limit, pays \$45,000 of rent and utilities. The maximum earned income exclusion is \$130,000. The housing base is 16% of it, and expenses count up to 30% of it. What is the housing exclusion?
+An employee abroad all year pays \$45,000 for housing. The maximum earned income exclusion is \$130,000. Expenses count up to 30% of it, and the base amount is 16% of it. What is the housing exclusion?
 
 ???
 
 **\$18,200.** Expenses count only up to \$39,000 (30%), less the \$20,800 base amount (16%).
 
-The limit applies before the base comes off. An employee excludes the housing amount, and a self-employed taxpayer deducts it.
+The limit applies **before** the base comes off.
+
+## foreign-housing-deduction
+title: Housing costs of the self-employed
+section: the-foreign-housing-exclusion
+
+Two U.S. citizens working abroad have the same foreign housing amount. One is an employee, and the other is self-employed. How does each one use it?
+
+???
+
+The **employee excludes** it from income. The **self-employed** taxpayer **deducts** it.

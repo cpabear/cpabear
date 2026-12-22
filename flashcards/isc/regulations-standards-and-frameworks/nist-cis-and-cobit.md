@@ -74,10 +74,18 @@ Name the four NIST CSF Tiers in order, with the trait that marks each.
 
 1. **Partial:** ad hoc and reactive.
 2. **Risk Informed:** approved by management, but may not be organization-wide policy.
-3. **Repeatable:** formally approved, expressed as policy, and updated regularly.
+3. **Repeatable:** formal policy, updated regularly.
 4. **Adaptive:** adapts from lessons learned and predictive indicators.
 
-An organization picks the Tier that fits its risks and resources. The highest is not always the goal.
+## csf-choosing-a-tier
+title: Choosing a CSF Tier
+section: tiers
+
+Should every organization aim for Tier 4 of the NIST CSF?
+
+???
+
+**No.** Tiers describe the maturity of an organization's approach, not a score to maximize. An organization picks the Tier that **fits its risks and resources**.
 
 ## csf-tier-scenario
 title: Placing a company in a Tier
@@ -131,6 +139,49 @@ What five steps does NIST CSF 2.0 set out for creating and using an Organization
 
 Scope comes first: a Profile can cover the whole organization or only part of it.
 
+## csf-tier-and-profile-facts
+title: Two facts about a CSF program
+section: organizational-profiles
+
+A company is at Tier 2 of the NIST CSF. It is strong in Protect but weak in Respond and Recover. Which fact describes its practices, and which its outcomes?
+
+???
+
+- **Tier 2** describes its **practices**: how rigorously it governs and manages cybersecurity risk.
+- Its strengths and weaknesses by Function are **outcomes**, recorded in its **Current Profile**.
+
+## csf-functions-before-an-incident
+title: CSF Functions before an incident
+section: the-core-six-functions
+
+Which NIST CSF 2.0 Function covers each activity?
+
+1. The board approves a cybersecurity risk strategy.
+2. IT keeps an inventory of hardware, software, and data.
+3. Employees sign in with multifactor authentication.
+
+???
+
+1. **Govern** (risk management strategy)
+2. **Identify** (asset management)
+3. **Protect** (authentication and access control)
+
+## csf-functions-around-an-incident
+title: CSF Functions around an incident
+section: the-core-six-functions
+
+Which NIST CSF 2.0 Function covers each activity?
+
+1. A team monitors network traffic for unusual activity.
+2. The team reports ransomware to law enforcement.
+3. The team tells customers that service is back.
+
+???
+
+1. **Detect** (continuous monitoring)
+2. **Respond** (incident reporting)
+3. **Recover** (recovery communication)
+
 ## privacy-vs-cybersecurity-risk
 title: Privacy risk vs. cybersecurity risk
 section: nist-privacy-framework
@@ -139,9 +190,19 @@ Under the NIST Privacy Framework, a system processes personal data exactly as de
 
 ???
 
-**Yes.** Privacy risk comes from data processing that causes problems for individuals, such as surveillance or discrimination. No security failure is needed.
+**Yes.** Privacy risk comes from **data processing** that causes problems for individuals, such as surveillance or discrimination. No security failure is needed.
 
-Cybersecurity risk comes from threats to confidentiality, integrity, or availability. The two overlap in cybersecurity-related privacy events, such as a breach of personal data.
+## privacy-and-cybersecurity-overlap
+title: Where privacy and cybersecurity overlap
+section: nist-privacy-framework
+
+In the NIST Privacy Framework, what do cybersecurity risk and privacy risk each come from, and what kind of event is both?
+
+???
+
+- **Cybersecurity risk:** threats to confidentiality, integrity, or availability.
+- **Privacy risk:** data processing that causes problems for individuals.
+- **Both:** a cybersecurity-related privacy event, such as a breach of personal data.
 
 ## privacy-core-functions
 title: NIST Privacy Framework Functions
@@ -201,6 +262,16 @@ Grizzly Inc. handles a privacy risk by explaining a planned use of data to custo
 
 The other three are mitigate (reduce it with technical or policy measures), avoid (forgo or end the processing), and accept.
 
+## tracking-after-the-shift
+title: App that tracks workers' locations
+section: nist-privacy-framework
+
+Panda Industries' shift app works as designed and has never been breached, but it records workers' locations after they clock out. Is this a privacy risk, a cybersecurity risk, or both?
+
+???
+
+**A privacy risk only.** The processing itself can harm the workers. Nothing has threatened the confidentiality, integrity, or availability of the data.
+
 ## sp-800-53-applicability
 title: Who uses NIST SP 800-53
 section: nist-sp-800-53
@@ -237,6 +308,40 @@ Many NIST SP 800-53 controls leave blanks, called organization-defined parameter
 - **Selection:** choose one or more options from a list the control provides.
 
 Each organization fills in the blanks to fit its risks and requirements, and the control is then assessed against the completed statement.
+
+## sp-800-53-false-claims
+title: Two claims about SP 800-53
+section: nist-sp-800-53
+
+A consultant says that (a) only federal agencies can use NIST SP 800-53 and (b) each control names the job title responsible for it. Is either right?
+
+???
+
+**Neither.**
+
+(a) It is **required** for federal information systems, but any organization may adopt it voluntarily.
+
+(b) Revision 5 states controls as **outcomes**, without naming who must carry them out.
+
+## sp-800-53-selecting-controls
+title: Deciding which controls to use
+section: nist-sp-800-53
+
+Who decides which NIST SP 800-53 controls an organization needs, and what does it do with them after choosing them?
+
+???
+
+**The organization itself**, by managing risk through a defined process. It **selects and tailors** controls to its systems and risk tolerance, then **implements, assesses, and monitors** them.
+
+## sp-800-53-inherited-control
+title: One data center, many systems
+section: how-the-catalog-is-organized
+
+Thirty of Kodiak Partners' systems rely on one data center. Under NIST SP 800-53, must its physical security be implemented separately for each system?
+
+???
+
+**No.** It can be a **common control**, implemented once and inherited by all 30 systems.
 
 ## cis-implementation-groups
 title: CIS Implementation Groups
@@ -276,9 +381,20 @@ Bear Co. finds (a) a former employee's account still active and (b) a clerk's ac
 
 ???
 
-(a) **Account Management** (Control 5): whether the right accounts exist. It covers weak or shared passwords, dormant accounts, and accounts still active after a user has left.
+(a) **Account Management** (Control 5), which asks whether the right accounts exist.
 
-(b) **Access Control Management** (Control 6): what each account may do. It covers role-based rights, granting and revoking access, and multifactor authentication.
+(b) **Access Control Management** (Control 6), which asks what each account may do.
+
+## cis-passwords-vs-multifactor
+title: CIS Controls for passwords and sign-in
+section: controls-that-are-easy-to-confuse
+
+Which CIS Control covers accounts with weak or shared passwords, and which covers multifactor authentication for sensitive data?
+
+???
+
+- Weak or shared passwords: **Account Management** (Control 5).
+- Multifactor authentication: **Access Control Management** (Control 6).
 
 ## cis-network-controls
 title: The two CIS network Controls
@@ -288,9 +404,33 @@ How do the CIS Controls on Network Infrastructure Management and Network Monitor
 
 ???
 
-**Network Infrastructure Management** (Control 12) builds and maintains the network devices securely: architecture, updates, documentation, and change tracking.
+- **Network Infrastructure Management** (Control 12) **builds and maintains** the network devices securely.
+- **Network Monitoring and Defense** (Control 13) assumes those defenses will not be perfect, so it **watches the traffic** to detect and block intrusions.
 
-**Network Monitoring and Defense** (Control 13) assumes those defenses will not be perfect and watches the traffic, centralizing alerts and detecting and blocking intrusions.
+## cis-first-steps-small-firm
+title: CIS Controls for a small firm
+section: cis-controls-v81
+
+Name the CIS Control that addresses each problem at a small accounting firm.
+
+1. Unknown laptops appear on the network.
+2. After a ransomware attack, files could not be restored.
+
+???
+
+1. **Inventory and Control of Enterprise Assets** (Control 1)
+2. **Data Recovery** (Control 11)
+
+## cis-phishing-controls
+title: CIS Controls against phishing
+section: cis-controls-v81
+
+Staff keep clicking links in phishing emails. Which CIS Control addresses their behavior, and which is the technical defense?
+
+???
+
+- Behavior: **Security Awareness and Skills Training** (Control 14).
+- Technical defense: **Email and Web Browser Protections** (Control 9).
 
 ## cobit-governance-vs-management
 title: COBIT governance vs. management
@@ -351,8 +491,6 @@ What are COBIT 2019's seven components of a governance system?
 6. People, skills, and competencies
 7. Services, infrastructure, and applications
 
-A board committee is an organizational structure. Culture is the one often underestimated as a success factor.
-
 ## cobit-design-factor-vs-focus-area
 title: Design factor vs. focus area
 section: design-factors-and-focus-areas
@@ -380,6 +518,45 @@ In what order does COBIT 2019's goals cascade move from stakeholders to the obje
 
 The trap is swapping the middle two: business goals come first, then what I&T must deliver to support them.
 
+## cobit-classify-scope-and-content
+title: Classifying two COBIT principles
+section: governance-framework-principles-three
+
+Is each a COBIT 2019 governance system principle or a governance framework principle?
+
+1. It covers technology throughout the enterprise, not only in IT.
+2. It can take in new content to address new issues.
+
+???
+
+1. **System** principle: end-to-end governance system.
+2. **Framework** principle: open and flexible.
+
+## cobit-classify-roles-and-standards
+title: COBIT roles and related standards
+section: governance-system-principles-six
+
+Is each a COBIT 2019 governance system principle or a governance framework principle?
+
+1. The board directs, and management plans, builds, and runs.
+2. COBIT is kept in line with related standards.
+
+???
+
+1. **System** principle: governance distinct from management.
+2. **Framework** principle: aligned to major standards.
+
+## cobit-steering-committee
+title: IT steering committee in COBIT
+section: components-of-a-governance-system-seven
+
+In COBIT 2019, which component of a governance system is an IT steering committee, and which component is often underestimated as a success factor?
+
+???
+
+- The committee: **organizational structures**.
+- Often underestimated: **culture, ethics, and behavior**.
+
 ## frameworks-by-level
 title: Frameworks sorted by level
 section: how-the-frameworks-fit-together
@@ -393,3 +570,33 @@ Sort these by the level they work at (governance, outcomes, or controls): COBIT 
 - **Controls:** NIST SP 800-53 (a comprehensive catalog) and the CIS Controls (a short, prioritized list)
 
 The outcome frameworks do not say exactly which controls to use. The control sources supply the safeguards.
+
+## framework-for-controls-or-governance
+title: Matching needs to frameworks
+section: how-the-frameworks-fit-together
+
+Which framework fits each need?
+
+1. A short, prioritized list of safeguards for a small IT team
+2. The control catalog required for a federal agency's system
+3. A structure for how the board governs information and technology
+
+???
+
+1. **CIS Controls**, starting with IG1
+2. **NIST SP 800-53**
+3. **COBIT 2019**
+
+## framework-for-outcomes
+title: Frameworks for outcomes
+section: how-the-frameworks-fit-together
+
+Which framework fits each need?
+
+1. Telling the board which cybersecurity outcomes the company achieves now and which it wants to achieve
+2. Managing the risks people face from the company's use of their data
+
+???
+
+1. The **NIST CSF**, through its Current and Target Profiles
+2. The **NIST Privacy Framework**

@@ -127,45 +127,36 @@
   );
 }
 
-/* Shimmer Button */
+/* Shimmer Border */
 
-:where(.shimmerButton) {
-  position: relative;
-  z-index: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 0;
-  padding: 0.75rem 1.5rem;
+/* The mask keeps only the padding, an edge --cut wide, of the light that
+   fills the box. */
+:where(.shimmerBorder) {
+  position: absolute;
+  inset: 0;
   overflow: hidden;
-  border: 1px solid rgb(255 255 255 / 0.1);
+  padding: var(--cut);
   border-radius: var(--radius);
-  background: var(--bg);
-  color: #fff;
-  font: inherit;
-  white-space: nowrap;
-  cursor: pointer;
-  transform: translateZ(0);
-  transition: transform 0.3s ease-in-out;
-}
-
-:where(.shimmerButton):active {
-  transform: translateY(1px);
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(#000, #000), linear-gradient(#000, #000);
+  mask-image: linear-gradient(#000, #000), linear-gradient(#000, #000);
+  -webkit-mask-clip: content-box, border-box;
+  mask-clip: content-box, border-box;
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
 }
 
 :where(.shimmerSparkBox) {
   position: absolute;
   inset: 0;
-  z-index: -30;
-  overflow: visible;
   container-type: size;
-  filter: blur(2px);
 }
 
+/* A square on the box's shorter side, which slides along its longer one. */
 :where(.shimmerSpark) {
   position: absolute;
   inset: 0;
-  height: 100cqh;
+  height: 100cqmin;
   aspect-ratio: 1;
   border-radius: 0;
   mask: none;
@@ -187,41 +178,9 @@
   animation: spin-around calc(var(--speed) * 2) infinite linear;
 }
 
-:where(.shimmerHighlight) {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  padding: 0.375rem 1rem;
-  border-radius: 1rem;
-  font-size: 0.875rem;
-  font-weight: 500;
-  box-shadow: inset 0 -8px 10px #ffffff1f;
-  transform: translateZ(0);
-  transition: all 0.3s ease-in-out;
-}
-
-@media (hover: hover) {
-  :where(.shimmerButton):hover :where(.shimmerHighlight) {
-    box-shadow: inset 0 -6px 10px #ffffff3f;
-  }
-}
-
-:where(.shimmerButton):active :where(.shimmerHighlight) {
-  box-shadow: inset 0 -10px 10px #ffffff3f;
-}
-
-:where(.shimmerBackdrop) {
-  position: absolute;
-  inset: var(--cut);
-  z-index: -20;
-  border-radius: var(--radius);
-  background: var(--bg);
-}
-
 @keyframes shimmer-slide {
   to {
-    transform: translate(calc(100cqw - 100%), 0);
+    transform: translate(calc(100cqw - 100%), calc(100cqh - 100%));
   }
 }
 
@@ -434,9 +393,12 @@
 @media (prefers-reduced-motion: reduce) {
   :where(.rippleCircle),
   :where(.shinyText),
-  :where(.shimmerSpark),
-  :where(.shimmerSparkBefore),
   :where(.typingCursorBlink) {
     animation: none;
+  }
+
+  /* Still, the light is only an arc at one corner. */
+  :where(.shimmerBorder) {
+    display: none;
   }
 }

@@ -10,21 +10,29 @@ What are the three types of misstatements an auditor accumulates?
 
 ???
 
-1. **Factual:** there is no doubt about the misstatement.
-2. **Judgmental:** a difference from management's estimates that the auditor considers unreasonable, or accounting policies it considers inappropriate.
-3. **Projected:** the auditor's best estimate of the misstatement in a population, projected from misstatements found in a sample.
+1. **Factual:** there is no doubt about it.
+2. **Judgmental:** management's estimate is unreasonable, or its accounting policy inappropriate, in the auditor's view.
+3. **Projected:** the best estimate of the misstatement in a population, projected from a sample.
 
 ## classifying-a-misstatement
-title: Classifying two misstatements
+title: Error implied by a sample
 section: types-of-misstatements
 
-The auditor of Bear Co. finds a \$9,000 pricing error on one of 60 sampled invoices, which implies \$150,000 of errors in all invoices. Management also uses a depreciation policy the auditor considers inappropriate. What types of misstatements are the \$150,000 and the policy difference?
+A \$9,000 pricing error on one of 60 sampled invoices implies \$150,000 of errors in all invoices. What type of misstatement is the \$150,000, and could the true amount differ?
 
 ???
 
-The \$150,000 is **projected**, so it carries sampling risk and the true amount could be larger.
+It is a **projected** misstatement. It carries sampling risk, so the true amount could be larger.
 
-The policy difference is **judgmental**. That type covers inappropriate accounting policies as well as unreasonable estimates.
+## disputed-accounting-policy
+title: Disputed depreciation policy
+section: types-of-misstatements
+
+Bear Co. uses a depreciation policy that its auditor considers inappropriate. What type of misstatement is the difference: factual, judgmental, or projected?
+
+???
+
+**Judgmental.** That type covers inappropriate accounting policies as well as unreasonable estimates.
 
 ## estimate-outside-range
 title: Misstatement in an estimate
@@ -165,11 +173,11 @@ So one larger than materiality can be immaterial, and a smaller one can be mater
 title: Misclassified debt and a covenant
 section: classification-misstatements
 
-A loan requires a current ratio of at least 2.0. Koala Co. reports current assets of \$900,000 and current liabilities of \$440,000, but \$60,000 of debt due within a year is reported as long-term. Materiality is \$100,000. Is the misclassification material?
+Koala Co.'s loan requires a current ratio of at least 2.0. Koala reports current assets of \$900,000 and current liabilities of \$440,000, but shows \$60,000 of debt due within a year as long-term. Materiality is \$100,000. Is the error material?
 
 ???
 
-**Yes.** The reported ratio is about 2.05. With the debt classified correctly, it is \$900,000 ÷ \$500,000 = 1.8, a covenant violation.
+**Yes.** The reported ratio is about 2.05. With the debt classified correctly, it is \$900,000 ÷ \$500,000 = 1.8, a **covenant violation**.
 
 ## reporting-many-small-misstatements
 title: Reporting many small misstatements

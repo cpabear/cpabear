@@ -171,6 +171,19 @@ Moon Bear budgeted 4,000 tents at \$50, with variable cost of \$30. It cut the p
 
 Revenue overstates the gain: each extra unit carries its variable cost, and every unit now earns \$5 less.
 
+## volume-variance-two-products
+title: Volume variance for two products
+section: sales-variances-price-volume-mix-and-quantity
+
+Budget: 3,000 tents (contribution margin \$40 each) and 7,000 backpacks (\$10 each). Actual: 2,400 tents and 9,600 backpacks. What is the total sales volume variance?
+
+???
+
+**\$2,000 F.**
+
+- Tents: (2,400 - 3,000) × \$40 = \$24,000 U
+- Backpacks: (9,600 - 7,000) × \$10 = \$26,000 F
+
 ## variance-responsibility
 title: Who answers for each variance
 section: who-is-responsible
@@ -258,6 +271,26 @@ Investigating a variance costs \$2,000. If a problem is found, fixing it costs \
 
 Investigate when the probability × the net saving exceeds the cost of investigating.
 
+## more-units-little-profit
+title: More units, little more profit
+section: interpreting-variances
+
+At budgeted prices and costs, Moon Bear Outdoors sold 20% more units than budgeted, but total contribution margin rose only about 1%. Its sales quantity variance is \$38,000 F. What explains the weak result?
+
+???
+
+An unfavorable **sales mix variance** (\$36,000 U). Sales shifted toward products with a low contribution margin, which gave back almost all of the gain from selling more units.
+
+## bonus-for-cheap-materials
+title: Bonus for a cheaper supplier
+section: interrelated-variances
+
+After a switch to a cheaper supplier, the materials price variance is \$12,000 F, and the materials quantity variance is \$15,000 U. Does the purchasing manager deserve a bonus for the savings?
+
+???
+
+**No.** The variances are interrelated, so judge them together: the switch cost a net **\$3,000 U** on materials alone. Poorer material may also have hurt labor efficiency.
+
 ## choosing-recipe-variance
 title: Judging a change in recipe
 section: choosing-the-right-variance-scenario-cases
@@ -310,3 +343,25 @@ A sales team sold exactly the budgeted number of units in total, at budgeted pri
 The **sales mix variance**. With total units on budget, the sales quantity variance is zero, and at budgeted prices the sales price variance is zero too.
 
 A target set in contribution margin, not units, would tie the team to profit.
+
+## matching-cost-variances
+title: Matching questions to cost variances
+section: choosing-the-right-variance-scenario-cases
+
+Which variance answers each question? (a) Did electricity cost more per machine hour than planned? (b) Did the night shift take longer than standard? (c) How much fixed overhead went unabsorbed because output was low?
+
+???
+
+- (a) **Variable overhead spending variance**
+- (b) **Labor efficiency variance**
+- (c) **Production volume variance**
+
+## income-lost-to-lower-volume
+title: Income lost to lower volume
+section: choosing-the-right-variance-scenario-cases
+
+Which variance shows how much of a drop in operating income came from selling fewer units than planned, and at what margin is it measured?
+
+???
+
+The **sales volume variance**, measured at the **budgeted contribution margin** per unit.

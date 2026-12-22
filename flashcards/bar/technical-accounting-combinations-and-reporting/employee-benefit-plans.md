@@ -101,16 +101,24 @@ At **contract value**, the amount participants would receive if they transacted 
 title: Evidence of an employer's commitment
 section: contributions-receivable
 
-An employer contribution not yet paid at year-end is a plan receivable if the employer has formally committed to it. What four kinds of evidence show a formal commitment?
+What four things can each show that an employer has formally committed to a plan contribution it has not yet paid?
 
 ???
 
-1. A board resolution approving a specified contribution.
-2. A consistent pattern of paying the year's contributions after year-end, under an established funding policy.
-3. A federal income tax deduction for a period ending on or before the reporting date.
-4. The employer's recognition of a contribution payable to the plan.
+1. A **board resolution** approving a specified contribution
+2. A consistent pattern of paying **after year-end** under an established funding policy
+3. A **tax deduction** for a period ending on or before the reporting date
+4. Its own recognition of a **contribution payable**
 
-Any one of them can show it.
+## unpaid-employer-contribution
+title: Unpaid employer contributions
+section: contributions-receivable
+
+An employer has not yet paid a contribution at year-end. When does the pension plan report it as a receivable?
+
+???
+
+When it is due at the reporting date under a **legal or contractual requirement** or a **formal commitment** by the employer.
 
 ## pension-cost-not-a-receivable
 title: Accrued pension cost and the plan
@@ -126,11 +134,11 @@ At year-end, a sponsor has accrued pension cost but has no legal requirement or 
 title: Net assets available for benefits
 section: statement-of-net-assets-available-for-benefits
 
-A defined benefit plan has investments of \$5,000,000, contributions receivable of \$200,000, cash of \$50,000, accrued expenses of \$30,000, and \$120,000 due to a broker. Accumulated plan benefits are \$4,800,000. What are net assets available for benefits?
+A defined benefit plan has assets of \$5,250,000, accrued expenses of \$30,000, and \$120,000 due to a broker. Accumulated plan benefits are \$4,800,000. What are net assets available for benefits?
 
 ???
 
-**\$5,100,000.** Assets of \$5,250,000 less liabilities of \$150,000.
+**\$5,100,000** = \$5,250,000 - \$30,000 - \$120,000.
 
 The benefit obligation is **not** a liability on this statement.
 
@@ -228,13 +236,21 @@ The loan and the principal repayments have **no effect**: money only moves betwe
 title: Participant loans in default
 section: participant-loans-in-default
 
-A 401(k) plan starts the year with notes receivable from participants of \$300,000. Participants borrow \$100,000 and repay \$60,000 of principal, and loans of \$15,000 default and are treated as distributions. What is the ending balance, and where does the \$15,000 go?
+How does a 401(k) plan report a participant's loan that defaults, and how does the default affect net assets?
 
 ???
 
-**\$325,000:** \$300,000 + \$100,000 - \$60,000 - \$15,000.
+The unpaid balance leaves notes receivable and is reported as **benefits paid**, because it is treated as a distribution. Unlike a new loan or a repayment, a default **reduces** net assets.
 
-The \$15,000 is a deduction, reported in **benefits paid**. Unlike a new loan or a repayment, a default reduces net assets.
+## participant-loan-balance
+title: Ending balance of participant loans
+section: participant-loans-in-default
+
+A 401(k) plan starts the year with \$300,000 of notes receivable from participants. Participants borrow \$100,000 and repay \$60,000 of principal, and \$15,000 of loans default. What is the ending balance?
+
+???
+
+**\$325,000** = \$300,000 + \$100,000 - \$60,000 - \$15,000.
 
 ## forfeited-balance
 title: Forfeited account balance

@@ -78,14 +78,12 @@ Significant variances in **both** variance columns (original to final, and final
 title: Original budget
 section: original-and-final-budget-amounts
 
-What does the original budget column of a government's budgetary comparison include beyond the amounts first adopted?
+What two kinds of amounts belong in a government's original budget column besides the amounts first adopted?
 
 ???
 
-The original budget is the **first complete appropriated budget**, including:
-
-- Legally authorized changes made **before the fiscal year begins**, such as supplemental appropriations, transfers, and reserves.
-- Appropriations a law **carries over automatically** from prior years, such as amounts to cover encumbrances outstanding at the prior year-end.
+1. Legally authorized changes made **before the fiscal year begins**, such as supplemental appropriations and transfers.
+2. Prior-year appropriations a law **carries over automatically**, such as amounts to cover encumbrances outstanding at year-end.
 
 ## amendment-after-year-end
 title: Amendment approved after year-end
@@ -101,16 +99,12 @@ In the **final budget** column. The final budget includes all legally authorized
 title: Computing original and final budgets
 section: original-and-final-budget-amounts
 
-A county adopts general fund appropriations of \$5,000,000 before the year begins. It adds \$150,000 before the year starts, carries over \$50,000 automatically for prior-year encumbrances, and adds \$200,000 during the year. What are the original and final budgets?
+A county adopts appropriations of \$5,000,000. It adds \$150,000 before the year starts, carries over \$50,000 automatically for prior-year encumbrances, and adds \$200,000 during the year. What are the original and final budgets?
 
 ???
 
-**Original: \$5,200,000. Final: \$5,400,000.**
-
-- Original: \$5,000,000 + \$150,000 + \$50,000
-- Final: \$5,200,000 + \$200,000
-
-The original-to-final variance column shows \$200,000.
+- **Original:** \$5,000,000 + \$150,000 + \$50,000 = **\$5,200,000**
+- **Final:** \$5,200,000 + \$200,000 = **\$5,400,000**
 
 ## favorable-variances
 title: Favorable or unfavorable variances
@@ -136,17 +130,25 @@ A city's general fund expenditures exceed its appropriations. Where must the cit
 In the **notes to RSI**. If the overspending is a **significant violation of finance-related legal provisions**, the notes to the basic financial statements disclose it as well, with the actions taken to address it.
 
 ## legal-level-scenario
-title: Overspending and the legal level of control
+title: Overspending and the legal level
 section: legal-level-of-budgetary-control
 
-A city's parks department overspends its salaries line by \$30,000 and underspends its supplies line by \$45,000. Is there an excess of expenditures over appropriations if the legal level of control is the department? The object class?
+A parks department overspends salaries by \$30,000 and underspends supplies by \$45,000. Is there an excess of expenditures over appropriations if the legal level of control is the department? The object class?
 
 ???
 
 - **Department: no.** The department as a whole is \$15,000 under its appropriation.
-- **Object class: yes,** a \$30,000 excess in salaries, which the notes to RSI disclose.
+- **Object class: yes**, a \$30,000 excess in salaries, which the notes to RSI disclose.
 
-Find the legal level first: it is the level at which spending may not legally exceed appropriations. Then compare actual spending with the final appropriation there.
+## legal-level-definition
+title: Legal level of budgetary control
+section: legal-level-of-budgetary-control
+
+What is a government's legal level of budgetary control?
+
+???
+
+The level at which spending **may not legally exceed appropriations**, such as the fund, the department, or the object class. To see whether a government overspent, compare actual spending with the final appropriation at that level.
 
 ## budget-to-gaap-reconciliation
 title: Reconciling the budgetary basis to GAAP
@@ -164,14 +166,22 @@ The reconciliation is a schedule only. No journal entries are posted.
 title: Budgetary to GAAP computation
 section: example-reconciliation
 
-A city's general fund reports a \$400,000 increase in fund balance on a budgetary basis that charges encumbrances as spent. Encumbrances were \$45,000 at the beginning of the year, with those goods received during the year, and \$60,000 at the end. With no other differences, what is the GAAP change?
+A general fund's budgetary basis charges encumbrances as spent and shows a \$400,000 increase in fund balance. Encumbrances were \$45,000 at the beginning of the year (goods since received) and \$60,000 at the end. What is the GAAP change?
 
 ???
 
-**\$415,000 increase.** \$400,000 + \$60,000 - \$45,000
+**\$415,000 increase** = \$400,000 + \$60,000 - \$45,000. Add ending encumbrances and subtract beginning ones.
 
-- **Add ending** encumbrances: charged to the budget, but not yet GAAP expenditures.
-- **Subtract beginning** encumbrances: charged to last year's budget, but GAAP expenditures this year when the goods arrived.
+## encumbrances-in-reconciliation
+title: Encumbrances in the reconciliation
+section: example-reconciliation
+
+A city budget charges encumbrances as spent. In reconciling the budgetary change in fund balance to GAAP, why add ending encumbrances and subtract beginning ones?
+
+???
+
+- **Ending:** charged to this year's budget, but not yet GAAP expenditures.
+- **Beginning:** charged to last year's budget, but GAAP expenditures this year, when the goods arrived.
 
 ## four-budget-to-gaap-differences
 title: Kinds of budget-to-GAAP differences
@@ -181,10 +191,10 @@ What four kinds of difference can separate a government's budgetary reporting fr
 
 ???
 
-- **Basis:** a different basis of accounting, such as cash or encumbrances charged as spent.
-- **Timing:** appropriations for a period other than the fiscal year, such as a biennial budget.
-- **Perspective:** a structure other than the GAAP funds, such as a budget by program.
-- **Entity:** different organizations or activities covered than in the reporting entity.
+- **Basis:** the basis of accounting, such as cash.
+- **Timing:** the period covered, such as a biennial budget.
+- **Perspective:** the structure, such as a budget by program.
+- **Entity:** the organizations or activities covered.
 
 ## classify-budget-difference
 title: Classifying a budget difference

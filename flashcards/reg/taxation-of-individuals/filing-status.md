@@ -189,11 +189,33 @@ What do the letters of CARES stand for in the qualifying child test?
 
 ???
 
-- **C**lose relative: a child, stepchild, foster child, or sibling, or a descendant of one.
-- **A**ge: under 19, or under 24 and a full-time student, and younger than the taxpayer; or any age if permanently and totally disabled.
-- **R**esidency: same main home for more than half the year.
-- **E**xempt from the gross income test: any income is fine.
-- **S**upport: the child did not provide more than half of his or her own.
+- **C**lose relative
+- **A**ge
+- **R**esidency: same main home for more than half the year
+- **E**xempt from the gross income test: any income is fine
+- **S**upport: the child did not provide more than half of their own
+
+## qualifying-child-age
+title: Age test for a qualifying child
+section: qualifying-child-the-cares-test
+
+What is the age test for a qualifying child?
+
+???
+
+Under **19** at year-end, or under **24** and a full-time student, and in either case **younger than the taxpayer**.
+
+A child who is permanently and totally disabled qualifies at any age.
+
+## qualifying-child-relationship
+title: Relatives who can be qualifying children
+section: qualifying-child-the-cares-test
+
+Which relatives, other than a taxpayer's own children, can pass the close relative test for a qualifying child?
+
+???
+
+**Stepchildren, eligible foster children, and siblings** (including step-siblings and half-siblings), and a **descendant** of any child or sibling, such as a niece or nephew.
 
 ## tiebreaker-rules
 title: Two taxpayers, one child
@@ -260,22 +282,42 @@ Four siblings support their mother, who provides 5% of her own support. Ada pays
 title: Gross income test for a relative
 section: the-gross-income-test
 
-An uncle has \$7,000 of rents, \$4,000 of rental expenses, \$2,000 of municipal bond interest, and \$15,000 of nontaxable Social Security benefits. The exemption amount is \$5,300. What is his gross income for the qualifying relative test, and does he pass?
+An uncle receives \$7,000 of rent, pays \$4,000 of rental expenses, and has no other income. The exemption amount is \$5,300. Does he pass the gross income test for a qualifying relative?
 
 ???
 
-**\$7,000, so he fails.** Rent counts at its **gross receipts**, before expenses.
+**No.** Rent counts at its **gross receipts**, \$7,000, before any expenses, and his gross income must be less than \$5,300.
 
-Tax-exempt interest and nontaxable Social Security benefits do not count at all.
+## income-ignored-for-relative
+title: Income the relative test ignores
+section: the-gross-income-test
+
+What three kinds of income do not count in the gross income test for a qualifying relative, however large they are?
+
+???
+
+Income that is **exempt from tax**:
+
+1. Tax-exempt interest
+2. Gifts
+3. Social Security benefits that are not taxable
 
 ## total-support-computation
 title: Computing total support
 section: what-counts-as-support
 
-Mira's father lives with her in a room with a fair rental value of \$8,000 a year. She pays \$4,000 for his food and \$900 for his life insurance. He spends \$5,000 of his Social Security benefits on clothing and medical care and saves \$3,000. What is his total support, and what share is Mira's?
+A father's room in Mira's home has a fair rental value of \$8,000 a year. Mira pays \$4,000 for his food, and he spends \$5,000 of his Social Security on clothing and medical care. How much of his total support does Mira provide?
 
 ???
 
-**\$17,000 in total, of which Mira provides \$12,000**, more than half: \$8,000 of lodging plus \$4,000 of food.
+**\$12,000 of \$17,000**, more than half. Lodging counts at its **fair rental value**, not at what it costs Mira.
 
-Life insurance premiums are not support, and the father's own money counts only when it is spent on support.
+## items-that-are-not-support
+title: Sorting support items
+section: what-counts-as-support
+
+Which of these count toward a parent's total support: food, life insurance premiums, clothing, Social Security benefits the parent puts in savings?
+
+???
+
+**Food and clothing.** Life insurance premiums are not support, and the parent's own money counts only when it is **spent on support**.

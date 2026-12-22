@@ -30,13 +30,24 @@ The additional tax applies only before age 65. Distributions used for qualified 
 title: Last-month rule for HSAs
 section: partial-year-eligibility
 
-A taxpayer first becomes eligible for an HSA partway through the year. What does the last-month rule allow, and on what condition?
+A taxpayer first becomes eligible for an HSA in August and is still eligible on December 1. How much may the taxpayer contribute for the year under the last-month rule, and how much without it?
 
 ???
 
-A taxpayer who is eligible on December 1 may contribute the **full annual limit**, not just 1/12 of it for each eligible month.
+- **With the rule:** the **full annual limit**.
+- **Without it:** 1/12 of the limit for each month of eligibility.
 
-The condition is a **testing period**: stay eligible through December 31 of the following year. Failing it, other than by death or disability, puts the extra contributions in gross income for the year of the failure, plus a 10% additional tax.
+## hsa-testing-period
+title: HSA testing period
+section: partial-year-eligibility
+
+A taxpayer uses the last-month rule to make a full year's HSA contribution. How long must the taxpayer stay eligible, and what does failing cost?
+
+???
+
+Through **December 31 of the following year**.
+
+Failing, other than by death or disability, puts the extra contributions in **gross income** for the year of the failure, plus a **10% additional tax**.
 
 ## alimony-instrument-date
 title: Alimony, old rules vs. new
@@ -54,16 +65,24 @@ What decides whether alimony is deductible by the payor and taxable to the payee
 An older instrument that is modified later keeps the old treatment unless the modification expressly adopts the new rules.
 
 ## child-support-in-alimony
-title: Payments that drop when a child turns 18
+title: Alimony that drops at 18
 section: alimony
 
-Under a 2015 divorce decree, Boris pays a former spouse \$2,500 a month, labeled alimony. The payment falls to \$1,700 when their child turns 18. If the payments otherwise qualify as alimony, how much can Boris deduct each month before the drop?
+Under a 2015 divorce decree, Boris pays \$2,500 a month that otherwise qualifies as alimony. It falls to \$1,700 when the couple's child turns 18. How much can Boris deduct each month before the drop?
 
 ???
 
-**\$1,700.** A drop tied to a child-related event is treated as child support, so \$800 of each payment is child support.
+**\$1,700.** A drop tied to a child-related event is treated as **child support**, so \$800 of each payment is not alimony.
 
-Child support is never deductible by the payor or taxable to the payee, whenever the agreement was signed.
+## child-support-tax-treatment
+title: Tax treatment of child support
+section: alimony
+
+Does the payor deduct child support, and does the payee include it in income?
+
+???
+
+**Neither.** That is true whenever the agreement was signed, unlike alimony, whose treatment depends on the date.
 
 ## ira-active-participant
 title: Deducting a traditional IRA contribution
@@ -212,12 +231,23 @@ Interest on proceeds used to pay off credit cards, buy a car, or take a trip is 
 title: Points on a home mortgage
 section: points-on-a-home-mortgage
 
-When are points paid for the use of money deducted in full in the year paid, and when are they spread over the loan?
+When are points paid for the use of money deducted in full in the year paid?
 
 ???
 
-- **In full:** a loan to buy, build, or improve the **main home**, secured by that home, if points are an established practice in the area and the amount is normal there.
-- **Over the loan's term:** points to **refinance**, or on a loan for a **second home**.
+When the loan is to **buy, build, or improve the main home** and is secured by that home.
+
+Points must also be an established practice in the area, and the amount must be normal there.
+
+## refinancing-points
+title: Points on a refinancing
+section: points-on-a-home-mortgage
+
+How are points deducted when they are paid to refinance a mortgage, or on a loan for a second home?
+
+???
+
+**Ratably over the term of the loan.**
 
 If the home is sold and the loan paid off early, the points not yet deducted are deducted that year.
 
@@ -237,29 +267,57 @@ The excess interest carries forward **indefinitely**.
 title: Personal casualty loss
 section: casualty-and-theft-losses
 
-A federally declared flood ruins Bruno's personal car. Its basis was \$30,000, its FMV fell by \$24,000, and insurance paid \$10,000. The loss is not a qualified disaster loss. Bruno itemizes and has AGI of \$60,000. What is the deductible loss?
+A federally declared flood cuts the FMV of Bruno's personal car by \$24,000. Its basis was \$30,000, and insurance paid \$10,000. Bruno itemizes, with AGI of \$60,000. If it is not a qualified disaster loss, what is deductible?
 
 ???
 
-**\$7,900.** Start with the lesser of the FMV decline or basis (\$24,000), then subtract:
+**\$7,900** = \$24,000 - \$10,000 - \$100 - \$6,000.
 
-1. Insurance: \$10,000.
-2. \$100 for the event.
-3. 10% of AGI: \$6,000.
+Start with the **lesser** of the FMV decline or basis, then subtract insurance, \$100 for the event, and 10% of AGI.
 
-Outside a declared disaster, a personal casualty loss is deductible only to the extent of personal casualty gains. A qualified disaster loss has a \$500 floor for each event and no 10% floor.
+## casualty-loss-without-disaster
+title: Casualty with no declared disaster
+section: casualty-and-theft-losses
+
+A kitchen fire, not part of any declared disaster, damages a taxpayer's home. Is the personal casualty loss deductible?
+
+???
+
+**Only to the extent of personal casualty gains.** Otherwise, the loss must come from a **federally declared disaster** or, starting in 2026, certain state-declared ones.
+
+## qualified-disaster-loss
+title: Floors for a qualified disaster loss
+section: casualty-and-theft-losses
+
+A major disaster in 2026 causes a taxpayer a qualified disaster loss. What floors apply, and must the taxpayer itemize to deduct it?
+
+???
+
+A **\$500** floor for each event and **no 10%-of-AGI floor**. It is deductible even with the standard deduction.
+
+The disaster's incident period must have begun by December 31, 2026.
 
 ## disaster-loss-prior-year
-title: Electing the prior year for a disaster loss
+title: Speeding up a disaster loss
 section: deducting-a-disaster-loss-in-the-prior-year
 
-What election lets a taxpayer benefit sooner from a federally declared disaster loss, and which year's AGI then sets the 10% floor?
+What election lets a taxpayer benefit sooner from a federally declared disaster loss, and when is it due?
 
 ???
 
-The election to deduct the loss on the return for the **year before the disaster**, by filing or amending that return. The floor then uses **that earlier year's AGI**, so a lower AGI in that year also makes the deduction larger.
+An election to deduct the loss on the return for the **year before the disaster**.
 
-It is due within six months after the original due date, without extensions, of the disaster year's return.
+It is due within **six months after the original due date**, without extensions, of the disaster year's return.
+
+## disaster-election-agi-floor
+title: AGI for an elected disaster loss
+section: deducting-a-disaster-loss-in-the-prior-year
+
+A taxpayer elects to deduct a disaster loss on the return for the year before the disaster. Which year's AGI sets the 10% floor?
+
+???
+
+**The earlier year's.** The loss is figured as if it occurred in that year, so a lower AGI then also makes the deduction larger.
 
 ## gambling-loss-limit
 title: Gambling loss deduction
@@ -277,16 +335,34 @@ Losses are never netted against winnings in gross income, and an excess cannot b
 title: Itemized deductions in the top bracket
 section: overall-limit-for-the-37-bracket
 
-By what fraction, and of what amount, are itemized deductions reduced for a taxpayer in the 37% bracket?
+By how much are itemized deductions reduced for a taxpayer in the 37% bracket?
 
 ???
 
-By **2/37** of the lesser of:
+**2/37** of the lesser of:
 
 1. the itemized deductions, or
 2. the amount by which taxable income (before this limit) plus itemized deductions exceeds the start of the 37% bracket.
 
-Each dollar of itemized deductions then saves about 35 cents instead of 37. The limit is applied after every other limit, such as the SALT cap.
+## top-bracket-deduction-value
+title: Value of a top-bracket deduction
+section: overall-limit-for-the-37-bracket
+
+With the overall limit on itemized deductions, about how much does each dollar of them save a taxpayer in the 37% bracket?
+
+???
+
+About **35 cents** instead of 37, because the limit takes away 2/37 of the deduction.
+
+## overall-limit-order
+title: Overall limit vs. SALT cap
+section: overall-limit-for-the-37-bracket
+
+Which applies first for a taxpayer in the 37% bracket: the overall limit on itemized deductions, or the SALT cap and the charitable floor?
+
+???
+
+**The SALT cap and the charitable floor.** The overall limit is applied **after every other limit**.
 
 ## qbi-exclusions
 title: Income that is not QBI
@@ -331,26 +407,44 @@ Two owners have taxable income above the QBI phase-in range. One is a partner in
 title: W-2 wage and property limit
 section: qualified-business-income-qbi-deduction
 
-A manufacturing business (not an SSTB) has QBI of \$500,000, W-2 wages of \$120,000, and qualified property with an unadjusted basis of \$1,600,000. Its owner's taxable income of \$900,000 is above the phase-in range and includes no capital gains. What is the QBI deduction?
+A manufacturing business pays \$120,000 of W-2 wages and has qualified property with an unadjusted basis of \$1,600,000. What is its W-2 wage and property limit for the QBI deduction?
 
 ???
 
-**\$70,000.** 20% of QBI is \$100,000, but the deduction cannot exceed the **greater** of:
+**\$70,000**, the **greater** of:
 
-- 50% of wages: \$60,000.
-- 25% of wages plus 2.5% of unadjusted basis: \$30,000 + \$40,000 = \$70,000.
+- 50% of wages: \$60,000
+- 25% of wages plus 2.5% of unadjusted basis: \$30,000 + \$40,000 = \$70,000
+
+## qbi-above-phase-in-range
+title: QBI deduction above the range
+section: qualified-business-income-qbi-deduction
+
+A business that is not an SSTB has QBI of \$500,000 and a W-2 wage and property limit of \$70,000. Its owner has \$900,000 of taxable income, above the phase-in range, and no capital gains. What is the QBI deduction?
+
+???
+
+**\$70,000.** 20% of QBI is \$100,000, but above the range the deduction **cannot exceed the W-2 wage and property limit**.
 
 ## qbi-inside-phase-in
 title: QBI inside the phase-in range
 section: qualified-business-income-qbi-deduction
 
-An owner's taxable income is 25% of the way through the QBI phase-in range. For the owner's only business, not an SSTB, 20% of QBI is \$40,000 and the W-2 wage and property limit is \$24,000. What is the deduction, before the taxable income limit?
+An owner is 25% of the way through the QBI phase-in range. For a business that is not an SSTB, 20% of QBI is \$40,000, and the W-2 wage and property limit is \$24,000. Before the taxable income limit, what is the deduction?
 
 ???
 
-**\$36,000.** Only 25% of the shortfall applies: 25% × (\$40,000 - \$24,000) = \$4,000, and \$40,000 - \$4,000 = \$36,000.
+**\$36,000.** Only **25% of the shortfall** applies: \$40,000 - 25% × (\$40,000 - \$24,000).
 
-For an SSTB, first count only the remaining 75% of its QBI, wages, and property basis, then apply the same steps.
+## sstb-inside-phase-in
+title: SSTB inside the phase-in range
+section: qualified-business-income-qbi-deduction
+
+The owner of a specified service trade or business (SSTB) is 25% of the way through the QBI phase-in range. What is the first step in figuring the deduction?
+
+???
+
+Count only the **remaining 75%** of the business's QBI, W-2 wages, and property basis. Then phase in the W-2 wage and property limit as for any other business.
 
 ## senior-deduction-phase-out
 title: Senior deduction

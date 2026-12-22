@@ -174,6 +174,45 @@ Maintenance costs \$80,000 and serves Personnel 2,000 hours, Machining 3,000, an
 
 Under step-down, nothing comes back to a department already allocated.
 
+## applied-overhead-computation
+title: Computing applied overhead
+section: the-predetermined-overhead-rate
+
+Sun Bear Co. estimated \$900,000 of overhead and 60,000 machine hours for the year, and actually used 58,000 machine hours. How much overhead did it apply?
+
+???
+
+**\$870,000.** The rate is \$900,000 ÷ 60,000 = \$15 a machine hour, times the 58,000 **actual** hours.
+
+If actual overhead was \$880,000, overhead is underapplied by \$10,000.
+
+## prorating-underapplied-overhead
+title: Entry to prorate underapplied overhead
+section: overapplied-and-underapplied-overhead
+
+Overhead is underapplied by \$10,000, a material amount. Applied overhead for the year is 20% in Work in Process, 30% in Finished Goods, and 50% in Cost of Goods Sold. Record the proration.
+
+???
+
+```journal
+Dr. Work in Process[a] 2,000
+Dr. Finished Goods[a] 3,000
+Dr. Cost of Goods Sold[x] 5,000
+Cr. Manufacturing Overhead[clr] 10,000
+```
+
+Underapplied overhead is a debit balance, so a credit clears it.
+
+## job-order-for-large-units
+title: Costing a shipyard's contracts
+section: job-order-costing
+
+A shipyard is building three ferries, each under its own contract. Should it use job order or process costing, and why?
+
+???
+
+**Job order costing.** Each ferry is a distinct contract whose costs are tracked separately. Process costing suits identical units in continuous production, such as bottled soft drinks.
+
 ## job-order-or-process
 title: Job order or process costing
 section: process-costing
@@ -202,7 +241,7 @@ This is the only way the two methods differ.
 title: Weighted average equivalent units
 section: weighted-average
 
-Beginning work in process is 1,000 units, 9,000 are started, 8,000 are completed, and ending work in process is 2,000 units, 50% converted. Materials go in at the start. What are weighted average equivalent units for materials and conversion?
+A department completed 8,000 units and ended with 2,000 units, 50% converted. Materials go in at the start. What are weighted average equivalent units for materials and for conversion?
 
 ???
 
@@ -335,3 +374,36 @@ How do the production method and the sales method account for a by-product?
 
 - **Production method:** record its NRV as inventory when it is produced, and deduct that amount from the joint cost allocated to the main products.
 - **Sales method:** record nothing until it is sold, then report the net proceeds as other income or a reduction of cost of goods sold.
+
+## fifo-materials-equivalent-units
+title: FIFO equivalent units for materials
+section: fifo
+
+Materials are added at the start of the process. A department began with 2,000 units in process, started 10,000, and completed 10,500. What are FIFO equivalent units for materials, and why?
+
+???
+
+**10,000**, the units started this month. The 2,000 beginning units received their materials last month, so FIFO leaves them out. Weighted average would count them, for 12,000.
+
+## conversion-units-both-methods
+title: Conversion units under both methods
+section: why-the-two-methods-differ
+
+Beginning work in process is 2,000 units, 30% complete. A department completes 10,500 units and ends with 1,500, 60% complete. What are equivalent units of conversion under weighted average and FIFO?
+
+???
+
+- **Weighted average:** 10,500 + (1,500 × 60%) = **11,400**
+- **FIFO:** 11,400 - (2,000 × 30%) = **10,800**
+
+The 600 difference is the work already done on beginning units.
+
+## conversion-cost-in-ending-wip
+title: Conversion cost in ending inventory
+section: fifo
+
+A department added \$54,000 of conversion costs, and its FIFO equivalent units of conversion are 10,800. Ending work in process is 1,500 units, 60% converted. How much conversion cost is in ending work in process?
+
+???
+
+**\$4,500.** The cost is \$54,000 ÷ 10,800 = \$5 per equivalent unit, and ending work in process holds 1,500 × 60% = 900 equivalent units.

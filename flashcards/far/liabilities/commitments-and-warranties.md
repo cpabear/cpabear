@@ -75,16 +75,45 @@ At the **commencement date** in March, using the **6%** rate in effect then (ass
 
 At December 31 nothing is recorded. The lessee discloses a signed lease that creates significant rights and obligations for it.
 
+## delivery-under-a-loss-commitment
+title: Delivery after a commitment loss
+section: losses-on-firm-purchase-commitments
+
+At year-end, Sloth Security recognized a \$30,000 loss on a firm contract to buy 10,000 cameras at \$12, when their market price was \$9. The cameras arrive in February, and it pays cash. Record the delivery.
+
+???
+
+```journal
+Dr. Inventory[a] 90,000
+Dr. Estimated liability on purchase commitment[l] 30,000
+Cr. Cash[a] 120,000
+```
+
+The cameras go into inventory at the \$9 price used to measure the loss.
+
 ## assurance-vs-service-warranty
 title: Assurance vs. service warranty
 section: warranties
 
-How does an assurance-type warranty differ from a service-type warranty, in what it promises and how it is accounted for?
+What makes a warranty an assurance-type warranty, and what makes it a service-type warranty?
 
 ???
 
-- **Assurance-type:** promises only that the product works as intended. Its expected cost is **accrued as an expense at the sale**.
-- **Service-type:** is sold separately or provides a service beyond that assurance. It is a separate performance obligation, so part of the price is **deferred and recognized as revenue over the coverage period**.
+**Assurance-type:** it promises only that the product works as intended.
+
+**Service-type:** it is sold separately, or it provides a service beyond that assurance.
+
+## accounting-by-warranty-type
+title: Accounting by warranty type
+section: warranties
+
+How does a seller account for an assurance-type warranty, and how for a service-type warranty?
+
+???
+
+**Assurance-type:** accrue its expected cost as an expense at the sale.
+
+**Service-type:** it is a separate performance obligation, so defer part of the price and recognize it as revenue over the coverage period.
 
 ## assurance-warranty-accrual
 title: Assurance warranty accrual
@@ -229,3 +258,25 @@ A lawyer's letter says, "We are unable to evaluate the likelihood of an unfavora
 ???
 
 **Disclose**, and say that an estimate cannot be made. The lawyer's words do not mean the loss is probable, so nothing is accrued, but they do not mean it is remote either.
+
+## counsel-silent-on-likelihood
+title: Large claim, no opinion from counsel
+section: reviewing-supporting-documentation
+
+A lawyer cannot evaluate a claim that could cost up to \$2,000,000. Management wants to leave it out of the notes, because counsel never called a loss probable. Is that acceptable?
+
+???
+
+**No.** Nothing suggests the chance of loss is remote, so a loss is at least reasonably possible.
+
+The company discloses the claim and says that an estimate cannot be made. It may cite the amount claimed.
+
+## counsel-response-and-audit-scope
+title: Counsel's response and audit scope
+section: reviewing-supporting-documentation
+
+A lawyer's response letter says the outcome of a claim cannot be evaluated. For the auditor, is that a scope limitation?
+
+???
+
+**No.** It is an **inherent uncertainty** in the claim, not a limit on the audit.

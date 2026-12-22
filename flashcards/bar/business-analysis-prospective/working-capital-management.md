@@ -124,6 +124,27 @@ The cost advantage of aggressive working capital financing depends on what relat
 
 It depends on **short-term rates being below long-term rates**, which is normal. When the yield curve is inverted, short-term debt costs more, and the aggressive plan adds risk **without the saving**.
 
+## threats-to-aggressive-financing
+title: Threats to an aggressive strategy
+section: reading-the-trade-off
+
+Polar Inc. finances \$2,000,000 of permanent current assets with 90-day notes that it rolls over, and it holds very little cash. What two changes in the credit market could hurt it?
+
+???
+
+1. **Higher short-term rates**, which raise its interest cost at the next rollover.
+2. **Tighter lending.** The assets will not turn into cash to repay the notes, and there is no cash cushion.
+
+## moving-to-matching
+title: Moving toward the matching strategy
+section: reading-the-trade-off
+
+A company finances permanent current assets with short-term notes. What change would remove its refinancing risk, and at what cost?
+
+???
+
+Refinance those assets with **long-term debt or equity**, a move toward matching. The cost is higher interest when long-term rates exceed short-term rates.
+
 ## operating-vs-cash-conversion-cycle
 title: Operating cycle vs. cash conversion cycle
 section: the-cash-conversion-cycle
@@ -186,6 +207,20 @@ A retailer holds 15 days of inventory, collects in 3 days, and pays suppliers in
 
 **-22 days** (15 + 3 - 40). It collects from customers before it pays suppliers, so suppliers finance its operations, and growth **releases** cash instead of using it.
 
+## cycle-from-annual-figures
+title: Cash conversion cycle from annual figures
+section: the-cash-conversion-cycle
+
+Annual credit sales are \$7,300,000 and cost of goods sold is \$5,110,000. Receivables are \$800,000, inventory \$1,120,000, and payables \$420,000. What is the cash conversion cycle?
+
+???
+
+**90 days** = 80 + 40 - 30. A day is \$20,000 of sales and \$14,000 of cost of goods sold (÷ 365).
+
+- Inventory: \$1,120,000 ÷ \$14,000 = 80
+- Receivables: \$800,000 ÷ \$20,000 = 40
+- Payables: \$420,000 ÷ \$14,000 = 30
+
 ## collection-vs-disbursement-float
 title: Collection vs. disbursement float
 section: float-and-lockbox-systems
@@ -242,9 +277,8 @@ What is the difference between concentration banking and a zero-balance account?
 
 ???
 
-**Concentration banking** works on **deposits**: balances in many local or regional accounts are gathered into one central account each day.
-
-A **zero-balance account** works on **payments**: a payroll or divisional account is kept at zero, and the bank moves in exactly enough from the master account each day to cover the checks presented.
+- **Concentration banking** works on **deposits**: local balances are gathered into one central account each day.
+- A **zero-balance account** works on **payments**: it is kept at zero, and the bank moves in just enough from the master account to cover checks presented.
 
 ## surplus-cash-priorities
 title: Investing surplus cash
@@ -269,3 +303,25 @@ A tax-exempt municipal fund yields 3.6%, and commercial paper of similar safety 
 The **municipal fund**. Its taxable-equivalent yield is 3.6% ÷ (1 - 25%) = **4.8%**, above 4.6%.
 
 The other way gives the same answer: the commercial paper yields 4.6% × 75% = 3.45% after tax, below 3.6%.
+
+## lockbox-break-even
+title: Break-even float for a lockbox
+section: float-and-lockbox-systems
+
+A company receives \$50,000 a day by check and can earn 5% on freed cash. A lockbox costs \$6,000 a year. How many days of collection float must it save to break even?
+
+???
+
+**2.4 days.** Earning \$6,000 at 5% takes \$120,000 of freed cash, and \$120,000 ÷ \$50,000 a day = 2.4.
+
+## naming-cash-techniques
+title: Naming cash management techniques
+section: concentration-banking-and-zero-balance-accounts
+
+Name each technique: (a) customers mail payments to a nearby post office box that the bank empties; (b) regional balances are swept daily into one account; (c) the payroll account is funded only as checks are presented.
+
+???
+
+- (a) **Lockbox system**
+- (b) **Concentration banking**
+- (c) **Zero-balance account**

@@ -104,10 +104,22 @@ What are the four enhancing qualitative characteristics?
 
 ???
 
-1. **Comparability:** users can see similarities and differences between entities or periods.
-2. **Verifiability:** different knowledgeable, independent observers could reach consensus that the information is faithfully represented.
-3. **Timeliness:** it arrives before it loses its capacity to influence decisions.
-4. **Understandability:** it is classified, characterized, and presented clearly and concisely.
+1. **Comparability:** users can see similarities and differences.
+2. **Verifiability:** independent observers could reach consensus.
+3. **Timeliness:** information arrives in time to influence decisions.
+4. **Understandability:** it is presented clearly and concisely.
+
+## what-verifiable-means
+title: What verifiable means
+section: enhancing-characteristics
+
+Under the conceptual framework, what makes information verifiable, and must every observer agree completely?
+
+???
+
+**Different knowledgeable and independent observers could reach consensus** that it is faithfully represented.
+
+They need not agree completely.
 
 ## comparability-vs-consistency
 title: Comparability vs. consistency
@@ -187,9 +199,9 @@ What three criteria must an item meet to be recognized in the financial statemen
 
 ???
 
-1. **Definitions:** it meets the definition of an element.
-2. **Measurability:** it is measurable and has a relevant measurement attribute.
-3. **Faithful representation:** it can be depicted and measured with faithful representation.
+1. It meets the **definition** of an element.
+2. It is **measurable**, with a relevant measurement attribute.
+3. It can be depicted and measured with **faithful representation**.
 
 All three are subject to the cost constraint and materiality. Relevance is no longer a separate criterion.
 

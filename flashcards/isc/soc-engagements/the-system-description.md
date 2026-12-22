@@ -12,7 +12,17 @@ Who prepares the system description in a SOC engagement, and why should the serv
 
 **Service organization management** prepares it, as the responsible party.
 
-If the service auditor drafted it, the auditor would be assuming a management responsibility and then evaluating its own work, which threatens independence. It may still answer management's questions, such as whether a vendor is a subservice organization.
+A service auditor who drafted it would be assuming a management responsibility and then evaluating its own work, which **threatens independence**.
+
+## answering-managements-questions
+title: Answering management's questions
+section: what-the-description-is-and-who-relies-on-it
+
+While drafting its system description, management asks the service auditor whether a vendor is a subservice organization. May the service auditor answer?
+
+???
+
+**Yes.** The service auditor may answer management's questions. What it should not do is draft the description.
 
 ## clean-opinion-on-description
 title: Unmodified opinion on the description
@@ -34,6 +44,20 @@ Where do the criteria for the system description come from in a SOC 1® engageme
 
 - **SOC 1®:** management's own criteria, stated in its assertion, which must include at least the elements listed in AT-C section 320.
 - **SOC 2®:** the AICPA's nine published description criteria, **DC1 to DC9**, in DC section 200.
+
+## criteria-without-soc-1-counterpart
+title: Criteria with no SOC 1® counterpart
+section: what-the-description-is-and-who-relies-on-it
+
+Which three SOC 2® description criteria have no counterpart in the minimum SOC 1® criteria of AT-C section 320?
+
+???
+
+1. **DC2:** service commitments and system requirements
+2. **DC4:** system incidents
+3. **DC8:** criteria that are not relevant
+
+SOC 1® relies instead on management's **control objectives**, which the service auditor judges for reasonableness.
 
 ## reasonable-control-objectives
 title: Evaluating control objectives
@@ -92,7 +116,15 @@ What three kinds of statements put a SOC 2® description out of accordance with 
 2. It states or implies that **processes and controls have been implemented** when they are not being performed.
 3. It contains statements that **cannot be objectively evaluated**, such as advertising claims.
 
-Omitting or distorting information likely to be relevant to users' decisions fails too.
+## true-but-incomplete-description
+title: True but incomplete description
+section: the-soc-2-description-criteria-one-by-one
+
+Everything a SOC 2® description says is true, but by oversight it leaves out information likely to be relevant to users' decisions. Is it presented in accordance with the description criteria?
+
+???
+
+**No.** The description must not omit or distort such information, whether **inadvertently or intentionally**.
 
 ## principal-commitments
 title: Commitments to disclose under DC2
@@ -285,6 +317,70 @@ In a SOC 2® engagement, how does a Trust Services criterion that is not relevan
 - **Not met:** the activity is part of the system, but the controls to address it are missing or do not work.
 
 Having no controls for a criterion never makes it irrelevant. That is a possible design deficiency.
+
+## criterion-type-1-never-addresses
+title: Criterion only for Type 2
+section: dc8-and-dc9-criteria-not-relevant-and-significant-changes
+
+Which SOC 2® description criterion does a Type 1 description never address, and why?
+
+???
+
+**DC9**, significant changes during the period. A Type 1 description presents the system as of one date, so there is no period to cover.
+
+## billing-system-and-scanner
+title: Billing system and vulnerability scanner
+section: dc3-system-components-and-boundaries
+
+Kodiak's SOC 2® description puts both its customer billing system and the vulnerability scanner its security team runs weekly outside the system's boundaries. Which belongs inside, and why?
+
+???
+
+**The scanner.** Tools that help operate controls are likely part of the system, and the controls that rely on the scanner cannot be evaluated without it.
+
+Billing can be outside: invoicing is one of the criteria's own examples.
+
+## separate-data-migration
+title: Migration of new customers' data
+section: dc3-system-components-and-boundaries
+
+A separate team with its own tools migrates new customers' data into a hosting company's system. Can the SOC 2® description leave the migration outside the boundaries?
+
+???
+
+**Yes, if it really is a separate system.** The description should say so clearly, since readers might assume the examination covered it.
+
+## attack-absorbed-database-lost
+title: Two events to consider under DC4
+section: dc4-system-incidents
+
+Which must a SOC 2® description disclose under DC4: (a) an attack that traffic filtering absorbed with no downtime, or (b) six hours of transactions lost when an engineer whose access should have been removed deleted a database?
+
+???
+
+**Only (b).** It resulted from a control that did not operate effectively, and it is likely a significant failure to meet commitments.
+
+In (a), the controls worked as designed and no commitment was missed, so it ordinarily need not be disclosed.
+
+## consent-handled-by-employers
+title: Consent handled by employers
+section: dc8-and-dc9-criteria-not-relevant-and-significant-changes
+
+Panda Industries processes health claims for employers, which collect the personal information and obtain consent. May its SOC 2® description call the criterion on choice and consent (P2.1) not relevant?
+
+???
+
+**Yes, if it gives the reason.** When user entities collect the information and provide choice and consent, P2.1 can be disclosed as not relevant to the system.
+
+## policy-against-disclosures
+title: Policy against disclosures
+section: dc8-and-dc9-criteria-not-relevant-and-significant-changes
+
+A company's policy forbids disclosing personal information to third parties. May its SOC 2® description say the criteria on such disclosures are not relevant?
+
+???
+
+**No.** A policy that prohibits an activity does not make a criterion irrelevant. The description must cover the policy and the **controls that prevent or detect** such disclosures.
 
 ## vendor-report-cuecs
 title: CUECs in a vendor's own report

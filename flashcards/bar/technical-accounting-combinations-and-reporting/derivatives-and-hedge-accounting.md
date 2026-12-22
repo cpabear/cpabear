@@ -170,26 +170,34 @@ In which kind of hedge, fair value or cash flow, is the carrying amount of the h
 **Only a fair value hedge.** The hedged item is adjusted, through earnings, for the change in its fair value caused by the **hedged risk**. The adjustment and the derivative's change go in the same income statement line.
 
 ## fair-value-hedge-entries
-title: Fair value hedge entries
+title: Swap entry in fair value hedge
 section: fair-value-hedges
 
-Kodiak Co. hedges its fixed-rate note with a receive-fixed, pay-variable swap, designated as a fair value hedge. Market rates fall. The swap rises from zero to \$12,000, and the note's fair value rises by \$12,000. Record both changes.
+Kodiak Co. designates a receive-fixed, pay-variable swap as a fair value hedge of its fixed-rate note. Market rates fall, and the swap's fair value rises from zero to \$12,000. Record the change.
 
 ???
-
-The swap is now an asset, and its gain goes to earnings:
 
 ```journal
 Dr. Interest Rate Swap[a] 12,000
 Cr. Gain on Interest Rate Swap[g] 12,000
 ```
 
-The note is a larger liability, so it has a loss:
+The swap is now an asset, and its gain goes to **earnings**.
+
+## hedged-note-entry
+title: Hedged note in fair value hedge
+section: fair-value-hedges
+
+Kodiak Co.'s fixed-rate note is the hedged item in a fair value hedge. A fall in market rates, the hedged risk, raises the note's fair value by \$12,000. Record the change.
+
+???
 
 ```journal
 Dr. Loss on Hedged Note Payable[lo] 12,000
 Cr. Note Payable[l] 12,000
 ```
+
+The note is a larger liability. Its loss goes to **earnings**, where it offsets the swap's gain.
 
 ## fair-value-hedge-interest-cost
 title: Interest cost with a fair value hedge

@@ -109,11 +109,19 @@ What three conditions make activity-based costing worth its extra cost?
 
 ???
 
-1. Overhead is a large share of total cost.
-2. Products differ in batch size, complexity, or the support they need.
-3. The company makes pricing, product mix, or outsourcing decisions based on product cost.
+1. **Overhead** is a large share of total cost.
+2. Products **differ** in batch size, complexity, or support needed.
+3. Management uses product cost for **pricing, product mix, or outsourcing** decisions.
 
-With one product, or products that use every activity in proportion to volume, ABC gives about the same answer as a traditional rate.
+## abc-little-difference
+title: When ABC changes little
+section: when-abc-is-worth-it
+
+When does activity-based costing give about the same product costs as a traditional overhead rate?
+
+???
+
+When the company makes **one product**, or when its products use every activity **in proportion to volume**. The extra cost of ABC then buys little.
 
 ## abc-keep-or-drop
 title: ABC costs in a keep-or-drop decision
@@ -136,6 +144,19 @@ A customer's purchases earn a gross margin of \$80,000. It placed 200 orders (\$
 **\$58,000.** Subtract the cost of the activities the customer causes: \$80,000 - \$10,000 - \$12,000.
 
 These are selling and administrative costs, so they never enter inventory.
+
+## cost-per-purchase-order
+title: Purchasing cost per order under ABC
+section: worked-example-grizzly-industries
+
+A purchasing department costs \$48,000 and processes 400 orders. Product X uses 50 orders and 10% of direct labor hours. How much purchasing cost does it receive on labor hours, and how much under activity-based costing?
+
+???
+
+- **Labor hours:** 10% × \$48,000 = **\$4,800**
+- **ABC:** 50 × \$120 an order = **\$6,000**
+
+Labor hours undercost Product X by \$1,200, because it needs many orders for the labor it uses.
 
 ## absorption-vs-variable
 title: Absorption vs. variable costing
@@ -165,14 +186,24 @@ Under variable costing, variable selling costs are subtracted in reaching contri
 title: Unit product cost under each method
 section: absorption-costing-and-variable-costing
 
-Per unit, Bear Co. has direct materials of \$12, direct labor of \$8, variable overhead of \$5, and variable selling cost of \$3. Fixed manufacturing overhead is \$90,000 for 10,000 units produced. What is unit product cost under variable and absorption costing?
+Per unit, direct materials are \$12, direct labor \$8, variable overhead \$5, and variable selling cost \$3. Fixed manufacturing overhead is \$90,000 for 10,000 units. What is unit cost under variable and absorption costing?
 
 ???
 
-- Variable costing: \$12 + \$8 + \$5 = **\$25**
-- Absorption costing: \$25 + (\$90,000 ÷ 10,000) = **\$34**
+- **Variable:** \$12 + \$8 + \$5 = **\$25**
+- **Absorption:** \$25 + (\$90,000 ÷ 10,000) = **\$34**
 
-The \$3 selling cost is a period cost under both. The fixed overhead rate uses units produced, not units sold.
+The \$3 selling cost is a period cost under both methods.
+
+## fixed-overhead-rate-units
+title: Units in the fixed overhead rate
+section: absorption-costing-and-variable-costing
+
+Under absorption costing, is fixed manufacturing overhead per unit based on units produced or units sold?
+
+???
+
+**Units produced.** For example, \$90,000 of fixed overhead for 10,000 units produced is \$9 a unit, however many of them are sold.
 
 ## income-difference-formula
 title: Absorption and variable income gap
@@ -264,6 +295,26 @@ Fixed production overhead is \$240,000 and normal capacity 20,000 units, but the
 ???
 
 **\$10** (\$240,000 ÷ 24,000), not the normal \$12. The rate is decreased so that inventory is not carried above cost. At \$12, the units would absorb \$288,000, more than was incurred.
+
+## overhead-deferred-in-inventory
+title: Fixed overhead deferred in inventory
+section: absorption-costing-and-variable-costing
+
+Cub Co. produced 50,000 units and sold 46,000, with no beginning inventory. Fixed manufacturing overhead was \$300,000. How much higher is absorption costing income than variable costing income?
+
+???
+
+**\$24,000.** Fixed overhead is \$300,000 ÷ 50,000 = \$6 a unit, and 4,000 units stay in inventory. Absorption costing defers 4,000 × \$6 instead of expensing it.
+
+## selling-down-inventory
+title: Income when inventory is sold down
+section: absorption-costing-and-variable-costing
+
+A company sells more units than it produces, with no change in fixed overhead per unit. Why is its variable costing income higher than its absorption costing income?
+
+???
+
+Absorption costing **releases fixed overhead deferred in last year's inventory** into cost of goods sold. Variable costing already expensed that overhead in the year it was incurred.
 
 ## three-costing-choices
 title: Three separate costing choices

@@ -1,67 +1,16 @@
 import React, { useState } from "react";
 import Link from "@docusaurus/Link";
-import { ArrowRight, Check, Play, RotateCcw, X, FileText } from "lucide-react";
-import clsx from "clsx";
-import { ShimmerButton } from "@site/src/components/magicui/shimmer-button";
+import { ArrowRight, Check, RotateCcw, X, FileText } from "lucide-react";
+import { ShimmerBorder } from "@site/src/components/magicui/shimmer-border";
 import { SectionPicker } from "./HeroInteractive";
-import { SectionHeading, sectionById, usePalette, type SectionId } from "./shared";
+import { SectionHeading, sectionById, type SectionId } from "./shared";
 import { SIMULATIONS, type Simulation } from "./simulations";
 import styles from "./styles.module.css";
 
 // A preview of a task-based simulation, in place of Dataslope's "Try the
-// playground": a window on a striped shell that opens, at a click, a sample
-// simulation for the section picked above it. CPA Bear has no simulations
-// yet; the sample shows how they will work.
-
-/** The closed window: a skeleton of a simulation behind the bears and the
- *  button that opens it, as Dataslope's playground facade is. */
-function Facade({ section, onOpen }: { section: SectionId; onOpen: () => void }) {
-  const palette = usePalette();
-  const widths = [42, 68, 55, 30, 74, 48, 22, 61];
-  return (
-    <div className={styles.facade} onClick={onOpen}>
-      <div className={styles.facadeLines} aria-hidden="true">
-        {widths.map((w, i) => (
-          <div key={i} className={styles.facadeLine}>
-            <span className={styles.facadeNumber}>{i + 1}</span>
-            <span
-              className={styles.facadeBar}
-              style={{ width: `${w}%`, animationDelay: `${i * 180}ms` }}
-            />
-          </div>
-        ))}
-      </div>
-      <div className={styles.facadeCenter}>
-        <img
-          src="/img/home/bears-simulation.webp"
-          width={720}
-          height={477}
-          alt=""
-          aria-hidden="true"
-          loading="lazy"
-          decoding="async"
-          className={styles.facadeArt}
-        />
-        <ShimmerButton
-          background="var(--cpab-page-background)"
-          shimmerColor={palette.link}
-          shimmerSize="0.15em"
-          className={styles.facadeButton}
-          onClick={(event) => {
-            event.stopPropagation();
-            onOpen();
-          }}
-        >
-          <Play size={16} aria-hidden="true" />
-          <span className={styles.facadeShort}>Preview a simulation</span>
-          <span className={styles.facadeLong}>
-            Preview a {sectionById(section).name} simulation
-          </span>
-        </ShimmerButton>
-      </div>
-    </div>
-  );
-}
+// playground": a window on a striped shell, with a light moving around its
+// border, that holds a sample simulation for the section picked above it.
+// CPA Bear has no simulations yet; the sample shows how they will work.
 
 function ExhibitView({ simulation }: { simulation: Simulation }) {
   const [index, setIndex] = useState(0);
@@ -115,8 +64,8 @@ function ExhibitView({ simulation }: { simulation: Simulation }) {
   );
 }
 
-/** The open window: the sample simulation, with exhibits on the left and the
- *  response grid on the right. */
+/** The sample simulation, with exhibits on the left and the response grid on
+ *  the right. */
 function MockSimulation({ simulation }: { simulation: Simulation }) {
   const [answers, setAnswers] = useState<Record<number, string>>({});
   const [checked, setChecked] = useState(false);
@@ -218,7 +167,6 @@ function MockSimulation({ simulation }: { simulation: Simulation }) {
 
 export default function SimulationPreview() {
   const [section, setSection] = useState<SectionId>("far");
-  const [open, setOpen] = useState(false);
   const [linkHover, setLinkHover] = useState(false);
   const simulation = SIMULATIONS.find((s) => s.section === section) ?? SIMULATIONS[0];
   const { name } = sectionById(section);
@@ -235,15 +183,12 @@ export default function SimulationPreview() {
       <div className={styles.simulationPicker}>
         <SectionPicker
           value={section}
-          onValueChange={(next) => {
-            setSection(next);
-            setOpen(false);
-          }}
+          onValueChange={setSection}
           options={["far", "aud", "reg"]}
         />
       </div>
 
-      <div className={clsx(styles.stripedShell, styles.stripedShellHover)}>
+      <div className={styles.stripedShell}>
         <div className={styles.window}>
           <div className={styles.windowChrome}>
             <span className={styles.windowDots} aria-hidden="true">
@@ -254,18 +199,11 @@ export default function SimulationPreview() {
             <span className={styles.windowTitle}>
               {name}: {simulation.title}
             </span>
-            {open ? (
-              <button type="button" className={styles.windowClose} onClick={() => setOpen(false)}>
-                Close
-              </button>
-            ) : null}
           </div>
-          {open ? (
-            <MockSimulation key={section} simulation={simulation} />
-          ) : (
-            <Facade section={section} onOpen={() => setOpen(true)} />
-          )}
+          <MockSimulation key={section} simulation={simulation} />
         </div>
+        {/* Slower than on Magic UI's button, since it has farther to go. */}
+        <ShimmerBorder shimmerColor="var(--cpab-link-accent)" shimmerDuration="8s" />
       </div>
 
       {/* A line from the window down to a dot over the link, which follows

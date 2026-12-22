@@ -135,11 +135,20 @@ What three overall responses does the auditor make to assessed fraud risks?
 
 ???
 
-1. Assign more experienced staff and supervise more closely.
-2. Evaluate whether management's choice of accounting policies suggests fraudulent reporting.
-3. Build **unpredictability** into the audit, such as testing locations not normally tested or changing the timing.
+1. Assign more **experienced staff** and supervise more closely.
+2. Evaluate whether management's **accounting policies** suggest fraudulent reporting.
+3. Build in **unpredictability**, such as testing unexpected locations.
 
-Changing the nature, timing, or extent of a specific procedure is an assertion-level response.
+## overall-vs-assertion-response
+title: Two levels of fraud response
+section: 5-respond-to-the-assessed-risks
+
+In response to fraud risk, an auditor assigns more experienced staff and confirms contract terms with customers, not only balances. Which response is overall, and which is at the assertion level?
+
+???
+
+- **Overall:** assigning more experienced staff, which affects the whole audit.
+- **Assertion level:** confirming contract terms, which changes the **nature, timing, or extent** of a specific procedure.
 
 ## false-credit-memo-response
 title: Diverted customer payments

@@ -37,8 +37,18 @@ How does a government compute net investment in capital assets?
 ???
 
 1. Start with capital assets, net of accumulated depreciation and amortization.
-2. **Subtract** the outstanding debt attributable to acquiring, constructing, or improving them, including unamortized premiums and discounts but not the debt attributable to unspent proceeds.
-3. **Add or subtract** the related deferred outflows and inflows, such as a loss or gain on refunding that debt.
+2. **Subtract** the outstanding debt attributable to acquiring, constructing, or improving them, except the part for unspent proceeds.
+3. **Add or subtract** related deferred outflows and inflows.
+
+## debt-in-nica
+title: Measuring capital-related debt
+section: the-rule
+
+In computing net investment in capital assets, does a government subtract its capital-related bonds at face amount or at carrying amount?
+
+???
+
+At **carrying amount**: face amount plus an unamortized premium, or less an unamortized discount.
 
 ## unspent-debt-proceeds
 title: Unspent bond proceeds
@@ -66,24 +76,25 @@ Pension obligation bonds bought no capital asset, and the county does not own th
 title: Computing net investment in capital assets
 section: example-calculating-nica
 
-Compute a city's net investment in capital assets. All the bonds financed capital projects.
-
-| Item | Amount |
-|---|---:|
-| Capital assets, at cost | \$20,000,000 |
-| Accumulated depreciation | 6,000,000 |
-| Bonds payable | 9,000,000 |
-| Unamortized bond discount | 200,000 |
-| Unspent bond proceeds | 1,000,000 |
-| Deferred inflow: gain on refunding | 100,000 |
+A city has net capital assets of \$14,000,000. Its \$9,000,000 of capital project bonds have a \$200,000 unamortized discount, and \$1,000,000 of the proceeds is unspent. What is net investment in capital assets?
 
 ???
 
-**\$6,100,000.**
+**\$6,200,000.**
 
-- Capital assets, net: \$14,000,000
 - Debt: \$9,000,000 - \$200,000 - \$1,000,000 = \$7,800,000
-- \$14,000,000 - \$7,800,000 - \$100,000
+- \$14,000,000 - \$7,800,000
+
+## refunding-gain-in-nica
+title: Refunding gains and losses
+section: the-rule
+
+A city refunded capital-related bonds. How does a deferred inflow from a gain on the refunding affect net investment in capital assets? A deferred outflow from a loss?
+
+???
+
+- **Deferred inflow (gain): subtracted**
+- **Deferred outflow (loss): added**
 
 ## mixed-purpose-bonds
 title: One bond issue with two purposes
@@ -265,12 +276,8 @@ A change to or within the reporting entity adjusts beginning balances of the cur
 title: Computing unrestricted net position
 section: step-4-unrestricted-net-position
 
-A city's total net position is \$4,000,000. It has capital assets of \$15,000,000, net, capital-related bonds of \$9,000,000 with no unspent proceeds, and \$700,000 of unspent grants restricted by grantors, with no related liabilities. What is unrestricted net position?
+Total net position is \$4,000,000. Net capital assets are \$15,000,000, capital-related bonds \$9,000,000 (all proceeds spent), and unspent grants restricted by grantors \$700,000. What is unrestricted net position?
 
 ???
 
-**(\$2,700,000)**
-
-- Net investment in capital assets: \$15,000,000 - \$9,000,000 = \$6,000,000
-- Restricted: \$700,000
-- Unrestricted: \$4,000,000 - \$6,000,000 - \$700,000
+**(\$2,700,000)** = \$4,000,000 - \$6,000,000 - \$700,000. Net investment in capital assets is \$15,000,000 - \$9,000,000, and unrestricted is what remains.

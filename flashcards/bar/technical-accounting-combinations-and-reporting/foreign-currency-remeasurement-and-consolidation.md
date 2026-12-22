@@ -99,16 +99,16 @@ Under translation, by contrast, all net assets are exposed.
 title: Remeasurement effect computed directly
 section: computing-the-remeasurement-gain-or-loss-directly
 
-A subsidiary remeasured into dollars opens the year with a net monetary liability of MXN 1,000,000 at \$0.060. Operations add a net MXN 400,000 of monetary items evenly, at an average of \$0.056. The year-end rate is \$0.050. What is the remeasurement gain or loss?
+A subsidiary remeasured into dollars starts the year owing a net MXN 1,000,000 at \$0.060. Operations bring in a net MXN 400,000 evenly, at an average of \$0.056. The year-end rate is \$0.050. What is the remeasurement gain or loss?
 
 ???
 
 **A \$7,600 gain:**
 
-- Opening net liability: 1,000,000 × \$0.010 = \$10,000 gain
+- Pesos owed: 1,000,000 × \$0.010 = \$10,000 gain
 - Pesos collected: 400,000 × \$0.006 = \$2,400 loss
 
-Owing a falling currency helps; holding it hurts.
+Owing a falling currency helps, and holding it hurts.
 
 ## nonmonetary-at-fair-value
 title: Securities at fair value
@@ -131,6 +131,40 @@ A subsidiary's functional currency is the dollar. Its inventory cost 100,000 loc
 **\$3,800.** The test is in dollars: cost is \$50,000 at the historical rate, and NRV is 110,000 × \$0.42 = \$46,200 at the current rate.
 
 There would be no write-down in the local currency.
+
+## remeasuring-payables-and-prepaids
+title: Remeasuring payables and prepaid insurance
+section: remeasurement-the-temporal-method
+
+Panda Industries' functional currency is the U.S. dollar. At which rate does it remeasure its accounts payable, and at which its prepaid insurance? Why do they differ?
+
+???
+
+- **Accounts payable: current rate.** They are monetary.
+- **Prepaid insurance: historical rate** when the premium was paid. A prepaid expense is nonmonetary.
+
+## remeasuring-equipment
+title: Remeasuring equipment and its depreciation
+section: remeasurement-the-temporal-method
+
+Panda Industries' functional currency is the U.S. dollar. At which rate does it remeasure equipment it bought two years ago, and at which this year's depreciation on it?
+
+???
+
+**Both at the historical rate** when the equipment was bought. Depreciation follows its asset, not this year's average rate.
+
+## wrong-method-for-euro-subsidiary
+title: Errors in converting a euro subsidiary
+section: remeasurement-the-temporal-method
+
+A subsidiary's functional currency is the euro. An accountant converts its inventory and equipment into dollars at historical rates and reports the balancing figure in net income. What are the two errors?
+
+???
+
+1. All assets and liabilities, including inventory and equipment, take the **current rate**.
+2. The balancing figure is a translation adjustment, reported in **OCI**.
+
+The accountant used the temporal method instead of translation.
 
 ## highly-inflationary-definition
 title: Highly inflationary economy
@@ -177,6 +211,16 @@ A subsidiary has been translated at current rates, and its economy becomes highl
 
 The change is applied prospectively.
 
+## inflation-overrides-indicators
+title: Indicators vs. high inflation
+section: highly-inflationary-economies
+
+A subsidiary's indicators point to its local currency as the functional currency. Inflation in its country was 20%, 25%, and 40% in the last three years. Which method converts its statements into dollars?
+
+???
+
+**Remeasurement**, with the gain or loss in net income. Cumulative inflation is 1.20 × 1.25 × 1.40 - 1 = 110%, so the economy is highly inflationary, which overrides the indicators.
+
 ## two-step-conversion
 title: Third-currency subsidiary
 section: two-steps-local-to-functional-to-reporting-currency
@@ -198,11 +242,21 @@ In what five steps is a foreign subsidiary brought into the consolidated stateme
 
 ???
 
-1. **Conform** its statements to U.S. GAAP in its own currency, including fair value adjustments and goodwill.
+1. **Conform** its statements to U.S. GAAP.
 2. **Remeasure** into the functional currency, if the books use another.
 3. **Translate** into the reporting currency, if it differs.
 4. **Combine and eliminate** in dollars.
-5. **Attribute** net income and OCI between the parent and the NCI.
+5. **Attribute** net income and OCI to the parent and the NCI.
+
+## foreign-fair-value-adjustments
+title: Fair value adjustments for foreign subsidiaries
+section: translation-in-the-consolidation-process
+
+In consolidating a foreign subsidiary, are the acquisition-date fair value adjustments and goodwill added before or after its statements are translated?
+
+???
+
+**Before**, in the subsidiary's own currency. They are its assets and liabilities, so they are then translated at the current rate like the rest.
 
 ## foreign-goodwill
 title: Goodwill of a foreign subsidiary
@@ -242,7 +296,7 @@ A euro subsidiary sells goods to its U.S. parent at a €15,000 profit when the 
 title: Foreign subsidiary bought during the year
 section: a-subsidiary-acquired-during-the-year
 
-On October 1, when the euro is \$1.20, a parent buys a euro subsidiary with net assets of €500,000 at fair value, including goodwill. It earns €20,000 by year-end, at an average rate of \$1.18, and pays no dividends. The year-end rate is \$1.15. What is the translation adjustment?
+On October 1, when the euro is \$1.20, a parent buys a subsidiary with net assets of €500,000. The subsidiary earns €20,000 by year-end (average rate \$1.18) and pays no dividends. The year-end rate is \$1.15. What is the translation adjustment?
 
 ???
 
@@ -251,4 +305,12 @@ On October 1, when the euro is \$1.20, a parent buys a euro subsidiary with net 
 - Net assets acquired: €500,000 × \$0.05 = \$25,000
 - Income since October 1: €20,000 × \$0.03 = \$600
 
-The CTA starts at zero on the acquisition date, and only income earned after it counts.
+## starting-point-for-cta
+title: CTA after a midyear acquisition
+section: a-subsidiary-acquired-during-the-year
+
+A parent buys a foreign subsidiary partway through the year. At what amount does the subsidiary's CTA start in consolidation, and which of its income enters consolidated net income?
+
+???
+
+The CTA starts at **zero on the acquisition date**, and only income earned **after the acquisition** counts, at the average rate for that part of the year.

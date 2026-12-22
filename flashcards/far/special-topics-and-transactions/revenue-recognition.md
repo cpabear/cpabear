@@ -48,9 +48,9 @@ What are the three ways to account for a contract modification, and when does ea
 
 ???
 
-- **Separate contract:** it adds distinct goods or services, and the price rises by their standalone selling price.
-- **Prospectively:** it is not a separate contract, but the remaining goods or services are distinct from those already transferred.
-- **Cumulative catch-up adjustment to revenue:** the remaining goods or services are not distinct.
+- **Separate contract:** it adds distinct goods or services at their standalone selling price.
+- **Prospectively:** not a separate contract, but what remains is distinct from what was already transferred.
+- **Cumulative catch-up adjustment:** what remains is not distinct.
 
 ## distinct-test
 title: Distinct test
@@ -162,11 +162,19 @@ A performance obligation is satisfied over time if it meets any one of what thre
 
 ???
 
-1. The customer receives and consumes the benefits as the entity performs.
-2. The work creates or enhances an asset the customer controls.
-3. The work creates no asset with an alternative use to the entity, **and** the entity has an enforceable right to payment for performance to date.
+1. The customer **receives and consumes** the benefits as the entity performs.
+2. The work creates or enhances an asset the **customer controls**.
+3. The work creates no asset with an **alternative use** to the entity, **and** the entity has an enforceable **right to payment** for performance to date.
 
-If none is met, revenue is recognized at a point in time.
+## meeting-no-over-time-criterion
+title: Meeting no over-time criterion
+section: satisfaction-over-time
+
+A performance obligation meets none of the three over-time criteria. When is its revenue recognized?
+
+???
+
+At a **point in time**, when control passes to the customer.
 
 ## cost-to-cost-later-year
 title: Cost-to-cost in a later year
@@ -251,9 +259,19 @@ Which costs of obtaining a contract are capitalized, and which are expensed?
 
 ???
 
-**Capitalize incremental costs**, those incurred only because the contract was won, such as a sales commission, if the company expects to recover them. **Expense** costs incurred whether or not it wins, such as legal fees for drafting a bid.
+**Capitalized:** incremental costs, incurred only because the contract was won, such as a sales commission, if the company expects to recover them.
 
-As a practical expedient, incremental costs may be expensed if the amortization period would be one year or less.
+**Expensed:** costs incurred whether or not it wins, such as legal fees for drafting a bid.
+
+## expensing-commissions-expedient
+title: Practical expedient for commissions
+section: costs-to-obtain-and-fulfill-a-contract
+
+A sales commission is an incremental cost of obtaining a contract. When may the company expense it right away instead of capitalizing it?
+
+???
+
+When the amortization period would be **one year or less**. This is a practical expedient.
 
 ## costs-to-fulfill
 title: Costs to fulfill a contract
@@ -289,8 +307,23 @@ How does revenue recognition differ between an assurance-type and a service-type
 
 ???
 
-- **Assurance-type** (the product works as agreed): not a performance obligation. The full price is recognized at the sale, and the expected warranty cost is accrued as a liability.
-- **Service-type** (sold separately, or a service beyond assurance): a separate performance obligation. Its share of the price is recognized over the coverage period.
+**Assurance-type:** not a performance obligation. Recognize the full price at the sale, and accrue the expected warranty cost as a liability.
+
+**Service-type:** a separate performance obligation. Recognize its share of the price over the coverage period.
+
+## service-type-warranty-signs
+title: Signs of a service-type warranty
+section: warranties
+
+A warranty comes with a product. What three signs suggest that it is a service-type warranty rather than an assurance-type one?
+
+???
+
+1. It is **not required by law**.
+2. Its coverage period is **long**.
+3. It promises **specified tasks** beyond fixing defects.
+
+A warranty sold separately is always a service-type warranty.
 
 ## right-of-return
 title: Right of return

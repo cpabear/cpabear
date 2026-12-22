@@ -65,6 +65,37 @@ What control risk does ELT add, and what three controls address it?
 2. Restricted access to the raw data.
 3. A rule that reports draw only on the validated tables.
 
+## duplicate-customer-in-etl
+title: One customer under two names
+section: data-extraction-methods-and-techniques
+
+After a nightly ETL load, a data warehouse lists one customer twice, as "Bear Co." and "Bear Company". At which ETL step should this be fixed?
+
+???
+
+**Transform**, the step where data is cleaned, standardized, and deduplicated. That includes matching records for the same customer under different spellings.
+
+## corrections-missed-by-timestamp
+title: Corrections made by a script
+section: data-extraction-methods-and-techniques
+
+Each night, a warehouse pulls only journal entries whose LastModified timestamp is new. A script corrects some entries without updating LastModified. What does the warehouse show?
+
+???
+
+The **uncorrected entries**. An incremental extraction recognizes changed records only by their timestamp, so it misses the corrections.
+
+## detecting-missed-changes
+title: Finding changes an extraction missed
+section: data-extraction-methods-and-techniques
+
+What two checks would reveal that an incremental extraction has missed changed records?
+
+???
+
+1. A periodic **full extraction**.
+2. A comparison of **record counts and control totals**, such as debits and credits by period, between the source and the extracted data.
+
 ## warehouse-vs-lake
 title: Data warehouse vs. data lake
 section: data-storage-types
@@ -121,6 +152,16 @@ What are three reasons to run a five-year sales analysis on a data warehouse rat
 1. The large query competes with order entry for the same database and slows it.
 2. The operational system may keep only recent detail.
 3. Its data is not combined with data from the company's other systems.
+
+## storage-for-reporting
+title: Storage for monthly reporting
+section: data-storage-types
+
+Bear Co.'s controller needs consistent monthly reports that combine data from several systems. Does a data warehouse or a data lake fit better, and why?
+
+???
+
+A **data warehouse**. Its data is structured, cleaned, and integrated **before** loading, which suits reliable reporting. A lake holds raw data that gets its structure only when someone reads it.
 
 ## fact-vs-dimension-table
 title: Fact table vs. dimension table

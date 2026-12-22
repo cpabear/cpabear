@@ -64,6 +64,32 @@ The report covers **only the people enrolled**. A new hire or contractor who was
 
 An independent list of everyone the policy covers makes the population complete.
 
+## flat-click-rate
+title: Flat phishing click rate
+section: common-deficiencies
+
+A company's phishing click rate has stayed at 22% for a year, though employees who click must take extra training. What four questions should a CPA ask about the training?
+
+???
+
+1. Is the content relevant and current?
+2. Does it match the kinds of phishing being simulated?
+3. Do repeat clickers get **escalating follow-up**?
+4. Do **high-risk roles** get targeted training?
+
+## improving-phishing-training
+title: Improving a phishing program
+section: what-an-effective-program-includes
+
+Training is not lowering an entity's phishing click rate. What changes might a CPA recommend?
+
+???
+
+- Role-based content, with real examples from the entity's industry
+- Escalating follow-up for repeat clickers
+- Simulations of varied difficulty
+- Measuring the **reporting rate** as well as the click rate
+
 ## finding-five-elements
 title: Elements of a finding
 section: security-assessment-reports
@@ -301,3 +327,37 @@ Match each finding to CC6.4, CC6.5, or CC6.8 of the Trust Services Criteria: (a)
 (b) **CC6.4:** physical access to facilities and protected information assets.
 
 (c) **CC6.8:** unauthorized or malicious software.
+
+## late-and-missing-access-reviews
+title: Late and missing access reviews
+section: design-deficiencies-and-operating-deviations
+
+Managers must review user access every quarter. Of 25 sampled reviews, 6 were done 45 days late and 2 left no evidence at all. How does a SOC 2® examination classify these findings, and which are more serious?
+
+???
+
+**All 8 are operating deviations:** the control is suitably designed but did not operate as designed.
+
+The **2 with no evidence** are more serious, because there is no sign the control operated at all.
+
+## evaluating-access-review-deviations
+title: Following up on access review deviations
+section: matching-findings-to-the-cc6-criteria
+
+In a SOC 2® Type 2 examination, 8 of 25 sampled user access reviews (32%) were deviations. What does the service auditor do next?
+
+???
+
+1. **Documents** the exceptions.
+2. **Investigates** their cause.
+3. **Evaluates** whether they mean the related criteria were not met, such as CC6.2 and CC6.3 on granting, changing, and removing access.
+
+## termination-notice-by-email
+title: Termination notices by email
+section: design-deficiencies-and-operating-deviations
+
+Policy requires access to be removed within 24 hours of termination. HR tells IT by ordinary email, with no tracking and no check that access was removed. What kind of deficiency is this, and why?
+
+???
+
+**A design deficiency.** Even if everyone followed the process faithfully, nothing in it keeps a notice from being overlooked, makes removal happen within 24 hours, or confirms that it happened.

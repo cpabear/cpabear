@@ -133,15 +133,24 @@ When **both** are true:
 Even then, accrual is optional.
 
 ## leave-two-bases
-title: Employee leave on two bases
+title: Employee leave in the General Fund
 section: compensated-absences
 
-Employees paid from the General Fund earn \$200,000 of leave this year, all of it more likely than not to be used or paid. They use and are paid for \$150,000, and \$10,000 more is owed at year-end to employees who have retired. What are the General Fund expenditure and the government-wide expense?
+General Fund employees earn \$200,000 of leave this year and are paid for \$150,000. Another \$10,000 is owed at year-end to employees who have retired. What expenditure does the General Fund report?
 
 ???
 
-- **General Fund: \$160,000**, the leave paid plus the amount that has matured.
-- **Government-wide: \$200,000**, the full cost of leave earned.
+**\$160,000**, the leave paid plus the amount that has **matured**. The leave that employees have earned but not yet used is not an expenditure.
+
+## leave-government-wide
+title: Leave expense government-wide
+section: compensated-absences
+
+City employees earn \$200,000 of leave this year, all more likely than not to be used or paid, and are paid for \$150,000 of leave. What is the government-wide expense?
+
+???
+
+**\$200,000**, the full cost of the leave **earned** this year, whether or not it has been paid.
 
 ## pension-expenditure
 title: Pension expenditure in a governmental fund
@@ -204,14 +213,21 @@ In a **custodial fund**, as additions and deductions. The county is a cash condu
 title: Converting expenditures to expenses
 section: converting-fund-expenditures-to-government-wide-expenses
 
-A General Fund reports \$1,000,000 of expenditures, including \$150,000 of capital outlay and \$80,000 of debt principal. Depreciation is \$60,000, accrued interest payable rose \$5,000, and the unmatured compensated absences liability rose \$20,000. What are government-wide expenses?
+A General Fund's \$1,000,000 of expenditures includes \$150,000 of capital outlay and \$80,000 of debt principal. Depreciation is \$60,000. With no other differences, what are government-wide expenses?
 
 ???
 
-**\$855,000.**
+**\$830,000.** Remove capital outlay and principal, which are not expenses: \$1,000,000 - \$150,000 - \$80,000 = \$770,000. Then add the \$60,000 of depreciation.
 
-- Remove capital outlay and principal: \$1,000,000 - \$150,000 - \$80,000 = \$770,000
-- Add depreciation and the two accruals: \$770,000 + \$60,000 + \$5,000 + \$20,000
+## accruals-to-expenses
+title: Accruals in the expense conversion
+section: converting-fund-expenditures-to-government-wide-expenses
+
+Accrued interest payable rose \$5,000 this year, and the unmatured compensated absences liability rose \$20,000. How do they change expenditures into government-wide expenses?
+
+???
+
+**Add \$25,000.** Both costs were incurred this year, but they become fund expenditures only when they mature.
 
 ## supplies-conversion
 title: Supplies in the conversion

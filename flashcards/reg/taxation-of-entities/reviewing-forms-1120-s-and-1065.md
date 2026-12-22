@@ -10,10 +10,22 @@ In tax software, how does a validation check differ from a diagnostic?
 
 ???
 
-- **Validation check:** tests whether the return **agrees with itself**, such as whether the balance sheet balances or the Schedules K-1 add up to Schedule K. A failure often must be cleared before e-filing.
-- **Diagnostic:** a review note that flags a **likely misclassification**.
+- **Validation check:** tests whether the return **agrees with itself**, such as whether the balance sheet balances.
+- **Diagnostic:** flags a **likely misclassification**.
 
-Both tell you where to look, not the answer. Never override an amount, plug a schedule, or suppress a message to clear it.
+Both tell you where to look, not the answer.
+
+## clearing-a-validation-check
+title: Clearing a failed validation check
+section: how-to-work-a-diagnostic-message
+
+The Schedules K-1 do not add up to Schedule K, and the software will not e-file the return. How should the reviewer clear the message, and what should the reviewer never do?
+
+???
+
+**Trace the amount to its source** and correct the input that caused the difference.
+
+Never override a computed amount, plug a schedule, or suppress the message.
 
 ## section-179-vs-bonus
 title: Section 179 vs. bonus depreciation
@@ -116,13 +128,13 @@ A partner cannot be an employee of his or her own partnership.
 title: Self-employment earnings with recapture
 section: partners-pay-and-self-employment-earnings
 
-A 40% general partner receives a \$30,000 guaranteed payment for services. The partnership's ordinary business income, after deducting it, is \$100,000, including \$15,000 of §1245 recapture. What are the partner's net earnings from self-employment on Schedule K-1?
+A 40% general partner receives a \$30,000 guaranteed payment for services. After it, the partnership's ordinary business income is \$100,000, including \$15,000 of §1245 recapture. What are the partner's net earnings from self-employment?
 
 ???
 
 **\$64,000** = 40% × (\$100,000 - \$15,000) + \$30,000.
 
-Recapture is part of ordinary business income, but gain on business property other than inventory is not self-employment income, so it comes out first.
+Recapture comes out first, because gain on business property other than inventory is not self-employment income.
 
 ## owner-level-election
 title: Elections made by the entity vs. owner

@@ -10,10 +10,10 @@ What two parts make up the definition of a liability?
 
 ???
 
-1. A **present obligation** at the balance sheet date, created by a past transaction or event, that the entity has little or no discretion to avoid.
+1. A **present obligation**, created by a past transaction or event, that the entity has little or no discretion to avoid.
 2. Settling it requires the entity to **transfer or provide an economic benefit** to others.
 
-With no past event, there is no liability. The current definition no longer includes the word "probable".
+The current definition does not include the word "probable".
 
 ## customer-advance-current-portion
 title: Unearned revenue on two-year passes
@@ -79,19 +79,29 @@ A financing agreement clearly permits long-term refinancing on readily determina
 
 ???
 
-1. It does not expire within one year of the balance sheet date (or the operating cycle, if longer), and in that time the lender cannot cancel it or call the borrowings, except for violating an **objectively determinable or measurable** provision.
-2. No provision has been violated, unless the lender waived the violation.
-3. The lender is expected to be financially capable of honoring it.
+1. For at least **one year** from the balance sheet date (or the operating cycle, if longer), it does not expire, and the lender cannot freely cancel it or call the loans.
+2. No provision has been **violated**, unless the lender waived it.
+3. The lender is expected to be **financially capable** of honoring it.
+
+## lender-right-to-cancel
+title: Lender's right to cancel
+section: refinancing-under-a-financing-agreement
+
+A lender may cancel a financing agreement if it alone decides a material adverse change has occurred. Can the agreement support classifying short-term debt as noncurrent?
+
+???
+
+**No.** The lender may be able to cancel only for violating a provision that is **objectively determinable or measurable**, such as a minimum current ratio.
 
 ## fluctuating-borrowing-limit
 title: Fluctuating borrowing limit
 section: refinancing-under-a-financing-agreement
 
-Panda Industries owes a \$500,000 short-term note. A qualifying agreement lets it borrow 75% of its receivables, expected to range from \$400,000 to \$600,000 between the note's maturity and the end of that fiscal year. How much of the note is noncurrent?
+Panda Industries owes a \$500,000 short-term note. A qualifying agreement lets it borrow 75% of its receivables, expected to range from \$400,000 to \$600,000 from the note's maturity to that fiscal year-end. How much of the note is noncurrent?
 
 ???
 
-**\$300,000**, which is 75% × \$400,000. The limit is a reasonable estimate of the **minimum** amount expected to be available. The other \$200,000 stays current.
+**\$300,000**: 75% × \$400,000. The limit is a reasonable estimate of the **minimum** amount available. The other \$200,000 stays current.
 
 If no reasonable estimate can be made, the whole note stays current.
 
@@ -298,11 +308,19 @@ Under ASC 420, when are one-time termination benefits (with no extended service 
 
 ???
 
-- **One-time termination benefits:** when the plan is communicated to employees.
+- **Termination benefits:** when the plan is communicated to employees.
 - **Contract termination costs:** when the contract is terminated, or at the cease-use date for costs that continue with no economic benefit.
-- **Relocation and similar costs:** when incurred.
+- **Relocation costs:** when incurred.
 
-Management's approval of the plan creates no liability by itself.
+## approving-an-exit-plan
+title: Approving an exit plan
+section: exit-or-disposal-activities-asc-420
+
+Management approves a plan to close a plant. May the company book all of the expected exit costs on that date?
+
+???
+
+**No.** A plan is only an intention, so approving it creates no liability by itself. ASC 420 recognizes each cost when it is **incurred**.
 
 ## termination-benefits-retention
 title: Termination benefits with required service
@@ -379,6 +397,16 @@ The law requires special handling of a building's asbestos whenever it is demoli
 
 ???
 
-**No**, if fair value can be reasonably estimated. The legal duty already exists, so uncertain timing goes into the measurement, usually by weighting each possible date by its probability.
+**No**, if its fair value can be reasonably estimated. The legal duty already exists.
 
-If fair value cannot be estimated, the owner discloses the obligation and the reasons, then recognizes it in the first period it can be.
+Uncertain timing goes into the **measurement**, usually by weighting each possible date by its probability.
+
+## aro-without-an-estimate
+title: ARO that cannot be estimated
+section: conditional-asset-retirement-obligations
+
+A company has a legal duty to retire an asset but cannot reasonably estimate the obligation's fair value. What does it do?
+
+???
+
+It **discloses** the obligation and the reasons it cannot be estimated. It recognizes the liability in the first period in which a reasonable estimate can be made.

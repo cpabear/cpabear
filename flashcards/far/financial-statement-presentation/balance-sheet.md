@@ -92,11 +92,19 @@ For a public business entity, which intangibles are amortized and which are not?
 
 ???
 
-- **Finite-lived** intangibles (patents, copyrights, customer lists): amortized.
-- **Indefinite-lived** intangibles (a trademark it expects to keep renewing): not amortized, but tested for impairment at least annually.
-- **Goodwill:** not amortized, and reported separately.
+**Amortized:** finite-lived intangibles, such as patents, copyrights, and customer lists.
 
-Private companies and not-for-profit entities may elect to amortize goodwill over 10 years or less.
+**Not amortized:** goodwill, and indefinite-lived intangibles, such as a trademark it expects to keep renewing. Indefinite-lived intangibles are tested for impairment at least annually.
+
+## electing-to-amortize-goodwill
+title: Electing to amortize goodwill
+section: noncurrent-assets
+
+Which entities may elect to amortize goodwill, and over what period?
+
+???
+
+**Private companies and not-for-profit entities**, over **10 years or less**.
 
 ## deferred-taxes-classification
 title: Deferred taxes classification

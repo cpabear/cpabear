@@ -32,11 +32,19 @@ What three situations require a donor to file a gift tax return (Form 709)?
 
 ???
 
-1. Gifts to any one donee, other than a U.S. citizen spouse, exceed the annual exclusion.
-2. The donor gives any future interest.
-3. The donor and spouse elect to split gifts.
+1. Gifts to any one donee, other than a U.S. citizen spouse, **exceed the annual exclusion**.
+2. The donor gives any **future interest**.
+3. The donor and spouse elect to **split gifts**.
 
-The donor, not the donee, files and pays. The return is due April 15 of the following year, and an extension of the donor's income tax return extends it too.
+## form-709-due-date
+title: Filing and paying gift tax
+section: what-is-a-gift
+
+Who files the gift tax return and pays the tax, the donor or the donee, and when is the return due?
+
+???
+
+**The donor**, by **April 15 of the following year**. An extension of the donor's income tax return extends the gift tax return too.
 
 ## listed-stock-value
 title: Valuing a gift of traded stock
@@ -58,10 +66,30 @@ What four requirements must a refusal of property meet so that the person refusi
 
 ???
 
-1. It is irrevocable, unqualified, and in writing.
-2. It is delivered within **9 months** after the transfer that created the interest (or, if later, 9 months after the person turns 21).
-3. The person has not accepted the property or any of its benefits.
-4. The property passes to someone else without any direction from the person. (A surviving spouse who disclaims may still benefit from it.)
+1. It is irrevocable, unqualified, and **in writing**.
+2. It is delivered **within 9 months**.
+3. The person has **not accepted** the property or any of its benefits.
+4. The property passes to someone else **without the person's direction**.
+
+## disclaimer-deadline
+title: Nine-month period for a disclaimer
+section: disclaimers-and-divorce-settlements
+
+A person has 9 months to make a qualified disclaimer. When does the period start, and when can it start later?
+
+???
+
+It starts with the **transfer that created the interest**, such as the donor's gift or the decedent's death. If the person was under 21 then, the 9 months run from the day the person **turns 21**.
+
+## disclaimer-by-a-spouse
+title: Disclaimer by a surviving spouse
+section: disclaimers-and-divorce-settlements
+
+A surviving spouse disclaims property, which then passes to a trust that pays income to the same spouse. Can the disclaimer still be qualified?
+
+???
+
+**Yes.** A surviving spouse is the exception: the spouse may still benefit from the disclaimed property, as long as the spouse does not direct where it goes. Anyone else who disclaims cannot benefit from it.
 
 ## divorce-transfers
 title: Transfers under a divorce settlement
@@ -105,11 +133,19 @@ A trust gives a child no withdrawal right. What three terms let gifts to it qual
 
 ???
 
-1. The trustee may spend the property and its income for the child before age 21.
-2. Anything left passes to the child at 21.
-3. If the child dies before then, the property goes to the child's estate or as the child appoints.
+1. The trustee may spend the property and its income for the child **before age 21**.
+2. Anything left passes to the child **at 21**.
+3. If the child dies before then, the property goes to the **child's estate** or as the child appoints.
 
-A trust that accumulates income and pays out at a later age, with no withdrawal right, is a future interest.
+## trust-paying-out-after-21
+title: Trust that pays out at 30
+section: gifts-to-minors
+
+A parent gives money to a trust that accumulates income and pays it all to a child at age 30. The child has no right to withdraw contributions. Does the gift qualify for the annual exclusion?
+
+???
+
+**No.** It is a **future interest**. A trust for a minor must pass to the child at 21, and there is no withdrawal right to make the gift a present interest.
 
 ## gift-splitting-rules
 title: Electing gift splitting
@@ -187,13 +223,21 @@ Gift and estate tax share one rate schedule, with a top rate of 40%, and one cre
 title: Portability of the unused exclusion
 section: one-rate-schedule-one-credit
 
-A spouse dies when the basic exclusion amount is \$15,000,000, with a taxable estate of \$4,000,000 and adjusted taxable gifts of \$1,000,000. The estate elects portability. The survivor's own exclusion later is \$16,000,000. How much can the survivor shelter?
+When the exclusion is \$15,000,000, a spouse dies with a taxable estate and lifetime taxable gifts totaling \$5,000,000. The estate elects portability. The survivor's own exclusion later is \$16,000,000. How much can the survivor shelter?
 
 ???
 
-**\$26,000,000.** The deceased spouse's unused exclusion is \$15,000,000 - \$5,000,000 = \$10,000,000. It is fixed at that death, not indexed, and the survivor uses it first.
+**\$26,000,000.** The deceased spouse's unused exclusion is \$15,000,000 - \$5,000,000 = \$10,000,000. It is fixed at that death, not indexed, and adds to the survivor's own \$16,000,000.
 
-The election must be made on a timely estate tax return, and only the most recently deceased spouse's unused amount counts.
+## portability-election
+title: Making the portability election
+section: one-rate-schedule-one-credit
+
+How is portability of a deceased spouse's unused exclusion elected, and what if the survivor remarries and outlives a second spouse?
+
+???
+
+It is elected on a **timely estate tax return** for the deceased spouse. Only the **most recently deceased** spouse's unused amount counts, and the survivor uses it before the survivor's own exclusion.
 
 ## taxable-gifts-computation
 title: Computing taxable gifts

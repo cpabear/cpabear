@@ -146,30 +146,49 @@ Kim's stock in Cub Inc. is worth \$500,000. Under the IRS's ruling guidelines, h
 title: Control requirement by entity
 section: comparing-formations
 
-How do the ownership tests for a tax-free contribution of property differ between a corporation and a partnership?
+What control must the contributors of property have afterward for a tax-free contribution to a corporation, and to a partnership?
 
 ???
 
-- **Corporation (C or S), Section 351:** the transferors must have **80% control** immediately afterward, by vote and in each other class of stock. Exactly 80% is enough.
-- **Partnership, Section 721:** **no control requirement**.
+**Corporation (C or S), Section 351:** at least **80%**, by vote and in each other class of stock. Exactly 80% is enough.
 
-A lone investor contributing appreciated property for a small stake is usually taxed if the entity is a corporation, but not if it is a partnership.
+**Partnership, Section 721:** **none**.
 
-## mortgaged-property-corporation-vs-partnership
-title: Mortgaged property, corporation vs. partnership
+## small-stake-for-appreciated-property
+title: Small stake for appreciated property
 section: comparing-formations
 
-Sam contributes land (basis \$50,000, recourse mortgage \$80,000) for half of a new entity. A cash investor takes the other half, and losses are shared equally. What are Sam's gain and basis if the entity is a corporation, and if it is a partnership?
+An investor alone contributes appreciated land to an existing business for a 10% stake. Is the investor usually taxed on the gain if the business is a corporation, and if it is a partnership?
 
 ???
 
-| | Corporation | Partnership |
-|---|---:|---:|
-| Debt relief counted | \$80,000 | \$40,000 |
-| Gain | **\$30,000** | **\$0** |
-| Sam's basis | **\$0** | **\$10,000** |
+**Corporation: Yes.** The investor falls far short of the 80% control that Section 351 requires.
 
-In a partnership, Sam keeps a \$40,000 share of the debt in basis: \$50,000 - \$80,000 + \$40,000. A corporation counts all of the relief.
+**Partnership: No.** Section 721 has no control requirement.
+
+## mortgaged-property-corporation-vs-partnership
+title: Gain on contributing mortgaged property
+section: comparing-formations
+
+Sam contributes land (basis \$50,000, recourse mortgage \$80,000) for half of a new entity and will bear half its losses. A cash investor takes the rest. What is Sam's gain if it is a corporation, and if it is a partnership?
+
+???
+
+**Corporation: \$30,000.** All \$80,000 of debt relief counts, and the excess over basis is gain.
+
+**Partnership: \$0.** Sam keeps a \$40,000 share of the debt, so the net relief of \$40,000 is less than basis.
+
+## basis-after-contributing-mortgaged-property
+title: Basis after contributing mortgaged property
+section: comparing-formations
+
+Sam contributes land (basis \$50,000, recourse mortgage \$80,000) for half of a new entity. A corporation would cause a \$30,000 gain. A partnership would cause none and leave Sam half the debt. What is Sam's basis in each?
+
+???
+
+**Corporation: \$0** = \$50,000 - \$80,000 + \$30,000 of gain.
+
+**Partnership: \$10,000** = \$50,000 - \$80,000 + Sam's \$40,000 share of the debt.
 
 ## separate-cost-limits
 title: Limits on start-up and organizational costs
@@ -194,10 +213,10 @@ A calendar-year corporation begins business on July 1 after paying \$41,000 of o
 **\$6,200.** The immediate deduction is \$5,000. The other \$36,000 is amortized over 180 months, \$200 a month, for the 6 months from July through December: \$1,200.
 
 ## c-corporation-liquidation-tax
-title: Total tax on a C corporation liquidation
+title: Total tax on a corporate liquidation
 section: c-corporation
 
-A C corporation holds land (FMV \$400,000, basis \$300,000) and \$21,000 of cash. It liquidates, pays its tax with the cash, and distributes the land to its sole shareholder, whose stock basis is \$100,000. Rates are 21% for the corporation and 20% for the shareholder. What is the total tax?
+A C corporation holds land (FMV \$400,000, basis \$300,000) and just enough cash to pay its tax. It liquidates to a sole shareholder with a \$100,000 stock basis. Rates are 21% and 20%. What is the total tax?
 
 ???
 
@@ -205,8 +224,6 @@ A C corporation holds land (FMV \$400,000, basis \$300,000) and \$21,000 of cash
 
 - Corporation: 21% × \$100,000 gain = \$21,000.
 - Shareholder: 20% × (\$400,000 - \$100,000) = \$60,000.
-
-The shareholder's basis in the land is its \$400,000 FMV.
 
 ## minority-in-subsidiary-liquidation
 title: Minority owners when a subsidiary liquidates
@@ -243,20 +260,27 @@ A corporation converted from C to S status 3 years ago. It liquidates and distri
 The tax the corporation pays passes through to the shareholders as a loss with the character of the gain.
 
 ## comparing-liquidations-by-entity
-title: Liquidating three kinds of entity
+title: Levels of tax in a liquidation
 section: comparing-liquidations
 
-For a C corporation, an S corporation, and a partnership, how many levels of tax does distributing appreciated property in liquidation cause, and what basis does the owner take in the property?
+How many levels of tax does distributing appreciated property in liquidation cause for a C corporation, an S corporation, and a partnership?
 
 ???
 
-| Entity | Levels of tax | Owner's basis |
-|---|---|---|
-| C corporation | Two | FMV |
-| S corporation | One, passed through to owners | FMV |
-| Partnership | One, often deferred | Remaining outside basis |
+- **C corporation: two**, at the corporation and the shareholder.
+- **S corporation: one**, passed through to the owners.
+- **Partnership: one, often deferred**, because the partnership recognizes no gain on the distribution.
 
-A partnership recognizes no gain on the distribution, so it fits a business that expects to distribute appreciated property.
+## owners-basis-in-liquidated-property
+title: Owner's basis in liquidated property
+section: comparing-liquidations
+
+An owner receives appreciated property in a complete liquidation. What basis does the owner take if the entity is a C corporation, an S corporation, or a partnership?
+
+???
+
+- **C or S corporation:** the property's **FMV**, because gain was recognized.
+- **Partnership:** the owner's **remaining outside basis**.
 
 ## debt-relief-in-partnership-liquidation
 title: Debt relief when an interest is liquidated

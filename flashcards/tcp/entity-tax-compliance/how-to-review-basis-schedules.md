@@ -56,18 +56,18 @@ As a rule, which two amounts on a partner's Schedule K-1 add up to the partner's
 Item L alone is not basis: it is a tax-basis capital account, which leaves out liabilities. A schedule that misses the sum needs an explanation.
 
 ## legitimate-basis-differences
-title: Valid gaps between basis and the K-1
+title: Valid basis and K-1 differences
 section: cross-checking-a-partners-basis-with-the-k-1
 
 A partner's outside basis does not equal item L capital plus item K1 liabilities. What three explanations are legitimate?
 
 ???
 
-1. The partner **bought or inherited** the interest, so basis starts at cost or value while capital carries over.
-2. A **loss was suspended** for lack of basis. It reduces capital in full, while basis stops at zero.
-3. A **distribution exceeded basis**. It reduces capital in full, while basis stops at zero.
+1. The partner **bought or inherited** the interest, so basis started at cost or value while capital carried over.
+2. A **loss was suspended** for lack of basis.
+3. A **distribution exceeded basis**.
 
-Any other difference usually points to an error.
+The last two reduce capital in full, while basis stops at zero.
 
 ## losses-first-election
 title: Election to take losses first
@@ -148,8 +148,6 @@ On a partner's Schedule K-1 for 2025 and later, what do codes A, C, and D in box
 - **A:** cash and marketable securities.
 - **C:** other property, at the **partnership's adjusted basis**.
 - **D:** **deemed distributions of money** from a net decrease in the partner's share of liabilities, including the partner's own liabilities that the partnership assumed.
-
-Code D ties the schedule's liability lines directly to the K-1.
 
 ## partner-draws
 title: Timing of a partner's draws

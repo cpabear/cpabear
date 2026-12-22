@@ -93,7 +93,7 @@ Expected misstatement shrinks the interval and enlarges the sample.
 title: Selecting items with PPS
 section: selecting-the-sample
 
-The sampling interval is \$10,000 and the random start \$3,000. Which customers are selected?
+The PPS sampling interval is \$10,000 and the random start \$3,000. Which customers are selected?
 
 | Customer | Recorded |
 |---|---:|
@@ -101,19 +101,12 @@ The sampling interval is \$10,000 and the random start \$3,000. Which customers 
 | B | 6,000 |
 | C | 4,000 |
 | D | 5,000 |
-| E | 9,000 |
 
 ???
 
-**B, D, and E.** The selected dollars are \$3,000, \$13,000, and \$23,000.
+**B and D.** The selected dollars are \$3,000 and \$13,000.
 
-| Customer | Cumulative | Selected |
-|---|---:|---:|
-| A | \$2,500 | |
-| B | 8,500 | \$3,000 |
-| C | 12,500 | |
-| D | 17,500 | \$13,000 |
-| E | 26,500 | \$23,000 |
+The cumulative totals are \$2,500 (A), \$8,500 (B), \$12,500 (C), and \$17,500 (D), so the first selected dollar falls in B and the second in D.
 
 ## projection-rule
 title: Projecting a PPS misstatement

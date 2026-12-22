@@ -6,7 +6,7 @@ chapter: isc-soc-2-control-cases
 title: File that never arrives
 section: case-1-processing-integrity
 
-Panda Industries checks each nightly claims file's record count and dollar total against the control totals in its trailer record. One hospital's file never arrives, and no one notices for a week. For processing integrity, is this a design deficiency or an operating deviation?
+Panda Industries checks the record count and dollar total of each claims file it receives. One hospital's file never arrives, and no one notices for a week. For processing integrity, is this a design deficiency or an operating deviation?
 
 ???
 
@@ -73,11 +73,11 @@ A **schedule of expected files**, with an alert when one has not arrived by its 
 title: Skipped restore test
 section: case-2-availability
 
-Koala Co. skipped one quarterly test of restoring data from backup. That same quarter, its annual recovery exercise, a separate control that was tested with no exceptions, restored every database. For SOC 2®, is the recovery-testing criterion (A1.3) met, and what is reported?
+Koala Co. skipped one quarterly test of restoring data from backup. That quarter, its annual recovery exercise, a separate control tested with no exceptions, restored every database. Is SOC 2® criterion A1.3, on recovery testing, met?
 
 ???
 
-**It is met**, because another tested control covered the same risk in time. The opinion is unmodified.
+**Yes**, because another tested control covered the same risk in time. The opinion is unmodified.
 
 The skipped test is still an operating deviation, so it is **reported as an exception**. The results do not say that the annual exercise made up for it.
 

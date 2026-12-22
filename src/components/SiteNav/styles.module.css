@@ -1,6 +1,6 @@
 /* The navbar's menus and buttons after Dataslope's header: the section links
-   in the Textbook and Practice menus, the light and dark pill, and the Sign
-   in button or account menu. All in Inter. */
+   in the Textbook, Practice, and Flashcards menus, the light and dark pill,
+   and the Sign in button or account menu. All in Inter. */
 
 /* Section links in the menus: code and full name, like the home page's
    section pickers. Rows shift color subtly on hover with no background fill. */
@@ -15,14 +15,8 @@
 
 .sectionCode {
   flex-shrink: 0;
-  min-width: 2.25rem;
+  min-width: 1.9rem;
   font-weight: 600;
-}
-
-@media (min-width: 997px) {
-  .sectionCode {
-    min-width: 1.9rem;
-  }
 }
 
 .sectionName {
@@ -56,37 +50,6 @@ a.sectionLink.sectionLinkActive:hover,
 a.sectionLink.sectionLinkActive .sectionName,
 [data-theme="dark"] a.sectionLink.sectionLinkActive .sectionName {
   color: var(--ifm-link-color);
-}
-
-/* In the phone drawer: the codes alone, three to a row (FAR, AUD, REG over
-   BAR, ISC, TCP), at 15px and 600. Docusaurus's Collapsible sets the
-   list's display inline, so the cells are inline blocks rather than a
-   grid. */
-.drawerSection {
-  display: inline-block;
-  width: calc(100% / 3);
-  margin-top: 0;
-  vertical-align: top;
-}
-
-:global(.menu__link).sectionLink {
-  font-size: 0.9375rem;
-}
-
-/* The drawer trial's "icons" design: the section's icon over its code */
-:global(.menu__link).sectionLinkIcon {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.3rem;
-  padding-top: 0.6rem;
-  padding-bottom: 0.5rem;
-}
-
-.sectionIcon {
-  width: 1.25rem;
-  height: 1.25rem;
-  opacity: 0.75;
 }
 
 /* The light and dark pill, after Dataslope's .ds-theme-pill: 1.75rem tall and

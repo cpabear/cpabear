@@ -41,17 +41,53 @@ Payments for the lessor's property taxes and insurance are not a separate compon
 title: OWNES criteria
 section: classification-finance-vs-operating-lease-ownes
 
-What are the five OWNES criteria, any one of which makes a lessee's lease a finance lease?
+What does each letter of OWNES stand for? Meeting any one of the five makes a lessee's lease a finance lease.
 
 ???
 
-- **O:** ownership transfers to the lessee by the end of the lease.
-- **W:** written purchase option the lessee is reasonably certain to exercise.
-- **N:** ninety percent. The present value of the payments plus any residual value the lessee guarantees is at least 90% of fair value.
-- **E:** economic life. The lease term is at least 75% of the asset's remaining economic life.
-- **S:** specialized asset with no alternative use to the lessor at the end of the lease.
+- **O**wnership transfer
+- **W**ritten purchase option
+- **N**inety percent of fair value
+- **E**conomic life
+- **S**pecialized asset
 
-The 90% and 75% are the commonly used thresholds.
+If none is met, the lease is an operating lease.
+
+## ownership-option-specialized
+title: The O, W, and S criteria
+section: classification-finance-vs-operating-lease-ownes
+
+What must be true of ownership, a purchase option, or a specialized asset for each to make a lessee's lease a finance lease?
+
+???
+
+- **Ownership:** it transfers to the lessee by the end of the lease.
+- **Purchase option:** the lessee is reasonably certain to exercise it.
+- **Specialized asset:** it has no alternative use to the lessor at the end of the lease.
+
+## ninety-percent-test
+title: What the 90% test compares
+section: classification-finance-vs-operating-lease-ownes
+
+In the 90% test for a finance lease, what does the lessee compare with 90% of the asset's fair value?
+
+???
+
+The **present value** of the lease payments **plus any residual value the lessee guarantees**.
+
+If it is at least 90% of fair value, the commonly used threshold, the lease is a finance lease.
+
+## economic-life-test
+title: Economic life test
+section: classification-finance-vs-operating-lease-ownes
+
+How long must the lease term be to meet the economic life test for a finance lease, and when is the test skipped?
+
+???
+
+At least **75% of the asset's remaining economic life**, the commonly used threshold.
+
+Skip the test when the lease begins at or near the **end** of the asset's economic life, commonly read as its last 25%.
 
 ## lease-term
 title: Lease term
@@ -116,14 +152,23 @@ What three adjustments turn the lease liability into the right-of-use asset at c
 title: Payment at commencement
 section: the-rou-asset
 
-Kodiak leases a machine for four annual payments of \$20,000, the first due at commencement. At its 8% rate, the present value of an ordinary annuity of 1 is 2.57710 for three periods and 3.31213 for four. What are the lease liability and the ROU asset just after the first payment?
+Kodiak's lease has four annual payments of \$20,000, the first at commencement. At 8%, the present value of an ordinary annuity of 1 is 2.57710 for three periods and 3.31213 for four. What is the lease liability just after the first payment?
 
 ???
 
-- **Lease liability: \$51,542**, the present value of the three payments not yet made (\$20,000 × 2.57710).
-- **ROU asset: \$71,542**, the liability plus the \$20,000 paid at commencement.
+**\$51,542**: \$20,000 × 2.57710, for the three payments not yet made.
 
-The four-period factor assumes a first payment a year from now, so it does not fit.
+The four-period factor assumes that the first payment comes a year from now, so it does not fit.
+
+## rou-asset-with-first-payment
+title: ROU asset with a first payment
+section: the-rou-asset
+
+At commencement, a lessee makes its first \$20,000 payment, which leaves a lease liability of \$51,542. It has no initial direct costs or incentives. What is the ROU asset?
+
+???
+
+**\$71,542**: the \$51,542 liability plus the \$20,000 paid at commencement.
 
 ## initial-direct-costs
 title: Initial direct costs

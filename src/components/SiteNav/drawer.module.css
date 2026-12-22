@@ -1,6 +1,6 @@
-/* The trial of designs for the six sections in the phone drawer
-   (DrawerSections.tsx). Each design replaces the Textbook and Practice
-   menus there, so while one shows, the menus hide. */
+/* The six exam sections in the phone drawer (DrawerSections.tsx). They take
+   the place of the Textbook, Practice, and Flashcards menus, which hide
+   there. */
 
 :global(.navbar-sidebar):has(.drawerSections)
   :global(.menu__list-item):has(> :global(.menu__list-item-collapsible) > :global(.navbar-section-menu)) {
@@ -24,182 +24,21 @@
 [data-section="isc"] { --sec: var(--sec-isc); }
 [data-section="tcp"] { --sec: var(--sec-tcp); }
 
-/* "sections": a row per section, its code on the left and borderless
-   Textbook and Practice links on the right */
-.rows {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.row {
-  display: flex;
-  align-items: center;
-  gap: 0.875rem;
-  padding: 0.4rem 0.5rem 0.4rem 0.75rem;
-}
-
-.rowName {
-  display: inline-flex;
-  flex: 1;
-  align-items: center;
-  min-width: 0;
-  font-size: 1rem;
-}
-
-.rowName .code {
-  font-weight: 500;
-}
-
-.row[data-current] .rowName {
-  color: var(--ifm-link-color);
-}
-
-.rowLink {
-  display: inline-flex;
-  flex-shrink: 0;
-  align-items: center;
-  gap: 0.3rem;
-  height: 2rem;
-  padding: 0 0.35rem;
-  border-radius: 0.375rem;
-  color: var(--ifm-font-color-base);
-  font-size: 0.8125rem;
-  font-weight: 400;
-  text-decoration: none;
-  transition: background-color var(--ifm-transition-fast);
-}
-
-.rowLink svg {
-  width: 0.75rem;
-  height: 0.75rem;
-  color: var(--ifm-color-emphasis-600);
-}
-
-.rowLink:hover {
-  background: var(--ifm-color-emphasis-100);
-  color: var(--ifm-font-color-base);
-  text-decoration: none;
-}
-
-.rowLink[aria-current="page"] {
-  color: var(--ifm-link-color);
-}
-
-.rowLink[aria-current="page"] svg {
-  color: currentColor;
-}
-
-/* On the narrowest phones the links lose their icons, to keep one line */
-@media (max-width: 320px) {
-  .rowLink svg {
-    display: none;
-  }
-}
-
-/* "switch": a Textbook and Practice switch, after the reader settings'
-   appearance segments, over a grid of six tiles */
-.switch {
-  display: flex;
-  gap: 2px;
-  margin: 0 0.5rem 0.75rem;
-  padding: 3px;
-  border-radius: 0.6rem;
-  background: var(--ifm-color-emphasis-200);
-}
-
-[data-theme="dark"] .switch {
-  background: var(--ifm-color-emphasis-100);
-}
-
-.switchItem {
-  display: inline-flex;
-  flex: 1;
-  align-items: center;
-  justify-content: center;
-  gap: 0.4rem;
-  height: 2.125rem;
-  border: 0;
-  border-radius: 0.45rem;
-  background: transparent;
-  color: var(--ifm-color-emphasis-700);
-  font: 500 0.9375rem var(--ifm-font-family-base);
-  cursor: pointer;
-}
-
-.switchItem svg {
-  width: 1rem;
-  height: 1rem;
-}
-
-.switchItem[aria-pressed="true"] {
-  background: #ffffff;
-  box-shadow: 0 1px 3px rgb(0 0 0 / 0.12);
-  color: var(--ifm-font-color-base);
-}
-
-[data-theme="dark"] .switchItem[aria-pressed="true"] {
-  background: var(--ifm-color-emphasis-200);
-  box-shadow: none;
-}
-
-.tiles {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.5rem;
-  margin: 0 0.5rem;
-  padding: 0;
-  list-style: none;
-}
-
-.tile {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.8rem 0 0.65rem;
-  border: 1px solid var(--ifm-color-emphasis-300);
-  border-radius: 0.75rem;
-  color: var(--ifm-font-color-base);
-  font-size: 0.9375rem;
-  text-decoration: none;
-}
-
-.tile:hover {
-  background: var(--ifm-color-emphasis-100);
-  color: var(--ifm-font-color-base);
-  text-decoration: none;
-}
-
-.tileIcon {
-  width: 1.375rem;
-  height: 1.375rem;
-  color: var(--ifm-color-emphasis-600);
-}
-
-.tile[aria-current="page"] {
-  border-color: var(--cpab-link-accent);
-  color: var(--ifm-link-color);
-}
-
-.tile[aria-current="page"] .tileIcon {
-  color: currentColor;
-}
-
-/* "books": the textbook as book covers in the sections' colors, with a
-   darker spine and page edges, and practice as ruled index cards */
-.groupLabel {
+/* The textbook as book covers in the sections' colors, with a darker spine and
+   page edges, then practice and flashcards as ruled index cards. On a tablet,
+   whose drawer is wide, they keep the size they have on a large phone. */
+.label {
   margin: 0.25rem 0.75rem 0.6rem;
   color: var(--ifm-color-emphasis-700);
   font-size: 0.875rem;
   font-weight: 500;
 }
 
-.shelf,
-.cards {
+.shelf {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.75rem 0.65rem;
+  max-width: 20rem;
   margin: 0 0.75rem 1.25rem;
   padding: 0;
   list-style: none;
@@ -254,7 +93,7 @@
   height: 1.375rem;
 }
 
-.bookCode {
+.book .code {
   padding: 0.05rem 0.4rem;
   border-top: 1px solid currentColor;
   border-bottom: 1px solid currentColor;

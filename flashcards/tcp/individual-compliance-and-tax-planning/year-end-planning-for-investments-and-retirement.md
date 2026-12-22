@@ -94,9 +94,41 @@ A joint filer with MAGI of \$400,000 expects an \$80,000 share of an S corporati
 
 ???
 
-**\$3,040**, or 3.8% × \$80,000. Passive business income is net investment income. Income from a business in which the owner materially participates is not, unless it trades financial instruments or commodities.
+**\$3,040**, or 3.8% × \$80,000.
 
-An S corporation shareholder's share is not self-employment income either way, so participating adds no self-employment tax.
+Passive business income is net investment income. Income from a business in which the owner materially participates is not, unless the business trades financial instruments or commodities.
+
+## participation-and-self-employment-tax
+title: Participation and self-employment tax
+section: material-participation-and-the-niit
+
+An S corporation shareholder begins to materially participate, so the share of business income escapes the NIIT. Does it now bear self-employment tax instead?
+
+???
+
+**No.** An S corporation shareholder's share of the income is not self-employment income, whether or not the shareholder participates.
+
+## wash-sale-replacement-basis
+title: Basis after a wash sale
+section: investments-losses-gains-and-the-niit
+
+On December 15, a client sells shares with a \$20,000 basis for \$12,000. On January 5, the client buys the same number of shares back for \$12,500. How much loss is allowed, and what is the basis of the new shares?
+
+???
+
+**No loss; basis \$20,500.** The purchase came within 30 days, so the \$8,000 loss is disallowed and added to the new shares' cost: \$12,500 + \$8,000. The old holding period carries over.
+
+## wash-sale-earliest-repurchase
+title: Earliest safe repurchase date
+section: investments-losses-gains-and-the-niit
+
+A client sells stock at a loss on December 15, 2026, and wants to own it again. What is the first day the client can buy it back and keep the loss?
+
+???
+
+**January 15, 2027**, the 31st day after the sale.
+
+A client who does not want to wait can buy a similar but **not substantially identical** investment right away.
 
 ## account-deadlines
 title: Deadlines for retirement and health moves
@@ -241,6 +273,31 @@ A client's required annual payment is \$60,000. Withholding will total \$40,000,
 **Have \$20,000 more withheld by December 31.** Withholding is treated as paid evenly through the year, so it brings all four installments to \$15,000.
 
 A \$20,000 estimate on January 15 would leave the first three installments short.
+
+## required-payment-from-a-projection
+title: Finding the required annual payment
+section: paying-enough-during-the-year
+
+In December, a client projects 2026 tax of \$90,000. The client's 2025 tax was \$60,000 on AGI of \$300,000. What is the least the client can pay in for 2026, evenly over the year, without an underpayment penalty?
+
+???
+
+**\$66,000**, the lesser of:
+
+- 90% of this year's tax: \$81,000.
+- 110% of last year's tax, because AGI was over \$150,000: \$66,000.
+
+## sizing-december-withholding
+title: Sizing extra December withholding
+section: paying-enough-during-the-year
+
+A client's required annual payment is \$66,000. Withholding will total \$40,000, no estimates were paid, and projected tax is \$90,000. How much more should be withheld in December, and what will still be due with the return?
+
+???
+
+**\$26,000 more**, which counts as paid evenly and brings each quarterly installment to \$16,500.
+
+The return still shows **\$24,000** due (\$90,000 - \$66,000). The safe harbor avoids the penalty, not the tax.
 
 ## self-employment-tax-timing
 title: Deferring self-employment income

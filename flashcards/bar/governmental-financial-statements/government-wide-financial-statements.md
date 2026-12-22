@@ -47,14 +47,21 @@ A balance sheet format, in which assets plus deferred outflows equal liabilities
 title: Internal balances
 section: example-bear-city-statement-of-net-position
 
-A city's general fund owes its water enterprise fund \$90,000. The water fund owes a special revenue fund \$40,000. The general fund owes the debt service fund \$25,000. What internal balances appear in the government-wide statement of net position?
+A city's general fund owes its water enterprise fund \$90,000, and the water fund owes a special revenue fund \$40,000. What internal balances appear in the government-wide statement of net position?
 
 ???
 
-**Governmental activities (\$50,000), business-type activities \$50,000, total \$0.**
+**Governmental activities (\$50,000), business-type activities \$50,000, total \$0.** Only the net amount between the two activity types is reported: \$90,000 - \$40,000.
 
-- Only the net amount between the two activity types is reported: \$90,000 - \$40,000.
-- The \$25,000 is between two governmental funds, so it is eliminated entirely.
+## balance-between-governmental-funds
+title: Balance between two governmental funds
+section: example-bear-city-statement-of-net-position
+
+A city's general fund owes its debt service fund \$25,000. How does the government-wide statement of net position report it?
+
+???
+
+**It does not appear.** Both funds are governmental activities, so the balance is eliminated entirely. Internal balances show only what governmental and business-type activities owe each other.
 
 ## net-expense-revenue
 title: Net (expense) revenue
@@ -92,16 +99,11 @@ A city's gasoline tax is legally earmarked for road repairs. In the government-w
 title: Computing a function's net expense
 section: net-expense-revenue-format
 
-In a city's statement of activities, public works has expenses of \$3,000,000, charges for services of \$400,000, a state operating grant of \$700,000, and a federal grant to build a bridge of \$500,000. A dedicated gas tax raises \$600,000. What is its net (expense) revenue?
+A city's public works function has expenses of \$3,000,000, charges for services of \$400,000, an operating grant of \$700,000, a capital grant of \$500,000, and a dedicated gas tax of \$600,000. What is its net (expense) revenue?
 
 ???
 
-**(\$1,400,000).**
-
-- Program revenues: \$400,000 + \$700,000 + \$500,000 = \$1,600,000
-- Net expense: \$1,600,000 - \$3,000,000
-
-The gas tax is a general revenue, so it is left out.
+**(\$1,400,000).** Program revenues are \$400,000 + \$700,000 + \$500,000 = \$1,600,000, less expenses of \$3,000,000. The gas tax is a general revenue, so it is left out.
 
 ## items-below-general-revenues
 title: Items below general revenues
@@ -232,14 +234,31 @@ At the start of the year, a city's governmental funds have fund balance of \$1,5
 Start with fund balance, add the capital assets, and subtract the long-term debt the funds do not report.
 
 ## ending-capital-assets-and-debt
-title: Ending capital assets and bonds
+title: Ending capital assets
 section: step-3-statement-of-net-position
 
-Governmental activities start the year with net capital assets of \$12,000,000 and bonds of \$7,000,000. The funds report capital outlay of \$2,000,000, bond proceeds of \$3,000,000, and principal payments of \$800,000. Depreciation is \$1,000,000. What are the ending government-wide balances?
+Governmental activities start the year with net capital assets of \$12,000,000. The funds report capital outlay of \$2,000,000, and depreciation is \$1,000,000. What are ending net capital assets in the government-wide statements?
 
 ???
 
-- **Capital assets, net: \$13,000,000** (\$12,000,000 + \$2,000,000 - \$1,000,000)
-- **Bonds payable: \$9,200,000** (\$7,000,000 + \$3,000,000 - \$800,000)
+**\$13,000,000** = \$12,000,000 + \$2,000,000 - \$1,000,000. Capital outlay is an expenditure in the funds but adds to capital assets here.
 
-If all the bonds financed capital assets and all proceeds were spent, net investment in capital assets is \$3,800,000.
+## ending-bonds-payable
+title: Ending bonds payable
+section: step-3-statement-of-net-position
+
+Governmental activities start the year with bonds of \$7,000,000. The funds report bond proceeds of \$3,000,000 and principal payments of \$800,000. What are ending bonds payable in the government-wide statements?
+
+???
+
+**\$9,200,000** = \$7,000,000 + \$3,000,000 - \$800,000. In the funds, the proceeds were an other financing source and the principal payments an expenditure.
+
+## net-investment-from-ending-balances
+title: Net investment from ending balances
+section: components-of-net-position
+
+Governmental activities end the year with net capital assets of \$13,000,000 and bonds of \$9,200,000. All of the bonds financed capital assets, and all the proceeds were spent. What is net investment in capital assets?
+
+???
+
+**\$3,800,000** = \$13,000,000 - \$9,200,000.

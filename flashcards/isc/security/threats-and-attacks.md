@@ -62,6 +62,18 @@ A competitor pays an employee to copy trade secrets. How many threat agents are 
 
 Least privilege, segregation of duties, and background checks answer people who hold access legitimately.
 
+## six-month-intrusion
+title: Six months inside a network
+section: types-of-threat-agents
+
+For six months, a well-funded attacker has hidden in a manufacturer's network, using custom malware to copy files about a secret production process. What kind of threat agent is this, and is it likely internal or external?
+
+???
+
+An **advanced persistent threat (APT)**, very likely **external** and sponsored by a nation-state, though not every APT group is.
+
+The signs are the long, stealthy presence, the custom malware, the focus on intellectual property, and the resources.
+
 ## physical-attack-matching
 title: Physical attacks and their defenses
 section: physical-attacks
@@ -136,7 +148,17 @@ How do spear phishing, whaling, and business email compromise differ?
 - **Whaling:** spear phishing aimed at **senior executives**.
 - **Business email compromise:** **impersonates** an executive or vendor so that staff send money or change payment details.
 
-In whaling the executive is the target. In business email compromise the executive may be the disguise.
+## executive-in-email-attacks
+title: The executive in an email attack
+section: social-engineering
+
+What part does the executive play in a whaling attack, and what part in a business email compromise?
+
+???
+
+In **whaling**, the executive is the **target**.
+
+In **business email compromise**, the executive may be the **disguise**: the attacker poses as the executive to get staff to send money.
 
 ## social-engineering-matching
 title: Other social engineering attacks
@@ -313,7 +335,27 @@ An attacker with administrator rights clears a server's log. What control, alrea
 
 **Sending each log entry, as it is written, to a central log server or SIEM system run by different people**, such as the security team rather than the server administrators.
 
-A log kept only on the system it describes is weak evidence, because whoever controls the system controls its log. Clearing a log should set off an alert.
+Clearing a log should also set off an alert.
+
+## log-kept-on-its-own-system
+title: Log kept on its own server
+section: covering-tracks-and-protecting-logs
+
+A server's activity log is kept only on that server. Why is it weak evidence of what happened there?
+
+???
+
+Whoever **controls the system controls its log**. An attacker with administrator rights could delete or alter the entries.
+
+## devices-awaiting-instructions
+title: Devices that call out for instructions
+section: stages-of-a-cyber-attack
+
+Compromised devices contact unknown outside addresses for instructions. Which step of the Cyber Kill Chain is this, and which of the six stages of a cyber-attack does it correspond to?
+
+???
+
+The **command and control** step, which corresponds to **maintaining access**.
 
 ## cloud-storage-exposure
 title: Exposed cloud storage
@@ -350,6 +392,26 @@ A hotel's Wi-Fi has a posted password. Does that password protect a guest from a
 **No.** The attacker sets up a network with the same name and the same password, then sits in the middle of the traffic.
 
 An **always-on VPN** protects the guest by encrypting the traffic. On a company's own Wi-Fi, certificates (802.1X) let each device verify the real network before connecting.
+
+## blaming-the-cloud-provider
+title: Blaming the cloud provider
+section: cloud-environments
+
+Anyone with the URL can open Polar Inc.'s cloud storage of employee Social Security numbers, with no login. Polar says its cloud provider must fix this. Is Polar right?
+
+???
+
+**No.** This is a **misconfiguration**, and fixing it is Polar's job. Under the shared responsibility model, the provider supplies the tools to restrict access, and the customer configures access to its own data.
+
+## sensors-with-default-passwords
+title: Sensors that contact strangers
+section: internet-of-things-iot
+
+A smart building's sensors still have their factory-default passwords, and several are sending traffic to unknown outside addresses. What has likely happened?
+
+???
+
+Attackers used the **default credentials** to take over the devices and have likely recruited them into a **botnet**.
 
 ## stride-categories
 title: STRIDE threats and what they defeat

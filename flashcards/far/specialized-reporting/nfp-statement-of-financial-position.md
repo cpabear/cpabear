@@ -17,13 +17,25 @@ What two kinds of liquidity information must every not-for-profit disclose in it
 title: Multi-year pledge
 section: 1-discount-and-allowance-on-the-multi-year-pledge
 
-On December 31, a donor unconditionally pledges a not-for-profit \$125,000 at the end of each of the next two years. It expects to collect 80% and discounts at 5% (factors of 0.952381 for one year and 0.907029 for two). At what net amount is the pledge reported?
+A donor unconditionally pledges a not-for-profit \$125,000 at the end of each of the next two years. It expects to collect 80%. At 5%, the present value factors are 0.952381 and 0.907029. At what net amount is the pledge reported today?
 
 ???
 
-**\$185,941**, the present value of the cash it expects to collect: \$125,000 × 80% = \$100,000 a year × (0.952381 + 0.907029).
+**\$185,941**: \$100,000 × (0.952381 + 0.907029).
 
-The receivable stays at its \$250,000 face, less a \$50,000 allowance and a \$14,059 discount.
+The \$100,000 is the 80% of each \$125,000 payment that it expects to collect.
+
+## pledge-allowance-and-discount
+title: Pledge allowance and discount
+section: 1-discount-and-allowance-on-the-multi-year-pledge
+
+A not-for-profit is pledged \$250,000 over two years. It expects to collect 80%, and the present value of that cash is \$185,941. What allowance and what discount does it subtract from the \$250,000 receivable?
+
+???
+
+**Allowance: \$50,000**, the 20% it does not expect to collect.
+
+**Discount: \$14,059**, which takes the \$200,000 it does expect down to \$185,941.
 
 ## pledge-within-one-year
 title: Pledge within one year
@@ -153,33 +165,48 @@ Only a donor, or a law, can impose a restriction. A board designation stays **wi
 title: Errors by net asset class
 section: effect-on-net-assets
 
-A not-for-profit credited two receipts to contributions without donor restrictions: a \$50,000 advance on a grant whose condition is not met, and a \$30,000 permanent endowment gift. By how much are net assets without donor restrictions, and total net assets, overstated?
+A not-for-profit credits a \$50,000 advance on an unmet conditional grant and a \$30,000 permanent endowment gift to contributions without donor restrictions. By how much are that net asset class and total net assets overstated?
 
 ???
 
-**\$80,000 and \$50,000.** The advance is a liability, so it overstates the total. The endowment gift only belongs in the other class, so correcting it leaves total net assets unchanged.
+**The class by \$80,000 and the total by \$50,000.**
+
+The advance is a liability, so it overstates both. The endowment gift belongs in net assets, but in the other class.
 
 ## liquidity-note-subtractions
 title: Liquidity note subtractions
 section: liquidity-and-availability-note
 
-A not-for-profit's quantitative liquidity note starts with total financial assets. What does it subtract?
+A not-for-profit's quantitative liquidity note starts with total financial assets. What two kinds of amounts does it subtract?
 
 ???
 
-Financial assets **not available for general expenditures within the next year**: amounts that **donors or the board** have put out of reach, and amounts that will not turn into cash within the year, such as a later pledge installment.
+1. Amounts that **donors or the board** have put out of reach.
+2. Amounts that will **not turn into cash within the next year**, such as a later pledge installment.
 
-A board designation is subtracted even though it stays in net assets without donor restrictions.
+What is left is available for general expenditures within one year.
+
+## board-reserve-in-liquidity-note
+title: Board reserve in the liquidity note
+section: liquidity-and-availability-note
+
+A not-for-profit's board sets aside a \$150,000 reserve from investments with no donor restrictions. Is the reserve subtracted in the quantitative liquidity note?
+
+???
+
+**Yes.** A board designation is an internal limit on spending, so it is subtracted even though it stays in net assets **without donor restrictions**.
 
 ## liquidity-note-computation
 title: Liquidity note computation
 section: liquidity-and-availability-note
 
-A not-for-profit has cash of \$200,000, a net pledge receivable of \$100,000 due in two years, prepaid expenses of \$10,000, and investments of \$500,000, including a \$120,000 permanent endowment and an \$80,000 board-designated reserve. What financial assets are available for general expenditures within one year?
+A not-for-profit has \$200,000 of cash, \$10,000 of prepaid expenses, and \$500,000 of investments, which include a \$120,000 permanent endowment and an \$80,000 board reserve. How much is available for general expenditures within one year?
 
 ???
 
-**\$500,000.** Financial assets are \$200,000 + \$100,000 + \$500,000 = \$800,000. Prepaid expenses are not a financial asset. Subtract the pledge (\$100,000), the endowment (\$120,000), and the reserve (\$80,000).
+**\$500,000**: \$200,000 + \$500,000 - \$120,000 - \$80,000.
+
+Prepaid expenses are left out from the start, because they are not a financial asset.
 
 ## unused-line-of-credit
 title: Unused line of credit

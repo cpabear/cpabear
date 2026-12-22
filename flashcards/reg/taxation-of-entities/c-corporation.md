@@ -49,13 +49,23 @@ Kodiak Inc. owns 5% of one company as an investment and 100% of an operating sub
 title: Business interest expense limit
 section: business-interest-expense-limitation
 
-Panda Industries, too large for the small business exemption, has \$400,000 of business interest expense and no business interest income. Its taxable income before interest is \$700,000, after deducting \$300,000 of depreciation. How much interest can it deduct?
+Panda Industries has \$400,000 of business interest expense, no business interest income, and \$1,000,000 of adjusted taxable income. It is not exempt from the limit. How much interest can it deduct?
 
 ???
 
-**\$300,000.** Adjusted taxable income is figured before depreciation, amortization, and depletion, so it is \$700,000 + \$300,000 = \$1,000,000. The limit is business interest income (\$0) plus 30% × \$1,000,000.
+**\$300,000**, or 30% × \$1,000,000. Any business interest income would be added to that limit.
 
-The other \$100,000 carries forward indefinitely.
+The other \$100,000 **carries forward indefinitely**.
+
+## adjusted-taxable-income
+title: Adjusted taxable income
+section: business-interest-expense-limitation
+
+Before business interest and NOLs, a corporation's taxable income is \$700,000, after deducting \$300,000 of depreciation. What is its adjusted taxable income for the business interest limit?
+
+???
+
+**\$1,000,000.** For tax years beginning after 2024, adjusted taxable income is figured before **depreciation, amortization, and depletion**.
 
 ## charitable-floor-and-cap
 title: Charitable deduction, floor and cap
@@ -65,9 +75,21 @@ In a tax year after 2025, Grizzly Inc., a C corporation, has \$500,000 of modifi
 
 ???
 
-**\$25,000 deducted, nothing carried forward.** Only contributions above the 1% floor (\$5,000) and up to the 10% cap (\$50,000) count. The \$5,000 under the floor is lost, because the cap was not exceeded.
+**\$25,000 deducted, nothing carried forward.** Only contributions above the 1% floor (\$5,000) and up to the 10% cap (\$50,000) count.
 
-Modified taxable income is before the charitable deduction, the dividends-received deduction, and any NOL or capital loss carryback.
+The \$5,000 under the floor is lost, because the cap was not exceeded.
+
+## charitable-modified-taxable-income
+title: Income base for corporate giving limits
+section: charitable-contributions
+
+A C corporation's charitable floor and cap are percentages of modified taxable income. Which three items are left out in figuring it?
+
+???
+
+1. The **charitable deduction** itself
+2. The **dividends-received deduction**
+3. Any NOL or capital loss **carryback**
 
 ## charitable-over-cap
 title: Charitable deduction and carryforward

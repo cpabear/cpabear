@@ -53,16 +53,24 @@ Cr. Tax Anticipation Notes Payable[l] 1,000,000
 Short-term borrowing is a **fund liability**, not an other financing source, because current financial resources will repay it. Only the interest is an expenditure.
 
 ## refinanced-bond-anticipation-notes
-title: Bond anticipation notes
+title: Refinanced bond anticipation notes
 section: short-term-notes
 
-A capital projects fund issues \$2,000,000 of bond anticipation notes in Year 1. In Year 2, before issuing its Year 1 statements, the city sells long-term bonds and repays the notes. What does the fund report for Year 1?
+A city issues \$2,000,000 of bond anticipation notes in Year 1. In Year 2, before issuing its Year 1 statements, it sells long-term bonds and repays them. What does the capital projects fund report for Year 1?
 
 ???
 
-A **\$2,000,000 other financing source**, with no note payable. By selling the bonds in time, the city showed it could refinance the notes on a long-term basis, so they are general long-term liabilities, reported only in the government-wide statements.
+A **\$2,000,000 other financing source**, with no note payable. The city showed it could refinance on a long-term basis, so the notes are general long-term liabilities, reported only government-wide.
 
-Without the refinancing, the fund would report a \$2,000,000 note payable instead.
+## bond-anticipation-notes-not-refinanced
+title: Notes with no refinancing arranged
+section: short-term-notes
+
+A capital projects fund issues \$2,000,000 of bond anticipation notes. The city has not arranged long-term refinancing by the time it issues its statements. How does the fund report the notes?
+
+???
+
+As a **\$2,000,000 note payable** in the fund. The cash received is not an other financing source, because short-term borrowing will be repaid from current financial resources.
 
 ## governmental-fund-statements
 title: Governmental fund statements and columns
@@ -146,15 +154,14 @@ A debt refunding is **never** one in governmental funds, because it is already r
 title: Computing ending fund balance
 section: statement-of-revenues-expenditures-and-changes-in-fund-balances
 
-A city's general fund starts the year with fund balance of \$900,000. It has revenues of \$5,000,000, expenditures of \$4,600,000, a transfer in of \$50,000, and transfers out of \$300,000. What are the excess of revenues over expenditures and ending fund balance?
+A general fund starts the year with fund balance of \$900,000. Revenues are \$5,000,000, expenditures \$4,600,000, transfers in \$50,000, and transfers out \$300,000. What is ending fund balance?
 
 ???
 
-**Excess: \$400,000. Ending fund balance: \$1,050,000.**
+**\$1,050,000.**
 
-- Excess: \$5,000,000 - \$4,600,000
+- Excess of revenues over expenditures: \$400,000
 - Net change: \$400,000 + \$50,000 - \$300,000 = \$150,000
-- Ending: \$900,000 + \$150,000
 
 Transfers come after the excess, as other financing sources and uses.
 
@@ -204,12 +211,33 @@ A governmental fund other than the general fund is major if one of its elements 
 
 ???
 
-The **same element** (total assets and deferred outflows, total liabilities and deferred inflows, revenues, or expenditures) must be at least:
+The **same element** must be at least:
 
 1. **10%** of the total for all **governmental** funds, **and**
 2. **5%** of the total for all **governmental and enterprise** funds combined.
 
-The general fund is always major, and management may choose to report any other fund as major.
+## elements-in-major-fund-test
+title: Elements in the major fund test
+section: major-fund-reporting
+
+Which four elements of a governmental fund are tested to see whether it is a major fund?
+
+???
+
+1. Total **assets** and deferred outflows
+2. Total **liabilities** and deferred inflows
+3. **Revenues**
+4. **Expenditures**
+
+## major-without-size-test
+title: Major funds without a size test
+section: major-fund-reporting
+
+Which governmental funds are major without passing the 10% and 5% size tests?
+
+???
+
+The **general fund**, which is always major, and any other fund that **management chooses** to report as major because it is particularly important to users.
 
 ## major-fund-scenario
 title: Applying the major fund test
