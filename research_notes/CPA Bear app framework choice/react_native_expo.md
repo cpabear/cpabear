@@ -1,5 +1,7 @@
 # React Native and Expo for the CPA Bear app (state as of December 21, 2026)
 
+> Update, December 22, 2026: these notes say Enriched Markdown's table support is unconfirmed. Its documentation confirms it: tables work with `flavor="github"`, with column alignment and horizontal scrolling ([TEXT.md](https://github.com/software-mansion/enriched-markdown/blob/main/docs-md/TEXT.md)). The docs describe no custom renderer for fenced code blocks. Version 1.2.0 lists support for React Native 0.83 to 0.88.
+
 Scope: React Native (RN) with Expo as the framework for a CPA Bear Book study app on iOS, Android, Windows, macOS, and Linux, with the textbook, about 9,000 MCQs, simulations, and flashcards built as static files from the Docusaurus site, and progress tracked only by stable IDs. Research done December 21, 2026. Every claim is dated where the source gives a date. Claims older than 2025 are flagged as possibly stale.
 
 ## 1. Current versions, New Architecture, and major 2025 and 2026 changes

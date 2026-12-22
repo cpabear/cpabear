@@ -1,5 +1,7 @@
 # CPA Bear Book: the content pipeline, a static ID-keyed app bundle, and what each app framework could reuse
 
+> Update, December 22, 2026: these notes were taken at commit 945f88ef, before pull request 84. Since then the repository has a flashcards prototype (`flashcards/`, `plugins/flashcards.ts`, `src/components/Flashcards`), with progress in `localStorage`, and reading history in D1 (`migrations/0003_history.sql`). Where the notes say that no flashcards exist, or that D1 holds only auth and Ask AI tables, they are out of date. Answers in chapters are still not saved.
+
 Scope: the repository at commit 945f88e (committed 2026-12-18). Paths in links are relative to the repository root (`../../` from this notes folder). Counts below were measured with grep, wc, du, and a small Python counter over `docs/` and `practice/`. `node_modules/` and `build/` are absent in this checkout, so `npm run build` was not run: every statement about build output is read from the plugin source, and every build-output size is an estimate.
 
 ## 1. How chapter content is authored and rendered today, and which components could run outside Docusaurus
