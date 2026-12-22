@@ -10,7 +10,7 @@ Through what date does an SEC filer evaluate subsequent events, and through what
 ???
 
 - **SEC filer:** the date the statements are **issued** (filed with the SEC).
-- **Not an SEC filer:** the date the statements are **available to be issued**.
+- **Not an SEC filer:** generally the date the statements are **available to be issued**.
 
 ## available-to-be-issued
 section: the-evaluation-period

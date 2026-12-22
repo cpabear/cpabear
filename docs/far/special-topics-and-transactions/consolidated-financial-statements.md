@@ -112,7 +112,7 @@ Under the cost method, Bear recorded the dividends it received as income, but wi
 
 ### When the Parent Uses the Equity Method {/* #when-the-parent-uses-the-equity-method */}
 
-The question above assumed that Bear carried its investment at cost in its own books. A parent may instead use the **equity method** for a subsidiary in its own books. Its income then includes a single line, **equity in the subsidiary's earnings**: its share of the subsidiary's net income after the year's depreciation and amortization of the acquisition-date fair value adjustments. Dividends from the subsidiary reduce the investment account instead of counting as income.
+In its own books, a parent may carry a subsidiary at cost, so that its income includes the dividends it receives, or it may use the **equity method**. Under the equity method, its income includes a single line, **equity in the subsidiary's earnings**: its share of the subsidiary's net income after the year's depreciation and amortization of the acquisition-date fair value adjustments. Dividends from the subsidiary reduce the investment account instead of counting as income.
 
 The method the parent uses in its own books does not change the consolidated statements. The worksheet eliminates the equity in earnings, along with the investment account, and puts all of the subsidiary's revenues and expenses in its place, so the subsidiary's income is not counted twice. When there are no intercompany profits to adjust for, the parent's own net income under the equity method equals the net income attributable to the parent in the consolidated statements, a useful check.
 
