@@ -1,4 +1,5 @@
 import { betterAuth, type BetterAuthOptions } from "better-auth";
+import { APIError, createAuthMiddleware, getSessionFromCtx } from "better-auth/api";
 import { admin, oAuthProxy } from "better-auth/plugins";
 import { waitUntil } from "cloudflare:workers";
 import type { Provider } from "../src/components/AskAI/protocol";
@@ -9,7 +10,7 @@ import {
   verifyEmailMessage,
 } from "./email";
 import type { Env } from "./env";
-import { hostPatterns } from "./http";
+import { hostPatterns, onOwnHost } from "./http";
 import { adminEmails, DEFAULT_PLAN, type Member } from "./plans";
 
 // Sign-in with better-auth, stored in D1. Readers sign in with Google,
@@ -35,6 +36,28 @@ import { adminEmails, DEFAULT_PLAN, type Member } from "./plans";
 // So previews use production's client IDs and secrets, and the proxy is on
 // only where OAUTH_PROXY_SECRET is set, to the same value in production and
 // in previews. Production needs it too, for the middle step.
+
+/** How recent a session must be, in seconds, to delete the account
+ *  without entering a password: a reader whose last sign-in was longer ago
+ *  signs in again first (worker/account.ts tells the account page which). */
+export const FRESH_AGE = 60 * 60 * 24;
+
+/** better-auth routes that change the signed-in account. An admin browsing
+ *  as a reader (impersonating them) may look, but not change these. */
+const ACCOUNT_CHANGES = new Set([
+  "/delete-user",
+  "/link-social",
+  "/unlink-account",
+  "/update-user",
+  "/change-email",
+  "/change-password",
+]);
+
+/** Whether sign-in can work on this request: the auth secret is set and
+ *  the request came to the site's own host. */
+export function signInReady(request: Request, env: Env): boolean {
+  return Boolean(env.BETTER_AUTH_SECRET) && onOwnHost(request, env);
+}
 
 /** The providers whose client ID and secret are set. */
 export function configuredProviders(env: Env): Provider[] {
@@ -124,11 +147,25 @@ function createAuth(env: Env) {
           input: false,
         },
       },
+      // Readers delete their own account on the account page
+      // (src/components/Dashboard/AccountPage.tsx). better-auth asks for the
+      // password, or else a session younger than FRESH_AGE, so a reader whose
+      // last sign-in is older signs in again first. Everything the book keeps
+      // about a reader (their sign-in methods, sessions, chats, ratings,
+      // question counts, and reading history) references the user row with
+      // "on delete cascade", so it goes with it.
+      deleteUser: { enabled: true },
     },
     plugins: [
       // Roles ("user" or "admin") and bans, with endpoints under
       // /api/auth/admin/ that only admins may call.
-      admin({ defaultRole: "user", adminRoles: ["admin"] }),
+      // Impersonation (an admin browsing as a reader, from the admin pages)
+      // lasts an hour, and admins cannot be impersonated.
+      admin({
+        defaultRole: "user",
+        adminRoles: ["admin"],
+        bannedUserMessage: "This account has been suspended.",
+      }),
       // Google and GitHub sign-in on previews, through production (see the
       // top of this file). A request to OAUTH_PROXY_URL itself is never
       // proxied, so production signs readers in directly.
@@ -141,6 +178,20 @@ function createAuth(env: Env) {
           ]
         : []),
     ],
+    hooks: {
+      // An admin impersonating a reader browses as them but cannot change
+      // or delete their account.
+      before: createAuthMiddleware(async (ctx) => {
+        if (!ACCOUNT_CHANGES.has(ctx.path)) return;
+        const session = await getSessionFromCtx(ctx);
+        if (session?.session.impersonatedBy) {
+          throw new APIError("FORBIDDEN", {
+            code: "IMPERSONATING",
+            message: "Stop impersonating to change this account.",
+          });
+        }
+      }),
+    },
     databaseHooks: {
       session: {
         create: {
@@ -157,6 +208,7 @@ function createAuth(env: Env) {
       // Keep sessions for 30 days, and refresh them once a day of use.
       expiresIn: 60 * 60 * 24 * 30,
       updateAge: 60 * 60 * 24,
+      freshAge: FRESH_AGE,
       // Check most requests against a signed cookie instead of D1.
       cookieCache: { enabled: true, maxAge: 5 * 60 },
     },
@@ -197,19 +249,34 @@ async function promoteListedAdmin(env: Env, userId: string): Promise<void> {
     .run();
 }
 
-export type SessionUser = Member & { name: string; image: string | null };
+export type SessionUser = Member & {
+  name: string;
+  image: string | null;
+  createdAt: Date;
+  /** The admin's user ID, while an admin impersonates this reader. */
+  impersonatedBy: string | null;
+  /** When the session began, in milliseconds since the epoch. */
+  sessionCreatedAt: number;
+};
 
-/** The signed-in reader, or null. */
+/**
+ * The signed-in reader, or null. Most requests read the session from its
+ * signed cookie, which can trail a change by up to five minutes (a ban, a
+ * new role); `fresh` reads it from D1, for the account and admin pages.
+ */
 export async function currentUser(
   request: Request,
   env: Env,
+  { fresh = false }: { fresh?: boolean } = {},
 ): Promise<SessionUser | null> {
   if (!env.BETTER_AUTH_SECRET) return null;
   const session = await getAuth(env).api.getSession({
     headers: request.headers,
+    query: fresh ? { disableCookieCache: true } : undefined,
   });
   if (!session) return null;
-  const { id, name, email, emailVerified, image, role, plan } = session.user;
+  const { id, name, email, emailVerified, image, role, plan, createdAt } =
+    session.user;
   return {
     id,
     name,
@@ -218,5 +285,8 @@ export async function currentUser(
     image: image ?? null,
     role: role ?? null,
     plan: plan ?? null,
+    createdAt: new Date(createdAt),
+    impersonatedBy: session.session.impersonatedBy ?? null,
+    sessionCreatedAt: new Date(session.session.createdAt).getTime(),
   };
 }

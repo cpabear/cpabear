@@ -1,16 +1,20 @@
 import React, { useEffect, useState } from "react";
 import clsx from "clsx";
+import Link from "@docusaurus/Link";
 import { useLocation } from "@docusaurus/router";
 import { Menu } from "@base-ui/react/menu";
-import { LogIn, LogOut } from "lucide-react";
+import { History, LogIn, LogOut, UserRound, Users, VenetianMask } from "lucide-react";
 import { loadStatus, signOut, useAskAI } from "@site/src/components/AskAI/store";
+import { stopImpersonating } from "@site/src/components/Dashboard/api";
 import styles from "./styles.module.css";
 
 // The account control at the right end of the navbar, after Dataslope's
 // AuthMenu: a Sign in button while signed out, and the reader's avatar with
-// a small menu (who is signed in, and Sign out) while signed in. In the phone
-// drawer, it sits pinned to the drawer's bottom edge: Sign in, or the
-// reader's avatar, name, and email with a sign-out icon at the right. Whether the
+// a small menu while signed in: who is signed in, their Account and History
+// pages, Admin for admins, Stop impersonating while an admin browses as a
+// reader, and Sign out. In the phone drawer, it sits pinned to the drawer's
+// bottom edge: Sign in, or the reader's avatar, name, and email (a link to
+// their account page) with a sign-out icon at the right. Whether the
 // reader is signed in comes from Ask AI's status (/api/ask-ai/status), which
 // the panel shares, so signing out in either place updates both. Until the
 // status arrives, a gray placeholder the button's size holds its place, so
@@ -73,11 +77,13 @@ export default function AccountNavbarItem({ mobile = false }: { mobile?: boolean
           <span className={clsx(styles.skeleton, styles.skeletonWide)} aria-hidden />
         ) : user ? (
           <div className={styles.drawerUser}>
-            <Avatar image={user.image} name={user.name} className={styles.drawerAvatar} />
-            <span className={styles.menuIdentity}>
-              <span className={styles.drawerName}>{user.name}</span>
-              <span className={styles.drawerEmail}>{user.email}</span>
-            </span>
+            <Link to="/account" className={styles.drawerIdentity} title="Your account">
+              <Avatar image={user.image} name={user.name} className={styles.drawerAvatar} />
+              <span className={styles.menuIdentity}>
+                <span className={styles.drawerName}>{user.name}</span>
+                <span className={styles.drawerEmail}>{user.email}</span>
+              </span>
+            </Link>
             <button
               type="button"
               className={styles.drawerSignOut}
@@ -133,6 +139,31 @@ export default function AccountNavbarItem({ mobile = false }: { mobile?: boolean
                 <span className={styles.menuName}>{user.name}</span>
                 <span className={styles.menuEmail}>{user.email}</span>
               </div>
+              <Menu.LinkItem className={styles.menuItem} render={<Link to="/account" />} closeOnClick>
+                <UserRound size={16} aria-hidden />
+                Account
+              </Menu.LinkItem>
+              <Menu.LinkItem className={styles.menuItem} render={<Link to="/account/history" />} closeOnClick>
+                <History size={16} aria-hidden />
+                History
+              </Menu.LinkItem>
+              {user.admin ? (
+                <Menu.LinkItem className={styles.menuItem} render={<Link to="/admin" />} closeOnClick>
+                  <Users size={16} aria-hidden />
+                  Admin
+                </Menu.LinkItem>
+              ) : null}
+              <Menu.Separator className={styles.menuSeparator} />
+              {user.impersonating ? (
+                <Menu.Item
+                  className={styles.menuItem}
+                  onClick={() => void stopImpersonating()}
+                  closeOnClick={false}
+                >
+                  <VenetianMask size={16} aria-hidden />
+                  Stop impersonating
+                </Menu.Item>
+              ) : null}
               <Menu.Item className={styles.menuItem} onClick={out} disabled={signingOut} closeOnClick={false}>
                 <LogOut size={16} aria-hidden />
                 {signingOut ? "Signing out..." : "Sign out"}
