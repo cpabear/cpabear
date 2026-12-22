@@ -7,8 +7,13 @@
   --fc-ui: 0.9375rem;
   --fc-body: calc(var(--cpab-text-base) * var(--cpab-text-scale));
   --fc-large: calc(1.5rem * var(--cpab-text-scale));
+  --fc-small: calc(1rem * var(--cpab-text-scale));
   --fc-quiet: var(--ifm-color-emphasis-700);
   --fc-wash: color-mix(in srgb, var(--ifm-font-color-base) 5%, transparent);
+  --fc-corner: color-mix(in srgb, var(--ifm-font-color-base) 4%, transparent);
+  /* The height between the navbar and the dock. */
+  --fc-dock: 7rem;
+  --fc-view: calc(100dvh - var(--ifm-navbar-height) - var(--fc-dock));
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   width: 100%;
@@ -235,11 +240,13 @@
 }
 
 .stage {
+  position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   outline: 0;
   perspective: 90rem;
   cursor: pointer;
+  /* A finger moves the page up and down, and the card from side to side. */
   touch-action: pan-y;
   transition: transform 200ms ease-out;
   animation: from-right 280ms cubic-bezier(0.2, 0.7, 0.2, 1);
@@ -250,7 +257,15 @@
 }
 
 .stage[data-dragging] {
+  cursor: grabbing;
   transition: none;
+}
+
+/* A mouse drags the card rather than selecting its text. */
+@media (hover: hover) {
+  .stage {
+    user-select: none;
+  }
 }
 
 .stage[data-leaving] {
@@ -280,42 +295,41 @@
   }
 }
 
-/* The card turns like a sheet of paper. Lifted, it has begun to: its right
-   edge comes up toward the reader, and a soft shade on that side gives the
-   sheet away. */
+/* The card turns like a sheet of paper, always the same way (--turns counts
+   the times). Lifted, it has begun to: its right edge comes up toward the
+   reader, and a very soft shade in the two corners there gives the sheet
+   away. */
 /* The column keeps the card's width, so wide content, such as a journal entry
    on a phone, wraps or scrolls inside the card rather than widening it. */
 .flipper {
+  position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
+  align-self: center;
+  transform: translateZ(0) rotateY(calc(var(--turns) * -180deg));
   transform-style: preserve-3d;
   transition: transform 550ms cubic-bezier(0.35, 0.1, 0.2, 1);
 }
 
-.flipper[data-turned] {
-  transform: rotateY(-180deg);
-}
-
 .flipper[data-lift] {
-  transform: translateZ(1.25rem) rotateY(-9deg);
+  transform: translateZ(1.25rem) rotateY(calc(var(--turns) * -180deg - 9deg));
   transition-duration: 350ms;
 }
 
-.flipper[data-turned][data-lift] {
-  transform: translateZ(1.25rem) rotateY(-171deg);
-}
-
+/* Both sides are the size of the taller one, up to the height in view, so a
+   question with a long answer still sits in the middle of the window rather
+   than halfway down the page. */
 .face {
   position: relative;
   display: flex;
   grid-area: 1 / 1;
   flex-direction: column;
-  align-self: center;
+  align-self: start;
   justify-content: center;
   box-sizing: border-box;
   width: 100%;
   min-width: 0;
-  min-height: 20rem;
+  min-height: max(20rem, min(100%, var(--fc-view)));
   padding: 2.5rem 2rem;
   outline: 0;
   -webkit-backface-visibility: hidden;
@@ -327,15 +341,12 @@
   inset: 0;
   z-index: -1;
   border-radius: 0.5rem;
-  background: linear-gradient(to left, var(--fc-wash), transparent 70%);
+  background:
+    radial-gradient(circle at top right, var(--fc-corner), transparent 7.5rem),
+    radial-gradient(circle at bottom right, var(--fc-corner), transparent 7.5rem);
   content: "";
   opacity: 0;
   transition: opacity 350ms;
-}
-
-/* On its way back, the edge that comes up is the left one. */
-.back::before {
-  background: linear-gradient(to right, var(--fc-wash), transparent 70%);
 }
 
 .flipper[data-lift] .face::before {
@@ -359,7 +370,14 @@
   line-height: 1.5;
 }
 
-.text:not([data-setting="prose"]) > p {
+/* The question over its answer: smaller and quieter, so the answer leads. */
+.text[data-setting="small"]:global(.markdown) {
+  margin-bottom: 1.75rem;
+  color: var(--fc-quiet);
+  font-size: var(--fc-small);
+}
+
+.text[data-centered] > p {
   text-align: center;
   text-wrap: balance;
 }
@@ -397,25 +415,6 @@
   overflow-x: auto;
   font-size: calc(var(--fc-body) * 0.8);
   line-height: 1.5;
-}
-
-/* The part of the book the card comes from. */
-.bookLink {
-  display: inline-flex;
-  gap: 0.5rem;
-  align-items: center;
-  align-self: center;
-  margin-top: 1.75rem;
-  color: var(--fc-quiet);
-  transition: color 120ms;
-}
-
-.bookLink svg {
-  flex: none;
-}
-
-.bookLink:hover {
-  color: var(--ifm-link-color);
 }
 
 /* The dock stays at the foot of the window. A tall card scrolls behind it. */
@@ -789,11 +788,12 @@
   }
 }
 
-/* On phones there is no room beside the card, which takes a swipe instead,
-   and the dock stacks. */
+/* On phones there is no room beside the card, which is dragged instead, and
+   the dock stacks. */
 @media (max-width: 768px) {
   .page {
     --fc-large: calc(1.3125rem * var(--cpab-text-scale));
+    --fc-dock: 8rem;
   }
 
   .table {
@@ -863,11 +863,7 @@
   }
 
   .flipper[data-lift] {
-    transform: none;
-  }
-
-  .flipper[data-turned][data-lift] {
-    transform: rotateY(-180deg);
+    transform: rotateY(calc(var(--turns) * -180deg));
   }
 
   .side:hover svg {

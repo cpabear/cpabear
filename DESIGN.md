@@ -104,7 +104,7 @@ Every practice question's ID, under its label, is a pale gray, `#b4b9c1` in ligh
 
 #### Exam sections
 
-Set on the root, so any page can use them: the home page, the blueprint guide, and the book covers in the phone drawer's trial (`src/components/SiteNav/drawer.module.css`).
+Set on the root, so any page can use them: the home page, the blueprint guide, and the book covers and index cards in the phone drawer (`src/components/SiteNav/drawer.module.css`).
 
 | Section | Light | Dark | Variable |
 |---|---|---|---|

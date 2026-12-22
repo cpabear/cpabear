@@ -4,7 +4,6 @@ import Link from "@docusaurus/Link";
 import { useHistory, useLocation } from "@docusaurus/router";
 import { Drawer } from "@base-ui/react/drawer";
 import {
-  BookOpen,
   ChevronLeft,
   ChevronRight,
   ListOrdered,
@@ -14,7 +13,7 @@ import {
   X,
 } from "lucide-react";
 import type { CardText as Sides } from "@site/plugins/flashcards";
-import CardText from "./CardText";
+import CardText, { settingOf } from "./CardText";
 import { chapters } from "./data";
 import Outline from "./Outline";
 import Scrubber from "./Scrubber";
@@ -24,11 +23,12 @@ import styles from "./study.module.css";
 /**
  * One card at a time, with nothing around it: its text alone, in the middle
  * of the window. A click on the card turns it over, and another turns it
- * back. A click to its left or right goes to the card before or after, and so
- * do the buttons in the dock under it, which also holds the progress bar
- * (Scrubber.tsx), the shuffle button, and the one that shows or hides the
- * sidebar, the outline of every card (Outline.tsx). On phones the outline is
- * a bottom sheet.
+ * back. Dragging the card aside, with the mouse or a finger, goes to the card
+ * before or after, and so do a click to its left or right and the buttons in
+ * the dock under it. The dock also holds the progress bar (Scrubber.tsx), a
+ * link to the card's place in the book, the shuffle button, and the one that
+ * shows or hides the sidebar, the outline of every card (Outline.tsx). On
+ * phones the outline is a bottom sheet.
  *
  * Every card has its own address (session.ts), but a session is one step in
  * the browser's history: moving to a card replaces the address. So Back
@@ -36,16 +36,22 @@ import styles from "./study.module.css";
  * the same side up (useTurned).
  *
  * Keys: Space or Enter turns the card, and the left and right arrows move to
- * the card before or after. On touch screens, a swipe left moves on and a
- * swipe right goes back.
+ * the card before or after.
  */
 
 /** Whether the sidebar shows, kept from one visit to the next. */
 const SIDEBAR_KEY = "cpabear-flashcards-sidebar";
-/** How far a card is swiped, in pixels, before letting go moves on. */
-const SWIPE = 70;
-/** How long a swiped card takes to leave, in milliseconds. */
+/** How far a card is dragged, in pixels, before letting go moves on. A quick
+ *  flick, within FLICK_MS, needs less. */
+const DRAG = 70;
+const FLICK = 30;
+const FLICK_MS = 250;
+/** How long a dragged card takes to leave, in milliseconds. */
 const LEAVE_MS = 150;
+/** An answer that would start lower than this share of the window is scrolled
+ *  up to start at the other. */
+const ANSWER_LOW = 0.6;
+const ANSWER_AT = 0.35;
 
 type StudyProps = {
   order: StudyCard[];
@@ -195,6 +201,9 @@ export default function Study({
   }, [goByKey, nextUrl, previousUrl, sheetOpen, turn]);
 
   const outline = { order, index, shuffled, urlOf };
+  // Where the book teaches this card: the heading it tests, or for an
+  // open-ended question, the question.
+  const [place, heading] = sides?.section ?? [card.id.startsWith("PRB-") ? card.id : null, null];
   const SidebarIcon = sidebar ? PanelLeftClose : PanelLeftOpen;
   const sidebarLabel = sidebar ? "Hide the list of cards" : "Show the list of cards";
 
@@ -312,7 +321,11 @@ export default function Study({
           </div>
 
           <p className={styles.place}>
-            <Link to={pickerUrl} className={styles.placeName} title="Choose what to study">
+            <Link
+              to={place ? `${card.chapter.url}#${place}` : card.chapter.url}
+              className={styles.placeName}
+              title={`Read ${heading ?? card.chapter.title} in the book`}
+            >
               {card.chapter.title}
             </Link>
             <span className={styles.placeCount}>
@@ -409,7 +422,7 @@ function scrollsSideways(target: EventTarget | null, card: HTMLElement): boolean
   return false;
 }
 
-type Drag = { id: number; x: number; y: number; dx: number; active: boolean };
+type Drag = { id: number; at: number; x: number; y: number; dx: number; active: boolean };
 
 function Card({
   card,
@@ -439,11 +452,28 @@ function Card({
 
   // A new card takes focus, so the keys and a screen reader start from it,
   // and the page scrolls back up to its top. Turning it moves focus to the
-  // answer, and back.
+  // answer, and back. The question sits over the answer, so when a long one
+  // would leave the answer low in the window or below it, the page scrolls on
+  // to the answer, with the end of the question still in view.
   const answer = useRef<HTMLDivElement>(null);
+  const answerText = useRef<HTMLDivElement>(null);
+  const shown = useRef(false);
   useEffect(() => {
-    window.scrollTo({ top: 0 });
-  }, []);
+    let top = 0;
+    if (revealed && stage.current) {
+      // Added up from offsets, since the card may be partway through its turn.
+      let at = stage.current.getBoundingClientRect().top + window.scrollY;
+      let element: HTMLElement | null = answerText.current;
+      while (element && element !== stage.current) {
+        at += element.offsetTop;
+        element = element.offsetParent as HTMLElement | null;
+      }
+      if (at > window.innerHeight * ANSWER_LOW) top = at - window.innerHeight * ANSWER_AT;
+    }
+    const still = !shown.current || window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    shown.current = true;
+    window.scrollTo({ top, behavior: still ? "auto" : "smooth" });
+  }, [revealed, stage]);
   useEffect(() => {
     const target = holder.current ?? (revealed ? answer : stage).current;
     holder.current = null;
@@ -451,44 +481,64 @@ function Card({
   }, [holder, revealed, stage]);
 
   // Under the mouse, the card lifts a little, as it does at the start of a
-  // turn. Only a moving mouse lifts it, and a click sets it down until the
-  // mouse has left, so the side the reader has just turned to lies flat.
+  // turn. Only a moving mouse lifts it, and a click or a drag sets it down
+  // until the mouse has left, so the side just turned to lies flat.
   const [lift, setLift] = useState(false);
   const down = useRef(false);
+  const setDown = () => {
+    down.current = true;
+    setLift(false);
+  };
 
-  // Swiping on a touch screen. A mostly vertical move is left to scrolling,
-  // and with no card on that side, the card gives a little and springs back.
+  // The card always turns the same way, like a page: its right edge comes up,
+  // on the way to the answer and on the way back.
+  const [turns, setTurns] = useState(revealed ? 1 : 0);
+  if ((turns % 2 === 1) !== revealed) setTurns(turns + 1);
+
+  // Dragging the card aside, with the mouse or a finger. A mostly vertical
+  // move is left to scrolling, and with no card on that side, the card gives a
+  // little and springs back.
   const drag = useRef<Drag | null>(null);
   const dragged = useRef(false);
   const [dx, setDx] = useState(0);
   const [leaving, setLeaving] = useState<"left" | "right" | null>(null);
-  // A reader who goes back while a swiped card is leaving has left it.
+  // A reader who goes back while a dragged card is leaving has left it.
   const leave = useRef(0);
   useEffect(() => () => window.clearTimeout(leave.current), []);
   const targetOf = (moved: number) => (moved < 0 ? nextUrl : previousUrl);
 
   const onPointerDown = (event: React.PointerEvent<HTMLDivElement>) => {
     dragged.current = false;
-    if (event.pointerType === "mouse" || leaving) return;
+    if (event.button !== 0 || leaving) return;
     if (scrollsSideways(event.target, event.currentTarget)) return;
-    drag.current = { id: event.pointerId, x: event.clientX, y: event.clientY, dx: 0, active: false };
+    drag.current = {
+      id: event.pointerId,
+      at: event.timeStamp,
+      x: event.clientX,
+      y: event.clientY,
+      dx: 0,
+      active: false,
+    };
   };
   const onPointerMove = (event: React.PointerEvent<HTMLDivElement>) => {
-    if (event.pointerType === "mouse") {
-      if (!down.current && (event.movementX !== 0 || event.movementY !== 0)) setLift(true);
+    const d = drag.current;
+    if (!d || d.id !== event.pointerId) {
+      const moved = event.movementX !== 0 || event.movementY !== 0;
+      if (event.pointerType === "mouse" && moved && !down.current) setLift(true);
       return;
     }
-    const d = drag.current;
-    if (!d || d.id !== event.pointerId) return;
     const moveX = event.clientX - d.x;
     const moveY = event.clientY - d.y;
     if (!d.active) {
       if (Math.abs(moveX) < 8 && Math.abs(moveY) < 8) return;
+      // Either way it is no longer a click.
+      dragged.current = true;
       if (Math.abs(moveY) > Math.abs(moveX)) {
         drag.current = null;
         return;
       }
       d.active = true;
+      setDown();
       event.currentTarget.setPointerCapture(event.pointerId);
     }
     d.dx = targetOf(moveX) ? moveX : moveX / 5;
@@ -498,9 +548,9 @@ function Card({
     const d = drag.current;
     drag.current = null;
     if (!d?.active) return;
-    dragged.current = true;
     const target = targetOf(d.dx);
-    if (event.type === "pointerup" && target && Math.abs(d.dx) > SWIPE) {
+    const enough = event.timeStamp - d.at < FLICK_MS ? FLICK : DRAG;
+    if (event.type === "pointerup" && target && Math.abs(d.dx) > enough) {
       const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       setLeaving(d.dx < 0 ? "left" : "right");
       leave.current = window.setTimeout(() => history.replace(target), still ? 0 : LEAVE_MS);
@@ -511,10 +561,7 @@ function Card({
 
   const onClick = (event: React.MouseEvent) => {
     if (dragged.current || leaving || (event.target as HTMLElement).closest("a")) return;
-    // Selecting text on the card does not turn it.
-    if (window.getSelection()?.toString()) return;
-    down.current = true;
-    setLift(false);
+    setDown();
     onTurn();
   };
 
@@ -523,7 +570,8 @@ function Card({
     : dx
       ? `translateX(${dx}px)`
       : undefined;
-  const [section, heading] = sides.section ?? [];
+
+  const centered = settingOf(sides.front) !== "prose" && settingOf(sides.back) !== "prose";
 
   return (
     <div
@@ -537,6 +585,7 @@ function Card({
       data-leaving={leaving ? "" : undefined}
       style={{ transform }}
       onClick={onClick}
+      onDragStart={(event) => event.preventDefault()}
       onPointerDown={onPointerDown}
       onPointerMove={onPointerMove}
       onPointerUp={onPointerEnd}
@@ -550,6 +599,7 @@ function Card({
         className={styles.flipper}
         data-turned={revealed ? "" : undefined}
         data-lift={lift ? "" : undefined}
+        style={{ "--turns": turns } as React.CSSProperties}
       >
         <div className={styles.face} inert={revealed}>
           <CardText text={sides.front} />
@@ -562,17 +612,12 @@ function Card({
           className={clsx(styles.face, styles.back)}
           inert={!revealed}
         >
-          <CardText text={sides.back} />
-          <a
-            href={`${card.chapter.url}#${section ?? (card.id.startsWith("PRB-") ? card.id : "")}`}
-            target="_blank"
-            rel="noopener"
-            className={styles.bookLink}
-            title="Read it in the book"
-          >
-            <BookOpen size={15} aria-hidden />
-            {heading ?? card.chapter.title}
-          </a>
+          {/* The question again, over its answer. They line up: both centered,
+              or both from the left. */}
+          <CardText text={sides.front} setting="small" centered={centered} />
+          <div ref={answerText}>
+            <CardText text={sides.back} centered={centered} />
+          </div>
         </div>
       </div>
     </div>

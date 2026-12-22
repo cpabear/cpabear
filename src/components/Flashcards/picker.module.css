@@ -7,6 +7,8 @@
   --fc-quiet: var(--ifm-color-emphasis-700);
   --fc-wash: color-mix(in srgb, var(--ifm-font-color-base) 5%, transparent);
   --fc-rule: color-mix(in srgb, var(--ifm-font-color-base) 9%, transparent);
+  /* Text under the mouse: between the link color and the text color. */
+  --fc-hover: color-mix(in srgb, var(--ifm-link-color) 65%, var(--ifm-font-color-base));
   box-sizing: border-box;
   width: 100%;
   max-width: 72rem;
@@ -145,6 +147,7 @@
   min-width: 0;
   padding: 0.35rem 0;
   cursor: pointer;
+  transition: color 120ms;
 }
 
 .input {
@@ -170,8 +173,14 @@
     border-color 120ms;
 }
 
-.tick:hover .box {
-  border-color: var(--cpab-link-accent);
+@media (hover: hover) {
+  .tick:hover {
+    color: var(--fc-hover);
+  }
+
+  .tick:hover .box {
+    border-color: var(--cpab-link-accent);
+  }
 }
 
 .box[data-on] {
@@ -188,18 +197,21 @@
   display: grid;
   flex: none;
   justify-items: end;
-  padding: 0.35rem 0;
 }
 
 .count,
 .study {
   grid-area: 1 / 1;
-  transition: opacity 120ms;
+  padding: 0.35rem 0;
 }
 
+/* Faded out, the count still lies over the link, so it lets the mouse
+   through. */
 .count {
   color: var(--fc-quiet);
   font-variant-numeric: tabular-nums;
+  pointer-events: none;
+  transition: opacity 120ms;
 }
 
 .hidden {
@@ -215,11 +227,17 @@
   display: inline-flex;
   gap: 0.3rem;
   align-items: center;
+  padding-left: 0.75rem;
   font-weight: 500;
   opacity: 0;
+  transition:
+    color 150ms,
+    opacity 120ms;
 }
 
+/* Its color moves a little toward the text's, and the arrow to the right. */
 .study:hover {
+  color: var(--fc-hover);
   text-decoration: none;
 }
 
@@ -389,7 +407,7 @@
   }
 
   .tick,
-  .rowEnd {
+  .count {
     padding: 0.5rem 0;
   }
 

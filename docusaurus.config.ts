@@ -272,10 +272,10 @@ const config: Config = {
         height: 40,
       },
       items: [
-        // Two menus in the middle of the navbar, Textbook and Practice, each
-        // listing the six exam sections by code and name
-        // (src/components/SiteNav/SectionLink.tsx). They open on hover on
-        // desktop and fold open in the phone drawer.
+        // Three menus in the middle of the navbar, Textbook, Practice, and
+        // Flashcards, each listing the six exam sections by code and name
+        // (src/components/SiteNav/SectionLink.tsx). They open on hover, on
+        // desktop only.
         {
           type: "dropdown",
           label: "Textbook",
@@ -304,8 +304,22 @@ const config: Config = {
             { type: "custom-sectionLink", section: "tcp", kind: "practice" },
           ],
         },
-        // A trial of other designs for the sections in the phone drawer, in
-        // place of the two menus there (src/components/SiteNav/DrawerSections).
+        {
+          type: "dropdown",
+          label: "Flashcards",
+          position: "left",
+          className: "navbar-section-menu",
+          items: [
+            { type: "custom-sectionLink", section: "far", kind: "flashcards" },
+            { type: "custom-sectionLink", section: "aud", kind: "flashcards" },
+            { type: "custom-sectionLink", section: "reg", kind: "flashcards" },
+            { type: "custom-sectionLink", section: "bar", kind: "flashcards" },
+            { type: "custom-sectionLink", section: "isc", kind: "flashcards" },
+            { type: "custom-sectionLink", section: "tcp", kind: "flashcards" },
+          ],
+        },
+        // The sections in the phone drawer, as book covers and index cards, in
+        // place of the menus there (src/components/SiteNav/DrawerSections).
         // Shows nothing on desktop.
         {
           type: "custom-drawerSections",

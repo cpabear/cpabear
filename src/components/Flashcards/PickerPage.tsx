@@ -33,7 +33,7 @@ import styles from "./picker.module.css";
 export default function PickerPage({ catalog }: { catalog: FlashcardCatalog }): React.JSX.Element {
   const history = useHistory();
   const isBrowser = useIsBrowser();
-  const { search } = useLocation();
+  const { search, key: entry } = useLocation();
 
   // The static page has no query, so the first render in the browser must
   // not read it either.
@@ -50,6 +50,11 @@ export default function PickerPage({ catalog }: { catalog: FlashcardCatalog }): 
   const section = catalog.find((s) => s.id === wanted) ?? catalog[0];
   const { code, name } = examSection(section.id);
   const all = chaptersOf(section);
+
+  // The navbar's menu opens a section on this same page, from its top.
+  useEffect(() => {
+    if (history.action === "PUSH") window.scrollTo({ top: 0 });
+  }, [entry, history]);
 
   const show = (exam: string) => history.replace(pickerUrl(exam, writeDeck(catalog, picked)));
   /** Ticks the chapters, or clears them when they are all ticked. */

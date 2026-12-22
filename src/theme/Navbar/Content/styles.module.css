@@ -4,8 +4,8 @@
   padding-right: 0;
 }
 
-/* Desktop: three columns, with the Textbook and Practice menus in the
-   middle one. The two outer columns share the leftover width equally, so
+/* Desktop: three columns, with the Textbook, Practice, and Flashcards
+   menus in the middle one. The two outer columns share the leftover width equally, so
    the menus sit in the center of the navbar whatever the widths of the logo
    and the buttons. */
 @media (min-width: 997px) {
@@ -23,7 +23,7 @@
   }
 }
 
-/* The Textbook and Practice menus: Inter at 500 in a quiet gray that turns
+/* The Textbook, Practice, and Flashcards menus: Inter at 500 in a quiet gray that turns
    to the text color on hover, as Dataslope's header links do, each with
    lucide's chevron-down (drawn as a mask over the text color) in place of
    Infima's caret. */
