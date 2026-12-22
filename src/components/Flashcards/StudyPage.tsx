@@ -24,9 +24,9 @@ import styles from "./study.module.css";
  * /flashcards/study (a prototype): the cards of the chapters in `deck`, one
  * at a time (Study.tsx).
  *
- * The page's address holds the whole state (session.ts), and every card has
- * its own, so moving to one goes into the browser's history: Back returns to
- * the card before it, and Forward, a reload, and a shared link work too.
+ * The page's address holds the deck, its order, and the card (session.ts), so
+ * a reload, a shared link, and Back and Forward all open the card they left.
+ * Moving to a card replaces the address, so Back leaves the session.
  */
 
 /** The outlines of the exam sections the reader picked from: null while they

@@ -70,7 +70,7 @@ export default function Outline({
     if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     onPick?.();
-    history.push(link.getAttribute("href")!);
+    history.replace(link.getAttribute("href")!);
   };
 
   const rows = (cards: StudyCard[], start: number) => (

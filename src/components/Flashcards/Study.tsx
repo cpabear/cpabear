@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import clsx from "clsx";
 import Link from "@docusaurus/Link";
-import { useHistory } from "@docusaurus/router";
+import { useHistory, useLocation } from "@docusaurus/router";
 import { Drawer } from "@base-ui/react/drawer";
 import {
   BookOpen,
@@ -30,8 +30,10 @@ import styles from "./study.module.css";
  * sidebar, the outline of every card (Outline.tsx). On phones the outline is
  * a bottom sheet.
  *
- * Every card has its own address (session.ts), so moving to one goes through
- * the browser's history.
+ * Every card has its own address (session.ts), but a session is one step in
+ * the browser's history: moving to a card replaces the address. So Back
+ * leaves the session, and Forward returns to the card the reader left, with
+ * the same side up (useTurned).
  *
  * Keys: Space or Enter turns the card, and the left and right arrows move to
  * the card before or after. On touch screens, a swipe left moves on and a
@@ -77,6 +79,42 @@ function useSidebar(): [boolean, () => void] {
   return [shown, toggle];
 }
 
+/** Where the session's entry in the browser's history keeps which card is
+ *  turned over. */
+const TURNED = "cpabearTurned";
+const readTurned = (): string | null => window.history.state?.[TURNED] ?? null;
+
+/** Whether the card is turned over. A card the reader moves to opens face up,
+ *  and one they return to with Back, Forward, or a reload has the side up that
+ *  it had. That is kept beside the address rather than in it, so a shared link
+ *  opens face up. */
+function useTurned(card: StudyCard): [boolean, () => void] {
+  const history = useHistory();
+  const { key: entry } = useLocation();
+  const [turned, setTurned] = useState(() => ({ entry, card: readTurned() }));
+  if (turned.entry !== entry) {
+    // Shuffling changes the entry and stays on the card, as it is.
+    const kept = turned.card === card.key ? turned.card : null;
+    setTurned({ entry, card: history.action === "POP" ? readTurned() : kept });
+  }
+  const revealed = turned.card === card.key;
+
+  // Every move writes the entry again without this, so it is written after
+  // each one, and only when it says something else.
+  useEffect(() => {
+    const value = revealed ? card.key : null;
+    if (readTurned() !== value) {
+      window.history.replaceState({ ...window.history.state, [TURNED]: value }, "");
+    }
+  }, [card.key, entry, revealed]);
+
+  const turn = useCallback(
+    () => setTurned((now) => ({ ...now, card: now.card === card.key ? null : card.key })),
+    [card.key],
+  );
+  return [revealed, turn];
+}
+
 /** A card's text. The chapters of the cards beside it load ahead. */
 function useSides(order: StudyCard[], index: number) {
   const card = order[index];
@@ -110,31 +148,23 @@ export default function Study({
   const history = useHistory();
   const card = order[index];
   const { sides, failed } = useSides(order, index);
+  const [revealed, turn] = useTurned(card);
   const [sidebar, toggleSidebar] = useSidebar();
   const [sheetOpen, setSheetOpen] = useState(false);
   const previousUrl = index > 0 ? urlOf(order[index - 1]) : null;
   const nextUrl = index + 1 < order.length ? urlOf(order[index + 1]) : null;
 
-  // Which side is up belongs to the card, so a new card opens face up.
-  const [turned, setTurned] = useState<string | null>(null);
-  const revealed = turned === card.key;
-  const turn = useCallback(
-    () => setTurned((key) => (key === card.key ? null : card.key)),
-    [card.key],
-  );
-
   // The card comes in from the side the reader is moving toward.
   const [move, setMove] = useState<{ index: number; from: "left" | "right" }>({ index, from: "right" });
   if (move.index !== index) setMove({ index, from: index < move.index ? "left" : "right" });
 
-  // Docusaurus moves focus to the top of the page on every step in the
-  // history, and a new card then takes it (Card, below). A reader moving
-  // along the progress bar with the keyboard keeps it there instead.
+  // A new card takes focus (Card, below). A reader moving along the progress
+  // bar with the keyboard keeps it there instead.
   const holder = useRef<HTMLElement | null>(null);
   const goByKey = useCallback(
     (url: string) => {
       holder.current = document.activeElement?.closest<HTMLElement>("[role='slider']") ?? null;
-      history.push(url);
+      history.replace(url);
     },
     [history],
   );
@@ -142,9 +172,6 @@ export default function Study({
   // Picking a card in the sheet moves focus on to the card.
   const stage = useRef<HTMLDivElement>(null);
   const picked = useRef(false);
-  useEffect(() => {
-    if (history.action === "POP") setSheetOpen(false);
-  }, [history, card.key]);
 
   useEffect(() => {
     if (sheetOpen) return;
@@ -214,7 +241,7 @@ export default function Study({
             index={index}
             shuffled={shuffled}
             onPick={(to, byKey) => {
-              if (to !== index) (byKey ? goByKey : history.push)(urlOf(order[to]));
+              if (to !== index) (byKey ? goByKey : history.replace)(urlOf(order[to]));
             }}
           />
           <div className={styles.tools}>
@@ -250,7 +277,6 @@ export default function Study({
               aria-label="Shuffle the cards"
               aria-pressed={shuffled}
               title={shuffled ? "Put the cards in order" : "Shuffle the cards"}
-              // It stays on this card, so it adds no step to the history.
               onClick={() => history.replace(shuffleUrl())}
             >
               <Shuffle size={18} aria-hidden />
@@ -259,7 +285,7 @@ export default function Study({
 
           <div className={styles.moves}>
             {previousUrl ? (
-              <Link to={previousUrl} rel="prev" className={styles.move} title="Left arrow key">
+              <Link to={previousUrl} replace rel="prev" className={styles.move} title="Left arrow key">
                 <ChevronLeft size={18} aria-hidden />
                 Previous
               </Link>
@@ -273,7 +299,7 @@ export default function Study({
               {revealed ? "Hide answer" : "Show answer"}
             </button>
             {nextUrl ? (
-              <Link to={nextUrl} rel="next" className={styles.move} title="Right arrow key">
+              <Link to={nextUrl} replace rel="next" className={styles.move} title="Right arrow key">
                 Next
                 <ChevronRight size={18} aria-hidden />
               </Link>
@@ -307,6 +333,7 @@ function Side({ to, side }: { to: string | null; side: "left" | "right" }) {
   return (
     <Link
       to={to}
+      replace
       className={styles.side}
       data-side={side}
       tabIndex={-1}
@@ -435,6 +462,9 @@ function Card({
   const dragged = useRef(false);
   const [dx, setDx] = useState(0);
   const [leaving, setLeaving] = useState<"left" | "right" | null>(null);
+  // A reader who goes back while a swiped card is leaving has left it.
+  const leave = useRef(0);
+  useEffect(() => () => window.clearTimeout(leave.current), []);
   const targetOf = (moved: number) => (moved < 0 ? nextUrl : previousUrl);
 
   const onPointerDown = (event: React.PointerEvent<HTMLDivElement>) => {
@@ -473,7 +503,7 @@ function Card({
     if (event.type === "pointerup" && target && Math.abs(d.dx) > SWIPE) {
       const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       setLeaving(d.dx < 0 ? "left" : "right");
-      window.setTimeout(() => history.push(target), still ? 0 : LEAVE_MS);
+      leave.current = window.setTimeout(() => history.replace(target), still ? 0 : LEAVE_MS);
     } else {
       setDx(0);
     }
