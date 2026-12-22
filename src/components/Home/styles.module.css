@@ -600,16 +600,6 @@
   }
 }
 
-/* On hover the stripes and their border take the link color. */
-.stripedShellHover:hover {
-  --shell-color: color-mix(in srgb, var(--cpab-link-accent) 40%, transparent);
-  --shell-border: var(--cpab-link-accent);
-}
-
-[data-theme="dark"] .stripedShellHover:hover {
-  --shell-color: color-mix(in srgb, var(--cpab-link-accent) 34%, transparent);
-}
-
 /* The question from the book, on a card. MultipleChoice and
    PracticeQuestion are written for chapters, so the card resets what they
    set for one: their margins, the line under a run of questions, and the
@@ -1350,27 +1340,22 @@
   margin-inline: auto;
 }
 
+/* 16 by 10, or as tall as the simulation needs: clip, unlike hidden, lets
+   the content set the least height, so nothing scrolls inside the window. */
 .window {
   position: relative;
   display: flex;
   flex-direction: column;
   width: 100%;
-  min-height: 480px;
-  max-height: 820px;
   aspect-ratio: 16 / 10;
-  overflow: hidden;
+  overflow: clip;
   border: 1px solid var(--home-hairline);
   border-radius: 1rem;
   background: var(--land-bg);
-  transition: border-color 0.2s;
 }
 
 [data-theme="dark"] .window {
   background: var(--land-surface);
-}
-
-.stripedShellHover:hover .window {
-  border-color: var(--cpab-link-accent);
 }
 
 .windowChrome {
@@ -1414,169 +1399,14 @@
   font-weight: 500;
   text-overflow: ellipsis;
   white-space: nowrap;
-  transition: color 0.2s;
 }
 
-.stripedShellHover:hover .windowTitle {
-  color: var(--ifm-color-primary);
-}
-
-.windowClose {
-  flex-shrink: 0;
-  padding: 0.25rem 0.5rem;
-  border: 0;
-  border-radius: 0.375rem;
-  background: none;
-  color: var(--land-ink-3);
-  font: inherit;
-  font-size: 0.75rem;
-  font-weight: 500;
-  cursor: pointer;
-}
-
-.windowClose:hover {
-  background: var(--ifm-color-emphasis-100);
-  color: var(--land-ink);
-}
-
-/* The closed window: lines that pulse like a simulation loading, behind
-   the bears and the button. */
-
-.facade {
-  position: relative;
-  flex: 1;
-  cursor: pointer;
-  transition: background 0.2s;
-}
-
-.facade:hover {
-  background: color-mix(in srgb, var(--ifm-color-primary) 3%, transparent);
-}
-
-.facadeLines {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  padding: 1.5rem;
-  overflow: hidden;
-  opacity: 0.7;
-  mask-image: linear-gradient(to bottom, #000, transparent 85%);
-  transition: opacity 0.2s;
-}
-
-.facade:hover .facadeLines {
-  opacity: 1;
-}
-
-.facadeLine {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-}
-
-.facadeNumber {
-  width: 1.25rem;
-  color: color-mix(in srgb, var(--land-ink) 25%, transparent);
-  font-size: 0.75rem;
-  font-variant-numeric: tabular-nums;
-  text-align: right;
-  transition: color 0.2s;
-}
-
-.facade:hover .facadeNumber {
-  color: var(--ifm-color-primary);
-}
-
-.facadeBar {
-  height: 0.75rem;
-  border-radius: 0.25rem;
-  background: var(--ifm-color-emphasis-200);
-  animation: home-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-  transition: background 0.2s;
-}
-
-.facade:hover .facadeBar {
-  background: color-mix(in srgb, var(--cpab-link-accent) 30%, transparent);
-}
-
-@keyframes home-pulse {
-  50% {
-    opacity: 0.5;
-  }
-}
-
-.facadeCenter {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding-inline: 1.5rem;
-}
-
-.facadeArt {
-  display: none;
-  width: min(72%, 400px);
-  height: auto;
-  margin-bottom: -1.75rem;
-  object-fit: contain;
-  opacity: 0.85;
-  pointer-events: none;
-  user-select: none;
-  transition: opacity 0.2s;
-}
-
-.facade:hover .facadeArt {
-  opacity: 1;
-}
-
-.facadeButton {
-  gap: 0.625rem;
-  padding: 0.75rem 1.5rem;
-  border-color: var(--land-line);
-  box-shadow: 0 1px 2px rgb(0 0 0 / 0.05);
-  color: var(--land-ink);
-  font-size: 0.875rem;
-  font-weight: 600;
-  transition:
-    border-color 0.2s,
-    color 0.2s;
-}
-
-.facade:hover .facadeButton {
-  border-color: var(--cpab-link-accent);
-  color: var(--ifm-color-primary);
-}
-
-.facadeLong {
-  display: none;
-}
-
-@media (min-width: 640px) {
-  .facadeArt {
-    display: block;
-  }
-
-  .facadeShort {
-    display: none;
-  }
-
-  .facadeLong {
-    display: inline;
-  }
-}
-
-/* The open window: a sample simulation */
+/* In the window: a sample simulation */
 
 .tbs {
   display: flex;
   flex: 1;
   flex-direction: column;
-  min-height: 0;
-  overflow-y: auto;
   background: var(--cpab-page-background);
   color: var(--land-ink);
   font-size: 0.875rem;
@@ -2258,6 +2088,16 @@
   }
 }
 
+/* Three bears at a desk, over the heading. */
+.faqArt {
+  display: block;
+  width: min(72%, 22.5rem);
+  height: auto;
+  margin: 0 auto 2rem;
+  pointer-events: none;
+  user-select: none;
+}
+
 .faqTitle {
   margin-bottom: 4rem;
   text-align: center;
@@ -2331,7 +2171,6 @@
 /* Less motion */
 
 @media (prefers-reduced-motion: reduce) {
-  .facadeBar,
   .journalLine,
   .journalType,
   .beamLogo {

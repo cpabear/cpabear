@@ -8,7 +8,7 @@ import { floorTo, useHomeContent } from "./shared";
 import styles from "./styles.module.css";
 
 // Questions readers ask before they start, in Base UI's Accordion, as on
-// Dataslope's home page.
+// Dataslope's home page, under three bears at a desk.
 
 type Item = { q: string; a: React.ReactNode };
 
@@ -67,6 +67,16 @@ export default function Faq() {
   const items = useItems();
   return (
     <div className={styles.faq}>
+      <img
+        src="/img/home/bears-desk.webp"
+        width={720}
+        height={477}
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+        decoding="async"
+        className={styles.faqArt}
+      />
       <h2 id="faq" className={styles.faqTitle}>
         Frequently asked questions
       </h2>
