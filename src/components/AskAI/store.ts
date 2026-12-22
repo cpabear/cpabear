@@ -564,6 +564,14 @@ export function loadStatus(): Promise<void> {
   return statusLoad;
 }
 
+/** The status, loading it first if no request has gone out yet, and
+ *  waiting for one on its way. Null when the API is not reachable. */
+export async function currentStatus(): Promise<Status | null> {
+  if (state.statusState === "idle") await loadStatus();
+  else if (state.statusState === "loading" && statusLoad) await statusLoad;
+  return state.status;
+}
+
 /* Reading saved answers without signing in */
 
 // A reader who is not signed in may play LIMITS.guestAnswers saved answers

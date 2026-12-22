@@ -7,6 +7,7 @@ import rehypeKatex from "rehype-katex";
 import bookRefs from "./plugins/book-refs";
 import homeContent from "./plugins/home-content";
 import practicePages from "./plugins/practice-pages";
+import flashcards from "./plugins/flashcards";
 import bearGallery from "./plugins/bear-gallery";
 import illustrationStyles from "./plugins/illustration-styles";
 import remarkMultipleChoice from "./plugins/remark-multiple-choice";
@@ -188,6 +189,7 @@ const config: Config = {
   clientModules: [
     "./src/clientModules/tableLayout.ts",
     "./src/clientModules/sidebarScroll.ts",
+    "./src/clientModules/history.ts",
   ],
 
   plugins: [
@@ -200,6 +202,9 @@ const config: Config = {
     homeContent,
     // /practice and /practice/<section>, which the Practice menu opens.
     practicePages,
+    // /flashcards and a deck for each chapter (a prototype; see "Flashcards"
+    // in AGENTS.md).
+    flashcards,
     // /dev/bears: the illustrations in brand/bears, for browsing while working
     // on the book.
     bearGallery,
