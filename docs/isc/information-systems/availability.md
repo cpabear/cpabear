@@ -341,7 +341,7 @@ $$
 
 **Example:** **Kodiak Corp.**'s order system runs an average of 396 hours between failures and takes an average of 4 hours to restore. Its availability is 396 ÷ (396 + 4) = 396 ÷ 400 = 99%.
 
-The formula shows the two ways to raise availability. Fewer failures raise the MTBF: more reliable hardware, redundant components, and disciplined change management. Faster repairs lower the MTTR: monitoring that detects a failure at once, spare parts on hand, documented recovery procedures, and automatic failover. Halving Kodiak's repair time to 2 hours raises availability to 396 ÷ 398, about 99.50%, roughly what doubling the MTBF to 800 hours would achieve (800 ÷ 804, also about 99.50%). Cutting repair time is often the cheaper route.
+The formula shows the two ways to raise availability. Fewer failures raise the MTBF: more reliable hardware, redundant components, and disciplined change management. Faster repairs lower the MTTR: monitoring that detects a failure at once, spare parts on hand, documented recovery procedures, and automatic failover. Halving Kodiak's repair time to 2 hours raises availability to 396 ÷ 398, about 99.50%, exactly what doubling the MTBF to 792 hours would achieve (792 ÷ 796). Cutting repair time is often the cheaper route.
 
 This figure describes how reliable a system is over time. Whether a provider met its SLA in a given month is still measured as shown above, from the downtime that fell within the agreed service time.
 

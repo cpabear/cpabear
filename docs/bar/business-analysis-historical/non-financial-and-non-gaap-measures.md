@@ -22,7 +22,7 @@ graph LR
 
 ## Non-GAAP Financial Measures {/* #non-gaap-financial-measures */}
 
-A non-GAAP measure starts from a GAAP amount and adds or removes items to highlight what management considers recurring performance or cash-generating ability. These are the measures you are most likely to see:
+A non-GAAP measure starts from a GAAP amount and adds or removes items to highlight what management considers recurring performance or cash-generating ability. These are the measures you are most likely to see. Same-store sales often appears beside them and is covered here too, but it is an operating metric, not a non-GAAP financial measure:
 
 | Measure | Starting Point | Key Adjustments |
 |---|---|---|
@@ -31,7 +31,6 @@ A non-GAAP measure starts from a GAAP amount and adds or removes items to highli
 | Free Cash Flow (FCF) | Cash flow from operations | Subtract capital expenditures |
 | Core Earnings | Net income | Remove non-recurring gains and losses |
 | Adjusted Net Income | Net income | Remove non-recurring items, net of tax |
-| Same-Store Sales | Revenue | Count only locations open in both periods |
 
 ### EBITDA {/* #ebitda */}
 

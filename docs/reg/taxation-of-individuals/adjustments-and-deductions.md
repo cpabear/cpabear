@@ -12,7 +12,7 @@ This chapter follows that order. It reflects the One Big Beautiful Bill Act (OBB
 
 ## Adjustments to Gross Income {/* #adjustments-to-gross-income */}
 
-Adjustments are available whether or not the taxpayer itemizes. Because they reduce AGI, they also loosen every AGI-based limit that comes later, such as the 7.5% floor on medical expenses and the percentage limits on charitable gifts. The adjustments most often tested are:
+Adjustments are available whether or not the taxpayer itemizes. Because they reduce AGI, they also change the AGI-based limits that come later, and not always in the taxpayer's favor. A lower AGI lowers a floor, such as the 7.5% floor on medical expenses, so more of the expense is deductible. It also lowers a ceiling, such as the percentage limits on charitable gifts, so less of a very large gift may be deductible this year. The adjustments most often tested are:
 
 | Adjustment | IRC Section | Limit |
 |---|---|---|

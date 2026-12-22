@@ -250,7 +250,7 @@ Under the AICPA Code, does it impair independence when an attest client's CFO is
 **Yes, in both cases.** The CFO holds a **key position**.
 
 - An **immediate family** member's key position impairs independence for any covered member.
-- A **close relative's**, such as a brother's, impairs it for a member of the engagement team.
+- A **close relative's**, such as a brother's, impairs it for a member of the engagement team, anyone who can influence the engagement, and a partner in the lead partner's office.
 
 A key position has primary responsibility for significant accounting functions or the financial statements, or can influence their contents (CEO, CFO, controller).
 
@@ -262,7 +262,9 @@ An audit team member's sister owns stock in the attest client. When does that im
 
 ???
 
-If the team member **knows** of the interest and it is **material to the sister**, or if it gives her **significant influence** over the client.
+If the team member **knows** it is **material to the sister**, **or** if it gives her **significant influence** over the client.
+
+For a partner in the lead partner's office who is not on the team, it must be **both**.
 
 Parents, siblings, and nondependent children are close relatives. The same stock held by a spouse, spousal equivalent, or dependent (immediate family) would impair independence at any size.
 

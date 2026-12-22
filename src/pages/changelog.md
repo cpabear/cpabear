@@ -11,6 +11,13 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
+- **Corrected: a close relative's ties to an audit client, and other rules.** Checking the chapters again turned up rules the book had wrong or incomplete in places:
+  - Under the AICPA Code, a close relative's key position at an attest client impairs independence not only for the engagement team but also for anyone who can influence the engagement and for a partner in the lead partner's office. For those two groups, a close relative's financial interest impairs independence only when it is both known to be material to the relative and large enough to give the relative significant influence over the client. Two practice questions changed with the rule.
+  - A lower AGI lowers the 7.5% floor on medical expenses, which helps the taxpayer, but it also lowers the percentage limits on charitable gifts, which does not.
+  - Management also represents in writing, on every audit, that it has fulfilled its responsibility for internal control over preparing the financial statements.
+  - An audit report that describes a prior year's compilation says that the accountant did not provide any assurance. The wording about a review being substantially less in scope than an audit is for reviews.
+  - A government's basic financial statements can still follow GAAP when required supplementary information is missing. The auditor's report points out the omission.
+  - An S corporation that closes its books when its election ends needs the consent of everyone who was a shareholder during the S short year and everyone who is one on the first day of the C short year.
 - **Your account page.** Signed in, open Account from the menu under your picture to see your plan, whether your email is verified, and how many Ask AI questions you have left today. Connect or disconnect Google and GitHub, set a password, or delete your account and everything saved with it.
 - **Reading history.** While you are signed in, the chapters and practice sets you read are kept for 60 days, up to 1,000 pages, so you can find your way back to one. See them under History in the same menu, where you can remove a page, clear the list, or turn the history off.
 - **Right and wrong at a glance in Ask AI.** When Ask AI explains why each answer choice is right or wrong, each choice now starts with a green check or a red x, and the choice itself is in the same green or red.

@@ -222,7 +222,7 @@ Bear Co., a nonissuer, hires as its controller the first cousin of the senior on
 - [o] It is evaluated for threats, with safeguards applied as needed
   > No specific rule addresses a cousin, so the firm applies the conceptual framework: it identifies the familiarity threat, evaluates its significance, and applies safeguards, such as moving the senior off the engagement, if needed.
 - It impairs independence, because the controller holds a key position
-  > The key-position rules reach a covered member's immediate family and a team member's close relatives (parents, siblings, and nondependent children). A cousin is neither.
+  > The key-position rules reach a covered member's immediate family and, for a team member and certain other covered members, close relatives (parents, siblings, and nondependent children). A cousin is neither.
 - It does not affect independence, because no rule addresses cousins
   > The absence of a specific rule is what sends the relationship to the conceptual framework. A close relationship can still create a threat that must be evaluated.
 - It does not affect independence unless the cousin owns Bear stock
@@ -412,7 +412,14 @@ A direct financial interest in an attest client normally impairs independence no
 
 Independence is impaired if a covered member's **immediate family member** holds a **key position** at an attest client. A key position is one with primary responsibility for significant accounting functions or the preparation of the financial statements, or the ability to influence their contents, such as CEO, CFO, controller, or chief accounting officer.
 
-For **close relatives**, the rule is narrower. Independence is impaired if an individual on the attest engagement team has a close relative who holds a key position at the client, or if a team member (or certain other covered members, such as partners in the lead partner's office) knows that a close relative has a financial interest in the client that is material to the relative. Close relationships that the rule does not specifically address are evaluated under the conceptual framework.
+For **close relatives**, the rule is narrower, and it depends on the covered member's role:
+
+- **An individual on the attest engagement team.** Independence is impaired if a close relative holds a key position at the client. It is also impaired if a close relative has a financial interest in the client that the individual knows or has reason to believe is material to the relative, or that lets the relative exercise significant influence over the client. Either one is enough.
+- **An individual in a position to influence the engagement, or a partner in the office where the lead partner primarily practices.** A close relative's key position impairs independence here too. A financial interest does so only when it meets both tests: the covered member knows or has reason to believe it is material to the relative, **and** it lets the relative exercise significant influence over the client.
+
+For example, suppose a partner in the lead partner's office does no work on the audit of Bear Co., and her brother owns 1% of Bear's stock, which she knows is material to him. The holding gives him no significant influence over Bear, so it does not impair independence. If she joined the engagement team, it would.
+
+Close relationships that the rule does not specifically address are evaluated under the conceptual framework.
 
 The Code also limits working for an attest client while working for the firm. Under a revised interpretation effective September 15, 2026, covered members may not be simultaneously employed by or associated with an attest client, and partners and professional employees of the firm generally may not hold a key position at one; the exceptions are narrow, such as certain independent contractor arrangements. A team member who is considering an offer of employment from an attest client must report it to the firm and step off the engagement until the offer is rejected or employment is no longer being sought.
 
@@ -747,7 +754,8 @@ A member in public practice may not disclose confidential client information wit
 | Indirect financial interest | Impairs independence only if material to the covered member |
 | Network firms | Must be independent of other network firms' audit and review clients when the report's use is not restricted |
 | Immediate family in key position | Impairs independence |
-| Close relative of a team member | Key position, or a known material financial interest, impairs independence |
+| Close relative of a team member | Key position impairs independence, and so does a financial interest that is known to be material to the relative or that gives the relative significant influence |
+| Close relative of a partner in the lead partner's office, or of someone who can influence the engagement | Key position impairs independence; a financial interest does only if it is both known to be material to the relative and gives the relative significant influence |
 | Former employee joins client | Amounts owed must be immaterial and fixed; no continued participation in the firm |
 | Nonattest services | Permitted if the client assumes management responsibilities and an individual with suitable skill, knowledge, or experience oversees the service |
 | Unpaid fees | Fees for services more than one year before the report date must be paid before the report is issued |
@@ -838,18 +846,18 @@ An undue influence threat is the threat that a member will subordinate his or he
 
 <MultipleChoice id="MCQ-AUD-00033">
 
-Honeycomb & Hollow LLP audits Kodiak Corp., a nonissuer, and its lead engagement partner primarily practices in the firm's Denver office. A tax partner in the Denver office does no work for Kodiak and is not in a position to influence the audit. Which of the following impairs the firm's independence?
+Honeycomb & Hollow LLP audits Kodiak Corp., a nonissuer, and its lead engagement partner primarily practices in the firm's Denver office. A tax partner in the Denver office does no work for Kodiak and is not in a position to influence the audit. He knows the facts about his relatives' holdings. Which of the following impairs the firm's independence?
 
-- His mother owns Kodiak stock material to her, but he does not know of it
-  > A close relative's financial interest impairs independence only if the covered member knows of it. Without that knowledge, the mother's holding does not impair independence.
-- [o] His brother owns Kodiak stock that he knows is material to the brother
-  > A partner in the lead engagement partner's office is a covered member, and a close relative's financial interest that is material to the relative and known to that partner impairs independence.
+- His mother owns 1% of Kodiak's voting stock, which is material to her
+  > For a partner who is not on the engagement team, a close relative's interest must be material to the relative and also give the relative significant influence over the client. A 1% holding gives his mother no such influence. On the engagement team, materiality alone would be enough.
+- [o] His sister owns 30% of Kodiak's voting stock, which is material to her
+  > A partner in the lead engagement partner's office is a covered member. His sister's interest meets both tests for a close relative: he knows it is material to her, and a 30% stake is presumed to give her significant influence over Kodiak.
 - His adult son, not his dependent, owns stock immaterial to the son
-  > A nondependent son is a close relative, not immediate family. Only a material interest, known to the partner, would impair independence.
+  > A nondependent son is a close relative, not immediate family. An interest that is not material to him fails the first of the two tests. Any direct interest would impair independence if he were a dependent.
 - A Denver staff accountant with no role on the audit owns 10 Kodiak shares
   > Only partners in the lead engagement partner's office are covered members because of where they practice. A staff accountant with no role on the audit is not covered.
 
-The Denver tax partner is a covered member because he is a partner in the office where the lead engagement partner primarily practices. His brother and his mother are close relatives, and his nondependent son is too. A close relative's financial interest impairs independence when it is material to the relative and known to a covered member such as this partner. The brother's interest meets both conditions. The mother's interest is unknown to him, the son's is immaterial, and the staff accountant is not a covered member at all.
+The Denver tax partner is a covered member because he is a partner in the office where the lead engagement partner primarily practices. His mother, his sister, and his nondependent son are close relatives. For a partner who is covered only because of his office, a close relative's financial interest impairs independence when he knows or has reason to believe it is material to the relative and it lets the relative exercise significant influence over the client. Only the sister's 30% stake meets both tests. The mother's 1% stake is material to her but gives her no significant influence, the son's is immaterial, and the staff accountant is not a covered member at all.
 
 </MultipleChoice>
 
