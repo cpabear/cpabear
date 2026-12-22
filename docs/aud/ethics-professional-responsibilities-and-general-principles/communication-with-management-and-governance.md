@@ -399,7 +399,7 @@ Honeycomb & Hollow LLP performs an integrated audit of Bear Co., an issuer that 
 - No change to the report, because the communication is private
   > That describes a nonissuer audit with no engagement to report on internal control. In an integrated audit of an issuer, a material weakness also appears in the auditor's public report on internal control.
 
-In an integrated audit, the auditor reports publicly on internal control over financial reporting as well as on the financial statements. A material weakness leads to an adverse opinion on internal control, in addition to the written communication to the audit committee before the report is issued. The opinion on the financial statements can still be unmodified, because Bear corrected the misstatements and the statements are fairly presented. For a nonissuer that has not engaged its auditor for an integrated audit under AU-C 940, a material weakness is communicated privately and does not appear in the auditor's report.
+In an integrated audit, the auditor reports publicly on internal control over financial reporting as well as on the financial statements. A material weakness leads to an adverse opinion on internal control, in addition to the written communication to the audit committee before the report is issued. The opinion on the financial statements can still be unqualified, because Bear corrected the misstatements and the statements are fairly presented. For a nonissuer that has not engaged its auditor for an integrated audit under AU-C 940, a material weakness is communicated privately and does not appear in the auditor's report.
 
 </MultipleChoice>
 

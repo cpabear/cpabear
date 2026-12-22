@@ -60,7 +60,7 @@ A SOC 1® opinion is conditioned on user entities applying the complementary con
 
 ## Reporting Under the Carve-Out and Inclusive Methods {/* #reporting-under-the-carve-out-and-inclusive-methods */}
 
-The previous chapter explained how management chooses between the two methods for presenting a **subservice organization**. The choice changes the report in specific ways:
+[Inclusive and Carve-Out Methods](./planning-and-performing-soc-engagements.md#inclusive-and-carve-out-methods) explained how management chooses between the two methods for presenting a **subservice organization**. The choice changes the report in specific ways:
 
 | Report Element | Carve-Out Method | Inclusive Method |
 |---|---|---|

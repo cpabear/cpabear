@@ -528,12 +528,12 @@ In an integrated audit of Polar Inc., an issuer with a December 31 year-end, the
   > The opinion on internal control speaks as of year-end. A weakness corrected and tested before December 31 does not exist at the date the opinion covers.
 - A qualified opinion, limited to the months in which the weakness existed
   > AS 2201 does not provide for a qualified opinion because of a material weakness, and this weakness no longer exists at year-end anyway.
-- [o] An unmodified opinion, because the opinion is as of December 31
+- [o] An unqualified opinion, because the opinion is as of December 31
   > The opinion on internal control over financial reporting is as of the end of the year. A replacement control that operated long enough to be tested supports it, although the financial statement audit must still deal with January through July.
 - A disclaimer of opinion, because the controls in effect early in the year cannot be tested
   > The auditor does not need to test controls that were replaced before year-end to give an opinion as of December 31, so there is no scope limitation.
 
-In an integrated audit, a material weakness that exists at year-end leads to an adverse opinion on internal control over financial reporting. Because that opinion is as of December 31, a control that management fixes before year-end can support an unmodified opinion if it operates long enough to be tested. The financial statement audit is a different matter: control risk for revenue stays at the maximum for January through July, and the auditor designs substantive procedures that cover those months.
+In an integrated audit, a material weakness that exists at year-end leads to an adverse opinion on internal control over financial reporting. Because that opinion is as of December 31, a control that management fixes before year-end can support an unqualified opinion if it operates long enough to be tested. The financial statement audit is a different matter: control risk for revenue stays at the maximum for January through July, and the auditor designs substantive procedures that cover those months.
 
 </MultipleChoice>
 

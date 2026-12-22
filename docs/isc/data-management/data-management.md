@@ -191,7 +191,7 @@ Operational databases are built for online transaction processing: many users ma
 
 A **database schema** is the logical design of a database: which tables exist and how they relate. Data warehouses commonly use one of two designs, both built around a **fact table** that holds the measurements (sales amounts, quantities) and **dimension tables** that describe them (date, product, customer, store).
 
-In a **star schema**, each dimension is a single table joined directly to the fact table, so the diagram looks like a star:
+In a **star schema**, each dimension is a single table joined directly to the fact table, so the diagram looks like a star. This one holds Polar Inc.'s sales:
 
 ```mermaid
 graph LR

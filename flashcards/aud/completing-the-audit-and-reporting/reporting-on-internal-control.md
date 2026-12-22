@@ -262,7 +262,7 @@ Does an adverse opinion on ICFR require a modified opinion on the financial stat
 
 ???
 
-**No.** A material weakness means a material misstatement could occur, not that one did. The auditor revisits its substantive procedures, and if they show that the statements are fairly presented, the opinion on them is **unmodified**.
+**No.** A material weakness means a material misstatement could occur, not that one did. The auditor revisits its substantive procedures, and if they show that the statements are fairly presented, the opinion on them is **unqualified**.
 
 ## combined-vs-separate-reports
 title: Combined vs. separate reports

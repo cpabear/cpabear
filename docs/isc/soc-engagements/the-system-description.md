@@ -651,7 +651,7 @@ Before judging a description, the service auditor builds its own understanding o
 
 A subservice organization's own SOC report usually lists CUECs of its own. The service organization is that provider's user entity, so those controls fall on it: if it does not perform them, the provider's controls may not work as the service organization assumes. The service auditor looks for them among the service organization's controls for monitoring the provider.
 
-A **walkthrough** follows one transaction or event from origination to final disposition through the same people, systems, and documents the staff use, asking at each step what happens and inspecting the evidence. The technique is the one in [Business Process Models](../data-management/reconciling-and-improving-processes.md#the-walkthrough), with the same limit: it shows that a control exists, not that it operated all period (see [What a Walkthrough Does Not Show](../data-management/reconciling-and-improving-processes.md#what-a-walkthrough-does-not-show)).
+A **walkthrough** follows one transaction or event from origination to final disposition through the same people, systems, and documents the staff use, asking at each step what happens and inspecting the evidence. The technique is the one in [Reconciling and Improving Processes](../data-management/reconciling-and-improving-processes.md#the-walkthrough), with the same limit: it shows that a control exists, not that it operated all period (see [What a Walkthrough Does Not Show](../data-management/reconciling-and-improving-processes.md#what-a-walkthrough-does-not-show)).
 
 <MultipleChoice id="MCQ-ISC-00689">
 

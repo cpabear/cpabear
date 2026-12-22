@@ -370,7 +370,7 @@ Bear Co., an accelerated filer, has a material weakness in its controls over inv
 - [o] ICFR is not effective, with the material weakness described
   > SEC rules require management to disclose any material weakness it identifies and do not permit it to conclude that ICFR is effective if one or more material weaknesses exist.
 
-Management's report on ICFR states management's responsibility for ICFR, identifies the framework used, gives management's assessment of whether ICFR is effective as of year-end with disclosure of any material weakness, and, for an accelerated filer, states that the auditor has issued an attestation report. Management may not conclude that ICFR is effective if one or more material weaknesses exist, so Bear must report that ICFR is not effective and describe the inventory weakness. The auditor's opinion on ICFR is adverse, and its opinion on the fairly presented statements can be unmodified.
+Management's report on ICFR states management's responsibility for ICFR, identifies the framework used, gives management's assessment of whether ICFR is effective as of year-end with disclosure of any material weakness, and, for an accelerated filer, states that the auditor has issued an attestation report. Management may not conclude that ICFR is effective if one or more material weaknesses exist, so Bear must report that ICFR is not effective and describe the inventory weakness. The auditor's opinion on ICFR is adverse, and its opinion on the fairly presented statements can be unqualified.
 
 </MultipleChoice>
 
@@ -378,12 +378,12 @@ Management's report on ICFR states management's responsibility for ICFR, identif
 
 ## How the Two Opinions Relate {/* #how-the-two-opinions-relate */}
 
-The two opinions are related but separate. A material weakness means the controls could fail to prevent or detect a material misstatement, not that one actually occurred. The auditor responds to a material weakness by revisiting the nature, timing, and extent of substantive procedures in the financial statement audit. If the expanded procedures show that the financial statements are fairly presented, the auditor can give an **unmodified opinion on the financial statements** together with an **adverse opinion on ICFR**. That combination is common.
+The two opinions are related but separate. A material weakness means the controls could fail to prevent or detect a material misstatement, not that one actually occurred. The auditor responds to a material weakness by revisiting the nature, timing, and extent of substantive procedures in the financial statement audit. If the expanded procedures show that the financial statements are fairly presented, the auditor can give an **unqualified opinion on the financial statements** (the PCAOB's term for what the AICPA calls an unmodified opinion) together with an **adverse opinion on ICFR**. That combination is common.
 
 | Opinion on ICFR | Opinion on financial statements | Possible? |
 |---|---|---|
-| Unqualified | Unmodified | Yes, the most common outcome |
-| Adverse | Unmodified | Yes, if expanded substantive procedures support it |
+| Unqualified | Unqualified | Yes, the most common outcome |
+| Adverse | Unqualified | Yes, if expanded substantive procedures support it |
 | Adverse | Qualified or adverse | Yes, if a material misstatement remains uncorrected |
 
 :::tip[Exam Tip]
@@ -396,16 +396,16 @@ If a question asks whether an adverse opinion on ICFR requires a modified opinio
 
 Panda Industries, an issuer and an accelerated filer, has an integrated audit for the year ended December 31, Year 2. The auditor finds that Panda's revenue cutoff controls did not operate in the fourth quarter and that, as a result, revenue was materially overstated. Panda's controls did not detect the overstatement; management corrected it after the auditor reported it. The auditor concludes that a material weakness existed at December 31, Year 2. After expanding its substantive procedures, the auditor concludes that the corrected financial statements are fairly presented. What opinions should the auditor express on the financial statements and on internal control over financial reporting, respectively?
 
-- [o] Unmodified; adverse
-  > The corrected statements are fairly presented, so the financial statement opinion is unmodified. A material weakness at year-end means ICFR was not effective, so the ICFR opinion is adverse.
-- Unmodified; qualified
+- [o] Unqualified; adverse
+  > The corrected statements are fairly presented, so the financial statement opinion is unqualified. A material weakness at year-end means ICFR was not effective, so the ICFR opinion is adverse.
+- Unqualified; qualified
   > There is no qualified opinion on ICFR. ICFR is either effective or it is not, and a single material weakness at year-end makes it ineffective.
-- Unmodified; unqualified
+- Unqualified; unqualified
   > Correcting the misstatement fixes the financial statements, not the control. The cutoff control still failed, and the material weakness existed at year-end, so the ICFR opinion is adverse.
 - Qualified; adverse
   > This assumes a material weakness forces a modified opinion on the financial statements. Management corrected the overstatement, and the expanded procedures support the statements, so they are fairly presented.
 
-The two opinions answer different questions. The financial statement opinion asks whether the statements, as finally presented, are fairly stated: management corrected the overstatement and the expanded substantive procedures support the rest, so that opinion is unmodified. The ICFR opinion asks whether controls were effective as of year-end: a material misstatement that the company's controls did not catch is an indicator of a material weakness, and the auditor concluded one existed at December 31, Year 2, so that opinion is adverse. An unmodified opinion on the statements together with an adverse opinion on ICFR is a common combination.
+The two opinions answer different questions. The financial statement opinion asks whether the statements, as finally presented, are fairly stated: management corrected the overstatement and the expanded substantive procedures support the rest, so that opinion is unqualified. The ICFR opinion asks whether controls were effective as of year-end: a material misstatement that the company's controls did not catch is an indicator of a material weakness, and the auditor concluded one existed at December 31, Year 2, so that opinion is adverse. An unqualified opinion on the statements together with an adverse opinion on ICFR is a common combination.
 
 </MultipleChoice>
 
@@ -417,11 +417,11 @@ The auditor may issue a **combined report** containing both opinions or **separa
 
 When the reports are separate, each refers to the other. The report on the financial statements includes a paragraph referring to the report on ICFR, and the report on ICFR refers to the report on the financial statements. When the ICFR opinion is adverse, the separate ICFR report also states whether the material weakness affected the auditor's opinion on the financial statements. Typically it says the weakness was considered in determining the nature, timing, and extent of the tests applied in the financial statement audit and does not affect the report on the financial statements.
 
-**Example:** Kodiak Partners, a public company, has a material weakness in its controls over inventory valuation. After expanding substantive testing of inventory, the auditor concludes that the financial statements are fairly presented. The auditor issues a combined report, dated the same day for both opinions, with an unmodified opinion on the financial statements and an adverse opinion on ICFR that describes the inventory valuation weakness.
+**Example:** Kodiak Partners, a public company, has a material weakness in its controls over inventory valuation. After expanding substantive testing of inventory, the auditor concludes that the financial statements are fairly presented. The auditor issues a combined report, dated the same day for both opinions, with an unqualified opinion on the financial statements and an adverse opinion on ICFR that describes the inventory valuation weakness.
 
 <MultipleChoice id="MCQ-AUD-01017">
 
-Grizzly Industries, an issuer, has an integrated audit for Year 2, and the auditor issues separate reports on the financial statements and on internal control over financial reporting. The ICFR opinion is adverse because of a material weakness; after expanding its substantive procedures, the auditor expresses an unmodified opinion on the financial statements. Which of the following is correct?
+Grizzly Industries, an issuer, has an integrated audit for Year 2, and the auditor issues separate reports on the financial statements and on internal control over financial reporting. The ICFR opinion is adverse because of a material weakness; after expanding its substantive procedures, the auditor expresses an unqualified opinion on the financial statements. Which of the following is correct?
 
 - The ICFR report may be dated later than the report on the statements
   > The two audits are performed together and end together, so AS 2201 requires both reports to bear the same date.
@@ -432,7 +432,7 @@ Grizzly Industries, an issuer, has an integrated audit for Year 2, and the audit
 - The ICFR report must not mention the opinion on the financial statements
   > With an adverse ICFR opinion, the separate ICFR report states whether the weakness affected the opinion on the statements, typically that it was considered in planning the tests and does not affect that report.
 
-The auditor may issue one combined report or two separate reports. Separate reports carry the same date and refer to each other: the report on the financial statements refers to the ICFR report, and the ICFR report refers to the report on the financial statements. When the ICFR opinion is adverse, the separate ICFR report also explains that the material weakness was considered in determining the nature, timing, and extent of the tests in the financial statement audit and does not affect the report on the statements. An adverse ICFR opinion alongside an unmodified opinion on the statements is a common combination.
+The auditor may issue one combined report or two separate reports. Separate reports carry the same date and refer to each other: the report on the financial statements refers to the ICFR report, and the ICFR report refers to the report on the financial statements. When the ICFR opinion is adverse, the separate ICFR report also explains that the material weakness was considered in determining the nature, timing, and extent of the tests in the financial statement audit and does not affect the report on the statements. An adverse ICFR opinion alongside an unqualified opinion on the statements is a common combination.
 
 </MultipleChoice>
 
@@ -528,7 +528,7 @@ Kodiak Partners, an issuer, has a material weakness in its controls over accrued
 
 - [o] Qualified; adverse
   > The uncorrected misstatement is material but not pervasive, so the financial statement opinion is qualified. The material weakness at year-end makes the ICFR opinion adverse.
-- Unmodified; adverse
+- Unqualified; adverse
   > An adverse ICFR opinion does not by itself modify the financial statement opinion, but here a material misstatement remains uncorrected, so the statements are not fairly presented.
 - Adverse; adverse
   > An adverse opinion on the financial statements is for misstatements that are material and pervasive. This one is material but not pervasive.

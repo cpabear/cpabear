@@ -1,21 +1,21 @@
 {
   "question": "MCQ-AUD-01022",
-  "hash": "d8f9ae079542",
+  "hash": "3873f38fb8de",
   "answers": [
     {
-      "id": "MCQ-AUD-01022.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01022.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is qualified; adverse. Each opinion follows its own question: the uncorrected misstatement decides the financial statement opinion, and the material weakness decides the ICFR opinion.\n\n**Qualified; adverse.** This is the answer. Management refuses to correct an understatement of accrued liabilities that is material but not pervasive, so the statements are not fairly presented in that respect, and the financial statement opinion is qualified. Separately, a material weakness existed in the controls over accrued liabilities at December 31, Year 2, so ICFR was not effective, and that opinion is adverse.\n\n**Unmodified; adverse.** This is the familiar combination, and the reason it is tempting. An adverse ICFR opinion does not by itself modify the financial statement opinion, but here a material misstatement remains uncorrected. The financial statement opinion turns on that, not on the weakness.\n\n**Adverse; adverse.** An adverse opinion on the financial statements is for misstatements that are both material and pervasive. This one is material but not pervasive, so the opinion is qualified, not adverse.\n\n**Qualified; qualified.** The financial statement half is right, but there is no qualified opinion on ICFR. ICFR is either effective or it is not, and a material weakness makes it ineffective.\n\nThis combination, an adverse ICFR opinion with a qualified opinion on the statements, is one the chapter's table lists as possible when a material misstatement remains uncorrected.",
+      "text": "The answer is qualified; adverse. Each opinion follows its own question: the uncorrected misstatement decides the financial statement opinion, and the material weakness decides the ICFR opinion.\n\n**Qualified; adverse.** This is the answer. Management refuses to correct an understatement of accrued liabilities that is material but not pervasive, so the statements are not fairly presented in that respect, and the financial statement opinion is qualified. Separately, a material weakness existed in the controls over accrued liabilities at December 31, Year 2, so ICFR was not effective, and that opinion is adverse.\n\n**Unqualified; adverse.** This is the familiar combination, and the reason it is tempting. An adverse ICFR opinion does not by itself modify the financial statement opinion, but here a material misstatement remains uncorrected. The financial statement opinion turns on that, not on the weakness.\n\n**Adverse; adverse.** An adverse opinion on the financial statements is for misstatements that are both material and pervasive. This one is material but not pervasive, so the opinion is qualified, not adverse.\n\n**Qualified; qualified.** The financial statement half is right, but there is no qualified opinion on ICFR. ICFR is either effective or it is not, and a material weakness makes it ineffective.\n\nThis combination, an adverse ICFR opinion with a qualified opinion on the statements, is one the chapter's table lists as possible when a material misstatement remains uncorrected.",
       "followups": [
         "Would the answer change if the misstatement were pervasive?",
         "What if management had corrected the understatement?",
         "Would separate reports both be dated the same day?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-22"
     },
     {
-      "id": "MCQ-AUD-01022.mcq-concept.v1",
+      "id": "MCQ-AUD-01022.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests how the two opinions in an integrated audit are reached independently, each from its own facts.\n\nThe idea is that the opinions answer different questions. The financial statement opinion asks whether the statements, as presented, are fairly stated. The ICFR opinion asks whether controls were effective as of year-end. A material weakness means controls *could* let a material misstatement through; whether one actually remains in the statements is a separate finding.\n\n| Opinion | Question | Kodiak's facts | Result |\n|---|---|---|---|\n| Financial statements | Is there an uncorrected material misstatement, and is it pervasive? | Accrued liabilities understated by a material, not pervasive, amount; management refuses to correct | Qualified |\n| ICFR | Did a material weakness exist at year-end? | Yes, in controls over accrued liabilities | Adverse |\n\nTwo rules finish the work. For the financial statements, a material but not pervasive misstatement leads to a qualified opinion, while a material and pervasive one leads to an adverse opinion. For ICFR, there is no qualified opinion: a material weakness always means adverse.\n\nThe chapter's table of combinations includes this one: an adverse ICFR opinion with a qualified or adverse financial statement opinion, when a material misstatement remains uncorrected. Kodiak's answer is qualified; adverse. See [How the Two Opinions Relate](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#how-the-two-opinions-relate).",
       "followups": [
@@ -24,12 +24,12 @@
         "Does the separate ICFR report mention the qualified opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-22"
     }
   ],
   "versions": {
-    "MCQ-AUD-01022.mcq-explain-choices": 1,
-    "MCQ-AUD-01022.mcq-concept": 1,
+    "MCQ-AUD-01022.mcq-explain-choices": 2,
+    "MCQ-AUD-01022.mcq-concept": 2,
     "MCQ-AUD-01022.mcq-remember": 1
   }
 }
