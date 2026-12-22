@@ -8,7 +8,7 @@ A balance sheet that shows \$480,000 of current assets says little by itself. Co
 
 :::info[Exam Tip]
 
-The exam often tests whether you use **average** or **ending** balances. When a ratio compares an income statement figure (a flow over the year) with a balance sheet figure (a balance at one date), use the average balance unless the question says otherwise. The operating cash flow ratio and days payables outstanding (DPO), as presented in this chapter, are exceptions that use ending balances.
+The exam often tests whether you use **average** or **ending** balances. When a ratio compares an income statement figure (a flow over the year) with a balance sheet figure (a balance at one date), use the average balance unless the question says otherwise. The operating cash flow ratio, days payables outstanding (DPO), and debt-to-EBITDA, as presented in this chapter, are exceptions that use ending balances.
 
 :::
 
@@ -545,7 +545,7 @@ $$
 \frac{\$1{,}000{,}000}{\$400{,}000} = 2.50
 $$
 
-An equity multiplier of 2.50 means the company holds \$2.50 of assets for every \$1.00 of equity. Debt finances the other \$1.50. Because total assets equal total liabilities plus total equity, the equity multiplier is always 1 plus the debt-to-equity ratio: 1 + 1.50 = 2.50 for Cub Entertainment.
+An equity multiplier of 2.50 means the company holds \$2.50 of assets for every \$1.00 of equity. Debt finances the other \$1.50. Because total assets equal total liabilities plus total equity, the equity multiplier is 1 plus the debt-to-equity ratio whenever both are computed from the same balances, whether averages or year-end amounts: 1 + 1.50 = 2.50 for Cub Entertainment.
 
 ### Times Interest Earned (TIE) Ratio {/* #times-interest-earned-tie-ratio */}
 

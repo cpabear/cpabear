@@ -1,21 +1,21 @@
 {
   "question": "MCQ-AUD-01015",
-  "hash": "460eae3ca590",
+  "hash": "7d2abfb6c222",
   "answers": [
     {
-      "id": "MCQ-AUD-01015.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01015.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that ICFR is not effective, with the material weakness described. SEC rules require management to disclose any material weakness it identifies, and they do not permit management to conclude that ICFR is effective if one or more material weaknesses exist.\n\n**Effective except for the inventory weakness, which is described.** Describing the weakness is right, but the conclusion is not. Management's conclusion is as all-or-nothing as the auditor's opinion: there is no \"effective, except for\" conclusion, just as there is no qualified opinion on ICFR.\n\n**Effective, because the financial statements are fairly presented.** Fairly presented statements do not show that controls worked. Bear's statements are right because the auditor expanded its substantive procedures, while the inventory controls had a material weakness at year-end. The two conclusions answer different questions.\n\n**Effective, because the weakness was corrected in January, Year 3.** Management's assessment speaks as of December 31, Year 2, when the weakness existed. Management may describe a later fix in its report, and the auditor would disclaim an opinion on that information, but the fix does not change the year-end conclusion.\n\n**Not effective, with the material weakness described.** This is the answer. Bear's report must state that ICFR is not effective as of December 31, Year 2, and disclose the inventory weakness. Alongside it, the auditor's opinion on ICFR is adverse, and its opinion on the fairly presented statements can be unmodified.",
+      "text": "The answer is that ICFR is not effective, with the material weakness described. SEC rules require management to disclose any material weakness it identifies, and they do not permit management to conclude that ICFR is effective if one or more material weaknesses exist.\n\n**Effective except for the inventory weakness, which is described.** Describing the weakness is right, but the conclusion is not. Management's conclusion is as all-or-nothing as the auditor's opinion: there is no \"effective, except for\" conclusion, just as there is no qualified opinion on ICFR.\n\n**Effective, because the financial statements are fairly presented.** Fairly presented statements do not show that controls worked. Bear's statements are right because the auditor expanded its substantive procedures, while the inventory controls had a material weakness at year-end. The two conclusions answer different questions.\n\n**Effective, because the weakness was corrected in January, Year 3.** Management's assessment speaks as of December 31, Year 2, when the weakness existed. Management may describe a later fix in its report, and the auditor would disclaim an opinion on that information, but the fix does not change the year-end conclusion.\n\n**Not effective, with the material weakness described.** This is the answer. Bear's report must state that ICFR is not effective as of December 31, Year 2, and disclose the inventory weakness. Alongside it, the auditor's opinion on ICFR is adverse, and its opinion on the fairly presented statements can be unqualified.",
       "followups": [
         "What four elements must management's ICFR report include?",
         "What if management's report left out the inventory weakness?",
-        "Why can the financial statement opinion still be unmodified?"
+        "Why can the financial statement opinion still be unqualified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-22"
     },
     {
-      "id": "MCQ-AUD-01015.mcq-concept.v1",
+      "id": "MCQ-AUD-01015.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests what management may conclude in its own report on ICFR when a material weakness exists.\n\nThe idea is that management's report and the auditor's opinion follow the same logic. ICFR is either effective or it is not, and a single material weakness at year-end means it is not.\n\nSEC rules require every public company's annual report to include management's report on ICFR, with:\n\n1. a statement of management's responsibility for establishing and maintaining adequate ICFR;\n2. the framework management used to evaluate it, such as COSO 2013;\n3. management's assessment of the effectiveness of ICFR as of the end of the fiscal year, including whether ICFR is effective and disclosure of any material weakness management identified; and\n4. for a company whose auditor must attest under Section 404(b), a statement that the auditor has issued an attestation report on ICFR.\n\nManagement may not conclude that ICFR is effective if one or more material weaknesses exist, so there is no \"effective, except for\" conclusion. Fairly presented financial statements do not change that, and neither does a fix after year-end.\n\nBear, an accelerated filer, has a material weakness in inventory controls at December 31, Year 2, which management has identified. Its report must say that ICFR is not effective and describe the weakness, and as an accelerated filer it also states that the auditor has issued an attestation report. See [Management's Report on ICFR](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#managements-report-on-icfr).",
       "followups": [
@@ -24,12 +24,12 @@
         "What does the auditor do with management's corrective action description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-22"
     }
   ],
   "versions": {
-    "MCQ-AUD-01015.mcq-explain-choices": 1,
-    "MCQ-AUD-01015.mcq-concept": 1,
+    "MCQ-AUD-01015.mcq-explain-choices": 2,
+    "MCQ-AUD-01015.mcq-concept": 2,
     "MCQ-AUD-01015.mcq-remember": 1
   }
 }

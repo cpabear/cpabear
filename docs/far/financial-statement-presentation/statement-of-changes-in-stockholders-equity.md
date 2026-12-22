@@ -249,7 +249,7 @@ The stock split changes only the par value and the number of shares, so it has n
 
 #### Opening Balance Adjustments in Comparative Statements {/* #opening-balance-adjustments-in-comparative-statements */}
 
-Only two kinds of change adjust an opening balance of retained earnings: correcting an error in statements already issued (a prior period adjustment) and changing to a new accounting principle, which is generally applied retrospectively. A change in accounting estimate, such as a new useful life or a revised warranty rate, never adjusts an opening balance; it is accounted for prospectively, in the net income of the current and future periods. A change in depreciation method is treated the same way, as a change in estimate effected by a change in principle.
+Two kinds of change usually explain an adjusted opening balance of retained earnings: correcting an error in statements already issued (a prior period adjustment) and changing to a new accounting principle, which is generally applied retrospectively. A third, a change in reporting entity, is rarer: every period presented is restated for the new group of companies, opening balances included. A change in accounting estimate, such as a new useful life or a revised warranty rate, never adjusts an opening balance; it is accounted for prospectively, in the net income of the current and future periods. A change in depreciation method is treated the same way, as a change in estimate effected by a change in principle.
 
 When the statements are comparative, the adjustment is made to the opening balance of the **earliest period presented**, for the effect on all the periods before it. The effect on each period presented is corrected within that period, by restating its net income, so no second adjustment appears at the start of the later year. Suppose Kodiak Corp. presents Year 2 and Year 3 statements and discovers in Year 3 that it understated depreciation by \$40,000 in Year 1 and by \$20,000 in Year 2; its tax rate is 25%. Its retained earnings column shows a \$30,000 reduction (\$40,000 × 75%) of the January 1, Year 2, balance, and Year 2 net income is restated down by \$15,000. The January 1, Year 3, balance is simply the restated December 31, Year 2, balance. Had Kodiak presented Year 3 alone, its opening adjustment would have been \$45,000, the cumulative effect of both years.
 
@@ -361,7 +361,7 @@ The NCI column works like a small statement of its own: \$60,000 + \$20,000 + \$
 The statement ties to every other statement, which is what makes it useful for finding errors:
 
 - Net income in the retained earnings column must equal net income on the income statement (or the amount attributable to the parent, in consolidated statements).
-- OCI in the AOCI column must equal total OCI in the statement of comprehensive income.
+- OCI in the AOCI column must equal total OCI in the statement of comprehensive income (or the amount attributable to the parent, when there is a noncontrolling interest).
 - Ending balances must equal the equity section of the balance sheet.
 - Cash transactions with owners, such as stock issued for cash, dividends paid, and treasury stock purchases, appear as financing activities in the statement of cash flows. Dividends declared but not yet paid appear here but not in the cash flow statement.
 

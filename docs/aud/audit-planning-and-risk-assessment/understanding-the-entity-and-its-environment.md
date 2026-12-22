@@ -223,7 +223,7 @@ For issuers, part of the understanding is the entity's responsibilities under th
 | Section | Requirement |
 |---|---|
 | **301** | The audit committee consists of independent directors, is directly responsible for appointing, compensating, and overseeing the auditor, and sets up procedures for handling complaints, including confidential reports from employees (whistleblowers) |
-| **302** | The CEO and CFO certify each annual and quarterly report: that it contains no material misstatement, that the statements fairly present the company's position, and that they are responsible for disclosure controls and internal control and have disclosed significant deficiencies and fraud to the auditor and audit committee |
+| **302** | The CEO and CFO certify each annual and quarterly report: that, based on their knowledge, it contains no material misstatement and the statements fairly present the company's position, and that they are responsible for disclosure controls and internal control and have disclosed significant deficiencies and fraud to the auditor and audit committee |
 | **402** | Personal loans to directors and executive officers are generally prohibited |
 | **404** | Management reports annually on the effectiveness of internal control over financial reporting (404(a)); for larger public companies, the auditor also attests to it (404(b)) |
 | **406** | The company discloses whether it has a code of ethics for its senior financial officers, and if not, why not |

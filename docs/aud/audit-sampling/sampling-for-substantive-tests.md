@@ -505,45 +505,47 @@ The sample's misstatement rate is \$11,500 ÷ \$500,000 = 2.3%, and projected mi
 
 </MultipleChoice>
 
-### Anomalous Misstatements {/* #anomalous-misstatements */}
+### Misstatements That Look Isolated {/* #misstatements-that-look-isolated */}
 
-Now and then a misstatement found in a sample looks like a one-off, such as a pallet counted twice on the one day a scanner malfunctioned. AU-C 530 lets the auditor treat a misstatement (or, in a test of controls, a deviation) as an **anomaly**, one that is demonstrably not representative of the population, only in extremely rare circumstances. Before doing so, the auditor must obtain a **high degree of certainty** that it is not representative, by performing additional audit procedures that show the cause did not affect the rest of the population. Management's explanation alone is not enough, and neither is the misstatement's size.
+Now and then a misstatement found in a sample looks like a one-off, such as a pallet counted twice on the one day a scanner malfunctioned. AU-C 530 gives the auditor no option to set it aside. The auditor investigates the **nature and cause** of every deviation and misstatement, evaluates its possible effect on the rest of the audit, and projects the sample's misstatements to the population, the one-off included. PCAOB standards also require projection with no such exception. A convincing explanation from management does not change this, and neither does the misstatement's size.
 
-An anomaly is left out of the projection, but it is still an actual misstatement in the account. The auditor adds it, as found, to the projected misstatement from the rest of the sample.
+The rule is a deliberate difference from the international standard. ISA 530 lets the auditor treat a misstatement as an **anomaly**, and leave it out of the projection, in extremely rare circumstances and with a high degree of certainty that it is not representative of the population. The Auditing Standards Board left that option out because auditors would not read those terms consistently and could misuse them.
 
-**Example.** Honey Entertainment's inventory is recorded at \$2,400,000. A nonstatistical sample of items with recorded amounts of \$300,000 turns up \$3,000 of pricing errors and a \$5,000 overstatement from a pallet counted twice when a handheld scanner malfunctioned during the year-end count. The auditor examines every count recorded on that scanner and finds no other errors, which gives it a high degree of certainty that the double count is an anomaly. The pricing errors project to \$3,000 ÷ \$300,000 = 1% of \$2,400,000, or \$24,000, and adding the \$5,000 anomaly gives \$29,000. Projecting the double count along with the pricing errors would have given \$64,000.
+Knowing the cause is still useful. When several misstatements share a feature, such as a type of transaction, a location, or a period, the auditor may identify every item with that feature and extend its procedures to those items.
 
-<MultipleChoice id="MCQ-AUD-00653">
+**Example.** Honey Entertainment's inventory is recorded at \$2,400,000. A nonstatistical sample of items with recorded amounts of \$300,000 turns up \$3,000 of pricing errors and a \$5,000 overstatement from a pallet counted twice when a handheld scanner malfunctioned during the year-end count. The auditor examines every count recorded on that scanner and finds no other errors. The double count is projected all the same: \$8,000 ÷ \$300,000 × \$2,400,000 = \$64,000. Projecting the pricing errors alone would have given only \$24,000.
 
-Kodiak Partners' accounts receivable total \$3,600,000, and no balances were tested in full. The auditor's nonstatistical sample of balances with recorded amounts of \$400,000 contains \$2,000 of pricing errors and one \$6,000 invoice that was billed twice when the billing system restarted after a power failure. The auditor examined every invoice billed that day, found no other duplicates, and concluded with a high degree of certainty that the duplicate is an anomaly. Using the ratio of misstatement to dollars sampled, what is the total projected misstatement?
+<MultipleChoice id="MCQ-AUD-01889">
+
+Kodiak Partners, a nonissuer, has accounts receivable of \$3,600,000, and no balances were tested in full. The auditor's nonstatistical sample of balances with recorded amounts of \$400,000 contains \$2,000 of pricing errors and one \$6,000 invoice that was billed twice when the billing system restarted after a power failure. The auditor examined every invoice billed that day and found no other duplicates. Using the ratio of misstatement to dollars sampled, what is the total projected misstatement?
 
 - \$18,000
-  > This projects the pricing errors (0.5% of \$3,600,000) but drops the duplicate invoice. An anomaly is left out of the projection, but it is still an actual misstatement and is added as found.
-- [o] \$24,000
-  > The pricing errors project to \$2,000 ÷ \$400,000 = 0.5% of \$3,600,000, or \$18,000, and the \$6,000 anomaly is added as found.
-- \$72,000
-  > This projects the anomaly along with the pricing errors (\$8,000 ÷ \$400,000 = 2% of \$3,600,000). A misstatement shown with a high degree of certainty to be an anomaly is not projected.
+  > This projects the pricing errors (0.5% of \$3,600,000) but drops the duplicate invoice. Every misstatement in the sample counts, even one whose cause seems isolated.
+- \$24,000
+  > This projects the pricing errors and adds the duplicate as found, the way ISA 530 treats a proven anomaly. AU-C 530 has no such exception.
+- [o] \$72,000
+  > All of the misstatement in the sample is projected: \$8,000 ÷ \$400,000 = 2%, and 2% of \$3,600,000 is \$72,000.
 - \$78,000
-  > This projects the anomaly with the pricing errors and then adds it again as found, counting the duplicate invoice twice.
+  > This projects the duplicate with the pricing errors and then adds it again as found, counting the invoice twice.
 
-The pricing errors are representative, so they are projected: \$2,000 ÷ \$400,000 = 0.5%, and 0.5% × \$3,600,000 = \$18,000. The duplicate invoice is an anomaly, supported by the auditor's examination of every invoice billed that day, so it is not projected, but it is still an actual misstatement and is added as found. Total projected misstatement is \$18,000 + \$6,000 = \$24,000, which the auditor compares with tolerable misstatement.
+The auditor of a nonissuer follows AU-C 530, which requires the sample's misstatements to be projected and makes no exception for one that looks isolated. The sample's rate is (\$2,000 + \$6,000) ÷ \$400,000 = 2%, and 2% × \$3,600,000 = \$72,000, which the auditor compares with tolerable misstatement. Examining every invoice billed on the day of the power failure helps the auditor understand the cause and its reach, but it does not change the projection.
 
 </MultipleChoice>
 
-<MultipleChoice id="MCQ-AUD-00654">
+<MultipleChoice id="MCQ-AUD-01890">
 
-In a test of details of Bear Co.'s receivables, the auditor finds a \$9,000 misstatement that management attributes to a temporary clerk who worked in the billing department for one week in March. Which of the following would allow the auditor to treat the misstatement as an anomaly when projecting the sample results?
+In a test of details of the receivables of Bear Co., a nonissuer, the auditor finds a \$9,000 misstatement that management attributes to a temporary clerk who worked in the billing department for one week in March. How should the auditor treat the misstatement when it evaluates the sample?
 
-- A written statement from management that the error was a one-time event
-  > A representation from management is not sufficient evidence. The auditor needs a high degree of certainty, obtained through additional audit procedures, that the misstatement is not representative.
-- The misstatement is smaller than tolerable misstatement for receivables
-  > Size has nothing to do with whether a misstatement represents the population. A small misstatement can point to many others like it in the items not sampled.
-- Projecting it would push the total past tolerable misstatement
-  > The effect on the conclusion is never a reason to call a misstatement an anomaly. Excluding it to avoid an unfavorable result would defeat the purpose of projecting.
-- [o] Testing every invoice the clerk prepared finds no other errors
-  > Additional procedures showing that the cause did not affect the rest of the population give the high degree of certainty AU-C 530 requires before a misstatement is treated as an anomaly.
+- Leave it out, because one week in March does not represent the whole year
+  > U.S. standards do not let the auditor leave out a misstatement because it looks unrepresentative. The sample was selected to represent the population, errors included.
+- [o] Project it with the others and consider testing all of the clerk's invoices
+  > Every misstatement in the sample is projected. Because the clerk's invoices share a possible cause, the auditor may also extend its procedures to all of them.
+- Leave it out if management represents in writing that it was a one-time event
+  > A written representation does not change how the sample is evaluated. The auditor investigates the cause itself and projects the misstatement either way.
+- Add it at its actual amount to the projection of the sample's other misstatements
+  > This is how international standards treat a proven anomaly. U.S. standards left that treatment out, so the misstatement is projected with the rest.
 
-An anomaly is a misstatement that is demonstrably not representative of the population. AU-C 530 allows the auditor to treat a misstatement as an anomaly only in extremely rare circumstances, and only after obtaining a high degree of certainty, through additional audit procedures, that it does not affect the rest of the population. Examining every invoice the temporary clerk prepared, and finding no other errors, provides that evidence. Even then, the \$9,000 is still added, as found, to the projected misstatement from the rest of the sample.
+Under AU-C 530, the auditor investigates the nature and cause of the misstatements in a sample and projects them to the population, with no exception for one that seems isolated. The cause still guides the work. Every invoice the temporary clerk prepared shares the same possible source of error, so the auditor may identify those invoices and extend its procedures to them, and it considers what the error says about supervision and review in the billing department.
 
 </MultipleChoice>
 

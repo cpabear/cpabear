@@ -11,6 +11,27 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
+- **Corrected: misstatements that look isolated, going concern in an interim review, and other rules.** Checking doubtful passages against the standards, the Code, and the regulations turned up rules the book had wrong or stated too broadly:
+  - U.S. auditing standards have no exception for a sample misstatement that looks like a one-time event. The auditor projects it with the others and uses its cause to decide where else to look. Only the international standard lets an auditor leave out a proven anomaly. Four practice questions are replaced.
+  - A nonissuer's interim review report includes a separate going concern section when last year's audit report had one and the doubt remains, or when the notes must and do state the doubt. A paragraph is optional only for an issuer. One practice question is replaced.
+  - In a review of GAAP statements, the accountant always performs going concern procedures. The rule that they are needed only after a sign of trouble is for frameworks that do not require management to evaluate going concern.
+  - After an adverse opinion, the auditor of the statements can no longer give negative assurance on loan covenants, but may still report the noncompliance it found.
+  - The AICPA Code's gift rule covers the firm, the attest engagement team, and anyone in a position to influence the engagement. Its entertainment rule covers every covered member.
+  - Under Section 302 of the Sarbanes-Oxley Act, the CEO and CFO certify based on their knowledge that a report has no material misstatement and is fairly presented.
+  - A partnership also has a substantial built-in loss when the buyer of an interest would be allocated a loss of more than \$250,000 on a sale of the property at its value.
+  - Marketable securities a partnership distributes generally count as money, so a partner can recognize gain on them.
+  - HVAC work inside a nonresidential building can be qualified improvement property. A rooftop unit cannot.
+  - A loss on a sale to a related party is disallowed even when the property was held a year or less.
+  - Starting in 2026, the limit on itemized deductions in the 37% bracket no longer exempts estates and trusts.
+  - The courts are split on whether the Tax Court may ever excuse a late petition.
+  - A net short-term capital loss reduces a building's 25% gain before gain taxed at lower rates, but a long-term loss on stock reduces the lower-rate gain first.
+- **Corrected: a close relative's ties to an audit client, and other rules.** Checking the chapters again turned up rules the book had wrong or incomplete in places:
+  - Under the AICPA Code, a close relative's key position at an attest client impairs independence not only for the engagement team but also for anyone who can influence the engagement and for a partner in the lead partner's office. For those two groups, a close relative's financial interest impairs independence only when it is both known to be material to the relative and large enough to give the relative significant influence over the client. Two practice questions changed with the rule.
+  - A lower AGI lowers the 7.5% floor on medical expenses, which helps the taxpayer, but it also lowers the percentage limits on charitable gifts, which does not.
+  - Management also represents in writing, on every audit, that it has fulfilled its responsibility for internal control over preparing the financial statements.
+  - An audit report that describes a prior year's compilation says that the accountant did not provide any assurance. The wording about a review being substantially less in scope than an audit is for reviews.
+  - A government's basic financial statements can still follow GAAP when required supplementary information is missing. The auditor's report points out the omission.
+  - An S corporation that closes its books when its election ends needs the consent of everyone who was a shareholder during the S short year and everyone who is one on the first day of the C short year.
 - **Your account page.** Signed in, open Account from the menu under your picture to see your plan, whether your email is verified, and how many Ask AI questions you have left today. Connect or disconnect Google and GitHub, set a password, or delete your account and everything saved with it.
 - **Reading history.** While you are signed in, the chapters and practice sets you read are kept for 60 days, up to 1,000 pages, so you can find your way back to one. See them under History in the same menu, where you can remove a page, clear the list, or turn the history off.
 - **Right and wrong at a glance in Ask AI.** When Ask AI explains why each answer choice is right or wrong, each choice now starts with a green check or a red x, and the choice itself is in the same green or red.

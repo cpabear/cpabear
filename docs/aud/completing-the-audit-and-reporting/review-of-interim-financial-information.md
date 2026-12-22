@@ -323,11 +323,22 @@ Under AU-C 930, a review consists mainly of analytical procedures and inquiries,
 
 </MultipleChoice>
 
-### Going Concern and Other Emphasis Paragraphs {/* #going-concern-and-other-emphasis-paragraphs */}
+### Going Concern and Emphasis Paragraphs {/* #going-concern-and-other-emphasis-paragraphs */}
 
-If there is substantial doubt about the entity's ability to continue as a going concern (for example, because the prior year's audit report included a going concern paragraph and the conditions continue), the auditor considers whether the interim information adequately discloses it. If the disclosure is adequate, the auditor may add an **emphasis-of-matter paragraph** to the review report, but is not required to. If it is not adequate, that is a departure from the framework and the report is modified. The auditor may also add emphasis-of-matter or other-matter paragraphs for other matters, such as a significant subsequent event.
+If there is substantial doubt about the entity's ability to continue as a going concern, the auditor first considers whether the interim information discloses it adequately. If it does not, that is a departure from the framework and the report is modified. If it does, the conclusion stays unmodified, and the next question is whether the report must say something about the doubt.
 
-**Example:** Polar Inc.'s 20X4 audit report included a going concern paragraph. During the first-quarter 20X5 review, the auditor learns that losses continued and new financing has not been secured. The interim information discloses the uncertainty adequately, so the auditor adds an emphasis-of-matter paragraph drawing attention to the disclosure.
+For a nonissuer, AU-C 930 requires a **separate section** with the heading "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" in either of two cases:
+
+1. The prior year's audit report had a going concern section, and the conditions behind it still raise substantial doubt that management's plans do not alleviate.
+2. The prior year's report had no such section, but the framework requires management to state in the interim notes that substantial doubt exists, and management has done so.
+
+The section states the doubt plainly, without conditional wording such as "if the company cannot refinance." When management's plans have alleviated the doubt, so the notes disclose the conditions but need not state that substantial doubt exists, the auditor may include a separate section but does not have to.
+
+For an issuer, AS 4105 is less demanding. When the interim information discloses the matter adequately, no added paragraph is required, although the accountant may add one.
+
+Under either set of standards, the report may also emphasize another matter, such as a significant subsequent event. Under AU-C 930, that takes an **emphasis-of-matter** or other-matter paragraph.
+
+**Example:** The 20X4 audit report of Polar Inc., a nonissuer, included a going concern section. During the first-quarter 20X5 review, the auditor learns that losses continued and new financing has not been secured, and management's plans do not alleviate the doubt. The interim information discloses all of this adequately, so the auditor gives an unmodified conclusion and includes a separate going concern section in the review report.
 
 ---
 
@@ -423,7 +434,7 @@ Under AS 4105, the auditor reads the other information in documents containing t
 | **Procedures** | Understanding of the entity and its internal control, analytical procedures, inquiries, reading minutes, agreeing to records, written representations |
 | **Departure from the framework** | Modify the report and except the matter |
 | **Review not completed** | No report is issued |
-| **Going concern** | Emphasis-of-matter paragraph optional if disclosure is adequate; a departure if not |
+| **Going concern** | Inadequate disclosure is a departure. If disclosure is adequate, a nonissuer's report needs a separate section when last year's report had one and the doubt remains, or when the notes must and do state the doubt; for an issuer, a paragraph is optional |
 | **Form 10-Q** | Interim statements must be reviewed; the report is filed only if the filing says a review was performed |
 
 ## Review Questions {/* #review-questions */}
@@ -481,20 +492,20 @@ Two problems arise here. The unrecorded impairment is a departure from the frame
 
 </MultipleChoice>
 
-<MultipleChoice id="MCQ-AUD-01109">
+<MultipleChoice id="MCQ-AUD-01891">
 
-Honeycomb & Hollow LLP's report on the Year 1 financial statements of Polar Inc., a nonissuer, included a going concern paragraph. During its review of Polar's interim financial information for the quarter ended March 31, Year 2, the auditor learns that losses have continued and that new financing has not been secured. Substantial doubt about Polar's ability to continue as a going concern remains, and the interim information discloses it adequately. Which statement about the review report is true?
+Honeycomb & Hollow LLP's report on the Year 1 financial statements of Polar Inc., a nonissuer, included a going concern section. During its review of Polar's interim financial information for the quarter ended March 31, Year 2, the auditor learns that losses have continued and that new financing has not been secured. Substantial doubt about Polar's ability to continue as a going concern remains, management's plans do not alleviate it, and the interim information discloses it adequately. What should the review report include?
 
-- It must include an exception, because substantial doubt about going concern exists
+- An exception in the conclusion, because substantial doubt exists
   > An exception is for a departure from the framework. Substantial doubt that is adequately disclosed is not a departure.
-- It must include an emphasis-of-matter paragraph on the going concern doubt
-  > In a review report, the paragraph is optional when the disclosure is adequate. It is not required.
-- [o] It may, but need not, include an emphasis-of-matter paragraph
-  > When substantial doubt exists and the interim information discloses it adequately, the auditor may add an emphasis-of-matter paragraph but is not required to.
-- It cannot be issued until the substantial doubt is resolved
-  > Going concern doubt does not prevent a review report. The auditor evaluates the disclosure and reports accordingly.
+- [o] A separate section on the substantial doubt, with an unmodified conclusion
+  > The Year 1 audit report had a going concern section and the same doubt remains, so AU-C 930 requires a separate section. Adequate disclosure leaves the conclusion unmodified.
+- An emphasis-of-matter paragraph, if the auditor chooses to add one
+  > The auditor has no choice here, and the going concern section has its own heading. An added paragraph is optional in the review of an issuer, under PCAOB standards.
+- Nothing about going concern, because the interim information discloses the doubt
+  > Adequate disclosure keeps the conclusion unmodified, but it does not remove the requirement to report the continuing doubt in a separate section.
 
-When conditions that raised substantial doubt about going concern at year-end continue into the interim period, the auditor considers whether the interim information adequately discloses the uncertainty. If it does, the auditor may add an emphasis-of-matter paragraph drawing attention to the disclosure, but is not required to; the conclusion itself is unmodified. If the disclosure were inadequate, that would be a departure from the framework, and the report would be modified with an exception.
+Under AU-C 930, the review report includes a separate section, headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern", when the prior year's audit report had one and the conditions still raise substantial doubt that management's plans do not alleviate. Polar meets that test. Because the interim information discloses the doubt adequately, there is no departure from the framework, and the conclusion is unmodified. If the disclosure were inadequate, the report would be modified with an exception.
 
 </MultipleChoice>
 

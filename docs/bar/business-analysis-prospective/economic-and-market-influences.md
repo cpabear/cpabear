@@ -703,7 +703,7 @@ A **divestiture** (selling a business unit) makes sense when the unit no longer 
 
 :::caution
 
-Acquisition **synergies are often overestimated**. When comparing opportunities, check whether the price paid exceeds the target's standalone value plus a realistic estimate of synergies. The difference is the premium, and the synergies must earn it back.
+Acquisition **synergies are often overestimated**. The amount by which the price exceeds the target's standalone value is the premium, and the synergies must earn it back. When comparing opportunities, check that the price is no more than the standalone value plus a realistic estimate of the synergies.
 
 :::
 

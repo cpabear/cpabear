@@ -111,28 +111,28 @@ Each exception is evaluated before it is projected. The \$6,000 payment was in t
 
 </MultipleChoice>
 
-#### Anomalous Misstatements {/* #anomalous-misstatements */}
+#### Misstatements That Look Isolated {/* #misstatements-that-look-isolated */}
 
-Occasionally a misstatement found in a sample looks like a one-time event that could not have happened anywhere else in the population, such as an error caused by a system failure on a single day that has since been fixed. The standards call such a misstatement an **anomaly**, and they set a high bar for treating one that way. The auditor may treat a misstatement as an anomaly only in extremely rare circumstances, and only after obtaining a **high degree of certainty**, through additional audit procedures, that it is not representative of the population. Management's explanation alone is not enough.
+Now and then a misstatement found in a sample looks like a one-time event that could not have happened anywhere else, such as a duplicate invoice created when the power failed on a single day. It is tempting to set that misstatement aside and project only the others. U.S. standards do not allow it. Under AU-C 530, the auditor investigates the **nature and cause** of each misstatement found in the sample and **projects** the sample's results to the population, with no exception for a misstatement that looks isolated. PCAOB standards have no exception either. The international standard, ISA 530, does let an auditor leave a proven **anomaly** out of the projection in extremely rare circumstances, but the Auditing Standards Board left that rule out of U.S. standards to prevent its misuse.
 
-An anomaly is left out when the auditor projects the sample's misstatements to the population. It is not ignored, though: if it is not corrected, the auditor adds it, at its actual amount, to the projected misstatement from the rest of the sample.
+The cause still matters, because it shows where else to look. When misstatements share a feature, such as a location, a product line, or a period, the auditor may identify every item in the population with that feature and extend its procedures to those items. The cause may also point to a control deficiency or to fraud.
 
-**Example:** The auditor vouches \$600,000 of Bear Co.'s recorded sales, drawn from \$6,000,000 for the year, and finds two misstatements. One is a \$3,000 pricing error. The other is a \$9,000 duplicate invoice created on March 14, when a power failure interrupted the billing run and a clerk restarted it. The auditor examines every invoice from the March 14 run and the billing system's logs for the year, finds no other duplicates, and treats the \$9,000 as an anomaly. The projected misstatement is \$3,000 ÷ \$600,000 = 0.5%, times \$6,000,000 = \$30,000. Adding the uncorrected \$9,000 anomaly gives \$39,000.
+**Example:** The auditor vouches \$600,000 of Bear Co.'s recorded sales, drawn from \$6,000,000 for the year, and finds two misstatements. One is a \$3,000 pricing error. The other is a \$9,000 duplicate invoice created on March 14, when a power failure interrupted the billing run and a clerk restarted it. The auditor examines every invoice from the March 14 run and finds no other duplicates. That work shows how far the cause reached, but it does not take the duplicate out of the projection. The projected misstatement is \$12,000 ÷ \$600,000 = 2%, times \$6,000,000 = \$120,000.
 
-<MultipleChoice id="MCQ-AUD-00512">
+<MultipleChoice id="MCQ-AUD-01888">
 
-Using the ratio approach, the auditor vouches a sample of Polar Inc.'s recorded purchases totaling \$500,000, drawn from a population of \$4,000,000. Two misstatements turn up: a \$2,500 overstatement from a vendor's pricing error, and a \$6,000 overstatement from a duplicate posting caused by a one-day interface failure in May. Additional procedures, including a review of every posting from that day and of the interface logs for the year, give the auditor a high degree of certainty that the duplicate posting is not representative of the population. Neither misstatement has been corrected. What is the auditor's best estimate of misstatement in the population?
+Using the ratio approach, the auditor of Polar Inc., a nonissuer, vouches a sample of recorded purchases totaling \$500,000, drawn from a population of \$4,000,000. Two misstatements turn up: a \$2,500 overstatement from a vendor's pricing error, and a \$6,000 overstatement from a duplicate posting caused by a one-day interface failure in May. The auditor reviews every posting from that day and finds no other errors. What is the projected misstatement of the population?
 
 - \$8,500
-  > This adds the two misstatements found in the sample without projecting the pricing error to the population.
+  > This adds the two misstatements found in the sample without projecting them to the population.
 - \$20,000
-  > This projects the pricing error but leaves out the anomaly altogether. An uncorrected anomaly is excluded from the projection, not from the estimate.
-- [o] \$26,000
-  > The pricing error is projected: \$2,500 ÷ \$500,000 = 0.5%, times \$4,000,000 = \$20,000. The uncorrected anomaly is added at its actual amount of \$6,000.
-- \$68,000
-  > This projects both misstatements: \$8,500 ÷ \$500,000 = 1.7%, times \$4,000,000. The auditor has a high degree of certainty that the duplicate posting is not representative, so it is not projected.
+  > This projects the pricing error and leaves the duplicate posting out. Knowing a misstatement's cause does not remove it from the sample's results.
+- \$26,000
+  > This projects the pricing error and adds the duplicate at its actual amount. International standards allow that for a proven anomaly, but U.S. standards have no such exception.
+- [o] \$68,000
+  > Both misstatements are part of the sample's results: \$8,500 ÷ \$500,000 = 1.7%, and 1.7% × \$4,000,000 = \$68,000.
 
-A misstatement may be treated as an anomaly only in extremely rare circumstances, after additional procedures give a high degree of certainty that it is not representative of the population. The auditor has that certainty for the duplicate posting, so it is excluded from the projection but, because it is uncorrected, is added at its actual amount. The pricing error is projected: \$2,500 ÷ \$500,000 = 0.5%, times \$4,000,000 = \$20,000. The best estimate of misstatement is \$20,000 + \$6,000 = \$26,000.
+The auditor investigates the cause of each misstatement but projects all of them. The sample contains \$2,500 + \$6,000 = \$8,500 of misstatement, or 1.7% of the \$500,000 examined, so the projected misstatement is 1.7% × \$4,000,000 = \$68,000. Reviewing every posting from the day of the failure was a sensible way to learn how far the cause reached, but U.S. standards do not let the auditor set a misstatement aside because it looks isolated.
 
 </MultipleChoice>
 
@@ -351,7 +351,7 @@ Both sets of standards require substantive procedures that respond specifically 
 In vouching a sample of Kodiak Partners' sales, the auditor finds four invoices for one product line billed with a 20% discount instead of the approved 10%. The auditor learns that since a pricing update on August 1, Kodiak's billing system has applied the 20% discount to every sale of that product line. Which response is most appropriate?
 
 - Treat the four errors as an anomaly and exclude them from the projection
-  > An anomaly requires a high degree of certainty that the misstatement is not representative of the population. A setting applied to every sale since August 1 is the opposite: the error is systematic.
+  > U.S. standards do not let the auditor set aside a misstatement as an anomaly. This error is also far from a one-time event: the setting applied to every sale of that line since August 1.
 - [o] Have Kodiak list all sales of that line since August 1 to measure the error
   > When the cause is systematic and the affected sales can be identified, the auditor measures the full misstatement rather than estimating it from a sample.
 - Project the sample's misstatement rate to all sales and take no other action
@@ -359,7 +359,7 @@ In vouching a sample of Kodiak Partners' sales, the auditor finds four invoices 
 - Increase the sample size for all product lines and vouch a new sample
   > A larger sample across all product lines spreads effort over sales the error does not affect and still only estimates an amount that can be measured directly.
 
-For each exception, the auditor determines its cause, whether it is a misstatement, and its amount. When the cause is systematic, such as a billing setting applied to every sale of a product line since August 1, the affected sales can be identified, so the auditor asks Kodiak to list them and measures the full misstatement rather than estimating it. An anomaly requires a high degree of certainty that an error is not representative, which a systematic error cannot meet. The auditor also evaluates why the pricing update was not caught, as a possible control deficiency.
+For each exception, the auditor determines its cause, whether it is a misstatement, and its amount. When the cause is systematic, such as a billing setting applied to every sale of a product line since August 1, the affected sales can be identified, so the auditor asks Kodiak to list them and measures the full misstatement rather than estimating it. Setting the errors aside is never an option, whatever their cause. The auditor also evaluates why the pricing update was not caught, as a possible control deficiency.
 
 </MultipleChoice>
 

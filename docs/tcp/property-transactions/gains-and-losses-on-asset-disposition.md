@@ -607,9 +607,12 @@ The building has no §1250 recapture, so its whole \$250,000 gain is §1231 gain
 
 ### Capital Losses and the 25% Layer {/* #capital-losses-and-the-25-layer */}
 
-A net §1231 gain that survives the netting and the lookback joins the taxpayer's other capital gains and losses on Schedule D, so a capital loss from another source, such as a short-term loss on stock, also affects how much of the gain is taxed at 25%. The rule is that capital losses reduce the gains taxed at the **highest rates first**. After long-term and short-term results are netted, a net short-term capital loss, or a capital loss carryover, is applied first against 28% gain (collectibles), then against unrecaptured §1250 gain, and only then against gain taxed at 0%, 15%, or 20%.
+A net §1231 gain that survives the netting and the lookback joins the taxpayer's other capital gains and losses on Schedule D, so a capital loss from another source, such as a loss on stock, can also affect how much of the gain is taxed at 25%. Which gain it reduces depends on the loss:
 
-The ordering favors the taxpayer, because each dollar of loss removes a dollar of gain from the 25% layer rather than from the 15% or 20% layer. Lookback recapture also comes out of the 25% layer first, but it turns that gain into ordinary income rather than removing it.
+- **A net short-term capital loss, or a capital loss carryover,** reduces the gains taxed at the **highest rates first**: 28% gain (collectibles), then unrecaptured §1250 gain, and only then gain taxed at 0%, 15%, or 20%.
+- **A long-term loss on stock from the same year** belongs to the 0%, 15%, and 20% group, so it reduces that group's gain first. Only a loss left over after that moves on to the 28% gain and then to the 25% gain.
+
+The ordering for a short-term loss favors the taxpayer, because each dollar of loss removes a dollar of gain from the 25% layer rather than from the 15% or 20% layer. Lookback recapture also comes out of the 25% layer first, but it turns that gain into ordinary income rather than removing it.
 
 > **Example:** Robin sells an office building used in her business at a \$100,000 gain, of which \$70,000 is unrecaptured §1250 gain, and has no other §1231 transactions and no lookback. She also has a \$25,000 short-term capital loss on stock. Her net capital gain is \$75,000. The loss reduces the 25% layer to \$45,000, and the other \$30,000 is taxed at 0%, 15%, or 20%.
 
@@ -622,7 +625,7 @@ Taylor, who is single, sells a warehouse used in his business in 2027 at a gain 
 - [o] \$40,000
   > The \$20,000 short-term capital loss reduces the 25% layer first, leaving \$40,000 of the \$60,000.
 - \$60,000
-  > This uses the short-term loss to reduce the gain taxed at the regular rates. Capital losses reduce the highest-rate gains first, so the loss comes out of the 25% layer.
+  > This uses the loss to reduce the gain taxed at the regular rates, as a long-term loss on stock would. A net short-term loss reduces the highest-rate gains first, so it comes out of the 25% layer.
 - \$70,000
   > This taxes Taylor's entire net capital gain at 25%. Only the unrecaptured §1250 gain, after the loss, is in the 25% layer.
 

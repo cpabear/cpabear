@@ -197,7 +197,7 @@ A voluntary revocation needs the consent of shareholders holding more than 50% o
 
 ### What Termination Means {/* #what-termination-means */}
 
-When an election ends partway through a year, the year splits into an **S short year** and a **C short year**. Income is allocated between them per day, unless all shareholders consent to close the books on the termination date. If 50% or more of the stock is sold or exchanged during the year, the books must be closed and the per-day allocation is not allowed. The corporation files Form 1120-S for the S period and Form 1120 for the C period. It generally **cannot re-elect S status for 5 years** without IRS consent.
+When an election ends partway through a year, the year splits into an **S short year** and a **C short year**. Income is allocated between them per day, unless the corporation elects to close its books on the termination date. That election needs the consent of everyone who was a shareholder at any time during the S short year and everyone who is a shareholder on the first day of the C short year. If 50% or more of the stock is sold or exchanged during the year, the books must be closed and the per-day allocation is not allowed. The corporation files Form 1120-S for the S period and Form 1120 for the C period. It generally **cannot re-elect S status for 5 years** without IRS consent.
 
 An **inadvertent termination**, such as stock passing to an ineligible trust without anyone noticing, can be forgiven under §1362(f) if the corporation and its shareholders fix the problem promptly once it is discovered and the IRS agrees the termination was inadvertent.
 

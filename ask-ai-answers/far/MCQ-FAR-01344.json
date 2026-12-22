@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01344.mcq-concept.v1",
+      "id": "MCQ-FAR-01344.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests where the subsequent events window ends. Subsequent events happen after the balance sheet date but before the statements are issued or available to be issued, and which of those two end dates applies depends on the entity.\n\nThe rule from ASC 855:\n\n- An **SEC filer** evaluates events through the date its statements are **issued** (filed with the SEC) and need not disclose that date.\n- **Every other entity** evaluates events through the date its statements are **available to be issued** and discloses that date, saying whether it is the date the statements were issued or the date they were available to be issued.\n\nStatements are available to be issued when two conditions are both met: they are complete in a form and format that complies with GAAP, and all approvals necessary for issuance have been obtained. Which approvals are necessary depends on the entity's own arrangements, and they can include its board and significant shareholders.\n\nApplied to Sloth: the statements were complete on February 20, Year 2, the board approved them on March 4, and the majority shareholder, whose approval the shareholders' agreement requires, approved them on March 11. Only on March 11 were both conditions met, so that is the end of the evaluation period. The March 20 date would matter only if Sloth were an SEC filer.\n\nSee [The Evaluation Period](/far/special-topics-and-transactions/subsequent-events#the-evaluation-period) for the comparison of the two kinds of entities.",
+      "text": "The question tests where the subsequent events window ends. Subsequent events happen after the balance sheet date but before the statements are issued or available to be issued, and which of those two end dates applies depends on the entity.\n\nThe rule from ASC 855:\n\n- An **SEC filer** evaluates events through the date its statements are **issued** (filed with the SEC) and need not disclose that date.\n- **Other entities** generally evaluate events through the date their statements are **available to be issued** and disclose that date, saying whether it is the date the statements were issued or the date they were available to be issued.\n\nStatements are available to be issued when two conditions are both met: they are complete in a form and format that complies with GAAP, and all approvals necessary for issuance have been obtained. Which approvals are necessary depends on the entity's own arrangements, and they can include its board and significant shareholders.\n\nApplied to Sloth: the statements were complete on February 20, Year 2, the board approved them on March 4, and the majority shareholder, whose approval the shareholders' agreement requires, approved them on March 11. Only on March 11 were both conditions met, so that is the end of the evaluation period. The March 20 date would matter only if Sloth were an SEC filer.\n\nSee [The Evaluation Period](/far/special-topics-and-transactions/subsequent-events#the-evaluation-period) for the comparison of the two kinds of entities.",
       "followups": [
         "What if the board's approval had been the last one needed?",
         "How do state and local governments set this date?",
         "Which date applies if Sloth later reissues these statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-22"
     }
   ],
   "versions": {
     "MCQ-FAR-01344.mcq-explain-choices": 1,
-    "MCQ-FAR-01344.mcq-concept": 1,
+    "MCQ-FAR-01344.mcq-concept": 2,
     "MCQ-FAR-01344.mcq-remember": 1
   }
 }

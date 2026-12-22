@@ -222,7 +222,12 @@ When a partnership interest changes hands, the buyer's outside basis reflects th
 | **Transfer of an interest** by sale, exchange, or death | **§743(b)** | Inside basis is adjusted **for the transferee partner only** |
 | **Distribution of property** | **§734(b)** | Inside basis of the partnership's **remaining** property is adjusted |
 
-Once made, the election applies to all later transfers and distributions until the IRS consents to revoke it. Even without an election, the adjustment is **mandatory** when the partnership has a **substantial built-in loss** at the time of a transfer (inside basis exceeds the FMV of its property by more than \$250,000) or a **substantial basis reduction** on a distribution. The §743(b) calculation appears under Ownership Changes below.
+Once made, the election applies to all later transfers and distributions until the IRS consents to revoke it. Even without an election, the adjustment is **mandatory** when the partnership has a **substantial built-in loss** at the time of a transfer or a **substantial basis reduction** on a distribution. The §743(b) calculation appears under Ownership Changes below.
+
+A built-in loss is substantial if it meets either of two tests:
+
+1. **The partnership's loss.** Inside basis exceeds the FMV of the partnership's property by more than \$250,000.
+2. **The buyer's loss.** The buyer would be allocated a loss of more than \$250,000 if the partnership sold all of its property at FMV right after the transfer. This test can apply to a partnership with no overall built-in loss, when its agreement allocates the loss on particular property to the interest that changed hands.
 
 <MultipleChoice id="MCQ-TCP-00361">
 
@@ -237,7 +242,7 @@ Kodiak Partners has no Section 754 election in effect and no liabilities. Its as
 - \$100,000
   > This gets the direction backward. Pat's outside basis is less than his share of inside basis, so the adjustment reduces his basis in the assets.
 
-Without a §754 election, a §743(b) adjustment is still required when the partnership has a substantial built-in loss at the time of the transfer, meaning its inside basis exceeds the FMV of its property by more than \$250,000. Kodiak's is \$400,000. Pat's adjustment is his \$275,000 outside basis minus his 25% share of inside basis, \$375,000, or a \$100,000 decrease. The rule keeps Pat from deducting a loss that arose before he bought in.
+Without a §754 election, a §743(b) adjustment is still required when the partnership has a substantial built-in loss at the time of the transfer. One test is whether its inside basis exceeds the FMV of its property by more than \$250,000, and Kodiak's does, by \$400,000. Pat's adjustment is his \$275,000 outside basis minus his 25% share of inside basis, \$375,000, or a \$100,000 decrease. The rule keeps Pat from deducting a loss that arose before he bought in.
 
 </MultipleChoice>
 

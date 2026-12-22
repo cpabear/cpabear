@@ -21,7 +21,9 @@ graph TD
 | Entity Type | Evaluate Through | Disclose the Date? |
 |---|---|---|
 | Securities and Exchange Commission (SEC) filer | Date the financial statements are **issued** (filed with the SEC) | Not required |
-| Other entities | Date the financial statements are **available to be issued** | Required |
+| Most other entities | Date the financial statements are **available to be issued** | Required |
+
+There is one narrow exception among the other entities. A state or local government sometimes issues bonds to finance a specific third party, such as a hospital, that must repay them. If those bonds trade in a public market, the third party (a **conduit bond obligor**) evaluates events through the date its statements are **issued**, even though it is not an SEC filer. It still discloses that date.
 
 Financial statements are **available to be issued** when they are complete in a form and format that complies with generally accepted accounting principles (GAAP) and all approvals necessary for issuance have been obtained. An entity that is not an SEC filer must disclose the date through which it evaluated subsequent events and whether that date is the date the statements were issued or the date they were available to be issued.
 
@@ -40,7 +42,7 @@ Cub Entertainment is a privately held company that is not an SEC filer. Its fina
 - [o] March 3, Year 2; yes
   > On March 3 the statements were complete, complied with GAAP, and had every approval needed for issuance, so they were available to be issued. Cub evaluates events through that date and discloses it.
 
-Under ASC 855, an SEC filer evaluates subsequent events through the date its financial statements are issued and need not disclose that date. Every other entity evaluates them through the date the statements are available to be issued, when they are complete in a form that complies with GAAP and all approvals for issuance have been obtained. It then discloses that date and whether it is the date the statements were issued or the date they were available to be issued. Cub's statements were available to be issued on March 3, Year 2, so its evaluation period ends on that date, and events after it fall outside these statements.
+Under ASC 855, an SEC filer evaluates subsequent events through the date its financial statements are issued and need not disclose that date. Other entities, such as Cub, generally evaluate them through the date the statements are available to be issued, when they are complete in a form that complies with GAAP and all approvals for issuance have been obtained. They then disclose that date and whether it is the date the statements were issued or the date they were available to be issued. Cub's statements were available to be issued on March 3, Year 2, so its evaluation period ends on that date, and events after it fall outside these statements.
 
 </MultipleChoice>
 

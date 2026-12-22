@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00511.mcq-steps.v1",
+      "id": "MCQ-AUD-00511.mcq-steps.v2",
       "preset": "mcq-steps",
       "text": "1. **Classify each difference.** The two pricing errors overstate receivables: misstatements. The $6,000 payment was mailed December 30, Year 2, and received and recorded January 3, Year 3. Bear did not have the cash at year-end, so the receivable was correct: a timing difference.\n2. **Total the misstatements in the sample.** $4,000 from the pricing errors only.\n3. **Compute the sample's misstatement rate.** $4,000 ÷ $400,000 = 1%.\n4. **Project to the population.** 1% × $3,200,000 = $32,000.\n5. **Do not add the sample errors again.** The projection is for the whole population, which already includes the $4,000 found in the sample.\n\nThe projected misstatement is $32,000.\n\nOn the exam, clear out timing differences before computing any rate. A payment in transit at year-end, recorded when received, is the classic exception that is not a misstatement.",
       "followups": [
         "What if the sample had been $800,000 instead?",
-        "What if one pricing error were an anomaly?",
+        "What if one pricing error looked like a one-time event?",
         "When would a cash receipt difference be a real misstatement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-22"
     }
   ],
   "versions": {
     "MCQ-AUD-00511.mcq-explain-choices": 1,
     "MCQ-AUD-00511.mcq-concept": 1,
-    "MCQ-AUD-00511.mcq-steps": 1
+    "MCQ-AUD-00511.mcq-steps": 2
   }
 }

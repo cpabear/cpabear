@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01888",
+  "hash": "fc8a8bebc753",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01888.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $68,000. The auditor projects every misstatement found in the sample, including the duplicate posting. U.S. standards have no exception for a misstatement that looks like a one-time event.\n\n**$8,500.** This is $2,500 + $6,000, the misstatement found in the sample. The sample covers only $500,000 of a $4,000,000 population, so what it found has to be projected to the rest.\n\n**$20,000.** This projects the pricing error alone: $2,500 ÷ $500,000 = 0.5%, times $4,000,000. It treats the duplicate posting as if its known cause made it disappear. Knowing why an error happened does not take it out of the sample's results.\n\n**$26,000.** This is $20,000 for the pricing error plus the $6,000 duplicate as found. It is how the international standard, ISA 530, treats a proven anomaly. The Auditing Standards Board left that rule out of U.S. standards, so it does not apply to the audit of Polar, a nonissuer.\n\n**$68,000.** This is the answer: $8,500 ÷ $500,000 = 1.7%, and 1.7% × $4,000,000 = $68,000.\n\nThe review of every posting from the day of the failure is there to tempt you. It is good work, and it tells the auditor how far the cause reached, but it does not change the projection.",
+      "followups": [
+        "Why did the ASB leave out the anomaly rule?",
+        "What does the auditor do with the $68,000 next?",
+        "Does the interface failure point to a control deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-22"
+    },
+    {
+      "id": "MCQ-AUD-01888.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a misstatement that looks isolated is treated when the auditor evaluates a sample.\n\n**The idea.** A sample stands in for the whole population. When it turns up an error, the natural reading is that the items not examined hold similar errors. It is tempting to set aside an error with an unusual cause, but that is also an easy way to make bad results go away.\n\n**The rule.** Under AU-C 530, the auditor investigates the nature and cause of each misstatement in the sample and projects the sample's results to the population. There is no exception for one that looks isolated. PCAOB standards have none either. The international standard, ISA 530, does allow a proven **anomaly** to be left out in extremely rare circumstances, and the Auditing Standards Board chose not to adopt that rule.\n\n**What the cause is for.** It shows where else to look. When misstatements share a feature, such as a location, product line, or period, the auditor may identify all items with that feature and test them too. The cause can also point to a control deficiency or fraud.\n\n**Applied to Polar.** The sample holds $2,500 of pricing error and a $6,000 duplicate posting, $8,500 in all, or 1.7% of the $500,000 examined. Projected to $4,000,000, that is $68,000. The clean review of the other postings from that day does not change the figure.\n\nSee [Misstatements That Look Isolated](/aud/audit-evidence-and-procedures/substantive-procedures#misstatements-that-look-isolated).",
+      "followups": [
+        "How does ISA 530 treat an anomaly?",
+        "When would the auditor test every item that shares a feature?",
+        "How does the projected misstatement reach the final evaluation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-22"
+    },
+    {
+      "id": "MCQ-AUD-01888.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the misstatements in the sample.** A $2,500 pricing error and a $6,000 duplicate posting.\n2. **Decide which ones to project.** All of them. U.S. standards make no exception for an error that looks isolated, even when the auditor knows its cause.\n3. **Total them.** $2,500 + $6,000 = $8,500.\n4. **Compute the sample's misstatement rate.** $8,500 ÷ $500,000 = 1.7%.\n5. **Project to the population.** 1.7% × $4,000,000 = $68,000.\n6. **Do not add the $8,500 again.** The projection covers the whole population, the sample included.\n\nThe projected misstatement is $68,000. On the exam, a story about a one-time cause is a reason to look further, not a reason to leave a misstatement out.",
+      "followups": [
+        "What if some large purchases had been tested in full?",
+        "What if the $6,000 had been a timing difference?",
+        "How does $68,000 compare with tolerable misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-22"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01888.mcq-explain-choices": 1,
+    "MCQ-AUD-01888.mcq-concept": 1,
+    "MCQ-AUD-01888.mcq-steps": 1
+  }
+}

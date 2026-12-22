@@ -1,9 +1,9 @@
 {
   "question": "MCQ-FAR-00674",
-  "hash": "2dc8f4112b66",
+  "hash": "fd1c2fab0374",
   "answers": [
     {
-      "id": "MCQ-FAR-00674.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00674.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"March 3, Year 2; yes.\" Cub is not an SEC filer, so it evaluates subsequent events through the date its statements were available to be issued, and it must disclose that date.\n\n**March 3, Year 2; no.** The date is right, but the disclosure is wrong. Only an SEC filer is excused from disclosing the date. An entity that is not an SEC filer discloses the date through which it evaluated subsequent events and whether it is the date the statements were issued or the date they were available to be issued.\n\n**March 17, Year 2; no.** This applies the SEC filer rule in full: evaluate through the date the statements are issued and do not disclose it. Cub is privately held and not an SEC filer, so neither half applies.\n\n**March 17, Year 2; yes.** The disclosure is right, but March 17 is when Cub sent the statements to its bank, the date they were issued. An entity that is not an SEC filer evaluates through the earlier date on which the statements were available to be issued.\n\n**March 3, Year 2; yes.** This is the answer. On March 3 the statements were complete, in a form that complies with GAAP, and had every approval needed for issuance, so they were available to be issued. Cub evaluates events through March 3 and discloses that date, stating that it is the available-to-be-issued date.",
       "followups": [
@@ -12,24 +12,24 @@
         "Do state and local governments follow a similar rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-22"
     },
     {
-      "id": "MCQ-FAR-00674.mcq-concept.v1",
+      "id": "MCQ-FAR-00674.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where the subsequent events evaluation period ends, which depends on the kind of entity reporting.\n\nSubsequent events are events after the balance sheet date but before the statements are finished. ASC 855 sets two different ends to that window:\n\n| Entity | Evaluate through | Disclose the date? |\n|---|---|---|\n| SEC filer | Date the statements are issued (filed with the SEC) | Not required |\n| Any other entity | Date the statements are available to be issued | Required |\n\nStatements are available to be issued when they are complete in a form and format that complies with GAAP and all approvals necessary for issuance have been obtained. Distributing them later, such as sending them to a bank, does not extend the window. An entity that is not an SEC filer discloses the date and whether it is the issued or the available-to-be-issued date, so readers know which events the statements reflect.\n\nCub is privately held and not an SEC filer. Its statements were complete, complied with GAAP, and were approved by the board on March 3, Year 2, so its evaluation period ends that day, and it discloses March 3. Events after March 3 fall outside these statements, even though the bank received them on March 17. See [The Evaluation Period](/far/special-topics-and-transactions/subsequent-events#the-evaluation-period).",
+      "text": "This question tests where the subsequent events evaluation period ends, which depends on the kind of entity reporting.\n\nSubsequent events are events after the balance sheet date but before the statements are finished. ASC 855 sets two different ends to that window:\n\n| Entity | Evaluate through | Disclose the date? |\n|---|---|---|\n| SEC filer | Date the statements are issued (filed with the SEC) | Not required |\n| Most other entities | Date the statements are available to be issued | Required |\n\nStatements are available to be issued when they are complete in a form and format that complies with GAAP and all approvals necessary for issuance have been obtained. Distributing them later, such as sending them to a bank, does not extend the window. An entity that is not an SEC filer discloses the date and whether it is the issued or the available-to-be-issued date, so readers know which events the statements reflect.\n\nCub is privately held and not an SEC filer. Its statements were complete, complied with GAAP, and were approved by the board on March 3, Year 2, so its evaluation period ends that day, and it discloses March 3. Events after March 3 fall outside these statements, even though the bank received them on March 17. See [The Evaluation Period](/far/special-topics-and-transactions/subsequent-events#the-evaluation-period).",
       "followups": [
         "What if the board had approved the statements on March 10?",
         "What happens to an event between March 3 and March 17?",
         "What makes statements available to be issued?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-22"
     }
   ],
   "versions": {
-    "MCQ-FAR-00674.mcq-explain-choices": 1,
-    "MCQ-FAR-00674.mcq-concept": 1,
+    "MCQ-FAR-00674.mcq-explain-choices": 2,
+    "MCQ-FAR-00674.mcq-concept": 2,
     "MCQ-FAR-00674.mcq-remember": 1
   }
 }

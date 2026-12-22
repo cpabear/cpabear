@@ -104,7 +104,7 @@ Required supplementary information is required by the GASB but is not part of th
 
 <MultipleChoice id="MCQ-AUD-00987">
 
-Honeycomb & Hollow LLP audits Grizzly Inc., an issuer, under PCAOB standards. Grizzly presents the supplementary information that the FASB requires to accompany its financial statements. The auditor applies the limited procedures, finds that the information is complete and follows the FASB's guidelines, and has no unresolved doubts about it. The auditor expresses an unmodified opinion on the financial statements. How should the auditor's report deal with the required supplementary information?
+Honeycomb & Hollow LLP audits Grizzly Inc., an issuer, under PCAOB standards. Grizzly presents the supplementary information that the FASB requires to accompany its financial statements. The auditor applies the limited procedures, finds that the information is complete and follows the FASB's guidelines, and has no unresolved doubts about it. The auditor expresses an unqualified opinion on the financial statements. How should the auditor's report deal with the required supplementary information?
 
 - [o] It need not refer to the information or to the limited procedures
   > Under AS 2705, the report on an issuer refers to required supplementary information only when there is an exception, and there is none here.

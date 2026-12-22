@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00689.mcq-concept.v1",
+      "id": "MCQ-FAR-00689.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines the disclosure rule for evaluation dates with the rule for revised statements.\n\n**The disclosure rule.** An SEC filer evaluates subsequent events through the date its statements are issued and need not disclose that date. Every other entity evaluates them through the date its statements are available to be issued and discloses that date, along with whether it is the issued or the available-to-be-issued date.\n\n**Revised statements.** Statements corrected for an error, or restated for the retrospective application of a new standard, are revised statements, a form of reissued statements. Reissued statements do not recognize events between the original issuance and the reissuance unless GAAP or regulatory requirements call for it. So a reader needs two dates: when the evaluation for the original statements ended, and when the evaluation for the revision ended.\n\n| Statements | Available to be issued | Disclosed in the revised statements? |\n|---|---|---|\n| Original | March 3, Year 2 | Yes |\n| Revised | August 20, Year 2 | Yes |\n\nPolar is not an SEC filer, so it discloses both dates. See [Reissued and Revised Financial Statements](/far/special-topics-and-transactions/subsequent-events#reissued-and-revised-financial-statements).",
+      "text": "This question combines the disclosure rule for evaluation dates with the rule for revised statements.\n\n**The disclosure rule.** An SEC filer evaluates subsequent events through the date its statements are issued and need not disclose that date. Other entities generally evaluate them through the date their statements are available to be issued, and they disclose that date, along with whether it is the issued or the available-to-be-issued date.\n\n**Revised statements.** Statements corrected for an error, or restated for the retrospective application of a new standard, are revised statements, a form of reissued statements. Reissued statements do not recognize events between the original issuance and the reissuance unless GAAP or regulatory requirements call for it. So a reader needs two dates: when the evaluation for the original statements ended, and when the evaluation for the revision ended.\n\n| Statements | Available to be issued | Disclosed in the revised statements? |\n|---|---|---|\n| Original | March 3, Year 2 | Yes |\n| Revised | August 20, Year 2 | Yes |\n\nPolar is not an SEC filer, so it discloses both dates. See [Reissued and Revised Financial Statements](/far/special-topics-and-transactions/subsequent-events#reissued-and-revised-financial-statements).",
       "followups": [
         "Does reissuing statements reopen the evaluation window?",
         "What else besides an error correction makes statements revised?",
         "What makes statements available to be issued?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-22"
     }
   ],
   "versions": {
     "MCQ-FAR-00689.mcq-explain-choices": 1,
-    "MCQ-FAR-00689.mcq-concept": 1,
+    "MCQ-FAR-00689.mcq-concept": 2,
     "MCQ-FAR-00689.mcq-remember": 1
   }
 }

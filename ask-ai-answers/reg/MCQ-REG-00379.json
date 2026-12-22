@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00379.mcq-concept.v1",
+      "id": "MCQ-REG-00379.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two things a reviewer must know: which building-related costs get bonus depreciation or Section 179, and that not every software message points to an error.\n\n| Item | Class | Bonus | Section 179 |\n|---|---|---|---|\n| Nonresidential building | 39-year, mid-month | No | No |\n| Roof, HVAC, fire protection, alarm, or security system on a nonresidential building | 39-year, mid-month | No | Yes |\n| Interior, nonstructural improvements (QIP) | 15-year, straight-line | Yes | Yes |\n| Land improvements, such as fencing | 15-year, 150% DB | Yes | No |\n\nGrizzly's four messages sort out this way. The warehouse needs the mid-month convention, the fencing needs its 100% allowance, and the interior walls are QIP, so each of those needs a change. The roof is 39-year property with no bonus depreciation but qualifies for Section 179, which is exactly what the schedule shows.\n\nThe chapter's exam tip applies: expect at least one message that is right as reported. The correct response to it is an explanation in a workpaper note, not a change to the schedule. In the Kodiak exercise, that was message 4, the 20% bonus rate on a roasting line bought under a 2024 binding contract. See [Review Checklist](/reg/property-transactions/reviewing-a-depreciation-schedule#review-checklist).",
+      "text": "This question tests two things a reviewer must know: which building-related costs get bonus depreciation or Section 179, and that not every software message points to an error.\n\n| Item | Class | Bonus | Section 179 |\n|---|---|---|---|\n| Nonresidential building | 39-year, mid-month | No | No |\n| Roof or rooftop HVAC unit on a nonresidential building | 39-year, mid-month | No | Yes |\n| Interior, nonstructural improvements (QIP) | 15-year, straight-line | Yes | Yes |\n| Land improvements, such as fencing | 15-year, 150% DB | Yes | No |\n\nGrizzly's four messages sort out this way. The warehouse needs the mid-month convention, the fencing needs its 100% allowance, and the interior walls are QIP, so each of those needs a change. The roof is 39-year property with no bonus depreciation but qualifies for Section 179, which is exactly what the schedule shows.\n\nThe chapter's exam tip applies: expect at least one message that is right as reported. The correct response to it is an explanation in a workpaper note, not a change to the schedule. In the Kodiak exercise, that was message 4, the 20% bonus rate on a roasting line bought under a 2024 binding contract. See [Review Checklist](/reg/property-transactions/reviewing-a-depreciation-schedule#review-checklist).",
       "followups": [
         "Is a roof ever qualified improvement property?",
         "What should the workpaper note on the roof say?",
         "What bonus rate applies to Grizzly's new fencing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-22"
     }
   ],
   "versions": {
     "MCQ-REG-00379.mcq-explain-choices": 1,
-    "MCQ-REG-00379.mcq-concept": 1,
+    "MCQ-REG-00379.mcq-concept": 2,
     "MCQ-REG-00379.mcq-remember": 1
   }
 }

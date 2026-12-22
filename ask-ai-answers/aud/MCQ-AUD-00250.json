@@ -1,21 +1,21 @@
 {
   "question": "MCQ-AUD-00250",
-  "hash": "f577296c01ac",
+  "hash": "3f53fce796e2",
   "answers": [
     {
-      "id": "MCQ-AUD-00250.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00250.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to revise the assessment and modify the planned procedures. Several large errors in a sample planned for a low-risk area are evidence inconsistent with the original assessment, and AU-C 315 requires the auditor to revise the assessment when that happens.\n\n**Revise the assessment and modify the planned procedures.** This is the answer. Misstatements larger or more frequent than the assessment anticipated suggest that inherent risk or control risk was assessed too low. The auditor raises the assessment and changes the nature, timing, or extent of the planned procedures, for example by expanding the payroll testing. It also considers whether the payroll review is deficient, because it failed to catch the errors.\n\n**Keep the original assessment, because it was completed during planning.** The assessment made in planning is a starting point, not a final answer. It may change as the audit proceeds, and before the audit ends, AU-C 330 requires the auditor to evaluate whether the assessments at the relevant assertion level are still appropriate.\n\n**Treat the errors as anomalies, since the risk was assessed as low.** This uses the assessment to explain away the evidence that contradicts it. A low assessed risk is not evidence that an error is isolated. Treating a misstatement as an anomaly requires a high degree of certainty, from additional procedures, that it does not represent the population, and several large errors point the other way.\n\n**Rely on Grizzly's payroll review to cover the rest of the population.** The review missed the errors in the sample, which suggests the control is not working. It cannot be relied on to cover the items not tested.",
+      "text": "The answer is to revise the assessment and modify the planned procedures. Several large errors in a sample planned for a low-risk area are evidence inconsistent with the original assessment, and AU-C 315 requires the auditor to revise the assessment when that happens.\n\n**Revise the assessment and modify the planned procedures.** This is the answer. Misstatements larger or more frequent than the assessment anticipated suggest that inherent risk or control risk was assessed too low. The auditor raises the assessment and changes the nature, timing, or extent of the planned procedures, for example by expanding the payroll testing. It also considers whether the payroll review is deficient, because it failed to catch the errors.\n\n**Keep the original assessment, because it was completed during planning.** The assessment made in planning is a starting point, not a final answer. It may change as the audit proceeds, and before the audit ends, AU-C 330 requires the auditor to evaluate whether the assessments at the relevant assertion level are still appropriate.\n\n**Treat the errors as isolated, since the risk was assessed as low.** This uses the assessment to explain away the evidence that contradicts it. A low assessed risk is not evidence that an error is isolated. Under AU-C 530, the auditor projects every misstatement in the sample to the population, whatever its cause, and several large errors in a small sample point to more in the items not tested.\n\n**Rely on Grizzly's payroll review to cover the rest of the population.** The review missed the errors in the sample, which suggests the control is not working. It cannot be relied on to cover the items not tested.",
       "followups": [
         "What does the auditor do about a control that missed errors?",
         "How does a revised assessment change the payroll testing?",
         "Can new information outside testing also force a revision?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-22"
     },
     {
-      "id": "MCQ-AUD-00250.mcq-concept.v1",
+      "id": "MCQ-AUD-00250.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question tests revising the risk assessment. The assessment made in planning is a starting point, not a final answer. AU-C 315 recognizes that the assessment of the risks of material misstatement may change as the audit proceeds: when further audit procedures or new information produce evidence inconsistent with the evidence the original assessment rested on, the auditor revises the assessment and modifies the planned further audit procedures. Before the audit ends, AU-C 330 also requires the auditor to evaluate whether the assessments at the relevant assertion level are still appropriate.\n\nTwo findings most often force a revision:\n\n- **Failed tests of controls:** a control the auditor planned to rely on did not operate effectively, which raises control risk, often to the maximum.\n- **Unexpected misstatements:** substantive procedures turn up misstatements larger or more frequent than the assessment anticipated, which suggests that inherent risk or control risk was assessed too low, and possibly that a control is deficient.\n\nGrizzly's case is the second kind. The auditor assessed the risk of material misstatement for the accuracy of payroll expense as low and planned a small sample, yet the sample turned up several large overtime errors that the payroll review missed. That evidence contradicts the low assessment, so the auditor revises the assessment and modifies the planned procedures, for instance by testing more payroll items, and considers whether the payroll review is deficient. See [Revising the Risk Assessment](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#revising-the-risk-assessment).",
       "followups": [
@@ -24,12 +24,12 @@
         "What did the auditor revise in the chapter's Bear Co. example?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-22"
     }
   ],
   "versions": {
-    "MCQ-AUD-00250.mcq-explain-choices": 1,
-    "MCQ-AUD-00250.mcq-concept": 1,
+    "MCQ-AUD-00250.mcq-explain-choices": 2,
+    "MCQ-AUD-00250.mcq-concept": 2,
     "MCQ-AUD-00250.mcq-remember": 1
   }
 }

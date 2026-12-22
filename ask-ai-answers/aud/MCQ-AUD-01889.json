@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01889",
+  "hash": "a9ffa73a76c5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01889.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $72,000. Both the pricing errors and the invoice billed twice are misstatements in the sample, and AU-C 530 has the auditor project all of them.\n\n**$18,000.** This projects the pricing errors alone, $2,000 ÷ $400,000 = 0.5% of $3,600,000, and drops the duplicate invoice. A misstatement in the sample counts even when its cause, here a restart after a power failure, seems isolated.\n\n**$24,000.** This projects the pricing errors to $18,000 and adds the $6,000 duplicate as found. That is how the international standard, ISA 530, treats a proven anomaly. U.S. standards left that exception out.\n\n**$72,000.** This is the answer: ($2,000 + $6,000) ÷ $400,000 = 2%, and 2% × $3,600,000 = $72,000.\n\n**$78,000.** This projects all $8,000 to $72,000 and then adds the $6,000 duplicate again. The projection already includes it, so it is counted twice. Only misstatements in items tested in full are added as found, and here no balances were tested in full.\n\nExamining every invoice billed on the day of the failure was worthwhile. It showed that the restart did not duplicate other invoices, but it did not change how the sample is evaluated.",
+      "followups": [
+        "When are misstatements added as found instead of projected?",
+        "What should the auditor conclude if tolerable misstatement is $100,000?",
+        "Do PCAOB standards treat this misstatement the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-22"
+    },
+    {
+      "id": "MCQ-AUD-01889.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to project misstatements from a nonstatistical sample when one of them looks like a one-off.\n\nThe idea: the auditor picks a sample to represent the population, so what goes wrong in the sample is evidence of what goes wrong in the rest. Leaving out the errors with unusual explanations would bias the estimate downward.\n\nThe rule: AU-C 530 has the auditor investigate the nature and cause of the misstatements and project them to the population. It has no exception for a misstatement that looks isolated. ISA 530, the international standard, does have one, for a proven anomaly in extremely rare circumstances. The Auditing Standards Board left it out because its terms could be read inconsistently and misused.\n\n| Misstatement | Projected? |\n|---|---|\n| Found in the sample, usual cause | Yes |\n| Found in the sample, cause looks isolated | Yes |\n| Found in items tested in full | No; added as found |\n\nApplied to Kodiak: the $400,000 sample holds $2,000 of pricing errors and a $6,000 duplicate invoice, a rate of 2%. Applied to $3,600,000, that is $72,000 of projected misstatement, which the auditor compares with tolerable misstatement.\n\nSee [Misstatements That Look Isolated](/aud/audit-sampling/sampling-for-substantive-tests#misstatements-that-look-isolated).",
+      "followups": [
+        "Why are items tested in full treated differently?",
+        "How does the auditor use the cause of a misstatement?",
+        "What if projected misstatement is close to tolerable misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-22"
+    },
+    {
+      "id": "MCQ-AUD-01889.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for items tested in full.** There are none, so the whole $3,600,000 is the population sampled.\n2. **Total the misstatements in the sample.** $2,000 of pricing errors + $6,000 for the invoice billed twice = $8,000. The duplicate stays in, because AU-C 530 has no exception for a misstatement that looks isolated.\n3. **Compute the misstatement rate.** $8,000 ÷ $400,000 = 2%.\n4. **Apply it to the population.** 2% × $3,600,000 = $72,000.\n5. **Stop there.** Adding the $6,000 again would count it twice.\n\nTotal projected misstatement is $72,000. On the exam, add an amount as found only when it comes from items tested in full.",
+      "followups": [
+        "What if Kodiak's five largest balances were tested in full?",
+        "What if the sample had been $800,000?",
+        "What happens to the $72,000 after it is computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-22"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01889.mcq-explain-choices": 1,
+    "MCQ-AUD-01889.mcq-concept": 1,
+    "MCQ-AUD-01889.mcq-steps": 1
+  }
+}

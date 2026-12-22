@@ -1,122 +1,123 @@
 import { questionShard, type AskAiQuestion } from "@site/src/components/AskAI/protocol";
 import type { Deck, DeckSummary } from "@site/plugins/flashcards";
 
-// A deck's cards, put together in the browser. Recall cards come with the
-// page; the book's questions are read from the files the build writes for
-// Ask AI (ask-ai-context/questions/), so the deck pages do not carry a second
-// copy of every question.
+// A deck's cards, put together in the browser. Key ideas come with the page;
+// the book's open-ended questions are read from the files the build writes
+// for Ask AI (ask-ai-context/questions/), so the deck pages do not carry a
+// second copy of them.
 
-export type CardKind = "recall" | "problem" | "question";
+export type CardKind = "recall" | "problem";
 
-type Base = {
-  /** Names the card in the reader's progress: a question's ID, or a recall
-   *  card's deck and ID. */
-  key: string;
-  /** The heading ID of the part of the chapter it tests. */
-  section: string | null;
+export type StudyCard = {
+  kind: CardKind;
+  /** Names the card in its address: a key idea's ID in its deck, or an
+   *  open-ended question's ID. */
+  id: string;
+  /** Names the card in the outline. */
+  title: string;
+  /** The outline's heading over the card. */
+  group: string;
+  /** Where the book teaches or asks it. */
+  bookUrl: string;
+  /** The heading that link leads to, for a key idea. */
+  bookSection: string | null;
+  front: string;
+  back: string;
 };
 
-export type StudyCard = Base &
-  (
-    | { kind: "recall"; front: string; back: string }
-    | { kind: "problem"; id: string; front: string; back: string }
-    | {
-        kind: "question";
-        id: string;
-        stem: string;
-        choices: { text: string; note: string; correct: boolean }[];
-        explanation: string;
-        /** In the chapter's practice set, not the chapter. */
-        inSet: boolean;
-      }
-  );
+const PROBLEMS_GROUP = "Open-ended questions";
 
-export const KIND_LABELS: Record<CardKind, string> = {
-  recall: "Key ideas",
-  problem: "Open-ended questions",
-  question: "Multiple-choice questions",
-};
+/** The key ideas, in the chapter's order. */
+export function ideaCards(deck: Deck): StudyCard[] {
+  return deck.cards.map((card) => {
+    const heading = card.section ? deck.sections[card.section] : undefined;
+    return {
+      kind: "recall",
+      id: card.id,
+      title: card.title,
+      group: heading?.group ?? deck.title,
+      bookUrl: card.section ? `${deck.chapterUrl}#${card.section}` : deck.chapterUrl,
+      bookSection: heading?.text ?? null,
+      front: card.front,
+      back: card.back,
+    };
+  });
+}
 
-const shards = new Map<string, Promise<Record<string, AskAiQuestion>>>();
-
-function readShard(shard: string): Promise<Record<string, AskAiQuestion>> {
-  let pending = shards.get(shard);
-  if (!pending) {
-    pending = fetch(`/ask-ai-context/questions/${shard}.json`).then((response) => {
-      if (!response.ok) throw new Error(`questions ${shard}: ${response.status}`);
-      return response.json() as Promise<Record<string, AskAiQuestion>>;
-    });
-    pending.catch(() => shards.delete(shard));
-    shards.set(shard, pending);
-  }
-  return pending;
+async function readShard(shard: string): Promise<Record<string, AskAiQuestion>> {
+  const response = await fetch(`/ask-ai-context/questions/${shard}.json`);
+  if (!response.ok) throw new Error(`questions ${shard}: ${response.status}`);
+  return (await response.json()) as Record<string, AskAiQuestion>;
 }
 
 /** An open-ended question and its answer are kept as items of a numbered
  *  list ("1. ..."); a card shows them alone. */
 const unnumber = (text: string) => text.replace(/^\s*\d+\.\s+/, "");
 
-/** Every card of a deck, in the book's order: the key ideas first, then
- *  the open-ended questions, then the multiple-choice questions. */
-export async function loadCards(deck: Deck): Promise<StudyCard[]> {
-  const ids = deck.questionIds;
-  const files = await Promise.all(
-    [...new Set(ids.map(questionShard))].map(async (shard) => [shard, await readShard(shard)] as const),
-  );
-  const byShard = new Map(files);
-  const inSet = new Set(deck.setIds);
+/** A question's opening words, without Markdown, for the outline. */
+function opening(text: string): string {
+  const words = text
+    .split(/\n\s*\n/)[0]
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/[*`]/g, "")
+    .replace(/\\(.)/g, "$1")
+    .split(/\s+/);
+  return words.length > 10 ? `${words.slice(0, 9).join(" ").replace(/[,;:.]$/, "")}...` : words.join(" ");
+}
 
-  const recall: StudyCard[] = deck.cards.map((card) => ({
-    kind: "recall",
-    key: `${deck.uid}/${card.id}`,
-    section: card.section,
-    front: card.front,
-    back: card.back,
-  }));
-  const problems: StudyCard[] = [];
-  const questions: StudyCard[] = [];
-  for (const id of ids) {
+/** The chapter's open-ended questions, in its order. */
+export async function loadProblemCards(deck: Deck): Promise<StudyCard[]> {
+  const shards = [...new Set(deck.problemIds.map(questionShard))];
+  const files = await Promise.all(shards.map(async (shard) => [shard, await readShard(shard)] as const));
+  const byShard = new Map(files);
+  return deck.problemIds.flatMap((id): StudyCard[] => {
     const question = byShard.get(questionShard(id))?.[id];
-    if (!question) continue;
-    if (question.kind === "problem" && question.answer) {
-      problems.push({
+    if (question?.kind !== "problem" || !question.answer) return [];
+    const front = unnumber(question.text);
+    return [
+      {
         kind: "problem",
-        key: id,
         id,
-        section: question.section,
-        front: unnumber(question.text),
+        title: opening(front),
+        group: PROBLEMS_GROUP,
+        bookUrl: `${deck.chapterUrl}#${id}`,
+        bookSection: null,
+        front,
         back: unnumber(question.answer),
-      });
-    } else if (question.kind === "multiple-choice") {
-      questions.push({
-        kind: "question",
-        key: id,
-        id,
-        section: question.section,
-        stem: question.stem,
-        choices: question.choices,
-        explanation: question.explanation,
-        inSet: inSet.has(id),
-      });
-    }
+      },
+    ];
+  });
+}
+
+/** The cards in an order the seed decides, so a shuffled deck keeps its order
+ *  when the reader goes back, reloads the page, or shares its address. */
+export function shuffled<T>(items: T[], seed: number): T[] {
+  let state = seed >>> 0;
+  // Mulberry32: a small generator that gives the same numbers for a seed.
+  const random = () => {
+    state = (state + 0x6d2b79f5) >>> 0;
+    let t = state;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  const out = [...items];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
   }
-  return [...recall, ...problems, ...questions];
+  return out;
 }
 
 export const number = (n: number) => n.toLocaleString("en-US");
 export const plural = (n: number, one: string, many = `${one}s`) => `${number(n)} ${n === 1 ? one : many}`;
 
-export function deckSize(deck: DeckSummary): number {
-  return deck.recall + deck.problems + deck.questions;
-}
-
-/** "23 key ideas, 4 open-ended questions, and 38 multiple-choice questions". */
-export function deckLine(deck: Pick<DeckSummary, "recall" | "problems" | "questions">): string {
-  const parts = [
+/** "23 key ideas and 4 open-ended questions". */
+export function deckLine(deck: Pick<DeckSummary, "recall" | "problems">): string {
+  return [
     deck.recall > 0 ? plural(deck.recall, "key idea") : null,
     deck.problems > 0 ? plural(deck.problems, "open-ended question") : null,
-    deck.questions > 0 ? plural(deck.questions, "multiple-choice question") : null,
-  ].filter((part): part is string => part !== null);
-  if (parts.length <= 2) return parts.join(" and ");
-  return `${parts.slice(0, -1).join(", ")}, and ${parts[parts.length - 1]}`;
+  ]
+    .filter((part): part is string => part !== null)
+    .join(" and ");
 }

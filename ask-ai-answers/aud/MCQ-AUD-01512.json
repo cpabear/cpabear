@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01512.mcq-concept.v1",
+      "id": "MCQ-AUD-01512.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "The question tests how the auditor evaluates exceptions in a test of details before projecting them. An exception is any difference between what was recorded and what the evidence supports, but not every exception is a misstatement.\n\nThe rule: for each exception, the auditor determines its cause (a one-time error, a systematic problem, or possible fraud), whether it is truly a misstatement rather than a timing difference that reverses correctly, and its amount. Misstatements found in the sample are then projected to the population, and every misstatement is accumulated for evaluation.\n\nApplied to Grizzly, which sells FOB shipping point and records sales at shipment:\n\n- The $2,500 difference comes from goods shipped December 30 that arrived January 2. Title passed at shipment, so Grizzly's receivable was correct at year-end. The customer recorded the purchase on arrival, a timing difference in its own records.\n- The $3,000 difference comes from a sale recorded December 31 for goods shipped January 4. Grizzly recorded a receivable before it shipped the goods, a cutoff error that overstates receivables.\n\nOnly the $3,000 is projected: $3,000 ÷ $300,000 = 1%, times $2,400,000 = $24,000. The auditor also asks what caused the cutoff error, since a systematic cause may call for examining every sale recorded near year-end.\n\nThe chapter's section on [Evaluating Exceptions in Tests of Details](/aud/audit-evidence-and-procedures/substantive-procedures#evaluating-exceptions-in-tests-of-details) works a similar example.",
       "followups": [
         "What does the auditor do when an error is systematic?",
-        "How would the estimate change if an error were an anomaly?",
+        "Would the estimate change if an error looked isolated?",
         "What do these exceptions suggest about Grizzly's controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-22"
     },
     {
       "id": "MCQ-AUD-01512.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-01512.mcq-explain-choices": 1,
-    "MCQ-AUD-01512.mcq-concept": 1,
+    "MCQ-AUD-01512.mcq-concept": 2,
     "MCQ-AUD-01512.mcq-steps": 1
   }
 }

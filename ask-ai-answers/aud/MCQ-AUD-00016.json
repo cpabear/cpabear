@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00016.mcq-concept.v1",
+      "id": "MCQ-AUD-00016.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the Code treats a covered member's relatives. It sorts them into two groups and treats the closer group more strictly:\n\n| | Immediate family | Close relatives |\n|---|---|---|\n| Who | Spouse, spousal equivalent, dependents | Parents, siblings, nondependent children |\n| Financial interest | Treated like the covered member's own: a direct interest impairs at any size, an indirect one only if material | Impairs only if material to the relative and known to the team member, or if it gives the relative significant influence over the client |\n| Key position at the client | Impairs | Impairs, for a member of the engagement team |\n\nA **key position** is one with primary responsibility for significant accounting functions or the preparation of the financial statements, or the ability to influence their contents, such as CEO, CFO, controller, or chief accounting officer.\n\nApplied to the senior on the Bear engagement team:\n\n- His wife's mutual fund holding is indirect and immaterial, so even the strict immediate-family rule is not triggered.\n- His brother's stock is immaterial to the brother, so it fails the close-relative test.\n- His sister's sales job is not a key position.\n- His mother, a close relative, is the CFO, a key position. That impairs independence.\n\nSee [Employment and Family Relationships](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships).",
+      "text": "This question tests how the Code treats a covered member's relatives. It sorts them into two groups and treats the closer group more strictly:\n\n| | Immediate family | Close relatives |\n|---|---|---|\n| Who | Spouse, spousal equivalent, dependents | Parents, siblings, nondependent children |\n| Financial interest, for a member of the engagement team | Treated like the covered member's own: a direct interest impairs at any size, an indirect one only if material | Impairs only if material to the relative and known to the team member, or if it gives the relative significant influence over the client |\n| Key position at the client | Impairs | Impairs, for a member of the engagement team, someone who can influence the engagement, or a partner in the lead partner's office |\n\nA **key position** is one with primary responsibility for significant accounting functions or the preparation of the financial statements, or the ability to influence their contents, such as CEO, CFO, controller, or chief accounting officer.\n\nApplied to the senior on the Bear engagement team:\n\n- His wife's mutual fund holding is indirect and immaterial, so even the strict immediate-family rule is not triggered.\n- His brother's stock is immaterial to the brother, so it fails the close-relative test.\n- His sister's sales job is not a key position.\n- His mother, a close relative, is the CFO, a key position. That impairs independence.\n\nSee [Employment and Family Relationships](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships).",
       "followups": [
         "Is a nondependent adult child a close relative?",
         "Does a cousin in a key position impair independence?",
         "Which positions besides CFO count as key positions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-22"
     }
   ],
   "versions": {
     "MCQ-AUD-00016.mcq-explain-choices": 1,
-    "MCQ-AUD-00016.mcq-concept": 1,
+    "MCQ-AUD-00016.mcq-concept": 2,
     "MCQ-AUD-00016.mcq-remember": 1
   }
 }
