@@ -14,6 +14,16 @@ Does the existence of complementary user entity controls (CUECs) cause a modifie
 
 The report also says the service auditor did not evaluate the CUECs.
 
+## user-auditor-and-a-cuec
+title: User auditor and a CUEC
+section: the-effect-of-cuecs-on-the-report
+
+A payroll provider's unmodified SOC 1® report lists a CUEC: clients approve payroll exception reports weekly. What must a client's external auditor do before relying on the provider's controls?
+
+???
+
+**Test whether the client actually reviews and approves the reports weekly.** The service auditor does not test CUECs, but the control objectives are achieved only if user entities perform them.
+
 ## carve-out-in-the-report
 title: Carve-out method in the report
 section: reporting-under-the-carve-out-and-inclusive-methods
@@ -25,6 +35,16 @@ Under the carve-out method, what does the service auditor's report say about the
 It says they are **excluded and were not evaluated**, and the opinion is **conditioned** on the complementary subservice organization controls (CSOCs) operating as assumed.
 
 Users need separate assurance, usually the subservice organization's **own SOC report**.
+
+## carved-out-cloud-provider
+title: Cloud provider that is carved out
+section: reporting-under-the-carve-out-and-inclusive-methods
+
+A SOC 2® report presents a cloud provider by the carve-out method. Does the report mention the provider at all, and does it include tests of the provider's controls?
+
+???
+
+**It mentions the provider but does not test its controls.** The description identifies the provider and lists the controls assumed to operate there (CSOCs), and the opinion is conditioned on them.
 
 ## adverse-vs-disclaimer
 title: Adverse opinion vs. disclaimer
@@ -90,10 +110,40 @@ In an attestation report, what does an emphasis-of-matter paragraph refer to, an
 
 ???
 
-- **Emphasis-of-matter:** something **already presented or disclosed** in the description or the assertion that is fundamental to users' understanding.
-- **Other-matter:** something **not** in the description or the assertion that is relevant to users' understanding of the engagement, the service auditor's responsibilities, or the report.
+- **Emphasis-of-matter:** something **already presented or disclosed** in the description or assertion that is fundamental to users' understanding.
+- **Other-matter:** something **not** in the description or assertion that helps users understand the engagement, the report, or the service auditor's responsibilities.
 
-An emphasis-of-matter paragraph does not modify the opinion.
+## emphasis-on-a-disclosed-change
+title: Emphasis on a disclosed change
+section: emphasis-of-matter-paragraphs
+
+A SOC 2® description properly discloses that the provider replaced its whole change management process. The service auditor adds an emphasis-of-matter paragraph pointing to the disclosure. Does this modify the opinion?
+
+???
+
+**No.** An emphasis-of-matter paragraph draws attention to something already properly presented or disclosed. The opinion stays unmodified.
+
+## late-removals-and-the-opinion
+title: Twelve late access removals
+section: types-of-opinions-and-report-modifications
+
+Policy requires access to be removed within 24 hours. Of 40 terminated employees sampled, 12 kept access for more than 72 hours. What must the service auditor evaluate, and which opinions could result?
+
+???
+
+Whether the **30% deviation rate** means the related **criterion was not met**.
+
+If so, the opinion is **qualified** if the problem is confined, or **adverse** if it is pervasive.
+
+## process-fixed-afterward
+title: Process fixed afterward
+section: types-of-opinions-and-report-modifications
+
+Deviations during a SOC 2® Type 2 period left a criterion unmet. Management has since fixed the process. Does the fix allow an unmodified opinion?
+
+???
+
+**No.** Remediation after the fact does not erase deviations that occurred during the period.
 
 ## test-result-columns
 title: Parts of a test result entry
@@ -212,7 +262,7 @@ A regulator, a business partner exposed to risks from the system, and an investo
 title: Earliest report date
 section: dating-the-report
 
-A SOC 2® Type 2 period ends September 30. The service auditor finishes its tests on October 28 and its documentation review on November 4. Management delivers its final description and signed assertion on November 9. What is the earliest date for the report?
+A service auditor finishes its tests on October 28 and its documentation review on November 4. Management delivers its final description and signed assertion on November 9. What is the earliest date for the SOC 2® report?
 
 ???
 

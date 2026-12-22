@@ -106,16 +106,27 @@ Who bears the investment risk in a defined contribution plan and in a defined be
 **Defined benefit:** the **employer** bears the risk. A formula sets the benefit (years of service × compensation). It is generally not portable, and its cost to the employer varies.
 
 ## sep-vs-simple
-title: SEP vs. SIMPLE IRA
+title: Funding a SEP
 section: sep-and-simple-iras
 
-Who funds a SEP, and who funds a SIMPLE IRA? What is each employer required to contribute?
+Who contributes to a SEP, and what must the employer contribute each year?
 
 ???
 
-**SEP:** the employer alone. Contributions are discretionary each year, but must be the **same percentage of pay** for every eligible employee.
+**The employer alone.** Contributions are discretionary each year, but when made they must be the **same percentage of pay** for every eligible employee.
 
-**SIMPLE IRA (100 or fewer employees):** employee deferrals, plus a required employer contribution each year: a dollar-for-dollar match up to 3% of pay, or 2% of pay for every eligible employee.
+## simple-ira-contributions
+title: Funding a SIMPLE IRA
+section: sep-and-simple-iras
+
+Which employers can offer a SIMPLE IRA, and what must the employer contribute each year on top of the employees' own deferrals?
+
+???
+
+Employers with **100 or fewer employees**. The employer must make one of these each year:
+
+- a dollar-for-dollar **match up to 3%** of pay, or
+- **2% of pay** for every eligible employee, whether or not they defer.
 
 ## pretax-vs-roth-comparison
 title: Pretax vs. Roth 401(k)
@@ -192,7 +203,15 @@ A parent is saving for a child's college. Why is a 529 plan usually a better too
 
 Qualified 529 withdrawals are **entirely tax-free**. Trump account withdrawals are **taxable except for basis**, which comes only from after-tax contributions, such as a parent's.
 
-A Trump account is a traditional IRA for a child, with no distributions before the year the child turns 18, so it works more like early retirement savings.
+## trump-account-withdrawals
+title: Money in a Trump account
+section: trump-accounts
+
+What kind of account is a Trump account, and when can money first be distributed from it?
+
+???
+
+It is a **traditional IRA for a child**, with no distributions before the **year the child turns 18**. It works more like early retirement savings than a college fund.
 
 ## coordinate-529-aotc
 title: 529 plan with an education credit
@@ -260,7 +279,7 @@ An investor buys a \$500,000 policy on an unrelated person's life for \$40,000 a
 title: Exempt transfers for value
 section: selling-a-policy-the-transfer-for-value-rule
 
-A sale of a life insurance policy to which four kinds of buyer keeps the death benefit fully excluded? Is a co-shareholder of the insured one of them?
+A life insurance policy is sold. Which four kinds of buyer keep the death benefit fully excluded from income?
 
 ???
 
@@ -269,7 +288,25 @@ A sale of a life insurance policy to which four kinds of buyer keeps the death b
 3. A partnership in which the insured is a partner
 4. A corporation in which the insured is a shareholder or officer
 
-A **co-shareholder is not** on the list, a trap when shareholders buy corporate-owned policies for a cross-purchase agreement. A transfer with a carryover basis, such as a gift, is also exempt.
+## policy-sold-to-a-co-shareholder
+title: Policy sold to a co-shareholder
+section: selling-a-policy-the-transfer-for-value-rule
+
+To set up a cross-purchase agreement, a corporation sells its policy on one shareholder's life to the other shareholder. The two are not partners. Is the death benefit still tax-free to the buyer?
+
+???
+
+**No, not fully.** A **co-shareholder** of the insured is not an exempt buyer. The buyer excludes only the price paid plus later premiums, and the rest is ordinary income.
+
+## gift-of-a-life-insurance-policy
+title: Life insurance policy received by gift
+section: selling-a-policy-the-transfer-for-value-rule
+
+A parent gives a policy on the parent's life to a child. Does the transfer-for-value rule make part of the death benefit taxable?
+
+???
+
+**No.** A transfer in which the new owner takes the old owner's basis, such as a **gift**, is exempt from the rule.
 
 ## deductible-insurance-premiums
 title: Personal insurance premiums
@@ -347,19 +384,35 @@ Assets that pass by beneficiary designation, survivorship, or payable-on-death a
 title: Inherited IRA payout period
 section: inherited-iras
 
-By when must most individual beneficiaries empty an inherited IRA, and which five beneficiaries can use their own life expectancy instead?
+By when must most individual beneficiaries empty an inherited IRA?
 
 ???
 
-By the end of the **tenth year** after the year of the owner's death. The exceptions are:
+By the end of the **tenth year** after the year of the owner's death. If the owner had already reached the required beginning date, they must also take annual distributions in the meantime.
+
+## eligible-designated-beneficiaries
+title: Exceptions to the 10-year payout
+section: inherited-iras
+
+Which five beneficiaries of an IRA can take distributions over their own life expectancy instead of within 10 years?
+
+???
 
 1. The surviving spouse
-2. The owner's child under 21 (until 21, when the 10-year period starts)
+2. The owner's child under 21, until 21, when the 10-year period starts
 3. A disabled beneficiary
 4. A chronically ill beneficiary
 5. One not more than 10 years younger than the owner
 
-A grandchild does not count as a minor child.
+## grandchild-inherits-ira
+title: IRA left to a grandchild
+section: inherited-iras
+
+An IRA owner names a healthy 12-year-old grandchild as beneficiary. Can the grandchild take distributions over life expectancy as a minor child?
+
+???
+
+**No.** The minor child exception covers only the **owner's own child** under 21. The grandchild must empty the account by the end of the tenth year after the year of death.
 
 ## spouse-inherited-ira-choice
 title: Surviving spouse's IRA choice

@@ -239,10 +239,10 @@ What four elements must management's report on ICFR contain for a company whose 
 
 ???
 
-1. Management's responsibility for establishing and maintaining adequate ICFR.
-2. The framework used to evaluate it, such as COSO 2013.
-3. Management's assessment of whether ICFR is effective as of year-end, with any material weakness it identified.
-4. A statement that the audit firm has issued an attestation report on ICFR.
+1. Management's **responsibility** for adequate ICFR.
+2. The **framework** used to evaluate it, such as COSO 2013.
+3. Whether ICFR is **effective at year-end**, with any material weakness identified.
+4. That the audit firm issued an **attestation report** on ICFR.
 
 ## management-except-for-conclusion
 title: Management's conclusion with a weakness

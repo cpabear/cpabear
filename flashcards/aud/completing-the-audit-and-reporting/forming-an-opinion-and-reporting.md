@@ -205,14 +205,23 @@ Only when that firm **agrees** and its **report is presented with** the group au
 title: Component on a different framework
 section: nonissuers-under-sas-149
 
-A component's statements use a different financial reporting framework from the group's. What two extra conditions apply before a nonissuer's group auditor may refer to its auditor?
+A component uses a different reporting framework from the group's. What two extra conditions apply before a nonissuer's group auditor may refer to the component's auditor?
 
 ???
 
 1. The component's framework has **similar criteria** for material items.
 2. The group auditor obtains enough evidence to evaluate the **conversion adjustments** without being involved in the component audit.
 
-The group report then names the component's framework and states that the group auditor takes responsibility for those adjustments.
+## report-on-converted-component
+title: Report on a converted component
+section: nonissuers-under-sas-149
+
+A nonissuer's group report refers to another firm's audit of a component that uses a different reporting framework. What two extra things does the report say?
+
+???
+
+1. It **names the component's framework**.
+2. It says the **group auditor takes responsibility** for the adjustments that convert the component's statements to the group's framework.
 
 ## issuer-divided-responsibility
 title: Dividing responsibility, issuer audit

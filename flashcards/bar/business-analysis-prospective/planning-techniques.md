@@ -48,6 +48,16 @@ On cost-benefit grounds, when is a new internal control worth adding?
 
 When the **expected losses it prevents exceed its cost**. The same logic applies as for a capital project.
 
+## justifying-negative-npv
+title: Justifying a project with negative NPV
+section: intangible-and-nonfinancial-factors
+
+A customer portal has a net present value of -\$37,908 over five years. Management expects better customer satisfaction but cannot price it. What number, computed with the five-year annuity factor of 3.7908, helps it decide?
+
+???
+
+The annual after-tax value those benefits must have: \$37,908 ÷ 3.7908 = **\$10,000**. If management believes satisfaction is worth at least that each year, the portal is justified.
+
 ## composite-unit-breakeven
 title: Breakeven with two products
 section: several-products-and-the-sales-mix
@@ -193,6 +203,81 @@ Fixed costs are \$400,000, including \$100,000 of depreciation, and contribution
 **12,000 units** (\$300,000 ÷ \$25), against an accounting breakeven of 16,000.
 
 Between the two, the company reports an operating **loss** but still brings in more cash than it pays out. Cash breakeven measures liquidity, not profitability.
+
+## bundle-breakeven-dollars
+title: Breakeven from a product bundle
+section: several-products-and-the-sales-mix
+
+Grizzly Inc. sells 3 Trail units (contribution margin \$20 each) with every Summit unit (\$45). Such a bundle sells for \$250, and fixed costs are \$315,000. What is breakeven in bundles and in sales dollars?
+
+???
+
+**3,000 bundles and \$750,000.** A bundle's contribution margin is 3 × \$20 + \$45 = \$105, and \$315,000 ÷ \$105 = 3,000. In dollars, 3,000 × \$250, or \$315,000 ÷ 42%.
+
+## bundle-target-net-income
+title: Target net income with two products
+section: target-profit-after-tax
+
+A bundle of 3 Trail and 1 Summit has contribution margin of \$105. Fixed costs are \$315,000, and the tax rate is 25%. How many units of each earn net income of \$126,000?
+
+???
+
+**13,800 Trail and 4,600 Summit.** Pretax income must be \$126,000 ÷ 75% = \$168,000. Then (\$315,000 + \$168,000) ÷ \$105 = 4,600 bundles.
+
+## mix-shift-to-higher-margin
+title: Shift toward the higher-margin product
+section: when-the-mix-shifts
+
+A company's sales mix moves from 3 low-margin units for each high-margin unit to 1 for 1. Does breakeven in total units rise or fall, and why?
+
+???
+
+It **falls**, because the average contribution margin per unit is higher, so fewer units cover the same fixed costs.
+
+## operating-leverage-from-income
+title: Operating leverage from contribution margin
+section: margin-of-safety-and-operating-leverage
+
+Sun Bear Co. has contribution margin of \$800,000 and operating income of \$200,000. What is its degree of operating leverage, and what operating income should it expect if sales rise 5%?
+
+???
+
+**4.0**, from \$800,000 ÷ \$200,000. Operating income should rise 5% × 4.0 = 20%, to **\$240,000**.
+
+## margin-of-safety-from-dol
+title: Margin of safety from operating leverage
+section: margin-of-safety-and-operating-leverage
+
+A company's degree of operating leverage is 4.0 at its current sales. How far can sales fall before it breaks even?
+
+???
+
+**25%.** The margin of safety percentage is 1 ÷ degree of operating leverage = 1 ÷ 4.0.
+
+## choosing-a-production-line
+title: Choosing between two production lines
+section: comparing-cost-structures-the-indifference-point
+
+At a \$50 price, a manual line has fixed costs of \$200,000 and variable cost of \$30 a unit. An automated line has \$320,000 and \$22. Which earns more at 18,000 units?
+
+???
+
+**The automated line**, \$184,000 against \$160,000.
+
+- Automated: 18,000 × \$28 - \$320,000
+- Manual: 18,000 × \$20 - \$200,000
+
+The two tie at 15,000 units (\$120,000 ÷ \$8).
+
+## risk-of-automated-line
+title: Risk of the automated line
+section: comparing-cost-structures-the-indifference-point
+
+At expected volume, an automated line earns more than a manual line, but it has higher fixed costs, a higher breakeven, and higher operating leverage. What is the risk in choosing it?
+
+???
+
+**If sales fall short, its income drops faster.** Higher operating leverage magnifies a drop in sales, and a higher breakeven means a loss comes sooner.
 
 ## gross-margin-in-breakeven
 title: Margin to use in breakeven analysis

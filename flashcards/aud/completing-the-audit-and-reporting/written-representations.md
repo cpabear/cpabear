@@ -75,10 +75,10 @@ On every audit, what four representations does management make about its own res
 
 ???
 
-1. It has **prepared and fairly presented** the financial statements under the applicable framework, as agreed in the terms of the engagement.
-2. It is responsible for **internal control** relevant to preparing them free from material misstatement.
-3. It has given the auditor all relevant **information and access**, as agreed.
-4. **All transactions have been recorded** and are reflected in the statements.
+1. It **prepared and fairly presented** the statements under the framework.
+2. It has fulfilled its responsibility for the related **internal control**.
+3. It gave the auditor all relevant **information and access**.
+4. **All transactions** are recorded and reflected in the statements.
 
 ## fraud-representations
 title: Representations about fraud
@@ -88,10 +88,22 @@ What four representations about fraud does management make?
 
 ???
 
-1. It acknowledges its responsibility for **internal control** to prevent and detect fraud.
+1. It is responsible for **internal control** to prevent and detect fraud.
 2. It has disclosed its **assessment of the risk** of fraud.
-3. It has disclosed any **known or suspected fraud** involving management, employees with significant roles in internal control, or others when the effect could be material.
+3. It has disclosed certain **known or suspected fraud**.
 4. It has disclosed any **allegations** of fraud.
+
+## whose-fraud-is-disclosed
+title: Whose fraud management must disclose
+section: representations-the-auditor-must-request
+
+Management represents that it has disclosed its knowledge of fraud or suspected fraud involving which three groups?
+
+???
+
+1. **Management**
+2. **Employees with significant roles** in internal control
+3. **Others**, when the fraud could have a material effect
 
 ## specific-matters
 title: Specific financial statement matters

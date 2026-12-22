@@ -124,16 +124,24 @@ In the statement of activities, where is depreciation of a police car reported, 
 **City hall:** it may be a separate "unallocated depreciation" line, because the building serves essentially all functions.
 
 ## change-in-useful-life
-title: Change in a capital asset's useful life
+title: Change in useful life
 section: changes-in-useful-life
 
-A city's \$2,000,000 library has been depreciated straight-line for 10 years of a 40-year life, with no salvage value. The city now expects it to last only 20 more years. What is annual depreciation from now on in the government-wide statements?
+A \$2,000,000 library has been depreciated straight-line for 10 of its 40 years, with no salvage value. The city now expects it to last only 20 more years. What is annual government-wide depreciation from now on?
 
 ???
 
-**\$75,000.** The carrying amount is \$2,000,000 - (10 × \$50,000) = \$1,500,000, spread over 20 years.
+**\$75,000.** The carrying amount of \$2,000,000 - (10 × \$50,000) = \$1,500,000 is spread over 20 years.
 
-A change in useful life is a change in accounting estimate, applied **prospectively**. Past depreciation is not restated.
+## useful-life-change-treatment
+title: Treatment of a new useful life
+section: changes-in-useful-life
+
+A city shortens the useful life of a building. Does it restate past depreciation in the government-wide statements?
+
+???
+
+**No.** A change in useful life is a change in accounting estimate, applied **prospectively**.
 
 ## renewal-periods
 title: Counting renewal periods in a useful life
@@ -176,14 +184,21 @@ GASB has a **single lessee model**, with no split between operating and finance 
 title: Measuring a lease asset
 section: leases-gasb-87
 
-A county's enterprise fund leases equipment for 7 years; its useful life is 10. The lease liability is \$200,000. The fund pays \$15,000 at commencement and \$5,000 of necessary initial direct costs, and receives a \$10,000 incentive. Find the lease asset and annual amortization.
+A county's lease liability is \$200,000. At commencement it pays \$15,000 to the lessor and \$5,000 of necessary initial direct costs, and it receives a \$10,000 lease incentive. What is the lease asset?
 
 ???
 
-**\$210,000**, amortized at **\$30,000** a year.
+**\$210,000** = \$200,000 + \$15,000 + \$5,000 - \$10,000. Payments at commencement and initial direct costs add to the liability, and incentives reduce it.
 
-- Lease asset: \$200,000 + \$15,000 + \$5,000 - \$10,000
-- Amortization: over the shorter of the lease term or the useful life, so \$210,000 ÷ 7
+## lease-asset-amortization
+title: Amortizing a lease asset
+section: leases-gasb-87
+
+A county's enterprise fund has a \$210,000 lease asset for equipment leased for 7 years. The equipment's useful life is 10 years. What is annual amortization?
+
+???
+
+**\$30,000** = \$210,000 ÷ 7. Amortize over the **shorter** of the lease term or the useful life.
 
 ## lease-in-governmental-fund
 title: New lease in a governmental fund
@@ -206,33 +221,42 @@ The lease asset and lease liability appear only government-wide.
 title: Cost of a subscription asset
 section: subscription-based-it-arrangements
 
-A city's cloud software subscription has payments with a present value of \$300,000, plus \$50,000 paid at commencement. The city spends \$10,000 choosing the vendor, \$40,000 on configuration and testing, and \$15,000 on training. What is the government-wide subscription asset?
+A city's software subscription has payments with a present value of \$300,000, plus \$50,000 paid at commencement. The city also spends \$40,000 on configuration and testing. What is the subscription asset?
 
 ???
 
-**\$390,000** = \$300,000 + \$50,000 + \$40,000.
+**\$390,000** = \$300,000 + \$50,000 + \$40,000. Initial implementation costs, such as configuration and testing, are capitalized.
 
-Initial implementation costs are capitalized. Preliminary project costs (choosing the vendor) and training costs, \$25,000 in all, are expensed.
+## sbita-costs-expensed
+title: Vendor selection and training costs
+section: subscription-based-it-arrangements
+
+A city spends \$10,000 choosing a cloud software vendor and \$15,000 training staff to use the software. How are these costs reported government-wide?
+
+???
+
+**Both are expensed**, \$25,000 in all. Preliminary project costs and training costs are not part of the subscription asset.
 
 ## net-capital-assets
 title: Computing net capital assets
 section: calculating-net-capital-assets
 
-Compute net capital assets of governmental activities in the government-wide statements.
-
-| Class | Cost | Accumulated |
-|---|---:|---:|
-| Land | \$400,000 | None |
-| Buildings | 2,000,000 | \$600,000 |
-| Infrastructure | 5,000,000 | 1,500,000 |
-| Construction in progress | 300,000 | None |
-| Lease assets | 200,000 | 50,000 |
+Governmental activities have land of \$400,000, construction in progress of \$300,000, and other capital and lease assets that cost \$7,200,000, with accumulated depreciation and amortization of \$2,150,000. What are net capital assets?
 
 ???
 
-**\$5,750,000** = \$7,900,000 of cost - \$2,150,000 of accumulated depreciation and amortization.
+**\$5,750,000** = \$7,900,000 of total cost - \$2,150,000. Land and construction in progress count at full cost, because neither is depreciated.
 
-The common errors are leaving out construction in progress, infrastructure, or lease assets.
+## net-capital-assets-errors
+title: Errors in computing capital assets
+section: calculating-net-capital-assets
+
+What two errors are common in computing a government's net capital assets?
+
+???
+
+1. **Leaving out a class**, such as construction in progress, infrastructure, or lease assets.
+2. **Subtracting depreciation from land**, which is not depreciated.
 
 ## modified-approach-costs
 title: Costs under the modified approach
@@ -250,14 +274,34 @@ Under the modified approach for infrastructure, how does a government treat pres
 title: Qualifying for the modified approach
 section: infrastructure-and-the-modified-approach
 
-What two things must a government do to use the modified approach for eligible infrastructure, and how often must it assess condition?
+What two things must a government do to use the modified approach for eligible infrastructure?
 
 ???
 
-1. Manage the assets with an **asset management system**: an up-to-date inventory, condition assessments **at least every three years**, and a yearly estimate of the amount needed to preserve them.
-2. **Document** that they are preserved approximately at or above the condition level it has established and disclosed.
+1. Manage the assets with an **asset management system**.
+2. **Document** that they are preserved approximately at or above the **condition level** it has established and disclosed.
 
-If it stops qualifying, it begins depreciating prospectively.
+## asset-management-system
+title: Parts of an asset management system
+section: infrastructure-and-the-modified-approach
+
+What three things must a government's asset management system provide under the modified approach?
+
+???
+
+1. An up-to-date **inventory** of the assets
+2. **Condition assessments** at least every **three years**
+3. A **yearly estimate** of the amount needed to preserve them
+
+## losing-the-modified-approach
+title: No longer qualifying as modified
+section: infrastructure-and-the-modified-approach
+
+A government using the modified approach stops meeting its requirements. What happens to its infrastructure accounting?
+
+???
+
+It begins **depreciating the infrastructure prospectively**.
 
 ## impairment-trigger
 title: When a capital asset is impaired

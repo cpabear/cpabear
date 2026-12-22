@@ -282,12 +282,23 @@ What four features make the risks of an AI tool used in financial reporting diff
 
 ???
 
-1. Its outputs depend on the **quality and completeness of its data**.
+1. Its outputs depend on the **quality of its data**.
 2. It can be **changed or retrained** without formal change management.
 3. Its outputs can be **hard to explain**, or wrong while looking authoritative.
-4. It can carry **bias** from the data it learned from.
+4. It can carry **bias** from its data.
 
-Management should review its outputs before they are recorded.
+## ai-controls
+title: Controls over an AI tool
+section: artificial-intelligence-and-other-emerging-technologies
+
+An entity uses an AI tool to code vendor invoices to accounts. What controls should it have over the tool?
+
+???
+
+1. **Restricted access** to the model and its data
+2. **Change management** over the model
+3. **Monitoring** of its performance
+4. **Management's review** of its outputs before they are recorded
 
 ## cyber-incident
 title: Ransomware during the year

@@ -42,7 +42,7 @@ What three amounts limit the gain subject to the built-in gains tax?
 title: NOLs from C corporation years
 section: minimizing-the-tax
 
-An S corporation has a \$50,000 net operating loss (NOL) from its C corporation years and recognizes \$200,000 of built-in gain. Taxable income does not limit the tax. What is the built-in gains tax at 21%, and what else could the NOL be used for?
+An S corporation has a \$50,000 net operating loss (NOL) from its C corporation years and recognizes \$200,000 of built-in gain. Taxable income does not limit the tax. What is the built-in gains tax at 21%?
 
 ???
 
@@ -261,17 +261,28 @@ Losses cut a shareholder's basis in a \$30,000 loan to an S corporation to \$12,
 So a repayment is cheaper in or after a profitable year.
 
 ## salary-tradeoffs
-title: Raising an owner's salary
+title: Salary and the QBI deduction
 section: reasonable-compensation
 
-What does raising a working owner's salary do to an S corporation's payroll tax and to the owner's qualified business income (QBI) deduction?
+How can raising a working owner's salary both shrink and increase the owner's qualified business income (QBI) deduction from an S corporation?
 
 ???
 
-- **Payroll tax:** goes **up**. Salary bears FICA; distributions and other pass-through income do not.
-- **QBI deduction:** cuts both ways. Salary is not QBI, which **shrinks** the deduction, but above the income threshold the deduction is limited by W-2 wages, including the owner's, so too low a salary can cut it too.
+**Shrink:** salary is not QBI, and it reduces the business income that is.
 
-The salary must be reasonable either way.
+**Increase:** above the income threshold, the deduction is limited by **W-2 wages**, which include the owner's, so too low a salary can cut it.
+
+## salary-and-payroll-tax
+title: Salary and payroll tax
+section: reasonable-compensation
+
+An S corporation's working owner takes \$40,000 more as salary instead of as a distribution. What happens to payroll tax, and what limits how low the salary can go?
+
+???
+
+Payroll tax **goes up**: salary bears FICA, while distributions and other pass-through income do not.
+
+The salary must still be **reasonable** for the work done, so it cannot be cut just to save the tax.
 
 ## disguised-shareholder-loan
 title: Withdrawal recorded as a shareholder loan

@@ -231,11 +231,11 @@ Redundant controls need no testing, unless redundancy is itself a control object
 title: Picking the key control
 section: choosing-the-controls-to-test
 
-Bear Co. has two controls over unauthorized overtime pay: the system pays no overtime without a supervisor's approval of each shift, and the CFO compares total payroll with budget each quarter. Which is the better key control to test, and why?
+Bear Co. has two controls over unauthorized overtime: a supervisor must approve each shift in the system before overtime is paid, and the CFO compares total payroll with budget each quarter. Which is the better key control to test?
 
 ???
 
-**The system's approval requirement.** It addresses the risk directly and precisely, shift by shift.
+**The approval of each shift.** It addresses the risk directly and precisely.
 
 The budget comparison touches the risk only broadly and would catch only a large, sustained problem.
 
@@ -275,6 +275,16 @@ For a weekly manual control, how many occurrences does the auditor examine to ev
 - **Operating effectiveness:** a sample across the period, sized to the control's frequency and the reliance planned.
 
 An automated control with effective general IT controls may need only one test of its operation.
+
+## one-approval-inspected
+title: One approval inspected
+section: design-and-implementation-versus-operating-effectiveness
+
+The auditor inspects one approved change to a vendor's bank account and watches another stay inactive until a manager approves it. What does this show about the manual approval, and what does it not show?
+
+???
+
+It shows that the control is **implemented**, not that it **operated effectively throughout the year**. To rely on it, the auditor tests a sample of changes across the period and needs general IT controls that keep anyone from bypassing the approval.
 
 ## design-flaw-types
 title: Finding the flaw in a design
@@ -334,11 +344,85 @@ The auditor concludes that a control is not effectively designed or implemented.
 
 ???
 
-1. Does not rely on or test it, and sets control risk for the affected assertions at the **maximum**.
+1. Does **not rely on** or test it, so control risk is at the maximum.
 2. Looks for **other controls** over the same risk.
-3. Changes the nature, timing, and extent of **substantive procedures**.
+3. Changes the **substantive procedures**.
 4. Considers **fraud**.
-5. Evaluates **severity**, alone and in combination, and communicates significant deficiencies and material weaknesses in writing.
+5. Evaluates **severity** and communicates serious deficiencies in writing.
+
+## substantive-work-after-deficiency
+title: Substantive work after a control fails
+section: when-the-answer-is-no
+
+A control over a relevant assertion is not effectively designed. How does the auditor change the nature, timing, and extent of substantive procedures?
+
+???
+
+- **Nature:** more persuasive procedures, aimed at the points where the process breaks
+- **Timing:** at or near year-end
+- **Extent:** larger samples or whole populations
+
+## investigation-threshold
+title: Threshold for investigating variances
+section: is-the-control-effectively-designed
+
+Polar Inc.'s controller reviews monthly revenue against budget and investigates variances over \$500,000. Materiality is \$300,000. Is the review effectively designed to detect material misstatements of revenue?
+
+???
+
+**No.** It is not **precise** enough: a misstatement of \$300,000 to \$500,000 need not trigger any investigation. It may still be useful entity-level monitoring.
+
+## vendor-bank-change-approval
+title: Approving vendor bank account changes
+section: is-the-control-effectively-designed
+
+The ERP holds every change to a vendor's bank account until the AP manager, who cannot make changes, calls the vendor at the number on file and approves it. What makes this control effectively designed?
+
+???
+
+- It is **preventive** and covers **every** change.
+- The approver is **independent** of those who make changes.
+- The **callback** would expose a fraudulent request.
+
+## signed-count-sheets
+title: Count sheets signed without checking
+section: has-it-been-placed-in-operation
+
+A warehouse manager must compare monthly counts of high-value items with the perpetual records and sign the count sheets. Every sheet is signed, but the manager admits signing without checking. Is the control placed in operation?
+
+???
+
+**No.** The design is reasonable, but the control is not performed as designed: a **deficiency in operation**. The signatures suggested that it worked, and a probing question exposed the gap.
+
+## recordkeeper-does-the-count
+title: Recordkeeper who counts the goods
+section: when-the-answer-is-no
+
+The clerk who keeps the perpetual inventory records also does the monthly counts, and no one checks them. How does this affect control risk for the existence of inventory and the auditor's work?
+
+???
+
+Control risk is at the **maximum**, because no one independent compares the records with the goods. The auditor does **more substantive work** at the year-end count.
+
+## credit-check-fixed-in-december
+title: Credit check extended in December
+section: when-the-answer-is-no
+
+On December 1, Bear Co. extends its automated credit check from new customers to every customer. Can the auditor rely on it for the valuation of receivables at December 31?
+
+???
+
+**Not on its own.** The check does nothing about balances customers had **already run up** before December 1. Relying on it for December would also take a test of its operation.
+
+## clerks-who-change-limits
+title: Clerks who can change credit limits
+section: is-the-control-effectively-designed
+
+An automated check blocks orders over a customer's credit limit. The clerks who enter orders can also change the limits, and no one reviews the changes. Is the check effectively designed?
+
+???
+
+**No.** A check against a limit that the clerk can raise is **not independent**. A clerk could raise a limit to push an order through.
 
 ## unbilled-shipments
 title: Shipments never billed

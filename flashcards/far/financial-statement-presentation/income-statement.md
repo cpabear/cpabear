@@ -139,9 +139,19 @@ When is the disposal of a component of an entity reported as a discontinued oper
 
 ???
 
-When it represents a **strategic shift** that has, or will have, a **major effect** on the entity's operations and financial results, and the component has been disposed of or is classified as held for sale.
+When it represents a **strategic shift** that has, or will have, a **major effect** on the entity's operations and financial results.
 
-Examples are a major line of business, a major geographical area, or a major equity method investment. Closing one store in a large chain usually is not a strategic shift.
+The component must also have been disposed of or be classified as held for sale.
+
+## strategic-shift-examples
+title: Three disposals compared
+section: what-qualifies
+
+Which of these is usually **not** a strategic shift: selling a major line of business, leaving a major geographical area, or closing one store in a large chain?
+
+???
+
+**Closing one store in a large chain.** The other two are examples of strategic shifts, and so is selling a major equity method investment.
 
 ## criteria-met-after-year-end
 title: Held-for-sale criteria met after year-end
@@ -190,15 +200,15 @@ At the **lower of its carrying amount or fair value less costs to sell**. For a 
 title: Discontinued operations computation
 section: measuring-and-presenting-the-results
 
-Bear Co. classifies a division as held for sale, and it qualifies as a discontinued operation. The division lost \$40,000 from operations. Its carrying amount is \$500,000 and its fair value less costs to sell \$420,000. The tax rate is 25%. What does Bear report in discontinued operations?
+Bear Co.'s division, held for sale, is a discontinued operation. It lost \$40,000 from operations. It is carried at \$500,000, and its fair value less costs to sell is \$420,000. At a 25% tax rate, what does Bear report for the division?
 
 ???
 
-**A \$90,000 loss.**
+**A \$90,000 loss, net of tax.**
 
-1. Impairment loss: \$500,000 - \$420,000 = \$80,000.
-2. Pretax total: \$40,000 + \$80,000 = \$120,000.
-3. Net of tax: \$120,000 × 75% = \$90,000.
+1. Impairment loss: \$500,000 - \$420,000 = \$80,000
+2. Pretax loss: \$40,000 + \$80,000 = \$120,000
+3. Net of tax: \$120,000 × 75% = \$90,000
 
 ## recovery-limit
 title: Recovery of a held-for-sale component

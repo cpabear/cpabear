@@ -184,13 +184,22 @@ A reporting unit is carried at \$1,000,000, including \$300,000 of goodwill and 
 title: Market capitalization below carrying amount
 section: market-capitalization-and-the-control-premium
 
-A public company is a single reporting unit, and its market capitalization is below its carrying amount. Does it have to record a goodwill impairment?
+A public company is a single reporting unit, and its market capitalization is below its carrying amount. Must it record a goodwill impairment?
 
 ???
 
-**Not necessarily.** A share price is the price of a noncontrolling interest, so the unit's fair value may include the **control premium** a buyer of the whole unit would pay. If that fair value exceeds the carrying amount, there is no impairment.
+**Not necessarily.** A share price is the price of a noncontrolling interest. The unit's fair value may include the **control premium** a buyer of the whole unit would pay, and it may exceed the carrying amount.
 
-A large gap still needs a reasonable explanation, and a sustained drop in share price is an indicator.
+## explaining-a-control-premium
+title: Large gap from market capitalization
+section: market-capitalization-and-the-control-premium
+
+A company's estimate of its reporting unit's fair value is far above its market capitalization, and its share price has been low for a long time. What two cautions apply?
+
+???
+
+1. A large gap needs a **reasonable explanation**. Claiming a control premium is not enough.
+2. A **sustained drop in share price** is itself an indicator of impairment.
 
 ## private-goodwill-amortization
 title: Private company goodwill amortization

@@ -12,7 +12,15 @@ What does an unmodified opinion say about the financial statements?
 
 That they **present fairly, in all material respects**, the entity's financial position, results of operations, and cash flows in accordance with the applicable financial reporting framework.
 
-It does not say they are correct or free of error. It rests on reasonable assurance, which is a high level of assurance but not a guarantee.
+## clean-opinion-limits
+title: Limits of a clean opinion
+section: the-unmodified-opinion
+
+Does an unmodified opinion say that the financial statements are free of error?
+
+???
+
+**No.** It says they are fairly presented in all **material** respects, based on **reasonable** assurance, which is a high level of assurance but not a guarantee.
 
 ## nonissuer-report-order
 title: Order of a nonissuer's report
@@ -27,7 +35,15 @@ What are the four main sections of a nonissuer's unmodified audit report, in ord
 3. Responsibilities of Management for the Financial Statements
 4. Auditor's Responsibilities for the Audit of the Financial Statements
 
-A going concern section and key audit matters, when they apply, go between 2 and 3. The firm's signature, the city and state, and the date close the report.
+## conditional-sections-placement
+title: Where conditional sections go
+section: the-nonissuer-report
+
+A nonissuer's audit report needs a going concern section and a key audit matters section. Between which two main sections do they go?
+
+???
+
+After **Basis for Opinion** and before **Responsibilities of Management** for the Financial Statements.
 
 ## nonissuer-basis-section
 title: Basis for Opinion, nonissuer
@@ -37,10 +53,10 @@ What four things does the Basis for Opinion section of a nonissuer's unmodified 
 
 ???
 
-1. States that the audit was conducted in accordance with GAAS.
-2. Refers to the section on the auditor's responsibilities.
-3. States that the auditor is required to be independent and to meet other ethical responsibilities.
-4. States that the auditor believes the evidence obtained is sufficient and appropriate to provide a basis for the opinion.
+1. Says the audit followed **GAAS**.
+2. Refers to the section on the **auditor's responsibilities**.
+3. Says the auditor must be **independent** and meet other ethical responsibilities.
+4. Says the auditor believes the **evidence** is sufficient and appropriate.
 
 ## report-title-by-standard
 title: Report titles, issuer vs. nonissuer
@@ -132,13 +148,13 @@ What four things must an issuer's audit report do for each critical audit matter
 title: Documenting CAM decisions
 section: cam-wording-and-documentation
 
-An issuer's auditor communicates eight matters to the audit committee. Five relate to material accounts, and two of those five are critical audit matters. For how many must the auditor document its CAM decision?
+An issuer's auditor communicates eight matters to the audit committee. Five relate to material accounts, and two of those five are critical audit matters (CAMs). For how many must the auditor document its CAM decision?
 
 ???
 
-**Five.** Every matter that was (or had to be) communicated to the audit committee and relates to material accounts or disclosures is a candidate. The auditor documents whether each one is a CAM and why, including the three that are not.
+**Five.** For every matter that relates to material accounts or disclosures, the auditor documents whether it is a CAM and why.
 
-The other three matters relate only to immaterial accounts, so they need no such documentation.
+The other three relate only to immaterial accounts and need no such documentation.
 
 ## kam-definition
 title: Definition of a key audit matter

@@ -18,15 +18,27 @@ In the AICPA Code, how do principles, rules, and interpretations differ in force
 title: Contingent fees
 section: how-the-code-is-organized
 
-For which clients does the AICPA Code bar contingent fees, and for which work is one barred no matter who the client is?
+For which clients does the AICPA Code bar contingent fees?
 
 ???
 
-**Barred clients:** those for whom the firm performs an audit, a review, an examination of prospective financial information, or a compilation that third parties will use without an independence disclosure.
+Clients for whom the firm performs any of these:
 
-**Barred for every client:** preparing an original or amended tax return or a claim for a tax refund.
+- An **audit** or a **review**
+- An **examination of prospective** financial information
+- A **compilation** that third parties will use without an independence disclosure
 
-Other contingent fees are allowed.
+## contingent-fee-on-a-refund
+title: Fee based on a tax refund
+section: how-the-code-is-organized
+
+A firm's only work for a client is an amended tax return. Under the AICPA Code, may its fee be a percentage of the refund?
+
+???
+
+**No.** A contingent fee is never allowed for preparing an original or amended tax return or a claim for a tax refund, **whoever the client is**.
+
+For other work, a contingent fee would be allowed for this client.
 
 ## client-records-unpaid-fees
 title: Client records when fees are unpaid
@@ -36,11 +48,19 @@ A client that owes the firm fees asks for its records. Under the AICPA Code, wha
 
 ???
 
-- **Hand over:** records the client provided, such as invoices and bank statements.
-- **May hold until the fees for that work are paid:** client records the member prepared, such as a general ledger, and supporting records.
-- **Keep:** the member's own working papers.
+- **Hand over:** records the client provided, such as invoices.
+- **May hold until that work is paid for:** client records the firm prepared, such as a general ledger, and supporting records.
+- **Keep:** its own working papers.
 
-The deadline is 45 days after the request, absent extenuating circumstances.
+## client-records-deadline
+title: Deadline for a records request
+section: client-records-requests
+
+Under the AICPA Code, how soon must a member respond to a client's request for its records?
+
+???
+
+As soon as practicable and, absent extenuating circumstances, no later than **45 days** after the request.
 
 ## commission-vs-referral-fee
 title: Commission vs. referral fee
@@ -89,11 +109,29 @@ Under the AICPA Code's conceptual framework, what four steps does a member take 
 ???
 
 1. **Identify** threats.
-2. **Evaluate** their significance. A threat is acceptable if a reasonable and informed third party would likely conclude that compliance is not compromised.
-3. **Apply safeguards** to eliminate the threat or reduce it to an acceptable level.
+2. **Evaluate** their significance.
+3. **Apply safeguards** to eliminate a threat or reduce it to an acceptable level.
 4. **Decline or end** the service if no safeguard does that.
 
-Safeguards cannot rescue a relationship that a specific rule prohibits.
+## acceptable-level-of-threat
+title: Acceptable level of a threat
+section: the-conceptual-framework-approach
+
+Under the AICPA Code's conceptual framework, when is a threat at an acceptable level?
+
+???
+
+When a **reasonable and informed third party**, weighing all the facts, would likely conclude that compliance with the rules is **not compromised**.
+
+## safeguards-vs-specific-rule
+title: Safeguards and a prohibited relationship
+section: the-conceptual-framework-approach
+
+A specific rule in the AICPA Code prohibits a relationship with an attest client. Can the firm keep the relationship if it applies strong safeguards?
+
+???
+
+**No.** Safeguards cannot rescue a relationship that a rule prohibits. The conceptual framework only fills the gaps **between** the specific rules.
 
 ## adverse-interest-vs-advocacy
 title: Adverse interest vs. advocacy threat
@@ -103,11 +141,8 @@ How does an adverse interest threat differ from an advocacy threat?
 
 ???
 
-**Adverse interest:** the member's interests are opposed to the client's, as when the firm and the client are suing each other.
-
-**Advocacy:** the member promotes the client's position so far that objectivity suffers, as when the firm promotes the client's shares or represents it in court.
-
-One is against the client; the other is too much for it.
+- **Adverse interest:** the member's interests are **opposed** to the client's, as when they sue each other.
+- **Advocacy:** the member **promotes** the client's position so far that objectivity suffers, as when the firm promotes the client's shares.
 
 ## self-review-vs-management-participation
 title: Self-review vs. management participation
@@ -127,14 +162,14 @@ section: the-seven-threats
 
 Name the threat to independence under the AICPA Code:
 
-1. The partner has audited the client for 14 years and is a close friend of its CFO.
+1. The partner has audited the client for 14 years.
 2. The CEO will replace the firm unless it accepts an aggressive accounting position.
 3. The partner owns client shares.
 
 ???
 
-1. **Familiarity:** a long or close relationship makes the member too sympathetic.
-2. **Undue influence:** pressure causes the member to subordinate judgment.
+1. **Familiarity:** a long relationship makes the member too sympathetic.
+2. **Undue influence:** pressure makes the member subordinate judgment.
 3. **Self-interest:** the member could benefit from an interest in the client.
 
 ## expert-witness
@@ -153,16 +188,25 @@ The one exception is testimony for a large group of plaintiffs or defendants, if
 title: Covered members
 section: who-must-be-independent
 
-Under the AICPA Code, which six persons or entities are covered members for an attest client?
+Under the AICPA Code, which four groups of people at the firm are covered members for an attest client?
 
 ???
 
-1. Individuals on the attest engagement team.
-2. Individuals who can influence the engagement, such as the partner's supervisor.
-3. Partners and managers who reach 10 hours of nonattest services to the client in a fiscal year.
-4. Partners in the office where the lead attest partner primarily practices.
-5. The firm and its employee benefit plans.
-6. Entities whose policies any of these can control.
+1. The **attest engagement team**.
+2. People who can **influence** the engagement, such as the partner's supervisor.
+3. Partners and managers with **10 or more hours of nonattest services** to the client in a fiscal year.
+4. Partners in the **lead partner's office**.
+
+## covered-member-entities
+title: Entities that are covered members
+section: who-must-be-independent
+
+Under the AICPA Code, covered members are not only people. What two kinds of entities are covered members for an attest client?
+
+???
+
+1. **The firm itself**, including its employee benefit plans.
+2. Any entity whose policies the firm or its covered people **can control**.
 
 ## network-firms
 title: Network firm independence
@@ -184,21 +228,28 @@ Under the AICPA Code, when does the period of the professional engagement begin 
 
 ???
 
-**Begins** at the earlier of signing the initial engagement letter (or other agreement) and starting the attest work.
+- **Begins** at the **earlier** of signing the initial engagement letter (or other agreement) and starting the attest work.
+- **Ends** at the **later** of notice from either side that the relationship is over and issuing the report.
 
-**Ends** at the later of notice from either side that the relationship is over and issuing the report.
+## stock-sold-before-engagement
+title: Client stock sold before the engagement
+section: the-period-of-the-professional-engagement
 
-Client stock sold before the period began does not impair independence, even if it was held during the year being audited.
+A partner held Polar Inc. stock during Year 1 but sold it before the firm signed its first engagement letter and began work on Polar's Year 1 audit. Is independence impaired under the AICPA Code?
+
+???
+
+**No.** Client stock impairs independence only when it is held **during the period of the professional engagement**. Holding it earlier, during the year being audited, does not.
 
 ## stock-between-engagements
 title: Client stock held between audits
 section: the-period-of-the-professional-engagement
 
-A firm issues its Year 1 report on Bear Co., a recurring client, in April, Year 2, and signs the Year 2 engagement letter in November. The engagement partner owned Bear stock only from May to August, Year 2. Is independence impaired under the AICPA Code?
+A firm issues its report on Bear Co., a recurring client, in April and signs the next engagement letter in November. The engagement partner owned Bear stock only from May to August. Is independence impaired under the AICPA Code?
 
 ???
 
-**Yes.** For a recurring client, the period of the professional engagement does not end with one report and restart with the next letter. Neither side ended the relationship, so the gap is part of the period.
+**Yes.** Neither side ended the relationship, so the gap is part of the period of the professional engagement. For a recurring client, the period does not stop with one report and restart with the next letter.
 
 ## direct-vs-indirect-interest
 title: Direct vs. indirect financial interest
@@ -232,41 +283,87 @@ Which four kinds of loan may a covered member obtain at any time from a financia
 
 ???
 
-1. Auto loans collateralized by the vehicle.
-2. Loans secured by the cash surrender value of an insurance policy.
-3. Loans secured by cash deposits.
-4. Credit cards with balances paid down to \$10,000 or less by the due date.
+1. **Auto loans** collateralized by the vehicle.
+2. Loans secured by an insurance policy's **cash surrender value**.
+3. Loans secured by **cash deposits**.
+4. **Credit cards** paid down to \$10,000 or less by the due date.
 
-A home mortgage may be kept only if it was obtained before the lender became an attest client and stays current under its original terms.
+## grandfathered-mortgage
+title: Home mortgage from a bank client
+section: financial-interests
+
+Under the AICPA Code, what two conditions let a covered member keep a home mortgage from a bank that is an attest client?
+
+???
+
+1. It was obtained **before** the bank became an attest client.
+2. It stays **current** under its original terms.
 
 ## family-in-key-position
 title: Family member in a key position
 section: employment-and-family-relationships
 
-Under the AICPA Code, does it impair independence when an attest client's CFO is a covered member's spouse? When the CFO is the brother of someone on the attest engagement team?
+An attest client's CFO is a covered member's spouse. Does this impair independence under the AICPA Code?
 
 ???
 
-**Yes, in both cases.** The CFO holds a **key position**.
+**Yes.** A key position held by an **immediate family** member (spouse, spousal equivalent, or dependent) impairs independence for **any** covered member.
 
-- An **immediate family** member's key position impairs independence for any covered member.
-- A **close relative's**, such as a brother's, impairs it for a member of the engagement team, anyone who can influence the engagement, and a partner in the lead partner's office.
+## close-relative-in-key-position
+title: Close relative in a key position
+section: employment-and-family-relationships
 
-A key position has primary responsibility for significant accounting functions or the financial statements, or can influence their contents (CEO, CFO, controller).
+Under the AICPA Code, a close relative's key position at an attest client, such as a brother who is its CFO, impairs independence for which three kinds of covered members?
+
+???
+
+1. A member of the **attest engagement team**.
+2. Anyone in a position to **influence** the engagement.
+3. A partner in the **office where the lead partner** primarily practices.
+
+## key-position-definition
+title: Definition of a key position
+section: employment-and-family-relationships
+
+Under the AICPA Code, what makes a job at an attest client a key position?
+
+???
+
+It has primary responsibility for **significant accounting functions** or for **preparing the financial statements**, or it can **influence their contents**. Examples are CEO, CFO, and controller.
 
 ## close-relative-investment
 title: Close relative's stock in the client
 section: employment-and-family-relationships
 
-An audit team member's sister owns stock in the attest client. When does that impair independence under the AICPA Code?
+An audit team member's sister owns stock in the attest client. Under the AICPA Code, which two facts would each impair independence?
 
 ???
 
-If the team member **knows** it is **material to the sister**, **or** if it gives her **significant influence** over the client.
+1. The team member knows, or has reason to believe, that the stock is **material to the sister**.
+2. The stock gives the sister **significant influence** over the client.
 
-For a partner in the lead partner's office who is not on the team, it must be **both**.
+Either one is enough.
 
-Parents, siblings, and nondependent children are close relatives. The same stock held by a spouse, spousal equivalent, or dependent (immediate family) would impair independence at any size.
+## close-relative-investment-off-team
+title: Uninvolved partner's brother owns stock
+section: employment-and-family-relationships
+
+A partner in the lead partner's office is not on the audit. The partner knows that a brother's client stock is material to him, but it gives him no significant influence. Is independence impaired under the AICPA Code?
+
+???
+
+**No.** For a partner who is not on the team, the stock must be **both** known to be material to the relative **and** enough for significant influence. On the team, either one would impair independence.
+
+## immediate-family-vs-close-relatives
+title: Immediate family vs. close relatives
+section: who-must-be-independent
+
+Under the AICPA Code, who is a covered member's immediate family, and who are close relatives?
+
+???
+
+- **Immediate family:** spouse, spousal equivalent, and dependents. They generally follow the same rules as the covered member.
+- **Close relatives:** parents, siblings, and nondependent children. Their rules are more lenient.
 
 ## former-partner-joins-client
 title: Former partner joins an attest client
@@ -278,9 +375,17 @@ A former partner becomes CFO of an attest client. Under the AICPA Code, what thr
 
 1. The amounts the firm owes the individual are **immaterial** to the firm.
 2. The payment formula stays **fixed** during the payout period.
-3. The individual does **not participate**, or appear to participate, in the firm's business and cannot influence it.
+3. The individual does **not participate**, or appear to, in the firm's business and cannot influence it.
 
-A retirement balance that varies with the firm's profits fails the second.
+## payout-tied-to-profits
+title: Retirement balance tied to firm profits
+section: employment-and-family-relationships
+
+A senior manager leaves to become controller of an attest client. The manager's retirement balance will vary with the firm's future profits. Is the firm independent under the AICPA Code?
+
+???
+
+**No.** The formula for the payments must stay **fixed** during the payout period, and this one varies.
 
 ## nonattest-service-requirements
 title: Nonattest services for attest clients
@@ -290,11 +395,29 @@ Under the AICPA Code, what three general requirements let a firm provide a nonat
 
 ???
 
-1. The client agrees to perform all **management responsibilities** for the service.
-2. The client designates an individual with **suitable skill, knowledge, or experience** to oversee it and accept responsibility for the results.
-3. The firm **assumes no management responsibilities**: no making decisions, authorizing transactions, or holding client assets.
+1. The client performs all **management responsibilities**.
+2. The client names someone with **suitable skill, knowledge, or experience** to oversee the service and accept responsibility for it.
+3. The firm assumes **no management responsibilities**.
 
-The firm should document the understanding in writing before it starts.
+## bookkeeper-approving-transactions
+title: Bookkeeping for an attest client
+section: nonattest-services
+
+A firm keeps the books of an attest client and begins approving its transactions. What does this do to independence under the AICPA Code?
+
+???
+
+It **impairs** independence. Authorizing transactions is a **management responsibility**, as are making decisions and having custody of client assets.
+
+## nonattest-service-documentation
+title: Paperwork before a nonattest service
+section: nonattest-services
+
+Before providing a nonattest service to an attest client, what should the firm document under the AICPA Code?
+
+???
+
+In writing, its **understanding with the client** about the service and each party's responsibilities.
 
 ## valuation-two-tests
 title: Valuations for an attest client
@@ -307,7 +430,15 @@ Under the AICPA Code, what two conditions, met together, make a valuation servic
 1. The results would be **material** to the financial statements.
 2. The service involves a **significant degree of subjectivity**.
 
-Valuing intangibles from a business combination generally meets the second test. An actuarial valuation of a pension liability ordinarily does not, so the firm may perform it even when the liability is material, if the general nonattest requirements are met.
+## pension-vs-intangibles-valuation
+title: Valuing a pension or acquired intangibles
+section: appraisal-valuation-and-actuarial-services
+
+An attest client wants its auditor to value its pension liability and the intangibles acquired in a business combination, both material. Which may the firm do under the AICPA Code?
+
+???
+
+**Only the pension liability**, if it meets the general requirements for nonattest services. An actuarial valuation ordinarily is not significantly subjective, but valuing acquired intangibles generally is.
 
 ## unpaid-fees
 title: Unpaid fees
@@ -347,15 +478,23 @@ A shareholder class action that names both the client and the firm does not by i
 title: Responding to client noncompliance
 section: integrity-and-objectivity-responding-to-noncompliance-with-laws-and-regulations
 
-A member in public practice becomes aware of a client's suspected noncompliance with laws and regulations. What three steps does the AICPA Code call for?
+A member in public practice learns of a client's suspected noncompliance with laws. What three steps does the AICPA Code call for, unless the matter is clearly inconsequential?
 
 ???
 
 1. **Understand** the matter.
-2. **Discuss** it with the appropriate level of management and communicate it, as appropriate, to those charged with governance.
+2. **Discuss** it with the appropriate level of management and, as appropriate, tell those charged with governance.
 3. **Decide** whether further action is needed, such as withdrawing.
 
-Clearly inconsequential matters are excluded. Disclosure outside the client still needs a legal basis or the client's consent.
+## noclar-outside-disclosure
+title: Telling outsiders about noncompliance
+section: integrity-and-objectivity-responding-to-noncompliance-with-laws-and-regulations
+
+A member in public practice finds that a client may be breaking the law. Under the AICPA Code, what does the member need before telling anyone outside the client?
+
+???
+
+A **legal basis** or the **client's consent**. The rules on noncompliance do not override the rule on confidential client information.
 
 ## subordination-of-judgment
 title: Disagreeing with a supervisor
@@ -379,10 +518,10 @@ What four situations does the AICPA's confidential client information rule not p
 
 ???
 
-1. Complying with professional standards.
-2. Complying with a valid, enforceable subpoena or summons, or with applicable laws and regulations.
-3. Having the work reviewed in a peer review or similar quality review.
-4. Responding to an inquiry by, or filing a complaint with, the AICPA, a state society, or a board of accountancy.
+1. Complying with **professional standards**
+2. Complying with an enforceable **subpoena or summons**, or with laws and regulations
+3. Undergoing a **peer review** or similar review
+4. Answering an inquiry by, or filing a complaint with, the AICPA, a **state society**, or a **board of accountancy**
 
 ## third-party-tools-and-ai
 title: Client data in AI tools

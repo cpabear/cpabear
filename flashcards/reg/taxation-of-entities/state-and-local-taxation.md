@@ -37,13 +37,21 @@ Its **only** activity there is **soliciting orders for tangible personal propert
 title: Limits of Public Law 86-272
 section: nexus
 
-Bear Co. has nexus in Indiana, where its only activity is soliciting orders for goods that are approved and shipped from Illinois. Does Public Law 86-272 protect Bear from an Indiana gross receipts tax? What if Bear also does consulting work there?
+Bear Co. has nexus in a state, but Public Law 86-272 protects it from the state's net income tax. Can the state still impose a gross receipts tax on Bear?
 
 ???
 
-**No.** The law limits only **net income taxes**, not sales taxes or taxes measured by gross receipts.
+**Yes.** The law limits only **net income taxes**, not sales taxes or taxes measured by gross receipts.
 
-With the consulting work, Bear does more than solicit orders for goods, so the law **no longer protects it**, and Indiana may tax its net income too. The law does not cover services, intangibles, or real property.
+## pl-86-272-added-services
+title: Adding services in a protected state
+section: nexus
+
+Bear Co.'s only activity in a state was soliciting orders for goods shipped from elsewhere. It now does consulting work there too. What happens to its protection under Public Law 86-272?
+
+???
+
+**Bear loses it**, and the state may tax its net income. The law protects only the solicitation of orders for **tangible personal property**, not sales of services, intangibles, or real property.
 
 ## remote-seller-sales-tax
 title: Remote sellers and sales tax
@@ -143,21 +151,35 @@ Under a throwback rule, which sales of goods are added to a state's sales numera
 
 ???
 
-Sales **shipped from the state** to a customer in a state where the **seller is not taxable**, because it has no nexus there or Public Law 86-272 protects it. Sales shipped from the state to the **U.S. government** are thrown back too.
+Sales **shipped from the state** to:
 
-The denominator does not change. Not every state has the rule, so apply it only when the facts say so.
+- a customer in a state where the **seller is not taxable**, or
+- the **U.S. government**.
+
+Not every state has the rule.
+
+## not-taxable-in-destination-state
+title: Not taxable where goods arrive
+section: throwback-sales
+
+For the throwback rule, what are two reasons a seller may not be taxable in the state where its goods are delivered?
+
+???
+
+1. It has **no nexus** there.
+2. **Public Law 86-272** protects it, because it only solicits orders for goods there.
 
 ## throwback-computation
 title: Sales factor with throwback
 section: throwback-sales
 
-Polar Co. ships everything from State A, which has a throwback rule. Of \$8,000,000 of sales, \$2,000,000 go to State A, \$5,000,000 to State B, where it files returns, and \$1,000,000 to State C, where it is not taxable. What is its State A sales factor?
+Polar Co. ships from State A, which has a throwback rule: \$2,000,000 of sales to State A, \$5,000,000 to State B, where it is taxable, and \$1,000,000 to State C, where it is not. What is its State A sales factor?
 
 ???
 
-**37.5%.** The State C sales are thrown back to State A: (\$2,000,000 + \$1,000,000) ÷ \$8,000,000.
+**37.5%** = (\$2,000,000 + \$1,000,000) ÷ \$8,000,000.
 
-Without the rule, it would be 25%.
+The State C sales are thrown back into the numerator. The denominator does not change.
 
 ## sourcing-services
 title: Sourcing receipts from services

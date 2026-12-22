@@ -44,11 +44,29 @@ What three tests make an asset Section 1231 property?
 
 ???
 
-1. It is depreciable property or real property.
-2. It is used in a trade or business.
-3. It has been held more than one year.
+1. It is **depreciable property or real property**.
+2. It is **used in a trade or business**.
+3. It has been held **more than one year**.
 
-Inventory, personal-use property, and investment securities do not qualify. Involuntary conversions of business property, and of capital assets held in connection with a business, also count as §1231 transactions.
+## section-1231-exclusions
+title: Sorting assets under Section 1231
+section: what-qualifies
+
+Each was held 3 years by a sole proprietor. Which are Section 1231 property: the land under the shop, goods held for sale, a personal car, and stock held as an investment?
+
+???
+
+**Only the land under the shop.** Inventory, personal-use property, and investment securities do not qualify.
+
+## involuntary-conversions-under-1231
+title: Involuntary conversions and Section 1231
+section: what-qualifies
+
+Besides sales of business property, which involuntary conversions of property held more than one year count as Section 1231 transactions?
+
+???
+
+Those of **business property**, and those of **capital assets held in connection with a business**.
 
 ## section-1231-netting
 title: Net Section 1231 result
@@ -80,13 +98,13 @@ A net §1231 gain is ordinary to the extent of nonrecaptured net §1231 losses f
 title: Section 1231 gain on a K-1
 section: section-1231-items-from-partnerships-and-s-corporations
 
-A partnership that has never had a Section 1231 loss reports a \$25,000 Section 1231 gain to Dana on Schedule K-1. Dana has no other Section 1231 items this year but has \$9,000 of nonrecaptured Section 1231 losses from two years ago. How is the \$25,000 treated?
+A partnership with no past Section 1231 losses passes a \$25,000 Section 1231 gain to Dana. Dana has \$9,000 of nonrecaptured Section 1231 losses from two years ago and no other items this year. How is the gain treated?
 
 ???
 
 **\$9,000 is ordinary income and \$16,000 is long-term capital gain.**
 
-Each owner nets the K-1 share with the owner's own §1231 items and applies the lookback to the owner's own prior losses, from any source. The entity's history does not matter.
+Each owner nets the K-1 share with the owner's own §1231 items and applies the lookback to the owner's **own** prior losses. The entity's history does not matter.
 
 ## section-1245-recapture
 title: Section 1245 recapture
@@ -140,13 +158,23 @@ Buildings placed in service after 1986 must be depreciated straight-line, so the
 title: Bonus depreciation on building improvements
 section: bonus-depreciation-and-179-on-real-property
 
-Riley claimed 100% bonus depreciation on \$60,000 of qualified improvement property, then sold the building. Of the gain, \$60,000 is attributable to the improvements. Straight-line depreciation on them would have been \$15,000. What is the character of the \$60,000?
+A building is sold with \$60,000 of qualified improvements, fully deducted as bonus depreciation. Straight-line would have been \$15,000. What is the character of the \$60,000 of gain on the improvements?
 
 ???
 
 **\$45,000 is §1250 ordinary income and \$15,000 is unrecaptured §1250 gain.**
 
-Bonus depreciation is not straight-line, so the part above straight-line is excess depreciation. Improvements expensed under §179 fare worse: they are §1245 property to the extent of the deduction, which is recaptured in full.
+Bonus depreciation is not straight-line, so the part above straight-line is excess depreciation.
+
+## section-179-on-building-improvements
+title: Section 179 on building improvements
+section: bonus-depreciation-and-179-on-real-property
+
+An owner expensed a \$60,000 roof on a business building under Section 179. When the building is sold, \$60,000 of the gain is attributable to the roof. How much of that is ordinary income?
+
+???
+
+**All \$60,000.** An improvement expensed under §179 is **§1245 property** to the extent of the deduction, so the deduction is recaptured in full, not just the part above straight-line.
 
 ## section-291-building
 title: Building sold by a corporation
@@ -211,25 +239,34 @@ Once the gain or loss on each business asset is computed, what five steps settle
 
 ???
 
-1. Recapture on each asset sold at a gain: §1245, §1250, and, for corporations, §291.
-2. Treat the rest as §1231 gain or loss if the asset was held more than one year.
-3. Net all §1231 gains and losses. A net loss is ordinary, and you are done.
-4. Apply the 5-year lookback to a net gain.
-5. Tax what is left as long-term capital gain, with its 25% portion.
+1. **Recapture** on each asset sold at a gain (§1245, §1250, and, for corporations, §291).
+2. The rest is **§1231** if held more than one year.
+3. **Net** the §1231 items. A net loss is ordinary: stop.
+4. Apply the 5-year **lookback** to a net gain.
+5. What is left is **long-term capital gain**, with its 25% portion.
 
 ## section-1244-requirements
 title: Section 1244 stock requirements
 section: the-rule-3
 
-What five requirements must stock meet for a loss on it to be ordinary under Section 1244?
+For a loss on stock to be ordinary under Section 1244, who must have issued the stock, for what, and who must hold it?
 
 ???
 
-1. Issued by a domestic corporation (C or S).
-2. The corporation had received no more than \$1,000,000 for its stock when the shares were issued.
-3. Issued for money or property, not services.
-4. Held by the original holder, an individual or a partnership that got it from the corporation.
-5. More than 50% of the corporation's gross receipts came from active sources for the 5 years before the loss, or its life if shorter.
+- **Issuer:** a domestic corporation (C or S).
+- **Issued for:** money or property, not services.
+- **Holder:** the original holder, an individual or a partnership that got it **directly from the corporation**.
+
+## section-1244-corporate-tests
+title: Section 1244 tests for the corporation
+section: the-rule-3
+
+What size limit and what gross receipts test must a corporation meet for its stock to qualify under Section 1244?
+
+???
+
+- **Size:** it had received no more than **\$1,000,000** for its stock when the shares were issued.
+- **Receipts:** more than **50%** came from active sources for the 5 years before the loss, or its life if shorter.
 
 ## section-1244-loss-limit
 title: Section 1244 loss limit
@@ -266,7 +303,15 @@ What two tests let a domestic corporation deduct its loss on a subsidiary's wort
 1. It owns at least **80%** of the subsidiary's voting power and 80% of its value.
 2. More than **90%** of the subsidiary's gross receipts, for all its years, came from active sources rather than passive income such as rents, dividends, and interest.
 
-If either fails, the loss is capital, and a corporation can use it only against capital gains.
+## worthless-stock-below-80-percent
+title: Worthless stock of a 60% subsidiary
+section: worthless-stock
+
+A corporation's stock in a 60%-owned operating subsidiary becomes worthless. What is the character of the loss, and what can the corporation use it against?
+
+???
+
+A **capital loss**, because ownership is below 80%. A corporation can use it **only against capital gains**.
 
 ## qsbs-exclusion-percentages
 title: Qualified small business stock exclusion

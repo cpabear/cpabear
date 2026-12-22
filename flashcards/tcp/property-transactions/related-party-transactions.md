@@ -179,16 +179,26 @@ Quinn sells a rental building with a \$280,000 adjusted basis for \$400,000 to a
 The rule applies when property is sold at a gain between related persons and is **depreciable in the buyer's hands**. Land the buyer cannot depreciate is outside it.
 
 ## controlled-entity-definition
-title: Buyers that make a gain ordinary
+title: Selling to a child's corporation
 section: related-persons-under-1239
 
-A taxpayer sells depreciable property at a gain. Which buyer turns the whole gain into ordinary income: the taxpayer's brother, a corporation wholly owned by the taxpayer's child, or both?
+A taxpayer sells depreciable property at a gain to a corporation wholly owned by the taxpayer's child. Does Section 1239 make the whole gain ordinary income?
 
 ???
 
-**Only the corporation.** Section 1239 has its own list, centered on controlled entities (more than 50%). The taxpayer constructively owns the child's shares, so the corporation is controlled.
+**Yes.** Section 1239 covers sales to **controlled entities** (more than 50%). The taxpayer constructively owns the child's shares, so the corporation is controlled.
 
-Siblings, parents, and children selling directly to each other are not related under this rule, though they are under the loss rule.
+## depreciable-property-sold-to-a-sibling
+title: Depreciable property sold to a sibling
+section: related-persons-under-1239
+
+A taxpayer sells depreciable property at a gain directly to a brother. Are they related under Section 1239, and under the related party loss rule?
+
+???
+
+**Section 1239: No.** Siblings, parents, and children who sell directly to each other are not on its list, so the gain does not become ordinary under it.
+
+**Loss rule: Yes.** A loss on the sale would be disallowed.
 
 ## federal-rate-categories
 title: Applicable federal rate categories
@@ -208,18 +218,25 @@ So the 3-year loan is short-term, the 9-year loan mid-term, and the 10-year loan
 title: Deemed transfer on a below-market loan
 section: below-market-loans-irc-7872
 
-On a below-market loan, what is the forgone interest treated as when the lender is a parent, an employer, a corporation lending to a shareholder, and a shareholder lending to a corporation?
+On a below-market loan, what is the forgone interest treated as when the lender is a parent, an employer, or a corporation lending to its shareholder?
 
 ???
 
-| Loan | Deemed transfer |
-|---|---|
-| Parent to child | Gift |
-| Employer to employee | Compensation |
-| Corporation to shareholder | Dividend, up to E&P |
-| Shareholder to corporation | Contribution to capital |
+- **Parent to child:** a gift.
+- **Employer to employee:** compensation.
+- **Corporation to shareholder:** a dividend, up to E&P.
 
-In each case, the borrower is then treated as paying it back to the lender as interest.
+The borrower is then treated as paying it back as interest.
+
+## shareholder-lends-to-corporation
+title: Interest-free loan to a corporation
+section: below-market-loans-irc-7872
+
+A shareholder lends money interest-free to the shareholder's own corporation. How is the forgone interest treated?
+
+???
+
+The shareholder is deemed to make a **contribution to capital** of that amount, and the corporation is deemed to pay it back as **interest**, which is income to the shareholder.
 
 ## gift-demand-loan
 title: Imputed interest on a gift loan

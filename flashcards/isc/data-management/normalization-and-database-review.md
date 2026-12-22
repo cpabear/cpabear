@@ -30,11 +30,11 @@ What three anomalies come from storing everything in one table?
 title: Classifying anomalies
 section: anomalies-why-normalize
 
-Koala Co. keeps vendor details only on its purchase order rows. Name each anomaly:
+Koala Co. keeps vendor details only on its purchase orders. Name each anomaly:
 
-1. A newly approved vendor with no orders cannot be recorded.
-2. One vendor shows two different addresses.
-3. Removing a vendor's only order erases its address.
+1. A new vendor with no orders cannot be recorded.
+2. One vendor shows two addresses.
+3. Deleting a vendor's only order erases its address.
 
 ???
 
@@ -211,6 +211,62 @@ Which dependencies do these rows rule out: ItemCode determines Warehouse, or Ite
 **ItemCode determines Warehouse** is ruled out, since A10 appears with both East and West.
 
 ItemCode may determine Description, but the rows cannot prove it. Check the data dictionary.
+
+## customer-city-on-orders
+title: Customer details on every order
+section: third-normal-form
+
+An Orders table, keyed by OrderID, also stores CustomerID, CustomerName, and CustomerCity. Which normal form does it break, and what goes wrong when a customer moves?
+
+???
+
+**Third normal form**: the name and city depend on CustomerID, a non-key field. When a customer moves, every one of its order rows must change, and missing one leaves the data inconsistent.
+
+## orders-after-the-split
+title: Linking orders to customers
+section: third-normal-form
+
+CustomerName and CustomerCity move from an Orders table to a new Customers table. What stays in Orders, and what should the database enforce?
+
+???
+
+**CustomerID stays, as a foreign key.** The database should enforce **referential integrity**, so that no order can point to a customer who does not exist.
+
+## timesheet-partial-dependencies
+title: Timesheet table with two problems
+section: second-normal-form
+
+A timesheet table has the key (EmployeeID, ProjectID) and the fields HoursWorked, EmployeeName, and ProjectBudget. Which fields break second normal form, and where do they belong?
+
+???
+
+- **EmployeeName** depends only on EmployeeID. Move it to an Employees table.
+- **ProjectBudget** depends only on ProjectID. Move it to a Projects table.
+
+HoursWorked depends on the whole key, so it stays.
+
+## timesheet-as-junction-table
+title: Role of a normalized timesheet table
+section: second-normal-form
+
+A normalized timesheet table holds only EmployeeID, ProjectID, and HoursWorked. What kind of table is it, and what are the two IDs?
+
+???
+
+A **junction table** for the many-to-many relationship between employees and projects. Together the IDs are its primary key, and each is also a **foreign key** to its own table.
+
+## repeated-region-manager
+title: Regional manager on every row
+section: when-denormalization-is-deliberate
+
+A warehouse's customer dimension table repeats the regional manager on every customer row. What four conditions make this acceptable rather than a deficiency?
+
+???
+
+1. A controlled ETL process **loads** it from normalized sources.
+2. Users **cannot edit** it.
+3. Each load is **reconciled** to the source.
+4. The data dictionary **documents** the design.
 
 ## reporting-a-finding
 title: Writing up a database finding

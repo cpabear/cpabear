@@ -231,11 +231,19 @@ What three things does an examination opinion on pro forma financial information
 
 ???
 
-1. Whether management's **assumptions** provide a reasonable basis for the significant effects directly attributable to the transaction
-2. Whether the **adjustments** give appropriate effect to those assumptions
-3. Whether the **pro forma column** properly applies the adjustments to the historical amounts
+1. Whether management's **assumptions** are a reasonable basis for presenting the transaction's effects.
+2. Whether the **adjustments** give appropriate effect to those assumptions.
+3. Whether the **pro forma column** properly applies the adjustments.
 
-It gives no opinion on the historical amounts themselves.
+## pro-forma-historical-amounts
+title: Pro forma opinion and historical amounts
+section: what-the-pro-forma-report-covers
+
+Does an examination opinion on pro forma information say whether the historical statements it starts from are fairly presented?
+
+???
+
+**No.** The practitioner does not re-examine the historical amounts, which were already audited. The audit report on those statements covers them.
 
 ## pro-forma-interest-adjustment
 title: Pro forma interest adjustment

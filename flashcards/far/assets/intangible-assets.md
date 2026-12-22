@@ -305,13 +305,13 @@ Under neither policy are the costs spread over the months the advertising runs.
 title: Advertising expense computation
 section: advertising-costs
 
-Bear Co. expenses production costs when advertising first runs. In Year 1 it pays \$18,000 to produce a commercial that first airs in December, and \$45,000 for airtime: \$15,000 for December and \$30,000 for January, Year 2. What is Year 1 advertising expense?
+Bear Co. expenses production costs when an ad first runs. In Year 1 it pays \$18,000 to make a commercial that first airs in December, \$15,000 for December airtime, and \$30,000 for January airtime. What is Year 1 advertising expense?
 
 ???
 
-**\$33,000** (\$18,000 of production + \$15,000 of December airtime).
+**\$33,000**: \$18,000 of production + \$15,000 of December airtime.
 
-Airtime is expensed when the advertising runs, not when it is paid for, so \$30,000 is prepaid advertising at year-end.
+Airtime is expensed when the advertising runs, not when it is paid for. The \$30,000 is prepaid advertising at year-end.
 
 ## crypto-measurement
 title: Crypto asset measurement

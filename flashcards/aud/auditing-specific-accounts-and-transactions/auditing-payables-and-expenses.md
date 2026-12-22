@@ -151,13 +151,13 @@ The statement is **mailed to the client**, which could alter it or hold back one
 title: Reconciling a vendor statement
 section: vendor-statements
 
-Bear Co. shows \$30,000 owed to a supplier, whose statement shows \$45,000. The difference is an \$8,000 check mailed December 29 and an unrecorded \$7,000 invoice for goods shipped FOB shipping point December 30. What is the correct year-end payable?
+Bear Co. shows \$30,000 owed to a supplier, whose statement shows \$45,000. Bear mailed an \$8,000 check December 29 and has not recorded a \$7,000 invoice for goods shipped FOB shipping point December 30. What should the payable be?
 
 ???
 
 **\$37,000** = \$30,000 + \$7,000.
 
-The check is a timing difference that Bear already recorded. The invoice is a misstatement, because Bear owned the goods once they shipped. Check: \$45,000 - \$8,000 = \$37,000.
+Bear owned the goods once they shipped, so the invoice is a misstatement. The check is only a timing difference: \$45,000 - \$8,000 = \$37,000.
 
 ## vouching-recorded-payables
 title: Vouching recorded payables

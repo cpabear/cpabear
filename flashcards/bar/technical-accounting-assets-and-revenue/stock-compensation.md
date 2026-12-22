@@ -62,7 +62,15 @@ What three conditions must an employee stock purchase plan meet to be noncompens
 2. Substantially all qualifying employees may participate equitably.
 3. **No option features**, apart from narrow exceptions.
 
-A **look-back** to the lower of the starting and ending share price is an option feature, so the plan is compensatory.
+## look-back-feature
+title: Look-back in a purchase plan
+section: employee-stock-purchase-plans
+
+An employee stock purchase plan offers no discount but sets its price from the lower of the share price at the start and at the end of the offering period. Is the plan compensatory?
+
+???
+
+**Yes.** This **look-back** is an option feature, and a plan with an option feature is compensatory even without a discount.
 
 ## purchase-plan-discount
 title: Stock purchase plan at a discount
@@ -258,14 +266,54 @@ Black-Scholes-Merton assumes a single exercise date and constant inputs.
 title: Nonpublic entity expedients
 section: practical-expedients-for-nonpublic-entities
 
-What four practical expedients may a nonpublic entity elect when it values share-based awards?
+For which four measurements may a nonpublic entity elect a practical expedient when it values share-based awards?
 
 ???
 
-1. **Volatility:** an industry sector index's historical volatility, if it cannot reasonably estimate its own
-2. **Share price:** for equity awards, a valuation by methods the tax rules for deferred compensation presume reasonable
-3. **Expected term:** for simple at-the-money options with a service condition, the midpoint between vesting and the end of the contractual term
-4. **Liability awards:** intrinsic value, for all of them, still remeasured each reporting date
+1. **Expected volatility**, if it cannot reasonably estimate its own
+2. **Current share price**, for equity awards
+3. **Expected term**, for simple at-the-money options with a service condition
+4. **Liability awards**, at intrinsic value
+
+## calculated-value
+title: Volatility of a private company
+section: practical-expedients-for-nonpublic-entities
+
+A nonpublic entity cannot reasonably estimate the expected volatility of its own shares. What may it use to value its stock options?
+
+???
+
+The **historical volatility of an appropriate industry sector index**. The result is called the calculated value.
+
+## private-share-price
+title: Share price of a private company
+section: practical-expedients-for-nonpublic-entities
+
+As a practical expedient, what may a nonpublic entity use as the current share price when it values equity-classified awards?
+
+???
+
+A valuation by methods that the **tax rules for deferred compensation** (Section 409A) presume reasonable, such as an independent appraisal.
+
+## expected-term-midpoint
+title: Expected term expedient
+section: practical-expedients-for-nonpublic-entities
+
+As a practical expedient, how may a nonpublic entity estimate the expected term of a simple at-the-money option with a service condition?
+
+???
+
+As the **midpoint** between the vesting date and the end of the contractual term.
+
+## intrinsic-value-election
+title: Intrinsic value for private companies
+section: practical-expedients-for-nonpublic-entities
+
+A nonpublic entity elects intrinsic value for its liability-classified awards. Can it choose award by award, and does it still remeasure them?
+
+???
+
+The election covers **all** of its liability-classified awards, and they are still **remeasured at each reporting date**.
 
 ## forfeiture-policy
 title: Forfeiture policy choices

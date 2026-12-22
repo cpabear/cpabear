@@ -164,12 +164,23 @@ An auditor picks 70 invoices with a random number generator, then judges the res
 title: Sampling risk vs. nonsampling risk
 section: sampling-risk-and-nonsampling-risk
 
-How does sampling risk differ from nonsampling risk, and which one does a larger sample reduce?
+How does sampling risk differ from nonsampling risk?
 
 ???
 
-- **Sampling risk:** the sample leads to a different conclusion than testing the entire population would. A **larger sample reduces it**.
-- **Nonsampling risk:** a wrong conclusion for any other reason, such as the wrong procedure or misread evidence. Sample size does nothing for it. Planning, supervision, and quality management reduce it.
+- **Sampling risk:** the sample leads to a different conclusion than testing the **entire population** would.
+- **Nonsampling risk:** a wrong conclusion for **any other reason**, such as the wrong procedure or misread evidence.
+
+## reducing-each-risk
+title: Reducing each kind of risk
+section: sampling-risk-and-nonsampling-risk
+
+What reduces sampling risk, and what reduces nonsampling risk?
+
+???
+
+- **Sampling risk:** a **larger sample**.
+- **Nonsampling risk:** proper planning, supervision, and quality management. A larger sample does nothing for it.
 
 ## classify-nonsampling-risk
 title: Missing a deviation in the sample

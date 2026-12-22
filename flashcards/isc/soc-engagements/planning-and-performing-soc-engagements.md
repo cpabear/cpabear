@@ -260,6 +260,28 @@ The service auditor finds deviations at a subservice organization presented by t
 
 If management will not let the original engagement continue, the service auditor withdraws where law or regulation permits.
 
+## carved-out-hosting-provider
+title: Hosting provider carved out
+section: inclusive-and-carve-out-methods
+
+Bear Co. carves out Kingfisher Industries, which hosts its servers. Which does Bear Co.'s service auditor test: Kingfisher's data center access controls, or Bear Co.'s monitoring of Kingfisher?
+
+???
+
+**Only Bear Co.'s monitoring of Kingfisher.**
+
+Kingfisher's controls are excluded. Bear Co.'s description identifies Kingfisher, describes its hosting services, and lists the controls it is assumed to perform (**CSOCs**).
+
+## assurance-over-a-carved-out-host
+title: Assurance over a carved-out host
+section: inclusive-and-carve-out-methods
+
+A payroll processor's SOC 2® report carves out the company that hosts its servers. Where can the processor's customers get assurance about physical security at the hosting company?
+
+???
+
+Usually from the hosting company's **own SOC report**. The processor's report gives no assurance over controls it carves out.
+
 ## commitment-vs-requirement
 title: Service commitment vs. system requirement
 section: service-commitments-and-system-requirements
@@ -297,6 +319,30 @@ It is a **fail-safe**, such as a whistleblower hotline, that lets people report 
 
 Reports should reach someone **outside the chain of command** they may concern, such as the audit committee or the chief compliance officer.
 
+## testing-reporting-channels
+title: Examining problem reporting channels
+section: reporting-mechanisms-for-failures-incidents-concerns-and-complaints
+
+Customers report outages through a help desk portal, and employees report concerns to a security mailbox. How does a service auditor learn how these channels work?
+
+???
+
+- **Inspect** the documents that tell people how to report, such as policies, training materials, and contracts.
+- **Inquire** of staff and **observe** how reports are received, logged, and routed.
+- **Trace** a sample of reports to their resolution.
+
+## criteria-for-reporting-channels
+title: Criteria on reporting problems
+section: reporting-mechanisms-for-failures-incidents-concerns-and-complaints
+
+Which common criteria expect a service organization to tell its personnel and its external users how to report failures, incidents, concerns, and complaints?
+
+???
+
+**CC2.2** for personnel (internal communication) and **CC2.3** for external users.
+
+Incident response (CC7) depends on those reports reaching the right people.
+
 ## inquiry-alone
 title: Relying on inquiry
 section: testing-operating-effectiveness
@@ -333,14 +379,26 @@ Representations are required in every SOC 1® and SOC 2® engagement and are dat
 title: Subsequent event vs. discovered fact
 section: subsequent-events-and-subsequently-discovered-facts
 
-In a SOC engagement, which date separates a subsequent event from a subsequently discovered fact, and how does the service auditor's duty differ?
+In a SOC engagement, which date separates a subsequent event from a subsequently discovered fact?
 
 ???
 
 The **date of the service auditor's report**.
 
-- **Subsequent events** fall between the end of the period and that date. The service auditor asks about them and performs other procedures to find them.
-- **Subsequently discovered facts** become known after it. The service auditor has no duty to look for them, but must respond if they come to light.
+- **Subsequent events** fall between the end of the period and that date.
+- **Subsequently discovered facts** become known to the service auditor after it.
+
+## duty-to-look-for-events
+title: Duty to look for later events
+section: subsequent-events-and-subsequently-discovered-facts
+
+Must a service auditor look for events that occur between the end of the period and its report date? Must it look for facts after the report date?
+
+???
+
+**Before the report date, yes.** It asks management about subsequent events and performs other procedures, such as reading minutes.
+
+**After the report date, no.** But it must respond if facts come to light that might have changed the report.
 
 ## two-kinds-of-subsequent-event
 title: Classifying subsequent events
@@ -353,3 +411,27 @@ A SOC 2® period ended December 31, Year 1. In January, before the report date, 
 **Only (a).** It is evidence about conditions during the period, so it may change the description or the opinion on the controls.
 
 (b) arose after the period. It does not affect the opinion, but it should be disclosed if users would be misled without knowing it.
+
+## fabricated-evidence-found-later
+title: Fabricated evidence comes to light
+section: subsequent-events-and-subsequently-discovered-facts
+
+A SOC 1® report is dated November 14. On December 5, the service auditor learns that a key control failed for half the period and its evidence was fabricated. Is this a subsequent event or a subsequently discovered fact?
+
+???
+
+**A subsequently discovered fact.** The facts existed at the report date but became known only **after** it.
+
+Had they been known, the opinion would likely have been modified.
+
+## response-to-discovered-facts
+title: Responding to facts found later
+section: subsequent-events-and-subsequently-discovered-facts
+
+After its report date, a service auditor learns of facts that would have changed the report. What should it do?
+
+???
+
+1. Discuss the facts with management promptly.
+2. Ask management to **inform users** who rely on the report, and consider issuing a **revised report**.
+3. If management refuses, **act itself** to prevent further reliance, usually with legal advice.

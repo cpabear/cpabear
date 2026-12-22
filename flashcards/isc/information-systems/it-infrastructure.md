@@ -32,14 +32,22 @@ A failure or compromise of the host or the hypervisor reaches **every virtual ma
 title: Virtual machine vs. container
 section: containers
 
-What is the main difference between a virtual machine and a container, and which gives stronger isolation?
+What is the main difference between a virtual machine and a container?
 
 ???
 
-- **Virtual machine:** runs its own operating system under a hypervisor.
-- **Container:** packages an application with the libraries and settings it needs and shares the host's operating system.
+- **Virtual machine:** runs its **own operating system** under a hypervisor.
+- **Container:** packages an application with the libraries and settings it needs, and **shares the host's operating system**.
 
-**The virtual machine** is better isolated. A flaw in the kernel that containers share can expose the host and every other container on it.
+## container-isolation
+title: Isolation of containers
+section: containers
+
+Which is better isolated, a virtual machine or a container, and why?
+
+???
+
+The **virtual machine**. Containers on a host share its kernel, so a flaw in the kernel can expose the host and every other container on it.
 
 ## patching-containers
 title: Patching containers
@@ -140,15 +148,15 @@ section: choosing-a-service-model
 
 Which cloud service model suits each need?
 
-- Run a legacy system on an old database version that the company must install itself.
-- Write custom applications without managing servers or operating systems.
-- Run standard payroll with a packaged application.
+1. Install and run an old database version.
+2. Write custom applications without managing servers or operating systems.
+3. Run standard payroll with a packaged application.
 
 ???
 
-- Install its own database version: **IaaS**, which leaves the customer in control of the operating system and middleware.
-- Write its own applications only: **PaaS**.
-- Packaged application: **SaaS**.
+1. **IaaS**, which leaves the customer in control of the operating system and middleware.
+2. **PaaS**
+3. **SaaS**
 
 ## cloud-deployment-models
 title: Cloud deployment models
@@ -262,6 +270,36 @@ What five responsibilities does a cloud service provider usually have, whatever 
 3. **Notify customers promptly** of incidents and outages that affect them.
 4. **Handle data lawfully**, and return or delete it when the contract ends.
 5. **Give assurance** over its controls, usually through SOC reports.
+
+## building-on-a-provider-platform
+title: Own application on a provider's platform
+section: cloud-service-models
+
+A cloud provider supplies the hardware, operating system, and middleware. Illini Security builds and deploys its own reporting application on top. Which cloud service model is this?
+
+???
+
+**PaaS (Platform as a Service).** Under IaaS, Illini would manage the operating system and middleware too. Under SaaS, the provider would supply the application.
+
+## saas-administrator-rights
+title: Administrator rights in a SaaS application
+section: the-shared-responsibility-model
+
+A new employee at Polar Inc. asks for administrator rights in its SaaS accounting application. Who decides, Polar or the cloud provider?
+
+???
+
+**Polar.** Identity and access management stays with the customer even under SaaS. Polar must decide whether the employee needs the rights, and set the permissions itself.
+
+## report-on-a-cloud-provider
+title: Assurance over a cloud provider
+section: reading-a-providers-soc-report
+
+Bear Co. wants assurance that its cloud provider's security and availability controls were well designed and worked over the past year. Which report should it request?
+
+???
+
+A **SOC 2® Type 2 report**. It gives an opinion on the design and operating effectiveness of controls, for the Trust Services categories selected, **over a period of time**.
 
 ## coso-cloud-accountability
 title: Accountability for cloud use

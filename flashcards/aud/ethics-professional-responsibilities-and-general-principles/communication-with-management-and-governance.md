@@ -10,11 +10,11 @@ Early in an audit, the auditor gives those charged with governance an overview o
 
 ???
 
-1. How the auditor will address the **significant risks**.
-2. The general approach to **internal control** relevant to the audit.
-3. How the **concept of materiality** is applied.
-4. The planned use of **others**: specialists, internal auditors, and component or referred-to auditors.
-5. The expected **timing** of interim work, year-end fieldwork, and the report.
+1. How the auditor will address the **significant risks**
+2. The general approach to **internal control**
+3. How **materiality** is applied
+4. The planned use of **others**, such as specialists, internal auditors, and component auditors
+5. The expected **timing** of the work and the report
 
 ## communicating-materiality
 title: Telling governance about materiality
@@ -131,15 +131,12 @@ A deficient control covers \$3,000,000 of travel expense. The auditor's sample f
 title: Likelihood vs. magnitude factors
 section: factors-that-affect-severity
 
-In judging the severity of a control deficiency, which of these bear on likelihood and which on magnitude: susceptibility to fraud, volume of activity, subjectivity of an estimate, total transactions exposed, frequency of exceptions found in testing?
+In judging the severity of a control deficiency, which of these bear on likelihood and which on magnitude: susceptibility to fraud, volume of activity, subjectivity of an estimate, total transactions exposed?
 
 ???
 
-**Likelihood:** susceptibility to fraud, subjectivity of an estimate, frequency of exceptions.
-
-**Magnitude:** volume of activity, total transactions exposed.
-
-Likelihood asks whether a misstatement could occur and get through; magnitude asks how large it could be.
+- **Likelihood** (could a misstatement get through?): susceptibility to fraud and subjectivity. How often testing found exceptions counts here too.
+- **Magnitude** (how large could it be?): volume of activity and total transactions exposed.
 
 ## material-weakness-indicators
 title: Indicators of a material weakness
@@ -149,12 +146,20 @@ What four findings are indicators of a material weakness?
 
 ???
 
-1. Fraud by **senior management**, whether or not material.
-2. A **restatement** of previously issued statements to correct a material misstatement.
-3. A material misstatement **the auditor identified** that the entity's controls would not have detected and corrected.
-4. **Ineffective oversight** by those charged with governance.
+1. Fraud by **senior management**, whether or not material
+2. A **restatement** to correct a material misstatement
+3. A material misstatement that **the auditor found** and the entity's controls would have missed
+4. **Ineffective oversight** by those charged with governance
 
-The auditor still evaluates the severity of the deficiency.
+## small-executive-fraud
+title: Small fraud by an executive
+section: indicators-of-a-material-weakness
+
+An auditor finds that the CEO filed small false expense claims, far below materiality. Does this settle that there is a material weakness?
+
+???
+
+**No, but it is an indicator of one.** Fraud by senior management counts whatever its size. The auditor still evaluates the **severity** of the deficiency.
 
 ## corrected-material-misstatement
 title: Material misstatement the client corrects
@@ -195,10 +200,31 @@ What four elements belong in a nonissuer auditor's written communication of sign
 
 ???
 
-1. The **definition** of a material weakness and, where relevant, a significant deficiency.
-2. A **description** of the deficiencies and their potential effects.
-3. **Context:** no opinion is expressed on internal control, and the work was not designed to identify all deficiencies.
-4. An alert **restricting its use** to management, governance, others within the organization, and governmental authorities to which the auditor must report.
+1. The **definition** of a material weakness and, where relevant, a significant deficiency
+2. The **deficiencies** and their potential effects
+3. **Context** about what the audit was designed to do
+4. An alert **restricting its use**
+
+## deficiency-letter-context
+title: Context in the deficiency letter
+section: communicating-deficiencies
+
+In a nonissuer auditor's letter about control deficiencies, what two limits on its work on internal control does the auditor explain?
+
+???
+
+1. The auditor considered internal control only to design audit procedures and gives **no opinion** on its effectiveness.
+2. The work was **not designed to identify all deficiencies**.
+
+## deficiency-letter-users
+title: Users of the deficiency letter
+section: communicating-deficiencies
+
+A nonissuer auditor's letter about significant deficiencies carries an alert restricting its use. To whom is it restricted?
+
+???
+
+To **management**, **those charged with governance**, others **within the organization**, and any **governmental authority** to which the auditor must report.
 
 ## no-deficiencies-letter
 title: Letter when none are identified

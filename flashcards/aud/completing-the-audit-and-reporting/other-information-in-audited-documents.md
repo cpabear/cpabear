@@ -42,10 +42,10 @@ A not-for-profit mails a document titled "Year in Review." For a nonissuer audit
 
 ???
 
-**Its purpose and contents, not its title.** It is one if it:
+**Its purpose and contents, not its title.** It must:
 
-- is prepared each year, usually by management or those charged with governance, to tell owners or similar stakeholders about operations and financial results and position, and
-- contains, accompanies, or incorporates by reference the audited financial statements and the auditor's report.
+- be prepared each year to tell owners or similar stakeholders about operations and financial results, and
+- contain, accompany, or incorporate by reference the audited statements and the auditor's report.
 
 ## mdna-company-vs-government
 title: MD&A, company vs. government
@@ -183,18 +183,18 @@ For a nonissuer, when does the auditor's report include a separate Other Informa
 When the auditor has obtained **some or all of the other information by the report date**. If it has obtained none by then, the section is left out.
 
 ## other-information-section-contents
-title: Contents of the report section
+title: The Other Information section
 section: nonissuers
 
 For a nonissuer, what five things does the Other Information section of the auditor's report do?
 
 ???
 
-1. States that **management is responsible** for the other information
-2. **Identifies** the other information obtained before the report date
-3. States that the opinion **does not cover** it and gives **no assurance**
-4. Describes the auditor's **responsibility** to read and consider it
-5. States that the auditor must **describe any uncorrected material misstatement**, and describes it if one exists
+1. Says **management is responsible** for it.
+2. **Identifies** what was obtained before the report date.
+3. Says the opinion **does not cover** it and gives no assurance.
+4. Gives the auditor's duty to **read and consider** it.
+5. Says any **uncorrected material misstatement** must be described, and describes it.
 
 ## issuer-report-section
 title: Reporting for an issuer

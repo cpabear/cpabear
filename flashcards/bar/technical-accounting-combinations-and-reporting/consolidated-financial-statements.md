@@ -26,12 +26,12 @@ Bear Co. owns exactly 50% of the voting shares of a joint venture that is not a 
 title: Protective vs. participating rights
 section: participating-and-protective-rights
 
-What is the difference between protective rights and substantive participating rights of the noncontrolling owners, and which kind stops the majority owner from consolidating?
+How do noncontrolling owners' protective rights differ from substantive participating rights, and which kind stops the majority owner from consolidating?
 
 ???
 
 - **Protective rights** block fundamental changes that could hurt their investment. The majority owner still consolidates.
-- **Substantive participating rights** let them block or take part in significant decisions in the **ordinary course of business**. The majority owner does **not** consolidate and usually applies the equity method.
+- **Substantive participating rights** give them a say in significant **ordinary-course** decisions. The majority owner does **not** consolidate.
 
 ## rights-classification
 title: Sorting noncontrolling owners' rights
@@ -65,10 +65,31 @@ What four conditions can make an entity a VIE, and how many must be met?
 
 **Any one** is enough:
 
-1. The equity at risk cannot finance its activities without additional subordinated financial support.
-2. The equity holders as a group lack power over the most significant activities.
-3. The equity holders as a group do not absorb expected losses or receive expected residual returns.
-4. Voting rights are out of proportion to economics, and substantially all activities are for an investor with disproportionately few votes.
+1. Not enough equity at risk to finance its activities
+2. Equity holders who lack **power** over its most significant activities
+3. Equity holders who do not bear its expected **losses** or receive its residual **returns**
+4. Nonsubstantive **voting rights**
+
+## insufficient-equity-at-risk
+title: Meaning of insufficient equity
+section: variable-interests-and-vies
+
+An entity is a VIE if its equity at risk is insufficient. Insufficient to do what?
+
+???
+
+To finance the entity's activities **without additional subordinated financial support**.
+
+## nonsubstantive-voting-rights
+title: Nonsubstantive voting rights
+section: variable-interests-and-vies
+
+An entity is a VIE if its voting rights are nonsubstantive. What two things must be true?
+
+???
+
+1. Some investors' votes are **out of proportion** to their economic interests.
+2. Substantially all of the entity's activities involve, or are conducted for, an investor with **disproportionately few votes**.
 
 ## equity-at-risk-exclusions
 title: Equity that is not at risk

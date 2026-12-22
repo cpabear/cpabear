@@ -158,15 +158,27 @@ Any other auditee needs **40%**, or \$4,800,000 here.
 title: Low-risk auditee conditions
 section: low-risk-auditees
 
-What must be true of each of the two preceding audit periods for an auditee to qualify as low risk in a single audit?
+What five things must be true of each of the two preceding audit periods for an auditee to be low risk in a single audit?
 
 ???
 
-1. Annual single audits, submitted on time
-2. Unmodified opinions on the financial statements and the SEFA
-3. No material weaknesses reported under GAGAS
-4. No substantial doubt about going concern reported
-5. No Type A program with a material weakness, a modified compliance opinion, or known or likely questioned costs over 5% of its expenditures
+1. Annual single audits, submitted **on time**
+2. **Unmodified opinions** on the statements and the SEFA
+3. No **material weaknesses** under GAGAS
+4. No **going concern** doubt reported
+5. No Type A program with serious **compliance problems**
+
+## low-risk-auditee-type-a-problems
+title: Type A problems and auditee risk
+section: low-risk-auditees
+
+In a single audit, which three problems in a Type A program, in either of the two preceding periods, keep the auditee from being low risk?
+
+???
+
+1. A **material weakness** in internal control over compliance
+2. A **modified** compliance opinion
+3. Known or likely **questioned costs over 5%** of the program's expenditures
 
 ## compliance-requirements-tested
 title: Compliance requirements to test

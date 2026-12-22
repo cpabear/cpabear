@@ -59,7 +59,15 @@ Which three situations require an emphasis-of-matter paragraph in a nonissuer's 
 2. The **correction of a material misstatement** in previously issued statements.
 3. Statements prepared under a **special-purpose framework**, such as the cash or tax basis.
 
-Substantial doubt about going concern is not on the list. It has its own section of the report.
+## going-concern-doubt-placement
+title: Where going concern doubt goes
+section: when-an-emphasis-of-matter-paragraph-is-required
+
+In a nonissuer's audit report, does substantial doubt about going concern go in an emphasis-of-matter paragraph?
+
+???
+
+**No.** It has **its own section**, headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern."
 
 ## emphasis-by-choice
 title: Emphasis at the auditor's choice
@@ -98,16 +106,25 @@ One that is **not presented or disclosed in the financial statements** but is re
 title: Required other-matter paragraphs
 section: when-an-other-matter-paragraph-is-required
 
-Which six situations require an other-matter paragraph in a nonissuer's report?
+Apart from matters about a prior period, which three situations require an other-matter paragraph in a nonissuer's report?
 
 ???
 
-1. A predecessor audited the prior period, and its report is not reissued.
-2. The prior period was reviewed or compiled, or no CPA performed any service on it.
-3. The updated opinion on a prior period differs from the original.
-4. The auditor's report covers supplementary information.
-5. Required supplementary information accompanies the statements.
-6. Use of the report must be restricted.
+1. The auditor's report covers **supplementary information**.
+2. **Required supplementary information** accompanies the statements.
+3. Use of the report must be **restricted**.
+
+## other-matter-prior-period
+title: Other-matter paragraphs about prior periods
+section: when-an-other-matter-paragraph-is-required
+
+Which three situations involving a prior period require an other-matter paragraph in a nonissuer's report?
+
+???
+
+1. A **predecessor** audited it, and its report is not reissued.
+2. It was **reviewed or compiled**, or no CPA performed any service on it.
+3. The auditor's **updated opinion** on it differs from the original.
 
 ## shareholder-letter-section
 title: Letter to shareholders

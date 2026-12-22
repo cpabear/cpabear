@@ -71,14 +71,22 @@ The \$7,000 becomes a deduction from the activity in the next year, subject to t
 title: What makes an activity passive
 section: passive-activity-loss-rules-irc-469
 
-What two kinds of activity are passive, and when is renting out property not a rental activity?
+What two kinds of activity are passive?
 
 ???
 
 1. A trade or business in which the taxpayer does **not materially participate**.
 2. A **rental activity**, regardless of participation, unless an exception for rental real estate applies.
 
-Property with average customer use of **7 days or less** is not a rental activity. The material participation tests decide whether it is passive.
+## short-stay-rentals
+title: Homes rented by the night
+section: passive-activity-loss-rules-irc-469
+
+An owner rents a vacation home to guests who stay four nights on average. Is it a rental activity, which is passive regardless of participation?
+
+???
+
+**No.** Property with average customer use of **7 days or less** is not a rental activity. The **material participation tests** decide whether it is passive.
 
 ## portfolio-income-basket
 title: Passive losses and portfolio income
@@ -169,9 +177,21 @@ What does an individual need to qualify for the \$25,000 rental real estate loss
 ???
 
 1. At least a **10% interest** in the property, by value.
-2. **Bona fide involvement in management decisions**, such as approving tenants, rents, and repairs. A property manager may run daily operations.
+2. **Bona fide involvement in management decisions**, such as approving tenants, rents, and repairs.
 
-This is a much lower standard than material participation. A limited partner cannot meet it for the partnership's rental real estate.
+This is a much lower standard than material participation.
+
+## who-can-actively-participate
+title: Property managers and limited partners
+section: exception-1-the-25000-allowance-for-active-participation
+
+Can each of these actively participate in a rental: a sole owner who approves tenants and rents but hires a property manager, and a limited partner in a partnership that owns apartments?
+
+???
+
+**The owner: Yes.** A manager may run daily operations as long as the owner makes real management decisions.
+
+**The limited partner: No.** A limited partner cannot meet the standard for the partnership's rental real estate.
 
 ## rental-allowance-phase-out
 title: Phase-out of the rental allowance
@@ -298,4 +318,14 @@ What happens to suspended passive losses when the owner gives away the interest?
 
 **No one deducts them.** They are **added to the basis** of the interest just before the gift, which reduces the donee's gain on a later sale.
 
-If the interest is worth less than the increased basis, the donee's basis for a **loss** is the FMV at the gift date, so the suspended losses can be wasted. A fully taxable sale would have released them.
+A fully taxable sale would have released them.
+
+## gift-of-a-low-value-activity
+title: Passive activity worth less than basis
+section: the-donees-basis-after-a-gift
+
+An owner gives away a passive activity whose value is less than its basis, after suspended losses are added to that basis. Why can the suspended losses be wasted?
+
+???
+
+If the donee sells at a loss, the donee's basis is limited to the **FMV at the gift date**. The part of the basis above FMV, which can include the suspended losses, then helps no one.

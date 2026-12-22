@@ -196,17 +196,17 @@ A lawyer **may be required to resign** when the client disregards the lawyer's a
 title: Wording that supports remote
 section: reading-the-lawyers-evaluation
 
-Which lawyer's statement supports treating a loss as remote?
+Which wording from a lawyer supports treating a loss as remote?
 
-- **A:** "The company will be able to assert meritorious defenses."
-- **B:** "We believe that the plaintiff's case is without merit."
-- **C:** "The company has a substantial chance of prevailing."
+- **A:** The company "will be able to assert meritorious defenses."
+- **B:** The plaintiff's case "is without merit."
+- **C:** The company has "a substantial chance of prevailing."
 
 ???
 
 **B.** It says clearly that the claim has no merit.
 
-A means only that the defenses are substantial enough not to be dismissed out of hand, and C admits more uncertainty than an opinion that the company will prevail.
+A means only that the defenses will not be dismissed out of hand, and C admits more uncertainty than an opinion that the company will prevail.
 
 ## unclear-evaluation
 title: Unclear evaluation by the lawyer
@@ -276,10 +276,10 @@ A large, judgmental litigation reserve is also a common critical audit matter.
 title: Lawsuit that threatens survival
 section: litigation-that-threatens-going-concern
 
-A nonissuer faces a suit for more than its total assets, and its lawyer cannot predict the outcome. Substantial doubt about going concern remains after management's plans, and the notes disclose it adequately. What does the report look like?
+A nonissuer is sued for more than its total assets. Substantial doubt about going concern remains after management's plans, and the notes disclose it adequately. What does the audit report look like?
 
 ???
 
 An **unmodified opinion** with a **separate going concern section**.
 
-The lawyer's inability to predict the outcome is not a scope limitation. It is the uncertainty that the section describes. Inadequate disclosure would mean a qualified or adverse opinion.
+If the disclosure were inadequate, the opinion would be qualified or adverse.

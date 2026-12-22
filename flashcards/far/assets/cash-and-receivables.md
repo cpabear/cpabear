@@ -28,15 +28,27 @@ On October 1, Koala Co. buys commercial paper that matures on February 1. On Dec
 title: Cash total
 section: cash-and-cash-equivalents
 
-Polar Co. holds a \$30,000 checking balance, \$200 of petty cash, \$15,000 of commercial paper bought one month before maturity, a \$25,000 one-year certificate of deposit, a customer's \$900 post-dated check, and \$100 of postage stamps. What does it report as cash and cash equivalents?
+Polar Co. has \$30,000 in checking, \$200 of petty cash, \$15,000 of commercial paper bought one month before maturity, and a \$25,000 one-year certificate of deposit. What does it report as cash and cash equivalents?
 
 ???
 
-**\$45,200** (\$30,000 + \$200 + \$15,000).
+**\$45,200**: \$30,000 + \$200 + \$15,000.
 
-- Certificate of deposit: short-term investment
-- Post-dated check (or a customer's NSF check): receivable
-- Postage stamps: prepaid expense
+The certificate of deposit is a short-term investment.
+
+## look-alikes-that-are-not-cash
+title: Post-dated checks and postage stamps
+section: cash-and-cash-equivalents
+
+Where on the balance sheet do a customer's post-dated check, a customer's NSF check, and postage stamps go?
+
+???
+
+**Both checks:** receivables.
+
+**Postage stamps:** prepaid expense.
+
+None of them is cash.
 
 ## restricted-cash
 title: Restricted cash
@@ -214,9 +226,21 @@ For current accounts receivable, what does the practical expedient in ASU 2025-0
 
 ???
 
-It may assume that **conditions at the balance sheet date do not change** over the asset's remaining life, so it needs no forecast. It must still adjust historical loss rates for current conditions.
+It may assume that **conditions at the balance sheet date do not change** over the asset's remaining life, so it needs no forecast.
 
-An entity other than a public business entity that elects the expedient may also elect to consider cash collected after the balance sheet date.
+It must still adjust historical loss rates for **current conditions**.
+
+## cash-collected-after-year-end
+title: Cash collected after year-end
+section: estimating-the-allowance
+
+Under ASU 2025-05, which entities may consider cash collected after the balance sheet date when they estimate the allowance for current receivables?
+
+???
+
+Entities **other than public business entities** that elect the practical expedient for current receivables.
+
+Balances collected before the statements are available to be issued then need no allowance.
 
 ## credit-loss-expense
 title: Credit loss expense

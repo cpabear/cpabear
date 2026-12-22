@@ -115,24 +115,21 @@ Add the assets and deferred outflows the funds leave out; subtract the liabiliti
 title: Computing net position from fund balances
 section: example-balance-sheet-reconciliation
 
-Find the net position of governmental activities.
-
-| Item | Amount |
-|---|---:|
-| Total governmental fund balances | \$2,000,000 |
-| Capital assets, net | 9,000,000 |
-| Bonds payable | 5,000,000 |
-| Unamortized bond premium | 200,000 |
-| Accrued interest payable | 50,000 |
-| Property taxes earned but not available | 150,000 |
+Governmental fund balances total \$2,000,000. Net capital assets are \$9,000,000, bonds payable \$5,000,000, and property taxes earned but not available \$150,000. What is net position of governmental activities?
 
 ???
 
-**\$5,900,000.**
+**\$6,150,000** = \$2,000,000 + \$9,000,000 - \$5,000,000 + \$150,000. The taxes are added because the funds hold them in deferred inflows, while government-wide they are already revenue.
 
-\$2,000,000 + \$9,000,000 + \$150,000 - \$5,000,000 - \$200,000 - \$50,000
+## premium-and-interest-in-reconciliation
+title: Bond premium and accrued interest
+section: example-balance-sheet-reconciliation
 
-The taxes are added because the funds hold them in deferred inflows, while government-wide they are already revenue.
+A city has an unamortized bond premium of \$200,000 and accrued interest payable of \$50,000 on general long-term debt. How do they enter the reconciliation of fund balances to net position?
+
+???
+
+**Subtract both, \$250,000 in all.** They are part of what the city owes government-wide, but the governmental funds do not report them.
 
 ## deferred-inflows-reconciling-or-not
 title: Deferred inflows in the reconciliation
@@ -162,25 +159,26 @@ In reconciling the net change in governmental fund balances to the change in net
 title: Computing the change in net position
 section: example-operating-statement-reconciliation
 
-Find the change in net position of governmental activities.
-
-| Item | Amount |
-|---|---:|
-| Net change in fund balances | \$400,000 |
-| Capital outlay | 900,000 |
-| Depreciation | 350,000 |
-| Bond proceeds | 1,000,000 |
-| Principal payments | 250,000 |
-| Increase in accrued interest payable | 10,000 |
-| Increase in compensated absences liability | 40,000 |
+Fund balances rose \$400,000. The funds report capital outlay of \$900,000, bond proceeds of \$1,000,000, and principal payments of \$250,000. Depreciation is \$350,000. What is the change in net position of governmental activities?
 
 ???
 
-**\$150,000.**
+**\$200,000.**
 
-- Add capital outlay and principal: \$900,000 + \$250,000 = \$1,150,000
-- Subtract the rest: \$350,000 + \$1,000,000 + \$10,000 + \$40,000 = \$1,400,000
-- \$400,000 + \$1,150,000 - \$1,400,000
+- Add: \$900,000 outlay + \$250,000 principal
+- Subtract: \$1,000,000 proceeds + \$350,000 depreciation
+
+\$400,000 + \$1,150,000 - \$1,350,000
+
+## accruals-in-the-reconciliation
+title: Year's accruals in the reconciliation
+section: example-operating-statement-reconciliation
+
+During the year, a city's accrued interest payable rose \$10,000 and its compensated absences liability rose \$40,000. How do they affect the reconciliation of the change in fund balances to the change in net position?
+
+???
+
+**Subtract \$50,000.** Both are expenses government-wide, but the governmental funds did not report them as expenditures.
 
 ## pension-reconciling-item
 title: Pension reconciling item

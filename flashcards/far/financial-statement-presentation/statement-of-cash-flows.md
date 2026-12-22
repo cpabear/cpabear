@@ -179,11 +179,13 @@ Bear Co. reports \$50,000 of equity in an investee's earnings and receives \$20,
 title: Cumulative earnings approach
 section: distributions-from-equity-method-investees
 
-Panda Industries' cumulative equity in an investee's earnings is \$100,000. It received \$70,000 of distributions in earlier years, all operating, and \$50,000 this year. How is this year's distribution classified under the cumulative earnings approach?
+An investor's share of an investee's earnings to date is \$100,000. It received \$70,000 of distributions in earlier years, all operating, and \$50,000 this year. Under the cumulative earnings approach, how is the \$50,000 classified?
 
 ???
 
-**\$30,000 operating and \$20,000 investing.** Cumulative distributions of \$120,000 exceed cumulative earnings of \$100,000 by \$20,000. That excess is a return **of** investment. The rest is a return **on** investment.
+**\$30,000 operating and \$20,000 investing.**
+
+Distributions to date, \$120,000, exceed earnings to date by \$20,000. That excess is a return **of** investment. The rest is a return **on** investment.
 
 ## working-capital-signs
 title: Working capital signs

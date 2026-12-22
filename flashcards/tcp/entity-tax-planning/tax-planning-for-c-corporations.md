@@ -25,16 +25,24 @@ After an ownership change, a loss corporation's Section 382 limitation is \$150,
 **\$128,000**, which is 80% × \$160,000. The deduction is the **smaller** of the Section 382 limitation and 80% of taxable income, so the 80% limit still applies after an ownership change.
 
 ## valuing-acquired-nols
-title: What a target's NOLs are worth
+title: What a target's NOLs save
 section: section-382-planning
 
-Polar Inc. has \$3,000,000 of NOLs. It is being acquired in an ownership change when its stock is worth \$4,000,000 and the long-term tax-exempt rate is 3%. What is the most tax the NOLs can save a year at 21%, and how should the buyer value them?
+A buyer acquires all of Polar Inc., which has \$3,000,000 of NOLs, when its stock is worth \$4,000,000 and the long-term tax-exempt rate is 3%. What is the most tax the NOLs can save a year at 21%?
 
 ???
 
-**\$25,200 a year:** 21% × the \$120,000 annual limitation (\$4,000,000 × 3%).
+**\$25,200 a year:** 21% × the \$120,000 annual Section 382 limitation (\$4,000,000 × 3%).
 
-The buyer should value them at the **present value** of the deductions it can actually take, not at 21% of face value.
+## pricing-acquired-nols
+title: Paying for a target's NOLs
+section: section-382-planning
+
+A corporation is buying a target with large NOLs, in an ownership change. How should it value the NOLs when it sets the price?
+
+???
+
+At the **present value** of the tax saved by the deductions it can actually take each year under the Section 382 limitation, not at 21% of their face value.
 
 ## absorbing-an-expiring-capital-loss
 title: Using an expiring capital loss
@@ -62,27 +70,39 @@ A corporation sells stock at an \$80,000 gain to use an expiring capital loss ca
 A **loss** is disallowed if substantially identical stock is bought within 30 days before or after the sale.
 
 ## moving-payroll-between-states
-title: Apportionment formula and payroll
+title: Two apportionment formulas compared
 section: apportionment
 
-State A has 20% of a corporation's sales, 70% of its payroll, and 60% of its property. What share of income does State A tax under an equally weighted three-factor formula, and under a single sales factor? Under which does moving payroll out of State A help?
+State A has 20% of a corporation's sales, 70% of its payroll, and 60% of its property. What share of its income does State A tax under an equally weighted three-factor formula, and under a single sales factor?
 
 ???
 
-**50%** under three factors, (20% + 70% + 60%) ÷ 3, and **20%** under the single sales factor.
+**Three factors: 50%**, or (20% + 70% + 60%) ÷ 3.
 
-Moving payroll lowers State A's share only under the **three-factor** formula. A single sales factor looks only at where the customers are.
+**Single sales factor: 20%.**
+
+## payroll-under-a-sales-factor
+title: Moving payroll out of a state
+section: apportionment
+
+A corporation plans to move payroll out of a state to cut the income that state taxes. Does the move work under an equally weighted three-factor formula, and under a single sales factor?
+
+???
+
+**Three factors: Yes.** Less payroll in the state lowers its share.
+
+**Single sales factor: No.** The formula looks only at where the customers are.
 
 ## throwback-vs-throwout
 title: Throwback vs. throwout
 section: sourcing-sales-for-the-sales-factor
 
-A company ships \$1,000,000 of goods from State A: \$400,000 to State A customers, \$400,000 to states that tax the company, and \$200,000 to a state that cannot tax it. What is State A's sales factor under a throwback rule, and under a throwout rule?
+A company ships \$1,000,000 of goods from State A: \$400,000 within State A, \$400,000 to states that tax it, and \$200,000 to a state that cannot. What is State A's sales factor under a throwback rule, and under a throwout rule?
 
 ???
 
-- **Throwback: 60%.** The untaxed sales are added to State A's numerator: \$600,000 ÷ \$1,000,000.
-- **Throwout: 50%.** They are dropped from the denominator: \$400,000 ÷ \$800,000.
+- **Throwback: 60%.** The untaxed sales join State A's numerator: \$600,000 ÷ \$1,000,000.
+- **Throwout: 50%.** They leave the denominator: \$400,000 ÷ \$800,000.
 
 With neither rule, the factor is 40%.
 
@@ -327,10 +347,20 @@ A **cross-purchase agreement**, in which the owners insure each other, avoids th
 title: Redemption in partial liquidation
 section: partial-liquidations
 
-A corporation sells one of its two long-held businesses and distributes the proceeds pro rata in redemption of stock. Which shareholders can get exchange treatment, and what is the safe harbor?
+A corporation sells one of its two long-held businesses and distributes the proceeds pro rata in redemption of stock. Which shareholders can treat the redemption as an exchange, and why can a pro rata one qualify?
 
 ???
 
-**Shareholders that are not corporations.** This test looks at whether the **corporation's** business genuinely contracts, so a pro rata distribution qualifies.
+**Shareholders that are not corporations.** The test looks at whether the **corporation's** business genuinely contracts, not at how a shareholder's percentage changes, so a pro rata distribution qualifies.
 
-Safe harbor: the corporation stops a business actively conducted for at least **5 years** (and not acquired in a taxable transaction in that time), distributes its assets or sale proceeds, and still conducts another such business.
+## partial-liquidation-safe-harbor
+title: Partial liquidation safe harbor
+section: partial-liquidations
+
+What three things must a corporation do to meet the safe harbor for a partial liquidation?
+
+???
+
+1. **Stop a business** actively conducted for at least **5 years**, and not acquired in a taxable transaction in that time.
+2. **Distribute** that business's assets or sale proceeds.
+3. **Still conduct** another business that meets the same 5-year test.

@@ -96,13 +96,11 @@ Without the basis increase, the owner would be taxed on it later, when selling t
 title: QBI of a sole proprietor
 section: deductions-that-reduce-qualified-business-income
 
-A sole proprietor has \$80,000 of net profit on Schedule C. Schedule 1 shows deductions of \$5,650 for half of self-employment tax, \$4,350 for self-employed health insurance, and \$10,000 for a SEP, all from this business. What is qualified business income (QBI)?
+A sole proprietor has \$80,000 of net profit. The business's deductions on Schedule 1 are \$5,650 for half of self-employment tax, \$4,350 for health insurance, and \$10,000 for a SEP. What is qualified business income (QBI)?
 
 ???
 
-**\$60,000.** All three deductions reduce QBI to the extent they are attributable to the business, even though they never appear on Schedule C.
-
-A return that takes QBI straight from Schedule C overstates the QBI deduction.
+**\$60,000.** All three deductions reduce QBI, even though they never appear on Schedule C. Taking QBI straight from Schedule C would overstate the QBI deduction.
 
 ## guaranteed-payment-creates-loss
 title: Guaranteed payment larger than profit

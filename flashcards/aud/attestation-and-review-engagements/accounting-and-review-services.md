@@ -121,11 +121,21 @@ What five elements must a compilation report include?
 
 ???
 
-1. Management is responsible for the statements.
-2. Which statements were compiled.
-3. The compilation was performed in accordance with SSARSs.
-4. The accountant did not audit or review them, was not required to verify management's information, and gives no opinion, conclusion, or assurance.
-5. Signature, city and state, and date.
+1. Management's **responsibility** for the statements.
+2. Which **statements** were compiled.
+3. That the compilation followed **SSARSs**.
+4. What the accountant did **not** do, and that it gives no assurance.
+5. The **signature**, city and state, and date.
+
+## compilation-report-limits
+title: Limits stated in a compilation report
+section: the-compilation-report
+
+A compilation report tells readers its limits. What does it say the accountant did not do, was not required to do, and does not give?
+
+???
+
+The accountant **did not audit or review** the statements, **was not required to verify** management's information, and gives **no opinion, conclusion, or assurance**.
 
 ## independence-reasons-disclosed
 title: Reasons for lacking independence

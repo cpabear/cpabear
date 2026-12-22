@@ -147,13 +147,7 @@ Add `WHERE UserID IS NOT NULL` inside the subquery, or rewrite the test as a lef
 title: Benchmark set by a subquery
 section: subqueries-that-return-one-value
 
-Which invoices does this return?
-
-| ID | Amount | Status |
-|---:|---:|---|
-| 1 | 3000 | Open |
-| 2 | 5000 | Open |
-| 3 | 10000 | Paid |
+The open invoices are 3000 and 5000, and the only paid one is 10000. Which does this query return?
 
 ```sql
 SELECT ID FROM Invoices
@@ -165,7 +159,7 @@ WHERE Status = 'Open'
 
 ???
 
-**None.** The outer filter does not reach inside the subquery, so the benchmark is the average of all three, 6000. With `WHERE Status = 'Open'` inside the subquery too, it would be 4000, and invoice 2 would qualify.
+**None.** The outer filter does not reach inside the subquery, so the benchmark is the average of all three, 6000. To compare with open invoices only, repeat the filter inside the subquery.
 
 ## exists-vs-join
 title: EXISTS vs. a join
@@ -200,6 +194,37 @@ When `UNION ALL` stacks two queries, how are their columns matched, and what err
 ???
 
 **By position, not by name.** If the second query lists CustomerID and InvoiceID in the opposite order, customer numbers land in the InvoiceID column with no error, because both are whole numbers.
+
+## vendor-totals-by-join
+title: Vendor totals by type of join
+section: left-joins-and-finding-unmatched-records
+
+Vendors holds four vendors, one of them with no payments. A query joins it to Payments and totals the payments by vendor. What does a left join from Vendors return, and what does an inner join return?
+
+???
+
+- **Left join: 4 rows.** The vendor with no payments has a NULL total.
+- **Inner join: 3 rows.** That vendor is left out.
+
+## join-to-spot-inactive-vendors
+title: Payments report for vendor cleanup
+section: left-joins-and-finding-unmatched-records
+
+A report of total payments by vendor will also be used to spot inactive vendors that should be removed. Which join does it need, and why?
+
+???
+
+A **left join from Vendors to Payments**. It shows the whole vendor master file, including vendors with no payments. An inner join would hide exactly those vendors.
+
+## ghost-employee-query
+title: Payroll joined to employees
+section: left-joins-and-finding-unmatched-records
+
+To find payments to terminated employees, an analyst inner joins Payroll to Employees. What improper payment can this never find, and what would find it?
+
+???
+
+A payment to someone **not in Employees at all**, such as a ghost employee. The inner join drops those rows. Use a **left join** from Payroll with `WHERE e.EmployeeID IS NULL`.
 
 ## cleaning-text-before-matching
 title: Cleaning text before matching
@@ -285,6 +310,30 @@ An administrator runs an `UPDATE` with no `WHERE` clause in a tool set to autoco
 
 **No.** Autocommit commits each statement the moment it runs, so nothing is left to roll back. The change can be undone only by another change, or by restoring a backup and replaying the database log.
 
+## developer-deletes-invoices
+title: Developer deleting paid invoices
+section: commands-that-change-data-or-structure
+
+To clean up old records, a developer deletes every paid invoice directly in the production database. What three control weaknesses does this show?
+
+???
+
+1. **Segregation of duties:** a developer can change production data.
+2. **Change management:** no request, approval, or testing.
+3. **Data retention:** records the company must keep, and their audit trail, were destroyed.
+
+## restricting-production-changes
+title: Limiting production database changes
+section: commands-that-change-data-or-structure
+
+Developers can run `UPDATE` and `DELETE` in a production database. What three steps would control this?
+
+???
+
+1. Take the rights away with **`REVOKE`**.
+2. Run data changes through **approved procedures**.
+3. **Review the database logs.**
+
 ## relevant-vs-complete
 title: Relevant vs. complete data set
 section: examining-a-query-for-relevance-and-completeness
@@ -368,6 +417,16 @@ A report inner joins Customers to unpaid Invoices and keeps customers `HAVING SU
 
 1. **Invoices with no matching customer**, which the inner join drops.
 2. **Customers whose credit limit is NULL**, because a total compared with NULL is never true.
+
+## unrecorded-termination
+title: NULL termination dates
+section: examining-a-query-for-relevance-and-completeness
+
+A payroll test keeps rows where `TerminationDate < PayDate`. The date is NULL for current employees. Which terminated employees does it miss?
+
+???
+
+**Anyone whose termination was never recorded.** The NULL date excludes that person just as it correctly excludes current employees.
 
 ## limit-without-order-by
 title: LIMIT and TOP

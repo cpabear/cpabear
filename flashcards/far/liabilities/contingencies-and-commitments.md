@@ -196,6 +196,28 @@ What separates an environmental remediation liability from an asset retirement o
 - **Remediation liability:** arises from **improper** operation, such as a leak or spill. The cost is **expensed**.
 - **Asset retirement obligation:** arises from the **normal** operation of a long-lived asset, such as a legal duty to cap a landfill. Its fair value is **added to the asset's cost**.
 
+## counsel-names-likely-amount
+title: Counsel names a likely amount
+section: measuring-a-range-of-loss
+
+Bear Co.'s probable loss on a claim is \$150,000 to \$450,000, with no amount more likely than any other. Counsel then names \$250,000 as the most likely amount. How do the accrual and the disclosure change?
+
+???
+
+**Accrual:** up from the \$150,000 minimum to the \$250,000 best estimate.
+
+**Possible additional loss disclosed:** down from \$300,000 to \$200,000.
+
+## injured-guest-no-claim
+title: Injured guest who has not complained
+section: unasserted-claims
+
+A Cub Entertainment ride injures a guest, who has not complained or hired a lawyer. Counsel thinks a claim is unlikely but would probably succeed if made. Does Cub accrue or disclose anything?
+
+???
+
+**Neither.** For an unasserted claim, the first question is whether it is probable that the claim will be **asserted**. Here it is not, so the chance of losing never comes into it.
+
 ## guarantee-inception-liability
 title: Guarantee with remote default
 section: guarantees
@@ -272,6 +294,18 @@ A company guarantees an unrelated supplier's loan and charges nothing. What does
 
 Debit **expense** and credit **guarantee liability** for the guarantee's fair value, for example the premium it would charge to issue the same guarantee in a standalone, arm's-length transaction with an unrelated party.
 
+## parent-guarantees-subsidiary-loan
+title: Parent's guarantee of a subsidiary's loan
+section: guarantees
+
+Panda Industries guarantees a \$5,000,000 bank loan of its wholly owned subsidiary. Default is remote. What does Panda recognize and disclose?
+
+???
+
+**It recognizes no liability.** A parent's guarantee of its subsidiary's debt is an exception to the recognition rule.
+
+**It discloses the guarantee**, with its nature, its term, and the \$5,000,000 maximum payment, even though default is remote.
+
 ## gain-contingency
 title: Jury award under appeal
 section: gain-contingencies
@@ -310,3 +344,15 @@ When is a business interruption insurance recovery for lost profits recognized?
 ???
 
 **When the claim is settled.** The whole recovery is a gain contingency. Profits that were never earned were never recorded, so there is no recorded loss for it to offset.
+
+## gain-settled-after-year-end
+title: Gain settled after year-end
+section: gain-contingencies
+
+At December 31, counsel thought Polar Co. would probably win a patent suit. It settles on February 5 for \$400,000 in Polar's favor, before the December 31 statements are issued. How do those statements report it?
+
+???
+
+**Disclosed only**, as a subsequent event.
+
+A gain is recognized when it is **realized**, however probable it was at year-end. Polar records the \$400,000 gain in the new year.

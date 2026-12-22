@@ -90,7 +90,7 @@ In the CAR IN BIG elimination entry, what do the letters stand for, and which si
 title: Elimination entry
 section: the-elimination-entry
 
-Bear Co. buys 75% of Polar Co. for \$300,000. The NCI's fair value is \$100,000. Polar has common stock of \$50,000, APIC of \$90,000, and retained earnings of \$160,000. Only its equipment differs from book value: it is worth \$60,000 more. Record the elimination entry.
+Bear Co. buys 75% of Polar Co. for \$300,000. The NCI is worth \$100,000. Polar has common stock of \$50,000, APIC of \$90,000, and retained earnings of \$160,000. Its equipment is worth \$60,000 above book value. Record the elimination entry.
 
 ???
 
@@ -104,7 +104,7 @@ Cr. Investment in Polar[a] 300,000
 Cr. Noncontrolling interest[e] 100,000
 ```
 
-Goodwill is \$400,000 - (\$300,000 book value + \$60,000).
+Goodwill: \$400,000 - (\$300,000 + \$60,000).
 
 ## equity-at-acquisition
 title: Equity at acquisition
@@ -130,13 +130,13 @@ An acquired building is worth less than its carrying amount, and an assumed note
 title: Consolidated total assets
 section: the-consolidated-balance-sheet-on-the-acquisition-date
 
-Right after an acquisition, the parent's total assets are \$900,000, including its \$240,000 investment in the subsidiary. The subsidiary's identifiable assets have a book value of \$360,000 and a fair value of \$400,000. Goodwill is \$50,000. What are consolidated total assets?
+A parent has total assets of \$900,000, including its new \$240,000 investment in a subsidiary. The subsidiary's identifiable assets have a \$360,000 book value and a \$400,000 fair value. Goodwill is \$50,000. What are consolidated total assets?
 
 ???
 
-**\$1,110,000:** \$900,000 - \$240,000 + \$400,000 + \$50,000.
+**\$1,110,000**: \$900,000 - \$240,000 + \$400,000 + \$50,000.
 
-Remove the investment, add all of the subsidiary's assets at fair value, and add goodwill. The parent's own assets stay at their carrying amounts.
+Remove the investment, then add all of the subsidiary's identifiable assets at **fair value** and goodwill. The parent's own assets stay at their carrying amounts.
 
 ## step-up-expense-pattern
 title: Step-up expense pattern
@@ -157,14 +157,14 @@ These entries are made only in the consolidation worksheet, unless the subsidiar
 title: Step-up expense computation
 section: fair-value-adjustments-in-later-years
 
-An acquisition on January 1, Year 1, stepped up inventory by \$20,000 (all sold in Year 1) and equipment by \$80,000 (8 years left), and recognized a \$30,000 customer list (5-year life). What expense does the worksheet add in Year 1 and in Year 2?
+On January 1, Year 1, an acquisition steps up inventory by \$20,000 (all sold in Year 1) and equipment by \$80,000 (8 years left), and adds a \$30,000 customer list (5-year life). What expense does the worksheet add in Years 1 and 2?
 
 ???
 
 **\$36,000 in Year 1 and \$16,000 in Year 2.**
 
-- Year 1: \$20,000 of cost of goods sold + \$10,000 of depreciation + \$6,000 of amortization
-- Year 2: \$10,000 + \$6,000, because the inventory step-up does not recur
+- Every year: \$10,000 of depreciation + \$6,000 of amortization
+- Year 1 only: \$20,000 of cost of goods sold
 
 ## intangible-recognition-criteria
 title: Intangible recognition criteria

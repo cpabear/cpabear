@@ -248,14 +248,21 @@ As an **internal balance**: \$70,000 for governmental activities and (\$70,000) 
 If the fund mainly served governmental departments, the loan would be eliminated.
 
 ## computing-internal-balances
-title: Computing internal balances and transfers
+title: Computing internal balances
 section: step-3-the-result
 
-A General Fund lent \$90,000 to the electric enterprise fund and owes it \$35,000 for power. It transferred \$120,000 to the transit enterprise fund and \$200,000 to the debt service fund. What are governmental activities' internal balances and transfers government-wide?
+A General Fund lent \$90,000 to the electric enterprise fund and owes it \$35,000 for power. What do governmental activities report as internal balances government-wide?
 
 ???
 
-- **Internal balances: \$55,000** (\$90,000 - \$35,000)
-- **Transfers: (\$120,000)**
+**\$55,000** = \$90,000 - \$35,000. Business-type activities report (\$55,000), so the total column shows zero.
 
-Business-type activities report the opposite amounts, so the total is zero. The \$200,000 is eliminated, because both funds are governmental.
+## computing-government-wide-transfers
+title: Computing government-wide transfers
+section: step-3-the-result
+
+A General Fund transfers \$120,000 to the transit enterprise fund and \$200,000 to the debt service fund. What do governmental activities report on the transfers line government-wide?
+
+???
+
+**(\$120,000).** Only the transfer between governmental and business-type activities remains. The \$200,000 is eliminated, because both funds are governmental.

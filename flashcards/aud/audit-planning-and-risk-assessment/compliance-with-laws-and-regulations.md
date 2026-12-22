@@ -127,14 +127,23 @@ The auditor obtains an understanding of the payment and the further information 
 title: Response to suspected noncompliance
 section: when-noncompliance-is-identified-or-suspected
 
-The auditor becomes aware of possible noncompliance. What does the auditor do before discussing it with management?
+The auditor becomes aware of possible noncompliance. What two things does the auditor do before discussing it with management?
 
 ???
 
-1. **Obtain an understanding** of the act and the circumstances in which it occurred.
-2. **Obtain further information** to evaluate the possible effect on the statements: fines, penalties, damages, contingent liabilities, and disclosures.
+1. **Obtain an understanding** of the act and its circumstances.
+2. **Obtain further information** to evaluate the possible effect on the statements, such as fines, damages, and required disclosures.
 
-After the discussion, the auditor considers the implications for the rest of the audit and documents the matter.
+## after-noncompliance-discussion
+title: After discussing suspected noncompliance
+section: when-noncompliance-is-identified-or-suspected
+
+The auditor has discussed suspected noncompliance with management. What two steps remain?
+
+???
+
+1. **Consider the implications** for the rest of the audit, including the risk assessment and the reliability of management's written representations.
+2. **Document** the matter, the discussions, and the conclusions.
 
 ## management-involved
 title: Management involved in noncompliance

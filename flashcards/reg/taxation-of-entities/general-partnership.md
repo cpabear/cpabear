@@ -56,21 +56,33 @@ What makes a partnership item separately stated instead of part of ordinary busi
 
 ???
 
-Partners may face **different limits or rates** on it. Examples: capital and §1231 gains and losses, charitable contributions, interest and dividends, rental real estate income, §179 expense, foreign taxes, and investment interest.
+Partners may face **different limits or rates** on it.
 
 Items every partner treats the same way, such as sales, wages, and regular depreciation, are netted into ordinary business income.
+
+## separately-stated-examples
+title: Sorting partnership items
+section: ordinary-business-income-vs-separately-stated-items
+
+Which of these does a partnership state separately: wages, §179 expense, regular depreciation, rental real estate income, cost of goods sold, charitable contributions?
+
+???
+
+**§179 expense, rental real estate income, and charitable contributions.**
+
+So are capital and §1231 gains and losses, interest and dividends, foreign taxes, and investment interest.
 
 ## ordinary-business-income
 title: Computing ordinary business income
 section: ordinary-business-income-vs-separately-stated-items
 
-A partnership has \$500,000 of sales, \$200,000 of cost of goods sold, \$80,000 of wages, a \$40,000 guaranteed payment, \$30,000 of §179 expense, \$10,000 of charitable contributions, and a \$15,000 long-term capital gain. What is its ordinary business income?
+A partnership has \$500,000 of sales, \$200,000 of cost of goods sold, \$80,000 of wages, a \$40,000 guaranteed payment, and \$30,000 of §179 expense. What is its ordinary business income?
 
 ???
 
 **\$180,000** = \$500,000 - \$200,000 - \$80,000 - \$40,000.
 
-The §179 expense, the contributions, and the capital gain are separately stated. The guaranteed payment is deducted here and also reported on the receiving partner's K-1.
+The guaranteed payment is deducted. The §179 expense is not, because it is **separately stated**.
 
 ## nondeductible-expenses
 title: Government fine paid by a partnership
@@ -179,13 +191,13 @@ What does each letter of BASE stand for in computing a partner's outside basis?
 title: Outside basis for the year
 section: the-base-mnemonic
 
-A partner starts the year with outside basis of \$30,000. The partner's shares for the year are \$25,000 of ordinary income, \$2,000 of tax-exempt interest, \$1,000 of nondeductible expenses, and an \$8,000 increase in liabilities. The partner also receives a \$10,000 cash distribution. What is ending basis?
+A partner's outside basis starts at \$30,000. The year brings \$25,000 of ordinary income, \$2,000 of tax-exempt interest, an \$8,000 increase in share of liabilities, and a \$10,000 cash distribution. What is ending basis?
 
 ???
 
-**\$54,000** = \$30,000 + \$25,000 + \$2,000 + \$8,000 - \$10,000 - \$1,000.
+**\$55,000** = \$30,000 + \$25,000 + \$2,000 + \$8,000 - \$10,000.
 
-Tax-exempt income increases basis and nondeductible expenses reduce it, though neither affects taxable income.
+Tax-exempt income increases basis even though it is not taxed.
 
 ## liability-decrease
 title: Drop in a partner's debt share
@@ -219,25 +231,37 @@ What happens to losses suspended for lack of outside basis when the partner sell
 
 ## general-partner-se-income
 title: General partner's self-employment income
-section: items-that-are-not-self-employment-income
+section: self-employment-tax
 
-A general partner's K-1 shows \$60,000 of ordinary business income from operations, a \$30,000 guaranteed payment for services, \$5,000 of long-term capital gain, and \$4,000 of rental real estate income. What is the partner's self-employment income?
+A general partner's K-1 shows \$60,000 of ordinary business income from operations, a \$30,000 guaranteed payment for services, and \$4,000 of rental real estate income. What is the partner's self-employment income?
 
 ???
 
-**\$90,000**: the share of ordinary business income plus the guaranteed payment for services.
+**\$90,000**: the share of ordinary business income plus the guaranteed payment for services. Rents from real estate are generally left out.
 
-Rents from real estate, interest and dividends on investments, and gains on property other than inventory are generally left out, even for a partner who works full time.
+## k-1-items-outside-se-income
+title: Items outside self-employment income
+section: items-that-are-not-self-employment-income
+
+What three kinds of partnership income are generally not self-employment income, even for a general partner who works full time in the business?
+
+???
+
+1. **Rents** from real estate
+2. **Interest and dividends** on investments
+3. **Gains** on property other than inventory, such as capital and §1231 gains and §1245 recapture
 
 ## se-income-in-loss-year
 title: Self-employment income with a loss
 section: items-that-are-not-self-employment-income
 
-A general partner receives a \$50,000 guaranteed payment for services, and the partner's share of the partnership's ordinary business loss, after deducting it, is \$12,000. What is the partner's self-employment income before the 92.35% adjustment?
+A general partner receives a \$50,000 guaranteed payment for services and has a \$12,000 share of the partnership's ordinary business loss. What is the partner's self-employment income, before the 92.35% adjustment?
 
 ???
 
-**\$38,000.** A general partner's share of an ordinary business loss counts, so it offsets the guaranteed payment. It would also offset profit from the partner's other business, such as a sole proprietorship.
+**\$38,000.** A general partner's share of an ordinary business loss counts, so it **offsets** the guaranteed payment.
+
+It would also offset profit from the partner's own sole proprietorship.
 
 ## current-distribution-gain
 title: Gain on a current distribution

@@ -16,6 +16,16 @@ What five things should a sound change management process make sure is true of e
 4. **Segregated:** the person who writes it does not approve it or move it into production.
 5. **Reversible:** a failed change can be rolled back.
 
+## one-person-change
+title: Change handled by one person
+section: purpose-of-change-management
+
+The person who developed a change to the inventory module also approved it and deployed it to production. What deficiency is this, and what could go wrong?
+
+???
+
+A **segregation of duties** deficiency. One person could put an **unauthorized or untested change** into production, so different people should develop, approve, and deploy it.
+
 ## baseline-configuration
 title: Baseline configuration
 section: tools-and-documentation
@@ -145,17 +155,17 @@ Both carry moderate risk and moderate cost.
 title: Control totals in a data conversion
 section: data-conversion-controls
 
-Totals from the old system are compared with the new one after a conversion. What does each result point to?
+After a data conversion, totals from the old and new systems are compared. What does each result point to?
 
 - The record count differs.
-- The count agrees, but the dollar total differs.
-- Both agree, but a hash total of vendor numbers differs.
+- Only the dollar total differs.
+- Only a hash total of vendor numbers differs.
 
 ???
 
-- Count differs: records were **dropped or duplicated**.
-- Only the dollar total differs: **amounts were altered**.
-- Only the hash total differs: **identifying fields were changed**, so some records carry the wrong vendor number.
+- Record count: records were **dropped or duplicated**.
+- Dollar total: **amounts were altered**.
+- Hash total: **identifying fields were changed**, so some records carry the wrong vendor number.
 
 ## post-implementation-review
 title: Post-implementation review
@@ -166,6 +176,19 @@ When is a post-implementation review held, and what does it ask?
 ???
 
 **A few months after go-live.** It asks whether the new system meets the objectives in its business case, whether its controls work as designed, and what the project can teach the next one.
+
+## converting-a-payroll-system
+title: Replacing a payroll system
+section: system-conversion-approaches
+
+A payroll error would affect every employee, so Bear Co. wants the lowest-risk way to replace its payroll system. Which conversion approach fits, and what two protections does it give?
+
+???
+
+**Parallel conversion.** Running both systems side by side:
+
+1. Lets Bear **compare results** before retiring the old system.
+2. Keeps a **fallback** if the new one fails.
 
 ## patch-steps
 title: Patch management steps
@@ -189,9 +212,18 @@ A critical patch would break an application the business depends on, so it canno
 
 ???
 
-A documented **exception**, approved for a limited time by the system's business owner or another manager with authority to accept the risk, plus **compensating controls** that reduce the exposure, such as isolating the system on its own network segment.
+A documented **exception**, approved by the system's business owner or another manager with authority to accept the risk, plus **compensating controls** that reduce the exposure, such as isolating the system on its own network segment.
 
-It needs an expiration date and a plan to patch, upgrade, or replace the system.
+## patch-exception-expiry
+title: Keeping a patch exception temporary
+section: when-a-patch-cannot-be-applied
+
+A manager approves an exception that lets a system run without a critical patch. What two things should it carry so that it does not become permanent?
+
+???
+
+1. An **expiration date**, when the exception is reviewed again.
+2. A **plan** to patch, upgrade, or replace the system.
 
 ## emergency-change-requirements
 title: Emergency change follow-up
@@ -223,9 +255,29 @@ Under the three-category approach that follows ITIL, how is each kind of change 
 
 ???
 
-- **Standard:** low-risk, frequent, and documented. Each type is approved once, in advance, and each instance is pre-authorized but still logged.
-- **Normal:** goes through the full process. Higher-risk ones often go to a change advisory board.
-- **Emergency:** takes an expedited route. Someone the policy names, often a designated manager, authorizes it quickly, and formal approval follows after the fact.
+- **Standard:** each type once, in advance.
+- **Normal:** each change, through the full process.
+- **Emergency:** quickly, by someone the policy names, with formal approval after the fact.
+
+## what-makes-a-change-standard
+title: Traits of a standard change
+section: standard-changes
+
+What makes a change "standard", such as a routine anti-malware signature update, and what record does each one still need?
+
+???
+
+It is **low-risk**, made **often**, follows a **documented procedure**, and has a known outcome. Each one must still be **logged in a ticket**, though it needs no approval of its own.
+
+## change-advisory-board
+title: Change advisory board
+section: standard-changes
+
+Which changes often go to a change advisory board (CAB), and what does the board weigh?
+
+???
+
+**Higher-risk normal changes.** The board, drawn from IT and the business areas affected, weighs the change's risk, timing, and effect on other systems before it is authorized.
 
 ## standard-change-exception
 title: Standard change with no approval
@@ -258,13 +310,31 @@ Changing one setting can switch a control off for every transaction.
 title: Vendor default settings
 section: selecting-parameters-for-acquired-software
 
-Why is it risky to go live on a purchased system's default settings, and who should decide the values instead?
+Why is it risky to go live on a purchased system's default settings?
 
 ???
 
-Defaults are chosen for easy installation and to suit many customers, so they may leave controls off (duplicate invoice checks, audit logging, second approvals).
+Defaults are chosen for easy installation and to suit many customers, so they may **leave controls off**, such as duplicate invoice checks, audit logging, and second approvals.
 
-The **business process owner** for each area should decide, with the choices approved, recorded in the baseline, and tested before go-live. After an upgrade, compare the settings with the baseline again.
+## deciding-control-settings
+title: Deciding settings for purchased software
+section: selecting-parameters-for-acquired-software
+
+When a company installs purchased software, who should decide each setting that affects controls, and what should happen to those choices before go-live?
+
+???
+
+The **business process owner** for each area, such as the payables manager for match tolerances. The choices are approved, recorded in the baseline configuration, and tested.
+
+## settings-after-an-upgrade
+title: Settings after a vendor upgrade
+section: selecting-parameters-for-acquired-software
+
+Why should a company compare a system's settings with its baseline after a vendor upgrade?
+
+???
+
+An upgrade can **add new settings** with default values or **reset existing ones**.
 
 ## cicd-authorization
 title: Authorization under continuous deployment
@@ -302,3 +372,14 @@ Koala Co.'s only IT employee writes and installs every change. Each month that e
 The list shows **only the changes that person chose to include**. The report must come from the system's own log, which IT cannot alter without that being recorded.
 
 Someone outside IT should then match every logged change to an approved request and document the review.
+
+## unit-tests-only-pipeline
+title: Error that reached month-end close
+section: continuous-integration-and-continuous-deployment-cicd
+
+A CI/CD pipeline runs only unit tests. A developer's change, seen by no one else, passes them and goes live with a calculation error. What two control weaknesses does this show?
+
+???
+
+1. **Inadequate testing.** Unit tests check components in isolation. Integration, system, or acceptance testing is designed to catch such an error.
+2. **No independent authorization** before the change reached production.

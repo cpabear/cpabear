@@ -43,16 +43,16 @@ In what order do a year's items adjust an S corporation shareholder's stock basi
 Basis never goes below zero. Losses come last, so a distribution is tested before they use up basis.
 
 ## stock-basis-computation
-title: Computing ending stock basis
+title: Computing the loss allowed
 section: adjustments-and-their-order
 
-An S corporation shareholder starts the year with \$20,000 of stock basis and no debt basis. The shareholder's items: ordinary loss \$10,000, long-term capital gain \$30,000, tax-exempt interest \$5,000, distributions \$45,000, and nondeductible expenses \$4,000. How much of the loss is allowed?
+An S corporation shareholder has \$20,000 of stock basis and no debt basis. This year brings \$35,000 of income, \$45,000 of distributions, \$4,000 of nondeductible expenses, and a \$10,000 loss. How much of the loss is allowed?
 
 ???
 
 **\$6,000.** Take the items in order:
 
-- \$20,000 + \$30,000 + \$5,000 = \$55,000
+- Income: \$20,000 + \$35,000 = \$55,000
 - Less distributions: \$10,000
 - Less nondeductible expenses: \$6,000
 - Less the loss: \$0, with \$4,000 suspended
@@ -282,4 +282,12 @@ In which four situations must an S corporation shareholder attach Form 7203 to t
 3. **Disposing of any stock**, even with no gain.
 4. Receiving a **loan repayment** from the corporation.
 
-The shareholder must track basis in other years too, since neither Form 1120-S nor the K-1 does.
+## basis-records-without-a-form
+title: Basis records in quiet years
+section: who-must-attach-form-7203
+
+An S corporation shareholder has nothing this year that requires Form 7203. Must the shareholder still work out stock and debt basis?
+
+???
+
+**Yes.** Each year's form starts from the last year's ending balances, and neither Form 1120-S nor the K-1 shows a shareholder's basis.

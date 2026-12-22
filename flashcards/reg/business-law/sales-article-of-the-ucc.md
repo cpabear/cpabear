@@ -97,19 +97,29 @@ The parties to a contract for goods agree in good faith to raise the price from 
 **A writing is needed**, because the modified contract is for \$500 or more and must satisfy the Statute of Frauds.
 
 ## swap-exceptions
-title: Exceptions to the UCC Statute of Frauds
+title: UCC Statute of Frauds exceptions
 section: statute-of-frauds
 
 What four exceptions (SWAP) make an oral contract for goods of \$500 or more enforceable?
 
 ???
 
-- **S**pecially manufactured goods not suitable for sale to others, once the seller has substantially begun
+- **S**pecially made goods not suitable for sale to others, once the seller has substantially begun
 - **W**ritten confirmation between merchants
 - **A**dmission in court that a contract was made
-- **P**erformance: goods received and accepted, or payment made and accepted
+- **P**erformance: goods or payment received and accepted
 
-Admission and performance work only up to the quantity involved.
+## partial-performance-quantity
+title: Oral contract partly performed
+section: statute-of-frauds
+
+Under an oral contract for 100 chairs at \$50 each, the buyer has received and accepted 30 chairs. Nothing else has happened. For how many chairs is the contract enforceable?
+
+???
+
+**30.** Performance makes an oral contract enforceable only for the **quantity** received and accepted, or paid for.
+
+An admission in court works the same way, up to the quantity admitted.
 
 ## quantity-in-the-writing
 title: Writing with the wrong quantity

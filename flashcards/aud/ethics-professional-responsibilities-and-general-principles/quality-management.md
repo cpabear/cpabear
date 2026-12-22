@@ -264,10 +264,32 @@ How often does the PCAOB inspect a registered firm that audits issuers?
 title: Conclusion of the annual evaluation
 section: the-annual-evaluation
 
-At its evaluation date, a firm has an unremediated deficiency in its system of quality management that is severe but confined to one small office. What does it conclude under the AICPA's standards?
+At its evaluation date, a firm's quality management system has an unremediated deficiency that is severe but confined to one small office. What does the firm conclude under the AICPA's standards?
 
 ???
 
-**Except for matters related to that deficiency, the system provides reasonable assurance**, because the effect is severe but not pervasive.
+**Except for matters related to that deficiency**, the system provides reasonable assurance that its objectives are being achieved. The effect is severe but **not pervasive**.
 
-The three possible conclusions mirror the unmodified, qualified, and adverse opinions. A severe deficiency remediated, with its effects corrected, by that date need not prevent the first.
+## annual-evaluation-choices
+title: Three possible annual conclusions
+section: the-annual-evaluation
+
+Under the AICPA's standards, what three conclusions can a firm reach in the annual evaluation of its quality management system, and which audit opinion does each mirror?
+
+???
+
+The system:
+
+1. **Provides** reasonable assurance (unmodified opinion)
+2. Provides it **except for** matters related to severe but not pervasive deficiencies (qualified)
+3. **Does not provide** it (adverse)
+
+## remediated-severe-deficiency
+title: Severe deficiency fixed in time
+section: the-annual-evaluation
+
+A firm remediates a severe deficiency in its quality management system and corrects its effects before the annual evaluation. Can it still conclude, with no exception, that the system provides reasonable assurance?
+
+???
+
+**Yes.** A severe deficiency that has been **remediated, with its effects corrected**, by the time of the evaluation need not prevent that conclusion.

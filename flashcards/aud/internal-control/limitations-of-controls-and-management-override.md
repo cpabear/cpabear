@@ -306,15 +306,23 @@ Bear Co. sells a plant in December to a newly formed company, mostly for a note 
 A sale to a buyer that has no way to pay may have no economic substance.
 
 ## heightened-override-response
-title: Response to a higher risk of override
+title: Response to heightened override risk
 section: effect-on-the-overall-audit-strategy
 
 The auditor judges override risk to be higher than usual. How do the nature, timing, and extent of procedures change?
 
 ???
 
-- **Nature:** more evidence from independent outside sources, and more unpredictability.
-- **Timing:** more work at or near year-end, and some procedures without advance notice.
-- **Extent:** larger samples, and journal entry testing of more accounts, locations, or periods.
+- **Nature:** more evidence from independent outside sources, and more unpredictability
+- **Timing:** more work at or near year-end, and some without notice
+- **Extent:** larger samples and wider journal entry testing
 
-The auditor may also rely less on controls that are vulnerable to override.
+## reliance-when-override-is-likely
+title: Relying on controls open to override
+section: effect-on-the-overall-audit-strategy
+
+The auditor finds that the entity's controls are vulnerable to management override. How may this change the auditor's reliance on controls?
+
+???
+
+The auditor may **rely less on those controls** and take a **more substantive approach**.

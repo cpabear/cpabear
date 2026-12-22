@@ -11,7 +11,7 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
-- **Flashcards.** Every chapter now has flashcards: its key ideas, with a question on the front and the answer on the back, and its open-ended practice questions. Open them from the new Flashcards menu in the top bar, then study a whole section, a few chapters, or just one, in order or shuffled. Click a card to turn it over, and drag it aside, or use the arrow keys, to go on to the next.
+- **Flashcards.** Every chapter now has flashcards: its key ideas as short cards, with a question on the front and the answer on the back. Open them from the new Flashcards menu in the top bar, then study a whole section, a few chapters, or just one, in order or shuffled. Click a card to turn it over, and drag it aside, or use the arrow keys, to go on to the next.
 - **Corrected: misstatements that look isolated, going concern in an interim review, and other rules.** Checking doubtful passages against the standards, the Code, and the regulations turned up rules the book had wrong or stated too broadly:
   - U.S. auditing standards have no exception for a sample misstatement that looks like a one-time event. The auditor projects it with the others and uses its cause to decide where else to look. Only the international standard lets an auditor leave out a proven anomaly. Four practice questions are replaced.
   - A nonissuer's interim review report includes a separate going concern section when last year's audit report had one and the doubt remains, or when the notes must and do state the doubt. A paragraph is optional only for an issuer. One practice question is replaced.

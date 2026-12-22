@@ -57,13 +57,13 @@ As **part of the city itself**, in the city's own governmental or proprietary fu
 title: Component unit criteria
 section: component-unit-criteria
 
-A legally separate organization is a component unit of a primary government if any one of three conditions applies. What are they?
+Any one of three conditions makes a legally separate organization a component unit of a primary government. What are they?
 
 ???
 
-1. **Appointment:** the government appoints a voting majority of its board, **and** can impose its will **or** has a potential financial benefit or burden relationship.
-2. **Fiscal dependency:** it is fiscally dependent on the government, **and** there is a potential financial benefit or burden relationship.
-3. Leaving it out would make the statements **misleading**.
+1. The government **appoints a voting majority** of its board, **and** can impose its will **or** has a financial benefit or burden relationship.
+2. It is **fiscally dependent** on the government, **and** there is a financial benefit or burden relationship.
+3. Leaving it out would be **misleading**.
 
 ## fiscal-dependency-alone
 title: Fiscal dependency by itself
@@ -83,9 +83,9 @@ What three facts together make a legally separate, tax-exempt foundation a discr
 
 ???
 
-1. Its resources are entirely or almost entirely for the **direct benefit** of the primary government, its component units, or its constituents.
-2. The primary government or its component units are entitled to, or can otherwise access, a **majority** of those resources.
-3. Those resources are **significant** to the primary government.
+1. Its resources are entirely or almost entirely for the **direct benefit** of the government, its component units, or its constituents.
+2. The government or its component units can access a **majority** of those resources.
+3. Those resources are **significant** to the government.
 
 ## imposing-will
 title: Ability to impose will
@@ -123,13 +123,11 @@ Any one is enough.
 title: Board members removed only for cause
 section: imposing-will-and-financial-benefit-or-burden
 
-A county appoints the whole board of a legally separate airport authority but can remove members only for misconduct. It has no other power over the authority, no claim to its resources, and no obligation for its debt or deficits. Is it financially accountable for the authority?
+A county appoints the whole board of a legally separate airport authority but can remove members only for misconduct. It has no other power over the authority and no financial tie to it. Is it financially accountable for the authority?
 
 ???
 
-**No.** Appointing the board is not enough, removal for cause is not removal at will, and there is no financial benefit or burden.
-
-Unless leaving it out would be misleading, the authority is a **related organization**, disclosed in the notes only.
+**No.** Appointing the board is not enough by itself. Removal for cause is not removal **at will**, so the county cannot impose its will, and there is no financial benefit or burden.
 
 ## blending-criteria
 title: Blending criteria
@@ -139,21 +137,43 @@ A government's component unit is blended if it meets any one of four criteria. W
 
 ???
 
-1. **Same governing body** in substance, **plus** a financial benefit or burden or operational responsibility by the primary government's management.
-2. It serves or benefits the primary government **exclusively or almost exclusively**.
-3. Its total debt is expected to be **repaid entirely or almost entirely** with the primary government's resources.
+1. **Same governing body** in substance, **plus** a financial or operational link.
+2. It **exclusively** (or almost) benefits the primary government.
+3. Its total debt will be **repaid** (almost) entirely by the primary government.
 4. It is a not-for-profit corporation whose **sole corporate member** is the primary government.
 
-## blended-or-discrete-scenario
-title: Blended or discretely presented
+## same-governing-body-link
+title: Link needed besides a shared board
 section: blended-component-units
 
-Two authorities are component units of Polar City, and neither shares its governing body. Authority A issues bonds only to build city offices, and city lease payments repay them. Authority B runs a public marina, and the city guarantees its bonds, which marina fees repay. How is each presented?
+A component unit's governing body is substantively the same as the primary government's. What else must be true for this criterion to require blending?
 
 ???
 
-- **Authority A: blended.** It exclusively benefits the city, and city resources repay its debt.
-- **Authority B: discretely presented.** It serves the public, and its own fees repay its debt. The guarantee is a financial burden, but it is not a blending criterion.
+Either of these links:
+
+- a **financial benefit or burden** relationship, or
+- the primary government's management has **operational responsibility** for the component unit.
+
+## blended-or-discrete-scenario
+title: Authority that builds city offices
+section: blended-component-units
+
+An authority is a component unit of Polar City with its own separate board. It issues bonds only to build city offices, and the city's lease payments repay them. Is it blended or discretely presented?
+
+???
+
+**Blended.** It exclusively benefits the city, and city resources repay its debt. Either one is enough.
+
+## guaranteed-bonds-and-blending
+title: Guaranteed bonds of a public marina
+section: blended-component-units
+
+A component unit of Polar City runs a public marina under its own board. The city guarantees its bonds, which marina fees repay. Is it blended or discretely presented?
+
+???
+
+**Discretely presented.** It serves the public, and its own fees repay its debt. The guarantee is a financial burden, but it is not a blending criterion.
 
 ## blended-general-fund
 title: General fund of a blended component unit
@@ -187,21 +207,29 @@ How does a government present each major, discretely presented component unit?
 
 ???
 
-In its **own column** in the government-wide statement of net position and statement of activities, unless that would reduce the statements' readability. Then it presents **combining statements** of the major component units after the fund financial statements.
-
-GASB 103 removed the older option of condensed information in the notes.
+In its **own column** in the government-wide statements. If that would make them hard to read, it presents **combining statements** after the fund financial statements instead. Condensed information in the notes is no longer an option.
 
 ## major-component-unit-judgment
 title: Deciding a component unit is major
 section: discretely-presented-component-units
 
-How does a government decide whether a component unit is major?
+How does a government decide whether a component unit is major? Does it use the 10% and 5% size tests?
 
 ???
 
-By **judgment** about the nature and significance of its relationship to the primary government, not the 10% and 5% size tests used for major funds.
+By **judgment** about the nature and significance of its relationship to the primary government. The 10% and 5% tests are for major **funds**, not component units.
 
-It is generally major if its services are essential for readers to see separately, it has significant transactions with the primary government, or there is a significant financial benefit or burden.
+## signs-of-major-component-unit
+title: Signs of a major component unit
+section: discretely-presented-component-units
+
+What three facts, any one of which is enough, generally make a component unit major?
+
+???
+
+1. Its **services** are essential for readers to see separately.
+2. It has **significant transactions** with the primary government.
+3. There is a significant **financial benefit or burden** relationship.
 
 ## discrete-component-unit-transactions
 title: Subsidy and loan to a component unit
@@ -255,10 +283,8 @@ It is a common distractor, because the board appointment makes it look like a co
 title: Measuring a joint venture interest
 section: reporting-an-equity-interest-in-a-joint-venture
 
-Kodiak City pays \$2,000,000 for a 25% equity interest in a joint venture. In Year 1 the joint venture's net position rises by \$800,000, and it distributes \$50,000 to the city. At what amount does the city report the investment in its government-wide statements?
+Kodiak City pays \$2,000,000 for a 25% equity interest in a joint venture. The venture's net position then rises \$800,000, and it distributes \$50,000 to the city. What investment does the city report government-wide?
 
 ???
 
-**\$2,150,000.** \$2,000,000 + (25% × \$800,000) - \$50,000
-
-It works like the equity method: cost, plus the city's share of the increase whether or not distributed, less distributions received. It is not remeasured to fair value.
+**\$2,150,000** = \$2,000,000 + (25% × \$800,000) - \$50,000. As under the equity method, add the city's share of the increase and subtract distributions received.

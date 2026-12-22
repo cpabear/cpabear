@@ -88,11 +88,11 @@ An entity elects the fair value option for its own bonds payable. Which part of 
 
 The part caused by a change in the **entity's own credit risk** (instrument-specific credit risk). The rest of the change goes to net income.
 
-## afs-gain-with-tax
-title: AFS gain with tax
+## afs-gain-before-tax
+title: AFS gain before tax
 section: recording-an-oci-item
 
-Polar Co. holds AFS debt securities with an amortized cost of \$300,000 and a year-end fair value of \$340,000, its first adjustment. The tax rate is 25%. Record the unrealized gain and its tax effect.
+Polar Co. holds AFS debt securities with an amortized cost of \$300,000 and a year-end fair value of \$340,000, its first adjustment. Record the unrealized gain, before any tax effect.
 
 ???
 
@@ -101,12 +101,22 @@ Dr. Fair value adjustment (AFS)[a] 40,000
 Cr. OCI (unrealized gain on AFS securities)[oci] 40,000
 ```
 
+The gain goes to OCI, not net income.
+
+## tax-on-an-oci-gain
+title: Tax on an OCI gain
+section: recording-an-oci-item
+
+Polar Co. records a \$40,000 unrealized gain on AFS debt securities in OCI. The tax rate is 25%. Record the tax effect.
+
+???
+
 ```journal
 Dr. OCI (tax effect)[oci] 10,000
 Cr. Deferred tax liability[l] 10,000
 ```
 
-The gain adds \$30,000 to equity, net of tax. The tax is charged to OCI, not to income tax expense.
+The tax is charged to **OCI**, not to income tax expense, so the gain adds \$30,000 to equity, net of tax.
 
 ## investee-oci-entry
 title: Investee OCI entry
@@ -265,7 +275,7 @@ To avoid **counting the gain or loss twice** in comprehensive income. It was in 
 title: AFS sale reclassification
 section: reclassification-adjustments
 
-Panda Industries carries AFS debt securities at \$58,000, including an \$8,000 unrealized gain recorded in OCI in an earlier year. It sells them for \$58,000. Ignoring taxes, record the reclassification and give the effect on this year's comprehensive income.
+Panda Industries sells AFS debt securities for \$58,000, their carrying amount. It recorded an \$8,000 unrealized gain on them in OCI in an earlier year. Ignoring taxes, record the reclassification.
 
 ???
 
@@ -274,7 +284,17 @@ Dr. OCI (reclassification adjustment)[oci] 8,000
 Cr. Fair value adjustment (AFS)[a] 8,000
 ```
 
-**No effect.** Net income includes the \$8,000 realized gain, and OCI falls by \$8,000.
+The \$8,000 is now a realized gain in net income, so it comes out of OCI.
+
+## afs-sale-and-comprehensive-income
+title: AFS sale and comprehensive income
+section: reclassification-adjustments
+
+A company sells AFS debt securities at their carrying amount and realizes an \$8,000 gain that was in OCI in an earlier year. Ignoring taxes, how does the sale affect this year's comprehensive income?
+
+???
+
+**No effect.** Net income includes the \$8,000 realized gain, and OCI falls by \$8,000. The gain was already in comprehensive income in the year it arose.
 
 ## prior-service-cost-amortization
 title: Prior service cost amortization

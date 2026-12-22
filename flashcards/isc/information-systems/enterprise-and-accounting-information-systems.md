@@ -53,12 +53,12 @@ Which AIS business process does each record belong to: remittance advice, receiv
 title: Batch vs. real-time processing
 section: batch-and-real-time-processing
 
-How do batch processing and online real-time processing differ in when the master files are updated, and what does each suit?
+How do batch and online real-time processing differ in when the master files are updated, and what does each suit?
 
 ???
 
-- **Batch:** transactions are collected and processed in one run, so the master files are out of date between runs. It suits large volumes of similar transactions, such as payroll.
-- **Real-time:** each transaction updates the master files as soon as it is entered. It suits order entry, where the next clerk needs current figures.
+- **Batch:** together, in one run, so the files are out of date between runs. It suits large volumes of similar transactions, such as payroll.
+- **Real-time:** as soon as each transaction is entered. It suits order entry, where the next clerk needs current figures.
 
 ## real-time-controls
 title: Controls in real-time processing
@@ -116,13 +116,21 @@ A web store sends each day's orders to the ERP system. What four typical control
 title: Electronic data interchange
 section: electronic-data-interchange-edi
 
-What is electronic data interchange (EDI), and what is a value-added network (VAN)?
+What is electronic data interchange (EDI), and why does no one have to re-enter the documents?
 
 ???
 
-**EDI** is the computer-to-computer exchange of business documents, such as purchase orders and invoices, between trading partners in a **standard format**, so nobody re-enters them.
+The **computer-to-computer exchange of business documents**, such as purchase orders and invoices, between trading partners. The documents are in a **standard format**, so the receiving system can process them directly.
 
-A **VAN** is a third-party network provider that receives, stores, and forwards each partner's documents. Partners can also connect directly over the internet.
+## value-added-network
+title: Value-added network
+section: electronic-data-interchange-edi
+
+In electronic data interchange (EDI), what does a value-added network (VAN) do, and is one required?
+
+???
+
+It is a **third-party network provider** that receives, stores, and forwards each partner's documents. It is not required: partners can also connect directly over the internet.
 
 ## edi-risks
 title: Risks of EDI
@@ -181,6 +189,17 @@ It gains stronger features in each area. It then needs:
 
 1. **More interface controls**, because every connection between applications is another interface.
 2. A decision on **which system holds the authoritative copy** of each master record, so the copies do not drift apart.
+
+## duplicate-edi-orders
+title: EDI orders processed twice
+section: electronic-data-interchange-edi
+
+Kingfisher Industries receives customer purchase orders by electronic data interchange (EDI), and several were processed twice. What two controls would catch this?
+
+???
+
+1. A **duplicate check** that rejects a second order with the same customer purchase order number.
+2. Comparing the **daily count** of orders received with the count the customer reports sending.
 
 ## processing-integrity-definition
 title: Processing integrity
@@ -270,6 +289,26 @@ Koala Co.'s payroll register prints on a shared office printer. Which type of pr
 
 An **output control**: output must reach only authorized recipients. Deliver the register through an access-controlled folder or portal, with a distribution list and a log of who received it.
 
+## order-for-a-discontinued-product
+title: Order for a discontinued product
+section: controls-over-processing-integrity
+
+Bear Co.'s ERP system accepted an order for a product that had been removed from the product master file. What input control is missing, and how would it work?
+
+???
+
+A **validity check**. The system would confirm that the product code exists in the current product master file and reject the order if it does not.
+
+## skipped-second-approval
+title: Second approval skipped
+section: reconciling-actual-processes-to-documented-procedures
+
+Policy requires two approvals for payments over \$10,000. A walkthrough shows that the second is routinely skipped for long-standing vendors. Is this a design deficiency or an operating deviation?
+
+???
+
+An **operating deviation**. The documented control is suitably designed, but it is not being performed consistently.
+
 ## rpa-suitable-tasks
 title: Tasks suited to RPA
 section: improving-the-performance-of-an-ais
@@ -319,3 +358,14 @@ Bear Co. outsources payroll to a service organization. Who is responsible for th
 
 1. Get the provider's **SOC report** to understand the provider's controls.
 2. Perform the **complementary user entity controls** the report assumes.
+
+## bot-after-a-format-change
+title: Bank reconciliation bot that fails
+section: improving-the-performance-of-an-ais
+
+A bank changes its statement format, and Bear Co.'s reconciliation bot starts to misclassify transactions. Nobody notices until quarter-end. Which two controls over the bot failed?
+
+???
+
+1. **Change management:** a change to a system the bot depends on should trigger review and testing of the bot.
+2. **Monitoring:** someone should check the bot's output, so errors are caught quickly.

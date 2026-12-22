@@ -164,10 +164,10 @@ What four kinds of items commonly go to OCI rather than net income?
 
 ???
 
-1. Unrealized holding gains and losses on **available-for-sale debt securities**
-2. **Foreign currency translation** adjustments from consolidating a foreign subsidiary
-3. **Pension** and other postretirement gains and losses, and prior service cost, not yet recognized in benefit cost
-4. Gains and losses on **cash flow hedge** derivatives, until the hedged transaction affects earnings
+1. Unrealized gains and losses on **available-for-sale debt securities**
+2. **Foreign currency translation** adjustments
+3. **Pension** gains and losses and prior service cost not yet in benefit cost
+4. Gains and losses on **cash flow hedges**, until the hedged transaction affects earnings
 
 ## afs-debt-vs-equity-securities
 title: AFS debt vs. equity securities

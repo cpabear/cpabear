@@ -83,15 +83,21 @@ Earlier years are **not restated** for later changes in benefit terms or assumpt
 title: Rolling the net pension liability forward
 section: example-schedule-of-changes-in-net-pension-liability-three-years-accumulated
 
-A city's total pension liability starts at \$30,000,000. Service cost is \$1,500,000, interest \$2,000,000, and benefit payments \$1,500,000. Ending plan fiduciary net position is \$24,000,000, and covered payroll is \$10,000,000. What are the ending net pension liability and its ratio to covered payroll?
+A total pension liability starts at \$30,000,000. Service cost is \$1,500,000, interest \$2,000,000, and benefit payments \$1,500,000. The plan's ending fiduciary net position is \$24,000,000. What is the ending net pension liability?
 
 ???
 
-**\$8,000,000 and 80%.**
+**\$8,000,000.** The ending total pension liability is \$30,000,000 + \$1,500,000 + \$2,000,000 - \$1,500,000 = \$32,000,000, less net position of \$24,000,000.
 
-- Ending total pension liability: \$30,000,000 + \$1,500,000 + \$2,000,000 - \$1,500,000 = \$32,000,000
-- Net pension liability: \$32,000,000 - \$24,000,000
-- Ratio: \$8,000,000 ÷ \$10,000,000
+## pension-liability-to-payroll
+title: Net pension liability to covered payroll
+section: example-schedule-of-changes-in-net-pension-liability-three-years-accumulated
+
+A city's total pension liability is \$32,000,000, plan fiduciary net position is \$24,000,000, and covered payroll is \$10,000,000. What percentage of covered payroll does its pension schedule show?
+
+???
+
+**80%** = \$8,000,000 ÷ \$10,000,000. The ratio uses the **net** pension liability, \$32,000,000 - \$24,000,000.
 
 ## benefit-payments-in-rollforward
 title: Benefit payments in the pension schedule
@@ -107,16 +113,21 @@ Because they reduce **both the total pension liability and the plan's fiduciary 
 title: Contribution deficiency computation
 section: the-schedule-of-employer-contributions
 
-A city's actuarially determined contribution is \$1,800,000. The city contributes \$1,500,000, employees contribute \$400,000, and covered payroll is \$12,000,000. What deficiency and percentage of covered payroll does the schedule of employer contributions show?
+A city's actuarially determined contribution is \$1,800,000. The city contributes \$1,500,000, and employees contribute \$400,000. What deficiency does its schedule of employer contributions show?
 
 ???
 
-**\$300,000 and 12.5%.**
+**\$300,000** = \$1,800,000 - \$1,500,000. Employee contributions are left out, because the schedule counts only the employer's.
 
-- Deficiency: \$1,800,000 - \$1,500,000
-- Percentage: \$1,500,000 ÷ \$12,000,000
+## contributions-to-payroll
+title: Contributions as a percentage of payroll
+section: the-schedule-of-employer-contributions
 
-Employee contributions are left out. Only the employer's contributions count.
+Covered payroll is \$12,000,000. The actuarially determined contribution is \$1,800,000, and the city actually contributes \$1,500,000. What percentage of covered payroll does its schedule of employer contributions show?
+
+???
+
+**12.5%** = \$1,500,000 ÷ \$12,000,000. The percentage uses the **actual** contributions.
 
 ## pension-schedule-dates
 title: Dates of the two pension schedules
@@ -130,15 +141,25 @@ As of what date is each pension RSI schedule measured: changes in the net pensio
 - **Employer contributions:** the employer's **fiscal year-end**.
 
 ## pension-notes-to-rsi
-title: Pension details in two sets of notes
+title: Pension details in notes to RSI
 section: the-schedule-of-employer-contributions
 
-For a government's pension plan, which go in the notes to RSI and which in the notes to the financial statements: methods used to calculate the actuarially determined contribution, factors that affect the trends, and the net pension liability at a discount rate 1 point higher and lower?
+What do a government's notes to RSI explain about its pension schedules?
 
 ???
 
-- **Notes to RSI:** the contribution methods and assumptions, and the factors that significantly affect the trends.
-- **Notes to the financial statements:** the discount rate sensitivity, along with the plan description and the discount rate itself.
+1. The significant **methods and assumptions** used to calculate the actuarially determined contribution.
+2. The **factors that significantly affect the trends**.
+
+## pension-sensitivity-location
+title: Pension discount rate sensitivity
+section: the-schedule-of-employer-contributions
+
+Do the net pension liability amounts at a discount rate 1 percentage point higher and lower go in the notes to RSI or the notes to the financial statements?
+
+???
+
+In the **notes to the financial statements**, along with the plan description and the discount rate itself.
 
 ## cost-sharing-schedule
 title: Schedules of a cost-sharing employer
@@ -153,16 +174,25 @@ Its first schedule shows its **proportionate share of the collective net pension
 It also presents a schedule of employer contributions, as a single employer does.
 
 ## cost-sharing-computation
-title: Cost-sharing ratios
+title: Proportionate share of a pension plan
 section: schedules-for-cost-sharing-employers
 
-A town's proportion of a cost-sharing plan is 0.5%. The plan's collective net pension liability is \$300,000,000, its funded ratio is 70%, and the town's covered payroll is \$2,000,000. What share, percentage of covered payroll, and funded ratio does the town's schedule show?
+A town's proportion of a cost-sharing plan is 0.5%. The collective net pension liability is \$300,000,000, and the town's covered payroll is \$2,000,000. What are its share and its share as a percentage of covered payroll?
 
 ???
 
-- **Proportionate share: \$1,500,000** (0.5% × \$300,000,000)
-- **Percentage of covered payroll: 75%** (\$1,500,000 ÷ \$2,000,000)
-- **Funded ratio: 70%**, that of the plan as a whole, the same for every employer in it
+- **Share:** 0.5% × \$300,000,000 = **\$1,500,000**
+- **Percentage of covered payroll:** \$1,500,000 ÷ \$2,000,000 = **75%**
+
+## cost-sharing-funded-ratio
+title: Funded ratio in a cost-sharing schedule
+section: schedules-for-cost-sharing-employers
+
+In a cost-sharing pension plan, whose funded ratio does each employer's proportionate share schedule show?
+
+???
+
+That of **the plan as a whole**, so it is the same for every employer in the plan. The ratio of the share to covered payroll, by contrast, is each employer's own.
 
 ## opeb-first-schedule
 title: First OPEB schedule, trust or no trust

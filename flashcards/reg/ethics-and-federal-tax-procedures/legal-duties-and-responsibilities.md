@@ -45,10 +45,19 @@ What state of mind separates actual fraud from constructive fraud in a claim aga
 
 ???
 
-- **Fraud:** the CPA knew the misrepresentation was false (**scienter**), or recklessly disregarded the truth, and intended reliance.
-- **Constructive fraud:** **gross negligence**, a reckless disregard of professional duties, with no intent to deceive.
+- **Fraud:** the CPA knew the statement was false (**scienter**) or recklessly disregarded the truth, and intended reliance.
+- **Constructive fraud:** **gross negligence**, with no intent to deceive.
 
-Both also differ from ordinary negligence, which is only a failure to use reasonable care.
+## ordinary-vs-gross-negligence
+title: Ordinary vs. gross negligence
+section: fraud-and-constructive-fraud
+
+How does a CPA's gross negligence differ from ordinary negligence?
+
+???
+
+- **Ordinary negligence:** a failure to use reasonable care.
+- **Gross negligence:** a **reckless disregard** of professional duties. It supports a claim of constructive fraud, which is treated like fraud.
 
 ## fraud-consequences
 title: Consequences of fraud

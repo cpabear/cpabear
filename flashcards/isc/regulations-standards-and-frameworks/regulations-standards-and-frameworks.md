@@ -10,11 +10,19 @@ What three kinds of organizations are covered entities under HIPAA?
 
 ???
 
-1. **Health plans**, such as insurers, HMOs, employer group health plans, Medicare, and Medicaid.
-2. **Health care clearinghouses**, which convert health information to or from standard formats.
-3. **Health care providers** that transmit health information electronically in standard transactions, such as claims.
+1. **Health plans**, such as insurers, HMOs, employer group health plans, Medicare, and Medicaid
+2. **Health care clearinghouses**, which convert health information to or from standard formats
+3. **Health care providers** that transmit health information electronically in standard transactions, such as claims
 
-A provider is covered only if it transmits electronically in this way.
+## hipaa-provider-condition
+title: Clinic that sends nothing electronically
+section: who-hipaa-covers
+
+A small clinic never sends health information electronically in standard transactions, such as insurance claims. Is it a covered entity under HIPAA?
+
+???
+
+**No.** A health care provider is covered only if it transmits health information electronically in standard transactions. Treating patients does not make it a covered entity by itself.
 
 ## hipaa-subcontractor
 title: Subcontractor of a business associate
@@ -119,13 +127,35 @@ Classify each HIPAA Security Rule measure by safeguard category: (a) a contingen
 title: Who gets HIPAA breach notices
 section: the-three-hipaa-rules
 
-A covered entity's breach of unsecured PHI affects 900 patients: 620 in Ohio and 280 in Kentucky. Whom must it notify under HIPAA, and by when?
+A covered entity's breach of unsecured PHI affects 900 patients. Under HIPAA, by when must it notify the patients, and by when must it notify HHS?
 
 ???
 
-- **Individuals:** without unreasonable delay and within **60 days** of discovery.
-- **HHS:** at the same time, because **500 or more** people are affected in total. (Smaller breaches may be reported within 60 days after the calendar year ends.)
-- **Media in Ohio only:** the test is **more than 500** residents of one state. The deadline is the same as for individuals.
+- **Patients:** without unreasonable delay and within **60 days** of discovery.
+- **HHS:** at the same time as the patients, because the breach affects **500 or more** people.
+
+## hipaa-media-notice
+title: Media notice of a breach
+section: the-three-hipaa-rules
+
+A breach of unsecured PHI affects 620 residents of Ohio and 280 of Kentucky. In which states must the covered entity notify the media under HIPAA, and by when?
+
+???
+
+**Ohio only.** The test is **more than 500** residents of one state or jurisdiction.
+
+The deadline is the same as for individuals: without unreasonable delay and within 60 days of discovery.
+
+## hipaa-small-breach
+title: HIPAA notice of a small breach
+section: the-three-hipaa-rules
+
+A breach of unsecured PHI affects 40 patients. By when must the covered entity report it to HHS, and by when must it notify the patients?
+
+???
+
+- **HHS:** within 60 days after the end of the **calendar year**, because fewer than 500 people are affected.
+- **Patients:** without unreasonable delay and within 60 days of discovery, as in a larger breach.
 
 ## hipaa-accounting-of-disclosures
 title: Accounting of disclosures
@@ -162,9 +192,75 @@ What three situations are not breaches at all under HIPAA's Breach Notification 
 
 ???
 
-1. A workforce member **unintentionally** accesses PHI in good faith and within the scope of authority, and it goes no further.
-2. One authorized person **inadvertently** discloses PHI to another at the same organization, and it goes no further.
-3. The organization believes in good faith that the recipient **could not reasonably have retained** it, as when a letter comes back unopened.
+1. A worker **unintentionally** accesses PHI in good faith, within the scope of authority.
+2. One authorized person **inadvertently** discloses PHI to another in the organization.
+3. The organization believes in good faith that the recipient **could not reasonably have retained** it.
+
+In the first two, it must go no further.
+
+## hipaa-returned-letter
+title: Misaddressed letter
+section: what-counts-as-a-breach
+
+A health insurer mails a member's claim details to the wrong address, and the letter comes back from the post office unopened. Is this a breach under HIPAA?
+
+???
+
+**No.** It is not a breach when the organization believes in good faith that the unauthorized recipient **could not reasonably have retained** the information.
+
+## hipaa-cloud-provider-breach
+title: Breach at an insurer's cloud provider
+section: the-three-hipaa-rules
+
+A cloud provider that stores a health insurer's member records suffers a breach of unsecured PHI. Under HIPAA, whom must the cloud provider notify, and by when?
+
+???
+
+**The insurer**, without unreasonable delay and within **60 days** of discovering the breach, because the cloud provider is a business associate.
+
+The insurer, as the covered entity, gives the notices to its members and HHS.
+
+## hipaa-written-authorization
+title: Which disclosure needs authorization
+section: permitted-uses-and-disclosures
+
+Which needs the patients' written authorization under HIPAA: (a) claim data for a clinic's billing company, (b) a list of diabetes patients a drug maker will pay for to market to them, or (c) disease reports state law requires?
+
+???
+
+**(b).** Marketing, especially marketing a third party pays for, is not a permitted use without written authorization.
+
+(a) is **payment**, and (c) is a **public interest** disclosure required by law.
+
+## hipaa-fitness-app
+title: HIPAA and a fitness app
+section: who-hipaa-covers
+
+Cub Fitness sells an app that records users' heart rates for Cub Fitness's own service. Does HIPAA apply to Cub Fitness?
+
+???
+
+**No.** It is not a health plan, a clearinghouse, or a provider that conducts standard electronic transactions, and it is not acting for one. So it is neither a **covered entity** nor a **business associate**.
+
+Other laws may still apply to its data.
+
+## hipaa-measures-to-classify
+title: Sorting Security Rule measures
+section: the-three-hipaa-rules
+
+Is each HIPAA Security Rule measure an administrative, physical, or technical safeguard?
+
+1. Badge readers on the server room
+2. Automatic logoff on workstations
+3. Security training for staff
+4. Encryption of ePHI sent over the internet
+
+???
+
+1. **Physical**
+2. **Technical**, because it is an access control on the system itself, even though it runs on a workstation
+3. **Administrative**
+4. **Technical**, as transmission security
 
 ## gdpr-scope
 title: When the GDPR applies
@@ -279,6 +375,28 @@ On May 10, a controller receives a person's request under the GDPR to see their 
 
 It may add **two further months** (to August 10) for complex or numerous requests, but must tell the person of the extension and the reasons within the first month. Responses are free unless a request is manifestly unfounded or excessive.
 
+## gdpr-no-eu-office
+title: U.S. seller with no EU office
+section: scope
+
+Kingfisher Industries, a U.S. manufacturer with no office in Europe, sells through its website to customers in France and Germany. Its CEO says the GDPR cannot apply. Is the CEO right?
+
+???
+
+**No.** The GDPR applies to an organization outside the EU that **offers goods or services to people in the EU**, which Kingfisher does through its website. It does not need an office there.
+
+## gdpr-two-customer-requests
+title: Rights behind two requests
+section: key-concepts
+
+Which GDPR right is each customer using: (a) one who wants their data in a machine-readable format to move it to a competitor, and (b) one who wants their data deleted because it is no longer needed?
+
+???
+
+(a) The right to **data portability**
+
+(b) The right to **erasure**, often called the right to be forgotten
+
 ## pci-dss-enforcement
 title: What gives PCI DSS its force
 section: pci-dss
@@ -352,9 +470,20 @@ Under PCI DSS v4.0.1, how does the customized approach differ from a compensatin
 
 ???
 
-**Customized approach:** the entity designs its own controls to meet a requirement's stated objective, supported by a targeted risk analysis.
+- **Customized approach:** the entity designs its own controls to meet a requirement's stated objective, supported by a targeted risk analysis.
+- **Compensating control:** part of the **defined approach**, for an entity that cannot meet a requirement as stated but has reduced the risk with other controls.
 
-**Compensating control:** part of the **defined approach**, for an entity that cannot meet a requirement as stated because of a legitimate, documented technical or business constraint. It is not an option under the customized approach.
+## pci-when-compensating-allowed
+title: When compensating controls are allowed
+section: defined-and-customized-approaches
+
+Under PCI DSS, what kind of reason must an entity have to use a compensating control, and can it use one under the customized approach?
+
+???
+
+A **legitimate, documented technical or business constraint** that keeps it from meeting the requirement as stated, such as an old server whose vendor no longer releases patches.
+
+It is **not** an option under the customized approach.
 
 ## pci-service-providers
 title: Outsourcing and PCI DSS
@@ -367,6 +496,34 @@ Kodiak Co. hands its card processing to a PCI DSS compliant service provider. Is
 **No.** Outsourcing the work does not outsource the responsibility for Kodiak's own compliance.
 
 It must monitor the provider's compliance status **at least once every 12 months**, keep a written agreement acknowledging the provider's responsibility, and record which requirements each side manages.
+
+## pci-findings-by-requirement
+title: Matching findings to PCI DSS requirements
+section: the-12-requirements-grouped-by-six-goals
+
+Which PCI DSS requirement does each finding fall under?
+
+1. Terminals still use the vendor's default passwords.
+2. No one reviews logs of access to cardholder data.
+3. No penetration test has been run in two years.
+
+???
+
+1. **Requirement 2:** apply secure configurations to all system components.
+2. **Requirement 10:** log and monitor all access to system components and cardholder data.
+3. **Requirement 11:** test security of systems and networks regularly.
+
+## pci-encrypted-verification-codes
+title: Encrypted card verification codes
+section: the-12-requirements-grouped-by-six-goals
+
+To speed up repeat purchases, a retailer keeps customers' card verification codes in encrypted form. Is this acceptable under PCI DSS, and which requirement covers it?
+
+???
+
+**No.** The code is **sensitive authentication data**, which may not be stored after the transaction is authorized, even encrypted.
+
+It falls under **Requirement 3**, protect stored account data.
 
 ## one-vendor-three-labels
 title: One vendor under three sources
@@ -381,3 +538,27 @@ A cloud company hosts a hospital's patient records, the personal data of its pat
 - **PCI DSS:** service provider
 
 Each label needs its own written agreement. The hospital is the covered entity, the controller, and the merchant.
+
+## dentist-and-german-retailer
+title: Sources that apply to two businesses
+section: one-organization-under-all-three
+
+Which of HIPAA, the GDPR, and PCI DSS apply to (a) a U.S. dentist who bills insurers electronically, has only U.S. patients, and takes no cards, and (b) a retailer established in Germany that takes cards?
+
+???
+
+(a) **HIPAA only.** The dentist is a covered health care provider with no EU patients and no card payments.
+
+(b) **The GDPR and PCI DSS.** The retailer is established in the EU and accepts cards. HIPAA does not reach a retailer.
+
+## host-of-hospital-records
+title: Host of hospital records
+section: one-organization-under-all-three
+
+A U.S. company hosts electronic health records for U.S. hospitals. It has no EU customers and no card payments. Which applies to it, HIPAA, the GDPR, or PCI DSS, and in what role?
+
+???
+
+**HIPAA**, as a **business associate**, because it handles PHI on behalf of covered entities.
+
+It must sign business associate agreements and is directly subject to parts of the HIPAA rules.

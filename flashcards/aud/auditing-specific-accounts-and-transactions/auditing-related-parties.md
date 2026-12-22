@@ -65,7 +65,7 @@ Sales to a subsidiary are eliminated in consolidation, and compensation arrangem
 title: Common control without transactions
 section: disclosure-exceptions-and-control-relationships
 
-Koala Co. and Polar Inc. are owned and run by the same person but did no business with each other this year. The common control could make Koala's results significantly different from those of an independent company. What do Koala's notes disclose?
+One person owns and runs both Koala Co. and Polar Inc., which did no business with each other this year. That control could make Koala's results significantly different. What do Koala's notes disclose?
 
 ???
 
@@ -192,7 +192,15 @@ The auditor finds a related party that management never disclosed. What four thi
 3. Ask **why the controls failed** to identify it.
 4. Perform **substantive procedures** on the transactions.
 
-If the omission looks intentional, the auditor evaluates the implications for fraud and for management's other representations.
+## intentional-nondisclosure
+title: Related party hidden on purpose
+section: responding-to-related-party-transactions
+
+Management's failure to disclose a related party to the auditor appears intentional. What does the auditor evaluate?
+
+???
+
+The implications for **fraud** and for the reliability of management's **other representations**.
 
 ## unsupported-arms-length-claim
 title: Unsupported arm's-length claim

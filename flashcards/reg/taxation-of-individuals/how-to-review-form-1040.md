@@ -126,24 +126,34 @@ A participant under 59½ has an unpaid 401(k) loan. What is the result if paymen
 title: Social Security benefits and bank deposits
 section: medicare-premiums-and-tax-withheld-from-benefits
 
-A retiree's bank deposits show \$18,000 of Social Security. The benefits before deductions were \$21,000: \$2,000 went to Medicare premiums and \$1,000 to federal income tax. What amount enters the taxable benefits computation, and what happens to the two deductions?
+A retiree's Social Security was \$21,000, but only \$18,000 reached the bank: \$2,000 went to Medicare premiums and \$1,000 to federal income tax. What amount enters the taxable benefits computation?
 
 ???
 
-**\$21,000**, the benefits before anything is withheld.
+**\$21,000**, the benefits before anything is withheld. A return built from the bank deposits would understate them.
 
-- **Medicare premiums:** a medical expense for a retiree who itemizes, subject to the 7.5% floor.
+## amounts-withheld-from-social-security
+title: Amounts withheld from Social Security
+section: medicare-premiums-and-tax-withheld-from-benefits
+
+Medicare premiums and federal income tax are withheld from a retiree's Social Security. How is each one used on the retiree's return?
+
+???
+
+- **Medicare premiums:** a medical expense, if the retiree itemizes, subject to the 7.5%-of-AGI floor.
 - **Tax withheld:** a payment credited against the year's tax.
 
 ## ira-basis-pro-rata
 title: Traditional IRA with basis
 section: nondeductible-ira-contributions-and-form-8606
 
-A retiree has \$10,000 of basis from nondeductible IRA contributions. During the year the retiree withdraws \$10,000 from one traditional IRA, and all of the retiree's traditional IRAs are worth \$90,000 at year-end. How much of the withdrawal is taxable?
+A retiree with \$10,000 of basis from nondeductible contributions withdraws \$10,000 from a traditional IRA. All of the retiree's traditional IRAs are worth \$90,000 at year-end. How much of the withdrawal is taxable?
 
 ???
 
-**\$9,000.** Basis does not come out first. The tax-free share is basis ÷ (year-end value of **all** traditional, SEP, and SIMPLE IRAs + the year's distributions) = \$10,000 ÷ \$100,000 = 10%, or \$1,000.
+**\$9,000.** Basis comes out pro rata, not first: \$10,000 ÷ (\$90,000 + \$10,000) = 10% is tax free.
+
+The ratio counts **all** traditional, SEP, and SIMPLE IRAs.
 
 ## roth-conversion
 title: Converting an IRA to a Roth

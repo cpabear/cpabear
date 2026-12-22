@@ -11,9 +11,7 @@ What separates a security incident from a security event?
 ???
 
 - **Event:** any observable occurrence that may be relevant to security, such as one failed login.
-- **Incident:** an event, or series of events, that **actually or imminently jeopardizes** the confidentiality, integrity, or availability of information or systems, or violates security policy.
-
-Every incident begins as one or more events, but few events become incidents.
+- **Incident:** one or more events that **actually or imminently jeopardize** the confidentiality, integrity, or availability of information or systems, or violate security policy.
 
 ## classifying-occurrences
 title: Classifying two occurrences
@@ -65,6 +63,16 @@ Ransomware encrypts Panda Industries' customer database, but no record leaves th
 
 An attack that only takes down a public website holding no personal data is an incident but not a personal data breach.
 
+## failed-logins-then-success
+title: Failed logins, then a success
+section: security-events-and-security-incidents
+
+A SIEM shows 3,000 failed logins to the payroll system in ten minutes, then a successful one from an unknown IP address. Is this an event or an incident?
+
+???
+
+An **incident**. The pattern points to a brute-force or credential-stuffing attack that likely succeeded, which threatens sensitive payroll data. Escalate it immediately, as likely high or critical.
+
 ## first-vs-third-party-coverage
 title: First-party vs. third-party coverage
 section: cyber-insurance
@@ -97,23 +105,34 @@ In a cyber insurance policy, what do a retention, a sub-limit, and a waiting per
 ???
 
 - **Retention:** the part of a claim the insured pays first, like a deductible.
-- **Sub-limit:** caps what the policy pays for one kind of loss. It sits **inside** the overall limit and does not add to it.
-- **Waiting period:** the hours an outage must last before business interruption coverage begins. Income lost in those hours is not covered.
+- **Sub-limit:** caps what the policy pays for one kind of loss, inside the overall limit.
+- **Waiting period:** the first hours of an outage, whose lost income is not covered.
 
 ## cyber-claim-computation
 title: Computing a cyber insurance payment
 section: retentions-sub-limits-and-waiting-periods
 
-A policy has a \$2 million limit, a \$40,000 retention on costs, and, for lost income, an 8-hour waiting period instead of a retention. An attack costs \$190,000 in forensic work and shuts the store for 20 hours, losing \$5,000 of income an hour. What does the insurer pay?
+A cyber policy has a \$40,000 retention on costs and an 8-hour waiting period for lost income. An attack costs \$190,000 in forensic work and a 20-hour outage at \$5,000 of income an hour. What does the insurer pay, if no limit applies?
 
 ???
 
-**\$210,000**, well under the limit.
+**\$210,000**
 
 - Costs: \$190,000 - \$40,000 = \$150,000.
 - Lost income: (20 - 8) hours × \$5,000 = \$60,000.
 
-The insured bears the other \$80,000: the retention and the first 8 hours.
+The insured bears the other \$80,000.
+
+## keeping-cyber-coverage
+title: Keeping cyber insurance coverage
+section: cyber-insurance
+
+An insurer can deny a cyber claim when a control the policy requires was missing or notice came late. What two steps protect an organization's coverage?
+
+???
+
+1. Read the policy's control requirements, and keep **every required control in place** for the whole policy period.
+2. **Build the policy into the incident response plan**, including the insurer's notification requirements.
 
 ## incident-commander
 title: Incident commander vs. team lead
@@ -300,3 +319,37 @@ A company's incident log is empty for the year. How does the auditor confirm tha
 **Start from the source**, such as the SIEM alerts that met the plan's incident criteria, and see how each was resolved.
 
 An empty log may only mean that incidents went unrecognized or unrecorded.
+
+## response-test-evidence
+title: Evidence that a plan was followed
+section: testing-whether-the-entity-followed-its-plan
+
+A CPA tests whether a company followed its incident response plan after a breach. What evidence would show each?
+
+1. The response steps taken
+2. Their timing, and the notices sent
+
+???
+
+1. **Tickets, SIEM logs, and containment and recovery records**, compared with the plan's steps.
+2. **Timestamps, notification letters, and regulatory filings**, compared with the plan's targets and legal deadlines.
+
+## post-incident-review-test
+title: Testing the post-incident review
+section: testing-whether-the-entity-followed-its-plan
+
+What should a CPA confirm when inspecting a company's post-incident review, and what evidence shows it?
+
+???
+
+That the **root cause was identified** and the **plan was updated**. The evidence is the lessons-learned report, the plan's revision history, and updated detection rules.
+
+## interviewing-response-team
+title: Interviewing the response team
+section: testing-whether-the-entity-followed-its-plan
+
+When testing whether an incident response plan was followed, what does a CPA learn from interviewing the response team?
+
+???
+
+Whether people **followed the escalation path** and **knew their roles**. The evidence is the interview notes, compared with the plan.

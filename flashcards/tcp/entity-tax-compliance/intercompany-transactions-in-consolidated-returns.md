@@ -75,13 +75,23 @@ It is not disallowed, as a loss on a sale to a related party outside a consolida
 title: Depreciable property sold to a member
 section: depreciable-property
 
-A member sells equipment (adjusted basis \$90,000) to another member of its consolidated group for \$150,000. The buyer depreciates the \$60,000 of extra basis straight-line over 6 years. What does the seller report each year, and what is its character?
+A member sells equipment (basis \$90,000) to another member of its consolidated group for \$150,000. The buyer depreciates the extra basis straight-line over 6 years. What does the seller report each year?
 
 ???
 
-**\$10,000 a year of ordinary income**, equal to the buyer's extra depreciation (\$60,000 ÷ 6). The two offset, so the group's net deduction is what it would have been without the sale.
+**\$10,000 a year of ordinary income**, equal to the buyer's extra depreciation (\$60,000 ÷ 6).
 
-If the buyer sells the equipment outside the group after 2 years, the seller takes the remaining \$40,000 into account then.
+The two offset, so the group's net deduction is what it would have been without the sale.
+
+## intercompany-equipment-resale
+title: Resale of equipment outside the group
+section: depreciable-property
+
+A member's \$60,000 gain on equipment sold to another member is being reported over 6 years, \$10,000 a year. After 2 years, the buyer sells the equipment outside the group. What happens to the rest of the gain?
+
+???
+
+The seller takes the remaining **\$40,000** into account **in the year of the outside sale**: \$60,000 less the \$20,000 already reported.
 
 ## intercompany-interest-and-fees
 title: Interest, rent, and fees between members
@@ -143,22 +153,71 @@ When the matching rule can no longer work: **either the seller or the buyer leav
 
 The remaining deferred gain is taken into account **immediately before** the event, on the group's return.
 
+## deferring-profit-in-group-income
+title: Group income with unsold goods
+section: inventory
+
+A parent's \$500,000 of separate income includes \$40,000 of profit on goods sold to its consolidated subsidiary, which still holds 25% of them. The subsidiary's income is \$100,000. What is consolidated taxable income?
+
+???
+
+**\$590,000.** The profit on the unsold goods, 25% × \$40,000 = \$10,000, is deferred: \$500,000 + \$100,000 - \$10,000.
+
+## deferred-inventory-profit-next-year
+title: Deferred profit in the next year
+section: inventory
+
+At the end of 2026, a parent defers \$10,000 of profit on goods its consolidated subsidiary has not yet resold. The subsidiary sells them to customers in 2027. Which member reports the \$10,000, and when?
+
+???
+
+**The parent, in 2027.** The seller takes its deferred profit into account when the buying member sells the goods outside the group.
+
+## intercompany-loss-resale
+title: Outside sale after an intercompany loss
+section: land-and-other-property-held-by-the-group
+
+In 2026, a member of a consolidated group sells land (basis \$200,000) to another member for \$150,000. In 2028, the buyer sells it to an outsider for \$170,000. What does each member report in 2028?
+
+???
+
+The **seller reports its deferred \$50,000 loss**, and the **buyer a \$20,000 gain** (\$170,000 - \$150,000).
+
+The net \$30,000 loss is what a single corporation would have had: \$170,000 - \$200,000. Neither reports anything in 2026.
+
+## seller-leaves-with-deferred-gain
+title: Seller that leaves the group
+section: the-acceleration-rule
+
+Kodiak Realty deferred a \$40,000 gain on land it sold to its parent. At the end of 2026, the parent, still holding the land, sells all of Kodiak Realty's stock to an outsider. When, and on whose return, is the gain reported?
+
+???
+
+**Immediately before Kodiak Realty leaves**, on the **group's 2026** consolidated return. The matching rule can no longer work once the seller is outside the group, so the acceleration rule applies.
+
+## accelerated-gain-and-stock-basis
+title: Accelerated gain when stock is sold
+section: the-acceleration-rule
+
+A parent sells all the stock of a consolidated subsidiary, which accelerates the subsidiary's \$40,000 deferred intercompany gain. How does that affect the parent's own gain on the stock?
+
+???
+
+**It lowers it by \$40,000.** The accelerated gain is part of the subsidiary's income in the group, so it increases the parent's basis in the stock before the sale.
+
 ## consolidated-taxable-income-worksheet
 title: Consolidated taxable income computation
 section: 2026-the-consolidation-worksheet
 
-A parent's separate income is \$330,000, including a \$30,000 dividend from its consolidated subsidiary and \$50,000 of profit on goods sold to it. The subsidiary still holds 40% of the goods and has \$100,000 of separate income. What is consolidated taxable income?
+A parent's \$330,000 of separate income includes a \$30,000 dividend from its consolidated subsidiary and \$50,000 of profit on goods sold to it, 40% still unsold. The subsidiary's income is \$100,000. What is consolidated taxable income?
 
 ???
 
 **\$380,000.**
 
-| Step | Amount |
-|---|---:|
-| Separate incomes | \$430,000 |
-| Exclude the intercompany dividend | (\$30,000) |
-| Defer 40% × \$50,000 of profit | (\$20,000) |
-| Consolidated taxable income | \$380,000 |
+- Separate incomes: \$430,000
+- Exclude the intercompany dividend: -\$30,000
+- Defer the profit on unsold goods, 40% × \$50,000: -\$20,000
 
 ## contributions-below-the-floor
 title: Group contributions below the 1% floor
@@ -190,23 +249,31 @@ What increases and what decreases a consolidated parent's basis in a subsidiary'
 
 ???
 
-**Increases:** the subsidiary's taxable income included in consolidated taxable income and its tax-exempt income.
+**Increases:** the subsidiary's taxable income included in the consolidated total, and its tax-exempt income.
 
-**Decreases:** its taxable loss to the extent the group uses it, its noncapital, nondeductible expenses (including the federal income tax allocated to it), and distributions to the parent.
+**Decreases:** its losses the group uses, its noncapital, nondeductible expenses (including the federal income tax allocated to it), and distributions to the parent.
 
-A deferred intercompany gain changes basis only when it is taken into account.
+## deferred-gain-and-stock-basis
+title: Deferred gain and stock basis
+section: basis-in-subsidiary-stock
+
+In Year 1, a consolidated subsidiary sells land to its parent at a \$20,000 gain. The parent still holds the land at year-end. How does the gain change the parent's basis in the subsidiary's stock for Year 1?
+
+???
+
+**It does not.** A deferred intercompany gain changes stock basis only in the year it is **taken into account**, such as when the parent sells the land outside the group.
 
 ## subsidiary-stock-basis-computation
 title: Year-end basis in subsidiary stock
 section: basis-in-subsidiary-stock
 
-A parent's basis in its consolidated subsidiary's stock starts the year at \$400,000. The subsidiary contributes \$100,000 of taxable income, is allocated \$21,000 of the group's federal income tax, and pays the parent a \$30,000 dividend. What is the year-end basis?
+A parent's basis in its consolidated subsidiary's stock is \$400,000. The subsidiary has \$100,000 of taxable income, is allocated \$21,000 of the group's tax, and pays the parent a \$30,000 dividend. What is the year-end basis?
 
 ???
 
 **\$449,000**: \$400,000 + \$100,000 - \$21,000 - \$30,000.
 
-The easy one to miss is the allocated tax, which reduces basis as a nondeductible expense.
+The easy one to miss is the allocated federal income tax, which reduces basis as a nondeductible expense.
 
 ## excess-loss-account
 title: Excess loss account
@@ -221,13 +288,36 @@ What is an excess loss account, and when is it taxed?
 It is taken into income if the parent **sells the stock** or the **subsidiary leaves the group**.
 
 ## tiered-basis-adjustments
-title: Stock basis in a chain of subsidiaries
+title: Stock basis in a subsidiary chain
 section: tiered-subsidiaries
 
-Bear Co. owns all of Cub Supply, which owns all of Den Builders. Den Builders' items produce \$80,000 of consolidated taxable income and Cub Supply's own items \$40,000. Den Builders pays Cub Supply a \$20,000 dividend. With no tax allocated, how much does Bear Co.'s basis in Cub Supply rise?
+Bear Co. owns all of Cub Supply, which owns all of Den Builders. This year, Den Builders has \$80,000 of taxable income and Cub Supply \$40,000, with no tax or dividends. How much does Bear Co.'s basis in Cub Supply rise?
 
 ???
 
-**\$120,000.** Adjustments start at the lowest tier and carry up. Cub Supply's basis in Den Builders rises by \$60,000 (\$80,000 - \$20,000), and Cub Supply adds its own \$40,000 plus the \$20,000 excluded dividend, which counts as tax-exempt income.
+**\$120,000.** Adjustments start at the lowest tier and carry up.
 
-Only a distribution from Cub Supply itself would reduce Bear Co.'s basis in it.
+Cub Supply's basis in Den Builders rises by \$80,000, and Bear Co.'s basis in Cub Supply rises by that \$80,000 plus Cub Supply's own \$40,000.
+
+## dividend-in-a-subsidiary-chain
+title: Dividend from a lower-tier subsidiary
+section: tiered-subsidiaries
+
+Bear Co. owns all of Cub Supply, which owns all of Den Builders. Den Builders pays Cub Supply a \$20,000 dividend. How does the dividend change each parent's basis in its subsidiary's stock?
+
+???
+
+- **Cub Supply's basis in Den Builders:** down \$20,000.
+- **Bear Co.'s basis in Cub Supply:** no net change. The lower-tier decrease is offset by the excluded dividend, which counts as tax-exempt income.
+
+Only a distribution from Cub Supply itself would reduce it.
+
+## allocated-tax-and-stock-basis
+title: Allocated tax and stock basis
+section: basis-in-subsidiary-stock
+
+A consolidated subsidiary contributes \$120,000 of taxable income, is allocated \$25,200 of the group's federal income tax, and pays no dividend. By how much does the parent's basis in its stock change?
+
+???
+
+**Up \$94,800**: \$120,000 - \$25,200. The allocated tax is a nondeductible expense, so it reduces stock basis.

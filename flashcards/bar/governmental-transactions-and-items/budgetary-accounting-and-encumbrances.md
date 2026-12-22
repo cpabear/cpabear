@@ -178,23 +178,31 @@ The credit is a budgetary account, whatever a question calls it (Encumbrances Ou
 title: Invoice differs from the estimate
 section: example-goods-received-at-a-different-cost
 
-A General Fund purchase order was encumbered at \$60,000. The goods arrive with an invoice for \$61,500. What two entries are made?
+A General Fund purchase order was encumbered at \$60,000. The goods arrive with an invoice for \$61,500. Record the reversal of the encumbrance.
 
 ???
-
-Reverse the encumbrance at the **estimate**, then record the expenditure at the **actual** cost:
 
 ```journal
 Dr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 60,000
 Cr. Encumbrances[bud] 60,000
 ```
 
+An encumbrance is reversed at the **estimate**, the amount first recorded.
+
+## expenditure-above-encumbrance
+title: Expenditure above the encumbrance
+section: example-goods-received-at-a-different-cost
+
+A General Fund order encumbered at \$60,000 arrives with an invoice for \$61,500, and the encumbrance is reversed. Record the expenditure.
+
+???
+
 ```journal
 Dr. Expenditures[xp] 61,500
 Cr. Vouchers Payable[l] 61,500
 ```
 
-The \$1,500 difference needs no entry of its own.
+An expenditure is recorded at **actual** cost. The \$1,500 difference needs no entry of its own.
 
 ## partial-delivery
 title: Partial delivery of an order

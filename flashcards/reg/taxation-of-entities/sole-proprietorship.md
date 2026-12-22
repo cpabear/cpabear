@@ -167,13 +167,24 @@ A business earns \$90,000 before any pay to its owner, who works in it. What amo
 title: QBI from Schedule C
 section: figuring-qbi-from-schedule-c
 
-A sole proprietor's net profit is \$50,000. The related deductions elsewhere on the return are \$3,532 for half of self-employment tax and \$2,468 for self-employed health insurance. Taxable income before the QBI deduction is \$60,000, with no capital gains and below the threshold. What is the QBI deduction?
+A sole proprietor has \$50,000 of net profit and deducts \$3,532 for half of self-employment tax and \$2,468 for self-employed health insurance. What is qualified business income (QBI)?
 
 ???
 
-**\$8,800.** QBI is net profit less those deductions: \$44,000. The deduction is the lesser of 20% × \$44,000 = \$8,800 or 20% × \$60,000 = \$12,000.
+**\$44,000.** QBI is net profit less the deductions for the business that are taken **elsewhere on the return**. Contributions to the owner's SEP would reduce it too.
 
-Contributions to the owner's SEP would reduce QBI too.
+## qbi-deduction-below-threshold
+title: QBI deduction, two 20% limits
+section: figuring-qbi-from-schedule-c
+
+A sole proprietor below the income threshold has QBI of \$44,000. Taxable income before the QBI deduction is \$60,000, with no capital gains. What is the QBI deduction?
+
+???
+
+**\$8,800**, the **lesser** of:
+
+- 20% of QBI: \$8,800
+- 20% of taxable income before the deduction, minus net capital gain: \$12,000
 
 ## qbi-what-it-reduces
 title: What the QBI deduction reduces

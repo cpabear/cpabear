@@ -20,14 +20,22 @@ It is also not a GAAP measure.
 title: EBITDA and Adjusted EBITDA
 section: adjusted-ebitda
 
-Net income is \$150,000 after interest of \$20,000, income taxes of \$50,000, depreciation and amortization of \$80,000, restructuring charges of \$40,000, and stock-based compensation of \$10,000. What is EBITDA, and what is Adjusted EBITDA excluding the last two items?
+Net income is \$150,000 after interest of \$20,000, taxes of \$50,000, depreciation of \$80,000, restructuring of \$40,000, and stock compensation of \$10,000. What are EBITDA and Adjusted EBITDA, which excludes the last two items?
 
 ???
 
-- **EBITDA: \$300,000** (net income + interest + taxes + depreciation and amortization)
-- **Adjusted EBITDA: \$350,000** (\$300,000 + \$40,000 + \$10,000)
+- **EBITDA:** \$150,000 + \$20,000 + \$50,000 + \$80,000 = **\$300,000**
+- **Adjusted EBITDA:** \$300,000 + \$40,000 + \$10,000 = **\$350,000**
 
-Management chooses what to exclude, so check which definition a loan covenant uses.
+## covenant-ebitda-definition
+title: EBITDA in a loan covenant
+section: adjusted-ebitda
+
+A loan covenant is based on Adjusted EBITDA. Why must an analyst read how the agreement defines it?
+
+???
+
+Because Adjusted EBITDA has **no standard definition**. Management chooses what to exclude, so the covenant's version may differ from the one the company reports.
 
 ## excluding-stock-compensation
 title: Excluding stock-based compensation
@@ -177,16 +185,14 @@ An earnings release is furnished to the SEC on Form 8-K rather than filed. Which
 3. A statement of why the measure is useful
 
 ## one-sided-adjustments
-title: Gains and charges in an adjusted measure
+title: Adjusting for gains and charges
 section: adjustments-that-can-make-a-measure-misleading
 
-Operating income of \$12 million includes a \$4 million gain on a land sale and a \$3 million plant closing charge, neither expected to recur. Management reports adjusted operating income of \$15 million. What is wrong, and what is a balanced figure?
+Operating income of \$12 million includes a nonrecurring \$4 million gain and a nonrecurring \$3 million charge. Management reports adjusted operating income of \$15 million. What is wrong, and what would be balanced?
 
 ???
 
-It is **one-sided**: it adds back the charge but keeps the gain, which can make the measure misleading. Removing both gives **\$11 million** (\$12 million - \$4 million + \$3 million).
-
-Disclosing the adjustments does not cure the problem.
+It is **one-sided**: it adds back the charge but keeps the gain, which can make the measure misleading. Removing both gives **\$11 million**. Disclosing the adjustments does not cure the problem.
 
 ## tailored-accounting
 title: Adjusted revenue based on billings

@@ -140,14 +140,12 @@ To the city it is a **government-mandated or voluntary** transaction, not a deri
 title: Computing income tax revenue
 section: income-taxes
 
-A city's tax on Year 2 income brings \$2,000,000 withheld and remitted in Year 2, \$150,000 in January and \$100,000 in April of Year 3, and expected refunds of \$90,000. With a 60-day availability period, what is Year 2 revenue government-wide and in the General Fund?
+For Year 2 income, a city collects \$2,000,000 in Year 2, \$150,000 in January and \$100,000 in April of Year 3, and expects \$90,000 of refunds. What is Year 2 revenue government-wide and in the General Fund (60-day availability)?
 
 ???
 
-- **Government-wide: \$2,160,000** (\$2,000,000 + \$150,000 + \$100,000 - \$90,000)
-- **General Fund: \$2,060,000**, because the \$100,000 collected in April is not available
-
-The revenue belongs to the year the income was earned.
+- **Government-wide: \$2,160,000** (\$2,250,000 - \$90,000). The revenue belongs to the year the income was earned.
+- **General Fund: \$2,060,000.** The April collection is not available.
 
 ## income-tax-prepaid
 title: Tax payment on next year's income

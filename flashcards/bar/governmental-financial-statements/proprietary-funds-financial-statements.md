@@ -49,10 +49,18 @@ What two conditions make an activity, reported as or within an enterprise fund, 
 
 ???
 
-1. It has revenue bonds or other debt outstanding with a **revenue stream pledged** to support the debt.
-2. An **external party**, such as a bond indenture, requires its revenues, expenses, assets, and liabilities to be accounted for separately.
+1. It has debt outstanding with a **revenue stream pledged** to support it, such as revenue bonds.
+2. An **external party**, such as a bond indenture, requires separate accounting for its revenues, expenses, assets, and liabilities.
 
-Management's own decision to track an activity separately does not create a segment.
+## tracked-by-management
+title: Activity management tracks separately
+section: segment-information
+
+A city's utility fund has revenue bonds backed by sewer fees. No outside party requires separate accounts for the sewer system, but management tracks it separately. Is the sewer system a segment?
+
+???
+
+**No.** The requirement for separate accounting must come from **outside the government**. Management's own decision does not create a segment.
 
 ## segment-disclosure
 title: Segment disclosure
@@ -165,10 +173,18 @@ Under GASB 103, what five categories of a proprietary fund's revenues and expens
 1. **Subsidies** received and provided
 2. Contributions to permanent and term **endowments**
 3. **Financing** items, such as interest expense
-4. Resources from the **disposal of capital assets and inventory**
+4. Resources from the **disposal** of capital assets and inventory
 5. **Investment** income and expenses
 
-Everything else is operating, unless an item in one of these categories is part of the fund's principal ongoing operations.
+## nonoperating-exception
+title: Exception to the nonoperating list
+section: operating-and-nonoperating-items-under-gasb-103
+
+When is an item on GASB 103's list of nonoperating categories reported as operating instead?
+
+???
+
+When it is part of the proprietary fund's **principal ongoing operations**.
 
 ## classify-operating-items
 title: Operating or nonoperating
@@ -209,11 +225,10 @@ A transfer **restricted for capital assets** goes with the second group.
 title: Computing the required subtotals
 section: the-required-format
 
-An enterprise fund has charges for services of \$5,000,000, operating expenses of \$3,500,000, a transfer in for operations of \$200,000, interest expense of \$300,000, and a capital grant of \$500,000. Find operating income, the next required subtotal, and the increase in net position.
+An enterprise fund has operating income of \$1,500,000, a transfer in for operations of \$200,000, interest expense of \$300,000, and a capital grant of \$500,000. What are its next required subtotal and its increase in net position?
 
 ???
 
-- **Operating income: \$1,500,000**
 - **Operating income and noncapital subsidies: \$1,700,000** (\$1,500,000 + \$200,000)
 - **Increase in net position: \$1,900,000** (\$1,700,000 - \$300,000 + \$500,000)
 
@@ -261,15 +276,21 @@ A business reports all three as operating.
 title: Capital and related financing cash flow
 section: statement-of-cash-flows
 
-A transit enterprise fund buys buses for \$900,000, issues \$600,000 of bonds to pay for them, pays \$80,000 of interest on those bonds, receives a \$250,000 capital grant, and transfers \$100,000 to the general fund. What is net cash from capital and related financing activities?
+A transit fund buys buses for \$900,000 with help from \$600,000 of bonds and a \$250,000 capital grant. It pays \$80,000 of interest on the bonds. What is net cash from capital and related financing activities?
 
 ???
 
-**\$130,000 used.**
+**\$130,000 used** = \$600,000 + \$250,000 - \$900,000 - \$80,000. Interest on capital debt belongs here, not in operating activities.
 
-\$600,000 + \$250,000 - \$900,000 - \$80,000
+## transfer-in-cash-flows
+title: Transfer out in the cash flows
+section: statement-of-cash-flows
 
-The \$100,000 transfer to the general fund is a noncapital financing outflow.
+An enterprise fund transfers \$100,000 of cash to the general fund, not for capital purposes. In which category of its statement of cash flows does the payment go?
+
+???
+
+**Noncapital financing activities**, as an outflow.
 
 ## operating-cash-reconciliation
 title: Operating cash flow reconciliation

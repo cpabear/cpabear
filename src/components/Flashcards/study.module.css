@@ -365,7 +365,8 @@
   line-height: 1.6;
 }
 
-.text[data-setting="large"]:global(.markdown) {
+.text[data-setting="large"]:global(.markdown),
+.text[data-setting="long"]:global(.markdown) {
   font-size: var(--fc-large);
   line-height: 1.5;
 }
@@ -806,6 +807,11 @@
 
   .face {
     padding: 1.5rem 1.25rem;
+  }
+
+  .text[data-setting="long"]:global(.markdown) {
+    font-size: var(--fc-body);
+    line-height: 1.6;
   }
 
   .text pre {

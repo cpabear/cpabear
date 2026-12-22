@@ -134,9 +134,21 @@ What are the three approaches to measuring fair value, and what does each rest o
 
 ???
 
-- **Market:** prices from market transactions in identical or comparable items, including matrix pricing and market multiples
+- **Market:** prices from market transactions in identical or comparable items
 - **Cost:** the current cost to replace an asset's service capacity, adjusted for obsolescence
-- **Income:** future cash flows or earnings converted to a single present value, including option pricing models
+- **Income:** future cash flows or earnings converted to a single present value
+
+## techniques-by-approach
+title: Matching techniques to approaches
+section: valuation-approaches
+
+Which valuation approach does each technique belong to: matrix pricing, market multiples, and option pricing models?
+
+???
+
+**Market approach:** matrix pricing and market multiples.
+
+**Income approach:** option pricing models.
 
 ## expected-cash-flow
 title: Expected cash flow

@@ -161,7 +161,7 @@ It does not condense the fund statements.
 title: Computing the change for MD&A
 section: section-2-financial-summary
 
-A city's governmental activities begin the year with net position of \$40,000,000. Revenues are \$12,000,000, expenses \$11,000,000, and transfers to business-type activities \$200,000. What change in net position does the financial summary show, in dollars and as a percentage?
+Governmental activities begin with net position of \$40,000,000. Revenues are \$12,000,000, expenses \$11,000,000, and transfers to business-type activities \$200,000. By what amount and percentage does net position change?
 
 ???
 

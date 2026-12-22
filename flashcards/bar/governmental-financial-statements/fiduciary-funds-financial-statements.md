@@ -13,7 +13,15 @@ What two questions decide whether a government's activity is fiduciary?
 1. Does the government **control** the assets? It does if it holds them or can direct how they are used.
 2. Are the assets really held for **someone else**?
 
-If the government uses the assets for its own programs, or is deeply involved in deciding how they are used, the activity belongs in a governmental or proprietary fund instead.
+## assets-for-own-programs
+title: Involvement in how assets are used
+section: identifying-a-fiduciary-activity
+
+A government holds assets that it uses for its own programs, or it is deeply involved in deciding how they are used. In what type of fund does the activity belong?
+
+???
+
+A **governmental or proprietary fund**. The activity is not fiduciary, because the assets are not simply held for someone else.
 
 ## benefit-assets-without-trust
 title: Benefit assets with no trust
@@ -110,20 +118,19 @@ What two statements do a government's fiduciary funds present?
 Each has a column for each fiduciary fund type. The second reports **additions** and **deductions**, not revenues and expenses, because the resources belong to the beneficiaries.
 
 ## pension-trust-net-position
-title: Ending net position of a pension trust
+title: Pension trust ending net position
 section: statement-of-changes-in-fiduciary-net-position
 
-A city's pension trust fund starts the year with net position of \$20,000,000. Employer contributions are \$1,500,000, employee contributions \$700,000, net investment income \$1,300,000, benefits \$1,800,000, refunds to terminated employees \$100,000, and administrative expenses \$200,000. What is ending net position?
+A pension trust fund begins with net position of \$20,000,000. Contributions are \$2,200,000, net investment income \$1,300,000, benefits \$1,800,000, refunds \$100,000, and administrative expenses \$200,000. What is ending net position?
 
 ???
 
 **\$21,400,000.**
 
-- Additions: \$1,500,000 + \$700,000 + \$1,300,000 = \$3,500,000
+- Additions: \$2,200,000 + \$1,300,000 = \$3,500,000
 - Deductions: \$1,800,000 + \$100,000 + \$200,000 = \$2,100,000
-- Net increase: \$1,400,000
 
-Ending net position must also equal assets less liabilities on the statement of fiduciary net position.
+The net increase is \$1,400,000.
 
 ## investment-vs-administrative-expense
 title: Investment vs. administrative expense
@@ -237,10 +244,18 @@ A government is obligated in some manner for special assessment debt unless one 
 
 ???
 
-1. It is **prohibited** (by constitution, statute, ordinance, or contract) from assuming the debt if property owners default.
+1. It is legally **prohibited** from assuming the debt if property owners default.
 2. It is **not legally liable** for the debt **and** has given no indication that it will or may honor the debt in a default.
 
-If it is obligated, it reports the liability with its other long-term debt in the government-wide statements and uses a debt service fund.
+## obligated-special-assessment-debt
+title: Reporting obligated special assessment debt
+section: special-assessment-debt
+
+A city is obligated in some manner for special assessment bonds. Where does it report the liability, and which fund handles the debt service?
+
+???
+
+It treats the debt as its own: the **liability** goes with its other long-term debt in the **government-wide statements**, and a **debt service fund** accounts for the payments.
 
 ## unobligated-special-assessment-debt
 title: Special assessment debt, not obligated

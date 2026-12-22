@@ -87,12 +87,12 @@ For a nonissuer, what four kinds of procedures may internal auditors not perform
 
 ???
 
-Procedures that:
+Those that involve or relate to:
 
-1. Involve **significant judgments**.
-2. Relate to **higher assessed risks** and require more than limited judgment.
-3. Relate to **work they were involved in** that internal audit has reported or will report to management or those charged with governance.
-4. Relate to the external auditor's **decisions about using internal audit**.
+1. **Significant judgments**
+2. **Higher assessed risks** that need more than limited judgment
+3. **Work they were involved in** that internal audit reports to management or governance
+4. **Decisions about using** internal audit
 
 ## whose-work-in-integrated-audit
 title: Whose work counts in an integrated audit

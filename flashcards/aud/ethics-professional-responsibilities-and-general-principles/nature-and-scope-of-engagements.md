@@ -6,18 +6,14 @@ chapter: aud-nature-and-scope-of-engagements
 title: Standards by engagement
 section: who-sets-the-standards
 
-Which body sets the standards, and what are the standards called, for (a) a nonissuer audit, (b) an issuer audit, (c) an attestation engagement, and (d) a nonissuer compilation?
+Which body sets the standards for a nonissuer audit, an issuer audit, an attestation engagement, and a nonissuer compilation, and what are the standards called?
 
 ???
 
-| Engagement | Body | Standards |
-|---|---|---|
-| (a) Nonissuer audit | AICPA ASB | SASs |
-| (b) Issuer audit | PCAOB | AS sections |
-| (c) Attestation | AICPA ASB | SSAEs |
-| (d) Compilation | AICPA ARSC | SSARSs |
-
-The SSARSs also cover preparations and reviews of nonissuer financial statements.
+- **Nonissuer audit:** AICPA Auditing Standards Board (ASB), SASs
+- **Issuer audit:** PCAOB, AS sections
+- **Attestation:** ASB, SSAEs
+- **Compilation** (and preparation or review): AICPA Accounting and Review Services Committee, SSARSs
 
 ## issuer-definition
 title: Issuer vs. nonissuer
@@ -51,9 +47,18 @@ Under GAAS, how does the weight of an interpretive publication differ from that 
 
 ???
 
-**Interpretive publications** are not standards, but they are issued under the ASB's authority. The auditor **should consider** the applicable ones, and one who does not apply their guidance should document how GAAS was complied with.
+- **Interpretive:** issued under the ASB's authority. The auditor **should consider** the applicable ones.
+- **Other:** **no authoritative status**. The auditor judges whether it is relevant and appropriate before using it.
 
-**Other auditing publications** have **no authoritative status**. The auditor judges whether they are relevant and appropriate before using them.
+## interpretive-guidance-not-applied
+title: Interpretive guidance not applied
+section: interpretive-publications-and-other-auditing-publications
+
+A nonissuer's auditor decides not to apply the auditing guidance in an applicable interpretive publication. What should the auditor do?
+
+???
+
+**Document how it complied with GAAS** in the circumstances the guidance addresses. Interpretive publications are not auditing standards, so the auditor may choose not to apply their guidance.
 
 ## classify-publications
 title: Classifying auditing guidance
@@ -85,11 +90,19 @@ What three sources of inherent limitation keep an audit from giving absolute ass
 
 ???
 
-1. The nature of **financial reporting**: judgment and estimates that cannot be known precisely.
-2. The nature of **audit procedures**: sampling, information management withholds, and concealed fraud.
-3. The need to finish in a **reasonable time and at a reasonable cost**.
+1. **Financial reporting** involves judgment and estimates.
+2. **Audit procedures** have limits, such as sampling, withheld information, and concealed fraud.
+3. An audit must be finished in a **reasonable time and at a reasonable cost**.
 
-The third is never an excuse to skip a necessary procedure.
+## cost-and-necessary-procedures
+title: Cost and a necessary procedure
+section: why-assurance-is-reasonable-not-absolute
+
+An audit must be completed at a reasonable cost. May the auditor skip a necessary procedure because it is expensive?
+
+???
+
+**No.** Limits on time and cost explain why the auditor focuses on the areas where misstatement is **most likely**. They never excuse leaving out a necessary procedure.
 
 ## misstatement-found-later
 title: Misstatement found after the audit

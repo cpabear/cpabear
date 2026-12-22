@@ -53,13 +53,7 @@ When reviewing a query for completeness, which clauses deserve the closest readi
 title: Mixing AND and OR
 section: comparison-and-logical-operators
 
-Which POs does this query return?
-
-| PO | State | Amount |
-|---:|---|---:|
-| 1 | TX | 2000 |
-| 2 | CA | 3000 |
-| 3 | CA | 8000 |
+Which Texas and California POs does this query return?
 
 ```sql
 SELECT PO FROM PurchaseOrders
@@ -70,7 +64,7 @@ WHERE State = 'TX'
 
 ???
 
-**1 and 3.** `AND` is applied before `OR`, so the amount test applies only to California, and every Texas PO comes back. To test both states, use parentheses: `(State = 'TX' OR State = 'CA') AND Amount > 5000`.
+**Every Texas PO, and California POs over 5000.** `AND` is applied before `OR`, so the amount test applies only to California. To test both states, put parentheses around the two state tests.
 
 ## excluding-several-values
 title: Excluding two values
@@ -193,6 +187,36 @@ The credit limit where there is one, and **0 where it is NULL**: `COALESCE` retu
 
 It is a mistake when the replacement does not mean what the procedure needs, such as putting zeros nobody set into an average.
 
+## unpaid-is-not-open
+title: Query for unpaid invoices
+section: in-between-and-like
+
+Invoices may be Open, Paid, or Disputed. An auditor who wants every unpaid invoice uses `WHERE Status = 'Open'`. What is missing, and what is the fix?
+
+???
+
+**Disputed invoices**, which have not been paid either. Use `Status IN ('Open', 'Disputed')`, or `Status <> 'Paid'` if no status is ever blank.
+
+## like-second-letter
+title: Matching the second letter
+section: in-between-and-like
+
+Which of these names match `VendorName LIKE '_e%'`: Den Builders, Honey Supply LLC, Salmon Logistics, Cub Consulting?
+
+???
+
+**Den Builders** only. The underscore stands for exactly one character, so the second letter must be e. Any number of characters may follow.
+
+## limit-test-on-one-state
+title: Credit limit test for two states
+section: comparison-and-logical-operators
+
+An analyst wants Illinois and New York customers with limits over \$40,000 and writes `State = 'IL' OR State = 'NY' AND CreditLimit > 40000`. Which customers are included by mistake?
+
+???
+
+**Illinois customers with limits of \$40,000 or less.** `AND` is applied first, so the limit is tested only for New York. Write `State IN ('IL', 'NY') AND CreditLimit > 40000`.
+
 ## count-star-vs-column
 title: Counting rows vs. counting values
 section: count-sum-avg-min-and-max
@@ -252,14 +276,7 @@ What does `WHERE` filter, what does `HAVING` filter, and why can `WHERE` not tes
 title: WHERE and HAVING together
 section: group-by-and-having
 
-What does this query return?
-
-| Vendor | Amount | Status |
-|---|---:|---|
-| A | 900 | Paid |
-| A | 300 | Open |
-| B | 700 | Open |
-| B | 500 | Open |
+Vendor A has a paid bill of 900 and an open one of 300. Vendor B has open bills of 700 and 500. What does this return?
 
 ```sql
 SELECT Vendor, SUM(Amount) AS Owed
@@ -271,7 +288,7 @@ HAVING SUM(Amount) > 1000;
 
 ???
 
-**One row: vendor B, 1200.** `WHERE` first removes A's paid bill, so A's total is only 300, and `HAVING` drops it. Without the `WHERE`, A would total 1200 and stay in.
+**One row: vendor B, 1200.** `WHERE` first removes A's paid bill, so A's total is only 300, and `HAVING` drops it.
 
 ## nulls-in-groups
 title: NULLs in a GROUP BY
@@ -312,3 +329,24 @@ A `CASE` expression sorts invoices into bands by Amount. Where does an invoice w
 ???
 
 It fails every `WHEN`, so it falls to the **`ELSE`** value, or to NULL when there is no `ELSE`. **Reconcile the band counts and totals to the source table.**
+
+## customers-over-a-total
+title: Finding customers over a total
+section: group-by-and-having
+
+You want each customer whose open invoices total more than \$10,000. Which test belongs in `WHERE`, and which in `HAVING`?
+
+???
+
+- **`WHERE Status = 'Open'`**, because each invoice has its own status.
+- **`HAVING SUM(Amount) > 10000`**, because the totals exist only after `GROUP BY CustomerID`.
+
+## entries-without-an-approver
+title: Two counts of journal entries
+section: count-sum-avg-min-and-max
+
+On a JournalEntries table, `COUNT(*)` returns 1,000 and `COUNT(ApprovedBy)` returns 940. What are the other 60, and what should the auditor find out about them?
+
+???
+
+**Entries with no approver recorded.** List them with `WHERE ApprovedBy IS NULL`, and find out whether they were posted without approval or the approval was not captured.

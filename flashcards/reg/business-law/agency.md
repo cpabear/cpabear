@@ -53,16 +53,24 @@ An agent with no actual authority tells a vendor, "I am authorized to sign for P
 title: Requirements for ratification
 section: ratification
 
-What four requirements must be met for a principal to ratify an unauthorized act?
+What four things must be true for a principal to ratify an agent's unauthorized act?
 
 ???
 
-1. The agent purported to act on the principal's behalf.
-2. The principal knew all the material facts when ratifying.
+1. The agent purported to act for the principal.
+2. The principal knew all the **material facts** when ratifying.
 3. The principal ratifies the **entire** transaction, not part of it.
-4. The principal had capacity both when the act was done and when it was ratified.
+4. The principal had **capacity**, both at the time of the act and when ratifying.
 
-Ratification may be express or implied, such as by accepting the contract's benefits.
+## implied-ratification
+title: Ratifying without saying so
+section: ratification
+
+An agent signs an unauthorized contract in Panda Industries' name. Panda learns all the material facts, says nothing, and accepts the contract's benefits. Has Panda ratified it?
+
+???
+
+**Yes.** Ratification may be express or **implied from conduct**, such as accepting the benefits of the contract.
 
 ## withdrawal-before-ratification
 title: Third party withdraws before ratification
@@ -94,11 +102,11 @@ What five duties does an agent owe the principal?
 
 ???
 
-1. **Loyalty:** no self-dealing, secret profits, or competing.
-2. **Obedience:** follow reasonable and lawful instructions.
-3. **Care:** the skill of a reasonable agent in similar circumstances.
-4. **Accounting:** keep the principal's property separate and account for it.
-5. **Notification:** tell the principal all material facts related to the agency.
+1. **Loyalty:** no self-dealing, secret profits, or competing
+2. **Obedience:** follow reasonable, lawful instructions
+3. **Care:** use a reasonable agent's skill
+4. **Accounting:** keep the principal's property separate and account for it
+5. **Notification:** tell the principal all material facts about the agency
 
 ## principals-duties
 title: Duties a principal owes
@@ -117,13 +125,21 @@ What four duties does a principal owe an agent?
 title: Amount a principal owes its agent
 section: reimbursement-and-indemnification
 
-Acting for an undisclosed principal, an agent signs an authorized contract, and the third party later collects \$12,000 from the agent on it. The agent also spent \$700 on authorized travel and paid a \$200 speeding ticket on the trip. How much does the principal owe the agent?
+An agent signs an authorized contract for an undisclosed principal. The third party collects \$12,000 on it from the agent, who also spent \$700 on authorized travel. How much does the principal owe the agent?
 
 ???
 
-**\$12,700.** Indemnification covers the \$12,000 and reimbursement the \$700.
+**\$12,700.** The principal must **indemnify** the agent for the \$12,000 loss and **reimburse** the \$700 expense.
 
-The agent bears the \$200 ticket. The principal owes nothing for the agent's own negligence, unauthorized expenses, or acts the agent knew were illegal.
+## losses-the-agent-bears
+title: Agent's speeding ticket
+section: reimbursement-and-indemnification
+
+An agent gets a \$200 speeding ticket on a trip for the principal. Must the principal repay the agent?
+
+???
+
+**No.** The ticket was for the agent's own violation. The principal owes nothing for the agent's **own negligence**, unauthorized expenses, or acts the agent knew were illegal.
 
 ## contract-liability-by-disclosure
 title: Contract liability by type of principal

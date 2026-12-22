@@ -52,19 +52,29 @@ A documented control that was never put in place, or that would fail even if per
 title: Classifying walkthrough findings
 section: deciding-what-each-difference-means
 
-Classify each difference Kodiak Corp.'s walkthrough finds:
+A walkthrough finds two problems with controls. Classify each.
 
 1. Documented bank reconciliations were skipped in two months.
-2. Staff retype a report the system already produces.
-3. Nobody, on paper or in practice, reviews credit memos.
-4. A paper approval is now a stronger system approval.
+2. No one, on paper or in practice, reviews credit memos.
 
 ???
 
-1. **Deviation**
-2. **Inefficiency**
-3. **Control gap**
-4. **Documentation update**
+1. **Deviation:** a well-designed control was not performed.
+2. **Control gap:** no control addresses the risk.
+
+## differences-that-weaken-no-control
+title: Differences that weaken no control
+section: deciding-what-each-difference-means
+
+A walkthrough finds two differences that leave no risk uncovered. Classify each.
+
+1. Staff retype a report the system already produces.
+2. A stronger system approval has replaced a paper one.
+
+???
+
+1. **Inefficiency:** a step that adds cost or delay but no control.
+2. **Documentation update:** the process changed for an acceptable reason, and the risk is still covered.
 
 ## gap-and-deviation-together
 title: Email approval with a system override
@@ -155,6 +165,48 @@ What can process mining do that a walkthrough cannot, and what does it miss?
 It covers **every transaction**, so it shows how often each path occurs. It misses **whatever the system does not record**, such as an approval by email or a spreadsheet kept on the side.
 
 The two complement each other: the walkthrough shows how people work and why.
+
+## credit-limit-check-now-automated
+title: Credit limit review moved into ERP
+section: deciding-what-each-difference-means
+
+The narrative says the credit manager reviews orders over a credit limit before entry. The ERP system now blocks those orders until the manager approves them. How is this classified, and what should be tested?
+
+???
+
+**Documentation update.** The risk is still covered, by a stronger control. Update the narrative, and **test the system's block**.
+
+## packing-slip-check-skipped
+title: Packing slips not compared
+section: deciding-what-each-difference-means
+
+Cub Supply's narrative says the warehouse compares each order with its packing slip. On two of three days observed, it shipped without comparing. How is this classified, and what comes next?
+
+???
+
+**Deviation.** The control is well designed but was not performed. Enforce it, and find out **why and how often** it is skipped.
+
+## shipments-never-compared
+title: Shipments not compared with invoices
+section: deciding-what-each-difference-means
+
+Neither the narrative nor the staff compare shipments in the warehouse system with invoices in the ERP system. How is this classified, and what is the risk?
+
+???
+
+**Control gap.** Nothing ensures that **every shipment is billed**.
+
+## testing-an-automated-match
+title: Testing an automated match
+section: what-a-walkthrough-does-not-show
+
+After walking one invoice through a new automated three-way match, a manager says the match "is operating effectively". What three things must still be tested or confirmed?
+
+???
+
+1. Its **configuration**: the tolerance, coverage of every PO invoice, and restricted overrides.
+2. The **IT general controls**, such as change management and access, that keep it unchanged.
+3. That someone **works the exception queue**.
 
 ## order-of-improvements
 title: Order of improvement options
@@ -249,13 +301,81 @@ Count a benefit only if it follows from the change and can be estimated reasonab
 title: Blocking vs. warning controls
 section: blocking-and-warning-controls
 
-How does a blocking control differ from a warning control, and what does a warning control need to be effective?
+In an ERP system, how does a blocking control differ from a warning control?
 
 ???
 
-A **blocking** control (hard stop) will not let the transaction go on until the condition is met. A **warning** (soft stop) can be acknowledged and passed, so it needs a **log of who passed each warning** and a **regular review of the log** by someone independent of those users.
+- **Blocking** (hard stop): the transaction cannot go on until the condition is met.
+- **Warning** (soft stop): the user can acknowledge a message and carry on.
 
-A block that a user's role can override is in effect a warning without a review.
+## reviewing-warning-overrides
+title: Making a warning control effective
+section: blocking-and-warning-controls
+
+An ERP system warns of a possible duplicate invoice, but users can acknowledge the message and carry on. What two things does this control need to be effective?
+
+???
+
+1. A **log** of who passed each warning and when.
+2. A **regular review of the log** by someone independent of those users.
+
+## block-with-an-override
+title: Block that a role can override
+section: blocking-and-warning-controls
+
+An ERP system blocks the release of an unapproved invoice, but the clerks' role lets them override the block. How strong is the control?
+
+???
+
+It is in effect **a warning without a review**. A block is reliable only when no one can get around it.
+
+## bot-with-borrowed-login
+title: Bot using a supervisor's login
+section: choosing-improvements
+
+An RPA bot posts approved invoices under the AP supervisor's user ID, which can also approve invoices and change vendor records. What three problems does this cause?
+
+???
+
+1. The logs **cannot tell the bot from the supervisor**.
+2. The bot can **approve invoices and change vendors**, though it only needs to post.
+3. The supervisor's **password sits in the bot's script**.
+
+## bot-credentials
+title: Credentials for a software bot
+section: choosing-improvements
+
+A robotic process automation (RPA) bot needs to log in to the ERP system. What kind of user ID should it have, and where should the password be kept?
+
+???
+
+**Its own user ID with least privilege**, only the access its task needs. Keep the credentials in a **secured vault**, not in the bot's script.
+
+## saving-from-partial-automation
+title: Saving when a bot handles most
+section: comparing-costs-and-benefits
+
+Kodiak Partners reviews 2,000 expense reports a month by hand, at 9 minutes each and \$45 an hour. A bot costing \$15,000 a year would leave 20% of them to reviewers. What is the annual saving?
+
+???
+
+**\$114,600**
+
+- Today: 300 hours a month × 12 × \$45 = \$162,000.
+- With the bot: 60 hours a month × 12 × \$45 = \$32,400, plus \$15,000 = \$47,400.
+
+## beyond-the-bot-numbers
+title: Questions beyond a bot's payback
+section: comparing-costs-and-benefits
+
+A bot that approves compliant expense reports would pay back in about three months. What four other questions should be asked before adopting it?
+
+???
+
+1. Are the policy rules **stable** enough to automate?
+2. Could the **expense system** do the checks itself?
+3. What **controls** does the bot need?
+4. Who will **sample** the auto-approved reports, which no one now reviews?
 
 ## partial-match-by-count-and-value
 title: Match skipped on small invoices

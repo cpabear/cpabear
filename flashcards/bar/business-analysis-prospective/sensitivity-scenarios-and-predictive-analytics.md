@@ -46,6 +46,16 @@ In a sensitivity analysis of NPV, what is another name for the discount rate at 
 
 The project's **internal rate of return**: the rate at which NPV is exactly zero.
 
+## cushion-before-npv-flips
+title: Cushion before NPV turns negative
+section: where-the-decision-flips
+
+A \$190,000 machine is expected to return \$50,000 a year after tax for six years. The annuity factor at 8% is 4.6229. By what percentage can the annual cash flow fall before NPV reaches zero?
+
+???
+
+**17.8%.** NPV is zero at \$190,000 ÷ 4.6229 = \$41,100 a year, which is \$8,900 below the \$50,000 expected.
+
 ## expected-npv
 title: Probability-weighted NPV
 section: probability-weighted-expected-value
@@ -121,6 +131,27 @@ What goes into a Monte Carlo simulation of a project's NPV, and what comes out?
 **In:** a **probability distribution** for each uncertain input, and which inputs move together. A computer draws values and computes the NPV thousands of times.
 
 **Out:** a **distribution of NPVs**. If 1,200 of 10,000 trials are negative, the estimated chance of a negative NPV is 12%.
+
+## beyond-expected-npv
+title: Questions to ask beyond expected NPV
+section: probability-weighted-expected-value
+
+A new product line has an expected NPV of \$36,000 but a 30% chance of an NPV of -\$80,000. What two questions should management ask before going ahead?
+
+???
+
+1. **Can the company absorb** the worst case?
+2. **How reliable are the probabilities** behind the expected value?
+
+## sensitivity-after-scenarios
+title: Adding sensitivity to scenarios
+section: sensitivity-analysis-versus-scenario-analysis
+
+A company has already computed a project's NPV in a worst, base, and best case. What would a sensitivity analysis add?
+
+???
+
+It shows **which single assumption** drives the worst case, and **the value at which NPV turns negative**. Management then knows what to verify or protect against.
 
 ## four-kinds-of-analytics
 title: Four kinds of analytics
@@ -279,6 +310,57 @@ Acting on a flag costs \$500, and a missed case costs \$4,000. Cutoff A flags 50
 - B: \$40,000 + \$16,000.
 
 When a miss costs far more than a false alarm, a lower cutoff pays.
+
+## three-driver-prediction
+title: Prediction with a negative coefficient
+section: using-the-model-to-predict
+
+Units = 57.13 + 19.64 × dealers + 5.06 × advertising (\$000) - 0.57 × rep's years. What does the model predict for 8 dealers, \$10,000 of advertising, and a rep with 10 years?
+
+???
+
+**About 259 units:** 57.13 + 157.12 + 50.60 - 5.70. Advertising of \$10,000 enters as 10.
+
+## dropping-a-weak-driver
+title: Keeping or dropping a driver
+section: reading-regression-output
+
+In a sales regression, the sales rep's years of experience has a p-value of 0.551. Without it, adjusted R Square rises from 0.862 to 0.865. Should it stay in the model?
+
+???
+
+**No.** Its p-value is far above 0.05, so the data give no reason to think it predicts sales, and the simpler model has the higher adjusted R Square.
+
+## extrapolation
+title: Predicting outside the data
+section: limits-extrapolation-causation-and-overfitting
+
+A regression model was fitted on territories with 6 to 15 dealers. A manager wants to use it for a territory with 25 dealers. What is the problem, and what should the manager do instead?
+
+???
+
+It is **extrapolation**: the model will produce a number, but nothing in the data supports it. Look for other evidence, such as results in similar markets or a pilot.
+
+## precision-and-recall-computation
+title: Computing precision and recall
+section: classification-models
+
+Of 400 customers, a model flags 50 as likely to default. Twenty of the flagged customers default, and so do 10 it did not flag. What are its precision and recall?
+
+???
+
+- **Precision:** 20 ÷ 50 flagged = **40%**
+- **Recall:** 20 ÷ 30 that defaulted = **66.7%**
+
+## less-accurate-model
+title: Judging a default model's accuracy
+section: classification-models
+
+A default model is 90% accurate and catches 20 of 30 defaults. A rule that predicts no one will default is 92.5% accurate. When is the model still worth using?
+
+???
+
+When **a missed default costs more than reviewing the false alarms**. The rule is right more often, but it catches no defaults at all.
 
 ## per-unit-service-pricing
 title: Per-unit vs. fixed service pricing

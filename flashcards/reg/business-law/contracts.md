@@ -144,7 +144,15 @@ What two requirements must a covenant not to compete meet before a court will ge
 1. It is **ancillary** to a legitimate transaction, such as the sale of a business or an employment contract.
 2. It is **reasonable** in duration and geographic area to protect legitimate interests.
 
-Courts are more generous in the sale of a business than in employment, and some states refuse to enforce most employee noncompetes.
+## noncompete-business-sale-vs-job
+title: Noncompetes, business sale vs. employment
+section: licensing-statutes-and-noncompete-agreements
+
+Which covenant not to compete are courts more willing to enforce: one in the sale of a business, or one in an employment contract?
+
+???
+
+**The one in the sale of a business.** State law varies for employees, and some states refuse to enforce most employee noncompetes.
 
 ## fraud-inducement-vs-execution
 title: Fraud in the inducement vs. execution
@@ -177,14 +185,22 @@ What six kinds of contract must be evidenced by a signed writing (MY LEGS)?
 
 ???
 
-- **M**arriage: promises made in consideration of it
+- **M**arriage as consideration for a promise
 - **Y**ear: cannot be performed within one year
 - **L**and: interests in real property
-- **E**xecutor: promises to pay estate debts from personal funds
-- **G**oods: sales for \$500 or more
-- **S**urety: promises to pay another's debt
+- **E**xecutor who promises to pay estate debts personally
+- **G**oods for \$500 or more
+- **S**urety's promise to pay another's debt
 
-The party **against whom enforcement is sought** must have signed.
+## statute-of-frauds-signer
+title: Who must sign the writing
+section: the-statute-of-frauds
+
+Two parties agree orally on a sale of land. The seller then signs a writing with the terms, but the buyer signs nothing. Under the Statute of Frauds, against whom does that writing make the contract enforceable?
+
+???
+
+**The seller only.** The writing must be signed by the party **against whom enforcement is sought**.
 
 ## one-year-rule
 title: One-year rule

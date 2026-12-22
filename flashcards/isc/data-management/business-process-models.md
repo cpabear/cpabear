@@ -211,6 +211,26 @@ Which model best answers each question?
 2. **A BPMN diagram with lanes**, or a flowchart in department columns.
 3. **A document flowchart.**
 
+## store-named-approved
+title: Data store named "Approved timesheets"
+section: data-flow-diagrams
+
+A payroll DFD shows the process "Calculate pay" reading a data store named "Approved timesheets". Does this show that supervisors approve timesheets before pay is calculated?
+
+???
+
+**No.** The name says what the data should be, not who approved it or when. A flowchart or BPMN diagram with the approval in its own lane would show it, and a walkthrough would confirm it.
+
+## report-with-no-outgoing-flow
+title: Report process with no output
+section: data-flow-diagrams
+
+A sales DFD shows the process "Prepare commission report" reading two data stores, with no flow leaving it. What is this called, and what are the two possible explanations?
+
+???
+
+A **black hole**. Either the diagram leaves out the output, such as the report going to sales managers, or the step produces nothing anyone uses and can be eliminated.
+
 ## problems-on-the-page
 title: Process problems on a diagram
 section: reading-a-model-for-improvements
@@ -286,3 +306,26 @@ Orders are entered at 100 an hour, checked at 70, and approved at 40. How many c
 **40 now, and 70 after.** A process can handle no more than its slowest step. Once approval is relieved, checking becomes the bottleneck at 70.
 
 Adding staff anywhere but the bottleneck only lengthens the queue in front of it.
+
+## payroll-in-one-lane
+title: Payroll process in one lane
+section: reading-a-model-for-improvements
+
+One payroll clerk's lane holds "Add new employee", "Enter hours", "Calculate pay", and "Release direct deposits". What fraud could the clerk commit, and why?
+
+???
+
+**Adding and paying a fictitious employee.** The clerk authorizes (adds employees), records (enters hours and calculates pay), and controls the payment, a segregation of duties conflict.
+
+## separating-payroll-duties
+title: Separating payroll duties
+section: reading-a-model-for-improvements
+
+At Panda Industries, one clerk adds employees, calculates pay, and releases direct deposits. What four changes would fix the conflict?
+
+???
+
+1. **HR** adds employees.
+2. **Someone else** approves and releases each payroll.
+3. **System roles** enforce the split.
+4. **Someone independent** reviews changes to the employee master file.

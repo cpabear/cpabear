@@ -2,17 +2,27 @@
 chapter: tcp-tax-exempt-organizations
 ---
 
-## organizational-vs-operational-test
-title: Organizational vs. operational test
+## organizational-test
+title: Organizational test for a charity
 section: organizational-and-operational-tests
 
-To qualify under Section 501(c)(3), an organization must pass an organizational test and an operational test. What does each one look at?
+Under the organizational test of Section 501(c)(3), what must an organization's governing documents do?
 
 ???
 
-**Organizational:** the governing documents. They must limit the purposes to exempt ones, not empower more than insubstantial nonexempt activities, and dedicate the assets to exempt purposes on dissolution.
+1. Limit its purposes to **exempt purposes**.
+2. **Not empower** it to do more than insubstantial nonexempt activities.
+3. **Dedicate its assets** to exempt purposes if it dissolves.
 
-**Operational:** what it actually does. It must be operated exclusively for exempt purposes, which in practice allows no more than an **insubstantial** part of its activities to be anything else.
+## operational-test
+title: Operational test for a charity
+section: organizational-and-operational-tests
+
+The operational test of Section 501(c)(3) looks at what an organization actually does. How much nonexempt activity can it have and still pass?
+
+???
+
+No more than an **insubstantial** part of its activities. The rule says it must be operated "exclusively" for exempt purposes, but in practice an insubstantial amount of anything else is allowed.
 
 ## retroactive-recognition
 title: Timing of Form 1023
@@ -51,13 +61,25 @@ Churches, schools with a regular faculty and student body, and hospitals are pub
 title: Public support test
 section: the-public-support-test
 
-A charity's total support over its five-year computation period is \$1,000,000: \$400,000 from its founder, \$300,000 from many donors under \$20,000 each, an \$80,000 city grant, and \$220,000 of investment income. Does it pass the one-third public support test?
+A charity's five-year support is \$1,000,000: \$400,000 from its founder, \$300,000 from many donors under \$20,000 each, an \$80,000 city grant, and \$220,000 of investment income. Does it pass the one-third public support test?
 
 ???
 
-**Yes, at 40%.** One donor's gifts count as public support only up to 2% of total support, here \$20,000.
+**Yes, at 40%.** Public support is \$20,000 of the founder's gifts (2% of total support) + \$300,000 + \$80,000 = \$400,000.
 
-Public support is \$20,000 + \$300,000 + \$80,000 = \$400,000. Government grants are not limited. The founder's full gift and the investment income still count in total support.
+The founder's full gift and the investment income still count in total support.
+
+## two-percent-gift-limit
+title: Limit on one donor's gifts
+section: the-public-support-test
+
+In the public support test, which support counts as public only up to 2% of the charity's total support, and which counts in full?
+
+???
+
+**Gifts from any one donor** count only up to 2% of total support.
+
+**Grants from governmental units** and from other publicly supported charities are not limited.
 
 ## private-inurement-vs-private-benefit
 title: Private inurement vs. private benefit
@@ -94,33 +116,58 @@ What happens when an exempt organization does not file its required annual retur
 After **3 consecutive years**, its exemption is **automatically revoked**. It must apply again to be recognized.
 
 ## lobbying-election
-title: Section 501(h) lobbying election
+title: Tax on excess lobbying
 section: the-501h-lobbying-election
 
-A public charity has made the Section 501(h) election. Its exempt purpose expenditures are \$800,000, and its nontaxable amount is 20% of the first \$500,000 and 15% of the next \$500,000. It spends \$165,000 on lobbying, none of it grassroots. What tax does it owe?
+A public charity with a Section 501(h) election has a lobbying nontaxable amount of \$145,000. It spends \$165,000 on lobbying, none of it grassroots. What tax does it owe, and does it lose its exemption?
 
 ???
 
-**\$5,000.** The nontaxable amount is \$100,000 + \$45,000 = \$145,000, and the tax is 25% of the \$20,000 excess.
+**\$5,000**, or 25% of the \$20,000 excess.
 
-It keeps its exemption unless its lobbying normally exceeds **150%** of the limit, tested over the current year and the three before it.
+It **keeps its exemption** unless its lobbying normally exceeds **150%** of the limit, tested over the current year and the three before it.
+
+## lobbying-nontaxable-amount
+title: Computing the lobbying limit
+section: the-501h-lobbying-election
+
+Under a Section 501(h) election, the lobbying limit is 20% of the first \$500,000 of exempt purpose expenditures and 15% of the next \$500,000. What is the limit for a charity that spends \$800,000?
+
+???
+
+**\$145,000**: 20% × \$500,000 = \$100,000, plus 15% × \$300,000 = \$45,000.
 
 ## annual-return-forms
 title: Which annual return to file
 section: annual-filing-requirements
 
-Which form does each exempt organization file: gross receipts normally \$50,000 or less, mid-sized, large, and a private foundation?
+An exempt organization that is not a private foundation files Form 990-N, 990-EZ, or 990. What size of organization files each one?
 
 ???
 
-| Organization | Form |
-|---|---|
-| Gross receipts normally \$50,000 or less | 990-N |
-| Receipts under \$200,000 **and** assets under \$500,000 | 990-EZ |
-| Receipts of \$200,000 or more **or** assets of \$500,000 or more | 990 |
-| Private foundation, any size | 990-PF |
+- **990-N:** gross receipts normally \$50,000 or less.
+- **990-EZ:** receipts under \$200,000 **and** assets under \$500,000.
+- **990:** receipts of \$200,000 or more **or** assets of \$500,000 or more.
 
-Any of them with \$1,000 or more of **gross** unrelated business income also files Form 990-T.
+## private-foundation-return
+title: Annual return of a private foundation
+section: annual-filing-requirements
+
+A private foundation has only \$30,000 of gross receipts. Which annual return does it file?
+
+???
+
+**Form 990-PF.** Every private foundation files it, whatever its size. The short Form 990-N is not available to it.
+
+## form-990-t-threshold
+title: When Form 990-T is due
+section: annual-filing-requirements
+
+When must an exempt organization file Form 990-T in addition to its annual return?
+
+???
+
+When it has **\$1,000 or more of gross unrelated business income**. The test uses gross income, before any deductions.
 
 ## excess-benefit-transaction
 title: Excess benefit transaction taxes
@@ -258,7 +305,7 @@ Which five kinds of activity are excluded from unrelated business income, even w
 title: Sponsorship vs. advertising
 section: sponsorship-or-advertising
 
-A sponsor pays for a charity's event banner. What kinds of wording keep the payment a qualified sponsorship payment, and what kinds turn it into advertising?
+A sponsor pays for a charity's event banner. What wording keeps the payment a qualified sponsorship payment, and what wording makes it advertising?
 
 ???
 
@@ -266,7 +313,15 @@ A sponsor pays for a charity's event banner. What kinds of wording keep the paym
 
 **Advertising:** qualitative or comparative claims, prices or discounts, or an endorsement or invitation to buy.
 
-The size of the message does not matter. A payment for an acknowledgment in a regularly published periodical never qualifies.
+## acknowledgment-in-a-periodical
+title: Acknowledgment in a monthly magazine
+section: sponsorship-or-advertising
+
+A sponsor pays a charity to print only the sponsor's name and logo in the charity's monthly magazine. Is this a qualified sponsorship payment?
+
+???
+
+**No.** A payment for an acknowledgment in a **regularly published periodical** never qualifies, however neutral the wording.
 
 ## debt-financed-income
 title: Rent from debt-financed property

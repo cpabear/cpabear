@@ -151,7 +151,7 @@ section: kiting
 
 On a bank transfer schedule, which transfer signals kiting?
 
-- **A:** disbursement booked 12/31, receipt booked 12/31, cleared both banks in January
+- **A:** disbursement booked 12/31, receipt booked 12/31
 - **B:** disbursement booked 1/2, receipt booked 12/30
 - **C:** disbursement booked 12/30, receipt booked 1/2
 
@@ -159,7 +159,7 @@ On a bank transfer schedule, which transfer signals kiting?
 
 **B.** The receipt was booked in December and the disbursement in January, so the cash is counted twice.
 
-A is fine, because both sides were booked in the same period. C understates cash: a cutoff error, not kiting.
+A is fine. C understates cash: a cutoff error, not kiting.
 
 ## held-checks
 title: Holding checks at year-end
@@ -231,9 +231,20 @@ What is the auditor's main procedure for the fair value of a Level 1, a Level 2,
 
 ???
 
-- **Level 1:** agree the quoted price to an independent source at the measurement date and recalculate quantity times price.
-- **Level 2:** evaluate the pricing service or broker, and often compare a sample of prices to a second source.
+- **Level 1:** agree the quoted price to an independent source.
+- **Level 2:** evaluate the pricing service or broker.
 - **Level 3:** test the model's method, assumptions, and data, or develop an independent estimate.
+
+## level-1-fair-value-test
+title: Testing an exchange-traded stock
+section: fair-value-audit-considerations
+
+Kodiak Co. holds shares traded on a stock exchange. What two steps test their recorded fair value at December 31?
+
+???
+
+1. **Agree the price** to an independent source as of the measurement date, such as the closing exchange price on December 31.
+2. **Recalculate** quantity times price.
 
 ## market-decline-after-year-end
 title: Market decline after year-end

@@ -68,6 +68,16 @@ They are translated at the **current rate on the date of the change**, and the a
 
 The change is prospective. Earlier periods are not restated.
 
+## euro-books-dollar-functional
+title: Euro books, dollar functional currency
+section: functional-currency
+
+A French subsidiary keeps its books in euros, but it buys from its U.S. parent, sells to U.S. customers at dollar prices, and is financed by the parent. Which method converts its statements into dollars, and where does the gain or loss go?
+
+???
+
+**Remeasurement** (the temporal method), with the gain or loss in **net income**. The indicators make the U.S. dollar its functional currency, whatever currency the books are in.
+
 ## current-rate-method-rates
 title: Rates under the current rate method
 section: translation-the-current-rate-method
@@ -141,6 +151,17 @@ A subsidiary with a euro functional currency has a €20,000 gain on a land sale
 **\$23,000:** €20,000 × \$1.15, the rate on the date of the sale.
 
 The weighted average is only a stand-in for items spread across the period.
+
+## translation-adjustment-from-net-assets
+title: Translation adjustment from net assets
+section: example-bear-co-translates-grizzly-ltd
+
+A euro subsidiary's net assets rise from €400,000 to €450,000, all from net income. The euro is \$1.10 on January 1, \$1.12 on average, and \$1.15 at year-end. What are translated net income and the translation adjustment?
+
+???
+
+- **Net income: \$56,000** (€50,000 × \$1.12)
+- **Translation adjustment: \$21,500 gain** in OCI. Ending net assets of \$517,500, less opening net assets of \$440,000, less net income of \$56,000.
 
 ## translation-adjustment-presentation
 title: Presenting the translation adjustment
@@ -247,6 +268,31 @@ A euro subsidiary's cash rises from €50,000 to €70,000, all from operations.
 
 As a check, (€50,000 × \$0.10) + (€20,000 × \$0.05) = \$6,000.
 
+## consolidated-comprehensive-income
+title: Consolidated comprehensive income
+section: when-the-subsidiary-is-not-wholly-owned
+
+Bear Co. earns \$600,000 on its own and owns 75% of a foreign subsidiary with translated net income of \$200,000 and a \$40,000 translation loss. There are no intercompany items. What is consolidated comprehensive income?
+
+???
+
+**\$760,000** = \$800,000 of net income - \$40,000.
+
+All of the subsidiary's income and all of its translation loss are included. The NCI's share is split out below.
+
+## parent-share-of-comprehensive-income
+title: Parent's share of comprehensive income
+section: when-the-subsidiary-is-not-wholly-owned
+
+Bear Co. earns \$600,000 on its own and owns 75% of a foreign subsidiary with translated net income of \$200,000 and a \$40,000 translation loss. What comprehensive income is attributable to Bear Co.?
+
+???
+
+**\$720,000:**
+
+- Net income: \$600,000 + 75% × \$200,000 = \$750,000
+- Translation loss: 75% × \$40,000 = \$30,000
+
 ## cta-release-events
 title: Events that release the CTA
 section: releasing-the-cumulative-translation-adjustment
@@ -298,3 +344,43 @@ A company sells a foreign subsidiary whose CTA is a \$25,000 credit. What appear
 ???
 
 A **\$25,000 reduction of OCI**, a reclassification adjustment. The accumulated gain is now in net income as part of the gain or loss on the sale, and without the adjustment it would be counted twice in comprehensive income.
+
+## gain-on-selling-foreign-subsidiary
+title: Result of selling a foreign subsidiary
+section: releasing-the-cumulative-translation-adjustment
+
+Bear Co. sells its wholly owned German subsidiary for \$480,000. In consolidation, the subsidiary's net assets are carried at \$500,000 and its CTA is a \$30,000 credit. What gain or loss does Bear Co. report?
+
+???
+
+**A \$10,000 gain.** The price is \$20,000 below the carrying amount, but the \$30,000 of accumulated translation gains is released into the result.
+
+## sale-effect-on-comprehensive-income
+title: Comprehensive income in a subsidiary's sale
+section: releasing-the-cumulative-translation-adjustment
+
+Bear Co. reports a \$10,000 gain on selling a foreign subsidiary, after releasing its \$30,000 credit CTA. What is the sale's net effect on comprehensive income?
+
+???
+
+**A \$20,000 decrease.** The \$10,000 gain is in net income, and OCI has a (\$30,000) **reclassification adjustment**, so the translation gain is not counted twice.
+
+## selling-part-and-keeping-control
+title: CTA when the parent keeps control
+section: releasing-the-cumulative-translation-adjustment
+
+A wholly owned foreign subsidiary has a \$30,000 credit CTA. The parent sells 30% of its shares and keeps control. What happens to the CTA?
+
+???
+
+**None is released into net income**, because this is an equity transaction. 30% of it, **\$9,000**, moves from the parent's AOCI to the NCI, with the offset in additional paid-in capital.
+
+## losing-control-keeping-influence
+title: CTA when the parent keeps 40%
+section: releasing-the-cumulative-translation-adjustment
+
+A parent sells 60% of a wholly owned foreign subsidiary with a \$30,000 credit CTA. The 40% it keeps gives it significant influence. How much of the CTA is recognized in net income?
+
+???
+
+**All \$30,000.** The parent lost control, so the entire CTA is released into the gain or loss, even though it keeps an equity method investment.

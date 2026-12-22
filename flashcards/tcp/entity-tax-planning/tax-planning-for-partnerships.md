@@ -19,27 +19,47 @@ Jordan contributes land (FMV \$180,000, basis \$120,000) to Kodiak Partners for 
 title: Three methods for built-in gain
 section: section-704c-methods
 
-A noncontributing partner's tax depreciation on contributed property falls short of the partner's share of book depreciation. How does each of the three Section 704(c) methods treat the shortfall?
+A partner who contributed cash gets less tax depreciation than book depreciation on contributed property. How does each of the three Section 704(c) methods treat the shortfall?
 
 ???
 
-- **Traditional:** leaves it, because the ceiling rule allocates no more tax items than exist.
+- **Traditional:** leaves it, under the ceiling rule.
 - **Traditional with curative allocations:** makes it up with **other actual** partnership tax items of the same character.
-- **Remedial:** creates **notional** items, a deduction for the noncontributing partner and equal income for the contributor.
+- **Remedial:** creates **notional** items: a deduction for the cash partner and equal income for the contributor.
 
-Only the remedial method always eliminates it.
+## section-704c-full-cure
+title: Method that always cures a shortfall
+section: section-704c-methods
+
+Under the ceiling rule, a cash partner's tax depreciation can fall short of book depreciation. Which Section 704(c) method always eliminates the shortfall, and why can the curative method fail to?
+
+???
+
+**The remedial method**, because it creates notional items in whatever amount is needed.
+
+Curative allocations need **other actual partnership tax items** of the same character, and there may not be enough of them.
 
 ## ceiling-rule-shortfall
 title: Ceiling rule computation
 section: section-704c-methods
 
-Sam contributes equipment (FMV \$90,000, basis \$30,000) with 3 years of straight-line recovery left. Pat contributes \$90,000 of cash, and they share equally. Under the traditional method, how much tax depreciation does Pat get each year, and how far short is it?
+Sam contributes equipment and Pat contributes cash to an equal partnership. Each year, the equipment has \$30,000 of book depreciation but only \$10,000 of tax depreciation. How much does Pat get for tax under the traditional method?
 
 ???
 
-**\$10,000, which is \$5,000 short.** Book depreciation is \$30,000 a year, so Pat's book share is \$15,000. Tax depreciation is only \$10,000, and Pat gets all of it. Sam gets none.
+**All \$10,000**, which is **\$5,000 short** of Pat's \$15,000 share of book depreciation. Sam gets none.
 
-The remedial method would add \$5,000 of notional depreciation for Pat and \$5,000 of income for Sam.
+The ceiling rule allows no more, because a partnership cannot allocate tax items it does not have.
+
+## remedial-allocation-computation
+title: Remedial allocation computation
+section: section-704c-methods
+
+Under the ceiling rule, Pat's tax depreciation on equipment Sam contributed is \$5,000 short of Pat's book share. What does the remedial method allocate to each partner to fix it?
+
+???
+
+**\$5,000 of notional depreciation to Pat and \$5,000 of notional income to Sam.** The two offset, so the partnership's total taxable income does not change.
 
 ## built-in-loss-allocation
 title: Allocating loss on contributed property
@@ -135,7 +155,7 @@ Jordan's outside basis and the partnership's basis in the land each rise by \$90
 title: Contributor who receives other property
 section: receiving-other-property-within-7-years-737
 
-Three years after contributing land with a \$50,000 built-in gain, Riley receives equipment (FMV \$100,000) from the partnership, which still holds the land. Riley's outside basis is \$70,000, and no money is distributed. How much gain does Riley recognize?
+Three years after contributing land with a \$50,000 built-in gain, Riley receives equipment (FMV \$100,000) from the partnership, which still holds the land. Riley's outside basis is \$70,000. How much gain does Riley recognize?
 
 ???
 
@@ -144,7 +164,15 @@ Three years after contributing land with a \$50,000 built-in gain, Riley receive
 1. FMV of the other property less outside basis: \$100,000 - \$70,000 = \$30,000.
 2. Net precontribution gain: \$50,000.
 
-The rule ends **7 years** after the contribution. Getting back the contributed property itself does not count.
+## limits-of-the-seven-year-rule
+title: When the receipt rule stops applying
+section: receiving-other-property-within-7-years-737
+
+A partner who contributed appreciated property can owe tax on receiving other property from the partnership. When does that rule stop applying, and does it cover getting the contributed property itself back?
+
+???
+
+It ends **7 years** after the contribution. Getting back the **contributed property itself does not count** as receiving other property.
 
 ## gain-on-sale-with-liabilities
 title: Gain on the sale of an interest
@@ -175,11 +203,11 @@ The "substantially appreciated" test applies only to certain **distributions**, 
 title: Splitting the gain on a sale
 section: hot-assets-751
 
-Morgan sells a partnership interest for \$90,000. Outside basis is \$60,000, and there are no liabilities. Morgan's share of the assets includes cash-method receivables (FMV \$12,000, basis \$0) and \$8,000 of depreciation recapture. What is the character of the gain?
+Morgan sells a partnership interest with a \$60,000 basis for \$90,000. Morgan's share of the assets includes cash-method receivables worth \$12,000 and \$8,000 of depreciation recapture. There are no liabilities. How is the gain split?
 
 ???
 
-**\$20,000 ordinary and \$10,000 capital.** The hot assets come first (\$12,000 + \$8,000), and the rest of the \$30,000 gain is capital.
+**\$20,000 ordinary and \$10,000 capital.** The hot assets come first (\$12,000 of zero-basis receivables + \$8,000), and the rest of the \$30,000 gain is capital.
 
 ## ordinary-income-on-a-loss-sale
 title: Hot assets when the interest is sold at a loss
@@ -245,11 +273,19 @@ A partnership buys out a retiring partner. How do Section 736(b) payments and Se
 title: Goodwill in a retiring partner's buyout
 section: payments-to-a-retiring-or-deceased-partner-736
 
-A service partnership, where capital is not a material income-producing factor, buys out a retiring general partner. How is a payment for goodwill taxed if the agreement provides for it, and if the agreement is silent?
+A service partnership, where capital is not a material income-producing factor, pays a retiring general partner for goodwill. How is the payment taxed if the agreement provides for it, and if the agreement is silent?
 
 ???
 
-- **Provided for:** Section 736(b), **capital gain** to the retiring partner. The retiring partner prefers this.
-- **Silent:** Section 736(a), **ordinary income** to the retiring partner, which lowers the remaining partners' taxable income. They prefer this.
+- **Provided for:** Section 736(b), **capital gain** to the retiring partner.
+- **Silent:** Section 736(a), **ordinary income** to the retiring partner, which lowers the remaining partners' taxable income.
 
-In all other partnerships, goodwill payments are always Section 736(b) payments.
+## goodwill-in-a-capital-partnership
+title: Goodwill where capital produces income
+section: payments-to-a-retiring-or-deceased-partner-736
+
+Capital is a material income-producing factor in a partnership, and its agreement does not mention goodwill. How is a payment to a retiring partner for goodwill treated?
+
+???
+
+As a **Section 736(b)** payment for partnership property, so capital gain. The special rule for a silent agreement covers only general partners in **service partnerships**.

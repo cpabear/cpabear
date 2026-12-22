@@ -21,9 +21,21 @@ As a precondition for an audit, what three responsibilities must management ackn
 
 ???
 
-1. **Preparing and fairly presenting** the financial statements in accordance with the framework.
-2. **Internal control** relevant to preparing statements free from material misstatement: designing, implementing, and maintaining it.
-3. **Access** for the auditor: all relevant information, anything else the auditor requests, and unrestricted access to people in the entity.
+1. **Preparing and fairly presenting** the financial statements in accordance with the framework
+2. **Internal control** relevant to preparing statements free from material misstatement
+3. Giving the auditor **access** to information and people
+
+## auditor-access
+title: Access promised to the auditor
+section: preconditions-for-an-audit
+
+As a precondition for an audit, management agrees to give the auditor access. What three things does that cover?
+
+???
+
+1. **All relevant information**
+2. Any **additional information** the auditor requests
+3. **Unrestricted access to people** within the entity
 
 ## missing-precondition
 title: Missing precondition or severe limitation
@@ -41,13 +53,21 @@ The auditor should likewise decline if management limits the scope so severely t
 title: Special purpose framework
 section: determining-whether-the-framework-is-acceptable
 
-Kodiak Co. prepares cash basis statements for its owners and its bank. When can the cash basis meet the framework precondition for an audit?
+Kodiak Co. prepares cash basis statements for its owners and its bank. Can the cash basis meet the framework precondition for an audit?
 
 ???
 
-When it **suits the purpose of the statements and the needs of their intended users**. A special purpose framework (cash, tax, regulatory, or contractual basis) can be acceptable; it is not ruled out for lack of GAAP.
+**Yes**, when it **suits the purpose of the statements and the needs of their intended users**. The same goes for other special purpose frameworks, such as a tax, regulatory, or contractual basis.
 
-For general purpose statements, the FASB, GASB, FASAB, and IASB frameworks are presumed acceptable for the entities they were written for.
+## general-purpose-frameworks
+title: Frameworks presumed acceptable
+section: determining-whether-the-framework-is-acceptable
+
+For general purpose financial statements, which four standard setters' frameworks are presumed acceptable, and for whom?
+
+???
+
+Those of the **FASB, GASB, FASAB, and IASB**, each for the **kinds of entities it was written for**. The GASB's standards fit a county, not a privately held manufacturer.
 
 ## acceptance-factors
 title: Acceptance decision factors
@@ -79,14 +99,22 @@ Before accepting an audit, what six matters does a successor auditor ask the pre
 
 ???
 
-1. Management's **integrity**.
-2. **Disagreements** with management on accounting, auditing, or other significant matters.
-3. Communications to governance about **fraud and noncompliance**.
-4. Communications about **significant deficiencies and material weaknesses**.
-5. **Related parties** and significant unusual transactions.
-6. **Why** the entity is changing auditors.
+1. Management's **integrity**
+2. **Disagreements** with management
+3. **Fraud and noncompliance** reported to governance
+4. Significant **control deficiencies** reported
+5. **Related parties** and significant unusual transactions
+6. **Why** the entity is changing auditors
 
-For a nonissuer, the successor documents the inquiries and the responses.
+## predecessor-inquiry-documentation
+title: Recording the predecessor inquiry
+section: communicating-with-the-predecessor-auditor
+
+For a nonissuer, what must the successor auditor document about its inquiries of the predecessor?
+
+???
+
+Both the **inquiries** it made and the predecessor's **responses**.
 
 ## predecessor-response-refused
 title: Client blocks the predecessor's response

@@ -101,13 +101,13 @@ Only when the upgrade **adds functionality** the software did not have before. R
 title: Internal-use cost computation
 section: example-bear-co-builds-an-erp-system
 
-For an internal system, Polar Inc. spends \$30,000 selecting a vendor, \$250,000 on consultants' coding, \$120,000 on its own programmers' direct time, \$50,000 on testing, \$40,000 on allocated overhead, and \$25,000 on training. How much is capitalized?
+While developing an internal system, Polar Inc. spends \$250,000 on consultants' coding, \$120,000 on its own programmers' direct time, \$50,000 on testing, \$40,000 on allocated overhead, and \$25,000 on training. How much is capitalized?
 
 ???
 
-**\$420,000** (\$250,000 + \$120,000 + \$50,000).
+**\$420,000** = \$250,000 + \$120,000 + \$50,000.
 
-The other \$95,000 is expensed: vendor selection belongs to the preliminary stage, and overhead and training never qualify.
+Overhead and training are expensed. They never qualify, even during the development stage.
 
 ## ready-for-intended-use
 title: Timing of capitalization and amortization
@@ -228,15 +228,14 @@ For software to be sold, how do the costs of producing product masters differ fr
 title: Costs of software to be sold
 section: example-bear-co-develops-tax-software-for-sale
 
-For a product to be sold, Panda Industries, which uses no detailed program design, spends \$150,000 coding a prototype, then completes a working model. It then spends \$90,000 on coding and testing and \$20,000 on final documentation before general release, and \$15,000 duplicating copies. How is each cost treated?
+Panda Industries, which uses no detailed program design, spends \$150,000 coding software to sell, completes a working model, then spends \$110,000 on coding, testing, and documentation before general release. How is each amount treated?
 
 ???
 
-- **R&D expense: \$150,000**, incurred before technological feasibility
-- **Capitalized software: \$110,000** (\$90,000 + \$20,000)
-- **Inventory: \$15,000**
+- **\$150,000: R&D expense**, incurred before technological feasibility
+- **\$110,000: capitalized**
 
-With no detailed program design, the working model is what establishes feasibility.
+With no detailed program design, the working model establishes feasibility.
 
 ## greater-of-amortization
 title: Amortization of software to be sold
@@ -246,12 +245,20 @@ How is annual amortization of capitalized software to be sold computed?
 
 ???
 
-The **greater of** two amounts, each based on the unamortized cost at the start of the year:
+The **greater of** two amounts, using the unamortized cost at the start of the year:
 
 - **Revenue-based:** cost × current revenue ÷ (current + expected future revenue)
 - **Straight-line:** cost ÷ remaining economic life, including this year
 
-Internal-use software is amortized straight-line, unless another systematic basis fits better.
+## internal-use-amortization-method
+title: Amortization method for internal-use software
+section: amortization
+
+What amortization method is used for internal-use software?
+
+???
+
+**Straight-line** over its estimated useful life, unless another systematic and rational basis better reflects how the software is used.
 
 ## for-sale-amortization-computation
 title: First-year amortization computation

@@ -62,13 +62,21 @@ Name five powers or interests that make a trust a grantor trust.
 
 ???
 
-1. A **reversionary interest** worth more than **5%** of the trust
+1. A **reversionary interest** worth more than 5% of the trust
 2. Power to control **beneficial enjoyment**
 3. Certain **administrative powers**, such as borrowing without adequate interest or security
 4. Power to **revoke**
-5. Income that may be paid to, or accumulated for, the **grantor or the grantor's spouse**
+5. Income that may go to, or be accumulated for, the **grantor or the grantor's spouse**
 
-All of the trust's income, deductions, and credits are then taxed to the grantor.
+## grantor-trust-taxation
+title: Income of a grantor trust
+section: grantor-trusts
+
+A grantor creates a trust and keeps the power to revoke it. This year, the trust earns \$30,000 of interest and pays all of it to the grantor's adult child. Who is taxed on the interest?
+
+???
+
+**The grantor.** All of a grantor trust's income, deductions, and credits are taxed to the grantor, no matter who receives the money.
 
 ## revocable-trust-stages
 title: Revocable trust before and after death
@@ -92,9 +100,19 @@ What does the Section 645 election do for a decedent's revocable trust, and what
 
 ???
 
-It treats the trust as **part of the decedent's estate** for income tax purposes, so the trust's income is reported on the estate's Form 1041. The estate's rules allow a **fiscal year** and a **\$600 exemption**.
+It treats the trust as **part of the decedent's estate** for income tax purposes, so its income goes on the estate's Form 1041.
 
-The trustee and the executor elect together by the due date, including extensions, of the estate's first income tax return, and the election cannot be revoked.
+The estate's rules allow a **fiscal year** and a **\$600 exemption**.
+
+## making-the-section-645-election
+title: Making the Section 645 election
+section: the-645-election
+
+Who makes the Section 645 election, by when, and can it be undone?
+
+???
+
+The **trustee and the executor together**, by the due date (including extensions) of the estate's **first income tax return**. The election **cannot be revoked**.
 
 ## sixty-five-day-election
 title: Year-end planning for a complex trust
@@ -110,13 +128,21 @@ The trust can elect to treat distributions made within the first **65 days of th
 title: Trust accounting income computation
 section: trust-accounting-income
 
-A trust has \$40,000 of taxable interest, \$10,000 of tax-exempt interest, \$20,000 of rent, a \$30,000 capital gain, and \$4,000 of trustee fees. State law puts capital gains in corpus and splits the fees evenly. The instrument is silent. What is accounting income?
+A trust has \$60,000 of taxable interest and rent, \$10,000 of tax-exempt interest, a \$30,000 capital gain, and \$4,000 of fees. State law puts gains and half the fees in corpus, and the instrument is silent. What is accounting income?
 
 ???
 
-**\$68,000**: \$40,000 + \$10,000 + \$20,000 - \$2,000 of fees.
+**\$68,000**: \$60,000 + \$10,000 - \$2,000 of fees. Tax-exempt interest counts, and the gain does not.
 
-Tax-exempt interest counts, and the gain does not. The trust instrument controls first, and state law fills in where it is silent.
+## accounting-income-authority
+title: Who defines accounting income
+section: trust-accounting-income
+
+A trust's instrument and state law treat an item differently in deciding whether it belongs to income or to corpus. Which one controls trust accounting income?
+
+???
+
+**The trust instrument.** State law fills in only where the instrument is silent.
 
 ## dni-functions
 title: What DNI does
@@ -164,15 +190,13 @@ Any part allocable to tax-exempt income is not deductible, but it still reduces 
 title: Capital gains included in DNI
 section: when-capital-gains-are-part-of-dni
 
-In what three situations are a trust's capital gains included in DNI?
+A trust's capital gains usually stay out of DNI and are taxed to the trust. In what three situations are they included?
 
 ???
 
 1. The instrument, or state law where it is silent, allocates them to **income**.
-2. They are allocated to corpus, but the trustee, using discretion it has been given, **actually distributes** them or consistently treats them as part of a distribution.
+2. The trustee, using discretion it has been given, **actually distributes** them or consistently treats them as distributed.
 3. The trust **terminates** and distributes everything.
-
-Otherwise they stay out of DNI, and the trust pays the tax on them.
 
 ## simple-trust-taxable-income
 title: Taxable income of a simple trust

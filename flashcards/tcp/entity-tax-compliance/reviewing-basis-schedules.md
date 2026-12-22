@@ -6,11 +6,13 @@ chapter: tcp-reviewing-basis-schedules
 title: Losses entered before distributions
 section: solution
 
-After the year's income, an S corporation shareholder has \$50,000 of stock basis and no debt basis. The K-1 shows a \$45,000 distribution and a \$30,000 ordinary loss. The draft takes the loss first and reports a \$25,000 gain. What is the correct result?
+An S corporation shareholder has \$50,000 of stock basis after the year's income, and no debt basis. The K-1 shows a \$45,000 distribution and a \$30,000 loss. A draft takes the loss first and reports a \$25,000 gain. What is correct?
 
 ???
 
-**No gain, and a \$5,000 loss deduction.** Distributions come first: \$50,000 - \$45,000 leaves \$5,000, so the whole distribution is tax-free. The loss is limited to that \$5,000, and \$25,000 is suspended.
+**No gain, and a \$5,000 loss deduction.** Distributions come first: \$50,000 - \$45,000 leaves \$5,000, so the whole distribution is tax-free.
+
+The loss is limited to that \$5,000, and \$25,000 is suspended.
 
 ## debt-basis-at-face
 title: Debt basis entered at the loan balance
@@ -36,20 +38,29 @@ An S corporation shareholder has \$30,000 of stock and debt basis left for losse
 
 The other \$18,000 and \$2,000 are suspended, each keeping its **character**.
 
-## distributed-property-s-corporation-vs-partnership
-title: Basis and holding period of distributed property
+## distributed-property-from-an-s-corporation
+title: Stock distributed by an S corporation
 section: danas-basis-and-holding-period-in-the-distributed-stock
 
-An owner receives appreciated stock in a privately held company as a nonliquidating distribution. What basis and holding period does the owner take if the entity is an S corporation, and if it is a partnership?
+An S corporation distributes appreciated stock of a private company to a shareholder in a nonliquidating distribution. What are the shareholder's basis and holding period in the stock?
 
 ???
 
-| | S corporation | Partnership |
-|---|---|---|
-| Basis | FMV | Partnership's basis, limited to remaining outside basis |
-| Holding period | Starts the day after | Includes the partnership's |
+Basis is the stock's **FMV**, and the holding period **starts the day after** the distribution.
 
-The S corporation recognizes the built-in gain, so the owner starts fresh. The partnership recognizes nothing, so the gain stays in the property.
+The S corporation recognizes the built-in gain, so the shareholder starts fresh.
+
+## distributed-property-from-a-partnership
+title: Stock distributed by a partnership
+section: danas-basis-and-holding-period-in-the-distributed-stock
+
+A partnership distributes appreciated stock of a private company to a partner in a nonliquidating distribution. What are the partner's basis and holding period in the stock?
+
+???
+
+Basis is the **partnership's basis**, limited to the partner's remaining outside basis, and the holding period **includes the partnership's**.
+
+The partnership recognizes no gain, so the gain stays in the property.
 
 ## refinancing-recourse-debt
 title: Refinancing recourse with nonrecourse debt
@@ -79,13 +90,22 @@ If the liability lines on the basis schedule do not net to this amount, a line i
 title: Distributions that use up basis
 section: solution-1
 
-A partner has \$40,000 of basis before distributions, then receives \$30,000 of cash, \$18,000 of deemed cash, and land with a \$10,000 basis to the partnership. The partner's share of the year's loss is \$12,000. What are the gain, the basis in the land, and the loss allowed?
+A partner with \$40,000 of basis receives \$30,000 of cash, \$18,000 of deemed cash, and land with a \$10,000 basis to the partnership, in a nonliquidating distribution. What are the partner's gain and basis in the land?
 
 ???
 
 - **Gain: \$8,000** (\$48,000 of cash and deemed cash - \$40,000).
-- **Basis in the land: \$0.** Cash comes out before other property.
-- **Loss allowed: \$0.** All \$12,000 is suspended.
+- **Basis in the land: \$0.** Cash comes out before other property, so no basis is left for the land.
+
+## gain-and-suspended-loss-same-year
+title: Excess cash in a loss year
+section: solution-1
+
+A partner's cash distributions exceed outside basis by \$8,000. The partner's share of the same year's loss is \$12,000. What gain and loss does the partner report?
+
+???
+
+An **\$8,000 gain and no loss**; all \$12,000 is suspended.
 
 Distributions claim basis before losses do, so a partner can have a gain and a suspended loss in the same year.
 
@@ -93,7 +113,7 @@ Distributions claim basis before losses do, so a partner can have a gain and a s
 title: Computing a Section 734(b) adjustment
 section: the-734b-adjustment
 
-A partnership with a Section 754 election distributes cash and stock with a \$9,000 basis to a partner. The partner recognizes a \$6,000 gain on the cash and takes the stock at a zero basis. What is the partnership's adjustment, and who benefits?
+A partnership with a Section 754 election distributes cash, on which a partner recognizes a \$6,000 gain, and stock with a \$9,000 basis, which the partner takes at zero. What is the partnership's adjustment, and who benefits?
 
 ???
 
@@ -171,7 +191,7 @@ What four gains can a basis review turn up that the K-1 does not report as gain?
 
 ???
 
-1. Liabilities assumed above basis on a **contribution to an S corporation** (Section 357(c)).
+1. Liabilities above basis on a **contribution to an S corporation**.
 2. Repayment of a **shareholder loan with reduced debt basis**.
-3. A partner's **cash distributions, including deemed cash, above outside basis**.
-4. A **disguised sale**, when a partner's contribution and a distribution fall within two years.
+3. A partner's **cash, including deemed cash, above outside basis**.
+4. A **disguised sale**: a contribution by a partner and a distribution within two years.

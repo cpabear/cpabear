@@ -11,7 +11,7 @@ import styles from "./study.module.css";
 // A card's text, in the book's Markdown: tables, math between single dollar
 // signs (an escaped \$ is a dollar sign, as in the chapters), and `journal`
 // and `statement` fences drawn with the book's own components. The text takes
-// the chapters' styles (.markdown), in one of three settings (settingOf), or
+// the chapters' styles (.markdown), in one of four settings (settingOf), or
 // small, for the question over its answer.
 
 function codeOf(children: ReactNode): { lang: string | null; text: string } {
@@ -50,16 +50,21 @@ const components: Components = {
   },
 };
 
-type Setting = "large" | "figure" | "prose";
+type Setting = "large" | "long" | "figure" | "prose";
 
-/** Most cards are a few lines, set large and centered. One with an entry, a
- *  table, or a formula of its own is a "figure": at the chapters' size, still
- *  centered. A list or long text reads as in a chapter: at its size, from the
- *  left. */
+/** Past this many characters, text set large would fill a phone. */
+const LONG = 200;
+
+/** Most cards are a few lines, set large and centered. A longer one is set at
+ *  the chapters' size on phones, so it and the question over it fit the
+ *  screen. One with an entry, a table, or a formula of its own is a "figure":
+ *  at the chapters' size, still centered. A list reads as in a chapter: at its
+ *  size, from the left. */
 export function settingOf(text: string): Setting {
   const words = text.replace(/^```[\s\S]*?^```/gm, "").replace(/^\s*\|.*$/gm, "");
-  if (words.length > 420 || /^\s*([-*]|\d+\.)\s/m.test(words)) return "prose";
-  return words !== text || text.includes("$$") ? "figure" : "large";
+  if (/^\s*([-*]|\d+\.)\s/m.test(words)) return "prose";
+  if (words !== text || text.includes("$$")) return "figure";
+  return text.length > LONG ? "long" : "large";
 }
 
 export default function CardText({

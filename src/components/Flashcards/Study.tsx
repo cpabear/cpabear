@@ -201,9 +201,8 @@ export default function Study({
   }, [goByKey, nextUrl, previousUrl, sheetOpen, turn]);
 
   const outline = { order, index, shuffled, urlOf };
-  // Where the book teaches this card: the heading it tests, or for an
-  // open-ended question, the question.
-  const [place, heading] = sides?.section ?? [card.id.startsWith("PRB-") ? card.id : null, null];
+  // Where the book teaches this card: the heading it tests, once it loads.
+  const [place, heading] = sides?.section ?? [null, null];
   const SidebarIcon = sidebar ? PanelLeftClose : PanelLeftOpen;
   const sidebarLabel = sidebar ? "Hide the list of cards" : "Show the list of cards";
 

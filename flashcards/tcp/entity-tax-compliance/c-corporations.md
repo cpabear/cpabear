@@ -53,19 +53,29 @@ What counts as an ownership change that limits a loss corporation's use of its N
 
 An increase of **more than 50 percentage points** in the stock ownership of one or more **5% shareholders** over a **3-year testing period**.
 
-Afterward, the pre-change NOLs are usable only up to an annual limit, and that limit drops to zero if the new owners do not continue the old business (or use a significant part of its assets) for 2 years.
+Afterward, the NOLs from before the change are usable only up to an annual limit.
+
+## section-382-business-continuity
+title: Closing an acquired loss business
+section: section-382-nols-after-an-ownership-change
+
+After an ownership change, the new owners shut down the loss corporation's old business within a year and use none of its assets. What happens to its Section 382 limitation?
+
+???
+
+**It drops to zero.** The new owners must continue the old business, or use a significant part of its assets, for **2 years** after the change.
 
 ## section-382-limitation
 title: Section 382 limitation
 section: section-382-nols-after-an-ownership-change
 
-An investor buys 70% of Polar Inc., which has a \$1,000,000 post-2017 NOL. Its stock was worth \$5,000,000 just before the purchase, and the long-term tax-exempt rate is 4%. The next year, Polar earns \$600,000 before the NOL deduction. How much of the NOL can it deduct?
+Polar Inc. has a \$1,000,000 post-2017 NOL. An investor buys 70% of its stock when all the stock is worth \$5,000,000 and the long-term tax-exempt rate is 4%. How much NOL can Polar deduct next year against \$600,000 of taxable income?
 
 ???
 
-**\$200,000.** The Section 382 limitation is the value of the stock just before the change × the long-term tax-exempt rate: \$5,000,000 × 4%.
+**\$200,000**: the stock's value just before the change × the long-term tax-exempt rate, \$5,000,000 × 4%.
 
-The 80% limit would allow \$480,000, but the lower cap controls. Any unused limitation carries forward and raises the next year's limit.
+The 80% limit would allow \$480,000, but the lower limit controls. Any unused limitation carries forward and raises the next year's limit.
 
 ## corporate-capital-loss-carryovers
 title: Corporate capital loss carryovers
@@ -133,9 +143,19 @@ Dana owns 70 of Grizzly Inc.'s 100 shares. Dana alone transfers appreciated land
 
 ???
 
-**No.** Control counts only the stock of persons who transfer property in the exchange, old shares plus new. Dana owns 95 of 125 shares, or 76%, so the realized gain is recognized.
+**No.** Dana owns 95 of 125 shares, or 76%, short of the 80% needed for control, so the realized gain is recognized.
 
-Another shareholder who transfers property in the same transaction would be counted too, unless the transfer is only a token one made to qualify Dana's exchange.
+Control counts only the stock of persons who transfer property in the exchange, their old shares and new ones.
+
+## accommodation-transfer
+title: Help from a second shareholder
+section: transfers-to-an-existing-corporation
+
+A shareholder's transfer of land for stock would fail the 80% control test. When do another shareholder's shares count toward the 80%?
+
+???
+
+When the other shareholder **also transfers property for stock in the same transaction**. A **token transfer**, made only to qualify the first shareholder's exchange, does not count.
 
 ## boot-with-several-assets
 title: Boot spread over several assets
@@ -170,15 +190,25 @@ Only the dividend part reduces E&P. A distribution can bring E&P to zero but nev
 title: From taxable income to current E&P
 section: nonliquidating-distributions
 
-Starting from taxable income, is each item added or subtracted to reach a C corporation's current earnings and profits (E&P): the dividends-received deduction, federal income tax, tax-exempt interest, fines, tax depreciation above straight-line (ADS), and an NOL carryover deducted this year?
+In going from taxable income to current earnings and profits (E&P), is each item added or subtracted: the dividends-received deduction, federal income tax, tax-exempt interest, fines, and an NOL carryover deducted this year?
 
 ???
 
-**Added:** the dividends-received deduction, tax-exempt interest, tax depreciation above straight-line, and the NOL carryover.
+**Added:** the dividends-received deduction, tax-exempt interest, and the NOL carryover.
 
 **Subtracted:** federal income tax and fines.
 
-E&P approximates the corporation's economic ability to pay dividends, so untaxed income and deductions that are not current outlays go back in, and nondeductible outlays come out.
+E&P approximates the ability to pay dividends, so untaxed income goes in and nondeductible outlays come out.
+
+## ep-depreciation
+title: Depreciation in current E&P
+section: nonliquidating-distributions
+
+A C corporation deducts \$90,000 of bonus depreciation on equipment. Straight-line (ADS) depreciation would be \$30,000. How does this change current earnings and profits (E&P), starting from taxable income?
+
+???
+
+**Add back \$60,000.** E&P allows only straight-line (ADS) depreciation, so tax depreciation above that amount is added back.
 
 ## ep-deficits
 title: Dividends with an E&P deficit
@@ -198,15 +228,23 @@ If both are deficits, there is no dividend.
 title: Distribution of appreciated property
 section: nonliquidating-distributions
 
-Panda Industries, a C corporation, distributes land (FMV \$70,000, adjusted basis \$45,000) in a nonliquidating distribution. The shareholder assumes its \$20,000 mortgage. Find Panda's gain, the amount distributed, and the shareholder's basis in the land.
+A C corporation distributes land (FMV \$70,000, basis \$45,000) in a nonliquidating distribution. The shareholder assumes its \$20,000 mortgage. What are the corporation's gain, the amount distributed, and the shareholder's basis?
 
 ???
 
-- **Panda's gain: \$25,000**, as if it sold the land at FMV.
+- **Corporation's gain: \$25,000**, as if it sold the land at FMV.
 - **Amount distributed: \$50,000**, FMV less the mortgage.
 - **Shareholder's basis: \$70,000**, the full FMV.
 
-If the land had been worth less than its basis, Panda could not recognize the loss.
+## loss-property-distribution
+title: Distribution of loss property
+section: nonliquidating-distributions
+
+A C corporation distributes land worth less than its basis to a shareholder, in a distribution that is not part of a liquidation. How much of the loss does the corporation recognize?
+
+???
+
+**None.** In a nonliquidating distribution, a corporation recognizes gain on appreciated property but **no loss** on property that has declined in value.
 
 ## constructive-dividends
 title: Constructive dividends
@@ -247,15 +285,25 @@ An individual shareholder in a complete liquidation takes an FMV basis instead.
 title: Liquidating mortgaged property
 section: liabilities-in-a-liquidation
 
-In a complete liquidation, Sloth Security distributes \$40,000 of cash and a building (FMV \$300,000, adjusted basis \$180,000) to its sole shareholder, Casey, who assumes the building's \$90,000 mortgage. Casey's stock basis is \$100,000. What gain does each side recognize?
+A C corporation liquidates by distributing a building (FMV \$300,000, basis \$180,000) to its sole shareholder, who assumes its \$90,000 mortgage and has a \$100,000 stock basis. What gain does each recognize?
 
 ???
 
-**Sloth Security: \$120,000** (\$300,000 - \$180,000).
+**Corporation: \$120,000** (\$300,000 - \$180,000).
 
-**Casey: \$150,000 capital gain.** The amount realized is \$40,000 + \$300,000 - \$90,000 = \$250,000, less the \$100,000 stock basis. Casey's basis in the building is its full \$300,000 FMV.
+**Shareholder: \$110,000 capital gain.** The amount realized is \$300,000 - \$90,000 = \$210,000, less the \$100,000 stock basis.
 
-If the mortgage exceeded the building's FMV, the corporation would measure its gain by the mortgage.
+The shareholder's basis in the building is its full \$300,000 FMV.
+
+## liquidation-mortgage-above-fmv
+title: Mortgage above FMV in a liquidation
+section: liabilities-in-a-liquidation
+
+A liquidating C corporation distributes a building with a mortgage larger than the building's FMV. How does the corporation measure its gain?
+
+???
+
+**By the mortgage.** FMV is treated as no less than the liability, so the gain is the mortgage less the building's basis.
 
 ## below-market-loan
 title: Interest-free loan to a shareholder
@@ -265,9 +313,21 @@ A C corporation lends money interest-free to a shareholder who is not an employe
 
 ???
 
-The corporation is deemed to pay it to the shareholder as a **dividend**, which it cannot deduct, and the shareholder is deemed to pay it back as **interest**, which is income to the corporation.
+The corporation is deemed to pay it to the shareholder as a **dividend**, which it cannot deduct.
 
-For a shareholder-employee, the deemed payment is compensation. Loans totaling \$10,000 or less are exempt unless tax avoidance is a principal purpose.
+The shareholder is deemed to pay it back as **interest**, which is income to the corporation.
+
+## below-market-loan-exceptions
+title: Small loans and shareholder-employees
+section: loans-between-a-corporation-and-its-shareholders
+
+A corporation makes interest-free loans to its shareholders. When is no interest imputed, and how does the deemed payment change if the borrower is also an employee?
+
+???
+
+No interest is imputed when the loans total **\$10,000 or less**, unless tax avoidance is a principal purpose.
+
+For a shareholder-employee, the deemed payment is **compensation** rather than a dividend.
 
 ## worthless-shareholder-loan
 title: Worthless shareholder loan
@@ -287,18 +347,25 @@ Section 1244 cannot help with a loan, because it applies only to stock.
 title: Sourcing rules by type of income
 section: sourcing-of-income
 
-For U.S. tax purposes, what decides the source of each: services, interest, dividends, rents and royalties, purchased inventory, and inventory the seller produces?
+For U.S. tax purposes, what decides the source of services, interest, dividends, and rents and royalties?
 
 ???
 
-| Income | Source |
-|---|---|
-| Services | Where performed |
-| Interest | Payer's residence |
-| Dividends | Payer's country of incorporation |
-| Rents, royalties | Where the property is located or used |
-| Purchased inventory | Where title passes |
-| Produced inventory | Where produced |
+- **Services:** where they are performed
+- **Interest:** the payer's residence
+- **Dividends:** the payer's country of incorporation
+- **Rents and royalties:** where the property is located or used
+
+## inventory-sourcing
+title: Sourcing income from inventory
+section: sourcing-of-income
+
+What decides the source of income from selling inventory the seller purchased, and from selling inventory the seller produced?
+
+???
+
+- **Purchased inventory:** where **title passes**
+- **Produced inventory:** where it was **produced**, wherever it is sold
 
 ## eci-vs-fdap
 title: ECI vs. FDAP income
@@ -330,14 +397,22 @@ The gain is taxed as ECI even without a U.S. business, so the seller owes 21% ×
 title: The 100% DRD for foreign dividends
 section: a-us-corporation-with-foreign-operations-branch-or-subsidiary
 
-What conditions must a domestic C corporation meet to take the 100% dividends-received deduction on a dividend from a foreign corporation?
+What ownership and holding period must a domestic C corporation have to take the 100% dividends-received deduction on a dividend from a foreign corporation?
 
 ???
 
-- It owns **at least 10%** of the foreign corporation's vote or value.
-- It holds the stock for **more than 365 days** during the 731-day period that begins 365 days before the ex-dividend date.
+- **At least 10%** of the foreign corporation's vote or value.
+- **More than 365 days** of holding the stock, during the 731-day period that begins 365 days before the ex-dividend date.
 
-The deduction covers only the **foreign-source portion** of the dividend, and no credit or deduction is allowed for foreign taxes paid on it.
+## foreign-dividend-drd-scope
+title: What the foreign DRD covers
+section: a-us-corporation-with-foreign-operations-branch-or-subsidiary
+
+A domestic C corporation qualifies for the 100% dividends-received deduction on a foreign subsidiary's dividend. What part of the dividend does it cover, and what happens to foreign tax withheld on it?
+
+???
+
+It covers only the **foreign-source portion** of the dividend. The foreign tax paid on that dividend gives **no credit and no deduction**.
 
 ## cfc-definition
 title: Controlled foreign corporation

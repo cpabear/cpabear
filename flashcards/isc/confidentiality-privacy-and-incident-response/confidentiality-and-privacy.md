@@ -126,6 +126,26 @@ In encryption key management, what is the difference between split knowledge and
 - **Split knowledge:** no one person **knows** a whole key.
 - **Dual control:** two people must **act** together to perform a key operation.
 
+## md5-for-integrity
+title: Checking files with MD5
+section: hashing
+
+A developer wants to use MD5 hashes to show that files were not altered in transfer. Why should the security team refuse?
+
+???
+
+MD5 is broken: attackers can make two different files with the same hash. Use **SHA-256** or stronger.
+
+## integrity-check-beyond-tls
+title: Integrity checks and TLS
+section: data-at-rest-and-data-in-transit
+
+Bear Co. sends payment files over TLS and wants to add its own SHA-256 check. Does TLS already protect the files' integrity, and where is the extra check useful?
+
+???
+
+TLS already protects integrity **in transit**. The extra check helps mainly with files **at rest**, or to verify a file end to end.
+
 ## confidentiality-vs-privacy
 title: Confidentiality vs. privacy
 section: confidentiality-and-privacy-compared
@@ -205,6 +225,28 @@ The session is **encrypted**, so the tool can see where the traffic is going but
 
 1. **TLS inspection** at a web proxy decrypts outbound traffic, lets DLP inspect it, and re-encrypts it.
 2. **Endpoint DLP** sees the data on the device before it is encrypted.
+
+## dlp-incomplete-rules
+title: DLP tool that raised no alert
+section: data-loss-prevention-dlp
+
+A DLP tool has rules for credit card numbers only. An employee emails 1,000 patient health records outside the company, and no alert fires. What went wrong?
+
+???
+
+The **rules were incomplete**. A DLP tool can block only the kinds of data it is set to recognize, and no rule covered health records.
+
+## setting-up-dlp-rules
+title: Steps before relying on DLP
+section: data-loss-prevention-dlp
+
+What three steps should a company take so that its data loss prevention (DLP) tool covers all of its sensitive data?
+
+???
+
+1. **Classify** all of its sensitive data first, such as card data, health information, and intellectual property.
+2. **Write rules** for each class.
+3. **Test** that each rule detects its type of data.
 
 ## annualized-loss-expectancy
 title: Annualized loss expectancy
@@ -330,6 +372,16 @@ What topics do the last four privacy criteria (P5 to P8) in the trust services c
 - **P6:** disclosure to third parties and breach notification.
 - **P7:** quality (accurate, complete, and relevant).
 - **P8:** monitoring and enforcement, including complaints.
+
+## files-kept-past-retention
+title: Client files kept too long
+section: confidentiality-c1
+
+Polar Inc.'s policy and a scheduled job call for deleting client files 90 days after an engagement ends. A SOC 2® auditor finds files eight months old, with no legal hold. Is this a design deficiency or an operating deviation?
+
+???
+
+An **operating deviation**. The control is suitably designed but was not performed. The auditor evaluates its effect on criterion **C1.2**, disposal of confidential information.
 
 ## erasure-recipients
 title: Telling others about an erasure

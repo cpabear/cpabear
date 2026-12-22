@@ -93,15 +93,25 @@ What are the three steps for computing the interest to capitalize on a self-cons
 title: Avoidable interest computation
 section: constructed-assets-and-capitalized-interest
 
-Kodiak spends \$400,000 on January 1 and \$200,000 on July 1 building a warehouse that is still under construction at year-end. It has a \$300,000, 10% construction loan and other debt averaging 8%. Total interest incurred is \$90,000. How much interest is capitalized?
+For a warehouse under construction all year, weighted-average accumulated expenditures are \$500,000. Debt is a \$300,000, 10% construction loan and other loans averaging 8%. Interest incurred is \$90,000. How much is capitalized?
 
 ???
 
-**\$46,000.**
+**\$46,000**: (\$300,000 × 10%) + (\$200,000 × 8%).
 
-1. WAAE: \$400,000 + (\$200,000 × 6/12) = \$500,000
-2. Avoidable interest: (\$300,000 × 10%) + (\$200,000 × 8%) = \$30,000 + \$16,000 = \$46,000
-3. That is below the \$90,000 cap, so the other \$44,000 is expensed.
+That is below the cap, the \$90,000 of interest incurred. The other \$44,000 is expensed.
+
+## waae-computation
+title: Weighted-average accumulated expenditures
+section: constructed-assets-and-capitalized-interest
+
+Kodiak spends \$400,000 on January 1 and \$200,000 on July 1 building a warehouse that is still under construction at year-end. What are its weighted-average accumulated expenditures?
+
+???
+
+**\$500,000**: \$400,000 + (\$200,000 × 6/12).
+
+Each payment is weighted by the part of the year it was outstanding.
 
 ## capitalization-period
 title: Capitalization period
@@ -222,13 +232,23 @@ With **no gain or loss**. Remove the asset's cost, record any proceeds, and take
 title: Depletion per unit
 section: depletion-of-natural-resources
 
-Grizzly Inc. pays \$3,000,000 for a mine, plus \$400,000 of development costs, and records restoration costs with a present value of \$200,000. Residual value is \$100,000, and the mine holds 1,000,000 tons. What is depletion for 100,000 tons extracted?
+Grizzly Inc. pays \$3,000,000 for a mine and \$400,000 to develop it. Restoration costs have a present value of \$200,000, and residual value is \$100,000. The mine holds 1,000,000 tons. What is depletion per ton?
 
 ???
 
-**\$350,000.** The rate is (\$3,000,000 + \$400,000 + \$200,000 - \$100,000) ÷ 1,000,000 = \$3.50 per ton.
+**\$3.50**: (\$3,000,000 + \$400,000 + \$200,000 - \$100,000) ÷ 1,000,000 tons.
 
-Depletion is a product cost: it goes to inventory and reaches cost of goods sold only when the ore is sold.
+Development and restoration costs go into the depletion base, and residual value comes out.
+
+## depletion-as-product-cost
+title: When depletion reaches income
+section: depletion-of-natural-resources
+
+A mining company records depletion on the ore it extracts. When does that depletion reach the income statement?
+
+???
+
+**When the ore is sold.** Depletion is a product cost: it goes to inventory first and then to cost of goods sold.
 
 ## impairment-two-steps
 title: Two steps of the impairment test
@@ -283,12 +303,12 @@ What six criteria must all be met to classify an asset as held for sale?
 
 ???
 
-1. Management with the authority commits to a plan to sell.
-2. The asset is available for immediate sale in its present condition.
-3. An active program to find a buyer has begun.
-4. The sale is probable and expected within one year (with limited exceptions).
-5. The asset is marketed at a price that is reasonable compared with its fair value.
-6. The plan is unlikely to change significantly or be withdrawn.
+1. Management with authority **commits to sell**.
+2. The asset is **available now**, as it is.
+3. An **active search** for a buyer has begun.
+4. Sale **within a year** is probable (with limited exceptions).
+5. The **asking price** is reasonable for its fair value.
+6. The **plan** is unlikely to change much or be withdrawn.
 
 ## held-for-sale-measurement
 title: Held-for-sale measurement

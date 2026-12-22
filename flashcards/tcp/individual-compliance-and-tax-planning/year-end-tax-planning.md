@@ -52,6 +52,29 @@ A retiree in the 12% bracket is above the second Social Security base amount, bu
 
 Once 85% of the benefits is taxable, the next dollar costs only the bracket rate.
 
+## salt-cap-at-high-income
+title: SALT cap at high income
+section: the-marginal-rate-that-matters
+
+For 2026, the SALT cap is \$40,400, reduced by 30% of MAGI over \$505,000. A couple with MAGI of \$530,000 pays \$48,000 of state and local taxes. How much can they deduct?
+
+???
+
+**\$32,900** = \$40,400 - 30% × \$25,000. That is less than the taxes they paid, so the cap controls.
+
+## salt-and-niit-marginal-cost
+title: Real cost of extra interest
+section: the-marginal-rate-that-matters
+
+A couple in the 32% bracket pays more state tax than the SALT cap, which falls by 30% of any added income. They also owe the NIIT on all their investment income. How much tax does \$5,000 more interest add?
+
+???
+
+**\$2,270, or 45.4%.**
+
+- Regular tax: taxable income rises by \$5,000 plus \$1,500 of lost SALT deduction, and 32% × \$6,500 = \$2,080.
+- NIIT: 3.8% × \$5,000 = \$190.
+
 ## timing-equal-rates
 title: Timing when rates stay the same
 section: timing-income-and-deductions
@@ -152,13 +175,25 @@ The February 1 installment covers January's interest. It is prepaid, so it is de
 title: Deducting points
 section: prepaid-interest-and-points
 
-When are points deductible in full in the year paid, and how are points on a refinance treated?
+What makes points on a home loan deductible in full in the year paid?
 
 ???
 
-In full, if the loan is **to buy, build, or improve the principal residence** and is secured by it, paying points is an established local practice, and the amount is no more than is generally charged there.
+- The loan is **to buy, build, or improve the principal residence** and is secured by it.
+- Paying points is an established local practice.
+- The amount is no more than is generally charged there.
 
-Points on a **refinance** or a second-home loan are spread over the loan's term, except the part of a refinance used to improve the main home.
+## refinancing-points
+title: Points on a refinance
+section: prepaid-interest-and-points
+
+A homeowner pays points to refinance a mortgage and uses part of the new loan to improve the main home. How are the points deducted?
+
+???
+
+**Spread over the loan's term**, except the part for the **improvement**, which is deductible when paid.
+
+Points on a second-home loan are also spread over its term.
 
 ## december-installment-sale
 title: December sale paid in January
@@ -186,6 +221,26 @@ Which three kinds of sale cannot use the installment method, and which part of a
 
 **Depreciation recapture** is always taxed in the year of sale.
 
+## roth-deferrals-before-a-raise
+title: 401(k) choice before a promotion
+section: timing-income-and-deductions
+
+A manager in the 24% bracket will be promoted on January 1 and expects to be in the 32% bracket from then on. For the rest of this year, should 401(k) deferrals be Roth or pretax, if the plan allows both?
+
+???
+
+**Roth.** Ordinary income is cheaper this year, so pay tax on it now at 24%. A pretax deferral saves only 24% today on money that may be taxed at 32% later.
+
+## long-term-gains-before-a-raise
+title: Realizing gains before a promotion
+section: timing-income-and-deductions
+
+A manager will move from the 24% bracket to the 32% bracket next year. Long-term gains will be taxed at 15% in both years. Which is worth realizing this year rather than next: short-term gains, long-term gains, or both?
+
+???
+
+**Short-term gains only.** They are taxed at ordinary rates, 24% now and 32% next year. The 15% rate on long-term gains does not change, so their timing does not matter.
+
 ## donor-advised-fund-timing
 title: Deducting a donor-advised fund gift
 section: deductions-itemize-or-take-the-standard-deduction
@@ -202,14 +257,14 @@ If the client does not itemize, there is **no deduction**: donor-advised fund gi
 title: Bunching over two years
 section: deductions-itemize-or-take-the-standard-deduction
 
-A couple's standard deduction is \$30,000. They have \$18,000 of other itemized deductions, give \$12,000 cash to public charities a year, and lose \$1,000 to the charitable floor when they itemize. The non-itemizer deduction is \$2,000. What does bunching two years of gifts into a donor-advised fund add?
+A couple normally deducts \$32,000 a year: the \$30,000 standard deduction plus \$2,000 for non-itemizers. If they put two years of gifts in a donor-advised fund, they can itemize \$41,000 in Year 1. What does bunching add over two years?
 
 ???
 
 **\$7,000.**
 
-- **No bunching:** itemizing gives only \$29,000, so \$30,000 + \$2,000 each year = \$64,000.
-- **Bunching:** \$18,000 + \$24,000 - \$1,000 = \$41,000, then the \$30,000 standard deduction = \$71,000.
+- **No bunching:** \$32,000 × 2 = \$64,000.
+- **Bunching:** \$41,000 + the \$30,000 standard deduction = \$71,000. Year 2 has no direct gifts, so no non-itemizer deduction.
 
 ## give-stock-and-buy-back
 title: Giving stock and buying it back
@@ -295,3 +350,48 @@ A client has a \$20,000 required minimum distribution and wants a \$5,000 qualif
 **Yes.** The first dollars distributed in a year satisfy the required distribution, so the charitable distribution must come **before** the full \$20,000 is taken in cash.
 
 Done first, it leaves only \$15,000 to take as taxable cash.
+
+## itemized-total-in-a-bunching-year
+title: Itemized total in a bunching year
+section: deductions-itemize-or-take-the-standard-deduction
+
+A couple with AGI of \$200,000 pays \$14,000 of state and local taxes and \$6,000 of mortgage interest, and gives \$20,000 to a donor-advised fund in 2026. What are their itemized deductions?
+
+???
+
+**\$39,000**: \$14,000 + \$6,000 + \$19,000 of gifts.
+
+The gifts are first reduced by the charitable floor, 0.5% of AGI, or \$1,000.
+
+## itemize-or-non-itemizer-deduction
+title: Itemize or take the standard deduction
+section: deductions-itemize-or-take-the-standard-deduction
+
+For 2026, a couple's itemized deductions would be \$29,000, including \$10,000 of cash gifts to public charities. Their standard deduction is \$32,200. What is the most they can deduct?
+
+???
+
+**\$34,200**: the \$32,200 standard deduction plus the \$2,000 deduction for cash gifts by couples who do not itemize.
+
+## choosing-stock-to-give
+title: Choosing stock to give to charity
+section: deductions-itemize-or-take-the-standard-deduction
+
+A client wants to give a public charity one of three stocks, each worth \$30,000: X (held 5 years, basis \$5,000), Y (held 8 months, basis \$20,000), or Z (held 3 years, basis \$45,000). Which is best to give?
+
+???
+
+**X.** Its full value is deductible, and its \$25,000 gain is never taxed.
+
+- **Y** is deductible only at its \$20,000 basis, because it was held one year or less.
+- **Z** should be sold for its loss and the cash given.
+
+## gain-tax-avoided-by-giving-stock
+title: Tax avoided by giving stock
+section: deductions-itemize-or-take-the-standard-deduction
+
+A client pays 15% on long-term gains plus the 3.8% NIIT. The client gives a public charity stock held 5 years, with a \$5,000 basis and a \$30,000 value, instead of selling it. How much tax on the gain does the gift avoid?
+
+???
+
+**\$4,700**, or 18.8% × the \$25,000 gain. The client also deducts the stock's full \$30,000 value, subject to the 0.5% floor and the AGI limit.

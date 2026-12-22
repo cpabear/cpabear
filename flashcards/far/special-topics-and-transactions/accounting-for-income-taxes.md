@@ -266,16 +266,26 @@ What two steps decide how much benefit of an uncertain tax position is recognize
 
 ???
 
-1. **Recognition:** the position is more likely than not (more than 50%) to be sustained on examination, based on its technical merits, assuming the authority has all the relevant information.
+1. **Recognition:** on its technical merits, the position is more likely than not (more than 50%) to be sustained on examination.
 2. **Measurement:** recognize the largest benefit with a cumulative probability of more than 50% of being realized on settlement.
 
-A position that fails step 1 gets no benefit at all.
+## position-that-fails-recognition
+title: Position that fails the first step
+section: uncertain-tax-positions
+
+A \$21,000 tax benefit claimed on the return is **not** more likely than not to be sustained on examination. How much of it is recognized, and how much is a liability?
+
+???
+
+**None is recognized**, and the full **\$21,000** is a liability for unrecognized tax benefits.
+
+The test assumes that the tax authority will examine the position with all the relevant information.
 
 ## uncertain-position-measurement
 title: Measuring an uncertain tax position
 section: uncertain-tax-positions
 
-A \$50,000 tax benefit claimed on the return passes the recognition step. The possible outcomes are below. How much benefit is recognized, and how much is a liability?
+These are the possible outcomes of a \$50,000 tax benefit that passes the recognition step. How much is recognized?
 
 | Benefit realized | Probability |
 |--:|--:|
@@ -286,9 +296,9 @@ A \$50,000 tax benefit claimed on the return passes the recognition step. The po
 
 ???
 
-**\$30,000 is recognized, and \$20,000 is a liability for unrecognized tax benefits.**
+**\$30,000.** Adding from the largest benefit down gives 25%, 45%, then 80%, so \$30,000 is the first to pass 50%.
 
-Add the probabilities from the largest benefit down: 25%, 45%, then 80%. \$30,000 is the first amount to pass 50%.
+The other \$20,000 is a liability.
 
 ## uncertain-position-later
 title: Later changes to an uncertain position

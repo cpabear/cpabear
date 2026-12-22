@@ -69,7 +69,7 @@ Why does a data center need both an uninterruptible power supply (UPS) and a bac
 - **UPS:** batteries that take over the instant power fails but last only minutes.
 - **Generator:** carries the load for hours or days but needs time to start.
 
-The UPS covers the gap until the generator is running. With a UPS alone, a long outage takes the servers down; with a generator alone, they go down the moment power fails.
+The UPS covers the gap until the generator is running.
 
 ## sync-vs-async-replication
 title: Synchronous vs. asynchronous replication
@@ -280,6 +280,36 @@ Koala Co. keeps only its last 10 daily backups. Data was corrupted 16 days ago a
 
 A grandfather-father-son rotation helps: it keeps daily, weekly, and monthly backups for progressively longer.
 
+## differentials-not-needed
+title: Differential backups a restore skips
+section: data-backup-types
+
+Bear Co. takes a full backup on Sunday and a differential backup every other day. The system crashes on Friday morning. Why are Monday's through Wednesday's backups not needed?
+
+???
+
+Each differential holds everything changed since the last **full** backup, so **Thursday's** already includes what the earlier ones hold. Restore Sunday's full backup, then Thursday's differential.
+
+## untested-recovery-plan
+title: Recovery plan with no recent test
+section: recovery-considerations
+
+A financial reporting system has an 8-hour RTO, but its disaster recovery plan has not been tested in two years. Why is that a deficiency?
+
+???
+
+There is **no evidence** that the system can be restored within 8 hours. An untested backup may also be incomplete, corrupted, or impossible to restore.
+
+## backups-in-the-same-building
+title: Where backups are kept
+section: recovery-considerations
+
+Bear Co. backs up its financial system every night to a separate server in the same building. What risk remains?
+
+???
+
+A fire or flood could destroy **both the system and its backups**. At least one copy should be kept in a separate location.
+
 ## soc-2-availability-criteria
 title: Availability criteria in SOC 2®
 section: availability-controls-in-a-soc-2-engagement
@@ -291,3 +321,13 @@ What does each of the three availability criteria (A1.1, A1.2, A1.3) in the trus
 - **A1.1:** monitoring and managing processing **capacity** to meet demand.
 - **A1.2:** environmental protections, software, data **backup**, and recovery infrastructure.
 - **A1.3:** **testing** recovery plan procedures, including whether backup data is complete and can be restored.
+
+## quarterly-recovery-tests-missed
+title: Quarterly recovery tests missed
+section: availability-controls-in-a-soc-2-engagement
+
+A cloud provider's plan requires a recovery test every quarter, but only one was performed in the year. Is this a design deficiency or an operating deviation, and what would make it the other?
+
+???
+
+An **operating deviation**: the control is suitably designed but was not performed as required. If the plan had **never required testing at all**, that would be a design deficiency.

@@ -82,8 +82,8 @@ export function cardsOf(picks: Pick[], outlines: ReadonlyMap<string, SectionOutl
 }
 
 // The addresses are put together by hand, since URLSearchParams would write
-// the commas as %2C. Every part is lowercase words, hyphens, and numbers,
-// besides an open-ended question's ID, so nothing needs escaping.
+// the commas as %2C. Every part is lowercase words, hyphens, and numbers, so
+// nothing needs escaping.
 
 export function studyUrl(deck: string, seed: number | null, card?: StudyCard | null): string {
   return [

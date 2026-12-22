@@ -136,6 +136,26 @@ Kodiak Corp.'s system-assigned invoice numbers for the year run from 3001 to 325
 
 A system-assigned key is unique, not gapless. A gap is a lead to follow up, not proof that a record was deleted.
 
+## employee-table-keys
+title: SSN or EmployeeID as the key
+section: natural-and-surrogate-keys
+
+An Employees table has EmployeeID, assigned by the payroll system, and SSN. Both are candidate keys. Why is EmployeeID the better primary key?
+
+???
+
+An SSN is **confidential**, and as a primary key it would be copied into every table that refers to an employee. It may also be **missing** when a new hire is set up, or need **correcting** later.
+
+## ssn-constraint
+title: Constraint on the SSN field
+section: primary-and-candidate-keys
+
+An Employees table uses EmployeeID as its primary key and also stores SSN. What constraint should SSN have, and what payroll fraud does it help prevent?
+
+???
+
+**`UNIQUE`**, so the same person cannot be set up twice. A second record is one way a **ghost employee** gets onto the payroll.
+
 ## one-to-many-foreign-key
 title: One-to-many relationship
 section: relationships-and-cardinality
@@ -312,6 +332,63 @@ A declared rule may not be applied. The constraint may have been **disabled** fo
 
 Checks built only into an application screen are bypassed by imports, interfaces, and direct inserts.
 
+## deleting-a-customer-with-cascade
+title: Deleting a customer with open invoices
+section: what-happens-when-a-parent-record-changes
+
+The foreign key from Invoices to Customers uses `ON DELETE CASCADE`. What happens when someone deletes a customer with \$75,000 of open invoices, and what rule should be used instead?
+
+???
+
+The delete also erases **the invoices, their lines, and their audit trail**, \$75,000 of receivables. Use **`RESTRICT`** (or `NO ACTION`), and mark former customers inactive instead.
+
+## unexpected-status-values
+title: Status values not in the dictionary
+section: domain-integrity
+
+The data dictionary allows the statuses Open, Paid, and Disputed. `SELECT DISTINCT Status` also returns Void and paid. What does this show about the database?
+
+???
+
+**Domain integrity is not enforced.** With no `CHECK` or lookup table on Status, any text can be saved.
+
+## lowercase-status-rows
+title: Rows with the status "paid"
+section: domain-integrity
+
+In a database that compares text exactly, some paid invoices carry the status 'paid' rather than 'Paid'. What happens in a query that tests `Status = 'Paid'`?
+
+???
+
+It **misses them**, so those invoices may be reported as unpaid. Correct the rows, then add a `CHECK` or a lookup table.
+
+## distinct-count-gap
+title: Gap between two invoice counts
+section: entity-integrity
+
+An Invoices table has 1,200 rows, but `COUNT(DISTINCT InvoiceID)` returns 1,198. What can explain the gap, and what does it show?
+
+???
+
+**Duplicate numbers, NULL numbers, or both**: `COUNT(DISTINCT)` counts each value once and ignores NULLs. InvoiceID is not enforced as a primary key.
+
+## finding-duplicate-ids
+title: Listing repeated invoice numbers
+section: entity-integrity
+
+InvoiceID is not enforced as a primary key. What query lists the invoice numbers that appear more than once?
+
+???
+
+```sql
+SELECT InvoiceID, COUNT(*)
+FROM Invoices
+GROUP BY InvoiceID
+HAVING COUNT(*) > 1;
+```
+
+A second query, with `WHERE InvoiceID IS NULL`, lists the rows with no number.
+
 ## data-dictionary
 title: Data dictionary
 section: the-data-dictionary
@@ -341,3 +418,16 @@ The dictionary says CustomerID is required, but the system catalog shows the fie
 ???
 
 **A required field the database does not enforce.** Each dictionary rule should appear in the schema as a constraint, here `NOT NULL`. The next step is to query the data for rows that already break the rule.
+
+## status-missing-from-dictionary
+title: Void status in the data
+section: how-an-examiner-uses-the-dictionary
+
+Some invoices have the status Void, which the data dictionary does not list. What are the two possible explanations, and what follows from each?
+
+???
+
+- It is a **real status** the dictionary leaves out: update the dictionary.
+- It is an **invalid entry**: correct the rows.
+
+Either way, add a `CHECK` or a lookup table that matches the dictionary.

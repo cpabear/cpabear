@@ -10,9 +10,9 @@ Which costs go into the cost of inventory, and which are expensed?
 
 ???
 
-Inventory cost is the purchase price, **less purchase discounts**, plus the costs of bringing the goods to a saleable condition and location: freight-in, insurance in transit, and, for a manufacturer, direct labor and allocated overhead.
+**In inventory:** the purchase price, less purchase discounts, plus costs to get the goods ready for sale and in place, such as freight-in and insurance in transit. A manufacturer adds direct labor and allocated overhead.
 
-Selling costs, freight-out, and abnormal waste or idle capacity are expensed as incurred.
+**Expensed:** selling costs, freight-out, and abnormal waste or idle capacity.
 
 ## fixed-overhead-normal-capacity
 title: Allocating fixed overhead

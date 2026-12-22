@@ -1,31 +1,27 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
-import { practiceAnswers, questionText } from "./ask-ai-context";
 import { plainText } from "./book-refs";
-import { findQuestions, sectionOf } from "./question-ids";
+import { sectionOf } from "./question-ids";
 
 // Flashcards (a prototype): /flashcards picks what to study, and
 // /flashcards/study studies it: every card of an exam section, of the
-// chapters picked, or of one chapter. Every card has a front and a back. A
-// chapter's cards are:
-//
-// - the key ideas written for it in flashcards/, at the chapter's own path
-//   (flashcards/far/assets/inventory.md for docs/far/assets/inventory.md).
-// - its open-ended practice questions, with their answers on the back, read
-//   from the chapter itself.
-//
-// Multiple-choice questions are not flashcards: they stay in the chapters and
-// the practice sets. A chapter with neither kind of card is not listed.
+// chapters picked, or of one chapter. Every card has a front and a back,
+// written for it in flashcards/, at the chapter's own path
+// (flashcards/far/assets/inventory.md for docs/far/assets/inventory.md). The
+// book's practice questions are not flashcards: they stay in the chapters and
+// the practice sets, since a card is far shorter. A chapter without a deck is
+// not listed.
 //
 // A deck file has the chapter's uid in its front matter, then one card per
 // "## <card-id>" heading: a "title:" line that names the card in the outline
-// and over the progress bar, an optional "section: <heading-id>" line naming
-// the part of the chapter it tests, the front, a line of "???", and the back,
+// and over the progress bar, a "section: <heading-id>" line naming the part of
+// the chapter it tests, the front, a line of "???", and the back,
 // both in the book's Markdown. A card's ID names it for good: it is part of
 // the card's address (card=far-inventory.lifo-liquidation), so a link to it
 // keeps working when its wording changes. The build fails on a deck whose
-// chapter, card IDs, titles, sections, or sides are wrong.
+// chapter, card IDs, titles, sections, or sides are wrong, and on a card that
+// is too long (tooLong).
 //
 // The cards reach the browser in three kinds of file, as generated data that
 // src/components/Flashcards/data.ts imports when it needs them: the catalog
@@ -36,7 +32,7 @@ import { findQuestions, sectionOf } from "./question-ids";
 
 export const FLASHCARDS_DIR = "flashcards";
 
-type RecallCard = {
+type DeckCard = {
   /** Unique within its deck: lowercase words joined by hyphens. */
   id: string;
   /** Names the card in the outline, without giving away its answer. */
@@ -44,7 +40,7 @@ type RecallCard = {
   front: string;
   back: string;
   /** The heading ID of the part of the chapter it tests. */
-  section: string | null;
+  section: string;
 };
 
 export type FlashcardChapter = {
@@ -72,7 +68,7 @@ export type CardText = {
   back: string;
   /** The heading of the chapter it tests, by ID and text, for the link to
    *  the book. */
-  section?: [id: string, text: string];
+  section: [id: string, text: string];
 };
 /** A chapter's cards' text, by card ID. */
 export type ChapterCards = Record<string, CardText>;
@@ -134,28 +130,65 @@ function headings(lines: string[]): Record<string, SectionHeading> {
   return found;
 }
 
-const PROBLEMS_GROUP = "Open-ended questions";
+// A card is read at a glance, whole, on a phone. These limits keep its question
+// and answer, which show together once it is turned, to about one screen.
+/** The most characters a front and a back may have, as read. */
+const FRONT_LIMIT = 240;
+const BACK_LIMIT = 320;
+/** A row of a table, an entry, or a query, or a formula of its own, takes the
+ *  room of about this many characters, and a card with any may have this many
+ *  in all, both sides together. */
+const ROW = 45;
+const FIGURE_LIMIT = 640;
 
-/** A question and its answer are written as items of a numbered list
- *  ("1. ..." or "**1.** ..."); a card shows them alone. */
-const unnumber = (text: string) => text.replace(/^\s*(?:\d+\.|\*\*\d+\.\*\*)\s+/, "");
-
-/** A question's opening words, without Markdown, for the outline. */
-function opening(text: string): string {
-  const words = plainText(text.split(/\n\s*\n/)[0]).replace(/\\(.)/g, "$1").split(/\s+/);
-  return words.length > 10 ? `${words.slice(0, 9).join(" ").replace(/[,;:.]$/, "")}...` : words.join(" ");
+/** The length of one side of a card: the characters of its words, without
+ *  Markdown, and its rows of tables, entries, queries, and formulas. */
+function measure(text: string): { characters: number; rows: number } {
+  const words: string[] = [];
+  let rows = 0;
+  let fence = false;
+  let math = false;
+  for (const line of text.split("\n")) {
+    if (FENCE.test(line)) {
+      fence = !fence;
+    } else if (!fence && line.trim() === "$$") {
+      math = !math;
+      if (math) rows += 1;
+    } else if (fence || math) {
+      if (fence && line.trim()) rows += 1;
+    } else if (/^\s*\|/.test(line)) {
+      if (!/^\s*\|[\s:|-]+\|?\s*$/.test(line)) rows += 1;
+    } else if (/^\s*\$\$/.test(line)) {
+      rows += 1;
+    } else {
+      words.push(line);
+    }
+  }
+  const read = words
+    .join(" ")
+    .replace(/\]\([^)]*\)/g, "")
+    .replace(/\\[a-zA-Z]+/g, " ")
+    .replace(/[*`\\[\]{}$]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  return { characters: read.length, rows };
 }
 
-/** A chapter's open-ended practice questions that have an answer. */
-function problemCards(lines: string[]): { id: string; title: string; text: CardText }[] {
-  const problems = findQuestions(lines).filter((q) => q.kind === "problem");
-  const answers = practiceAnswers(lines, problems);
-  return problems.flatMap((question) => {
-    const { text, answer } = questionText(question, lines, new Map(), answers);
-    if (!question.id || typeof text !== "string" || typeof answer !== "string") return [];
-    const front = unnumber(text);
-    return [{ id: question.id, title: opening(front), text: { front, back: unnumber(answer) } }];
-  });
+/** What makes a card too long, if anything does. */
+function tooLong(front: string, back: string): string | null {
+  const [f, b] = [measure(front), measure(back)];
+  if (f.characters > FRONT_LIMIT) {
+    return `the front has ${f.characters} characters, over the limit of ${FRONT_LIMIT}`;
+  }
+  if (b.characters > BACK_LIMIT) {
+    return `the back has ${b.characters} characters, over the limit of ${BACK_LIMIT}`;
+  }
+  const rows = f.rows + b.rows;
+  const size = f.characters + b.characters + rows * ROW;
+  if (rows > 0 && size > FIGURE_LIMIT) {
+    return `its words and ${rows} rows come to ${size}, over the limit of ${FIGURE_LIMIT} (a row counts as ${ROW} characters)`;
+  }
+  return null;
 }
 
 /** Reads a deck file: its chapter's uid and its cards. Problems go in
@@ -164,7 +197,7 @@ export function parseDeck(
   file: string,
   text: string,
   errors: string[],
-): { chapter: string | null; cards: RecallCard[] } {
+): { chapter: string | null; cards: DeckCard[] } {
   const lines = text.replace(/\r\n/g, "\n").split("\n");
   let start = 0;
   let chapter: string | null = null;
@@ -178,7 +211,7 @@ export function parseDeck(
   }
   if (!chapter) errors.push(`${file}: no "chapter:" in its front matter`);
 
-  const cards: RecallCard[] = [];
+  const cards: DeckCard[] = [];
   let current: { id: string; title: string; section: string | null; lines: string[] } | null = null;
   let fence = false;
   const finish = () => {
@@ -186,6 +219,7 @@ export function parseDeck(
     const at = `${file}, card ${current.id}`;
     const { id, title, section } = current;
     if (!title) errors.push(`${at}: no "title:" line`);
+    if (!section) errors.push(`${at}: no "section:" line`);
     if (title && cards.some((card) => card.title === title)) {
       errors.push(`${at}: the title "${title}" is used twice`);
     }
@@ -197,7 +231,9 @@ export function parseDeck(
       const back = current.lines.slice(divider + 1).join("\n").trim();
       if (!front) errors.push(`${at}: the front is empty`);
       if (!back) errors.push(`${at}: the back is empty`);
-      cards.push({ id, title, front, back, section });
+      const long = tooLong(front, back);
+      if (long) errors.push(`${at}: ${long}`);
+      cards.push({ id, title, front, back, section: section ?? "" });
     }
     current = null;
   };
@@ -264,12 +300,6 @@ export default function flashcards(context: LoadContext): Plugin {
 
         const outline: ChapterOutline = { groups: [], cards: [] };
         const cards: ChapterCards = {};
-        const add = (cardId: string, title: string, group: string, text: CardText) => {
-          let at = outline.groups.indexOf(group);
-          if (at < 0) at = outline.groups.push(group) - 1;
-          outline.cards.push([cardId, title, at]);
-          cards[cardId] = text;
-        };
 
         const deckFile = path.join(
           context.siteDir,
@@ -284,19 +314,16 @@ export default function flashcards(context: LoadContext): Plugin {
             errors.push(`${shown}: its chapter is "${deck.chapter}", but the chapter at this path is "${uid}"`);
           }
           for (const { id: cardId, title, front, back, section } of deck.cards) {
-            const heading = section ? heads[section] : undefined;
+            const heading = heads[section];
             if (section && !heading) {
               errors.push(`${shown}, card ${cardId}: no heading "${section}" in ${uid}`);
             }
-            add(cardId, title, heading?.group ?? doc.title, {
-              front,
-              back,
-              ...(section && heading ? { section: [section, heading.text] } : {}),
-            });
+            const { text, group } = heading ?? { text: doc.title, group: doc.title };
+            let at = outline.groups.indexOf(group);
+            if (at < 0) at = outline.groups.push(group) - 1;
+            outline.cards.push([cardId, title, at]);
+            cards[cardId] = { front, back, section: [section, text] };
           }
-        }
-        for (const { id: cardId, title, text } of problemCards(lines)) {
-          add(cardId, title, PROBLEMS_GROUP, text);
         }
         if (outline.cards.length === 0) return null;
         return {
