@@ -116,7 +116,7 @@ The **30-day letter** tells the taxpayer about the proposed changes and the righ
 
 An **Appeals conference** is an informal meeting with an Appeals Officer. The Independent Office of Appeals is separate from the examination function and may settle a case based on the **hazards of litigation**, meaning its estimate of how likely the IRS is to win in court.
 
-The **90-day letter**, or **statutory notice of deficiency**, is legally required before the IRS can assess additional income tax. The taxpayer has **90 days** (150 days if the notice is addressed to a taxpayer outside the United States) to file a petition with the U.S. Tax Court. If no petition is filed, the deficiency is assessed and the IRS may begin collection. The IRS cannot extend this period. A taxpayer who lets it pass can still litigate, but only by paying the tax and suing for a refund in a district court or the Court of Federal Claims.
+The **90-day letter**, or **statutory notice of deficiency**, is legally required before the IRS can assess additional income tax. The taxpayer has **90 days** (150 days if the notice is addressed to a taxpayer outside the United States) to file a petition with the U.S. Tax Court. If no petition is filed, the deficiency is assessed and the IRS may begin collection. The IRS cannot extend this period. A taxpayer who lets it pass can still litigate, but generally only by paying the tax and suing for a refund in a district court or the Court of Federal Claims. (The federal courts of appeals are split on whether the Tax Court may ever excuse a late petition for reasons of fairness, so treat the deadline as firm.)
 
 <MultipleChoice id="MCQ-REG-00050">
 
@@ -131,7 +131,7 @@ Kodiak Corp., which is located in the United States, received a 30-day letter pr
 - Kodiak may still request an Appeals conference, which keeps the IRS from assessing the tax.
   > The chance to settle with Appeals before assessment came with the 30-day letter. Nothing Kodiak asks for now stops the assessment that follows the lapsed 90-day period.
 
-The 30-day letter is an administrative offer to go to Appeals. The statutory notice of deficiency is the legal step that must come before assessment, and it gives the taxpayer 90 days (150 days if addressed to a taxpayer outside the United States) to petition the Tax Court, the only forum that hears a case before the tax is paid. When that period passes without a petition, the IRS assesses the deficiency and may collect it. Kodiak can still litigate, but only by paying the \$70,000, filing a refund claim, and suing for a refund in a district court or the Court of Federal Claims.
+The 30-day letter is an administrative offer to go to Appeals. The statutory notice of deficiency is the legal step that must come before assessment, and it gives the taxpayer 90 days (150 days if addressed to a taxpayer outside the United States) to petition the Tax Court, the only forum that hears a case before the tax is paid. When that period passes without a petition, the IRS assesses the deficiency and may collect it. Kodiak can still litigate, but generally only by paying the \$70,000, filing a refund claim, and suing for a refund in a district court or the Court of Federal Claims.
 
 </MultipleChoice>
 

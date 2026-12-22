@@ -6,7 +6,7 @@ uid: tcp-trusts
 
 A trust is an arrangement in which a **grantor** transfers property to a **trustee**, who holds and manages it for one or more **beneficiaries**. For income tax purposes, most trusts are partial pass-through entities: income the trust distributes is taxed to the beneficiaries, and income it keeps is taxed to the trust. The tool that splits the income between them is **distributable net income (DNI)**. TCP tests the vocabulary (simple, complex, grantor, and revocable trusts, and the roles of the parties) and the computations: trust accounting income, DNI, the income distribution deduction, and the trust's taxable income. This chapter covers the types of trusts first, then works through one set of numbers from accounting income to taxable income, and ends with the filing rules for Form 1041.
 
-The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) did not amend the trust income tax rules, and it made the current rate structure permanent.
+The One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025) made the current rate structure permanent and did not amend the rules for DNI or the income distribution deduction. It did rewrite §68, which starting in 2026 reduces the itemized deductions of a taxpayer whose income reaches the 37% bracket: by 2/37 of those deductions or, if it is less, 2/37 of the amount by which taxable income before them exceeds the start of that bracket. An earlier version of the limit exempted estates and trusts, and the new one does not. Which of a trust's deductions it reaches is still being debated, so the computations in this chapter leave it out.
 
 ---
 

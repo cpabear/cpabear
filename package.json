@@ -13,7 +13,7 @@
     "clear": "docusaurus clear",
     "serve": "docusaurus serve",
     "write-translations": "docusaurus write-translations",
-    "write-heading-ids": "docusaurus write-heading-ids --syntax mdx-comment",
+    "write-heading-ids": "docusaurus write-heading-ids . docs practice --syntax mdx-comment",
     "check-questions": "node --no-warnings scripts/check-questions.mjs",
     "write-question-ids": "node --no-warnings scripts/write-question-ids.mjs",
     "write-ask-ai-answers": "jiti scripts/write-ask-ai-answers.ts",

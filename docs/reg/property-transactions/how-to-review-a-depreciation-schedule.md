@@ -250,10 +250,12 @@ Business use fell from 75% to 45%, so for 2026 and later years the vehicle is de
 | Land improvements (paving, fences, sidewalks) | 15-year, 150% DB | HY or MQ | Yes | No |
 | Qualified improvement property (QIP) | 15-year, straight-line | HY or MQ | Yes | Yes |
 | Nonresidential building | 39-year, straight-line | Mid-month | No | No |
-| Roof, HVAC, fire protection, alarm, or security system on a nonresidential building | 39-year, straight-line | Mid-month | No | Yes |
+| Roof or rooftop HVAC unit on a nonresidential building | 39-year, straight-line | Mid-month | No | Yes |
 | Land | Not depreciable | None | No | No |
 
-**QIP** is an improvement to the interior of a nonresidential building made after the building was first placed in service (by anyone), other than an enlargement, an elevator or escalator, or the internal structural framework. Bonus depreciation is **100%** for property acquired after January 19, 2025, new or used, as long as a used asset was not previously used by the taxpayer and was not bought from a related party. Property acquired earlier, including property bought under a written binding contract signed before January 20, 2025, stays on the old phase-down: **20%** if placed in service in 2026 and nothing after that. Listed property used 50% or less for business gets neither bonus depreciation nor Section 179.
+**QIP** is an improvement to the interior of a nonresidential building made after the building was first placed in service (by anyone), other than an enlargement, an elevator or escalator, or the internal structural framework. Location matters for building systems. Section 179 covers HVAC, fire protection, alarm, and security systems added to a nonresidential building wherever they are, but only interior work, such as new ductwork or sprinklers inside an existing office building, can be QIP and get bonus depreciation. A roof or a rooftop HVAC unit is outside, so it stays 39-year property.
+
+Bonus depreciation is **100%** for property acquired after January 19, 2025, new or used, as long as a used asset was not previously used by the taxpayer and was not bought from a related party. Property acquired earlier, including property bought under a written binding contract signed before January 20, 2025, stays on the old phase-down: **20%** if placed in service in 2026 and nothing after that. Listed property used 50% or less for business gets neither bonus depreciation nor Section 179.
 
 The exercise in [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md#exercise-kodiak-coffee-inc) uses three indexed amounts for 2026, which an exam question would give you. The Section 179 dollar limit is \$2,560,000, reduced dollar for dollar by the cost of Section 179 property placed in service above \$4,090,000, and a sport utility vehicle over 6,000 pounds is limited to \$32,000 of Section 179 expense (Rev. Proc. 2025-32). A passenger automobile placed in service in 2026 may be depreciated by no more than \$20,300 in its first year if bonus depreciation applies, or \$12,300 if it does not (Rev. Proc. 2026-15), with each cap multiplied by the business-use percentage.
 
@@ -276,18 +278,18 @@ Qualified improvement property is an improvement to the interior of a nonresiden
 
 <MultipleChoice id="MCQ-REG-00351">
 
-In 2026, Grizzly Inc. builds a customer parking lot next to the office building it has owned and used since 2012. It pays \$50,000 for the land under the lot, \$100,000 for paving, curbs, and fencing, and \$200,000 for a new HVAC system for the office building. Grizzly signed every contract in 2026, did not elect out of bonus depreciation, and elects Section 179 for any of these costs that qualify for it but not for bonus depreciation. Neither Section 179 limit binds. What total amount may Grizzly deduct for 2026 through bonus depreciation and Section 179?
+In 2026, Grizzly Inc. builds a customer parking lot next to the office building it has owned and used since 2012. It pays \$50,000 for the land under the lot, \$100,000 for paving, curbs, and fencing, and \$200,000 for a new HVAC unit on the roof of the office building. Grizzly signed every contract in 2026, did not elect out of bonus depreciation, and elects Section 179 for any of these costs that qualify for it but not for bonus depreciation. Neither Section 179 limit binds. What total amount may Grizzly deduct for 2026 through bonus depreciation and Section 179?
 
 - \$100,000
-  > This takes bonus depreciation on the land improvements but treats the HVAC system as part of the 39-year building. HVAC on a nonresidential building is excluded from bonus depreciation but qualifies for Section 179.
+  > This takes bonus depreciation on the land improvements but leaves the HVAC unit to 39-year depreciation with the building. A rooftop unit gets no bonus depreciation, but it qualifies for Section 179.
 - \$200,000
-  > This expenses the HVAC system but misses the land improvements. Paving, curbs, and fencing are 15-year property, which qualifies for 100% bonus depreciation.
+  > This expenses the HVAC unit but misses the land improvements. Paving, curbs, and fencing are 15-year property, which qualifies for 100% bonus depreciation.
 - [o] \$300,000
-  > Bonus depreciation of \$100,000 on the land improvements, plus Section 179 expense of \$200,000 on the HVAC system. The land is never depreciable.
+  > Bonus depreciation of \$100,000 on the land improvements, plus Section 179 expense of \$200,000 on the HVAC unit. The land is never depreciable.
 - \$350,000
   > This includes the \$50,000 for the land. Land is not depreciable and qualifies for neither bonus depreciation nor Section 179.
 
-Sort each cost into its class before computing. The land is not depreciable. The paving, curbs, and fencing are land improvements: 15-year property that qualifies for 100% bonus depreciation because it was acquired after January 19, 2025. The HVAC system is a component of a nonresidential building, so it is 39-year property with no bonus depreciation, but Section 179 covers HVAC systems on nonresidential buildings placed in service after the building itself. The total is \$100,000 + \$200,000 = \$300,000.
+Sort each cost into its class before computing. The land is not depreciable. The paving, curbs, and fencing are land improvements: 15-year property that qualifies for 100% bonus depreciation because it was acquired after January 19, 2025. The rooftop HVAC unit is a component of a nonresidential building and is not an interior improvement, so it is not qualified improvement property. It is 39-year property with no bonus depreciation, but Section 179 covers HVAC property on a nonresidential building placed in service after the building itself. The total is \$100,000 + \$200,000 = \$300,000.
 
 </MultipleChoice>
 

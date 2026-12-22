@@ -555,7 +555,7 @@ Independence is impaired if, when the current-year report is issued, fees remain
 
 ### Gifts and Entertainment {/* #gifts-and-entertainment */}
 
-A covered member who accepts a **gift** from an attest client impairs independence unless the value is **clearly insignificant** to the recipient, meaning trivial and inconsequential. **Entertainment**, such as a dinner or a sporting event attended with client personnel, does not impair independence as long as it is reasonable in the circumstances. The member considers its nature, cost, frequency, and the occasion, and whether client representatives attend.
+Independence is impaired when the firm, a member of the attest engagement team, or an individual in a position to influence the engagement accepts a **gift** from an attest client, unless its value is **clearly insignificant** to the recipient, meaning trivial and inconsequential. **Entertainment**, such as a dinner or a sporting event attended with client personnel, has a gentler test that applies to every covered member: it does not impair independence as long as it is reasonable in the circumstances. The member considers its nature, cost, frequency, and the occasion, and whether client representatives attend.
 
 <MultipleChoice id="MCQ-AUD-00021">
 
@@ -570,7 +570,7 @@ Members of Honeycomb & Hollow LLP's engagement team on the audit of Polar Inc., 
 - [o] A \$1,200 watch given to the engagement senior as a holiday gift
   > A gift impairs independence unless its value is clearly insignificant to the recipient. A \$1,200 watch is not trivial and inconsequential.
 
-The Code treats gifts and entertainment differently. A covered member who accepts a gift from an attest client impairs independence unless the gift is clearly insignificant, meaning trivial and inconsequential, to the recipient. Entertainment attended with client personnel, such as a business dinner or a ballgame, does not impair independence as long as it is reasonable in the circumstances, considering its nature, cost, frequency, the occasion, and whether client representatives attend.
+The Code treats gifts and entertainment differently. When a member of the attest engagement team accepts a gift from the client, independence is impaired unless the gift is clearly insignificant, meaning trivial and inconsequential, to the recipient. Entertainment attended with client personnel, such as a business dinner or a ballgame, does not impair independence as long as it is reasonable in the circumstances, considering its nature, cost, frequency, the occasion, and whether client representatives attend.
 
 </MultipleChoice>
 

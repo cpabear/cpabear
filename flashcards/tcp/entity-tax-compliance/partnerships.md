@@ -110,7 +110,7 @@ A partnership has no Section 754 election in effect. What built-in loss in its p
 
 ???
 
-A **substantial built-in loss** at the time of the transfer: the inside basis of the property exceeds its FMV by **more than \$250,000**.
+A **substantial built-in loss** at the time of the transfer: the inside basis of the property exceeds its FMV by **more than \$250,000**, or the buyer would be allocated a loss of more than \$250,000 if the property were sold at FMV.
 
 A distribution also forces an adjustment when it causes a substantial basis reduction (decreases above \$250,000).
 

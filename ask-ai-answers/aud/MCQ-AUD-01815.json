@@ -1,34 +1,34 @@
 {
   "question": "MCQ-AUD-01815",
-  "hash": "13572addbccd",
+  "hash": "d3eca8e0a09c",
   "answers": [
     {
-      "id": "MCQ-AUD-01815.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01815.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Modify the report and except the inadequate disclosure.\" Substantial doubt that the interim information does not disclose is a departure from the framework, and a departure that management will not correct leads to a modified report.\n\n**Modify and except.** This is the answer. The auditor describes the omitted disclosure in a separate paragraph, and the conclusion begins \"with the exception of the matter described in the following paragraph.\"\n\n**Emphasis-of-matter paragraph on an unmodified report.** An emphasis-of-matter paragraph draws attention to something the interim information already discloses adequately, and in a review it is optional. Here nothing is disclosed, so there is nothing to emphasize, and the missing disclosure is itself the problem.\n\n**Unmodified, since the Year 1 report disclosed the doubt.** The going concern paragraph in last year's audit report does not cure an omission in this quarter's information. The interim information must disclose the doubt itself.\n\n**No report until the doubt is resolved.** Going concern doubt does not prevent a review report. Withholding the report is the response to an incomplete review, such as one where management will not answer key inquiries or provide written representations. This review is complete.\n\n| Disclosure of substantial doubt | Effect on the review report |\n|---|---|\n| Adequate | Unmodified; an emphasis-of-matter paragraph is optional |\n| Inadequate, and management will not fix it | Modified: a separate paragraph and an exception in the conclusion |",
+      "text": "The answer is \"Modify the report and except the inadequate disclosure.\" Substantial doubt that the interim information does not disclose is a departure from the framework, and a departure that management will not correct leads to a modified report.\n\n**Modify the report and except the inadequate disclosure.** This is the answer. The auditor describes the omitted disclosure in a separate paragraph, and the conclusion begins \"with the exception of the matter described in the following paragraph.\"\n\n**Add an emphasis-of-matter paragraph to an unmodified report.** An emphasis-of-matter paragraph draws attention to something the interim information already discloses. Here nothing is disclosed, so there is nothing to emphasize, and the missing disclosure is itself the problem.\n\n**Issue an unmodified report, since the Year 1 report disclosed the doubt.** The going concern section in last year's audit report does not cure an omission in this quarter's information. The interim information must disclose the doubt itself.\n\n**Issue no review report until the substantial doubt is resolved.** Going concern doubt does not prevent a review report. Withholding the report is the response to an incomplete review, such as one where management will not answer key inquiries or provide written representations. This review is complete.\n\n| Disclosure of the continuing doubt | Effect on Kodiak's review report |\n|---|---|\n| Adequate | Unmodified conclusion, with a separate going concern section |\n| Inadequate, and management will not fix it | Modified: a separate paragraph and an exception in the conclusion |",
       "followups": [
         "What if Kodiak added an adequate disclosure?",
-        "Can the auditor add emphasis paragraphs for other matters?",
+        "Would the report differ if Kodiak were an issuer?",
         "When would the auditor consider withdrawing from the review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-22"
     },
     {
-      "id": "MCQ-AUD-01815.mcq-concept.v1",
+      "id": "MCQ-AUD-01815.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests going concern in a review of interim financial information. The idea: when there is substantial doubt about an entity's ability to continue as a going concern, readers need to be told. The auditor's job in the review is to see whether the interim information tells them.\n\nThe rule: if substantial doubt exists, for example because the prior year's audit report included a going concern paragraph and the conditions continue, the auditor considers whether the interim information adequately discloses it. If the disclosure is adequate, the auditor may add an emphasis-of-matter paragraph to the review report but is not required to. If it is not adequate, that is a departure from the applicable framework, and the report is modified like any other departure.\n\nApplied to Kodiak: losses continue and the bank has declined to renew the line of credit, so the doubt from Year 1 remains. The interim information says nothing about it, and management will not add a disclosure. That is a departure, so the auditor modifies the report: a separate paragraph describes the omission, and the conclusion excepts it. The Year 1 report's going concern paragraph does not substitute for disclosure in the interim information.\n\nSee [Going Concern and Other Emphasis Paragraphs](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#going-concern-and-other-emphasis-paragraphs).",
+      "text": "The question tests going concern in a review of interim financial information. The idea: when there is substantial doubt about an entity's ability to continue as a going concern, readers need to be told. The auditor first checks whether the interim information tells them.\n\nThe rule: if substantial doubt exists, for example because the conditions behind a going concern section in last year's audit report continue, the auditor considers whether the interim information discloses it adequately.\n\n- **Adequate disclosure.** The conclusion is unmodified. For a nonissuer whose doubt continues from last year's report, AU-C 930 also requires a separate going concern section in the review report.\n- **Inadequate disclosure.** That is a departure from the applicable framework, and the report is modified like any other departure. An added section or paragraph cannot stand in for the missing disclosure.\n\nApplied to Kodiak: losses continue and the bank has declined to renew the line of credit, so the doubt from Year 1 remains. The interim information says nothing about it, and management will not add a disclosure. That is a departure, so the auditor modifies the report: a separate paragraph describes the omission, and the conclusion excepts it.\n\nSee [Going Concern and Emphasis Paragraphs](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#going-concern-and-other-emphasis-paragraphs).",
       "followups": [
-        "Is an emphasis-of-matter paragraph ever required in a review report?",
+        "When does a review report need a going concern section?",
         "How does the auditor learn about going concern in a review?",
         "Would this finding affect the year-end audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-22"
     }
   ],
   "versions": {
-    "MCQ-AUD-01815.mcq-explain-choices": 1,
-    "MCQ-AUD-01815.mcq-concept": 1
+    "MCQ-AUD-01815.mcq-explain-choices": 2,
+    "MCQ-AUD-01815.mcq-concept": 2
   }
 }

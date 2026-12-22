@@ -408,8 +408,8 @@ The auditor of Grizzly Inc. assessed the risk of material misstatement for the a
   > Evidence that is inconsistent with the evidence behind the original assessment requires the auditor to revise the assessment and change the nature, timing, or extent of the planned procedures.
 - Keep the original assessment, because it was completed during planning
   > The risk assessment is not fixed at planning. AU-C 315 requires it to be revised when later evidence is inconsistent with it.
-- Treat the errors as anomalies, since the risk was assessed as low
-  > A low assessed risk is not evidence that an error is isolated. Treating a misstatement as an anomaly requires a high degree of certainty, from additional procedures, that it does not represent the population.
+- Treat the errors as isolated, since the risk was assessed as low
+  > A low assessed risk is not evidence that an error is isolated, and an error's cause never excuses it. The auditor projects the errors in the sample to the population and asks what they say about the assessment.
 - Rely on Grizzly's payroll review to cover the rest of the population
   > The review missed the errors in the sample, which suggests that the control is not working. It cannot be relied on to cover the untested items.
 
