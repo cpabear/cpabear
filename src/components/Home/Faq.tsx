@@ -21,6 +21,10 @@ function useItems(): Item[] {
       a: "Yes. The textbook and every practice question are free, with no paywall and no trial. An account is free too, and it lets you ask Ask AI your own questions.",
     },
     {
+      q: "Can I pass the exam with CPA Bear alone?",
+      a: "Probably not, so please do not rely on it as your only resource. CPA Bear is an experimental project in its early stages. It serves you best in two ways: as a place to get started and test the waters before you commit to a prep package, and as a supplement to the prep materials you already use.",
+    },
+    {
       q: "Do I need an account?",
       a: `No. You can read the whole textbook, answer every practice question, and read Ask AI's answers to a question's suggested questions (up to ${LIMITS.guestAnswers} a day) without one. A free account, with Google, GitHub, or an email address, lets you ask Ask AI your own questions and keeps a history of the chapters and practice sets you read for ${HISTORY.retentionDays} days. You can pause or clear the history, or delete the account, from your account page.`,
     },

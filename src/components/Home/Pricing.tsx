@@ -21,7 +21,9 @@ import styles from "./styles.module.css";
 // The two ways to use CPA Bear, as Dataslope's pricing table sets out its
 // free plans: a column each, with the same rows side by side, on a striped
 // shell over a band of tiles. Both are free; a guest reads Ask AI's saved
-// answers to suggested questions, and an account asks it anything.
+// answers to suggested questions, and an account asks it anything. The bears
+// say the same: a guest reads the book, and a member has the book too, plus
+// the witch's hat and crystal ball of Ask AI's own art.
 
 type Feature = {
   text: string;
@@ -59,7 +61,7 @@ function usePlans(): Plan[] {
   return [
     {
       name: "Guest",
-      art: { src: "/img/home/bear-guest.webp", width: 186, height: 360 },
+      art: { src: "/img/home/bear-guest.webp", width: 171, height: 224 },
       description: "Read any chapter and practice its questions.",
       note: "No account needed",
       features: [
@@ -75,7 +77,7 @@ function usePlans(): Plan[] {
     },
     {
       name: "Free Member",
-      art: { src: "/img/home/bear-member.webp", width: 255, height: 360 },
+      art: { src: "/img/home/bear-member.webp", width: 184, height: 288 },
       description: "Sign up for free to ask AI as you study.",
       note: "Free forever",
       features: [
@@ -144,6 +146,7 @@ function PlanColumn({ plan, previous }: { plan: Plan; previous?: Plan }) {
           loading="lazy"
           decoding="async"
           className={styles.planArt}
+          data-hat={plan.recommended || undefined}
         />
       </div>
 

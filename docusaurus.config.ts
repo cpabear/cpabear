@@ -383,6 +383,7 @@ const config: Config = {
           items: [
             { label: "About", to: "/about" },
             { label: "License", to: "/license" },
+            { label: "Brand guidelines", to: "/brand" },
             { label: "GitHub", href: repository },
             { label: "Bear illustrations", to: "/dev/bears" },
             { label: "Illustration styles", to: "/dev/illustration-styles" },

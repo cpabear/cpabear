@@ -1923,8 +1923,11 @@
 
 .planTitleRow {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 0.625rem;
+  gap: 0.25rem 0.625rem;
+  /* Clear of the bear at the right */
+  max-width: calc(100% - 3.75rem);
 }
 
 .planName {
@@ -1970,6 +1973,18 @@
     right: 0;
     height: 112px;
     transform: translateY(-50%);
+  }
+}
+
+/* The member's bear is the guest's in a tall hat: a little taller, so the two
+   bears themselves are about the same size. */
+.planArt[data-hat] {
+  height: 6.25rem;
+}
+
+@media (min-width: 1024px) {
+  .planArt[data-hat] {
+    height: 144px;
   }
 }
 
