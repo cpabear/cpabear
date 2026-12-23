@@ -22,66 +22,66 @@ const CREDIT = "CPA Bear (cpabear.com), licensed under CC BY-NC 4.0";
 
 type Backdrop = "light" | "dark";
 
-/** The logo's files, each shown on the page as the file itself. */
+/** The logo's files, each shown on the page as the file itself. The brown
+    bear is the logo; the other three are its variations. */
 const LOGO = {
-  "3d": {
-    light: "/img/home/sections/bear-hub.webp",
-    dark: "/img/brand/cpa-bear-logo-3d-dark.webp",
+  brown: {
+    light: "cpa-bear-logo-3d",
+    dark: "cpa-bear-logo-3d-dark",
+    type: "webp",
+    width: 894,
+    height: 904,
   },
   flat: {
-    light: "/img/brand/cpa-bear-logo.svg",
-    dark: "/img/brand/cpa-bear-logo-white.svg",
+    light: "cpa-bear-logo",
+    dark: "cpa-bear-logo-white",
+    type: "svg",
+    width: 300,
+    height: 296,
+  },
+  polar: {
+    // Light fur and bright colors: one file reads on both
+    light: "cpa-bear-logo-polar-bear",
+    dark: "cpa-bear-logo-polar-bear",
+    type: "webp",
+    width: 865,
+    height: 951,
+  },
+  panda: {
+    light: "cpa-bear-logo-panda",
+    dark: "cpa-bear-logo-panda-dark",
+    type: "webp",
+    width: 958,
+    height: 913,
+  },
+  black: {
+    light: "cpa-bear-logo-black-bear",
+    dark: "cpa-bear-logo-black-bear-dark",
+    type: "webp",
+    width: 885,
+    height: 909,
   },
 } as const;
 
-interface LogoVersion {
-  name: string;
-  version: keyof typeof LOGO;
-  backdrop: Backdrop;
-  files: { label: string; path: string; saveAs: string }[];
-}
+type Version = keyof typeof LOGO;
 
-const LOGO_VERSIONS: LogoVersion[] = [
-  {
-    name: "Full color, on light",
-    version: "3d",
-    backdrop: "light",
-    files: [{ label: "WebP", path: LOGO["3d"].light, saveAs: "cpa-bear-logo-3d.webp" }],
-  },
-  {
-    name: "Full color, on dark",
-    version: "3d",
-    backdrop: "dark",
-    files: [{ label: "WebP", path: LOGO["3d"].dark, saveAs: "cpa-bear-logo-3d-dark.webp" }],
-  },
-  {
-    name: "One color, on light",
-    version: "flat",
-    backdrop: "light",
-    files: [
-      { label: "SVG", path: LOGO.flat.light, saveAs: "cpa-bear-logo.svg" },
-      { label: "PNG", path: "/img/brand/cpa-bear-logo.png", saveAs: "cpa-bear-logo.png" },
-    ],
-  },
-  {
-    name: "One color, on dark",
-    version: "flat",
-    backdrop: "dark",
-    files: [
-      { label: "SVG", path: LOGO.flat.dark, saveAs: "cpa-bear-logo-white.svg" },
-      {
-        label: "PNG",
-        path: "/img/brand/cpa-bear-logo-white.png",
-        saveAs: "cpa-bear-logo-white.png",
-      },
-    ],
-  },
+const logoPath = (file: string, type: string) => `/img/brand/${file}.${type}`;
+
+const LOGO_VERSIONS: { name: string; version: Version; raster: "WebP" | "PNG" }[] = [
+  { name: "Full color", version: "brown", raster: "WebP" },
+  { name: "One color", version: "flat", raster: "PNG" },
+];
+
+const VARIATIONS: { name: string; version: Version; raster: "WebP" }[] = [
+  { name: "Polar bear on skis", version: "polar", raster: "WebP" },
+  { name: "Panda on a bamboo stalk", version: "panda", raster: "WebP" },
+  { name: "Black bear on a hoverboard", version: "black", raster: "WebP" },
 ];
 
 const MISUSES: {
   caption: string;
   backdrop?: Backdrop;
-  version?: keyof typeof LOGO;
+  version?: Version;
   className?: string;
 }[] = [
   { caption: "Do not stretch or squash it.", className: styles.stretched },
@@ -173,26 +173,69 @@ function CopyButton({
 }
 
 function Logo({
-  version = "3d",
+  version = "brown",
   backdrop = "light",
   alt = "",
   className,
 }: {
-  version?: keyof typeof LOGO;
+  version?: Version;
   backdrop?: Backdrop;
   alt?: string;
   className?: string;
 }) {
   const { withBaseUrl } = useBaseUrlUtils();
+  const { type, width, height, [backdrop]: file } = LOGO[version];
   return (
     <img
       className={clsx(styles.logo, className)}
-      src={withBaseUrl(LOGO[version][backdrop])}
-      width={180}
-      height={180}
+      src={withBaseUrl(logoPath(file, type))}
+      width={width}
+      height={height}
       alt={alt}
       draggable={false}
     />
+  );
+}
+
+/** Versions of the logo, each on a light and a dark page with its files. */
+function LogoFiles({
+  versions,
+}: {
+  versions: { name: string; version: Version; raster: "WebP" | "PNG" }[];
+}) {
+  const { withBaseUrl } = useBaseUrlUtils();
+  return (
+    <ul className={styles.logos}>
+      {versions.flatMap(({ name, version, raster }) =>
+        (["light", "dark"] as const).map((backdrop) => {
+          const file = LOGO[version][backdrop];
+          const label = `${name}, on ${backdrop}`;
+          return (
+            <li key={label}>
+              <div className={styles.panel} data-backdrop={backdrop}>
+                <Logo version={version} backdrop={backdrop} alt={`The CPA Bear logo: ${name.toLowerCase()}`} />
+              </div>
+              <div className={styles.caption}>
+                <span>{label}</span>
+                <span className={styles.files}>
+                  {["SVG", raster].map((format) => (
+                    <a
+                      key={format}
+                      href={withBaseUrl(logoPath(file, format.toLowerCase()))}
+                      download={`${file}.${format.toLowerCase()}`}
+                      aria-label={`Download ${label.toLowerCase()}, ${format}`}
+                    >
+                      <Download aria-hidden />
+                      {format}
+                    </a>
+                  ))}
+                </span>
+              </div>
+            </li>
+          );
+        }),
+      )}
+    </ul>
   );
 }
 
@@ -344,40 +387,30 @@ export default function Brand(): React.JSX.Element {
 
         <Section id="logo" title="Logo">
           <p>
-            The logo is a bear in a witch's hat riding a broomstick. Use the
-            full-color bear on screens, up to about 90 pixels tall. Use the
-            one-color bear in print, at larger sizes, and wherever only one
-            color is available.
+            The logo is a brown bear in a witch's hat riding a broomstick. Use
+            the full-color bear wherever color is available, and the one-color
+            bear where it is not, such as a stamp or a single-color print. The
+            SVG files stay sharp at any size.
           </p>
-          <ul className={styles.logos}>
-            {LOGO_VERSIONS.map(({ name, version, backdrop, files }) => (
-              <li key={name}>
-                <div className={styles.panel} data-backdrop={backdrop}>
-                  <Logo version={version} backdrop={backdrop} alt="The CPA Bear logo" />
-                </div>
-                <div className={styles.caption}>
-                  <span>{name}</span>
-                  <span className={styles.files}>
-                    {files.map((file) => (
-                      <a
-                        key={file.label}
-                        href={withBaseUrl(file.path)}
-                        download={file.saveAs}
-                        aria-label={`Download ${name.toLowerCase()}, ${file.label}`}
-                      >
-                        <Download aria-hidden />
-                        {file.label}
-                      </a>
-                    ))}
-                  </span>
-                </div>
-              </li>
-            ))}
-          </ul>
+          <LogoFiles versions={LOGO_VERSIONS} />
           <p>
             On a dark background, use the full-color bear made for it, whose hat
             has a light rim. The one-color bear may be near-black, white, or the
             color of the text around it.
+          </p>
+
+          <h3 className={styles.subheading}>Variations</h3>
+          <p>
+            Three more bears fly with the brown bear, each with its own ride and
+            headwear. The brown bear is the primary logo: use it wherever the
+            logo appears once, and wherever people meet CPA Bear for the first
+            time. Use the others beside it, or for variety where it already
+            appears.
+          </p>
+          <LogoFiles versions={VARIATIONS} />
+          <p>
+            The panda and the black bear have a light rim on their dark fur for
+            dark backgrounds. The polar bear's file works on both.
           </p>
 
           <h3 className={styles.subheading}>With the name</h3>
@@ -429,7 +462,7 @@ export default function Brand(): React.JSX.Element {
 
           <h3 className={styles.subheading}>What to avoid</h3>
           <ul className={styles.misuses}>
-            {MISUSES.map(({ caption, backdrop = "light", version = "3d", className }) => (
+            {MISUSES.map(({ caption, backdrop = "light", version = "brown", className }) => (
               <li key={caption}>
                 <div className={clsx(styles.panel, className)} data-backdrop={backdrop}>
                   {/* Always the file for a light page: the last one shows why */}
@@ -518,7 +551,7 @@ export default function Brand(): React.JSX.Element {
             ))}
           </ul>
           <p>
-            They illustrate the book, and only the bear on the broomstick is its
+            They illustrate the book, and only the flying bears above are its
             logo. Do not redraw them, add to them, or make new ones to stand for
             CPA Bear. New bears for the site itself follow the look described in
             the <Link href={DESIGN}>design reference</Link>.

@@ -77,10 +77,30 @@
   text-decoration: none;
 }
 
+/* The bear bobs up and down with a slight tilt, as if it is flying, like
+   the one in the home page's beam diagram. */
 .logo {
   display: block;
   height: 5.5rem;
   width: auto;
+  animation: footerLogoFly 4s ease-in-out infinite;
+}
+
+@keyframes footerLogoFly {
+  0%,
+  100% {
+    transform: translateY(3px) rotate(1deg);
+  }
+
+  50% {
+    transform: translateY(-7px) rotate(-2deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo {
+    animation: none;
+  }
 }
 
 /* Phones: one column, the logo and name first, then each link column */

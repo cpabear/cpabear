@@ -171,6 +171,14 @@
   list-style: none;
 }
 
+.logos .panel {
+  height: 15rem;
+}
+
+.logos .logo {
+  height: 11rem;
+}
+
 .logos,
 .pair {
   display: grid;
