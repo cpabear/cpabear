@@ -4,13 +4,15 @@ import Link from "@docusaurus/Link";
 import { examSection } from "@site/src/components/sections";
 import type { PracticePageProps } from "@site/plugins/practice-pages";
 import { ArrowLink, SectionIcon, SectionTabs, plural, styles, totalsLine } from ".";
+import ViewChoice from "./ViewChoice";
 
 /**
  * /practice/<section>, from the navbar's Practice menu: every chapter of the
  * section, by part of the book, with how many practice questions it has, a
  * link to its review set, and a link to its practice set. The chapter's own
  * questions stay in the chapter, at the end of the sections they test; a
- * practice set holds more, kept apart from the book (practice/).
+ * practice set holds more, kept apart from the book (practice/), and opens in
+ * the view the reader chooses here.
  */
 export default function PracticeSectionPage({ section }: PracticePageProps): React.JSX.Element {
   const { code, name, textbook } = examSection(section.id);
@@ -37,6 +39,7 @@ export default function PracticeSectionPage({ section }: PracticePageProps): Rea
             for practice after the reading or for review later.
           </p>
           <ArrowLink to={textbook}>Read the {code} textbook</ArrowLink>
+          <ViewChoice />
         </header>
 
         {section.parts.map((part) => (

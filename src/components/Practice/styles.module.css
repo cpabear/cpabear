@@ -96,6 +96,102 @@
   transform: translateX(2px);
 }
 
+/* The view practice sets open in: two segments on a gray track, like the
+   light and dark setting in the reader settings, over a line about the one
+   chosen. Hidden where the exam's screen does not fit (view.ts). */
+.viewChoice {
+  margin-top: 1.75rem;
+}
+
+.viewLabel {
+  margin-bottom: 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.viewOptions {
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 6px;
+  background: var(--ifm-color-emphasis-200);
+}
+
+[data-theme="dark"] .viewOptions {
+  background: var(--ifm-color-emphasis-100);
+}
+
+.viewOption {
+  padding: 0.35rem 1rem;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ifm-color-emphasis-700);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.viewOption:hover {
+  color: var(--ifm-font-color-base);
+}
+
+.viewOption[aria-pressed="true"] {
+  background: #ffffff;
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 10%),
+    0 1px 4px rgb(0 0 0 / 6%);
+  color: var(--ifm-font-color-base);
+}
+
+[data-theme="dark"] .viewOption[aria-pressed="true"] {
+  background: var(--ifm-color-emphasis-200);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 40%);
+}
+
+.viewOption:focus-visible,
+.viewSwitch button:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+.viewText {
+  max-width: 38rem;
+  margin: 0.6rem 0 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+/* In the CPA Bear view, the way to the exam view, above the set. */
+.viewSwitch button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--ifm-link-color);
+  font: inherit;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.viewSwitch button:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 996px) {
+  .viewChoice,
+  .viewSwitch {
+    display: none;
+  }
+}
+
 .part + .part {
   margin-top: 2.25rem;
 }

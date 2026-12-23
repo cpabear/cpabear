@@ -17,6 +17,7 @@
     "check-questions": "node --no-warnings scripts/check-questions.mjs",
     "write-question-ids": "node --no-warnings scripts/write-question-ids.mjs",
     "write-ask-ai-answers": "jiti scripts/write-ask-ai-answers.ts",
+    "test": "vitest run",
     "typecheck": "tsc && tsc -p worker && tsc -p scripts"
   },
   "dependencies": {
@@ -26,6 +27,9 @@
     "@docusaurus/faster": "^3.10.2",
     "@docusaurus/preset-classic": "^3.10.2",
     "@docusaurus/theme-mermaid": "^3.10.2",
+    "@fontsource/carlito": "^5.3.1",
+    "@fontsource/roboto": "^5.3.1",
+    "@fontsource/roboto-condensed": "^5.3.1",
     "@mdx-js/react": "^3.1.1",
     "better-auth": "^1.7.30",
     "clsx": "^2.1.1",
@@ -51,6 +55,7 @@
     "jiti": "^1.21.7",
     "pagefind": "^1.6.0",
     "typescript": "~7.0.2",
+    "vitest": "^5.1.2",
     "wrangler": "^4.169.1"
   },
   "overrides": {

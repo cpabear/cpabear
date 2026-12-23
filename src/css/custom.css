@@ -1082,3 +1082,25 @@ html[data-ask-ai="off"] [data-ask-ai-control] {
     }
   }
 }
+
+/* The exam view of a practice set (src/components/Practice/view.ts) fills the
+   window in place of the site. Until its code has loaded, the page shows the
+   bands of its screen: the ribbon, the toolbar over its rule, and the gray
+   behind the question. The colors are the exam's (src/components/Exam). */
+html[data-practice-view="exam"] {
+  color-scheme: light;
+}
+
+html[data-practice-view="exam"] body {
+  background: linear-gradient(
+      #043a4e 38px,
+      #ffffff 38px 114px,
+      #d5440b 114px 115px,
+      #ececec 115px
+    )
+    no-repeat #ececec;
+}
+
+html[data-practice-view="exam"] #__docusaurus {
+  display: none;
+}

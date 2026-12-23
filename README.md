@@ -30,6 +30,7 @@ Most changes reload automatically while the dev server is running. Search is bui
 | `npm run build` | Build the production site into `build/` and generate the Pagefind search index |
 | `npm run serve` | Serve the production build locally |
 | `npm run typecheck` | Run TypeScript type checking |
+| `npm test` | Run the unit tests of the exam view's calculator, spreadsheet, and session |
 | `npm run check-questions` | Lint the practice questions and heading IDs |
 | `npm run clear` | Clear the Docusaurus cache |
 | `npx wrangler dev` | Serve `build/` locally with Cloudflare's routing, including redirects and 404 handling (run after a build) |

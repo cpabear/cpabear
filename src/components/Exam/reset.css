@@ -1,0 +1,80 @@
+/*
+ * Puts the exam screen on a plain page. The site's element styles would show
+ * through wherever the exam's stylesheets leave a property unset: Infima's, which
+ * sit in cascade layers, and the few that custom.css sets outside them. The
+ * screen was written over Tailwind's reset, so this clears what that clears.
+ *
+ * The selectors have no specificity, so they beat the layers and lose to any
+ * rule in the exam's stylesheets. The ones that must also beat custom.css's bare
+ * element selectors have just an element's, and load after it.
+ */
+:where(.exam) {
+  color-scheme: light;
+  letter-spacing: normal;
+  overflow-wrap: normal;
+  tab-size: 4;
+  text-rendering: auto;
+  -webkit-font-smoothing: auto;
+
+  /* The book's components in a question, such as a journal entry, read these.
+     They keep light values in dark mode. */
+  --ifm-font-family-base: Arial, Helvetica, sans-serif;
+  --ifm-font-color-base: #000;
+  --ifm-background-color: #fff;
+  --ifm-background-surface-color: #fff;
+  --ifm-color-primary: #043a4e;
+}
+
+:where(.exam *),
+:where(.exam *)::before,
+:where(.exam *)::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 0 solid;
+}
+
+:where(.exam :is(ul, ol)) {
+  list-style: none;
+}
+
+:where(.exam a) {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+:where(.exam table) {
+  display: table;
+  overflow: visible;
+  border-color: inherit;
+  border-collapse: collapse;
+  text-indent: 0;
+}
+
+:where(.exam :is(thead, tbody, tr, th, td)) {
+  background: none;
+  color: inherit;
+}
+
+:where(.exam :is(button, input, select, textarea)) {
+  border-radius: 0;
+  background-color: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+:where(.exam :is(img, svg)) {
+  display: block;
+  vertical-align: middle;
+}
+
+:where(.exam) :is(h1, h2, h3, h4) {
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+:where(.exam) :is(b, strong, th) {
+  font-weight: bold;
+}
