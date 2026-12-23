@@ -84,38 +84,6 @@ export function PinIcon(props: IconProps) {
   );
 }
 
-export function LockIcon(props: IconProps) {
-  return (
-    <svg viewBox="0 0 16 20" width="16" height="20" {...base} {...props}>
-      <path
-        d="M4.500 8V5.500a3.500 3.500 0 0 1 7 0V8"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2.200"
-      />
-      <rect x="1" y="8" width="14" height="11" rx="1.500" fill="currentColor" />
-      <circle cx="8" cy="12.600" r="1.600" fill="#043a4e" />
-      <rect x="7.300" y="13" width="1.400" height="3.200" fill="#043a4e" />
-    </svg>
-  );
-}
-
-export function DoneIcon(props: IconProps) {
-  // A plain, heavy check mark, as on the exam's submitted testlet tabs.
-  return (
-    <svg viewBox="0 0 25 25" width="25" height="25" {...base} {...props}>
-      <path
-        d="M4.200 13.300 10.300 19.200 20.300 4.200"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="4.200"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
-  );
-}
-
 /** The reminder flag: 10 by 15, with a notch that leaves two square feet. */
 export function BookmarkIcon(props: IconProps) {
   return (

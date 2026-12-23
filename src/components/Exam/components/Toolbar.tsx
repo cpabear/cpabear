@@ -12,7 +12,6 @@ interface ToolbarProps {
   onToggleSpreadsheet: () => void;
   onOpenOverview: () => void;
   onToggleHelp: () => void;
-  onSubmit: () => void;
 }
 
 /** The countdown shows hours and minutes, never seconds. */
@@ -91,10 +90,6 @@ export function Toolbar(props: ToolbarProps) {
           onClick={props.onToggleHelp}
         />
       </div>
-
-      <button type="button" className="exam-submit" onClick={props.onSubmit}>
-        Submit Testlet
-      </button>
     </div>
   );
 }

@@ -1,23 +1,21 @@
 import { FlagIcon } from "../icons";
-import { type TestletProgress, isAttempted } from "../session";
-import type { Testlet } from "../types";
+import type { SessionState } from "../session";
+import type { Question } from "../types";
 import { Modal } from "./Modal";
 
 interface OverviewProps {
-  testlet: Testlet;
-  testletNumber: number;
-  progress: TestletProgress;
-  itemIndex: number;
+  questions: Question[];
+  session: SessionState;
   onGoTo: (itemIndex: number) => void;
   onClose: () => void;
 }
 
-/** Every question in the testlet at a glance: answered or not, flagged or not. */
+/** Every question in the test at a glance: answered or not, flagged or not. */
 export function Overview(props: OverviewProps) {
-  const { testlet, progress } = props;
-  const title = `Testlet ${props.testletNumber} Overview`;
+  const { questions, session } = props;
+  const title = "Testlet 1 Overview";
   return (
-    <Modal label={title} className="exam-window exam-overview" backdrop="light">
+    <Modal label={title} className="exam-window exam-overview">
       <div className="exam-window__titlebar">
         <span className="exam-window__title">{title}</span>
         <button
@@ -35,18 +33,18 @@ export function Overview(props: OverviewProps) {
           <em>**Select a question number or its text to go to that question</em>
         </div>
         <ol className="exam-overview__list">
-          {testlet.questions.map((question, i) => {
-            const attempted = isAttempted(progress, question.id);
-            const reminder = question.id in progress.reminders;
+          {questions.map((question, i) => {
+            const attempted = question.id in session.answers;
+            const reminder = question.id in session.reminders;
             const classes = ["exam-overview__row"];
-            if (i === props.itemIndex) classes.push("exam-overview__row--current");
+            if (i === session.itemIndex) classes.push("exam-overview__row--current");
             if (attempted) classes.push("exam-overview__row--attempted");
             return (
               <li key={question.id}>
                 <button
                   type="button"
                   className={classes.join(" ")}
-                  aria-current={i === props.itemIndex ? "true" : undefined}
+                  aria-current={i === session.itemIndex ? "true" : undefined}
                   onClick={() => {
                     props.onGoTo(i);
                     props.onClose();

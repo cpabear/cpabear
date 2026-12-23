@@ -1,23 +1,22 @@
 import { FlagIcon } from "../icons";
-import { type TestletProgress, isAttempted } from "../session";
-import type { Testlet } from "../types";
+import type { SessionState } from "../session";
+import type { Question } from "../types";
 
 interface ItemPagerProps {
-  testlet: Testlet;
-  progress: TestletProgress;
-  itemIndex: number;
+  questions: Question[];
+  session: SessionState;
   onGoTo: (itemIndex: number) => void;
 }
 
 /** The row of question numbers above the item. */
-export function ItemPager({ testlet, progress, itemIndex, onGoTo }: ItemPagerProps) {
+export function ItemPager({ questions, session, onGoTo }: ItemPagerProps) {
   return (
-    <nav aria-label="Questions in this testlet">
+    <nav aria-label="Questions in this test">
       <ol className="exam-pager">
-        {testlet.questions.map((question, i) => {
-          const current = i === itemIndex;
-          const attempted = isAttempted(progress, question.id);
-          const reminder = question.id in progress.reminders;
+        {questions.map((question, i) => {
+          const current = i === session.itemIndex;
+          const attempted = question.id in session.answers;
+          const reminder = question.id in session.reminders;
           const classes = ["exam-pager__link"];
           if (current) classes.push("exam-pager__link--current");
           if (attempted) classes.push("exam-pager__link--attempted");

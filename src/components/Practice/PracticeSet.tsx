@@ -45,7 +45,6 @@ export default function PracticeSet({ children }: { children?: ReactNode }): Rea
     () =>
       isBrowser
         ? readExam(children, {
-            id: permalink,
             title: `${section.code}: ${name}`,
             chapterUrl: permalink.replace(/^\/practice/, ""),
           })

@@ -21,21 +21,16 @@ export interface Question {
   choices: Choice[];
   /** The id of the correct choice. */
   answer: string;
-  /** The overall explanation, shown with the correct answer. */
+  /** The overall explanation, shown once the question is answered. */
   explanation: ReactNode;
   /** The section of the book the question tests. */
   reference?: { title: string; url: string };
 }
 
-export interface Testlet {
-  id: string;
-  questions: Question[];
-}
-
+/** A practice test: one testlet of multiple-choice questions. */
 export interface Exam {
-  id: string;
   /** Shown in the header ribbon, e.g. "FAR: Inventory". */
   title: string;
   durationSeconds: number;
-  testlets: Testlet[];
+  questions: Question[];
 }

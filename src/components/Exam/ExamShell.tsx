@@ -10,7 +10,6 @@ import {
 } from "react";
 
 import { CalculatorWindow } from "./components/Calculator";
-import { ConfirmDialog, JumpList } from "./components/ConfirmDialog";
 import { FloatingWindow } from "./components/FloatingWindow";
 import { HeaderRibbon } from "./components/HeaderRibbon";
 import { HelpWindow } from "./components/HelpWindow";
@@ -19,7 +18,7 @@ import { McqItem } from "./components/McqItem";
 import { Overview } from "./components/Overview";
 import { Toolbar } from "./components/Toolbar";
 import { ArrowIcon, BookmarkIcon } from "./icons";
-import { initialSession, isAttempted, sessionReducer } from "./session";
+import { initialSession, sessionReducer } from "./session";
 import type { Exam } from "./types";
 
 import "./fonts.css";
@@ -32,7 +31,7 @@ const SpreadsheetWindow = lazy(() => import("./spreadsheet/ui/SpreadsheetWindow"
 /** A floating window: one of the tools. */
 type WindowKey = "calculator" | "spreadsheet" | "help";
 
-/** The z-index of the hindmost floating window. The dialogs that block the page lie above them all. */
+/** The z-index of the hindmost floating window. The Overview, which blocks the page, lies above them all. */
 const WINDOW_Z = 20;
 
 /**
@@ -61,8 +60,6 @@ function useCountdown(totalSeconds: number, running: boolean) {
   return remaining;
 }
 
-type Dialog = "overview" | "submit" | null;
-
 interface ExamShellProps {
   exam: Exam;
   /** False while the reader is in the CPA Bear view: the test waits, hidden, with its clock stopped. */
@@ -71,14 +68,15 @@ interface ExamShellProps {
   startAt?: string;
   onQuestionChange: (questionId: string) => void;
   onSwitchView: () => void;
-  /** Leaves the test, when it ends too. */
+  /** Leaves the test. */
   onClose: () => void;
 }
 
 /**
  * A practice test laid out like the exam's own screen. It came from the test
  * bank (github.com/cpabear/testbank, app/exam), where it also shows task-based
- * simulations; those are not here yet.
+ * simulations; those are not here yet. Here the reader practices one question
+ * at a time: picking a choice shows the result, and there is nothing to submit.
  */
 export default function ExamShell(props: ExamShellProps) {
   const { exam, visible, onQuestionChange, onClose } = props;
@@ -102,26 +100,19 @@ export default function ExamShell(props: ExamShellProps) {
       }),
     [],
   );
-  const [dialog, setDialog] = useState<Dialog>(null);
+  const [overviewOpen, setOverviewOpen] = useState(false);
+  const card = useRef<HTMLElement>(null);
 
-  const testlet = exam.testlets[session.testletIndex];
-  const progress = session.progress[session.testletIndex];
-  const question = testlet.questions[session.itemIndex];
-  const lastIndex = testlet.questions.length - 1;
-  const hasReminder = question.id in progress.reminders;
-  const revealed = question.id in session.revealed;
+  const question = exam.questions[session.itemIndex];
+  const lastIndex = exam.questions.length - 1;
+  const hasReminder = question.id in session.reminders;
+  const selected = session.answers[question.id];
+  const answered = selected !== undefined;
 
-  // The clock stops while a correct answer shows: the exam has no such button,
-  // so the time spent reading an explanation is not exam time.
-  const remaining = useCountdown(exam.durationSeconds, visible && !revealed && !session.finished);
-  useEffect(() => {
-    if (remaining === 0 && !session.finished) dispatch({ type: "timeExpired" });
-  }, [remaining, session.finished]);
-  // The test ends when the last testlet is submitted or the clock runs out.
-  // There is no score screen: it goes straight back to the practice page.
-  useEffect(() => {
-    if (session.finished) onClose();
-  }, [session.finished, onClose]);
+  // The clock stops while a result shows: the exam shows none, so the time
+  // spent reading an explanation is not exam time. At 0:00 it stays there, and
+  // the reader can go on.
+  const remaining = useCountdown(exam.durationSeconds, visible && !answered);
   useEffect(() => onQuestionChange(question.id), [question.id, onQuestionChange]);
 
   const goTo = (itemIndex: number) => {
@@ -130,19 +121,14 @@ export default function ExamShell(props: ExamShellProps) {
     if (itemIndex !== session.itemIndex) setCalculatorOpen(false);
     dispatch({ type: "goTo", itemIndex });
   };
-  const skipped = testlet.questions.flatMap((q, i) => (isAttempted(progress, q.id) ? [] : [i]));
+  const tryAgain = () => {
+    dispatch({ type: "clearAnswer", questionId: question.id });
+    // The button goes away with the result, so keyboard focus moves to the first choice.
+    card.current?.querySelector<HTMLInputElement>('input[type="radio"]')?.focus();
+  };
   const zIndex = (key: WindowKey) => {
     const index = stack.indexOf(key);
     return WINDOW_Z + (index < 0 ? stack.length : index);
-  };
-  // The tools are put away when a testlet is submitted. The calculator and the
-  // spreadsheet are keyed by testlet, so each testlet starts with them cleared.
-  const toolsKey = String(session.testletIndex);
-  const putToolsAway = () => {
-    setCalculatorOpen(false);
-    setHelpOpen(false);
-    setSpreadsheet("unused");
-    setStack([]);
   };
 
   const itemArrows = (placement: "top" | "bottom") => (
@@ -187,8 +173,6 @@ export default function ExamShell(props: ExamShellProps) {
     <div className="exam" hidden={!visible}>
       <HeaderRibbon
         title={exam.title}
-        testletCount={exam.testlets.length}
-        activeTestlet={session.testletIndex}
         // As in the exam, this leaves at once, without asking.
         onClose={onClose}
         onSwitchView={props.onSwitchView}
@@ -197,7 +181,7 @@ export default function ExamShell(props: ExamShellProps) {
         secondsRemaining={remaining}
         calculatorOpen={calculatorOpen}
         spreadsheetOpen={spreadsheet === "open"}
-        overviewOpen={dialog === "overview"}
+        overviewOpen={overviewOpen}
         helpOpen={helpOpen}
         onToggleCalculator={() => {
           setCalculatorOpen((open) => !open);
@@ -207,29 +191,22 @@ export default function ExamShell(props: ExamShellProps) {
           setSpreadsheet((now) => (now === "open" ? "closed" : "open"));
           raise(["spreadsheet"]);
         }}
-        onOpenOverview={() => setDialog("overview")}
+        onOpenOverview={() => setOverviewOpen(true)}
         onToggleHelp={() => {
           setHelpOpen((open) => !open);
           raise(["help"]);
         }}
-        onSubmit={() => setDialog("submit")}
       />
 
       <main className="exam-items">
-        <ItemPager
-          testlet={testlet}
-          progress={progress}
-          itemIndex={session.itemIndex}
-          onGoTo={goTo}
-        />
-        <section className="exam-card" aria-label={`Question ${session.itemIndex + 1}`}>
+        <ItemPager questions={exam.questions} session={session} onGoTo={goTo} />
+        <section ref={card} className="exam-card" aria-label={`Question ${session.itemIndex + 1}`}>
           <div className="exam-card__nav">{itemArrows("top")}</div>
-          <div className="exam-card__body">
+          {/* Keyed, so that each question opens scrolled to its top. */}
+          <div key={question.id} className="exam-card__body">
             <McqItem
-              key={question.id}
               question={question}
-              selected={progress.answers[question.id]}
-              revealed={revealed}
+              selected={selected}
               onSelect={(choiceId) =>
                 dispatch({ type: "answer", questionId: question.id, choiceId })
               }
@@ -237,21 +214,16 @@ export default function ExamShell(props: ExamShellProps) {
           </div>
           <div className="exam-card__footer">
             {itemArrows("bottom")}
-            <div className="exam-card__reveal">
-              <button
-                type="button"
-                className={`exam-button${revealed ? " exam-button--on" : ""}`}
-                onClick={() => dispatch({ type: "toggleReveal", questionId: question.id })}
-              >
-                {revealed ? "Hide Correct Answer" : "Show Correct Answer"}
+            {answered && (
+              <button type="button" className="exam-button exam-card__retry" onClick={tryAgain}>
+                {selected === question.answer ? "Reset Question" : "Try Again"}
               </button>
-            </div>
+            )}
           </div>
         </section>
       </main>
 
       <CalculatorWindow
-        key={toolsKey}
         open={calculatorOpen}
         zIndex={zIndex("calculator")}
         onActivate={() => raise(["calculator"])}
@@ -263,7 +235,6 @@ export default function ExamShell(props: ExamShellProps) {
         <div className="exam-layer" style={{ zIndex: zIndex("spreadsheet") }}>
           <Suspense fallback={null}>
             <SpreadsheetWindow
-              key={toolsKey}
               open={visible && spreadsheet === "open"}
               front={stack[stack.length - 1] === "spreadsheet"}
               onActivate={() => raise(["spreadsheet"])}
@@ -284,50 +255,13 @@ export default function ExamShell(props: ExamShellProps) {
         <HelpWindow />
       </FloatingWindow>
 
-      {dialog === "overview" && (
+      {overviewOpen && (
         <Overview
-          testlet={testlet}
-          testletNumber={session.testletIndex + 1}
-          progress={progress}
-          itemIndex={session.itemIndex}
+          questions={exam.questions}
+          session={session}
           onGoTo={goTo}
-          onClose={() => setDialog(null)}
+          onClose={() => setOverviewOpen(false)}
         />
-      )}
-
-      {dialog === "submit" && (
-        <ConfirmDialog
-          heading={
-            skipped.length > 0
-              ? "You have skipped one or more questions in this testlet."
-              : "You cannot return to this testlet after you select SUBMIT TESTLET."
-          }
-          cancelLabel="Return to Testlet"
-          confirmLabel="Submit Testlet"
-          onCancel={() => setDialog(null)}
-          onConfirm={() => {
-            setDialog(null);
-            putToolsAway();
-            dispatch({ type: "submitTestlet" });
-          }}
-        >
-          {skipped.length > 0 && (
-            <>
-              <JumpList
-                label="Navigate to"
-                items={skipped}
-                onGoTo={(i) => {
-                  goTo(i);
-                  setDialog(null);
-                }}
-              />
-              <p>
-                Select SUBMIT TESTLET to confirm, or select a question number above to go back to
-                it. You cannot return to this testlet after you select SUBMIT TESTLET.
-              </p>
-            </>
-          )}
-        </ConfirmDialog>
       )}
     </div>
   );

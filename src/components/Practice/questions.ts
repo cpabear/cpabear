@@ -41,14 +41,13 @@ function readQuestion(props: MultipleChoiceProps, chapterUrl: string): Question 
 }
 
 interface SetInfo {
-  id: string;
   title: string;
   /** The page of the chapter the set practices. */
   chapterUrl: string;
 }
 
-/** The set's questions as one testlet, or null when it has none. */
-export function readExam(children: ReactNode, { id, title, chapterUrl }: SetInfo): Exam | null {
+/** The set's questions as a test, or null when it has none. */
+export function readExam(children: ReactNode, { title, chapterUrl }: SetInfo): Exam | null {
   const questions = Children.toArray(children).flatMap((child) => {
     if (!isValidElement<MultipleChoiceProps>(child) || child.type !== MultipleChoice) return [];
     const question = readQuestion(child.props, chapterUrl);
@@ -56,10 +55,9 @@ export function readExam(children: ReactNode, { id, title, chapterUrl }: SetInfo
   });
   if (questions.length === 0) return null;
   return {
-    id,
     title,
     durationSeconds: questions.length * SECONDS_PER_QUESTION,
-    testlets: [{ id: `${id}-1`, questions }],
+    questions,
   };
 }
 
@@ -69,7 +67,7 @@ export function questionAt(exam: Exam, hash: string): string | undefined {
   // Question and heading IDs are plain ASCII, so there is nothing to decode.
   const anchor = hash.replace(/^#/, "");
   if (!anchor) return undefined;
-  return exam.testlets[0].questions.find(
+  return exam.questions.find(
     (question) => question.id === anchor || question.reference?.url.endsWith(`#${anchor}`),
   )?.id;
 }

@@ -12,18 +12,23 @@ const TOPICS: Topic[] = [
     body: (
       <>
         <p>
-          A practice test is divided into testlets. The bar across the top of the screen shows
-          every testlet: the one you are working in is highlighted, later ones are locked, and
-          submitted ones are marked as done. A practice set is one testlet of multiple-choice
-          questions.
+          A practice set is one testlet of multiple-choice questions, which you work one at a time.
+          There is nothing to submit: each question shows its result as soon as you answer it.
         </p>
-        <p>Within a testlet, move between questions in any order:</p>
+        <p>Move between questions in any order:</p>
         <ul>
           <li>Select a question number in the row above the question.</li>
           <li>Use the arrows above or below the question to go back or forward one.</li>
           <li>Open the Overview and select any question from the list.</li>
         </ul>
-        <p>You can return to a question and change your answer until you submit the testlet.</p>
+        <p>
+          On the exam, a section has several testlets, and you submit each one before you go on to
+          the next. You cannot return to a testlet you have submitted.
+        </p>
+        <p>
+          Close Practice Test, at the top right, takes you back to the practice page. Your answers
+          are not kept.
+        </p>
       </>
     ),
   },
@@ -36,11 +41,12 @@ const TOPICS: Topic[] = [
           minutes. It keeps running while tools and dialogs are open.
         </p>
         <p>
-          There is no separate limit for a testlet or a question, so how you divide the time is up
-          to you. When the clock reaches 0:00 the test ends and you return to the practice page.
+          There is no separate limit for a question, so how you divide the time is up to you. When
+          the clock reaches 0:00 it stays there, and you can go on practicing. On the exam, the
+          test ends.
         </p>
         <p>
-          The clock stops while a correct answer is showing, and while you are in the CPA Bear view.
+          The clock stops while a question&apos;s result is showing, and while you are in the CPA Bear view.
           The exam&apos;s own clock does not stop for either.
         </p>
       </>
@@ -52,18 +58,20 @@ const TOPICS: Topic[] = [
       <>
         <p>
           Each question has four answer choices and one best answer. Select the circle beside a
-          choice, or the text of the choice, to answer. Selecting a different choice replaces your
-          answer.
+          choice, or the text of the choice, to answer. With the keyboard, the arrow keys move
+          between the choices and Space selects one.
         </p>
         <p>
-          A question number shown in lighter type has been answered. There is no penalty for a
-          wrong answer, so it is better to answer every question than to leave one blank.
+          The result shows at once: the correct choice is marked in green and, if you chose a
+          different one, yours in red. Under the choices are an explanation of the answer and what
+          each choice gets right or wrong. To answer again, select Try Again, or Reset Question
+          after a correct answer.
         </p>
         <p>
-          In this practice test, Show Correct Answer marks the correct choice in green and, if you
-          chose a different one, marks yours in red. Under the choices it explains the answer and
-          what each choice gets right or wrong. The exam itself has no such button.
+          The exam shows no results, and there you can change an answer until you submit the
+          testlet. It has no penalty for a wrong answer, so do not leave a question blank.
         </p>
+        <p>A question number shown in lighter type has been answered.</p>
       </>
     ),
   },
@@ -77,7 +85,7 @@ const TOPICS: Topic[] = [
         </p>
         <p>
           A flagged question shows a small flag beside its number in the row above the question and
-          in the Overview. A reminder is only a note to yourself; it does not affect scoring.
+          in the Overview. A reminder is only a note to yourself.
         </p>
       </>
     ),
@@ -87,7 +95,7 @@ const TOPICS: Topic[] = [
     body: (
       <>
         <p>
-          The Overview lists every question in the current testlet with the start of its text. Use
+          The Overview lists every question in the set with the start of its text. Use
           it to see at a glance which questions you have answered and which you have flagged, then
           select a row to go to that question.
         </p>
@@ -101,8 +109,7 @@ const TOPICS: Topic[] = [
         <p>
           Select Calc. to open the calculator. Drag it by its title bar to move it. It closes when
           you move to another question, but keeps its numbers: open it again and the display,
-          memory and tape are as you left them. Submitting a testlet closes it and clears it,
-          memory and tape included.
+          memory and tape are as you left them. The exam clears it at the end of each testlet.
         </p>
         <ul>
           <li>
@@ -170,8 +177,8 @@ const TOPICS: Topic[] = [
           Select Spreadsheet to open a blank workbook for your own calculations. Nothing in it is
           graded. Drag it by its title bar to move it, and by any edge or corner to resize it. It
           stays open as you move between questions, and one workbook serves every question in the
-          testlet. Save &amp; Close puts it away with its contents, which stay until you submit the
-          testlet: each testlet starts with a blank workbook.
+          set. Save &amp; Close puts it away with its contents, which stay until you leave the
+          practice test. On the exam, each testlet starts with a blank workbook.
         </p>
         <p>
           As in the exam, some hotkeys have been disabled, F2 and F4 among them. Use the ways
@@ -281,26 +288,6 @@ const TOPICS: Topic[] = [
             edge of its heading, or double-click that edge to fit it.
           </li>
         </ul>
-      </>
-    ),
-  },
-  {
-    title: "Submitting a Testlet",
-    body: (
-      <>
-        <p>
-          Select Submit Testlet when you have finished the questions in a testlet. You are told if
-          any question is unanswered, and can jump straight to it.
-        </p>
-        <p>
-          Submitting is final. Once you confirm, you cannot return to the testlet you submitted.
-          The calculator, the spreadsheet and Help close, and the next testlet starts with the
-          calculator and the spreadsheet cleared.
-        </p>
-        <p>
-          Submitting the last testlet ends the test and returns you to the practice page. To check
-          an answer as you go, use Show Correct Answer.
-        </p>
       </>
     ),
   },

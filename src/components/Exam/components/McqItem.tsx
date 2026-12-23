@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import type { KeyboardEvent, ReactNode } from "react";
 import Link from "@docusaurus/Link";
 
 import { CheckIcon, CrossIcon } from "../icons";
@@ -6,9 +6,8 @@ import type { Question } from "../types";
 
 interface McqItemProps {
   question: Question;
+  /** The choice picked. The result shows, and the pick stands, as soon as there is one. */
   selected: string | undefined;
-  /** Whether the correct answer is being shown. */
-  revealed: boolean;
   onSelect: (choiceId: string) => void;
 }
 
@@ -17,15 +16,33 @@ function Prose({ className = "", children }: { className?: string; children: Rea
   return <div className={`exam-prose ${className}`}>{children}</div>;
 }
 
-export function McqItem({ question, selected, revealed, onSelect }: McqItemProps) {
+/**
+ * The arrow keys move between the choices without picking one, as a browser
+ * would have them do: a pick shows the result. Space picks the one in focus.
+ */
+function moveFocus(event: KeyboardEvent<HTMLFieldSetElement>) {
+  const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[event.key];
+  if (!step) return;
+  const inputs = [...event.currentTarget.querySelectorAll<HTMLInputElement>('input[type="radio"]')];
+  const index = inputs.indexOf(event.target as HTMLInputElement);
+  if (index < 0) return;
+  event.preventDefault();
+  inputs[(index + step + inputs.length) % inputs.length].focus();
+}
+
+export function McqItem({ question, selected, onSelect }: McqItemProps) {
+  const answered = selected !== undefined;
   return (
     <div className="exam-mcq">
       <Prose className="exam-mcq__stem">{question.stem}</Prose>
-      <fieldset className="exam-mcq__options">
+      <fieldset
+        className={`exam-mcq__options${answered ? " exam-mcq__options--answered" : ""}`}
+        onKeyDown={moveFocus}
+      >
         <legend className="exam-sr-only">Answer choices</legend>
         {question.choices.map((choice) => {
           const inputId = `exam-${question.id}-${choice.id}`;
-          const verdict = !revealed
+          const verdict = !answered
             ? null
             : choice.id === question.answer
               ? "correct"
@@ -45,6 +62,7 @@ export function McqItem({ question, selected, revealed, onSelect }: McqItemProps
                 name={`exam-${question.id}`}
                 value={choice.id}
                 checked={selected === choice.id}
+                aria-disabled={answered}
                 onChange={() => onSelect(choice.id)}
               />
               <label htmlFor={inputId}>
@@ -59,14 +77,17 @@ export function McqItem({ question, selected, revealed, onSelect }: McqItemProps
           );
         })}
       </fieldset>
-      {revealed && <Explanation question={question} />}
+      <p className="exam-sr-only" role="status">
+        {answered && (selected === question.answer ? "Correct." : "Not quite.")}
+      </p>
+      {answered && <Explanation question={question} />}
     </div>
   );
 }
 
 /**
- * Under the choices while the correct answer shows: the reasoning, what each
- * choice gets right or wrong, and where the book teaches the point. The exam
+ * Under the choices once one is picked: the reasoning, what each choice gets
+ * right or wrong, and where the book teaches the point. The exam
  * has nothing like it; the book's questions all come with it.
  */
 function Explanation({ question }: { question: Question }) {

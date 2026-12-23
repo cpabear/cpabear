@@ -170,7 +170,7 @@ The exam view of a practice set (`src/components/Exam`) copies the CPA exam's sc
 | Color | Value | Used for |
 |---|---|---|
 | Teal | `#043a4e` | The ribbon, window title bars, icons, and links |
-| Orange | `#d5440b` | Submit Testlet, Show Correct Answer, the current testlet, and the card's left edge |
+| Orange | `#d5440b` | Try Again, the current testlet and question number, and the card's left edge |
 | Green | `#008040` | Close Practice Test and the correct answer |
 | Red | `#b94a48` | A wrong pick |
 | Page | `#ececec` | Behind the question card |

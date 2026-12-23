@@ -11,7 +11,7 @@ const VIEWS: { id: PracticeView; label: string; text: string }[] = [
   {
     id: "book",
     label: "CPA Bear view",
-    text: "The questions as one page in the book's own design, with explanations as you answer and Ask AI. It has no clock, calculator, or spreadsheet.",
+    text: "The questions as one page in the book's own design, with Ask AI. It has no clock, calculator, or spreadsheet.",
   },
 ];
 

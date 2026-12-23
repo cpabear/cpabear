@@ -217,8 +217,7 @@ interface CalculatorWindowProps {
 
 /**
  * The calculator in its window. It keeps its display, memory and tape while it
- * is closed, and whether the tape is hidden; a new key, given at each testlet,
- * starts it again from zero.
+ * is closed, and whether the tape is hidden.
  */
 export function CalculatorWindow(props: CalculatorWindowProps) {
   const [state, press] = useReducer(pressKey, initialCalcState);
