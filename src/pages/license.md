@@ -62,7 +62,7 @@ The [full legal text of CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc
 
 ## Not covered by either license
 
-**The CPA Bear name, logo, and bear illustrations.** The name, the bear logo, and the bear illustrations on the home page and in the repository's `brand` folder are not licensed for reuse, and neither license grants trademark rights.
+**The CPA Bear name, logo, and bear illustrations.** The name, the bear logo, and the bear illustrations on the home page and in the repository's `brand` folder are not licensed for reuse, and neither license grants trademark rights. The [brand guidelines](/brand) say how to write the name, and when to ask before using the rest.
 
 **Quoted and third-party material.** The book quotes and paraphrases standards, statutes, regulations, and the AICPA's CPA Exam Blueprints. That material belongs to its publishers and keeps its own terms, and so do documents by others kept in the repository for reference, such as the blueprint PDF.
 

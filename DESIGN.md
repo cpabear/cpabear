@@ -199,6 +199,7 @@ A few rules of use go with the numbers:
 - `src/components/PatternBand/styles.module.css`: the pattern band palettes.
 - `src/components/Home/shared.tsx` (`usePalette`): the link and right accents, the line color, and the exam section colors in both modes, for the home page's canvas and SVG drawing, which cannot read a CSS variable.
 - `worker/email.ts`: the light-mode link color, for the link in sign-in email.
+- `src/pages/brand/index.tsx`: the main colors and the exam section colors in both modes, which the brand guidelines (`/brand`) show side by side and copy. Its stylesheet repeats the page and text colors for the light and dark panels, and the link accent for the clear space lines.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
 ## Logo and wordmark
@@ -206,6 +207,21 @@ A few rules of use go with the numbers:
 ### The bear
 
 The logo is a bear in a witch's hat riding a broomstick, flying to the right, with the broom's bristles trailing at the lower left (`brand/bears/bear-213-broomstick.svg`). It is one solid shape with the details cut out, so it can be drawn in any single color. The website shows its 3D version, the beam diagram's logo bear, in the navbar, the footer, and the sign-in pages (`static/img/cpabear-logo-3d.webp`), and in the favicons (see the Logo rule in AGENTS.md). Its black hat would sit close to the page color in dark mode, so dark mode has a copy with a light rim on the hat (`cpabear-logo-3d-dark.webp`): the hat's pixels within 40 pixels of the background, in the 1024px render, are blended toward `#c9d2dc`, by up to 90% at the edge and less further in, so the rim follows the hat's outline and leaves its inside black. Remake it the same way if the logo is regenerated. The wordmark and profile pictures below still show the earlier logo, the bear playing a harp, until they are rebuilt with this one.
+
+### Logo files
+
+The brand guidelines page (`/brand`) shows these files and offers them for download, so what a visitor sees there is what they get.
+
+| File | What it is |
+|---|---|
+| `static/img/home/sections/bear-hub.webp` | The 3D bear for light backgrounds, 180px square, the largest render in the repository |
+| `static/img/brand/cpa-bear-logo-3d-dark.webp` | The same render with the light rim on the hat, for dark backgrounds, 180px square |
+| `static/img/brand/cpa-bear-logo.svg` and `.png` | The one-color bear in the text color (`#1c1e21`), cropped to the art; the PNG is 1024px wide and transparent |
+| `static/img/brand/cpa-bear-logo-white.svg` and `.png` | The same in white, for dark backgrounds |
+
+The one-color files are the path of `brand/bears/bear-213-broomstick.svg` without its margin. Rebuild all of them when the logo changes. The rim at 180px follows the rule above scaled to that size: hat pixels within 7 pixels of the background.
+
+At 180px, the 3D bear is sharp up to about 90px tall on a high-density screen, so larger sizes and print take the one-color bear. Keep a quarter of the bear's height clear on every side, and show the 3D bear at 32px tall or more and the one-color bear at 24px or more; the favicons are the only exception. With the name beside it, as in the navbar, the name is Inter at 600 with -0.025em letter spacing, its type size 45% of the bear's height, and the gap 20%.
 
 ### Wordmark
 
