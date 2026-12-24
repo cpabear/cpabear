@@ -16,6 +16,11 @@ describe("saved answers' IDs", () => {
       preset: "card-plain",
       version: 1,
     });
+    expect(parseSavedId("TBS-FAR-00001.tbs-exhibits.v1")).toEqual({
+      question: "TBS-FAR-00001",
+      preset: "tbs-exhibits",
+      version: 1,
+    });
   });
 
   it("are refused when malformed", () => {
@@ -23,7 +28,7 @@ describe("saved answers' IDs", () => {
       "far-inventory.card-plain.v1",
       "../far.x.card-plain.v1",
       "far-.x.card-plain.v1",
-      "TBS-FAR-00001.tbs-steps.v1",
+      "EX-FAR-00001.tbs-steps.v1",
       "far-inventory.lifo-liquidation.card-plain",
     ]) {
       expect(parseSavedId(id)).toBeNull();
@@ -36,6 +41,7 @@ describe("saved answers' files", () => {
 
   it("are one a question, or one a chapter for its flashcards", () => {
     expect(savedAnswersFile("MCQ-FAR-00012")).toBe("answers/mcq-far-00012.json");
+    expect(savedAnswersFile("TBS-FAR-00001")).toBe("answers/tbs-far-00001.json");
     expect(savedAnswersFile(answers.question)).toBe("card-answers/far-inventory.json");
     expect(savedAnswersIn({ [answers.question]: answers }, answers.question)).toBe(answers);
     expect(savedAnswersIn({}, answers.question)).toBeNull();

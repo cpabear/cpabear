@@ -684,7 +684,11 @@ export default function bookRefs(context: LoadContext): Plugin {
       }
       if (askAi) {
         writeAskAiContext(outDir, askAi);
-        logSavedAnswers(writeSavedAnswers(context.siteDir, outDir, askAi), "book-refs", "question");
+        logSavedAnswers(
+          writeSavedAnswers(context.siteDir, outDir, "multiple-choice", askAi.questions),
+          "book-refs",
+          "question",
+        );
       }
     },
   };

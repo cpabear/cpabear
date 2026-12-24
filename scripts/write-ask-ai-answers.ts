@@ -1,13 +1,15 @@
 // Writes Ask AI's saved answers: an answer to each suggested question
-// (src/components/AskAI/presets.ts) about each multiple-choice question, kept
-// in ask-ai-answers/<section>/<question ID>.json, and about each flashcard,
-// kept in ask-ai-answers/flashcards/<chapter uid>.json
-// (src/components/AskAI/saved.ts). Below, "question" means either.
+// (src/components/AskAI/presets.ts) about each multiple-choice question and
+// each task-based simulation, kept in ask-ai-answers/<section>/<question
+// ID>.json, and about each flashcard, kept in
+// ask-ai-answers/flashcards/<chapter uid>.json (src/components/AskAI/saved.ts).
+// Below, "question" means any of them.
 // The panel plays a saved answer back like a live one, with no call to the
 // API. Each answer is written from the same book text a reader's question
 // would send (worker/turn.ts) and the same system prompt (worker/prompts.ts),
 // with a note that every reader who asks will get it. No suggested question
-// depends on the reader's pick, so each has one answer per question.
+// depends on the reader's pick or responses, so each has one answer per
+// question.
 //
 // Run `npm run build` first: the script reads the book's text from build/.
 //
@@ -17,9 +19,11 @@
 // for an earlier version of its question):
 //   --section far           one exam section
 //   --chapter far-inventory one chapter, by its uid
-//   --question MCQ-FAR-00012  one question (repeat for more), or one
-//                           flashcard: far-inventory.lifo-liquidation
-//   --only flashcards       flashcards alone, or "questions" alone
+//   --question MCQ-FAR-00012  one question (repeat for more), one simulation
+//                           (TBS-FAR-00012), or one flashcard
+//                           (far-inventory.lifo-liquidation)
+//   --only flashcards       flashcards alone, "simulations" alone, or
+//                           "questions" (multiple-choice) alone
 //   --preset mcq-concept    one suggested question (repeat for more)
 //   --rewrite               write current answers again too, as new versions
 //   --limit 20              at most this many answers
@@ -68,6 +72,7 @@ import {
   isCalculationChoices,
   PRESETS,
   presetsFor as offeredPresets,
+  SIMULATION_PRESETS,
 } from "../src/components/AskAI/presets";
 import {
   SAVED_CARDS_DIR,
@@ -106,8 +111,25 @@ const SAVED_CARD_NOTE = `# This answer is saved
 
 This answer is written once, saved, and shown to every reader who asks this suggested question about this flashcard. They have turned the card over, so they see its question and its answer: add to them rather than repeat them. Do not refer to anything else on the reader's screen.`;
 
+const SAVED_SIMULATION_NOTE = `# This answer is saved
+
+This answer is written once, saved, and shown to every reader who asks this suggested question about this simulation. Readers who get it may not have entered anything yet, or may have finished: do not mention or guess their responses. Unless the suggested question asks for the solution, give no response's answer away. Do not refer to what is on the reader's screen beyond the simulation.`;
+
+const NOTES: Record<Question["kind"], string> = {
+  "multiple-choice": SAVED_NOTE,
+  simulation: SAVED_SIMULATION_NOTE,
+  flashcard: SAVED_CARD_NOTE,
+};
+
 /** Every suggested question that can have a saved answer. */
-const ALL_PRESETS: SavedPreset[] = [...PRESETS, ...FLASHCARD_PRESETS];
+const ALL_PRESETS: SavedPreset[] = [...PRESETS, ...SIMULATION_PRESETS, ...FLASHCARD_PRESETS];
+
+/** What --only takes, and the kind of question each stands for. */
+const ONLY: Record<string, Question["kind"]> = {
+  questions: "multiple-choice",
+  simulations: "simulation",
+  flashcards: "flashcard",
+};
 
 /* Options */
 
@@ -116,7 +138,7 @@ type Options = {
   chapters: Set<string>;
   questions: Set<string>;
   presets: Set<string>;
-  only: "flashcards" | "questions" | null;
+  only: Question["kind"] | null;
   rewrite: boolean;
   limit: number;
   mode: "dry-run" | "now" | "batch" | "collect" | "import";
@@ -166,10 +188,10 @@ function parseOptions(args: string[]): Options {
         break;
       case "--only": {
         const only = value();
-        if (only !== "flashcards" && only !== "questions") {
-          throw new Error("--only is flashcards or questions.");
+        if (!Object.hasOwn(ONLY, only)) {
+          throw new Error(`--only is one of ${Object.keys(ONLY).join(", ")}.`);
         }
-        options.only = only;
+        options.only = ONLY[only];
         break;
       }
       case "--preset": {
@@ -235,7 +257,7 @@ const env = {
 } as unknown as Env;
 
 /** What can have saved answers. */
-type Question = AskAiQuestion & { kind: "multiple-choice" | "flashcard" };
+type Question = AskAiQuestion & { kind: "multiple-choice" | "simulation" | "flashcard" };
 type SavedPreset = { id: string; label: string; prompt: string };
 
 /** An ID as the book writes it: a question's in capitals, and a flashcard's
@@ -252,9 +274,7 @@ function readQuestions(): Map<string, Question> {
     for (const name of readdirSync(path.join(dir, folder)).sort()) {
       const file = readFileSync(path.join(dir, folder, name), "utf8");
       for (const [id, question] of Object.entries(JSON.parse(file) as Record<string, AskAiQuestion>)) {
-        if (question.kind === "multiple-choice" || question.kind === "flashcard") {
-          questions.set(id, question);
-        }
+        if (Object.hasOwn(NOTES, question.kind)) questions.set(id, question as Question);
       }
     }
   }
@@ -337,6 +357,7 @@ function presetsFor(id: string, question: Question): SavedPreset[] {
   if (question.kind === "flashcard") {
     return flashcardPresets({ turned: true, calculation: question.calculation });
   }
+  if (question.kind === "simulation") return SIMULATION_PRESETS;
   const calculation = isCalculationChoices(question.choices.map((choice) => choice.text));
   return offeredPresets({ question: id, calculation });
 }
@@ -353,7 +374,7 @@ function customIdOf(id: string, preset: string): string {
 function chooseJobs(options: Options, questions: Map<string, Question>): Job[] {
   const jobs: Job[] = [];
   for (const [id, question] of questions) {
-    if (options.only && (options.only === "flashcards") !== (question.kind === "flashcard")) continue;
+    if (options.only && options.only !== question.kind) continue;
     if (options.sections.size && !options.sections.has(examOf(id, question))) continue;
     if (options.chapters.size && !options.chapters.has(question.page)) continue;
     if (options.questions.size && !options.questions.has(id)) continue;
@@ -424,7 +445,7 @@ async function requestFor(
       { type: "text", text: SYSTEM_PROMPT },
       {
         type: "text",
-        text: question.kind === "flashcard" ? SAVED_CARD_NOTE : SAVED_NOTE,
+        text: NOTES[question.kind],
         cache_control: { type: "ephemeral", ttl: "1h" },
       },
     ],
@@ -685,7 +706,7 @@ function importAnswers(options: Options, questions: Map<string, Question>): void
         const parts = questions.get(id);
         question = parts ? { id, parts } : null;
         last = null;
-        if (!parts) problems.push(`${where}: no multiple-choice question or flashcard ${id} in the build`);
+        if (!parts) problems.push(`${where}: no multiple-choice question, simulation, or flashcard ${id} in the build`);
         continue;
       }
       if (kind === "followups") {

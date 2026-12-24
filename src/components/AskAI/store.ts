@@ -178,8 +178,9 @@ export type AskState = {
    *  screen and comes back when the reader returns to it (updateTarget).
    *  Kept in memory only. */
   target: QuestionAttachment | null;
-  /** The flashcards known to have no saved answers, so that a reader who is
-   *  not signed in is asked to sign in for them. Kept in memory only. */
+  /** The flashcards and simulations known to have no saved answers, so that a
+   *  reader who is not signed in is asked to sign in for them. Kept in
+   *  memory only. */
   unsaved: string[];
   /** Saved answers played today in this browser while not signed in. */
   guestPlayed: number;
@@ -822,16 +823,17 @@ async function loadSavedAnswers(questionId: string): Promise<SavedAnswers | null
 
 /** Whether a question can have saved answers. */
 const canBeSaved = ({ kind }: QuestionAttachment) =>
-  kind === "multiple-choice" || kind === "flashcard";
+  kind === "multiple-choice" || kind === "simulation" || kind === "flashcard";
 
 /** Fetches a question's saved answers while the reader looks at its
  *  suggestions, so one they pick can start at once, and so the panel knows
- *  of a flashcard that has none. */
+ *  of a flashcard or a simulation that has none. */
 function fetchSaved(question: QuestionAttachment): void {
   if (!canBeSaved(question)) return;
   const { id, kind } = question;
   void loadSavedFile(savedAnswersFile(id)).then((file) => {
-    if (kind !== "flashcard" || !file || savedAnswersIn(file, id)) return;
+    if (kind === "multiple-choice" || !file) return;
+    if (savedAnswersIn(file, id)?.answers.length) return;
     if (!state.unsaved.includes(id)) set({ unsaved: [...state.unsaved, id] });
   });
 }

@@ -5,8 +5,7 @@
 // (worker/chat.ts) sends the model the prompt kept here. A stable ID per
 // preset lets the API record which preset each message used, and names the
 // answers written ahead of time for it (saved.ts). Change a prompt's wording
-// freely, but give it a new ID if it starts asking for something else. A
-// simulation's presets have no answers written ahead of time yet.
+// freely, but give it a new ID if it starts asking for something else.
 
 import { MEMORY_AIDS } from "./memory-aids";
 
@@ -67,7 +66,7 @@ export type SimulationPreset = Omit<Preset, "when">;
 
 // Every simulation gets these three, in this order, whatever the reader has
 // entered in it so far. None depends on the reader's responses, so one saved
-// answer could serve every reader. Every simulation has at least one exhibit.
+// answer serves every reader. Every simulation has at least one exhibit.
 export const SIMULATION_PRESETS: SimulationPreset[] = [
   {
     id: "tbs-concept",

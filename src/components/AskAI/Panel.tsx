@@ -645,10 +645,10 @@ function presetsOf(question: QuestionAttachment | null): AnyPreset[] {
 }
 
 /** Whether only a live answer can answer a question's presets, as with a
- *  simulation's, or those of a flashcard with no saved answers, so a reader
- *  who is not signed in signs in to ask one. */
+ *  simulation or a flashcard with no saved answers, so a reader who is not
+ *  signed in signs in to ask one. */
 function isLiveOnly(state: AskState, question: QuestionAttachment): boolean {
-  return question.kind === "simulation" || state.unsaved.includes(question.id);
+  return state.unsaved.includes(question.id);
 }
 
 /** Whether some of a question's presets are not asked yet. */
@@ -985,16 +985,17 @@ function Conversation({
                 </>
               ) : target && isLiveOnly(state, target) ? (
                 <>
-                  {ASK_AI_NAME} can help you get started on a simulation, check
-                  your responses, and explain its answers.
+                  {ASK_AI_NAME} can explain what a simulation is about, work
+                  through it with you, and check your responses.
                 </>
               ) : target ? (
                 <>Pick a question to read {ASK_AI_NAME}'s answer. No account needed.</>
               ) : (
                 <>
                   {ASK_AI_NAME} answers questions about the book, reading what is
-                  on your screen. On a multiple-choice question, you can read its
-                  answers to the suggested questions without an account.
+                  on your screen. On a multiple-choice question or a
+                  simulation, you can read its answers to the suggested
+                  questions without an account.
                 </>
               )}
             </p>

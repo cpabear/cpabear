@@ -11,7 +11,7 @@ import type {
   PracticeChapter,
   SectionIndex,
 } from "../src/components/Practice/session";
-import { ASK_AI_DIR } from "./ask-ai-context";
+import { ASK_AI_DIR, logSavedAnswers, writeSavedAnswers } from "./ask-ai-context";
 import { hash, plainText } from "./book-refs";
 import { findQuestions } from "./question-ids";
 
@@ -40,7 +40,8 @@ import { findQuestions } from "./question-ids";
 //
 // The build also gets a copy of the catalog, for the Worker, which checks a
 // session's address against it before it goes into a reader's history, and one
-// of each simulation, beside the book's questions, for Ask AI.
+// of each simulation, beside the book's questions, for Ask AI, with its saved
+// answers about them.
 
 /** Where the build puts the Worker's copy of the catalog. */
 export const PRACTICE_CATALOG_FILE = "practice.json";
@@ -284,6 +285,11 @@ export default function practicePages(context: LoadContext): Plugin {
         const file = path.join(questions, `${questionShard(id)}.json`);
         writeFileSync(file, JSON.stringify({ [id]: question }));
       }
+      logSavedAnswers(
+        writeSavedAnswers(context.siteDir, outDir, "simulation", Object.fromEntries(tasks)),
+        "practice-pages",
+        "simulation",
+      );
     },
   };
 }

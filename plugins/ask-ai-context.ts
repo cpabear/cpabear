@@ -8,13 +8,14 @@ import type {
   AskAiMeta,
 } from "../src/components/AskAI/protocol";
 import { questionShard } from "../src/components/AskAI/protocol";
-import { FLASHCARD_PRESETS, PRESETS } from "../src/components/AskAI/presets";
+import { FLASHCARD_PRESETS, PRESETS, SIMULATION_PRESETS } from "../src/components/AskAI/presets";
 import { outlineOf } from "../src/components/AskAI/reading";
 import { cardChapter } from "../src/components/Flashcards/address";
 import {
   parseSavedId,
   SAVED_CARDS_DIR,
   SAVED_SOURCE_DIR,
+  savedAnswersFile,
   savedId,
   savedKey,
   type SavedAnswer,
@@ -46,7 +47,8 @@ import {
 //   ID, with its text, a hundred IDs to a file. A multiple-choice question is split into its stem,
 //   choices (with the answer marked and each choice's explanation), and
 //   overall explanation. A practice problem comes with its answer.
-// - ask-ai-context/answers/<question-id>.json: a question's saved answers to
+// - ask-ai-context/answers/<question-id>.json: a question's saved answers, or
+//   a simulation's (practice-pages.ts writes those), to
 //   the suggested questions (src/components/AskAI/saved.ts), from
 //   ask-ai-answers/ in the repository, if they were written for the
 //   question as it is now (writeSavedAnswers). The panel fetches them.
@@ -343,7 +345,7 @@ const emptyReport = (): SavedAnswersReport => ({
 export function logSavedAnswers(
   report: SavedAnswersReport,
   plugin: string,
-  what: "question" | "flashcard",
+  what: "question" | "simulation" | "flashcard",
 ): void {
   const some = (ids: string[]) =>
     `${ids.slice(0, 5).join(", ")}${ids.length > 5 ? `, and ${ids.length - 5} more` : ""}`;
@@ -411,6 +413,9 @@ function savedAnswersProblems(
   return problems;
 }
 
+/** The start of a simulation's ID. */
+const SIMULATION_ID = "TBS-";
+
 /**
  * Serves the saved answers in the repository's ask-ai-answers/ folder
  * (src/components/AskAI/saved.ts) that were written for their question as
@@ -418,22 +423,37 @@ function savedAnswersProblems(
  * edited since its answers were written gets none until
  * `npm run write-ask-ai-answers` writes them again; until then the panel
  * asks the API, as it does for any question without saved answers.
+ *
+ * book-refs.ts serves those of the multiple-choice questions, and
+ * practice-pages.ts those of the simulations. Every simulation gets a file,
+ * with no answers when it has none, so that the panel can tell that it has
+ * none.
  */
 export function writeSavedAnswers(
   siteDir: string,
   outDir: string,
-  context: AskAiContext,
+  kind: "multiple-choice" | "simulation",
+  questions: Readonly<Record<string, AskAiQuestion>>,
 ): SavedAnswersReport {
   const report = emptyReport();
   const source = path.join(siteDir, SAVED_SOURCE_DIR);
-  if (!existsSync(source)) return report;
   const dir = path.join(outDir, ASK_AI_DIR, "answers");
   mkdirSync(dir, { recursive: true });
+  const serve = (served: SavedAnswers) =>
+    writeFileSync(
+      path.join(outDir, ASK_AI_DIR, savedAnswersFile(served.question)),
+      JSON.stringify(served),
+    );
+  if (kind === "simulation") {
+    for (const id of Object.keys(questions)) serve({ question: id, answers: [] });
+  }
+  if (!existsSync(source)) return report;
 
   for (const exam of readdirSync(source, { withFileTypes: true })) {
     if (!exam.isDirectory() || exam.name === SAVED_CARDS_DIR) continue;
     for (const name of readdirSync(path.join(source, exam.name))) {
       if (!name.endsWith(".json")) continue;
+      if (name.startsWith(SIMULATION_ID) !== (kind === "simulation")) continue;
       const relative = `${SAVED_SOURCE_DIR}/${exam.name}/${name}`;
       const id = name.slice(0, -".json".length);
       let file: SavedAnswersSource;
@@ -449,12 +469,15 @@ export function writeSavedAnswers(
         );
         continue;
       }
-      const question = context.questions[id];
-      if (!question || question.kind !== "multiple-choice") {
+      const question = questions[id];
+      if (question?.kind !== kind) {
         report.gone.push(id);
         continue;
       }
-      const problems = savedAnswersProblems(file, PRESETS);
+      const problems = savedAnswersProblems(
+        file,
+        kind === "simulation" ? SIMULATION_PRESETS : PRESETS,
+      );
       if (problems.length) {
         report.errors.push(...problems.map((problem) => `${relative}: ${problem}`));
         continue;
@@ -470,7 +493,9 @@ export function writeSavedAnswers(
           // wrong, which the panel draws as a green check or a red x beside
           // each choice, with the choice in the same color.
           const marks =
-            preset === EXPLAIN_CHOICES_PRESET ? choiceMarks(text, question.choices) : null;
+            preset === EXPLAIN_CHOICES_PRESET && question.kind === "multiple-choice"
+              ? choiceMarks(text, question.choices)
+              : null;
           return {
             id: answerId,
             preset,
@@ -481,7 +506,7 @@ export function writeSavedAnswers(
           };
         }),
       };
-      writeFileSync(path.join(dir, `${id.toLowerCase()}.json`), JSON.stringify(served));
+      serve(served);
       report.questions++;
       report.answers += served.answers.length;
     }
