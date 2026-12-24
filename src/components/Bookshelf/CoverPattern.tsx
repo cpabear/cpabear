@@ -4,8 +4,9 @@ import React from "react";
 // (tabbied.com/patterns), like the bands in src/components/PatternBand. Each
 // book has a pattern of its own. The tiles are drawn once, from the book's
 // name, so a cover looks the same on every visit and is in the page from the
-// start. The shapes take the text's color, on nothing: the cloth shows
-// through.
+// start. The shapes take the text's color, on nothing: the cover shows
+// through. The core sections' shapes are filled, and the disciplines' are
+// outlines, which sets the two kinds of book apart.
 
 const COLUMNS = 6;
 const ROWS = 8;
@@ -22,6 +23,14 @@ const SHAPES: Record<string, React.ReactNode> = {
   // Truchet arcs: they join the next tile's into winding lines.
   arcs: (
     <path d="M.39 0h.22A.61.61 0 0 1 0 .61V.39A.39.39 0 0 0 .39 0M1 .39v.22A.39.39 0 0 0 .61 1H.39A.61.61 0 0 1 1 .39" />
+  ),
+};
+
+/** Outlines that are not the shape's own: the arcs' lines run on from tile to
+    tile, with nothing across their ends. */
+const OUTLINES: Record<string, React.ReactNode> = {
+  arcs: (
+    <path d="M.39 0A.39.39 0 0 1 0 .39M.61 0A.61.61 0 0 1 0 .61M1 .39A.61.61 0 0 0 .39 1M1 .61A.39.39 0 0 0 .61 1" />
   ),
 };
 
@@ -48,9 +57,12 @@ function numbers(name: string): () => number {
 
 export default function CoverPattern({
   book,
+  outlined,
   className,
 }: {
   book: string;
+  /** Draws the shapes as thin lines, all of one strength, not filled. */
+  outlined: boolean;
   className?: string;
 }): React.JSX.Element {
   const next = numbers(book);
@@ -62,10 +74,10 @@ export default function CoverPattern({
     return shape ? (
       <g
         key={index}
-        opacity={faint ? 0.55 : undefined}
+        opacity={faint && !outlined ? 0.55 : undefined}
         transform={`translate(${index % COLUMNS} ${Math.floor(index / COLUMNS)}) rotate(${turn} .5 .5)`}
       >
-        {SHAPES[shape]}
+        {(outlined && OUTLINES[shape]) || SHAPES[shape]}
       </g>
     ) : null;
   });
@@ -74,7 +86,7 @@ export default function CoverPattern({
       className={className}
       viewBox={`0 0 ${COLUMNS} ${ROWS}`}
       preserveAspectRatio="xMinYMin slice"
-      fill="currentColor"
+      {...(outlined ? { fill: "none", stroke: "currentColor" } : { fill: "currentColor" })}
       aria-hidden
     >
       {tiles}

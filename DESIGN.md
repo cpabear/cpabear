@@ -108,12 +108,13 @@ The six exam sections have no colors of their own. A section goes by its code, i
 
 #### Book covers
 
-The six books on `/textbook` (`src/components/Bookshelf`) are bound in one gray cloth, very pale in light mode and dark slate in dark mode. The bear moves down when a name takes three lines, so it always has room above it. Each cover has a pattern of its own (`CoverPattern.tsx`), quiet geometric tiles like the pattern bands', in the ink color at 5.5% opacity: quarter discs for FAR, rings for AUD, half discs for REG, triangles for BAR, arcs for ISC, and leaves for TCP.
+The six books on `/textbook` (`src/components/Bookshelf`) are bound in the page's own color, white in light mode and near-black in dark mode, so a book is drawn by a 1px line around its cover, the groove along its spine, and its shadow. The bear moves down when a name takes three lines, so it always has room above it. Each cover has a pattern of its own (`CoverPattern.tsx`), quiet geometric tiles like the pattern bands', in the ink color: quarter discs for FAR, rings for AUD, half discs for REG, triangles for BAR, arcs for ISC, and leaves for TCP. The pattern also tells the core sections from the disciplines: a core section's shapes are filled, at 5.5% opacity, and a discipline's are 1px outlines, at 13%.
 
 | | Light | Dark | Variable |
 |---|---|---|---|
-| Cover | `#f2f3f5` | `#41464d` | `--cpab-cover` |
-| Shade (the back cover) | `#dcdfe3` | `#30343a` | `--cpab-cover-shade` |
+| Cover | `#ffffff`, the page | `#1b1b1d`, the page | `--cpab-cover` |
+| Edge line | black at 12% | white at 17% | `--cpab-cover-edge` |
+| Shade (the back cover) | `#e9ebee` | `#2b2c2f` | `--cpab-cover-shade` |
 | Ink | `#1c1e21` | `#f7f7f5` | `--cpab-cover-ink` |
 
 #### Diagram fills

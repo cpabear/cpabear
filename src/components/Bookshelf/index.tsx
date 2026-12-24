@@ -1,4 +1,5 @@
 import React from "react";
+import clsx from "clsx";
 import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
 import { useBaseUrlUtils } from "@docusaurus/useBaseUrl";
@@ -9,13 +10,19 @@ import CoverPattern from "./CoverPattern";
 import styles from "./styles.module.css";
 
 // /textbook, the way into all six sections of the book: a shelf of six books,
-// one for each, in one cloth binding with the section's bear on the cover. A
+// one for each, in one binding with the section's bear on the cover, over a
+// pattern that is filled for a core section and outlined for a discipline. A
 // book opens a little under the mouse, or while it has the keyboard's focus or
 // a finger on it.
 
 const SHELVES = [
-  { label: "Core sections", note: "Everyone takes all three.", exams: EXAM_SECTIONS.slice(0, 3) },
-  { label: "Disciplines", note: "You choose one.", exams: EXAM_SECTIONS.slice(3) },
+  {
+    label: "Core sections",
+    note: "Everyone takes all three.",
+    exams: EXAM_SECTIONS.slice(0, 3),
+    outlined: false,
+  },
+  { label: "Disciplines", note: "You choose one.", exams: EXAM_SECTIONS.slice(3), outlined: true },
 ];
 
 export default function Bookshelf({
@@ -38,7 +45,7 @@ export default function Bookshelf({
         <h1 className={styles.title}>{title}</h1>
         <p className={styles.lead}>{lead}</p>
         <div className={styles.shelves}>
-          {SHELVES.map(({ label, note, exams }) => (
+          {SHELVES.map(({ label, note, exams, outlined }) => (
             <section key={label} className={styles.shelf} aria-label={label}>
               <h2 className={styles.label}>
                 {label} <span>{note}</span>
@@ -55,7 +62,11 @@ export default function Bookshelf({
                         <span className={styles.leaf} />
                         <span className={styles.cover}>
                           <span className={styles.front}>
-                            <CoverPattern book={id} className={styles.pattern} />
+                            <CoverPattern
+                              book={id}
+                              outlined={outlined}
+                              className={clsx(styles.pattern, outlined && styles.outlined)}
+                            />
                             <span className={styles.code}>{code}</span>
                             <span className={styles.name}>{name}</span>
                             <img
