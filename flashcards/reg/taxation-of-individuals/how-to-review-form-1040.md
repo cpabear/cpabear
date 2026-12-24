@@ -31,6 +31,7 @@ Only \$800 is taxed, and the return still agrees with the IRS's copy of the form
 ## early-withdrawal-penalty
 title: Penalty for cashing in a CD early
 section: early-withdrawal-penalties
+calculation: no
 
 CD: \$300 interest, \$450 early withdrawal penalty. Standard deduction taken.
 

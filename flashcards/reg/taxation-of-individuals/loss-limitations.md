@@ -148,6 +148,7 @@ Someone with a full-time job outside real estate cannot qualify.
 ## active-participation-rental
 title: Active vs. material participation
 section: the-25000-rental-real-estate-allowance
+calculation: no
 
 \$25,000 rental loss allowance: what the owner must do and own
 
@@ -287,6 +288,7 @@ If it were used as a residence, rental expenses would be deductible only up to t
 ## vacation-home-short-rental
 title: Renting a home for two weeks
 section: vacation-homes-rented-part-of-the-year
+calculation: no
 
 Lake house used as a residence, rented for 12 days for \$6,000.
 

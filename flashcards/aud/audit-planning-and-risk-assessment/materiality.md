@@ -136,6 +136,7 @@ The auditor also sets a performance materiality for the item, which is lower sti
 ## related-party-level-applied
 title: Small related party purchase
 section: materiality-for-particular-items
+calculation: no
 
 Materiality \$500,000, or \$40,000 for related parties. Undisclosed \$60,000 purchase from the CFO's company.
 

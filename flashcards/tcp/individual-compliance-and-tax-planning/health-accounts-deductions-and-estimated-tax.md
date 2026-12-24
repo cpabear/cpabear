@@ -426,6 +426,7 @@ Electing basis would allow only \$20,000 and lose the \$25,000 of appreciation f
 ## basis-only-gifts
 title: Tangible property given to charity
 section: charitable-contributions-of-noncash-property
+calculation: no
 
 Painting held 5 years (basis \$20,000, FMV \$90,000), given to a hospital that will sell it.
 
@@ -468,6 +469,7 @@ Debt the charity takes over counts as an amount realized.
 ## private-foundation-gifts
 title: Appreciated stock to a private foundation
 section: gifts-to-private-foundations
+calculation: no
 
 Stock held 4 years (basis \$15,000, FMV \$60,000) given to a private nonoperating foundation.
 

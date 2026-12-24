@@ -166,6 +166,7 @@ The cost is paying that tax years earlier. Electing out also makes sense when a 
 ## twelve-month-rule
 title: 12-month rule for prepaid expenses
 section: prepaid-expenses-and-the-12-month-rule
+calculation: no
 
 Calendar-year corporation pays \$12,000 on November 1, Year 1, for one-year insurance starting February 1, Year 2.
 
@@ -197,6 +198,7 @@ Bunching meets the floor once instead of twice.
 ## charitable-floor-carryforward
 title: Gifts below the 1% floor
 section: the-corporate-charitable-floor
+calculation: no
 
 Corporate gifts below 1% floor vs. above 10% cap: carryforward
 
@@ -273,6 +275,7 @@ The shareholder and the corporation can elect the reverse: stock basis drops to 
 ## deducting-a-shareholders-built-in-loss
 title: Getting a current deduction for loss property
 section: contributing-property
+calculation: no
 
 An 85% shareholder's land is worth less than its basis.
 

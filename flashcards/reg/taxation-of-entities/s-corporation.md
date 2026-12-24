@@ -213,6 +213,7 @@ Only when it **used to be a C corporation**:
 ## fringe-benefits-shareholder
 title: Health premiums for a shareholder-employee
 section: fringe-benefits-for-more-than-2-shareholders
+calculation: no
 
 \$7,000 of health premiums for a 5% S corp shareholder-employee: treatment
 

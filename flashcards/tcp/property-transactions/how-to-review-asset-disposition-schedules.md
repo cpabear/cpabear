@@ -184,6 +184,7 @@ Business property that is stolen or completely destroyed starts instead at its a
 ## condemnation-vs-casualty-netting
 title: Condemnation vs. casualty netting
 section: condemnations-are-not-casualties
+calculation: no
 
 Held over one year: business land condemned at a \$30,000 gain, equipment burned at a \$20,000 loss.
 

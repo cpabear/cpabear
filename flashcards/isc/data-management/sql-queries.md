@@ -306,6 +306,7 @@ END
 ## customers-over-a-total
 title: Finding customers over a total
 section: group-by-and-having
+calculation: no
 
 Customers whose open invoices total over \$10,000: which test in `WHERE`, and which in `HAVING`?
 

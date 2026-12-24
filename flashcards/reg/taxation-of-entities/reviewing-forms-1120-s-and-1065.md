@@ -72,6 +72,7 @@ That is why tax capital can be negative while outside basis, which never goes be
 ## accrued-bonus-to-owner
 title: Bonus accrued to a small shareholder
 section: amounts-owed-to-owners-at-year-end
+calculation: no
 
 S corp accrues a bonus in Year 1 to a cash-method 2% shareholder, pays it February 1, Year 2.
 
@@ -86,6 +87,7 @@ Guaranteed payments to partners are excepted: they are deducted when accrued.
 ## partner-on-payroll
 title: Partner paid through payroll
 section: partners-pay-and-self-employment-earnings
+calculation: no
 
 Partner's \$45,000 of W-2 pay is in Form 1065 wages.
 
@@ -141,6 +143,7 @@ It goes entirely to the partner who receives it, not by profit shares.
 ## wrong-profit-shares
 title: Profit shares that total 100%
 section: solution-1
+calculation: no
 
 K-1 shares total 100% and tie to Schedule K: what else to check?
 

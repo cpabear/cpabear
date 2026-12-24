@@ -206,6 +206,7 @@ Another tested control may still let the criterion be met.
 ## extended-sample-rate
 title: Deviation rate after extending a sample
 section: tolerable-deviations-and-sample-sizes
+calculation: yes
 
 1 isolated deviation in 30 items; 20 more are clean.
 

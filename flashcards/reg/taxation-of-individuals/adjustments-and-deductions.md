@@ -165,6 +165,7 @@ No premium deduction for a month in which the taxpayer or spouse is eligible for
 ## sep-self-employed-owner
 title: SEP limit for a self-employed owner
 section: self-employed-adjustments
+calculation: no
 
 SEP limit, 25% of compensation: self-employed owner's own percentage and base
 
@@ -489,6 +490,7 @@ Losses are never netted against winnings in gross income, and an excess cannot b
 ## top-bracket-itemized-limit
 title: Itemized deductions in the top bracket
 section: overall-limit-for-the-37-bracket
+calculation: no
 
 Itemized deductions in the 37% bracket: amount of the reduction
 

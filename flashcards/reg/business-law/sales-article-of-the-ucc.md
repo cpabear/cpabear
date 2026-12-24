@@ -94,6 +94,7 @@ If the seller notifies the buyer that it is only an **accommodation**, the shipm
 ## modification-without-consideration
 title: Modifying a sales contract
 section: modifications
+calculation: no
 
 Goods contract price raised in good faith from \$400 to \$650.
 
@@ -135,6 +136,7 @@ Other terms, including the price, may be missing.
 ## merchant-confirmation
 title: Written confirmation between merchants
 section: statute-of-frauds
+calculation: no
 
 Oral \$7,000 sale between merchants. Prompt signed confirmation, read and ignored.
 

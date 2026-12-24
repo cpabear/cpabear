@@ -37,6 +37,7 @@ A corporation that uses LIFO for tax must also use it in its **financial stateme
 ## covered-employee-pay
 title: Public company executive pay
 section: compensation
+calculation: no
 
 Publicly held corporation pays its CFO \$1,700,000.
 
@@ -61,6 +62,7 @@ Within **2½ months** after the year ends: by March 15 for a calendar-year corpo
 ## majority-owner-accrual
 title: Bonus accrued to a majority owner
 section: compensation
+calculation: no
 
 C corp accrues a bonus to a cash-method 60% shareholder: deductible when?
 
@@ -85,6 +87,7 @@ An S corporation has the opposite problem: a salary that is unreasonably low.
 ## worthless-stock
 title: Worthless stock held by a corporation
 section: worthless-stock-and-bonds
+calculation: no
 
 C corp's worthless stock: 5% investment vs. 100% operating subsidiary
 

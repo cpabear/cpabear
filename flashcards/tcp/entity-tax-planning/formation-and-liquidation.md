@@ -181,6 +181,7 @@ Control requirement: Section 351 vs. Section 721
 ## small-stake-for-appreciated-property
 title: Small stake for appreciated property
 section: comparing-formations
+calculation: no
 
 Investor alone contributes appreciated land for 10% of an existing business.
 

@@ -94,6 +94,7 @@ Painting and patching only keep the property in its ordinary operating condition
 ## de-minimis-safe-harbor
 title: De minimis safe harbor
 section: capitalize-or-expense
+calculation: no
 
 De minimis safe harbor, no applicable financial statement. 10 tablets at \$3,000 each.
 

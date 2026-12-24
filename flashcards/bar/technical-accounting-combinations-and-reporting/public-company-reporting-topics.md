@@ -255,6 +255,7 @@ Never use the net amount (here, a \$92,000 loss) as the base.
 ## segment-seventy-five-percent-test
 title: 75% segment test
 section: the-quantitative-tests
+calculation: no
 
 75% segment test: what counts, and what if it is not met?
 

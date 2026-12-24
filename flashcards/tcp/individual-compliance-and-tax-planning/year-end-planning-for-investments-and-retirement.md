@@ -165,6 +165,7 @@ Current-year deadlines: 401(k), Roth conversion, IRA, HSA, SEP-IRA
 ## high-earner-catch-up
 title: Catch-up contributions of high earners
 section: retirement-and-health-accounts
+calculation: no
 
 After 2025: age 55, \$200,000 of FICA wages from the employer last year.
 

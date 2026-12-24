@@ -18,6 +18,7 @@ Together, 7.65% from the employee and a matching 7.65% from the employer.
 ## additional-medicare-tax
 title: Additional Medicare tax
 section: fica
+calculation: no
 
 Additional 0.9% Medicare tax: who pays, and when withheld
 

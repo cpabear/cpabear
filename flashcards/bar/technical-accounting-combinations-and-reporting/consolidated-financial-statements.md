@@ -52,6 +52,7 @@ These are presumptions, which the facts can rebut.
 ## consolidating-a-partly-owned-subsidiary
 title: Combining and eliminating
 section: the-voting-interest-model
+calculation: no
 
 75%-owned subsidiary: how much to combine and eliminate?
 

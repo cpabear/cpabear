@@ -5,6 +5,7 @@ chapter: reg-reviewing-a-depreciation-schedule
 ## assets-in-the-forty-percent-test
 title: Which additions the 40% test counts
 section: solution
+calculation: no
 
 Mid-quarter 40% test counts: store, build-out (QIP), used truck, customer list?
 

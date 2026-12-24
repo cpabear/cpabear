@@ -236,6 +236,7 @@ Under the separate return limitation year (SRLY) rule, the loss is usable only a
 ## srly-vs-section-382
 title: SRLY limit vs. Section 382
 section: losses-brought-into-the-group-srly-and-382
+calculation: no
 
 Consolidated group buys 100% of a loss corporation: do both the SRLY and Section 382 limits apply?
 

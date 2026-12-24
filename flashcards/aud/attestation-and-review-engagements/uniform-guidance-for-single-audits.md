@@ -5,6 +5,7 @@ chapter: aud-uniform-guidance-for-single-audits
 ## single-audit-trigger
 title: When a single audit is required
 section: when-is-a-single-audit-required
+calculation: no
 
 Nonprofit's year starts October 1, 2024. Federal grants: \$3,000,000 awarded, \$1,400,000 received, \$900,000 spent.
 

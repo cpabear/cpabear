@@ -160,6 +160,7 @@ The advice must rest on **reasonable assumptions** and consider **all relevant f
 ## contingent-fee-original-return
 title: Percentage fee on an original return
 section: fees-records-and-advertising
+calculation: no
 
 Fee of 20% of the refund on an original Form 1040: allowed?
 

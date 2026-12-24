@@ -542,6 +542,7 @@ It is allocated among the assets by the built-in gain or loss in each, first bet
 ## partnership-termination
 title: Termination of a partnership
 section: when-a-partnership-terminates
+calculation: no
 
 70% of a partnership sold to a new partner, business goes on: does the partnership terminate?
 

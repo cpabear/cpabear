@@ -222,6 +222,7 @@ Gain, stock basis, and corporation's basis?
 ## stock-for-services
 title: Stock issued for services
 section: contributions-of-property-351
+calculation: no
 
 Formation: Morgan gets 25% of the stock for services only, others 75% for appreciated property.
 
@@ -234,6 +235,7 @@ Who is taxed, and on what?
 ## transfer-to-existing-corporation
 title: Adding property to an existing corporation
 section: transfers-to-an-existing-corporation
+calculation: yes
 
 Dana owns 70 of 100 shares and alone transfers land for 25 new shares.
 
@@ -401,6 +403,7 @@ Gain or loss to each?
 ## related-shareholder-liquidation-losses
 title: Liquidation losses and related shareholders
 section: liquidating-distributions
+calculation: no
 
 Liquidation loss on property to a more-than-50% shareholder: two cases when disallowed
 
@@ -589,6 +592,7 @@ U.S. corporation abroad: foreign branch vs. foreign subsidiary
 ## foreign-dividend-drd
 title: The 100% DRD for foreign dividends
 section: a-us-corporation-with-foreign-operations-branch-or-subsidiary
+calculation: no
 
 100% DRD on a foreign corporation's dividend: ownership and holding period
 

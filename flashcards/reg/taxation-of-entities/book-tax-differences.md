@@ -172,6 +172,7 @@ The difference is temporary and creates a deferred tax asset. It reverses as the
 ## capital-loss-on-m-1
 title: Net capital loss on the books
 section: temporary-differences
+calculation: no
 
 Corporation's \$20,000 net capital loss: M-1 adjustment, and its type
 
@@ -218,6 +219,7 @@ Taxable income is higher than book income in the year received, a temporary diff
 ## contributions-below-the-floor
 title: Contributions below the 1% floor
 section: temporary-differences
+calculation: no
 
 Corporate gifts below the 1% floor: when a permanent difference?
 
@@ -325,6 +327,7 @@ When the question starts with book income **before** tax. Schedule M-1 itself st
 ## m-3-columns
 title: A fine on Schedule M-3
 section: schedule-m-3-format
+calculation: no
 
 \$10,000 nondeductible fine: Schedule M-3 columns (a) through (d)
 

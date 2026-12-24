@@ -117,6 +117,7 @@ The Supreme Court hears a tax case only if it grants a writ of certiorari.
 ## assessment-periods
 title: Assessment periods
 section: statute-of-limitations
+calculation: no
 
 Assessment period: general, over 25% omission, fraud or no return
 

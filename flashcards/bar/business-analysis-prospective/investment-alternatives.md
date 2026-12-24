@@ -172,6 +172,7 @@ The discount rate that makes the project's **NPV exactly zero**. Accept the proj
 ## irr-from-annuity-factor
 title: IRR from an annuity factor
 section: internal-rate-of-return-irr
+calculation: yes
 
 Cost \$37,908, inflows \$10,000 a year for 5 years. Annuity factors: 3.7908 at 10%, 3.6048 at 12%.
 

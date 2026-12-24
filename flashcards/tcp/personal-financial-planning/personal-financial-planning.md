@@ -34,6 +34,7 @@ The contribution is still allowed. It creates **basis**, which comes out tax-fre
 ## early-ira-withdrawal-exceptions
 title: Escaping the additional tax
 section: traditional-ira
+calculation: no
 
 IRA withdrawal before 59½: three common exceptions to the 10% tax
 

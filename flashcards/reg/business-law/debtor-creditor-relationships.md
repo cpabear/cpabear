@@ -201,6 +201,7 @@ Until the sale, the debtor may **redeem** the collateral by paying the whole deb
 ## repossession-sale-proceeds
 title: Applying repossession sale proceeds
 section: default
+calculation: yes
 
 Panda defaults on a \$40,000 secured loan. Collateral sold for \$46,000, costs \$3,000.
 

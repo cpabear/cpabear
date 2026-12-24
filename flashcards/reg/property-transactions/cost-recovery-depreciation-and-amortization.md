@@ -189,6 +189,7 @@ Bonus depreciation on used property: two conditions
 ## qualified-production-property
 title: Qualified production property
 section: eligible-property
+calculation: no
 
 Qualified production property (elective 100% allowance)
 

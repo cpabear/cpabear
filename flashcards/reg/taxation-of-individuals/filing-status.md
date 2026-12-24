@@ -322,6 +322,7 @@ A cousin or a friend must live with the taxpayer **all year** as a member of the
 ## multiple-support-agreement
 title: Multiple support agreement
 section: qualifying-relative
+calculation: no
 
 Mother's support: Ada 45%, Ben 30%, Cleo 12%, Dov 8%, herself 5%.
 

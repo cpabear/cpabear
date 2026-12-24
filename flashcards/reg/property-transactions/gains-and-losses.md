@@ -112,6 +112,7 @@ Bitcoin loss, rebought in two days: disallowed?
 ## special-rate-gains
 title: Long-term gains above the 20% rate
 section: rates
+calculation: no
 
 Long-term gains taxed at a maximum of 25% vs. 28%
 
@@ -165,6 +166,7 @@ Only the original owner qualifies. Stock bought from another shareholder or rece
 ## home-sale-exclusion-tests
 title: Home sale exclusion for a joint return
 section: sale-of-a-principal-residence-121
+calculation: no
 
 \$500,000 home sale exclusion on a joint return: tests to meet
 

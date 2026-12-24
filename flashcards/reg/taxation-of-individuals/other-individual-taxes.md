@@ -5,6 +5,7 @@ chapter: reg-other-individual-taxes
 ## self-employment-tax-rates
 title: Self-employment tax formula
 section: self-employment-tax
+calculation: no
 
 Self-employment tax: taxable share of net profit, and the two rates in 15.3%
 

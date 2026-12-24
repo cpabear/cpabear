@@ -119,6 +119,7 @@ Deducted on Form 1065 page 1: capital loss, guaranteed payment, partner's draw?
 ## nondeductible-expenses
 title: Government fine paid by a partnership
 section: nondeductible-expenses
+calculation: no
 
 Partnership pays a \$5,000 fine: reporting, and effect on partners
 

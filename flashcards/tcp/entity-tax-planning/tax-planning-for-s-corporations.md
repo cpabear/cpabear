@@ -235,6 +235,7 @@ The extra dividend buys an end to the passive income tax and the risk of losing 
 ## loss-year-distributions
 title: AAA in a loss year
 section: distributions-in-a-loss-year
+calculation: yes
 
 S corp with AE&P: beginning AAA \$30,000, ordinary loss \$45,000, distribution \$30,000.
 

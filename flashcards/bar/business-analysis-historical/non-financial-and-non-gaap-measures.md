@@ -225,6 +225,7 @@ Subtract new customers, because they were not there to retain, and divide by the
 ## employee-turnover-rate
 title: Employee turnover rate
 section: common-non-financial-measures
+calculation: yes
 
 Employees: 190 at the start of the year, 210 at the end. 30 left.
 

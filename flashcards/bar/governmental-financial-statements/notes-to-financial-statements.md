@@ -49,6 +49,7 @@ Principal and interest for **each of the next five years**, then in **five-year 
 ## short-term-debt-schedule
 title: Short-term debt repaid by year-end
 section: variable-rate-and-short-term-debt
+calculation: no
 
 County issues \$3,000,000 of tax anticipation notes and repays them before year-end.
 

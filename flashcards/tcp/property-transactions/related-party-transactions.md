@@ -30,6 +30,7 @@ Count shares owned **constructively**, such as those of a spouse or child. Exact
 ## accrued-bonus-to-owner
 title: Accrued bonus to an owner
 section: irc-267b
+calculation: no
 
 Accrual C corp accrues a \$40,000 bonus in Year 1 to a cash-method 70% shareholder, paid February 10, Year 2.
 
@@ -84,6 +85,7 @@ Constructive stock ownership: family vs. entity
 ## no-double-family-attribution
 title: Attribution through two relatives
 section: family-attribution
+calculation: no
 
 Drew owns 40% of Bear Co., Drew's sister Quinn 20%, Quinn's spouse none.
 

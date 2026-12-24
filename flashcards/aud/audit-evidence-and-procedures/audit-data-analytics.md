@@ -172,6 +172,7 @@ One that tells the auditor where to concentrate testing, such as risk scores, is
 ## spike-below-approval-limit
 title: Unexpected leading digit in payments
 section: risk-assessment
+calculation: no
 
 Benford's Law: too many vendor payments start with 4. Approval needed at \$5,000 or more.
 

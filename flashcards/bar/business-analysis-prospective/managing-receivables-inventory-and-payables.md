@@ -146,6 +146,7 @@ A spotless payment record shows character, not capacity.
 ## seasonal-dso
 title: Days sales outstanding in a seasonal business
 section: monitoring-receivables-aging-schedules-and-seasonal-sales
+calculation: yes
 
 Customers pay in 30 days; last month's sales ran 1.5 times the year's daily average.
 

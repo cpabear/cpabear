@@ -289,6 +289,7 @@ The \$25,000 allowance is gone at \$150,000 of MAGI.
 ## active-participation-requirements
 title: Active participation in a rental
 section: exception-1-the-25000-allowance-for-active-participation
+calculation: no
 
 \$25,000 rental real estate loss allowance: two requirements
 
@@ -328,6 +329,7 @@ The allowance is gone at \$150,000 of MAGI. These amounts are not indexed.
 ## rental-allowance-filing-separately
 title: Rental allowance on separate returns
 section: exception-1-the-25000-allowance-for-active-participation
+calculation: no
 
 Married filing separately: \$25,000 rental loss allowance
 

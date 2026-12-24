@@ -198,6 +198,7 @@ Range for about 95% of actual results?
 ## testing-a-coefficient
 title: Testing whether a driver is significant
 section: reading-regression-output
+calculation: yes
 
 Regression coefficient -8, standard error 10: t statistic, and significant?
 

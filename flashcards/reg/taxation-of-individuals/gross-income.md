@@ -5,6 +5,7 @@ chapter: reg-gross-income
 ## filing-requirement-self-employed
 title: Filing requirement for a side business
 section: who-must-file
+calculation: no
 
 Gross income below the standard deduction, with \$700 of net self-employment earnings.
 
@@ -224,6 +225,7 @@ Once the whole \$60,000 has been recovered, every later payment is fully taxable
 ## early-distribution-both-plans
 title: Exceptions for IRAs and employer plans
 section: exceptions-to-the-10-additional-tax
+calculation: no
 
 10% early distribution tax: four exceptions for IRAs and employer plans alike
 
@@ -239,6 +241,7 @@ The tax applies before age **59½**, on top of income tax, and only to the taxab
 ## early-distribution-exceptions
 title: Early distributions, IRA vs. employer plan
 section: exceptions-to-the-10-additional-tax
+calculation: no
 
 10% early distribution tax: three exceptions only for IRAs, two only for employer plans
 

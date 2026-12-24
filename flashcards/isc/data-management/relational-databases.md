@@ -129,6 +129,7 @@ Surrogate keys: problem they fail to prevent
 ## gaps-in-assigned-numbers
 title: Gaps in system-assigned numbers
 section: gaps-in-system-assigned-numbers
+calculation: yes
 
 Invoice numbers 3001 to 3250: 241 in the table, 6 failed inserts.
 

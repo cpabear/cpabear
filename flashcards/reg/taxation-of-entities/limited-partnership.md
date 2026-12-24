@@ -88,6 +88,7 @@ A limited partner who meets none of them has a passive loss.
 ## rental-allowance-limited-partner
 title: Rental loss allowance for limited partners
 section: rental-real-estate-and-the-25000-allowance
+calculation: no
 
 Can a limited partner use the \$25,000 rental loss allowance?
 
