@@ -168,6 +168,7 @@ A corporation may deduct charitable contributions up to **10%** of its taxable i
 
 | Rule | Detail |
 |------|--------|
+| Base | **Modified taxable income**: before the charitable deduction, the DRD, and any NOL or capital loss **carryback**, but after any **carryforward** (see [An NOL carryforward and the charitable limit](#an-nol-carryforward-and-the-charitable-limit)) |
 | Floor | Contributions are deductible only above **1%** of modified taxable income (from 2026) |
 | Cap | Contributions above **10%** of modified taxable income are not deductible this year, so with the floor the deduction is at most **9%** (from 2026) |
 | Carryforward | Contributions over the cap carry forward **5 years**. Amounts disallowed by the 1% floor carry forward only from a year in which the 10% cap was also exceeded |
@@ -451,9 +452,17 @@ The pre-2018 NOL is deducted first and without the 80% limit: \$400,000 - \$50,0
 
 </MultipleChoice>
 
+#### An NOL carryforward and the charitable limit {/* #an-nol-carryforward-and-the-charitable-limit */}
+
+An NOL carryforward does more than reduce taxable income. It also shrinks the base for the charitable floor and cap. The law leaves only an NOL **carryback** out of that base, so a carryforward comes off first, and the 1% and the 10% apply to what is left. The DRD still stays out.
+
+The two deductions meet at the other end too, because the 80% limit on a post-2017 NOL is measured on taxable income **after** the charitable deduction. If the NOL is smaller than that limit, it is deducted in full, and the steps below work in order. If the limit binds, each deduction depends on the other, and the two amounts have to be solved for together, a job for tax software.
+
+> **Example:** In 2026, Bear Co. has taxable income of \$400,000 before the charitable and NOL deductions, and no dividends. It has a \$100,000 NOL carryforward from 2024 and gives \$40,000 of cash to public charities. The NOL is far below its 80% limit, so Bear deducts all of it, and the charitable base is \$300,000. The floor is \$3,000 and the cap is \$30,000, so Bear deducts \$30,000 - \$3,000 = **\$27,000** of contributions. Taxable income is \$400,000 - \$27,000 - \$100,000 = **\$273,000**. Measured on \$400,000 instead, the charitable deduction would come to \$36,000, which is \$9,000 too much.
+
 ### Putting it together {/* #putting-it-together */}
 
-The limits interact, so apply them in order: compute taxable income before the charitable deduction and the DRD, then apply the charitable floor and cap, then compute the DRD, testing its limit against taxable income **after** the charitable deduction. An NOL carryforward, if any, is deducted last.
+The limits interact, so apply them in order: compute taxable income before the charitable deduction and the DRD, then apply the charitable floor and cap, then compute the DRD, testing its limit against taxable income **after** the charitable deduction. An NOL carryforward, if any, is deducted last, but first take it out of the base for the charitable floor and cap, as shown [above](#an-nol-carryforward-and-the-charitable-limit).
 
 > **Example:** In 2026, Bear Co. has \$600,000 of gross profit, \$250,000 of operating expenses, \$50,000 of dividends from a domestic corporation in which it owns 10%, and \$50,000 of charitable contributions.
 >
@@ -702,7 +711,7 @@ Businesses often choose a C corporation when they need several classes of stock,
 
 - C corporations file Form 1120 and pay a flat **21%** tax.
 - The 163(j) limit is business interest income plus **30% of ATI**, and ATI is computed before depreciation, amortization, and depletion.
-- Charitable contributions are deductible only above a **1% floor** (from 2026) and up to a **10% cap** of modified taxable income; excess over the cap carries forward 5 years.
+- Charitable contributions are deductible only above a **1% floor** (from 2026) and up to a **10% cap** of modified taxable income, which an NOL carryforward reduces; excess over the cap carries forward 5 years.
 - Capital losses offset only capital gains; they carry back 3 years and forward 5 years as short-term losses.
 - The DRD is 50%, 65%, or 100%, subject to a taxable income limit that does not apply when the full DRD creates or increases an NOL.
 - Compute the charitable deduction first; the DRD limit is tested against taxable income after the charitable deduction.
@@ -787,20 +796,20 @@ Start with taxable income before the charitable deduction and the DRD: \$500,000
 
 </MultipleChoice>
 
-<MultipleChoice id="MCQ-REG-00770">
+<MultipleChoice id="MCQ-REG-01339">
 
-In 2026, Bear Co., a calendar-year C corporation, has gross profit of \$900,000 and operating expenses of \$500,000. It also receives \$100,000 of dividends from a domestic corporation in which it owns 10% of the stock and gives \$30,000 to public charities. It has a \$400,000 NOL carryforward from 2023. What is Bear's 2026 taxable income?
+In 2026, Bear Co., a calendar-year C corporation, has gross profit of \$900,000 and operating expenses of \$500,000. It also receives \$100,000 of dividends from a domestic corporation in which it owns 10% of the stock and gives \$40,000 of cash to public charities. It has a \$200,000 NOL carryforward from 2023. What is Bear's 2026 taxable income?
 
-- \$25,000
-  > This deducts the whole \$400,000 NOL. An NOL that arose after 2017 may offset only 80% of taxable income, figured after the charitable deduction and the DRD.
-- \$45,000
-  > This applies the 80% limit to taxable income before the DRD (80% × \$475,000 = \$380,000). The NOL deduction comes last, after the DRD.
-- \$84,000
-  > This deducts all \$30,000 of contributions. From 2026, contributions are deductible only above 1% of taxable income before the charitable deduction and the DRD, here \$5,000.
-- [o] \$85,000
-  > Taxable income before the NOL deduction is \$425,000, after a \$25,000 charitable deduction and a \$50,000 DRD. The NOL deduction is 80% of that, \$340,000.
+- \$215,000
+  > This measures the charitable floor and cap on \$500,000, before the NOL. A carryforward reduces that base, and only a carryback is left out of it.
+- \$220,000
+  > This deducts the full \$30,000 cap. From 2026, contributions are deductible only above 1% of the same base, here \$3,000.
+- [o] \$223,000
+  > The NOL is within its 80% limit, so the charitable base is \$300,000 and the deduction is \$30,000 - \$3,000 = \$27,000. The \$50,000 DRD and the \$200,000 NOL follow.
+- \$227,500
+  > This subtracts the DRD as well as the NOL from the charitable base (\$250,000). The base is measured before the DRD.
 
-Taxable income before the charitable deduction and the DRD is \$900,000 - \$500,000 + \$100,000 = \$500,000. The charitable floor is \$5,000 and the cap is \$50,000, so Bear deducts \$30,000 - \$5,000 = \$25,000, leaving \$475,000. The DRD is 50% × \$100,000 = \$50,000 (the limit, 50% × \$475,000, does not bind), leaving \$425,000. The NOL deduction comes last and is limited to 80% × \$425,000 = \$340,000, so taxable income is \$85,000 and \$60,000 of the NOL carries forward.
+Taxable income before the charitable deduction, the DRD, and the NOL is \$900,000 - \$500,000 + \$100,000 = \$500,000. The NOL carryforward reduces the charitable base to \$300,000, so the floor is \$3,000 and the cap is \$30,000. Bear gave more than the cap, so it deducts \$30,000 - \$3,000 = \$27,000, leaving \$473,000. The DRD is 50% × \$100,000 = \$50,000 (the limit, 50% × \$473,000, does not bind), leaving \$423,000. The NOL limit is 80% × \$423,000 = \$338,400, so the whole \$200,000 is deductible, and taxable income is \$223,000.
 
 </MultipleChoice>
 

@@ -71,7 +71,7 @@ export default function StudyPage({ catalog }: { catalog: FlashcardCatalog }): R
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const cards = useMemo(() => (ready ? cardsOf(picks, ready) : []), [picks, isReady]);
   const seed = readSeed(params.get("shuffle"));
-  const order = useMemo(() => (seed ? shuffled(cards, seed) : cards), [cards, seed]);
+  const order = useMemo(() => (seed ? shuffled(cards, seed, (card) => card.key) : cards), [cards, seed]);
 
   // Without a card, or with one that is not in the deck, it opens on the
   // first.

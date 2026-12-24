@@ -14,7 +14,6 @@ import { createPortal } from "react-dom";
 import clsx from "clsx";
 import { useLocation } from "@docusaurus/router";
 import { Drawer } from "@base-ui/react/drawer";
-import { Popover } from "@base-ui/react/popover";
 import {
   ArrowLeftToLine,
   ArrowRightToLine,
@@ -33,11 +32,12 @@ import {
   ThumbsDown,
   ThumbsUp,
   Undo2,
+  UserPlus,
   X,
 } from "lucide-react";
 import useBaseUrl from "@docusaurus/useBaseUrl";
+import InfoTip from "@site/src/components/InfoTip";
 import Answer from "./Answer";
-import InfoIcon from "./InfoIcon";
 import { holdReadingPlace } from "./keepPlace";
 import { band } from "./page";
 import { SHEET_FULL, SHEET_HALF, setHalfSheet, type SheetHeight } from "./sheet";
@@ -577,29 +577,9 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
  */
 function AboutAnswers(): React.JSX.Element {
   return (
-    <Popover.Root>
-      <Popover.Trigger
-        className={clsx(styles.iconButton, styles.info)}
-        aria-label={`About ${ASK_AI_NAME}'s answers`}
-        openOnHover
-        delay={150}
-      >
-        <InfoIcon />
-      </Popover.Trigger>
-      <Popover.Portal>
-        <Popover.Positioner
-          className={styles.infoPositioner}
-          side="bottom"
-          align="start"
-          sideOffset={6}
-          collisionPadding={12}
-        >
-          <Popover.Popup className={styles.infoPopup}>
-            Answers can be wrong. Check them against the chapter.
-          </Popover.Popup>
-        </Popover.Positioner>
-      </Popover.Portal>
-    </Popover.Root>
+    <InfoTip label={`About ${ASK_AI_NAME}'s answers`}>
+      Answers can be wrong. Check them against the chapter.
+    </InfoTip>
   );
 }
 
@@ -1471,11 +1451,13 @@ function GuestBar({ state }: { state: AskState }): React.JSX.Element {
         Sign in to ask your own questions. It is free, for up to{" "}
         {state.status?.limit ?? 0} a day.
       </p>
-      <div className={styles.guestButtons}>
-        <button type="button" className={styles.signInButton} onClick={() => goToSignIn("sign-in")}>
+      <div className={styles.guestLinks}>
+        <button type="button" onClick={() => goToSignIn("sign-in")}>
+          <LogIn aria-hidden />
           Sign in
         </button>
-        <button type="button" className={styles.providerButton} onClick={() => goToSignIn("sign-up")}>
+        <button type="button" onClick={() => goToSignIn("sign-up")}>
+          <UserPlus aria-hidden />
           Create an account
         </button>
       </div>

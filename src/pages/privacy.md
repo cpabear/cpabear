@@ -52,7 +52,7 @@ Like any website, ours receives your IP address and browser type with each reque
 
 While you are signed in, we save:
 
-- **Your history.** Each chapter you stay on for a few seconds, and each run of practice: the questions it drew from, how many you answered, and how many you got right. Your history does not hold which choice you picked on each question.
+- **Your history.** Each chapter you stay on for a few seconds, and each run of practice: the questions it drew from, how many you answered, how many you got right, and the question you were last on, so you can go back to it. Your history does not hold which choice you picked on each question.
 - **Your Ask AI chats.** Your questions, the answers, and what came with each question so that Ask AI could answer it: the page, section, practice questions, or flashcard on your screen, and the choice you picked or the responses you entered. We also save which AI model answered, how long it took, and how much text it read and wrote.
 - **Your ratings** of answers, with any reason or comment you add.
 - **How many questions you ask each day,** for the daily limit.

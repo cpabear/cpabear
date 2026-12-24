@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { setPracticeView } from "./settings";
 import styles from "./styles.module.css";
 
-/** In the CPA Bear view, the way to the exam view, under the page's title. */
+/** In the study view, the way to the exam view, under the page's title. */
 export default function ViewSwitch({ testOpened }: { testOpened: boolean }): React.JSX.Element {
   return (
     <p className={styles.viewSwitch} data-pagefind-ignore="all">

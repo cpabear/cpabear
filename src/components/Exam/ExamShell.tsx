@@ -83,7 +83,7 @@ interface ExamShellProps {
   questionOf: (questionId: string) => Question | null;
   /** The questions could not be loaded. */
   failed?: boolean;
-  /** False while the reader is in the CPA Bear view: the test waits, hidden, with its clock stopped. */
+  /** False while the reader is in the study view: the test waits, hidden, with its clock stopped. */
   visible: boolean;
   /** The id of the question to open on; the first question without it. */
   startAt?: string;

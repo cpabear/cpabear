@@ -4,8 +4,8 @@ import { cardKey, STUDY_PATH } from "./address";
 
 // What the reader studies, as the pages' addresses hold it:
 //
-//   /flashcards?section=far&deck=far-inventory,far-cash
-//   /flashcards/study?deck=far-inventory,far-cash&shuffle=1234&card=far-cash.kiting
+//   /flashcards?section=far&deck=far-inventory,far-cash-and-receivables
+//   /flashcards/study?deck=far-inventory,far-cash-and-receivables&shuffle=1234&card=far-cash-and-receivables.kiting
 //
 // `deck` is a list of chapters (src/components/ChapterPicker/picks.ts).
 // `shuffle` is a seed that decides the order of the cards, and `card` is the

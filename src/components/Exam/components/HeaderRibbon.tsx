@@ -24,7 +24,7 @@ export function HeaderRibbon(props: HeaderRibbonProps) {
       </div>
       <div className="exam-ribbon__actions">
         <button type="button" className="exam-ribbon__view" onClick={props.onSwitchView}>
-          CPA Bear View
+          Study View
         </button>
         <button type="button" className="exam-ribbon__close" onClick={props.onClose}>
           Close<span className="exam-ribbon__more"> Practice Test</span>

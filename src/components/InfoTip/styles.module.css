@@ -1,0 +1,77 @@
+/* The "i" has no fill: hovered or open, it goes from the quiet gray to the
+   text color. */
+.button {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ifm-color-emphasis-600);
+  cursor: pointer;
+  transition: color 0.15s;
+}
+
+.button svg {
+  width: 0.9375rem;
+  height: 0.9375rem;
+}
+
+@media (hover: hover) {
+  .button:hover {
+    color: var(--ifm-font-color-base);
+  }
+}
+
+.button[data-popup-open] {
+  color: var(--ifm-font-color-base);
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--ifm-link-color);
+  outline-offset: 0;
+}
+
+/* Above the Ask AI panel's phone sheet
+   (src/components/AskAI/panel.module.css). */
+.positioner {
+  z-index: calc(var(--ifm-z-index-fixed) + 20);
+}
+
+/* The account menu's surface, holding one short note. */
+.popup {
+  max-width: 17rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 0.5rem;
+  background: var(--cpab-page-background);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.08);
+  color: var(--ifm-font-color-base);
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  outline: none;
+  transform-origin: var(--transform-origin);
+  transition: opacity 0.15s, transform 0.15s;
+}
+
+[data-theme="dark"] .popup {
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.4);
+}
+
+.popup[data-starting-style],
+.popup[data-ending-style] {
+  opacity: 0;
+  transform: scale(0.96);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .popup {
+    transition: none;
+  }
+}

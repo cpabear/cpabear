@@ -57,13 +57,15 @@
   /* Accents: the link, right, and wrong hues for shapes rather than text
      (underlines, rules, rings, check marks, buttons, beams, sliders), as
      bright as 3:1 on the page allows, near their dark-mode look. Text and
-     icons on green backgrounds take --cpab-on-green (white in both modes);
-     marks on the wrong accent take --cpab-on-accent. Text itself keeps the
-     deeper colors above, for 4.5:1, and so do focus rings. */
+     icons on green backgrounds take --cpab-on-green, and an x on the wrong
+     accent --cpab-on-red (both white in both modes); text on the wrong accent
+     takes --cpab-on-accent. Text itself keeps the deeper colors above, for
+     4.5:1, and so do focus rings. */
   --cpab-link-accent: #00ab4f;
   --cpab-right-accent: #00ab4f;
   --cpab-wrong-accent: #ff5e55;
   --cpab-on-green: #ffffff;
+  --cpab-on-red: #ffffff;
   --cpab-on-accent: #1c1e21;
   /* The underline under a link at rest: the link accent. It turns to the
      link color on hover. */

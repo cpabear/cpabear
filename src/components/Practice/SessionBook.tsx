@@ -14,7 +14,7 @@ import styles from "./pages.module.css";
 const STEP = 8;
 
 /**
- * A practice session in the CPA Bear view: its questions one after another on
+ * A practice session in the study view: its questions one after another on
  * a page like a chapter's, where Ask AI and the reader settings work. It grows
  * as the reader goes down it, since a session can have over a thousand.
  */
@@ -28,6 +28,7 @@ export default function SessionBook({
   target,
   testOpened,
   onResult,
+  onPlace,
 }: {
   session: Session;
   items: SessionItem[];
@@ -40,6 +41,9 @@ export default function SessionBook({
   /** The reader has a test under way in the exam view. */
   testOpened: boolean;
   onResult: (result: QuestionResult) => void;
+  /** Called with the question the reader has scrolled to, or null while the
+   *  exam covers the page. */
+  onPlace: ((id: string) => void) | null;
 }): React.JSX.Element {
   const [count, setCount] = useState(STEP);
   const shown = items.slice(0, count);
@@ -59,7 +63,8 @@ export default function SessionBook({
     return () => observer.disconnect();
   }, [waiting, count, items.length]);
 
-  // Coming back from the exam view, to the question the reader was on.
+  // To the question the address names, or the one the reader was on in the exam
+  // view.
   const went = useRef<string | null>(null);
   useEffect(() => {
     if (!target || went.current === target) return;
@@ -70,6 +75,33 @@ export default function SessionBook({
       document.getElementById(target)?.scrollIntoView();
     }
   }, [target, items, count, waiting]);
+
+  // As the reader scrolls, the question at the reading line, a third of the way
+  // down the window, is the one they are on.
+  useEffect(() => {
+    if (!onPlace) return undefined;
+    let timer: number | undefined;
+    const look = () => {
+      timer = undefined;
+      // Not before the page has gone where it was asked to.
+      if (target && went.current !== target) return;
+      const line = window.innerHeight * 0.3;
+      let [low, high] = [0, items.length];
+      while (low < high) {
+        const middle = (low + high) >> 1;
+        const top = document.getElementById(items[middle].id)?.getBoundingClientRect().top;
+        if (top !== undefined && top <= line) low = middle + 1;
+        else high = middle;
+      }
+      onPlace(items[Math.max(low - 1, 0)].id);
+    };
+    const onScroll = () => (timer ??= window.setTimeout(look, 250));
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      window.clearTimeout(timer);
+    };
+  }, [onPlace, items, target]);
 
   const { random } = session.options;
   const several = session.picks.flatMap((pick) => pick.chapters).length > 1;

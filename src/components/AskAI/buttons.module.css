@@ -81,6 +81,17 @@
   .navWrapper {
     padding-left: 0.75rem;
   }
+
+  .wideIcon {
+    display: none;
+  }
+}
+
+/* The launcher's sparkles, on phones, which have no launcher. */
+@media (min-width: 997px) {
+  .phoneIcon {
+    display: none;
+  }
 }
 
 .navToggle {

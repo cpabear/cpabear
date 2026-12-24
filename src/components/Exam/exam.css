@@ -802,8 +802,9 @@
 }
 
 .exam-mcq__mark svg {
-  width: 11px;
-  height: 11px;
+  width: 100%;
+  height: 100%;
+  transform: scale(0.61);
 }
 
 .exam-mcq__option--correct[data-picked] .exam-mcq__mark {
@@ -813,7 +814,7 @@
 
 .exam-mcq__option--incorrect .exam-mcq__mark {
   background: var(--cpab-wrong-accent);
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-red);
 }
 
 @keyframes exam-mark-in {

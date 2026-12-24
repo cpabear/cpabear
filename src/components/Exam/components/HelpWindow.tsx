@@ -54,7 +54,7 @@ const TOPICS: Topic[] = [
         </p>
         <p>
           The clock stops while a question&apos;s result is showing, once you have opened a
-          simulation&apos;s answer, and while you are in the CPA Bear view.
+          simulation&apos;s answer, and while you are in the study view.
           The exam&apos;s own clock does not stop for either.
         </p>
       </>
@@ -471,12 +471,12 @@ const TOPICS: Topic[] = [
     ),
   },
   {
-    title: "CPA Bear View",
+    title: "Study View",
     body: (
       <>
         <p>
-          CPA Bear View, at the top right, shows the same questions as one page in the textbook&apos;s
-          design, without the clock, the calculator or the spreadsheet. The test waits while you are
+          Study View, at the top right, shows the same questions one after another on a page that you
+          scroll, without the clock, the calculator or the spreadsheet. The test waits while you are
           away: Exam view, at the top of that page, brings you back to it with your answers and the
           time you had left.
         </p>

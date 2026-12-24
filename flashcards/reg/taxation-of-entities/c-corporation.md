@@ -99,6 +99,8 @@ C corp charitable limit base: three items left out
 2. The **dividends-received deduction**
 3. Any NOL or capital loss **carryback**
 
+A **carryforward** is not left out: it reduces the base.
+
 ## charitable-over-cap
 title: Charitable deduction and carryforward
 section: charitable-contributions
@@ -274,7 +276,7 @@ C corp deduction order: DRD, NOL, charitable
 
 ???
 
-1. **Charitable deduction**, on taxable income before the charitable deduction and the DRD.
+1. **Charitable deduction**, on taxable income before the charitable deduction and the DRD, but after any NOL carryforward.
 2. **Dividends-received deduction**, with its limit tested on taxable income **after** the charitable deduction.
 3. **NOL deduction**, last.
 

@@ -151,61 +151,6 @@
   height: auto;
 }
 
-/* The info button after the name: a smaller round button than the ones on
-   the right, with a smaller icon, so it reads as a note on the name. */
-.header .info {
-  width: 1.5rem;
-  height: 1.5rem;
-}
-
-.header .info svg {
-  width: 0.9375rem;
-  height: 0.9375rem;
-}
-
-.header .info[data-popup-open] {
-  background: var(--ifm-color-emphasis-200);
-  color: var(--ifm-font-color-base);
-}
-
-/* Above the phone sheet (.backdrop and .viewport below). */
-.infoPositioner {
-  z-index: calc(var(--ifm-z-index-fixed) + 20);
-}
-
-/* The info popover: the account menu's surface, holding one short note. */
-.infoPopup {
-  max-width: 15rem;
-  padding: 0.5rem 0.75rem;
-  border: 1px solid var(--ifm-color-emphasis-200);
-  border-radius: 0.5rem;
-  background: var(--cpab-page-background);
-  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.08);
-  color: var(--ifm-font-color-base);
-  font-family: var(--ifm-font-family-base);
-  font-size: 0.8125rem;
-  line-height: 1.45;
-  outline: none;
-  transform-origin: var(--transform-origin);
-  transition: opacity 0.15s, transform 0.15s;
-}
-
-[data-theme="dark"] .infoPopup {
-  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.4);
-}
-
-.infoPopup[data-starting-style],
-.infoPopup[data-ending-style] {
-  opacity: 0;
-  transform: scale(0.96);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .infoPopup {
-    transition: none;
-  }
-}
-
 .headerActions {
   display: flex;
   align-items: center;
@@ -266,7 +211,6 @@
 .feedbackSend:focus-visible,
 .chipRemove:focus-visible,
 .undo:focus-visible,
-.providerButton:focus-visible,
 .primaryButton:focus-visible,
 .send:focus-visible {
   outline: 2px solid var(--ifm-color-primary);
@@ -579,14 +523,19 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 1.125em;
-  height: 1.125em;
+  /* Whole pixels, or the circle is a little oval at some text sizes. */
+  width: round(1.125em, 1px);
+  height: round(1.125em, 1px);
   border-radius: 50%;
 }
 
 .choiceMark svg {
-  width: 0.6875em;
-  height: 0.6875em;
+  /* As large as the circle and then scaled down, so the glyph sits in the
+     circle's middle at any text size: a smaller box would land on whole
+     pixels of its own. */
+  width: 100%;
+  height: 100%;
+  transform: scale(0.61);
 }
 
 .choiceItem[data-mark="right"] .choiceMark {
@@ -596,7 +545,7 @@
 
 .choiceItem[data-mark="wrong"] .choiceMark {
   background: var(--cpab-wrong-accent);
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-red);
 }
 
 .choiceItem[data-mark="right"] > strong:first-of-type {
@@ -1119,74 +1068,59 @@
   line-height: 1.45;
 }
 
-.guestButtons {
+/* Sign in and Create an account: text after an icon, with a thin line between
+   them. */
+.guestLinks {
   display: flex;
-  gap: 0.5rem;
+  align-items: center;
+  margin: 0 0 0.25rem;
 }
 
-/* Sign in: filled in the text color, like the launcher, beside the quieter
-   "Create an account". */
-.signInButton {
-  width: 100%;
-  padding: 0.6rem 1rem;
-  border: none;
-  border-radius: 10px;
-  background: var(--ifm-color-content);
-  color: var(--cpab-page-background);
+.guestLinks button {
+  display: inline-flex;
+  gap: 0.45rem;
+  align-items: center;
+  min-height: 2rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ifm-link-color);
   font: inherit;
   font-size: 0.875rem;
   font-weight: 500;
   cursor: pointer;
-  transition: opacity var(--ifm-transition-fast);
+  transition: color var(--ifm-transition-fast);
 }
 
-.signInButton:hover {
-  opacity: 0.88;
+.guestLinks button + button::before {
+  width: 1px;
+  height: 1rem;
+  margin: 0 0.55rem 0 1rem;
+  background: var(--ifm-color-emphasis-300);
+  content: "";
 }
 
-.signInButton:focus-visible {
+.guestLinks svg {
+  width: 0.9375rem;
+  height: 0.9375rem;
+}
+
+@media (hover: hover) {
+  .guestLinks button:hover {
+    color: color-mix(in srgb, var(--ifm-link-color) 60%, var(--ifm-font-color-base));
+  }
+}
+
+.guestLinks button:focus-visible {
+  border-radius: 4px;
   outline: 2px solid var(--ifm-color-primary);
   outline-offset: 2px;
 }
 
-.providerButton {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
-  width: 100%;
-  padding: 0.6rem 1rem;
-  border: none;
-  border-radius: 10px;
-  background: var(--ifm-color-emphasis-100);
-  color: var(--ifm-font-color-base);
-  font: inherit;
-  font-size: 0.875rem;
-  font-weight: 500;
-  cursor: pointer;
-  transition: background-color var(--ifm-transition-fast);
-}
-
-[data-theme="dark"] .providerButton {
-  background: var(--ifm-color-emphasis-200);
-}
-
-.providerButton:hover:not(:disabled) {
-  background: var(--ifm-color-emphasis-200);
-}
-
-[data-theme="dark"] .providerButton:hover:not(:disabled) {
-  background: var(--ifm-color-emphasis-300);
-}
-
-.providerButton:disabled {
-  opacity: 0.6;
-  cursor: default;
-}
-
-.providerButton svg {
-  width: 1.1rem;
-  height: 1.1rem;
+@media (pointer: coarse) {
+  .guestLinks button {
+    min-height: 2.75rem;
+  }
 }
 
 /* Phones: a bottom sheet, with two heights (sheet.ts). The sheet is always as

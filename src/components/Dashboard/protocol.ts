@@ -108,6 +108,8 @@ export type PracticeResults = {
   mcq: { total: number; answered: number; correct: number };
   /** `answered` counts simulations; the rest, their responses. */
   tbs: { total: number; answered: number; responses: number; correct: number };
+  /** In a session, the ID of the question the reader was last on. */
+  at?: string;
 };
 
 /** A page opened, or a run of practice, whose entry each request updates. */
