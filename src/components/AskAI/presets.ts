@@ -4,9 +4,9 @@
 // The panel shows a preset's label and sends only its ID; the chat API
 // (worker/chat.ts) sends the model the prompt kept here. A stable ID per
 // preset lets the API record which preset each message used, and names the
-// answers written ahead of time for it (saved.ts). Change a prompt's wording freely, but give it a new ID if it
-// starts asking for something else. A simulation's presets have no answers
-// written ahead of time ("Check my responses" depends on the reader's work).
+// answers written ahead of time for it (saved.ts). Change a prompt's wording
+// freely, but give it a new ID if it starts asking for something else. A
+// simulation's presets have no answers written ahead of time yet.
 
 import { MEMORY_AIDS } from "./memory-aids";
 
@@ -62,45 +62,32 @@ export const PRESETS: Preset[] = [
   },
 ];
 
-/** A preset for a task-based simulation, offered whether the reader has
- *  responded to anything in it yet or not, or only before or after. */
-export type SimulationPreset = Omit<Preset, "when"> & { when?: "untouched" | "responded" };
+/** A preset for a task-based simulation. */
+export type SimulationPreset = Omit<Preset, "when">;
 
+// Every simulation gets these three, in this order, whatever the reader has
+// entered in it so far. None depends on the reader's responses, so one saved
+// answer could serve every reader. Every simulation has at least one exhibit.
 export const SIMULATION_PRESETS: SimulationPreset[] = [
   {
-    id: "tbs-start",
-    label: "Help me get started",
+    id: "tbs-concept",
+    label: "Explain the underlying concept",
     prompt:
-      "Help me get started on this simulation without giving away any of its answers. Say what the task asks for, which exhibits matter and what to take from each, and the order to work in. Then give me the first step to try.",
-    when: "untouched",
-  },
-  {
-    id: "tbs-check",
-    label: "Check my responses",
-    prompt:
-      "Check my responses so far. Say how many are right. For each wrong one, say what I likely did, and work it the right way from the exhibits. Say which are still blank, without giving away their answers.",
-    when: "responded",
+      "Explain the concept this simulation tests: the idea in plain English, the rules it uses with their conditions, and in a sentence or two how they apply to these facts. Do not work the responses. Keep it to about 120 words, or 160 at most.",
   },
   {
     id: "tbs-steps",
     label: "Walk me through the solution step by step",
     prompt:
-      "Walk me through solving this simulation step by step, the way I should work it on the exam. Say which exhibit each fact comes from, and show every computation.",
+      "Walk me through solving this simulation step by step, the way I should work it on the exam. Use a numbered list, cover every response, say which exhibit each fact comes from, and show every computation. Keep each step to a sentence or two.",
   },
   {
-    id: "tbs-concept",
-    label: "Explain the underlying concept",
+    id: "tbs-exhibits",
+    label: "Show me what matters in each exhibit",
     prompt:
-      "Explain the concept this simulation tests: the idea in plain English, the rules it uses, and how they apply to these facts.",
+      "Show me what matters in each exhibit of this simulation. Take the exhibits in order, each under its title in bold: the facts to use, which part of the task each one is for, and anything that changes no answer, so I can ignore it. Do not give the answer to any response. Keep it to about 120 words, or 180 at most.",
   },
 ];
-
-/** A simulation's presets, in order. */
-export function simulationPresets(responded: boolean): SimulationPreset[] {
-  return SIMULATION_PRESETS.filter(
-    (preset) => !preset.when || (preset.when === "responded") === responded,
-  );
-}
 
 /** A preset for a flashcard, offered on every card, or only on one worked with
  *  numbers, or only on the rest. */

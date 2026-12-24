@@ -49,7 +49,7 @@ import {
   FIRST_PRESETS,
   flashcardPresets,
   presetsFor,
-  simulationPresets,
+  SIMULATION_PRESETS,
   type AnyPreset,
 } from "./presets";
 import { cardChapter } from "@site/src/components/Flashcards/address";
@@ -72,7 +72,6 @@ import {
   restoreContext,
   setDraft,
   goToSignIn,
-  hasResponses,
   stop,
   updateTarget,
   useAskAI,
@@ -627,14 +626,14 @@ function nameOf({ kind, label }: QuestionAttachment): string {
 }
 
 /** The presets for a question: multiple-choice questions, simulations, and
- *  flashcards have them. A simulation's depend on whether the reader has begun
- *  it, and a flashcard's on whether they have turned it over. */
+ *  flashcards have them. A flashcard's depend on whether the reader has turned
+ *  it over. */
 function presetsOf(question: QuestionAttachment | null): AnyPreset[] {
   switch (question?.kind) {
     case "multiple-choice":
       return presetsFor({ question: question.id, calculation: question.calculation ?? false });
     case "simulation":
-      return simulationPresets(hasResponses(question.id));
+      return SIMULATION_PRESETS;
     case "flashcard":
       return flashcardPresets({
         turned: workOn(question.id).answerShown ?? false,
@@ -819,10 +818,9 @@ type Reading = {
   kind: "question" | "section";
   id: string | null;
   label: string;
-  /** On a simulation, the reader's responses, and on a flashcard, whether it is
-   *  turned over, so that the panel follows them: the presets depend on
-   *  them. */
-  work?: string;
+  /** On a flashcard, whether it is turned over, so that the panel follows it:
+   *  its presets depend on it. */
+  turned?: boolean;
 };
 
 /** What Ask AI will read with the next message, kept up to date as the
@@ -837,20 +835,20 @@ function useReading(): Reading | null {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
         const view = currentView();
-        const { work, answerShown } = view?.focus?.id ? workOn(view.focus.id) : {};
+        const { answerShown } = view?.focus?.id ? workOn(view.focus.id) : {};
         const next: Reading | null =
           view?.focus && view.focusLabel
             ? {
                 kind: view.focus.kind,
                 id: view.focus.id,
                 label: view.focusLabel,
-                work: JSON.stringify([work?.responses, answerShown]),
+                turned: answerShown,
               }
             : null;
         setReading((previous) =>
           previous?.label === next?.label &&
           previous?.id === next?.id &&
-          previous?.work === next?.work
+          previous?.turned === next?.turned
             ? previous
             : next,
         );

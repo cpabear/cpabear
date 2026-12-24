@@ -259,8 +259,6 @@ export function reportAnswer(id: string, picked: number | null): void {
 
 export function reportWork(id: string, work: SimulationWork): void {
   works.set(id, { work });
-  // "Check my responses" is offered from the first response on.
-  if (state.open) window.dispatchEvent(new Event("ask-ai-view"));
 }
 
 /** What the reader has done with a question, by ID. */
@@ -270,11 +268,6 @@ export function workOn(id: string): ReaderWork {
     works.get(id) ??
     (id.startsWith("TBS-") ? { work: null } : id.startsWith("MCQ-") ? { picked: null } : {})
   );
-}
-
-/** Whether the reader has entered anything in a simulation. */
-export function hasResponses(id: string): boolean {
-  return Object.keys(workOn(id).work?.responses ?? {}).length > 0;
 }
 
 /* Keeping the chat in the tab */
@@ -471,13 +464,9 @@ export function updateTarget(view: ReturnType<typeof currentView>): void {
   }
 }
 
-/** Marks a preset as asked about a question. "Check my responses" is marked
- *  for the responses it checked, so it can be asked again once they change. */
+/** Marks a preset as asked about a question. */
 export function usedKey(questionId: string | null | undefined, presetId: string): string {
-  const key = `${questionId ?? ""}/${presetId}`;
-  if (presetId !== "tbs-check" || !questionId) return key;
-  const responses = Object.entries(workOn(questionId).work?.responses ?? {}).sort();
-  return `${key}/${JSON.stringify(responses)}`;
+  return `${questionId ?? ""}/${presetId}`;
 }
 
 /** Asks a preset about a question on the page: the chat's question, or

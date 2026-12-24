@@ -23,7 +23,7 @@ describe("saved answers' IDs", () => {
       "far-inventory.card-plain.v1",
       "../far.x.card-plain.v1",
       "far-.x.card-plain.v1",
-      "TBS-FAR-00001.tbs-check.v1",
+      "TBS-FAR-00001.tbs-steps.v1",
       "far-inventory.lifo-liquidation.card-plain",
     ]) {
       expect(parseSavedId(id)).toBeNull();
