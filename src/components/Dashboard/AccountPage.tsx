@@ -5,7 +5,7 @@ import { ArrowRight, LogOut, Mail, Trash2 } from "lucide-react";
 import { newChat, signOut } from "@site/src/components/AskAI/store";
 import type { Provider } from "@site/src/components/AskAI/protocol";
 import { auth } from "./api";
-import Shell, { PageHeader, useDashboard } from "./Shell";
+import Shell, { useDashboard } from "./Shell";
 import { HISTORY, type AccountInfo, type SignInMethod } from "./protocol";
 import {
   Avatar,
@@ -17,6 +17,7 @@ import {
   Spinner,
   styles,
 } from "./shared";
+import { Bone, rowsOf, Skeleton, vary } from "./Skeletons";
 
 // /account: the signed-in reader's account, after Dataslope's account page.
 // Who they are, their plan, whether their email is verified, their Ask AI
@@ -34,15 +35,75 @@ const LINK_ERRORS: Record<string, string> = {
   access_denied: "Connecting was cancelled.",
 };
 
+const METHODS_LEAD =
+  "Connect Google or GitHub to sign in with one click. Each must use the same email as this account. Disconnecting one does not delete your account.";
+
 export default function AccountPage(): React.JSX.Element {
   return (
     <Shell
       page="account"
       title="Account"
+      lead="Your sign-in details, membership, and history."
       description="Your CPA Bear account: plan, sign-in methods, and history."
+      skeleton={<AccountBones />}
     >
       <Account />
     </Shell>
+  );
+}
+
+function AccountBones(): React.JSX.Element {
+  return (
+    <Skeleton label="Loading your account">
+      <div className={styles.profile}>
+        <Bone width="3.5rem" height="3.5rem" round />
+        <div className={styles.profileText}>
+          <span className={styles.profileName}>
+            <Bone width="9rem" />
+          </span>
+          <span className={styles.profileEmail}>
+            <Bone width="13rem" />
+          </span>
+        </div>
+        <Bone width="6.25rem" height="2.25rem" />
+      </div>
+      <dl className={styles.rows}>
+        {["Plan", "Email", "Ask AI today", "History", "Member since"].map((label, row) => (
+          <div key={label} className={styles.row}>
+            <dt className={styles.rowLabel}>{label}</dt>
+            <dd className={styles.rowValue}>
+              <Bone width={vary(row, "3rem", "4.5rem", "11rem", "13rem", "6rem")} />
+            </dd>
+          </div>
+        ))}
+      </dl>
+      <div className={styles.section}>
+        <div className={styles.sectionHead}>
+          <div>
+            <h2 className={styles.sectionTitle}>Sign-in methods</h2>
+            <p className={styles.sectionLead}>{METHODS_LEAD}</p>
+          </div>
+        </div>
+        <div className={styles.list}>
+          {rowsOf(3).map((row) => (
+            <div key={row} className={styles.item}>
+              <span className={styles.itemIcon}>
+                <Bone width="1.125rem" height="1.125rem" round />
+              </span>
+              <span className={styles.itemText}>
+                <span className={styles.itemTitle}>
+                  <Bone width={vary(row, "4rem", "4.5rem", "9rem")} />
+                </span>
+                <span className={styles.itemMeta}>
+                  <Bone width="9rem" />
+                </span>
+              </span>
+              <Bone width="6rem" height="2.25rem" />
+            </div>
+          ))}
+        </div>
+      </div>
+    </Skeleton>
   );
 }
 
@@ -75,8 +136,6 @@ function Account(): React.JSX.Element {
 
   return (
     <>
-      <PageHeader title="Account" lead="Your sign-in details, membership, and history." />
-
       <div className={styles.profile}>
         <Avatar image={user.image} name={user.name || user.email} large />
         <div className={styles.profileText}>
@@ -253,8 +312,7 @@ function SignInMethods({ account }: { account: AccountInfo }): React.JSX.Element
             Sign-in methods
           </h2>
           <p className={styles.sectionLead}>
-            Connect Google or GitHub to sign in with one click. Each must use the same email
-            as this account. Disconnecting one does not delete your account.
+            {METHODS_LEAD}
           </p>
         </div>
       </div>

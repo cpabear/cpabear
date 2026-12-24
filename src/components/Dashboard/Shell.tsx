@@ -14,14 +14,15 @@ import Layout from "@theme/Layout";
 import { ChartColumn, FlaskConical, History, LogIn, UserRound, Users, VenetianMask } from "lucide-react";
 import { request, stopImpersonating } from "./api";
 import { DASHBOARD_API, type AccountInfo } from "./protocol";
-import { Loading, Message, Spinner, styles } from "./shared";
+import { Message, Spinner, styles } from "./shared";
 
 // The frame around the account and admin pages, after Dataslope's dashboard
 // shell: the book's navbar and footer, and a list of the pages on the left
 // (a row of tabs on phones). It loads the reader's account once
 // (/api/account) and hands it to the page, or says why it cannot: not
-// signed in, sign-in not set up, or, on an admin page, not an admin. The
-// pages are personal, so search engines and the book's search skip them.
+// signed in, sign-in not set up, or, on an admin page, not an admin. While it
+// loads, the page's heading shows over the page's own skeleton. The pages are
+// personal, so search engines and the book's search skip them.
 
 export type DashboardPage =
   | "account"
@@ -60,15 +61,21 @@ export function useDashboard(): DashboardContext {
 export default function Shell({
   page,
   title,
+  lead,
   description,
   wide = false,
+  skeleton,
   children,
 }: {
   page: DashboardPage;
   title: string;
+  /** The line under the title. */
+  lead: ReactNode;
   description: string;
   /** Admin pages take the whole column, for their tables. */
   wide?: boolean;
+  /** What shows under the heading until the account has loaded. */
+  skeleton: ReactNode;
   children: ReactNode;
 }): React.JSX.Element {
   const [loaded, setLoaded] = useState<AccountState>({ state: "loading" });
@@ -88,11 +95,19 @@ export default function Shell({
 
   const account = loaded.state === "ready" ? loaded.account : null;
   const isAdminPage = PAGES.find((p) => p.key === page)?.admin === true;
-  const showAdmin = Boolean(account?.user.admin);
+  // On an admin page the admin links are there from the start, so the list does
+  // not grow once the account has loaded.
+  const showAdmin = account ? account.user.admin : isAdminPage && loaded.state === "loading";
+  const header = <PageHeader title={title} lead={lead} />;
 
   let body: ReactNode;
   if (loaded.state === "loading") {
-    body = <Skeleton />;
+    body = (
+      <>
+        {header}
+        {skeleton}
+      </>
+    );
   } else if (loaded.state === "signed-out") {
     body = <SignedOut />;
   } else if (loaded.state === "unavailable") {
@@ -117,7 +132,10 @@ export default function Shell({
     body = <NotAdmin account={loaded.account} />;
   } else {
     body = (
-      <Context.Provider value={{ account: loaded.account, reload }}>{children}</Context.Provider>
+      <Context.Provider value={{ account: loaded.account, reload }}>
+        {header}
+        {children}
+      </Context.Provider>
     );
   }
 
@@ -175,24 +193,12 @@ export default function Shell({
   );
 }
 
-export function PageHeader({ title, lead }: { title: string; lead: ReactNode }): React.JSX.Element {
+function PageHeader({ title, lead }: { title: string; lead: ReactNode }): React.JSX.Element {
   return (
     <header className={styles.header}>
       <h1 className={styles.title}>{title}</h1>
       <p className={styles.lead}>{lead}</p>
     </header>
-  );
-}
-
-function Skeleton(): React.JSX.Element {
-  return (
-    <div role="status" aria-label="Loading your account" className={styles.skeleton}>
-      <span className={styles.skeletonCircle} aria-hidden />
-      <span aria-hidden>
-        <span className={styles.skeletonLine} />
-        <span className={styles.skeletonLine} />
-      </span>
-    </div>
   );
 }
 
@@ -264,5 +270,3 @@ function Impersonating({ account }: { account: AccountInfo }): React.JSX.Element
     </>
   );
 }
-
-export { Loading };

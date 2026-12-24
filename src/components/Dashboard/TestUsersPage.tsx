@@ -3,7 +3,7 @@ import clsx from "clsx";
 import { Check, Copy, FlaskConical, RefreshCw, Trash2 } from "lucide-react";
 import { auth, request } from "./api";
 import { Status, useUserActions, Who } from "./adminActions";
-import Shell, { PageHeader, useDashboard } from "./Shell";
+import Shell, { useDashboard } from "./Shell";
 import {
   DASHBOARD_API,
   TEST_EMAIL_DOMAIN,
@@ -13,13 +13,13 @@ import {
 import {
   ConfirmDialog,
   formatDate,
-  Loading,
   Message,
   plural,
   Spinner,
   styles,
   timeAgo,
 } from "./shared";
+import { Bone, rowsOf, Skeleton, vary, WhoBones } from "./Skeletons";
 
 // /admin/test-users: make accounts for trying the book as a reader would,
 // after Dataslope's test users page. Each lives on the reserved domain
@@ -38,11 +38,75 @@ export default function TestUsersPage(): React.JSX.Element {
     <Shell
       page="test-users"
       title="Test users"
+      lead={
+        <>
+          Make accounts to try the book as a reader would. Each uses an address at{" "}
+          <span className={styles.mono}>{TEST_EMAIL_DOMAIN}</span>, a domain reserved for
+          testing that can never receive mail, so its email starts out verified.
+        </>
+      }
       description="Make test accounts for trying the book as a reader."
       wide
+      skeleton={
+        <>
+          <Skeleton>
+            <div className={styles.section}>
+              <div className={styles.sectionHead}>
+                <h2 className={styles.sectionTitle}>Make test users</h2>
+              </div>
+              <p className={styles.sectionLead}>
+                {["14rem", "15rem", "13rem"].map((width) => (
+                  <React.Fragment key={width}>
+                    <Bone width={width} />{" "}
+                  </React.Fragment>
+                ))}
+              </p>
+              <div className={clsx(styles.form, styles.spaced)}>
+                {["How many", "Email", "Password"].map((label, i) => (
+                  <span key={label} className={clsx(styles.field, i > 0 && styles.fieldGrow)}>
+                    <span className={styles.label}>{label}</span>
+                    <Bone width={i > 0 ? "100%" : "5rem"} height="2.125rem" />
+                  </span>
+                ))}
+              </div>
+            </div>
+          </Skeleton>
+          <div className={styles.section}>
+            <div className={styles.sectionHead}>
+              <h2 className={styles.sectionTitle}>Test users</h2>
+              <Bone width="2rem" height="2rem" />
+            </div>
+            <TestUserBones />
+          </div>
+        </>
+      }
     >
       <TestUsers />
     </Shell>
+  );
+}
+
+function TestUserBones(): React.JSX.Element {
+  return (
+    <Skeleton label="Loading the test users">
+      <div className={styles.list}>
+        {rowsOf(4).map((row) => (
+          <div key={row} className={styles.item}>
+            <div className={styles.itemText}>
+              <WhoBones row={row} />
+              <span className={clsx(styles.itemMeta, styles.whoMeta)}>
+                <Bone width={vary(row, "16rem", "14rem")} />
+              </span>
+            </div>
+            <span className={styles.itemActions}>
+              <Bone width="5.5rem" />
+              <Bone width="2.5rem" />
+              <Bone width="4rem" />
+            </span>
+          </div>
+        ))}
+      </div>
+    </Skeleton>
   );
 }
 
@@ -183,17 +247,6 @@ function TestUsers(): React.JSX.Element {
 
   return (
     <>
-      <PageHeader
-        title="Test users"
-        lead={
-          <>
-            Make accounts to try the book as a reader would. Each uses an address at{" "}
-            <span className={styles.mono}>{TEST_EMAIL_DOMAIN}</span>, a domain reserved for
-            testing that can never receive mail, so its email starts out verified.
-          </>
-        }
-      />
-
       <section className={styles.section} aria-labelledby="create-test-users">
         <div className={styles.sectionHead}>
           <h2 id="create-test-users" className={styles.sectionTitle}>
@@ -330,7 +383,7 @@ function TestUsers(): React.JSX.Element {
 
         {users === null ? (
           loading ? (
-            <Loading />
+            <TestUserBones />
           ) : null
         ) : users.length === 0 ? (
           <p className={styles.empty}>No test users yet.</p>

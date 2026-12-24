@@ -2,10 +2,11 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import clsx from "clsx";
 import { HistoryLink, Reader } from "./adminActions";
 import { request } from "./api";
-import DailyChart, { formatDay } from "./DailyChart";
-import Shell, { PageHeader } from "./Shell";
+import DailyChart, { ChartBones, formatDay } from "./DailyChart";
+import Shell from "./Shell";
 import { DASHBOARD_API, USAGE_DAYS, type AdminUsage, type UsageDays } from "./protocol";
-import { Loading, Message, Pager, plural, styles, Tabs } from "./shared";
+import { Message, Pager, plural, styles, Tabs } from "./shared";
+import { Bone, ReaderBones, Skeleton, TabBones, vary } from "./Skeletons";
 
 // /admin/usage: how much readers use Ask AI over the last 7, 30, or 90 days,
 // from /api/admin/usage (worker/admin.ts): the totals, the questions asked each
@@ -13,6 +14,24 @@ import { Loading, Message, Pager, plural, styles, Tabs } from "./shared";
 // never shows what anyone asked.
 
 const PERIODS = USAGE_DAYS.map((days) => ({ value: days, label: `Last ${days} days` }));
+
+const HEAD = (
+  <thead>
+    <tr>
+      <th scope="col">Reader</th>
+      {["Questions", "Today", "Input tokens", "Output tokens", "Ratings", "Last asked"].map(
+        (label) => (
+          <th key={label} scope="col" className={styles.alignRight}>
+            {label}
+          </th>
+        ),
+      )}
+      <th scope="col" className={styles.alignRight}>
+        <span className={styles.srOnly}>History</span>
+      </th>
+    </tr>
+  </thead>
+);
 
 /** "1.2M", "12K", "940": tokens run to the millions. */
 const compact = (n: number): string =>
@@ -23,11 +42,66 @@ export default function UsagePage(): React.JSX.Element {
     <Shell
       page="usage"
       title="Ask AI usage"
+      lead="The questions readers asked, the tokens their answers took, and how they rated them. Saved answers cost nothing and are not counted as questions. Days are in UTC."
       description="How much readers use Ask AI, for the book's admins."
       wide
+      skeleton={
+        <>
+          <Skeleton>
+            <TabBones widths={PERIODS.map(() => "5rem")} />
+          </Skeleton>
+          <UsageBones />
+        </>
+      }
     >
       <Usage />
     </Shell>
+  );
+}
+
+function UsageBones(): React.JSX.Element {
+  return (
+    <div className={styles.spaced}>
+      <Skeleton>
+        <dl className={styles.figures}>
+          {["Questions", "Readers who asked", "Input tokens", "Output tokens", "Ratings"].map(
+            (label) => (
+              <div key={label}>
+                <dt>{label}</dt>
+                <dd>
+                  <span className={styles.figure}>
+                    <Bone width="4.5rem" />
+                  </span>
+                  <span className={styles.figureNote}>
+                    {label === "Input tokens" || label === "Ratings" ? <Bone width="4rem" /> : null}
+                  </span>
+                </dd>
+              </div>
+            ),
+          )}
+        </dl>
+        <ChartBones />
+        <h2 className={styles.sectionTitle}>By reader</h2>
+      </Skeleton>
+      <div className={styles.usageReaders}>
+        <ReaderBones
+          label="Loading how much readers use Ask AI"
+          head={HEAD}
+          rows={6}
+          cells={(row) => (
+            <>
+              {["1.5rem", "1rem", "2.5rem", "2.5rem", vary(row, "2.5rem", "5rem"), "5rem", "3rem"].map(
+                (width, i) => (
+                  <td key={i} className={styles.alignRight}>
+                    <Bone width={width} />
+                  </td>
+                ),
+              )}
+            </>
+          )}
+        />
+      </div>
+    </div>
   );
 }
 
@@ -57,10 +131,6 @@ function Usage(): React.JSX.Element {
 
   return (
     <>
-      <PageHeader
-        title="Ask AI usage"
-        lead="The questions readers asked, the tokens their answers took, and how they rated them. Saved answers cost nothing and are not counted as questions. Days are in UTC."
-      />
       <Tabs
         label="Period"
         options={PERIODS}
@@ -73,7 +143,7 @@ function Usage(): React.JSX.Element {
       {error ? <Message kind="error">{error}</Message> : null}
       {usage === null ? (
         loading ? (
-          <Loading />
+          <UsageBones />
         ) : null
       ) : (
         // The last numbers stay, dimmed, while the next ones load.
@@ -143,21 +213,7 @@ function Readers({ usage }: { usage: AdminUsage }): React.JSX.Element {
         <>
           <div className={clsx(styles.tableWrap, styles.desktopOnly)}>
             <table className={styles.table}>
-              <thead>
-                <tr>
-                  <th scope="col">Reader</th>
-                  {["Questions", "Today", "Input tokens", "Output tokens", "Ratings", "Last asked"].map(
-                    (label) => (
-                      <th key={label} scope="col" className={styles.alignRight}>
-                        {label}
-                      </th>
-                    ),
-                  )}
-                  <th scope="col" className={styles.alignRight}>
-                    <span className={styles.srOnly}>History</span>
-                  </th>
-                </tr>
-              </thead>
+              {HEAD}
               <tbody>
                 {users.map((user) => {
                   const number = clsx(styles.alignRight, styles.numeric, styles.nowrap);
