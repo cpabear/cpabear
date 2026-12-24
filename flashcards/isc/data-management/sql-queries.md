@@ -2,11 +2,24 @@
 chapter: isc-sql-queries
 ---
 
+## select-query-clauses
+title: Clauses of a query
+section: the-basic-shape
+
+SQL: `SELECT`, `FROM`, `WHERE`, `ORDER BY`
+
+???
+
+- **`SELECT`:** which **columns** to return.
+- **`FROM`:** which **table** to read.
+- **`WHERE`:** which **rows** to keep.
+- **`ORDER BY`:** how to **sort** the result.
+
 ## order-by-and-completeness
 title: ORDER BY
 section: the-basic-shape
 
-In which direction does `ORDER BY Amount` sort when neither `ASC` nor `DESC` is stated, and can the sort on its own make a result incomplete?
+`ORDER BY Amount`: default direction
 
 ???
 
@@ -16,7 +29,7 @@ In which direction does `ORDER BY Amount` sort when neither `ASC` nor `DESC` is 
 title: SELECT DISTINCT
 section: the-basic-shape
 
-What does `SELECT DISTINCT Status FROM Payments` return, and why run it before writing a filter on Status?
+`SELECT DISTINCT Status`: result
 
 ???
 
@@ -26,7 +39,7 @@ What does `SELECT DISTINCT Status FROM Payments` return, and why run it before w
 title: Query processing order
 section: the-order-a-query-runs-in
 
-In what order does a database process the clauses `SELECT`, `FROM`, `WHERE`, `GROUP BY`, `HAVING`, and `ORDER BY`?
+SQL clauses: processing order
 
 ???
 
@@ -43,7 +56,7 @@ The query is written with `SELECT` first, but totals and output columns are comp
 title: Where a query loses rows
 section: the-order-a-query-runs-in
 
-When reviewing a query for completeness, which clauses deserve the closest reading?
+Query completeness: clauses to read most closely
 
 ???
 
@@ -53,7 +66,7 @@ When reviewing a query for completeness, which clauses deserve the closest readi
 title: Mixing AND and OR
 section: comparison-and-logical-operators
 
-Which Texas and California POs does this query return?
+Which Texas and California POs does this return?
 
 ```sql
 SELECT PO FROM PurchaseOrders
@@ -70,7 +83,7 @@ WHERE State = 'TX'
 title: Excluding two values
 section: excluding-several-values
 
-An analyst wants to leave out paid and void invoices. Every invoice has a status. What does this filter return, and how should it be written?
+Meant to exclude paid and void invoices (no NULLs): returns what?
 
 ```sql
 WHERE Status <> 'Paid'
@@ -87,7 +100,7 @@ Join the tests with `AND`, or write `Status NOT IN ('Paid', 'Void')`.
 title: BETWEEN endpoints
 section: in-between-and-like
 
-Which of these amounts does `Amount BETWEEN 500 AND 900` return: 499, 500, 750, 900, 901?
+`BETWEEN 500 AND 900` returns which: 499, 500, 750, 900, 901?
 
 ???
 
@@ -97,7 +110,7 @@ Which of these amounts does `Amount BETWEEN 500 AND 900` return: 499, 500, 750, 
 title: BETWEEN on dates with times
 section: in-between-and-like
 
-PaidOn stores a date and a time. What does this December filter miss, and what is the safe form?
+PaidOn holds times: what does this December filter miss?
 
 ```sql
 WHERE PaidOn BETWEEN
@@ -117,7 +130,7 @@ WHERE PaidOn >= '2026-12-01'
 title: LIKE wildcards
 section: in-between-and-like
 
-In a `LIKE` pattern, what do `%` and `_` each stand for?
+`LIKE` wildcards: `%` vs. `_`
 
 ???
 
@@ -128,7 +141,7 @@ In a `LIKE` pattern, what do `%` and `_` each stand for?
 title: Matching account codes with LIKE
 section: in-between-and-like
 
-Which of these account codes match `AccountCode LIKE '5_0'`: 500, 510, 5000, 5B0, 505?
+Which match `LIKE '5_0'`: 500, 510, 5000, 5B0, 505?
 
 ???
 
@@ -138,7 +151,7 @@ Which of these account codes match `AccountCode LIKE '5_0'`: 500, 510, 5000, 5B0
 title: Meaning of NULL
 section: missing-values-null
 
-What does NULL mean in a database field, and what does a comparison with NULL evaluate to?
+NULL in a database field
 
 ???
 
@@ -148,7 +161,7 @@ The value is **missing or unknown**, which is not the same as zero or blank text
 title: Testing for NULL
 section: missing-values-null
 
-A control test looks for payments with no approver using `WHERE ApprovedBy = NULL`. What does it return, and what is the correct test?
+`WHERE ApprovedBy = NULL` returns what?
 
 ???
 
@@ -158,7 +171,7 @@ A control test looks for payments with no approver using `WHERE ApprovedBy = NUL
 title: Not equal and NULL
 section: missing-values-null
 
-Of 100 invoices, 60 have the status Paid, 30 Open, and 10 have no status (NULL). How many does `WHERE Status <> 'Paid'` return?
+60 Paid, 30 Open, 10 NULL: how many does `Status <> 'Paid'` return?
 
 ???
 
@@ -168,7 +181,7 @@ Of 100 invoices, 60 have the status Paid, 30 Open, and 10 have no status (NULL).
 title: NULL in arithmetic vs. aggregates
 section: null-in-calculations-and-coalesce
 
-One of 20 employees has a NULL PayRate. What happens to that employee in `PayRate * 1.05`, and in `SUM(PayRate)`?
+One NULL PayRate in 20: `PayRate * 1.05` vs. `SUM(PayRate)`
 
 ???
 
@@ -179,7 +192,7 @@ One of 20 employees has a NULL PayRate. What happens to that employee in `PayRat
 title: COALESCE
 section: null-in-calculations-and-coalesce
 
-What does `COALESCE(CreditLimit, 0)` return, and when is it a mistake to use it?
+`COALESCE(CreditLimit, 0)` returns what?
 
 ???
 
@@ -187,41 +200,11 @@ The credit limit where there is one, and **0 where it is NULL**: `COALESCE` retu
 
 It is a mistake when the replacement does not mean what the procedure needs, such as putting zeros nobody set into an average.
 
-## unpaid-is-not-open
-title: Query for unpaid invoices
-section: in-between-and-like
-
-Invoices may be Open, Paid, or Disputed. An auditor who wants every unpaid invoice uses `WHERE Status = 'Open'`. What is missing, and what is the fix?
-
-???
-
-**Disputed invoices**, which have not been paid either. Use `Status IN ('Open', 'Disputed')`, or `Status <> 'Paid'` if no status is ever blank.
-
-## like-second-letter
-title: Matching the second letter
-section: in-between-and-like
-
-Which of these names match `VendorName LIKE '_e%'`: Den Builders, Honey Supply LLC, Salmon Logistics, Cub Consulting?
-
-???
-
-**Den Builders** only. The underscore stands for exactly one character, so the second letter must be e. Any number of characters may follow.
-
-## limit-test-on-one-state
-title: Credit limit test for two states
-section: comparison-and-logical-operators
-
-An analyst wants Illinois and New York customers with limits over \$40,000 and writes `State = 'IL' OR State = 'NY' AND CreditLimit > 40000`. Which customers are included by mistake?
-
-???
-
-**Illinois customers with limits of \$40,000 or less.** `AND` is applied first, so the limit is tested only for New York. Write `State IN ('IL', 'NY') AND CreditLimit > 40000`.
-
 ## count-star-vs-column
 title: Counting rows vs. counting values
 section: count-sum-avg-min-and-max
 
-`COUNT(*)` on a Vendors table returns 400, and `COUNT(TaxID)` returns 385. What does the difference show?
+Vendors: `COUNT(*)` is 400, `COUNT(TaxID)` is 385. Meaning?
 
 ???
 
@@ -233,7 +216,7 @@ section: count-sum-avg-min-and-max
 title: AVG with a missing value
 section: count-sum-avg-min-and-max
 
-A Bonus column holds 3000, 6000, 9000, and NULL. What do `AVG(Bonus)` and `AVG(COALESCE(Bonus, 0))` return?
+Bonus 3000, 6000, 9000, NULL: `AVG(Bonus)` vs. `AVG(COALESCE(Bonus, 0))`
 
 ???
 
@@ -244,7 +227,7 @@ A Bonus column holds 3000, 6000, 9000, and NULL. What do `AVG(Bonus)` and `AVG(C
 title: Aggregates when no rows match
 section: aggregates-over-no-rows
 
-A query with no `GROUP BY` selects `COUNT(*)` and `SUM(Amount)`, and its `WHERE` clause matches no rows. What does it return, and what should the reviewer check?
+No `GROUP BY`, no rows match: `COUNT(*)` and `SUM(Amount)`?
 
 ???
 
@@ -256,7 +239,7 @@ Check that the filter matches values the column actually holds. An empty result 
 title: Columns allowed with GROUP BY
 section: group-by-and-having
 
-In standard SQL, what must be true of every column in the `SELECT` list of a query that uses `GROUP BY`?
+`GROUP BY` query: rule for `SELECT` columns
 
 ???
 
@@ -266,7 +249,7 @@ It must either be **in the `GROUP BY`** or sit **inside an aggregate function**.
 title: WHERE vs. HAVING
 section: group-by-and-having
 
-What does `WHERE` filter, what does `HAVING` filter, and why can `WHERE` not test `SUM(Amount) > 20000`?
+`WHERE` vs. `HAVING`
 
 ???
 
@@ -276,7 +259,7 @@ What does `WHERE` filter, what does `HAVING` filter, and why can `WHERE` not tes
 title: WHERE and HAVING together
 section: group-by-and-having
 
-Vendor A has a paid bill of 900 and an open one of 300. Vendor B has open bills of 700 and 500. What does this return?
+Vendor A: paid 900, open 300. Vendor B: open 700 and 500. What does this return?
 
 ```sql
 SELECT Vendor, SUM(Amount) AS Owed
@@ -294,7 +277,7 @@ HAVING SUM(Amount) > 1000;
 title: NULLs in a GROUP BY
 section: nulls-in-groups
 
-Three orders have no status. In a summary with `GROUP BY Status`, what happens to them, and what do `COUNT(*)` and `COUNT(Status)` show for them?
+Three NULL statuses, `GROUP BY Status`: how grouped?
 
 ???
 
@@ -306,7 +289,7 @@ Unlike a filter such as `WHERE Status <> 'Paid'`, the summary keeps these rows, 
 title: Reading a CASE expression
 section: grouping-into-categories-with-case
 
-An invoice is 120 days past due. What does this expression return, and what is wrong with it?
+Invoice 120 days past due: what does this return?
 
 ```sql
 CASE
@@ -320,33 +303,14 @@ END
 
 **'Late'.** `CASE` returns the result of the first condition that is true and ignores the rest, so 'Very late' never appears. Put the test for more than 90 days first.
 
-## case-with-null
-title: CASE and a missing value
-section: grouping-into-categories-with-case
-
-A `CASE` expression sorts invoices into bands by Amount. Where does an invoice with a NULL Amount go, and what check catches rows that fit no band?
-
-???
-
-It fails every `WHEN`, so it falls to the **`ELSE`** value, or to NULL when there is no `ELSE`. **Reconcile the band counts and totals to the source table.**
-
 ## customers-over-a-total
 title: Finding customers over a total
 section: group-by-and-having
+calculation: no
 
-You want each customer whose open invoices total more than \$10,000. Which test belongs in `WHERE`, and which in `HAVING`?
+Customers whose open invoices total over \$10,000: which test in `WHERE`, and which in `HAVING`?
 
 ???
 
 - **`WHERE Status = 'Open'`**, because each invoice has its own status.
 - **`HAVING SUM(Amount) > 10000`**, because the totals exist only after `GROUP BY CustomerID`.
-
-## entries-without-an-approver
-title: Two counts of journal entries
-section: count-sum-avg-min-and-max
-
-On a JournalEntries table, `COUNT(*)` returns 1,000 and `COUNT(ApprovedBy)` returns 940. What are the other 60, and what should the auditor find out about them?
-
-???
-
-**Entries with no approver recorded.** List them with `WHERE ApprovedBy IS NULL`, and find out whether they were posted without approval or the approval was not captured.

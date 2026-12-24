@@ -6,33 +6,20 @@ chapter: bar-nonexchange-revenue-transactions
 title: Four classes of nonexchange revenue
 section: the-four-classes
 
-What are the four classes of nonexchange transactions under GASB 33?
+Nonexchange transactions: four classes, with an example of each
 
 ???
 
-1. **Derived tax revenues**, imposed on exchanges between other parties
-2. **Imposed nonexchange revenues**, assessed on people or property
-3. **Government-mandated**, when one government requires another to run a program and funds it
-4. **Voluntary**, by agreement with no legal mandate
-
-## classifying-nonexchange
-title: Classifying nonexchange revenues
-section: the-four-classes
-
-Classify each kind of government revenue under GASB 33: motor fuel tax, court fines, a federal grant a city applied for, and money for a program the state requires its counties to run.
-
-???
-
-- **Motor fuel tax:** derived tax revenue
-- **Court fines:** imposed nonexchange revenue
-- **Federal grant:** voluntary nonexchange transaction
-- **State-required program:** government-mandated nonexchange transaction
+1. **Derived tax revenues**, on exchanges between others: sales tax, income tax
+2. **Imposed nonexchange revenues**: property tax, fines
+3. **Government-mandated**: a program the state requires and funds
+4. **Voluntary**: a grant the city applied for, a donation
 
 ## derived-tax-recognition
 title: Recognizing derived taxes
 section: recognition-on-the-accrual-basis
 
-On the accrual basis, when does a government recognize the receivable and the revenue for a derived tax, such as a sales tax?
+Sales tax on the accrual basis: asset vs. revenue
 
 ???
 
@@ -44,7 +31,7 @@ On the accrual basis, when does a government recognize the receivable and the re
 title: Recognizing property taxes and fines
 section: recognition-on-the-accrual-basis
 
-On the accrual basis, in what period is property tax revenue recognized, and when is a fine recognized as revenue?
+Accrual basis revenue: property tax vs. a fine
 
 ???
 
@@ -56,7 +43,7 @@ On the accrual basis, in what period is property tax revenue recognized, and whe
 title: Four eligibility requirements
 section: recognition-on-the-accrual-basis
 
-A government recognizes grant revenue when all eligibility requirements are met. What are the four kinds of eligibility requirements under GASB 33?
+GASB 33 eligibility requirements: four kinds
 
 ???
 
@@ -69,27 +56,19 @@ A government recognizes grant revenue when all eligibility requirements are met.
 title: Grant with a purpose restriction
 section: recognition-on-the-accrual-basis
 
-A city receives a \$350,000 grant that must be spent on road repairs. It has met all eligibility requirements but has repaired nothing. How much revenue does it report in the government-wide statements?
+\$350,000 grant for road repairs. Eligibility requirements met, nothing repaired yet.
+
+Government-wide revenue?
 
 ???
 
 **\$350,000.** A purpose restriction is **not** an eligibility requirement, so it does not delay revenue. The unspent grant is reported as restricted net position.
 
-## provider-recognition
-title: Provider's side of a grant
-section: recognition-on-the-accrual-basis
-
-When does a state that provides a grant to its cities recognize its expense in the government-wide statements?
-
-???
-
-When **all eligibility requirements are met**, the same point at which the recipient recognizes revenue. If it has not yet paid, it also recognizes a liability.
-
 ## early-grant-cash
 title: Grant cash received early
 section: what-to-record-when-cash-arrives-early
 
-A government receives grant cash before it can recognize revenue. When is the credit a deferred inflow of resources, and when a liability?
+Grant cash received early: deferred inflow vs. liability
 
 ???
 
@@ -97,21 +76,13 @@ A government receives grant cash before it can recognize revenue. When is the cr
 
 **Liability** (unearned revenue): when **any other** eligibility requirement is unmet, such as a reimbursement requirement.
 
-## matching-condition-unmet
-title: Donation that depends on a match
-section: what-to-record-when-cash-arrives-early
-
-A donor pays a city \$300,000 for a library, on the condition that the city raise \$200,000 from others. The city has not yet raised it. What does the city credit in the government-wide statements?
-
-???
-
-**A liability**, unearned revenue. The condition is a contingency, an eligibility requirement other than time. Revenue follows once the city has raised the \$200,000.
-
 ## sales-tax-not-available
 title: Sales tax collected late
 section: derived-tax-revenue-sales-tax
 
-A city will collect \$80,000 of tax on December sales in April. Its year ends December 31, and its availability period is 60 days. What do the General Fund and the government-wide statements credit at December 31?
+\$80,000 of tax on December sales, due in April. December 31 year-end, 60-day availability.
+
+General Fund vs. government-wide credit?
 
 ???
 
@@ -124,44 +95,13 @@ Cr. Deferred Inflows of Resources (Unavailable Revenue)[di] 80,000
 
 **Government-wide:** sales tax revenue of \$80,000, because the sales occurred in December.
 
-## shared-sales-tax
-title: Share of a state sales tax
-section: shared-revenues
-
-A state shares its sales tax with its cities. In what period does a city recognize its share as revenue on the accrual basis, and what class of transaction is it to the city?
-
-???
-
-The period in which the **underlying sales occur**, the same timing as the state's, estimated if the state has not yet reported the amount. In the governmental funds, it must also be available.
-
-To the city it is a **government-mandated or voluntary** transaction, not a derived tax.
-
-## income-tax-computation
-title: Computing income tax revenue
-section: income-taxes
-
-For Year 2 income, a city collects \$2,000,000 in Year 2, \$150,000 in January and \$100,000 in April of Year 3, and expects \$90,000 of refunds. What is Year 2 revenue government-wide and in the General Fund (60-day availability)?
-
-???
-
-- **Government-wide: \$2,160,000** (\$2,250,000 - \$90,000). The revenue belongs to the year the income was earned.
-- **General Fund: \$2,060,000.** The April collection is not available.
-
-## income-tax-prepaid
-title: Tax payment on next year's income
-section: income-taxes
-
-Late in Year 1, a taxpayer sends a city an estimated payment toward tax on Year 2 income. What does the city record in the government-wide statements at the end of Year 1?
-
-???
-
-**A liability**, not a deferred inflow. For a derived tax, cash received before the underlying exchange occurs (here, earning the income) is a liability.
-
 ## property-tax-computation
 title: Computing property tax revenue
 section: example
 
-A city levies \$4,000,000 for this year and expects 3% to be uncollectible. It collects \$3,500,000 during the year, \$250,000 within 60 days after, and \$130,000 later. What is this year's revenue government-wide and in the General Fund?
+Levy \$4,000,000, 3% uncollectible. Collected \$3,500,000 this year, \$250,000 within 60 days, \$130,000 later.
+
+Government-wide vs. General Fund revenue?
 
 ???
 
@@ -170,22 +110,13 @@ A city levies \$4,000,000 for this year and expects 3% to be uncollectible. It c
 
 Check: \$3,500,000 + \$250,000 = \$3,750,000.
 
-## fines-computation
-title: Computing fine revenue
-section: fines-and-penalties
-
-A court imposes \$50,000 of fines in December and expects \$10,000 to be uncollectible. The city will collect \$25,000 within its availability period and \$15,000 later. What is this year's revenue government-wide and in the General Fund?
-
-???
-
-- **Government-wide: \$40,000**, when the legal claim is enforceable, net of the uncollectible amount
-- **General Fund: \$25,000**, the part that is also available
-
 ## lien-date-entry
 title: Lien date before the levy year
 section: the-lien-date-and-next-years-levy
 
-A city with a December 31 year-end levies \$2,000,000 of property taxes for Year 2. The lien attaches November 1, Year 1, and 2% is expected to be uncollectible. What is the November 1 entry on both bases?
+\$2,000,000 property tax levy for Year 2, lien November 1, Year 1, 2% uncollectible.
+
+November 1 entry?
 
 ???
 
@@ -197,21 +128,13 @@ Cr. Allowance for Uncollectible Taxes[ca] 40,000
 Cr. Deferred Inflows of Resources[di] 1,960,000
 ```
 
-## collections-before-levy-year
-title: Collections before the levy year
-section: the-lien-date-and-next-years-levy
-
-A city's lien for Year 2 property taxes attached in November, Year 1, and it recorded the receivable. In December it collects some of the taxes. What does the collection do to the receivable and to the deferred inflow?
-
-???
-
-It **reduces the receivable but not the deferred inflow**, which stays until Year 2 and then becomes revenue (in the governmental funds, subject to the availability test).
-
 ## reimbursement-grant-entry
 title: Earning a cost-reimbursement grant
 section: example-a-cost-reimbursement-grant
 
-Last year a county received a \$200,000 advance on a federal cost-reimbursement grant. This year it incurs \$450,000 of eligible costs. All other requirements are met. What entry recognizes the revenue in the government-wide statements?
+Cost-reimbursement grant: \$200,000 advance last year, \$450,000 of eligible costs this year.
+
+Government-wide revenue entry?
 
 ???
 
@@ -227,33 +150,11 @@ Cr. Grant Revenue[r] 450,000
 title: Grant revenue on two bases
 section: example-a-cost-reimbursement-grant
 
-A county incurs \$400,000 of eligible costs under a reimbursement grant. It has received \$320,000, and the other \$80,000 will arrive after its availability period. What is grant revenue government-wide and in the governmental fund?
+Reimbursement grant: eligible costs \$400,000, received \$320,000, \$80,000 due after availability period.
+
+Government-wide vs. fund revenue?
 
 ???
 
 - **Government-wide: \$400,000**, because all eligibility requirements are met
 - **Governmental fund: \$320,000.** The \$80,000 receivable is offset by a deferred inflow (unavailable revenue).
-
-## on-behalf-payments
-title: On-behalf payments
-section: pass-through-grants-and-on-behalf-payments
-
-A state pays health insurance premiums directly to an insurer for a school district's employees, and the district is not legally responsible for them. What does the district report?
-
-???
-
-**Revenue and an equal amount of expenditures** (or expenses). Fund balance does not change, but the statements show the full cost of the workforce.
-
-Contributions another government makes to a pension or OPEB plan follow the pension and OPEB standards instead.
-
-## endowment-gift
-title: Endowment vs. gift for a future year
-section: endowments-and-donated-capital-assets
-
-A donor gives a city one gift to hold permanently as an endowment and another that may be spent only in Year 3. When does the city recognize revenue from each in the government-wide statements?
-
-???
-
-**Endowment: on receipt**, if all other eligibility requirements are met. The same holds for a term endowment. The principal of a permanent one is restricted, nonexpendable net position.
-
-**Year 3 gift: in Year 3.** Until then it is a deferred inflow.

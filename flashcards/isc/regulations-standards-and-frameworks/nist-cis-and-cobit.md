@@ -6,7 +6,7 @@ chapter: isc-nist-cis-and-cobit
 title: Three parts of the NIST CSF
 section: nist-cybersecurity-framework-csf
 
-What are the three parts of the NIST Cybersecurity Framework (CSF)?
+Three parts of the NIST CSF
 
 ???
 
@@ -18,7 +18,7 @@ What are the three parts of the NIST Cybersecurity Framework (CSF)?
 title: NIST CSF 2.0 Functions
 section: the-core-six-functions
 
-Name the six Functions of the NIST CSF 2.0 Core. Which one is new in version 2.0?
+NIST CSF 2.0: six Functions, and the new one
 
 ???
 
@@ -30,7 +30,7 @@ They operate at the same time and continuously, not in sequence, with Govern at 
 title: Function for supplier requirements
 section: the-core-six-functions
 
-Under NIST CSF 2.0, which Function covers setting the cybersecurity requirements suppliers must meet and monitoring them over the relationship?
+NIST CSF 2.0 Function: supplier security requirements
 
 ???
 
@@ -42,7 +42,11 @@ The trap is Identify, where CSF 1.1 had placed it.
 title: Matching activities to CSF Functions
 section: the-core-six-functions
 
-Koala Co. (a) performs a cybersecurity risk assessment and (b) runs security awareness training for employees. Which NIST CSF 2.0 Function does each belong to?
+NIST CSF 2.0 Function?
+
+(a) Risk assessment
+
+(b) Awareness training
 
 ???
 
@@ -54,7 +58,7 @@ Koala Co. (a) performs a cybersecurity risk assessment and (b) runs security awa
 title: Respond vs. Recover
 section: the-core-six-functions
 
-In the NIST CSF, what separates the Respond Function from the Recover Function?
+NIST CSF: Respond vs. Recover
 
 ???
 
@@ -68,7 +72,7 @@ Containing malware is Respond; bringing systems back from backup is Recover.
 title: The four CSF Tiers
 section: tiers
 
-Name the four NIST CSF Tiers in order, with the trait that marks each.
+Four NIST CSF Tiers, in order
 
 ???
 
@@ -81,7 +85,7 @@ Name the four NIST CSF Tiers in order, with the trait that marks each.
 title: Choosing a CSF Tier
 section: tiers
 
-Should every organization aim for Tier 4 of the NIST CSF?
+NIST CSF: should every organization aim for Tier 4?
 
 ???
 
@@ -91,7 +95,7 @@ Should every organization aim for Tier 4 of the NIST CSF?
 title: Placing a company in a Tier
 section: supplier-risk-and-information-sharing-across-the-tiers
 
-Kodiak Co. routinely shares cybersecurity information throughout the company and puts baseline security requirements in written supplier agreements. It does not use real-time supplier risk information. Which NIST CSF Tier fits?
+Routine sharing, written supplier rules, no real-time data: NIST CSF Tier?
 
 ???
 
@@ -103,7 +107,7 @@ At Tier 2, sharing is informal and action on supplier risk is inconsistent. At T
 title: Types of CSF Profile
 section: organizational-profiles
 
-In the NIST CSF, how do a Current Profile, a Target Profile, and a Community Profile differ?
+NIST CSF: Current vs. Target vs. Community Profile
 
 ???
 
@@ -115,7 +119,7 @@ In the NIST CSF, how do a Current Profile, a Target Profile, and a Community Pro
 title: CSF Tier vs. CSF Profile
 section: organizational-profiles
 
-An executive asks which cybersecurity outcomes the company achieves today. Does the NIST CSF answer that with a Tier or a Profile?
+NIST CSF: Tier or Profile for outcomes achieved today?
 
 ???
 
@@ -127,7 +131,7 @@ A Tier describes how rigorous and mature the organization's risk governance and 
 title: Creating and using a CSF Profile
 section: creating-and-using-a-profile
 
-What five steps does NIST CSF 2.0 set out for creating and using an Organizational Profile?
+NIST CSF Organizational Profile: five steps
 
 ???
 
@@ -139,26 +143,15 @@ What five steps does NIST CSF 2.0 set out for creating and using an Organization
 
 Scope comes first: a Profile can cover the whole organization or only part of it.
 
-## csf-tier-and-profile-facts
-title: Two facts about a CSF program
-section: organizational-profiles
-
-A company is at Tier 2 of the NIST CSF. It is strong in Protect but weak in Respond and Recover. Which fact describes its practices, and which its outcomes?
-
-???
-
-- **Tier 2** describes its **practices**: how rigorously it governs and manages cybersecurity risk.
-- Its strengths and weaknesses by Function are **outcomes**, recorded in its **Current Profile**.
-
 ## csf-functions-before-an-incident
 title: CSF Functions before an incident
 section: the-core-six-functions
 
-Which NIST CSF 2.0 Function covers each activity?
+NIST CSF 2.0 Function?
 
-1. The board approves a cybersecurity risk strategy.
-2. IT keeps an inventory of hardware, software, and data.
-3. Employees sign in with multifactor authentication.
+1. Board approves a risk strategy
+2. IT inventories hardware and data
+3. Employees sign in with MFA
 
 ???
 
@@ -170,11 +163,11 @@ Which NIST CSF 2.0 Function covers each activity?
 title: CSF Functions around an incident
 section: the-core-six-functions
 
-Which NIST CSF 2.0 Function covers each activity?
+NIST CSF 2.0 Function?
 
-1. A team monitors network traffic for unusual activity.
-2. The team reports ransomware to law enforcement.
-3. The team tells customers that service is back.
+1. Watch traffic for unusual activity
+2. Report ransomware to police
+3. Tell customers service is back
 
 ???
 
@@ -182,33 +175,37 @@ Which NIST CSF 2.0 Function covers each activity?
 2. **Respond** (incident reporting)
 3. **Recover** (recovery communication)
 
+## privacy-framework-three-parts
+title: Parts of the Privacy Framework
+section: nist-privacy-framework
+
+Three parts of the NIST Privacy Framework
+
+???
+
+- **Framework Core:** privacy activities and outcomes, in Functions, Categories, and Subcategories.
+- **Framework Profiles:** current or target privacy activities, selected from the Core.
+- **Framework Implementation Tiers:** how mature privacy risk management is, from Partial to Adaptive.
+
+They mirror the CSF's three parts.
+
 ## privacy-vs-cybersecurity-risk
 title: Privacy risk vs. cybersecurity risk
 section: nist-privacy-framework
 
-Under the NIST Privacy Framework, a system processes personal data exactly as designed and is never breached. Can it still create privacy risk?
+Can a system that is never breached create privacy risk?
 
 ???
 
-**Yes.** Privacy risk comes from **data processing** that causes problems for individuals, such as surveillance or discrimination. No security failure is needed.
+**Yes.** Privacy risk comes from **data processing** that causes problems for individuals, such as an app that tracks workers off duty.
 
-## privacy-and-cybersecurity-overlap
-title: Where privacy and cybersecurity overlap
-section: nist-privacy-framework
-
-In the NIST Privacy Framework, what do cybersecurity risk and privacy risk each come from, and what kind of event is both?
-
-???
-
-- **Cybersecurity risk:** threats to confidentiality, integrity, or availability.
-- **Privacy risk:** data processing that causes problems for individuals.
-- **Both:** a cybersecurity-related privacy event, such as a breach of personal data.
+Cybersecurity risk comes from threats to confidentiality, integrity, or availability. A breach of personal data is **both**.
 
 ## privacy-core-functions
 title: NIST Privacy Framework Functions
 section: nist-privacy-framework
 
-Name the five Functions in the Core of the NIST Privacy Framework.
+NIST Privacy Framework: five Core Functions
 
 ???
 
@@ -220,7 +217,11 @@ The CSF has no Control or Communicate Function. Like the CSF, the framework has 
 title: Matching Privacy Framework Functions
 section: nist-privacy-framework
 
-Panda Industries (a) lets customers delete their data on request and (b) posts a notice describing how it uses data. Which NIST Privacy Framework Function does each serve?
+NIST Privacy Framework Function?
+
+(a) Deleting data on request
+
+(b) Notice of data use
 
 ???
 
@@ -232,7 +233,7 @@ Panda Industries (a) lets customers delete their data on request and (b) posts a
 title: Responding to a privacy event
 section: nist-privacy-framework
 
-Attackers steal personal data. Where does the NIST Privacy Framework point an organization for detecting, responding to, and recovering from the event?
+NIST Privacy Framework: where to turn after a data theft?
 
 ???
 
@@ -242,7 +243,7 @@ To the **CSF's Detect, Respond, and Recover Functions**. The Privacy Framework's
 title: Problematic data action
 section: privacy-risk-assessment
 
-In the NIST Privacy Framework, what is a problematic data action?
+Problematic data action
 
 ???
 
@@ -254,7 +255,7 @@ Privacy risk is the likelihood that individuals will experience such problems an
 title: Responding to privacy risk
 section: privacy-risk-assessment
 
-Grizzly Inc. handles a privacy risk by explaining a planned use of data to customers and asking for their consent. Which of the NIST Privacy Framework's four risk responses is this?
+NIST privacy risk response: asking customers' consent
 
 ???
 
@@ -262,21 +263,11 @@ Grizzly Inc. handles a privacy risk by explaining a planned use of data to custo
 
 The other three are mitigate (reduce it with technical or policy measures), avoid (forgo or end the processing), and accept.
 
-## tracking-after-the-shift
-title: App that tracks workers' locations
-section: nist-privacy-framework
-
-Panda Industries' shift app works as designed and has never been breached, but it records workers' locations after they clock out. Is this a privacy risk, a cybersecurity risk, or both?
-
-???
-
-**A privacy risk only.** The processing itself can harm the workers. Nothing has threatened the confidentiality, integrity, or availability of the data.
-
 ## sp-800-53-applicability
 title: Who uses NIST SP 800-53
 section: nist-sp-800-53
 
-What is NIST SP 800-53, and who must use it?
+NIST SP 800-53, and who must use it
 
 ???
 
@@ -284,11 +275,31 @@ A **catalog of security and privacy controls**. It is **required for U.S. federa
 
 Revision 5 states controls as outcomes, without naming who must implement them, so that anyone can use them.
 
+## sp-800-53-purpose
+title: Purpose of the control catalog
+section: nist-sp-800-53
+
+NIST SP 800-53: purpose
+
+???
+
+To give organizations **security and privacy controls** that protect their operations and assets, individuals, other organizations, and the nation from **a wide range of threats**, including hostile attacks, human errors, natural disasters, structural failures, and privacy risks.
+
+## sp-800-53-audience
+title: Audience of the control catalog
+section: nist-sp-800-53
+
+NIST SP 800-53: target audience
+
+???
+
+People with security and privacy responsibilities **across the system life cycle**: those who design and develop systems, manage and oversee risk, implement and operate controls, and **assess and monitor** them, such as auditors.
+
 ## common-vs-hybrid-controls
 title: NIST SP 800-53 control types
 section: how-the-catalog-is-organized
 
-Under NIST SP 800-53, one guarded data center provides physical security for 15 systems. What type of control is this, and what are the other two types?
+One guarded data center protects 15 systems: NIST control type?
 
 ???
 
@@ -300,7 +311,7 @@ A **system-specific** control serves one system, and a **hybrid** control is par
 title: Organization-defined parameters
 section: organization-defined-parameters
 
-Many NIST SP 800-53 controls leave blanks, called organization-defined parameters. What two forms do they take?
+Organization-defined parameters: two forms
 
 ???
 
@@ -309,45 +320,33 @@ Many NIST SP 800-53 controls leave blanks, called organization-defined parameter
 
 Each organization fills in the blanks to fit its risks and requirements, and the control is then assessed against the completed statement.
 
-## sp-800-53-false-claims
-title: Two claims about SP 800-53
-section: nist-sp-800-53
-
-A consultant says that (a) only federal agencies can use NIST SP 800-53 and (b) each control names the job title responsible for it. Is either right?
-
-???
-
-**Neither.**
-
-(a) It is **required** for federal information systems, but any organization may adopt it voluntarily.
-
-(b) Revision 5 states controls as **outcomes**, without naming who must carry them out.
-
 ## sp-800-53-selecting-controls
 title: Deciding which controls to use
 section: nist-sp-800-53
 
-Who decides which NIST SP 800-53 controls an organization needs, and what does it do with them after choosing them?
+NIST SP 800-53: who chooses the controls?
 
 ???
 
 **The organization itself**, by managing risk through a defined process. It **selects and tailors** controls to its systems and risk tolerance, then **implements, assesses, and monitors** them.
 
-## sp-800-53-inherited-control
-title: One data center, many systems
-section: how-the-catalog-is-organized
+## cis-controls-definition
+title: CIS Controls
+section: cis-controls-v81
 
-Thirty of Kodiak Partners' systems rely on one data center. Under NIST SP 800-53, must its physical security be implemented separately for each system?
+CIS Controls: what they are, and how many
 
 ???
 
-**No.** It can be a **common control**, implemented once and inherited by all 30 systems.
+**18 prioritized Controls** from the Center for Internet Security that defend against the most common attacks. Each contains specific actions called **safeguards**. They are voluntary.
+
+Version 8.1 added a **Govern** security function to align with NIST CSF 2.0.
 
 ## cis-implementation-groups
 title: CIS Implementation Groups
 section: cis-controls-v81
 
-How do the CIS Controls' three Implementation Groups differ, and which suits a small company with limited IT and security expertise?
+CIS Implementation Groups: which suits a small company?
 
 ???
 
@@ -361,7 +360,13 @@ How do the CIS Controls' three Implementation Groups differ, and which suits a s
 title: Matching problems to CIS Controls
 section: cis-controls-v81
 
-Name the CIS Control that addresses each problem: (a) new laptops run on insecure default settings, (b) no one collects or reviews logs, (c) a vendor running a critical platform was never evaluated.
+CIS Control?
+
+(a) Insecure default settings
+
+(b) Logs never reviewed
+
+(c) Vendor never vetted
 
 ???
 
@@ -377,7 +382,11 @@ There are 18 Controls, each made up of specific actions called safeguards.
 title: Two easily confused CIS Controls
 section: controls-that-are-easy-to-confuse
 
-Bear Co. finds (a) a former employee's account still active and (b) a clerk's account with rights beyond the clerk's role. Which CIS Control addresses each?
+CIS Control?
+
+(a) Ex-employee's account still active
+
+(b) Clerk's rights exceed the role
 
 ???
 
@@ -389,7 +398,7 @@ Bear Co. finds (a) a former employee's account still active and (b) a clerk's ac
 title: CIS Controls for passwords and sign-in
 section: controls-that-are-easy-to-confuse
 
-Which CIS Control covers accounts with weak or shared passwords, and which covers multifactor authentication for sensitive data?
+CIS Controls: weak or shared passwords vs. MFA
 
 ???
 
@@ -400,7 +409,7 @@ Which CIS Control covers accounts with weak or shared passwords, and which cover
 title: The two CIS network Controls
 section: controls-that-are-easy-to-confuse
 
-How do the CIS Controls on Network Infrastructure Management and Network Monitoring and Defense differ?
+CIS Controls: network infrastructure vs. network monitoring
 
 ???
 
@@ -411,21 +420,73 @@ How do the CIS Controls on Network Infrastructure Management and Network Monitor
 title: CIS Controls for a small firm
 section: cis-controls-v81
 
-Name the CIS Control that addresses each problem at a small accounting firm.
+CIS Control?
 
-1. Unknown laptops appear on the network.
-2. After a ransomware attack, files could not be restored.
+1. Unknown laptops on the network
+2. Files not restorable after ransomware
 
 ???
 
 1. **Inventory and Control of Enterprise Assets** (Control 1)
 2. **Data Recovery** (Control 11)
 
+## cis-asset-vs-software-inventory
+title: The first two CIS Controls
+section: cis-controls-v81
+
+CIS Control 1 vs. Control 2
+
+???
+
+**Control 1**, Inventory and Control of **Enterprise Assets:** know every **device** connected, so unmanaged ones can be found and removed.
+
+**Control 2**, Inventory and Control of **Software Assets:** know all software, so only authorized software is installed and runs.
+
+## cis-vulnerabilities-malware-testing
+title: Three CIS Controls on weaknesses
+section: cis-controls-v81
+
+CIS Control?
+
+(a) Months of unpatched flaws
+
+(b) No anti-malware
+
+(c) No simulated attacks
+
+???
+
+(a) **Continuous Vulnerability Management** (Control 7)
+
+(b) **Malware Defenses** (Control 10)
+
+(c) **Penetration Testing** (Control 18)
+
+## cis-data-software-incident
+title: Three more CIS Controls
+section: cis-controls-v81
+
+CIS Control?
+
+(a) No data classification
+
+(b) Insecure in-house code
+
+(c) No plan for attacks
+
+???
+
+(a) **Data Protection** (Control 3)
+
+(b) **Application Software Security** (Control 16)
+
+(c) **Incident Response Management** (Control 17)
+
 ## cis-phishing-controls
 title: CIS Controls against phishing
 section: cis-controls-v81
 
-Staff keep clicking links in phishing emails. Which CIS Control addresses their behavior, and which is the technical defense?
+CIS Controls for phishing: behavior vs. technical defense
 
 ???
 
@@ -436,7 +497,7 @@ Staff keep clicking links in phishing emails. Which CIS Control addresses their 
 title: COBIT governance vs. management
 section: cobit-2019
 
-Under COBIT 2019, what does governance do, what does management do, and which is usually the board's job?
+COBIT 2019: governance vs. management
 
 ???
 
@@ -444,11 +505,28 @@ Under COBIT 2019, what does governance do, what does management do, and which is
 
 **Management plans, builds, runs, and monitors** activities in line with that direction (the APO, BAI, DSS, and MEA domains).
 
+## cobit-domains
+title: COBIT domains
+section: cobit-2019
+
+COBIT 2019: five domains, governance vs. management
+
+???
+
+**Governance:** Evaluate, Direct and Monitor (EDM)
+
+**Management:**
+
+- Align, Plan and Organize (APO)
+- Build, Acquire and Implement (BAI)
+- Deliver, Service and Support (DSS)
+- Monitor, Evaluate and Assess (MEA)
+
 ## cobit-system-principles
 title: COBIT governance system principles
 section: governance-system-principles-six
 
-What are COBIT 2019's six governance system principles?
+COBIT 2019: six governance system principles
 
 ???
 
@@ -465,7 +543,7 @@ They describe the governance system an enterprise builds, not the COBIT framewor
 title: COBIT governance framework principles
 section: governance-framework-principles-three
 
-What are COBIT 2019's three governance framework principles?
+COBIT 2019: three governance framework principles
 
 ???
 
@@ -479,7 +557,7 @@ They describe how the COBIT framework itself is built. Do not mix them up with t
 title: Components of a governance system
 section: components-of-a-governance-system-seven
 
-What are COBIT 2019's seven components of a governance system?
+COBIT 2019: seven governance system components
 
 ???
 
@@ -495,7 +573,7 @@ What are COBIT 2019's seven components of a governance system?
 title: Design factor vs. focus area
 section: design-factors-and-focus-areas
 
-In COBIT 2019, is digital transformation an example of a design factor or a focus area, and what is the difference?
+COBIT 2019 digital transformation: design factor or focus area?
 
 ???
 
@@ -507,7 +585,7 @@ A **design factor** influences how the enterprise designs its governance system.
 title: COBIT goals cascade
 section: the-goals-cascade
 
-In what order does COBIT 2019's goals cascade move from stakeholders to the objectives an enterprise should emphasize?
+COBIT 2019 goals cascade: four steps in order
 
 ???
 
@@ -518,39 +596,31 @@ In what order does COBIT 2019's goals cascade move from stakeholders to the obje
 
 The trap is swapping the middle two: business goals come first, then what I&T must deliver to support them.
 
-## cobit-classify-scope-and-content
-title: Classifying two COBIT principles
+## cobit-classify-principles
+title: Classifying COBIT principles
 section: governance-framework-principles-three
 
-Is each a COBIT 2019 governance system principle or a governance framework principle?
+COBIT 2019: system or framework principle?
 
-1. It covers technology throughout the enterprise, not only in IT.
-2. It can take in new content to address new issues.
+(a) Covers technology outside IT too
 
-???
+(b) Allows new content
 
-1. **System** principle: end-to-end governance system.
-2. **Framework** principle: open and flexible.
-
-## cobit-classify-roles-and-standards
-title: COBIT roles and related standards
-section: governance-system-principles-six
-
-Is each a COBIT 2019 governance system principle or a governance framework principle?
-
-1. The board directs, and management plans, builds, and runs.
-2. COBIT is kept in line with related standards.
+(c) Works with other standards
 
 ???
 
-1. **System** principle: governance distinct from management.
-2. **Framework** principle: aligned to major standards.
+(a) **System** principle: end-to-end governance system.
+
+(b) **Framework** principle: open and flexible.
+
+(c) **Framework** principle: aligned to major standards.
 
 ## cobit-steering-committee
 title: IT steering committee in COBIT
 section: components-of-a-governance-system-seven
 
-In COBIT 2019, which component of a governance system is an IT steering committee, and which component is often underestimated as a success factor?
+COBIT 2019 component: IT steering committee
 
 ???
 
@@ -561,7 +631,9 @@ In COBIT 2019, which component of a governance system is an IT steering committe
 title: Frameworks sorted by level
 section: how-the-frameworks-fit-together
 
-Sort these by the level they work at (governance, outcomes, or controls): COBIT 2019, the NIST CSF, the NIST Privacy Framework, NIST SP 800-53, and the CIS Controls.
+Governance, outcomes, or controls?
+
+COBIT 2019, NIST CSF, NIST Privacy Framework, NIST SP 800-53, CIS Controls
 
 ???
 
@@ -575,28 +647,14 @@ The outcome frameworks do not say exactly which controls to use. The control sou
 title: Matching needs to frameworks
 section: how-the-frameworks-fit-together
 
-Which framework fits each need?
+Which framework?
 
-1. A short, prioritized list of safeguards for a small IT team
-2. The control catalog required for a federal agency's system
-3. A structure for how the board governs information and technology
+1. Prioritized safeguards for a small IT team
+2. Control catalog for a federal system
+3. Board governance of technology
 
 ???
 
 1. **CIS Controls**, starting with IG1
 2. **NIST SP 800-53**
 3. **COBIT 2019**
-
-## framework-for-outcomes
-title: Frameworks for outcomes
-section: how-the-frameworks-fit-together
-
-Which framework fits each need?
-
-1. Telling the board which cybersecurity outcomes the company achieves now and which it wants to achieve
-2. Managing the risks people face from the company's use of their data
-
-???
-
-1. The **NIST CSF**, through its Current and Target Profiles
-2. The **NIST Privacy Framework**

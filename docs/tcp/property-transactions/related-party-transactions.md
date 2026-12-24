@@ -1,5 +1,6 @@
 ---
 uid: tcp-related-party-transactions
+description: "Related party sales: constructive ownership, disallowed losses, and imputed interest. Free TCP chapter with practice questions."
 ---
 
 # Related Party Transactions

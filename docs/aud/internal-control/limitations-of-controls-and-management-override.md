@@ -1,5 +1,6 @@
 ---
 uid: aud-limitations-of-controls-and-management-override
+description: "Why internal control has limits, how management overrides it, and the required procedures. Free AUD chapter with practice questions."
 ---
 
 # Limitations of Controls and Management Override

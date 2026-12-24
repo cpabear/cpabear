@@ -2,21 +2,52 @@
 chapter: tcp-gains-and-losses-on-asset-disposition
 ---
 
+## three-kinds-of-property
+title: Three groups of assets
+section: three-kinds-of-property
+
+Capital asset, Section 1231, or ordinary: how a gain or loss is taxed
+
+???
+
+| | Gain | Loss |
+|---|---|---|
+| Capital | Capital | Capital |
+| §1231, net, after recapture | Long-term capital | Ordinary |
+| Ordinary | Ordinary | Ordinary |
+
+- **Capital:** investments, and personal-use property (its losses are not deductible)
+- **Ordinary:** inventory, receivables, business property held 1 year or less
+
 ## holding-period-count
 title: Counting the holding period
 section: holding-period
 
-Bear Co. buys a machine for its business on May 8, Year 1. What is the first day it can sell the machine and have held it more than one year?
+Machine bought May 8, Year 1: first day held more than one year?
 
 ???
 
 **May 9, Year 2.** The count starts the day after the purchase and includes the day of sale. A sale on May 8, Year 2, gives a holding period of exactly one year, which is not more than one year.
 
+## holding-period-carried-over
+title: Holding periods that carry over
+section: holding-period
+
+Holding period of property from a gift, a like-kind exchange, and an inheritance
+
+???
+
+- **Gift, donor's basis:** the donor's period is added.
+- **Like-kind exchange:** the old property's period is added.
+- **Inheritance:** always more than one year, however soon the heir sells.
+
 ## business-property-one-year-or-less
 title: Business equipment held exactly one year
 section: holding-period
 
-A sole proprietor sells a delivery van used in the business at a \$9,000 gain after holding it exactly one year. Depreciation taken was \$5,000. What is the character of the gain?
+Business van held exactly one year, sold at a \$9,000 gain after \$5,000 of depreciation.
+
+Character of the gain?
 
 ???
 
@@ -28,19 +59,21 @@ Depreciable business property held one year or less is neither a capital asset n
 title: Digital asset received for services
 section: digital-assets-received-as-income
 
-A freelance designer is paid in ether worth \$6,000 and sells it five months later for \$4,500. What does the designer report?
+Freelancer is paid in ether worth \$6,000 and sells it five months later for \$4,500.
+
+What is reported?
 
 ???
 
 **\$6,000 of ordinary income, then a \$1,500 short-term capital loss.**
 
-The income is the ether's fair market value when the designer gains control of it, it is subject to self-employment tax, and it becomes the basis. The later drop in price does not reduce the income already reported.
+The income is the ether's fair market value when received. It is subject to self-employment tax and becomes the basis. The later drop in price does not reduce it.
 
 ## section-1231-property
 title: Section 1231 property
 section: what-qualifies
 
-What three tests make an asset Section 1231 property?
+Section 1231 property: three tests
 
 ???
 
@@ -52,7 +85,7 @@ What three tests make an asset Section 1231 property?
 title: Sorting assets under Section 1231
 section: what-qualifies
 
-Each was held 3 years by a sole proprietor. Which are Section 1231 property: the land under the shop, goods held for sale, a personal car, and stock held as an investment?
+Held 3 years, which is Section 1231: shop land, inventory, personal car, investment stock?
 
 ???
 
@@ -62,17 +95,17 @@ Each was held 3 years by a sole proprietor. Which are Section 1231 property: the
 title: Involuntary conversions and Section 1231
 section: what-qualifies
 
-Besides sales of business property, which involuntary conversions of property held more than one year count as Section 1231 transactions?
+Involuntary conversions that count under Section 1231
 
 ???
 
-Those of **business property**, and those of **capital assets held in connection with a business**.
+Those of **business property**, and those of **capital assets held in connection with a business or an investment**, when the property was held **more than one year**.
 
 ## section-1231-netting
 title: Net Section 1231 result
 section: the-1231-netting-process
 
-After recapture, how is a net Section 1231 gain for the year treated, and how is a net Section 1231 loss?
+Net Section 1231 gain vs. net loss
 
 ???
 
@@ -82,11 +115,27 @@ After recapture, how is a net Section 1231 gain for the year treated, and how is
 
 Section 1231 property gets the better of both treatments, although it is not a capital asset.
 
+## section-1231-netting-computation
+title: Netting two business sales
+section: the-1231-netting-process
+
+Business assets held 4 years: land sold at a \$150,000 gain, truck at a \$20,000 loss. No prior Section 1231 losses.
+
+Result?
+
+???
+
+**\$130,000 of long-term capital gain.** Both are §1231 items, so they are netted: \$150,000 - \$20,000.
+
+The truck's loss is not deducted separately as an ordinary loss. It is ordinary only when the year's §1231 items net to a **loss**.
+
 ## section-1231-lookback
 title: Section 1231 lookback
 section: the-1231-lookback-rule
 
-Avery has a \$45,000 net Section 1231 gain in Year 5. Avery deducted a \$28,000 net Section 1231 loss in Year 2, and \$10,000 of it was recaptured in Year 4. What is the character of the Year 5 gain?
+Avery's net Section 1231 results: Year 2 loss \$28,000 (\$10,000 recaptured in Year 4), Year 5 gain \$45,000.
+
+Character of the Year 5 gain?
 
 ???
 
@@ -98,7 +147,9 @@ A net §1231 gain is ordinary to the extent of nonrecaptured net §1231 losses f
 title: Section 1231 gain on a K-1
 section: section-1231-items-from-partnerships-and-s-corporations
 
-A partnership with no past Section 1231 losses passes a \$25,000 Section 1231 gain to Dana. Dana has \$9,000 of nonrecaptured Section 1231 losses from two years ago and no other items this year. How is the gain treated?
+Dana's K-1: \$25,000 Section 1231 gain. Nonrecaptured losses: Dana \$9,000, partnership none.
+
+Treatment of the gain?
 
 ???
 
@@ -110,7 +161,9 @@ Each owner nets the K-1 share with the owner's own §1231 items and applies the 
 title: Section 1245 recapture
 section: the-rule
 
-Polar Inc. sells equipment held 3 years for \$95,000. It cost \$80,000, and \$30,000 of depreciation was taken. Split the gain by character.
+Equipment held 3 years sells for \$95,000. Cost \$80,000, depreciation \$30,000.
+
+Character of the gain?
 
 ???
 
@@ -118,11 +171,25 @@ Polar Inc. sells equipment held 3 years for \$95,000. It cost \$80,000, and \$30
 
 Adjusted basis is \$50,000, so the gain is \$45,000. It is ordinary up to **all** depreciation taken, bonus and §179 included, and only the gain above that is §1231 gain. A sale at a loss has nothing to recapture.
 
+## section-1245-sale-at-a-loss
+title: Equipment sold below its basis
+section: sale-at-a-loss
+
+Equipment held 4 years: cost \$50,000, depreciation \$35,000, sold for \$11,000.
+
+Recapture, and character of the result?
+
+???
+
+**No recapture, and a \$4,000 §1231 loss:** \$11,000 - (\$50,000 - \$35,000).
+
+Recapture applies only to a **gain**. It never creates or increases a loss.
+
 ## section-1245-property
 title: Identifying Section 1245 property
 section: the-rule
 
-Which of these are Section 1245 property: a purchased customer list being amortized, a warehouse depreciated straight-line, land, a single-purpose agricultural structure?
+Which are Section 1245: amortized customer list, warehouse, land, single-purpose agricultural structure?
 
 ???
 
@@ -134,7 +201,9 @@ Section 1245 reaches past equipment and vehicles to amortizable §197 intangible
 title: Recapture after gift vs. death
 section: gifts-inheritances-and-recapture
 
-Business equipment has a \$12,000 adjusted basis after \$28,000 of depreciation and is worth \$30,000. A relative receives it and sells it at once for \$30,000. How much is recaptured if it came by gift, and how much if by inheritance?
+Relative gets equipment (basis \$12,000, depreciation \$28,000), sells it at once at FMV, \$30,000.
+
+Recapture: gift vs. inheritance?
 
 ???
 
@@ -146,7 +215,7 @@ Business equipment has a \$12,000 adjusted basis after \$28,000 of depreciation 
 title: Section 1250 recapture
 section: the-rule-1
 
-What does Section 1250 recapture as ordinary income, and why is the amount usually zero for a building placed in service after 1986?
+Section 1250 recapture
 
 ???
 
@@ -158,7 +227,9 @@ Buildings placed in service after 1986 must be depreciated straight-line, so the
 title: Bonus depreciation on building improvements
 section: bonus-depreciation-and-179-on-real-property
 
-A building is sold with \$60,000 of qualified improvements, fully deducted as bonus depreciation. Straight-line would have been \$15,000. What is the character of the \$60,000 of gain on the improvements?
+Qualified improvements sold: \$60,000 of bonus depreciation, \$15,000 if straight-line.
+
+Character of the \$60,000 gain on them?
 
 ???
 
@@ -170,7 +241,9 @@ Bonus depreciation is not straight-line, so the part above straight-line is exce
 title: Section 179 on building improvements
 section: bonus-depreciation-and-179-on-real-property
 
-An owner expensed a \$60,000 roof on a business building under Section 179. When the building is sold, \$60,000 of the gain is attributable to the roof. How much of that is ordinary income?
+\$60,000 roof on a business building, expensed under Section 179. Gain on the roof at sale: \$60,000.
+
+How much is ordinary income?
 
 ???
 
@@ -180,7 +253,9 @@ An owner expensed a \$60,000 roof on a business building under Section 179. When
 title: Building sold by a corporation
 section: corporations-the-291-add-on
 
-Grizzly Inc., a C corporation, sells an office building at a \$150,000 gain after taking \$200,000 of straight-line depreciation. What is the character of the gain?
+C corp sells an office building: \$150,000 gain, \$200,000 of straight-line depreciation.
+
+Character of the gain?
 
 ???
 
@@ -192,7 +267,9 @@ Section 291 makes a corporation treat as ordinary 20% of the lesser of the gain 
 title: Layers of gain on a building
 section: the-rule-2
 
-An individual sells a post-1986 business building for \$700,000. It cost \$600,000 (excluding land), and \$180,000 of straight-line depreciation was taken. With no other Section 1231 items and no prior losses, how is the gain taxed?
+Individual sells a post-1986 building for \$700,000: cost \$600,000, straight-line depreciation \$180,000.
+
+How is the gain taxed?
 
 ???
 
@@ -203,23 +280,11 @@ Adjusted basis is \$420,000, so the gain is \$280,000:
 
 There is no §1250 recapture, because the depreciation was straight-line.
 
-## lookback-and-25-percent-layer
-title: Lookback and the 25% layer
-section: the-rule-2
-
-An individual has a \$90,000 net Section 1231 gain, of which \$70,000 is unrecaptured Section 1250 gain, and \$20,000 of nonrecaptured Section 1231 losses. How much of the gain is taxed at up to 25%?
-
-???
-
-**\$50,000.** Lookback recapture comes out of the 25% portion first: \$70,000 - \$20,000.
-
-The \$20,000 is ordinary income, and the other \$20,000 is taxed at 0%, 15%, or 20%. The 25% portion can also never exceed the net §1231 gain.
-
 ## capital-loss-ordering
 title: Capital losses and rate layers
 section: capital-losses-and-the-25-layer
 
-In what order does a net short-term capital loss reduce an individual's long-term gains?
+Net short-term loss against long-term gains: order
 
 ???
 
@@ -235,7 +300,7 @@ A capital loss carryover is applied in the same order.
 title: Order of the character steps
 section: putting-it-together-the-order-of-operations
 
-Once the gain or loss on each business asset is computed, what five steps settle its character, in order?
+Character of business asset sales: five steps
 
 ???
 
@@ -249,7 +314,7 @@ Once the gain or loss on each business asset is computed, what five steps settle
 title: Section 1244 stock requirements
 section: the-rule-3
 
-For a loss on stock to be ordinary under Section 1244, who must have issued the stock, for what, and who must hold it?
+Section 1244 ordinary loss: issuer, consideration, holder
 
 ???
 
@@ -261,7 +326,7 @@ For a loss on stock to be ordinary under Section 1244, who must have issued the 
 title: Section 1244 tests for the corporation
 section: the-rule-3
 
-What size limit and what gross receipts test must a corporation meet for its stock to qualify under Section 1244?
+Section 1244 corporation: size and gross receipts tests
 
 ???
 
@@ -272,7 +337,9 @@ What size limit and what gross receipts test must a corporation meet for its sto
 title: Section 1244 loss limit
 section: the-rule-3
 
-Dana, who is single, buys qualifying Section 1244 stock from the issuing corporation for \$90,000 and sells all of it three years later for \$20,000. What is the character of the loss?
+Dana, single, buys Section 1244 stock from the issuer for \$90,000, sells it three years later for \$20,000.
+
+Character of the loss?
 
 ???
 
@@ -284,7 +351,7 @@ The annual ordinary limit is \$50,000, or \$100,000 on a joint return. The exces
 title: Timing of worthless stock
 section: worthless-stock
 
-A calendar-year investor bought stock on October 1, Year 1, and it became completely worthless on June 1, Year 2. On what date is the loss treated as occurring, and is it short-term or long-term?
+Stock bought October 1, Year 1, worthless June 1, Year 2: date and term of loss
 
 ???
 
@@ -296,28 +363,18 @@ The loss is capital unless §1244 applies. A partial decline in value is not ded
 title: Worthless stock of a subsidiary
 section: worthless-stock
 
-What two tests let a domestic corporation deduct its loss on a subsidiary's worthless stock as an ordinary loss?
+Worthless subsidiary stock: two tests for an ordinary loss
 
 ???
 
 1. It owns at least **80%** of the subsidiary's voting power and 80% of its value.
 2. More than **90%** of the subsidiary's gross receipts, for all its years, came from active sources rather than passive income such as rents, dividends, and interest.
 
-## worthless-stock-below-80-percent
-title: Worthless stock of a 60% subsidiary
-section: worthless-stock
-
-A corporation's stock in a 60%-owned operating subsidiary becomes worthless. What is the character of the loss, and what can the corporation use it against?
-
-???
-
-A **capital loss**, because ownership is below 80%. A corporation can use it **only against capital gains**.
-
 ## qsbs-exclusion-percentages
 title: Qualified small business stock exclusion
 section: section-1202-qualified-small-business-stock
 
-For qualified small business stock acquired after July 4, 2025, what percentage of the gain can a noncorporate holder exclude after 3, 4, and 5 years?
+Qualified small business stock acquired after July 4, 2025: exclusion percentages
 
 ???
 
@@ -325,23 +382,13 @@ For qualified small business stock acquired after July 4, 2025, what percentage 
 
 Gain left taxable by a partial exclusion is taxed at a maximum of 28%. Older stock gets nothing until it has been held more than 5 years.
 
-## qsbs-rollover
-title: Reinvesting small business stock proceeds
-section: rolling-over-qsbs-gain-1045
-
-Casey sells qualified small business stock, held 2 years with a \$200,000 basis, for \$700,000. Within 45 days Casey buys \$600,000 of other qualifying stock and elects a rollover. How much gain is recognized, and what is the new stock's basis?
-
-???
-
-**\$100,000 of gain and a \$200,000 basis.** Gain is recognized only to the extent the \$700,000 realized exceeds the \$600,000 reinvested. The other \$400,000 of gain reduces the new basis: \$600,000 - \$400,000.
-
-The old stock must be held more than 6 months and the new stock bought within 60 days of the sale.
-
 ## installment-gain
 title: Installment sale gain
 section: basic-installment-sale
 
-Jordan sells investment land with a \$90,000 basis for \$150,000, taking \$30,000 at closing and \$40,000 in each of the next three years. How much gain is recognized in the year of sale?
+Land (basis \$90,000) sold for \$150,000: \$30,000 at closing, \$40,000 in each of the next three years.
+
+Gain in year of sale?
 
 ???
 
@@ -349,11 +396,28 @@ Jordan sells investment land with a \$90,000 basis for \$150,000, taking \$30,00
 
 Each later \$40,000 payment brings \$16,000 of gain. The method applies automatically unless the seller elects out.
 
+## gross-profit-percentage
+title: Gross profit percentage
+section: the-rule-4
+
+Installment sale: gross profit percentage and contract price
+
+???
+
+**Gross profit ÷ contract price**
+
+- **Gross profit:** selling price - adjusted basis - selling expenses
+- **Contract price:** selling price - mortgage the buyer assumes + any excess of that mortgage over basis
+
+Each year's gain is the payments received × the percentage.
+
 ## installment-mortgage-over-basis
 title: Assumed mortgage above basis
 section: mortgage-exceeding-basis
 
-Kodiak Corp. sells land with a \$100,000 basis for \$300,000. The buyer assumes its \$140,000 mortgage and pays the rest over four years. What are the contract price and the gross profit percentage?
+Land (basis \$100,000) sold for \$300,000. Buyer assumes a \$140,000 mortgage, pays the rest over four years.
+
+Contract price, gross profit percentage?
 
 ???
 
@@ -369,7 +433,9 @@ An assumed mortgage at or below basis is not a payment at all.
 title: Recapture on an installment sale
 section: depreciation-recapture-is-never-deferred
 
-Equipment with a \$60,000 adjusted basis, after \$40,000 of depreciation, is sold for \$200,000: \$50,000 at closing and \$50,000 in each of the next three years. How much gain is recognized in the year of sale?
+Equipment (adjusted basis \$60,000, depreciation \$40,000) sold for \$200,000: \$50,000 at closing, \$50,000 a year for three years.
+
+Gain in year of sale?
 
 ???
 
@@ -381,7 +447,7 @@ Only the other \$100,000 of the \$140,000 gain is spread: \$100,000 ÷ \$200,000
 title: Sales barred from installment reporting
 section: when-the-installment-method-is-not-available
 
-Which four kinds of sales generally cannot use the installment method?
+Installment method: four kinds of barred sales
 
 ???
 
@@ -396,7 +462,9 @@ In any other sale, the recapture part of the gain is still recognized in full in
 title: Resale by a related buyer
 section: related-party-installment-sales
 
-Alex sells land (basis \$60,000) to a daughter for \$200,000, taking \$50,000 down and a note for the rest. A year later, with nothing more paid, the daughter resells the land for \$180,000. How much gain does Alex recognize because of the resale?
+Alex sells a daughter land (basis \$60,000) for \$200,000, \$50,000 down. A year later the daughter resells it for \$180,000.
+
+Alex's gain on resale?
 
 ???
 
@@ -408,7 +476,7 @@ The gross profit percentage is \$140,000 ÷ \$200,000 = 70%, and 70% × \$130,00
 title: Electing out of installment reporting
 section: electing-out-of-the-installment-method
 
-How does a seller elect out of the installment method, and can the election be revoked?
+Electing out of the installment method: how?
 
 ???
 
@@ -420,7 +488,7 @@ It pays when the gain is cheap to report now, such as when a C corporation has a
 title: Parting with an installment note
 section: selling-or-giving-away-an-installment-note
 
-Which ways of parting with an installment note trigger the deferred gain, and which two transfers do not?
+Disposing of an installment note: what triggers gain?
 
 ???
 

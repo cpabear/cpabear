@@ -1,5 +1,6 @@
 ---
 uid: tcp-c-corporations
+description: "C corporation NOLs, capital losses, shareholder transactions, consolidated returns, and foreign income. Free TCP chapter with practice questions."
 ---
 
 # C Corporations
@@ -557,7 +558,7 @@ If the IRS treats the advance as equity, Bear Co.'s "interest" payments become n
 
 The debt-or-equity question comes back if the corporation fails. A shareholder who made a real loan has a bad debt. A shareholder whose "loan" was really a contribution to capital has only more basis in worthless stock.
 
-For an individual shareholder, a loan to the corporation is usually a **nonbusiness bad debt** (§166(d)). It is deductible only when it becomes wholly worthless, not when it is partly worthless, and it is treated as a **short-term capital loss**, however long the loan was outstanding. It is a business bad debt, deductible as an ordinary loss, only if the shareholder's dominant motive for the loan was to protect a trade or business, such as a job as the corporation's employee, rather than an investment (*United States v. Generes*, 1972). Debt issued as a corporate bond in registered form or with interest coupons is a security instead, and its worthlessness is a capital loss under §165(g). Section 166(d) does not apply to a corporation, so a corporate shareholder's worthless loan is an ordinary deduction.
+For an individual shareholder, a loan to the corporation is usually a **nonbusiness bad debt** (§166(d)). It is deductible only when it becomes wholly worthless, not when it is partly worthless, and it is treated as a **short-term capital loss**, however long the loan was outstanding. It is a business bad debt, deductible as an ordinary loss, only if the shareholder's dominant motive for the loan was to protect a trade or business, such as a job as the corporation's employee, rather than an investment (*United States v. Generes*, 1972). Even then, a shareholder who lends to protect a job gets little from it: for an employee, the deduction is a miscellaneous itemized deduction (*Graves v. Commissioner*, T.C. Memo. 2004-140), which individuals can no longer take. Debt issued as a corporate bond in registered form or with interest coupons is a security instead, and its worthlessness is a capital loss under §165(g). Section 166(d) does not apply to a corporation, so a corporate shareholder's worthless loan is an ordinary deduction.
 
 Stock that becomes worthless also produces a capital loss, treated as a sale on the last day of the tax year (§165(g)), long-term if the stock was held more than a year by then. Section 1244 can make part of a loss on qualifying small business stock ordinary, but it applies only to stock, never to a loan.
 

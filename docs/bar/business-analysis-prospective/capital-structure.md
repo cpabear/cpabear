@@ -1,5 +1,6 @@
 ---
 uid: bar-capital-structure
+description: "Debt and equity financing, WACC, CAPM, leverage, loan covenants, and the best mix of capital. Free BAR chapter with practice questions."
 ---
 
 # Capital Structure

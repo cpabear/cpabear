@@ -2,11 +2,25 @@
 chapter: bar-revenue-recognition
 ---
 
+## contract-criteria
+title: Criteria for a contract
+section: the-five-step-model-in-brief
+
+Contract with a customer: five criteria
+
+???
+
+1. Both parties have **approved** it and are committed.
+2. Each party's **rights** are identifiable.
+3. The **payment terms** are identifiable.
+4. It has **commercial substance**.
+5. Collection of substantially all of the consideration is **probable**.
+
 ## cash-without-a-contract
 title: Cash when there is no contract
 section: arrangements-that-fail-step-1
 
-An arrangement fails the contract criteria, but the seller has collected nonrefundable cash. Any one of what three events lets it recognize that cash as revenue?
+Nonrefundable cash, no contract: three events that allow revenue
 
 ???
 
@@ -20,7 +34,7 @@ Until then, the cash is a liability.
 title: Customer's credit deteriorates
 section: arrangements-that-fail-step-1
 
-Halfway through a valid service contract, the customer's finances collapse, and collection for the remaining services is no longer probable. What happens to future revenue and to revenue already recognized?
+Customer's credit collapses: future vs. recognized revenue
 
 ???
 
@@ -30,11 +44,24 @@ Halfway through a valid service contract, the customer's finances collapse, and 
 
 Without a significant change in facts like this one, the contract criteria are not reassessed.
 
+## distinct-test
+title: Test for a distinct promise
+section: counting-performance-obligations
+
+Distinct good or service: two tests, both required
+
+???
+
+1. **Capable of being distinct:** the customer can benefit from it on its own or with resources readily available to it.
+2. **Separately identifiable:** the promise is separable from the others in the contract.
+
+A promise that fails either test is combined with others.
+
 ## not-separately-identifiable
 title: Promises that must be combined
 section: counting-performance-obligations
 
-A customer could benefit from each promised item on its own. What three relationships between the items would still make them one performance obligation?
+One combined performance obligation: three relationships
 
 ???
 
@@ -46,7 +73,7 @@ A customer could benefit from each promised item on its own. What three relation
 title: Counting obligations in a software bundle
 section: example-bear-co-software-bundle
 
-Kodiak sells a software license, installation, and two years of standard support, each available separately. How many performance obligations are there if the installation is routine setup? If it significantly customizes the software?
+Software, setup, support: obligations if setup is routine vs. customizing
 
 ???
 
@@ -54,21 +81,58 @@ Kodiak sells a software license, installation, and two years of standard support
 
 **Significant customization: two**, the customized software (license plus installation) and the support. The customization makes the first two promises not separately identifiable, even though another firm could do the work.
 
+## variable-consideration-methods
+title: Estimating variable consideration
+section: estimating-variable-consideration
+
+Expected value vs. most likely amount
+
+???
+
+- **Expected value:** the probability-weighted sum. Best with **many** possible outcomes, often across many similar contracts.
+- **Most likely amount:** the single likeliest figure. Best with only **two** outcomes, such as a bonus that is earned or not.
+
 ## collectibility-after-concession
 title: Planned price concession and collectibility
 section: implicit-price-concessions
 
-Grizzly Inc. sells goods for a stated \$100,000 but plans from the start to accept \$70,000, which the customer will probably pay. Does the arrangement fail the test that collection must be probable?
+Grizzly's stated price is \$100,000, but it plans to accept \$70,000, which is probable of collection.
+
+Does it fail the collectibility test?
 
 ???
 
 **No.** The test is applied to the price **after** expected concessions, and collecting \$70,000 is probable. Grizzly recognizes \$70,000, because the \$30,000 it plans to give up reduces the transaction price.
 
+## price-concession-vs-credit-loss
+title: Planned concession and customer credit risk
+section: implicit-price-concessions
+
+Stated price \$200,000. Seller plans from the start to accept \$180,000 and expects 5% of that to go unpaid.
+
+Revenue and credit loss?
+
+???
+
+**Revenue \$180,000, credit loss \$9,000.**
+
+The planned concession reduces the transaction price. A shortfall because the customer cannot pay is a credit loss expense, not a reduction of revenue.
+
+## variable-consideration-constraint
+title: The constraint
+section: the-constraint
+
+Constraint on variable consideration
+
+???
+
+Include it only to the extent it is **probable that a significant reversal** of cumulative revenue will **not** occur once the uncertainty is resolved.
+
 ## reversal-risk-factors
 title: Risk of a revenue reversal
 section: the-constraint
 
-What four factors raise the risk that variable consideration will be reversed, and so make the constraint more likely to limit it?
+Variable consideration: four factors that raise reversal risk
 
 ???
 
@@ -81,7 +145,9 @@ What four factors raise the risk that variable consideration will be reversed, a
 title: Retroactive volume rebate
 section: updating-the-estimate-each-period
 
-A price of \$50 a unit drops to \$45 on all units bought in the year if the customer buys over 2,000. It buys 300 in the first quarter, when it is not expected to reach 2,000, and 400 in the second, when it is. What is second-quarter revenue?
+\$50 a unit, \$45 on all if over 2,000 a year. First quarter 300, over 2,000 not expected; second 400, now expected.
+
+Second-quarter revenue?
 
 ???
 
@@ -93,7 +159,9 @@ The change is recognized in the current period, and the first quarter is not res
 title: Bonus with two possible outcomes
 section: example-bear-co-performance-bonus
 
-A contract pays \$300,000, plus \$40,000 if the work is finished on time. The seller puts the chance at 80%, and its long record makes a significant reversal unlikely enough to satisfy the constraint. What is the transaction price?
+\$300,000 contract, plus \$40,000 if finished on time, 80% likely. Constraint satisfied.
+
+Transaction price?
 
 ???
 
@@ -105,7 +173,7 @@ The constraint requires that it be probable a significant reversal will **not** 
 title: Stock options granted to a customer
 section: noncash-consideration-and-consideration-payable-to-a-customer
 
-A seller grants a customer stock options that vest only if the customer meets a purchase target. When does the award reduce revenue, and does the constraint on variable consideration apply?
+Customer stock options with a purchase target: when revenue is reduced
 
 ???
 
@@ -113,23 +181,49 @@ Only when it is **probable that the customer will meet the target**, because the
 
 The revenue constraint **does not apply**. The seller must also estimate forfeitures rather than account for them as they occur.
 
-## shares-received-from-customer
-title: Shares received from a customer
+## payable-to-customer
+title: Paying a customer
 section: noncash-consideration-and-consideration-payable-to-a-customer
 
-A seller will receive shares from its customer as payment, but its right to them is still conditional on performance. Are they accounted for as a derivative, an equity investment, or something else?
+Consideration payable to a customer: effect on revenue
 
 ???
 
-As **noncash consideration under the revenue guidance**, until the seller's right to receive or keep them is **unconditional**.
+It **reduces the transaction price**, unless it pays for a **distinct good or service** from the customer.
 
-Noncash consideration is measured at fair value at contract inception.
+Even then, any payment above that item's **fair value** reduces the price, and the whole payment does if fair value cannot be estimated.
+
+Examples are coupons and slotting fees.
+
+## noncash-consideration
+title: Noncash payment from a customer
+section: noncash-consideration-and-consideration-payable-to-a-customer
+
+Noncash consideration, such as a customer's shares: measured how?
+
+???
+
+At **fair value at contract inception**.
+
+Shares or options due from a customer follow this rule, not the derivative or investment guidance, until the seller's right to them is **unconditional**.
+
+## over-time-criteria
+title: Over-time criteria
+section: over-time-or-at-a-point-in-time
+
+Revenue over time: three criteria, any one enough
+
+???
+
+1. The customer **receives and consumes** the benefits as the seller performs.
+2. The work creates or enhances an **asset the customer controls**, such as a building on its land.
+3. The asset has **no alternative use** to the seller, **and** the seller has an **enforceable right to payment** for work to date.
 
 ## no-right-to-payment
 title: Custom asset, no payment on cancellation
 section: over-time-or-at-a-point-in-time
 
-Polar Inc. builds a machine it could not redirect to anyone else. The customer does not control it during construction and would owe nothing for work to date if it canceled. When does Polar recognize revenue?
+Polar's custom machine, nothing due if canceled: revenue over time or at a point?
 
 ???
 
@@ -139,7 +233,7 @@ Polar Inc. builds a machine it could not redirect to anyone else. The customer d
 title: Benefits consumed as performed
 section: over-time-or-at-a-point-in-time
 
-What practical question tells whether a customer receives and consumes a service's benefits as the seller performs?
+Practical test: customer consumes the service as performed
 
 ???
 
@@ -147,11 +241,40 @@ What practical question tells whether a customer receives and consumes a service
 
 If not, as with cleaning or monthly IT support, the criterion is met and revenue is recognized over time.
 
+## control-indicators
+title: Signs that control has passed
+section: over-time-or-at-a-point-in-time
+
+Point-in-time revenue: five indicators that control passed
+
+???
+
+1. The seller has a **present right to payment**.
+2. The customer has **legal title**.
+3. It has **physical possession**.
+4. It has the significant **risks and rewards** of ownership.
+5. It has **accepted** the asset.
+
+No single indicator decides.
+
+## input-vs-output-methods
+title: Measures of progress
+section: measuring-progress
+
+Input vs. output methods of measuring progress
+
+???
+
+- **Input:** the seller's efforts, most often **costs incurred** divided by total estimated costs (cost-to-cost).
+- **Output:** value transferred to the customer, such as units delivered, milestones reached, or surveys of work performed.
+
 ## wasted-costs
 title: Wasted costs and progress
 section: costs-that-do-not-depict-progress
 
-Polar's \$1,000,000 contract has estimated total costs of \$800,000, excluding waste. It has spent \$230,000 to date, including \$30,000 on materials ruined by a mistake not reflected in the price. What is cumulative revenue under cost-to-cost?
+\$1,000,000 contract, estimated costs \$800,000 excluding waste. Spent \$230,000, including \$30,000 wasted.
+
+Cost-to-cost revenue?
 
 ???
 
@@ -159,34 +282,76 @@ Polar's \$1,000,000 contract has estimated total costs of \$800,000, excluding w
 
 The \$30,000 is expensed as incurred. It transfers nothing to the customer.
 
-## uninstalled-materials
-title: Uninstalled materials
-section: costs-that-do-not-depict-progress
-
-A renovation is one performance obligation. The customer takes control of costly elevators, bought from a manufacturer, long before the seller installs them. How does the seller recognize revenue on them under cost-to-cost?
-
-???
-
-At **cost, with no margin**. The seller then measures progress on the rest of the contract **without** the elevators. Counting their full cost at delivery would overstate progress.
-
 ## uninstalled-materials-computation
 title: Revenue with uninstalled materials
 section: costs-that-do-not-depict-progress
 
-A \$2,000,000 contract has expected costs of \$1,600,000, including \$600,000 for delivered elevators that qualify as uninstalled materials. Other costs to date are \$250,000. What is revenue to date under cost-to-cost?
+\$2,000,000 contract, costs \$1,600,000 including \$600,000 of delivered, uninstalled elevators. Other costs to date \$250,000.
+
+Cost-to-cost revenue to date?
 
 ???
 
 **\$950,000:**
 
-- Elevators, at cost: \$600,000
-- Rest of the contract: \$250,000 ÷ \$1,000,000 = 25%, and 25% × \$1,400,000 = \$350,000
+- Elevators, at cost with **no margin**: \$600,000
+- Rest of the contract, measured without them: \$250,000 ÷ \$1,000,000 = 25%, and 25% × \$1,400,000 = \$350,000
+
+## cost-to-cost-second-year
+title: Second-year contract revenue
+section: example-polar-inc-builds-a-warehouse
+
+\$2,000,000 contract, estimated costs \$1,600,000. Costs to date: \$400,000 at end of Year 1, \$1,200,000 at end of Year 2.
+
+Year 2 revenue?
+
+???
+
+**\$1,000,000:** cumulative revenue of 75% × \$2,000,000 = \$1,500,000, less the \$500,000 (25%) recognized in Year 1.
+
+## contract-asset-entry
+title: Construction entries before billing
+section: example-polar-inc-builds-a-warehouse
+
+Year 1 cost-to-cost revenue \$300,000, costs paid \$240,000, nothing billed yet.
+
+Contractor's entries?
+
+???
+
+Revenue not yet billed is a **contract asset**:
+
+```journal
+Dr. Contract Asset[a] 300,000
+Cr. Construction Revenue[r] 300,000
+```
+
+```journal
+Dr. Construction Costs[x] 240,000
+Cr. Cash[a] 240,000
+```
+
+## loss-contract
+title: Contract that turns unprofitable
+section: example-polar-inc-builds-a-warehouse
+
+\$1,000,000 contract, \$50,000 gross profit in Year 1. In Year 2, total costs are estimated at \$1,080,000.
+
+Year 2 gross loss?
+
+???
+
+**\$130,000:** the entire expected loss of \$80,000, plus reversal of the \$50,000 of profit recognized earlier.
+
+An expected loss on a construction contract is never spread over the remaining work.
 
 ## acceptance-clause
 title: Customer acceptance clause
 section: customer-acceptance-clauses
 
-Bear Co. ships a machine in December, Year 1. It must reach an output rate in the customer's plant that Bear cannot test beforehand. The customer accepts it in January, Year 2. When is revenue recognized?
+Bear ships a machine in Year 1. Output testable only in the customer's plant; accepted in Year 2.
+
+Revenue when?
 
 ???
 
@@ -194,11 +359,25 @@ Bear Co. ships a machine in December, Year 1. It must reach an output rate in th
 
 If Bear could verify the specifications itself before shipping, such as size and weight, acceptance would be a formality and would not delay revenue.
 
+## bundle-discount
+title: Allocating a bundle discount
+section: allocating-a-bundle-discount
+
+Bundle price \$90,000. Standalone selling prices: A \$50,000, B \$30,000, C \$20,000.
+
+Allocated to A?
+
+???
+
+**\$45,000:** 50% × \$90,000. The discount is spread over all the items by **relative standalone selling price**, unless observable evidence shows it belongs to only some of them.
+
 ## later-change-in-price
 title: Bonus earned after inception
 section: changes-in-the-transaction-price
 
-A contract's price is allocated 70% to equipment, delivered at inception, and 30% to three years of service. At the end of Year 1, a \$30,000 bonus tied to both is no longer constrained. How much of it is Year 1 revenue?
+Price: 70% equipment (delivered), 30% three-year service. At end of Year 1, a \$30,000 bonus on both is no longer constrained.
+
+Year 1 revenue from it?
 
 ???
 
@@ -209,11 +388,25 @@ A contract's price is allocated 70% to equipment, delivered at inception, and 30
 
 Changes in standalone selling prices since inception are ignored.
 
+## modification-outcomes
+title: Accounting for a modification
+section: contract-modifications
+
+Contract modification: three accounting outcomes
+
+???
+
+1. **Separate contract:** it adds distinct goods at their standalone selling price.
+2. **Prospective:** not separate, but the remaining goods are **distinct** from those already transferred.
+3. **Cumulative catch-up:** the remaining goods are **not distinct**, as in one construction project.
+
 ## modification-blended-price
 title: Units added at a discount
 section: contract-modifications
 
-A contract is for 200 units at \$30. After 120 are delivered, the parties add 40 units at \$24, when the standalone selling price is still \$30. What revenue is recognized on each remaining unit?
+200 units at \$30, 120 delivered. 40 more added at \$24, standalone price still \$30.
+
+Revenue per remaining unit?
 
 ???
 
@@ -223,47 +416,68 @@ The added units are not priced at their standalone selling price, so this is not
 
 Had the standalone selling price been \$24, the added units would be a separate contract at \$24.
 
+## functional-vs-symbolic
+title: Two kinds of intellectual property
+section: licenses-of-intellectual-property
+
+Functional vs. symbolic intellectual property: license revenue
+
+???
+
+- **Functional** (software, a drug formula, a finished film): a right to **use**, recognized at a **point in time**.
+- **Symbolic** (a brand, logo, or franchise): a right to **access**, recognized **over time**, because its value comes from the licensor's ongoing activities.
+
 ## license-revenue-comparison
 title: Logo license vs. software license
 section: licenses-of-intellectual-property
 
-On July 1, Year 1, Kodiak receives \$200,000 for a 4-year license that starts that day. What is Year 1 revenue if it licenses its brand logo? If it licenses finished software, with no other obligations?
+\$200,000 received for a 4-year license starting July 1, Year 1.
+
+Year 1 revenue: brand logo vs. finished software?
 
 ???
 
 - **Logo: \$25,000** (\$200,000 ÷ 4 × 6/12). Symbolic property is a right to access, recognized over time.
 - **Software: \$200,000.** Functional property is a right to use, recognized when the customer can first use it.
 
-## functional-license-over-time
-title: Functional license recognized over time
+## sales-based-royalty
+title: Royalties on a license
 section: licenses-of-intellectual-property
 
-In what narrow case is a license of functional intellectual property, such as software, recognized over time?
+License paid by a sales-based or usage-based royalty: revenue when?
 
 ???
 
-When both are true:
+At the **later** of:
 
-1. The licensor's ongoing activities are expected to **substantively change the property's functionality**.
-2. The customer **must use the updated version**.
+- the customer's **sale or usage**, and
+- satisfaction of the performance obligation the royalty relates to.
 
-Updates the licensor has promised to deliver are usually a separate performance obligation instead.
+Future royalties are **not estimated**, however predictable they are.
 
-## license-renewal
-title: License renewal
-section: licenses-of-intellectual-property
+## principal-vs-agent
+title: Principal vs. agent
+section: principal-or-agent
 
-In November, Year 1, a customer signs and pays to renew a software license. The renewal period begins January 1, Year 2. When can the licensor recognize the renewal revenue?
+Principal vs. agent: revenue, and three indicators
 
 ???
 
-**Not before January 1, Year 2.** Revenue for a renewal cannot be recognized before the renewal period begins, whether the property is functional or symbolic.
+A **principal** controls the goods before they pass to the customer and reports revenue **gross**. An **agent** reports only its fee (**net**).
+
+Signs of control:
+
+1. Primary **responsibility** for fulfillment
+2. **Inventory risk**
+3. Discretion in setting the **price**
 
 ## agent-with-brief-possession
 title: Goods passing through a warehouse
 section: principal-or-agent
 
-Suppliers' goods spend a day in Koala Co.'s warehouse on the way to customers. The suppliers set prices, fulfill orders, and take returns, and Koala keeps 15% of the price. Customers buy \$200,000 of goods. What is Koala's revenue?
+Suppliers set prices, fulfill, and take returns. Koala stores goods for a day and keeps 15%. Sales \$200,000.
+
+Koala's revenue?
 
 ???
 
@@ -275,17 +489,33 @@ Brief physical possession does not establish control. Look at who has the respon
 title: Setup fee computation
 section: nonrefundable-upfront-fees
 
-Bear Co. charges a nonrefundable \$36,000 setup fee plus \$2,000 a month for a 3-year data service starting October 1, Year 1, with no renewal option. The setup transfers nothing to the customer. What is Year 1 revenue?
+3-year service from October 1, Year 1: nonrefundable \$36,000 setup fee plus \$2,000 a month, no renewal option.
+
+Year 1 revenue?
 
 ???
 
 **\$9,000:** 3 months × (\$2,000 + \$1,000). The fee is an advance payment for the service, recognized over the 36 months at \$1,000 a month, not when it is charged.
 
+## upfront-fee-with-renewals
+title: Joining fee with free renewals
+section: nonrefundable-upfront-fees
+
+Nonrefundable joining fee, not charged again on renewal: recognized over what period?
+
+???
+
+The period the customer is **expected to keep buying**, which can run past the contract term, when renewing without the fee is a **material right**.
+
+It is not revenue when charged, because signing up a customer transfers nothing to it.
+
 ## dso-computation
 title: Days sales outstanding
 section: using-data-analytics-to-detect-revenue-errors
 
-A company has receivables of \$600,000 and revenue of \$1,300,000 for a 91-day quarter. What is days sales outstanding (DSO), and what does a sudden rise suggest?
+Receivables \$600,000, revenue \$1,300,000 for a 91-day quarter.
+
+Days sales outstanding? What does a sudden rise suggest?
 
 ???
 
@@ -297,7 +527,9 @@ A sudden rise suggests revenue that customers have not accepted or are not yet o
 title: Contract liability rollforward
 section: using-data-analytics-to-detect-revenue-errors
 
-A company bills all its customers in advance. Its contract liability was \$300,000 at the start of the year and \$250,000 at the end, and it billed \$500,000. How much revenue did it recognize from the liability?
+Contract liability \$300,000 at start of year, \$250,000 at end. Billed in advance \$500,000.
+
+Revenue from the liability?
 
 ???
 
@@ -309,7 +541,7 @@ Revenue that outruns billings shows up as a falling contract liability. A sharp 
 title: Choosing an analytic technique
 section: using-data-analytics-to-detect-revenue-errors
 
-Which technique would catch each error: (a) a December 31 sale of goods shipped on January 3, and (b) revenue recognized ratably on a contract that transfers control at delivery?
+Technique to catch (a) a December 31 sale shipped January 3, (b) wrongly ratable revenue
 
 ???
 
@@ -320,7 +552,9 @@ Which technique would catch each error: (a) a December 31 sale of goods shipped 
 title: Revenue and DSO jump together
 section: example-reading-bear-cos-revenue-dashboard
 
-In the fourth quarter, revenue rises 50%, new contracts are flat, and days sales outstanding goes from 40 to 60. What three revenue practices fit this pattern?
+Quarter's revenue up 50%, new contracts flat, days sales outstanding up from 40 to 60.
+
+Three practices that fit?
 
 ???
 
@@ -334,7 +568,7 @@ The extra revenue did not come from new business, and much of it has not been co
 title: Resolving a revenue anomaly
 section: example-reading-bear-cos-revenue-dashboard
 
-Data analytics turns up an unusual jump in revenue. What are the steps, in order, from the anomaly to its correction?
+Unusual revenue jump: four steps to correct it
 
 ???
 
@@ -349,27 +583,19 @@ If the documents support the recorded revenue, no adjustment is needed.
 title: Credit memos after year-end
 section: reading-credit-memos-after-year-end
 
-January credit memos cover two December shipments: \$50,000 of goods the customer never ordered, and \$20,000 of returns within the year-end estimate. How much December revenue is reversed?
+January credits on December sales: \$50,000 never ordered, \$20,000 of returns within the estimate.
+
+December revenue reversed?
 
 ???
 
 **\$50,000.** With no order, there was no contract. The \$20,000 was already covered by the estimate.
 
-## damage-after-year-end
-title: Goods damaged after year-end
-section: reading-credit-memos-after-year-end
-
-In January, a customer damages goods in its own warehouse that it bought in December, and the seller gives a \$10,000 credit. Does the credit reverse December revenue?
-
-???
-
-**No.** The problem first occurred in January, so it says nothing about the December sale.
-
 ## side-agreement-returns
 title: Side agreement on returns
 section: reading-credit-memos-after-year-end
 
-After year-end, a company finds a side agreement that let a distributor return any goods it could not sell. How does the agreement change December revenue?
+Side agreement to take back unsold goods: effect on revenue
 
 ???
 
@@ -381,10 +607,20 @@ If the seller has no basis for estimating returns under such terms, the constrai
 title: Bonus tied to one obligation
 section: putting-it-together-a-multi-element-contract
 
-A contract covers equipment, installation, and maintenance, plus a bonus that depends only on the equipment's output. When may the whole bonus be allocated to the equipment?
+When to allocate a whole bonus to one performance obligation
 
 ???
 
 When the variable payment **relates specifically to that one performance obligation** and the result is **consistent with the allocation objective**.
 
-The fixed price is still allocated to all three by relative standalone selling price.
+## bonus-allocation-computation
+title: Fixed price plus a bonus
+section: putting-it-together-a-multi-element-contract
+
+Fixed price \$400,000 plus a \$50,000 bonus tied only to the equipment, which is 60% of total standalone prices.
+
+Allocated to the equipment?
+
+???
+
+**\$290,000:** 60% × \$400,000 = \$240,000, plus the whole \$50,000 bonus.

@@ -2,11 +2,21 @@
 chapter: bar-risk-management
 ---
 
+## coso-definition-of-risk
+title: COSO's definition of risk
+section: basic-risk-concepts
+
+COSO: definition of risk
+
+???
+
+The possibility that **events will occur and affect the achievement of strategy and business objectives**. The effect can be negative or positive, so risk includes opportunity.
+
 ## inherent-vs-residual-risk
 title: Inherent vs. residual risk
 section: basic-risk-concepts
 
-What is the difference between inherent risk and residual risk?
+Inherent vs. residual risk
 
 ???
 
@@ -18,7 +28,7 @@ What is the difference between inherent risk and residual risk?
 title: Risk capacity, appetite, and tolerance
 section: basic-risk-concepts
 
-What is the difference between risk capacity, risk appetite, and tolerance?
+Risk capacity vs. risk appetite vs. tolerance
 
 ???
 
@@ -30,7 +40,9 @@ What is the difference between risk capacity, risk appetite, and tolerance?
 title: Classifying a risk limit
 section: basic-risk-concepts
 
-Polar Inc. states, "No more than 2% of orders may ship late in any month." Is this a risk appetite statement or a tolerance, and who sets each?
+"No more than 2% of orders may ship late in any month."
+
+Risk appetite or tolerance, and who sets each?
 
 ???
 
@@ -38,11 +50,21 @@ A **tolerance**: a specific, measurable limit for one objective.
 
 The **board** sets risk appetite as a broad statement about the entity as a whole. **Management** translates it into tolerances.
 
+## erm-definition
+title: Enterprise risk management defined
+section: the-coso-erm-framework-2017
+
+COSO: definition of enterprise risk management
+
+???
+
+The **culture, capabilities, and practices**, integrated with strategy-setting and performance, that organizations rely on to manage risk in **creating, preserving, and realizing value**.
+
 ## erm-vs-internal-control
 title: COSO's ERM and internal control frameworks
 section: the-coso-erm-framework-2017
 
-How does the scope of COSO's Enterprise Risk Management framework differ from that of its Internal Control framework?
+COSO ERM vs. Internal Control framework
 
 ???
 
@@ -54,7 +76,7 @@ How does the scope of COSO's Enterprise Risk Management framework differ from th
 title: Five components of COSO ERM
 section: five-components-and-twenty-principles
 
-What are the five components of the COSO Enterprise Risk Management framework (2017)?
+COSO ERM: five components
 
 ???
 
@@ -70,7 +92,7 @@ They are supported by 20 principles.
 title: Component that defines risk appetite
 section: five-components-and-twenty-principles
 
-In the COSO Enterprise Risk Management framework, which component includes defining risk appetite, and which includes board risk oversight?
+COSO ERM component: risk appetite vs. board risk oversight
 
 ???
 
@@ -78,11 +100,23 @@ In the COSO Enterprise Risk Management framework, which component includes defin
 
 **Board risk oversight:** Governance and Culture. The trap is to put risk appetite there because the board sets it.
 
+## components-by-activity
+title: Matching activities to ERM components
+section: five-components-and-twenty-principles
+
+ERM component: assess substantial change, define desired culture, report on risk
+
+???
+
+- Assess substantial change: **Review and Revision**
+- Define desired culture: **Governance and Culture**
+- Report on risk: **Information, Communication, and Reporting**
+
 ## performance-component-principles
 title: Principles of the Performance component
 section: five-components-and-twenty-principles
 
-What five activities make up the Performance component of the COSO Enterprise Risk Management framework?
+COSO ERM Performance component: five activities
 
 ???
 
@@ -92,11 +126,21 @@ What five activities make up the Performance component of the COSO Enterprise Ri
 4. Implementing risk responses
 5. Developing a portfolio view
 
+## risk-severity
+title: Assessing a risk's severity
+section: identifying-and-assessing-risks
+
+Severity of a risk: two dimensions, and the tool that plots them
+
+???
+
+**Likelihood** (how probable the event is) and **impact** (how much it would matter), plotted on a **heat map**. A risk high on both comes first.
+
 ## portfolio-view-of-risk
 title: Portfolio view of risk
 section: identifying-and-assessing-risks
 
-What is a portfolio view of risk, and why does COSO's Enterprise Risk Management framework ask for one?
+COSO ERM: portfolio view of risk
 
 ???
 
@@ -106,7 +150,7 @@ Looking at risks **together** rather than one at a time. Several moderate risks 
 title: Criteria for prioritizing risks
 section: prioritizing-risks
 
-What five criteria does COSO's Enterprise Risk Management framework suggest for prioritizing risks?
+COSO ERM: five criteria for prioritizing risks
 
 ???
 
@@ -120,7 +164,7 @@ What five criteria does COSO's Enterprise Risk Management framework suggest for 
 title: Time taken to return to tolerance
 section: prioritizing-risks
 
-Under COSO's criteria for prioritizing risks, does the time an entity takes to return to tolerance count as velocity, persistence, or recovery?
+Time to return to tolerance: velocity, persistence, or recovery?
 
 ???
 
@@ -132,7 +176,7 @@ Under COSO's criteria for prioritizing risks, does the time an entity takes to r
 title: Five risk responses
 section: risk-responses
 
-What five responses to a risk does COSO's Enterprise Risk Management framework (2017) list?
+COSO ERM: five risk responses
 
 ???
 
@@ -142,11 +186,24 @@ What five responses to a risk does COSO's Enterprise Risk Management framework (
 - **Reduce:** lower its likelihood or impact.
 - **Share:** transfer part of it to another party.
 
+## naming-risk-responses
+title: Naming the risk response
+section: risk-responses
+
+Response: leaves a market, adds controls, buys insurance, does nothing
+
+???
+
+- Leaves the market: **avoid**
+- Adds controls: **reduce**
+- Buys insurance: **share**
+- Does nothing, because the risk is within appetite: **accept**
+
 ## insurance-as-a-response
 title: Insurance, hedging, and outsourcing
 section: risk-responses
 
-Which COSO risk response covers buying insurance, hedging, and outsourcing, and what happens to the risk?
+COSO risk response: insurance, hedging, outsourcing
 
 ???
 
@@ -158,7 +215,9 @@ It is not "avoid", which means leaving the activity, or "reduce", which means ac
 title: Expected cost of a risk response
 section: weighing-the-costs-and-benefits-of-a-response
 
-There is a 5% chance each year of a \$1,000,000 loss. A control costing \$20,000 a year would cut the chance to 2%. Compare the total expected cost of the control with that of accepting the risk.
+5% yearly chance of a \$1,000,000 loss. Control for \$20,000 a year cuts it to 2%.
+
+Expected cost: control vs. accepting the risk?
 
 ???
 
@@ -170,7 +229,7 @@ Add the response's annual cost to the expected loss that **remains** after it: \
 title: Insurance that costs more than expected loss
 section: weighing-the-costs-and-benefits-of-a-response
 
-Insurance usually costs more than the expected loss it covers. Why might a company still choose it over a cheaper control?
+Why insure when it costs more than the expected loss?
 
 ???
 
@@ -182,7 +241,7 @@ The lowest expected cost is not the whole test. Residual risk must also be withi
 title: Classifying ESG risks
 section: esg-risk-management
 
-Classify each risk as environmental, social, or governance: data privacy, water scarcity, executive pay, labor practices, anti-corruption policies.
+E, S, or G: data privacy, water scarcity, executive pay, labor practices, anti-corruption
 
 ???
 
@@ -192,21 +251,47 @@ Classify each risk as environmental, social, or governance: data privacy, water 
 
 COSO's guidance puts these risks in the **same** enterprise risk management process as every other risk, not in a separate one.
 
+## esg-in-erm
+title: Process for ESG risks
+section: esg-risk-management
+
+COSO: do ESG risks need their own risk process?
+
+???
+
+**No.** They go through the same five ERM components, assessed for severity and prioritized alongside every other risk, not in a separate silo.
+
 ## futures-price-hedge
 title: Futures hedge on a purchase price
 section: market-price-risk
 
-Grizzly buys futures to lock in \$60 a barrel for oil it will need. The market price then falls to \$52. What does Grizzly effectively pay a barrel?
+Futures lock in oil at \$60 a barrel. Market price falls to \$52.
+
+Effective price paid?
 
 ???
 
 **\$60**, which is \$8 more than the market price. The hedge locks in the cost either way, so it gives up the benefit of lower prices in exchange for protection against higher ones.
 
+## fixed-or-variable-borrowing
+title: Fixed or variable borrowing
+section: interest-rate-risk
+
+Rates expected to rise: how to borrow, and how to fix existing variable debt?
+
+???
+
+Borrow at a **fixed rate**, which locks in the cost. For existing variable-rate debt, enter a **pay-fixed, receive-variable swap** instead of refinancing.
+
+If rates are expected to fall, do the reverse.
+
 ## pay-fixed-swap-cost
 title: Net cost with an interest rate swap
 section: interest-rate-risk
 
-Bear Co. has a loan at SOFR + 1.5%. It enters a swap to pay 4% fixed and receive SOFR. What is its net borrowing cost, and what kind of debt has it created?
+Loan at SOFR + 1.5%. Swap: pay 4% fixed, receive SOFR.
+
+Net borrowing cost, and kind of debt created?
 
 ???
 
@@ -214,11 +299,27 @@ Bear Co. has a loan at SOFR + 1.5%. It enters a swap to pay 4% fixed and receive
 
 The reverse swap (receive fixed, pay variable) suits one that expects rates to fall.
 
+## swap-net-settlement
+title: Net settlement of a swap
+section: interest-rate-risk
+
+Swap on a notional \$10,000,000: pay 4% fixed, receive SOFR. SOFR is 5% for the year.
+
+Net settlement?
+
+???
+
+**Receives \$100,000:** (5% - 4%) × \$10,000,000.
+
+Only the difference is paid. The notional amount never changes hands.
+
 ## interest-rate-cap-cost
 title: Borrowing cost with a rate cap
 section: interest-rate-caps-and-collars
 
-A company borrows at SOFR + 2% and buys a cap at 4% for an annual premium of 0.5%. SOFR rises to 6%. What is its all-in cost?
+Loan at SOFR + 2%. Cap at 4%, annual premium 0.5%. SOFR rises to 6%.
+
+All-in cost?
 
 ???
 
@@ -230,7 +331,7 @@ If SOFR falls below 4%, the cap pays nothing, and the company still benefits fro
 title: Interest rate collar
 section: interest-rate-caps-and-collars
 
-How does a borrower build an interest rate collar, and what does it give up compared with a cap alone?
+Interest rate collar for a borrower
 
 ???
 
@@ -242,7 +343,9 @@ In return, it gives up the benefit of rates **below the floor**, because it must
 title: Currency option on a receivable
 section: currency-risk
 
-A company will receive €100,000 and buys an option to sell it at \$1.10, for a premium of \$0.02 per euro. The euro rises to \$1.20. What does the company net?
+€100,000 receivable. Option to sell at \$1.10, premium \$0.02 per euro. Euro rises to \$1.20.
+
+Net dollars?
 
 ???
 
@@ -254,17 +357,30 @@ An option protects against loss **and keeps the upside**. A forward contract loc
 title: Natural hedge
 section: currency-risk
 
-What is a natural hedge against currency risk?
+Natural hedge against currency risk
 
 ???
 
 **Matching** revenues and expenses, or assets and liabilities, in the **same foreign currency** so that they offset.
 
+## liquidity-risk-defenses
+title: Defenses against liquidity risk
+section: liquidity-risk
+
+Liquidity risk: four defenses
+
+???
+
+- Cash reserve
+- **Revolving credit facility** (borrowing capacity arranged in advance)
+- Cash flow forecasting
+- Assets that can be sold quickly without much loss
+
 ## swot-internal-external
 title: Internal and external SWOT factors
 section: swot-analysis
 
-Classify each factor in a SWOT analysis: aging equipment, a new competitor, proprietary technology, and favorable new regulation.
+SWOT: aging equipment, new competitor, proprietary technology, favorable regulation
 
 ???
 
@@ -279,7 +395,7 @@ Strengths and weaknesses describe the **entity**. Opportunities and threats desc
 title: Naming a TOWS strategy
 section: from-swot-to-strategy-the-tows-matrix
 
-A company that lacks experience abroad joins with a local partner to enter a fast-growing foreign market. Which of the four TOWS strategies is this?
+TOWS strategy: inexperienced abroad, partners locally to enter a growing market
 
 ???
 
@@ -291,7 +407,9 @@ Identify the internal factor and the external factor the option uses. **SO** and
 title: Ratios after a debt-financed buyback
 section: worked-example-bear-co-borrows-to-buy-back-stock
 
-A company with \$500,000 of liabilities and \$1,000,000 of equity borrows \$250,000 and uses it all to repurchase stock. What happens to total assets, debt-to-equity, and return on assets?
+Liabilities \$500,000, equity \$1,000,000. Borrows \$250,000 to buy back stock.
+
+Effect on total assets, debt-to-equity, and return on assets?
 
 ???
 
@@ -303,7 +421,9 @@ A company with \$500,000 of liabilities and \$1,000,000 of equity borrows \$250,
 title: EPS after a debt-financed buyback
 section: earnings-per-share-after-a-debt-financed-buyback
 
-A company has EPS of \$4 and a stock price of \$50. It borrows at 8% to buy back shares, and its tax rate is 25%. Will EPS rise or fall, and what is the test?
+EPS \$4, stock price \$50. Buyback financed at 8%, tax rate 25%.
+
+Will EPS rise or fall, and what is the test?
 
 ???
 

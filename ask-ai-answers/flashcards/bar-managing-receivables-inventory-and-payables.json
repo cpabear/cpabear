@@ -1,0 +1,1321 @@
+{
+  "chapter": "bar-managing-receivables-inventory-and-payables",
+  "cards": [
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.credit-policy-parts",
+      "hash": "633cfe3668bb",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.credit-policy-parts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Selling on credit is lending to customers, so a company has to settle the same things a careful friend would settle before lending money.\n\nWho do I lend to? (standards) When do I want it back, and will I take a little less if you pay early? (terms) How much will I lend to any one person? (limits) What do I do if you are late: a polite reminder, a phone call, a lawyer? (collection policy)\n\nLoosen any of the four and you will sell more, wait longer, and lose more to people who never pay. Tighten any of them and the reverse happens.",
+          "followups": [
+            "How do I decide if looser credit pays?",
+            "What are the five Cs of credit?",
+            "How does credit policy affect the cash conversion cycle?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.credit-policy-parts.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. sells tents to small shops and writes its policy on one page:\n\n- **Standards:** a shop must have been open two years and have good references.\n- **Terms:** 1/10, net 30.\n- **Limits:** no more than $20,000 owed at a time.\n- **Collection:** an email on day 35, a call on day 45, no new shipments after day 60.\n\nA new shop with fine references asks for $50,000 on day one. It meets the standards, and it gets the usual terms, but the limit holds it to $20,000 for now. Passing one part of the policy does not waive the others.",
+          "followups": [
+            "How might Bear decide to raise the limit?",
+            "What does 1/10, net 30 mean?",
+            "What happens to sales if the standards are tightened?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.credit-policy-parts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A policy that leaves out one part fails at that spot. Strict standards with no limit let one good customer grow into a debt big enough to sink the seller when that customer has a bad year. Good terms with no follow-up teach customers that \"30 days\" means 60, and the careful payers learn it from the careless ones.\n\nThe parts also belong to people with different goals. Salespeople are paid to say yes and the credit manager is blamed for losses. With nothing written down, each deal turns into an argument, and the owners end up funding whoever argued best.",
+          "followups": [
+            "Who should approve credit, sales or finance?",
+            "What does an aging schedule show about collections?",
+            "How do bad debts enter the analysis of a policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.credit-policy-parts.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.credit-policy-parts.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.credit-policy-parts.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.looser-credit-computation",
+      "hash": "4833e05795ec",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.looser-credit-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Letting more people buy on credit brings in more sales, and then takes some of the gain back in two ways.\n\nOut of $500,000 of new sales, $350,000 goes to make and ship the goods, which leaves $150,000. Some buyers never pay, and that costs $25,000. The rest pay later, so the company has money tied up while it waits, and that money could have been earning 10%.\n\nHow much money? Customers owe $100,000 more, but the company laid out only $70,000 to produce those goods. The other $30,000 is profit it hopes to collect. So waiting costs 10% of $70,000.",
+          "followups": [
+            "Why are fixed costs left out?",
+            "What if existing customers also paid later?",
+            "What if bad debts were 30% of the new sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.looser-credit-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **What the new sales bring in.** $500,000 × 30% = $150,000 of contribution margin.\n2. **What will not be collected.** $500,000 × 5% = $25,000.\n3. **Money tied up.** Only the variable cost was spent: $100,000 × 70% = $70,000.\n4. **Cost of tying it up.** $70,000 × 10% = $7,000.\n5. **Net it all.** $150,000 - $25,000 - $7,000 = **$118,000 more pretax income**.\n\nTwo slips. Stopping after step 2 gives $125,000 and leaves out the cost of waiting. Applying 10% to the full $100,000 gives $115,000; use that only if the question says to charge the rate on the whole balance.",
+          "followups": [
+            "Where does the 70% come from?",
+            "What bad debt rate would wipe out the gain?",
+            "What if collection costs also went up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.looser-credit-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Credit decisions are usually argued with two numbers: \"Sales will rise by half a million\" and \"some customers will not pay\". Neither answers the question. The first is not profit, and the second, on its own, is a reason never to sell on credit at all.\n\nPutting every effect in the same units settles it, here in favor of saying yes. A credit manager who turned this down to keep bad debts low would cost the owners $118,000 a year and probably be praised for it. With thinner margins, the same sums would show the sales team chasing customers who lose the company money.",
+          "followups": [
+            "How sensitive is the answer to the bad debt estimate?",
+            "Which customers are most affected by looser standards?",
+            "Does looser credit always lower the current ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.looser-credit-computation.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.looser-credit-computation.card-steps": 1,
+        "bar-managing-receivables-inventory-and-payables.looser-credit-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.credit-policy-classic-error",
+      "hash": "92bdff2328f1",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.credit-policy-classic-error.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Give new customers 60 days to pay, and your old customers will take 60 days too. They were content with 30, and you gain no sales from them. You just wait longer for money you were going to get anyway.\n\nThat wait is the cost people forget. No bill arrives for it. The company simply has more of its cash sitting in other people's hands, and has to borrow, or do without what that cash could have earned.\n\nSo count what the change does to **every** customer it touches. The new sales come from a few of them; the longer wait comes from all of them.",
+          "followups": [
+            "How is the carrying cost calculated?",
+            "Can longer terms be offered only to new customers?",
+            "What other costs come with longer terms?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.credit-policy-classic-error.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells $7,300,000 a year with a 20% contribution margin and collects in 30 days. It lets everyone take 60 days. Sales rise 10%, and bad debts go from 1% to 2% of all sales. Cub requires 12% on money tied up.\n\n- Added margin: $730,000 × 20% = $146,000\n- Added bad debts: $160,600 - $73,000 = $87,600\n\nSo far, Cub is $58,400 ahead. But receivables jump from $600,000 to $1,320,000. At 80% variable cost, that ties up $576,000 more, which costs $69,120 a year.\n\nThe change **loses $10,720**. Of the $720,000 of added receivables, $600,000 is owed by customers Cub already had.",
+          "followups": [
+            "How was the $1,320,000 figured?",
+            "What if bad debts stayed at 1%?",
+            "What if Cub required only an 8% return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.credit-policy-classic-error.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This mistake gets approved because it looks like growth. Sales rise, the margin on them is real, and the bad debts have been estimated. The missing cost shows up as a larger bank loan, in another department's report, and no one links it to the new terms.\n\nUndoing it is hard. Customers who have been given 60 days do not go back to 30 without complaint, and some will leave. So a company can be stuck for years funding its customers' businesses, at the expense of its own owners, because one line was missing from a memo.",
+          "followups": [
+            "How would a cash discount work instead?",
+            "How do longer terms affect days sales outstanding?",
+            "What would make longer terms worthwhile?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.credit-policy-classic-error.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.credit-policy-classic-error.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.credit-policy-classic-error.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.cost-of-offering-discounts",
+      "hash": "44690ef5ef71",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.cost-of-offering-discounts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Offering 2% off for paying early does not cost 2% of everything. Most customers here ignore the offer and pay in full. Only those who buy 30% of the goods take it, so the price cut applies to $3,000,000 and not to $10,000,000.\n\nTwo percent of that is $60,000 a year, which is what the company pays to have some customers settle sooner.\n\nWhether it is worth paying depends on what \"sooner\" buys: less money tied up in unpaid bills, and fewer bills that go bad. If those are worth more than $60,000, the offer makes sense.",
+          "followups": [
+            "What makes a customer take the discount?",
+            "How do I work out the savings side?",
+            "What if more customers take it than expected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.cost-of-offering-discounts.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Sales that get the discount.** 30% × $10,000,000 = $3,000,000.\n2. **The discount on them.** 2% × $3,000,000 = **$60,000**.\n\nIn one line: 2% × 30% × $10,000,000 = $60,000.\n\nThe usual slip is to apply the 2% to all sales, for $200,000. That would be the cost only if everyone took the offer.\n\nThis is just the cost side. To decide, compare it with what earlier payment saves. If receivables fall so much that the company saves $45,000 of carrying cost and $25,000 of bad debts, the total of $70,000 beats $60,000, and the discount pays by $10,000.",
+          "followups": [
+            "What if customers take the discount and still pay late?",
+            "How does the discount change average collection days?",
+            "What would a 1% discount cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.cost-of-offering-discounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Finance teams often kill this idea with the wrong number. \"Two percent of ten million is $200,000\" ends the meeting, and the company goes on borrowing at the bank to cover customers who would gladly have paid in ten days for a little off.\n\nIt can also be oversold. Customers who already paid within ten days will take the discount too, and the company gets nothing for that money. Estimating honestly who will change their behavior, and who will only collect a reward for what they did anyway, separates a useful offer from a price cut.",
+          "followups": [
+            "How does the buyer see this discount?",
+            "Is a discount cheaper than factoring?",
+            "How should the terms be enforced?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.cost-of-offering-discounts.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.cost-of-offering-discounts.card-steps": 1,
+        "bar-managing-receivables-inventory-and-payables.cost-of-offering-discounts.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.pledging-vs-factoring",
+      "hash": "fbaefab98c06",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.pledging-vs-factoring.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are owed money and need cash today. You can take the IOUs to a lender and say, \"Hold these until I pay you back.\" They are still yours, you still collect them, and if a friend never pays, that is your problem. That is **pledging**.\n\nOr you can sell the IOUs. The buyer pays you now, a bit less than face value, and goes after your friends itself. That is **factoring**.\n\n\"Recourse\" settles one more point. If a friend does not pay, can the buyer come back to you? With recourse, yes. Without, no, and the buyer charges more for taking that chance.",
+          "followups": [
+            "What does a factor usually charge?",
+            "Do customers know their debt was sold?",
+            "Which one appears as a loan on the books?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.pledging-vs-factoring.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has $500,000 of receivables, and one customer, who owes $40,000, goes bankrupt.\n\n- **Pledged:** Kodiak borrowed $400,000 against them. It still owes the bank the full $400,000, and the $40,000 loss is Kodiak's.\n- **Factored with recourse:** the factor collects from everyone else, then asks Kodiak to make good the $40,000. The loss is still Kodiak's.\n- **Factored without recourse:** the factor bears the $40,000, and Kodiak keeps what it was paid.\n\nOnly the last one gets rid of the credit risk. In exchange, Kodiak paid a higher fee on all $500,000, including the customers who paid on time.",
+          "followups": [
+            "How would I compare the cost of each choice?",
+            "What is the factor's reserve for?",
+            "Why might Kodiak want to hand off collections?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.pledging-vs-factoring.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager who sells receivables \"to be rid of the risk\" and does not read the recourse clause may find, a few months into a recession, that the bad debts are all coming back. The company has spent the cash and now owes the factor, just when its own sales are weak.\n\nCustomers feel it too. Under factoring, a stranger may be the one asking them to pay, and a rough collector can sour a relationship that took years to build. Pledging keeps the contact with the customer, and the work of collecting, inside the company. The cheaper-looking fee is only part of the choice.",
+          "followups": [
+            "When is factoring worth its higher cost?",
+            "What happens in pledging if the loan is not repaid?",
+            "How does factoring change the cash conversion cycle?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.pledging-vs-factoring.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.pledging-vs-factoring.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.pledging-vs-factoring.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.factoring-effective-cost",
+      "hash": "ea7345bd87ca",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.factoring-effective-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A factor sells two things at once: cash now, and the service of checking, chasing, and absorbing your customers' debts. The $240,000 fee pays mostly for the service, and the $80,000 of interest pays for the cash.\n\nIf you want to know what the **cash** costs, take away what the service is worth to you. The company no longer needs a credit department or suffers the bad debts, which is worth $200,000. So the net price is $120,000 a year for the use of $1,000,000, or 12%.\n\nThat 12% can be set fairly beside a bank's rate, since a bank provides no such service.",
+          "followups": [
+            "What is included in the credit costs saved?",
+            "What if the company saved nothing?",
+            "Why is the reserve not a cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.factoring-effective-cost.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **The fee,** on all the receivables sold in the year: 2% × $12,000,000 = $240,000.\n2. **The interest,** only on the cash advanced: 8% × $1,000,000 = $80,000.\n3. **Subtract what the company no longer spends.** $240,000 + $80,000 - $200,000 = $120,000.\n4. **Divide by the cash it can use.** $120,000 ÷ $1,000,000 = **12%**.\n\nSlips to avoid: leaving out the savings, which gives $320,000 ÷ $1,000,000 = 32%, and charging interest on the $12,000,000 or on the full receivable balance rather than on the advance. The amount the factor holds back is paid over later, so it is not a cost.",
+          "followups": [
+            "How does 12% compare with a bank line?",
+            "What if the fee were only 1.5%?",
+            "Why divide by the advance instead of the receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.factoring-effective-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "At 32%, factoring looks like robbery, and a company with no other source of cash may turn it down and shrink. At 12%, it is dear but possible. The company that got the arithmetic wrong gave up sales it could have funded at a profit.\n\nThe savings have to be real, though. If the credit manager stays on the payroll after the factor takes over, that part of the $200,000 was never saved, and the true cost climbs back toward 32%. Owners who approved it on the strength of the 12% should check a year later that the costs did go away.",
+          "followups": [
+            "When might a company choose factoring over a cheaper loan?",
+            "Does recourse change the savings?",
+            "What other sources of short-term cash are there?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.factoring-effective-cost.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.factoring-effective-cost.card-steps": 1,
+        "bar-managing-receivables-inventory-and-payables.factoring-effective-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.compensating-balance-rate",
+      "hash": "b3bfb34cd960",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.compensating-balance-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bank lends you $100,000 and says, \"Leave $10,000 of it here.\" You pay interest on all of it and get to use only $90,000. It is like renting ten rooms and being told that one must stay locked.\n\nYou pay $9,000 a year, and what you got for it was $90,000 of spending money. So the money really costs 10%.\n\nIf you would have kept $10,000 in that bank anyway, nothing is locked that you wanted open. The condition costs you nothing, and the rate is the 9% it says it is.",
+          "followups": [
+            "Why do banks ask for a compensating balance?",
+            "What if the balance earned interest?",
+            "How does this change if interest is deducted up front?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.compensating-balance-rate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Usable share of the loan.** 100% - 10% = 90%.\n2. **Effective rate.** 9% ÷ 90% = **10%**.\n3. **Loan needed.** $90,000 ÷ 90% = **$100,000**.\n4. **Check in dollars.** Borrow $100,000, leave 10%, or $10,000, and use $90,000. Interest is 9% × $100,000 = $9,000, and $9,000 ÷ $90,000 = 10%.\n\nTwo slips: adding the percentages to get 19%, and borrowing $90,000 plus 10% of it, or $99,000. That leaves only $99,000 × 90% = $89,100 to use, because the balance is 10% of the **loan**, not of the cash needed.",
+          "followups": [
+            "What if the company already kept $4,000 there?",
+            "What would a 20% balance do to the rate?",
+            "What if there were also a commitment fee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.compensating-balance-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two banks quote 9% and 9.5%. The first wants a tenth of the loan left on deposit, and the second wants nothing. The first really costs 10%, so the bank with the higher sign is the cheaper lender. A borrower who compares only the quoted rates picks wrong and pays for it every year of the loan.\n\nThe locked balance also catches people out on the amount. A company that needs $90,000 to pay a supplier and borrows exactly that will find $81,000 at its disposal and the supplier still waiting.",
+          "followups": [
+            "When does a compensating balance cost nothing?",
+            "How do I compare this loan with factoring?",
+            "How much must be borrowed to use $500,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.compensating-balance-rate.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.compensating-balance-rate.card-steps": 1,
+        "bar-managing-receivables-inventory-and-payables.compensating-balance-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.discounted-loan-rate",
+      "hash": "221340e0b60a",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask for $100 on this loan and see what reaches your pocket. The bank keeps the $8 of interest up front. It also makes you leave $12 on deposit. You walk out with $80.\n\nA year later, you will have paid $8 for the use of that $80. That is 10%, though the paper says 8%.\n\nThere is nothing wrong with the 8%; it is just measured against $100 that you never had. The honest measure of what money costs is always what you pay divided by what you could spend.",
+          "followups": [
+            "What if there were no compensating balance?",
+            "How much must I borrow to use $80,000?",
+            "Why would anyone accept a discounted loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Interest taken at the start:** 8% of the loan.\n2. **Balance left at the bank:** 12% of the loan.\n3. **Share the borrower can use.** 100% - 8% - 12% = 80%.\n4. **Effective rate.** 8% ÷ 80% = **10%**.\n\nIn dollars, on a $100,000 loan: $8,000 of interest and $12,000 on deposit leave $80,000, and $8,000 ÷ $80,000 = 10%.\n\nThe common slip is to take off only one of the two. Using 92% gives 8.7%, and using 88% gives 9.1%. Another is to put the 12% balance in the numerator, as if it were a cost. It comes back at the end, so it only shrinks what you can use.",
+          "followups": [
+            "What if the company already kept that balance there?",
+            "How does the rate change if interest is paid at maturity?",
+            "What is the rate with a 20% compensating balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Loan terms can be arranged so that every line sounds mild: a fair rate, interest \"settled in advance\", a modest deposit. Together they turn 8% into 10%, a quarter more than the borrower thought it was paying, and nobody has told a lie.\n\nThe amount falls short as well. A business that needs $100,000 for a machine and signs for $100,000 leaves with $80,000. It must then find the rest somewhere, often on a credit card or by paying a supplier late, at a far worse rate than the one it was comparing in the first place.",
+          "followups": [
+            "How do I find the face amount to borrow?",
+            "Which loan terms raise the effective rate?",
+            "How would I compare this loan with a trade discount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-steps": 1,
+        "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.commitment-fee-rate",
+      "hash": "6bc73c2a4eca",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.commitment-fee-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bank has promised to have $1,000,000 ready whenever the company wants it. The company took $600,000 and left $400,000 untouched, but the bank still had to keep that money available. The fee is a small charge for keeping it waiting, like paying to hold a hotel room you might not use.\n\nSo the company pays interest on what it borrowed and a fee on what it did not. Both are part of the price of having the $600,000, so add them together and divide by the $600,000. The loan costs 6.33%, a little more than the 6% it advertises.",
+          "followups": [
+            "What if the company borrowed the full $1,000,000?",
+            "Is the fee worth paying?",
+            "Why does an ordinary line of credit have no such promise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.commitment-fee-rate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Interest on what is borrowed.** 6% × $600,000 = $36,000.\n2. **Unused part of the line.** $1,000,000 - $600,000 = $400,000.\n3. **Fee on it.** 0.5% × $400,000 = $2,000.\n4. **Effective rate.** ($36,000 + $2,000) ÷ $600,000 = **6.33%**.\n\nThe slips: charging the fee on the whole $1,000,000 ($5,000, for 6.83%), and simply adding the two rates to get 6.5%. The fee is a half percent of a different, smaller amount, so the percentages cannot be added. Dividing by the $1,000,000 line is wrong as well, because the company had the use of only $600,000.",
+          "followups": [
+            "What if it borrowed only $200,000?",
+            "How would a compensating balance change this?",
+            "What if borrowing varied through the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.commitment-fee-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The less of the line a company uses, the heavier the fee weighs. Borrow $100,000 of the $1,000,000, and the fee is $4,500 on top of $6,000 of interest, a true cost of 10.5%. A cautious treasurer who asks for \"a big line, just in case\" should know what the caution costs.\n\nIt may still be money well spent. The fee buys a binding promise, so the cash will be there in the month when other lenders are saying no. Seeing it as the price of insurance, and not as a penalty, helps a company choose a line of the right size.",
+          "followups": [
+            "How large a credit line should a company arrange?",
+            "What is a revolving credit agreement?",
+            "How does this compare with commercial paper?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.commitment-fee-rate.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.commitment-fee-rate.card-steps": 1,
+        "bar-managing-receivables-inventory-and-payables.commitment-fee-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.five-cs-of-credit",
+      "hash": "c1ccc40c06f0",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.five-cs-of-credit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before lending to a neighbor, you would wonder about five things. Do they keep their word? (**character**) Do they earn enough to pay me back? (**capacity**) Do they have savings if things go wrong? (**capital**) Could I take something in exchange if they do not pay? (**collateral**) Is their line of work in trouble? (**conditions**)\n\nThe first two are the ones people blur. An honest person who has just lost their job wants to pay you and cannot. A wealthy one with a habit of ignoring bills can pay and will not. You lose the money either way, for opposite reasons.",
+          "followups": [
+            "What evidence shows capacity?",
+            "Which C is outside the customer's control?",
+            "How do the five Cs affect a credit limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.five-cs-of-credit.card-example.v1",
+          "preset": "card-example",
+          "text": "A restaurant chain asks Polar Inc. for $80,000 of credit on frozen goods.\n\nIt has paid every supplier on time for nine years, so its **character** is excellent. It owns its buildings with little debt, so its **capital** is strong. But its cash from operations fell by half this year, which is a problem of **capacity**, and people in its region are eating out less, which is a problem of **conditions**.\n\nThe perfect record describes the past. What will pay Polar's invoice is next month's cash, and that is weak. Polar offers $25,000 now and asks for a claim on the kitchen equipment as **collateral** before going higher.",
+          "followups": [
+            "What would make Polar raise the limit?",
+            "What if the chain were new, with no payment history?",
+            "How would Polar measure capacity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.five-cs-of-credit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The customers who hurt a seller most are often the ones it trusted most. They paid on time for years, so nobody looked at their cash flow, and their limit kept growing. When their business failed, the debt was larger than any stranger would have been allowed.\n\nRunning through all five also protects against refusing good customers. A young company has no record to show, so a manager who looks only at payment history turns it away, though it may have ample cash and assets to pledge. That sale, and every later one, goes to a competitor who asked one more question.",
+          "followups": [
+            "How does loosening standards affect the five Cs?",
+            "Which of the Cs matters most for a secured loan?",
+            "How often should a customer's credit be reviewed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.five-cs-of-credit.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.five-cs-of-credit.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.five-cs-of-credit.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.seasonal-dso",
+      "hash": "861cb364b20a",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.seasonal-dso.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A toy store's customers owe a lot on December 31, because December was huge. The ratio asks how many **average** days of sales that debt equals, and an average day includes all of quiet February. Measured with that small ruler, the pile looks long.\n\nEvery customer here pays in 30 days. The debt at year-end is 30 days of busy-season sales, and each of those days was worth one and a half ordinary ones. So it reads as 45.\n\nNobody is late. The number is the product of dividing a December figure by a whole-year average.",
+          "followups": [
+            "What would the ratio show in the slow season?",
+            "How do I measure collections fairly here?",
+            "What does an aging schedule add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.seasonal-dso.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Call the year's average daily sales 1.** Last month then ran at 1.5 a day.\n2. **What customers owe.** They pay in 30 days, so the last 30 days are unpaid: 30 × 1.5 = 45.\n3. **Apply the formula.** Receivables ÷ average daily sales = 45 ÷ 1 = **45 days**.\n4. **Check against recent sales.** 45 ÷ 1.5 = 30 days, which is how customers really pay.\n\nWith dollars, say $10,000 a day on average: receivables are 30 × $15,000 = $450,000, and $450,000 ÷ $10,000 = 45.\n\nThe slip is to answer 30 because that is what customers do. The question asks what the **ratio** will say.",
+          "followups": [
+            "What if last month ran at half the average?",
+            "What if customers really paid in 45 days?",
+            "Does the same distortion affect inventory days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.seasonal-dso.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A new credit manager sees 45 days, decides that customers are paying two weeks late, and starts sending stern letters to people who have never missed a date. Some of them find another supplier.\n\nThe opposite case is more dangerous. A company whose year ends in its quiet season shows a low figure, and a lender is comforted by it while customers from the last peak are quietly failing to pay. Comparing the debt with the sales that created it, or looking at how old each invoice is, shows the truth in both cases.",
+          "followups": [
+            "How do I read an aging schedule?",
+            "Why does an aging schedule warn earlier?",
+            "Which ratios are distorted by seasonality?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.seasonal-dso.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.seasonal-dso.card-steps": 1,
+        "bar-managing-receivables-inventory-and-payables.seasonal-dso.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.eoq-computation",
+      "hash": "a17810ad00c3",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.eoq-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Buying groceries once a month saves trips but fills the freezer and spoils food. Going every day keeps everything fresh and wastes your evenings. Somewhere in between is the cheapest habit.\n\nThe formula finds that point for a company. Big orders mean few orders and lots of stock to store. Small orders mean the reverse. At 500 units, the yearly cost of placing orders and the yearly cost of storing goods are both $1,000. Move either way, and one of them rises by more than the other falls.\n\nThat balance is what makes 500 the \"economic\" quantity.",
+          "followups": [
+            "What assumptions does the formula make?",
+            "What if I order 600 instead of 500?",
+            "Does the price of the unit matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.eoq-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Multiply 2 × demand × cost per order.** 2 × 10,000 × $50 = 1,000,000.\n2. **Divide by the holding cost per unit.** 1,000,000 ÷ 4 = 250,000.\n3. **Take the square root.** The square root of 250,000 is **500 units**.\n4. **Check that the two costs match.**\n   - Ordering: 10,000 ÷ 500 = 20 orders, and 20 × $50 = $1,000\n   - Holding: average stock is 500 ÷ 2 = 250 units, and 250 × $4 = $1,000\n\nIf they were not equal, there would be an error somewhere. The usual slips are leaving out the 2, forgetting the square root, and using monthly demand with a yearly holding cost.",
+          "followups": [
+            "What is the total cost at 1,000 units per order?",
+            "Why is average inventory half the order size?",
+            "How does this connect to the reorder point?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.eoq-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Left alone, people order by habit: \"a truckload\" or \"whenever we run low\". Each group sees only its own cost. The purchasing clerk likes big, rare orders, and the warehouse manager likes small ones. The formula settles it with the total in view.\n\nIt is forgiving too, which is worth knowing. Ordering 1,000 at a time here costs $2,500 a year against $2,000 at the best quantity, only 25% more for an order twice the size. So a rough estimate of the inputs is good enough, and a manager should not spend a month perfecting the holding cost.",
+          "followups": [
+            "What costs go into holding a unit?",
+            "How do quantity discounts change the answer?",
+            "How does just-in-time fit with this formula?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.eoq-computation.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.eoq-computation.card-steps": 1,
+        "bar-managing-receivables-inventory-and-payables.eoq-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.quantity-discount-decision",
+      "hash": "4d02ea0e8d56",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.quantity-discount-decision.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The supplier says, \"Buy more at once and I will take 2% off.\" That is worth $10,000 a year. But bigger deliveries mean more goods in the warehouse, with money, space, and insurance tied up in them, and that costs $4,000 more than now.\n\nTen in, four out: take the deal.\n\nThe cheapest order size worked out before the offer is no longer the last word. It balanced ordering against storage and took the price as fixed. Once the price itself moves with the order size, there is a third thing on the scale, and here it is the heaviest.",
+          "followups": [
+            "What if the goods might become obsolete?",
+            "Why do ordering costs fall while total cost rises?",
+            "How big a discount would just break even?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.quantity-discount-decision.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Price saved.** 2% × $500,000 = $10,000 a year.\n2. **Extra cost of the larger orders.** $13,000 - $9,000 = $4,000.\n3. **Net gain.** $10,000 - $4,000 = **$6,000 a year**, so take it.\n\nThe trap is to set the $10,000 against the whole $13,000 and turn the offer down as a $3,000 loss. The company already spends $9,000 on ordering and holding. Only the **increase** comes from the decision.\n\nThe break-even is easy to see from here: a discount of $4,000 ÷ $500,000 = 0.8% would cover the added cost and no more.",
+          "followups": [
+            "What if the discount were only 0.5%?",
+            "Does a lower price also cut the holding cost?",
+            "What does the economic order quantity assume about price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.quantity-discount-decision.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Purchasing managers are often rewarded for the discounts they win, and the cost of the full warehouse lands on someone else's budget. So offers like this are accepted without the second number, even when the extra storage and tied-up cash cost more than the price cut saves. The company \"saves\" its way into a shortage of cash.\n\nA strict follower of the order formula fails in the other direction, refusing 2% because \"the best quantity is 1,000 units\", and pays $6,000 a year for being tidy. Setting the two **changes** side by side takes a minute and guards against both.",
+          "followups": [
+            "What risks come with holding more inventory?",
+            "Which costs change with order size?",
+            "How would this affect the cash conversion cycle?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.quantity-discount-decision.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.quantity-discount-decision.card-steps": 1,
+        "bar-managing-receivables-inventory-and-payables.quantity-discount-decision.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.eoq-response-to-demand",
+      "hash": "d6d96d02807d",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.eoq-response-to-demand.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you suddenly needed four times as much milk, you would not buy four times as much on each trip **or** go to the store four times as often. The sensible answer is a bit of both: twice as much, twice as often.\n\nThat is why the order size only doubles. The added demand is shared between bigger orders and more of them, which is what the square root does.\n\nThe same logic explains the other two. If storage gets dearer, order less at a time. If placing an order gets cheaper, there is less reason to make each one large, so order small and often.",
+          "followups": [
+            "What happens to the number of orders per year?",
+            "How much does doubling the holding cost change it?",
+            "Why does this make just-in-time possible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.eoq-response-to-demand.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells 3,600 lunch boxes a year. An order costs $50, and holding a box costs $4 a year. The best order is the square root of (2 × 3,600 × 50 ÷ 4) = 90,000, or **300 boxes**, 12 times a year.\n\nA school district signs up, and demand jumps to 14,400. Now the number under the root is 360,000, and the best order is **600 boxes**, 24 times a year.\n\nSales are four times as large, but average stock went only from 150 boxes to 300. Had Koala simply ordered 1,200 at a time, it would be storing twice as much as it needs to.",
+          "followups": [
+            "What if demand only doubled?",
+            "What if Koala cut its cost per order to $12.50?",
+            "How does Koala's safety stock change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.eoq-response-to-demand.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A growing company that lets its stock rise in step with sales is overstocked, and the extra money is borrowed. Knowing the square root rule, a manager can say, \"Sales are up four times, so inventory should be about double\", and ask where the rest came from.\n\nIt points to a better lever as well. Pushing the cost of each order down, with online ordering or standing agreements, shrinks the best order size and the stock that goes with it. Companies that try small, frequent deliveries without first making orders cheap end up paying more for freight and paperwork than they save in the warehouse.",
+          "followups": [
+            "What makes up the cost of placing an order?",
+            "Does the rule hold if demand is seasonal?",
+            "How do I check that my order size is right?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.eoq-response-to-demand.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.eoq-response-to-demand.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.eoq-response-to-demand.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.reorder-point",
+      "hash": "7c61f7128c7c",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.reorder-point.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your phone needs an hour to charge, so you do not wait for 0% to look for the cable. You plug it in while there is still enough to last the hour, plus a little in case it drains faster.\n\nThe company uses 60 units a day, and a delivery takes 8 days, so it will use 480 units while it waits. It must order while it still has that many. The other 100 are the \"in case\": a busy week or a late truck.\n\nThis says **when** to order. How much to order is a separate question, with a separate formula.",
+          "followups": [
+            "How is safety stock decided?",
+            "What if the supplier becomes slower?",
+            "What inventory is left when the order arrives?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.reorder-point.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Units used while waiting.** 60 × 8 = 480.\n2. **Add the safety stock.** 480 + 100 = **580 units**.\n\nIf all goes normally, the company places an order at 580, uses 480 over the 8 days, and has 100 left when the truck arrives.\n\nThe usual slips: stopping at 480, which plans to hit zero exactly as the goods come in; subtracting the safety stock to get 380; and mixing in the order size, which decides how full the shelves are after delivery and has nothing to do with when to call. Also check that usage and lead time are in the same unit, days with days.",
+          "followups": [
+            "What if usage were given per week?",
+            "What if demand rose to 75 units a day?",
+            "What is average inventory with safety stock included?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.reorder-point.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Order too late by a few days, and a $3 part stops a production line. Workers stand idle, customers wait, and the rush delivery costs more than a year of storing the spare units. Order too early every time, and the shelves are always fuller than they need to be, with money sitting in boxes.\n\nA fixed reorder point can also go stale. If the supplier's delivery time slips from 8 days to 12 and nobody updates the 580, the company needs 720 units to last until delivery and has 580. The safety stock is gone, and the stockout arrives on schedule.",
+          "followups": [
+            "How often should the reorder point be updated?",
+            "How is this used in a two-bin system?",
+            "What does a stockout really cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.reorder-point.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.reorder-point.card-steps": 1,
+        "bar-managing-receivables-inventory-and-payables.reorder-point.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.safety-stock-rule",
+      "hash": "ce96b80fcb0e",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You could carry ten umbrellas in case one breaks. You carry one, perhaps two, because each extra umbrella helps less than the one before and weighs just as much.\n\nSpare inventory works the same way. The first few units prevent the shortages that happen often. The next few guard against rarer ones, and the last few against something that may never occur. Each block costs about the same to store.\n\nSo keep adding while a block saves more than it costs, and stop when it does not. Running out once in a while can be the cheaper choice.",
+          "followups": [
+            "How do I estimate the cost of a stockout?",
+            "How does safety stock fit into the reorder point?",
+            "What makes demand during the lead time uncertain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. looks at spare parts in blocks of 50. Storing each block costs $200 a year.\n\n| Safety stock | Shortage cost the block saves | Cost of the block | Add it? |\n|---|---:|---:|---|\n| First 50 | $500 | $200 | Yes |\n| Next 50 | $240 | $200 | Yes |\n| Next 50 | $90 | $200 | No |\n\nGrizzly stops at **100 units** and accepts that it will still run short now and then, at a cost of $90 a year or more. Going further would spend $200 to save $90.\n\nIf a shortage meant losing a customer instead of paying for a courier, the $90 might be $900, and the third block would be worth it.",
+          "followups": [
+            "What if storage cost $100 per block?",
+            "What is Grizzly's total saving from 100 units?",
+            "How would a more reliable supplier change this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We must never run out\" sounds like good service and is a very expensive promise. A company that takes it literally fills warehouses with goods to guard against events that come once in twenty years, and customers pay for it in the price.\n\nThe opposite slogan, \"inventory is waste\", does its damage at a hospital or a power plant, where running out costs far more than storage ever could. What the rule asks for is a real estimate of what a shortage costs. Many companies have never made one, so their safety stock reflects whoever was blamed for the last stockout.",
+          "followups": [
+            "Which items deserve the most safety stock?",
+            "What is the difference between a backorder and a lost sale?",
+            "How does just-in-time treat safety stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.just-in-time-trade-off",
+      "hash": "00403e465eaf",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.just-in-time-trade-off.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You could cook from a full pantry or shop each day for that night's dinner. Daily shopping means no waste, no big pantry, and less money sitting in cans. It also means a trip every day, and no dinner on the day the store is closed.\n\nJust-in-time is daily shopping for a business. Storage, spoilage, and idle money shrink. Trips multiply. And everything depends on the store being open, because there is nothing on the shelf to fall back on.\n\nThat is why it suits a company with dependable suppliers nearby and steady demand, and is risky for one without them.",
+          "followups": [
+            "How does just-in-time affect the cash conversion cycle?",
+            "How can ordering be made cheaper?",
+            "Does just-in-time mean zero inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.just-in-time-trade-off.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. moves its packaging to daily deliveries. Average stock falls by $1,000,000. Carrying stock costs it 20% a year, counting both the money tied up and storage.\n\n- Saved: 20% × $1,000,000 = $200,000\n- More deliveries and orders: $70,000\n- Expected shortages: $60,000\n- **Net gain: $70,000 a year**, and $1,000,000 of cash is freed once\n\nThe $60,000 is a guess. In June, a strike closes the packaging plant for a week. With no cartons, Polar cannot ship at all in its busiest month. One such week could cost more than several years of savings.",
+          "followups": [
+            "How could Polar limit the damage of a strike?",
+            "What if the supplier also raised its prices?",
+            "Why is the $1,000,000 not counted as yearly income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.just-in-time-trade-off.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The savings show up every month, and the danger shows up once. So a company can report five good years, cut its last spare stock, and then watch a flood at a single supplier shut down plants on three continents. Many learned this in the same season, all at once.\n\nIt is also a promise made on behalf of suppliers. If they simply hold the stock themselves, the cost comes back in their prices. Managers who count only the emptier warehouse will miss both effects, and customers waiting for goods will be the ones to point it out.",
+          "followups": [
+            "Which items are poor candidates for just-in-time?",
+            "Which estimate deserves the closest look?",
+            "How does information sharing with suppliers help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.just-in-time-trade-off.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.just-in-time-trade-off.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.just-in-time-trade-off.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.abc-classification",
+      "hash": "c31803e7325c",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.abc-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Watch the money, not the price tag. A household might worry over a $500 lamp bought once and pay no attention to a $10 lunch bought every working day, though the lunches cost $2,500 a year.\n\nItem X is the lamp. It is expensive, but the company uses only 200. Item Y costs $10, and the company goes through 50,000 of them, so five times as much money flows through it. Saving 1% on Y is worth $5,000; saving 1% on X is worth $1,000.\n\nManagers have limited time, so it goes where the money is.",
+          "followups": [
+            "What controls do A items get?",
+            "What is a two-bin system?",
+            "Could a cheap item still be critical?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.abc-classification.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Item X, annual dollar usage.** $500 × 200 = $100,000.\n2. **Item Y, annual dollar usage.** $10 × 50,000 = $500,000.\n3. **Rank them.** Y has five times the usage, so **Item Y gets tighter control**.\n\nRanking by unit cost and picking X is the common mistake. The other is to rank by number of units alone, which happens to give Y here but fails for a 1-cent washer used 100,000 times a year: 100,000 × $0.01 = $1,000 of usage, clearly a C item. You need both numbers, multiplied.",
+          "followups": [
+            "What share of items is usually in class A?",
+            "Where would an item with $200,000 of usage fall?",
+            "How often should items be counted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.abc-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treating every item alike sounds fair and wastes effort in both directions. Counting washers weekly costs more than the washers. Meanwhile, the few items that carry most of the spending get the same light glance as the rest, and that is where an ordering mistake or a theft costs real money.\n\nSorting by price makes it worse. The showy items are locked in a cage while pallets of the $10 part, half a million dollars of it a year, sit by the loading dock with nobody checking the count. The loss turns up only when the year's figures do not add up.",
+          "followups": [
+            "How does ABC analysis guide safety stock?",
+            "Why are C items ordered in large quantities?",
+            "How are A items counted differently from C items?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.abc-classification.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.abc-classification.card-steps": 1,
+        "bar-managing-receivables-inventory-and-payables.abc-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.inventory-loan-types",
+      "hash": "c97db6809ed0",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A lender taking your goods as security wants to know how sure it is of finding them if you do not pay. The three arrangements are three levels of \"sure\".\n\nWith a **blanket lien**, it has a claim on whatever is in the shop, and you go on selling as usual. With a **trust receipt**, each item is on a list, by serial number, and when one sells, you pay back the loan on that one. With a **warehouse receipt**, the goods are locked up by someone else, and you get them only when the lender says so.\n\nMore certainty for the lender means more trouble for you.",
+          "followups": [
+            "Which goods suit each arrangement?",
+            "What is a field warehouse?",
+            "How is the effective cost of these loans figured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-example.v1",
+          "preset": "card-example",
+          "text": "Three companies need to borrow against their stock:\n\n- **Cub Co.** runs a gift shop with 4,000 different small items. Listing them would be hopeless, so its bank takes a **blanket lien**.\n- **Bear Co.** sells motorboats, each with a serial number and a $60,000 price. Its lender uses **trust receipts**: sell boat 1187 on Tuesday, repay the loan on boat 1187.\n- **Grizzly Inc.** holds 900 tons of wheat it will mill over the winter. The wheat sits in an independent warehouse, which releases a load only after the lender approves: a **warehouse receipt**.\n\nThe kind of goods nearly picks the loan. Wheat has no serial numbers, and gift items have too many.",
+          "followups": [
+            "What if Bear sold a boat and did not tell the lender?",
+            "Why would Grizzly accept such tight control?",
+            "Which of the three likely pays the lowest fees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing the wrong form can choke a business or leave a lender with nothing. A shop whose goods are locked in a warehouse cannot serve a customer without a phone call. A lender with only a floating claim on a dealer's boats may arrive to find an empty yard and the sales money spent.\n\nTrust receipts carry a particular danger. When a dealer sells an item and uses the cash to pay the rent instead of the loan, it is \"out of trust\". One slow month can turn into a debt with no goods behind it, and a quiet cash problem into an accusation of fraud.",
+          "followups": [
+            "What happens when a floor-planned item sells?",
+            "What share of inventory value will lenders advance?",
+            "How do inventory loans compare with pledging receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.inventory-loan-types.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.inventory-loan-protection",
+      "hash": "f87a6d3f0b01",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.inventory-loan-protection.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask who is holding the keys.\n\nUnder a blanket lien, the borrower is. The lender has a legal claim, but the goods come and go every day, and there is no telling what will be on the shelves if the loan goes bad. Under a warehouse receipt, a third party has the keys and will not open the door without the lender's word. The goods are certain to be there.\n\nIn between is the trust receipt. The borrower still has the goods, but each one is on a list and has to be paid for when it goes.",
+          "followups": [
+            "Why would a lender accept only a blanket lien?",
+            "Does more protection mean a lower interest rate?",
+            "Who pays for the warehouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.inventory-loan-protection.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. borrows $700,000 against lumber worth $1,000,000, then fails.\n\n**With a blanket lien:** in its last weeks, Kodiak sold most of the lumber to pay wages. The lender's claim covers what is left, $150,000 of odd lengths.\n\n**With a warehouse receipt:** the lumber was behind a fence run by an independent company, and none of it left without the lender's approval, given as the loan was paid down. The lender finds enough wood there to sell and recover most of what it is owed.\n\nThe borrower, the loan, and the lumber were the same in both cases. The difference was who controlled the gate.",
+          "followups": [
+            "What would a trust receipt have done here?",
+            "Why did the lender advance only 70%?",
+            "Why might Kodiak still prefer the warehouse loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.inventory-loan-protection.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Protection for the lender is what lets a weak borrower get a loan at all. A young company with poor credit may be refused an ordinary bank line and yet be able to borrow against grain in a guarded warehouse. Knowing that gives its owner another door to try.\n\nIt comes at a price, so the best-protected loan is not the cheapest for the borrower: warehouse fees and delays are added to the interest. A strong company that agrees to one is paying for security that its lender did not need to ask for. A lender who settles for a blanket lien from a shaky borrower has made the opposite mistake.",
+          "followups": [
+            "How are warehouse fees added to the effective rate?",
+            "What other loans can a weak borrower get?",
+            "When does a blanket lien make sense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.inventory-loan-protection.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.inventory-loan-protection.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.inventory-loan-protection.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.cost-of-skipping-discount",
+      "hash": "c0df1906a806",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.cost-of-skipping-discount.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The supplier will take $98 on day 10 or $100 on day 40. Paying later means borrowing $98 for 30 more days and paying $2 for it.\n\nTwo dollars sounds like nothing. But that is just over 2% **for one month**, and there are twelve such months in a 360-day year. Do it all year, and you have paid about 24.5% for the money. Few banks charge anything like that.\n\nThe loan is easy to miss because nobody calls it one. There is no form to sign, only a bill paid on its due date.",
+          "followups": [
+            "What if the terms were 2/10, net 60?",
+            "How is the compounded rate different?",
+            "When does skipping the discount make sense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.cost-of-skipping-discount.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cost for one period.** Give up $2 to keep $98: 2 ÷ 98 = 2.041%.\n2. **Length of the period.** Day 10 to day 40: 40 - 10 = 30 extra days.\n3. **Periods in the year.** 360 ÷ 30 = 12.\n4. **Annual cost.** 2.041% × 12 = **24.5%**.\n\nThe two traps show up as nearby answers. Using 2% instead of 2 ÷ 98 gives 24.0%. Using all 40 days gives 2.041% × 9 = 18.4%. The first 10 days are free whichever way you pay, so they are not part of the loan. With a 365-day year, the answer would be 24.8%.",
+          "followups": [
+            "What is the compounded annual cost?",
+            "What would 1/10, net 40 cost?",
+            "How does paying even later change the rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.cost-of-skipping-discount.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that prides itself on \"using all our credit days\" is often its supplier's best borrower. On $1,000,000 of purchases a year, skipping this discount costs $20,000. A bank loan to pay on day 10 instead, about $82,000 outstanding on average at 8%, would cost around $6,500.\n\nA pattern of skipped discounts also says something to outsiders. Since the arithmetic is so lopsided, a company that keeps passing them up probably cannot get a bank loan, and analysts and suppliers read it as a sign of strain. The owners pay the high rate and get the poor reputation with it.",
+          "followups": [
+            "What if the company cannot borrow at all?",
+            "When should I borrow to take the discount?",
+            "Why do suppliers offer such generous discounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.cost-of-skipping-discount.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.cost-of-skipping-discount.card-steps": 1,
+        "bar-managing-receivables-inventory-and-payables.cost-of-skipping-discount.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.borrow-to-take-discount",
+      "hash": "b243ab6439b5",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.borrow-to-take-discount.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You owe two possible lenders and can choose which one to use. The supplier will wait, but charges you by withholding the discount. The bank will lend, and charges interest. Use whichever is cheaper.\n\nSkipping 2/10, net 30 is like paying about 37% a year. A bank line might cost 7%. So borrow from the bank, pay the supplier on day 10, and keep the difference.\n\nIt feels wrong to take on a loan to pay a bill that is not due for weeks. But you would be borrowing either way. The only question is from whom.",
+          "followups": [
+            "What if the bank requires a compensating balance?",
+            "How long do I need the bank loan for?",
+            "What if I have spare cash instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.borrow-to-take-discount.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. gets a $100,000 invoice with terms 1/10, net 30. Skipping the discount costs about 18.4% a year. Its bank quotes 8% but wants 20% of the loan kept on deposit, so the effective rate is 8% ÷ 80% = 10%.\n\n10% is below 18.4%, so Grizzly borrows on day 10:\n\n- Pays the supplier $99,000 and saves $1,000\n- Has the use of $99,000 of the bank's money for 20 days: $99,000 × 10% × 20 ÷ 365 = about $542\n\nIt comes out about **$458 ahead** on one invoice. If the bank's effective rate had been 20%, Grizzly would have waited until day 30.",
+          "followups": [
+            "Where does the 18.4% come from?",
+            "How much must Grizzly borrow in total?",
+            "What if Grizzly already kept that balance at the bank?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.borrow-to-take-discount.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many small businesses hold to a rule that debt is bad, so they pass up discounts to avoid the bank. They are in debt anyway, to their supplier, at several times the price. Over a year of purchases, that pride can cost more than an employee's wages.\n\nComparing the wrong rates spoils the decision as well. The figure to use is the loan's **effective** rate. A 9% loan that ties up a large balance and deducts its interest in advance may really cost 13%, and with a small discount on long terms, that can turn a yes into a no.",
+          "followups": [
+            "Which discounts are not worth borrowing for?",
+            "How is a loan's effective rate worked out?",
+            "Does taking discounts change the cash conversion cycle?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.borrow-to-take-discount.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.borrow-to-take-discount.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.borrow-to-take-discount.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.when-to-pay-a-supplier",
+      "hash": "d98ac46846e0",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.when-to-pay-a-supplier.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The supplier has set two deadlines, and each one comes with a price. Pay by day 10 and it costs 98. Pay by day 30 and it costs 100. Inside each window, nothing changes from one day to the next.\n\nSo paying on day 4 buys nothing that day 10 would not. You have only handed over your money six days before you had to. The same goes for day 20 when you have missed the discount: the price is already 100, so keep the cash until day 30.\n\nThere are really just two sensible days to pay.",
+          "followups": [
+            "Which of the two days should I choose?",
+            "What is wrong with paying after day 30?",
+            "Does paying early build goodwill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.when-to-pay-a-supplier.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. receives a $50,000 invoice, terms 2/10, net 30. Four payment days:\n\n- **Day 3:** pays $49,000 and loses a week's use of the money.\n- **Day 10:** pays $49,000. Same discount, and the cash stayed home for seven more days.\n- **Day 12:** pays $50,000. It missed the discount by two days, and then gave up 18 free days on top.\n- **Day 30:** pays $50,000 with full use of the credit it paid for.\n\nDay 12 is the worst of the four: full price and hardly any extra time. If Kodiak finds on day 11 that it missed the discount, it should wait.",
+          "followups": [
+            "How much is seven days of $49,000 worth?",
+            "How can Kodiak make sure to pay on day 10?",
+            "What does skipping the discount cost per year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.when-to-pay-a-supplier.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Accounts payable staff like a clean desk, so bills are often paid as they arrive. For a company with $20,000 of purchases a day, paying six days early keeps about $120,000 out of its account all year. At 7%, that is more than $8,000 a year for tidiness.\n\nNobody notices, because there is no line on any report called \"paid too soon\". Late payments bring angry calls; early ones bring thanks from the supplier, who is enjoying the free loan. Scheduling each payment for its last useful day costs nothing and collects that money back.",
+          "followups": [
+            "How do electronic payments help with timing?",
+            "What if cash is plentiful?",
+            "How does this affect days payables outstanding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.when-to-pay-a-supplier.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.when-to-pay-a-supplier.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.when-to-pay-a-supplier.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.stretching-payables-effect",
+      "hash": "3989ae8b217f",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You lose the same discount whether you pay on day 30 or day 60. Paying on day 60 spreads that loss over more days, so per day it looks cheaper. The formula reports a lower rate and seems to be congratulating you.\n\nWhat it cannot see is the supplier's face. You agreed to 30 days and took 60. Next time there may be a late fee, or no discount offered, or a demand for cash before anything ships. None of that is in the formula.\n\nAsking for 60 days and getting a yes is a different thing. Then it is a deal, not a broken promise.",
+          "followups": [
+            "How much does the rate fall at 60 days?",
+            "How can a company negotiate longer terms?",
+            "What does stretching do to the cash conversion cycle?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. owes a supplier $100,000 with terms 1/10, net 30, and skips the $1,000 discount.\n\n- Pays on **day 30**: the formula gives about 18.4% a year.\n- Pays on **day 50**: the same $1,000 now covers 40 days, and the formula gives about 9.2%.\n\nIt looks like half the price. But the supplier charges a late fee of 1.5%, or $1,500. Bear has now paid $2,500 to keep $99,000 for 40 more days, which is about **23% a year**. The supplier also moves Bear to cash on delivery, so the next order brings no credit at all.",
+          "followups": [
+            "How was the 23% worked out?",
+            "What if there were no late fee?",
+            "What should Bear have done instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A spreadsheet that ranks sources of cash will put \"pay suppliers late\" near the top, because the costs it can see are small. A manager who follows it gets one good quarter. Then goods run scarce, and the supplier fills other customers' orders first. The production line stops for lack of a part, over a bill the company could have paid.\n\nPeople on the other end are harmed as well. A small supplier waiting two extra months may miss its own payroll. That is why this is a question of keeping one's word, and not only of rates.",
+          "followups": [
+            "How does stretching raise the cost of other credit?",
+            "When is longer payment time legitimate?",
+            "Which cheaper sources of cash should come first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.stretching-payables-effect.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.commercial-paper",
+      "hash": "fd300d4e8ce5",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.commercial-paper.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A very large, very trusted company can skip the bank. It writes a promise, \"We will pay you $1,000,000 in 90 days\", and sells it to an investor with spare cash for slightly less. The difference is the investor's interest.\n\nNothing backs the promise except the company's name, which is what \"unsecured\" means. That is why only strong names can do it, and why it is short: investors will trust almost anyone well known for 90 days.\n\nWithout a bank taking its cut in the middle, the rate is often lower. Most issuers keep a bank line anyway, in case investors stop buying.",
+          "followups": [
+            "Who buys commercial paper?",
+            "What does \"backed by a bank line\" mean?",
+            "What happens when the paper comes due?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.commercial-paper.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., a huge food company with a top credit rating, needs $50,000,000 for six months to buy the cocoa harvest. Its bank would charge 5%. Investors will buy its commercial paper at 4%. Over half a year, that 1% saves 1% × $50,000,000 ÷ 2 = $250,000.\n\nCub Co., a chain of twelve cafes, reads about this and asks to do the same for $300,000. It cannot. No investor has studied Cub, it has no credit rating, and the amount is too small to interest the market. Its realistic choices are a bank line, trade credit, and borrowing against its receivables.",
+          "followups": [
+            "What if investors stop buying Polar's paper?",
+            "Is a company's paper an asset for the buyer?",
+            "How would Cub rank its choices by cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.commercial-paper.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a company that qualifies, it is cheap money. The risk is that it must be sold again and again. In a scare, buyers vanish overnight, for sound companies as well as weak ones, and a firm that owes hundreds of millions next Tuesday needs its bank line that same day. One that dropped the line to save the fee can fail while still profitable.\n\nInvestors carry a risk too. A corporate treasurer who parks the payroll in commercial paper has lent money with no collateral. It is safe nearly always, and the exceptions have cost people money they needed that week.",
+          "followups": [
+            "How does commercial paper compare with a revolver?",
+            "What is refinancing risk?",
+            "Where does it rank among short-term investments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.commercial-paper.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.commercial-paper.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.commercial-paper.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.line-of-credit-vs-revolver",
+      "hash": "f5d2a287f8bc",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.line-of-credit-vs-revolver.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A friend who says, \"Sure, call me if you ever need a couch to sleep on\" probably means it. A hotel that has your booking and your deposit **has** to have a room for you.\n\nA line of credit is the friend. The bank says how much it expects to lend, and in normal times it does. If you hit trouble, or the bank does, it may say no, and you have no right to complain.\n\nA revolving credit agreement is the booking. The bank must lend up to the limit for as long as the contract runs. It charges you for the part you do not use, because it has to keep it ready.",
+          "followups": [
+            "How is the commitment fee calculated?",
+            "Can I borrow, repay, and borrow again?",
+            "Which one suits a seasonal business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.line-of-credit-vs-revolver.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has a $2,000,000 **line of credit**. Kodiak Co. has a $2,000,000 **revolving agreement** for three years and pays 0.5% on whatever it does not use. In a calm year, both borrow $1,200,000, and Bear feels clever: it pays no fee, while Kodiak pays 0.5% × $800,000 = $4,000.\n\nNext year, a recession hits. Both need the other $800,000. Bear's bank writes that it is \"reducing its exposure to the sector\" and declines. Kodiak's bank has no choice as long as Kodiak keeps to the terms of its agreement, and the money arrives.\n\nThe $4,000 a year had been buying that moment.",
+          "followups": [
+            "What was Kodiak's effective rate in the calm year?",
+            "How long do revolving agreements usually last?",
+            "What could Bear do after the refusal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.line-of-credit-vs-revolver.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies count on \"our $2,000,000 at the bank\" in their plans for a bad year. If it is only a line of credit, the plan depends on the bank being generous in exactly the kind of year when banks are not. The gap is discovered in the same week as the emergency.\n\nInvestors reading about a company's liquidity should ask the same thing: how much of its unused borrowing capacity is **committed**? Two companies can report the same figure, and one of them has a promise and the other a hope. The commitment fee is small next to the cost of finding that out late.",
+          "followups": [
+            "How does the fee change the effective rate?",
+            "What is a clean-up period?",
+            "How do lines of credit help with liquidity risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.line-of-credit-vs-revolver.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.line-of-credit-vs-revolver.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.line-of-credit-vs-revolver.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.clean-up-period",
+      "hash": "9b0dcb9f8382",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.clean-up-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine lending a friend money every spring for their garden stall. You would like to see the debt at zero at least once a year. If it always hovers around the same amount, they are not borrowing for the season. They are living on your money.\n\nThe bank asks for the same proof. A loan that pays for holiday stock should vanish once the stock is sold. Being able to go 30 to 60 days owing nothing shows that it did. A company that cannot manage it is using a short loan for something permanent.",
+          "followups": [
+            "What if the borrower cannot reach zero?",
+            "Which strategy meets this requirement easily?",
+            "When in the year should the clean-up fall?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.clean-up-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Two toy sellers have the same bank line with a 45-day clean-up in spring.\n\nKoala Co. borrows $900,000 in September for holiday toys. Customers pay in January, and the balance is zero from February until the next September. Clean-up is no effort.\n\nPanda Industries borrows $900,000 too, but $300,000 of it went into shelving and basic stock. In February it still owes $300,000. To reach zero, it pays its suppliers late for six weeks, then borrows it all back in April.\n\nOn paper, both passed. But Panda's struggle shows that $300,000 of its need is permanent and belongs in a long-term loan.",
+          "followups": [
+            "How could Panda fix this properly?",
+            "How might the bank notice what Panda did?",
+            "Would an aggressive company ever meet this requirement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.clean-up-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For the bank, it is an early alarm. A borrower whose lowest balance creeps up each year, from zero to $50,000 to $200,000, is losing money or growing without proper funding, and the clean-up brings it to light while something can still be done.\n\nFor the borrower, it is a date to plan around. A company that signs without noticing the clause may have to find the whole balance in its weakest month. If it cannot, it has broken the agreement and must bargain for new terms with nothing in its hands. Owners who test their cash forecast against the clause before signing avoid that conversation.",
+          "followups": [
+            "What are permanent current assets?",
+            "How does a revolver differ on this point?",
+            "What other terms do banks add to credit lines?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.clean-up-period.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.clean-up-period.card-example": 1,
+        "bar-managing-receivables-inventory-and-payables.clean-up-period.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-managing-receivables-inventory-and-payables.discount-or-bank-line",
+      "hash": "366b5547caf9",
+      "answers": [
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two ways to pay for these goods over the extra 30 days. Let the supplier wait, and it costs $1 for every $99, which over a year of doing so comes to about 12.3%. Or borrow from the bank and pay on day 15.\n\nThe bank says 7%, but it holds back 15% of whatever you borrow. You pay for a full dollar and get 85 cents to use, so the money really costs about 8.2%.\n\nNow both prices are in the same terms, a yearly rate on money you can use. The bank is cheaper, so borrow and take the 1%.",
+          "followups": [
+            "What if the compensating balance were already on deposit?",
+            "What bank rate would make the two equal?",
+            "What if the terms were 1/15, net 60?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cost of skipping, per period.** Give up $1 to keep $99: 1 ÷ 99 = 1.0101%.\n2. **Turn it into a year.** The extra credit runs 45 - 15 = 30 days: 1.0101% × 365 ÷ 30 = **12.29%**.\n3. **Real cost of the loan.** Only 85% is usable: 7% ÷ 85% = **8.24%**.\n4. **Compare.** 8.24% is less than 12.29%, so **borrow and take the discount**.\n\nOn a $100,000 invoice: the discount saves $1,000, and $99,000 of usable money for 30 days costs $99,000 × 8.24% × 30 ÷ 365 = about $670.\n\nThe usual slips are using 7% as the loan's cost, and using 45 days for the credit period, which gives 8.2% and makes it look like a tie.",
+          "followups": [
+            "How much must be borrowed to pay $99,000?",
+            "What if the bank deducted interest up front?",
+            "Would a 360-day year change the decision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each side of this choice hides its price. The supplier's terms never mention a rate, and the bank's quote leaves out the locked balance. A manager who sees \"1%\" on one paper and \"7%\" on the other will say that the supplier is cheaper and let the discount go, all year, on every purchase.\n\nWith $6,000,000 of purchases, that is $60,000 of discounts given up to save about $40,000 of interest. A gap this size also means that small changes matter: a larger required balance or a higher rate could reverse the answer, so it is worth checking again when the loan is renewed.",
+          "followups": [
+            "What other financing sources belong in this comparison?",
+            "What is the compounded cost of skipping here?",
+            "When would factoring still beat skipping the discount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-plain": 1,
+        "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-steps": 1,
+        "bar-managing-receivables-inventory-and-payables.discount-or-bank-line.card-matters": 1
+      }
+    }
+  ]
+}

@@ -6,7 +6,7 @@ chapter: far-contingencies-and-commitments
 title: Contingency definition
 section: contingencies-defined
 
-In a contingency, what must already exist at the balance sheet date, and what is still uncertain?
+Contingency: what exists vs. what is uncertain
 
 ???
 
@@ -16,7 +16,7 @@ The **condition** already exists: a suit has been filed, a loan has been guarant
 title: Not a contingency
 section: contingencies-defined
 
-Why is none of these a contingency: estimated depreciation, unbilled December utilities, and a possible recession?
+Why not contingencies: depreciation, unbilled utilities, recession
 
 ???
 
@@ -28,7 +28,7 @@ Why is none of these a contingency: estimated depreciation, unbilled December ut
 title: Likelihood categories
 section: three-likelihood-categories
 
-Define probable, reasonably possible, and remote under ASC 450.
+ASC 450: probable vs. reasonably possible vs. remote
 
 ???
 
@@ -42,7 +42,7 @@ ASC 450 puts no percentage on probable.
 title: Probable vs. more likely than not
 section: probable-compared-with-other-thresholds
 
-Is "more likely than not" a higher or lower bar than "probable", and which two income tax judgments use it?
+"More likely than not" vs. "probable": higher or lower?
 
 ???
 
@@ -54,7 +54,7 @@ A lawsuit loss that is more likely than not but short of probable is disclosed, 
 title: Loss accrual conditions
 section: loss-contingencies
 
-What two conditions must both be met to accrue a loss contingency?
+Two conditions to accrue a loss contingency
 
 ???
 
@@ -65,7 +65,7 @@ What two conditions must both be met to accrue a loss contingency?
 title: Loss disclosed but not accrued
 section: loss-contingencies
 
-Which two kinds of loss contingency are disclosed but not accrued, and what does the note say?
+Loss contingencies disclosed, not accrued: two kinds
 
 ???
 
@@ -73,11 +73,39 @@ A loss that is **probable but cannot be reasonably estimated**, and a loss that 
 
 The note describes the nature of the contingency and gives an estimate of the possible loss or range, or says that an estimate cannot be made.
 
+## remote-loss
+title: Remote losses
+section: loss-contingencies
+
+Remote loss contingency: accrue or disclose?
+
+???
+
+**Neither**, with one exception: a **guarantee** of another party's debt is disclosed even when the chance of paying is remote.
+
+## three-lawsuits
+title: Three lawsuits at year-end
+section: loss-contingencies
+
+Lawsuits: A probable, \$200,000. B reasonably possible, \$150,000. C remote, \$1,000,000.
+
+Accrue and disclose?
+
+???
+
+- **A:** accrue \$200,000
+- **B:** disclose the \$150,000 possible loss, with no accrual
+- **C:** nothing
+
+Likelihood decides, not size.
+
 ## range-no-best-estimate
 title: Range with no best estimate
 section: measuring-a-range-of-loss
 
-A lawsuit loss is probable, between \$300,000 and \$700,000, and no amount in the range is a better estimate than any other. What is accrued and disclosed?
+Probable lawsuit loss of \$300,000 to \$700,000, no amount a better estimate.
+
+Accrue and disclose?
 
 ???
 
@@ -92,7 +120,9 @@ Cr. Litigation liability[l] 300,000
 title: Range with a best estimate
 section: measuring-a-range-of-loss
 
-Counsel says a loss is probable, between \$100,000 and \$400,000, with \$250,000 the most likely amount. What is accrued and disclosed?
+Probable loss of \$100,000 to \$400,000, most likely \$250,000.
+
+Accrue and disclose?
 
 ???
 
@@ -102,7 +132,7 @@ Counsel says a loss is probable, between \$100,000 and \$400,000, with \$250,000
 title: Reserve for future tariffs
 section: what-the-notes-disclose
 
-A board wants a \$500,000 reserve for tariffs that may rise next year. What can the company do in its financial statements?
+Reserve for tariffs that may rise: what can a company do?
 
 ???
 
@@ -114,7 +144,7 @@ It cannot accrue the amount. A general business risk is not a contingency, so it
 title: Unasserted claim
 section: unasserted-claims
 
-A company knows of a defect that no customer has claimed for yet. What question comes first, and what follows from each answer?
+Unasserted claim: first question to ask
 
 ???
 
@@ -123,11 +153,27 @@ A company knows of a defect that no customer has claimed for yet. What question 
 - **No:** neither accrue nor disclose, even if a claim would probably succeed.
 - **Yes:** apply the usual test to the outcome. Accrue a probable, estimable loss, and disclose a reasonably possible one.
 
+## unasserted-defect-claims
+title: Defect no customer has reported
+section: unasserted-claims
+
+400 faulty heaters sold, no complaints yet. Claims and losses probable, \$125 per repair.
+
+Accrue at year-end?
+
+???
+
+**Yes, \$50,000** (400 × \$125). The event, the sale of faulty heaters, has already happened. Assertion is probable, and so is a loss that can be estimated.
+
+If claims were unlikely ever to be made, nothing would be accrued or disclosed.
+
 ## insurance-recovery-gross
 title: Insurance recovery on a loss
 section: insurance-and-other-recoveries
 
-Kodiak Partners accrues a probable \$500,000 lawsuit loss. Its insurer has accepted the claim above a \$100,000 deductible. What goes on the balance sheet?
+Kodiak accrues a probable \$500,000 lawsuit loss. Insurer accepts the claim above a \$100,000 deductible.
+
+Balance sheet?
 
 ???
 
@@ -135,11 +181,25 @@ Kodiak Partners accrues a probable \$500,000 lawsuit loss. Its insurer has accep
 
 In the income statement, the recovery may reduce the related loss, for a net expense of \$100,000.
 
+## recovery-recognition
+title: Recognizing a recovery
+section: insurance-and-other-recoveries
+
+Insurance recovery on an accrued loss: when, how much, and netted?
+
+???
+
+Recognize it when **probable**, and only **up to the loss recognized**. Any more is a gain contingency.
+
+Report it as a separate **asset**. It does not reduce the liability, because the insurer and the plaintiff are different parties.
+
 ## settlement-after-issuance
 title: Settlement after issuance
 section: settlements-after-the-statements-are-issued
 
-Bear Co. accrued \$150,000 for a lawsuit in its Year 1 statements. In Year 2, after issuing them, it settles for \$190,000. Record the settlement.
+\$150,000 lawsuit accrual in issued Year 1 statements. Settled for \$190,000 in Year 2.
+
+Settlement entry?
 
 ???
 
@@ -155,7 +215,7 @@ The difference is a **change in accounting estimate** in Year 2. Year 1 is resta
 title: Environmental liability: when loss is probable
 section: environmental-remediation-liabilities
 
-When is an unfavorable outcome presumed probable for a contaminated site?
+Contaminated site: when is a loss presumed probable?
 
 ???
 
@@ -163,23 +223,11 @@ When a claim has been asserted, or is probable of assertion, **and** the company
 
 Being named a potentially responsible party for such a site usually settles the question.
 
-## insolvent-prp-share
-title: Insolvent party's cleanup share
-section: environmental-remediation-liabilities
-
-A cleanup will cost \$1,000,000. Kodiak Partners' allocable share is 40%. A party with a 20% share is insolvent, and the paying parties absorb it in proportion to their shares. What does Kodiak accrue?
-
-???
-
-**\$500,000.** Its own \$400,000, plus 40/80 of the insolvent party's \$200,000, or \$100,000.
-
-Each party accrues its allocable share plus its share of any amount the others or the government will not pay.
-
 ## discounting-the-accrual
 title: Discounting the accrual
 section: environmental-remediation-liabilities
 
-When may an environmental remediation accrual be discounted to present value?
+Environmental accrual: when may it be discounted?
 
 ???
 
@@ -189,40 +237,18 @@ Only when the amount and timing of the payments are **fixed or reliably determin
 title: Remediation vs. ARO
 section: environmental-remediation-liabilities
 
-What separates an environmental remediation liability from an asset retirement obligation, and where does the cost of each go?
+Environmental remediation liability vs. ARO
 
 ???
 
 - **Remediation liability:** arises from **improper** operation, such as a leak or spill. The cost is **expensed**.
 - **Asset retirement obligation:** arises from the **normal** operation of a long-lived asset, such as a legal duty to cap a landfill. Its fair value is **added to the asset's cost**.
 
-## counsel-names-likely-amount
-title: Counsel names a likely amount
-section: measuring-a-range-of-loss
-
-Bear Co.'s probable loss on a claim is \$150,000 to \$450,000, with no amount more likely than any other. Counsel then names \$250,000 as the most likely amount. How do the accrual and the disclosure change?
-
-???
-
-**Accrual:** up from the \$150,000 minimum to the \$250,000 best estimate.
-
-**Possible additional loss disclosed:** down from \$300,000 to \$200,000.
-
-## injured-guest-no-claim
-title: Injured guest who has not complained
-section: unasserted-claims
-
-A Cub Entertainment ride injures a guest, who has not complained or hired a lawyer. Counsel thinks a claim is unlikely but would probably succeed if made. Does Cub accrue or disclose anything?
-
-???
-
-**Neither.** For an unasserted claim, the first question is whether it is probable that the claim will be **asserted**. Here it is not, so the chance of losing never comes into it.
-
 ## guarantee-inception-liability
 title: Guarantee with remote default
 section: guarantees
 
-A company guarantees an unrelated party's loan and thinks default is remote. Does it recognize a liability at inception?
+Loan guarantee, default remote: any liability at inception?
 
 ???
 
@@ -234,7 +260,9 @@ The chance of actually paying is accounted for separately, for a loan guarantee 
 title: Guarantee fee
 section: guarantees
 
-At the start of Year 1, Bear Co. receives a \$40,000 arm's-length fee to guarantee an unrelated dealer's four-year loan. It amortizes the obligation evenly. What guarantee liability remains at the end of Year 1?
+Bear Co. gets a \$40,000 arm's-length fee to guarantee a dealer's four-year loan, amortized evenly.
+
+Liability at end of Year 1?
 
 ???
 
@@ -249,7 +277,7 @@ Cr. Guarantee liability[l] 40,000
 title: Guarantee disclosure
 section: guarantees
 
-What amount must the note on a guarantee of another's debt give as the guarantor's exposure, even when payment is remote?
+Debt guarantee: exposure amount to disclose
 
 ???
 
@@ -261,17 +289,21 @@ The note also gives the nature of the guarantee, the carrying amount of any liab
 title: Guarantee recognition exceptions
 section: guarantees
 
-Which guarantees of debt are disclosed but not recognized as liabilities at inception?
+Debt guarantees disclosed but not recognized
 
 ???
 
 Guarantees **within a group**: a parent's guarantee of its subsidiary's debt, a subsidiary's guarantee of its parent's debt, and guarantees between companies under common control.
 
+They are disclosed, with the maximum possible payment, even if default is remote.
+
 ## guarantee-in-a-sale
 title: Guarantee given in a sale
 section: guarantees-issued-without-a-separate-fee
 
-Bear Co. sells a division with a carrying amount of \$600,000 for \$800,000 cash and guarantees the buyer's bank loan. The guarantee's fair value is \$25,000. Record the sale.
+Division carried at \$600,000 sold for \$800,000 cash. Seller guarantees the buyer's loan; guarantee's fair value \$25,000.
+
+Sale entry?
 
 ???
 
@@ -288,29 +320,19 @@ Part of the proceeds pays for the guarantee, so it reduces the gain.
 title: Guarantee given for no fee
 section: guarantees-issued-without-a-separate-fee
 
-A company guarantees an unrelated supplier's loan and charges nothing. What does it debit and credit at inception, and at what amount?
+Guarantee of a supplier's loan for no fee: inception entry
 
 ???
 
 Debit **expense** and credit **guarantee liability** for the guarantee's fair value, for example the premium it would charge to issue the same guarantee in a standalone, arm's-length transaction with an unrelated party.
 
-## parent-guarantees-subsidiary-loan
-title: Parent's guarantee of a subsidiary's loan
-section: guarantees
-
-Panda Industries guarantees a \$5,000,000 bank loan of its wholly owned subsidiary. Default is remote. What does Panda recognize and disclose?
-
-???
-
-**It recognizes no liability.** A parent's guarantee of its subsidiary's debt is an exception to the recognition rule.
-
-**It discloses the guarantee**, with its nature, its term, and the \$5,000,000 maximum payment, even though default is remote.
-
 ## gain-contingency
 title: Jury award under appeal
 section: gain-contingencies
 
-A jury awards Polar Co. \$500,000, and the defendant appeals. Counsel expects the award to be upheld. When does Polar recognize the gain?
+Polar wins a \$500,000 jury award, now under appeal and expected to be upheld.
+
+When is the gain recognized?
 
 ???
 
@@ -322,7 +344,9 @@ Until then Polar may only disclose it, with care not to mislead readers about ho
 title: Insurance on a destroyed building
 section: insurance-proceeds-above-a-loss
 
-In December, fire destroys a Panda Industries building with a carrying amount of \$300,000. The insurer accepts the claim, and Panda expects to collect \$520,000. What does Panda record at year-end?
+December fire destroys a building carried at \$300,000. Insurer accepts the claim; \$520,000 expected.
+
+Year-end entry?
 
 ???
 
@@ -339,20 +363,8 @@ The other \$220,000 is a gain contingency until it is realized, typically when t
 title: Business interruption insurance
 section: insurance-proceeds-above-a-loss
 
-When is a business interruption insurance recovery for lost profits recognized?
+Business interruption insurance: when recognized?
 
 ???
 
 **When the claim is settled.** The whole recovery is a gain contingency. Profits that were never earned were never recorded, so there is no recorded loss for it to offset.
-
-## gain-settled-after-year-end
-title: Gain settled after year-end
-section: gain-contingencies
-
-At December 31, counsel thought Polar Co. would probably win a patent suit. It settles on February 5 for \$400,000 in Polar's favor, before the December 31 statements are issued. How do those statements report it?
-
-???
-
-**Disclosed only**, as a subsequent event.
-
-A gain is recognized when it is **realized**, however probable it was at year-end. Polar records the \$400,000 gain in the new year.

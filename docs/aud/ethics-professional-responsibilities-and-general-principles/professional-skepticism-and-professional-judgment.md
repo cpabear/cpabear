@@ -1,5 +1,6 @@
 ---
 uid: aud-professional-skepticism-and-professional-judgment
+description: "Professional skepticism and judgment in an audit, and the biases that get in the way. Free AUD chapter with practice questions."
 ---
 
 # Professional Skepticism and Professional Judgment

@@ -1,5 +1,6 @@
 ---
 uid: aud-comparative-statements-and-consistency
+description: "Consistency and comparative statements: accounting changes, prior periods, and opening balances. Free AUD chapter with practice questions."
 ---
 
 # Comparative Statements and Consistency

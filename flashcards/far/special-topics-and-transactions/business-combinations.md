@@ -6,7 +6,7 @@ chapter: far-business-combinations
 title: Measuring the net assets acquired
 section: the-acquisition-method
 
-At what amounts does an acquirer record the identifiable assets acquired and liabilities assumed in a business combination?
+Business combination: measuring identifiable net assets
 
 ???
 
@@ -18,7 +18,9 @@ A few items, such as deferred taxes and employee benefits, follow their own stan
 title: Goodwill formula
 section: goodwill-and-bargain-purchases
 
-Bear Co. pays \$500,000 for 80% of a company. The noncontrolling interest's fair value is \$120,000, and the identifiable net assets are worth \$540,000. What is goodwill?
+\$500,000 paid for 80% of a company. NCI fair value \$120,000, identifiable net assets worth \$540,000.
+
+Goodwill?
 
 ???
 
@@ -34,23 +36,13 @@ $$
 
 (\$500,000 + \$120,000) - \$540,000 = \$80,000. Use 100% of the net assets, not 80%.
 
-## goodwill-after-acquisition
-title: Goodwill after acquisition
-section: goodwill-and-bargain-purchases
-
-After the acquisition date, how does a public company account for goodwill, and what may a private company elect?
-
-???
-
-A public company does **not amortize** it. It tests goodwill for impairment at least annually, at the reporting unit level.
-
-A private company may elect to amortize it straight-line over **10 years or less**.
-
 ## bargain-purchase
 title: Bargain purchase
 section: goodwill-and-bargain-purchases
 
-Grizzly Inc. pays \$300,000 cash for all of a company whose identifiable net assets appear to be worth \$340,000. What must Grizzly do first, and what does it then record?
+\$300,000 cash paid for all of a company whose identifiable net assets appear worth \$340,000.
+
+First step, then entry?
 
 ???
 
@@ -62,35 +54,13 @@ Cr. Cash[a] 300,000
 Cr. Gain on bargain purchase[g] 40,000
 ```
 
-## nci-no-gross-up
-title: Measuring the noncontrolling interest
-section: measuring-the-noncontrolling-interest
-
-Panda Industries buys 80,000 of a company's 100,000 shares for \$15 each. The remaining shares trade at \$13. At what amount is the noncontrolling interest measured?
-
-???
-
-**\$260,000** (20,000 × \$13), its acquisition-date fair value.
-
-Do not gross up Panda's price, which would give \$300,000. That price includes a **control premium**, and a noncontrolling share carries no control.
-
-## car-in-big
-title: CAR IN BIG
-section: the-elimination-entry
-
-In the CAR IN BIG elimination entry, what do the letters stand for, and which side is each group on?
-
-???
-
-- **CAR**, debits: eliminate the subsidiary's **C**ommon stock, **A**PIC, and **R**etained earnings.
-- **IN**, credits: eliminate the parent's **I**nvestment and record the **N**oncontrolling interest at fair value.
-- **BIG**, usually debits: adjust net assets from **B**ook value to fair value, and record **I**dentifiable intangibles and **G**oodwill.
-
 ## elimination-entry
 title: Elimination entry
 section: the-elimination-entry
 
-Bear Co. buys 75% of Polar Co. for \$300,000. The NCI is worth \$100,000. Polar has common stock of \$50,000, APIC of \$90,000, and retained earnings of \$160,000. Its equipment is worth \$60,000 above book value. Record the elimination entry.
+75% of Polar bought for \$300,000; NCI \$100,000. Polar: common stock \$50,000, APIC \$90,000, RE \$160,000, equipment \$60,000 over book.
+
+Elimination entry?
 
 ???
 
@@ -110,27 +80,19 @@ Goodwill: \$400,000 - (\$300,000 + \$60,000).
 title: Equity at acquisition
 section: the-elimination-entry
 
-Immediately after an acquisition, what makes up consolidated equity, and whose retained earnings does it include?
+Consolidated equity right after an acquisition: makeup
 
 ???
 
 The **parent's own equity plus the noncontrolling interest** at fair value. Retained earnings is the **parent's alone**: the subsidiary's equity accounts are eliminated, and its past earnings belonged to its former owners.
 
-## adjustments-that-raise-goodwill
-title: Fair value adjustments and goodwill
-section: when-fair-value-reduces-net-assets
-
-An acquired building is worth less than its carrying amount, and an assumed note payable is worth more. With the price and the NCI unchanged, how does each affect goodwill?
-
-???
-
-**Each one raises goodwill** by the amount of the difference. A lower asset and a higher liability both reduce the fair value of the identifiable net assets, and goodwill is what is left over.
-
 ## consolidated-total-assets
 title: Consolidated total assets
 section: the-consolidated-balance-sheet-on-the-acquisition-date
 
-A parent has total assets of \$900,000, including its new \$240,000 investment in a subsidiary. The subsidiary's identifiable assets have a \$360,000 book value and a \$400,000 fair value. Goodwill is \$50,000. What are consolidated total assets?
+Parent assets \$900,000, including \$240,000 investment. Subsidiary assets: book \$360,000, fair value \$400,000. Goodwill \$50,000.
+
+Consolidated total assets?
 
 ???
 
@@ -138,26 +100,13 @@ A parent has total assets of \$900,000, including its new \$240,000 investment i
 
 Remove the investment, then add all of the subsidiary's identifiable assets at **fair value** and goodwill. The parent's own assets stay at their carrying amounts.
 
-## step-up-expense-pattern
-title: Step-up expense pattern
-section: fair-value-adjustments-in-later-years
-
-After an acquisition, how is the fair value step-up on each of these expensed: inventory, equipment, a finite-lived customer list, and land?
-
-???
-
-- **Inventory:** cost of goods sold when the goods are sold
-- **Equipment:** depreciation over its remaining useful life
-- **Customer list:** amortization over its useful life
-- **Land:** never depreciated
-
-These entries are made only in the consolidation worksheet, unless the subsidiary elects pushdown accounting.
-
 ## step-up-expense-computation
 title: Step-up expense computation
 section: fair-value-adjustments-in-later-years
 
-On January 1, Year 1, an acquisition steps up inventory by \$20,000 (all sold in Year 1) and equipment by \$80,000 (8 years left), and adds a \$30,000 customer list (5-year life). What expense does the worksheet add in Years 1 and 2?
+January 1 step-ups: inventory \$20,000 (all sold Year 1), equipment \$80,000 (8 years left); customer list \$30,000 (5 years).
+
+Added expense, Years 1 and 2?
 
 ???
 
@@ -166,48 +115,11 @@ On January 1, Year 1, an acquisition steps up inventory by \$20,000 (all sold in
 - Every year: \$10,000 of depreciation + \$6,000 of amortization
 - Year 1 only: \$20,000 of cost of goods sold
 
-## intangible-recognition-criteria
-title: Intangible recognition criteria
-section: identifiable-intangible-assets
-
-What two criteria, either of which is enough, make an acquired intangible asset separate from goodwill?
-
-???
-
-- **Contractual-legal:** it arises from contractual or legal rights, whether or not it can be separated from the business.
-- **Separability:** it can be sold, transferred, licensed, rented, or exchanged on its own.
-
-A patent meets the first. A customer list meets the second.
-
-## left-in-goodwill
-title: What stays in goodwill
-section: identifiable-intangible-assets
-
-What three common items in an acquisition are never recognized as separate intangible assets, so their value stays in goodwill?
-
-???
-
-1. An **assembled workforce**
-2. Expected **synergies**
-3. **Potential contracts** still being negotiated at the acquisition date
-
-They meet neither the contractual-legal nor the separability criterion.
-
-## acquired-ipr-and-d
-title: Acquired IPR&D
-section: identifiable-intangible-assets
-
-How is in-process research and development acquired in a business combination accounted for?
-
-???
-
-It is recognized as an asset **at fair value**, separately from goodwill, and treated as an **indefinite-lived intangible** until the project is completed or abandoned. It is not expensed on the acquisition date.
-
 ## acquisition-costs
 title: Acquisition costs
 section: acquisition-related-costs
 
-How are legal, advisory, and due diligence fees for an acquisition treated, and how are the costs of issuing securities to pay for it treated?
+Acquisition fees vs. debt and stock issue costs
 
 ???
 

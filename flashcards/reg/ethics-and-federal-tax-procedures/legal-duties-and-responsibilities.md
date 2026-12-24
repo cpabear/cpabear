@@ -2,11 +2,25 @@
 chapter: reg-legal-duties-and-responsibilities
 ---
 
+## contract-claim-elements
+title: Proving breach of contract
+section: breach-of-contract
+
+Breach of contract claim against a CPA: three things to prove
+
+???
+
+1. The **contract** (the engagement letter shows what was promised)
+2. The CPA's **breach**, such as missing a filing deadline
+3. Resulting **damages**
+
 ## missed-deadline-damages
 title: Damages for a missed filing deadline
 section: breach-of-contract
 
-A CPA breaches an engagement letter by filing a client's return late. The client owes \$60,000 of tax and \$8,000 of late-filing penalties. What can the client generally recover?
+CPA files late, breaching the contract. Client owes \$60,000 of tax, \$8,000 of late-filing penalties.
+
+Recoverable?
 
 ???
 
@@ -16,7 +30,7 @@ A CPA breaches an engagement letter by filing a client's return late. The client
 title: Elements of negligence
 section: negligence
 
-What four elements must a client prove to win a negligence claim against a CPA?
+Negligence claim against a CPA: four elements
 
 ???
 
@@ -29,7 +43,9 @@ What four elements must a client prove to win a negligence claim against a CPA?
 title: Tax from a missed election
 section: negligence
 
-A CPA negligently fails to make an election, and the client pays \$9,000 more tax than it would have. Can the client recover the tax?
+CPA negligently misses an election, costing the client \$9,000 of extra tax.
+
+Can the client recover the tax?
 
 ???
 
@@ -37,33 +53,38 @@ A CPA negligently fails to make an election, and the client pays \$9,000 more ta
 
 Contrast tax the client owed anyway, which generally is not damages.
 
+## fraud-elements
+title: Elements of fraud
+section: fraud-and-constructive-fraud
+
+Fraud claim against a CPA: five elements
+
+???
+
+1. **Material misrepresentation** of fact
+2. **Scienter:** knowing it was false, or reckless disregard for the truth
+3. **Intent** that the client rely on it
+4. **Justifiable reliance**
+5. **Damages**
+
 ## fraud-vs-constructive-fraud
 title: Fraud vs. constructive fraud
 section: fraud-and-constructive-fraud
 
-What state of mind separates actual fraud from constructive fraud in a claim against a CPA?
+CPA's fraud vs. constructive fraud
 
 ???
 
-- **Fraud:** the CPA knew the statement was false (**scienter**) or recklessly disregarded the truth, and intended reliance.
-- **Constructive fraud:** **gross negligence**, with no intent to deceive.
+- **Fraud:** the CPA knew the statement was false (**scienter**) and intended reliance.
+- **Constructive fraud:** **gross negligence**, a reckless disregard of professional duties, with no intent to deceive.
 
-## ordinary-vs-gross-negligence
-title: Ordinary vs. gross negligence
-section: fraud-and-constructive-fraud
-
-How does a CPA's gross negligence differ from ordinary negligence?
-
-???
-
-- **Ordinary negligence:** a failure to use reasonable care.
-- **Gross negligence:** a **reckless disregard** of professional duties. It supports a claim of constructive fraud, which is treated like fraud.
+Both reach any third party who reasonably relied. Ordinary negligence is only a failure to use reasonable care.
 
 ## fraud-consequences
 title: Consequences of fraud
 section: fraud-and-constructive-fraud
 
-What two consequences does a CPA's fraud carry that ordinary negligence does not?
+CPA fraud: two consequences beyond negligence
 
 ???
 
@@ -74,7 +95,7 @@ What two consequences does a CPA's fraud carry that ordinary negligence does not
 title: Client who gave false information
 section: defenses
 
-A client gave its CPA false information and then sues the CPA for negligence. How does the client's own fault affect recovery?
+Client's own fault in a negligence suit against its CPA
 
 ???
 
@@ -82,11 +103,23 @@ It **reduces or bars recovery**, depending on whether the state follows comparat
 
 The CPA's other usual defenses are no breach, no causation, and the statute of limitations.
 
+## no-engagement-letter
+title: Work without an engagement letter
+section: the-scope-of-the-engagement
+
+No written engagement letter: risk to the CPA
+
+???
+
+A **court decides the scope** of the work from the evidence, and it may be broader than the CPA intended.
+
+A letter states the services, the periods covered, what the client must provide, and what the CPA **will not do**.
+
 ## signs-of-theft
 title: Signs of theft outside the engagement
 section: the-scope-of-the-engagement
 
-A CPA is engaged only to prepare a tax return and notices missing invoices that suggest theft. What is the CPA's duty?
+Tax-only CPA notices signs of theft: duty?
 
 ???
 
@@ -98,7 +131,7 @@ A CPA engaged only for returns generally has no duty to **search** for theft, bu
 title: Third parties who can sue for negligence
 section: liability-to-third-parties
 
-Rank the three approaches to a CPA's negligence liability to third parties from narrowest to broadest, and name the majority approach.
+CPA negligence to third parties: three approaches
 
 ???
 
@@ -110,7 +143,7 @@ Rank the three approaches to a CPA's negligence liability to third parties from 
 title: Lender the CPA could not name
 section: liability-to-third-parties
 
-A client tells its CPA that it will show its tax returns to "a lender," not yet chosen. A lender relies on a negligent error. Can it sue the CPA under the Restatement approach, and under Ultramares?
+Expected but unnamed lender suing the CPA: Restatement? Ultramares?
 
 ???
 
@@ -121,17 +154,32 @@ A client tells its CPA that it will show its tax returns to "a lender," not yet 
 title: Third parties harmed by fraud
 section: liability-to-third-parties
 
-Which third parties can sue a CPA for fraud or constructive fraud?
+Third parties who can sue a CPA for fraud
 
 ???
 
 **Any third party who reasonably relied** on the work and was harmed. The limits on who can sue for negligence fall away.
 
+## disclosure-without-consent
+title: Disclosing client information without consent
+section: duties-to-protect-client-information
+
+Client tax information: disclosures allowed without consent
+
+???
+
+- **Filing the return**
+- Responding to a **court order**, or a valid subpoena or summons
+- Sharing within the firm with those **working on the return**
+- An ethics investigation or **peer review**
+
+Any other disclosure needs the client's **written** consent.
+
 ## safeguards-rule
 title: Safeguarding client data
 section: duties-to-protect-client-information
 
-Under federal privacy law, what written document must a tax preparer maintain, and when must it notify the FTC of a data breach?
+Tax preparer's data security: required document
 
 ???
 
@@ -139,26 +187,48 @@ A **written information security plan**, because preparers are treated as financ
 
 The preparer must notify the FTC **within 30 days** of discovering a breach that exposes unencrypted information about **500 or more** customers.
 
-## tax-practitioner-privilege
-title: Federal tax practitioner privilege
+## privilege-where-it-applies
+title: Reach of the tax practitioner privilege
 section: privileged-communications
 
-A CPA writes a memo of tax advice and prepares the client's return. In a noncriminal IRS examination, what does the federally authorized tax practitioner privilege protect?
+Federal tax practitioner privilege: whose advice, which matters
 
 ???
 
-**The tax advice, not the return preparation.** The privilege also does not cover:
+Tax advice from a **CPA, enrolled agent, or attorney**, in **noncriminal** tax matters:
 
-- **criminal** matters, or
-- written communications that promote a **tax shelter**.
+1. Before the **IRS**
+2. In **federal court**
+
+## tax-practitioner-privilege
+title: Limits of the tax practitioner privilege
+section: privileged-communications
+
+Federal tax practitioner privilege: three things it does not cover
+
+???
+
+1. **Return preparation**, such as the worksheets behind a return
+2. **Criminal** matters
+3. Written communications that promote a **tax shelter**
 
 There is no general accountant-client privilege under federal law.
+
+## state-privilege
+title: State accountant-client privilege
+section: privileged-communications
+
+State accountant-client privilege: usable in a federal tax case?
+
+???
+
+**Generally no.** Many states have one, but it does not apply in federal tax matters. The client must rely on the federal tax practitioner privilege or the attorney-client privilege.
 
 ## kovel-arrangement
 title: Kovel arrangement
 section: privilege-through-the-clients-attorney
 
-When does the attorney-client privilege cover a CPA's work, and what is its advantage over the federal tax practitioner privilege?
+Kovel arrangement: when it applies
 
 ???
 
@@ -170,7 +240,7 @@ Its advantage: it applies in **criminal** matters as well as civil ones.
 title: Owner of working papers
 section: working-papers
 
-Who owns the working papers a CPA prepares during an engagement, and may the CPA release them to others?
+CPA's working papers: who owns them?
 
 ???
 
@@ -182,7 +252,7 @@ The client's own records, such as ledgers and source documents, are different an
 title: IRS summons for audit workpapers
 section: irs-summonses-for-working-papers
 
-The IRS summons the tax accrual workpapers that a company's independent auditor prepared. Can the company or the auditor refuse on the ground of privilege?
+Auditor's tax accrual workpapers: privileged from the IRS?
 
 ???
 
@@ -194,8 +264,8 @@ Privileges that do exist, such as the one for tax advice in a noncriminal matter
 title: Fifth Amendment and records held by a CPA
 section: irs-summonses-for-working-papers
 
-A taxpayer gave business records to a CPA. Can the taxpayer use the privilege against self-incrimination to stop the IRS from summoning them from the CPA?
+Taxpayer's records held by a CPA: Fifth Amendment privilege?
 
 ???
 
-**No.** The privilege is **personal**. It protects a person from being compelled to testify against himself, and a summons to the accountant compels nothing from the taxpayer.
+**No.** The privilege is **personal**. It protects people from being compelled to testify against themselves, and a summons to the accountant compels nothing from the taxpayer.

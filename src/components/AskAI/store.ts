@@ -14,10 +14,12 @@ import {
 } from "./protocol";
 import { presetById, type Preset } from "./presets";
 import {
-  savedAnswersPath,
+  savedAnswersFile,
+  savedAnswersIn,
   type ChoiceMarks,
   type SavedAnswer,
   type SavedAnswers,
+  type SavedCardAnswers,
   type SavedTurn,
 } from "./saved";
 import {
@@ -53,9 +55,9 @@ export type QuestionAttachment = {
    *  a flashcard's title. */
   label: string;
   kind: "multiple-choice" | "problem" | "simulation" | "flashcard";
-  /** Whether a multiple-choice question is worked with numbers (page.ts),
-   *  which decides whether a step-by-step solution is offered. Set when the
-   *  panel opens. */
+  /** Whether a multiple-choice question (page.ts) or a flashcard is worked
+   *  with numbers, which decides whether a step-by-step solution is offered.
+   *  Set when the panel opens. */
   calculation?: boolean;
 };
 
@@ -176,6 +178,9 @@ export type AskState = {
    *  screen and comes back when the reader returns to it (updateTarget).
    *  Kept in memory only. */
   target: QuestionAttachment | null;
+  /** The flashcards known to have no saved answers, so that a reader who is
+   *  not signed in is asked to sign in for them. Kept in memory only. */
+  unsaved: string[];
   /** Saved answers played today in this browser while not signed in. */
   guestPlayed: number;
   /** The context the reader took away, while it holds. Kept in memory
@@ -198,6 +203,7 @@ const initial: AskState = {
   focusRequest: 0,
   used: [],
   target: null,
+  unsaved: [],
   guestPlayed: 0,
   contextOff: null,
 };
@@ -418,7 +424,7 @@ export function askAboutQuestion(question: QuestionAttachment): void {
   touchQuestion(question.id);
   if (state.contextOff) set({ contextOff: null });
   const attached = withFacts(question);
-  if (attached.kind === "multiple-choice") void loadSavedAnswers(attached.id);
+  fetchSaved(attached);
   if (state.question?.id !== question.id) {
     if (state.messages.length > 0 || state.busy) newChat();
     set({ question: attached, questionSent: false });
@@ -460,9 +466,7 @@ export function updateTarget(view: ReturnType<typeof currentView>): void {
     next = state.target;
   }
   if (next !== state.target) {
-    // Fetches the question's saved answers while the reader looks at its
-    // suggestions, so one they pick can start at once.
-    if (next?.kind === "multiple-choice") void loadSavedAnswers(next.id);
+    if (next) fetchSaved(next);
     set({ target: next });
   }
 }
@@ -788,7 +792,7 @@ export function resumeAfterSignIn(): void {
       const target = resume.target?.id && questionOnPage(resume.target.id) ? resume.target : null;
       if (target) {
         touchQuestion(target.id);
-        if (target.kind === "multiple-choice") void loadSavedAnswers(target.id);
+        fetchSaved(target);
         set({ target: withFacts(target) });
       }
     }
@@ -801,23 +805,46 @@ export function resumeAfterSignIn(): void {
 
 /* Saved answers */
 
-const savedFiles = new Map<string, Promise<SavedAnswers | null>>();
+type SavedFile = SavedAnswers | SavedCardAnswers;
+const savedFiles = new Map<string, Promise<SavedFile | null>>();
 
-/** A question's saved answers, fetched once a page view. A question
- *  without any has no file, which the panel takes as none. */
-export function loadSavedAnswers(questionId: string): Promise<SavedAnswers | null> {
-  let file = savedFiles.get(questionId);
+/** A file of saved answers, fetched once a page view. Null when there is none
+ *  or it cannot be fetched. */
+function loadSavedFile(name: string): Promise<SavedFile | null> {
+  let file = savedFiles.get(name);
   if (!file) {
-    file = fetch(savedAnswersPath(questionId), { headers: { accept: "application/json" } })
-      .then((response) => (response.ok ? (response.json() as Promise<SavedAnswers>) : null))
+    file = fetch(`/ask-ai-context/${name}`, { headers: { accept: "application/json" } })
+      .then((response) => (response.ok ? (response.json() as Promise<SavedFile>) : null))
       .catch(() => {
         // Offline for a moment: try again next time.
-        savedFiles.delete(questionId);
+        savedFiles.delete(name);
         return null;
       });
-    savedFiles.set(questionId, file);
+    savedFiles.set(name, file);
   }
   return file;
+}
+
+/** A question's saved answers, or null. A question without any has no file,
+ *  and a flashcard without any is left out of its chapter's. */
+async function loadSavedAnswers(questionId: string): Promise<SavedAnswers | null> {
+  return savedAnswersIn(await loadSavedFile(savedAnswersFile(questionId)), questionId);
+}
+
+/** Whether a question can have saved answers. */
+const canBeSaved = ({ kind }: QuestionAttachment) =>
+  kind === "multiple-choice" || kind === "flashcard";
+
+/** Fetches a question's saved answers while the reader looks at its
+ *  suggestions, so one they pick can start at once, and so the panel knows
+ *  of a flashcard that has none. */
+function fetchSaved(question: QuestionAttachment): void {
+  if (!canBeSaved(question)) return;
+  const { id, kind } = question;
+  void loadSavedFile(savedAnswersFile(id)).then((file) => {
+    if (kind !== "flashcard" || !file || savedAnswersIn(file, id)) return;
+    if (!state.unsaved.includes(id)) set({ unsaved: [...state.unsaved, id] });
+  });
 }
 
 /** How long to wait for a saved answer's file before asking the API. */
@@ -828,7 +855,7 @@ async function findSaved(
   question: QuestionAttachment,
   preset: Pick<Preset, "id">,
 ): Promise<SavedAnswer | null> {
-  if (question.kind !== "multiple-choice") return null;
+  if (!canBeSaved(question)) return null;
   const file = await Promise.race([
     loadSavedAnswers(question.id),
     new Promise<null>((resolve) => window.setTimeout(() => resolve(null), SAVED_WAIT_MS)),

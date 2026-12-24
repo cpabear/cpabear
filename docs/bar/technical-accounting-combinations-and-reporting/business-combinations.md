@@ -1,5 +1,6 @@
 ---
 uid: bar-business-combinations
+description: "The acquisition method in depth: the acquirer, consideration, goodwill, and bargain purchases. Free BAR chapter with practice questions."
 ---
 
 # Business Combinations

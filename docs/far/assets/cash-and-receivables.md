@@ -1,5 +1,6 @@
 ---
 uid: far-cash-and-receivables
+description: "Cash equivalents, bank reconciliations, the CECL allowance, notes receivable, factoring, and pledging. Free FAR chapter with practice questions."
 ---
 
 # Cash and Receivables

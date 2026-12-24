@@ -1,5 +1,6 @@
 ---
 uid: bar-managements-discussion-and-analysis
+description: "MD&A for a government: where it fits in the ACFR, its five sections, and its limits. Free BAR chapter with practice questions."
 ---
 
 # Management's Discussion and Analysis

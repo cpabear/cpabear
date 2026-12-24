@@ -2,21 +2,24 @@
 chapter: aud-understanding-the-entity-and-its-environment
 ---
 
-## commodity-price-fall
-title: Fall in commodity prices
-section: external-factors
+## external-or-internal-factor
+title: External vs. internal factors
+section: internal-factors
 
-Commodity prices drop sharply. For an oil and gas producer, to which financial reporting risk does this external factor point first?
+External or internal factor: tariffs, board makeup, use of AI, competition
 
 ???
 
-**Impairment** of assets. Lower prices also cut revenue.
+- **External:** tariffs, competition
+- **Internal:** board makeup, the entity's own use of AI
+
+Technology can be both. Technological change in the industry is external, and what the entity adopts is internal.
 
 ## falling-demand
 title: Falling demand
 section: economic-concepts-the-exam-tests
 
-Demand for a company's product falls. What happens to the market price and quantity, and which assets does the auditor question?
+Demand falls: effect on price and quantity
 
 ???
 
@@ -24,11 +27,40 @@ Demand for a company's product falls. What happens to the market price and quant
 
 The auditor questions **inventory** (obsolescence and write-downs to net realizable value) and **long-lived assets** (impairment).
 
+## price-elasticity-formula
+title: Price elasticity of demand
+section: economic-concepts-the-exam-tests
+
+Price elasticity of demand: formula, elastic vs. inelastic
+
+???
+
+$$
+\frac{\%\ \text{change in quantity demanded}}{\%\ \text{change in price}}
+$$
+
+- **Elastic:** absolute value above 1
+- **Inelastic:** absolute value below 1
+
+## price-rise-and-revenue
+title: Price increase and revenue
+section: economic-concepts-the-exam-tests
+
+Price rises 10%: effect on revenue if elasticity is 2
+
+???
+
+**Revenue falls 12%.** Units sold fall 20%, and 1.10 × 0.80 = 0.88.
+
+A forecast of higher prices with no loss of volume is not plausible for an **elastic** product.
+
 ## price-elasticity-computation
 title: Price elasticity and revenue
 section: economic-concepts-the-exam-tests
 
-Bear Co. raises its price 20%, and units sold fall 10%. What is the price elasticity of demand, is demand elastic, and what happens to revenue?
+Price up 20%, units sold down 10%.
+
+Price elasticity, elastic or not, and effect on revenue?
 
 ???
 
@@ -40,7 +72,7 @@ Revenue **rises 8%**: 1.20 × 0.90 = 1.08. Demand is elastic when the absolute v
 title: Profit-maximizing output
 section: economic-concepts-the-exam-tests
 
-At what level of output does a firm maximize its profit?
+Profit-maximizing level of output
 
 ???
 
@@ -50,7 +82,7 @@ Where **marginal revenue equals marginal cost**. Production beyond that point ad
 title: Phases of the business cycle
 section: economic-concepts-the-exam-tests
 
-What are the four phases of the business cycle, in order, starting with growth?
+Business cycle: four phases
 
 ???
 
@@ -61,11 +93,24 @@ What are the four phases of the business cycle, in order, starting with growth?
 
 Then expansion begins again.
 
+## recession-audit-risks
+title: Audit risks in a recession
+section: economic-concepts-the-exam-tests
+
+Recession: four audit risks it raises
+
+???
+
+1. Weaker **collections**
+2. **Impairments**
+3. **Covenant** violations
+4. **Going concern** doubts
+
 ## classify-indicators
 title: Classifying economic indicators
 section: economic-concepts-the-exam-tests
 
-Classify each as a leading, coincident, or lagging indicator: building permits, gross domestic product, the unemployment rate, stock prices, and industrial production.
+Leading vs. coincident vs. lagging indicators
 
 ???
 
@@ -75,11 +120,23 @@ Classify each as a leading, coincident, or lagging indicator: building permits, 
 
 Leading indicators change before the economy does, and lagging ones afterward.
 
+## classify-more-indicators
+title: Classifying more indicators
+section: economic-concepts-the-exam-tests
+
+Leading, coincident, lagging: new orders, payroll jobs, prime rate, CPI, yield gap
+
+???
+
+- **Leading:** new orders, and the gap between long-term and short-term rates
+- **Coincident:** payroll employment
+- **Lagging:** the prime rate, and CPI
+
 ## cpi-vs-ppi
 title: CPI vs. PPI
 section: economic-concepts-the-exam-tests
 
-What does the consumer price index measure, what does the producer price index measure, and which often moves first?
+CPI vs. PPI
 
 ???
 
@@ -88,11 +145,23 @@ What does the consumer price index measure, what does the producer price index m
 
 The **PPI** is often an early signal of changes in consumer prices.
 
+## federal-funds-rate
+title: Federal funds rate
+section: economic-concepts-the-exam-tests
+
+Federal funds rate, and why the auditor cares
+
+???
+
+The Federal Reserve's target rate for **overnight lending between banks**.
+
+Changes in it flow through to the client's **borrowing costs, discount rates, and fair values**.
+
 ## rising-bond-yields
 title: Rising bond yields
 section: economic-concepts-the-exam-tests
 
-Bond yields rise. What happens to the value of bond investments and to the discount rates used in impairment tests?
+Rising bond yields: bond values and discount rates
 
 ???
 
@@ -102,7 +171,9 @@ Bond values **fall**, and discount rates **rise**. Higher discount rates also lo
 title: Income elasticity computation
 section: income-and-cross-price-elasticity
 
-Grizzly Inc.'s product has an income elasticity of demand of 1.5. Household income is expected to fall 6%. What should the auditor expect of unit sales?
+Income elasticity of demand 1.5. Household income expected to fall 6%.
+
+Expected change in unit sales?
 
 ???
 
@@ -114,7 +185,7 @@ A forecast that assumes flat sales deserves a challenge.
 title: Normal goods vs. inferior goods
 section: income-and-cross-price-elasticity
 
-What is the sign of income elasticity for a normal good, for an inferior good, and what marks a luxury?
+Income elasticity: normal, inferior, luxury goods
 
 ???
 
@@ -126,7 +197,7 @@ What is the sign of income elasticity for a normal good, for an inferior good, a
 title: Substitutes vs. complements
 section: income-and-cross-price-elasticity
 
-What does a positive cross-price elasticity of demand say about two products, and what does a negative one say?
+Cross-price elasticity: positive vs. negative
 
 ???
 
@@ -137,7 +208,7 @@ What does a positive cross-price elasticity of demand say about two products, an
 title: Audit committee under SOX
 section: corporate-governance-under-the-sarbanes-oxley-act
 
-Under the Sarbanes-Oxley Act, who sits on an issuer's audit committee, and what three things is it responsible for as to the auditor?
+SOX audit committee: members
 
 ???
 
@@ -145,32 +216,47 @@ Under the Sarbanes-Oxley Act, who sits on an issuer's audit committee, and what 
 
 It also sets up procedures for handling complaints, including confidential reports from employees.
 
+## sox-section-numbers
+title: Governance sections of Sarbanes-Oxley
+section: corporate-governance-under-the-sarbanes-oxley-act
+
+SOX Sections 301, 402, 406, 407: topics
+
+???
+
+- **301:** audit committee independence and duties
+- **402:** general ban on personal loans to directors and executive officers
+- **406:** code of ethics for senior financial officers
+- **407:** audit committee financial expert
+
+## sox-302-contents
+title: What the CEO and CFO certify
+section: corporate-governance-under-the-sarbanes-oxley-act
+
+SOX Section 302: what the CEO and CFO certify
+
+???
+
+1. To their knowledge, the report has **no material misstatement** and the statements **present the company fairly**.
+2. They are **responsible for** disclosure controls and internal control.
+3. They have **disclosed significant deficiencies and fraud** to the auditor and the audit committee.
+
 ## sox-302-vs-404
 title: SOX Section 302 vs. Section 404
 section: corporate-governance-under-the-sarbanes-oxley-act
 
-For an issuer, how does Section 302 of the Sarbanes-Oxley Act differ from Section 404?
+SOX Section 302 vs. Section 404
 
 ???
 
 - **Section 302:** the **CEO and CFO certify** each annual **and quarterly** report.
 - **Section 404:** **management reports annually** on the effectiveness of internal control over financial reporting. For larger public companies, the **auditor also attests** to it.
 
-## sox-executive-loans
-title: Loans to executives of an issuer
-section: corporate-governance-under-the-sarbanes-oxley-act
-
-An issuer's board approves a personal loan to the CFO. What does the Sarbanes-Oxley Act say about it?
-
-???
-
-It is **generally prohibited**. The ban covers personal loans to directors and executive officers.
-
 ## sox-disclose-or-explain
 title: Code of ethics and financial expert
 section: corporate-governance-under-the-sarbanes-oxley-act
 
-Does the Sarbanes-Oxley Act require an issuer to have a financial expert on its audit committee and a code of ethics for its senior financial officers?
+SOX: financial expert and code of ethics required?
 
 ???
 
@@ -180,7 +266,7 @@ Does the Sarbanes-Oxley Act require an issuer to have a financial expert on its 
 title: Business risk vs. misstatement risk
 section: business-risks-and-risks-of-material-misstatement
 
-Is the auditor responsible for identifying all of an entity's business risks?
+Must the auditor identify all business risks?
 
 ???
 
@@ -192,7 +278,7 @@ The auditor's interest is in the ones that **could lead to a material misstateme
 title: Business risks that reach the statements
 section: business-risks-and-risks-of-material-misstatement
 
-Kodiak Corp. is losing customers, and its star engineer may retire in three years. Which business risk could lead to a misstatement this year, and in what account?
+Misstatement risk now: lost customers or a future retirement?
 
 ???
 
@@ -200,11 +286,21 @@ Kodiak Corp. is losing customers, and its star engineer may retire in three year
 
 The engineer's retirement matters to the business but creates no risk of misstatement this year.
 
+## ai-risks
+title: Client's use of AI
+section: internal-factors
+
+Client uses an AI model to estimate reserves: source of new risks
+
+???
+
+The model's **data, logic, and controls**. The auditor considers it as part of understanding the entity's technology.
+
 ## performance-measures
 title: Measures of financial performance
 section: measures-used-to-assess-financial-performance
 
-Why does the auditor need to understand the measures used to assess the entity's performance, such as budgets, bonus targets, and debt covenants?
+Client's performance measures: why study them?
 
 ???
 
@@ -212,11 +308,46 @@ To see the **pressure** they create. A target that is hard to reach may push man
 
 The measures can also show unexpected results or trends to ask about. The purpose is not to judge how well management runs the business.
 
+## accounting-policies
+title: Evaluating accounting policies
+section: accounting-policies-and-the-financial-reporting-framework
+
+Client's accounting policies: four things to consider
+
+???
+
+1. **Appropriate** for its transactions and the framework?
+2. Applied **consistently** from period to period?
+3. Adequately **disclosed**?
+4. Estimates based on **supportable assumptions**?
+
+## understand-vs-test-controls
+title: Understanding vs. testing controls
+section: internal-control-and-the-it-environment
+
+Understanding vs. testing internal control: when required
+
+???
+
+- **Understanding** it, including design and implementation: in **every** audit.
+- **Testing** operating effectiveness: when the auditor plans to **rely** on controls, when **substantive procedures alone** cannot provide sufficient evidence, and in an **integrated audit**.
+
+## components-vs-control-activities
+title: Evaluating the control components
+section: internal-control-and-the-it-environment
+
+Nonissuer: evaluate what about the control environment vs. control activities?
+
+???
+
+- **Control environment, risk assessment, monitoring:** whether each is **appropriate** for the entity's circumstances
+- **Identified control activities:** the **design** of each, and whether it has been **implemented**
+
 ## entity-level-controls
 title: Entity-level controls
 section: internal-control-and-the-it-environment
 
-How do most entity-level controls work, and what follows when one is weak?
+Entity-level controls: how most work
 
 ???
 
@@ -228,22 +359,10 @@ A few, such as a detailed monthly review of results by location, can be precise 
 title: Using information from prior audits
 section: information-from-prior-audits-and-other-engagements
 
-For a nonissuer, what must the auditor evaluate before using last year's documentation of a client's process as evidence this year?
+Last year's process documentation: evaluate what?
 
 ???
 
 Whether the information **remains relevant and reliable** for the current audit. It is evidence about this year only if the process has not changed.
 
 The auditor usually confirms that with inquiry combined with other procedures, such as a walkthrough.
-
-## other-engagements
-title: Knowledge from a tax engagement
-section: information-from-prior-audits-and-other-engagements
-
-For a nonissuer, the audit engagement partner also performed a tax engagement for the client. What does the partner do with what was learned there?
-
-???
-
-**Consider whether it is relevant** to identifying and assessing the risks of material misstatement.
-
-The auditor does the same with information from the firm's client acceptance or continuance procedures.

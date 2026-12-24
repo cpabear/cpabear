@@ -1,5 +1,6 @@
 ---
 uid: bar-research-and-development-costs
+description: "Which costs are R&D, when to expense them, funded R&D, and acquired in-process R&D. Free BAR chapter with practice questions."
 ---
 
 # Research and Development Costs

@@ -1,5 +1,6 @@
 ---
 uid: aud-using-the-work-of-others
+description: "Using internal auditors, specialists, IT auditors, and component auditors, and who stays responsible. Free AUD chapter with practice questions."
 ---
 
 # Using the Work of Others

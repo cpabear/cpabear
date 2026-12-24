@@ -1,5 +1,6 @@
 ---
 uid: aud-subsequent-events
+description: "Subsequent events in an audit: the two types, required procedures, the report date, and dual dating. Free AUD chapter with practice questions."
 ---
 
 # Subsequent Events

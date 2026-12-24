@@ -2,11 +2,35 @@
 chapter: reg-adjustments-and-deductions
 ---
 
+## for-or-from-agi
+title: For AGI or from AGI
+section: adjustments-to-gross-income
+
+For or from AGI: HSA, charity, QBI, half of self-employment tax, student loan interest?
+
+???
+
+- **For AGI (adjustments):** HSA contributions, half of self-employment tax, student loan interest
+- **From AGI:** charitable contributions and the QBI deduction
+
+Only adjustments change the AGI-based floors and phase-outs.
+
+## educator-expenses
+title: Classroom supplies
+section: educator-expenses
+
+Teacher's classroom supplies: up to the indexed cap vs. above it
+
+???
+
+- **Up to the cap:** an adjustment to income, for a K-12 educator who works at least 900 hours in the school year
+- **Above it:** starting in 2026, an itemized deduction with no dollar cap
+
 ## student-loan-interest-cap
 title: Student loan interest deduction
 section: student-loan-interest
 
-What is the most student loan interest a taxpayer may deduct in a year, and which two taxpayers cannot deduct any, whatever their income?
+Student loan interest: maximum deduction
 
 ???
 
@@ -18,7 +42,7 @@ It is not available to a taxpayer who files **married filing separately** or who
 title: HSA money spent on something else
 section: health-savings-accounts-hsas
 
-A 50-year-old takes money out of a health savings account (HSA) to pay for a vacation. What are the two tax results?
+HSA money spent on a vacation at age 50: two tax results
 
 ???
 
@@ -26,34 +50,34 @@ The amount is **included in gross income**, and it carries a **20% additional ta
 
 The additional tax applies only before age 65. Distributions used for qualified medical expenses are tax free.
 
-## hsa-last-month-rule
+## hsa-testing-period
 title: Last-month rule for HSAs
 section: partial-year-eligibility
 
-A taxpayer first becomes eligible for an HSA in August and is still eligible on December 1. How much may the taxpayer contribute for the year under the last-month rule, and how much without it?
+HSA last-month rule: what it allows, and the testing period
 
 ???
 
-- **With the rule:** the **full annual limit**.
-- **Without it:** 1/12 of the limit for each month of eligibility.
+Eligible on **December 1**: may contribute the **full annual limit**, not 1/12 for each month of eligibility.
 
-## hsa-testing-period
-title: HSA testing period
-section: partial-year-eligibility
+**Testing period:** stay eligible through **December 31 of the next year**. Failing puts the extra contributions in gross income, plus a **10% additional tax**.
 
-A taxpayer uses the last-month rule to make a full year's HSA contribution. How long must the taxpayer stay eligible, and what does failing cost?
+## moving-expenses
+title: Moving expenses
+section: moving-expenses
+
+Moving expenses: who can still deduct them
 
 ???
 
-Through **December 31 of the following year**.
-
-Failing, other than by death or disability, puts the extra contributions in **gross income** for the year of the failure, plus a **10% additional tax**.
+1. **Active-duty Armed Forces** members moving under military orders
+2. Starting in 2026, certain **intelligence-community** employees
 
 ## alimony-instrument-date
 title: Alimony, old rules vs. new
 section: alimony
 
-What decides whether alimony is deductible by the payor and taxable to the payee, and where is the cutoff?
+Alimony: what decides its tax treatment
 
 ???
 
@@ -68,27 +92,33 @@ An older instrument that is modified later keeps the old treatment unless the mo
 title: Alimony that drops at 18
 section: alimony
 
-Under a 2015 divorce decree, Boris pays \$2,500 a month that otherwise qualifies as alimony. It falls to \$1,700 when the couple's child turns 18. How much can Boris deduct each month before the drop?
+2015 decree: Boris pays \$2,500 a month, falling to \$1,700 when the child turns 18.
+
+Monthly alimony deduction before the drop?
 
 ???
 
 **\$1,700.** A drop tied to a child-related event is treated as **child support**, so \$800 of each payment is not alimony.
 
-## child-support-tax-treatment
-title: Tax treatment of child support
-section: alimony
+Child support is never deductible by the payor or income to the payee, whatever the date of the decree.
 
-Does the payor deduct child support, and does the payee include it in income?
+## ira-types
+title: Three kinds of IRA contribution
+section: ira-contributions
+
+Deductible IRA, nondeductible IRA, Roth IRA: how distributions are taxed
 
 ???
 
-**Neither.** That is true whenever the agreement was signed, unlike alimony, whose treatment depends on the date.
+- **Traditional, deductible:** all ordinary income
+- **Traditional, nondeductible:** only the earnings, because the contributions created basis
+- **Roth:** tax free if qualified; contributions are never deductible
 
 ## ira-active-participant
 title: Deducting a traditional IRA contribution
 section: ira-contributions
 
-When is a traditional IRA contribution that is within the annual limit fully deductible, no matter how high the taxpayer's income is?
+Traditional IRA: when fully deductible at any income?
 
 ???
 
@@ -100,7 +130,7 @@ If either one is, the deduction phases out over an indexed MAGI range. Roth cont
 title: Deadline for an IRA contribution
 section: contribution-deadline-and-excess-contributions
 
-A calendar-year individual extends the Year 1 return to October 15, Year 2. What is the last date to make an IRA contribution that counts for Year 1?
+Year 1 return extended: last date for a Year 1 IRA contribution?
 
 ???
 
@@ -110,7 +140,7 @@ The return's **original due date, generally April 15, Year 2**. An extension of 
 title: Excess IRA contribution
 section: contribution-deadline-and-excess-contributions
 
-What does a taxpayer owe for putting more into an IRA than the limit allows, and how can the tax be avoided?
+Excess IRA contribution: tax owed
 
 ???
 
@@ -118,11 +148,26 @@ A **6% excise tax** on the excess, for each year it is still in the IRA at year-
 
 To avoid it, withdraw the excess and its earnings by the due date of the return, **including extensions**. The earnings withdrawn are taxable income.
 
+## self-employed-adjustments
+title: Adjustments for the self-employed
+section: self-employed-adjustments
+
+Self-employed: three adjustments to income
+
+???
+
+1. **Half** of self-employment tax
+2. **Health insurance premiums**, 100%, up to the business's net self-employment income
+3. Contributions to a **SEP, SIMPLE, or solo 401(k)**
+
+No premium deduction for a month in which the taxpayer or spouse is eligible for an employer-subsidized plan.
+
 ## sep-self-employed-owner
 title: SEP limit for a self-employed owner
 section: self-employed-adjustments
+calculation: no
 
-A SEP allows contributions of up to 25% of compensation. What percentage applies to a self-employed owner's own contribution, and to what base?
+SEP limit, 25% of compensation: self-employed owner's own percentage and base
 
 ???
 
@@ -130,21 +175,121 @@ A SEP allows contributions of up to 25% of compensation. What percentage applies
 
 The contribution itself reduces the owner's compensation base, so 25% works out to 20%.
 
+## dependent-standard-deduction
+title: Dependent's standard deduction
+section: standard-deduction
+
+Dependent: \$4,000 of wages, \$2,000 of interest. Floor \$1,350, earned income add-on \$450.
+
+Standard deduction?
+
+???
+
+**\$4,450**, the greater of the \$1,350 floor or **earned income plus \$450**, but never more than the regular standard deduction.
+
+Interest and dividends do not raise it.
+
+## additional-standard-deduction
+title: Age and blindness
+section: standard-deduction
+
+Joint filers, both 65, one blind: how many additional standard deduction amounts?
+
+???
+
+**Three:** two for age and one for blindness. Each condition of each spouse adds one.
+
+## no-standard-deduction
+title: No standard deduction allowed
+section: standard-deduction
+
+Standard deduction: three taxpayers who cannot take it
+
+???
+
+1. A married filing separately taxpayer whose **spouse itemizes**
+2. A **nonresident alien**
+3. A taxpayer filing a **short-year return** because of a change in accounting period
+
+## eliminated-itemized-deductions
+title: Employee expenses and investment fees
+section: itemized-deductions
+
+Employee's unreimbursed travel, investor's advisory fees: itemized deductions?
+
+???
+
+**No.** Miscellaneous itemized deductions once subject to the 2%-of-AGI floor are permanently eliminated.
+
 ## medical-expense-floor
 title: Medical expense deduction
 section: medical-and-dental-expenses
 
-Ursula itemizes and has AGI of \$60,000. In Year 2 she pays \$7,000 of unreimbursed medical bills, including \$2,000 for care she received in Year 1. What is her Year 2 medical deduction?
+AGI \$60,000. Itemizer pays \$7,000 of medical bills in Year 2, \$2,000 of it for Year 1 care.
+
+Year 2 deduction?
 
 ???
 
 **\$2,500.** Medical expenses are deducted in the year **paid**, whenever the care was provided, so all \$7,000 counts. Only the part above **7.5% of AGI** is deductible: \$7,000 - (\$60,000 × 7.5%) = \$7,000 - \$4,500.
 
+## medical-expenses-sorted
+title: Which costs are medical
+section: medical-and-dental-expenses
+
+Medical expense: insulin, gym membership, cosmetic surgery, nursing home fees?
+
+???
+
+**Insulin and nursing home fees.** So are prescription drugs, health insurance paid with after-tax dollars, and transportation to care.
+
+Cosmetic surgery counts only to correct a deformity. Other over-the-counter medicines and funeral costs never count.
+
+## medical-home-improvement
+title: Home improvement for medical care
+section: home-improvements-and-travel-for-medical-care
+
+Elevator installed for a heart condition: cost \$12,000, adds \$5,000 to the home's value.
+
+Medical expense?
+
+???
+
+**\$7,000**, the cost above the increase in the home's value, still subject to the 7.5%-of-AGI floor.
+
+Ramps and grab bars usually add no value, so their full cost counts.
+
+## deductible-taxes
+title: Which taxes are itemized
+section: state-and-local-taxes-salt
+
+Itemized deduction: property tax, sales tax, Social Security tax, excise tax, fines?
+
+???
+
+**Property tax and sales tax.** State and local sales tax may be deducted **instead of** state income tax, not with it.
+
+Federal, estate, and gift taxes and fines are not deductible.
+
+## salt-cap-reach
+title: What the SALT cap covers
+section: the-salt-cap
+
+SALT cap: 2026 amount, and state taxes it does not reach
+
+???
+
+**\$40,400** (half for married filing separately), an amount set by statute.
+
+**Not capped:** taxes paid in a **business or rental activity**, and state income tax that a partnership or S corporation elects to pay itself.
+
 ## salt-cap-phase-down
 title: SALT cap at high income
 section: the-salt-cap
 
-For 2026, the cap on state and local taxes (SALT) is \$40,400, and it starts to phase down at MAGI of \$505,000. Joint filers with MAGI of \$535,000 pay \$48,000 of state income and real property taxes. What is their SALT deduction?
+2026 joint return: MAGI \$535,000, SALT paid \$48,000. Cap \$40,400, phase-down from \$505,000.
+
+SALT deduction?
 
 ???
 
@@ -152,11 +297,23 @@ For 2026, the cap on state and local taxes (SALT) is \$40,400, and it starts to 
 
 However high MAGI goes, the cap never falls below \$10,000 (\$5,000 for married filing separately).
 
+## state-tax-year-paid
+title: Year to deduct state income tax
+section: when-taxes-are-deductible
+
+\$4,000 of state tax withheld in Year 1. Last Year 1 estimate, \$500, paid in January, Year 2.
+
+Year 1 deduction, before the cap?
+
+???
+
+**\$4,000.** A cash-method taxpayer deducts state income tax in the year **paid**, not the year it is for. The \$500 is a Year 2 deduction.
+
 ## property-tax-year-of-sale
 title: Real property tax in the year of sale
 section: when-taxes-are-deductible
 
-A home is sold midyear. The buyer pays the full year's real property tax and is not repaid for the seller's share at closing. Who deducts what?
+Buyer pays a home's full-year property tax, unreimbursed: who deducts what?
 
 ???
 
@@ -168,7 +325,7 @@ The buyer adds the seller's share to the home's **basis** instead of deducting i
 title: Gifts to public charities
 section: charitable-contributions
 
-For gifts of cash, ordinary income property, and long-term capital gain property to a public charity, what amount counts and what AGI limit applies?
+Gifts to a public charity: amount and AGI limit by type
 
 ???
 
@@ -180,11 +337,23 @@ For gifts of cash, ordinary income property, and long-term capital gain property
 
 Any excess carries forward 5 years. Long-term gain property given to a private nonoperating foundation gets less: generally basis, with a 20% limit.
 
+## stock-gift-computation
+title: Gift of appreciated stock
+section: charitable-contributions
+
+Stock held 3 years, basis \$10,000, FMV \$30,000, given to a public charity. AGI \$80,000.
+
+Deductible this year, before the 0.5% floor?
+
+???
+
+**\$24,000.** Long-term capital gain property counts at its **FMV**, limited to **30% of AGI**. The other \$6,000 carries forward for up to 5 years.
+
 ## charity-floor-and-non-itemizers
 title: Cash gifts, itemizing vs. not
 section: charitable-contributions
 
-An individual makes a modest cash gift to a public charity. What limits the deduction if the donor itemizes, and what if the donor takes the standard deduction?
+Cash gift to a public charity: itemizer vs. standard deduction
 
 ???
 
@@ -195,7 +364,9 @@ An individual makes a modest cash gift to a public charity. What limits the dedu
 title: Charity dinners and donated time
 section: benefits-received-and-services-donated
 
-Kona pays \$300 for a ticket to a charity's dinner, where the meal is worth \$80, and donates 10 hours of design work that clients would have paid \$1,000 for. What is Kona's charitable contribution?
+\$300 charity dinner ticket, meal worth \$80, plus 10 hours of donated design work worth \$1,000.
+
+Charitable contribution?
 
 ???
 
@@ -203,11 +374,25 @@ Kona pays \$300 for a ticket to a charity's dinner, where the meal is worth \$80
 
 The value of donated services is never deductible, though a volunteer's unreimbursed costs are.
 
+## interest-sorted
+title: Which interest is deductible
+section: personal-interest
+
+Deductible interest: credit card, used car loan, second-home mortgage, loan to buy stock?
+
+???
+
+**The second-home mortgage and the loan to buy stock**, each within its limit.
+
+Personal interest is not deductible, except, for 2025 through 2028, interest on a loan for a **new** car assembled in the United States.
+
 ## mortgage-interest-debt-limit
 title: Interest on a large mortgage
 section: qualified-residence-interest
 
-Joint filers owe an average of \$1,000,000 on a mortgage they took out in 2024 to buy their main home, and they pay \$60,000 of interest this year. How much of the interest is deductible?
+Joint return, 2024 loan to buy main home: \$1,000,000 average balance, \$60,000 interest.
+
+Deductible interest?
 
 ???
 
@@ -219,7 +404,7 @@ The limit is \$375,000 for married filing separately. Debt incurred on or before
 title: Home equity loan interest
 section: qualified-residence-interest
 
-A home equity line of credit is secured by the taxpayer's main home. What decides whether its interest is deductible as qualified residence interest?
+Home equity loan interest: what decides deductibility?
 
 ???
 
@@ -231,43 +416,34 @@ Interest on proceeds used to pay off credit cards, buy a car, or take a trip is 
 title: Points on a home mortgage
 section: points-on-a-home-mortgage
 
-When are points paid for the use of money deducted in full in the year paid?
+Mortgage points: buying the main home vs. refinancing
 
 ???
 
-When the loan is to **buy, build, or improve the main home** and is secured by that home.
+- **To buy, build, or improve the main home**, secured by it: deductible in full in the year paid, if points are customary in the area.
+- **To refinance**, or for a second home: ratably over the term of the loan.
 
-Points must also be an established practice in the area, and the amount must be normal there.
-
-## refinancing-points
-title: Points on a refinancing
-section: points-on-a-home-mortgage
-
-How are points deducted when they are paid to refinance a mortgage, or on a loan for a second home?
-
-???
-
-**Ratably over the term of the loan.**
-
-If the home is sold and the loan paid off early, the points not yet deducted are deducted that year.
+If the home is sold and the loan paid off, points not yet deducted are deducted that year.
 
 ## investment-interest-limit
 title: Investment interest limit
 section: investment-interest
 
-Investment interest is deductible only up to net investment income. Which investment income is normally left out of that figure, and what happens to the interest over the limit?
+Investment interest: limit, and income normally left out of it
 
 ???
 
-**Qualified dividends and net long-term capital gains** are left out, unless the taxpayer elects to have them taxed at ordinary rates.
+Deductible up to **net investment income**. **Qualified dividends and net long-term capital gains** are left out, unless the taxpayer elects to have them taxed at ordinary rates.
 
-The excess interest carries forward **indefinitely**.
+The excess carries forward **indefinitely**.
 
 ## casualty-loss-computation
 title: Personal casualty loss
 section: casualty-and-theft-losses
 
-A federally declared flood cuts the FMV of Bruno's personal car by \$24,000. Its basis was \$30,000, and insurance paid \$10,000. Bruno itemizes, with AGI of \$60,000. If it is not a qualified disaster loss, what is deductible?
+Personal car, federal disaster but not a qualified one: FMV down \$24,000, basis \$30,000, insurance \$10,000, AGI \$60,000.
+
+Itemized loss?
 
 ???
 
@@ -279,51 +455,31 @@ Start with the **lesser** of the FMV decline or basis, then subtract insurance, 
 title: Casualty with no declared disaster
 section: casualty-and-theft-losses
 
-A kitchen fire, not part of any declared disaster, damages a taxpayer's home. Is the personal casualty loss deductible?
+Home fire, no declared disaster: casualty loss deductible?
 
 ???
 
 **Only to the extent of personal casualty gains.** Otherwise, the loss must come from a **federally declared disaster** or, starting in 2026, certain state-declared ones.
 
-## qualified-disaster-loss
-title: Floors for a qualified disaster loss
-section: casualty-and-theft-losses
-
-A major disaster in 2026 causes a taxpayer a qualified disaster loss. What floors apply, and must the taxpayer itemize to deduct it?
-
-???
-
-A **\$500** floor for each event and **no 10%-of-AGI floor**. It is deductible even with the standard deduction.
-
-The disaster's incident period must have begun by December 31, 2026.
-
 ## disaster-loss-prior-year
 title: Speeding up a disaster loss
 section: deducting-a-disaster-loss-in-the-prior-year
 
-What election lets a taxpayer benefit sooner from a federally declared disaster loss, and when is it due?
+Federal disaster loss: election for a sooner benefit
 
 ???
 
-An election to deduct the loss on the return for the **year before the disaster**.
+An election to deduct the loss on the return for the **year before the disaster**. That year's AGI then sets the 10% floor.
 
 It is due within **six months after the original due date**, without extensions, of the disaster year's return.
-
-## disaster-election-agi-floor
-title: AGI for an elected disaster loss
-section: deducting-a-disaster-loss-in-the-prior-year
-
-A taxpayer elects to deduct a disaster loss on the return for the year before the disaster. Which year's AGI sets the 10% floor?
-
-???
-
-**The earlier year's.** The loss is figured as if it occurred in that year, so a lower AGI then also makes the deduction larger.
 
 ## gambling-loss-limit
 title: Gambling loss deduction
 section: gambling-losses
 
-Over one year, Koda wins \$30,000 at casinos and loses \$20,000. Koda is not a professional gambler and itemizes. How much is included in gross income, and how much is deducted?
+Nonprofessional gambler who itemizes: \$30,000 won, \$20,000 lost.
+
+Income and deduction?
 
 ???
 
@@ -334,8 +490,9 @@ Losses are never netted against winnings in gross income, and an excess cannot b
 ## top-bracket-itemized-limit
 title: Itemized deductions in the top bracket
 section: overall-limit-for-the-37-bracket
+calculation: no
 
-By how much are itemized deductions reduced for a taxpayer in the 37% bracket?
+Itemized deductions in the 37% bracket: amount of the reduction
 
 ???
 
@@ -344,31 +501,13 @@ By how much are itemized deductions reduced for a taxpayer in the 37% bracket?
 1. the itemized deductions, or
 2. the amount by which taxable income (before this limit) plus itemized deductions exceeds the start of the 37% bracket.
 
-## top-bracket-deduction-value
-title: Value of a top-bracket deduction
-section: overall-limit-for-the-37-bracket
-
-With the overall limit on itemized deductions, about how much does each dollar of them save a taxpayer in the 37% bracket?
-
-???
-
-About **35 cents** instead of 37, because the limit takes away 2/37 of the deduction.
-
-## overall-limit-order
-title: Overall limit vs. SALT cap
-section: overall-limit-for-the-37-bracket
-
-Which applies first for a taxpayer in the 37% bracket: the overall limit on itemized deductions, or the SALT cap and the charitable floor?
-
-???
-
-**The SALT cap and the charitable floor.** The overall limit is applied **after every other limit**.
+It applies after every other limit, such as the SALT cap.
 
 ## qbi-exclusions
 title: Income that is not QBI
 section: qualified-business-income-qbi-deduction
 
-What five kinds of income are left out of qualified business income (QBI)?
+Five kinds of income left out of QBI
 
 ???
 
@@ -382,7 +521,9 @@ What five kinds of income are left out of qualified business income (QBI)?
 title: QBI deduction below the threshold
 section: qualified-business-income-qbi-deduction
 
-A sole proprietor whose income is below the QBI threshold has QBI of \$100,000. Taxable income before the QBI deduction is \$110,000, including \$20,000 of net capital gain. What is the QBI deduction?
+Below the threshold: QBI \$100,000, taxable income before the deduction \$110,000, \$20,000 of it net capital gain.
+
+QBI deduction?
 
 ???
 
@@ -395,7 +536,7 @@ A sole proprietor whose income is below the QBI threshold has QBI of \$100,000. 
 title: Specified service businesses
 section: qualified-business-income-qbi-deduction
 
-Two owners have taxable income above the QBI phase-in range. One is a partner in an accounting firm, the other in an architecture firm. How do the QBI rules treat each?
+QBI above the phase-in range: accountant vs. architect
 
 ???
 
@@ -407,7 +548,9 @@ Two owners have taxable income above the QBI phase-in range. One is a partner in
 title: W-2 wage and property limit
 section: qualified-business-income-qbi-deduction
 
-A manufacturing business pays \$120,000 of W-2 wages and has qualified property with an unadjusted basis of \$1,600,000. What is its W-2 wage and property limit for the QBI deduction?
+W-2 wages \$120,000, qualified property \$1,600,000 unadjusted basis.
+
+QBI wage and property limit?
 
 ???
 
@@ -420,7 +563,9 @@ A manufacturing business pays \$120,000 of W-2 wages and has qualified property 
 title: QBI deduction above the range
 section: qualified-business-income-qbi-deduction
 
-A business that is not an SSTB has QBI of \$500,000 and a W-2 wage and property limit of \$70,000. Its owner has \$900,000 of taxable income, above the phase-in range, and no capital gains. What is the QBI deduction?
+Non-SSTB, owner above the phase-in range: QBI \$500,000, W-2 wage and property limit \$70,000, taxable income \$900,000.
+
+QBI deduction?
 
 ???
 
@@ -430,27 +575,36 @@ A business that is not an SSTB has QBI of \$500,000 and a W-2 wage and property 
 title: QBI inside the phase-in range
 section: qualified-business-income-qbi-deduction
 
-An owner is 25% of the way through the QBI phase-in range. For a business that is not an SSTB, 20% of QBI is \$40,000, and the W-2 wage and property limit is \$24,000. Before the taxable income limit, what is the deduction?
+Non-SSTB, owner 25% through the phase-in range: 20% of QBI is \$40,000, W-2 wage and property limit \$24,000.
+
+QBI deduction?
 
 ???
 
 **\$36,000.** Only **25% of the shortfall** applies: \$40,000 - 25% × (\$40,000 - \$24,000).
 
-## sstb-inside-phase-in
-title: SSTB inside the phase-in range
-section: qualified-business-income-qbi-deduction
+## temporary-deductions
+title: Schedule 1-A maximums
+section: deductions-available-with-or-without-itemizing
 
-The owner of a specified service trade or business (SSTB) is 25% of the way through the QBI phase-in range. What is the first step in figuring the deduction?
+Tips, overtime, car loan, and senior deductions (2025 through 2028): maximums
 
 ???
 
-Count only the **remaining 75%** of the business's QBI, W-2 wages, and property basis. Then phase in the W-2 wage and property limit as for any other business.
+- **Qualified tips:** \$25,000
+- **Qualified overtime:** \$12,500 (\$25,000 joint)
+- **Car loan interest:** \$10,000
+- **Senior, 65 or older:** \$6,000 each
+
+All phase out with income and are allowed with or without itemizing, but none of them lowers AGI.
 
 ## senior-deduction-phase-out
 title: Senior deduction
 section: senior-deduction-2025-2028
 
-Greta is single, 68, and has MAGI of \$125,000. What is her senior deduction?
+Single, age 68, MAGI \$125,000.
+
+Senior deduction?
 
 ???
 
@@ -462,7 +616,9 @@ It is allowed with or without itemizing, but it does not reduce AGI.
 title: Qualified overtime
 section: qualified-tips-and-qualified-overtime-2025-2028
 
-An hourly employee covered by the Fair Labor Standards Act has a regular rate of \$24 and works 100 overtime hours at \$36. MAGI is below the phase-out. How much overtime is deductible?
+Regular rate \$24, 100 overtime hours at \$36, MAGI below the phase-out.
+
+Overtime deduction?
 
 ???
 

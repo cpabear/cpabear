@@ -1,0 +1,898 @@
+{
+  "chapter": "aud-analytical-procedures",
+  "cards": [
+    {
+      "question": "aud-analytical-procedures.types-ranked-by-precision",
+      "hash": "cec7f3480df8",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.types-ranked-by-precision.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You want to guess what a friend's electric bill should be this month.\n\nYou could say, \"About the same as last month.\" You could compare it with the neighbors' bills for houses of the same size. You could count the appliances and hours and multiply by the price of power. Or you could take five years of bills and temperatures and work out how the bill moves with the weather.\n\nEach guess uses more of what actually drives the bill, so each comes closer. A close guess can notice a small error. A rough one notices only a huge one, and the difference between $140 and $160 passes without a second look.",
+          "followups": [
+            "What does precision mean for an expectation?",
+            "Is regression always worth the extra effort?",
+            "Which type is used most in planning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.types-ranked-by-precision.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. runs 12 ski lodges. Its recorded lift ticket revenue is $9.6 million, and the auditor tries four ways to judge it.\n\n- **Trend:** last year was $9.1 million. Up 5%, nothing odd.\n- **Ratio:** ticket revenue per dollar of payroll is close to the industry's.\n- **Reasonableness test:** 118,000 scanned passes × $75 average price = $8,850,000. That is $750,000 lower than recorded.\n- **Regression:** a model using daily snowfall and holidays at each lodge says that one lodge is far above its line in March.\n\nThe first two would have let it go. The third found a gap, and the fourth showed where to look.",
+          "followups": [
+            "What might explain extra March revenue at one lodge?",
+            "Where do the scanned pass counts come from?",
+            "How large a gap should be investigated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.types-ranked-by-precision.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A rough method and a clean result can be mistaken for assurance. If revenue is overstated by $400,000 and the auditor only compares it with last year, a 4% rise looks like a normal year. The test was never able to see an error of that size, and the file says \"no exceptions\".\n\nSo the method has to match the job. To spot areas of concern in planning, a trend is enough. To take the place of testing invoices, the auditor needs an expectation close enough that a misstatement that matters would stand out. Otherwise the reader's assurance rests on a coincidence.",
+          "followups": [
+            "What else makes an expectation more precise?",
+            "Can a trend analysis ever be substantive evidence?",
+            "How does precision relate to the threshold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.types-ranked-by-precision.card-plain": 1,
+        "aud-analytical-procedures.types-ranked-by-precision.card-example": 1,
+        "aud-analytical-procedures.types-ranked-by-precision.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.headcount-times-pay",
+      "hash": "afb9e504d72f",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.headcount-times-pay.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you know that a restaurant has 20 waiters and that each earns about $30,000, you can say that wages should be near $600,000 without opening the payroll. You built your own figure from facts about the business, then asked whether the books are close to it.\n\nThat is a reasonableness test. It beats \"same as last year\" because it uses what causes the cost: people and pay. It is not as sharp as a statistical model, because one average hides overtime, part-timers, and people who joined in May. \"Reasonable\" is the right word: near enough to notice something seriously wrong.",
+          "followups": [
+            "What other accounts suit this kind of test?",
+            "Where should the headcount come from?",
+            "How could the estimate be made sharper?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.headcount-times-pay.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. records warehouse wages of $3,120,000. The auditor gets monthly headcounts from HR, not from payroll, and finds an average of 64 workers. The union contract puts average pay at $45,000.\n\n64 × $45,000 = $2,880,000\n\nRecorded wages are $240,000 higher, and the auditor's threshold is $100,000. So it asks why. Koala says that there was heavy overtime in November and December. The auditor adds up the approved overtime sheets, which come to $205,000. The remaining $35,000 is within the threshold.\n\nUsing HR's headcount mattered. A ghost employee would be in payroll's own count.",
+          "followups": [
+            "What if the overtime sheets came to only $50,000?",
+            "Would splitting by month improve the estimate?",
+            "How does the auditor test HR's headcount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.headcount-times-pay.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Payroll is often a company's largest cost, spread over thousands of small payments. Checking them one by one takes days, and a single multiplication can show in minutes whether the total is in the right region. If payroll recorded 27 pay periods in place of 26, every individual paycheck would look perfect, and only the overall estimate would be off.\n\nIt has a blind side. One invented employee among 500 changes the total too little to notice. An auditor who relies on the estimate alone may miss a theft that the company pays for every month.",
+          "followups": [
+            "What test would find an invented employee?",
+            "When is this test enough as substantive evidence?",
+            "Why is regression more precise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.headcount-times-pay.card-plain": 1,
+        "aud-analytical-procedures.headcount-times-pay.card-example": 1,
+        "aud-analytical-procedures.headcount-times-pay.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.days-sales-computation",
+      "hash": "4885e02d66ac",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.days-sales-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company sells about $10,000 on credit every day. Customers owe it $400,000 right now. How many days of selling does that pile stand for? Forty.\n\nPut another way, customers take roughly 40 days to pay. That is easier to judge than $400,000 is. If the invoices say \"pay within 30 days\", customers are a little slow. If they say \"within 60\", all is well. Turning the balance into days lets you hold it against the promise that customers made, and against last year, even if sales have grown.",
+          "followups": [
+            "Is 40 days good or bad?",
+            "Why use year-end rather than average receivables?",
+            "What if cash sales were included by mistake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.days-sales-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find credit sales for one day.** The balance has to be measured against something daily: $3,650,000 ÷ 365 = $10,000.\n2. **See how many of those days the balance holds.** $400,000 ÷ $10,000 = **40 days**.\n\nThe slip is to divide the wrong way round. $3,650,000 ÷ $400,000 = 9.125 is the receivables turnover, which counts how many times a year the balance is collected. The two are related: 365 ÷ 9.125 = 40.\n\nAnother slip is to use total sales. Cash sales never sit in receivables, so including them makes customers look faster than they are.",
+          "followups": [
+            "What would the ratio be with receivables of $500,000?",
+            "What does a rise from 40 days suggest?",
+            "How does the auditor compare this with credit terms?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.days-sales-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Receivables of $400,000 mean little by themselves. A company that doubled its sales should have more of them. By taking size out, the ratio shows what a growing balance can hide: that customers are paying later, or that some of the sales have no customer behind them.\n\nAn auditor who looks only at the dollar amount may accept \"sales are up\" as an explanation. Days' sales tests the claim, since receivables that grow in step with sales leave the ratio where it was. When it moves, someone has to explain, before a lender counts those receivables as security.",
+          "followups": [
+            "Which assertions does a rise point to?",
+            "How does the allowance affect this ratio?",
+            "What else could raise the ratio innocently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.days-sales-computation.card-plain": 1,
+        "aud-analytical-procedures.days-sales-computation.card-steps": 1,
+        "aud-analytical-procedures.days-sales-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.days-sales-rise",
+      "hash": "1f28e883fffb",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.days-sales-rise.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A real sale leaves the pile of unpaid invoices when the customer pays. An invented one never does, since nobody is going to pay it. A sale to a customer who has gone broke stays too. So both kinds sit there and the pile grows, while the daily sales it is measured against hardly change.\n\nThat is why a rise raises three questions. Is this customer real? (existence) Will this customer pay? (valuation) Did this sale ever happen? (occurrence) The ratio cannot say which one it is. It says only that money is not coming in as it used to.",
+          "followups": [
+            "How does the auditor tell the causes apart?",
+            "Could longer credit terms explain the rise?",
+            "What does a falling ratio suggest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.days-sales-rise.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s days' sales in receivables went from 35 to 52. Management says, \"The economy is slow.\"\n\nThe auditor looks at the aging. If customers were simply slow, balances of all ages would be larger. But the whole increase is in invoices dated December 26 to 31, for $1.7 million, to five customers who had never bought before. By the end of February none of them had paid.\n\nIt sends confirmations, looks for shipping documents, and checks whether the five companies exist. The slow economy would have led it to the allowance. The aging led it to the **occurrence** of the sales.",
+          "followups": [
+            "What if the five customers do exist?",
+            "Which confirmations would be most useful here?",
+            "What effect would removing the sales have on profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.days-sales-rise.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Inventing a sale is easy to do on paper. Inventing the cash that should follow is hard. That is why this ratio is among the first places where false revenue shows, often a year or more before the company runs into trouble.\n\nAn auditor who computes it and accepts \"customers are slow\" has seen the signal and put it away. Profit stays inflated, the share price holds, and people go on buying. When the receivables are written off at last, the loss falls on those who bought late, and the ratio is sitting in the file with a tick beside it.",
+          "followups": [
+            "What evidence would support management's explanation?",
+            "Why does cash collected after year-end help?",
+            "Does this ratio also react to cutoff errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.days-sales-rise.card-plain": 1,
+        "aud-analytical-procedures.days-sales-rise.card-example": 1,
+        "aud-analytical-procedures.days-sales-rise.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.inventory-turnover-falls",
+      "hash": "0b360824ec43",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.inventory-turnover-falls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a shop where the shelves are emptied and filled four times a year. Now part of the stock goes out of style and stays there. The shop sells as much as before, but there are more goods sitting around, so the shelves turn over only three times.\n\nCounting boxes that are not there does the same thing on paper: more stock, no more sales. That is why slower turnover raises two questions. Are these goods still worth what we paid (valuation)? And are they all really there (existence)? Only a look at the shelves and at the prices can tell which.",
+          "followups": [
+            "How would the auditor test for obsolete goods?",
+            "Could a planned stock buildup explain the fall?",
+            "What happens to gross margin when inventory is overstated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.inventory-turnover-falls.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s cost of goods sold is $12,000,000 in both years. Average inventory rises from $2,000,000 to $3,000,000.\n\nTurnover was $12,000,000 ÷ $2,000,000 = 6 times. Now it is $12,000,000 ÷ $3,000,000 = **4 times**.\n\nPolar says that it stocked up for a big spring order. The auditor asks for the order. It covers $300,000 of the goods. It then walks the warehouse with a list of items unsold for over a year and finds snowshoes in an old design, on the books for $650,000, under a layer of dust. The question becomes what they can still be sold for.",
+          "followups": [
+            "What entry would write the snowshoes down?",
+            "Why did sales not change at all?",
+            "What would point to a counting error instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.inventory-turnover-falls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Inventory that is too high makes profit too high, dollar for dollar, because the cost that should have been an expense is still called an asset. It does not go away quietly either. Next year starts with the same dusty goods, and the write-down grows.\n\nA lender with a claim on the stock is most exposed: it believes in $3 million of goods and could sell perhaps two. A fall in turnover is a cheap early hint, two numbers and a division. Accepting \"we stocked up\" without asking what for throws that hint away.",
+          "followups": [
+            "Which other ratio reacts to overstated inventory?",
+            "Why use average inventory in the formula?",
+            "What does a sudden rise in turnover suggest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.inventory-turnover-falls.card-plain": 1,
+        "aud-analytical-procedures.inventory-turnover-falls.card-example": 1,
+        "aud-analytical-procedures.inventory-turnover-falls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.required-vs-optional-uses",
+      "hash": "96e39eac8d62",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.required-vs-optional-uses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are proofreading a long report for someone. Before you begin, you leaf through it to see where the trouble is likely to be. When you finish, you read it once from start to end to see whether it makes sense as a whole. You would do both every time.\n\nIn the middle, you choose your method: check each figure, or estimate whether a total is about right. That depends on the page.\n\nThe audit works the same way. The look at the start and the look at the end are always done. In between, estimating is one tool among several, used where it suits.",
+          "followups": [
+            "What does the auditor use instead in the middle phase?",
+            "How do the first and last uses differ?",
+            "Is the rule the same under PCAOB standards?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.required-vs-optional-uses.card-example.v1",
+          "preset": "card-example",
+          "text": "For Panda Industries' audit:\n\n- **October, planning:** the auditor compares nine months of results with last year and sees that freight costs fell 30% while sales rose. **Required**, and it sets freight as an area to look into.\n- **January, testing:** for interest it multiplies the loan balance by the rate and compares. For freight it vouches invoices, since the pattern has broken down. **Its choice** each time.\n- **March, before signing:** it reads the full statements and compares ratios again, with the audited figures. **Required**, and freight now makes sense, because $400,000 of missing bills has been recorded.",
+          "followups": [
+            "Could the auditor have skipped analytics in January altogether?",
+            "What if March had raised a new question?",
+            "Why would missing bills make freight fall?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.required-vs-optional-uses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip the first look, and the auditor plans from last year's file and spreads its hours evenly, missing the account that has gone strange. Skip the last, and each piece may have been tested while nobody noticed that the pieces do not fit: profits up, cash down, and no one asked.\n\nTreating the middle use as required does harm too. An auditor who believes that every account needs an analytic may run one on legal costs, find nothing, and count it as evidence. The choice is there so that the auditor uses the test that can really catch the error.",
+          "followups": [
+            "When can analytics replace tests of details?",
+            "What does the overall review conclude on?",
+            "What data is used at the planning stage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.required-vs-optional-uses.card-plain": 1,
+        "aud-analytical-procedures.required-vs-optional-uses.card-example": 1,
+        "aud-analytical-procedures.required-vs-optional-uses.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.planning-analytics-purpose",
+      "hash": "67d9dca29196",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.planning-analytics-purpose.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A pilot walks around the plane before a flight. The walk does not test the engine. It is a look for anything out of place: a puddle, a dent, a loose panel. Whatever looks odd gets a proper check.\n\nPlanning analytics is that walk. The auditor lines up this year's big numbers with last year's, the budget, and the industry, and asks what looks strange. The numbers are rough, whole years or quarters, so small problems will not show. That is fine. The aim is to decide where to look closely, not to conclude that anything is right.",
+          "followups": [
+            "What kinds of data are compared?",
+            "Can a clean result at this stage reduce testing?",
+            "How do odd results change the audit plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.planning-analytics-purpose.card-example.v1",
+          "preset": "card-example",
+          "text": "Planning the audit of Honey Entertainment, the auditor puts two years side by side:\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Revenue | $20 million | $21 million |\n| Repairs expense | $1.5 million | $0.4 million |\n| Equipment | $8 million | $10 million |\n\nNothing here is a finding. But repairs fell by $1.1 million, while equipment grew by $2 million and no new venue opened. The auditor writes down a risk: repair costs may have been recorded as equipment. It plans to vouch the larger additions and read what each invoice was for. Without the table, repairs would have looked like a small, quiet account.",
+          "followups": [
+            "What would capitalizing repairs do to profit?",
+            "Which assertion is at risk for equipment?",
+            "Could an innocent reason explain the change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.planning-analytics-purpose.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An audit has a fixed number of hours, and somebody has to decide where they go. Without this first look they go where they went last year. An account that doubled for no visible reason gets the usual sample of five, and the misstatement inside it reaches the bank.\n\nIt is also easy to ask too much of it. \"Planning analytics showed nothing unusual\" is no evidence that revenue is right. Yearly totals can hide a December full of invented sales behind eleven slow months. The rough look opens questions, and other procedures have to close them.",
+          "followups": [
+            "Why are totals for the year so imprecise?",
+            "Which account must these procedures always cover?",
+            "What happens when expectations and results differ at planning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.planning-analytics-purpose.card-plain": 1,
+        "aud-analytical-procedures.planning-analytics-purpose.card-example": 1,
+        "aud-analytical-procedures.planning-analytics-purpose.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.revenue-planning-analytics",
+      "hash": "902e62a55d8e",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.revenue-planning-analytics.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If someone wants a company to look better than it is, the number they reach for first is sales. It is the top line, everyone watches it, and bonuses depend on it. So the auditor starts out assuming that there is a risk of fraud there, even at a client it likes and trusts.\n\nBecause of that, the first look at the numbers may not skip revenue. The auditor has to compare it with something, such as last year by month, the factory's capacity, or the goods that came back in January, and ask whether anything there looks like someone's thumb on the scale.",
+          "followups": [
+            "Which comparisons are most useful for revenue?",
+            "What patterns suggest a side agreement?",
+            "Why look at revenue by month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.revenue-planning-analytics.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s annual revenue is up 6%, right in line with its budget. The yearly total raises no question.\n\nThe auditor then lays it out by month. Ten months are level with last year. November is up 10%, and **December is up 65%**. January returns are three times the usual.\n\nOne possible story: customers were pressed to take goods in December with a promise that they could send them back. The auditor records a fraud risk over December sales and plans to read contracts, ask salespeople about side agreements, and trace January returns to December invoices.",
+          "followups": [
+            "Which revenue assertion is at risk here?",
+            "What if a December promotion explains the jump?",
+            "How are the January returns treated in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.revenue-planning-analytics.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Revenue fraud is seldom clever in shape. It shows as a spike at the end of a quarter, sales beyond what the plant can make, or goods that come straight back. These are visible from a desk in an hour, provided that somebody looks. The rule exists so that somebody always does.\n\nAn auditor who studies costs in planning and leaves revenue as \"in line with budget\" may miss that it was made to be in line with budget. The investors who paid for that growth lose the difference when it turns out to be borrowed from January.",
+          "followups": [
+            "What does the auditor do after finding an odd pattern?",
+            "Do PCAOB rules require this too?",
+            "How does production capacity help test revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.revenue-planning-analytics.card-plain": 1,
+        "aud-analytical-procedures.revenue-planning-analytics.card-example": 1,
+        "aud-analytical-procedures.revenue-planning-analytics.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.sales-above-capacity",
+      "hash": "425affa409a3",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.sales-above-capacity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A baker with one oven can bake 500 loaves a day. If the books say that 600 were sold, you do not need to study the books. Something in them is not true.\n\nThe factory sets a limit that no accountant can change. Goods sold must have been made, bought, or taken from the stock on hand. Grizzly bought none, and its stock did not go down. So everything it sold had to come out of its own plant, and the plant could not have made that many. The sales that go beyond the limit have no goods behind them, and that suggests that they never happened.",
+          "followups": [
+            "What innocent explanations should be ruled out?",
+            "Where does the auditor get the capacity figure?",
+            "Which assertion is at stake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.sales-above-capacity.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Work out how many units Grizzly could have sold.** Units come from production, purchases, or a drop in inventory: 50,000 + 0 + 0 = 50,000 at most.\n2. **Compare with the units that revenue implies.** 60,000 - 50,000 = **10,000 units** that cannot have existed.\n3. **Read the result.** That is 10,000 ÷ 60,000, or about 17% of recorded sales, with no goods behind it. It suggests **fictitious sales**, so the auditor treats the **occurrence** of revenue as a fraud risk.\n\nThe slip is to forget the other two sources. Had Grizzly bought 10,000 units, or drawn its inventory down by that many, the figures would fit. The question works only because both are ruled out.",
+          "followups": [
+            "What if the average selling price was estimated wrong?",
+            "What records would show the shipments?",
+            "How would this affect receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.sales-above-capacity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Whoever invents sales controls the invoices, the ledger, and perhaps some of the shipping papers. They seldom think of the factory. Comparing money with something physical, such as units, rooms, seats, or trucks, brings in a fact from outside the accounting records.\n\nWithout the comparison, revenue that is 20% above what the plant can make may look like an excellent year. Lenders finance an expansion of a plant that supposedly cannot keep up, and the owners pay bonuses on goods that nobody made. The check itself takes one phone call to the production manager and a division.",
+          "followups": [
+            "Which other businesses have a physical limit like this?",
+            "How should the auditor respond to the fraud risk?",
+            "Can capacity figures be manipulated too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.sales-above-capacity.card-plain": 1,
+        "aud-analytical-procedures.sales-above-capacity.card-steps": 1,
+        "aud-analytical-procedures.sales-above-capacity.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.substantive-analytic-steps",
+      "hash": "b0410eaa92f0",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.substantive-analytic-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Say that you want to check a contractor's bill by estimating it. First, is this the sort of thing that you can estimate at all? Then, are the facts you would use, such as hours and prices, any good? Next, work out your own figure. Decide how far off the bill may be before you complain. Then compare, and if it is too far off, ask why.\n\nThe order is there for a reason. You make up your own mind before you study the bill, and you fix your limit before you see the gap. Otherwise it is very human to find that whatever the bill says is \"about what I expected\".",
+          "followups": [
+            "What happens if the data fails step 2?",
+            "How is the threshold chosen?",
+            "What must be documented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.substantive-analytic-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. records $468,000 of interest on a $6,000,000 loan.\n\n1. **Suits?** Interest is balance × rate, low risk. Yes.\n2. **Data?** The rate comes from the signed loan agreement, 7%. The balance was confirmed by the bank and did not change all year.\n3. **Expectation:** $6,000,000 × 7% = $420,000.\n4. **Threshold:** $15,000, set beforehand. The difference is $468,000 - $420,000 = **$48,000**.\n5. **Investigate:** Bear says that it includes a late fee. The auditor finds the bank's notice for a $48,000 penalty in May.\n\nThe number was real, and it was not interest. It may need its own description, and a penalty raises a new question: why did Bear pay late?",
+          "followups": [
+            "Could the late payment signal a covenant problem?",
+            "What if the loan balance had changed during the year?",
+            "Would vouching the payments have been better?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.substantive-analytic-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taken out of order, the procedure turns into decoration. If the auditor looks at the recorded amount first, its \"expectation\" tends to land beside it. If the threshold is set after the gap is known, it tends to be just large enough. The file then shows five neat headings, and an expense overstated by $300,000 has been explained away.\n\nThat hurts whoever relies on this test in place of others, since the auditor usually does fewer tests of details because of it. An independent figure and a limit fixed in advance make it possible for the test to say no.",
+          "followups": [
+            "Which step fails most often in practice?",
+            "When may this replace tests of details?",
+            "What does an unexplained difference mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.substantive-analytic-steps.card-plain": 1,
+        "aud-analytical-procedures.substantive-analytic-steps.card-example": 1,
+        "aud-analytical-procedures.substantive-analytic-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.suitable-accounts",
+      "hash": "e3747eb85754",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.suitable-accounts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can predict a thing when many small, similar events add up to it. A bus line's yearly fares follow from riders and ticket prices, and one odd passenger makes no difference. How much cash is in the driver's wallet at 5 p.m. is another matter: one purchase changes it.\n\nInterest, wages, and rent are like the fares. They build up over the year from a known rate. Year-end balances are like the wallet, a picture of one moment that a single large payment can alter. So estimates tend to work better for the income statement and worse for the balance sheet.",
+          "followups": [
+            "Are there balance sheet accounts that suit analytics?",
+            "What makes a relationship plausible?",
+            "Can a significant risk be tested this way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.suitable-accounts.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor goes down the list.\n\n- **Depreciation**, $2.1 million on 600 machines with 10-year lives: asset cost and useful life predict it well. **Suits.**\n- **Rent income** from 200 storage units at one price: number × price × 12. **Suits.**\n- **Cash**, $900,000: a tax payment sent on December 31 rather than January 2 changes it by a third. **Does not suit.** It confirms the balance instead.\n- **Gain on sale of land**, one deal: nothing to predict from. It reads the contract.\n\nThe dividing line is not importance or size. It is whether something known explains the amount.",
+          "followups": [
+            "Would sales commissions suit an analytic?",
+            "What if half the storage units changed price?",
+            "How would disposals affect the depreciation estimate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.suitable-accounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On a suitable account, a few minutes of work covers thousands of transactions, and the client is not paying someone to look at 400 rent receipts. On an unsuitable one, the same minutes produce a comparison that means nothing: \"Cash is close to last year's\" would be true even if half of it had been stolen and the shortage covered with a false deposit in transit.\n\nAn auditor who leans on that has given lenders no assurance about the balance, while the file suggests that it did. The question of suitability comes first in order to stop that.",
+          "followups": [
+            "What test suits cash instead?",
+            "How does account volume affect predictability?",
+            "What are the remaining steps after suitability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.suitable-accounts.card-plain": 1,
+        "aud-analytical-procedures.suitable-accounts.card-example": 1,
+        "aud-analytical-procedures.suitable-accounts.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.reliability-factors",
+      "hash": "c890314aa773",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.reliability-factors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are judging whether a taxi fare is fair, and you need a figure to compare it with. Who gave you that figure: the driver, or a city website? Is it for a city like this one? Was it a typical fare, or an advertised lowest price? And did anyone check it?\n\nIf the figure is bad, your comparison is worthless in both directions. You may accuse an honest driver or pay a dishonest one with a smile. The auditor's estimate has the same weakness: it looks like arithmetic, but the answer is only as sound as what went in.",
+          "followups": [
+            "What if the only data comes from the client?",
+            "How are budgets checked before use?",
+            "Does poor data rule out the procedure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.reliability-factors.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells both furniture and repair services. To estimate gross margin of about 45%, its auditor considers three sources:\n\n- **Industry average of 38%:** independent, but the companies in it only sell furniture. Repairs earn far more, so it is not **comparable**.\n- **Management's budget of 50%:** set as a stretch goal for the sales team. Its **nature** makes it a hope and not a forecast.\n- **Last year's margin by department, audited:** 36% on furniture and 70% on repairs. **Tested**, and it fits the business.\n\nThe auditor uses the third, weighted by this year's sales in each department.",
+          "followups": [
+            "How would the weighting work with numbers?",
+            "When would the industry average be useful?",
+            "How do controls over the budget matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.reliability-factors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An expectation built on the client's own hopes has a bad habit of agreeing with the client. If the budget said $10 million and managers were under orders to hit it, the recorded $10 million matches because it was made to match. The auditor calls that evidence, and invented sales go into the opinion with an extra layer of comfort on top.\n\nPoor data also creates false alarms. An industry figure that does not fit the company throws up a gap that is not there, and people at the client spend days explaining nothing.",
+          "followups": [
+            "What makes data comparable to the client's?",
+            "Should budget data ever be trusted?",
+            "How does data reliability affect precision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.reliability-factors.card-plain": 1,
+        "aud-analytical-procedures.reliability-factors.card-example": 1,
+        "aud-analytical-procedures.reliability-factors.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.annual-vs-monthly-expectation",
+      "hash": "435f6031e46f",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.annual-vs-monthly-expectation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If a friend tells you, \"I spent what I expected this year,\" a great deal can hide in that. Perhaps they spent wildly in July and lived on soup in August. Ask by month and by category, and the odd spots come up.\n\nLarge totals let highs and lows cancel. Break them up, and each piece has to make sense by itself. An extra $50,000 is nothing in a year's revenue of $12 million. It stands out in one product's revenue of $90,000 for one month. The error did not grow. What surrounded it got smaller.",
+          "followups": [
+            "How fine should the breakdown be?",
+            "What are the other drivers of precision?",
+            "Does more detail need better data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.annual-vs-monthly-expectation.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells tents and heaters and records $6,000,000 for the year. The auditor's yearly expectation is $5,950,000. The gap of $50,000 looks harmless.\n\nBy month and product, the picture changes. Heaters in **July** show $310,000, where the weather and last year suggest about $30,000. Tents in **January** show almost nothing, where a trade show usually brings in $230,000.\n\nThe two gaps, $280,000 too much and about $230,000 too little, nearly hid each other in the total. The auditor looks into both. In a single annual number, neither would have been seen.",
+          "followups": [
+            "What could explain heater sales in July?",
+            "Could one error cause both gaps?",
+            "What data supports expectations by product?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.annual-vs-monthly-expectation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A year's total is where fraud is most at home. Sales pulled into December and reversed in January can leave the yearly figure close to plan. The auditor compares two large numbers, sees 1%, and reports that revenue is fine.\n\nDetail costs little now that the data comes in a file. What it buys is the power to notice a misstatement of a size that matters. When this test is the main evidence for revenue, an estimate for the whole year leaves investors with a check that could not have caught what they fear most.",
+          "followups": [
+            "How does software help with disaggregation?",
+            "Is a monthly analysis enough for a significant risk?",
+            "What happens to the threshold when data is split up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.annual-vs-monthly-expectation.card-plain": 1,
+        "aud-analytical-procedures.annual-vs-monthly-expectation.card-example": 1,
+        "aud-analytical-procedures.annual-vs-monthly-expectation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.rent-expectation-vs-recorded",
+      "hash": "5673d07460cc",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.rent-expectation-vs-recorded.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Fifty apartments, all rented, $1,000 a month each. You can work out the year's rent without seeing the books. The books say $40,000 more.\n\nThe auditor had decided beforehand that it would let anything up to $25,000 go. This is more than that, so it has to find out why. The number may still be right: maybe there were parking fees or late charges. But \"maybe\" is where the work starts. The gap means only that the simple picture and the books do not agree, and somebody has to find out which of the two is missing something.",
+          "followups": [
+            "What could explain $40,000 of extra revenue?",
+            "What if recorded revenue were lower instead?",
+            "How does the auditor check occupancy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.rent-expectation-vs-recorded.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Build the expectation from the facts.** Apartments × monthly rent × months: 50 × $1,000 × 12 = $600,000.\n2. **Find the difference.** $640,000 - $600,000 = **$40,000**.\n3. **Compare it with the threshold.** $40,000 is more than $25,000, so the auditor **investigates**. It asks management, then checks the explanation against leases or receipts.\n\nTwo slips are common. One is to forget the 12 and compare a month with a year. The other is to investigate only the $15,000 above the threshold. The threshold decides whether to look. Once the auditor looks, the whole $40,000 needs an explanation, or enough of it that what remains is within the threshold.",
+          "followups": [
+            "What if parking fees explain $20,000 of it?",
+            "How was the $25,000 threshold set?",
+            "Would a $24,000 difference need any work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.rent-expectation-vs-recorded.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A landlord who wants a larger loan has a reason to show more rent than the building can bring in, and lenders value a building on its rent. An extra $40,000 of income a year can add several hundred thousand dollars to what the building seems to be worth.\n\nSomeone who looks only at the ledger sees 600 deposits, all in order. A multiplication shows that a full building could not have earned that much from rent. If nobody asks, the bank lends on income that does not exist and finds out when the payments stop.",
+          "followups": [
+            "Which revenue assertion is at risk here?",
+            "What evidence would support the extra revenue?",
+            "What if some units had stood empty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.rent-expectation-vs-recorded.card-plain": 1,
+        "aud-analytical-procedures.rent-expectation-vs-recorded.card-steps": 1,
+        "aud-analytical-procedures.rent-expectation-vs-recorded.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.threshold-and-risk",
+      "hash": "b595a078b822",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.threshold-and-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You let small differences go when you have little reason to worry. If a trusted friend settles up and is $5 off, you say nothing. If the person has shortchanged you before, $5 makes you count again.\n\nThe threshold is the auditor's \"say nothing\" line. When an account is more likely to be wrong, the line moves down and smaller gaps get looked at. It can feel backward, since higher risk sounds as if it should bring a higher number. But this number is how much you are willing to **ignore**, and with more risk you ignore less.",
+          "followups": [
+            "What else moves the threshold?",
+            "What if the threshold becomes too small to be practical?",
+            "How does performance materiality fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.threshold-and-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' auditor has performance materiality of $200,000 and tests two expenses with the same method.\n\n**Property taxes:** set by the county, never wrong before. It accepts differences up to **$90,000**.\n\n**Warranty expense:** a new product line, and last year's figure needed a correction. It accepts only up to **$30,000**.\n\nEach comes out $55,000 above expectation. Property taxes need no more work. Warranty expense does, and the auditor finds that claims for one product were recorded twice.\n\nThe same gap had two different answers, and the reason was decided before either was known.",
+          "followups": [
+            "How were $90,000 and $30,000 chosen?",
+            "What if both gaps were $95,000?",
+            "Should small differences still be added up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.threshold-and-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A line that is too generous switches the test off. If the auditor allows $90,000 on a risky account, a repeated error of $80,000 comes and goes without a question, and it can come back every year. The file shows \"difference within threshold\", which reads like good news.\n\nA few such amounts across several accounts add up to something that would have changed a reader's mind. That is why the limit has to be small enough that leftovers, taken together, still do no harm to the investors and lenders relying on the total.",
+          "followups": [
+            "How does higher risk affect tests of details?",
+            "Who decides the final threshold?",
+            "Can precision make up for higher risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.threshold-and-risk.card-plain": 1,
+        "aud-analytical-procedures.threshold-and-risk.card-example": 1,
+        "aud-analytical-procedures.threshold-and-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.absence-of-expected-change",
+      "hash": "7f43de485953",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.absence-of-expected-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A family has twins, and the grocery bill stays the same. Nothing on the bill is odd. It is odd that nothing changed.\n\nWe are trained to notice jumps. A number that sits still looks safe. But if something important happened, some numbers **should** have moved with it, and when they do not, either the event was not what they said or the costs are not in the books. Twice as many trucks burn more fuel. If fuel expense is flat, the bills may be in a drawer, or the trucks may be parked, or they may not exist.",
+          "followups": [
+            "What are innocent explanations for flat fuel expense?",
+            "How would the auditor know what should have changed?",
+            "Which assertion does a missing increase point to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.absence-of-expected-change.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. opened six new stores in March, for a total of 18. The auditor compares accounts with last year:\n\n- Rent: up 45%.\n- Wages: up 40%.\n- **Electricity: up 1%.**\n\nEveryone's eye goes to the big increases, and those make sense. The auditor asks about the 1%. The utility bills for the new stores had gone to an old address, and nobody had opened them. Ten months, about $130,000, had never been recorded.\n\nThe ledger gave no sign of it. An account that nearly matches last year was the one that was wrong.",
+          "followups": [
+            "What entry records the missing bills?",
+            "Would testing recorded electricity bills find this?",
+            "What control should have caught it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.absence-of-expected-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Missing expenses make no noise. There is no strange entry to notice, no large variance on a report, only a quiet line that looks like last year. A screen that lists accounts by size of change puts this one at the bottom.\n\nIf the auditor passes over it, costs are understated, profit is too high, and the company owes bills that its balance sheet does not show. A buyer or lender comes to believe that the business doubled its fleet without paying more to run it, and prices the company accordingly.",
+          "followups": [
+            "What procedures test for unrecorded expenses?",
+            "Is this required even within the threshold?",
+            "What other pairs of accounts should move together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.absence-of-expected-change.card-plain": 1,
+        "aud-analytical-procedures.absence-of-expected-change.card-example": 1,
+        "aud-analytical-procedures.absence-of-expected-change.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.investigating-differences",
+      "hash": "4b04e4131964",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.investigating-differences.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There is a gap between what you expected and what the books say. You ask why, and someone gives you a perfectly good reason. It is tempting to write it down and go home.\n\nBut the reason came from the people whose number is in question. It might be true, half true, or a guess. So treat it as a lead: \"If that is why, what would I be able to see?\" A price rise leaves a notice and invoices. A strike leaves empty time sheets. If what should be there is there, you are done. If it is not, find another way to test the account.",
+          "followups": [
+            "What counts as good corroborating evidence?",
+            "What if the reason explains only half the gap?",
+            "Which other procedures might be used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.investigating-differences.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s advertising expense is $180,000 above what the auditor expected, against a threshold of $50,000.\n\n1. **Inquire.** The marketing head says, \"We ran a television campaign in May.\"\n2. **Corroborate.** The auditor asks for the station's contract and invoices. They show a campaign for **$70,000**.\n3. **Other procedures.** $180,000 - $70,000 = $110,000 is still unexplained and over the threshold. So the auditor vouches the May to August advertising invoices one by one, and finds $95,000 paid to a company owned by the marketing head's spouse.\n\nThe first answer was not even false. It just was not the whole story.",
+          "followups": [
+            "What should the auditor do about the $95,000?",
+            "Is the rest of the gap now acceptable?",
+            "Why is a partly true answer risky?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.investigating-differences.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A smooth explanation ends more audit questions than evidence does. The person giving it knows the business better than the auditor, and it nearly always sounds right. If that is enough, then the test works only against people who cannot think of a reason.\n\nThe cost shows later. The file has a $180,000 gap, a sentence beginning \"per management\", and nothing else. The company's owners were losing money through that account, and the auditor had put a finger on the exact spot, then taken it away.",
+          "followups": [
+            "What if the explanation cannot be corroborated?",
+            "Whom besides management can the auditor ask?",
+            "What documentation does the standard require?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.investigating-differences.card-plain": 1,
+        "aud-analytical-procedures.investigating-differences.card-example": 1,
+        "aud-analytical-procedures.investigating-differences.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.unexplained-difference",
+      "hash": "0a5b60ef542a",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.unexplained-difference.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You expected one number, the books have another, and nobody can show you why. The test was supposed to give you comfort about this account. It has given you the opposite.\n\nYou cannot say for sure that the books are wrong, since your estimate may be off. But you cannot say that they are right, either. So the auditor puts the gap on the list of possible errors, where it is weighed together with the others, and goes to look at the actual transactions. An estimate has raised the question, and only the invoices can answer it.",
+          "followups": [
+            "Does the client have to book this difference?",
+            "Could the auditor improve the expectation instead?",
+            "How are possible misstatements added up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.unexplained-difference.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Entertainment's snack bar revenue is $90,000 below the auditor's estimate of $1,400,000, and the threshold is $40,000. The manager says, \"Fewer people bought snacks.\" Ticket sales were up, and suppliers' bills for snacks were up as well. The explanation does not hold.\n\nThe auditor lists **$90,000 as a potential misstatement**. Then it turns to details and compares each day's register tapes with bank deposits. On 31 Saturdays the deposit is short, by about $2,900 each time.\n\n31 × $2,900 = $89,900. The estimate had been close, and cash was being taken.",
+          "followups": [
+            "Is stolen revenue still a misstatement of revenue?",
+            "What should the auditor tell management and governance?",
+            "What if the register tapes had matched the deposits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.unexplained-difference.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The quiet way out is to call the gap \"immaterial\" or \"due to estimation\" and close the file. If that happens in four accounts, $50,000 here and $80,000 there, the total may well be enough to change the picture, and nobody ever adds it up, because none was put on the list.\n\nIt also leaves a hole in the evidence. The auditor had cut back other tests on this account and was counting on this one. If it fails and nothing takes its place, the opinion covers an amount that no procedure has supported, and an investor cannot tell.",
+          "followups": [
+            "What tests of details would normally follow?",
+            "How does this differ from a known misstatement?",
+            "Does it affect the assessed risk for the account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.unexplained-difference.card-plain": 1,
+        "aud-analytical-procedures.unexplained-difference.card-example": 1,
+        "aud-analytical-procedures.unexplained-difference.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-analytical-procedures.final-overall-review",
+      "hash": "bff207602e05",
+      "answers": [
+        {
+          "id": "aud-analytical-procedures.final-overall-review.card-plain.v1",
+          "preset": "card-plain",
+          "text": "After weeks among invoices and confirmations, the auditor puts the finished statements on the table and reads them like an outsider would. Knowing all that we now know about this company, does this make sense?\n\nEach account may have passed its own test and the whole may still look strange. Profit is up, but cash is down. Sales grew, but nothing was shipped in the last week. The point is to catch what nobody saw because each person was working on a part. If something new turns up, the audit is not finished: the auditor goes back, tests it, and only then signs.",
+          "followups": [
+            "How is this different from planning analytics?",
+            "Which comparisons does this review use?",
+            "What if the review happens and time has run out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.final-overall-review.card-example.v1",
+          "preset": "card-example",
+          "text": "In early March, all of Grizzly Inc.'s accounts have been tested. The partner reads the draft statements and compares a few figures with last year.\n\nRevenue rose 12%, and most of it came in December. Yet cash collected in January and February is **lower** than last year. The receivables team had confirmed balances, and the revenue team had vouched invoices, and neither had put the two together.\n\nThe partner treats it as a possible **fraud risk** that had not been recognized. The team reads the December contracts, calls customers about the terms, and finds rights to return the goods. The report waits two weeks, and December revenue is corrected.",
+          "followups": [
+            "Why didn't the confirmations reveal the return rights?",
+            "How does the risk assessment get revised?",
+            "Could the auditor have noticed this in planning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-analytical-procedures.final-overall-review.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This is the last moment when a mistake costs only time. Once the report is out, the same discovery means withdrawing it, correcting the statements, and explaining things to lenders who have already acted.\n\nThe temptation is to treat it as a formality, since the work is \"done\" and the client is waiting. But the pieces of a large fraud often look fine one at a time, and only their fit is wrong: growing profit that never becomes cash. An auditor who reads the whole with fresh eyes may be the only person who ever does so before the investors.",
+          "followups": [
+            "Which ratios are worth recomputing at the end?",
+            "What if the results are consistent with expectations?",
+            "Must fraud be considered specifically at this stage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-analytical-procedures.final-overall-review.card-plain": 1,
+        "aud-analytical-procedures.final-overall-review.card-example": 1,
+        "aud-analytical-procedures.final-overall-review.card-matters": 1
+      }
+    }
+  ]
+}

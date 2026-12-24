@@ -1,5 +1,6 @@
 ---
 uid: tcp-how-to-review-basis-schedules
+description: "How to review S corporation and partner basis schedules step by step, with the rules to check. Free TCP chapter with practice questions."
 ---
 
 # How to Review Basis Schedules

@@ -1,0 +1,1180 @@
+{
+  "chapter": "far-reconciliations-and-rollforwards",
+  "cards": [
+    {
+      "question": "far-reconciliations-and-rollforwards.reconciliation-vs-rollforward",
+      "hash": "4147f3a401cb",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.reconciliation-vs-rollforward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose your notebook says you have $400 and your banking app says $430. Working out why, for today, is a **reconciliation**: two records, one date.\n\nNow suppose you had $300 on the first of the month and want to know how you got to $400. You list what came in and what went out. That is a **rollforward**: one balance, traveling through time.\n\nThe first asks whether the number is right. The second asks how it came to be. An account can pass one and fail the other, so accountants use both.",
+          "followups": [
+            "What do I do with the differences I find?",
+            "Which accounts need a rollforward?",
+            "Can a rollforward show that the ledger is wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.reconciliation-vs-rollforward.card-example.v1",
+          "preset": "card-example",
+          "text": "At December 31, Kodiak Co.'s ledger shows receivables of $90,000.\n\n**Reconciliation:** the customer list adds up to $88,000. Kodiak finds a $2,000 invoice that was never entered in the list. Once it is added, both records say $90,000.\n\n**Rollforward:** receivables began the year at $80,000. Credit sales added $500,000, and collections of $485,000 and write-offs of $5,000 took some away: $80,000 + $500,000 - $485,000 - $5,000 = $90,000.\n\nThe first ties the balance to the customers who owe it. The second ties it to the year's transactions.",
+          "followups": [
+            "Does the missing invoice need a journal entry?",
+            "Where would Kodiak get the $485,000?",
+            "What if the rollforward had ended at $93,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.reconciliation-vs-rollforward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A balance with no second record behind it is only a claim. If the ledger says customers owe $90,000 and nobody can name them, some of it may already have been paid, or may never have been owed, and assets are **overstated**.\n\nEach tool catches what the other cannot. Two records can agree at year-end because the same item is missing from both, and a rollforward built from sales and shipping records can show it. A rollforward can add up while an invoice is missing from the customer list, and only a comparison of the two records shows that nobody is being billed for it. Leave one out, and its kind of error stays in the statements.",
+          "followups": [
+            "What outside evidence supports a reconciliation?",
+            "Which errors would neither one catch?",
+            "What makes a rollforward good evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.reconciliation-vs-rollforward.card-plain": 1,
+        "far-reconciliations-and-rollforwards.reconciliation-vs-rollforward.card-example": 1,
+        "far-reconciliations-and-rollforwards.reconciliation-vs-rollforward.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.rollforward-line-sources",
+      "hash": "4b7fe2e598ca",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.rollforward-line-sources.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine checking a restaurant bill by copying its total and then making your items add up to it. They will match, and you will have checked nothing.\n\nA rollforward is worth doing only if its lines come from somewhere else: sales from the sales journal, collections from the cash records, write-offs from the approved list. Then, when the total equals the ledger, two independent sources have told the same story. If you fill one line with \"whatever makes it work\", an error in the ledger simply moves into that line and hides there.",
+          "followups": [
+            "When is it fine to solve for a missing line?",
+            "Where does the beginning balance come from?",
+            "What source supports each decrease in receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.rollforward-line-sources.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. begins the year with receivables of $40,000. Credit sales are $250,000, write-offs $2,000, and the ledger ends at $45,000.\n\n**Solved for:** collections must be $40,000 + $250,000 - $2,000 - $45,000 = $243,000. Everything agrees, as it always will.\n\n**From the source:** the cash receipts journal shows collections of $240,000. Now the rollforward ends at $48,000, which is $3,000 above the ledger.\n\nThat $3,000 needs an explanation. Perhaps someone credited receivables without any cash coming in. The first version would never have raised the question.",
+          "followups": [
+            "What should Polar check first about the $3,000?",
+            "Why isn't the cash receipts total always the right line?",
+            "What are the sources for an inventory rollforward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.rollforward-line-sources.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A solved-for line gives comfort that has not been earned. If someone stole $3,000 of customers' payments and credited receivables to cover it, a rollforward that backs into collections would report the theft as cash received. Cash records and receivables would disagree, and the schedule would say that all is well.\n\nA reviewer who signs such a schedule, and a lender who relies on it, believe the balance has been tested. It has only been repeated. The line that was solved for is the one place where nobody has looked.",
+          "followups": [
+            "How can a reviewer spot a solved-for line?",
+            "What is a plug?",
+            "What if a source document is missing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.rollforward-line-sources.card-plain": 1,
+        "far-reconciliations-and-rollforwards.rollforward-line-sources.card-example": 1,
+        "far-reconciliations-and-rollforwards.rollforward-line-sources.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.receivables-rollforward-lines",
+      "hash": "768648156dd3",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.receivables-rollforward-lines.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What customers owe goes up when they buy on credit. It also goes up when a customer you had given up on pays after all, because you put the debt back on the books before recording the payment.\n\nIt goes down in three ways, and only one brings money. Customers pay. Or you forgive part of the bill, say for returned or damaged goods, with a credit memo. Or you give up on collecting and write the account off. If you count all three as cash, you will think customers paid more than they did.",
+          "followups": [
+            "Where does each line's number come from?",
+            "Does credit loss expense belong in this rollforward?",
+            "What other decreases bring no cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.receivables-rollforward-lines.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' receivables for the year:\n\n| | Amount |\n|---|---:|\n| Beginning balance | $30,000 |\n| Credit sales | 200,000 |\n| Recoveries reinstated | 1,000 |\n| Collections on account | (190,000) |\n| Credit memos | (3,000) |\n| Write-offs | (2,000) |\n| **Ending balance** | **$36,000** |\n\nPanda also recorded $2,500 of credit loss expense and $45,000 of cash sales. Neither appears. The expense changes the allowance, not what customers owe, and a cash sale is paid for before anybody owes anything.",
+          "followups": [
+            "How would the allowance roll forward?",
+            "What if Panda had factored some receivables?",
+            "Do collections include the $1,000 recovery?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.receivables-rollforward-lines.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each line left out pushes the computed balance off in a known direction. Forget credit memos or write-offs, and the rollforward ends too **high**. Forget a reinstated recovery, and it ends too **low**. Either way, a correct ledger looks wrong, and someone may \"fix\" it.\n\nThe lines are also worth reading for themselves. Credit memos that jump in January may mean that December's sales were pushed out to customers who did not want the goods, so last year's revenue was too high. A single line labeled \"decreases\" would hide that.",
+          "followups": [
+            "Why do credit memos reduce revenue?",
+            "Who should approve write-offs?",
+            "What does a large ledger difference suggest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.receivables-rollforward-lines.card-plain": 1,
+        "far-reconciliations-and-rollforwards.receivables-rollforward-lines.card-example": 1,
+        "far-reconciliations-and-rollforwards.receivables-rollforward-lines.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.cash-receipts-journal-total",
+      "hash": "665f8d2afa36",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The cash receipts journal lists all the money that came in, whatever the reason. Receivables go down only when a customer pays a bill already on the books.\n\nSomeone who paid at the counter never owed anything, so that $60,000 did not reduce what customers owe. Neither did the bank's $50,000: that is money the company now owes to someone else. Take those two out, and what is left is the money customers sent to settle their accounts.",
+          "followups": [
+            "What other receipts have nothing to do with receivables?",
+            "Do recoveries of written-off accounts count as collections?",
+            "Which journal shows credit sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with all cash received:** $700,000.\n2. **Take out cash sales.** They were paid for at once and never became receivables: $700,000 - $60,000 = $640,000.\n3. **Take out the loan.** It created a liability and came from the bank, not from customers: $640,000 - $50,000 = **$590,000**.\n\nThe usual slip is to use the journal's total. Subtracting $700,000 would make the ending receivables $110,000 too low, and a correct ledger would seem to be overstated by that amount. Before using any journal total, ask what else is in it.",
+          "followups": [
+            "What if the journal also included sale of a truck?",
+            "How do I check the $590,000 against the subledger?",
+            "Which entries record these three receipts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using the whole $700,000 makes it look as if customers paid $110,000 more than they did. The rollforward would end too low, and a reviewer comparing it with the ledger would go looking for $110,000 of errors that do not exist. Worse, somebody might write receivables down to match.\n\nThe mistake also flatters the credit department. Collections look faster than they are, and borrowed money gets mistaken for customers paying their bills, which is a comforting picture for a business that is really running on a loan.",
+          "followups": [
+            "How do collections affect the statement of cash flows?",
+            "What if cash sales were recorded as credit sales?",
+            "Why not solve for collections instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-plain": 1,
+        "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-steps": 1,
+        "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation",
+      "hash": "dd4d98ee3c02",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two lists of the same thing disagree, and each has a mistake of its own. The ledger never heard about a $2,000 reduction for a customer, so it is too high. The customer list never got a $1,000 sale, so it is too low. Fix each list for what it missed, and both say $81,000.\n\nOnly the ledger's mistake gets a journal entry, because journal entries change the ledger. The customer list is repaired directly: someone types in the missing sale.",
+          "followups": [
+            "What entry records the credit memo?",
+            "How do I know which record is wrong?",
+            "What if the two corrected balances still differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Correct the ledger for its own error.** A credit memo reduces what a customer owes, and the ledger missed it: $83,000 - $2,000 = $81,000.\n2. **Correct the subledger for its own error.** It missed a credit sale, which adds to what customers owe: $80,000 + $1,000 = $81,000.\n3. **Compare.** Both reach **$81,000**.\n4. **Record only the ledger's correction:**\n\n```journal\nDr. Sales returns and allowances[cr] 2,000\nCr. Accounts receivable[a] 2,000\n```\n\nThe easy mistake is to book the whole $3,000 difference and bring the ledger down to $80,000. That matches a subledger that is itself wrong, and it wipes out a $1,000 sale that really happened.",
+          "followups": [
+            "What if the $1,000 sale were missing from both?",
+            "Does the allowance need to change too?",
+            "Why is the subledger's error not recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Do nothing, and receivables and revenue are both **overstated** by $2,000, and a customer who was promised a credit is still being billed for it.\n\nForce the ledger down to $80,000, and receivables are **understated** by $1,000. The customer list still lacks the $1,000 sale, so that customer may never be asked to pay. The two-sided form prevents both mistakes, because it makes you say whose error each item is before anybody writes an entry.",
+          "followups": [
+            "What can cause a posting to miss one record?",
+            "How does this resemble a bank reconciliation?",
+            "Should each customer's balance be checked too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-plain": 1,
+        "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-steps": 1,
+        "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.agreement-is-not-proof",
+      "hash": "7352951c5ebf",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.agreement-is-not-proof.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two copies of the same diary will agree about everything, including the day neither one mentions. The customer list and the ledger are usually fed by the same paperwork. If an invoice was never written, it is missing from both, and they match perfectly.\n\nSo agreement tells you that the records are consistent, not that they are complete. To find what both have missed, you have to ask someone who is not reading from the same diary: the warehouse, the supplier, the person counting the shelves.",
+          "followups": [
+            "What outside evidence helps with receivables?",
+            "Which errors does a reconciliation find?",
+            "How can both records have the wrong period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.agreement-is-not-proof.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s vendor list and its accounts payable account both show $64,000 at December 31. They agree to the dollar.\n\nA supplier's year-end statement lists a $5,500 invoice for goods that Grizzly received on December 29. The invoice arrived in January, so neither record has it. The right balance is **$69,500**.\n\nComparing the two internal records again would never find it. The supplier's statement and the receiving report for December 29 do. Once it is found, the ledger and the vendor list both need the item.",
+          "followups": [
+            "What entry does Grizzly record?",
+            "What if the goods had arrived on January 2?",
+            "How would a search for unrecorded liabilities work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.agreement-is-not-proof.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A perfect match is the most convincing way to be wrong. A reviewer sees no difference, signs, and moves on, while a December purchase or sale sits in January.\n\nFor payables, the missing item usually means that liabilities are **understated** and the company looks healthier than it is, exactly the mistake a lender would most like to catch. For receivables, a December shipment left out means that revenue is **understated** this year and too high the next. No amount of comparing one internal record with another brings either to light.",
+          "followups": [
+            "Why are payables more likely to be understated?",
+            "What is a cutoff error?",
+            "Which records around year-end should I check?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.agreement-is-not-proof.card-plain": 1,
+        "far-reconciliations-and-rollforwards.agreement-is-not-proof.card-example": 1,
+        "far-reconciliations-and-rollforwards.agreement-is-not-proof.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.differences-that-need-an-entry",
+      "hash": "0374894ccdfd",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.differences-that-need-an-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A journal entry is medicine for the ledger. Give it only when the ledger is ill.\n\nThere are two ways the ledger can be wrong: it has something incorrect or missing, or it has something in the wrong year. Both need an entry. If the other record is wrong, treat that one: fix the customer list, or call the bank. And if both records are right but one hears the news a day later, leave them alone, watch the item, and make sure it clears.",
+          "followups": [
+            "How do I tell a timing difference from a cutoff error?",
+            "What do I do with a difference I can't explain?",
+            "Which record do I trust when they disagree?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.differences-that-need-an-entry.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. finds four differences in its year-end reconciliations:\n\n| Difference | Entry? |\n|---|---|\n| A $700 credit memo never reached the ledger | Yes: ledger error |\n| A January 3 customer payment was recorded in December | Yes: cutoff error |\n| An invoice was typed into the customer list twice | No: delete the copy |\n| A December 31 deposit reached the bank on January 2 | No: list it until it clears |\n\nThe second and fourth both look like \"a matter of a few days\". The difference is whose date is wrong. Bear received the deposit money in December, so its books are right. It received the January payment in January, so its books are not.",
+          "followups": [
+            "What entry corrects the January payment?",
+            "What if the deposit never clears?",
+            "What entry records the credit memo?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.differences-that-need-an-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Too many entries do as much harm as too few. Record an entry for a deposit in transit, and cash that is already in the ledger is counted again, so cash is **overstated**. Skip the entry for a cutoff error, and next year's sale or payment stays in this year's income statement or balance sheet.\n\nSorting each item first also saves the next month. An entry that covers up a subledger mistake makes this month match, but the mistake is still in the subledger, and next month the difference is back.",
+          "followups": [
+            "What happens when a timing difference doesn't clear?",
+            "Who should approve the correcting entries?",
+            "Can one mistake need fixing in both records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.differences-that-need-an-entry.card-plain": 1,
+        "far-reconciliations-and-rollforwards.differences-that-need-an-entry.card-example": 1,
+        "far-reconciliations-and-rollforwards.differences-that-need-an-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.difference-clues",
+      "hash": "e484a5b6a856",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.difference-clues.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The size of a difference often tells you what went wrong, like a footprint.\n\nIf it equals one bill or payment, somebody entered that item in one record only. If it is twice an item, the item was pushed the wrong way: take away $50 where you should have added $50, and you are $100 off. And if 9 goes into it evenly, two digits next to each other were probably swapped, because swapping digits always changes a number by a multiple of 9.\n\nThese are clues, not proof. They tell you where to look first.",
+          "followups": [
+            "Why do swapped digits give a multiple of 9?",
+            "What if none of the clues fit?",
+            "Could two errors combine and hide the clue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.difference-clues.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s ledger shows receivables $360 above the customer list. Three searches follow:\n\n1. Is there a single $360 item in one record and not the other? No.\n2. Is there a $180 item with the wrong sign? No.\n3. Does 9 go into $360? Yes: $360 ÷ 9 = $40. Look for swapped digits.\n\nKoala finds an $840 customer payment entered in the ledger as $480. The difference is $840 - $480 = $360. The ledger took off too little, so it needs a $360 entry: debit cash and credit receivables.",
+          "followups": [
+            "What if the customer list had the wrong amount?",
+            "How would this error show in the bank reconciliation?",
+            "What if the difference had been $365?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.difference-clues.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Month-end is short, and a stubborn difference tempts people to stop looking and write it off. A clue can turn a day of checking every line into a ten-minute search, so the real error gets fixed instead of buried.\n\nThe clues also keep you from the wrong fix. A $360 difference looks like a missing $360 item. Record one, and the books agree, but cash is still wrong, a customer's payment is still misread, and there is now a made-up transaction as well. The same $360, read as swapped digits, leads to the payment that was typed wrong.",
+          "followups": [
+            "Where should I look first in the control account?",
+            "Does a multiple of 9 always mean swapped digits?",
+            "What if the reports were run on different dates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.difference-clues.card-plain": 1,
+        "far-reconciliations-and-rollforwards.difference-clues.card-example": 1,
+        "far-reconciliations-and-rollforwards.difference-clues.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.never-book-a-plug",
+      "hash": "09144a874c60",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.never-book-a-plug.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A smoke alarm chirps, and you take out the battery. It is quiet now, but you still do not know whether there was a fire.\n\nWriting off a difference works the same way. The two records agree, and the reason they did not is still there. The number may be small only because two big mistakes happen to pull in opposite directions. Missing cash may mean that someone took it. Until you know the cause, you do not know whether the difference is really small.",
+          "followups": [
+            "When may a small difference be written off?",
+            "Who should approve a write-off of a residual?",
+            "What does a recurring difference suggest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.never-book-a-plug.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s ledger shows $50 more cash than the adjusted bank balance. A clerk wants to charge $50 to miscellaneous expense.\n\nSomeone looks further and finds two things. A $1,200 supplier check was recorded twice, which makes the books $1,200 too low. And $1,250 was withdrawn by a person nobody can identify, which makes them $1,250 too high.\n\n$1,250 - $1,200 = $50. The small number was the leftover of two large ones, and one of them may be a theft. The $50 entry would have closed the file on both.",
+          "followups": [
+            "How should Cub correct the double entry?",
+            "What should Cub do about the withdrawal?",
+            "Would a proof of cash have helped here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.never-book-a-plug.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A plug spoils two accounts. Expense now holds an amount that nobody spent, and the account being reconciled still holds the error, only without a warning beside it. The next person sees a clean reconciliation and trusts it.\n\nIt also teaches people something. An employee who learns that differences under $100 are written off without questions has learned how much can be taken each month without anyone asking. That is why a policy for small residuals requires a search first, a supervisor's approval, and a set limit.",
+          "followups": [
+            "What is a control deficiency?",
+            "How large a residual can a company write off?",
+            "Why do some differences come back every month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.never-book-a-plug.card-plain": 1,
+        "far-reconciliations-and-rollforwards.never-book-a-plug.card-example": 1,
+        "far-reconciliations-and-rollforwards.never-book-a-plug.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.proof-of-cash-columns",
+      "hash": "1dfae6f85e2f",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.proof-of-cash-columns.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An ordinary bank reconciliation is like checking the odometer at the end of a trip. The final number may be right even if someone took a detour and rolled it back.\n\nA proof of cash checks the whole trip. It asks whether the starting money agrees, whether the money in agrees, whether the money out agrees, and whether the ending money agrees. If something is wrong, you see which of the four has the problem. Money that came in and went straight out again leaves the ending balance alone, but it shows in the two middle columns.",
+          "followups": [
+            "How do deposits in transit move between columns?",
+            "When is a proof of cash worth the extra work?",
+            "How do outstanding checks affect disbursements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.proof-of-cash-columns.card-example.v1",
+          "preset": "card-example",
+          "text": "For December, after adjusting the bank's figures for deposits in transit and outstanding checks, Bear Co. has:\n\n| | Beginning | Receipts | Disbursements | Ending |\n|---|---:|---:|---:|---:|\n| Bank, adjusted | $19,000 | $62,000 | $57,000 | $24,000 |\n| Books | $19,000 | $62,000 | $57,900 | $23,100 |\n\nA bank reconciliation would say only that the ending balances differ by $900. Here Bear can see that the opening balance and the receipts are fine and that the error is in **December's disbursements**. It compares the checks one by one and finds a $900 check recorded twice.",
+          "followups": [
+            "What entry corrects the check recorded twice?",
+            "What if the beginning column had disagreed?",
+            "What if two errors had offset in the ending balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.proof-of-cash-columns.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Think of an employee who takes $5,000 early in the month and puts it back before month-end. The ending balances agree, and a normal reconciliation passes. In a proof of cash, the bank's receipts and disbursements are each $5,000 higher than the books', and somebody asks why.\n\nWithout the middle columns, cash that was misused, or receipts and payments both left out of the books, can go unnoticed for as long as the ending balance is right. Management would have no idea that its money had been away.",
+          "followups": [
+            "How does a proof of cash relate to a rollforward?",
+            "Which items start at the bank, not in the books?",
+            "What if a deposit in transit never clears?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.proof-of-cash-columns.card-plain": 1,
+        "far-reconciliations-and-rollforwards.proof-of-cash-columns.card-example": 1,
+        "far-reconciliations-and-rollforwards.proof-of-cash-columns.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.intercompany-cash-in-transit",
+      "hash": "53882eca6569",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.intercompany-cash-in-transit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two companies in one family keep notes on what one owes the other. The subsidiary has crossed off $8,000 because it mailed a payment. Bear has not, because the envelope is still in the post.\n\nBoth are honest, but the family's books need one answer for December 31. The money has left the subsidiary and is on its way to Bear, so Bear records it as cash in transit. Now both notes say $42,000. In the family's combined statements that debt disappears, because a family does not owe itself money.",
+          "followups": [
+            "Why is the balance eliminated in full?",
+            "What if goods were in transit instead of cash?",
+            "What entry does the subsidiary make?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.intercompany-cash-in-transit.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries owns 80% of Koala Co. On December 30 it bills Koala a $5,000 management fee, which reaches Koala in January. Panda's records show a $30,000 receivable from Koala, and Koala's show a $25,000 payable.\n\nThis time the **subsidiary** has not caught up, so Koala makes the entry as of December 31:\n\n```journal\nDr. Management fee expense[x] 5,000\nCr. Payable to parent[l] 5,000\n```\n\nBoth balances are now $30,000. The consolidation eliminates all $30,000, not 80% of it, because Koala's whole balance sheet is combined with Panda's.",
+          "followups": [
+            "What happens to the fee income and expense in consolidation?",
+            "What if Panda had billed the wrong amount?",
+            "What other items can be in transit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.intercompany-cash-in-transit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave the $8,000 alone, and the elimination does not work. The group's balance sheet would show an $8,000 receivable from itself, and its cash would be **understated** by $8,000, because the money is in neither company's books.\n\nForce the two together with a plug, and a real problem could hide there. If the check never arrives, or the subsidiary recorded a payment it did not send, the group is missing cash. Tracing the $8,000 to a deposit in early January is what proves that it was only in the mail.",
+          "followups": [
+            "How do I confirm the payment was really in transit?",
+            "What if the difference isn't an item in transit?",
+            "Does the parent's ownership percentage ever matter here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.intercompany-cash-in-transit.card-plain": 1,
+        "far-reconciliations-and-rollforwards.intercompany-cash-in-transit.card-example": 1,
+        "far-reconciliations-and-rollforwards.intercompany-cash-in-transit.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.adjusted-balances-do-not-agree",
+      "hash": "a5d132e05f47",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.adjusted-balances-do-not-agree.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Say you meant to take one step forward and took one step back. You are now two steps from where you should be, not one.\n\nThe same thing happened to the $630 deposit. It should have been added to the bank's balance, since the bank has not received it yet. Someone subtracted it. So the bank side is wrong by $630 twice over, $1,260. When a difference is exactly double one of your items, check that item's sign before anything else.",
+          "followups": [
+            "What if the difference had been exactly $630?",
+            "Does this error need a journal entry?",
+            "Which items are subtracted from the bank balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.adjusted-balances-do-not-agree.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s bank statement shows $15,000. It has a $450 deposit in transit and $2,000 of outstanding checks. The adjusted book balance is $13,450.\n\nThe draft computes the bank side as $15,000 - $450 - $2,000 = $12,550, which is $900 below the books. Is there a $900 item? No. Half of $900 is $450, and there is the deposit.\n\nWith the sign fixed: $15,000 + $450 - $2,000 = **$13,450**. The books were right all along. The mistake was in the schedule, so no entry is needed.",
+          "followups": [
+            "What if an outstanding check had been added?",
+            "How else could a $900 difference arise?",
+            "What if an NSF check were added by mistake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.adjusted-balances-do-not-agree.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The mistake here is on a worksheet, not in the books. The danger is what happens next. If someone \"corrects\" the ledger by charging $1,260 to miscellaneous expense, a sound cash balance becomes $1,260 too **low**, an expense that never happened lowers income, and next month's reconciliation starts out wrong.\n\nKnowing the double-the-item clue takes a minute and avoids all that. It also keeps the $630 in view, and that matters: a deposit in transit should show up on the next bank statement, and one that does not may be hiding missing cash.",
+          "followups": [
+            "Why can an old deposit in transit signal theft?",
+            "What other clues does a difference give?",
+            "Should the draft be reviewed by someone else?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.adjusted-balances-do-not-agree.card-plain": 1,
+        "far-reconciliations-and-rollforwards.adjusted-balances-do-not-agree.card-example": 1,
+        "far-reconciliations-and-rollforwards.adjusted-balances-do-not-agree.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward",
+      "hash": "33ad5da53605",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start with what customers owed on day one. Add what they bought on credit, plus the $500 that came back to life when an old, written-off debt was put back on the books. Then take off what they paid, what you forgave through credit memos, and what you gave up on.\n\nWhat remains, $101,500, is what they should owe now. If the ledger says something else, either the ledger or one of these six numbers is wrong, and you know there is something to find.",
+          "followups": [
+            "What if the ledger shows $104,000?",
+            "Where would I find each of these amounts?",
+            "Why is the reinstated $500 an increase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the increases.** Credit sales and the reinstated account both raise what customers owe: $80,000 + $500,000 + $500 = $580,500.\n2. **Subtract the collections.** $580,500 - $470,000 = $110,500.\n3. **Subtract the credit memos.** $110,500 - $6,000 = $104,500.\n4. **Subtract the write-offs.** $104,500 - $3,000 = **$101,500**.\n\nThe usual slip is to treat the $500 as a decrease because a customer paid it. The payment is a decrease, and it is already in collections if it was recorded properly. The $500 here is the step before, when the old balance went back on the books.",
+          "followups": [
+            "What would happen if I left out the $500?",
+            "Does the allowance affect this balance?",
+            "What are net receivables here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This figure is an independent check on the ledger. Suppose the ledger shows $104,000. The records of sales, payments, and write-offs support only $101,500, so $2,500 of what the balance sheet calls receivables has no transaction behind it. Assets, and perhaps revenue, may be **overstated**.\n\nThat is a reason to look, not to adjust. The $2,500 could be a manual entry nobody can support, a credit memo that was never posted, or a mistake in one of the sources. The rollforward shows how much is unexplained; it does not say who is wrong.",
+          "followups": [
+            "Where should the reviewer look for the $2,500?",
+            "Can I adjust the ledger to match the rollforward?",
+            "How do manual entries bypass the subledger?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-plain": 1,
+        "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-steps": 1,
+        "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.difference-that-grows-each-month",
+      "hash": "2343f3953e49",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.difference-that-grows-each-month.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A puddle on the floor may be a spill. A puddle that is bigger every morning is a leak.\n\nA single mistake gives a difference that stays the same size until it is fixed. If the difference grows each month, the cause is still at work: some kind of transaction gets into the ledger and never into the customer list, over and over. It could be a broken link between two systems. It could also be a person covering something up. Mopping up the total each month does not stop the leak.",
+          "followups": [
+            "What is lapping?",
+            "Where should the search begin?",
+            "What if the difference stayed the same each month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.difference-that-grows-each-month.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. opens a web store in January. Its ledger exceeds its customer list by $2,000 in January, $5,000 in February, and $9,000 in March.\n\nThe increases are $2,000, $3,000, and $4,000, exactly the web store's credit sales in each month. Those sales post to the ledger, but nobody set up the link to the customer list.\n\nThe ledger is right, so Bear records **no entry**. It adds the $9,000 of invoices to the subledger, repairs the link, and reports the failure as a control deficiency. Writing off $9,000 would have erased real sales that customers still owe.",
+          "followups": [
+            "Would those web customers have been billed?",
+            "What if the ledger had been the wrong record?",
+            "Why start with the first month's difference?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.difference-that-grows-each-month.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Size is the wrong test here. A difference of a few hundred dollars looks harmless beside the year's sales, so it is waved through, and by December it is large enough to matter and twelve months deep.\n\nIf invoices are missing from the customer list, those customers may never be billed, and the company loses the cash. If the cause is lapping, an employee is stealing one customer's payment and covering it with the next one's, and the hole gets deeper each month. In both cases every month of waiting costs more.",
+          "followups": [
+            "Who should be told about a recurring difference?",
+            "How can duties be split to prevent lapping?",
+            "Does materiality settle whether to investigate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.difference-that-grows-each-month.card-plain": 1,
+        "far-reconciliations-and-rollforwards.difference-that-grows-each-month.card-example": 1,
+        "far-reconciliations-and-rollforwards.difference-that-grows-each-month.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.adjusted-bank-balance",
+      "hash": "d3e3fbd059bc",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.adjusted-bank-balance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bank's number is missing some news. It has not received a $5,000 deposit, and it does not know about $7,500 of checks on their way. It has also made a mistake: it took $500 from this account for someone else's check.\n\nPut all three right, and the company really has $38,000. The $500 is the bank's error, so the bank has to fix it. The company's own books never had that check in them, so there is nothing to change there.",
+          "followups": [
+            "What if the bank never reverses the $500?",
+            "Which of these items clear on their own?",
+            "What if the bank had credited us with someone's deposit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.adjusted-bank-balance.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the deposits the bank has not recorded.** $40,000 + $5,000 = $45,000.\n2. **Subtract the checks it has not paid.** $45,000 - $7,500 = $37,500.\n3. **Undo the bank's mistake.** It took $500 that was not this company's to pay, so put it back: $37,500 + $500 = **$38,000**.\n\nThe slip to watch for is to subtract the $500, because it is a check. It has already been subtracted, by the bank, from the wrong account. Subtracting it again gives $37,000, and the two sides of the reconciliation end up $1,000 apart, twice the item.",
+          "followups": [
+            "What does the book side need to equal?",
+            "Do any of these need a journal entry?",
+            "What if one outstanding check were certified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.adjusted-bank-balance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that assumes the bank is always right would record the $500 as an expense or a payment, and cash would be **understated** for a check it never wrote. When the bank later gives the money back, the books would be off in the other direction.\n\nThere is a deadline of a practical kind too. Banks correct errors when customers report them, and an old complaint is harder to settle than a fresh one. Reconciling every month is what turns a stranger's check into a phone call, not a loss.",
+          "followups": [
+            "What should be sent to the bank to fix this?",
+            "How are bank errors different from book errors?",
+            "How do I know the $500 check isn't ours?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.adjusted-bank-balance.card-plain": 1,
+        "far-reconciliations-and-rollforwards.adjusted-bank-balance.card-steps": 1,
+        "far-reconciliations-and-rollforwards.adjusted-bank-balance.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.check-recorded-too-high",
+      "hash": "921470db7305",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.check-recorded-too-high.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company wrote a check for $680 but told its own books it was $860. The books think $180 more has gone than really has. The bank paid $680, so that money is still in the account.\n\nPutting it right gives cash back $180. The supplier's account needs the same repair: the books say the supplier was paid $860, but only $680 was sent, so the company owes the supplier $180 more than the books show.",
+          "followups": [
+            "How do I know the bank's amount is right?",
+            "What if the supplier's bill really was $860?",
+            "What if the check had paid an expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.check-recorded-too-high.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the true amount.** The check was written for $680, and that is what the bank pays.\n2. **Measure the error.** $860 - $680 = $180 too much taken out of the books.\n3. **Choose the direction.** The books removed too much cash, so **add $180** to the book balance.\n4. **Fix the other account.** Accounts payable was reduced by $860 rather than $680, so credit it for $180.\n\nThe usual slip is to subtract, on the feeling that a check error always lowers cash. Compare the two amounts instead: recorded too high means cash goes up, and recorded too low means it goes down. The $180 divides by 9, the mark of swapped digits.",
+          "followups": [
+            "What would the entry be for a check recorded at $608?",
+            "Which side of the reconciliation does this go on?",
+            "Does this error change net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.check-recorded-too-high.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Until it is corrected, cash and accounts payable are both **understated** by $180. The company thinks it has paid this supplier more than it has, so a later payment may fall $180 short, and the supplier will be the one to notice.\n\nAdjusting in the wrong direction doubles the problem: the books would then be $360 off instead of $180, and the reconciliation would show a difference of twice the item. A small error that is turned the wrong way is harder to find than one left alone.",
+          "followups": [
+            "How would the vendor's statement show this?",
+            "Why does a sign error double the difference?",
+            "What control would catch this before month-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.check-recorded-too-high.card-plain": 1,
+        "far-reconciliations-and-rollforwards.check-recorded-too-high.card-steps": 1,
+        "far-reconciliations-and-rollforwards.check-recorded-too-high.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.certified-check-not-outstanding",
+      "hash": "9383585c8850",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.certified-check-not-outstanding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "With an ordinary check, the bank learns about it only when somebody cashes it. A certified check is different. The company asks the bank to guarantee it, and the bank takes the money out of the account right then and sets it aside.\n\nAn outstanding check is one the bank does not know about yet. The bank knows all about this one and has already taken the money. It does not matter whether the person holding it has been to the bank.",
+          "followups": [
+            "When does the company record a certified check?",
+            "Why would someone ask for a certified check?",
+            "What makes an ordinary check outstanding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.certified-check-not-outstanding.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s bank statement shows $25,000. Three checks have not been cashed: one for $1,000, one for $2,200, and a **certified** check for $4,000 for a deposit on equipment.\n\nOutstanding checks are only the first two, $3,200, so adjusted cash is $25,000 - $3,200 = **$21,800**.\n\nThe bank took the $4,000 out when it certified the check, so the $25,000 is already lower because of it. Listing it as well would give $17,800, and the bank side would be $4,000 below the books.",
+          "followups": [
+            "What was the bank balance before certification?",
+            "What if the certified check is never cashed?",
+            "Does Cub record an entry for certification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.certified-check-not-outstanding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Certified checks tend to be large: a down payment on a building, a deposit on a machine. Subtract one twice, and reported cash may be **understated** by a sum that changes a decision, such as whether the company needs to borrow this month.\n\nThe error also breaks the reconciliation. The bank side falls below the books by the full amount of the check, and someone may take the ledger to be wrong and reduce cash there. The list of outstanding checks should come from comparing checks written with what the bank has deducted, not simply with what has been cashed.",
+          "followups": [
+            "How do I find which checks are outstanding?",
+            "What other checks need a second look?",
+            "What happens if the ledger is wrongly reduced?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.certified-check-not-outstanding.card-plain": 1,
+        "far-reconciliations-and-rollforwards.certified-check-not-outstanding.card-example": 1,
+        "far-reconciliations-and-rollforwards.certified-check-not-outstanding.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.void-a-stale-check",
+      "hash": "5b163faf0fd8",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.void-a-stale-check.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You mailed a friend $600 you owed, and the letter was never opened. You still have the money, and you still owe it. Tearing up the check does not make you $600 richer.\n\nA company is in the same position. When it voids an old check, the cash goes back on its books, since it never left. The debt goes back too, because the supplier has not been paid. It would be tempting to call the $600 income, but nobody has forgiven anything.",
+          "followups": [
+            "When is a check considered stale?",
+            "What if the supplier can't be found?",
+            "What does voiding do to the bank reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.void-a-stale-check.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. finds a $350 paycheck to a former employee that has been outstanding for 15 months. It voids the check:\n\n```journal\nDr. Cash[a] 350\nCr. Wages payable[l] 350\n```\n\nThe employee earned the money, so Polar still owes it. If the employee turns up, Polar writes a new check and removes the liability. If not, the state's unclaimed property law will eventually require Polar to send the $350 to the state, and that settles the debt. At no point does Polar record income.",
+          "followups": [
+            "What entry records the payment to the state?",
+            "What if the creditor legally releases the debt?",
+            "Does the outstanding check list change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.void-a-stale-check.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Booking the $600 as income **overstates** profit and leaves a real debt off the balance sheet. One check hardly matters, but a large company can have thousands of uncashed checks, and taking them into income would turn other people's money into its own earnings.\n\nThere is a legal side as well. States claim unclaimed property and audit companies for it. A company that has already counted the money as profit has no liability on its books and no list of whom it owes, and the bill can come years later.",
+          "followups": [
+            "When can a liability be removed from the books?",
+            "Why shouldn't old checks stay on the list?",
+            "Could an old outstanding check hide fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.void-a-stale-check.card-plain": 1,
+        "far-reconciliations-and-rollforwards.void-a-stale-check.card-example": 1,
+        "far-reconciliations-and-rollforwards.void-a-stale-check.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods",
+      "hash": "06f9b9617ed4",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Moving money from your left pocket to your right does not make you richer. But suppose you count the right pocket after the money arrives and the left pocket as if it had never gone. Then you count the same bills twice.\n\nThat is what happens when the receipt is recorded in December and the payment in January. On December 31 both accounts claim the money. Do it the other way round, and at midnight neither claims it. The true total did not change in either case.",
+          "followups": [
+            "What is kiting?",
+            "How should a transfer appear in each bank reconciliation?",
+            "What if the bank, not the books, is late?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has $50,000 in Bank A and $20,000 in Bank B, $70,000 in all. On December 31 it moves $20,000 from A to B.\n\n| Recorded in December | Bank A | Bank B | Total |\n|---|---:|---:|---:|\n| Both sides | $30,000 | $40,000 | $70,000 |\n| Receipt only | $50,000 | $40,000 | $90,000 |\n| Payment only | $30,000 | $20,000 | $50,000 |\n\nThe second row is $20,000 too high and the third $20,000 too low. In both, Grizzly records the missing side as of December 31, and the total returns to $70,000.",
+          "followups": [
+            "Which row would worry an auditor most?",
+            "What if both sides were recorded on January 2?",
+            "Would each bank reconciliation still balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The first pattern can be deliberate. A manager short of cash at year-end can move money between accounts on the last day, record only the arrival, and seem to have twice as much. Cash is **overstated**, and it can hide a shortage or help the company pass a lender's minimum cash test.\n\nEach account's own reconciliation may look fine, because the transfer seems to be an ordinary item in each one. Only by setting both sides of each transfer next to each other, with their dates, does anybody see that the same dollars were counted twice.",
+          "followups": [
+            "Which dates should be compared for each transfer?",
+            "Can this happen by honest mistake?",
+            "Is a transfer outstanding at the bank an error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-plain": 1,
+        "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-example": 1,
+        "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.book-balance-before-adjustment",
+      "hash": "e84213535307",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.book-balance-before-adjustment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You know where the books ended up, $27,500, and you want to know where they stood before the corrections. So run the film backward.\n\nThe corrections added a $2,000 note the bank had collected and took off a $30 fee and a $900 bounced check. Going back, do the opposite of each: take the $2,000 away, and put the $30 and the $900 back. That leads to $26,430, the balance the company saw in its ledger before the bank statement arrived.",
+          "followups": [
+            "How do I check the answer?",
+            "Which entries take the books to $27,500?",
+            "What if the books also had a check error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.book-balance-before-adjustment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Undo the note.** The adjustment added $2,000, so take it off: $27,500 - $2,000 = $25,500.\n2. **Undo the service charge.** The adjustment subtracted $30, so add it back: $25,500 + $30 = $25,530.\n3. **Undo the NSF check.** The adjustment subtracted $900, so add it back: $25,530 + $900 = **$26,430**.\n\nCheck it forward: $26,430 + $2,000 - $30 - $900 = $27,500.\n\nThe easy mistake is to apply the adjustments in their normal direction, which gives $27,500 + $2,000 - $30 - $900 = $28,570. Running the check forward catches it at once.",
+          "followups": [
+            "Where do deposits in transit fit in?",
+            "What would the journal entry be?",
+            "What if interest earned were also unbooked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.book-balance-before-adjustment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The $26,430 is the figure you can compare with the trial balance. If the ledger shows exactly that, the three items explain everything, and recording them brings cash to $27,500. If it shows something else, there is another error that nobody has listed yet.\n\nSkip the test, and the company may simply change cash to $27,500 with whatever entry gets it there. The cash line would be right for the wrong reason: a bounced check might never return to receivables, and nobody would ask that customer for the $900.",
+          "followups": [
+            "What if the ledger shows $26,250?",
+            "Which accounts do the three items affect?",
+            "Why does the NSF check go to receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.book-balance-before-adjustment.card-plain": 1,
+        "far-reconciliations-and-rollforwards.book-balance-before-adjustment.card-steps": 1,
+        "far-reconciliations-and-rollforwards.book-balance-before-adjustment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.sale-missing-from-both-records",
+      "hash": "0dfca12d468f",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.sale-missing-from-both-records.card-plain.v1",
+          "preset": "card-plain",
+          "text": "FOB shipping point means the goods became the customer's as soon as they left the dock on December 31. So the sale happened in December, even though the paperwork was done in January.\n\nTwo things are missing from December. The customer owes $5,000, and that is the sale. And $3,000 of goods have left the warehouse, so they are no longer inventory but the cost of that sale. Nobody comparing the ledger with the customer list would notice, since neither had heard about it. The person who keeps the shipping log had.",
+          "followups": [
+            "What if the terms were FOB destination?",
+            "How would a year-end count reveal this?",
+            "What happens to the January entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.sale-missing-from-both-records.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. checks its shipping log for the last days of December against its invoices:\n\n- Shipped December 30, **FOB shipping point**, $12,000, cost $7,000, invoiced January 4. The sale belongs in December. Kodiak records $12,000 of revenue and $7,000 of cost of goods sold, and gross profit rises by $5,000.\n- Shipped December 31, **FOB destination**, $8,000, arrived January 3, invoiced January 4. Kodiak still owned these goods at year-end, so the sale stays in January and the goods stay in December's inventory.\n\nSame warehouse, same week, and the shipping terms give opposite answers.",
+          "followups": [
+            "How do I make sure the first sale isn't counted twice?",
+            "What if Kodiak used a periodic inventory system?",
+            "Does the first sale affect the allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.sale-missing-from-both-records.card-matters.v1",
+          "preset": "card-matters",
+          "text": "December's revenue is **understated** by $5,000 and cost of goods sold by $3,000, so gross profit is $2,000 too low. Receivables are too low, and inventory is too high by goods that are already on a truck. January then gets a sale that it did not earn.\n\nOne shipment is an oversight. A habit is a tool: a company that has already met its target can hold back December invoices to give next year a head start. Matching the shipping log with the invoices around year-end is how anyone finds out.",
+          "followups": [
+            "Which way would early invoicing misstate income?",
+            "What records support a purchase cutoff test?",
+            "Why doesn't a reconciliation find this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.sale-missing-from-both-records.card-plain": 1,
+        "far-reconciliations-and-rollforwards.sale-missing-from-both-records.card-example": 1,
+        "far-reconciliations-and-rollforwards.sale-missing-from-both-records.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.recovery-in-the-rollforward",
+      "hash": "60c141e40f37",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.recovery-in-the-rollforward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company had erased this customer's debt, so there was nothing on the books for the $700 to pay off. Before recording the payment, it writes the debt back in. Then the payment wipes it out.\n\nUp $700, down $700: receivables end where they began. It seems pointless to show both, but the payment is already sitting in the year's total collections. If you show the \"down\" and forget the \"up\", the rollforward says customers owe $700 less than they do.",
+          "followups": [
+            "What are the two journal entries?",
+            "How does the recovery affect the allowance?",
+            "Where would I find recoveries for the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.recovery-in-the-rollforward.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. begins the year with receivables of $50,000. Credit sales are $300,000, write-offs $2,000, and collections $290,000, including $1,200 from a customer written off last year.\n\n- With the reinstatement: $50,000 + $300,000 + $1,200 - $290,000 - $2,000 = **$59,200**\n- Without it: $50,000 + $300,000 - $290,000 - $2,000 = $58,000\n\nThe ledger shows $59,200, since Koala recorded both steps. Someone using the second line would report a $1,200 error in a ledger that has none.",
+          "followups": [
+            "What if Koala credited the $1,200 straight to the allowance?",
+            "What if only part of the old balance is paid?",
+            "Does the recovery change credit loss expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.recovery-in-the-rollforward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A $700 gap between a rollforward and the ledger sends people hunting for a mistake that is not there. If they give up and book an entry to close the gap, a correct receivables balance becomes **understated**.\n\nThe missing line can also hide something real. Money that arrives on a debt already written off is easy to steal, because nobody expects it and no bill is waiting for it. A company that requires each recovery to be reinstated and listed has a record of it, and a payment with no reinstatement behind it stands out.",
+          "followups": [
+            "Who should handle payments on written-off accounts?",
+            "Why not record the recovery as revenue?",
+            "What other lines are often left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.recovery-in-the-rollforward.card-plain": 1,
+        "far-reconciliations-and-rollforwards.recovery-in-the-rollforward.card-example": 1,
+        "far-reconciliations-and-rollforwards.recovery-in-the-rollforward.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.solve-for-collections",
+      "hash": "0cfac5ccfbb5",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.solve-for-collections.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Customers' debts left the books in several ways this year, and only one of them was customers paying.\n\nSome debts were given up as hopeless. One turned into a formal note, so the customer still owes the money, just under another heading. A batch was sold to a factor, and the factor paid, not the customers. Take all of those out first. Whatever else is missing from the total must be money customers sent.\n\nThe batch that was sold comes off at $30,000, because that is what those customers owed. The $28,000 is only what the factor paid for it.",
+          "followups": [
+            "What happens to the other $2,000?",
+            "What if the receivables were only pledged?",
+            "How would credit memos fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.solve-for-collections.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what could have been collected:** $60,000 + $400,000 = $460,000.\n2. **Take out what left without customers paying.** Write-offs: $460,000 - $4,000 = $456,000. The account that became a note: $456,000 - $10,000 = $446,000. The factored accounts at face: $446,000 - $30,000 = $416,000.\n3. **Take out what is still owed:** $416,000 - $70,000 = **$346,000**.\n\nThe usual slip is to use the $28,000 for the factoring, which gives $348,000. The receivables account was credited for the full $30,000, and the other $2,000 went to a loss or a holdback, not to a customer's payment.",
+          "followups": [
+            "What entry records the factoring?",
+            "What if the factoring were a borrowing, not a sale?",
+            "Why solve for a line I should get from a source?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.solve-for-collections.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Ignore the note and the factoring, and collections come out at $386,000, **overstated** by $40,000. Managers would think customers paid faster than they did, when one of them could not pay and had to sign a note, and the company needed cash enough to sell its receivables.\n\nThose are signs of strain, and \"collections\" is the last label they should wear. A lender judging whether the business can live on what its customers pay needs the $346,000.",
+          "followups": [
+            "How is factoring shown in the statement of cash flows?",
+            "Does a customer's note need its own allowance?",
+            "Which records support each of these lines?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.solve-for-collections.card-plain": 1,
+        "far-reconciliations-and-rollforwards.solve-for-collections.card-steps": 1,
+        "far-reconciliations-and-rollforwards.solve-for-collections.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.pledged-receivables-stay",
+      "hash": "5c8db8804d0e",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.pledged-receivables-stay.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can use your car as security for a loan and still drive it to work. It is your car until you fail to pay.\n\nPledged receivables are the same. The company promises them to a lender as backup, but customers still pay the company, and the company still bears the risk that they do not. Nothing has been sold, so nothing leaves the list of what customers owe. What changes is on the other side of the balance sheet: there is a loan now, and a note tells readers what stands behind it.",
+          "followups": [
+            "When do receivables leave the rollforward?",
+            "What are the conditions for a sale?",
+            "Where is the pledge disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.pledged-receivables-stay.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has $90,000 of receivables. It pledges all of them for a $60,000 bank loan. It also sells $20,000 of new receivables to a factor in a transfer that meets the conditions for a sale.\n\nThe rollforward gets one new line: a **$20,000 decrease** for the receivables sold. The pledge gets none. Panda records $60,000 of cash and a $60,000 note payable, and its customers go on paying Panda as before.\n\nIf the factor could make Panda buy the $20,000 back at a set price, and the transfer failed the conditions for that reason, those would stay too.",
+          "followups": [
+            "What entry records the pledge and the loan?",
+            "What happens as pledged customers pay?",
+            "How does an assignment differ from a pledge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.pledged-receivables-stay.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Take pledged receivables off the books, and assets are **understated**. If the loan is netted away with them, liabilities are too, and the company appears to have no debt. The customers are still on the subledger, so it would no longer agree with the ledger either.\n\nThe disclosure matters as much as the balance. Another lender may see $90,000 of receivables and think they are free to back a new loan. If the company fails, the first bank takes them, and the second finds that it had lent against nothing.",
+          "followups": [
+            "Do pledged receivables still need an allowance?",
+            "How does a failed sale affect the balance sheet?",
+            "What if the company defaults on the loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.pledged-receivables-stay.card-plain": 1,
+        "far-reconciliations-and-rollforwards.pledged-receivables-stay.card-example": 1,
+        "far-reconciliations-and-rollforwards.pledged-receivables-stay.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.which-record-to-correct",
+      "hash": "9878546e2b3c",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.which-record-to-correct.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When two witnesses disagree, you do not pick the one you like better. You look at the video.\n\nHere the video is the paperwork: the approved credit memo, the customer's complaint, the receiving report for returned goods. If it says the customer was granted a credit, the subledger is right and the ledger has missed it. If there is no such paper, the subledger has something it should not. The ledger is not right just because it is the ledger, and neither record wins by being easier to change.",
+          "followups": [
+            "What entry does a valid memo need?",
+            "What if the source document can't be found?",
+            "Which documents support a credit memo?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.which-record-to-correct.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s subledger has a $900 credit memo that its ledger does not.\n\n**The memo is real.** The register shows it approved, for goods a customer sent back. The ledger is wrong:\n\n```journal\nDr. Sales returns and allowances[cr] 900\nCr. Accounts receivable[a] 900\n```\n\n**The memo is not real.** No approval exists, and the customer never asked for one. The subledger is wrong, so Cub removes the $900 there and makes no entry. It also asks who entered it, because an unapproved credit can hide a stolen payment.\n\nThe two records looked the same in both cases. Only the document told them apart.",
+          "followups": [
+            "How can a false credit memo hide theft?",
+            "What about the inventory the customer returned?",
+            "Who should be able to enter credit memos?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.which-record-to-correct.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reverse a valid memo in the subledger, and the two records agree while both are wrong. Receivables and revenue are **overstated**, and the customer gets a bill for money that was forgiven. The difference that would have warned everyone is gone.\n\nPeople do it because changing the subledger is easier than explaining an entry that lowers sales. That is the reason to insist on the document: the easy fix and the flattering fix are often the same one, and a balance that matches gives a reviewer no reason to ask.",
+          "followups": [
+            "What if both records are wrong?",
+            "Does correcting the ledger change the allowance?",
+            "How does a reviewer test a reconciling item?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.which-record-to-correct.card-plain": 1,
+        "far-reconciliations-and-rollforwards.which-record-to-correct.card-example": 1,
+        "far-reconciliations-and-rollforwards.which-record-to-correct.card-matters": 1
+      }
+    }
+  ]
+}

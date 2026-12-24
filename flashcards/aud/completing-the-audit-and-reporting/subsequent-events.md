@@ -6,7 +6,7 @@ chapter: aud-subsequent-events
 title: Recognized vs. nonrecognized
 section: two-types-of-subsequent-events
 
-What one question separates a recognized subsequent event from a nonrecognized one, and how is each treated?
+Recognized vs. nonrecognized subsequent event
 
 ???
 
@@ -19,7 +19,7 @@ What one question separates a recognized subsequent event from a nonrecognized o
 title: Customer bankruptcy after year-end
 section: two-types-of-subsequent-events
 
-Two customers that owe Bear Co. money at year-end go bankrupt in February. One had been failing for months. The other was healthy until a fire destroyed its only plant that month. Which bankruptcy leads to an adjustment?
+Adjusting February bankruptcy: long-failing customer or fire victim?
 
 ???
 
@@ -31,7 +31,7 @@ The second condition arose after year-end, so it is nonrecognized: disclose it i
 title: Sorting three later events
 section: two-types-of-subsequent-events
 
-After year-end, a company issues bonds, discovers an error in its year-end balances, and loses a warehouse to a flood. Which of the three leads to an adjustment of the year-end statements?
+Adjusting event: bond issue, year-end error found, or flood?
 
 ???
 
@@ -43,7 +43,7 @@ The bond issue and the flood are new conditions. They are nonrecognized and disc
 title: How far each party looks
 section: two-types-of-subsequent-events
 
-Through what date does the entity evaluate subsequent events, and through what date does the auditor search for them?
+Subsequent events end date: entity vs. auditor
 
 ???
 
@@ -55,7 +55,7 @@ Through what date does the entity evaluate subsequent events, and through what d
 title: Tax and exchange rates after year-end
 section: prices-and-rates-that-change-after-year-end
 
-A new tax rate is enacted in February, and an exchange rate moves sharply in January. How do they affect the December 31 deferred taxes and foreign currency payables?
+New tax and exchange rates after year-end: do balances change?
 
 ???
 
@@ -67,7 +67,9 @@ The later changes are nonrecognized events, disclosed if material.
 title: Securities that fall after year-end
 section: prices-and-rates-that-change-after-year-end
 
-At December 31, Polar Co. holds equity securities with a fair value of \$300,000. In January, a market decline cuts them to \$260,000. At what amount are they reported at December 31?
+Equity securities \$300,000 at December 31, \$260,000 after a January market decline.
+
+December 31 amount?
 
 ???
 
@@ -77,7 +79,9 @@ At December 31, Polar Co. holds equity securities with a fair value of \$300,000
 title: Obsolete inventory sold after year-end
 section: prices-and-rates-that-change-after-year-end
 
-At December 31, Polar Co. holds obsolete inventory that cost \$50,000. In January, it sells for \$35,000, net of selling costs. At what amount is the inventory reported at December 31?
+Inventory obsolete at December 31, cost \$50,000, sells in January for \$35,000 net.
+
+December 31 amount?
 
 ???
 
@@ -89,7 +93,7 @@ If something new in January had cut the price, there would be no write-down.
 title: Note for a nonrecognized event
 section: disclosing-nonrecognized-events
 
-What two things must the note for a material nonrecognized subsequent event tell readers?
+Nonrecognized subsequent event note: two contents
 
 ???
 
@@ -100,7 +104,7 @@ What two things must the note for a material nonrecognized subsequent event tell
 title: Required disclosure left out
 section: disclosing-nonrecognized-events
 
-Management will not disclose a material nonrecognized event. How does the auditor respond, and could an emphasis-of-matter paragraph solve the problem?
+Undisclosed material subsequent event: opinion
 
 ???
 
@@ -112,7 +116,7 @@ An emphasis-of-matter paragraph is **no substitute**. It can only draw attention
 title: Subsequent events procedures
 section: procedures-to-identify-subsequent-events
 
-For a nonissuer, what four procedures does the auditor perform to identify subsequent events?
+Nonissuer: four subsequent events procedures
 
 ???
 
@@ -121,23 +125,11 @@ For a nonissuer, what four procedures does the auditor perform to identify subse
 3. **Read the minutes** of meetings held after the balance sheet date
 4. **Read the latest interim financial statements**, if any
 
-## not-every-later-test
-title: Tests done after year-end
-section: procedures-to-identify-subsequent-events
-
-In January, the auditor tests the December 31 sales cutoff and reads the minutes of the January board meeting. Which one is a subsequent events procedure?
-
-???
-
-**Reading the minutes.** It looks for new information about the period after the balance sheet date.
-
-The cutoff test uses January documents, but it tests the year-end balances themselves.
-
 ## duty-after-report-date
 title: Duty after the report date
 section: the-report-date-ends-the-search
 
-After the date of the report, must the auditor keep looking for subsequent events?
+Subsequent events search after the report date: required?
 
 ???
 
@@ -149,7 +141,7 @@ An exception applies when the statements go into a registration statement under 
 title: Subsequently discovered facts
 section: the-report-date-ends-the-search
 
-What are subsequently discovered facts?
+Subsequently discovered facts
 
 ???
 
@@ -159,17 +151,17 @@ Facts that become known to the auditor **after the report date** and that, had t
 title: Refusal to revise before release
 section: before-the-report-is-released
 
-A fact comes to light after the report date but before the report is released. Management will not make a revision the auditor believes is necessary. What does the auditor do?
+Needed revision refused before report release: action
 
 ???
 
-**Modifies the opinion** before releasing the report.
+**Modify the opinion** before releasing the report.
 
 ## revision-after-release
 title: Statements revised after release
 section: after-the-report-is-released
 
-After the report is released, management revises the statements for a subsequently discovered fact. What does the auditor's new report add?
+Statements revised after release: what the new report adds
 
 ???
 
@@ -181,43 +173,18 @@ The auditor also assesses whether management's steps are timely and appropriate 
 title: Management takes no steps after release
 section: after-the-report-is-released
 
-After release, management neither revises the misstated statements nor informs the people relying on them. What two steps does the auditor take?
+Released statements misstated, management inactive: two steps
 
 ???
 
 1. **Notify** management and those charged with governance that it will seek to prevent future reliance on the report.
 2. If they still do not act, take appropriate action to **prevent reliance**, which may include notifying regulators and other known users, usually after consulting legal counsel.
 
-## omitted-procedure-first-step
-title: First step for an omitted procedure
-section: omitted-procedures-discovered-after-the-report-release-date
-
-After releasing its report, a firm learns that it never performed a necessary audit procedure. Nothing suggests the statements are misstated. What does it assess first?
-
-???
-
-How important the omitted procedure is to its **present ability to support the opinion** it expressed. If other procedures make up for the omission, nothing more is needed.
-
-## omitted-procedure-action
-title: Acting on an omitted procedure
-section: omitted-procedures-discovered-after-the-report-release-date
-
-When must an auditor promptly perform an omitted procedure, or alternative procedures, after the report is released?
-
-???
-
-When both are true:
-
-1. The omission **impairs its present ability to support the opinion**.
-2. It believes people are **relying, or likely to rely**, on the report.
-
-If it cannot perform the procedures, it consults legal counsel about its responsibilities.
-
 ## dual-dating
 title: Dual dating vs. a single later date
 section: dual-dating
 
-After the report date but before release, management revises a note for a subsequent event. How does the auditor's responsibility differ if it dual dates the report rather than giving it a single later date?
+Dual dating vs. one later report date
 
 ???
 
@@ -229,7 +196,9 @@ After the report date but before release, management revises a note for a subseq
 title: Writing a dual date
 section: dual-dating
 
-A report dated February 20, Year 2, has not been released when a flood on March 4 leads management to add Note 9. The auditor finishes its work on the note on March 8 and dual dates the report. How does the date read?
+Report dated February 20, Year 2. March 4 flood added Note 9, audited March 8.
+
+Dual date wording?
 
 ???
 
@@ -241,7 +210,7 @@ The later date belongs to the auditor's work on the note, not to the event.
 title: Evidence for a single later date
 section: updating-evidence-for-the-later-date
 
-The auditor gives the whole report a single later date. What three things does it extend or update?
+Single later report date: three things to update
 
 ???
 
@@ -251,34 +220,27 @@ The auditor gives the whole report a single later date. What three things does i
 
 With dual dating, only the evidence on the revised matter is updated.
 
+## omitted-procedure
+title: Procedure omitted from the audit
+section: omitted-procedures-discovered-after-the-report-release-date
+
+Omitted procedure found after report release: when to perform it
+
+???
+
+When both are true:
+
+1. The omission impairs the auditor's **present ability to support the opinion**, because other procedures do not make up for it.
+2. People are **relying, or likely to rely**, on the report.
+
+If it cannot be performed, the auditor consults legal counsel.
+
 ## registration-statement-date
 title: Registration statement search date
 section: registration-statements-under-the-securities-act-of-1933
 
-Audited statements are included in a registration statement under the Securities Act of 1933. Through what date does the auditor extend its subsequent events procedures?
+Registration statement: subsequent events end date
 
 ???
 
 The registration statement's **effective date**, or as close to it as is reasonable and practicable. The auditor can be liable for misleading statements as of that date unless it made a "reasonable investigation."
-
-## registration-statement-procedures
-title: Extra registration statement work
-section: registration-statements-under-the-securities-act-of-1933
-
-Besides the usual subsequent events procedures, what two things does the auditor do at or near a registration statement's effective date?
-
-???
-
-1. **Read the entire prospectus** and other pertinent portions of the registration statement.
-2. **Inquire of, and obtain written representations from**, officers and other executives responsible for financial and accounting matters about later events with a material effect.
-
-## predecessor-in-registration
-title: Predecessor auditor in a filing
-section: registration-statements-under-the-securities-act-of-1933
-
-A predecessor auditor's report on earlier years appears in a registration statement. What two things does the predecessor do?
-
-???
-
-1. Read the **pertinent portions** of the prospectus and registration statement.
-2. Obtain a **representation letter from the successor auditor** stating whether its audit revealed anything that might materially affect the earlier statements.

@@ -1,0 +1,475 @@
+{
+  "chapter": "reg-limited-liability-company",
+  "cards": [
+    {
+      "question": "reg-limited-liability-company.default-classification",
+      "hash": "3534d583c080",
+      "answers": [
+        {
+          "id": "reg-limited-liability-company.default-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"LLC\" is a state's word, not the IRS's. The federal tax system has no box labeled LLC, so it puts each one in a box it already has. If nobody asks for something else, it goes by counting the owners.\n\nOne owner looks like a person running a business alone, so the LLC is ignored and the owner reports everything. Two or more look like partners, so it is a partnership. Being taxed as a corporation carries heavy consequences, such as a second layer of tax, so it never happens by accident. Someone has to ask for it.",
+          "followups": [
+            "How does an LLC ask to be taxed as a corporation?",
+            "What happens when a second member joins?",
+            "Does \"disregarded\" mean the owner loses liability protection?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.default-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley opens Cub Bakery LLC alone and files no election. The bakery's $60,000 profit goes on **Schedule C** of Riley's Form 1040, and the bakery files no income tax return of its own.\n\nOn July 1 of Year 2, Sam puts in $40,000 for a 30% interest. From that date, Cub is a **partnership**. It files Form 1065 for July through December and gives each of them a K-1. The profit from January through June stays on Riley's Schedule C.\n\nNo one filed a form to make the change. The second member did it.",
+          "followups": [
+            "Did Riley or Sam recognize any gain?",
+            "What if Sam had bought part of Riley's interest instead?",
+            "Does Riley owe self-employment tax in Year 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.default-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Owners often think that forming an LLC changed their taxes. A single owner who then files no Schedule C, or files a Form 1120 by mistake, has filed the wrong return, and the profit has not been reported where it belongs.\n\nWith two members, the mistake is usually to split the profit on two Schedules C. The partnership return that was due in March never gets filed, and the late penalty is charged for each member for each month. An owner who assumes that the LLC removes self-employment tax also gets a bill: for a single member, it is the same as for any sole proprietor.",
+          "followups": [
+            "Which form changes the default classification?",
+            "What return does a two-member LLC file?",
+            "Which tax rules apply after classification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-liability-company.default-classification.card-plain": 1,
+        "reg-limited-liability-company.default-classification.card-example": 1,
+        "reg-limited-liability-company.default-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-liability-company.corporate-owned-disregarded-llc",
+      "hash": "c20a5d2ecd01",
+      "answers": [
+        {
+          "id": "reg-limited-liability-company.corporate-owned-disregarded-llc.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture Bear opening a new department with its own locked door. In court, the door is real: someone who sues the department generally cannot reach the rest of Bear. For income tax, the door is not there, and the department's sales and costs are just part of Bear's.\n\nThat is why there is no separate income tax return for the LLC. Its results are mixed into Bear's Form 1120. The disguise is only for income tax, though. For some payroll and excise taxes, the LLC still stands on its own and files under its own name.",
+          "followups": [
+            "What if Bear were an S corporation instead?",
+            "What if a partnership owned the LLC?",
+            "What changes if Bear sells 40% of the LLC?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.corporate-owned-disregarded-llc.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., a C corporation, owns 100% of Cub Rentals LLC, which has made no election. Polar's own operations earn $500,000, and Cub loses $80,000 in its first year.\n\nPolar files one Form 1120 with taxable income of $500,000 - $80,000 = **$420,000**. Cub's loss saves Polar 21% × $80,000 = $16,800 this year.\n\nIf a customer wins a lawsuit against Cub, the customer can generally collect only from Cub's assets, not from Polar's. The LLC is invisible to the income tax and quite visible to the court.",
+          "followups": [
+            "What if Cub had elected to be a corporation?",
+            "Who files payroll returns for Cub's employees?",
+            "Would money moved from Cub to Polar be taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.corporate-owned-disregarded-llc.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies use this to separate risk without splitting their taxes. A loss in the new venture lowers the parent's tax right away, instead of being stuck in another corporation until that corporation makes money.\n\nTwo mistakes are common. One is to leave the LLC off the return because \"it files its own,\" so its income goes unreported. The other is to forget that it is a separate employer. If payroll tax is reported under the parent's name and number, the records do not match, and the company spends months straightening out notices it could have avoided.",
+          "followups": [
+            "Is a payment from the LLC to its parent a dividend?",
+            "What if the LLC admits a second member?",
+            "Can the LLC elect a different classification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-liability-company.corporate-owned-disregarded-llc.card-plain": 1,
+        "reg-limited-liability-company.corporate-owned-disregarded-llc.card-example": 1,
+        "reg-limited-liability-company.corporate-owned-disregarded-llc.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-liability-company.change-in-member-count",
+      "hash": "ed1687a7038d",
+      "answers": [
+        {
+          "id": "reg-limited-liability-company.change-in-member-count.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It comes down to how the LLC got its tax label. If the label came from counting members, a new count gives a new label automatically. A partnership needs at least two partners, so with one left there is no partnership anymore.\n\nIf the LLC *chose* to be a corporation, the count never mattered. A corporation can have one shareholder or a thousand. The choice stays until the LLC makes another one.\n\nSo the first question is not \"How many members are left?\" but \"Did it ever file an election?\"",
+          "followups": [
+            "What happens when a single-member LLC gains a member?",
+            "How would a corporate LLC stop being a corporation?",
+            "Is the change itself taxable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.change-in-member-count.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava and Ben own two LLCs together, and on August 1 Ava buys out Ben in both.\n\n- **Cub Tours LLC** never filed an election, so it was a partnership. On August 1 it becomes **disregarded**. It files a final Form 1065 for the period through that day, and later results go on Ava's Schedule C.\n- **Kodiak Gear LLC** filed Form 8832 years ago to be taxed as a corporation. After the buyout it is **still a corporation**, with one shareholder, and keeps filing Form 1120.",
+          "followups": [
+            "When is Cub's final Form 1065 due?",
+            "What if Ava later brings in a new member?",
+            "What if Kodiak had elected S status instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.change-in-member-count.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The change happens on a date, not at year end, and no letter from the IRS announces it. An owner who buys out a partner in August and keeps filing Form 1065 is filing the wrong return. One who stops filing at once may miss the final partnership return, and the late penalty is charged for each partner for each month.\n\nWith a corporate LLC, the error is costlier. If the last member reports the profit on Schedule C, the corporation's own tax goes unpaid and money taken out is not treated as dividends. Unwinding that takes amended returns for both.",
+          "followups": [
+            "How does the owner report income after the change?",
+            "Which classifications depend on the number of members?",
+            "Does the LLC's liability protection change too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-liability-company.change-in-member-count.card-plain": 1,
+        "reg-limited-liability-company.change-in-member-count.card-example": 1,
+        "reg-limited-liability-company.change-in-member-count.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-liability-company.form-8832-vs-2553",
+      "hash": "1e4472125d6e",
+      "answers": [
+        {
+          "id": "reg-limited-liability-company.form-8832-vs-2553.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Form 8832 says, \"Treat this LLC as a corporation.\" With nothing more, a corporation is a C corporation, so that form alone gets you there.\n\nOnly a corporation can be an S corporation. So an LLC that wants S status would seem to need two steps: become a corporation, then elect S. The IRS saves it the trouble. When the LLC files Form 2553 for S status, it is taken to have asked for the first step too.\n\nOne goal, one form, either way.",
+          "followups": [
+            "What must an LLC meet to elect S status?",
+            "Can the LLC change its mind later?",
+            "Which returns does the LLC file afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.form-8832-vs-2553.card-example.v1",
+          "preset": "card-example",
+          "text": "Three LLCs, each with two members who are U.S. citizens:\n\n- **Panda Labs LLC** wants outside investors and plans to keep its profits in the business. It files **Form 8832**, then Form 1120 every year.\n- **Koala Design LLC** wants one level of tax and W-2 wages for its members. It files **Form 2553** and then Form 1120-S every year. It does not file Form 8832.\n- **Cub Travel LLC** is happy as a partnership. It files **neither**, because that is the default.",
+          "followups": [
+            "Could Koala switch to C status next year?",
+            "What if one of Koala's members were a corporation?",
+            "Is there a tax cost when Panda changes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.form-8832-vs-2553.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Filing the wrong form gives you the wrong tax system. Members who wanted S status and sent only Form 8832 have a C corporation. On $200,000 of profit, it owes $42,000 of corporate tax, and money the members take out is taxed to them again as dividends.\n\nFixing it is not simply a matter of changing back, because an election to change classification generally locks the LLC in for 60 months. A preparer who files both forms for an S election does less damage, but adds paper that can confuse the effective date.",
+          "followups": [
+            "How does the 60-month limit work?",
+            "What does S status change for members who work?",
+            "Can an LLC with a preferred return elect S status?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-liability-company.form-8832-vs-2553.card-plain": 1,
+        "reg-limited-liability-company.form-8832-vs-2553.card-example": 1,
+        "reg-limited-liability-company.form-8832-vs-2553.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-liability-company.sixty-month-rule",
+      "hash": "33170f3811c2",
+      "answers": [
+        {
+          "id": "reg-limited-liability-company.sixty-month-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law gives LLC owners an unusual freedom, to pick their own tax system. The 60-month limit keeps them from switching every year to whichever one looks best.\n\nThe key word is *change*. An LLC that had one classification and elected another has changed, so it waits five years. A brand-new LLC that elects on its first day had no earlier classification. It made a first choice, not a change, so the clock has not started and it can still make one switch when it likes.",
+          "followups": [
+            "Does a change caused by a new member count?",
+            "When exactly do the 60 months start?",
+            "What does it cost to switch out of corporate status?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.sixty-month-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "**Grizzly Media LLC** was formed in Year 1 and taxed as a partnership by default. It elects corporate status effective January 1, Year 3. That is a change, so it generally cannot elect again to take effect before **January 1, Year 8**.\n\n**Polar Media LLC** elected corporate status effective on the day it was formed in Year 1. In Year 3 it elects to be a partnership. That is **allowed**, because the first election was not a change. This one is, so Polar's 60 months start now.",
+          "followups": [
+            "Would Polar's switch in Year 3 be taxed?",
+            "What if Grizzly loses a member in Year 5?",
+            "Which form does each LLC file to switch?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.sixty-month-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An election made for one good year can bind the owners for four that follow. Suppose an LLC elects corporate status to keep profits at 21%, and two years later its members want to take the cash out. They now face tax twice on it and generally cannot elect their way back until the five years are up.\n\nEven after that, leaving is treated as a liquidation, with tax on the growth in value. So the decision deserves a look at the next several years, not just this return. Advisers who skip that conversation tend to have a harder one later.",
+          "followups": [
+            "Why is leaving corporate status taxable?",
+            "Does electing S status start the 60 months?",
+            "Can an LLC choose its classification at formation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-liability-company.sixty-month-rule.card-plain": 1,
+        "reg-limited-liability-company.sixty-month-rule.card-example": 1,
+        "reg-limited-liability-company.sixty-month-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-liability-company.preferred-return-s-election",
+      "hash": "a56a02e43cfa",
+      "answers": [
+        {
+          "id": "reg-limited-liability-company.preferred-return-s-election.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An S corporation keeps its owners simple: each share of ownership gets the same slice of the money, both along the way and at the end. That is what \"one class of stock\" means.\n\nA preferred return breaks this. It promises one member money before the others see any, so that member's stake is a different kind from theirs. Many LLC agreements have such terms, because partnership tax rules allow them. They have to come out before the LLC elects S status.\n\nWho gets to vote is another matter. Unequal say is fine. Unequal money is not.",
+          "followups": [
+            "What are special allocations?",
+            "What other requirement often blocks an S election?",
+            "How do LLCs usually fix their agreements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.preferred-return-s-election.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira and Kai own Bear Trails LLC, 60% and 40%. Mira put in most of the money, so the agreement pays Mira the first $18,000 of distributions each year. The rest is split 60/40.\n\nIf Bear Trails distributes $50,000, Mira gets $18,000 + 60% × $32,000 = $37,200, or 74.4% of the money for 60% of the ownership. The interests are not identical, so an S election would **not be valid**.\n\nIf they drop the preference first, Mira gets 60% × $50,000 = $30,000, and that term no longer stands in the way. Kai alone may still make every decision.",
+          "followups": [
+            "Could Mira be paid a salary for work instead?",
+            "What if they elect S status and forget to amend?",
+            "Would liquidation based on capital accounts be allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.preferred-return-s-election.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The members believe they own an S corporation, file Form 1120-S, and pay themselves wages. If the election was never good, every one of those returns was filed under the wrong system and has to be redone. If the term is added *after* a valid election, S status ends. The LLC then becomes a C corporation and owes 21% of its profit, though the members never set that money aside.\n\nThe clause that does it is often a few lines in an agreement nobody reread. That is why the agreement should be amended *before* the form is filed, and why an investor who insists on being paid first should hear that it rules out S status.",
+          "followups": [
+            "Which members are not allowed in an S corporation?",
+            "Are different voting rights really allowed?",
+            "What tax status can handle a preferred return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-liability-company.preferred-return-s-election.card-plain": 1,
+        "reg-limited-liability-company.preferred-return-s-election.card-example": 1,
+        "reg-limited-liability-company.preferred-return-s-election.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-liability-company.s-llc-ineligible-member",
+      "hash": "a7641db2616f",
+      "answers": [
+        {
+          "id": "reg-limited-liability-company.s-llc-ineligible-member.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This LLC made two choices when it filed its S election: to be a corporation, and to be the S kind. Letting in a partnership breaks the rules for the second choice only.\n\nTake away the \"S\" and a corporation is still there, now an ordinary C corporation paying its own tax. People expect the LLC to fall back to being a partnership, because that is where most LLCs with several members start. But that default is for LLCs that never made a choice, and this one did.",
+          "followups": [
+            "Which other kinds of members end S status?",
+            "Could the LLC elect to be a partnership again?",
+            "When exactly does the S election end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.s-llc-ineligible-member.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Fitness LLC has been taxed as an S corporation for years. On September 1, Dana sells a 10% interest to Panda Partners, a partnership.\n\n- **January 1 to August 31:** S corporation. The income goes to the members on K-1s from Form 1120-S.\n- **From September 1:** C corporation. Cub files Form 1120 and pays 21% on its income. If $90,000 of income falls in this part of the year, it owes $18,900.\n\nHad Dana sold to an individual who is a U.S. citizen, nothing would have changed.",
+          "followups": [
+            "What if the buyer were a nonresident alien?",
+            "How are distributions taxed after September 1?",
+            "What if Panda sold its interest back in October?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.s-llc-ineligible-member.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One sale by one member changes the taxes of everyone. From that day on, the LLC owes 21% on its profit, and the members are taxed again on what they take out. On $300,000 of yearly profit, that is $63,000 the owners did not expect, set off by someone who only wanted to sell a small stake.\n\nThat is why the operating agreement of an S corporation LLC usually lets members sell only to eligible owners. If the sale goes unnoticed, the LLC keeps filing the wrong return, and the unpaid corporate tax builds up with interest.",
+          "followups": [
+            "What makes a shareholder eligible?",
+            "Does the LLC owe tax just because its status changed?",
+            "How does this compare with a default partnership LLC?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-liability-company.s-llc-ineligible-member.card-plain": 1,
+        "reg-limited-liability-company.s-llc-ineligible-member.card-example": 1,
+        "reg-limited-liability-company.s-llc-ineligible-member.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-liability-company.into-vs-out-of-corporate-status",
+      "hash": "632a8644808c",
+      "answers": [
+        {
+          "id": "reg-limited-liability-company.into-vs-out-of-corporate-status.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Going *into* corporate status is like moving your business into a new building that you own. You still own it all, nothing was sold, and nobody has cash to pay tax with, so the law lets it pass.\n\nComing *out* is like closing the corporation for good. The law pretends that it sold everything at today's value and handed the results to its owners. The corporation is taxed on the growth, then the owners are taxed on what they receive. Without that, a corporation could slip away from its second layer of tax by checking a box.",
+          "followups": [
+            "Why is the new partnership's formation tax free?",
+            "What if the corporation's assets have lost value?",
+            "Is a disregarded LLC's move to corporate status tax free?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.into-vs-out-of-corporate-status.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Studios LLC has assets worth $500,000 with a basis of $200,000 and no debt.\n\n**Partnership to corporation:** no gain. The members are treated as moving the assets into a corporation they control.\n\n**Corporation to partnership:** the corporation has a gain of $500,000 - $200,000 = $300,000 and owes 21% × $300,000 = **$63,000**. The members are treated as receiving the other $437,000. If their stock basis totals $200,000, they have a gain of **$237,000** as well.\n\nThe same $300,000 of growth is taxed in the corporation, and most of it again to the members.",
+          "followups": [
+            "What do the members pay at a 15% rate?",
+            "What basis do the assets have afterward?",
+            "What if the assets had not gone up in value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.into-vs-out-of-corporate-status.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It is a one-way door: free to enter and expensive to leave. Owners who elect corporate status when the business is small may want out ten years later, when a building or a brand is worth millions. Then the election alone triggers tax at both levels, with no sale and no cash.\n\nAn owner who files Form 8832 to \"go back\" without asking first can owe six figures for one signature. Putting property that is likely to grow in value, such as real estate, into an LLC taxed as a corporation is where this hurts most.",
+          "followups": [
+            "How soon could the LLC change again?",
+            "What if the single member is a corporation?",
+            "Which form makes the change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-liability-company.into-vs-out-of-corporate-status.card-plain": 1,
+        "reg-limited-liability-company.into-vs-out-of-corporate-status.card-example": 1,
+        "reg-limited-liability-company.into-vs-out-of-corporate-status.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-liability-company.member-pay-by-classification",
+      "hash": "56059626f1c3",
+      "answers": [
+        {
+          "id": "reg-limited-liability-company.member-pay-by-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The same person does the same work for the same money, and the tax name for it changes with the LLC's classification.\n\nIn a partnership, you cannot be your own employee. So the pay is a guaranteed payment, nothing is withheld, and the member pays self-employment tax personally.\n\nIn an S corporation, the corporation is a separate employer. The member is on the payroll, with a W-2 and taxes withheld, and the company pays half of the payroll tax. Profit beyond the wage reaches the member free of payroll and self-employment tax, though not of income tax.",
+          "followups": [
+            "What is reasonable pay for a member of an S corporation?",
+            "How is a single member of a disregarded LLC paid?",
+            "Is a guaranteed payment QBI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.member-pay-by-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana and a silent partner each own half of Koala Repair LLC. It earns $120,000 before paying Dana $60,000 for running the shop.\n\n- **Taxed as a partnership:** the $60,000 is a **guaranteed payment**. Dana pays self-employment tax on it and makes estimated payments, since nothing is withheld.\n- **Taxed as an S corporation:** the $60,000 is **wages**. Koala withholds $4,590 of Social Security and Medicare tax from Dana and pays another $4,590 itself. Dana's half of the remaining profit is taxed as income but is not self-employment income.",
+          "followups": [
+            "What if Koala paid Dana no wages as an S corporation?",
+            "How would Dana's basis differ in the two cases?",
+            "Which form reports Dana's share in each case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.member-pay-by-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Issuing the wrong form is a common error. When a partnership puts a member on a W-2, the company pays half of a tax that the member should pay in full, and the member's K-1 is wrong. When an S corporation skips wages and just distributes cash, the IRS can treat the cash as wages and bill the company for unpaid payroll taxes with penalties.\n\nThe member feels it as well. After an LLC elects S status, a member who keeps taking draws without a paycheck has no withholding and no W-2, and the correction comes out of both pockets.",
+          "followups": [
+            "Why can't a partner be an employee?",
+            "Which classification leads to less employment tax?",
+            "How are health premiums for a working member treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-liability-company.member-pay-by-classification.card-plain": 1,
+        "reg-limited-liability-company.member-pay-by-classification.card-example": 1,
+        "reg-limited-liability-company.member-pay-by-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-liability-company.llc-debt-and-basis",
+      "hash": "c62e43a1102b",
+      "answers": [
+        {
+          "id": "reg-limited-liability-company.llc-debt-and-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bank lent money to the LLC, and neither member promised to repay it. Under partnership rules, the business's debt is still treated as the partners' debt, so each one counts half of it as if they had put it in.\n\nAn S corporation is treated as a person separate from its owners. Its debt is its own. The members invested $20,000 each, and that is all they have in it.\n\nNothing about the loan is different in the two cases. Only the tax box around the LLC is, and it changes how much loss each member could deduct.",
+          "followups": [
+            "What if both members guaranteed the loan?",
+            "What if a member lent money to the LLC directly?",
+            "What happens to basis as the loan is repaid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.llc-debt-and-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "**As a partnership**\n\n1. Cash contributed: $20,000.\n2. Share of the LLC's debt. Nobody guaranteed it, so it is nonrecourse to the members, and equal members share it equally: ½ × $50,000 = $25,000.\n3. Outside basis: $20,000 + $25,000 = **$45,000**.\n\n**As an S corporation**\n\n1. Cash contributed: $20,000.\n2. Share of the LLC's debt: $0.\n3. Stock basis: **$20,000**.\n\nThe usual slip is to look at the word \"LLC\" and use partnership rules at once. Find the classification first. Another is to think a guarantee would help the S corporation's members. A guarantee alone adds no basis.",
+          "followups": [
+            "What if the members split profits 70/30?",
+            "How much of a $30,000 loss could each deduct?",
+            "Would the $25,000 also be at risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-liability-company.llc-debt-and-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the loan is a bank mortgage on the LLC's building, and the LLC loses $60,000 in its first year, $30,000 to each member. As a partnership, each member has enough basis for all of it. As an S corporation, each has basis for only $20,000, and $10,000 is held back before the other loss limits are even considered.\n\nIt matters on the way out too. Cash from a refinancing can often reach a partnership's members tax free, because their share of the new debt raises basis. An S corporation's members get no such boost, and the same check could be taxable.",
+          "followups": [
+            "What limits apply to losses after basis?",
+            "How does each classification treat distributions?",
+            "When does a drop in debt create gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-liability-company.llc-debt-and-basis.card-plain": 1,
+        "reg-limited-liability-company.llc-debt-and-basis.card-steps": 1,
+        "reg-limited-liability-company.llc-debt-and-basis.card-matters": 1
+      }
+    }
+  ]
+}

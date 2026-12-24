@@ -1,5 +1,6 @@
 ---
 uid: reg-gains-and-losses
+description: "Computing tax gains and losses: character, holding period, home sales, and disallowed losses. Free REG chapter with practice questions."
 ---
 
 # Gains and Losses

@@ -6,7 +6,7 @@ chapter: tcp-related-party-transactions
 title: Family members who are related
 section: irc-267b
 
-Under the related party loss rules, which of these are related to a taxpayer: a half-sister, a nephew, a grandparent, a daughter-in-law?
+Related for loss rules: half-sister, nephew, grandparent, daughter-in-law?
 
 ???
 
@@ -14,11 +14,27 @@ Under the related party loss rules, which of these are related to a taxpayer: a 
 
 Family means siblings (whole or half blood), spouse, ancestors, and lineal descendants. Aunts, uncles, nieces, nephews, cousins, and in-laws are **not** related.
 
+## related-entities
+title: Entities that are related
+section: irc-267b
+
+When are these related: owner and corporation, corporation and partnership?
+
+???
+
+- **Individual and corporation:** the individual owns **more than 50%** of the stock's value.
+- **Corporation and partnership:** the **same persons** own more than 50% of both.
+
+Count shares owned **constructively**, such as those of a spouse or child. Exactly 50% is not enough.
+
 ## accrued-bonus-to-owner
 title: Accrued bonus to an owner
 section: irc-267b
+calculation: no
 
-An accrual-method, calendar-year C corporation accrues a \$40,000 bonus on December 31, Year 1, to its 70% shareholder, a cash-method employee, and pays it on February 10, Year 2. When does it deduct the bonus?
+Accrual C corp accrues a \$40,000 bonus in Year 1 to a cash-method 70% shareholder, paid February 10, Year 2.
+
+Deduction year?
 
 ???
 
@@ -30,7 +46,9 @@ A bonus to an unrelated employee would be deducted in Year 1, because it was fix
 title: Accrued bonus at an S corporation
 section: the-matching-rule-for-s-corporations
 
-An accrual-method S corporation accrues a year-end bonus to a cash-method employee who owns 3% of its stock and pays it the next January. In which year does it deduct the bonus?
+Accrual S corp accrues a year-end bonus to a cash-method employee who owns 3%, pays in January.
+
+Deduction year?
 
 ???
 
@@ -42,7 +60,7 @@ In a C corporation (other than a personal service corporation), 3% would not mak
 title: Sales between partner and partnership
 section: irc-707b-partnerships
 
-A partner who owns more than 50% of a partnership's capital or profits sells property to it. How is a loss treated, and when is a gain ordinary income?
+More-than-50% partner sells to the partnership: loss, and when gain is ordinary
 
 ???
 
@@ -56,7 +74,7 @@ The same rules cover sales between two partnerships in which the same persons ow
 title: Family vs. entity attribution
 section: constructive-ownership-under-267c
 
-When counting constructive ownership of a corporation, how much of a family member's stock counts, and how much of the stock owned through an entity?
+Constructive stock ownership: family vs. entity
 
 ???
 
@@ -67,8 +85,11 @@ When counting constructive ownership of a corporation, how much of a family memb
 ## no-double-family-attribution
 title: Attribution through two relatives
 section: family-attribution
+calculation: no
 
-Drew owns 40% of Bear Co., Drew's sister Quinn owns 20%, and Quinn's spouse owns none. For the related party loss rules, how much is Quinn's spouse treated as owning?
+Drew owns 40% of Bear Co., Drew's sister Quinn 20%, Quinn's spouse none.
+
+Spouse's constructive share, related party loss rules?
 
 ???
 
@@ -80,7 +101,9 @@ Quinn is treated as owning 60%. Stock attributed from an **entity**, by contrast
 title: Computing constructive ownership
 section: chains-of-ownership
 
-Robin owns 60% of Cub Corp., which owns 50% of Sloth Inc. Robin's mother owns another 25% of Sloth. Are Robin and Sloth related parties?
+Robin owns 60% of Cub Corp., which owns 50% of Sloth Inc. Robin's mother owns another 25% of Sloth.
+
+Are Robin and Sloth related parties?
 
 ???
 
@@ -95,7 +118,7 @@ An individual and a corporation are related when the individual owns **more than
 title: Loss on a sale to a related party
 section: the-basic-rule
 
-An individual sells land at a loss, for its fair market value, to a wholly owned corporation. What happens to the seller's loss?
+Loss on land sold at FMV to a wholly owned corporation
 
 ???
 
@@ -107,7 +130,9 @@ One exception: a loss between two corporations in the same controlled group is d
 title: Buyer's gain above the disallowed loss
 section: scenario-1-gain-exceeds-the-disallowed-loss
 
-Alex sells land with an \$80,000 basis to a sibling, Blake, for \$60,000. Blake later sells it to an unrelated buyer for \$95,000. How much gain does Blake recognize?
+Alex sells land (basis \$80,000) to sibling Blake for \$60,000. Blake resells it to an outsider for \$95,000.
+
+Blake's recognized gain?
 
 ???
 
@@ -119,7 +144,9 @@ Only the original related buyer gets this benefit. If Blake gave the land away, 
 title: Buyer's gain below the disallowed loss
 section: scenario-2-gain-is-less-than-the-disallowed-loss
 
-Kodiak Corp. buys land for \$75,000 from its sole shareholder, whose basis was \$100,000, and later sells it to an unrelated buyer for \$90,000. What gain or loss does Kodiak recognize?
+Kodiak Corp. buys land for \$75,000 from its sole shareholder (basis \$100,000), resells it to an outsider for \$90,000.
+
+Kodiak's gain or loss?
 
 ???
 
@@ -131,7 +158,9 @@ The other \$10,000 is permanently lost. A disallowed loss can reduce a gain to z
 title: Buyer's loss on a later sale
 section: scenario-3-loss-on-the-later-sale
 
-Kai sells stock with a \$50,000 basis to a daughter for \$38,000. The daughter later sells it to an unrelated buyer for \$30,000. How much loss does the daughter deduct?
+Kai sells stock (basis \$50,000) to a daughter for \$38,000. The daughter resells it to an outsider for \$30,000.
+
+Daughter's deductible loss?
 
 ???
 
@@ -143,7 +172,7 @@ Kai's \$12,000 disallowed loss provides no benefit, because it can only reduce a
 title: Related party sale vs. wash sale
 section: the-buyers-holding-period-and-later-gifts
 
-After a disallowed loss, how do a related party sale and a wash sale differ in what happens to the loss and to the holding period?
+Related party sale vs. wash sale: disallowed loss
 
 ???
 
@@ -158,7 +187,9 @@ The wash sale rule covers only stock and securities. The related party rule cove
 title: Sale between spouses
 section: sales-between-spouses
 
-Dana sells stock with a \$40,000 basis to a spouse for its \$28,000 value. The spouse later sells it to an outsider for \$25,000. What loss does each recognize?
+Dana sells a spouse stock (basis \$40,000) for its \$28,000 value. Spouse later sells it to an outsider for \$25,000.
+
+Loss for each?
 
 ???
 
@@ -170,29 +201,21 @@ So the loss is postponed, not lost as it would be on a sale to a sibling.
 title: Building sold to a controlled corporation
 section: the-rule
 
-Quinn sells a rental building with a \$280,000 adjusted basis for \$400,000 to a corporation Quinn wholly owns, which will depreciate it. What is the character of the gain?
+Quinn sells a rental building (basis \$280,000) for \$400,000 to a wholly owned corporation that will depreciate it.
+
+Character of the gain?
 
 ???
 
 **All \$120,000 is ordinary income** under §1239, not just the recapture.
 
-The rule applies when property is sold at a gain between related persons and is **depreciable in the buyer's hands**. Land the buyer cannot depreciate is outside it.
-
-## controlled-entity-definition
-title: Selling to a child's corporation
-section: related-persons-under-1239
-
-A taxpayer sells depreciable property at a gain to a corporation wholly owned by the taxpayer's child. Does Section 1239 make the whole gain ordinary income?
-
-???
-
-**Yes.** Section 1239 covers sales to **controlled entities** (more than 50%). The taxpayer constructively owns the child's shares, so the corporation is controlled.
+It applies to property sold at a gain to an entity the seller **controls (more than 50%)** and **depreciable in the buyer's hands**. A corporation the seller's child owns counts too. Land the buyer cannot depreciate does not.
 
 ## depreciable-property-sold-to-a-sibling
 title: Depreciable property sold to a sibling
 section: related-persons-under-1239
 
-A taxpayer sells depreciable property at a gain directly to a brother. Are they related under Section 1239, and under the related party loss rule?
+Sale to a brother: related under Section 1239? Loss rule?
 
 ???
 
@@ -204,7 +227,7 @@ A taxpayer sells depreciable property at a gain directly to a brother. Are they 
 title: Applicable federal rate categories
 section: applicable-federal-rates
 
-Which applicable federal rate (short-term, mid-term, or long-term) applies to a 3-year loan, a 9-year loan, a 10-year loan, and a demand loan?
+Applicable federal rate: 3-year, 9-year, 10-year, demand loans
 
 ???
 
@@ -218,21 +241,23 @@ So the 3-year loan is short-term, the 9-year loan mid-term, and the 10-year loan
 title: Deemed transfer on a below-market loan
 section: below-market-loans-irc-7872
 
-On a below-market loan, what is the forgone interest treated as when the lender is a parent, an employer, or a corporation lending to its shareholder?
+Below-market loans: deemed transfer by type of loan
 
 ???
 
-- **Parent to child:** a gift.
-- **Employer to employee:** compensation.
-- **Corporation to shareholder:** a dividend, up to E&P.
+| Loan | Deemed transfer |
+|---|---|
+| Parent to child | Gift |
+| Employer to employee | Compensation |
+| Corporation to shareholder | Dividend, up to E&P |
 
-The borrower is then treated as paying it back as interest.
+The borrower is then treated as paying it back as interest, so the lender has interest income.
 
 ## shareholder-lends-to-corporation
 title: Interest-free loan to a corporation
 section: below-market-loans-irc-7872
 
-A shareholder lends money interest-free to the shareholder's own corporation. How is the forgone interest treated?
+Interest-free loan to own corporation: forgone interest
 
 ???
 
@@ -242,7 +267,9 @@ The shareholder is deemed to make a **contribution to capital** of that amount, 
 title: Imputed interest on a gift loan
 section: below-market-loans-irc-7872
 
-A parent makes a \$150,000 demand loan to an adult child at 2% interest when the short-term applicable federal rate is 5%. For a full year, what is the imputed interest, and what interest income does the parent report?
+Parent's \$150,000 demand loan to a child at 2%. Applicable federal rate 5%.
+
+Full-year imputed interest, and parent's income?
 
 ???
 
@@ -257,7 +284,9 @@ The child deducts the interest only if it qualifies, such as investment or home 
 title: Interest-free loan to an employee
 section: loans-to-employees
 
-Bear Co. makes a \$200,000 interest-free demand loan to an employee, who spends it on personal debts. The applicable federal rate is 4%. How does the loan change each one's taxable income for a full year?
+Bear Co. lends an employee \$200,000 interest-free, on demand, for personal debts. Applicable federal rate 4%.
+
+Income change for each?
 
 ???
 
@@ -265,23 +294,11 @@ Bear Co. makes a \$200,000 interest-free demand loan to an employee, who spends 
 
 **Employee: up \$8,000.** The compensation is taxable, but personal interest is not deductible.
 
-## shareholder-term-loan
-title: Interest-free term loan to a shareholder
-section: term-loans-to-shareholders
-
-A C corporation with ample E&P lends a shareholder \$100,000, interest-free, due in one payment in three years. The payment's present value at the applicable federal rate is \$86,000. What does the shareholder report, and when?
-
-???
-
-**A \$14,000 dividend, all in the year the loan is made.**
-
-The corporation reports the same \$14,000 as interest income, but over the three-year term, as original issue discount. On a demand loan, both amounts would be computed year by year.
-
 ## de-minimis-loan-exception
 title: Small loan exception
 section: de-minimis-exceptions
 
-Up to what total of outstanding loans is no interest imputed on gift loans between two individuals, and what use of the money defeats the exception?
+Gift loans with no imputed interest: dollar limit
 
 ???
 
@@ -293,7 +310,9 @@ The same \$10,000 line applies to compensation-related and corporation-sharehold
 title: Interest-free loan to a child
 section: de-minimis-exceptions
 
-A parent's only loan to a child is \$80,000, interest-free, with no tax avoidance purpose. The forgone interest is \$3,200, and the child's net investment income is \$900. How much interest is imputed for income tax?
+Parent's only loan to child: \$80,000, interest-free. Forgone interest \$3,200, child's net investment income \$900.
+
+Imputed for income tax?
 
 ???
 
@@ -305,7 +324,9 @@ The gift is still the full \$3,200.
 title: Seller note with no interest
 section: seller-financed-sales-and-original-issue-discount-irc-1274
 
-Panda Industries sells investment land (basis \$150,000) for a \$400,000 note, with no interest, due in 4 years. The note's present value at the applicable federal rate is \$330,000. What are the gain and the interest income?
+Land (basis \$150,000) sold for a \$400,000 note, no interest, due in 4 years. Present value \$330,000.
+
+Gain, and interest income?
 
 ???
 
@@ -313,23 +334,13 @@ Panda Industries sells investment land (basis \$150,000) for a \$400,000 note, w
 
 The amount realized drops to the \$330,000 present value, which is also the buyer's basis. The \$70,000 difference is original issue discount, reported as it accrues over the note's life.
 
-## imputed-interest-dollar-lines
-title: Dollar lines for imputed interest
-section: seller-financed-sales-and-original-issue-discount-irc-1274
-
-Which imputed interest rule uses a \$250,000 line, and which uses a \$10,000 line?
-
-???
-
-**\$250,000: seller-financed sales.** Above that price, §1274 applies if the stated rate is below the applicable federal rate. At or below it, §483 imputes interest in much the same way.
-
-**\$10,000: below-market loans.** It is the de minimis exception under §7872.
-
 ## family-bargain-sale
 title: Bargain sale to a family member
 section: bargain-sales-to-family-members
 
-A parent sells land (basis \$70,000, FMV \$160,000) to a child for \$100,000, and no gift tax is paid. What are the parent's gain, the gift, and the child's basis?
+Parent sells a child land (basis \$70,000, FMV \$160,000) for \$100,000, no gift tax paid.
+
+Parent's gain, gift, and child's basis?
 
 ???
 

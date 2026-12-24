@@ -1,5 +1,6 @@
 ---
 uid: tcp-gains-and-losses-on-asset-disposition
+description: "Section 1231 gains and Section 1245 and 1250 depreciation recapture, with worked examples. Free TCP chapter with practice questions."
 ---
 
 # Gains and Losses on Asset Disposition
@@ -99,7 +100,7 @@ Payment in a digital asset is income at the asset's fair market value when recei
 
 ### What Qualifies {/* #what-qualifies */}
 
-**Section 1231 property** is depreciable property and real property used in a trade or business and held for **more than one year**. It also includes involuntary conversions of business property and of capital assets held in connection with a business.
+**Section 1231 property** is depreciable property and real property used in a trade or business and held for **more than one year**. It also includes involuntary conversions of business property and of capital assets held in connection with a business or an investment, when the property was held for more than one year.
 
 | Qualifies as §1231 Property | Does Not Qualify |
 |---|---|

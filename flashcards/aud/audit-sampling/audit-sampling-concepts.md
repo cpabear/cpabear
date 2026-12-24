@@ -6,7 +6,7 @@ chapter: aud-audit-sampling-concepts
 title: Audit sampling
 section: what-counts-as-audit-sampling
 
-What makes testing fewer than 100% of the items in a population audit sampling?
+What makes testing under 100% of a population audit sampling?
 
 ???
 
@@ -16,7 +16,7 @@ The items selected are **expected to be representative**, and the auditor uses t
 title: Testing only large items
 section: what-counts-as-audit-sampling
 
-An auditor tests every receivable over \$25,000 at Grizzly Inc. and finds no misstatements. What can the auditor conclude about the smaller receivables?
+Only receivables over \$25,000 tested, all clean: what about the rest?
 
 ???
 
@@ -28,30 +28,18 @@ If the remaining items could still hold a material misstatement, the auditor sam
 title: Attribute vs. variables sampling
 section: matching-the-method-to-the-procedure
 
-Which kind of procedure uses attribute sampling, which uses variables sampling, and what does each measure?
+Attribute vs. variables sampling
 
 ???
 
 - **Attribute sampling:** tests of controls. It measures the **rate of deviation** from a control.
 - **Variables sampling:** tests of details. It measures the **dollar amount of misstatement**.
 
-## dual-purpose-test
-title: Dual-purpose test
-section: matching-the-method-to-the-procedure
-
-What is a dual-purpose test, and how are its results evaluated?
-
-???
-
-A single sample that serves as both a test of controls and a test of details, such as checking an invoice for approval and for the correct amount.
-
-The auditor evaluates the deviation rate and the dollar misstatements **separately**.
-
 ## population-for-completeness
 title: Population for completeness
 section: choosing-the-population
 
-To test whether any accounts payable were left out, from what population does the auditor sample?
+Omitted payables: which population to sample?
 
 ???
 
@@ -63,7 +51,7 @@ Sampling the recorded payables is useless here, because an omitted item is not o
 title: Completeness of the listing
 section: choosing-the-population
 
-What must the auditor do with a client-prepared listing before drawing a sample from it?
+Client listing: what to do before sampling
 
 ???
 
@@ -73,7 +61,7 @@ What must the auditor do with a client-prepared listing before drawing a sample 
 title: Payment posted to the wrong customer
 section: what-counts-as-a-misstatement-or-deviation
 
-The auditor confirms receivables to test existence and finds a payment posted to the wrong customer's account. Is this a misstatement for the test?
+Existence test: is a misposted payment a misstatement?
 
 ???
 
@@ -85,28 +73,18 @@ It may still matter elsewhere, for example in assessing fraud risk or the allowa
 title: Voided item vs. missing item
 section: what-counts-as-a-misstatement-or-deviation
 
-In a test of controls, one selected check was properly voided, and the documents for another have been lost, with no alternative procedure possible. How does the auditor treat each?
+Control test: voided check vs. lost documents
 
 ???
 
 - **Voided check:** the procedure does not apply, so test a **replacement** item.
 - **Lost documents:** count the item as a **deviation**. In a test of details, it would be a misstatement.
 
-## unanswered-confirmation
-title: Unanswered confirmation in a sample
-section: what-counts-as-a-misstatement-or-deviation
-
-A customer in the sample does not answer a confirmation request. When does the item count as a misstatement?
-
-???
-
-**Only when no suitable alternative procedure works.** The auditor first turns to alternatives, such as examining cash received after year-end and the documents behind the balance.
-
 ## statistical-vs-nonstatistical-evidence
 title: Statistical vs. nonstatistical evidence
 section: statistical-and-nonstatistical-sampling
 
-Does statistical sampling provide better evidence than nonstatistical sampling?
+Does statistical sampling give better evidence?
 
 ???
 
@@ -118,7 +96,7 @@ The difference is that statistical sampling **measures** sampling risk, while no
 title: Selection methods for statistical samples
 section: selection-methods
 
-Which two selection methods cannot support a statistical sample?
+Two selection methods unfit for statistical sampling
 
 ???
 
@@ -131,7 +109,7 @@ Block selection is rarely appropriate on its own, because one block seldom repre
 title: Systematic selection
 section: selection-methods
 
-An auditor selects every 50th invoice. What makes this acceptable for a statistical sample, and what must the auditor check?
+Statistical sample: what makes systematic selection valid?
 
 ???
 
@@ -141,7 +119,7 @@ A **random start** makes it acceptable. The auditor must also make sure the popu
 title: Features of statistical sampling
 section: what-makes-a-sample-statistical
 
-What two features must a sample have to be statistical?
+Statistical sample: two required features
 
 ???
 
@@ -150,21 +128,11 @@ What two features must a sample have to be statistical?
 
 A sample that lacks either one is nonstatistical.
 
-## random-but-nonstatistical
-title: Random selection, judgmental evaluation
-section: what-makes-a-sample-statistical
-
-An auditor picks 70 invoices with a random number generator, then judges the results without measuring sampling risk. Is the sample statistical?
-
-???
-
-**No, it is nonstatistical.** The selection was random, but the evaluation did not measure sampling risk. Both are required.
-
 ## sampling-vs-nonsampling-risk
 title: Sampling risk vs. nonsampling risk
 section: sampling-risk-and-nonsampling-risk
 
-How does sampling risk differ from nonsampling risk?
+Sampling risk vs. nonsampling risk
 
 ???
 
@@ -175,7 +143,7 @@ How does sampling risk differ from nonsampling risk?
 title: Reducing each kind of risk
 section: sampling-risk-and-nonsampling-risk
 
-What reduces sampling risk, and what reduces nonsampling risk?
+Reducing sampling vs. nonsampling risk
 
 ???
 
@@ -186,7 +154,7 @@ What reduces sampling risk, and what reduces nonsampling risk?
 title: Missing a deviation in the sample
 section: sampling-risk-and-nonsampling-risk
 
-A staff auditor examines a voucher with no approval and fails to notice. Is this sampling risk or nonsampling risk?
+Overlooked missing approval: sampling or nonsampling risk?
 
 ???
 
@@ -196,7 +164,7 @@ A staff auditor examines a voucher with no approval and fails to notice. Is this
 title: Risks to audit effectiveness
 section: the-four-sampling-risks
 
-Which two sampling risks threaten the effectiveness of the audit?
+Audit effectiveness: two sampling risks
 
 ???
 
@@ -209,7 +177,7 @@ Both make things look better than they are, so they can lead to an inappropriate
 title: Risks to audit efficiency
 section: the-four-sampling-risks
 
-Which two sampling risks threaten only the efficiency of the audit?
+Audit efficiency only: two sampling risks
 
 ???
 
@@ -218,11 +186,21 @@ Which two sampling risks threaten only the efficiency of the audit?
 
 They cost extra work, which usually reveals that the population was fine.
 
+## name-the-control-sampling-risk
+title: Naming a control sampling risk
+section: the-four-sampling-risks
+
+Sample supports a control whose true deviation rate is too high: which risk?
+
+???
+
+**Assessing control risk too low** (overreliance). It threatens **effectiveness**: the auditor relies on a control that does not work, so the audit can end in the wrong opinion.
+
 ## name-the-sampling-risk
 title: Naming the sampling risk
 section: the-four-sampling-risks
 
-A sample suggests that Kodiak Corp.'s inventory is materially misstated, but it is fairly stated. Which sampling risk occurred, and what does it cost the auditor?
+Sample wrongly suggests a misstatement: which risk?
 
 ???
 
@@ -232,7 +210,9 @@ A sample suggests that Kodiak Corp.'s inventory is materially misstated, but it 
 title: Confidence level
 section: confidence-level
 
-The auditor will accept a 10% risk of incorrect acceptance. What is the confidence level, and what happens to the sample size if the acceptable risk is cut to 5%?
+Risk of incorrect acceptance: 10%.
+
+Confidence level, and sample size if the risk is cut to 5%?
 
 ???
 
@@ -242,7 +222,7 @@ The auditor will accept a 10% risk of incorrect acceptance. What is the confiden
 title: Acceptable risk in a test of details
 section: setting-the-acceptable-risk
 
-What two things allow the auditor to accept a higher risk of incorrect acceptance, and so use a smaller sample?
+Higher risk of incorrect acceptance: two justifications
 
 ???
 

@@ -1,0 +1,898 @@
+{
+  "chapter": "isc-evaluating-the-system-description",
+  "cards": [
+    {
+      "question": "isc-evaluating-the-system-description.comparison-first-step",
+      "hash": "70284e95cfb5",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.comparison-first-step.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Read someone's packing list for a trip, and you will nod at each item. You are unlikely to notice that the charger is missing, because nothing on the list reminds you of it. Decide what the trip needs *before* you read the list, and the gap jumps out.\n\nA draft description works on a reader the same way. It draws you into its own story. So the auditor first works out, from interviews, contracts, and logs, what a complete description of this system would have to mention. Then the draft is held against that. Whatever was expected and is not there stands out at once.",
+          "followups": [
+            "What are the remaining steps of the comparison?",
+            "Where do the auditor's expectations come from?",
+            "How does this differ for a SOC 1 description?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.comparison-first-step.card-example.v1",
+          "preset": "card-example",
+          "text": "Before opening Koala Co.'s draft, the service auditor writes down what it has learned so far:\n\n- A payment company stores Koala's customers' card details, so expect it under **DC7**.\n- The help desk was flooded with calls about a February outage, so expect it under **DC4**.\n- Koala switched data centers in July, so expect it under **DC9**.\n\nThen the draft is read. It covers the data center move and says nothing about the payment company or the outage. Two omissions are found within minutes. Read the other way round, the draft would have seemed clear, well written, and complete.",
+          "followups": [
+            "What does the auditor do with the two omissions?",
+            "Could the February outage be rightly left out?",
+            "Which records would help build expectations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.comparison-first-step.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Errors on the page can be found by checking the page. Omissions cannot, and omissions are what hurt customers most: the vendor nobody mentioned, the outage left out, the system swapped in July.\n\nAn auditor who starts with the draft tends to verify each sentence and sign off, because everything it says is true. The report then goes out, and a customer decides to store its files with a company that hands them to an unnamed third party. Writing expectations first costs a few hours and is the main defense against a description that is accurate and incomplete.",
+          "followups": [
+            "How are uncorrected omissions evaluated together?",
+            "When is an omission material?",
+            "What if the auditor cannot tell whether something is missing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.comparison-first-step.card-plain": 1,
+        "isc-evaluating-the-system-description.comparison-first-step.card-example": 1,
+        "isc-evaluating-the-system-description.comparison-first-step.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.four-description-misstatements",
+      "hash": "3084e11556f6",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.four-description-misstatements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A description can go wrong in four everyday ways. It says something that does not belong there, such as a boast. It leaves out something readers need. It changes the way it presents things partway through, with no good reason, which makes readers wonder what the switch is hiding. Or it says something untrue.\n\nOnly the last is a plain falsehood. A description in which every sentence is true can still be misstated in the other three ways, which is why the auditor does more than fact-check it.",
+          "followups": [
+            "Which kind is a control that exists only in policy?",
+            "What happens after a misstatement is found?",
+            "What would be a reasonable justification for a change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.four-description-misstatements.card-example.v1",
+          "preset": "card-example",
+          "text": "A reviewer goes through Cub Co.'s draft and labels four problems:\n\n- \"Our people are the best in the business.\" **Inappropriate information.**\n- The customer duty to restrict administrator rights is not mentioned, though Cub Co.'s design depends on it. **Omission.**\n- In the middle of the engagement, Cub Co. moves its hosting vendor from the inclusive to the carve-out method, because the vendor's controls were starting to look weak. **Change without reasonable justification.**\n- \"All laptops are encrypted.\" A quarter of them are not. **Misstatement of fact.**\n\nCub Co. is asked to correct all four before any opinion is considered.",
+          "followups": [
+            "Which of these is most likely to be material?",
+            "What if Cub Co. fixes only three?",
+            "Why does the switch to carve-out raise suspicion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.four-description-misstatements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reviewer who hunts only for false statements finds one kind and misses three. The unjustified change is the easiest to overlook, because nothing on the page is wrong. A company moves a troubled vendor out of the examination halfway through, the description says so accurately, and customers never learn that the vendor's weak controls were the reason.\n\nNaming the kinds also points to the right correction. A boast is deleted, an omission is filled, a false statement is fixed, and an unjustified change is reversed. Treating them all as wording problems leaves the customers with a smoother version of the same misleading document.",
+          "followups": [
+            "Can small misstatements add up to a material one?",
+            "How does the auditor judge whether each is material?",
+            "Where in the report is an uncorrected misstatement described?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.four-description-misstatements.card-plain": 1,
+        "isc-evaluating-the-system-description.four-description-misstatements.card-example": 1,
+        "isc-evaluating-the-system-description.four-description-misstatements.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.advertising-claim",
+      "hash": "1d8126cceddd",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.advertising-claim.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What test would \"military-grade\" pass or fail? There is none. Two sensible people could argue about it forever, so no auditor can say whether it is so.\n\nIt is not exactly a lie, which is why it is not a misstatement of fact. It simply has no place in a document where every statement is supposed to be checkable. The fix is easy: take it out, or put a plain fact in its place, such as what is encrypted and when. If management insists on keeping it, the auditor has to tell readers that this claim means nothing it could verify.",
+          "followups": [
+            "What are the other kinds of description misstatement?",
+            "Which wording could replace such a claim?",
+            "Is this misstatement always material?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.advertising-claim.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' draft says that its data center has \"unbeatable uptime\" and that \"customer files are copied to a second site every night.\"\n\nThe second sentence can be tested. The service auditor picks a sample of nights and looks for the copies. The first cannot, since no log shows whether a figure can be beaten. It is inappropriate information.\n\nPanda's marketing director wants to keep it. Management agrees in the end to state the actual commitment instead: \"available at least 99.9% of each month.\" Now readers have a figure they can hold Panda to, and the auditor has one it can compare with the records.",
+          "followups": [
+            "What if Panda had refused to change the sentence?",
+            "Which description criterion covers the 99.9% commitment?",
+            "Must the report mention the deleted claim?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.advertising-claim.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A boast is harmless in a brochure, where readers discount it. Printed in a report beside a CPA's opinion, it looks as though someone checked it. A small clinic without a security expert may choose the \"military-grade\" provider over a rival that plainly listed what it encrypts, and end up with weaker protection.\n\nThe CPA firm has its own reason to care. An unmodified opinion on a description containing that phrase would put the firm's name behind a claim it has no way to support, and the firm would be asked about it after the first breach.",
+          "followups": [
+            "How does a modified opinion on the description read?",
+            "What makes information inappropriate for a description?",
+            "Would describing controls outside the scope be inappropriate too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.advertising-claim.card-plain": 1,
+        "isc-evaluating-the-system-description.advertising-claim.card-example": 1,
+        "isc-evaluating-the-system-description.advertising-claim.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.description-materiality",
+      "hash": "7536ff7b8b42",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.description-materiality.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In an audit of financial statements, a number can be too small to matter. A system description is mostly words, so there is rarely a number to compare. The question becomes: would the people this report is written for think differently if they knew?\n\nIf a customer would hesitate, ask questions, or add protection of its own on learning the truth, the misstatement matters. If it would shrug, it does not. Several small misstatements count together, because readers get the whole document rather than one sentence at a time.",
+          "followups": [
+            "Who are the specified parties?",
+            "What factors help answer the question?",
+            "How does intent affect the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.description-materiality.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s draft contains two mistakes that management declines to fix. It says the company has 41 support agents when there are 43. It also says that support agents cannot see customer records, when all of them can.\n\nNobody deciding whether to trust Polar would care about two extra agents, so the first is not material. The second goes to the heart of what a security report is read for: who can see my data? There is a substantial likelihood that it would influence customers' judgments, so it is material, even though no dollar amount is involved.",
+          "followups": [
+            "What opinion would the second mistake lead to?",
+            "Could the first mistake become material with others?",
+            "What would make the second mistake pervasive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.description-materiality.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reaching for a percentage is the reflex of anyone who has audited financial statements, and here it misleads. \"Only 1 of 60 controls is described wrongly\" sounds trivial, until the one is the control that keeps strangers out of customers' files.\n\nPut the wrong question, and the auditor waves through the sentence that customers would have cared about most, then fusses over a miscounted server. The right question keeps the readers in mind. They are the ones who will sign a contract, plan an audit, or store medical records on the strength of what the description told them.",
+          "followups": [
+            "What are examples of material and immaterial omissions?",
+            "Is materiality for controls judged differently?",
+            "What happens to misstatements that are clearly trivial?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.description-materiality.card-plain": 1,
+        "isc-evaluating-the-system-description.description-materiality.card-example": 1,
+        "isc-evaluating-the-system-description.description-materiality.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.material-omission-examples",
+      "hash": "3959875e8b37",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.material-omission-examples.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is what the missing fact would have warned the reader about.\n\nA vendor that runs the back office handles real work and real data. If the description never says which safeguards are expected of it, customers do not know that a piece of their protection rests with a company nobody examined.\n\nThe tapes are another matter. They are encrypted, so a thief who carried them off would hold unreadable noise. Leaving out the lock on that storage room hides almost no risk, because something stronger already protects the data.",
+          "followups": [
+            "What if the tapes were not encrypted?",
+            "What must a carve-out disclosure contain?",
+            "Does the number of omitted controls matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.material-omission-examples.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s draft leaves out two things.\n\nFirst, a call center company answers Kodiak's customers and can reset their passwords. Kodiak depends on that company to confirm callers' identities, and the draft does not list that control. A customer would want to know that strangers' calls are screened by someone else, so the omission is **material**.\n\nSecond, the draft does not mention the locked cabinet that holds old laptops waiting to be recycled. Their drives have already been wiped by a tested procedure that the draft describes. The cabinet adds nothing to the reader's picture, so the omission is **not material**.",
+          "followups": [
+            "Is the call center a subservice organization?",
+            "How would Kodiak correct the first omission?",
+            "Which opinion follows if Kodiak refuses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.material-omission-examples.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treating every gap as equally serious wastes the effort where it helps no one: a long argument over a storage room, while the missing vendor gets one line in the review notes.\n\nTreating every gap as minor is worse. A customer whose bills and account changes are processed by an outside company will not ask for that company's report if it does not know the company matters. When a clerk there sells account details, the customer finds out who the vendor was from the breach notice. The materiality question sends attention to the omission that could have changed the customer's decision.",
+          "followups": [
+            "What is the deciding question for materiality?",
+            "What are complementary subservice organization controls?",
+            "Can another control make an omission immaterial?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.material-omission-examples.card-plain": 1,
+        "isc-evaluating-the-system-description.material-omission-examples.card-example": 1,
+        "isc-evaluating-the-system-description.material-omission-examples.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.qualified-vs-adverse-description",
+      "hash": "06055f2ad9e0",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.qualified-vs-adverse-description.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a travel guide with one wrong chapter. You could still use the book if someone warned you, \"Everything is fine except the chapter on trains.\" That is a qualified opinion.\n\nNow imagine that the guide has the wrong city's map throughout. No warning about one chapter would help. You are better off being told not to rely on the book. That is an adverse opinion.\n\nBoth start from a misstatement important enough to matter. What separates them is how far it spreads: can the damage be fenced off, or does it run through the reader's whole understanding?",
+          "followups": [
+            "When is a disclaimer used instead?",
+            "Does a qualified description opinion affect the other opinions?",
+            "What does \"fundamental to users' understanding\" mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.qualified-vs-adverse-description.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. declines to correct its draft in one respect. Consider two versions.\n\n**Version 1:** the draft overstates how often backups are tested. The rest is right. The reader can set aside one paragraph and rely on the others, so the opinion is **qualified**: except for this matter, the description is presented in accordance with the criteria.\n\n**Version 2:** the draft describes the system Grizzly retired in January. The software, the staff, the procedures, and most of the controls it lists are no longer in use. No part can be safely set aside, so the opinion is **adverse**.",
+          "followups": [
+            "What would the paragraph before the opinion say?",
+            "What about the design and operating effectiveness opinions in Version 2?",
+            "Could two confined misstatements together be pervasive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.qualified-vs-adverse-description.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two words tell a customer to do very different things. \"Except for\" means: read on, but get your own answer about backups. \"Not in accordance\" means: do not use this document to understand the system.\n\nIf the auditor says \"except for\" when the errors run through everything, customers go on trusting pages that are wrong. If it says \"adverse\" over one confined paragraph, a company with a mostly sound description loses business it did not deserve to lose, and in SOC 2 the other two opinions are dragged down with it. Judging the spread correctly is what makes the warning fit.",
+          "followups": [
+            "Why is an undisclosed vendor often pervasive?",
+            "Can management still avoid a modified opinion?",
+            "Is the wording different in a SOC 1 report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.qualified-vs-adverse-description.card-plain": 1,
+        "isc-evaluating-the-system-description.qualified-vs-adverse-description.card-example": 1,
+        "isc-evaluating-the-system-description.qualified-vs-adverse-description.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.undisclosed-subservice-organization",
+      "hash": "b00fd46f4c83",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.undisclosed-subservice-organization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Leave out a vendor that does real work in the system, and the error does not stay in one paragraph. The reader is told that the system is made up of the company's own people and machines, when some belong to someone else. The reader is told that the company performs controls that the vendor in fact performs. And the part that should list outside companies does not list this one.\n\nThree sections are wrong because of one silence. An \"except for\" works when the trouble can be fenced off, and here it cannot, so the whole description stops being a safe guide.",
+          "followups": [
+            "What makes a vendor a subservice organization?",
+            "Is an omitted vendor always pervasive?",
+            "What does an adverse description opinion do to the others?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.undisclosed-subservice-organization.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. tells its payroll clients that \"our database team maintains and backs up all client data.\" In fact an outside firm, Cub Co., has done all of it for two years.\n\nLook at what one omission spoils. **DC3** lists the wrong people and leaves out Cub Co.'s tools. **DC5** credits Bear Co. with backup controls that Cub Co. performs. **DC7** has no entry for Cub Co., so readers are not told which controls are assumed there or how Bear Co. watches it.\n\nIf Bear Co. will not correct this, an adverse opinion on the description is likely, and clients are warned not to rely on it at all.",
+          "followups": [
+            "How might the auditor have discovered Cub Co.?",
+            "What should Bear Co. add to fix the description?",
+            "What if the vendor only cleaned the offices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.undisclosed-subservice-organization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Clients judge a provider partly by who can touch their data. If an unnamed firm runs the databases, clients cannot ask for its report, check its history, or object to where it is located. When that firm is breached, they have no idea that they are affected.\n\nFor the service organization, silence is a poor bargain. Disclosing the vendor costs a page. Hiding it can turn the opinion on the description adverse and, in SOC 2, the opinions on design and operating effectiveness as well, so a company with good controls of its own ends up handing its customers three bad opinions.",
+          "followups": [
+            "What are the disclosure rules under the carve-out method?",
+            "Why should the other opinions be adverse too?",
+            "What if management hid the vendor on purpose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.undisclosed-subservice-organization.card-plain": 1,
+        "isc-evaluating-the-system-description.undisclosed-subservice-organization.card-example": 1,
+        "isc-evaluating-the-system-description.undisclosed-subservice-organization.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.omitted-applicable-criterion",
+      "hash": "0893b783f7ba",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.omitted-applicable-criterion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most problems leave the auditor something to comment on: this paragraph is wrong, that vendor is missing. Refusing a criterion is different. It takes away one of the measures itself.\n\nIt is like asking a referee to certify a match while refusing to let one of the rules be applied. The referee cannot say the match was mostly fair. The whole set of rules was the basis for judging. So the auditor either says \"we give no opinion\" or leaves, rather than grading the company on a shortened list that the company picked.",
+          "followups": [
+            "When may a criterion properly be left out?",
+            "What is the difference between disclaiming and withdrawing?",
+            "What are the usual effects of other misstatements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.omitted-applicable-criterion.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' SOC 2 examination covers security. Its draft says that the criterion on physical access is not relevant, because an outside data center holds its servers.\n\nThe service auditor explains that the criterion applies and is met through the data center's controls. Panda only has to say so and name those controls. Panda refuses: it does not want readers asking about the data center.\n\nThis is not a wrong sentence that a qualified opinion could work around. An applicable criterion is missing from the evaluation, so the auditor disclaims an opinion or withdraws. Accepting the correction would have cost Panda two sentences.",
+          "followups": [
+            "What would the corrected disclosure look like?",
+            "Is this the same as omitting the data center altogether?",
+            "Which section covers criteria that are not relevant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.omitted-applicable-criterion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company knows its own weak spots. If it could drop a criterion and still receive \"except for\" wording, dropping the hardest one would be tempting: the reader sees a mostly good opinion and may not notice that disposal of data, say, was never judged.\n\nSOC 2 reports are useful because everyone in a category is measured by the same criteria, so a customer can compare providers. A disclaimer or a withdrawal protects that. The company feels it quickly, since a customer that requires a SOC 2 report will not accept one with no opinion in it.",
+          "followups": [
+            "Why does outsourcing not make a criterion irrelevant?",
+            "Can a missing criterion be cured before the report?",
+            "Would the refusal's motive change the auditor's response?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.omitted-applicable-criterion.card-plain": 1,
+        "isc-evaluating-the-system-description.omitted-applicable-criterion.card-example": 1,
+        "isc-evaluating-the-system-description.omitted-applicable-criterion.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.adverse-opinion-spillover",
+      "hash": "00f1c654f203",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.adverse-opinion-spillover.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A qualified opinion on the description says, \"One part of this document is off; the rest is sound.\" The auditor can still look at the controls the document describes and conclude that they were well designed and worked.\n\nAn adverse opinion says, \"This document does not tell you what the system is.\" The other two opinions are about the controls stated in that same document. If the reader cannot trust the document to say what the controls are, praise for those controls has nothing to stand on. So the bad result carries over.",
+          "followups": [
+            "What makes a description misstatement pervasive?",
+            "Does a bad opinion on controls spread to the description?",
+            "How do SOC 1 opinions interact?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.adverse-opinion-spillover.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s service auditor finishes its work. The controls are well designed, and every test passed.\n\n**If** Koala's one uncorrected error is a missing customer duty, the opinion on the description is qualified. The opinions on design and operating effectiveness may both be unmodified, and a careful customer takes note of one gap.\n\n**If** instead Koala refused to disclose the company that runs its servers, its monitoring, and its backups, the opinion on the description would likely be adverse. The passing tests no longer rescue the rest: the other two opinions should be adverse as well, because readers have been given a false picture of whose controls those were.",
+          "followups": [
+            "Why is a missing customer duty usually confined?",
+            "What if the operating effectiveness opinion alone is adverse?",
+            "Could Koala still fix this before the report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.adverse-opinion-spillover.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Managers sometimes weigh the cost of refusing a correction: \"So the description section gets a black mark. Our controls still pass.\" For a confined matter, that reasoning may hold. For a pervasive one, the refusal costs all three opinions, and customers receive a report that fails from end to end.\n\nIt protects readers too. A report saying \"the description is wrong throughout, but the controls in it worked fine\" would invite a busy customer to skip to the good part. That customer would then be relying on tests of controls performed by people and vendors it had been misinformed about.",
+          "followups": [
+            "What should a customer do with a qualified description opinion?",
+            "Which misstatements most often lead to an adverse opinion?",
+            "What if the matter is an unknown, not a misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.adverse-opinion-spillover.card-plain": 1,
+        "isc-evaluating-the-system-description.adverse-opinion-spillover.card-example": 1,
+        "isc-evaluating-the-system-description.adverse-opinion-spillover.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.intentional-misstatement",
+      "hash": "aee2bcc64f5e",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.intentional-misstatement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "People do not usually hide things that nobody would care about. When management deletes a fact on purpose, it is telling you, without meaning to, that it expected readers to react.\n\nThat is close to the definition of material: something likely to influence the people who use the report. An honest slip carries no such signal. The gap on the page may be word for word the same in both cases, but one was left by someone who forgot, and the other was made by someone who knew the business well and judged that customers would mind.",
+          "followups": [
+            "How can an auditor tell that an omission was deliberate?",
+            "Can a small intentional misstatement still be immaterial?",
+            "What other factors affect materiality?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.intentional-misstatement.card-example.v1",
+          "preset": "card-example",
+          "text": "Two companies each leave a 90-minute outage out of the SOC 2 description. In both cases a skipped test caused it.\n\nAt Cub Co., the engineer who logged the outage picked the wrong category, and the drafting team never saw it. It might be a borderline matter.\n\nAt Grizzly Inc., the sales director asked for the paragraph to be removed because a large renewal was due that month. The outage is the same length, but management itself judged that customers might react to it. The omission is **more likely to be material**, and the service auditor also begins to doubt what else has been smoothed over.",
+          "followups": [
+            "What does the auditor do next at Grizzly?",
+            "Would restoring the paragraph settle the matter?",
+            "Did the outage have to be disclosed at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.intentional-misstatement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Size alone would let a manipulator win. A manager who wants to hide something can always keep it just small enough and then argue that a two-hour outage bothers no one.\n\nCounting intent closes that route. The customers it protects are the ones the deletion was aimed at: those about to renew, who would have asked hard questions about the outage. Ignore the motive, and they sign for another three years on the strength of a document that was edited to get their signature, with a CPA's unmodified opinion attached to it.",
+          "followups": [
+            "How does intent affect trust in management's representations?",
+            "When might the auditor withdraw?",
+            "Is an honest omission still a misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.intentional-misstatement.card-plain": 1,
+        "isc-evaluating-the-system-description.intentional-misstatement.card-example": 1,
+        "isc-evaluating-the-system-description.intentional-misstatement.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.deliberate-omission-response",
+      "hash": "0a049ddbe6f7",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.deliberate-omission-response.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Much of what an auditor knows comes from the company's own people: their answers, their logs, their signed statements. That works while there is no reason to think they are shading the truth.\n\nOnce you catch someone deliberately leaving something out, everything they told you earlier needs a second look. The omission can be fixed in a minute. The trust cannot. So the auditor goes back and checks more things independently, and if so much depends on people it can no longer believe, it may walk away where the law allows.",
+          "followups": [
+            "What evidence does not depend on management?",
+            "What do management's written representations cover?",
+            "Does intent also change materiality?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.deliberate-omission-response.card-example.v1",
+          "preset": "card-example",
+          "text": "While examining Polar Inc., the service auditor finds an email in which the operations director tells a colleague to \"leave the July data loss out of the write-up.\" Polar puts the disclosure back as soon as it is asked.\n\nThe auditor does not stop there. It had relied on the director's incident log to conclude that July was the only event, so it now checks the log against customers' complaints and service credits. It asks staff who do not report to the director. And it reconsiders the representation letter that the director is due to sign. If the new work turns up a pattern, withdrawing becomes a real option.",
+          "followups": [
+            "What if the extra work finds nothing else?",
+            "Who at Polar should be told about this?",
+            "Is the corrected description still misstated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.deliberate-omission-response.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Fixing the paragraph and moving on treats the symptom. If a manager hid one incident, the log that manager keeps may be missing three more, and the auditor's conclusion that \"no other incidents occurred\" rests on that log.\n\nCustomers would be the ones to find out, when the next hidden failure surfaces after the report has been issued with an unmodified opinion. The CPA firm would then have to explain why it caught management in one deliberate omission and kept taking management's word for the rest.",
+          "followups": [
+            "Which records could confirm the incident log is complete?",
+            "When does law or regulation restrict withdrawing?",
+            "What opinion follows if management refuses to correct it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.deliberate-omission-response.card-plain": 1,
+        "isc-evaluating-the-system-description.deliberate-omission-response.card-example": 1,
+        "isc-evaluating-the-system-description.deliberate-omission-response.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.scope-limitation-vs-misstatement",
+      "hash": "6df79ef12580",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.scope-limitation-vs-misstatement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There is a difference between \"this is wrong\" and \"I cannot tell.\" A misstatement is the first: the auditor knows what the description says and knows that the truth is otherwise. With four months of records gone, the description may be perfectly right about those months. Nobody can show it either way.\n\nThe opinion has to be honest about which one it is. So the wording speaks of *possible* effects. It is \"except for\" when the unknown touches one part, and \"we express no opinion\" when it could touch everything. An adverse opinion would claim knowledge that the auditor does not have.",
+          "followups": [
+            "What if other records can fill the gap?",
+            "What if management caused the limitation on purpose?",
+            "When does a misstatement lead to an adverse opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.scope-limitation-vs-misstatement.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. replaced its monitoring tool in April, and the alerts for January to March were erased. Its description says that no significant incidents occurred all year.\n\nThe service auditor first looks for another way to check: customers' complaints, service credits, engineers' on-call records. Suppose these cover February and March but not January. The auditor still cannot say whether the incident disclosure is complete.\n\nThe gap concerns one disclosure, so the opinion is **qualified** for the possible effects. If the lost records had also been the only evidence of the system's changes, vendors, and controls for much of the year, the possible effects could be pervasive, and a **disclaimer** would follow.",
+          "followups": [
+            "Would tests of controls be affected by the lost alerts?",
+            "What if Kodiak refused to share records it still has?",
+            "How would the qualified opinion be worded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.scope-limitation-vs-misstatement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Calling the gap a misstatement accuses management of being wrong when nobody knows that. Saying nothing is worse, because customers read \"no incidents occurred\" and assume that someone checked all twelve months.\n\nThe proper wording tells a customer exactly where the light does not reach: we could not confirm the first four months. The customer can then ask the company directly, look at its own tickets from that time, or treat the claim with caution. If a data leak from those months surfaces later, the report will not have promised that there was none.",
+          "followups": [
+            "When should the auditor consider withdrawing?",
+            "What records can stand in for lost tickets?",
+            "How do qualified and disclaimer differ here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.scope-limitation-vs-misstatement.card-plain": 1,
+        "isc-evaluating-the-system-description.scope-limitation-vs-misstatement.card-example": 1,
+        "isc-evaluating-the-system-description.scope-limitation-vs-misstatement.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.corrected-misstatement-vs-deviation",
+      "hash": "9f30a9df68a6",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.corrected-misstatement-vs-deviation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A description is a document, and a document can be rewritten. Once the missing paragraph is in, the version that readers receive is right, and there is nothing to warn them about. An early draft is nobody's concern.\n\nA deviation is something that happened. If the March access review was skipped, no amount of good behavior in November can make it have been done in March. The report covers the whole period, so what went wrong in March stays in, even if the control works perfectly now. Management may add its own explanation of the fix beside it.",
+          "followups": [
+            "Where does management explain its corrective action?",
+            "Must a deviation lead to a modified opinion?",
+            "Which section of the report lists deviations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.corrected-misstatement-vs-deviation.card-example.v1",
+          "preset": "card-example",
+          "text": "During Bear Co.'s Type 2 examination, the service auditor finds two problems in October.\n\nThe draft description leaves out a customer duty: restricting who may upload payroll files. Bear Co. adds it the same week. The final report never mentions that it was missing.\n\nTests also show that 3 of 40 new employees were given system access in May without a manager's approval. Bear Co. had noticed this itself, and since June the system has blocked access until an approval is recorded. The report still lists **3 of 40** in the results of tests. Management's response, printed separately, may describe the new block.",
+          "followups": [
+            "Does the opinion cover management's response?",
+            "Could the three deviations be judged acceptable overall?",
+            "Are deviations listed in a Type 1 report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.corrected-misstatement-vs-deviation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A customer whose data was in the system in March wants to know about March. If a fix in November could erase the deviation, every company would patch its failures just before year-end and show a spotless record, and the customer would never check whether its own files were touched during the weak months.\n\nIn the other direction, listing every repaired draft error would clutter the report and alarm readers over things that were never wrong in the version they hold. It would also give management less reason to correct the draft willingly.",
+          "followups": [
+            "What do results of tests have to show?",
+            "Can criteria be met despite reported deviations?",
+            "What happens if management will not correct the description?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.corrected-misstatement-vs-deviation.card-plain": 1,
+        "isc-evaluating-the-system-description.corrected-misstatement-vs-deviation.card-example": 1,
+        "isc-evaluating-the-system-description.corrected-misstatement-vs-deviation.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.overstated-backup-frequency",
+      "hash": "02fc7e89411c",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.overstated-backup-frequency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An hourly backup is a promise that, at worst, you lose the last hour of work. A daily backup means that you could lose a whole day.\n\nSo the description tells customers something false about how a safeguard works, and false in a way that matters to them. It is not a boast, because it can be checked: look at the backup log. It is not an omission, because the subject is there, and wrong. And it is likely to change what a customer does, since a business that thinks it can lose one hour will not bother keeping its own copy of the day's orders.",
+          "followups": [
+            "What if management refuses to correct the sentence?",
+            "Does the daily backup itself fail a criterion?",
+            "Would the misstatement usually be pervasive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.overstated-backup-frequency.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s draft says that its engineers \"apply critical security updates within 24 hours.\" The service auditor looks at the update records and finds that they are applied once a month, on schedule.\n\nThe control exists, but it does not work as described, so this is a **misstatement of fact**. It is likely material: for up to a month, known weaknesses stay open, and customers think that the window is one day.\n\nKoala corrects the sentence to \"once a month.\" The description is then right. Whether monthly updates are good enough to meet the related criterion is a separate question, which the auditor takes up next.",
+          "followups": [
+            "Would a missing update also be a deviation?",
+            "What if the updates were usually done within 30 hours?",
+            "Which opinion covers whether monthly updates are enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.overstated-backup-frequency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A shop that keeps its orders with a provider claiming hourly backups plans around that claim. When the server fails at 5 p.m. and the last copy is from the previous evening, it has lost a full day of orders instead of an hour, and it kept no paper trail because the report said that it would not need one.\n\nOverstated controls are more dangerous than missing ones in this respect. A gap that is openly stated leads customers to protect themselves. A false assurance persuades them to stop.",
+          "followups": [
+            "How would the auditor discover the real frequency?",
+            "Is an understated control a misstatement too?",
+            "What makes this material rather than trivial?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.overstated-backup-frequency.card-plain": 1,
+        "isc-evaluating-the-system-description.overstated-backup-frequency.card-example": 1,
+        "isc-evaluating-the-system-description.overstated-backup-frequency.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.missed-commitment-and-dc2",
+      "hash": "1a80e2d35e82",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.missed-commitment-and-dc2.card-plain.v1",
+          "preset": "card-plain",
+          "text": "DC2 asks, \"Did you tell readers what you promised?\" It does not ask, \"Did you keep the promise?\" Those are answered in different parts of the report.\n\nIf the company promised 99.9% uptime and says so plainly, that item is satisfied, even in a year when it fell short. The shortfall then has its own place: if it was a significant failure, it is written up as an incident under DC4. And whether the controls that should have prevented it were good enough is judged in the opinions on controls. One bad day can touch three parts of the report, each with its own question.",
+          "followups": [
+            "When is a missed commitment significant enough for DC4?",
+            "What would make DC2 not met?",
+            "How are the controls behind the outage evaluated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.missed-commitment-and-dc2.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. promises customers that support will answer urgent calls within one hour, and its description says so. In August, a phone system failure left hundreds of urgent calls unanswered for two days.\n\n- **DC2: met.** The promise is stated.\n- **DC4: disclosure needed.** The failure to keep a principal commitment was significant.\n- **Controls:** the auditor asks separately whether Cub Co. had a workable backup for its phones.\n\nIf Cub Co. tried to \"fix\" DC2 by removing the one-hour promise from the description, it would create a problem that did not exist before: a principal commitment left out.",
+          "followups": [
+            "What should the August disclosure include?",
+            "Could the description be clean and the controls opinion modified?",
+            "What if only one call was answered late?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.missed-commitment-and-dc2.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who thinks that DC2 fails whenever a promise is broken may be tempted to soften or delete the promise, so that nothing was broken. Customers then lose the yardstick, and the report no longer shows what the company owes them.\n\nThere is a cost on the review side too. Marking DC2 as not met puts the outage in the wrong place, and the item that matters, DC4, may be left saying \"no incidents.\" The customer ends up with a report that argues about the wording of a promise and never says that the service was down.",
+          "followups": [
+            "Which commitments count as principal?",
+            "Does the outage need to be a security matter?",
+            "What happens if the outage is left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.missed-commitment-and-dc2.card-plain": 1,
+        "isc-evaluating-the-system-description.missed-commitment-and-dc2.card-example": 1,
+        "isc-evaluating-the-system-description.missed-commitment-and-dc2.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.availability-computation",
+      "hash": "c4d556efe1e3",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.availability-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"99.5% available\" sounds like almost always. In a month of 720 hours, it leaves room for just a few hours of trouble, 3.6 to be exact. The system was down for 18, three quarters of a day.\n\nThe percentages hide how big the miss was. 97.5% and 99.5% look close together, but what customers feel is the downtime, and they had five times as much of it as they were promised at most. That is why it counts as a significant failure and has to be told to readers, even though no intruder was involved.",
+          "followups": [
+            "Would planned maintenance count as downtime?",
+            "Is there a set threshold for a significant failure?",
+            "Which description criterion requires disclosing the outage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.availability-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the hours the system was up.** 720 - 18 = 702 hours.\n2. **Turn that into availability.** 702 ÷ 720 = **97.5%**, against a commitment of 99.5%.\n3. **Find the downtime the commitment allows.** It tolerates 100% - 99.5% = 0.5% of the month: 0.5% × 720 = **3.6 hours**.\n4. **Compare.** 18 ÷ 3.6 = 5, so the system was down for five times the time allowed.\n\nThe slip to avoid is comparing 97.5% with 99.5% and calling it \"only 2 points short.\" The size of the miss shows up when you compare downtime with downtime. Watch the decimal in step 3 as well: 0.5% is 0.005, so the answer is 3.6 hours, not 36.",
+          "followups": [
+            "How much downtime would 99.9% allow in this month?",
+            "What would three hours of downtime have meant?",
+            "What must the incident disclosure say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.availability-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the arithmetic, both sides can fool themselves. Management says, \"We were up 97.5% of the time,\" which sounds like a good month, and leaves the outage out of the description. Customers read a report with no incidents and see no reason to ask for a backup plan or the service credits they may be owed.\n\nConverting the promise into hours gives the auditor something to point to: 3.6 allowed, 18 used. It is then hard to argue that the failure was minor, and the next customer learns, before signing, how long it might be without the service.",
+          "followups": [
+            "How do service credits help detect missed commitments?",
+            "What controls would the auditor look at after this outage?",
+            "Is DC2 still met after such a failure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.availability-computation.card-plain": 1,
+        "isc-evaluating-the-system-description.availability-computation.card-steps": 1,
+        "isc-evaluating-the-system-description.availability-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.control-only-in-policy",
+      "hash": "1c70926d9575",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.control-only-in-policy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A deviation means that a routine slipped: usually done, missed this time. If it was never done, there is no routine to slip from. A gym membership you have never used is not \"a few missed workouts.\"\n\nSo the problem is in the document. It tells readers that a safeguard exists, and it does not. The sentence comes out. Then comes the harder question, because removing the sentence leaves a hole: with that safeguard gone, does anything else handle the risk? If nothing does, the design of the controls falls short too.",
+          "followups": [
+            "What if the control was performed once and then stopped?",
+            "How does the auditor find out it was never performed?",
+            "What does this mean for the opinion on design?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.control-only-in-policy.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s description says, \"The security manager tests the emergency shutdown procedure every quarter.\" The service auditor asks for the four test records. There are none, and the security manager says that the policy was approved last year but testing never began.\n\nThis is not four deviations out of four. The control was never put in place, so the description contains a **misstatement of fact**. Grizzly deletes the sentence.\n\nThe auditor then looks at the criterion that the test was supposed to support. If no other control covers it, the criterion is probably not met. Had Grizzly tested in three quarters and skipped one, that would have been a deviation.",
+          "followups": [
+            "What if Grizzly refuses to delete the sentence?",
+            "Where would the skipped quarter be reported?",
+            "Would starting the tests now change the conclusion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.control-only-in-policy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Label it a deviation, and the report tells customers something false in a new way: that the company has this control and it slipped. They picture a company with a sound routine and one bad year. In truth, the risk was never covered for a single day.\n\nThe label also decides the cure. Someone who missed a review needs a reminder. A control that never existed has to be built, staffed, and started. Customers who are told \"deviation\" will expect it to be fixed by next month, and their data stays exposed for as long as it really takes.",
+          "followups": [
+            "How do design deficiencies differ from operating deviations?",
+            "Which kind of description misstatement is this?",
+            "Can another control make up for the missing one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.control-only-in-policy.card-plain": 1,
+        "isc-evaluating-the-system-description.control-only-in-policy.card-example": 1,
+        "isc-evaluating-the-system-description.control-only-in-policy.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.soc-1-services-to-cover",
+      "hash": "a0fc0c28bf49",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.soc-1-services-to-cover.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A SOC 1 report exists for one kind of reader: someone checking a client's financial statements. So the test for each service is simple. Does it put numbers in the client's books?\n\nFiling sales taxes does. If Grizzly works out the tax wrongly, its clients owe the wrong amount and their books are wrong. Training videos do not; a client may learn a lot from them, but no balance changes because of what the videos say. The first has to be described, with a goal stated for its controls. The second can be left out without misleading anyone.",
+          "followups": [
+            "What would a control objective for sales taxes say?",
+            "Would the training videos matter in a SOC 2?",
+            "What if management leaves the tax service out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.soc-1-services-to-cover.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. offers restaurants three services: it processes their payroll, it counts and prices their stock each month, and it sends a newsletter about food trends.\n\nPayroll creates wages expense and tax liabilities. The stock count sets the inventory figure and affects cost of goods sold. Both go into the SOC 1 description, each with at least one control objective, such as \"Controls provide reasonable assurance that inventory counts are complete and accurately priced.\" The newsletter stays out.\n\nIf Kodiak's draft covered payroll alone, the set of control objectives would not be reasonable, however good its payroll controls are.",
+          "followups": [
+            "Who judges whether the objectives are reasonable?",
+            "What opinion follows if inventory stays out?",
+            "Does the size of the service matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.soc-1-services-to-cover.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Clients' auditors plan around what the report covers. If the sales tax service is missing and nobody points it out, an auditor may assume that the whole of Grizzly's work was examined. A wrong rate then goes unnoticed for months, the clients underpay the state, and they, not Grizzly, receive the notices with penalties and interest.\n\nIncluding everything has a cost as well. Testing controls over training videos would make the examination longer and more expensive and tell a financial statement auditor nothing useful. Asking whether the service reaches the clients' books keeps the effort where a mistake would hurt.",
+          "followups": [
+            "Which user entity duties might apply to sales taxes?",
+            "What are the minimum elements of a SOC 1 description?",
+            "How do user auditors rely on the report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.soc-1-services-to-cover.card-plain": 1,
+        "isc-evaluating-the-system-description.soc-1-services-to-cover.card-example": 1,
+        "isc-evaluating-the-system-description.soc-1-services-to-cover.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-evaluating-the-system-description.it-general-control-objectives",
+      "hash": "87884ef7bf7a",
+      "answers": [
+        {
+          "id": "isc-evaluating-the-system-description.it-general-control-objectives.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A calculator that gives the right answer today will give it tomorrow, provided nobody opens it up and rewires it. That is what makes automated controls attractive, and it is also the catch.\n\nSo for a service run mostly by software, two extra promises are needed. Nobody changes the program without approval and testing, and nobody gets into the program or its data without permission. If either promise fails, the software that was checked in January may not be the software running in June, and every calculation it made in between is in doubt.",
+          "followups": [
+            "What other IT general controls might need objectives?",
+            "How is a program change objective worded?",
+            "What if the service is mostly manual?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.it-general-control-objectives.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. calculates investment fees for pension plans, entirely by software. Its draft SOC 1 description has three objectives: fee schedules are entered correctly, fees are calculated correctly, and reports are complete.\n\nThe service auditor tests one calculation, and it is right. Then it learns that any of 12 programmers can change the calculation without review. The test proves little about the rest of the year, because the program may have changed the next day.\n\nPolar adds two objectives, for **program changes** and **logical access**, and describes the controls behind them. Now a user auditor has a reason to believe that the calculation tested is the one that ran all year.",
+          "followups": [
+            "What controls would support the program change objective?",
+            "What if the program change controls fail their tests?",
+            "Is a draft without IT objectives misstated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-evaluating-the-system-description.it-general-control-objectives.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a company calculates investment fees for pension plans by software. If its report lists only the business objectives, it invites a leap: the calculation was tested, so all the fees are right. A programmer who quietly alters a rate in March breaks that chain, and nothing in the report would have shown that it was possible.\n\nThe user auditors carry the consequence. They reduce their own testing because the report looks clean, and plan members are overcharged for nine months. With objectives for access and program changes, either the controls work and the reliance is justified, or they fail and the auditors know to test the fees themselves.",
+          "followups": [
+            "How do automated controls depend on IT general controls?",
+            "Which part of the SOC 1 criteria covers control objectives?",
+            "Do these objectives appear in a SOC 2 report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-evaluating-the-system-description.it-general-control-objectives.card-plain": 1,
+        "isc-evaluating-the-system-description.it-general-control-objectives.card-example": 1,
+        "isc-evaluating-the-system-description.it-general-control-objectives.card-matters": 1
+      }
+    }
+  ]
+}

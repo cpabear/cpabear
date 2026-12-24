@@ -1,0 +1,1133 @@
+{
+  "chapter": "isc-it-infrastructure",
+  "cards": [
+    {
+      "question": "isc-it-infrastructure.operating-system-controls",
+      "hash": "492937afac50",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.operating-system-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The operating system is the software every other program on a computer runs on: Windows, Linux, macOS. It decides who may log on, what each person may open or change once they are in, and it keeps the record of what happened.\n\nBusiness applications rest on it. Someone who takes over the operating system can often reach an application's files without ever seeing the application's own login screen. That is why a machine that is missing its updates, or still has the settings it came with, puts every program on it at risk, however well those programs were built.",
+          "followups": [
+            "What does it mean to patch an operating system?",
+            "Why are default settings risky?",
+            "What would an auditor ask about a server's operating system?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.operating-system-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "A clerk at Grizzly Inc. logs on to the accounting server with their password. They try to open the payroll folder and are refused. The refused attempt is written to a log, which IT reads the next morning. That is all three jobs at work: identify the person, apply the permission, keep the record.\n\nNow suppose the server has missed a year of updates. An outsider uses a published flaw to become the server's administrator, opens the same payroll folder, and erases the log. One missed task has undone all three controls at once.",
+          "followups": [
+            "Would the accounting application's own password have helped?",
+            "How does least privilege apply to server accounts?",
+            "Who patches the operating system in the cloud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.operating-system-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An accounting system can have careful approval rules and still be wide open underneath. If someone can log on to the server as its administrator with a password that was never changed, they can alter or copy the ledger's files and the approval rules never run.\n\nThe logs matter as much as the locks. With logging turned off, a company that finds a wrong balance cannot tell who changed it or when, the investigation stalls, and the auditor has no trail to follow. So an auditor looks at the server before relying on the application that runs on it.",
+          "followups": [
+            "Which layers of the technology stack need their own controls?",
+            "What does an operating system administrator have the power to change?",
+            "Does each virtual machine need its own patching?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.operating-system-controls.card-plain": 1,
+        "isc-it-infrastructure.operating-system-controls.card-example": 1,
+        "isc-it-infrastructure.operating-system-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.server-types",
+      "hash": "6750e4626d3b",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.server-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A server is a computer, or a program, whose job is to serve other computers. The types differ in what they hand out. One runs the business program, one keeps that program's data, one shows web pages, and one holds shared documents.\n\nThey often work as a team. When you look up an invoice in your browser, the web server shows you the page, the application server does the thinking, and the database server supplies the invoice itself. To tell them apart, ask what the machine gives to whoever connects to it: **processing, data, pages, or files**.",
+          "followups": [
+            "What does a mail server do?",
+            "Can one physical machine run several servers?",
+            "Which server holds the general ledger?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.server-types.card-example.v1",
+          "preset": "card-example",
+          "text": "A customer of Koala Co. places an order on its website:\n\n1. The **web server** sends the order page to the customer's browser.\n2. The **application server** runs the sales program, which checks the credit limit and prices the order.\n3. The **database server** stores the order and updates the customer's balance.\n\nAt month-end, an accountant saves the receivables aging as a spreadsheet in a shared folder. That copy sits on the **file server**. It holds the same customer balances as the database, but none of the sales program's controls protect it any longer.",
+          "followups": [
+            "Which of these servers should face the internet?",
+            "What controls protect a file server?",
+            "Could all of these run as virtual machines?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.server-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing what a server does tells you what is lost when it fails or is broken into. A database server that is breached exposes every balance and customer record at once. A web server that goes down stops new orders, but the ledger is untouched. A file server is easy to forget, yet the exported reports and workpapers on it can hold the same confidential figures.\n\nAn auditor uses the distinction to aim the work. Testing access to the application server alone leaves out the machine where the ledger's data actually sits, and that is where a change would do the most harm.",
+          "followups": [
+            "How do firewalls protect these servers?",
+            "Who can change data on the database server directly?",
+            "What happens to these servers if the hypervisor fails?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.server-types.card-plain": 1,
+        "isc-it-infrastructure.server-types.card-example": 1,
+        "isc-it-infrastructure.server-types.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.hypervisor-risk",
+      "hash": "ae05591fd0c5",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.hypervisor-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One powerful computer can pretend to be many. Software called a hypervisor divides the machine into separate \"virtual\" computers, each acting as if it had the hardware to itself. This saves money, since a company buys one large machine instead of 20 small ones.\n\nThe catch is that all 20 now stand on the same floor. If the machine breaks, 20 systems stop. If an intruder gains control of the hypervisor, they hold the master key to all 20, whatever passwords each one has. Risk that used to be spread across a room is now gathered in one place.",
+          "followups": [
+            "How is a virtual machine different from a container?",
+            "Who patches the hypervisor in the cloud?",
+            "Why must each virtual machine still be patched?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.hypervisor-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. runs its ledger, payroll, email, and order systems as four virtual machines on one host. A former contractor still has an administrator account on the hypervisor. With it, they can copy or shut down all four systems without knowing a single password for any of them.\n\nKodiak removes the account, limits hypervisor access to two people, and patches the hypervisor. It is not finished, though: the payroll virtual machine runs its own copy of Windows, two years behind on updates. Securing the hypervisor does nothing about that flaw, so payroll needs its own patch.",
+          "followups": [
+            "Would four separate physical servers be safer?",
+            "Would containers have the same weakness?",
+            "What would an auditor check on the host?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.hypervisor-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company may list its payroll and ledger as separate systems with separate administrators and feel well protected. If both run on one host, a single failure stops them together, and one stolen hypervisor account opens them both. The separation shown on paper does not exist.\n\nThis changes what gets checked. An access review that covers each application and each server, but not the hypervisor beneath them, misses the most powerful accounts in the building. The company learns about them during an outage, when nobody can invoice, ship, or run payroll, or after a breach that took everything rather than one system.",
+          "followups": [
+            "Which layer does the hypervisor occupy in the technology stack?",
+            "What are the benefits of virtualization?",
+            "Is hypervisor security the customer's job under IaaS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.hypervisor-risk.card-plain": 1,
+        "isc-it-infrastructure.hypervisor-risk.card-example": 1,
+        "isc-it-infrastructure.hypervisor-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.vm-vs-container",
+      "hash": "977bbb4616c6",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.vm-vs-container.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both let one computer do the work of many, but they share different amounts.\n\nVirtual machines are like separate houses: each has its own foundation, plumbing, and front door. Containers are like apartments in one building: each tenant has a private unit, but everyone relies on the same foundation and pipes. Apartments are cheaper and quicker to set up, and a problem in the shared plumbing reaches every tenant.\n\nFor containers, the shared part is the core of the host's operating system, called the **kernel**. One flaw there can let trouble pass from one container to the rest.",
+          "followups": [
+            "What is a kernel?",
+            "Why do companies choose containers anyway?",
+            "What software manages large numbers of containers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.vm-vs-container.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has a host computer with room for either 5 virtual machines or dozens of containers. For its public website it picks containers: they start in seconds, so more can be added when traffic jumps.\n\nFor payroll it picks a virtual machine of its own. An attacker who breaks into a website container might use a flaw in the shared operating system to reach the other containers on that host. Payroll, running its own operating system on a different host, is not among them. Polar accepts the thinner wall where speed matters and pays for the thicker one where the data is sensitive.",
+          "followups": [
+            "How are vulnerabilities in containers fixed?",
+            "What happens if a container has too many privileges?",
+            "Does the hypervisor still create a shared risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.vm-vs-container.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice decides how far a break-in can spread. If a company runs its customer portal and its payment processing as containers on one host, a flaw in the shared operating system can turn a problem with the portal into a leak of payment data. In separate virtual machines, the intruder would face another wall.\n\nIt also decides who patches what. Each virtual machine has an operating system to maintain, so ten of them mean ten patching jobs. With containers, the host's operating system is patched once, but missing that one patch leaves everything on the host exposed.",
+          "followups": [
+            "Why are containers replaced instead of patched?",
+            "What should be checked about a container image?",
+            "Which option uses less memory, and why?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.vm-vs-container.card-plain": 1,
+        "isc-it-infrastructure.vm-vs-container.card-example": 1,
+        "isc-it-infrastructure.vm-vs-container.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.patching-containers",
+      "hash": "2e9b1c816e6a",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.patching-containers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A container is stamped out from a master copy, called an image. If the master has a flaw, every container made from it has the same flaw.\n\nYou could repair the running copies one by one, but the master would still be wrong, and the next container made from it would bring the flaw back. So you correct the master, test it, throw away the old copies, and stamp out new ones. A bakery with a bad recipe does the same: it corrects the recipe card, not each loaf.\n\nContainers start in seconds, which is what makes replacing them practical.",
+          "followups": [
+            "What is a container image?",
+            "Where should images come from?",
+            "How are virtual machines patched instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.patching-containers.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. runs its invoicing program in 12 containers. A flaw is announced in a library the program uses, and a technician fixes the library by hand inside all 12.\n\nThat night, two containers crash. The management software starts replacements from the stored image, which still holds the old library, and Cub is exposed again without knowing it.\n\nThe right fix is to rebuild the image with the corrected library, scan it for other known flaws, and replace all 12 containers with new ones made from it. From then on, any container that starts, tonight or next month, starts clean.",
+          "followups": [
+            "What does scanning an image look for?",
+            "What does orchestration software do?",
+            "Does the host's operating system need patching too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.patching-containers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can report that a flaw has been \"fixed\" and still be exposed. If only the running containers were changed, the weakness comes back the next time one restarts, and nobody is looking for it, because the ticket was closed weeks ago. Customers' data sits behind a hole the company believes it repaired.\n\nIt changes what an auditor asks for as well. A list of patches applied to servers proves little here. The useful evidence is about the images: where they come from, when they were last scanned, and whether the containers running today were built from the corrected version.",
+          "followups": [
+            "What makes an image source trusted?",
+            "Can one container's flaw expose the others?",
+            "How quickly can containers be replaced?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.patching-containers.card-plain": 1,
+        "isc-it-infrastructure.patching-containers.card-example": 1,
+        "isc-it-infrastructure.patching-containers.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.network-devices",
+      "hash": "5a5d13fa3112",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.network-devices.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each of these moves or controls traffic, but each answers a different question.\n\n- **Switch:** which device in this office gets this message?\n- **Router:** which other network should this message go to?\n- **Firewall:** should this message be allowed through at all?\n- **Load balancer:** which of our identical servers is free to handle it?\n\nThe names are easier to keep apart once you see that only the firewall says no. The other three help traffic arrive. A company with excellent routers and switches has a fast network, not a protected one.",
+          "followups": [
+            "What does a wireless access point do?",
+            "Why is a firewall called a preventive control?",
+            "What happens when a firewall is misconfigured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.network-devices.card-example.v1",
+          "preset": "card-example",
+          "text": "A shopper opens Koala Co.'s online store. The request crosses the internet and reaches Koala's **router**, which passes it into the company's network. The **firewall** lets it in, because its rules allow web traffic to the store. The **load balancer** sees that two of the three web servers are busy and sends the request to the third, over the **switch** that links the machines in the server room.\n\nA minute later, someone on the internet tries to connect straight to Koala's accounting database. No rule allows that, so the firewall blocks it and the request goes no further.",
+          "followups": [
+            "What if one of the three web servers fails?",
+            "Who should be allowed to change the firewall's rules?",
+            "Where does the accounting database sit in this picture?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.network-devices.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When something goes wrong, knowing the device tells you the damage. If the load balancer fails on the busiest sales day of the year, customers cannot buy, but nothing has been stolen. If a firewall rule is wrong, the store works perfectly and outsiders can reach the financial systems, perhaps for months before anyone notices.\n\nThat second kind of failure is the dangerous one, because nothing looks broken. It is why an accountant reviewing controls asks who may change the firewall's rules and who reviews them, and does not take a fast, reliable network as proof of a safe one.",
+          "followups": [
+            "What other controls protect the network's end-user devices?",
+            "How does a load balancer keep a service available?",
+            "Which of these does the provider run in the cloud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.network-devices.card-plain": 1,
+        "isc-it-infrastructure.network-devices.card-example": 1,
+        "isc-it-infrastructure.network-devices.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.end-user-devices",
+      "hash": "8e7448bafc70",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.end-user-devices.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Laptops and phones are the company's front doors, and employees carry them to airports and coffee shops. Trouble can come in through them, as when someone opens a fake email and lets an attacker onto the network. Information can also go out through them, as when a phone full of client files is left in a taxi.\n\nThe usual controls follow those two directions. Automatic locking and encryption make a lost device useless to whoever finds it, and remote wipe erases it from afar. Mobile device management is the software that lets IT apply those settings to every device at once.",
+          "followups": [
+            "What is endpoint detection and response?",
+            "How does an acceptable use policy help?",
+            "Is copying files to a personal account an exit point?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.end-user-devices.card-example.v1",
+          "preset": "card-example",
+          "text": "A sales manager at Panda Industries leaves a laptop on a train. It holds a list of 8,000 customers. Because the drive is encrypted and the screen had locked, the finder has a machine they cannot read, and IT sends a remote wipe the same afternoon. Panda has lost a laptop, not its customer list.\n\nA week later, a colleague opens a phishing email and enters their password on a fake page. Encryption does nothing here, since the attacker now signs in as a real employee. The first event was the device as an **exit**, the second as an **entry**, and each needed its own control.",
+          "followups": [
+            "Which controls help against phishing?",
+            "What if the lost laptop had not been encrypted?",
+            "Do personal phones used for work need these controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.end-user-devices.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can guard its data center closely and still lose everything through one laptop. There are hundreds of these devices, each in the hands of someone who is busy, traveling, or tired, and any one of them is enough.\n\nWhether a lost phone is a nuisance or a disaster is decided beforehand. If it was encrypted, the company replaces the phone. If it was not, customers' personal details are in a stranger's hands, those customers have to be told, and the company pays for the investigation and the lost trust. None of that can be fixed after the phone is gone.",
+          "followups": [
+            "What does mobile device management control?",
+            "Why is remote wipe not enough on its own?",
+            "How do devices reach the company's servers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.end-user-devices.card-plain": 1,
+        "isc-it-infrastructure.end-user-devices.card-example": 1,
+        "isc-it-infrastructure.end-user-devices.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.middleware",
+      "hash": "4e55528f2060",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.middleware.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tenants of an office building do not each build their own mailroom and loading dock. They share the building's. Middleware plays that part for software: it does common jobs, such as storing data or passing messages between programs, so each business application does not have to do them itself.\n\nThe piece accountants meet most is the database management system. When you post an invoice, the accounting program does not write to the disk. It hands the invoice to the DBMS, which checks it against the data's rules, stores it, and later returns it to whoever is allowed to see it.",
+          "followups": [
+            "What other kinds of middleware are there?",
+            "Where does middleware sit in the technology stack?",
+            "What rules can a DBMS enforce on data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.middleware.card-example.v1",
+          "preset": "card-example",
+          "text": "At Kodiak Co., the payroll program and the ledger both keep their data in the same DBMS, and an integration tool copies payroll totals into the ledger every night. Employees see only the two programs. The DBMS and the integration tool, working out of sight, are the middleware.\n\nOne night a payroll record arrives for an employee number that does not exist. The DBMS has a rule that every payroll record must match a real employee, so it rejects the record. Neither program had to contain that check: the shared layer supplied it for both.",
+          "followups": [
+            "What if the integration tool drops some records?",
+            "Who should administer the DBMS?",
+            "Who runs the middleware under PaaS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.middleware.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Users never see middleware, so it is easy to leave off the list of things to control. Yet the DBMS is where the ledger's balances actually sit. A review that checks who can use the accounting program and who can log on to the server, but skips the DBMS, has missed the people who can change the numbers most directly.\n\nIntegration software can fail just as quietly. If it stops carrying some payroll records to the ledger, wages expense is too low, although the payroll program and the ledger each look fine on their own.",
+          "followups": [
+            "How can a database administrator bypass the application?",
+            "Is the operating system part of middleware?",
+            "Which cloud model leaves middleware to the customer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.middleware.card-plain": 1,
+        "isc-it-infrastructure.middleware.card-example": 1,
+        "isc-it-infrastructure.middleware.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.dbms-administrator-bypass",
+      "hash": "06e3464c5444",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.dbms-administrator-bypass.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The accounting program works like a bank teller. It asks who you are, checks your limit, and gets a second signature on anything large. The database administrator has a key to the vault at the back, and nobody at the back asks questions.\n\nSomeone has to hold that key, because databases need repair and upkeep. So the answer is not to abolish the access but to give it to very few people and to record every use. And there is more than one back door: whoever administers the application or the operating system can reach the ledger too.",
+          "followups": [
+            "How can the operating system administrator change the ledger?",
+            "Who should review the administrator's activity log?",
+            "What are application input controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.dbms-administrator-bypass.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s accounting program will not post an entry above $50,000 without a second approval. A database administrator who owes the company money opens the database itself and changes their receivable from $80,000 to $8,000.\n\nThe program sends no approval request, because the change never passed through it. The new balance simply appears in the next report as if it had always been there.\n\nWhat catches this is the **DBMS log**, if two things are true: logging is on, and someone other than the administrator reads it. If the same person makes the change and reviews the log, there is no control.",
+          "followups": [
+            "What could prevent this change instead of detecting it?",
+            "Would the application's audit trail show it?",
+            "Which other administrators could have done this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.dbms-administrator-bypass.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor might test the accounting program's approval rules, find that they worked every single time, and still be looking at a false balance. Those tests say nothing about changes made behind the program.\n\nThat makes this access a good hiding place for fraud. The reports agree with each other, no approval is missing, and only the money is gone. Owners and lenders then act on a figure that one person rewrote. A company that lists administrator rights only for the application finds out too late how many people could have done it.",
+          "followups": [
+            "What are the layers of the technology stack?",
+            "Why does each layer need its own controls?",
+            "Who holds DBMS access when the application is SaaS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.dbms-administrator-bypass.card-plain": 1,
+        "isc-it-infrastructure.dbms-administrator-bypass.card-example": 1,
+        "isc-it-infrastructure.dbms-administrator-bypass.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.nist-cloud-characteristics",
+      "hash": "71be811b46d2",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.nist-cloud-characteristics.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Cloud computing is computing bought the way a household buys electricity. You flip the switch yourself without calling the power company (**self-service**). You can plug in almost any appliance, wherever there is an outlet (**broad access**). The power comes from a grid that serves the whole region, not a generator with your name on it (**pooling**). You can run one lamp or every appliance in the house, and the supply keeps up (**elasticity**). A meter counts what you used, and that is your bill (**measured service**).\n\nIf one of these is missing, such as a fixed server on a one-year lease, it is ordinary hosting rather than cloud.",
+          "followups": [
+            "How is resource pooling different from rapid elasticity?",
+            "Does a private cloud have these characteristics?",
+            "Which controls move to the provider in the cloud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.nist-cloud-characteristics.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells camping gear and holds one big sale a year. On Friday morning an employee opens the provider's website and raises capacity from 4 servers to 20, without speaking to anyone there. On Saturday the number drops back to 4. The bill shows 20 servers for one day. That is self-service, elasticity, and measured service in a single weekend.\n\nCompare a hosting company that says, \"Call us, sign for 20 servers, and pay for 12 months.\" The servers may be excellent, but Cub cannot set them up itself, cannot shrink them, and pays for them while they sit idle. That is not cloud as NIST defines it.",
+          "followups": [
+            "Which characteristic lets the provider reuse Cub's 16 servers?",
+            "What does broad network access add here?",
+            "Which service model is Cub using?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.nist-cloud-characteristics.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each feature that makes the cloud handy also changes a control. Self-service means an employee can create a server that nobody approved, so purchasing no longer acts as a gate. Broad access means a stolen password works from anywhere. Pooling means the company relies on the provider to keep its data apart from other customers' data. Metering means a forgotten server keeps adding to the bill until someone reads it.\n\nManagers who see only the convenience are surprised by the invoice, or by the breach. Those who know the five features can match a control to each before moving anything.",
+          "followups": [
+            "What is shadow IT, and how does self-service feed it?",
+            "Who controls user access in the cloud?",
+            "What assurance does a customer get about the provider?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.nist-cloud-characteristics.card-plain": 1,
+        "isc-it-infrastructure.nist-cloud-characteristics.card-example": 1,
+        "isc-it-infrastructure.nist-cloud-characteristics.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.cloud-service-models",
+      "hash": "20fe7f9e7873",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.cloud-service-models.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you want dinner. You could rent an empty kitchen, with walls, power, and water, and bring your own stove, pans, and recipe. That is **IaaS**. You could rent a fully equipped kitchen and only cook. That is **PaaS**. Or you could order the finished meal and just say how you like it. That is **SaaS**.\n\nAt each step the provider does more and you decide less. With IaaS you still install and look after the operating system. With PaaS you bring only the program you wrote and its data. With SaaS you choose settings, add users, and start working.",
+          "followups": [
+            "What does the customer still manage under SaaS?",
+            "How does running everything on premises compare?",
+            "Who patches the operating system in each model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.cloud-service-models.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. needs a system to track customers, and there are three ways to get it:\n\n- Rent virtual servers, install Linux and a database, then install a customer-tracking program. This is **IaaS**.\n- Write its own program and load it onto a platform where the operating system, database, and tools are ready. This is **PaaS**.\n- Subscribe to a finished customer-tracking service, add 30 users, and start on Monday. This is **SaaS**.\n\nThe business need is the same each time. What changes is how much Grizzly must build, patch, and staff.",
+          "followups": [
+            "Which option gives Grizzly the most control?",
+            "Which option needs the fewest IT staff?",
+            "Who secures Grizzly's customer data in each case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.cloud-service-models.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label tells everyone which jobs are theirs. Suppose a manager says \"we're in the cloud, so the provider handles security,\" when the company has only rented virtual servers. In that case nobody is updating the operating system or the accounting software installed on it, and the first person to find out may be an attacker.\n\nIt also tells an auditor where to look for evidence. For a layer the company runs, the auditor tests the company's own work. For a layer the provider runs, the evidence is usually in the provider's SOC report. Mistake the model, and you ask the wrong party about the wrong control.",
+          "followups": [
+            "How does the shared responsibility model divide the layers?",
+            "How should a company choose between the models?",
+            "What does a provider's SOC report cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.cloud-service-models.card-plain": 1,
+        "isc-it-infrastructure.cloud-service-models.card-example": 1,
+        "isc-it-infrastructure.cloud-service-models.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.choosing-a-service-model",
+      "hash": "d58a15be4875",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.choosing-a-service-model.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what the company needs to control, then buy everything above that point ready-made.\n\nAn old database version has to be installed by someone, and a provider that runs the databases itself offers the versions it chooses. So the company needs a bare virtual server where it can install what it likes. Developers who only want to write programs would rather never see a server, so a ready platform suits them. Payroll works much the same way everywhere, so there is nothing to gain from building it: subscribe to a finished product.\n\nMore control always brings more work, which is why you take only as much as you need.",
+          "followups": [
+            "What work comes with choosing IaaS?",
+            "Can a company change the code of a SaaS application?",
+            "Can one company use all three models?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.choosing-a-service-model.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. is moving two systems. A government customer's contract says that the order system must run on an operating system locked down to an exact list of settings. Koala can apply those settings only if it runs the operating system itself, so the order system goes to **IaaS**, and Koala takes on the patching and monitoring that come with it.\n\nExpense reports have no special requirement. A packaged service handles receipts and approvals, so Koala subscribes to one: **SaaS**. Building its own on a platform would give it a program to maintain forever and nothing the package lacks.",
+          "followups": [
+            "When would PaaS be the right choice for Koala?",
+            "Could the order system move to PaaS later?",
+            "Who manages the users of the expense service?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.choosing-a-service-model.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing too much of the provider's stack can stop a system from working at all. A company that moves an old cost system to a platform may find that the database version it depends on is not offered, and the project starts over after the money is spent.\n\nChoosing too little costs money every month. The company hires people to patch and watch servers for a payroll system it could have rented finished, and if those people fall behind, employees' pay records sit on servers with known flaws. Whichever way it goes, the company is still answerable for its data, its users, and its settings.",
+          "followups": [
+            "Which responsibilities stay with the customer in every model?",
+            "Does choosing SaaS create vendor lock-in?",
+            "What should the contract with the provider cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.choosing-a-service-model.card-plain": 1,
+        "isc-it-infrastructure.choosing-a-service-model.card-example": 1,
+        "isc-it-infrastructure.choosing-a-service-model.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.cloud-deployment-models",
+      "hash": "f24d623ebc67",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.cloud-deployment-models.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question here is who else is using the same computers.\n\nA **public** cloud is a city bus: anyone who pays may ride, and your bag is still your own. A **private** cloud is a car kept for one family, even if they park it in someone else's garage. A **community** cloud is a shuttle run for a few hospitals with the same needs. A **hybrid** is a family that owns a car and also takes the bus.\n\n\"Public\" does not mean that your data is public. It means that the provider's equipment serves many customers, each kept apart from the others.",
+          "followups": [
+            "Can a third party host a private cloud?",
+            "Why would government agencies share a community cloud?",
+            "How is hybrid different from multi-cloud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.cloud-deployment-models.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. keeps its drug research data on equipment that a hosting company runs for Polar alone. Its website runs on a large provider's shared servers, and order data passes between the two each night.\n\nThe first part is a **private** cloud, although a third party owns the building, because only Polar uses it. The website is in a **public** cloud. Together, with data moving between them, they make a **hybrid**.\n\nNearby, three county governments share one cloud built to meet the rules that apply to all of them. Outsiders cannot join, so it is a **community** cloud.",
+          "followups": [
+            "Why might Polar keep its research data private?",
+            "What if Polar used two public providers instead?",
+            "Which model usually costs the least?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.cloud-deployment-models.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice trades cost against control, and either mistake hurts. Put records that must meet strict rules into a shared environment that does not satisfy them, and the company has a violation to explain to its regulator. Put everything on dedicated equipment, and it pays for idle capacity to protect data that needed no such care.\n\nThe names also mislead people. A manager who hears \"private\" may assume \"secure\" and skip the checks, but dedicated equipment that nobody patches is still easy to break into. The model says who shares the equipment. It does not say how well anyone looks after it.",
+          "followups": [
+            "What moves between the clouds in a hybrid setup?",
+            "Who secures a private cloud on the company's own premises?",
+            "What does the shared responsibility model add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.cloud-deployment-models.card-plain": 1,
+        "isc-it-infrastructure.cloud-deployment-models.card-example": 1,
+        "isc-it-infrastructure.cloud-deployment-models.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.hybrid-vs-multi-cloud",
+      "hash": "c40e6c83f6ef",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.hybrid-vs-multi-cloud.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two separate questions are hiding here. The first is what kind of cloud it is: shared with others (public) or kept for one organization (private)? The second is how many companies you buy from.\n\n**Hybrid** answers the first: some of each kind. **Multi-cloud** answers the second: more than one provider. Two public clouds from two providers are the same kind from different sellers, so only the second label fits.\n\nIt is like asking whether someone owns both a car and a bicycle, and then whether they shop at more than one store. One answer tells you nothing about the other.",
+          "followups": [
+            "Can an organization be both hybrid and multi-cloud?",
+            "Why do companies use several providers?",
+            "What is a private cloud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.hybrid-vs-multi-cloud.card-example.v1",
+          "preset": "card-example",
+          "text": "Count the kinds of cloud, then count the providers:\n\n| Company | What it uses | Label |\n|---|---|---|\n| Cub Co. | Its own private cloud and one public provider | Hybrid |\n| Grizzly Inc. | Public clouds from two providers | Multi-cloud |\n| Kodiak Co. | Its own private cloud and public clouds from two providers | Both |\n\nIf Cub adds an email service from a second public provider, it becomes multi-cloud as well. If Kodiak closes its private cloud and moves that data to one of its public providers, it stops being hybrid and stays multi-cloud.",
+          "followups": [
+            "Does a SaaS email product count as another provider?",
+            "What extra oversight does Kodiak need?",
+            "Would a community cloud change these labels?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.hybrid-vs-multi-cloud.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each word warns of its own trouble. In a **hybrid** setup, data moves between private and public environments, so sensitive records can slip to the shared side. In a **multi-cloud** setup, every provider has its own security settings, contract, and SOC reports, so the danger is that one of them goes unreviewed or is set up wrongly by staff who know the other one better.\n\nIf a report to the board uses the wrong word, the board asks about the wrong risk. A company that calls itself hybrid when it has two public providers may review one provider's SOC report each year and never notice that it needed two.",
+          "followups": [
+            "Does multi-cloud prevent vendor lock-in?",
+            "What should be reviewed for each cloud provider?",
+            "How do data location rules lead to multi-cloud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.hybrid-vs-multi-cloud.card-plain": 1,
+        "isc-it-infrastructure.hybrid-vs-multi-cloud.card-example": 1,
+        "isc-it-infrastructure.hybrid-vs-multi-cloud.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.vendor-lock-in",
+      "hash": "31333f37f4ab",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.vendor-lock-in.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody is forbidden to leave. It just costs so much that they stay.\n\nIt happens gradually. A provider offers a clever service that only it has, and developers build on it because it saves them time. A few years later the application works nowhere else, much as a drawer full of lenses fits only one brand of camera. Switching would mean rebuilding.\n\nBuying other things from a second provider does not help. What matters is whether **this** application could run somewhere else, not how many providers send the company a bill.",
+          "followups": [
+            "What makes a service proprietary?",
+            "Does multi-cloud solve lock-in?",
+            "What should an exit plan include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.vendor-lock-in.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. builds its order system on one provider's own database and messaging services, which no other provider offers. After three years, the provider raises its prices by $100,000 a year. Rewriting the system to run elsewhere would cost $900,000 and take a year, so Grizzly pays.\n\nA manager points out that Grizzly is not dependent on this provider, because email runs with another one. That is true of email only. The order system still cannot move. Had it been built on a standard database that several providers offer, Grizzly could have moved, or at least threatened to.",
+          "followups": [
+            "How could Grizzly have avoided this from the start?",
+            "Would IaaS lock Grizzly in less than PaaS?",
+            "What if the provider went out of business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.vendor-lock-in.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A customer that cannot leave has no bargaining power. When prices rise or service gets worse, it pays or puts up with it. The worst case is a provider that fails or drops the service: then the company must move at once a system that would have taken a year to move with care, and its own customers wait while it does.\n\nLock-in is also cheapest to deal with before anything is signed or built. That is why the board and management ask early how hard it would be to move, whether the contract has an exit plan, and what happens to the data at the end.",
+          "followups": [
+            "What does COSO say about provider risk?",
+            "Must a provider return data when a contract ends?",
+            "What other benefits does multi-cloud offer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.vendor-lock-in.card-plain": 1,
+        "isc-it-infrastructure.vendor-lock-in.card-example": 1,
+        "isc-it-infrastructure.vendor-lock-in.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.security-of-vs-in-the-cloud",
+      "hash": "ba15081bb1cf",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.security-of-vs-in-the-cloud.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a self-storage business. The owner looks after the walls, the gate, and the cameras. You decide what to put in your unit, who gets a copy of the key, and whether you snapped the lock shut. If your unit is emptied because you left it open, the owner's gate worked fine.\n\nThe cloud divides the same way. The provider protects the buildings, the machines, and the software that splits those machines among customers. The customer protects what it places there: its data, who can sign in, and the settings it chose. Good security on one side cannot make up for carelessness on the other.",
+          "followups": [
+            "How does the dividing line move with the service model?",
+            "What is the virtualization layer?",
+            "How can a customer check the provider's side?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.security-of-vs-in-the-cloud.card-example.v1",
+          "preset": "card-example",
+          "text": "An employee at Panda Industries puts 20,000 customer files in cloud storage and, to share them quickly with a colleague, sets the folder so that anyone with the address can open it. A stranger finds the folder and copies everything.\n\nThe provider's data center was guarded, its hardware worked, and its software did what Panda told it to do. The failure was **in** the cloud, so it is Panda's.\n\nHad a thief walked into the data center and carried off a disk, the failure would have been **of** the cloud, and the provider's.",
+          "followups": [
+            "What control could have stopped the open folder?",
+            "Would the provider's SOC report mention this problem?",
+            "Who has to notify the affected customers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.security-of-vs-in-the-cloud.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many companies buy a well-known provider's service and assume that security came with it. The provider's certificates and reports are real, but they describe the provider's half. Nobody on the other side is checking whether the company left a folder open to the world or gave every employee administrator rights.\n\nWhen data leaks through such a setting, it belongs to the company's customers, and they and the regulators turn to the company, not to the provider. A management team that knows where the line falls assigns someone to its own half: reviewing access, checking settings, and deciding which data may go there at all.",
+          "followups": [
+            "What are complementary user entity controls?",
+            "Which responsibilities never move to the provider?",
+            "Who is accountable for cloud use according to COSO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.security-of-vs-in-the-cloud.card-plain": 1,
+        "isc-it-infrastructure.security-of-vs-in-the-cloud.card-example": 1,
+        "isc-it-infrastructure.security-of-vs-in-the-cloud.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.responsibility-shifts-by-model",
+      "hash": "241e3f9245a3",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.responsibility-shifts-by-model.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Whoever supplies a layer looks after it.\n\nUnder IaaS you rent an empty virtual machine and put your own operating system on it, so its updates are your job. Under PaaS the operating system comes with the service, so the provider updates it. The application, though, is still one you wrote. The provider cannot fix mistakes in your code, which it may never have read. Only when the provider supplies the application too, under SaaS, does fixing it become the provider's job.\n\nSo you do not need to memorize the table. Ask who brought that layer.",
+          "followups": [
+            "Who handles physical security in each model?",
+            "What stays with the customer even under SaaS?",
+            "Who patches middleware under PaaS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.responsibility-shifts-by-model.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. wrote its own ordering program and runs it on a PaaS platform. In one week, two flaws come to light:\n\n- A flaw in the **operating system** under the platform. The provider updates it, and Kodiak does nothing.\n- A flaw in the **ordering program**: a customer who is signed in can see other customers' orders. This is Kodiak's own code, so Kodiak must find and fix it.\n\nHad Kodiak been using IaaS, both would be its job. Had it subscribed to a finished SaaS ordering product, both would be the provider's.",
+          "followups": [
+            "Who controls customers' accounts in the ordering program?",
+            "How would Kodiak know the provider patched its layer?",
+            "What is the provider responsible for under IaaS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.responsibility-shifts-by-model.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The harm comes from the gap in the middle, where each side thinks the other has it covered. A company moves to rented virtual servers and stops patching, because \"the provider does that now.\" The provider's contract says that the operating system is the customer's. Months later the servers are running with flaws that have been public the whole time, and an attacker needs no special skill to get in.\n\nThe same mistake can spoil an audit. Under IaaS, the auditor should test the company's own patching. Relying on the provider's SOC report instead means relying on a report that never claimed to cover it.",
+          "followups": [
+            "What does a SOC report say about the customer's duties?",
+            "How does on-premises compare with these three models?",
+            "Should a contract spell out who patches what?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.responsibility-shifts-by-model.card-plain": 1,
+        "isc-it-infrastructure.responsibility-shifts-by-model.card-example": 1,
+        "isc-it-infrastructure.responsibility-shifts-by-model.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.always-the-customers",
+      "hash": "a0eb0d625464",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.always-the-customers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two things the provider cannot do for you, because it does not know your business.\n\nIt does not know that someone moved from accounting to sales last week and should no longer post journal entries. And it does not know that one column of your spreadsheet holds Social Security numbers and another holds paint colors. Only you know who should have access and which data is sensitive, so those decisions stay with you even when the provider runs everything else.\n\nThe provider supplies the tools, such as a screen for setting permissions. Using them, and using them well, is your part.",
+          "followups": [
+            "What does data classification involve?",
+            "Does the customer also handle configuration under SaaS?",
+            "What does the provider secure under SaaS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.always-the-customers.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. uses a hosted accounting service. A bookkeeper resigns in March, and nobody turns off their account. In June, someone signs in with it, changes a supplier's bank details, and $40,000 goes to a stranger.\n\nThe provider's system did nothing wrong: a valid user signed in and made a change that user was allowed to make. Removing people who leave is **identity and access management**, and it belonged to Cub. The provider had no way to know that the bookkeeper had gone.\n\nA monthly comparison of the user list with the payroll list would have caught it in April.",
+          "followups": [
+            "Can Cub ask the provider to manage its users?",
+            "Which control would limit what one account can do?",
+            "Would a SOC report have warned Cub about this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.always-the-customers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "SaaS feels like handing the whole system over, so these two jobs are the ones that get dropped. Nobody inside the company thinks of themselves as the administrator any more. Accounts of people who left stay open, new staff copy the rights of whoever sat there before, and confidential files land in folders that everyone can read.\n\nWhen money or data is then lost, the company cannot pass the bill to the provider, because the contract and the provider's report both say that access was the customer's to manage. An auditor will therefore test the company's own access reviews, even for a system the company never touches.",
+          "followups": [
+            "What are complementary user entity controls?",
+            "Who approves administrator access to a SaaS application?",
+            "How is this different under IaaS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.always-the-customers.card-plain": 1,
+        "isc-it-infrastructure.always-the-customers.card-example": 1,
+        "isc-it-infrastructure.always-the-customers.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.carved-out-cloud-host",
+      "hash": "3645dc472298",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.carved-out-cloud-host.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your software provider may not own any computers. It rents them from a larger cloud company. When an auditor examines your provider, there are two ways to treat that landlord: go and test it too (**inclusive**), or say clearly \"we did not look there\" (**carve-out**).\n\nA carve-out report is honest and useful, but it has a hole in it, exactly where the computers are. You fill the hole by getting a second report, on the landlord itself. The first report even helps you: it lists what the provider assumes the landlord is doing.",
+          "followups": [
+            "What are complementary subservice organization controls?",
+            "Why is the carve-out method common in the cloud?",
+            "What is a subservice organization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.carved-out-cloud-host.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. uses a hosted billing service that runs in another company's data centers. The billing provider's SOC report carves that company out and states an assumption: the host restricts who can physically enter its data centers.\n\nNobody has tested that for Polar yet. So Polar obtains the host's own SOC report, checks that it covers physical access for the right period, and reads whether the control worked.\n\nIf the billing provider's report had used the inclusive method, the host's controls would have been described and tested there, and one report would have been enough.",
+          "followups": [
+            "What if the host's report covers a different period?",
+            "What if the host will not share its report?",
+            "Must Polar also perform controls of its own?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.carved-out-cloud-host.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A clean opinion on the provider can give false comfort. The company files it and concludes that its billing system is covered, while nobody has any evidence about the building, the hardware, or the people who can touch the machines holding its data. If the host has a serious weakness, the provider's report will not reveal it.\n\nThe trouble tends to surface late. At year-end the company's auditor asks what supports reliance on the host, and there is nothing, so the evidence has to be found in a hurry. Reading the first pages of the report for the words \"carve-out\" avoids it.",
+          "followups": [
+            "What should a customer check first in a SOC report?",
+            "How does the inclusive method differ in practice?",
+            "Does the timing of the report matter too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.carved-out-cloud-host.card-plain": 1,
+        "isc-it-infrastructure.carved-out-cloud-host.card-example": 1,
+        "isc-it-infrastructure.carved-out-cloud-host.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.bridge-letter",
+      "hash": "80645b423e78",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.bridge-letter.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A Type 2 report looks at a stretch of time that is already over, and it often ends before your own year does. For the leftover months, you can ask the provider: has anything important changed since then? The bridge letter is the written reply.\n\nIt is worth having, but notice who is talking. The report is an independent examiner saying \"we tested this.\" The letter is the provider saying \"trust us, it's still fine.\" It is like a used car with an inspection from last spring and the seller's word for the months since.",
+          "followups": [
+            "Why do report periods rarely match the customer's year?",
+            "What else can a customer do about the gap?",
+            "What does a Type 2 report cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.bridge-letter.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s year ends June 30, Year 2. Its payroll provider's Type 2 report covers April 1, Year 1, to March 31, Year 2. The last three months of Koala's year, April through June, have no report.\n\nKoala gets a letter from the provider's management stating that there were no material changes from April 1 to June 30. It does not stop there. It also reads the notices the provider sent customers in that time and finds one from May: the provider replaced its sign-in system. That does not fit the letter, so Koala asks what changed and what was tested before it relies on the statement.",
+          "followups": [
+            "Who signs a bridge letter?",
+            "What if the gap were nine months instead?",
+            "What evidence is stronger than a bridge letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.bridge-letter.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The temptation is to staple the letter to the report and treat all 12 months as tested. They were not. If a control stopped working in the gap, no independent person was looking, and the provider's management may not know, or may not want to say.\n\nFor a payroll or billing service, those months can include the year-end balances themselves. A company that leans on the letter alone may report wrong figures without a warning from anyone. Recognizing it as management's own claim leads to the extra steps: reading incident notices, asking questions, and checking the output for the months nobody examined.",
+          "followups": [
+            "Is a bridge letter part of the SOC report?",
+            "When should a customer ask for a bridge letter?",
+            "When does the next report replace the letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.bridge-letter.card-plain": 1,
+        "isc-it-infrastructure.bridge-letter.card-example": 1,
+        "isc-it-infrastructure.bridge-letter.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.cloud-provider-duties",
+      "hash": "69389f9b7271",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.cloud-provider-duties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In everyday terms, the customer pays the provider to do five things: run it safely, keep it running, speak up when something breaks, treat the data as the customer's property, and prove all of this to someone who cannot come and look.\n\nThe last one is the easiest to overlook. A customer cannot walk through the provider's data center, so the provider hires an independent examiner and shares the report. The SLA (service level agreement) is the written promise about how much of the time the service will be up. It turns \"we're reliable\" into a number the customer can check.",
+          "followups": [
+            "What is usually in a service level agreement?",
+            "Which layers does the provider always control?",
+            "What must happen to data at contract end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.cloud-provider-duties.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries leaves its cloud HR provider after two years and looks back. The service was up as promised, the systems were patched, and a SOC report arrived every year. Those duties were met.\n\nBut an outsider had copied employee records in March, and the provider told Panda in May. That is not prompt notice. And after the contract ended, the provider kept Panda's files instead of returning or deleting them, so the duty to handle data properly was missed too.\n\nA service can run without a hitch every day and still fail its customers in what it does not tell them.",
+          "followups": [
+            "What contract terms would have protected Panda?",
+            "What could Panda have monitored during the contract?",
+            "Which framework covers governing cloud providers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.cloud-provider-duties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These are the usual duties, not automatic ones. If the contract is silent about reporting incidents, the customer may first hear of a breach from its own customers. By then the people whose data was taken have lost weeks in which they could have protected themselves, and the company looks as if it was hiding something.\n\nThe same goes for the end of the relationship. Without a clause on returning and deleting data, a company's records can sit for years on the systems of a provider it no longer pays or watches. Checking the contract against this list before signing costs an hour.",
+          "followups": [
+            "Who monitors whether the provider meets these duties?",
+            "What does the customer remain responsible for?",
+            "Is a SOC report enough assurance on its own?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.cloud-provider-duties.card-plain": 1,
+        "isc-it-infrastructure.cloud-provider-duties.card-example": 1,
+        "isc-it-infrastructure.cloud-provider-duties.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.coso-cloud-accountability",
+      "hash": "935ea1f27275",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.coso-cloud-accountability.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can hire someone to do a job, but you cannot hire someone to be answerable for it in your place.\n\nIf a company uses a payroll service and paychecks come out wrong, employees do not call the payroll service. They call their employer. The cloud is no different: the provider runs the machines, and the company still chose the provider, decided what to put there, and accepted the risk.\n\nCOSO therefore treats a cloud decision like any other big business decision. The people at the top weigh its risks before they agree to it, and go on watching afterward.",
+          "followups": [
+            "What are the five components of the ERM framework?",
+            "What should a board ask about cloud use?",
+            "Does the provider have responsibilities of its own?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.coso-cloud-accountability.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. moves its order system to a cloud provider. The board hears about it in one line of the IT budget. Four months later the provider is down for two days, and Kodiak cannot take orders. The IT director tells the board, \"That was the provider's outage.\"\n\nUnder COSO's view, that answers the wrong question. Kodiak's leaders never decided how long an outage they could live with or what the plan was if one came. Afterward the board sets a limit, asks for a fallback plan, and has management report on the provider every quarter. That is the accountability it had all along.",
+          "followups": [
+            "What is risk appetite in this situation?",
+            "Which ERM component covers ongoing monitoring?",
+            "What could the contract have said about outages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.coso-cloud-accountability.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When leaders treat the cloud as a technical purchase, the big questions fall between two chairs. IT assumes that the business accepted the risk, and the business assumes that IT or the provider dealt with it. Nobody decided whether customers' data should be there at all.\n\nThen something breaks, and customers, regulators, and investors come to the company. \"Our provider did it\" does not bring back lost orders or leaked records. A board that knows it stays accountable asks beforehand what could go wrong, how much of it the company can bear, and who will tell the board when things change.",
+          "followups": [
+            "How does the shared responsibility model relate to accountability?",
+            "Which COSO publication covers cloud computing?",
+            "How do SOC reports help the board?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.coso-cloud-accountability.card-plain": 1,
+        "isc-it-infrastructure.coso-cloud-accountability.card-example": 1,
+        "isc-it-infrastructure.coso-cloud-accountability.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.cloud-governance-questions",
+      "hash": "bc7ca846774a",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.cloud-governance-questions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine leaving a child with a new daycare. You would ask whether you are comfortable with it, what happens if it closes, where exactly the child will be, what the agreement promises, and whether anyone has been taking the child somewhere else without telling you. And you would keep asking after the first day.\n\nLeaders ask the same about the company's data and systems. **Risk appetite** is simply how much risk the board is willing to live with. The last question, monitoring, keeps the others alive, since a provider that was a good choice two years ago may not be one today.",
+          "followups": [
+            "What is an exit plan in a cloud contract?",
+            "How does concentration risk arise with a provider?",
+            "Which laws affect where data is stored?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.cloud-governance-questions.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. is a week from signing for a cloud HR system. A director works through the questions. Where will the data be? In a country where Cub's European employees' records may not lawfully be kept. What happens at the end of the contract? It does not say. Will the provider share a SOC report? Only for an extra fee.\n\nNone of this showed in the product demonstration. Cub asks for storage in another region, a clause on returning data at exit, and the report each year, and signs once it has all three. Had it asked after signing, it would have had little power to change anything.",
+          "followups": [
+            "What should Cub monitor once the system is live?",
+            "How would shadow IT get around this process?",
+            "What does the GDPR have to do with data location?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.cloud-governance-questions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Most of these questions cost nothing before a contract is signed and a great deal afterward. A company that never asked about data location can discover that customers' health records sit where the law does not allow them. One with no exit plan can find that the provider is failing and that it has no agreed way to get its records out.\n\nThey also guard against drift. The provider changes, the business grows, and a small test system becomes the one the company cannot do without. If nobody asks again, the board believes it approved a minor risk and is in fact carrying a major one.",
+          "followups": [
+            "How often should cloud risks be reassessed?",
+            "How do these questions fit the five ERM components?",
+            "Who should answer these questions, IT or the business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.cloud-governance-questions.card-plain": 1,
+        "isc-it-infrastructure.cloud-governance-questions.card-example": 1,
+        "isc-it-infrastructure.cloud-governance-questions.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-it-infrastructure.shadow-it",
+      "hash": "f3b0fc610e4b",
+      "answers": [
+        {
+          "id": "isc-it-infrastructure.shadow-it.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It usually starts with someone trying to get work done. A team needs a tool, the official request would take weeks, and a website offers one for a few dollars a month. Someone pays with a credit card, and by lunch the team is using it.\n\nNobody meant any harm, but nobody checked anything either: how the service protects data, who can see it, or what happens to it later. The company now has information in a place that it does not know exists. \"Shadow\" describes that well: it is not secret on purpose, just out of the light.",
+          "followups": [
+            "How can a company discover shadow IT?",
+            "Is shadow IT always a cloud service?",
+            "Which cloud characteristic makes shadow IT so easy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.shadow-it.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s marketing team uploads 5,000 customer names and email addresses to an online survey tool. One employee opened the account with their own password and expenses $30 a month.\n\nThe employee leaves in the spring. IT closes their company accounts but knows nothing of this one, so the former employee can still open the customer list. There is no contract, no SOC report, and no one reviewing access.\n\nFinance finally notices the $30 charge while reviewing expense reports. That small, regular charge was the only trace the service had left inside Polar.",
+          "followups": [
+            "What should Polar do once it finds the service?",
+            "How could Polar make approved tools easier to get?",
+            "Whose responsibility is the customer data in that tool?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-it-infrastructure.shadow-it.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can protect only what it knows about. Its access reviews, backups, and contracts all start from a list of systems, and these services are not on the list. If one of them is breached, the company still owes its customers an answer, yet it may be the last to hear, and it cannot say what was taken because it never knew what was there.\n\nManagement is misled as well. It tells the board, and perhaps its customers, that all cloud providers are reviewed every year. The statement is made in good faith, and it is not true.",
+          "followups": [
+            "What governance questions help prevent shadow IT?",
+            "Who should approve a new cloud service?",
+            "Can shadow IT lead to a data location violation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-it-infrastructure.shadow-it.card-plain": 1,
+        "isc-it-infrastructure.shadow-it.card-example": 1,
+        "isc-it-infrastructure.shadow-it.card-matters": 1
+      }
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 ---
 uid: far-foreign-currency-issues
+description: "Foreign currency transactions: receivables and payables, spot rates, and gains and losses, with entries. Free FAR chapter with practice questions."
 ---
 
 # Foreign Currency Issues

@@ -1,5 +1,6 @@
 ---
 uid: aud-risk-assessment-procedures
+description: "Risk assessment and the audit risk model: inherent, control, and detection risk, and significant risks. Free AUD chapter with practice questions."
 ---
 
 # Risk Assessment Procedures

@@ -1,0 +1,1415 @@
+{
+  "chapter": "isc-availability",
+  "cards": [
+    {
+      "question": "isc-availability.business-resiliency",
+      "hash": "40815aa4efe4",
+      "answers": [
+        {
+          "id": "isc-availability.business-resiliency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A resilient company is one that is hard to knock out. Nobody can predict whether the next blow will be a storm, a hacker, a broken machine, or an epidemic, so it prepares for being hit rather than for one particular punch.\n\nA careful household does the same. It keeps candles, some savings, and a neighbor's phone number, and those help in a power cut, a job loss, or a burst pipe alike. The aim is not to avoid every problem. It is to see trouble coming where you can, take the hit without falling over, deal with it, and get back to normal.",
+          "followups": [
+            "How do the two plans put resiliency into practice?",
+            "Is resiliency only about computers?",
+            "How does a company decide what to protect first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.business-resiliency.card-example.v1",
+          "preset": "card-example",
+          "text": "In one week, a third of Koala Co.'s staff are home with the flu. No server has failed, and there is nothing for the computer recovery plan to do.\n\nKoala had seen this possibility and trained two people for every key job. It stops its less urgent work, moves people to shipping and payroll, and tells customers that quotes will take a day longer. Everyone is paid on Friday, and orders go out. Two weeks later it is back to normal and adds a third trained person for payroll, which had come close to stopping.\n\nIt anticipated, absorbed, responded, and recovered, and no technology was involved.",
+          "followups": [
+            "Which plan covers a shortage of people?",
+            "What would the recovery plan have covered?",
+            "How could Koala have tested this beforehand?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.business-resiliency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies tend to prepare for the last disaster they had. One that was hacked buys security, then a flood closes its office and nobody has a key to the building across town. A broad goal keeps attention on what the business needs in order to go on, whatever the cause.\n\nIt also shows weak points that no technical review would find. A company with perfect backups and one person who knows how to run payroll is a single illness away from unpaid employees. Customers and staff do not care which kind of event it was. They notice only whether the company kept its promises.",
+          "followups": [
+            "Why must a continuity plan be tested?",
+            "What is the difference between a BCP and a DRP?",
+            "What does a business impact analysis identify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.business-resiliency.card-plain": 1,
+        "isc-availability.business-resiliency.card-example": 1,
+        "isc-availability.business-resiliency.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.bcp-vs-drp",
+      "hash": "80d35f5c4310",
+      "answers": [
+        {
+          "id": "isc-availability.bcp-vs-drp.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A restaurant's oven dies at 5 p.m. There are two problems to solve. One is how to feed the guests tonight: offer cold dishes, or borrow the kitchen next door. That is **continuity**. The other is how to get the oven working again: call the repair company, find the part. That is **recovery**.\n\nA company needs both. The continuity plan asks how the work goes on, even by hand and in another place. The recovery plan asks how the systems come back. The second serves the first, because the reason to bring a system back is that some part of the business needs it.",
+          "followups": [
+            "Which plan names the recovery site?",
+            "Who decides which functions are critical?",
+            "What should both plans say about communication?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.bcp-vs-drp.card-example.v1",
+          "preset": "card-example",
+          "text": "A flood closes Panda Industries' order center. Under the **continuity plan**, the staff work from home, take orders by phone on paper forms, and send customers a message about delays. A temporary office opens on the third day.\n\nUnder the **recovery plan**, IT restores the order system at another site within six hours, and staff then enter the paper orders.\n\nIf Panda had only the second plan, the system would be running again by evening with nobody able to use it. If it had only the first, the staff would be filling in paper forms for weeks.",
+          "followups": [
+            "What kind of recovery site would allow six hours?",
+            "What should happen to orders taken on paper?",
+            "How should Panda test these plans together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.bcp-vs-drp.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many companies hand the whole subject to IT, and IT writes a plan for servers. Then the servers come back on Thursday, but the payroll staff cannot get into the building, the bank needs a signature from someone who cannot be reached, and nobody is paid on Friday. The technology recovered, and the business did not.\n\nAn auditor or a customer who asks \"do you have a plan?\" should ask which one. A thick document about restoring databases says nothing about where people will work, what they will do by hand, or who will tell customers what is going on.",
+          "followups": [
+            "What questions help evaluate either plan?",
+            "What is business resiliency?",
+            "What finding is a plan that ignores the cloud provider?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.bcp-vs-drp.card-plain": 1,
+        "isc-availability.bcp-vs-drp.card-example": 1,
+        "isc-availability.bcp-vs-drp.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.recovery-plan-tests",
+      "hash": "42d09caa4031",
+      "answers": [
+        {
+          "id": "isc-availability.recovery-plan-tests.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think about preparing for a fire. You can sit around a table and discuss who leaves by which door. You can act it out with a pretend fire. You can go further each time, until you empty the building on a working day.\n\nRecovery tests climb the same ladder. In a **tabletop exercise** nothing is switched on at all. In a **parallel test** the backup systems really start, but customers are still using the main ones. In a **full interruption test** the main systems are turned off, and the company runs on the backup. Each step proves more, costs more, and does more harm if it goes wrong.",
+          "followups": [
+            "Which test should a company start with?",
+            "What problems do tests usually reveal?",
+            "Which SOC 2 criterion covers recovery testing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.recovery-plan-tests.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. starts with a **tabletop exercise**. Within an hour it turns out that two managers each thought the other would call customers. The fix costs nothing.\n\nNext comes a **parallel test**. IT starts the order system at the recovery site while the real one keeps running. It opens, but the sales tax rates are missing, because that file was never included in the backup. Customers notice nothing, and the file is added.\n\nHad Cub gone straight to a **full interruption test**, the missing file would have stopped real orders in the middle of a working day.",
+          "followups": [
+            "What would a full interruption test still reveal?",
+            "Would a tabletop exercise have found the missing file?",
+            "Who should take part in a tabletop exercise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.recovery-plan-tests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Untested plans usually fail for dull reasons: a phone number that changed, a password nobody has, a system bought after the plan was written, a backup that cannot be read. None of them shows on paper, and all of them show in the first hour of a test.\n\nFound in a test, each is a small embarrassment. Found during a real outage, each adds hours while orders stop and customers wait. Worse, management has probably told customers and lenders that a plan exists, and has believed it. The company was relying on something that had never once worked.",
+          "followups": [
+            "What makes a parallel test safer than full interruption?",
+            "What if a required test is skipped?",
+            "What should be updated after each test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.recovery-plan-tests.card-plain": 1,
+        "isc-availability.recovery-plan-tests.card-example": 1,
+        "isc-availability.recovery-plan-tests.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.evaluating-recovery-plan",
+      "hash": "48010eb0ec06",
+      "answers": [
+        {
+          "id": "isc-availability.evaluating-recovery-plan.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Read the plan as if the disaster were happening at three o'clock tonight and you had just been woken up. Does it mention the thing that broke? Does it say who gets out of bed, by name? Does it tell you whom to call, and are the numbers still right? And has anyone ever tried these steps to see whether they work?\n\nA plan can be long, handsome, and approved by the board and still fail every one of those questions. The last one counts most, because trying the plan is how you find out the honest answers to the others.",
+          "followups": [
+            "What are the ways to test a plan?",
+            "How do you know which functions are critical?",
+            "Who should keep the plan up to date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.evaluating-recovery-plan.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has a 60-page recovery plan, approved in Year 1. A reviewer reads it in Year 3:\n\n- The new warehouse system, bought in Year 2, is not in it.\n- Restoring the ledger is assigned to \"the IT team.\"\n- There is a clear list of whom to tell among customers and regulators.\n- No test has ever been held.\n\nThe section on communication is good. The rest would leave Grizzly with no way to ship goods, and with several people each waiting for another to start on the ledger. Its length made the plan look better than it was.",
+          "followups": [
+            "Which of these gaps should Grizzly fix first?",
+            "Would a tabletop exercise have found these gaps?",
+            "Is the missing test requirement a design deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.evaluating-recovery-plan.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When an outage starts, people do what is written down, and where nothing is written down they argue. \"IT will restore the system\" turns into an hour of phone calls about who has the password. Customers hear about the outage from one another. A regulator who should have been told finds out from the news.\n\nEach question points to one of those delays. A manager who asks them on a quiet day can repair the answers cheaply. A manager who sees only that a plan exists, and tells the board that the company is ready, has passed on a comfort that nobody checked.",
+          "followups": [
+            "What does a continuity plan cover beyond IT?",
+            "How do recovery objectives shape the plan?",
+            "When should a plan be updated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.evaluating-recovery-plan.card-plain": 1,
+        "isc-availability.evaluating-recovery-plan.card-example": 1,
+        "isc-availability.evaluating-recovery-plan.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.hot-warm-cold-sites",
+      "hash": "2041200a9c15",
+      "answers": [
+        {
+          "id": "isc-availability.hot-warm-cold-sites.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose your house burns down tonight and you need somewhere to live. A **hot** site is a second home, furnished, with food in the refrigerator: you walk in and carry on. A **warm** site is a furnished apartment where you still have to bring clothes and groceries. A **cold** site is empty rooms with the lights and heating on. You can live there once the furniture has been bought and delivered.\n\nYou pay for that second home every month, even if nothing ever burns. So the question is not which is best but how long you could manage without a home.",
+          "followups": [
+            "Where does cloud-based recovery fit among these?",
+            "What must be loaded at a warm site?",
+            "Which metric tells you how fast a site must be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.hot-warm-cold-sites.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. asks how long each of its systems could be down:\n\n- **Order system, 2 hours.** Of the three kinds of site, only a hot one can be ready in time.\n- **Payroll, 3 days.** A warm site has the hardware waiting, and loading the software and data takes about a day.\n- **Old product archive, 6 weeks.** A cold site will do, because there is time to buy and install equipment.\n\nPaying for a hot site for all three would keep an expensive copy of an archive that nobody opens. A cold site for all three would leave Kodiak unable to take an order for weeks.",
+          "followups": [
+            "What if payroll's limit were 4 hours?",
+            "Who sets these time limits?",
+            "How could Kodiak test the hot site safely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.hot-warm-cold-sites.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The wrong choice hurts either way. A company that saves money with a cold site and then loses its main one is out of business for weeks while equipment is ordered, and customers do not wait that long. A company that keeps everything at a hot site pays all year for duplicates of systems it could easily do without for a week.\n\nThe choice also shows whether the planning is honest. If a plan promises that orders will resume within four hours, and the contract is for a cold site, that promise cannot be kept, however hard people work on the day.",
+          "followups": [
+            "What finding is a cold site with a four-hour objective?",
+            "How does the BIA guide the choice of site?",
+            "Why has the cloud changed this trade-off?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.hot-warm-cold-sites.card-plain": 1,
+        "isc-availability.hot-warm-cold-sites.card-example": 1,
+        "isc-availability.hot-warm-cold-sites.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.cloud-recovery",
+      "hash": "4265f8d57132",
+      "answers": [
+        {
+          "id": "isc-availability.cloud-recovery.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Keeping a full second data center is like owning a second car in case the first breaks down: safe, and expensive to leave in the garage. Recovery in the cloud is closer to having a rental car reserved. You keep up a small arrangement all year and pay for the car only on the days you drive it.\n\nCopies of the data and systems sit with the provider, and storing them is cheap. The costly part, the computers that run them, is switched on only when disaster strikes. That gives a company much of the speed of a hot site for a smaller monthly bill.",
+          "followups": [
+            "How does this compare with a warm site?",
+            "How current are the copies in the cloud?",
+            "What is disaster recovery as a service?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.cloud-recovery.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. copies its ledger and order data to a cloud provider all day long and pays about $600 a month, almost all of it for storage. In March, a fire closes its server room. The IT manager starts the systems at the provider, and orders are being taken again two hours later.\n\nFor the nine days until the server room reopens, Koala pays for the running computers as well. Then it moves back, and the bill returns to $600.\n\nIt worked quickly because Koala had practiced starting the systems in January and had fixed a sign-in problem it found then.",
+          "followups": [
+            "What if the cloud provider itself had an outage?",
+            "What would a hot site have cost instead?",
+            "Would this have helped against ransomware?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.cloud-recovery.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Fast recovery used to be something only large companies could pay for. Renting it on demand puts it within reach of a small one, which might otherwise have settled for a cold site and a long wait.\n\nThe low cost can make people careless, though. Having copies in the cloud is not the same as being able to run from them. If nobody has ever started them, the company may discover on the worst day that staff cannot connect or that one system was never copied. And the provider is one more supplier whose own failure the plan has to consider.",
+          "followups": [
+            "What should a test of cloud recovery include?",
+            "Which SOC 2 criterion covers recovery infrastructure?",
+            "Does replication to the cloud replace backups?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.cloud-recovery.card-plain": 1,
+        "isc-availability.cloud-recovery.card-example": 1,
+        "isc-availability.cloud-recovery.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.ups-vs-generator",
+      "hash": "93c76ea4cb44",
+      "answers": [
+        {
+          "id": "isc-availability.ups-vs-generator.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A UPS is a sprinter and a generator is a marathon runner. The sprinter leaves the blocks the instant the power fails but is worn out within minutes. The marathon runner can go for days but needs a moment to lace up. Hand over from one to the other, and the race never stops.\n\nUPS stands for uninterruptible power supply, and it is essentially a large battery. Servers cannot tolerate even a second without power, so that first moment matters as much as the long hours afterward. Neither device can do the other's part.",
+          "followups": [
+            "What are redundant power paths?",
+            "What else threatens a data center besides power?",
+            "How should a generator be tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.ups-vs-generator.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s data center has a UPS that lasts 10 minutes and a generator that needs 45 seconds to start. In June a storm cuts the power for eight hours. The batteries carry the first 45 seconds, the generator carries the rest, and nobody using the systems notices.\n\nIn October the power fails again. This time the generator does not start, because its fuel has gone stale since the summer. The UPS gives Polar 10 minutes, enough to shut the servers down in good order, and then everything is off until the power returns. The equipment was all there. What was missing was a test.",
+          "followups": [
+            "What would have happened without the UPS in October?",
+            "Where would the recovery site come in?",
+            "Which SOC 2 criterion covers these protections?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.ups-vs-generator.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With no UPS, a flicker of a second is enough to bring every server down in the middle of its work. Orders are cut off halfway, files can be damaged, and staff spend the day checking what was saved. With no generator, a long outage outlasts the batteries, and the company cannot bill, ship, or answer customers until the utility is done.\n\nBuying only one looks like a saving and leaves half the problem in place. A customer who is told \"we have backup power\" should ask both questions: what covers the first minute, and what covers the eighth hour?",
+          "followups": [
+            "Why are power failures such a common cause of outages?",
+            "What protects a data center from fire and water?",
+            "How do these protections relate to a recovery site?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.ups-vs-generator.card-plain": 1,
+        "isc-availability.ups-vs-generator.card-example": 1,
+        "isc-availability.ups-vs-generator.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.replication-objectives",
+      "hash": "0617f0e7b3d3",
+      "answers": [
+        {
+          "id": "isc-availability.replication-objectives.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A theater keeps an understudy who knows the part and can walk on if the lead falls ill. The show goes on, and the audience may hardly notice. A replicated system is an understudy: a second copy, kept up to date, ready to step in.\n\nKeeping it in another city adds protection, because a flood that closes one building does not reach the other. And for a system that can never be down, such as an online store in December, waiting to rebuild from a backup would take far too long. The understudy has to be dressed and standing in the wings.",
+          "followups": [
+            "What is failover?",
+            "How do mirroring and replication differ?",
+            "Can the copy also do useful work every day?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.replication-objectives.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' web store runs in Chicago, and every change is copied to a second site in Dallas. On the busiest day of the year, Chicago loses power. Dallas takes over in four minutes, and customers see a short delay.\n\nThe next week an employee deletes 500 products by mistake. The deletion is copied to Dallas within a second, as every change is, so the products are gone from both. Panda recovers them from the previous night's **backup**.\n\nReplication did all three of its jobs in the first event. The second was never one of them.",
+          "followups": [
+            "Why couldn't the copy ignore the deletion?",
+            "Would synchronous copying work between Chicago and Dallas?",
+            "What if both sites were in Chicago?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.replication-objectives.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Take a store that sells $30,000 an hour. If a copy takes over in 4 minutes, the failure costs about $2,000 in sales. If the store must be rebuilt from backups over 10 hours, it costs $300,000, and some of those customers do not return. For such a system, a live copy pays for itself in one bad afternoon.\n\nThe mistake to avoid is treating it as the whole answer. A company that stops taking backups because \"everything is replicated\" is well protected against a power failure and has nothing at all against an employee's wrong click or an attack.",
+          "followups": [
+            "How does a mirror spread ransomware?",
+            "Which recovery metric does quick failover improve?",
+            "Which systems do not need replication?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.replication-objectives.card-plain": 1,
+        "isc-availability.replication-objectives.card-example": 1,
+        "isc-availability.replication-objectives.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.sync-vs-async-replication",
+      "hash": "99bd78002028",
+      "answers": [
+        {
+          "id": "isc-availability.sync-vs-async-replication.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine giving someone a message. By phone, you wait until they say \"got it,\" and only then hang up. By postcard, you drop it in the mailbox and get on with your day. The phone call is certain but holds you up. The postcard costs you no time, but if the mailbox burns down that evening, nobody ever knows what you wrote.\n\n**Synchronous** replication is the phone call, and **asynchronous** is the postcard. The farther apart the two sites are, the longer each wait lasts, which is why long distances usually mean postcards.",
+          "followups": [
+            "How much data could asynchronous replication lose?",
+            "Which method fits an RPO of nearly zero?",
+            "Is mirroring closer to synchronous or asynchronous?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.sync-vs-async-replication.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. takes 40 orders a minute. Its **asynchronous** copy, 1,500 miles away, runs about 15 seconds behind. When the main site fails without warning, the last 15 seconds never arrived: about 10 orders that customers believe they placed.\n\nWith a **synchronous** copy, those 10 orders would be safe, because none is complete until the second site confirms it. But over 1,500 miles every order would wait for that confirmation, and checkout would slow down for everyone.\n\nKodiak settles on a synchronous copy in a nearby city for the orders and an asynchronous one far away for a regional disaster.",
+          "followups": [
+            "How could Kodiak find the 10 missing orders?",
+            "Why not rely on the nearby copy alone?",
+            "Do both copies still need a backup?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.sync-vs-async-replication.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We replicate everything, so we can't lose data\" is true of one kind and false of the other. A manager who does not know which one the company uses may promise customers something that the system cannot deliver.\n\nWhat the lost seconds are worth depends on the business. A few unsaved website visits do not matter. A few transfers at a payments company mean money that moved with no record of it, and customers whose balances are wrong. On the other hand, paying for synchronous copying where a small loss is harmless slows every transaction, every day, to protect something nobody would miss.",
+          "followups": [
+            "Which metric says how much loss is acceptable?",
+            "Can a company use both methods?",
+            "Does either method protect against mistakes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.sync-vs-async-replication.card-plain": 1,
+        "isc-availability.sync-vs-async-replication.card-example": 1,
+        "isc-availability.sync-vs-async-replication.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.mirroring-not-backup",
+      "hash": "3540a152b363",
+      "answers": [
+        {
+          "id": "isc-availability.mirroring-not-backup.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A mirror shows how you look now. A photograph shows how you looked yesterday. If you spill coffee on your shirt, the mirror shows the stain at once, because that is what mirrors do. Only the photograph remembers the clean shirt.\n\nA mirrored system copies every change the moment it happens, and it cannot tell a good change from a bad one. Ransomware scrambles a file, and the mirror faithfully scrambles its own. A backup is the photograph: older, and for that very reason still good. A mirror protects against losing a **machine**, and a backup protects against losing the **past**.",
+          "followups": [
+            "Why is RAID not a backup either?",
+            "How can backups be kept safe from ransomware?",
+            "What is a mirror good for, then?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.mirroring-not-backup.card-example.v1",
+          "preset": "card-example",
+          "text": "At 10:02 a.m., ransomware encrypts 90,000 files at Cub Co. The mirror in the next building shows the same 90,000 files encrypted at 10:02 a.m. Switching over to it would only bring up a second set of unreadable files.\n\nCub also has a backup from midnight, kept offline where the attack could not reach it. It cleans its servers and restores that copy. The work of that morning has to be entered again, but the customer list, the ledger, and the orders are back.\n\nA disk failure at 10:02 would have been the opposite story: the mirror would have taken over at once.",
+          "followups": [
+            "How could Cub lose less than a morning's work?",
+            "What if the backup had been connected to the network?",
+            "How far back should backups reach?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.mirroring-not-backup.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company with two data centers in step with each other feels very safe, and against fire or a failed machine it is. But if someone encrypts its files and there is no older copy, only two choices remain: pay the criminals and hope, or go on without the records. Without its receivables it cannot even say who owes it money.\n\nMost damage is less dramatic. An employee deletes the wrong table, or a faulty update garbles a year of prices. It happens to every company sooner or later, and the mirror repeats each mistake in an instant.",
+          "followups": [
+            "What are the objectives of mirroring?",
+            "What does the 3-2-1 rule add?",
+            "What if damage is discovered weeks later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.mirroring-not-backup.card-plain": 1,
+        "isc-availability.mirroring-not-backup.card-example": 1,
+        "isc-availability.mirroring-not-backup.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.raid-failures-survived",
+      "hash": "2777cfb51a38",
+      "answers": [
+        {
+          "id": "isc-availability.raid-failures-survived.card-plain.v1",
+          "preset": "card-plain",
+          "text": "RAID makes several disks act as one, so that a broken disk need not stop the system. The levels differ in how much spare information they keep.\n\nRAID 0 keeps none, so losing any disk loses everything. RAID 1 keeps a full second copy. RAID 5 is cleverer: it stores **parity**, which works like a sum. If you know that three numbers were 4, 7, and 5 and add up to 16, you can lose the 7 and still work it out: 16 - 4 - 5 = 7. One lost disk can be recalculated, but not two. RAID 6 keeps a second set of parity, so it can recover two.",
+          "followups": [
+            "What is striping?",
+            "How does RAID 10 combine the two ideas?",
+            "How much space does each level give up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.raid-failures-survived.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s accounting server has six disks in **RAID 5**. On Friday evening one fails. The system keeps running, and the warning email goes to someone on vacation. On Sunday a second disk fails, and everything on the server is lost.\n\nAt **RAID 6**, the server would have survived both failures. At **RAID 0**, it would have been lost on Friday.\n\nRAID 5 did what it promises: it survived one failure and gave Grizzly time to act. Nobody used the time. The array was unprotected from the first failure until a new disk could be put in and rebuilt.",
+          "followups": [
+            "What would Grizzly need to recover on Monday?",
+            "What monitoring would have helped?",
+            "Why do large arrays often use RAID 6?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.raid-failures-survived.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Disks wear out, so the question is not whether one will fail but what happens that day. The answer depends on a setting that no accountant ever sees. Someone who picked RAID 0 because it was fast has made the ledger more fragile than a single disk would be, since any one of the disks can now take it down.\n\nRAID 5 brings a subtler risk. After one failure the system looks normal, so there is no pressure to hurry, and the company is one more failure away from losing the data. Knowing the numbers turns \"it's still working\" into \"replace that disk today.\"",
+          "followups": [
+            "Why is RAID not a substitute for backups?",
+            "Which level suits a ledger database?",
+            "How does RAID affect availability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.raid-failures-survived.card-plain": 1,
+        "isc-availability.raid-failures-survived.card-example": 1,
+        "isc-availability.raid-failures-survived.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.raid-usable-space",
+      "hash": "2b390437dc0a",
+      "answers": [
+        {
+          "id": "isc-availability.raid-usable-space.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Protection takes up room. Eight disks of 2 TB could hold 16 TB, but part of that has to be set aside for the information that rebuilds a lost disk.\n\nRAID 5 sets aside one disk's worth, which is enough to rebuild any one disk. RAID 6 sets aside two disks' worth, so it can rebuild any two. RAID 10 simply writes everything twice, so half the space goes to second copies. It is like packing a suitcase: every spare shirt you take for safety is space you cannot use for something else.",
+          "followups": [
+            "How would RAID 0 use the eight disks?",
+            "Which disk failures does RAID 10 survive?",
+            "Does RAID 5 keep all its parity on one disk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.raid-usable-space.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the total space.** 8 × 2 TB = 16 TB. This is what the disks hold before any protection.\n2. **RAID 5: take off one disk.** Parity uses the space of one disk, so 8 - 1 = 7 disks hold data, and 7 × 2 TB = **14 TB**.\n3. **RAID 6: take off two disks.** Two sets of parity use two disks' worth, so 8 - 2 = 6 disks hold data, and 6 × 2 TB = **12 TB**.\n4. **RAID 10: take half.** Every disk has a twin with the same contents, so 16 TB ÷ 2 = **8 TB**.\n\nThe usual slip is to take off 1 TB instead of one **disk** for RAID 5, which gives 15 TB. The space given up is always a whole disk's worth, whatever size the disks are.",
+          "followups": [
+            "What would five 4 TB disks give?",
+            "How many failures does each of these survive?",
+            "Why accept less space with RAID 6?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.raid-usable-space.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that needs 15 TB and buys eight 2 TB disks has done the arithmetic for 16 TB and forgotten the protection. Whichever of these levels it chooses, the server will be full before the project is finished, and more disks have to be bought in a hurry.\n\nThe figures also put a price on safety. Going from RAID 5 to RAID 6 costs 2 TB here and lets the system survive a second failure. That is a decision about how much risk to accept, and management can make it sensibly only when someone shows what each choice gives up.",
+          "followups": [
+            "When is a second failure most likely to matter?",
+            "Is RAID 0 ever a sensible choice?",
+            "Does more RAID protection reduce the need for backups?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.raid-usable-space.card-plain": 1,
+        "isc-availability.raid-usable-space.card-steps": 1,
+        "isc-availability.raid-usable-space.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.bia-purpose",
+      "hash": "2abb3a67c3a7",
+      "answers": [
+        {
+          "id": "isc-availability.bia-purpose.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Decide what you would carry out of a burning house before there is a fire. In the smoke you would grab whatever is nearest.\n\nA business impact analysis has a company do that thinking on a calm day. It goes through each part of the business and asks: if this stopped, what would it cost us after an hour, a day, a week? Some answers are money. Others are a broken contract, a missed legal deadline, or customers who never come back. The answers show which systems deserve the quickest and most expensive protection, and which can wait.",
+          "followups": [
+            "What are the steps in a BIA?",
+            "Who should take part in the analysis?",
+            "Which metrics come out of it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.bia-purpose.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. goes through its systems. If orders stop for a day, it loses about $250,000 in sales. If payroll is late, it may break the law and will certainly lose its employees' trust. If the training website is down for a month, hardly anyone would care.\n\nThen comes a surprise. A small program prints shipping labels, and nobody had thought of it as important. Without labels, though, nothing can leave the warehouse, so losing it for a day costs as much as losing the order system.\n\nPolar moves the label program to the top of the list. Its recovery costs little, and the analysis was the only thing that pointed to it.",
+          "followups": [
+            "What recovery objectives might the label program get?",
+            "How would the impact change after a week?",
+            "Which recovery site suits the training website?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.bia-purpose.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without this analysis, money for protection goes to the biggest system or the loudest manager. A company may pay for a second data center and leave unprotected the one small program that everything else depends on.\n\nIt is worse on the day itself. When ten systems are down and IT can restore two at a time, someone has to choose. If nobody has worked out the order beforehand, the choice is made by whoever is shouting, while the function that brings in the cash waits its turn. Hours of lost sales then follow from a question that could have been settled in a meeting.",
+          "followups": [
+            "How does a BIA feed the recovery plan?",
+            "What kinds of impact should be considered?",
+            "How does a BIA decide what comes back first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.bia-purpose.card-plain": 1,
+        "isc-availability.bia-purpose.card-example": 1,
+        "isc-availability.bia-purpose.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.bia-steps",
+      "hash": "3e97b2b101c6",
+      "answers": [
+        {
+          "id": "isc-availability.bia-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each step needs the answer from the one before, which is the easiest way to remember the order.\n\nYou cannot say what a stoppage would cost until you have listed what could stop. You cannot say how quickly something must be back until you know what each hour costs. You cannot work out which people and equipment you need until you know how quick you have to be. And you cannot put everything in line until all of that is on the table. The two targets in the middle are the **RTO**, how soon it must be running again, and the **RPO**, how much recent work may be lost.",
+          "followups": [
+            "What kinds of impact are assessed in step 2?",
+            "What counts as a resource in step 4?",
+            "Where does the maximum tolerable downtime come from?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.bia-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. works through billing:\n\n1. Billing is critical, and it depends on the invoicing server and the customer database.\n2. A day without it is a nuisance. After a week, about $500,000 of invoices would be late.\n3. Koala wants it back within 24 hours and will accept losing 4 hours of data.\n4. That takes a warm site, a backup every 4 hours, and two trained people.\n5. Billing comes back before the company newsletter, which can wait a month.\n\nThe nightly backup Koala had been running would not have met the target in step 3. The analysis found that before a crash did.",
+          "followups": [
+            "What if only one trained person were available?",
+            "Which of these targets is the RPO?",
+            "How would the newsletter's analysis look different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.bia-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skipping steps gives targets that mean nothing. If step 2 is left out, every department says its system is critical and must be back in an hour, and the bill is so large that nothing gets approved. Or IT starts at the other end, looks at what its present equipment can do, and calls that the objective. The target is then always met on paper and may have nothing to do with what the business can survive.\n\nWorking in order ties each dollar of protection to a loss it prevents. Management can then defend the spending, and can also defend leaving some systems with very little.",
+          "followups": [
+            "How are the RTO and RPO used afterward?",
+            "What makes an impact grow over time?",
+            "What document follows from the BIA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.bia-steps.card-plain": 1,
+        "isc-availability.bia-steps.card-example": 1,
+        "isc-availability.bia-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.rto-vs-rpo",
+      "hash": "43a520fb7530",
+      "answers": [
+        {
+          "id": "isc-availability.rto-vs-rpo.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your laptop dies while you are writing a report. Two things now matter. How long until you have another laptop and can go on? And when did you last save?\n\nThe first is the **recovery time objective**. It looks forward from the crash, at the wait. The second is the **recovery point objective**. It looks backward, at the work that is gone and has to be done again. They are separate problems. A new laptop in five minutes does not bring back a day of unsaved writing, and saving every minute does not get you a laptop any sooner.",
+          "followups": [
+            "Which of these does backup frequency control?",
+            "Can the RPO be zero?",
+            "Who sets these objectives?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.rto-vs-rpo.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has set an RPO of 1 hour and an RTO of 4 hours for its order system. It crashes at 2:00 p.m. The last copy was made at 1:15 p.m., and the system is running again at 7:30 p.m.\n\n- **Data lost:** 1:15 to 2:00 is 45 minutes. That is within the hour allowed, so the RPO was met.\n- **Time to restore:** 2:00 to 7:30 is 5 hours 30 minutes. That is more than 4 hours, so the RTO was missed.\n\nGrizzly does not need more frequent copies. It needs a quicker way to bring the system back.",
+          "followups": [
+            "How could Grizzly shorten its recovery?",
+            "What if the last copy had been at noon?",
+            "How does the maximum tolerable downtime relate to this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.rto-vs-rpo.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mix them up, and the company buys the wrong cure. If the trouble is that restoring takes two days, copying the data every ten minutes will not help. If the trouble is that a day of orders disappears, a faster recovery site only brings back an incomplete system sooner.\n\nEach has its own victims. A missed RTO keeps customers waiting, and some go elsewhere. A missed RPO leaves orders that customers placed and the company has forgotten, or payments that were received and are not on record. Those are harder to repair, because the company may not know what it is missing.",
+          "followups": [
+            "What happens when backups do not match the RPO?",
+            "Which recovery sites suit a short RTO?",
+            "How does replication affect each objective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.rto-vs-rpo.card-plain": 1,
+        "isc-availability.rto-vs-rpo.card-example": 1,
+        "isc-availability.rto-vs-rpo.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.rto-vs-mtd",
+      "hash": "9db141d74da8",
+      "answers": [
+        {
+          "id": "isc-availability.rto-vs-mtd.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your train leaves at 9:00, and nothing you do after that will put you on it. That is the **maximum tolerable downtime**: the point where the damage cannot be undone, or is so bad that it hardly matters.\n\nNobody plans to reach the platform at 9:00 exactly. You aim for 8:40, because there may be a line or a wrong turn. That is the **recovery time objective**: the target you set for yourself, with some room before the real deadline. The deadline comes from the business, and the target has to fit inside it. A plan to arrive at 9:15 is not a plan.",
+          "followups": [
+            "How does a company find its maximum tolerable downtime?",
+            "How much room should be left between them?",
+            "How does the RPO differ from both?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.rto-vs-mtd.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s analysis shows that if its online store is down for more than 48 hours, many customers will move to a competitor for good. The MTD is 48 hours.\n\nIT's recovery plan depends on a cold site and needs about 60 hours. Even a perfect recovery would come 12 hours too late, so 60 hours cannot be the RTO.\n\nCub moves to a warm site and sets an RTO of 24 hours. After the store is back, it will take staff perhaps 10 hours to enter the orders taken by phone in the meantime. That still leaves 14 hours to spare.",
+          "followups": [
+            "Would a hot site be worth it for Cub?",
+            "What if one function depends on two systems?",
+            "How can Cub prove it can meet 24 hours?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.rto-vs-mtd.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the target is longer than the limit, the company can follow its plan to the letter, meet its objective, and still lose the business. Everyone would report success while the customers left.\n\nSetting the two equal is nearly as risky, because something always takes longer than expected: a part is late, a password fails, the first restore has to be repeated. With no room between them, any delay does lasting harm. Putting the two numbers side by side takes a minute, and it shows whether the recovery site and the backup method are good enough, or whether management has been comforting itself.",
+          "followups": [
+            "Which recovery site fits a 48-hour limit?",
+            "Where do these figures appear in the plan?",
+            "What happens if the MTD changes as the business grows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.rto-vs-mtd.card-plain": 1,
+        "isc-availability.rto-vs-mtd.card-example": 1,
+        "isc-availability.rto-vs-mtd.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.agreed-service-time",
+      "hash": "1f8512f52d95",
+      "answers": [
+        {
+          "id": "isc-availability.agreed-service-time.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A shop that opens from nine to five is not letting anyone down at midnight. The door is locked, and nobody was told otherwise. If the door is locked at noon, that is different.\n\n**Agreed service time** is the opening hours that the provider promised in the contract. **Downtime** is being closed during those hours. So the same broken server may count in full, in part, or not at all, depending on when it broke. Before you can say how well a provider did, you have to know what hours it agreed to.",
+          "followups": [
+            "What is a service level agreement?",
+            "Does scheduled maintenance count as downtime?",
+            "How do these two make the availability percentage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.agreed-service-time.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' agreement covers its accounting system from 8 a.m. to 6 p.m., Monday through Friday. On Tuesday the system fails at 5 p.m. and comes back at 9 p.m.\n\nIt was off for four hours, but only the hour from 5 to 6 p.m. falls inside the agreed time. So the **downtime is 1 hour**. On Saturday it is off all day for maintenance, and that adds nothing.\n\nAn employee who tried to work late on Tuesday lost four hours and is annoyed. Under the agreement, the provider owes Panda an explanation for one.",
+          "followups": [
+            "What if Panda needs the system in the evenings?",
+            "How would an around-the-clock agreement count this outage?",
+            "What is Panda's availability for that week?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.agreed-service-time.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two providers may both promise 99.9% and be promising very different things, because the percentage applies only to the agreed hours. A company that sells online at night and signs for business hours has no claim at all when its store goes down on a Saturday, its busiest time. The provider will show a report of 100%, and the report will be right.\n\nThe time to notice this is before signing. Afterward, the loss belongs to the customer, along with the argument. The hours in the agreement should match the hours in which the business would really be hurt.",
+          "followups": [
+            "How much downtime does 99.9% allow?",
+            "Who checks the provider's availability reports?",
+            "How should month-end close affect the agreed hours?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.agreed-service-time.card-plain": 1,
+        "isc-availability.agreed-service-time.card-example": 1,
+        "isc-availability.agreed-service-time.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.availability-percentage",
+      "hash": "4ddf795bd4fa",
+      "answers": [
+        {
+          "id": "isc-availability.availability-percentage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Availability is a grade: of the time you were promised, how much did you get?\n\nYou were promised 200 hours in the month and got all but 3, so the grade is a little under 100%. The eight hours on Sunday do not affect it, because Sunday was never part of the promise. A school does not mark a student absent on a holiday.\n\nThat is why the first job is always to sort the outages. Ask of each one whether it fell inside the agreed hours, and only then do the division.",
+          "followups": [
+            "What if the agreement covered every hour of the month?",
+            "What is a typical availability target?",
+            "Does the percentage show how many outages there were?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.availability-percentage.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Sort the outages.** The agreement covers business hours only. The 3 hours fell inside them and count. The 8 hours on Sunday did not, so they are not downtime under this agreement.\n2. **Find the time the system was up.** 200 - 3 = 197 hours.\n3. **Divide by the agreed service time.** 197 ÷ 200 = 0.985, or **98.5%**.\n\nThe tempting mistake is to count both outages: 200 - 11 = 189, and 189 ÷ 200 = 94.5%. That charges the provider for hours it never promised. The denominator has to follow the agreement too, so it is the 200 business hours, not every hour in the month.",
+          "followups": [
+            "Would 98.5% meet a 99% commitment?",
+            "How would the Sunday outage change an around-the-clock figure?",
+            "How many hours could fail under a 99% promise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.availability-percentage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This figure decides whether the provider kept its promise, so both sides have a reason to calculate it their way. A customer who counts the Sunday outage gets 94.5% and makes an accusation that the contract does not support. A provider who divides by all 720 hours in the month can report (720 - 3) ÷ 720 = 99.6% and look better than it was.\n\nThe honest answer is 98.5%. If the promise was 99%, the provider missed it, and the customer has a sound case. A company that accepts the provider's percentage without asking what it was divided by may never find that out.",
+          "followups": [
+            "What records does a customer need to check this?",
+            "What should happen when the target is missed?",
+            "How does this differ from availability based on MTBF?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.availability-percentage.card-plain": 1,
+        "isc-availability.availability-percentage.card-steps": 1,
+        "isc-availability.availability-percentage.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.sla-allowed-downtime",
+      "hash": "eba92fe57d2f",
+      "answers": [
+        {
+          "id": "isc-availability.sla-allowed-downtime.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"99.5% available\" sounds like \"practically always.\" Turn it around, and it says that the system may be off half a percent of the time and the provider has still kept its word.\n\nHalf a percent of a month is not nothing. Around the clock for 30 days is 720 hours, so half a percent is a little over three and a half hours. That could be a few minutes here and there, or one long outage on the morning you had to pay your suppliers. The percentage treats them exactly the same.",
+          "followups": [
+            "How much downtime would 99.9% allow?",
+            "What if the agreement covered business hours only?",
+            "Does the promise limit any single outage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.sla-allowed-downtime.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the agreed service time.** Around the clock for 30 days is 30 × 24 = 720 hours.\n2. **Find the share that may be lost.** 100% - 99.5% = 0.5%.\n3. **Apply it to the hours.** 720 × 0.5% = **3.6 hours**, which is 3 hours 36 minutes.\n\nWatch the decimal: 0.5% is 0.005, not 0.05 or 0.5. Using 0.05 gives 36 hours, a day and a half of permitted downtime. The other slip is to start from the wrong hours. Here the agreement runs around the clock, so nights and weekends belong in the 720.",
+          "followups": [
+            "How would a 31-day month change the answer?",
+            "What was the availability if it was down 5 hours?",
+            "How many minutes does 99.9% allow in a month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.sla-allowed-downtime.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People compare providers by percentages that look almost alike. But 99.5% allows 3.6 hours a month, and 99.9% allows 0.72 hours, about 43 minutes. The promise that seems a shade weaker permits five times as much downtime.\n\nTurning it into hours before signing lets a company ask the real question: could we stand to lose three and a half hours, all at once, on the last day of the month? If the answer is no, the agreement is wrong for this system, even if the provider keeps it perfectly. The customer would have the bad day and no claim.",
+          "followups": [
+            "How do these hours relate to the RTO?",
+            "Can the agreement exclude scheduled maintenance?",
+            "How can a provider raise its availability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.sla-allowed-downtime.card-plain": 1,
+        "isc-availability.sla-allowed-downtime.card-steps": 1,
+        "isc-availability.sla-allowed-downtime.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.mtbf-vs-mttr",
+      "hash": "8941ada9a0dc",
+      "answers": [
+        {
+          "id": "isc-availability.mtbf-vs-mttr.card-plain.v1",
+          "preset": "card-plain",
+          "text": "With a car, you care about two things: how often it breaks down, and how long it sits in the shop when it does. The first is the **MTBF**, the average stretch between breakdowns, and you want it long. The second is the **MTTR**, the average repair, and you want it short.\n\nThey are independent. An old car that needs a five-minute fix every month may trouble you less than a new one that fails once a year and waits six weeks for a part. To know how much driving you will get, you need both numbers.",
+          "followups": [
+            "How do the two combine into availability?",
+            "What raises the MTBF?",
+            "What lowers the MTTR?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.mtbf-vs-mttr.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. compares two servers:\n\n| Server | MTBF | MTTR | Share of time up |\n|---|---:|---:|---:|\n| A | 1,000 hours | 20 hours | 1,000 ÷ 1,020 = 98.0% |\n| B | 200 hours | 1 hour | 200 ÷ 201 = 99.5% |\n\nServer B fails five times as often, and yet it is up for more of the time, because it is running again within the hour. Kodiak still thinks about which one hurts less. For its order desk, a one-hour gap can be managed and a 20-hour one cannot, so it chooses B.",
+          "followups": [
+            "When would Kodiak prefer server A?",
+            "How could the repair time of server A be cut?",
+            "Would an SLA measure this differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.mtbf-vs-mttr.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two numbers point to different spending. If a system fails too often, the money should go to better hardware, spare components, and more careful changes. If it fails rarely but stays down for a day, the money should go to alerts, spare parts, and written repair steps. A company that knows only \"it was down 20 hours last month\" may buy a new server when what it needed was someone to notice the failure sooner.\n\nLooking at one number alone also flatters. A supplier may boast of the time between failures and say nothing about how long customers wait for a repair.",
+          "followups": [
+            "Which is often cheaper to improve?",
+            "How does monitoring reduce repair time?",
+            "Is MTTR the same as the RTO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.mtbf-vs-mttr.card-plain": 1,
+        "isc-availability.mtbf-vs-mttr.card-example": 1,
+        "isc-availability.mtbf-vs-mttr.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.availability-from-mtbf-mttr",
+      "hash": "4c9e09440f2a",
+      "answers": [
+        {
+          "id": "isc-availability.availability-from-mtbf-mttr.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A system lives in a loop: it runs for a while, breaks, gets fixed, and runs again. Here one trip around the loop is 285 hours of running and 15 hours of fixing, 300 in all. Out of every 300 hours, you get 285 good ones, or 95%.\n\nThe other 5% sounds small. In a month of 720 hours, it is 36 hours of waiting for repairs. And it is an average. One month may have a single failure, and the next may have four.",
+          "followups": [
+            "Why isn't the MTBF alone the denominator?",
+            "How is this different from SLA availability?",
+            "What would a repair time of zero mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.availability-from-mtbf-mttr.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the length of one full cycle.** The system runs for 285 hours and is then repaired for 15: 285 + 15 = 300 hours.\n2. **Find the share of the cycle it is running.** 285 ÷ 300 = 0.95, or **95%**.\n\nThe slip to avoid is leaving the repair time out of the denominator. Someone who takes 15 hours off 285 and divides by 285 gets (285 - 15) ÷ 285 = 94.7%. That treats the repair as part of the 285 hours, but the 285 are all running time, and the repair comes on top.",
+          "followups": [
+            "What if the repair time were cut to 5 hours?",
+            "What MTBF would give 99% with this MTTR?",
+            "Can this figure prove an SLA was met?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.availability-from-mtbf-mttr.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The formula shows a manager two ways to improve and lets them compare. Halving the repair time gives 285 ÷ (285 + 7.5) = 97.4%. Doubling the time between failures gives 570 ÷ (570 + 15) = 97.4%, the very same result. Making a system fail half as often may mean replacing it. Repairing it in half the time may take an alert, a spare part on the shelf, and a page of instructions.\n\nA company that looks only at failures will probably choose the expensive route. Its users would have seen no difference between the two: the system would be there just as often.",
+          "followups": [
+            "What other steps shorten repairs?",
+            "How does change management affect the MTBF?",
+            "Does automatic failover change the MTTR?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.availability-from-mtbf-mttr.card-plain": 1,
+        "isc-availability.availability-from-mtbf-mttr.card-steps": 1,
+        "isc-availability.availability-from-mtbf-mttr.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.incremental-vs-differential",
+      "hash": "851fbefabccd",
+      "answers": [
+        {
+          "id": "isc-availability.incremental-vs-differential.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two people keep notes after a big Sunday meeting. One writes down each evening only what happened that day. The other rewrites, each evening, everything that has happened since Sunday.\n\nThe first is **incremental**: short notes, but you need every page to know the whole story. The second is **differential**: the notes get longer each night, but the latest page has it all. The only difference is where each starts counting from. The first counts from last night, whatever kind of copy that was. The second always counts from the last complete copy.",
+          "followups": [
+            "Which one makes restoring simpler?",
+            "What resets a differential backup's size?",
+            "When would a full backup every night be better?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.incremental-vs-differential.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. takes a full backup on Friday night. About 10 GB of new data is added every day after that:\n\n| Night | Incremental copies | Differential copies |\n|---|---:|---:|\n| Saturday | 10 GB | 10 GB |\n| Sunday | 10 GB | 20 GB |\n| Monday | 10 GB | 30 GB |\n\nOn the first night the two are identical. After that, the incremental stays small, because it starts from the night before, and the differential grows, because it always starts from Friday. After the next full backup on Friday, the differential drops back to 10 GB and begins to climb again.",
+          "followups": [
+            "Which copies would Koala need after a Tuesday crash?",
+            "How much storage has each method used by Monday?",
+            "What if the same file changes every day?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.incremental-vs-differential.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who mixes the two up may throw away what they need. A technician who believes that last night's incremental holds the whole week deletes the earlier ones to save space. The backups still run every night without an error. When the server fails, only Friday's full copy and one day of changes are left, and the days between are gone for good.\n\nThe names appear in reports and contracts too. A company that buys a backup service should know which one it is getting, because that decides how many pieces have to be found, in order, on the worst day of the year.",
+          "followups": [
+            "Which type uses the least storage?",
+            "How many backup sets does each restore need?",
+            "How should old backups be cleared out safely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.incremental-vs-differential.card-plain": 1,
+        "isc-availability.incremental-vs-differential.card-example": 1,
+        "isc-availability.incremental-vs-differential.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.backup-tradeoffs",
+      "hash": "bd9d7a06788f",
+      "answers": [
+        {
+          "id": "isc-availability.backup-tradeoffs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can do the work now or do it later. A **full** backup does all of it now: it copies everything every time, which is slow, but when you need it there is one complete copy to put back. An **incremental** backup does as little as possible now, and the bill arrives on the day of the crash, when all the little pieces must be put back one after another.\n\nA **differential** backup splits the difference. Most companies mix them, with a full copy on the weekend, when nobody is working, and smaller ones on weeknights.",
+          "followups": [
+            "Why must incrementals be restored in order?",
+            "How does the RTO affect the choice?",
+            "Which type needs the most storage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.backup-tradeoffs.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. must be able to restore its ledger within 6 hours. A full backup takes 9 hours, and the systems are quiet for only 5 hours each night, so full backups run on weekends. For the weeknights it compares:\n\n- **Incremental:** 20 minutes a night. A restore takes 5 hours for the full copy, plus up to 5 incrementals at 30 minutes each: 7.5 hours. Too slow.\n- **Differential:** up to 90 minutes a night. A restore takes 5 hours for the full copy, plus 45 minutes for the latest differential: 5 hours 45 minutes. Just in time.\n\nThe quickest backup would have missed the target.",
+          "followups": [
+            "How could Grizzly shorten the restore further?",
+            "What if data keeps growing every year?",
+            "How would Grizzly confirm these restore times?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.backup-tradeoffs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Backup time is noticed every night, because it slows systems down and staff complain. Restore time is invisible until a disaster. So companies naturally choose what makes the nights easy, and nobody mentions that the choice has lengthened the worst day of the year.\n\nThe people who pay are the customers and staff who wait while a week of small backups is loaded one by one, and the company that loses sales for each extra hour. Before choosing the fastest backup, someone should ask how long the restore takes and whether the business can wait that long.",
+          "followups": [
+            "Which objective is about restore speed?",
+            "Does replication avoid this trade-off?",
+            "What happens if one incremental is unreadable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.backup-tradeoffs.card-plain": 1,
+        "isc-availability.backup-tradeoffs.card-example": 1,
+        "isc-availability.backup-tradeoffs.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.backups-needed-to-restore",
+      "hash": "50b899c65b66",
+      "answers": [
+        {
+          "id": "isc-availability.backups-needed-to-restore.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An incremental restore is like catching up on a TV series: you have to watch every episode in order, or the story makes no sense. A differential restore is like watching the first episode and then the latest one, which opens with a complete recap.\n\nSaturday's full backup is the start in both cases. With **incrementals**, each night holds only that day's changes, so Sunday, Monday, and Tuesday are all needed. With **differentials**, Tuesday's copy already holds everything since Saturday, so Sunday's and Monday's add nothing. Whatever happened after Tuesday night's backup is lost either way.",
+          "followups": [
+            "Why does the order matter for incrementals?",
+            "What if Tuesday's differential is damaged?",
+            "How could the work after Tuesday night be protected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.backups-needed-to-restore.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. takes a full backup on Friday night and a partial one every other night. On Thursday morning the server dies.\n\n- With **incrementals**, Cub needs Friday's full copy, then Saturday's, Sunday's, Monday's, Tuesday's, and Wednesday's: six sets.\n- With **differentials**, it needs Friday's full copy and Wednesday's: two sets.\n\nThen Cub finds that Sunday's copy cannot be read. With differentials, that changes nothing. With incrementals, the chain breaks: Cub can rebuild the data safely only up to Saturday night, although Monday's, Tuesday's, and Wednesday's copies are perfectly good.",
+          "followups": [
+            "How would a restore test have helped Cub?",
+            "What would full backups every night need?",
+            "What if the crash came on Saturday morning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.backups-needed-to-restore.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing the list beforehand tells a company what it must not lose. With incrementals, every set since the last full backup is essential, and one bad copy in the middle takes with it all the days that follow. With differentials, only two sets matter, but both must be good.\n\nIt also makes the recovery time realistic. A plan may allow an hour for \"restoring the backup\" when there are six to load in order. The staff who discover that during an outage then have to tell customers that the system will be back tonight, not this morning.",
+          "followups": [
+            "Why should restores be tested beforehand?",
+            "Which method suits a short RTO better?",
+            "How long should each backup set be kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.backups-needed-to-restore.card-plain": 1,
+        "isc-availability.backups-needed-to-restore.card-example": 1,
+        "isc-availability.backups-needed-to-restore.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.backup-misses-rpo",
+      "hash": "7b444bee18db",
+      "answers": [
+        {
+          "id": "isc-availability.backup-misses-rpo.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bus that comes once a day, always on time, is no use to someone who needs one every four hours. The bus is not late. The timetable is wrong.\n\nThis company said that it can bear to lose 4 hours of work. But if the system fails just before the nightly backup, a whole day of work has never been copied anywhere. The people running the backups have done nothing wrong, and doing the job more carefully would not help. The schedule itself cannot deliver what was promised, and that is what makes it a problem of **design**.",
+          "followups": [
+            "What backup schedule would meet a 4-hour RPO?",
+            "Could replication solve this instead?",
+            "What would an operating deviation look like here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.backup-misses-rpo.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. sets an RPO of 2 hours for its order system and backs it up every 6 hours, at 2 a.m., 8 a.m., 2 p.m., and 8 p.m. The log shows that every backup for the past year succeeded.\n\nThe system fails at 1:45 p.m. The last copy is from 8 a.m., so 5 hours 45 minutes of orders are lost, nearly three times what Polar said it could stand.\n\nReviewing the log more often would have changed nothing. Polar has to back up at least every 2 hours or copy the data continuously to a second system.",
+          "followups": [
+            "What is the most Polar could lose under this schedule?",
+            "What if Polar raised its RPO to 6 hours?",
+            "Does this affect the RTO as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.backup-misses-rpo.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nothing about this problem draws attention. Every morning the report says that the backup succeeded, and it is true. The gap appears only when someone puts the schedule next to the objective, and often the two are in different documents written by different people.\n\nIf the company provides a service, its customers may have been told that at most 4 hours of data are at risk. They have planned around that, and it is not so. When the crash comes, they lose up to a day of records and learn that the promise could never have been kept, not even on a good day.",
+          "followups": [
+            "How does a design deficiency affect a SOC 2 report?",
+            "Who should compare the schedule with the objective?",
+            "What other mismatches like this are common?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.backup-misses-rpo.card-plain": 1,
+        "isc-availability.backup-misses-rpo.card-example": 1,
+        "isc-availability.backup-misses-rpo.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.evaluating-backup-strategy",
+      "hash": "2e319d30257d",
+      "answers": [
+        {
+          "id": "isc-availability.evaluating-backup-strategy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think about a spare house key. Is it for the lock you have now, or the old one? Is it kept somewhere other than inside the house? Have you ever tried it in the door? Is it hidden, rather than under the mat for any passerby? And does someone else know where it is?\n\nA backup needs the same five answers: recent enough, somewhere else, known to work, protected from strangers, and with instructions that another person can follow. A \"no\" to any one of them can leave you standing outside, however good the other four are.",
+          "followups": [
+            "What can go wrong with an untested backup?",
+            "Why encrypt a backup?",
+            "What does the 3-2-1 rule cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.evaluating-backup-strategy.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. looks well prepared. It backs up nightly, which meets its 24-hour RPO. The copies are encrypted and kept in another city, and the restore steps are written down. Nobody has ever restored one.\n\nThen the main server fails. The staff follow the steps and find that the customer database is missing. It was renamed five months ago, and the backup job has been skipping it ever since, reporting success each night for the files it did copy.\n\nFour answers were yes. The one \"no\" was the one that mattered, and a single trial restore in any of those five months would have shown it.",
+          "followups": [
+            "What monitoring could have flagged the missing database?",
+            "What can Kodiak do now about the lost data?",
+            "Which SOC 2 criterion covers restore tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.evaluating-backup-strategy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each question stands for a different way to lose. Backups that are too far apart lose a day of orders. A copy in the same building burns with the original. An untested one turns out to be empty. One with no instructions waits for the only person who knew how.\n\nThe question about encryption is a different danger: the backup itself can do the harm. An unprotected copy that is lost on the way to storage hands thousands of customers' details to whoever finds it, and the company's main systems were never touched. The people harmed gain nothing from the fact that the servers were secure.",
+          "followups": [
+            "Why keep one copy offline?",
+            "What finding is a backup kept beside production?",
+            "How long should backups be kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.evaluating-backup-strategy.card-plain": 1,
+        "isc-availability.evaluating-backup-strategy.card-example": 1,
+        "isc-availability.evaluating-backup-strategy.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.three-two-one-rule",
+      "hash": "4006c10145ab",
+      "answers": [
+        {
+          "id": "isc-availability.three-two-one-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Take your family photos. They are on your laptop, on a small drive in a drawer, and in online storage. That is three copies, on more than one kind of storage, with one of them away from home. You already follow the 3-2-1 rule.\n\nEach number guards against a different piece of bad luck. **Three**, because any one copy may turn out to be unreadable. **Two** kinds of storage, because the same kind can fail in the same way. **One** elsewhere, because a fire takes everything in the house. It is a rule of thumb, easy to remember and easy to check.",
+          "followups": [
+            "What does immutable mean for a backup?",
+            "Does a mirrored copy count toward the three?",
+            "What kinds of storage could be the two types?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.three-two-one-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. keeps its data on the main server, a copy on a second set of disks, and another on tape. All three are in the same room. Three copies: yes. Two types of storage: yes. One off site: **no**.\n\nA pipe bursts over the weekend, and all three are ruined.\n\nHad Grizzly sent the tape to a vault across town each week, it would have had last week's data. That tape would also have been out of reach of ransomware, which can travel over the network to the second set of disks but cannot get to a tape on a shelf.",
+          "followups": [
+            "Is a weekly tape often enough?",
+            "Could cloud storage replace the tape?",
+            "What else threatens a copy in the same room?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.three-two-one-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Copies that share a weakness fail together. A company with two backups connected to its own network feels doubly safe, but attackers look for backups first, since a company that can restore its files has far less reason to pay. If both copies are encrypted along with the originals, the count of three was only a number.\n\nSomeone reviewing a backup plan can use the rule as a quick test: name each copy, say what it is stored on, and say where it is. If one fire, one fault, or one attacker could reach them all, the company has, in effect, a single copy.",
+          "followups": [
+            "How does an offline copy get updated?",
+            "What does retention add to this rule?",
+            "Which SOC 2 criterion mentions offsite backups?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.three-two-one-rule.card-plain": 1,
+        "isc-availability.three-two-one-rule.card-example": 1,
+        "isc-availability.three-two-one-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.retention-vs-detection",
+      "hash": "fe5713dc390a",
+      "answers": [
+        {
+          "id": "isc-availability.retention-vs-detection.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A shop's security camera keeps ten days of recordings and then records over the oldest. On Monday the owner notices that a necklace is gone, and it turns out it was taken 16 days ago. Every recording that is left shows the empty spot. The day of the theft has been erased.\n\nBackups that are kept for only ten days behave the same way. All ten were made after the data went bad, so they are ten careful copies of bad data. How many you have does not matter if none of them reaches back far enough.",
+          "followups": [
+            "How does a grandfather-father-son rotation work?",
+            "How far back should monthly copies reach?",
+            "Does more frequent backup help here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.retention-vs-detection.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. keeps 7 daily, 4 weekly, and 12 monthly backups. A faulty update damaged its price file 12 days ago, and someone notices today.\n\nNone of the 7 daily copies helps, since the oldest is a week old. The weekly copies are 7, 14, 21, and 28 days old. The one from 14 days ago was made **before** the damage, so Koala restores the price file from it and enters again the few price changes made since.\n\nWith daily copies alone, there would have been nothing clean to go back to. The weekly copies took up little space and saved the file.",
+          "followups": [
+            "What if the damage were 40 days old?",
+            "Why not simply keep every daily backup?",
+            "How could Koala have noticed sooner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.retention-vs-detection.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A crash is noticed in seconds. Quiet damage is not: a wrong formula, a slow corruption, or an intruder who waits. It often comes to light at month-end or quarter-end, when someone reconciles an account, and by then a short backup history has already copied over the last good version.\n\nThe company must then rebuild the records by hand, from invoices and bank statements, or report figures it cannot support. Keeping a few weekly and monthly copies costs little by comparison. The length of time to keep them should come from an honest answer to one question: how long could this go wrong before we saw it?",
+          "followups": [
+            "Which controls help detect corruption sooner?",
+            "How do retention and the RPO differ?",
+            "What work must be redone after an older restore?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.retention-vs-detection.card-plain": 1,
+        "isc-availability.retention-vs-detection.card-example": 1,
+        "isc-availability.retention-vs-detection.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.soc-2-availability-criteria",
+      "hash": "38d450e496a6",
+      "answers": [
+        {
+          "id": "isc-availability.soc-2-availability-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The three criteria ask whether a service will be there when its customers need it, from three sides.\n\n**Is it big enough?** (A1.1) A system can fail simply because too many people use it. **Is it protected?** (A1.2) That means power, cooling, backups, and somewhere else to run. **Does the protection work?** (A1.3) Somebody has to have tried the recovery plan and restored a backup.\n\nThe last two are easy to confuse. Having a backup belongs to A1.2. Having shown that it can be restored belongs to A1.3. A company can pass the first and fail the second with the same backup.",
+          "followups": [
+            "Do the common criteria apply as well?",
+            "Where does a recovery site belong?",
+            "What evidence would support A1.1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.soc-2-availability-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. hosts order software for 300 businesses. Its service auditor finds generators, nightly backups kept in another city, and a recovery test in March that went well. A1.2 and A1.3 look good.\n\nThen in November, with every customer selling at once, the storage fills up and the service stops for six hours. No machine broke, and no disaster happened. Nobody at Kodiak had been watching how full the system was, though it had been climbing since summer.\n\nThat is **A1.1**: monitoring capacity and adding to it in time. The recovery plan was no help, because there was nothing to recover from.",
+          "followups": [
+            "Is the missing monitoring a design deficiency?",
+            "What would good capacity monitoring look like?",
+            "How would this affect Kodiak's SOC 2 report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.soc-2-availability-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that depends on a hosted system can lose days of business if it goes down, and it cannot inspect the provider's data center itself. These criteria tell it what a service auditor looked at on its behalf, but only if the report includes the availability category. A report on security alone does not say whether the backups can be restored.\n\nThey also stop a provider from pointing to equipment as proof. Generators and backup tapes make a good tour for customers. What protects them is that someone watches the load and has actually tried the recovery, and those are the parts a tour never shows.",
+          "followups": [
+            "Which controls map to A1.2?",
+            "What happens if a recovery test is skipped?",
+            "What are availability service commitments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.soc-2-availability-criteria.card-plain": 1,
+        "isc-availability.soc-2-availability-criteria.card-example": 1,
+        "isc-availability.soc-2-availability-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-availability.quarterly-recovery-tests-missed",
+      "hash": "76ad7ece98a9",
+      "answers": [
+        {
+          "id": "isc-availability.quarterly-recovery-tests-missed.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your dentist tells you to come every six months, and you go once in two years. The advice was good. You did not follow it. If your dentist had never told you to come back at all, the advice itself would have been the problem.\n\nHere the rule, a test each quarter, is a sensible one. Had people followed it, it would have done its job. They performed it once and skipped the other three, so the failure is in the **doing**, not in the rule. That is what \"operating\" means in this setting.",
+          "followups": [
+            "What would make this a design deficiency?",
+            "Does it matter whether the one test passed?",
+            "Which availability criterion does this affect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.quarterly-recovery-tests-missed.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. runs a hosting service, and its policy calls for a trial restore every month. The service auditor asks for the 12 records and gets 9. The other three fell in the summer, after the person who did the restores left. That is an **operating deviation**: 3 of 12 were not performed.\n\nFor a second system, the auditor asks for the restore records and learns that no policy requires any. Nobody skipped anything, because nobody was ever told to do it. That is a **design deficiency**.\n\nIn both cases some backups went untested. What Polar must do about it is different.",
+          "followups": [
+            "How should Polar fix each problem?",
+            "Does a good reason for skipping change the finding?",
+            "How do these findings reach the report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-availability.quarterly-recovery-tests-missed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Systems change all year. A test in January says little about whether the company could recover in October, after new software, new staff, and a new storage system. Customers who were told \"we test every quarter\" believed that someone had checked recently, and for most of the year nobody had.\n\nNaming the failure correctly leads to the right repair. The plan does not need rewriting. It needs a person who owns the task, a date on the calendar, and someone who notices when it slips. A company that responds by drafting a better policy will have a better policy that is still not followed.",
+          "followups": [
+            "What would the service auditor test here?",
+            "What types of recovery test could be used?",
+            "What did the untested months put at risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-availability.quarterly-recovery-tests-missed.card-plain": 1,
+        "isc-availability.quarterly-recovery-tests-missed.card-example": 1,
+        "isc-availability.quarterly-recovery-tests-missed.card-matters": 1
+      }
+    }
+  ]
+}

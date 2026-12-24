@@ -266,7 +266,14 @@ export type AskAiQuestion = {
    *  (src/components/Exam/simulation/text.ts). */
   | { kind: "simulation"; task: TbsQuestion }
   /** A flashcard (plugins/flashcards.ts), in the book's Markdown. */
-  | { kind: "flashcard"; title: string; front: string; back: string }
+  | {
+      kind: "flashcard";
+      title: string;
+      front: string;
+      back: string;
+      /** Whether it is worked with numbers (presets.ts). */
+      calculation: boolean;
+    }
 );
 
 export type AskAiMeta = { version: unknown };

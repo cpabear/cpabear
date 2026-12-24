@@ -1,0 +1,757 @@
+{
+  "chapter": "tcp-intercompany-transactions-in-consolidated-returns",
+  "cards": [
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.s-and-b-items",
+      "hash": "92ad3da36f26",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.s-and-b-items.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When two companies in the same group deal with each other, both have something to report, but not at the same time. The regulations need names for the two halves, so they borrow the first letters of seller and buyer.\n\nS made its profit on the day of the deal. B's half comes later, when it does something with what it bought: resells it, depreciates it, or deducts it. The labels exist so that one can wait for the other. S's half sits on a shelf until B's half arrives to be paired with it.",
+          "followups": [
+            "What tells S how much to report each year?",
+            "Can the same member be S and B in different deals?",
+            "What if B never has a corresponding item?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.s-and-b-items.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 1, Grizzly Inc. sells land with a basis of $40,000 to its consolidated subsidiary Den Builders for $70,000. In Year 3, Den Builders sells the land to an outsider for $85,000.\n\n- **Grizzly is S.** Its intercompany item is a $30,000 gain, made in Year 1 and held back until Year 3.\n- **Den Builders is B.** Its corresponding item is a $15,000 gain in Year 3, measured from the $70,000 it paid.\n\nTogether they come to $45,000, which is $85,000 - $40,000: what one company would have made on the land.",
+          "followups": [
+            "What if Den Builders had sold for $60,000?",
+            "Why does Den Builders use $70,000 as its basis?",
+            "Would the gain be long-term?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.s-and-b-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mixing up the halves can tax the same profit twice or not at all. If the buyer keeps the price it paid as its basis and nobody reports the seller's held-back gain, that profit disappears from the return. If the buyer is given the seller's old basis and the seller also reports its gain, it is taxed twice.\n\nWho reports what also matters after the group's total is right. Each subsidiary's own income changes the parent's basis in that subsidiary's stock, so putting a gain on the wrong member changes the tax when one of them is sold.",
+          "followups": [
+            "How does S's gain affect the parent's stock basis?",
+            "When does S report its gain if B leaves?",
+            "Do interest and rent have S and B items too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.s-and-b-items.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.s-and-b-items.card-example": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.s-and-b-items.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.matching-rule-effect",
+      "hash": "37c821aaf959",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.matching-rule-effect.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Selling to a company in your own group is like moving money from one pocket to another. You have not earned anything yet, so there is nothing to tax yet. But the seller did set a price above its cost, and that profit is real once someone outside the family pays it.\n\nSo the rule touches only the calendar. The seller writes down its gain and waits. When the buyer resells the item, or uses it up a little each year, the seller reports its gain in step. By the end, every dollar has been reported once.",
+          "followups": [
+            "What is the recomputed corresponding item?",
+            "What if the buyer leaves before it resells?",
+            "Does the rule work the same way for losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.matching-rule-effect.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. sells goods that cost $60,000 to its consolidated subsidiary Cub Supply for $100,000 in Year 1, a $40,000 profit. Cub Supply resells a quarter of them to customers in Year 1 and the rest in Year 2.\n\n- **Year 1:** Polar reports 25% × $40,000 = $10,000.\n- **Year 2:** Polar reports the other $30,000.\n\nThe total is still $40,000. All that the rule did was move $30,000 of it from Year 1 to Year 2, the year in which customers bought those goods.",
+          "followups": [
+            "What does Cub Supply report on its resales?",
+            "What if goods remain unsold after Year 2?",
+            "How would the timing work for equipment instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.matching-rule-effect.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who thinks of these gains as eliminated drops them for good. Take a $60,000 gain on land sold inside the group. Forgetting it when the land is finally sold to an outsider leaves $60,000 out of income, or $12,600 of tax at 21%, plus interest when the IRS finds it.\n\nThe gap can be long. Land may sit in the group for fifteen years, and the people who sold it will be gone. A running schedule of deferred items is what keeps the gain from being lost, and a buyer of the company will ask to see it.",
+          "followups": [
+            "What events end the deferral early?",
+            "How does this compare with consolidated financial statements?",
+            "Can the group choose to report the gain right away?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.matching-rule-effect.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.matching-rule-effect.card-example": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.matching-rule-effect.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.character-and-holding-period",
+      "hash": "43601a914134",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.character-and-holding-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine that the two companies were one company all along. How long has that one company owned the asset? Since the first of them bought it, so the two stretches of ownership are joined end to end.\n\nAnd what is the asset to that one company: an investment, or something it sells for a living? To answer, you look at what both of them do. If the first company buys and sells such property as its business, passing it to a sister company that calls it an investment does not wash that history away.",
+          "followups": [
+            "Does the buyer's holding period restart for depreciation?",
+            "Which activities make a corporation a dealer?",
+            "Does the seller's deferred gain change character too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.character-and-holding-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Two sales inside the Bear Co. group:\n\n- **Kodiak Realty** holds land as an investment for five years, then sells it to Bear, which also holds it as an investment. Bear resells it to an outsider three months later. The periods are added, so both members' gains are **long-term**.\n- **Den Builders** sells building lots to customers for a living. It sells a lot to Bear for $130,000, and Bear, holding it as an investment, resells it for $150,000. Because Den Builders is a dealer, Bear's $20,000 gain **may be ordinary**, although Bear never sold a lot before.",
+          "followups": [
+            "When does Den Builders report its own gain?",
+            "Why does ordinary or capital matter to a corporation?",
+            "What if Bear were the dealer instead of Kodiak?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.character-and-holding-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A corporation pays 21% on ordinary income and capital gain alike, so the character seems not to matter. It does when the group has capital losses, because only capital gain can absorb them. Call a $20,000 dealer profit a capital gain, and the group uses up $20,000 of capital losses it had no right to use, which understates tax by $4,200.\n\nThat is the shuffle this rule blocks. Without it, a group could route each lot through a sister company that \"invests\" and turn ordinary business profit into capital gain whenever it had losses to use.",
+          "followups": [
+            "How long can a group carry a capital loss?",
+            "How are the group's capital gains and losses netted?",
+            "Does the same rule apply to depreciable property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.character-and-holding-period.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.character-and-holding-period.card-example": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.character-and-holding-period.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-inventory-profit",
+      "hash": "3e078e133060",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-inventory-profit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The parent marked its goods up by $80,000 when it sold them to its own subsidiary. A markup between relatives means nothing until a customer pays it. Customers bought three-quarters of the goods this year, so three-quarters of the markup has really been earned.\n\nThe last quarter is sitting in the subsidiary's warehouse. As far as the group is concerned, those goods have only moved from one shelf to another, so the $20,000 markup on them waits until somebody outside buys them.",
+          "followups": [
+            "What profit does the subsidiary report on the resale?",
+            "When is the remaining $20,000 reported?",
+            "What if the subsidiary never sells the rest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-inventory-profit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the whole intercompany profit.** $200,000 - $120,000 = $80,000.\n2. **Take the part sold to outsiders.** 75% of the goods have left the group: 75% × $80,000 = **$60,000**. The parent reports this now.\n3. **Defer the rest.** 25% is in ending inventory: 25% × $80,000 = $20,000. It waits for the year in which the subsidiary sells those goods.\n\nCheck: $60,000 + $20,000 = $80,000. Apply the percentages to the **profit**, not the price. Taking 25% of the $200,000 selling price would defer $50,000, which includes the parent's own cost.",
+          "followups": [
+            "How is this shown when computing consolidated taxable income?",
+            "What happens next year if everything sells?",
+            "Would a loss on the goods be deferred too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-inventory-profit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A group that taxes the full $80,000 pays 21% × $20,000 = $4,200 on goods no customer has bought. One that defers all $80,000 leaves out $60,000 it has earned, an understatement of $12,600.\n\nThe error also repeats itself. A manufacturer sells to its distributor every year, so each year starts with old deferred profit to bring in and ends with new profit to defer. A preparer who forgets last year's $20,000 when those goods sell has turned a delay into a permanent omission.",
+          "followups": [
+            "How do beginning and ending deferred profits work together?",
+            "Do the financial statements defer the same profit?",
+            "What if the subsidiary leaves with the goods unsold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-inventory-profit.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-inventory-profit.card-steps": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-inventory-profit.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale",
+      "hash": "862f06430b25",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In Year 1, the land only changed drawers inside the same family of companies. No outsider paid anything, so the tax return says nothing.\n\nIn Year 3, an outsider pays $150,000 for land that cost the family $100,000. The family made $50,000, and that is what gets taxed. But two members are involved, so it is split: Kodiak sold for $60,000 more than its cost, and the other member paid $160,000 and got only $150,000. A gain of $60,000 and a loss of $10,000 make the $50,000.",
+          "followups": [
+            "What if the outside price had been $180,000?",
+            "Why isn't the buyer's $10,000 loss disallowed?",
+            "What if the land were never resold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Year 1: compute the seller's gain and hold it.** $160,000 - $100,000 = $60,000. The land is still inside the group, so nothing is reported.\n2. **Year 3: compute the buyer's result.** Its basis is the price it paid: $150,000 - $160,000 = -$10,000, a **$10,000 loss**.\n3. **Year 3: release the seller's gain.** The land has left the group, so Kodiak reports its full **$60,000**.\n4. **Check against a single corporation.** $60,000 - $10,000 = $50,000, and $150,000 - $100,000 = $50,000.\n\nThe slip is to shrink Kodiak's gain to $50,000 because the land fell in value. Kodiak's amount was fixed in Year 1. The drop belongs to the buyer.",
+          "followups": [
+            "Is the net $50,000 long-term capital gain?",
+            "What if the outside sale were at $90,000?",
+            "How do these amounts change stock basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The buyer's own books show a $10,000 loss in Year 3. A preparer who looks only at the member that made the sale reports that loss and misses Kodiak's $60,000 gain, fixed two years earlier and long since filed away. The return then shows a $10,000 loss where there was a $50,000 gain: a $60,000 error, worth $12,600 at 21%.\n\nReporting the gain in Year 1 instead is wrong the other way. The group pays $12,600 two years early, on a sale that brought in no money from outside.",
+          "followups": [
+            "How should a group keep track of deferred gains?",
+            "What if Kodiak leaves the group in Year 2?",
+            "Would separate returns have taxed Year 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-steps": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-loss",
+      "hash": "35434d237a64",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A group holding land that has dropped in value would love to deduct the loss without giving up the land. Selling it to a sister company looks like a way to do that. The rules see through it: the group still owns the land, so nothing has been lost yet.\n\nBut the loss is only parked, not thrown away. When the sister company sells to a real outsider, the drop in value is final and the loss is allowed. Related parties outside a consolidated group can be treated more harshly, with the seller's loss gone for good.",
+          "followups": [
+            "What happens to a loss between ordinary related parties?",
+            "What if the land recovers its value before resale?",
+            "Can the group use the loss if the buyer leaves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-loss.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 1, Den Builders sells investment land with a basis of $90,000 to Cub Supply, a member of the same consolidated group, for $70,000. The $20,000 loss is deferred. In Year 4, Cub Supply sells the land to an outsider for $75,000.\n\n- **Year 1:** nothing is reported.\n- **Year 4:** Den Builders takes its $20,000 loss into account, and Cub Supply reports a $5,000 gain.\n\nThe group's net loss is $15,000, the same as $90,000 - $75,000 for a single corporation. It is a capital loss, so it can offset only the group's capital gains.",
+          "followups": [
+            "What if Cub Supply resold for $95,000?",
+            "What happens if the group has no capital gains?",
+            "Would the loss be lost if they filed separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "There are two ways to get this wrong. Deducting the loss at once claims a loss the group has not really suffered. On $20,000, that understates tax by up to $4,200, and the IRS will take it back with interest.\n\nTreating the loss as disallowed is the quieter mistake. A preparer who knows the related-party rule from other returns may write the loss off, and years later nobody remembers to claim it when the land is sold outside. The group then pays tax on more than it made, and only a careful schedule of deferred items would have shown it.",
+          "followups": [
+            "Why does the consolidated rule defer rather than disallow?",
+            "When does the acceleration rule release a loss?",
+            "Does a deferred loss affect stock basis right away?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-loss.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-loss.card-example": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-sale",
+      "hash": "b3dcb60f58c0",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The machine did not change, and it did not leave the group. But the buying member paid $60,000 more than the seller's remaining cost, so it gets to depreciate $60,000 more. Left alone, that would give the group extra deductions just for shuffling a machine between two of its own companies.\n\nSo for every extra dollar the buyer deducts, the seller reports a dollar of its gain. That is $10,000 out and $10,000 in each year, and the group ends up exactly where it would have been. The seller's income is ordinary because it cancels an ordinary deduction.",
+          "followups": [
+            "What happens after the sixth year?",
+            "Can the buyer claim bonus depreciation on the machine?",
+            "How is the original $90,000 depreciated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-sale.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the intercompany gain.** $150,000 - $90,000 = $60,000. None of it is taxed at the time of the sale.\n2. **Find the buyer's extra depreciation.** The same $60,000 is the extra basis the buyer received, and it is straight-line over 6 years: $60,000 ÷ 6 = $10,000 a year.\n3. **Match the seller's gain to it.** The seller reports **$10,000 a year**, as ordinary income, for six years: 6 × $10,000 = $60,000.\n\nThe buyer also goes on depreciating the first $90,000 on the seller's old schedule, and nothing offsets that part. The slip is to match the seller's gain to the buyer's **total** depreciation instead of only the extra.",
+          "followups": [
+            "What if the buyer sells the equipment early?",
+            "Why is the seller's income ordinary, not capital?",
+            "What if the seller had sold at a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the match, a group could manufacture deductions. Sell each old machine to a sister company at a markup, and the group would write off $60,000 it never spent, saving $12,600 of tax at 21%, then do it again with the next machine.\n\nThe error in practice is usually innocent. The buyer's fixed asset system records $150,000 and depreciates all of it, while the seller's books show the machine as gone. If nobody adds the seller's $10,000 each year, the group overstates its deductions for six years running and owes tax for all of them.",
+          "followups": [
+            "Do the consolidated financial statements make the same adjustment?",
+            "What if the seller leaves in Year 3?",
+            "Does this rule apply to buildings too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-sale.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-sale.card-steps": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-resale",
+      "hash": "b38cbb32b0da",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-resale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The seller's gain was being let out slowly, one slice for each year of the buyer's extra depreciation. After two years, two of the six slices are out.\n\nThen the machine is sold to a stranger. The buyer has no more depreciation to take, so there is nothing left to pace the seller against. The outside sale is also the moment a single company would have been taxed on whatever profit remained. So the last four slices, $40,000, come out together.",
+          "followups": [
+            "Does the buyer report its own gain or loss as well?",
+            "What if only half the equipment were sold?",
+            "What if the buyer kept the machine for all six years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-resale.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the yearly amount.** The gain follows the buyer's extra depreciation: $60,000 ÷ 6 = $10,000 a year.\n2. **Add up what has been reported.** Two years: 2 × $10,000 = $20,000.\n3. **Release the rest.** $60,000 - $20,000 = **$40,000**, reported by the seller in the year of the outside sale.\n\nThe usual slip is to keep reporting $10,000 for four more years. The schedule depended on the buyer's depreciation, and that stopped with the sale. The buyer's own gain or loss, the outside price less its remaining basis, is reported separately on top of the $40,000.",
+          "followups": [
+            "How is the buyer's remaining basis computed?",
+            "What would the group's total gain be?",
+            "What if the subsidiary's stock were sold instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-resale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The tax lands on a company that has nothing to do with this year's sale. The member that sold the machine two years ago picks up $40,000 of income, or $8,400 of tax at 21%, while the cash from the outside buyer goes to another member. Unless the members have agreed how to share tax, one of them feels cheated.\n\nIt is easy to miss too. The buyer's records give its own gain correctly, and nothing in them mentions the deferred $40,000. Only a group-level schedule does, and without it the income is never reported.",
+          "followups": [
+            "How do members usually share the group's tax?",
+            "Does the $40,000 raise the parent's stock basis?",
+            "Is the remaining gain ordinary or Section 1231?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-resale.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-resale.card-steps": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-resale.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-interest-and-fees",
+      "hash": "688be7e6ec4b",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-interest-and-fees.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The parent counts $65,000 as income and the subsidiary counts the same $65,000 as a deduction. Add the two companies together and the amounts wipe each other out, with no help from anyone.\n\nIt is like paying rent to your spouse out of a joint household. One of you is up, the other is down, and the household has what it had. Trouble starts only when someone \"helps\" by crossing out one side, because then the other side no longer has anything to cancel it.",
+          "followups": [
+            "What if the subsidiary must capitalize the fees?",
+            "Why do dividends need an adjustment but interest does not?",
+            "Does intercompany interest count toward the business interest limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-interest-and-fees.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. earns $300,000, which includes $18,000 of rent from its consolidated subsidiary Honey Supply. Honey Supply earns $90,000 after deducting that rent.\n\nConsolidated taxable income is $300,000 + $90,000 = **$390,000**, with no adjustment. To see that this is right, take both sides out: Polar would have $282,000 and Honey Supply $108,000, which is also $390,000.\n\nRemove only Polar's rent income as \"intercompany,\" and the total falls to $372,000. That is $18,000 too low, because Honey Supply's deduction is still in the numbers.",
+          "followups": [
+            "What if Honey Supply had not paid the rent yet?",
+            "How would an $18,000 dividend be handled instead?",
+            "Does the rent change Polar's basis in Honey Supply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-interest-and-fees.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The word \"elimination\" tempts people to delete whatever is marked intercompany. Deleting the parent's $65,000 of income while leaving the subsidiary's deduction understates taxable income by $65,000, which is $13,650 of tax at 21%. Deleting only the deduction overpays by the same amount.\n\nThe exception is worth watching for. If the subsidiary adds the fees to the cost of a building instead of deducting them, the parent's income has nothing to cancel it this year. The parent's profit on the work is then deferred and reported as the building is depreciated.",
+          "followups": [
+            "How is the deferred profit on capitalized fees measured?",
+            "Which intercompany items do need an adjustment?",
+            "Would separate returns treat the interest differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-interest-and-fees.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-interest-and-fees.card-example": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-interest-and-fees.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-vs-outside-dividends",
+      "hash": "6abc4c5fbeb2",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-vs-outside-dividends.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A dividend from a member is cash moving from one pocket of the group to another. The profit behind it was already taxed on the group's return when the subsidiary earned it, so the parent leaves it out completely. The subsidiary is worth less after paying, so the parent's basis in its stock drops.\n\nAt 79% ownership, the company is just short of membership. It files and pays tax on its own, and its dividend is income from an outsider. The parent reports it, then takes the ordinary deduction that softens tax on dividends between corporations.",
+          "followups": [
+            "What percentage is the deduction at 79% ownership?",
+            "Why does excluding differ from a 100% deduction?",
+            "What happens if basis falls below zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-vs-outside-dividends.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. files a consolidated return with Cub Supply, which it owns entirely. It also owns 79% of Sun Bear Sporting, a domestic corporation. Each pays Bear a $50,000 dividend.\n\n- **Cub Supply:** Bear reports $0 and lowers its basis in the Cub Supply stock by $50,000.\n- **Sun Bear Sporting:** Bear reports $50,000 and deducts 65% × $50,000 = $32,500, assuming the taxable income limit does not bind. The other $17,500 is taxed, for $3,675 at 21%. Its stock basis does not change.\n\nOne more point of ownership would have made Sun Bear Sporting a member.",
+          "followups": [
+            "When does the taxable income limit apply?",
+            "What if Bear owned only 15% of the payer?",
+            "Would the group's CTI include Sun Bear's income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-vs-outside-dividends.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two mistakes are common, and both cost real tax. One is to exclude the member's dividend and also claim a dividends-received deduction on it, which deducts income that was never reported. The other is to exclude a dividend from a 79%-owned company because the parent plainly controls it. On $50,000, that leaves $17,500 of taxable income off the return.\n\nSkipping the basis reduction shows up later. If the parent excludes $50,000 and keeps its old basis, it understates its gain by $50,000 when it sells the subsidiary's stock.",
+          "followups": [
+            "What else changes the parent's basis in the stock?",
+            "Does an excluded dividend count in the deduction's limit?",
+            "What if the member distributes land instead of cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-vs-outside-dividends.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-vs-outside-dividends.card-example": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-vs-outside-dividends.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members",
+      "hash": "d7de02e7db4e",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The subsidiary hands its parent a piece of land instead of cash. Normally a corporation that gives appreciated property to a shareholder is taxed as if it had sold it. Inside a consolidated group, the land has not really gone anywhere, so the $30,000 profit is set aside until an outsider buys it.\n\nFor the parent, it is a $90,000 dividend that happens to be made of dirt. It pays no tax on it, records the land at $90,000, and lowers its investment in the subsidiary by the same $90,000, because the subsidiary is now worth that much less.",
+          "followups": [
+            "When does the subsidiary report the $30,000?",
+            "What if the land were worth less than its basis?",
+            "What if the shareholder were not a member?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Subsidiary's gain.** Treat the distribution as a sale at value: $90,000 - $60,000 = **$30,000**. The land is still in the group, so the gain is deferred.\n2. **Parent's basis in the land.** Property received as a distribution takes its fair market value: **$90,000**.\n3. **Parent's basis in the stock.** The parent excludes the $90,000 distribution, and its stock basis falls by the full value, **$90,000**.\n\nTo check, suppose the parent later sells the land for $90,000. It has no gain of its own, and the subsidiary's $30,000 is reported then, which equals $90,000 - $60,000. The usual slip is to reduce the stock basis by $60,000, the land's old basis.",
+          "followups": [
+            "What if the parent sells the land for $110,000?",
+            "Does the subsidiary's gain later raise the stock basis?",
+            "What if stock basis were only $70,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A group can move property to the member that will use it without paying tax to do so. Paid to an outside shareholder, the same dividend would cost the subsidiary 21% × $30,000 = $6,300 at once, with no cash from the land to pay it.\n\nThe bookkeeping has to follow, though. The parent now shows the land at $90,000. If it sells at that price and its own records show no gain, the subsidiary's $30,000 will be missed unless someone has kept the schedule. And forgetting to lower the stock basis hides $90,000 of gain when the subsidiary is sold.",
+          "followups": [
+            "What happens to the gain if the subsidiary is sold?",
+            "How is a loss on distributed property treated?",
+            "Is a cash dividend between members treated differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-steps": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.acceleration-rule",
+      "hash": "d89f859b6553",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.acceleration-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A deferred gain is waiting for the buying member to do something with the property. If the seller or the buyer leaves the family, that wait can never end properly: they are strangers now, and the gain between them has become a real sale to an outsider.\n\nSo the group settles up at the door. Just before the departure, while both are still members, the seller's remaining gain is reported. That timing keeps the income on the group's return, rather than sending it along with the company that is leaving.",
+          "followups": [
+            "What if the whole group is bought by another group?",
+            "How much is accelerated if part was already reported?",
+            "Does the rule apply to deferred losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.acceleration-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 2, Cub Supply sold land to Den Builders at a $90,000 gain. Both are subsidiaries of Grizzly Inc. and members of its consolidated group, so the gain was deferred. In Year 5, Grizzly sells all of its Den Builders stock to an outsider. Den Builders still owns the land.\n\nCub Supply reports the **$90,000** immediately before Den Builders leaves, on the Grizzly group's Year 5 return. Nobody sold the land in Year 5.\n\nHad Grizzly sold Cub Supply instead, the result would be the same, because it is enough that either side leaves.",
+          "followups": [
+            "What is Den Builders' basis in the land afterward?",
+            "What if the gain were on equipment being depreciated?",
+            "How does the $90,000 affect Grizzly's stock basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.acceleration-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A parent negotiating the sale of a subsidiary needs to know what the sale itself sets off. A $90,000 deferred gain adds $18,900 of tax at 21% in the year of the deal, to the seller's group, with no extra cash from the buyer. Found after closing, it comes out of the seller's profit.\n\nIt can also soften the blow. When the departing company is the one with the gain, reporting it first raises the parent's basis in that company's stock, so the gain on selling the stock is smaller. Leaving that step out taxes the same $90,000 twice.",
+          "followups": [
+            "Which other items does a departing member take along?",
+            "Who is liable for the tax on the accelerated gain?",
+            "Can the group avoid this by selling the land first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.acceleration-rule.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.acceleration-rule.card-example": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.acceleration-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet",
+      "hash": "059e2c577139",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start by adding what the two companies say they earned, $430,000. Then ask which of those dollars came from each other rather than from the outside world.\n\nThe $30,000 dividend is just the subsidiary's own profit handed upward, so counting it would count that profit twice. And of the $50,000 markup on goods sold to the subsidiary, 40% is on goods no customer has bought yet. Take out both, and what remains is what the pair earned from outsiders: $380,000.",
+          "followups": [
+            "Why doesn't the subsidiary's income change for the dividend?",
+            "What happens to the $20,000 next year?",
+            "Where would capital gains enter this computation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the separate incomes.** $330,000 + $100,000 = $430,000.\n2. **Exclude the dividend.** The parent's figure includes $30,000 from its own subsidiary: $430,000 - $30,000 = $400,000.\n3. **Defer the profit on unsold goods.** Only the part still in the subsidiary's inventory waits: 40% × $50,000 = $20,000, and $400,000 - $20,000 = **$380,000**.\n\nNothing is added back to the subsidiary for the dividend it paid, since a dividend is never deducted. That is what sets it apart from interest or fees, which cancel by themselves. The other slip is to remove all $50,000 of profit, which gives $350,000.",
+          "followups": [
+            "What is the tax on $380,000?",
+            "What if the group also had a capital loss?",
+            "What if last year's deferred profit was $15,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each wrong adjustment has a price. Skip both, and the group pays 21% × $50,000 = $10,500 on money no outsider ever paid it. Remove all of the inventory profit, and it leaves out $30,000 it did earn, owing $6,300 plus interest.\n\nThe worksheet also hands something to next year. The $20,000 deferred now has to be added when those goods are sold. A group that starts each year's worksheet fresh, without last year's list, never picks it up.",
+          "followups": [
+            "What other items are computed on group totals?",
+            "How do fees between the two companies affect this?",
+            "How does this year's result change stock basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-steps": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-adjustments",
+      "hash": "3695c0a8ba01",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-adjustments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The parent's basis in a subsidiary is a running record of how much taxed money it has in the investment. When the subsidiary earns a profit, the group pays tax on it, so the record goes up. When profit leaves as a dividend, or is spent on tax, there is less in there, so it goes down. When the group deducts the subsidiary's losses, it has used up part of the investment on its return.\n\nIt works much like an owner's basis in a partnership. The aim is the same: income is taxed once, and a loss is deducted once.",
+          "followups": [
+            "When during the year are the adjustments made?",
+            "Can basis fall below zero?",
+            "How do adjustments work with a chain of subsidiaries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-adjustments.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries starts the year with a $300,000 basis in Panda Retail, a wholly owned consolidated subsidiary. This year Panda Retail has $80,000 of taxable income and $5,000 of tax-exempt bond interest. It is allocated $16,800 of federal income tax and pays Panda a $40,000 cash dividend.\n\n$300,000 + $80,000 + $5,000 - $16,800 - $40,000 = **$328,200**\n\nIf Panda sold the stock at year-end for $350,000, its gain would be $21,800, not the $50,000 it would have been without the adjustments.",
+          "followups": [
+            "Why does tax-exempt interest increase basis?",
+            "What if Panda Retail had lost $80,000 instead?",
+            "Does a deferred intercompany gain count this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-adjustments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a subsidiary earns $100,000 and keeps it. The group pays tax on that income, and the stock becomes worth about that much more. If basis stayed put, selling the stock would tax the same $100,000 again, another $21,000.\n\nLosses run the other way. The group deducts a $100,000 loss on its return, and without a basis reduction it would claim the same loss a second time when it sold the shares. A group that has not kept these records for years has to rebuild them at the time of the sale, when a mistake is most expensive.",
+          "followups": [
+            "How does the parent's basis start?",
+            "Do separate-return subsidiaries get these adjustments?",
+            "What records does the group need to keep?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-adjustments.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-adjustments.card-example": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-adjustments.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation",
+      "hash": "648c9b6fe1e2",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture the subsidiary as a box the parent put $400,000 into. During the year the box earned $100,000, and the group paid tax on it, so it counts as already-taxed money. Then $21,000 went out to cover the tax, and $30,000 went out to the parent as a dividend.\n\nWhat stayed inside is $49,000. The parent's basis goes up by exactly that. If the parent sold the box tomorrow, only an increase in value beyond these already-taxed dollars would be a gain.",
+          "followups": [
+            "Why is federal income tax not deductible?",
+            "What if the dividend had been $130,000?",
+            "How would tax-exempt income change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with opening basis:** $400,000.\n2. **Add the income taxed on the group's return.** $400,000 + $100,000 = $500,000.\n3. **Subtract the subsidiary's share of the tax.** Federal income tax is not deductible, so it is not already inside the $100,000: $500,000 - $21,000 = $479,000.\n4. **Subtract the dividend.** The parent excluded it from income and has taken that money out: $479,000 - $30,000 = **$449,000**.\n\nLeaving out step 3 gives $470,000. A quick check is to ask how much of the year's profit stayed in the company: $100,000 - $21,000 - $30,000 = $49,000, the same as the increase in basis.",
+          "followups": [
+            "What gain results from selling at $500,000?",
+            "What if the group used a $100,000 loss instead?",
+            "When does a deferred intercompany gain enter this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This figure decides the gain when the subsidiary is sold. At a price of $500,000, the parent's gain is $51,000. Forget the allocated tax and use $470,000, and the gain shrinks to $30,000, which understates tax by 21% × $21,000 = $4,410. Forget the adjustments altogether and use $400,000, and the parent pays tax on $49,000 that was already taxed.\n\nEach year's figure builds on the last, so one missed adjustment stays in the basis until the stock is sold, and several can compound.",
+          "followups": [
+            "Do these adjustments apply every year?",
+            "What happens if basis becomes negative?",
+            "Does the parent's basis change if it owns 85%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-steps": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-intercompany-transactions-in-consolidated-returns.excess-loss-account",
+      "hash": "ecfbc6c9835f",
+      "answers": [
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.excess-loss-account.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you invest $10 in a business and take $25 of deductions from it. You are $15 ahead of what you put in. That is only possible because somebody else, usually a lender, covered the rest.\n\nThe tax rules let a consolidated group do this, but they keep count. Instead of stopping at zero, the parent's basis goes negative, and the negative amount is a debt to the tax system. It comes due as income when the parent parts with the subsidiary, because by then it is clear the parent did not bear the full loss.",
+          "followups": [
+            "Can later profits erase the negative basis?",
+            "Do partnerships allow negative basis too?",
+            "What events count as leaving the group?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.excess-loss-account.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. paid $100,000 for all of Honey Supply's stock. Honey Supply borrowed from a bank and lost $250,000, all of which the Polar group used on its returns. Polar's basis is $100,000 - $250,000 = -$150,000, a **$150,000 excess loss account**.\n\nPolar then sells the stock for $20,000. Its gain is the price plus the negative basis: $20,000 + $150,000 = **$170,000**.\n\nThat evens things out. The group deducted $250,000 and reported $170,000 of gain, a net $80,000. Polar's real loss was also $80,000: $100,000 paid, $20,000 received.",
+          "followups": [
+            "What if the stock sold for nothing?",
+            "What if Honey Supply earned $200,000 before the sale?",
+            "Is the gain capital or ordinary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.excess-loss-account.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Selling a failed subsidiary sounds like a loss, and with an excess loss account it can produce a tax bill instead. With a $150,000 account, the parent has $150,000 of income even if it gives the stock away, and owes $31,500 at 21% with no sale proceeds to pay it.\n\nManagers who do not know the account exists may dispose of the company at the worst time. The figure belongs in the decision beforehand: contributing capital, or waiting for the subsidiary to earn income, moves basis back toward zero before the stock leaves.",
+          "followups": [
+            "How do capital contributions affect stock basis?",
+            "Can large dividends create an excess loss account?",
+            "Who pays the tax when the account is triggered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-intercompany-transactions-in-consolidated-returns.excess-loss-account.card-plain": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.excess-loss-account.card-example": 1,
+        "tcp-intercompany-transactions-in-consolidated-returns.excess-loss-account.card-matters": 1
+      }
+    }
+  ]
+}

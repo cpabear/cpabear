@@ -6,7 +6,7 @@ chapter: bar-mix-yield-and-sales-variances
 title: Materials mix vs. yield variance
 section: materials-mix-and-yield-variances
 
-What does the materials mix variance measure, and what does the materials yield variance measure?
+Materials mix vs. yield variance
 
 ???
 
@@ -19,7 +19,9 @@ Together they equal the materials quantity variance. The split applies only to i
 title: Materials mix variance computation
 section: materials-mix-and-yield-variances
 
-A standard blend is 50% of A at \$4 a pound and 50% of B at \$6. The plant used 1,200 pounds of A and 800 of B. What is the materials mix variance?
+Standard blend: 50% A at \$4 a pound, 50% B at \$6. Used: 1,200 pounds of A, 800 of B.
+
+Materials mix variance?
 
 ???
 
@@ -34,7 +36,9 @@ Compare with the **actual** total at the standard mix, not with the input allowe
 title: Materials yield variance computation
 section: materials-mix-and-yield-variances
 
-A blend's standard yield is 90%, and its weighted-average standard price is \$5 a pound of input. Making 1,800 pounds of output took 2,100 pounds of input. What is the yield variance?
+Standard yield 90%, standard input price \$5 a pound. Input 2,100 pounds, output 1,800.
+
+Materials yield variance?
 
 ???
 
@@ -42,26 +46,13 @@ A blend's standard yield is 90%, and its weighted-average standard price is \$5 
 
 Divide the output by the yield percentage. Do not multiply.
 
-## labor-mix-computation
-title: Labor mix variance computation
-section: labor-mix-and-yield-variances
-
-An engagement's standard staffing is 25% senior hours at \$100 and 75% junior hours at \$40. It used 350 senior and 650 junior hours. What is the labor mix variance?
-
-???
-
-**\$6,000 U.** At the standard mix, the 1,000 hours would be 250 senior and 750 junior.
-
-- Senior: (350 - 250) × \$100 = \$10,000 U
-- Junior: (650 - 750) × \$40 = \$4,000 F
-
-Labor mix and labor yield together make up the labor **efficiency** variance.
-
 ## sales-price-variance
 title: Sales price variance
 section: sales-variances-price-volume-mix-and-quantity
 
-Polar Co. budgeted 5,000 units at \$30 and sold 6,000 units at \$28. What is the sales price variance?
+Budget: 5,000 units at \$30. Actual: 6,000 units at \$28.
+
+Sales price variance?
 
 ???
 
@@ -73,7 +64,9 @@ For sales variances, actual minus budget is favorable when positive, the reverse
 title: Sales volume variance
 section: sales-variances-price-volume-mix-and-quantity
 
-A company budgeted 8,000 units at a price of \$50 and variable cost of \$35, and sold 7,500. What is the sales volume variance in contribution margin?
+Budget: 8,000 units, price \$50, variable cost \$35. Sold 7,500.
+
+Sales volume variance in contribution margin?
 
 ???
 
@@ -81,11 +74,27 @@ A company budgeted 8,000 units at a price of \$50 and variable cost of \$35, and
 
 Some questions measure it in revenue, using the budgeted price instead (here \$25,000 U), so read the requirement.
 
+## revenue-price-and-volume
+title: Explaining a change in revenue
+section: sales-variances-price-volume-mix-and-quantity
+
+Budget: 10,000 units at \$50. Actual: 11,000 units at \$54.
+
+Price and volume variances, in revenue?
+
+???
+
+**Price \$44,000 F:** \$4 × 11,000 units sold.
+
+**Volume \$50,000 F:** 1,000 extra units × the budgeted \$50.
+
+Together they explain the \$94,000 increase, from \$500,000 to \$594,000.
+
 ## sales-mix-vs-quantity
 title: Sales mix vs. sales quantity variance
 section: sales-variances-price-volume-mix-and-quantity
 
-For a company with several products, which two variances make up the sales volume variance, and what does each capture?
+Multiproduct sales volume variance: two parts
 
 ???
 
@@ -98,7 +107,9 @@ Both are priced at budgeted contribution margin per unit.
 title: Sales mix variance computation
 section: worked-example-bear-co-multi-product-sales
 
-Budget: 60% Basic (\$10 contribution margin each) and 40% Deluxe (\$30 each). The company sold 10,000 units, 70% Basic and 30% Deluxe. What is the sales mix variance?
+Budget: 60% Basic (\$10 contribution margin), 40% Deluxe (\$30). Sold 10,000 units: 70% Basic, 30% Deluxe.
+
+Sales mix variance?
 
 ???
 
@@ -113,7 +124,9 @@ Multiply by total **actual** units and **budgeted** contribution margin.
 title: Sales quantity variance shortcut
 section: worked-example-bear-co-multi-product-sales
 
-A company with several products budgeted 10,000 units in total and a total contribution margin of \$180,000. It sold 11,000 units. What is the sales quantity variance?
+Several products. Budget: 10,000 units, \$180,000 total contribution margin. Sold 11,000 units.
+
+Sales quantity variance?
 
 ???
 
@@ -125,7 +138,7 @@ The budgeted average already reflects the budgeted mix, so no product detail is 
 title: Meaning of a favorable sales mix
 section: worked-example-bear-co-multi-product-sales
 
-A company's sales mix variance is favorable. Toward what kind of products did its sales shift?
+Favorable sales mix variance: shift toward what?
 
 ???
 
@@ -135,7 +148,7 @@ Toward products with a **higher contribution margin per unit**, not necessarily 
 title: Market size vs. market share variance
 section: market-size-and-market-share-variances
 
-Which variance do the market size and market share variances split, and which of the two measures the company against its competitors?
+Market size vs. market share variance
 
 ???
 
@@ -147,7 +160,9 @@ The market size variance shows the effect of the whole market growing or shrinki
 title: Market size and share computation
 section: market-size-and-market-share-variances
 
-The budget assumed a 20% share of a 50,000-unit market. The market was 60,000 units, and the company sold 11,400. Budgeted average contribution margin is \$10. What are the market size and market share variances?
+Budget: 20% of a 50,000-unit market, \$10 average contribution margin. Actual: 11,400 of 60,000.
+
+Market size and share variances?
 
 ???
 
@@ -160,7 +175,9 @@ Net, \$14,000 F, the sales quantity variance on 1,400 extra units. Sales grew on
 title: Judging whether a price cut paid off
 section: judging-a-price-cut
 
-Moon Bear budgeted 4,000 tents at \$50, with variable cost of \$30. It cut the price to \$45 and sold 5,000. Revenue rose by \$25,000. Did the price cut pay off?
+Budget: 4,000 tents at \$50, variable cost \$30. Actual: 5,000 at \$45.
+
+Did the price cut pay off?
 
 ???
 
@@ -175,7 +192,9 @@ Revenue overstates the gain: each extra unit carries its variable cost, and ever
 title: Volume variance for two products
 section: sales-variances-price-volume-mix-and-quantity
 
-Budget: 3,000 tents (contribution margin \$40 each) and 7,000 backpacks (\$10 each). Actual: 2,400 tents and 9,600 backpacks. What is the total sales volume variance?
+Contribution margin: tents \$40, backpacks \$10. Budget: 3,000 tents, 7,000 backpacks. Sold: 2,400 and 9,600.
+
+Total sales volume variance?
 
 ???
 
@@ -188,7 +207,7 @@ Budget: 3,000 tents (contribution margin \$40 each) and 7,000 backpacks (\$10 ea
 title: Who answers for each variance
 section: who-is-responsible
 
-Which manager or group usually answers for each variance: materials price, materials quantity, and production volume?
+Variance responsibility: materials price, quantity, production volume
 
 ???
 
@@ -200,7 +219,7 @@ Which manager or group usually answers for each variance: materials price, mater
 title: Price variance from a rush order
 section: who-is-responsible
 
-Production schedules a rush order that forces purchasing to pay express prices. Which department should answer for the unfavorable materials price variance?
+Production's rush order forces express prices: who owns the variance?
 
 ???
 
@@ -210,7 +229,7 @@ Production schedules a rush order that forces purchasing to pay express prices. 
 title: Effects of buying low-grade materials
 section: interrelated-variances
 
-Purchasing buys cheap, low-grade materials. What usually happens to the materials price, materials quantity, and labor efficiency variances?
+Low-grade materials: price, quantity, and labor efficiency variances
 
 ???
 
@@ -224,7 +243,7 @@ Evaluate linked variances together, and judge the decision that caused them.
 title: Bad news behind favorable variances
 section: favorable-variances-that-are-bad-news
 
-What poor decision could lie behind a favorable variance in each: materials price, fixed overhead spending, and labor efficiency?
+Favorable variances from bad decisions: price, overhead spending, efficiency
 
 ???
 
@@ -234,21 +253,11 @@ What poor decision could lie behind a favorable variance in each: materials pric
 
 Favorable is an arithmetic label, not a verdict.
 
-## favorable-volume-variance
-title: Favorable production volume variance
-section: favorable-variances-that-are-bad-news
-
-When is a favorable production volume variance bad news?
-
-???
-
-When the plant made **more units than customers want**. It builds inventory and, under absorption costing, raises reported income.
-
 ## when-to-investigate
 title: Variances worth investigating
 section: when-to-investigate
 
-Under management by exception, what four features make a variance worth investigating?
+Variance worth investigating: four features
 
 ???
 
@@ -259,55 +268,13 @@ Under management by exception, what four features make a variance worth investig
 
 Large favorable variances count too.
 
-## investigation-break-even
-title: Break-even probability to investigate
-section: weighing-the-cost-of-an-investigation
-
-Investigating a variance costs \$2,000. If a problem is found, fixing it costs \$2,000 and saves \$12,000. Above what probability of a problem is an investigation worthwhile?
-
-???
-
-**20%** = \$2,000 cost of investigating ÷ \$10,000 **net** saving (\$12,000 - \$2,000).
-
-Investigate when the probability × the net saving exceeds the cost of investigating.
-
-## more-units-little-profit
-title: More units, little more profit
-section: interpreting-variances
-
-At budgeted prices and costs, Moon Bear Outdoors sold 20% more units than budgeted, but total contribution margin rose only about 1%. Its sales quantity variance is \$38,000 F. What explains the weak result?
-
-???
-
-An unfavorable **sales mix variance** (\$36,000 U). Sales shifted toward products with a low contribution margin, which gave back almost all of the gain from selling more units.
-
-## bonus-for-cheap-materials
-title: Bonus for a cheaper supplier
-section: interrelated-variances
-
-After a switch to a cheaper supplier, the materials price variance is \$12,000 F, and the materials quantity variance is \$15,000 U. Does the purchasing manager deserve a bonus for the savings?
-
-???
-
-**No.** The variances are interrelated, so judge them together: the switch cost a net **\$3,000 U** on materials alone. Poorer material may also have hurt labor efficiency.
-
-## choosing-recipe-variance
-title: Judging a change in recipe
-section: choosing-the-right-variance-scenario-cases
-
-A bakery replaces some of its honey with cheaper syrup. Which two variances together show whether the change saved money, and what does each add?
-
-???
-
-The **materials mix and yield variances**. Mix shows the saving from the cheaper blend, and yield shows whether it took more total input to make the same output.
-
-A favorable mix variance alone does not settle it.
-
 ## cheaper-crew-net-effect
 title: Net effect of a cheaper crew
 section: case-2-a-new-untrained-crew
 
-A new crew paid \$18 an hour works 1,100 hours. The standard is \$20 an hour and 1,000 hours, and variable overhead is applied at \$5 a labor hour. What is the net effect of using the crew?
+Crew: 1,100 hours at \$18. Standard: 1,000 hours at \$20. Variable overhead \$5 a labor hour.
+
+Net effect of using the crew?
 
 ???
 
@@ -323,7 +290,7 @@ Leaving out the overhead driven by the extra hours would make the crew look \$20
 title: Underapplied overhead after a demand drop
 section: case-3-volume-drops-and-fixed-overhead-is-underapplied
 
-Demand fell, and fixed overhead is \$40,000 underapplied. Which variance shows whether the plant manager overspent, and which shows the cost of idle capacity?
+Fixed overhead variance: overspending vs. idle capacity
 
 ???
 
@@ -336,7 +303,7 @@ Underapplied fixed overhead is not proof of overspending.
 title: Unit target met, profit short
 section: case-4-sales-shift-toward-a-lower-margin-product
 
-A sales team sold exactly the budgeted number of units in total, at budgeted prices and costs, but contribution margin fell short. Which sales variance explains the whole shortfall?
+Total units and prices on budget, margin short: which sales variance?
 
 ???
 
@@ -348,20 +315,10 @@ A target set in contribution margin, not units, would tie the team to profit.
 title: Matching questions to cost variances
 section: choosing-the-right-variance-scenario-cases
 
-Which variance answers each question? (a) Did electricity cost more per machine hour than planned? (b) Did the night shift take longer than standard? (c) How much fixed overhead went unabsorbed because output was low?
+Which variance? (a) Electricity rate, (b) slow crew, (c) idle fixed overhead
 
 ???
 
 - (a) **Variable overhead spending variance**
 - (b) **Labor efficiency variance**
 - (c) **Production volume variance**
-
-## income-lost-to-lower-volume
-title: Income lost to lower volume
-section: choosing-the-right-variance-scenario-cases
-
-Which variance shows how much of a drop in operating income came from selling fewer units than planned, and at what margin is it measured?
-
-???
-
-The **sales volume variance**, measured at the **budgeted contribution margin** per unit.

@@ -1,0 +1,1744 @@
+{
+  "chapter": "far-cash-and-receivables",
+  "cards": [
+    {
+      "question": "far-cash-and-receivables.cash-equivalent-test",
+      "hash": "8690fbf91043",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.cash-equivalent-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some investments are so safe and so close to paying out that owning one is nearly the same as having money in the bank. You know how much you will get, you will have it within weeks, and a change in interest rates has almost no time to move its value. Those can share a line with cash.\n\nThe three-month limit turns \"close to maturity\" into a test anyone can apply. The clock starts on the day the company buys the investment, not the day it was first issued. So even a note issued years ago can pass, if the company buys it in its last few weeks.",
+          "followups": [
+            "Must every investment that passes be reported as a cash equivalent?",
+            "Is a money market fund a cash equivalent?",
+            "Why can't shares of stock ever qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.cash-equivalent-test.card-example.v1",
+          "preset": "card-example",
+          "text": "On December 10, Bear Co. buys two things with spare cash:\n\n- a $50,000 Treasury bill that matures on January 25\n- a $30,000 certificate of deposit that matures on June 10\n\nThe bill had about six weeks left when Bear bought it, so it can be reported as a **cash equivalent** at December 31. The certificate had six months left, so it is a **short-term investment**, even though the bank will almost certainly pay it. Safety alone is not enough. The money also has to be close at hand.",
+          "followups": [
+            "What if Bear could cash in the certificate early?",
+            "How would each purchase appear in the statement of cash flows?",
+            "Would the certificate qualify in its last month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.cash-equivalent-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender deciding whether a company can meet next month's payroll looks at the cash line first. If a six-month investment is sitting in it, cash is **overstated**, and the lender is counting on money that is locked up.\n\nThe statement of cash flows goes wrong too. Buying a true cash equivalent is only a move from one kind of cash to another, so it is not shown as a cash flow at all. Buying a longer investment is an investing outflow. Put it in the wrong group, and a real outflow disappears from the statement.",
+          "followups": [
+            "Where is a six-month certificate of deposit reported?",
+            "Can a company choose a stricter test than three months?",
+            "Does the company disclose how it defines cash equivalents?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.cash-equivalent-test.card-plain": 1,
+        "far-cash-and-receivables.cash-equivalent-test.card-example": 1,
+        "far-cash-and-receivables.cash-equivalent-test.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.maturity-measured-at-purchase",
+      "hash": "c945ceaba99d",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.maturity-measured-at-purchase.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question gets asked once, on the day of purchase: how long until this pays out? For Koala the answer was four months, which is over the limit. After that, the label sticks.\n\nBy December 31 only one month is left, and it feels as if the paper has \"grown into\" a cash equivalent. It has not. If the label could change as time passed, every long investment would turn into cash in its last three months, and the cash line would jump without a dollar coming in. So the paper stays a short-term investment until it is paid.",
+          "followups": [
+            "What if Koala had bought the paper on December 1?",
+            "Where does the paper go on Koala's balance sheet?",
+            "What happens to cash when the paper matures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.maturity-measured-at-purchase.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. and Cub Co. own the same commercial paper, which matures on January 31. Polar bought it on September 1. Cub bought it from another investor on November 15.\n\nAt December 31, both hold identical paper with one month to run. Polar had five months left at purchase, so it reports a **short-term investment**. Cub had two and a half months left, so it may report a **cash equivalent**.\n\nSame paper, same date, different lines. Only the purchase date differs.",
+          "followups": [
+            "Must Cub report the paper as a cash equivalent?",
+            "Does the paper's issue date ever matter?",
+            "What if Polar had bought it with exactly three months left?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.maturity-measured-at-purchase.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose Koala moved the paper to cash equivalents at year-end because only a month remained. Cash would rise by the paper's full amount with no collection, no sale, and no maturity behind it. Anyone reading the balance sheet would think Koala had built up cash in the last quarter, when it had simply waited.\n\nThe current ratio would not move, since both lines are current assets. That is why the mistake is easy to miss: the totals still add up, but the cash balance, the figure lenders often write into loan agreements, is **overstated**.",
+          "followups": [
+            "How does the statement of cash flows show the maturity?",
+            "What else is reported as a short-term investment?",
+            "Can a policy change make this paper a cash equivalent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.maturity-measured-at-purchase.card-plain": 1,
+        "far-cash-and-receivables.maturity-measured-at-purchase.card-example": 1,
+        "far-cash-and-receivables.maturity-measured-at-purchase.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.cash-total",
+      "hash": "7480d9fcc871",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.cash-total.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Go down the list and ask of each item, \"Could the company pay a bill with this now, or within a few weeks at a known amount?\"\n\nThe checking account and the petty cash box pass at once. The commercial paper passes too: it was a month from paying out when the company bought it. The one-year certificate fails, because that money was committed for a year. It is still a good asset, and it will still turn into cash. It just belongs with investments until then.",
+          "followups": [
+            "What if the certificate matured in two months at year-end?",
+            "Would a post-dated check from a customer count?",
+            "What if part of the checking account were restricted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.cash-total.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with cash itself.** Money in checking and in the petty cash box can be spent today: $30,000 + $200 = $30,200.\n2. **Test the commercial paper.** It had one month to maturity when bought, inside the three-month limit, so it is a cash equivalent: $30,200 + $15,000 = **$45,200**.\n3. **Test the certificate of deposit.** Its term is one year, well over three months, so its $25,000 stays out and is reported as a short-term investment.\n\nThe usual slip is to add everything the bank holds, which gives $70,200. \"Deposit\" is in the certificate's name, but its term is what decides.",
+          "followups": [
+            "Why does petty cash count as cash?",
+            "What would the total be with a 90-day certificate instead?",
+            "Where would postage stamps go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.cash-total.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Adding the $25,000 certificate would report cash of $70,200 instead of $45,200, more than half again the true figure. Suppose the company's loan agreement requires it to keep at least $50,000 of cash. With the certificate included, it appears to comply. In fact it falls short, and the bank should have heard about it.\n\nTotal assets are the same either way, so nothing else on the balance sheet hints at the error. Only the cash line, and the ending balance in the statement of cash flows, would be wrong.",
+          "followups": [
+            "Which ratios would change with this error?",
+            "How is the certificate shown in the statement of cash flows?",
+            "Is a certificate of deposit ever a cash equivalent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.cash-total.card-plain": 1,
+        "far-cash-and-receivables.cash-total.card-steps": 1,
+        "far-cash-and-receivables.cash-total.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.look-alikes-that-are-not-cash",
+      "hash": "5336d0b84e25",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.look-alikes-that-are-not-cash.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A check is only as good as the money you can get for it today. A post-dated check cannot be deposited until its date arrives, and an NSF check has already bounced. In both cases the customer has made a promise and not kept it yet, which is exactly what a receivable is.\n\nStamps have value, but you cannot pay the rent with them. They are postage bought ahead of time, so they are a prepaid expense that is used up as letters go out.\n\nThe cash drawer may hold all three. That does not make them cash.",
+          "followups": [
+            "When does a post-dated check become cash?",
+            "What entry records a customer's NSF check?",
+            "What if the post-dated check is dated before year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.look-alikes-that-are-not-cash.card-example.v1",
+          "preset": "card-example",
+          "text": "On December 31, Kodiak Co.'s cash drawer holds $900 of currency, a customer's $2,500 check dated January 8, and $60 of stamps. The bank has also returned a $700 customer check marked NSF, which Kodiak had deposited and counted as cash.\n\nOnly the $900 is cash. The $2,500 check goes back to accounts receivable until January 8, the $700 is added to that customer's receivable again, and the $60 is a prepaid expense.\n\nCounting everything in the drawer, plus the bounced check, would have overstated cash by $3,260.",
+          "followups": [
+            "How does the NSF check appear in the bank reconciliation?",
+            "What if Kodiak wrote the post-dated check itself?",
+            "Does the allowance consider customers whose checks bounce?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.look-alikes-that-are-not-cash.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A bounced check is a warning sign. If it stays in cash, the balance sheet shows money the company does not have, and it hides the fact that a customer failed to pay. Moving it back to receivables does two jobs: it lowers cash to what can really be spent, and it puts the customer in front of whoever estimates credit losses.\n\nA post-dated check left in cash is worse at year-end, since it lets a company dress up its December 31 balance with January's collections.",
+          "followups": [
+            "What if the customer replaces the bounced check?",
+            "Is restricted cash another look-alike?",
+            "When do stamps become an expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.look-alikes-that-are-not-cash.card-plain": 1,
+        "far-cash-and-receivables.look-alikes-that-are-not-cash.card-example": 1,
+        "far-cash-and-receivables.look-alikes-that-are-not-cash.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.restricted-cash",
+      "hash": "7c4c583a8cce",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.restricted-cash.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine money in the bank with a note pinned to it: \"only for the bond payment.\" The company owns it, but cannot use it for payroll or suppliers. The balance sheet therefore sets it apart, so nobody counts it as spending money, and calls it noncurrent if the wait is long.\n\nThe statement of cash flows asks something different: how did the total pile of money change this year? Pinning a note on some of it brings nothing in and sends nothing out. So that statement counts both piles together, at the start and at the end.",
+          "followups": [
+            "Is moving cash into a restricted account a cash outflow?",
+            "What makes restricted cash noncurrent?",
+            "Do compensating balances count as restricted cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.restricted-cash.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has $400,000 in banks at year-end. Of that, $150,000 must be held to build a plant in three years.\n\n**Balance sheet:** cash and cash equivalents of $250,000 in current assets, and restricted cash of $150,000 in noncurrent assets.\n\n**Statement of cash flows:** ending cash, cash equivalents, and restricted cash of $400,000.\n\nThe two figures differ by the $150,000, so Grizzly also shows how the balance sheet lines add up to the total in the statement of cash flows. Setting the money aside during the year does not appear as an outflow.",
+          "followups": [
+            "When would the $150,000 become a current asset?",
+            "What if the plant is built next year?",
+            "Where does interest earned on restricted cash go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.restricted-cash.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If restricted money sits in the ordinary cash line, a supplier or lender sees funds that could pay current bills, when a contract forbids it. Cash and, for a long restriction, current assets are **overstated**, and so is the current ratio. A company can look comfortable and still miss payroll.\n\nThe cash flow rule prevents the opposite confusion. If moving money into a restricted account counted as an outflow, a company that merely set money aside would seem to have spent it, and later spending of that money would never show up as an outflow.",
+          "followups": [
+            "What disclosures go with restricted cash?",
+            "Is a compensating balance always restricted?",
+            "What if the restricted amount is immaterial?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.restricted-cash.card-plain": 1,
+        "far-cash-and-receivables.restricted-cash.card-example": 1,
+        "far-cash-and-receivables.restricted-cash.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.bank-overdraft",
+      "hash": "4eac20750d1a",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.bank-overdraft.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When an account goes below zero, the bank has covered the company's checks with its own money. The company now owes the bank, and it owes it soon. That is a debt, not \"negative cash\", so it goes with the current liabilities.\n\nThere is one exception. If the company has another account at that same bank with money in it, the two can be combined, since the bank sees one customer who owes on one account and is owed on the other. A balance at a different bank does not help: Bank B's money does not settle a debt to Bank A.",
+          "followups": [
+            "Why can't balances at two banks be netted?",
+            "Where does an overdraft go if it can be offset?",
+            "How can outstanding checks create an overdraft?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.bank-overdraft.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has three accounts at year-end:\n\n| Account | Balance |\n|---|---:|\n| First Bank, operating | ($8,000) |\n| First Bank, payroll | $20,000 |\n| Second Bank | $35,000 |\n\nThe two First Bank accounts may be offset: $20,000 - $8,000 = $12,000. Panda then reports cash of $12,000 + $35,000 = **$47,000** and no overdraft.\n\nIf the payroll account were at a third bank instead, nothing could be offset. Panda would report cash of $55,000 and a **current liability of $8,000**.",
+          "followups": [
+            "What if the payroll account held only $5,000?",
+            "Does offsetting change working capital?",
+            "Could restricted cash offset an overdraft at the same bank?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.bank-overdraft.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Netting an overdraft against cash at another bank makes a loan vanish. Cash and current liabilities are both **understated** by the same amount, so net assets look right and the error is easy to miss.\n\nThe ratios do move, though. Say the true figures are current assets of $400,000 and current liabilities of $300,000, a current ratio of about 1.33. Net a $100,000 overdraft that should stand alone, and the company reports $300,000 over $200,000, or 1.5. A lender would never learn that one of its accounts had been drawn below zero.",
+          "followups": [
+            "Is an overdraft a sign of poor liquidity?",
+            "What if both accounts are at the same bank?",
+            "How does this affect the current ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.bank-overdraft.card-plain": 1,
+        "far-cash-and-receivables.bank-overdraft.card-example": 1,
+        "far-cash-and-receivables.bank-overdraft.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.cash-equivalents-policy-change",
+      "hash": "1fb5fe06d947",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.cash-equivalents-policy-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two sensible companies can own the same 60-day bills and report them differently. One uses them to park spare cash, so it counts them as cash. The other trades them, so it calls them investments. Each picks a policy, tells readers what it is, and sticks to it.\n\nSwitching later is like changing the ruler halfway through a measurement. This year's cash can no longer be compared with last year's. So the company needs a good reason to switch, and it goes back and measures the earlier years with the new ruler as well.",
+          "followups": [
+            "How does a change in principle differ from a change in estimate?",
+            "Can a policy count six-month bills as cash equivalents?",
+            "What must the notes say about the change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.cash-equivalents-policy-change.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has always reported its 45-day Treasury bills as short-term investments. In Year 2 it decides to treat them as cash equivalents and can show that this is preferable. It holds $40,000 of bills at the end of Year 1 and $60,000 at the end of Year 2, with other cash of $100,000 each year.\n\nComparative balance sheets show cash and cash equivalents of $140,000 for Year 1, restated from $100,000, and $160,000 for Year 2. Cub also restates its Year 1 statement of cash flows, because buying and redeeming the bills no longer counts as investing activity, and explains the change in the notes.",
+          "followups": [
+            "What if Cub had not restated Year 1?",
+            "Does the change affect net income?",
+            "Could Cub also include six-month bills?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.cash-equivalents-policy-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Imagine the change were made in Year 2 only. Cash would jump by the full amount of the bills, and an investor comparing the two years would see a company that had suddenly built up cash. Nothing happened except a relabeling.\n\nRestating Year 1 removes the false trend. Requiring a preferable reason also takes away a tempting shortcut: a company about to break a minimum cash covenant could otherwise widen its definition at year-end and appear to pass.",
+          "followups": [
+            "Which statements change when the policy changes?",
+            "Who decides whether the new policy is preferable?",
+            "What if the earlier years cannot be restated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.cash-equivalents-policy-change.card-plain": 1,
+        "far-cash-and-receivables.cash-equivalents-policy-change.card-example": 1,
+        "far-cash-and-receivables.cash-equivalents-policy-change.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.petty-cash-replenishment",
+      "hash": "f5418d873cde",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.petty-cash-replenishment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A petty cash box should always hold $300 of \"something\": bills, or receipts showing where the bills went. When the currency runs low, the company writes a check to fill it back up to $300, and that is when it records what the money was spent on.\n\nHere the box holds $305 of currency and receipts. That extra $5 came from a small mistake somewhere, perhaps a vendor given too little change. Nobody can trace it, so it goes to cash over and short, as a small revenue this time.",
+          "followups": [
+            "What if the fund had been $5 short?",
+            "Why isn't Petty Cash credited for the spending?",
+            "How is a petty cash fund first set up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.petty-cash-replenishment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Size the check.** It must bring the currency back to the fixed amount: $300 - $50 = $250. That is the credit to Cash.\n2. **Add up the receipts.** These are the expenses to record now: $180 + $75 = $255.\n3. **Check whether the fund balances.** Receipts plus currency are $255 + $50 = $305, against a $300 fund, so it is $5 over.\n4. **Complete the entry.** Debits of $255 less a $250 credit to Cash leave a **$5 credit to Cash over and short**.\n\nThe easy mistake is to write the check for the $255 of receipts. That would leave $305 of currency in a $300 fund.",
+          "followups": [
+            "What entry would raise the fund to $400?",
+            "What would the entry be with $40 of currency?",
+            "Why replenish the fund at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.petty-cash-replenishment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "No entry is made when a custodian buys stamps, so the books know nothing about the spending until the fund is replenished. If that slips past year-end, $255 of expense is missing from this year, net income is **overstated**, and petty cash claims $300 when the box holds $50 of currency.\n\nThe amounts are small, but the check on people is real. Because receipts and currency must always total the fixed amount, a custodian who borrows from the box shows up as a shortage. Frequent entries to cash over and short tell a manager to look closer.",
+          "followups": [
+            "What if the fund is short at year-end?",
+            "When does the Petty Cash account itself change?",
+            "Where does cash over and short appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.petty-cash-replenishment.card-plain": 1,
+        "far-cash-and-receivables.petty-cash-replenishment.card-steps": 1,
+        "far-cash-and-receivables.petty-cash-replenishment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.bank-side-vs-book-side",
+      "hash": "9d45c3eecb51",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.bank-side-vs-book-side.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You and your bank each keep a record of the same money, and news travels between you slowly. You know you mailed a check on Friday; the bank does not, until someone cashes it. The bank knows it charged you a fee; you do not, until the statement comes.\n\nA reconciliation catches each side up on what the other already knows. Nobody is wrong, most of the time. If the bank has not heard yet, change the bank's number. If the company has not heard yet, change the company's number. When both are caught up, they agree.",
+          "followups": [
+            "Which of these items need a journal entry?",
+            "What if the two sides still don't agree?",
+            "Which side does a returned customer check go on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.bank-side-vs-book-side.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. compares its records with the bank statement and finds four differences:\n\n- a $900 deposit dropped off on the last night of the month: the bank has not recorded it, so **add to the bank balance**\n- a $400 check still in the mail: the bank has not paid it, so **subtract from the bank balance**\n- $15 of interest the bank paid: Koala has not recorded it, so **add to the book balance**\n- a $250 customer check returned NSF: Koala still counts it as cash, so **subtract from the book balance**\n\nThe bank side goes up by $500 and the book side goes down by $235.",
+          "followups": [
+            "What entry does Koala make for the returned check?",
+            "What if the bank charged another company's check to Koala?",
+            "When will the $900 deposit clear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.bank-side-vs-book-side.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put an item on the wrong side and the reconciliation may never balance, or worse, it leads to a false entry. Suppose a company treats $4,000 of outstanding checks as a book-side item and credits Cash for them. Those checks were already recorded when they were written, so cash is now **understated** by $4,000 and the expense or payable has been hit twice.\n\nThe reverse error is quieter. Leave a bank fee off the book side, and the ledger keeps claiming cash the bank has already taken. The company may then write checks its account cannot cover.",
+          "followups": [
+            "How do I spot an item recorded twice?",
+            "Which side does a bank error belong on?",
+            "Why don't outstanding checks need an entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.bank-side-vs-book-side.card-plain": 1,
+        "far-cash-and-receivables.bank-side-vs-book-side.card-example": 1,
+        "far-cash-and-receivables.bank-side-vs-book-side.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.adjusted-cash-balance",
+      "hash": "bd0348972b10",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.adjusted-cash-balance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Neither starting number is right. The bank's $48,000 misses a deposit that has not arrived and checks nobody has cashed yet. The books' $44,300 misses a note the bank collected and a fee it charged.\n\nBring each one up to date, and both land on $46,500. That agreement is the point: two separate records, corrected for different things, arriving at the same number is good evidence that the number is right. That is the cash the company really has, so that is what the balance sheet shows.",
+          "followups": [
+            "Why not just report the bank's balance?",
+            "Which of these items need journal entries?",
+            "What if the two sides came out different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.adjusted-cash-balance.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Update the bank's balance for what the bank has not seen.** Add the deposit in transit, then subtract the outstanding checks: $48,000 + $6,000 = $54,000, and $54,000 - $7,500 = $46,500.\n2. **Update the books for what the company has not seen.** Add the note the bank collected, then subtract the fee: $44,300 + $2,300 = $46,600, and $46,600 - $100 = $46,500.\n3. **Compare.** Both sides reach **$46,500**, so nothing is missing, and that is the cash reported.\n\nThe usual slip is to put the note on the bank side. The bank already has that money in its $48,000, so adding it there counts it twice.",
+          "followups": [
+            "What entry records the note and the fee?",
+            "What if the note had earned interest too?",
+            "What if a customer's check had also bounced?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.adjusted-cash-balance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Report the ledger's $44,300 and cash is **understated** by $2,200, while the note is still listed as a receivable that has in fact been paid. Report the bank's $48,000 and cash is **overstated** by $1,500, because checks already sent to suppliers have not been taken out.\n\nThe matching totals also protect the company. An employee who takes a deposit or alters a check leaves a difference that no honest reconciling item explains. That is why someone who does not handle cash should prepare the reconciliation.",
+          "followups": [
+            "What should I look for when the sides disagree?",
+            "Why not book the difference as an expense?",
+            "Which side does the collected note go on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.adjusted-cash-balance.card-plain": 1,
+        "far-cash-and-receivables.adjusted-cash-balance.card-steps": 1,
+        "far-cash-and-receivables.adjusted-cash-balance.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.bank-reconciliation-entries",
+      "hash": "b2acef9b1ab2",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.bank-reconciliation-entries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A journal entry can only change the company's own records. So it makes sense to write one only for things those records have missed: a fee the bank took, a note it collected, a check that bounced.\n\nA check still in the mail is different. The company recorded it the day it was written, and it is the bank that is behind. No entry can fix the bank's records, and none is needed, because the check will reach the bank in a few days.",
+          "followups": [
+            "What if a check stays outstanding for months?",
+            "Who corrects a bank error?",
+            "What entry records interest the bank paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.bank-reconciliation-entries.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s reconciliation shows a $2,000 deposit in transit, $3,500 of outstanding checks, a $40 service charge, and a customer's $600 NSF check.\n\nOnly the last two are news to Bear, so only they are recorded:\n\n```journal\nDr. Bank service charge expense[x] 40\nDr. Accounts receivable[a] 600\nCr. Cash[a] 640\n```\n\nThe $600 goes back to receivables rather than to expense, since the customer still owes it. The deposit and the outstanding checks are already in Bear's ledger, so recording them again would count them twice.",
+          "followups": [
+            "When would the $600 become a credit loss?",
+            "What if the bank also collected a note for Bear?",
+            "Could these be recorded as separate entries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.bank-reconciliation-entries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reconciliation on paper fixes nothing by itself. If a company finds a $600 bounced check and never records it, the ledger still shows $600 too much cash and $600 too little in receivables. Nobody calls the customer, because the books say that customer has paid.\n\nRecording the bank-side items does damage in the other direction. Crediting Cash again for $3,500 of outstanding checks **understates** cash, and the next month's reconciliation will be off by the same amount until someone finds the double entry.",
+          "followups": [
+            "How does an NSF check affect the allowance?",
+            "What happens if a customer never replaces the check?",
+            "Why are company errors book-side items?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.bank-reconciliation-entries.card-plain": 1,
+        "far-cash-and-receivables.bank-reconciliation-entries.card-example": 1,
+        "far-cash-and-receivables.bank-reconciliation-entries.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.check-recording-error",
+      "hash": "5b486aae4af8",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.check-recording-error.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Kodiak wrote a check for $720 but typed $270 in its records. The bank reads the check itself, so it pays the right amount. Only Kodiak's books are wrong: they think $450 more is in the account than there really is.\n\nSo the fix goes on the book side. Cash comes down by the $450 the books missed. The other half of the entry lowers what Kodiak owes the supplier, because the supplier really was paid $720, not $270.",
+          "followups": [
+            "What if the check had been recorded too high?",
+            "What if the bank had misread the check?",
+            "Would the entry differ if the check paid an expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.check-recording-error.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find who is wrong.** The check was for $720 and the bank will pay $720. The books say $270, so this is a book-side error.\n2. **Measure it.** The books took out too little: $720 - $270 = $450.\n3. **Choose the direction.** Cash was reduced by less than it should have been, so the book balance is too high. **Subtract $450.**\n4. **Correct the other account.** Accounts payable was also reduced by only $270 rather than $720. Debit it for the remaining $450 and credit Cash.\n\nThe slip to watch for is the direction. Ask which way the cash balance is off, not which number is larger. A handy clue: a difference that divides evenly by 9, as $450 does, often means two digits were swapped.",
+          "followups": [
+            "What would a $270 check recorded as $720 require?",
+            "Does this error change net income?",
+            "Which side would a bank's mistake go on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.check-recording-error.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Until this is fixed, cash and accounts payable are both **overstated** by $450. Kodiak's books say it still owes a supplier who has been paid in full, so a clerk working from the payables list could send the supplier another $450.\n\nNet income is not touched, and neither is the difference between assets and liabilities, so the error leaves no mark on the income statement or in equity. The bank reconciliation is where it comes to light, because the bank's record of the check comes from outside the company.",
+          "followups": [
+            "How would the supplier's statement reveal the error?",
+            "What other errors does a bank reconciliation catch?",
+            "Would the trial balance still balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.check-recording-error.card-plain": 1,
+        "far-cash-and-receivables.check-recording-error.card-steps": 1,
+        "far-cash-and-receivables.check-recording-error.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.deposits-in-transit-rollforward",
+      "hash": "ec2301f7f021",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.deposits-in-transit-rollforward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture deposits as parcels on their way to the bank. At the start of the month, $5,000 of them were on the road. The company sent another $80,000. The bank says $77,000 arrived. Whatever has not arrived must still be traveling: $8,000.\n\nThe $2,000 note confuses the picture, because the bank collected it directly. It shows up as money in the account, but the company never sent it. Leave it in, and you would think one of the company's own parcels had been delivered when it had not.",
+          "followups": [
+            "How do I find outstanding checks the same way?",
+            "Where does the $2,000 note go in the reconciliation?",
+            "What if the bank credits also included interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.deposits-in-transit-rollforward.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Clean up the bank's figure.** The $79,000 of credits includes a note the bank collected, which was never a deposit: $79,000 - $2,000 = $77,000 of deposits received.\n2. **Find everything that should have reached the bank.** Deposits already in transit plus those recorded this month: $5,000 + $80,000 = $85,000.\n3. **Take out what arrived.** $85,000 - $77,000 = **$8,000** still in transit.\n\nThe usual slip is to subtract the full $79,000, which gives $6,000. The bank side of the reconciliation would then be $2,000 too low, exactly the amount of the note, and that is a good clue when two sides refuse to agree.",
+          "followups": [
+            "What happens to the $8,000 next month?",
+            "Which bank charges come out of the checks total?",
+            "What if this formula gives a negative number?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.deposits-in-transit-rollforward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Deposits in transit are added to the bank's balance, so an error here goes straight into reported cash. Forget to take out the note, and the company adds $6,000 instead of $8,000. Now the reconciliation is $2,000 out, and someone in a hurry may \"fix\" it with an entry that understates cash for good.\n\nThe rollforward is also a way to catch theft. Deposits that the books say were sent and that never reach the bank stay \"in transit\" month after month. A real deposit clears in a day or two, so an old one deserves questions.",
+          "followups": [
+            "How long should a deposit stay in transit?",
+            "How can I check deposits in transit after month-end?",
+            "What other rollforwards work this way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.deposits-in-transit-rollforward.card-plain": 1,
+        "far-cash-and-receivables.deposits-in-transit-rollforward.card-steps": 1,
+        "far-cash-and-receivables.deposits-in-transit-rollforward.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.sales-return-estimate",
+      "hash": "266e9b1b35f0",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.sales-return-estimate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two different things can keep a company from collecting the full price. The customer may send the goods back, or the customer may keep the goods and never pay.\n\nIn the first case the sale is undone, so it was never really revenue. The company books less revenue and admits it may have to give the money back. In the second case the sale did happen; the customer turned out to be a bad risk. That is a cost of selling on credit, so it is an expense, and it lowers what the receivables are worth.",
+          "followups": [
+            "What happens to the goods customers may return?",
+            "Why isn't a refund liability part of the allowance?",
+            "When is the return estimate made?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.sales-return-estimate.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 1, Polar Inc. sells $100,000 of jackets on credit. It expects customers to return $6,000 of them and expects to lose $2,000 to customers who never pay.\n\n- **Revenue** is $94,000, with a $6,000 refund liability. Polar also records an asset for the jackets it expects to get back.\n- **Credit loss expense** is $2,000, with a $2,000 allowance.\n\nThe balance sheet shows receivables of $100,000 less the $2,000 allowance, or $98,000. The $6,000 sits with the liabilities and is not taken off the receivables.",
+          "followups": [
+            "What entry is made when a jacket comes back?",
+            "How is the asset for returned jackets measured?",
+            "What if fewer jackets are returned than expected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.sales-return-estimate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two estimates tell a reader about different problems. A high return rate says customers do not like the product. A high credit loss rate says the company sells to people who cannot pay. Lump returns into credit loss expense, and revenue is **overstated**, the refund liability is missing, and a merchandise problem looks like a collection problem.\n\nNet income may end up close to the same, which is why the mistake survives. But investors often value a company on its sales growth, and that is the very line that would be too high.",
+          "followups": [
+            "Which income statement line shows credit loss expense?",
+            "Can the return estimate change after the sale?",
+            "Do sales discounts also reduce revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.sales-return-estimate.card-plain": 1,
+        "far-cash-and-receivables.sales-return-estimate.card-example": 1,
+        "far-cash-and-receivables.sales-return-estimate.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.customer-credit-balances",
+      "hash": "556f87aa3690",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.customer-credit-balances.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most customers owe the company money. A few have paid too much, so the company owes them. Those few accounts are debts to customers, even though they sit in a file labeled \"accounts receivable\".\n\nIf you owe your neighbor $7 and your brother owes you $90, you do not say you are owed $83 by the world. Your neighbor still wants $7, and your brother still owes $90. The balance sheet says the same thing in two lines: $90,000 coming in, $7,000 owed back.",
+          "followups": [
+            "What is the control account balance here?",
+            "What else creates a customer credit balance?",
+            "Is the allowance based on the $90,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.customer-credit-balances.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s receivables control account shows $142,000. The customer list behind it has debit balances of $150,000, and one customer, who paid the same invoice twice, has an $8,000 credit balance.\n\nBear reports trade receivables of **$150,000**, before the allowance, and a **current liability of $8,000**. It needs no entry in the ledger for the customer's account itself: this is a reclassification for the balance sheet.\n\nIf Bear reported the $142,000 instead, both current assets and current liabilities would be $8,000 too low.",
+          "followups": [
+            "What happens when Bear refunds the double payment?",
+            "What if the customer places a new order instead?",
+            "How do I spot credit balances in the subledger?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.customer-credit-balances.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Netting hides a debt. With $83,000 of receivables on the balance sheet, a reader cannot see that customers are waiting for $7,000 back. Receivables and current liabilities are both **understated** by $7,000, while working capital comes out right, so the total gives no warning.\n\nThe current ratio is less forgiving: it looks better than it is whenever it is above 1. The breakdown is useful inside the company too. Large credit balances can mean that payments were posted to the wrong customer, and that another customer is being chased for money already sent.",
+          "followups": [
+            "Why does netting raise the current ratio?",
+            "Could an old credit balance be taken into income?",
+            "Do suppliers' debit balances get the same treatment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.customer-credit-balances.card-plain": 1,
+        "far-cash-and-receivables.customer-credit-balances.card-example": 1,
+        "far-cash-and-receivables.customer-credit-balances.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.nontrade-receivables",
+      "hash": "3b6af20a3c28",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.nontrade-receivables.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Money owed by a customer comes from doing business. Money owed by the company's own president, or by a sister company, comes from a favor or a family tie. The second kind may be collected late, on soft terms, or never, because the people who should insist on payment may be the ones who owe it.\n\nSo the balance sheet does not let such loans blend into accounts receivable. Each gets its own line, and it is current or noncurrent depending on when the money is really due.",
+          "followups": [
+            "What other receivables count as nontrade?",
+            "Is a loan to an officer usually a related party transaction?",
+            "Can trade receivables due after a year be current?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.nontrade-receivables.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. is owed $230,000 at year-end: $180,000 by customers, $35,000 by its chief executive on a loan due in three years, and $15,000 for an income tax refund expected in April.\n\n| Line | Amount | Class |\n|---|---:|---|\n| Accounts receivable | $180,000 | Current |\n| Income tax refund receivable | $15,000 | Current |\n| Loan to officer | $35,000 | Noncurrent |\n\nA single line of \"Receivables, $230,000\" would suggest that sales produced all of it, and that all of it would arrive soon.",
+          "followups": [
+            "Does the officer loan need an allowance?",
+            "What if the loan were due on demand?",
+            "What must the notes say about the officer loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.nontrade-receivables.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A loan to an officer hidden in accounts receivable misleads readers twice. It makes trade receivables too high, so an analyst who works out how fast customers pay will think collections have slowed. And it keeps investors from learning that insiders are borrowing the company's money.\n\nClassification matters to lenders too. If a loan to an affiliate will not be repaid for years, calling it current **overstates** current assets, and the company appears able to pay bills with money that is not coming soon.",
+          "followups": [
+            "How does this affect receivables turnover?",
+            "Why are affiliates singled out for separate display?",
+            "Are advances to employees treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.nontrade-receivables.card-plain": 1,
+        "far-cash-and-receivables.nontrade-receivables.card-example": 1,
+        "far-cash-and-receivables.nontrade-receivables.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.cecl-model",
+      "hash": "4827e328be7b",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.cecl-model.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Anyone who sells on credit knows that a few customers will not pay. They do not know which ones, but they can make a decent guess at how much. CECL says: write that guess down on the day of the sale, not on the day somebody lets you down.\n\n\"Lifetime\" means the guess covers the whole time until the money is due in, not just the next few weeks. It begins with what happened in the past, then asks whether today's customers and the economy ahead look better or worse.",
+          "followups": [
+            "What counts as a reasonable and supportable forecast?",
+            "Which assets besides trade receivables use CECL?",
+            "How often is the estimate updated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.cecl-model.card-example.v1",
+          "preset": "card-example",
+          "text": "In December, Grizzly Inc. sells $300,000 of goods on 60-day terms to customers with good credit. Nobody is late, because nothing is due yet.\n\nIn the past Grizzly has lost 1% of such sales. A large local employer is closing, and Grizzly forecasts losses of 1.5% this time. At December 31 it records:\n\n```journal\nDr. Credit loss expense[x] 4,500\nCr. Allowance for credit losses[ca] 4,500\n```\n\nNet receivables are $295,500. The $4,500 falls in the same year as the sales that caused it, though no account has gone bad.",
+          "followups": [
+            "What if actual losses turn out to be $2,000?",
+            "Could Grizzly skip the forecast adjustment?",
+            "What happens in Grizzly's books when a customer defaults?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.cecl-model.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Older rules held a loss back until it was probable. In the years before a downturn, lenders could see trouble coming and still not record it, so balance sheets looked healthiest just before the losses arrived. CECL brings the bad news forward.\n\nIf a company skips the allowance on new receivables because \"nobody is late yet\", receivables and net income are both **overstated** now, and the expense lands in a later year that did not make the sale. An investor buying shares on this year's profit is paying for income that will be taken back.",
+          "followups": [
+            "How is CECL different from the direct write-off method?",
+            "Does CECL apply to receivables with no expected loss?",
+            "Where does the allowance appear on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.cecl-model.card-plain": 1,
+        "far-cash-and-receivables.cecl-model.card-example": 1,
+        "far-cash-and-receivables.cecl-model.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.direct-write-off-method",
+      "hash": "ce10d10d11c5",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.direct-write-off-method.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This is the wait-and-see approach. Sell on credit, assume everybody will pay, and record a loss only when a particular customer clearly will not.\n\nIt is simple, and it uses facts rather than guesses. The trouble is timing. The sale may be in October and the bad news in the following June, so one year gets the revenue and the next gets the cost of having sold to that customer. In between, the balance sheet claims the company will collect every dollar, which it already knows is not true.",
+          "followups": [
+            "When is this method allowed?",
+            "What entry does the direct write-off method use?",
+            "How does the allowance method fix the timing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.direct-write-off-method.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries makes $500,000 of credit sales in Year 1 and, from experience, expects to lose about $10,000. It uses the direct write-off method, so it records nothing. In Year 2 it writes off $9,800 of those accounts:\n\n```journal\nDr. Credit loss expense[x] 9,800\nCr. Accounts receivable[a] 9,800\n```\n\nYear 1 shows no credit loss expense and receivables that are about $10,000 too high. Year 2 carries an expense that belongs to Year 1's sales. An allowance of $10,000 at the end of Year 1 would have put the cost where it belongs.",
+          "followups": [
+            "What would Year 2 look like with an allowance?",
+            "What if the $10,000 were immaterial to Panda?",
+            "How would a recovery work under this method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.direct-write-off-method.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A fast-growing company benefits most from this method, which is why it is dangerous. Each year brings more new sales with no losses recorded, while the write-offs that do show up come from smaller, older years. Net income and receivables are **overstated** for as long as growth lasts. When sales slow, the write-offs catch up all at once.\n\nA bank lending against receivables would be relying on a balance that already contains uncollectible accounts. The method also lets managers choose the year of the loss by choosing when to give up on a customer.",
+          "followups": [
+            "When are credit losses recorded under CECL?",
+            "How is materiality judged for credit losses?",
+            "What is the allowance method's entry instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.direct-write-off-method.card-plain": 1,
+        "far-cash-and-receivables.direct-write-off-method.card-example": 1,
+        "far-cash-and-receivables.direct-write-off-method.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.allowance-target-balance",
+      "hash": "1dc22e390411",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.allowance-target-balance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An aging schedule answers one question: of what customers owe today, how much will we never see? That is the size the allowance needs to be at year-end.\n\nIt does not say how much expense to record. For that you have to look in the account first. Filling a tank works the same way: the mark on the wall tells you how full it should be, and what you pour in depends on what is already there. If the tank is part full, you add less. If the account has been overdrawn, you add more.",
+          "followups": [
+            "Why do older accounts get higher loss rates?",
+            "How can the allowance have a debit balance?",
+            "Does a percentage of receivables work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.allowance-target-balance.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s aging says the allowance should be $9,000 at December 31. Three possible balances already in the account lead to three different expenses:\n\n| Balance before adjustment | Expense |\n|---|---:|\n| $2,000 credit | $7,000 |\n| Zero | $9,000 |\n| $1,500 debit | $10,500 |\n\nIn every case the allowance ends at $9,000 and the balance sheet is the same. Only the income statement differs, because it has to make up whatever is missing.",
+          "followups": [
+            "What would leave a $1,500 debit balance?",
+            "What if the account already held $11,000?",
+            "Do the loss rates change from year to year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.allowance-target-balance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treat the aging total as the expense, and last year's leftover balance gets stacked on top. With $2,000 already in the account and $9,000 required, the allowance would end at $11,000. Net receivables would be **understated** by $2,000, and so would net income.\n\nIt can go the other way as well. If write-offs have pushed the account to a debit balance, ignoring it leaves the allowance too small and profit too high. An allowance that drifts from the aging year after year no longer tells a lender what the receivables are worth.",
+          "followups": [
+            "What does a debit balance say about last year's estimate?",
+            "Can adjusting the allowance ever increase income?",
+            "How is a bankrupt customer's balance handled in the aging?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.allowance-target-balance.card-plain": 1,
+        "far-cash-and-receivables.allowance-target-balance.card-example": 1,
+        "far-cash-and-receivables.allowance-target-balance.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.aging-computation",
+      "hash": "07978a189498",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.aging-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Bills that are not yet due nearly always get paid. Bills that are late get paid less often, and the company here expects to lose 1 dollar in 100 of the first kind and 10 in 100 of the second. Together that comes to $3,000 it does not expect to collect.\n\nThe company already set aside $500 in earlier entries, so it only has to add the rest. The $2,500 of expense is a top-up, not the whole estimate.",
+          "followups": [
+            "What are net receivables after this entry?",
+            "What if the allowance had a $500 debit balance?",
+            "Where do the 1% and 10% rates come from?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.aging-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Estimate the loss in each age group.** Current: $100,000 × 1% = $1,000. Past due: $20,000 × 10% = $2,000.\n2. **Add them to get the balance the allowance needs.** $1,000 + $2,000 = $3,000.\n3. **Compare with what is already there.** The account has a $500 credit balance, so the adjustment is $3,000 - $500 = **$2,500**.\n\nThe easy mistake is to record the full $3,000 as expense. The allowance would then end at $3,500, not the $3,000 the aging calls for. The aging gives a balance; the expense is only the change needed to reach it.",
+          "followups": [
+            "How would write-offs during the year change this?",
+            "What does the balance sheet show for receivables?",
+            "What if the past due rate rose to 15%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.aging-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With the right entry, the balance sheet shows receivables of $120,000 less $3,000, or $117,000, which is what the company expects to collect. Book the full $3,000 instead, and net receivables and pretax income are both $500 too low.\n\nSplitting the accounts by age matters as much as the arithmetic. A flat 1% on the whole $120,000 would give an allowance of only $1,200 and hide the fact that $20,000 is late. A lender looking at that figure would lend more than the receivables can support.",
+          "followups": [
+            "Why not use one rate for all receivables?",
+            "What if a past due customer files for bankruptcy?",
+            "How would a forecast change these rates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.aging-computation.card-plain": 1,
+        "far-cash-and-receivables.aging-computation.card-steps": 1,
+        "far-cash-and-receivables.aging-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.current-receivables-expedient",
+      "hash": "5199f8ad8de9",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.current-receivables-expedient.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ordinary customer bills are paid within weeks. Making a small company forecast the economy just to value 30-day invoices costs more than it is worth.\n\nThe first shortcut says: assume the world stays as it is today until these bills are paid, and skip the forecast. You still have to look at today honestly, so a customer already in trouble counts.\n\nThe second goes further, for private entities: look at who has actually paid since year-end. If the money is in the bank, there is nothing left to estimate.",
+          "followups": [
+            "Which receivables can use these elections?",
+            "Why can't a public company use the second one?",
+            "Does this remove the need for an allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.current-receivables-expedient.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co., a private company, elects both. At December 31 its current receivables are $80,000. By March 10, when its statements are available to be issued, $65,000 of that has been collected.\n\nThe collected $65,000 needs no allowance. For the $15,000 still unpaid, Koala applies its historical loss rate of 4%, adjusted to 6% because one of its customers is in financial distress now: $15,000 × 6% = **$900**.\n\nIt makes no forecast of next year's economy. If Koala were a public business entity, it could use the first shortcut but would estimate losses on the whole $80,000.",
+          "followups": [
+            "Could Koala elect only the second shortcut?",
+            "What if the distressed customer went bankrupt?",
+            "Do long-term notes receivable qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.current-receivables-expedient.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A forecast of unemployment or growth rarely changes the loss on an invoice due in 30 days, yet every company had to consider and document one. The elections remove that cost where it bought readers almost nothing.\n\nThe limits keep them honest. Historical rates must still be adjusted for what is true today. If a company reads the election as \"use last year's rate\", and a major customer is already failing, its allowance is too small, and receivables and income are **overstated**. A bank lending against those receivables would find out only when the customer stops paying.",
+          "followups": [
+            "Does an allowance still need historical loss rates?",
+            "What current conditions should adjust the rate?",
+            "Do contract assets qualify too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.current-receivables-expedient.card-plain": 1,
+        "far-cash-and-receivables.current-receivables-expedient.card-example": 1,
+        "far-cash-and-receivables.current-receivables-expedient.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.credit-loss-expense",
+      "hash": "58887a29e6bc",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.credit-loss-expense.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company set aside $6,000 for bad accounts, then lost $7,500. One customer came back and paid $500, but the fund still ended up overdrawn by $1,000.\n\nNow the aging says $8,000 needs to be set aside for the accounts still open. The company has to fill the $1,000 hole first and then put in the $8,000, so this year's expense is $9,000. The extra $1,000 is there because losses ran ahead of what had been set aside.",
+          "followups": [
+            "Does a debit balance mean the books are wrong?",
+            "What if there had been no recoveries?",
+            "What if the allowance had ended the year with a credit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.credit-loss-expense.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take out the write-offs.** They use up the allowance: $6,000 - $7,500 = -$1,500, a $1,500 debit balance.\n2. **Add back the recoveries.** Reinstating the account restores the allowance: -$1,500 + $500 = -$1,000, a $1,000 debit balance.\n3. **Move to the balance the aging requires.** Going from a $1,000 debit to an $8,000 credit takes $1,000 + $8,000 = **$9,000**.\n\nTo check: $6,000 + $9,000 - $7,500 + $500 = $8,000.\n\nThe usual slip is the sign. Treating the $1,000 as a credit gives $8,000 - $1,000 = $7,000, and the allowance would end at only $6,000.",
+          "followups": [
+            "What entry records the $9,000?",
+            "Why do recoveries increase the allowance?",
+            "How would the rollforward of the allowance look?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.credit-loss-expense.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip the debit balance and record only $8,000, and the allowance ends at $7,000. Receivables and pretax income are then **overstated** by $1,000, and next year starts with a cushion that is already too thin.\n\nThe debit balance may also carry news. Write-offs ran ahead of what was set aside. Part of that can be this year's own sales going bad before the year-end entry, but it can also mean that the loss rates are too low, so managers should ask which before another year of sales goes out on the same terms.",
+          "followups": [
+            "Is last year's low estimate an error to restate?",
+            "How do companies revise their loss rates?",
+            "Where does this expense appear on the income statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.credit-loss-expense.card-plain": 1,
+        "far-cash-and-receivables.credit-loss-expense.card-steps": 1,
+        "far-cash-and-receivables.credit-loss-expense.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.write-off-entry",
+      "hash": "c9b8d89bb2c0",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.write-off-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company already expected that somebody would not pay. It took the cost when it set up the allowance, before it knew who that somebody would be. Now it knows: this customer, $2,000.\n\nThe entry puts a name to the loss. It takes the customer off the list of people who owe money and uses up $2,000 of the cushion set aside for such cases. Recording an expense now would charge the company twice for one loss.",
+          "followups": [
+            "What if the write-off is larger than the allowance?",
+            "Can the customer still be asked to pay?",
+            "What entry follows if the customer pays later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.write-off-entry.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. learns that Badger Diner has closed for good, still owing $650. Bear's allowance has a $4,000 credit balance.\n\n```journal\nDr. Allowance for credit losses[ca] 650\nCr. Accounts receivable[a] 650\n```\n\nBear also takes the $650 off Badger's page in the customer subledger, so the subledger and the control account still agree. The allowance is now $3,350. At year-end the aging will show whether that is enough, and any shortfall becomes credit loss expense then.",
+          "followups": [
+            "What if Bear used the direct write-off method?",
+            "How does the write-off change net receivables?",
+            "What if Badger's owner sends $200 next month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.write-off-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Debit credit loss expense here, and the loss is counted twice: once when the allowance was set up and again now. Expense is **overstated** by $2,000, net receivables are $2,000 too low, and both stay wrong until a careful year-end aging puts the allowance right.\n\nNever writing the account off has its own cost. The list of what customers owe fills up with names that will not pay, the aging gets harder to read, and staff keep chasing a business that no longer exists.",
+          "followups": [
+            "Would the year-end adjustment correct this mistake?",
+            "What does this mistake do to net receivables?",
+            "When is an account judged uncollectible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.write-off-entry.card-plain": 1,
+        "far-cash-and-receivables.write-off-entry.card-example": 1,
+        "far-cash-and-receivables.write-off-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.write-off-effect",
+      "hash": "e3f1151da3a8",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.write-off-effect.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company never expected to collect every dollar, and its balance sheet already said so. Receivables are shown after subtracting the amount it thinks it will lose.\n\nWhen one bad account is finally removed, the total owed goes down, and the expected loss goes down with it, because part of what was expected has now happened. What the company still expects to collect is the same as it was yesterday. The bad news was already in the numbers.",
+          "followups": [
+            "When do net receivables change, then?",
+            "Does a recovery change net receivables?",
+            "What happens to the current ratio after a write-off?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.write-off-effect.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. writes off a $3,000 account:\n\n| | Before | After |\n|---|---:|---:|\n| Gross receivables | $90,000 | $87,000 |\n| Allowance | ($7,000) | ($4,000) |\n| **Net receivables** | **$83,000** | **$83,000** |\n\nNet receivables stay at $83,000, and the income statement shows nothing. If Polar's year-end aging later calls for an allowance of $6,500, the $2,500 needed to get there is this year's expense. That adjustment, not the write-off, is what lowers net receivables and income.",
+          "followups": [
+            "What would the direct write-off method show instead?",
+            "Does a write-off affect cash flows?",
+            "What if Polar had written off $8,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.write-off-effect.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If write-offs reduced income, managers could pick the year of a loss by deciding when to give up on a customer. A struggling year would bring no write-offs at all. Under the allowance method that choice changes nothing, so there is no reason to delay.\n\nIt also helps a reader interpret bad news properly. A company that announces a $3 million write-off has not lost $3 million that day. The question worth asking is whether the allowance was large enough beforehand, because only a **shortfall** will cost future income.",
+          "followups": [
+            "How can I tell whether the allowance was large enough?",
+            "Why does working capital stay the same?",
+            "Do gross receivables appear on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.write-off-effect.card-plain": 1,
+        "far-cash-and-receivables.write-off-effect.card-example": 1,
+        "far-cash-and-receivables.write-off-effect.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.recovery-entries",
+      "hash": "8ceb093599a9",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.recovery-entries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company had given up on this customer and crossed the name off. Then $800 arrived. Before recording the money, it uncrosses the name: we were wrong to give up on this one. That undoes the write-off, so the cushion for bad accounts goes back up.\n\nThen the payment is recorded like any other. Doing it in two steps leaves a proper trail in the customer's file: owed, written off, brought back, paid. That is useful if the customer asks for credit again.",
+          "followups": [
+            "What if the customer pays only part of the balance?",
+            "Could one entry do the same thing?",
+            "How does a recovery affect year-end expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.recovery-entries.card-example.v1",
+          "preset": "card-example",
+          "text": "Last year Grizzly Inc. wrote off $1,500 owed by Otter Cafe. This year Otter sends $1,500. After both entries:\n\n- the $1,500 is in cash\n- Otter's account is back to zero, with the history showing it paid\n- the allowance is $1,500 higher\n\nSuppose the allowance stood at $2,000 before the payment and the aging requires $6,000. It now holds $3,500, so credit loss expense is $2,500, not $4,000. The recovery does help income, but through a **smaller expense** at year-end.",
+          "followups": [
+            "Do net receivables change when the account is reinstated?",
+            "What if Otter sent only $600?",
+            "How does the recovery appear in the receivables rollforward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.recovery-entries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Credit the $800 to revenue, and it looks as if the company made a sale it never made. The allowance would also be $800 too low before the year-end adjustment, so credit loss expense would come out $800 too high. Profit ends up the same, but sales and expense are both **overstated**.\n\nThe customer's record suffers too. Without the reinstatement, the file still shows someone who never paid. A good customer who had one hard year could be refused credit for a debt that was settled in full.",
+          "followups": [
+            "What if the recovery comes after year-end?",
+            "How do recoveries affect future loss rates?",
+            "Where does the recovery appear in the allowance rollforward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.recovery-entries.card-plain": 1,
+        "far-cash-and-receivables.recovery-entries.card-example": 1,
+        "far-cash-and-receivables.recovery-entries.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.cash-collected-rollforward",
+      "hash": "2bb7bc8765da",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.cash-collected-rollforward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Customers began the year owing $100,000 and bought $600,000 more on credit. So $700,000 was there to be collected. At the end, $120,000 is still owed, which means $580,000 has gone from the books.\n\nBut not all of that $580,000 was paid. The company gave up on $5,000 of it. That left receivables without a cent arriving. The rest, $575,000, is the money customers actually sent.",
+          "followups": [
+            "How would recoveries change this calculation?",
+            "Do cash sales belong in this rollforward?",
+            "Does credit loss expense go into it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.cash-collected-rollforward.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find everything that could have been collected.** Opening receivables plus credit sales: $100,000 + $600,000 = $700,000.\n2. **Remove what will never be paid.** Write-offs leave receivables without bringing in cash: $700,000 - $5,000 = $695,000.\n3. **Remove what is still owed.** $695,000 - $120,000 = **$575,000** collected.\n\nTo check, run it forward: $100,000 + $600,000 - $5,000 - $575,000 = $120,000.\n\nThe slip to watch for is to skip the write-offs, which gives $580,000. Work with gross receivables throughout: the allowance and credit loss expense have no place here.",
+          "followups": [
+            "What if the balances given were net of the allowance?",
+            "How would I solve for credit sales instead?",
+            "Where do reinstated recoveries go in the formula?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.cash-collected-rollforward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Credit sales of $600,000 are not $600,000 of cash. Only $575,000 came in, because customers owed $20,000 more by year-end and $5,000 was lost. A manager who budgets on sales alone would plan to spend $25,000 the company does not have.\n\nThe $5,000 matters on its own. Report $580,000 as collected, and cash flow is **overstated** while a real loss is hidden inside it. Comparing the computed amount with the bank deposits can also uncover payments that customers sent and the company never recorded.",
+          "followups": [
+            "How does this link to the statement of cash flows?",
+            "What does a growing receivables balance suggest?",
+            "What other missing amounts can a rollforward find?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.cash-collected-rollforward.card-plain": 1,
+        "far-cash-and-receivables.cash-collected-rollforward.card-steps": 1,
+        "far-cash-and-receivables.cash-collected-rollforward.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.non-interest-bearing-note",
+      "hash": "426395001c51",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.non-interest-bearing-note.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody lends money for years for nothing. If a seller accepts a note for $50,000 in two years \"with no interest\", the interest is hidden inside the $50,000. The goods would have sold for less if the buyer had paid today.\n\nSo the accounting pulls the two apart. What the note is worth today is the sale. The rest is the reward for waiting, and it is earned bit by bit until the note is paid. Calling the whole amount a sale would treat two years of waiting as if it had already happened.",
+          "followups": [
+            "How is the market rate chosen?",
+            "What if the note is due within one year?",
+            "How does the discount appear on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.non-interest-bearing-note.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. sells equipment from its inventory for a $30,000 note due in three years with no stated interest. The market rate is 6%, so the note is worth $30,000 ÷ 1.06³ = $25,189 today.\n\n```journal\nDr. Notes receivable[a] 30,000\nCr. Sales revenue[r] 25,189\nCr. Discount on notes receivable[ca] 4,811\n```\n\nFirst-year interest income is $25,189 × 6% = $1,511, and the note's carrying amount rises to $26,700. Over three years the whole $4,811 becomes interest income, and the note reaches $30,000 when it is due.",
+          "followups": [
+            "What is second-year interest income?",
+            "What if the note paid 2% interest each year?",
+            "What if the equipment had a known cash price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.non-interest-bearing-note.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A dealer that advertises \"no payments for three years\" could otherwise report the full note as revenue on the day of delivery. Sales, gross margin, and receivables would all be **overstated** at once, and later years would show no interest at all, even though the company is waiting for its money.\n\nInvestors would think the products earn more than they do. Splitting out the interest shows how much of the profit comes from selling and how much from financing the customer, and a competitor that sells for cash can then be compared fairly.",
+          "followups": [
+            "Do below-market rates get the same treatment?",
+            "Can the seller choose to skip discounting?",
+            "Does total income over the note's life change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.non-interest-bearing-note.card-plain": 1,
+        "far-cash-and-receivables.non-interest-bearing-note.card-example": 1,
+        "far-cash-and-receivables.non-interest-bearing-note.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.discount-note-interest",
+      "hash": "6825ef327b98",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.discount-note-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The seller is in the same position as someone who lent $42,867 at 8%. In the first year that loan earns $3,429. The buyer pays nothing yet, so the interest is added to what the buyer owes, and the balance grows to $46,296.\n\nThe next year's 8% is earned on that larger balance. Growing this way, the note arrives at exactly $50,000 on the day it is due. The $50,000 is where the loan ends up, not what was lent, so it is the wrong base for the interest.",
+          "followups": [
+            "What is interest income in the second year?",
+            "Why does interest grow each year?",
+            "Is any cash received in the first year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.discount-note-interest.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the base.** Interest is earned on the amount really lent, the note's carrying amount: $42,867.\n2. **Compute the interest.** $42,867 × 8% = **$3,429**.\n3. **Add it to the note.** No cash is paid, so the interest is amortized discount: $42,867 + $3,429 = **$46,296**.\n\nThe second year finishes the job: $46,296 × 8% = $3,704, and $46,296 + $3,704 = $50,000.\n\nThe usual slip is to apply 8% to the face amount. $50,000 × 8% = $4,000 overstates first-year interest by $571, and the note would no longer end at exactly $50,000.",
+          "followups": [
+            "What entry records the first year's interest?",
+            "What is the unamortized discount after one year?",
+            "How was the $42,867 found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.discount-note-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Interest on the $50,000 face amount would come to $4,000, so income and the note would both be **overstated** by $571 in the first year. Spreading the $7,133 discount evenly, about $3,567 a year, is wrong in the same direction, though by less.\n\nThe total earned is $7,133 whatever the pattern. What changes is which year gets it, and that decides whether the first year's profit can be trusted. The right pattern shows a steady 8% return each year on the money that is tied up, which is what the seller agreed to.",
+          "followups": [
+            "Can straight-line amortization ever be used?",
+            "Where does the discount appear on the balance sheet?",
+            "What if the buyer pays the note early?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.discount-note-interest.card-plain": 1,
+        "far-cash-and-receivables.discount-note-interest.card-steps": 1,
+        "far-cash-and-receivables.discount-note-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.discounted-note-proceeds",
+      "hash": "91126ae4d9ab",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.discounted-note-proceeds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company holds a promise of $10,600 in four months and wants cash today. The bank will take over the promise, but it wants to be paid for waiting. It takes 15% a year of the amount it will collect, for the four months left, and hands over the rest: $10,070.\n\nBy then the company had already counted $10,200 for the note, including two months of interest it had earned. It got $130 less than that, so it has a loss. The bank charges a higher rate than the note pays, and that is where the loss comes from.",
+          "followups": [
+            "When would discounting a note produce a gain?",
+            "What if the transfer were not a sale?",
+            "What does \"with recourse\" change here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.discounted-note-proceeds.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Maturity value**, what the bank will collect: $10,000 × 12% × 6/12 = $600 of interest, so $10,600.\n2. **Bank discount**, its charge for the four months left: $10,600 × 15% × 4/12 = $530.\n3. **Proceeds:** $10,600 - $530 = **$10,070**.\n4. **Carrying amount**, what the company gives up: $10,000 + ($10,000 × 12% × 2/12) = $10,200.\n5. **Gain or loss:** $10,070 - $10,200 = a **$130 loss**.\n\nTwo slips are common: taking the discount on the $10,000 face, which gives $500, and using the two months that have passed rather than the four that remain.",
+          "followups": [
+            "What entry records this transfer?",
+            "What if the bank's rate were 9%?",
+            "Why is accrued interest part of the carrying amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.discounted-note-proceeds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that compares the $10,070 with the $10,000 face value would report a $70 gain, when it really lost $130. It has forgotten the $200 of interest it had already counted as income. The error flatters net income and leaves a $200 interest receivable on the books for a note it no longer owns.\n\nThe computation also shows what quick cash costs. Giving up $530 to have $10,070 four months early is a rate of nearly 16% a year, more than the bank's quoted 15%. A manager choosing among sources of cash should compare that rate.",
+          "followups": [
+            "Why is the effective rate higher than 15%?",
+            "What if the note's maker never pays the bank?",
+            "How is this different from factoring receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.discounted-note-proceeds.card-plain": 1,
+        "far-cash-and-receivables.discounted-note-proceeds.card-steps": 1,
+        "far-cash-and-receivables.discounted-note-proceeds.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.note-at-cash-price",
+      "hash": "eb8354ec55d9",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.note-at-cash-price.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The goods cost $20,000 to anyone who pays cash. This customer wants two years to pay and agrees to $24,200. The extra $4,200 buys time, not goods, so it is interest.\n\nThe price tag settles the question. With a known cash price, there is no need to guess a market interest rate: the sale is $20,000, and the interest is whatever is left. The $4,200 is earned over the two years the customer takes, so none of it is income on the day of the sale.",
+          "followups": [
+            "What if the goods have no cash price?",
+            "How much interest is earned in the second year?",
+            "Is the discount a liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.note-at-cash-price.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Revenue is the cash price:** $20,000, what the goods sell for without financing.\n2. **The discount is the rest of the note:** $24,200 - $20,000 = $4,200 of interest not yet earned.\n3. **Find the implicit rate**, the rate that grows $20,000 into $24,200 in two years. $24,200 ÷ $20,000 = 1.21, and 1.10 × 1.10 = 1.21, so it is 10%.\n4. **First-year interest income:** $20,000 × 10% = **$2,000**.\n\nThe second year earns $22,000 × 10% = $2,200, and $2,000 + $2,200 uses up the whole $4,200.\n\nThe easy mistake is to credit sales for the full $24,200. The size of the note does not set the price of the goods.",
+          "followups": [
+            "What is the note's carrying amount after one year?",
+            "What entry records the first year's interest?",
+            "When is the market rate used instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.note-at-cash-price.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Record $24,200 of sales, and revenue and gross profit are **overstated** by $4,200 this year, more than a fifth of the real price. Interest income is missing from the next two years. A manager comparing stores would think the one that sells on long notes gets better prices, when it only waits longer for its money.\n\nUsing the cash price also closes a loophole. A seller that had to pick a market rate could pick a low one and book more of the note as revenue. A price that customers actually pay in cash leaves little to argue about.",
+          "followups": [
+            "Does the choice change total income over two years?",
+            "How is the discount shown on the balance sheet?",
+            "What counts as evidence of a cash price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.note-at-cash-price.card-plain": 1,
+        "far-cash-and-receivables.note-at-cash-price.card-steps": 1,
+        "far-cash-and-receivables.note-at-cash-price.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.sale-of-receivables-conditions",
+      "hash": "18aa3d861074",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.sale-of-receivables-conditions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Handing something over is not always selling it. If I \"sell\" you my bike but you may not lend it out, I can take it back whenever I like, and my creditors can still seize it, you have not really bought a bike.\n\nThe three conditions test the same things for receivables. Can the old owner's creditors still reach them? May the new owner do as it pleases with them? Has the old owner kept a string to pull them back? A real sale passes all three. Fail one, and the cash that came in was a loan.",
+          "followups": [
+            "What happens if one condition fails?",
+            "Does recourse automatically prevent a sale?",
+            "Which repurchase agreements count as effective control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.sale-of-receivables-conditions.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. transfers $100,000 of receivables to a finance company for $95,000. Its lawyers confirm that the receivables would be out of reach of Kodiak's creditors in bankruptcy, and the finance company is free to resell or pledge them. But Kodiak has agreed to buy them all back in 90 days at a set price.\n\nThe first two conditions are met. The third is not: the repurchase agreement keeps Kodiak in **effective control**. So this is not a sale. Kodiak keeps the $100,000 on its balance sheet and records a $95,000 liability. Drop the repurchase agreement, and it would be a sale.",
+          "followups": [
+            "What would Kodiak record if it were a sale?",
+            "How is the cost of this borrowing recognized?",
+            "Which of the three conditions did Kodiak meet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.sale-of-receivables-conditions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Calling a loan a sale takes debt off the balance sheet. Receivables fall, no liability appears, and the company looks less indebted than it is, even though it must hand the money back. Companies in trouble have used repurchase deals in much this way around reporting dates.\n\nA lender reading such a balance sheet would **understate** the company's debt ratio and might lend more than it can carry. The conditions look at who controls the receivables, because the name on the contract is easy to change and control is not.",
+          "followups": [
+            "How does a false sale affect the debt ratio?",
+            "Do the conditions apply to discounted notes too?",
+            "What happens to the receivables in a borrowing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.sale-of-receivables-conditions.card-plain": 1,
+        "far-cash-and-receivables.sale-of-receivables-conditions.card-example": 1,
+        "far-cash-and-receivables.sale-of-receivables-conditions.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.failed-sale-secured-borrowing",
+      "hash": "8038d8bf6568",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.failed-sale-secured-borrowing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company calls it a sale, but it still has control of the receivables. What really happened is what happens at a pawnshop: you leave something valuable, take the cash, and expect to get the thing back when you repay.\n\nSo the books show a loan. The receivables remain the company's asset, since customers' payments will in the end settle its own debt. The cash is money owed to the lender, and the lender's fee is the cost of borrowing, spread over the time the money is used. Nothing was sold, so there is no gain or loss.",
+          "followups": [
+            "Which conditions make a transfer a sale?",
+            "How are the receivables shown on the balance sheet?",
+            "What entry is made when customers pay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.failed-sale-secured-borrowing.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries hands $60,000 of receivables to a finance company, receives $57,000, and must buy the receivables back for $60,000 in six months. That agreement keeps it in control, so it records a borrowing:\n\n```journal\nDr. Cash[a] 57,000\nDr. Discount on notes payable[cl] 3,000\nCr. Notes payable[l] 60,000\n```\n\nThe $3,000 is interest expense over the six months, not a loss today. The $60,000 of receivables stay in assets, still with an allowance for expected credit losses.",
+          "followups": [
+            "What would the entry be if this were a sale?",
+            "How much interest falls in the first three months?",
+            "Must Panda disclose the receivables given as collateral?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.failed-sale-secured-borrowing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Record the transfer as a sale, and the debt never appears. Liabilities and receivables are both **understated**, and the cost shows up in one lump as a loss, not as interest over the term.\n\nSomeone checking whether the company can take on more debt would see a balance sheet that has room when it does not. The statement of cash flows misleads as well: money borrowed is a financing inflow, but the proceeds of selling trade receivables usually count as cash from operations, as if customers had paid.",
+          "followups": [
+            "Why would a company prefer sale treatment?",
+            "Can a borrowing later become a sale?",
+            "How does this compare with a pledge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.failed-sale-secured-borrowing.card-plain": 1,
+        "far-cash-and-receivables.failed-sale-secured-borrowing.card-example": 1,
+        "far-cash-and-receivables.failed-sale-secured-borrowing.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.pledge-vs-assignment",
+      "hash": "f723fae664cf",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.pledge-vs-assignment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In both cases the company borrows and offers what customers owe it as security. The difference is how precisely it points.\n\nA pledge says, \"If we don't repay you, you have a claim on our receivables.\" No particular invoice is named, so there is nothing to move in the ledger. An assignment says, \"These invoices, from these customers, are yours if we don't pay.\" Because they are named, they go into a separate account, so everyone can see which ones are spoken for. Either way the company still owns them and still owes the loan.",
+          "followups": [
+            "Who collects from customers under an assignment?",
+            "How does factoring differ from both?",
+            "Where does the lender's fee go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.pledge-vs-assignment.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has $200,000 of receivables and borrows $75,000.\n\n**If it pledges them:** it debits Cash and credits Notes payable for $75,000. The receivables stay in one line of $200,000, and a note tells readers they are collateral.\n\n**If it assigns $100,000 of named accounts:** it records the same loan and also moves those accounts:\n\n```journal\nDr. Accounts receivable assigned[a] 100,000\nCr. Accounts receivable[a] 100,000\n```\n\nTotal receivables are $200,000 in both cases. As the assigned customers pay, Cub credits Accounts receivable assigned and uses the cash to pay down the note.",
+          "followups": [
+            "Do assigned receivables still need an allowance?",
+            "What if an assigned customer never pays?",
+            "Is there a gain or loss in either case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.pledge-vs-assignment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A second lender deciding whether to extend credit needs to know what is already promised. If a company has pledged its receivables and says nothing, that lender may count on assets the first lender will take in a bankruptcy.\n\nSeparating assigned accounts serves the borrower as well. The cash those customers send belongs to the loan. Mixed in with everything else, it could be spent on other bills, putting the company in breach of its agreement. The balance sheet total is right either way, so the **disclosure** is what carries the message.",
+          "followups": [
+            "What should the disclosure of a pledge include?",
+            "Does pledging receivables change the current ratio?",
+            "When is a transfer a sale instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.pledge-vs-assignment.card-plain": 1,
+        "far-cash-and-receivables.pledge-vs-assignment.card-example": 1,
+        "far-cash-and-receivables.pledge-vs-assignment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.assignment-entry",
+      "hash": "f392100d1258",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.assignment-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company borrows $40,000 and must repay $40,000, but the bank hands over only $39,600 and keeps $400 for itself. That $400 is part of what the loan costs, just like interest, so it is spread over the life of the loan and not charged on the first day.\n\nThe $50,000 of receivables is security. It backs the loan and says nothing about how much was borrowed. Those accounts still belong to the company and only move to a separate line, so nothing has been sold and there is no loss.",
+          "followups": [
+            "How is the $400 shown on the balance sheet?",
+            "What entry moves the $50,000?",
+            "What happens as the assigned customers pay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.assignment-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Record what must be repaid:** a note payable of $40,000.\n2. **Compute the fee on the loan:** $40,000 × 1% = $400. The bank keeps it from the cash.\n3. **Find the cash received:** $40,000 - $400 = **$39,600**.\n4. **Place the fee.** It is a cost of borrowing, so debit Discount on notes payable for $400. The note is reported at $40,000 - $400 = $39,600 at first, and the $400 becomes interest expense over the term.\n5. **Move the collateral** in a second entry: debit Accounts receivable assigned and credit Accounts receivable for $50,000.\n\nThe usual slip is to take 1% of the $50,000, which gives a $500 fee. Here the bank charges on what it lends.",
+          "followups": [
+            "What if the fee were based on the receivables?",
+            "What entry amortizes the fee?",
+            "Would a pledge change the loan entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.assignment-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treat the $400 as a loss on sale, and the income statement suggests the company disposed of receivables, when it only borrowed. The whole cost also lands on the first day, so income is **understated** now and overstated in the months that follow.\n\nA bigger error is to take the $50,000 off the books as if it had been sold. Assets and the $40,000 loan would both be missing, and anyone measuring the company's debt would come up $40,000 short.",
+          "followups": [
+            "Who bears the loss if an assigned customer defaults?",
+            "How does the loan affect the current ratio?",
+            "When could this kind of deal be a sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.assignment-entry.card-plain": 1,
+        "far-cash-and-receivables.assignment-entry.card-steps": 1,
+        "far-cash-and-receivables.assignment-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.factoring-without-recourse",
+      "hash": "5e9543e39f55",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.factoring-without-recourse.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company sells its customers' bills to a factor. In exchange for cash now, it gives up a slice of the money, and from then on, customers who cannot pay are the factor's problem.\n\nThe factor keeps two amounts back, for different reasons. The 3% is its fee, gone for good, so that is the loss. The 10% is more like a security deposit: customers may return goods, and the factor wants some cover. Once the accounts are settled, whatever was not needed comes back, so it is still the company's asset.",
+          "followups": [
+            "What if returns use up part of the holdback?",
+            "What changes if the factor has recourse?",
+            "When does the factor pay the holdback?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.factoring-without-recourse.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Fee:** $200,000 × 3% = $6,000. It is never coming back, so it is the **loss**.\n2. **Holdback:** $200,000 × 10% = $20,000. The factor owes it until the accounts are settled, so it is an asset, **Due from factor**.\n3. **Cash:** $200,000 - $6,000 - $20,000 = **$174,000**.\n4. **Remove the receivables:** credit $200,000.\n\nCheck that the debits match: $174,000 + $20,000 + $6,000 = $200,000.\n\nThe slip to watch for is to compare the cash with the receivables and call the whole $26,000 difference a loss. Only the $6,000 is.",
+          "followups": [
+            "What entry is made when the holdback is paid?",
+            "What if customers return $3,000 of goods?",
+            "Why is there no recourse liability here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.factoring-without-recourse.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Expense the holdback, and the loss is $26,000 instead of $6,000. This year's income is **understated** by $20,000, and next year shows a gain when the factor simply returns the company's money. Neither year is right.\n\nGetting the loss right also shows what factoring really costs: 3% of the receivables. Customers might have paid within a month or two anyway, so 3% for such a short wait can be far dearer than a bank loan. A manager who sees a $26,000 loss, or no clear cost at all, cannot make that comparison.",
+          "followups": [
+            "How does pledging compare with factoring?",
+            "How does factoring affect receivables turnover?",
+            "Does the company keep an allowance on factored accounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.factoring-without-recourse.card-plain": 1,
+        "far-cash-and-receivables.factoring-without-recourse.card-steps": 1,
+        "far-cash-and-receivables.factoring-without-recourse.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.factoring-with-recourse",
+      "hash": "1b36f559d1c8",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.factoring-with-recourse.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"With recourse\" means the company promises: if a customer does not pay you, I will. It sounds as if the company has not really let go. But a promise to cover losses is not the same as control. The factor can own the bills outright and still hold that promise, much as you can buy a used car that comes with a warranty.\n\nSo it can be a sale. But the promise has a price. The company will probably have to pay something, so it records what the promise is worth as a debt, and the sale brings in that much less.",
+          "followups": [
+            "How is the recourse obligation's fair value estimated?",
+            "When does recourse prevent a sale?",
+            "What happens to the liability when customers pay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.factoring-with-recourse.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. factors $80,000 of receivables with recourse and meets all three sale conditions. The factor charges a 4% fee, with no holdback, and the recourse obligation has a fair value of $900.\n\n```journal\nDr. Cash[a] 76,800\nDr. Loss on sale of receivables[lo] 4,100\nCr. Accounts receivable[a] 80,000\nCr. Recourse liability[l] 900\n```\n\nThe loss is the $3,200 fee plus the $900 promise. Without recourse it would have been $3,200. If Bear had also agreed to buy the receivables back, this would be a $76,800 borrowing with no loss on sale.",
+          "followups": [
+            "What if customers all pay in full?",
+            "Would the factor charge more without recourse?",
+            "What if Bear must pay the factor $1,500?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.factoring-with-recourse.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave out the recourse liability, and the company looks as if it has passed all its credit risk to the factor. Liabilities are **understated**, the loss on the sale is too small, and the bill arrives later as a surprise when customers fail to pay.\n\nHard times make it worse. In a downturn many customers default at once, and every factored account comes back for payment just when cash is short. A lender should see that exposure in advance, and the liability is where the balance sheet shows it.",
+          "followups": [
+            "What should the company disclose about recourse?",
+            "Why accept recourse at all?",
+            "How does an allowance differ from a recourse liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.factoring-with-recourse.card-plain": 1,
+        "far-cash-and-receivables.factoring-with-recourse.card-example": 1,
+        "far-cash-and-receivables.factoring-with-recourse.card-matters": 1
+      }
+    },
+    {
+      "question": "far-cash-and-receivables.factoring-with-recourse-entry",
+      "hash": "b291e968d5b9",
+      "answers": [
+        {
+          "id": "far-cash-and-receivables.factoring-with-recourse-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions with different answers: how much money arrived, and how much did the deal cost?\n\nThe money that arrived is the $120,000 less what the factor kept: its fee and the holdback. The recourse promise took nothing out of today's payment, so it does not affect the cash.\n\nThe cost is the fee, which is gone, plus the promise to cover customers who do not pay, which is expected to cost $1,500. The holdback is not a cost, because the factor will give it back.",
+          "followups": [
+            "What is the full journal entry?",
+            "What if customers never default?",
+            "Why is the promise measured at fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.factoring-with-recourse-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Fee:** $120,000 × 2% = $2,400.\n2. **Holdback:** $120,000 × 5% = $6,000, a receivable from the factor.\n3. **Cash:** $120,000 - $2,400 - $6,000 = **$111,600**.\n4. **Loss:** the fee plus the new recourse liability, $2,400 + $1,500 = **$3,900**.\n\nThe entry ties it together:\n\n```journal\nDr. Cash[a] 111,600\nDr. Due from factor[a] 6,000\nDr. Loss on sale of receivables[lo] 3,900\nCr. Accounts receivable[a] 120,000\nCr. Recourse liability[l] 1,500\n```\n\nThe usual slip is to subtract the $1,500 from the cash. The factor pays the same amount either way; the obligation shows up as a liability and a larger loss.",
+          "followups": [
+            "What would the loss be without recourse?",
+            "What if this did not qualify as a sale?",
+            "What entry settles the holdback?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-cash-and-receivables.factoring-with-recourse-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Record a loss of only $2,400, and income is **overstated** by $1,500 and a real obligation is missing from the balance sheet. The company would seem to have the same clean break as one that sold without recourse, although it may still have to pay for customers who default.\n\nThe gap also helps in comparing offers. A factor that takes the credit risk itself would normally charge a higher fee. Unless the $1,500 is counted, the with-recourse deal looks cheaper than it is, and a manager could pick the wrong one.",
+          "followups": [
+            "How would a no-recourse quote compare?",
+            "Does the recourse liability change over time?",
+            "Where does the loss on sale appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-cash-and-receivables.factoring-with-recourse-entry.card-plain": 1,
+        "far-cash-and-receivables.factoring-with-recourse-entry.card-steps": 1,
+        "far-cash-and-receivables.factoring-with-recourse-entry.card-matters": 1
+      }
+    }
+  ]
+}

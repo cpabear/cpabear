@@ -1,5 +1,6 @@
 ---
 uid: isc-sql-queries
+description: "SQL for the CPA exam: SELECT, WHERE, GROUP BY, HAVING, and aggregate functions, with examples. Free ISC chapter with practice questions."
 ---
 
 # SQL Queries

@@ -4,8 +4,8 @@ import { cardKey, STUDY_PATH } from "./address";
 
 // What the reader studies, as the pages' addresses hold it:
 //
-//   /flashcards?section=far&deck=far-inventory,far-cash
-//   /flashcards/study?deck=far-inventory,far-cash&shuffle=1234&card=far-cash.kiting
+//   /flashcards/far?deck=far-inventory,far-cash-and-receivables
+//   /flashcards/study?deck=far-inventory,far-cash-and-receivables&shuffle=1234&card=far-cash-and-receivables.kiting
 //
 // `deck` is a list of chapters (src/components/ChapterPicker/picks.ts).
 // `shuffle` is a seed that decides the order of the cards, and `card` is the
@@ -19,6 +19,9 @@ export type StudyCard = {
   title: string;
   /** The chapter's heading it is listed under. */
   group: string;
+  /** Whether it is worked with numbers, which decides Ask AI's suggested
+   *  questions for it. */
+  calculation: boolean;
   chapter: FlashcardChapter;
 };
 
@@ -34,11 +37,12 @@ export function cardsOf(
     chapters.flatMap((chapter) => {
       const outline = outlines.get(exam)?.[chapter.uid];
       if (!outline) return [];
-      return outline.cards.map(([id, title, group]) => ({
+      return outline.cards.map(([id, title, group, calculation]) => ({
         key: cardKey(chapter.uid, id),
         id,
         title,
         group: outline.groups[group],
+        calculation: calculation === 1,
         chapter,
       }));
     }),
@@ -60,5 +64,5 @@ export function studyUrl(deck: string, seed: number | null, card?: StudyCard | n
 }
 
 export function pickerUrl(section: string, deck: string): string {
-  return `/flashcards?section=${section}${deck ? `&deck=${deck}` : ""}`;
+  return `/flashcards/${section}${deck ? `?deck=${deck}` : ""}`;
 }

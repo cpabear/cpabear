@@ -5,8 +5,11 @@ chapter: aud-uniform-guidance-for-single-audits
 ## single-audit-trigger
 title: When a single audit is required
 section: when-is-a-single-audit-required
+calculation: no
 
-In a fiscal year beginning on or after October 1, 2024, a nonprofit is awarded \$3,000,000 of federal grants, receives \$1,400,000, and spends \$900,000. Is a single audit required?
+Nonprofit's year starts October 1, 2024. Federal grants: \$3,000,000 awarded, \$1,400,000 received, \$900,000 spent.
+
+Single audit?
 
 ???
 
@@ -18,7 +21,7 @@ Subpart F of the Uniform Guidance applies to non-federal entities (governments, 
 title: Subrecipient vs. contractor
 section: subrecipients-and-contractors
 
-A state agency pays one nonprofit to choose participants and run a federal housing program, and pays another to clean the program's offices. Which is a subrecipient and which a contractor?
+Subrecipient vs. contractor
 
 ???
 
@@ -27,23 +30,11 @@ A state agency pays one nonprofit to choose participants and run a federal housi
 
 Substance matters more than the form of the agreement.
 
-## pass-through-expenditures
-title: Counting pass-through payments
-section: subrecipients-and-contractors
-
-A county spends \$450,000 of a federal grant directly, passes \$400,000 to a subrecipient, and pays a contractor \$200,000. How much does each count as federal awards expended?
-
-???
-
-- **County: \$1,050,000.** It counts all three amounts.
-- **Subrecipient: the \$400,000**, once it spends it.
-- **Contractor: \$0.** What it earns is payment for goods or services.
-
 ## program-specific-audit
 title: Program-specific audit election
 section: program-specific-audits
 
-When may an auditee that reaches the single audit threshold elect a program-specific audit instead?
+When is a program-specific audit allowed?
 
 ???
 
@@ -51,23 +42,11 @@ When it expends federal awards under **only one federal program**, and that prog
 
 Spending even a small amount under a second program rules it out. Research and development has stricter conditions.
 
-## single-audit-layers
-title: Layers of standards
-section: layers-of-standards
-
-What three sets of requirements apply together in a single audit?
-
-???
-
-1. **GAAS**, including the AICPA's standard for compliance audits (AU-C 935)
-2. **Government Auditing Standards** (the Yellow Book)
-3. The **Uniform Guidance**, which adds major programs, the SEFA, and the schedule of findings and questioned costs
-
 ## sefa-responsibility
 title: Responsibility for the SEFA
 section: the-schedule-of-expenditures-of-federal-awards-sefa
 
-In a single audit, who prepares the schedule of expenditures of federal awards (SEFA), and what does the auditor say about it?
+SEFA: who prepares it?
 
 ???
 
@@ -77,7 +56,9 @@ The **auditee** prepares it. The auditor gives an opinion on whether it is fairl
 title: Type A threshold
 section: step-1-classify-programs-as-type-a-or-type-b
 
-A city that needs a single audit expends \$50 million of federal awards in total. What is its Type A threshold, and is a \$1,300,000 program Type A or Type B?
+Single audit, \$50 million of federal awards expended.
+
+Type A threshold, and is a \$1,300,000 program Type A or B?
 
 ???
 
@@ -86,23 +67,13 @@ The threshold is **\$1,500,000** (\$50 million × 3%), so the program is **Type 
 - Total of \$1,000,000 to \$34 million: **\$1,000,000**
 - Over \$34 million to \$100 million: **3% of the total**
 
-## cluster-of-programs
-title: Research awards from several agencies
-section: clusters-of-programs
-
-A university's Type A threshold is \$1,000,000. It expends research and development awards of \$450,000, \$400,000, and \$300,000 from three federal agencies. Are they Type A or Type B?
-
-???
-
-**Type A, as one program.** Research and development awards form a single cluster, even from several agencies, and the cluster totals \$1,150,000.
-
-Student financial assistance is a cluster too, along with others that OMB defines or a state designates.
-
 ## low-risk-type-a
 title: Low-risk Type A program
 section: step-2-identify-low-risk-type-a-programs
 
-In last year's single audit, a Type A program was a major program with \$4,000,000 of expenditures and \$240,000 of likely questioned costs. Can the auditor treat it as low risk this year?
+Type A program, major last year: \$4,000,000 of expenditures, \$240,000 of likely questioned costs.
+
+Low risk this year?
 
 ???
 
@@ -114,27 +85,19 @@ A low-risk Type A program was a major program in at least one of the **two most 
 title: Type B programs to risk-assess
 section: step-3-identify-high-risk-type-b-programs
 
-In a single audit, the Type A threshold is \$1,000,000. The Type B programs expend \$150,000, \$240,000, \$300,000, and \$700,000. Which must the auditor assess for risk?
+Type A threshold: \$1,000,000. Type B programs: \$150,000, \$240,000, \$300,000, \$700,000.
+
+Which must be assessed for risk?
 
 ???
 
 The **\$300,000 and \$700,000** programs. The auditor assesses only Type B programs that exceed **25% of the Type A threshold**, or \$250,000 here.
 
-## high-risk-type-b-limit
-title: Number of high-risk Type B programs
-section: step-3-identify-high-risk-type-b-programs
-
-In a single audit, the auditor finds eight low-risk Type A programs. What is the largest number of high-risk Type B programs the auditor is required to identify?
-
-???
-
-**Two.** The auditor need not identify more than **one-fourth of the number of low-risk Type A programs**: 8 × 1/4 = 2.
-
 ## major-program-minimum
 title: Programs audited as major
 section: step-4-determine-the-major-programs-and-check-coverage
 
-In a single audit, which three groups of programs must be audited as major programs, at a minimum?
+Major programs: three required groups
 
 ???
 
@@ -146,7 +109,9 @@ In a single audit, which three groups of programs must be audited as major progr
 title: Percentage-of-coverage rule
 section: step-4-determine-the-major-programs-and-check-coverage
 
-A low-risk auditee expends \$12,000,000 of federal awards. The major programs chosen so far total \$2,100,000. How much more must the auditor cover?
+Low-risk auditee expends \$12,000,000 of federal awards. Major programs so far: \$2,100,000.
+
+Further coverage needed?
 
 ???
 
@@ -154,37 +119,11 @@ A low-risk auditee expends \$12,000,000 of federal awards. The major programs ch
 
 Any other auditee needs **40%**, or \$4,800,000 here.
 
-## low-risk-auditee
-title: Low-risk auditee conditions
-section: low-risk-auditees
-
-What five things must be true of each of the two preceding audit periods for an auditee to be low risk in a single audit?
-
-???
-
-1. Annual single audits, submitted **on time**
-2. **Unmodified opinions** on the statements and the SEFA
-3. No **material weaknesses** under GAGAS
-4. No **going concern** doubt reported
-5. No Type A program with serious **compliance problems**
-
-## low-risk-auditee-type-a-problems
-title: Type A problems and auditee risk
-section: low-risk-auditees
-
-In a single audit, which three problems in a Type A program, in either of the two preceding periods, keep the auditee from being low risk?
-
-???
-
-1. A **material weakness** in internal control over compliance
-2. A **modified** compliance opinion
-3. Known or likely **questioned costs over 5%** of the program's expenditures
-
 ## compliance-requirements-tested
 title: Compliance requirements to test
 section: compliance-requirements-and-the-compliance-supplement
 
-Which compliance requirements does the auditor test for a major program, and which document identifies them?
+Major program: compliance requirements to test
 
 ???
 
@@ -192,23 +131,23 @@ Those that could have a **direct and material effect** on the program. The **OMB
 
 For a program it does not cover, the auditor uses its general guidance and the terms of the award.
 
-## matching-violations-to-requirements
-title: Naming the compliance requirement
+## match-compliance-requirement
+title: Matching tests to requirements
 section: compliance-requirements-and-the-compliance-supplement
 
-Which type of federal compliance requirement does each violate: drawing down grant cash months before it is needed, charging costs incurred after the award ended, and hiring a debarred contractor?
+Compliance requirement? Participants' income, cost dates, contractor's debarment status
 
 ???
 
-- Early drawdown: **cash management**
-- Costs after the award ended: **period of performance**
-- Debarred contractor: **procurement and suspension and debarment**
+- Participants' income against program limits: **eligibility**
+- Cost dates against the grant period: **period of performance**
+- Contractor's debarment status: **procurement and suspension and debarment**
 
 ## testing-controls-over-compliance
 title: Testing controls over compliance
 section: internal-control-over-compliance
 
-For a major program in a single audit, must the auditor test internal control over compliance?
+Major program: test controls over compliance?
 
 ???
 
@@ -216,23 +155,11 @@ For a major program in a single audit, must the auditor test internal control ov
 
 In a financial statement audit, testing controls is optional unless the auditor plans to rely on them.
 
-## ineffective-controls-over-compliance
-title: Controls likely to be ineffective
-section: internal-control-over-compliance
-
-In a single audit, controls over one compliance requirement are likely to be ineffective, so the auditor does not test them. What three things does the auditor do instead?
-
-???
-
-1. Report a **significant deficiency or material weakness**
-2. Assess control risk at the **maximum**
-3. Consider whether **more compliance testing** is needed
-
 ## single-audit-reports
 title: Opinions in a single audit
 section: the-auditors-reports
 
-In a single audit, on which matters does the auditor give an opinion, and on which does the auditor report without one?
+Single audit: opinion vs. no opinion
 
 ???
 
@@ -243,7 +170,7 @@ In a single audit, on which matters does the auditor give an opinion, and on whi
 title: Materiality in a compliance audit
 section: materiality-and-modified-compliance-opinions
 
-A county's financial statement materiality is \$2,000,000. In a \$500,000 major program, \$60,000 of costs broke the rules, which is material to the program but not pervasive. What is the effect on the auditor's opinions?
+Material, not pervasive noncompliance in one program: opinion
 
 ???
 
@@ -253,7 +180,7 @@ A **qualified opinion on that program only**. Noncompliance is judged against **
 title: Schedule of findings and questioned costs
 section: schedule-of-findings-and-questioned-costs
 
-Who prepares the schedule of findings and questioned costs in a single audit, and what are its three parts?
+Schedule of findings and questioned costs: three parts
 
 ???
 
@@ -267,7 +194,7 @@ The **auditor** prepares it:
 title: Questioned costs
 section: schedule-of-findings-and-questioned-costs
 
-For what three reasons does an auditor question a cost charged to a federal award?
+Questioned costs: three reasons
 
 ???
 
@@ -278,32 +205,12 @@ For what three reasons does an auditor question a cost charged to a federal awar
 ## questioned-costs-reporting
 title: Reporting questioned costs
 section: schedule-of-findings-and-questioned-costs
+calculation: no
 
-In a major program, the auditor finds \$9,000 of known questioned costs for one type of compliance requirement and estimates likely questioned costs of \$40,000. Must the auditor report a finding?
+Major program, one type of requirement: \$9,000 known and \$40,000 likely questioned costs.
+
+Must a finding be reported?
 
 ???
 
 **Yes.** The known \$9,000 is reported, because **known or likely** questioned costs exceed **\$25,000** for that type of requirement. The likely amount counts even though the known amount is small.
-
-## auditee-documents
-title: Documents the auditee prepares
-section: the-auditees-documents
-
-After a single audit, which two documents about findings does the auditee prepare, rather than the auditor?
-
-???
-
-1. The **summary schedule of prior audit findings**
-2. A **corrective action plan** for each current-year finding
-
-If the summary schedule materially misrepresents the status of a prior finding, the auditor reports that as a current-year finding.
-
-## submission-deadline
-title: Reporting package deadline
-section: submission-deadline
-
-A nonprofit's fiscal year ends December 31. It receives its single audit reports on September 12. When is the reporting package due?
-
-???
-
-**September 30.** The package goes to the Federal Audit Clearinghouse by the **earlier** of 30 calendar days after the auditee receives the reports (October 12) or nine months after the end of the audit period (September 30).

@@ -3,6 +3,7 @@ uid: bar
 id: index
 slug: /bar
 title: Business Analysis and Reporting (BAR)
+description: "Study for the BAR CPA exam: a free textbook on every topic of the 2027 blueprint, with practice questions, simulations, and flashcards. No paywall."
 ---
 
 # Business Analysis and Reporting (BAR)

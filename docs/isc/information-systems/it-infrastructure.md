@@ -1,5 +1,6 @@
 ---
 uid: isc-it-infrastructure
+description: "IT architecture and cloud computing: networks, servers, IaaS, PaaS, SaaS, and cloud governance. Free ISC chapter with practice questions."
 ---
 
 # IT Infrastructure

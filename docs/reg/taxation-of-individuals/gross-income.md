@@ -1,5 +1,6 @@
 ---
 uid: reg-gross-income
+description: "What counts in gross income: wages, fringe benefits, interest, retirement income, and exclusions. Free REG chapter with practice questions."
 ---
 
 # Gross Income

@@ -1,13 +1,12 @@
 // The questions Ask AI offers as one-click buttons on a multiple-choice
-// question, a task-based simulation, or a flashcard. Other chats (an open-ended question,
-// or the section the reader is on) start from the message box alone. The panel shows a preset's label
-// and sends only its ID; the chat API (worker/chat.ts) sends the model the
-// prompt kept here. A stable ID per preset lets the API record which preset
-// each message used, and names the answers written ahead of time for it
-// (saved.ts). Change a prompt's wording freely, but give it a new ID if it
+// question, a task-based simulation, or a flashcard. Other chats (an open-ended
+// question, or the section the reader is on) start from the message box alone.
+// The panel shows a preset's label and sends only its ID; the chat API
+// (worker/chat.ts) sends the model the prompt kept here. A stable ID per
+// preset lets the API record which preset each message used, and names the
+// answers written ahead of time for it (saved.ts). Change a prompt's wording freely, but give it a new ID if it
 // starts asking for something else. A simulation's presets have no answers
-// written ahead of time ("Check my responses" depends on the reader's work),
-// and neither do a flashcard's.
+// written ahead of time ("Check my responses" depends on the reader's work).
 
 import { MEMORY_AIDS } from "./memory-aids";
 
@@ -103,41 +102,81 @@ export function simulationPresets(responded: boolean): SimulationPreset[] {
   );
 }
 
-/** A preset for a flashcard, offered always, or only while the card is face
- *  up, with its answer still to recall. */
-export type FlashcardPreset = Omit<Preset, "when"> & { when?: "face-up" };
+/** A preset for a flashcard, offered on every card, or only on one worked with
+ *  numbers, or only on the rest. */
+export type FlashcardPreset = Omit<Preset, "when"> & { when?: "calculation" | "words" };
 
+// Each card gets three, once it is turned over: all of them would give away
+// the answer of a card that is still face up.
 export const FLASHCARD_PRESETS: FlashcardPreset[] = [
   {
-    id: "card-hint",
-    label: "Give me a hint",
+    id: "card-plain",
+    label: "Explain this in plain English",
     prompt:
-      "Give me a hint for this flashcard, so that I can recall its answer myself: the idea it turns on, or a question that leads to it. Do not give the answer away. Keep it to two or three sentences.",
-    when: "face-up",
-  },
-  {
-    id: "card-explain",
-    label: "Explain the answer",
-    prompt:
-      "Explain this flashcard's answer: the idea in plain English, the rule, and the reason for it. Go further than the card does.",
+      "Explain this flashcard's answer in plain English, as you would to someone new to the topic: what it means, in everyday words, before any technical term. Add to what the card says rather than repeat it. Keep it to a short paragraph or two.",
   },
   {
     id: "card-example",
-    label: "Show me an example",
+    label: "Show me a short example",
     prompt:
-      "Show me a short worked example of what this flashcard tests, with round numbers where it takes numbers. If the card already has an example, use different facts.",
+      "Show me one short example of what this flashcard tests: a small situation with one of the book's companies, with round numbers where it takes numbers, and how the card's answer applies to it. If the card already has an example, use different facts.",
+    when: "words",
   },
   {
-    id: "card-confused",
-    label: "What is this often confused with?",
+    id: "card-steps",
+    label: "Walk me through the calculation",
     prompt:
-      "Say what candidates most often confuse with what this flashcard tests, such as a similar term or a neighboring rule. Contrast the two, and say how to tell them apart in an exam question.",
+      "Walk me through this flashcard's calculation step by step, with the card's own numbers. Say what each step finds and why it comes next, and show every computation.",
+    when: "calculation",
+  },
+  {
+    id: "card-matters",
+    label: "Why does this matter?",
+    prompt:
+      "Say why what this flashcard tests matters: the reason the rule or idea exists, and what goes wrong when it is missed, for the financial statements, the audit, the return, or whoever relies on them. Keep it to a short paragraph or two.",
   },
 ];
 
+/** What decides which presets a flashcard gets. */
+export type CardFacts = {
+  /** Whether it is turned over, with its answer showing. */
+  turned: boolean;
+  /** Whether it is worked with numbers (isCalculationCard). */
+  calculation: boolean;
+};
+
 /** A flashcard's presets, in order. */
-export function flashcardPresets(turned: boolean): FlashcardPreset[] {
-  return FLASHCARD_PRESETS.filter((preset) => !preset.when || !turned);
+export function flashcardPresets({ turned, calculation }: CardFacts): FlashcardPreset[] {
+  return turned
+    ? FLASHCARD_PRESETS.filter(
+        (preset) => !preset.when || (preset.when === "calculation") === calculation,
+      )
+    : [];
+}
+
+const FIGURE = /\d+(?:,\d{3})*(?:\.\d+)?/g;
+/** Numbers that are not figures to work with: dates, years, list numbers, and
+ *  the names of forms and standards. */
+const NOT_FIGURES =
+  /\b(?:January|February|March|April|May|June|July|August|September|October|November|December) \d+|\b(?:Years?|Levels?|Forms?|ASC|ASU|Items?|Steps?|Sections?) [\d-]+|\b20\d\d\b|^\s*\d+\. /gm;
+const CARD_AMOUNT = /\\\$ ?\d|\d%|\d,\d{3}/;
+/** Arithmetic written out on one line: "60,000 - 20,000", or a formula with
+ *  numbers in it. */
+const ARITHMETIC = /\d[)%]* [-+×÷=] \(*(?:\\?\$)?\d|\\(?:frac|times|div)\b.*\d/;
+
+/** Whether a flashcard is worked with numbers: its front gives figures to work
+ *  with, and its back shows the arithmetic or has a figure of its own. Both
+ *  sides are the book's Markdown. A card it gets wrong says so itself, with a
+ *  "calculation:" line in its deck (plugins/flashcards.ts). */
+export function isCalculationCard(front: string, back: string): boolean {
+  const figures = (text: string): string[] =>
+    text.replace(NOT_FIGURES, " ").match(FIGURE) ?? [];
+  const given = new Set(figures(front));
+  if (!given.size) return false;
+  return (
+    ARITHMETIC.test(back) ||
+    (CARD_AMOUNT.test(front) && figures(back).some((figure) => !given.has(figure)))
+  );
 }
 
 /** The most presets a chat starts with. */

@@ -6,7 +6,7 @@ chapter: aud-sampling-for-substantive-tests
 title: Sample size factors for details
 section: tolerable-misstatement-and-sample-size
 
-In a test of details, what happens to the sample size when each of these rises: tolerable misstatement, expected misstatement, and the acceptable risk of incorrect acceptance?
+Tests of details: sample size as three factors rise
 
 ???
 
@@ -18,7 +18,7 @@ In a test of details, what happens to the sample size when each of these rises: 
 title: Factors in classical methods only
 section: tolerable-misstatement-and-sample-size
 
-Which two factors drive sample size only in classical variables sampling, and in which direction?
+Classical variables sampling: two unique size factors
 
 ???
 
@@ -29,7 +29,9 @@ Which two factors drive sample size only in classical variables sampling, and in
 title: Sizing a nonstatistical sample
 section: sizing-a-nonstatistical-sample
 
-Panda Industries' receivables total \$3,000,000, including \$1,000,000 of large balances the auditor will test in full. Tolerable misstatement is \$50,000, and the assurance factor is 1.5. What is the sample size?
+Receivables \$3,000,000, of which \$1,000,000 tested in full. Tolerable \$50,000, assurance factor 1.5.
+
+Nonstatistical sample size?
 
 ???
 
@@ -43,7 +45,7 @@ Items tested in full are not part of the sample, so their amount comes out of th
 title: Sampling unit in PPS
 section: probability-proportional-to-size-pps-sampling
 
-In probability-proportional-to-size (PPS) sampling, what is the sampling unit, and how much more likely is a \$30,000 balance to be selected than a \$2,000 balance?
+PPS: sampling unit, and odds for \$30,000 vs. \$2,000 balances
 
 ???
 
@@ -55,7 +57,9 @@ When a dollar is selected, the auditor tests the whole item that contains it.
 title: PPS sample size and interval
 section: sample-size-and-sampling-interval
 
-Receivables are recorded at \$4,000,000. Tolerable misstatement is \$120,000, the reliability factor is 3.00, and no misstatements are expected. Compute the PPS sampling interval and sample size.
+PPS: recorded \$4,000,000, tolerable misstatement \$120,000, none expected, reliability factor 3.00.
+
+Interval and sample size?
 
 ???
 
@@ -68,7 +72,7 @@ Or start with the size: \$4,000,000 × 3.00 ÷ \$120,000 = 100.
 title: Items certain to be selected
 section: sample-size-and-sampling-interval
 
-Which items are certain to be selected in a PPS sample?
+PPS: which items are certain to be selected?
 
 ???
 
@@ -78,7 +82,9 @@ Which items are certain to be selected in a PPS sample?
 title: PPS sample size with expected misstatement
 section: sample-size-when-misstatements-are-expected
 
-Receivables are \$3,000,000, tolerable misstatement \$140,000, and expected misstatement \$25,000. The reliability factor is 3.00 and the expansion factor 1.6. What is the PPS sample size?
+PPS: recorded \$3,000,000, tolerable \$140,000, expected \$25,000, reliability factor 3.00, expansion factor 1.6.
+
+Sample size?
 
 ???
 
@@ -93,7 +99,7 @@ Expected misstatement shrinks the interval and enlarges the sample.
 title: Selecting items with PPS
 section: selecting-the-sample
 
-The PPS sampling interval is \$10,000 and the random start \$3,000. Which customers are selected?
+PPS interval \$10,000, random start \$3,000. Which customers are selected?
 
 | Customer | Recorded |
 |---|---:|
@@ -112,7 +118,7 @@ The cumulative totals are \$2,500 (A), \$8,500 (B), \$12,500 (C), and \$17,500 (
 title: Projecting a PPS misstatement
 section: evaluating-a-pps-sample
 
-In a PPS sample, how is a misstatement projected when the item is smaller than the sampling interval, and when it is at least as large?
+PPS projection: item below vs. at or above the interval
 
 ???
 
@@ -123,7 +129,7 @@ In a PPS sample, how is a misstatement projected when the item is smaller than t
 title: Computing projected misstatement
 section: evaluating-a-pps-sample
 
-The sampling interval is \$20,000. The auditor finds two overstatements. What is the total projected misstatement?
+PPS interval \$20,000. Total projected misstatement?
 
 | Item | Recorded | Audited |
 |---|---:|---:|
@@ -141,7 +147,7 @@ The sampling interval is \$20,000. The auditor finds two overstatements. What is
 title: Upper misstatement limit
 section: evaluating-a-pps-sample
 
-What three amounts make up the upper misstatement limit in a PPS sample?
+PPS upper misstatement limit: three amounts
 
 ???
 
@@ -155,7 +161,9 @@ The last two together are the allowance for sampling risk.
 title: PPS sample with no misstatements
 section: evaluating-a-pps-sample
 
-A PPS sample has an interval of \$40,000 and a reliability factor of 3.00. The auditor finds no misstatements. What is the upper misstatement limit?
+PPS interval \$40,000, reliability factor 3.00, no misstatements found.
+
+Upper misstatement limit?
 
 ???
 
@@ -167,7 +175,9 @@ The limit is not zero, because the auditor did not test the whole population.
 title: Evaluating a PPS sample
 section: evaluating-a-pps-sample
 
-The interval is \$20,000, and tolerable misstatement \$70,000. One misstatement, in an item smaller than the interval, projects to \$5,000. Reliability factors are 3.00 for zero misstatements and 4.75 for one. Can the auditor accept the balance?
+PPS interval \$20,000, tolerable \$70,000. One misstatement, item below interval, projects to \$5,000. Factors 3.00 (zero), 4.75 (one).
+
+Accept balance?
 
 ???
 
@@ -181,7 +191,7 @@ The interval is \$20,000, and tolerable misstatement \$70,000. One misstatement,
 title: Advantages of PPS sampling
 section: advantages-and-disadvantages
 
-Name four advantages of PPS sampling.
+Four advantages of PPS sampling
 
 ???
 
@@ -194,7 +204,7 @@ Name four advantages of PPS sampling.
 title: PPS and unrecorded payables
 section: advantages-and-disadvantages
 
-Why is PPS sampling poorly suited to testing the completeness of accounts payable?
+Why PPS poorly tests the completeness of payables
 
 ???
 
@@ -206,7 +216,9 @@ PPS is well suited to tests for **overstatement**, such as the existence of rece
 title: Mean-per-unit estimation
 section: mean-per-unit-estimation
 
-The auditor tests 60 of Koala Co.'s 4,000 inventory items. Their average audited value is \$120, and their average recorded value \$125. What does mean-per-unit estimation give as the population's value?
+60 of 4,000 items tested. Average audited value \$120, recorded \$125.
+
+Mean-per-unit estimate of the population?
 
 ???
 
@@ -218,7 +230,9 @@ Recorded values are not used, so the method works even when the client's detaile
 title: Ratio estimation
 section: ratio-estimation
 
-Sampled receivables are recorded at \$200,000 and audited at \$190,000. The population is recorded at \$2,000,000. What is its estimated value under ratio estimation?
+Sample recorded at \$200,000, audited at \$190,000. Population recorded at \$2,000,000.
+
+Ratio estimation value?
 
 ???
 
@@ -228,7 +242,9 @@ Sampled receivables are recorded at \$200,000 and audited at \$190,000. The popu
 title: Difference estimation
 section: difference-estimation
 
-A sample of 50 items is overstated by \$1,500 in total. The population has 3,000 items. What misstatement does difference estimation project?
+50 sampled items overstated by \$1,500 in total. Population: 3,000 items.
+
+Difference estimation result?
 
 ???
 
@@ -238,7 +254,7 @@ A sample of 50 items is overstated by \$1,500 in total. The population has 3,000
 title: Choosing a variables sampling method
 section: difference-estimation
 
-Which method fits each case: misstatements proportional to item size, misstatements of similar dollar amounts, unreliable detailed records, and few or no misstatements expected?
+Tests of details: best use of four sampling methods
 
 ???
 
@@ -251,7 +267,9 @@ Which method fits each case: misstatements proportional to item size, misstateme
 title: Decision rule in classical sampling
 section: the-decision-rule
 
-The auditor estimates a balance at \$3,000,000 with precision of ±\$100,000. The client's recorded balance is \$3,150,000. What does the auditor conclude?
+Classical sampling estimate: \$3,000,000 ± \$100,000. Recorded balance: \$3,150,000.
+
+Conclusion?
 
 ???
 
@@ -261,7 +279,7 @@ The auditor estimates a balance at \$3,000,000 with precision of ±\$100,000. Th
 title: Stratification
 section: stratification
 
-What is stratification, and why does it reduce the sample size?
+Stratification in sampling
 
 ???
 
@@ -273,7 +291,9 @@ Items within a stratum are more alike, so **variability falls**, and a smaller t
 title: Projecting when some items are tested in full
 section: projecting-misstatements-from-a-nonstatistical-sample
 
-Payables total \$1,000,000. The auditor tests \$200,000 of large items in full and finds \$5,000 of misstatement. A nonstatistical sample of \$100,000 from the rest has \$2,000. What is total projected misstatement?
+Payables \$1,000,000. \$200,000 tested in full: \$5,000 misstated. \$100,000 sampled from the rest: \$2,000 misstated.
+
+Total projected misstatement?
 
 ???
 
@@ -287,10 +307,22 @@ Payables total \$1,000,000. The auditor tests \$200,000 of large items in full a
 title: Concluding on a nonstatistical sample
 section: projecting-misstatements-from-a-nonstatistical-sample
 
-A nonstatistical sample's projected misstatement is below tolerable misstatement but close to it. What does the auditor generally do, and why?
+Nonstatistical projection just under tolerable: do what?
 
 ???
 
 **Perform more testing, or ask the client to investigate and correct the population.** A nonstatistical sample cannot measure the sampling risk that remains.
 
 If the projection is well below tolerable misstatement, the auditor can usually accept the balance.
+
+## isolated-looking-misstatement
+title: Misstatement that looks like a one-off
+section: misstatements-that-look-isolated
+
+Sampled misstatement looks like a one-time error: project it?
+
+???
+
+**Yes.** AICPA and PCAOB standards give no option to leave it out, however small it is and however convincing management's explanation.
+
+Knowing the cause still helps: the auditor can extend its procedures to every item that shares the feature.

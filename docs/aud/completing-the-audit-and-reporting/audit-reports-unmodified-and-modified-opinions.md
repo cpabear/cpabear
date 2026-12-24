@@ -1,5 +1,6 @@
 ---
 uid: aud-audit-reports-unmodified-and-modified-opinions
+description: "Audit reports: unmodified, qualified, adverse, and disclaimer opinions, plus CAMs and KAMs. Free AUD chapter with practice questions."
 ---
 
 # Audit Reports: Unmodified and Modified Opinions

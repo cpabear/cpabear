@@ -6,7 +6,7 @@ chapter: bar-foreign-currency-remeasurement-and-consolidation
 title: Aim of the temporal method
 section: remeasurement-the-temporal-method
 
-What dollar amounts is remeasurement under the temporal method meant to produce?
+Temporal method: dollar amounts it aims for
 
 ???
 
@@ -16,7 +16,7 @@ What dollar amounts is remeasurement under the temporal method meant to produce?
 title: Balance sheet rates in remeasurement
 section: remeasurement-the-temporal-method
 
-A subsidiary's functional currency is the U.S. dollar. Which of these take the current rate: receivables, inventory at cost, prepaid insurance, deferred revenue, and long-term debt?
+Remeasured at the current rate: receivables, inventory, prepaids, or debt?
 
 ???
 
@@ -28,7 +28,7 @@ Inventory at cost, prepaid expenses, and deferred revenue are nonmonetary, so th
 title: Expense rates in remeasurement
 section: remeasurement-the-temporal-method
 
-Under the temporal method, which expenses are remeasured at historical rates rather than the average rate?
+Temporal method: which expenses take historical rates?
 
 ???
 
@@ -38,7 +38,9 @@ Under the temporal method, which expenses are remeasured at historical rates rat
 title: Remeasuring cost of goods sold
 section: remeasurement-the-temporal-method
 
-In local currency units (LCU), beginning inventory is 10,000 (bought at \$0.50), purchases are 40,000 (average rate \$0.48), and ending inventory is 8,000 (bought at \$0.45). What is cost of goods sold under the temporal method?
+Temporal method, LCU: beginning inventory 10,000 (\$0.50), purchases 40,000 (\$0.48), ending inventory 8,000 (\$0.45).
+
+Cost of goods sold?
 
 ???
 
@@ -52,7 +54,7 @@ In local currency units (LCU), beginning inventory is 10,000 (bought at \$0.50),
 title: Translation vs. remeasurement of fixed assets
 section: remeasurement-the-temporal-method
 
-At what rate are a foreign subsidiary's fixed assets and depreciation converted under translation, and at what rate under remeasurement?
+Fixed assets and depreciation: translation vs. remeasurement
 
 ???
 
@@ -67,7 +69,7 @@ Liabilities such as debt take the current rate under both methods.
 title: Direction of the remeasurement effect
 section: remeasurement-the-temporal-method
 
-A subsidiary remeasured into dollars has more monetary liabilities than monetary assets, and the local currency weakens. Does it report a gain or a loss, and where?
+Remeasured, net monetary liabilities, local currency falls: gain or loss?
 
 ???
 
@@ -77,7 +79,9 @@ A subsidiary remeasured into dollars has more monetary liabilities than monetary
 title: Remeasurement gain or loss as the plug
 section: example-bear-co-remeasures-panda-industries
 
-A subsidiary's remeasured net assets are \$500,000. Its remeasured common stock is \$200,000, beginning retained earnings \$240,000, and income before any remeasurement effect \$75,000. It paid no dividends. What is its net income?
+Remeasured: net assets \$500,000, stock \$200,000, beginning RE \$240,000, income before remeasurement \$75,000, no dividends.
+
+Net income?
 
 ???
 
@@ -87,7 +91,7 @@ A subsidiary's remeasured net assets are \$500,000. Its remeasured common stock 
 title: Items exposed to rate changes
 section: computing-the-remeasurement-gain-or-loss-directly
 
-Under the temporal method, which part of a subsidiary's balance sheet gives rise to the remeasurement gain or loss?
+Temporal method: source of the gain or loss
 
 ???
 
@@ -99,7 +103,9 @@ Under translation, by contrast, all net assets are exposed.
 title: Remeasurement effect computed directly
 section: computing-the-remeasurement-gain-or-loss-directly
 
-A subsidiary remeasured into dollars starts the year owing a net MXN 1,000,000 at \$0.060. Operations bring in a net MXN 400,000 evenly, at an average of \$0.056. The year-end rate is \$0.050. What is the remeasurement gain or loss?
+Remeasured subsidiary owes net MXN 1,000,000 at \$0.060, collects 400,000 at \$0.056. Year-end rate \$0.050.
+
+Gain or loss?
 
 ???
 
@@ -114,7 +120,7 @@ Owing a falling currency helps, and holding it hurts.
 title: Securities at fair value
 section: assets-carried-at-current-value
 
-A subsidiary is remeasured under the temporal method. At which rate is its investment in equity securities, carried at fair value, remeasured?
+Temporal method: rate for equity securities at fair value
 
 ???
 
@@ -124,7 +130,9 @@ A subsidiary is remeasured under the temporal method. At which rate is its inves
 title: NRV test in remeasurement
 section: assets-carried-at-current-value
 
-A subsidiary's functional currency is the dollar. Its inventory cost 100,000 local currency units (LCU) when the LCU was \$0.50. At year-end, NRV is LCU 110,000 and the LCU is \$0.42. What write-down, if any, is recorded?
+Functional currency: dollar. Inventory cost LCU 100,000 at \$0.50, NRV LCU 110,000, LCU now \$0.42.
+
+Write-down?
 
 ???
 
@@ -132,45 +140,11 @@ A subsidiary's functional currency is the dollar. Its inventory cost 100,000 loc
 
 There would be no write-down in the local currency.
 
-## remeasuring-payables-and-prepaids
-title: Remeasuring payables and prepaid insurance
-section: remeasurement-the-temporal-method
-
-Panda Industries' functional currency is the U.S. dollar. At which rate does it remeasure its accounts payable, and at which its prepaid insurance? Why do they differ?
-
-???
-
-- **Accounts payable: current rate.** They are monetary.
-- **Prepaid insurance: historical rate** when the premium was paid. A prepaid expense is nonmonetary.
-
-## remeasuring-equipment
-title: Remeasuring equipment and its depreciation
-section: remeasurement-the-temporal-method
-
-Panda Industries' functional currency is the U.S. dollar. At which rate does it remeasure equipment it bought two years ago, and at which this year's depreciation on it?
-
-???
-
-**Both at the historical rate** when the equipment was bought. Depreciation follows its asset, not this year's average rate.
-
-## wrong-method-for-euro-subsidiary
-title: Errors in converting a euro subsidiary
-section: remeasurement-the-temporal-method
-
-A subsidiary's functional currency is the euro. An accountant converts its inventory and equipment into dollars at historical rates and reports the balancing figure in net income. What are the two errors?
-
-???
-
-1. All assets and liabilities, including inventory and equipment, take the **current rate**.
-2. The balancing figure is a translation adjustment, reported in **OCI**.
-
-The accountant used the temporal method instead of translation.
-
 ## highly-inflationary-definition
 title: Highly inflationary economy
 section: highly-inflationary-economies
 
-What makes an economy highly inflationary for foreign currency accounting?
+Highly inflationary economy
 
 ???
 
@@ -180,7 +154,7 @@ Cumulative inflation of **approximately 100% or more over a three-year period**.
 title: Three-year inflation computation
 section: highly-inflationary-economies
 
-A country's inflation was 25%, 30%, and 25% in the last three years. Is its economy highly inflationary?
+Inflation of 25%, 30%, then 25%: highly inflationary?
 
 ???
 
@@ -190,7 +164,7 @@ A country's inflation was 25%, 30%, and 25% in the last three years. Is its econ
 title: Method in a highly inflationary economy
 section: highly-inflationary-economies
 
-A self-contained local subsidiary of a U.S. parent operates in a highly inflationary economy. How are its statements converted into dollars, and where does the exchange rate effect go?
+Subsidiary in a highly inflationary economy: conversion method
 
 ???
 
@@ -202,7 +176,7 @@ Translating at current rates would make its fixed assets shrink away.
 title: Economy that becomes highly inflationary
 section: highly-inflationary-economies
 
-A subsidiary has been translated at current rates, and its economy becomes highly inflationary. What happens to the CTA already in AOCI and to the basis of nonmonetary assets?
+Economy turns highly inflationary: CTA and nonmonetary assets
 
 ???
 
@@ -211,21 +185,11 @@ A subsidiary has been translated at current rates, and its economy becomes highl
 
 The change is applied prospectively.
 
-## inflation-overrides-indicators
-title: Indicators vs. high inflation
-section: highly-inflationary-economies
-
-A subsidiary's indicators point to its local currency as the functional currency. Inflation in its country was 20%, 25%, and 40% in the last three years. Which method converts its statements into dollars?
-
-???
-
-**Remeasurement**, with the gain or loss in net income. Cumulative inflation is 1.20 × 1.25 × 1.40 - 1 = 110%, so the economy is highly inflationary, which overrides the indicators.
-
 ## two-step-conversion
 title: Third-currency subsidiary
 section: two-steps-local-to-functional-to-reporting-currency
 
-A subsidiary keeps its books in Swiss francs, its functional currency is the euro, and its parent reports in U.S. dollars. What two steps convert its statements, and where does each adjustment go?
+Books in francs, euro functional currency, dollar parent: two steps
 
 ???
 
@@ -238,7 +202,7 @@ Always remeasure first, then translate.
 title: Translation in the consolidation process
 section: translation-in-the-consolidation-process
 
-In what five steps is a foreign subsidiary brought into the consolidated statements?
+Consolidating a foreign subsidiary: five steps
 
 ???
 
@@ -248,21 +212,13 @@ In what five steps is a foreign subsidiary brought into the consolidated stateme
 4. **Combine and eliminate** in dollars.
 5. **Attribute** net income and OCI to the parent and the NCI.
 
-## foreign-fair-value-adjustments
-title: Fair value adjustments for foreign subsidiaries
-section: translation-in-the-consolidation-process
-
-In consolidating a foreign subsidiary, are the acquisition-date fair value adjustments and goodwill added before or after its statements are translated?
-
-???
-
-**Before**, in the subsidiary's own currency. They are its assets and liabilities, so they are then translated at the current rate like the rest.
-
 ## foreign-goodwill
 title: Goodwill of a foreign subsidiary
 section: translation-in-the-consolidation-process
 
-Goodwill of €200,000 arose on buying a subsidiary, whose functional currency is the euro, when the euro was \$1.30. The euro is now \$1.20. At what amount is the goodwill reported, and what is the decline?
+Euro subsidiary's goodwill €200,000. Euro \$1.30 at purchase, now \$1.20.
+
+Amount reported, and what is the decline?
 
 ???
 
@@ -274,7 +230,7 @@ If the subsidiary were remeasured under the temporal method instead, goodwill wo
 title: Exchange gain on an intercompany balance
 section: translation-in-the-consolidation-process
 
-A parent has an ordinary receivable from its subsidiary, denominated in the subsidiary's currency. The balance is eliminated in consolidation. What happens to the parent's exchange gain or loss on it, and what is the exception?
+Exchange gain on an intercompany balance in consolidation
 
 ???
 
@@ -286,7 +242,9 @@ It is **not eliminated** and stays in net income, because the group really is ex
 title: Rate for intercompany profit
 section: eliminating-intercompany-profit
 
-A euro subsidiary sells goods to its U.S. parent at a €15,000 profit when the euro is \$1.20. The parent still holds them at year-end, when the euro is \$1.10. How much profit is eliminated?
+Euro subsidiary sells to its parent at €15,000 profit, euro \$1.20. Unsold at year-end, euro \$1.10.
+
+Profit eliminated?
 
 ???
 
@@ -296,7 +254,9 @@ A euro subsidiary sells goods to its U.S. parent at a €15,000 profit when the 
 title: Foreign subsidiary bought during the year
 section: a-subsidiary-acquired-during-the-year
 
-On October 1, when the euro is \$1.20, a parent buys a subsidiary with net assets of €500,000. The subsidiary earns €20,000 by year-end (average rate \$1.18) and pays no dividends. The year-end rate is \$1.15. What is the translation adjustment?
+Bought October 1: net assets €500,000 at \$1.20. Income since: €20,000 at \$1.18. Year-end \$1.15.
+
+Translation adjustment?
 
 ???
 
@@ -304,13 +264,3 @@ On October 1, when the euro is \$1.20, a parent buys a subsidiary with net asset
 
 - Net assets acquired: €500,000 × \$0.05 = \$25,000
 - Income since October 1: €20,000 × \$0.03 = \$600
-
-## starting-point-for-cta
-title: CTA after a midyear acquisition
-section: a-subsidiary-acquired-during-the-year
-
-A parent buys a foreign subsidiary partway through the year. At what amount does the subsidiary's CTA start in consolidation, and which of its income enters consolidated net income?
-
-???
-
-The CTA starts at **zero on the acquisition date**, and only income earned **after the acquisition** counts, at the average rate for that part of the year.

@@ -2,11 +2,23 @@
 chapter: aud-nature-and-scope-of-engagements
 ---
 
+## purpose-of-an-audit
+title: Purpose of an audit
+section: what-an-audit-is
+
+Purpose of a financial statement audit
+
+???
+
+To **enhance the degree of confidence** that intended users can place in the financial statements.
+
+The auditor does this by giving an **opinion** on whether they are presented fairly, in all material respects, in accordance with the financial reporting framework.
+
 ## standards-by-engagement
 title: Standards by engagement
 section: who-sets-the-standards
 
-Which body sets the standards for a nonissuer audit, an issuer audit, an attestation engagement, and a nonissuer compilation, and what are the standards called?
+Standard setters: nonissuer audit, issuer audit, attestation, compilation
 
 ???
 
@@ -19,7 +31,7 @@ Which body sets the standards for a nonissuer audit, an issuer audit, an attesta
 title: Issuer vs. nonissuer
 section: who-sets-the-standards
 
-What makes an entity an issuer rather than a nonissuer?
+Issuer vs. nonissuer
 
 ???
 
@@ -31,7 +43,7 @@ Every other entity is a nonissuer: private companies, most not-for-profits, and 
 title: Interim review of a nonissuer
 section: who-sets-the-standards
 
-A firm audits a private company's annual statements and also reviews its quarterly statements, prepared under the same framework. Which standards govern the quarterly review?
+Interim review by a private company's auditor: which standards?
 
 ???
 
@@ -43,40 +55,18 @@ For an issuer, a PCAOB standard governs interim reviews.
 title: Interpretive vs. other auditing publications
 section: interpretive-publications-and-other-auditing-publications
 
-Under GAAS, how does the weight of an interpretive publication differ from that of an other auditing publication?
+Interpretive vs. other auditing publications
 
 ???
 
-- **Interpretive:** issued under the ASB's authority. The auditor **should consider** the applicable ones.
-- **Other:** **no authoritative status**. The auditor judges whether it is relevant and appropriate before using it.
-
-## interpretive-guidance-not-applied
-title: Interpretive guidance not applied
-section: interpretive-publications-and-other-auditing-publications
-
-A nonissuer's auditor decides not to apply the auditing guidance in an applicable interpretive publication. What should the auditor do?
-
-???
-
-**Document how it complied with GAAS** in the circumstances the guidance addresses. Interpretive publications are not auditing standards, so the auditor may choose not to apply their guidance.
-
-## classify-publications
-title: Classifying auditing guidance
-section: interpretive-publications-and-other-auditing-publications
-
-Which of these are interpretive publications, and which are other auditing publications: an AICPA Audit Risk Alert, an auditing interpretation of a SAS, the auditing guidance in an AICPA Audit and Accounting Guide, a journal article?
-
-???
-
-**Interpretive:** the auditing interpretation and the Audit and Accounting Guide's auditing guidance (as well as exhibits to the SASs and auditing Statements of Position).
-
-**Other:** the Audit Risk Alert and the journal article (as well as textbooks, checklists, and CPE materials).
+- **Interpretive:** the auditor **should consider** them. Examples are SAS interpretations and the auditing guidance in AICPA Audit and Accounting Guides.
+- **Other:** **no authoritative status**. Examples are Audit Risk Alerts, journal articles, and textbooks. The auditor first judges whether they are relevant and appropriate.
 
 ## reasonable-assurance
 title: Reasonable assurance
 section: what-an-audit-is
 
-What level of assurance does an audit opinion rest on, and about what?
+Audit opinion: level of assurance
 
 ???
 
@@ -86,7 +76,7 @@ What level of assurance does an audit opinion rest on, and about what?
 title: Inherent limitations of an audit
 section: why-assurance-is-reasonable-not-absolute
 
-What three sources of inherent limitation keep an audit from giving absolute assurance?
+Inherent limitations of an audit: three sources
 
 ???
 
@@ -94,21 +84,13 @@ What three sources of inherent limitation keep an audit from giving absolute ass
 2. **Audit procedures** have limits, such as sampling, withheld information, and concealed fraud.
 3. An audit must be finished in a **reasonable time and at a reasonable cost**.
 
-## cost-and-necessary-procedures
-title: Cost and a necessary procedure
-section: why-assurance-is-reasonable-not-absolute
-
-An audit must be completed at a reasonable cost. May the auditor skip a necessary procedure because it is expensive?
-
-???
-
-**No.** Limits on time and cost explain why the auditor focuses on the areas where misstatement is **most likely**. They never excuse leaving out a necessary procedure.
+None of them excuses skipping a necessary procedure.
 
 ## misstatement-found-later
 title: Misstatement found after the audit
 section: why-assurance-is-reasonable-not-absolute
 
-A year after an unmodified opinion, a material fraud comes to light. Does that by itself show that the auditor failed to follow the standards?
+Fraud found after a clean opinion: proof of a deficient audit?
 
 ???
 
@@ -118,7 +100,7 @@ A year after an unmodified opinion, a material fraud comes to light. Does that b
 title: General requirements of GAAS
 section: the-general-requirements-of-gaas
 
-What five overall requirements does GAAS place on the auditor of a nonissuer?
+GAAS: five overall requirements for the auditor
 
 ???
 
@@ -128,11 +110,22 @@ What five overall requirements does GAAS place on the auditor of a nonissuer?
 4. Obtain **sufficient appropriate audit evidence** to reduce audit risk to an acceptably low level.
 5. Comply with **every AU-C section relevant** to the audit.
 
+## overall-objectives
+title: Auditor's overall objectives
+section: when-an-objective-cannot-be-achieved
+
+GAAS: auditor's two overall objectives
+
+???
+
+1. Obtain **reasonable assurance** about whether the financial statements as a whole are free from material misstatement.
+2. **Report** on the financial statements as GAAS require.
+
 ## must-vs-should
 title: Must vs. should
 section: the-general-requirements-of-gaas
 
-In auditing standards for nonissuers, what level of obligation do the words "must" and "should" signal?
+GAAS: "must" vs. "should"
 
 ???
 
@@ -144,7 +137,7 @@ In auditing standards for nonissuers, what level of obligation do the words "mus
 title: Objective that cannot be achieved
 section: when-an-objective-cannot-be-achieved
 
-A nonissuer's auditor cannot achieve an objective in one AU-C section. What does the auditor evaluate, and what are the possible results?
+AU-C objective not achieved: what to evaluate
 
 ???
 
@@ -156,11 +149,11 @@ Either way, the failure is a **significant finding or issue** that must be docum
 title: Who needs an integrated audit
 section: types-of-audit-engagements
 
-Which companies must have an integrated audit of internal control over financial reporting, and can a nonissuer have one?
+Integrated audit: required for which companies?
 
 ???
 
-**Accelerated and large accelerated filers** must, under Section 404(b) of the Sarbanes-Oxley Act.
+**Accelerated and large accelerated filers** must, under Section 404(b) of the Sarbanes-Oxley Act, unless they are emerging growth companies.
 
 A nonissuer is not required to have one, but it can engage its auditor to perform one under the AICPA's standards.
 
@@ -168,7 +161,7 @@ A nonissuer is not required to have one, but it can engage its auditor to perfor
 title: Compliance audit
 section: types-of-audit-engagements
 
-What does a compliance audit give an opinion on, and when is one performed?
+Compliance audit: opinion on what?
 
 ???
 
@@ -176,11 +169,23 @@ An opinion on whether the entity **complied with the requirements of laws, regul
 
 A financial statement audit, by contrast, gives an opinion on fair presentation.
 
+## gagas-engagement-types
+title: Engagements under GAGAS
+section: types-of-audit-engagements
+
+GAGAS: three kinds of engagements
+
+???
+
+1. **Financial audits**
+2. **Attestation engagements** and reviews of financial statements
+3. **Performance audits**, which look at how well a government program works
+
 ## erisa-certified-investments
 title: Certified investments in an ERISA audit
 section: types-of-audit-engagements
 
-In an ERISA section 103(a)(3)(C) audit, which information may plan management elect to exclude from audit procedures, and does the auditor then do no work on it?
+ERISA section 103(a)(3)(C) audit: what may be excluded?
 
 ???
 
@@ -192,7 +197,7 @@ The auditor still performs specified procedures on that information, so the elec
 title: Assurance by engagement
 section: other-engagements-attestation-and-accounting-and-review-services
 
-Sort these by level of assurance (reasonable, limited, none): agreed-upon procedures, audit, compilation, examination, preparation, review.
+Assurance level: AUP, audit, compilation, examination, preparation, review
 
 ???
 
@@ -204,19 +209,19 @@ Sort these by level of assurance (reasonable, limited, none): agreed-upon proced
 title: What a review involves
 section: other-engagements-attestation-and-accounting-and-review-services
 
-What two kinds of procedures make up most of a review of a nonissuer's financial statements, and what three audit steps are not required?
+Nonissuer review: main procedures, and what is not required
 
 ???
 
-**Mainly inquiry and analytical procedures**, plus written representations from management.
+**Main procedures:** **inquiry** and **analytical procedures**, plus written representations from management.
 
-**Not required:** obtaining an understanding of internal control, assessing fraud risk, and testing the accounting records.
+**Not required:** obtaining an understanding of internal control, assessing fraud risk, or testing the accounting records.
 
 ## review-conclusion-wording
 title: Audit vs. review report wording
 section: other-engagements-attestation-and-accounting-and-review-services
 
-What key phrase expresses the result of an audit, and what phrase expresses the result of a review of financial statements?
+Key report phrase: audit vs. review
 
 ???
 
@@ -228,7 +233,7 @@ What key phrase expresses the result of an audit, and what phrase expresses the 
 title: Compilation vs. preparation
 section: other-engagements-attestation-and-accounting-and-review-services
 
-Under the SSARSs, how do a compilation and a preparation engagement differ in the report and in what happens when the accountant is not independent?
+Compilation vs. preparation engagement
 
 ???
 
@@ -240,7 +245,7 @@ Under the SSARSs, how do a compilation and a preparation engagement differ in th
 title: Engagements that require independence
 section: other-engagements-attestation-and-accounting-and-review-services
 
-A CPA firm is not independent of Panda Co. Which of these may it still perform for Panda: agreed-upon procedures, a compilation, an examination, a preparation, a review?
+Allowed if not independent? AUP, compilation, examination, preparation, review
 
 ???
 
@@ -248,12 +253,24 @@ A CPA firm is not independent of Panda Co. Which of these may it still perform f
 
 Agreed-upon procedures give no assurance, but they are an attestation engagement and still require independence.
 
+## choosing-an-engagement
+title: Matching a need to an engagement
+section: other-engagements-attestation-and-accounting-and-review-services
+
+Which engagement? Limited assurance; statements but no report; covenant recalculated
+
+???
+
+- Lender wants limited assurance on the statements: **review**
+- Owner wants statements drafted, with no report: **preparation**
+- Bank wants set procedures on a covenant, with findings only: **agreed-upon procedures**
+
 ## agreed-upon-procedures-conclusion
 title: Conclusions in agreed-upon procedures
 section: other-engagements-attestation-and-accounting-and-review-services
 
-A CPA performs agreed-upon procedures on Koala Co.'s current ratio because its bank wants to know whether a loan covenant is met. Who decides whether the covenant was met?
+Agreed-upon procedures on a loan covenant: who decides if it was met?
 
 ???
 
-**The bank.** The report lists the procedures performed and the findings, with no opinion or conclusion, and the users draw their own conclusions.
+**The lender.** The report lists the procedures performed and the findings, with no opinion or conclusion, and the users draw their own conclusions.

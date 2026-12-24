@@ -1,5 +1,6 @@
 ---
 uid: aud-audit-data-analytics
+description: "Audit data analytics: preparing data, the four kinds of analytics, and acting on outliers and results. Free AUD chapter with practice questions."
 ---
 
 # Audit Data Analytics

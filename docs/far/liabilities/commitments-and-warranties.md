@@ -1,5 +1,6 @@
 ---
 uid: far-commitments-and-warranties
+description: "Purchase commitments, premiums, and warranties: when to accrue, how to estimate, and what to disclose. Free FAR chapter with practice questions."
 ---
 
 import Tabs from '@theme/Tabs';

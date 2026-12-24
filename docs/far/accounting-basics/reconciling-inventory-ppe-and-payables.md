@@ -1,5 +1,6 @@
 ---
 uid: far-reconciling-inventory-ppe-and-payables
+description: "Reconcile inventory, PP&E, and payables to the general ledger with three worked exercises and a checklist. Free FAR chapter with practice questions."
 ---
 
 # Reconciling Inventory, PP&E, and Payables

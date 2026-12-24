@@ -1,5 +1,6 @@
 ---
 uid: aud-special-purpose-frameworks
+description: "Auditing cash, tax, regulatory, and contractual basis statements, and how the report changes. Free AUD chapter with practice questions."
 ---
 
 # Special-Purpose Frameworks

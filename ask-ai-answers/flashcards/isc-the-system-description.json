@@ -1,0 +1,1368 @@
+{
+  "chapter": "isc-the-system-description",
+  "cards": [
+    {
+      "question": "isc-the-system-description.who-drafts-description",
+      "hash": "aa46881b3f91",
+      "answers": [
+        {
+          "id": "isc-the-system-description.who-drafts-description.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company being examined writes its own story: what its service does, who can reach the data, which vendors take part, and which controls it runs. The CPA firm then checks that story against the facts.\n\nThose two jobs have to stay with different people. If the CPA wrote the story and then graded it, the grade would mean little, because nobody marks down their own essay. The auditor may still answer questions along the way, such as whether a certain vendor counts as a subservice organization. What it cannot do is decide what the description says.",
+          "followups": [
+            "What help may the service auditor give management?",
+            "How does management gather the facts for its description?",
+            "Who reads the description once it is finished?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.who-drafts-description.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. is going through its first SOC 2 examination and has nobody who has written a system description. Its controller asks the CPA firm to \"just write it, since you know what it should say.\"\n\nThe firm can explain what each description criterion asks for, and it can answer a question such as \"Is our data center host a subservice organization?\" It declines to write the document. Kodiak's IT manager, security lead, and contracts staff draft it, and management takes responsibility for it in its assertion. The firm then compares the finished draft with the criteria, with nothing of its own work in front of it.",
+          "followups": [
+            "What does management's assertion say about the description?",
+            "Which staff should review the draft before it is final?",
+            "What signs suggest a poorly prepared description?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.who-drafts-description.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A customer choosing a payroll processor relies on the report because someone outside the company checked it. If the CPA firm wrote the description, that outside check is gone: any vendor it forgot to mention in the draft, it is likely to miss again in the review, and the customer never learns that a third party holds its employees' data.\n\nThe CPA firm pays too. With its independence impaired, it cannot properly issue the opinion, and the service organization has to start again with another firm while its customers wait for a report.",
+          "followups": [
+            "What happens if the description leaves out a vendor?",
+            "How does the service auditor test the description's completeness?",
+            "Does the same rule apply in a SOC 1 engagement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.who-drafts-description.card-plain": 1,
+        "isc-the-system-description.who-drafts-description.card-example": 1,
+        "isc-the-system-description.who-drafts-description.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.clean-opinion-on-description",
+      "hash": "f715fe49a46b",
+      "answers": [
+        {
+          "id": "isc-the-system-description.clean-opinion-on-description.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A map can be drawn perfectly and still show a road full of potholes. The opinion on the description is about the map: does this document tell readers, completely and honestly, what the system is and which controls are in place?\n\nWhether those controls could work, and whether they did work, are other questions with their own opinions in the same report. So a company can describe a weak control with total accuracy, earn a clean opinion on the description, and receive a bad one on the control itself.",
+          "followups": [
+            "What are the other opinions in a Type 2 report?",
+            "Can the description be modified while controls are clean?",
+            "How does the opinion wording differ in SOC 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.clean-opinion-on-description.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' SOC 2 description says that a nightly job closes the accounts of people who have left. It also discloses that the job stopped for three weeks in May, and that a former employee's account was used then to copy customer files. The document tells the whole story, so the service auditor gives an unmodified opinion on the description.\n\nThe tests of controls confirm that no accounts were closed in those three weeks and that nothing else covered the risk. The opinion on operating effectiveness is modified for the criterion involved. A customer who stopped reading after the first opinion would think that Panda's access controls had passed.",
+          "followups": [
+            "Does disclosing an incident improve the opinion on controls?",
+            "What would make the opinion on the description modified?",
+            "What does an opinion on design cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.clean-opinion-on-description.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sales teams like to say \"we got a clean SOC 2,\" and a hurried customer may stop at the first clean paragraph. If that paragraph is only about the description, the customer has learned that the document is honest, not that its data is safe.\n\nThe mistake shows up later. A company sends its customer records to a provider whose access controls failed their tests, and the failure was printed in the report all along. Anyone relying on a SOC 2 report has to find each opinion and read it separately.",
+          "followups": [
+            "Where in the report are test results listed?",
+            "Which opinions does a Type 1 report contain?",
+            "Why is the description a subject matter of its own?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.clean-opinion-on-description.card-plain": 1,
+        "isc-the-system-description.clean-opinion-on-description.card-example": 1,
+        "isc-the-system-description.clean-opinion-on-description.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.description-criteria-list",
+      "hash": "cc2718dc999a",
+      "answers": [
+        {
+          "id": "isc-the-system-description.description-criteria-list.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These nine items are the questions a careful customer would ask before handing over its data. What do you do for me, and what do you promise (1 and 2)? What is your system made of, and has anything gone wrong with it (3 and 4)? What protects it, and what do I have to do myself (5 and 6)? Who else is involved (7)? Is there anything you say does not apply (8)? And did anything big change during the year (9)?\n\nThe last one needs a stretch of time to make sense, so a Type 1 report, which looks at a single date, has no use for it.",
+          "followups": [
+            "Which of the nine have no counterpart in SOC 1?",
+            "Must the description follow the order of the criteria?",
+            "What are CUECs under DC6?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.description-criteria-list.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. stores documents for law firms and is drafting its description for a Type 2 report. A reviewer checks it against the nine criteria and finds two gaps.\n\nThe draft never mentions that a cloud provider hosts the servers, which belongs under **DC7**. It also describes only the login system in use at year-end, though Polar replaced the old one in June, which belongs under **DC9**. The other seven are covered.\n\nPolar adds both disclosures. Had this been a Type 1 report as of December 31, the June change would need no DC9 disclosure: the new login system would simply be described as part of the system.",
+          "followups": [
+            "What must the description say about a carved-out provider?",
+            "What details does DC9 ask for?",
+            "How does the auditor find changes management forgot?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.description-criteria-list.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company writing about itself tends to talk about what is going well. Left alone, it would describe its services at length and pass quickly over last spring's outage, the vendor that holds the backups, and the tasks its customers must do themselves.\n\nA fixed list takes that choice away. Customers comparing two providers can look for the same nine subjects in each report, and a missing one is a finding rather than a matter of taste. When a subject is skipped, the customer carries a risk it was never told about, such as a control that both sides think the other is performing.",
+          "followups": [
+            "What happens to the opinion if a criterion is missed?",
+            "Can management choose not to address a criterion?",
+            "Who developed the SOC 2 description criteria?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.description-criteria-list.card-plain": 1,
+        "isc-the-system-description.description-criteria-list.card-example": 1,
+        "isc-the-system-description.description-criteria-list.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.source-of-description-criteria",
+      "hash": "f9d7e1bb3469",
+      "answers": [
+        {
+          "id": "isc-the-system-description.source-of-description-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To grade any document, you need a grading sheet. For SOC 2, the AICPA wrote one sheet with nine items, and every company is graded on it.\n\nFor SOC 1, the company writes its own sheet, because each service touches its customers' books in its own way. That could be abused, so the attestation standards set a minimum: the sheet has to include the elements listed in AT-C section 320, such as the classes of transactions processed and any subservice organizations. Management may add to the list but may not drop an element that applies. It prints its criteria in its assertion, where readers can see them.",
+          "followups": [
+            "What elements must SOC 1 criteria include?",
+            "What makes criteria suitable?",
+            "Where do readers find management's SOC 1 criteria?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.source-of-description-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. runs two services. One processes loan payments for banks, so it needs a SOC 1 report. The other stores documents, so it needs a SOC 2 report.\n\nFor the loan service, Grizzly's management lists its criteria in its assertion. The first draft says nothing about how errors are corrected. Correction is part of the minimum in AT-C section 320, and it applies to loan payments, so Grizzly must add it.\n\nFor the storage service, there is no list to write. Grizzly takes the nine criteria in DC section 200 as they stand and prepares its description to meet them.",
+          "followups": [
+            "Why does SOC 1 focus on transactions?",
+            "Which SOC 2 criteria have no SOC 1 counterpart?",
+            "What happens if management's criteria are incomplete?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.source-of-description-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The source of the criteria tells the service auditor where to be suspicious. In SOC 1, management could leave an awkward subject off its own list, say, the outside company that runs its servers, and then truthfully claim to meet every criterion it chose. User auditors would plan their audits without knowing about that company.\n\nSo the auditor checks the list itself against the required minimum before it checks the description. In SOC 2 that step is already settled, because the criteria are published and the same for everyone. Mix the two up, and either a short list slips through or time is spent questioning a list nobody can change.",
+          "followups": [
+            "What opinion wording does each report use?",
+            "Why must criteria be available to users?",
+            "Does management also write its own control objectives?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.source-of-description-criteria.card-plain": 1,
+        "isc-the-system-description.source-of-description-criteria.card-example": 1,
+        "isc-the-system-description.source-of-description-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.criteria-without-soc-1-counterpart",
+      "hash": "ae88262f9255",
+      "answers": [
+        {
+          "id": "isc-the-system-description.criteria-without-soc-1-counterpart.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two reports answer different worries. A SOC 1 reader wants to know, \"Can I trust the numbers this company feeds into my books?\" A SOC 2 reader wants to know, \"Will this company keep its promises about my data and its service?\"\n\nOnly the second reader needs a list of the promises (DC2), an account of the times they were broken or put at risk (DC4), and an explanation of any standard criterion that does not apply (DC8). In SOC 1 there is no standard set to explain away. Management states its own goals, called control objectives, and the auditor asks whether those goals are sensible.",
+          "followups": [
+            "What is a control objective?",
+            "What does AT-C section 320 require instead?",
+            "Which criterion applies only to Type 2 reports?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.criteria-without-soc-1-counterpart.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. processes payroll and issues both reports. In March its client portal was down for two days, well short of the 99.9% availability it promises every client.\n\nIn the **SOC 2** description, the promise appears under DC2 and the outage under DC4, because it was a significant failure to meet a commitment.\n\nThe **SOC 1** description has no such section. It states control objectives, such as \"controls provide reasonable assurance that payroll is calculated completely and accurately,\" and explains the controls that support them. No payroll amount was wrong in March, so the outage does not bear on that objective.",
+          "followups": [
+            "When does an outage count as a system incident?",
+            "How does the auditor judge a control objective?",
+            "What does a SOC 1 description say about errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.criteria-without-soc-1-counterpart.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A customer that asks for the wrong report ends up with a gap it may not notice. SOC 1 criteria do not call for a section on system incidents, so a company that relies on a hosting provider's SOC 1 to judge its security could sign a contract without hearing about last year's breach.\n\nThe reverse hurts too. A financial statement auditor handed only a SOC 2 will find promises and incidents but no control objectives tied to the client's accounts, and still has to get evidence about those transactions some other way.",
+          "followups": [
+            "Who are the intended users of each report?",
+            "Does SOC 1 cover changes during the period?",
+            "What must an incident disclosure include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.criteria-without-soc-1-counterpart.card-plain": 1,
+        "isc-the-system-description.criteria-without-soc-1-counterpart.card-example": 1,
+        "isc-the-system-description.criteria-without-soc-1-counterpart.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.reasonable-control-objectives",
+      "hash": "fb1f034ad4c5",
+      "answers": [
+        {
+          "id": "isc-the-system-description.reasonable-control-objectives.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In SOC 1, the company writes the goals that its controls are measured against. It could set easy ones, or say nothing about the part of its service that goes wrong most often, and then meet every goal it set. So the auditor first asks whether the goals cover what matters to customers' financial statements, and only then whether the controls reach them.\n\nSOC 2 leaves the company no such choice. The Trust Services Criteria are published and are the same for everyone, so there is no set of goals to question. The only question is whether the controls meet them.",
+          "followups": [
+            "Which other matters does fair presentation cover in SOC 1?",
+            "What are the SOC 2 opinions measured against?",
+            "Where are control objectives stated in the report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.reasonable-control-objectives.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. services mortgages for banks. It collects payments, resets adjustable rates, and pays property taxes out of escrow. Its draft SOC 1 description has control objectives for payments and for rate resets, but none for escrow.\n\nThe escrow balances and tax payments end up in the banks' financial statements too, so the service auditor finds the set of objectives unreasonable: it leaves out a service that affects user entities' reporting. Kodiak adds an objective for escrow and describes the controls that support it.\n\nIf the examination were a SOC 2, Kodiak would not be choosing goals at all. It would be measured against the criteria for each category in scope.",
+          "followups": [
+            "Which SOC 2 categories can be left out of scope?",
+            "What if Kodiak refuses to add the objective?",
+            "Does each control objective need its own controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.reasonable-control-objectives.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A missing control objective is easy to overlook, because everything on the page may be true and every listed control may pass. The trouble is in what the page does not mention.\n\nSuppose a loan servicer has no objective for escrow accounts. The banks' auditors see a clean SOC 1 report and assume escrow was covered, so they do less work there. An error in the servicer's escrow calculations then flows into dozens of banks' financial statements at once, and neither the service auditor nor the user auditors looked. Asking whether the objectives are reasonable is what brings that gap to light.",
+          "followups": [
+            "How do user auditors use a SOC 1 report?",
+            "What counts as a service affecting financial statements?",
+            "What are the nine SOC 2 description criteria?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.reasonable-control-objectives.card-plain": 1,
+        "isc-the-system-description.reasonable-control-objectives.card-example": 1,
+        "isc-the-system-description.reasonable-control-objectives.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.errors-in-transaction-flow",
+      "hash": "45d82d0e93d2",
+      "answers": [
+        {
+          "id": "isc-the-system-description.errors-in-transaction-flow.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most descriptions tell the happy version: the customer sends data, the system processes it, the report comes out. But some data always arrives wrong, such as a payment with no account number. Where does it go? Who notices, who fixes it, and how does the fixed version get back in?\n\nThose side roads are where money gets lost, counted twice, or left sitting for months. A description that skips them has left out the part a customer's auditor most needs, so it falls short of \"corrected as necessary,\" which is one of the steps SOC 1 criteria have to cover.",
+          "followups": [
+            "What stages of a transaction must be described?",
+            "What is a suspense account used for?",
+            "Must the description cover events that are not transactions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.errors-in-transaction-flow.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. processes payroll. Its draft says that hours are uploaded, pay is calculated, and registers are posted to the client portal.\n\nIn practice, about 40 lines a week fail an edit check because the employee number does not exist. They go to an exception report, a payroll analyst calls the client, and the corrected line is uploaded again before the run closes. None of this is in the draft.\n\nBear Co. adds a paragraph: which checks reject a line, where it is held, who follows up, and how it reenters the run. Now a client's auditor can see how those 40 lines end up in the right paychecks.",
+          "followups": [
+            "What is an edit check?",
+            "How would the auditor confirm these steps really happen?",
+            "What if rejected items are never resubmitted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.errors-in-transaction-flow.card-matters.v1",
+          "preset": "card-matters",
+          "text": "User auditors read the description to decide where a client's numbers could go wrong. If it shows only clean processing, they may plan as if nothing is ever rejected.\n\nMeanwhile a payment held for lack of an account number might sit in suspense for months: the borrower is shown as late, the bank's loan balance is too high, and nobody at the bank knows why. If the description had said who clears suspense items and how often, the auditor would have known to test that step, and the bank would have known to ask about old items.",
+          "followups": [
+            "Which control objective would cover rejected items?",
+            "How does a walkthrough help find the error path?",
+            "What other elements do drafts often leave out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.errors-in-transaction-flow.card-plain": 1,
+        "isc-the-system-description.errors-in-transaction-flow.card-example": 1,
+        "isc-the-system-description.errors-in-transaction-flow.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.non-transaction-events",
+      "hash": "d2f723305138",
+      "answers": [
+        {
+          "id": "isc-the-system-description.non-transaction-events.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An early payoff starts with a person: the borrower sends money, and the system records what came in. A rate reset starts with nobody. A date arrives or an index moves, and the system changes the loan's rate by itself.\n\nBoth change the bank's books, but only the first leaves an obvious trail of someone doing something. That is why the description has to spell out the second kind: how the system knows the rate should change, how it works out the new one, and how the result gets into the bank's records and reports.",
+          "followups": [
+            "What other events occur without a transaction?",
+            "Which SOC 1 element covers these events?",
+            "How are ordinary transactions described?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.non-transaction-events.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries keeps the records for a group of company retirement plans. Employees' contributions arrive each payday, and those are transactions.\n\nOn December 31 the system also updates every account for that day's market prices. No participant did anything, yet every balance changed. That is an event other than a transaction, so Panda's SOC 1 description should explain where the prices come from, how the system applies them to each account, and how the new values reach the statements that plans receive.\n\nIf the draft described only contributions and withdrawals, it would leave out a step that moves every account balance at once.",
+          "followups": [
+            "Is daily interest accrual a transaction or an event?",
+            "What if the event is minor for user entities?",
+            "How would an auditor test such an automated step?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.non-transaction-events.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Errors in automatic events are quiet and wide. If a clerk mistypes one payment, one borrower complains. If the system picks up the wrong index for its yearly reset, thousands of adjustable loans charge the wrong interest, every one of them the same way, with nobody having touched anything.\n\nA description that covers only payments gives the banks' auditors no hint that this process exists, so they do not ask how it is controlled. Interest income is misstated at every bank the servicer works for, and borrowers have been billed the wrong amount until someone recalculates.",
+          "followups": [
+            "What controls might cover an automatic rate change?",
+            "How does the description trace results to user reports?",
+            "Does a SOC 2 description cover these events?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.non-transaction-events.card-plain": 1,
+        "isc-the-system-description.non-transaction-events.card-example": 1,
+        "isc-the-system-description.non-transaction-events.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.suitable-criteria",
+      "hash": "0b63df1344c8",
+      "answers": [
+        {
+          "id": "isc-the-system-description.suitable-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Criteria are the ruler used to measure something, and these four words ask whether the ruler is any good. Does it measure the right thing (relevant)? Is it free of a thumb on the scale (objective)? Would two people using it get about the same answer (measurable)? Does it cover everything a reader would care about (complete)?\n\nA good ruler is still no use if only one side can see it. That is the last condition: readers of the report must be able to get the criteria, so they know what \"meets the criteria\" actually means.",
+          "followups": [
+            "Why are the SOC 2 description criteria considered suitable?",
+            "How do SOC 1 criteria become available to users?",
+            "Which characteristic do management's own criteria usually fail?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.suitable-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. drafts its own criteria for a SOC 1 description. One says the description must show that the system is \"best in class.\" Another list item is missing altogether: nothing asks about the outside company that prints and mails Koala's customer statements, although its controls are needed to meet Koala's control objectives.\n\n\"Best in class\" fails on **measurability**, since two auditors could reach opposite answers. The missing item fails on **completeness**, since user auditors would want to know about that company. Koala drops the first and adds the second, and then the service auditor can use the criteria.",
+          "followups": [
+            "What minimum must SOC 1 criteria include?",
+            "Where does Koala publish its criteria?",
+            "Could these criteria be suitable but not available?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.suitable-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An opinion is only as good as the measure behind it. Suppose management writes loose criteria that skip its main vendor. The service auditor could then truthfully say that the description meets them, and the clean opinion would hide the gap instead of exposing it.\n\nThe people hurt are the readers who were not in the room. A bank's auditor sees \"fairly presented\" and has no reason to suspect that an outside data center was never mentioned. Testing the criteria first, before testing anything against them, is what keeps a company from passing a test it wrote to be passed.",
+          "followups": [
+            "What should an auditor do if criteria are not suitable?",
+            "How does AT-C section 320 protect completeness?",
+            "Who developed the SOC 2 description criteria?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.suitable-criteria.card-plain": 1,
+        "isc-the-system-description.suitable-criteria.card-example": 1,
+        "isc-the-system-description.suitable-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.description-not-in-accordance",
+      "hash": "e5f51c306aff",
+      "answers": [
+        {
+          "id": "isc-the-system-description.description-not-in-accordance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All three are ways of telling readers something they cannot rely on. The first claims equipment or software the company does not have. The second claims a routine that nobody actually follows. The third says something no one could ever prove or disprove, such as \"our security is second to none.\"\n\nNotice the words \"or implies.\" A sentence can be literally true and still fail. \"Our backup site is built to take over within an hour\" suggests that the site exists, and if it is still a plan on paper, the reader has been misled.",
+          "followups": [
+            "How does an auditor check that a control was implemented?",
+            "Is leaving something out also a failure?",
+            "Can a description mention plans for the future?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.description-not-in-accordance.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s draft description contains these three sentences:\n\n- \"Traffic passes through our intrusion detection system.\" Grizzly has ordered one, but it is not installed. The component does not exist.\n- \"Managers review access rights every quarter.\" The policy says so, but no review has ever been done. The control was never put in place.\n- \"Clients trust us for our unmatched reliability.\" Nobody can test \"unmatched.\"\n\nGrizzly cuts all three. The missing access review then becomes a question about the controls themselves: is anything else catching access that people no longer need? Deleting the sentence fixes the description, not the gap.",
+          "followups": [
+            "Where would the missing access review be evaluated?",
+            "What if management refuses to fix the draft?",
+            "Must incidents be described in neutral words too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.description-not-in-accordance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Customers make decisions from these sentences. One that reads \"all data is encrypted at rest\" may store medical or payroll records with the provider on the strength of that line, and may skip its own encryption because the job seems done. If encryption is only planned, those records sit in readable form and nobody on either side knows it matters.\n\nAdvertising does a softer kind of damage. It crowds out facts and leaves the reader feeling safe for no stated reason. Inside a report that carries a CPA's opinion, the boast borrows a credibility it has not earned.",
+          "followups": [
+            "What makes a statement objectively evaluable?",
+            "How is the opinion changed if such statements stay?",
+            "What does a complete description of a control include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.description-not-in-accordance.card-plain": 1,
+        "isc-the-system-description.description-not-in-accordance.card-example": 1,
+        "isc-the-system-description.description-not-in-accordance.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.true-but-incomplete-description",
+      "hash": "4c7c6c66c68b",
+      "answers": [
+        {
+          "id": "isc-the-system-description.true-but-incomplete-description.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Saying \"the car runs well\" is true, but if you forgot to mention that the brakes failed last month, the buyer was still misled. Whether you forgot or hid it makes no difference to the person driving away.\n\nA description is judged the same way: by what the reader ends up believing, not by what the writer meant. If the missing fact is likely to matter to users' decisions, the criteria are not met, even when every sentence on the page is accurate and the omission was an honest slip.",
+          "followups": [
+            "What kinds of information are likely to matter to users?",
+            "Can details be left out for security reasons?",
+            "How does the auditor find what is missing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.true-but-incomplete-description.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s draft explains its services, controls, and staff accurately. It does not mention that a second data center company began hosting half of its customers' files in April. The person who wrote the draft worked from last year's version and did not know.\n\nNobody meant to hide anything, but customers would want to know who holds their files, so the draft fails as it stands. It lacks a subservice organization (DC7) and a significant change (DC9).\n\nLeaving out the brand of Polar's office printers would be different. No customer decision turns on that, so its absence distorts nothing.",
+          "followups": [
+            "Why are rolled-forward descriptions risky?",
+            "What must be said about the new data center company?",
+            "Which records might have revealed the second provider?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.true-but-incomplete-description.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If good faith were enough, the safest strategy for a company would be not to look too hard. A drafter who never asks the security team about incidents could leave one out \"by oversight\" and still pass.\n\nJudging the document by its effect on readers puts the burden where it belongs. Management has to gather facts from the people who know them, and the service auditor has to look past the draft for what it does not say. Otherwise a customer renews its contract without learning that its files moved to a new host or were exposed in the spring.",
+          "followups": [
+            "What does a sound preparation process look like?",
+            "When is a description in accordance with the criteria?",
+            "What happens if management will not add the information?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.true-but-incomplete-description.card-plain": 1,
+        "isc-the-system-description.true-but-incomplete-description.card-example": 1,
+        "isc-the-system-description.true-but-incomplete-description.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.principal-commitments",
+      "hash": "914b6e79c9e9",
+      "answers": [
+        {
+          "id": "isc-the-system-description.principal-commitments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company makes some promises to everyone and a few to one customer at a time. The description is read by all kinds of customers, so it carries the promises made to all of them. One client's special report is between that client and the company.\n\nAnd the promise has to be on the page. \"See your contract\" does not work, because many readers, such as a prospective customer or a business partner, have no contract to look in. Without the promise in front of them, they cannot tell what the controls are supposed to achieve.",
+          "followups": [
+            "What is the difference between commitments and system requirements?",
+            "How does the auditor verify the stated commitments?",
+            "Which criterion covers failing a commitment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.principal-commitments.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. hosts online stores. Every customer is promised that customer data will be encrypted when stored and that support will answer urgent calls within one hour. One large retailer also negotiated a private monthly call with Cub Co.'s security chief.\n\nThe first two promises are principal and go in the description, in words a reader can check: what is encrypted, and how fast support answers. The monthly call stays out, since it helps only one customer understand the service.\n\nIf the draft said instead, \"Our commitments appear in each customer's agreement,\" DC2 would not be met, even though the statement is true.",
+          "followups": [
+            "Where would the auditor look to confirm these promises?",
+            "What if only half of the customers get a promise?",
+            "Are commitments also required in a SOC 1 description?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.principal-commitments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The commitments are what the controls are measured against. \"Backups run daily\" sounds fine until you learn that customers were promised no more than one hour of lost data. If the promise is missing from the description, a reader has no way to see the mismatch.\n\nIt also decides which failures get reported. An eight-hour outage is a significant failure for a provider that promised 99.9% uptime every month. When the promise is not stated, a customer cannot tell from the report whether an outage broke it.",
+          "followups": [
+            "How do commitments connect to the Trust Services Criteria?",
+            "When does missing an uptime target require disclosure?",
+            "What takes the place of commitments in SOC 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.principal-commitments.card-plain": 1,
+        "isc-the-system-description.principal-commitments.card-example": 1,
+        "isc-the-system-description.principal-commitments.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.five-system-components",
+      "hash": "62ce05641c99",
+      "answers": [
+        {
+          "id": "isc-the-system-description.five-system-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A restaurant is more than its kitchen. It has equipment, recipes, cooks, routines for opening and closing, and ingredients passing through. A computer system is described in the same rounded way: the machines and networks (infrastructure), the programs (software), the staff (people), the way work gets done (procedures), and the information itself (data).\n\nThe boundary is then a matter of need. Whatever part of those five the service cannot be provided without is inside. The company's lunchroom computer is infrastructure too, but if the service runs perfectly well without it, it stays outside.",
+          "followups": [
+            "Are security tools inside the boundaries?",
+            "What if a vendor owns some of the infrastructure?",
+            "Do the boundaries widen when privacy is in scope?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.five-system-components.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. runs an appointment system for dental offices. Its draft description covers the cloud servers, the booking application and its database, and the patient records. A reviewer asks two questions: who can change the application, and how?\n\nThe draft has no answer, because it left out **people** (the four developers and the support team) and **procedures** (how a change is requested, tested, and approved). Koala adds both. It does not add its sales team's customer list, since booking an appointment never depends on it.",
+          "followups": [
+            "Which component does a cloud server belong to?",
+            "How does the auditor confirm these components exist?",
+            "What must be said about parts left outside?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.five-system-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies describe their technology in detail and forget the rest. Yet many failures come from the parts that get forgotten: a support agent who resets a password for a stranger, or a change that goes live without a test.\n\nIf people and procedures are missing, a customer reads about firewalls and never learns that thirty contractors can open its records. And since the opinion covers only what the description states, the report quietly covers less than the customer thinks. The five headings work as a prompt, so nothing the service depends on disappears from view.",
+          "followups": [
+            "How do the boundaries limit the opinion on controls?",
+            "What data belongs in the description?",
+            "How does SOC 1 deal with system components?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.five-system-components.card-plain": 1,
+        "isc-the-system-description.five-system-components.card-example": 1,
+        "isc-the-system-description.five-system-components.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.functions-outside-boundaries",
+      "hash": "c4744638f77e",
+      "answers": [
+        {
+          "id": "isc-the-system-description.functions-outside-boundaries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Leaving something out of scope is allowed. Letting readers think it is in scope is not. A customer who sees \"SOC 2 report\" beside the company's name may take it that everything the company does was examined, including the system that sends the bills.\n\nSo if a reader could reasonably be confused, silence is not enough. The description has to say plainly, \"Invoicing is not part of this system.\" It works like a sign on a side door: the building's guards do not watch this entrance.",
+          "followups": [
+            "What functions may usually be left outside?",
+            "Can a component that holds customer data be left out?",
+            "Who decides what is inside the boundaries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.functions-outside-boundaries.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. hosts records for medical clinics. When a clinic signs up, a separate team uses its own tools to move the clinic's old files into Polar's system. After that, the team is not involved.\n\nPolar leaves the move out of its SOC 2 scope, which it may do, since a separate system handles it. But clinics hand over all of their files during the move, and they could easily believe those weeks were covered. So the description says: \"Conversion of new customers' data is performed on a separate system and is not included.\" A clinic that reads this knows to ask how its files are protected during the move.",
+          "followups": [
+            "What would make the conversion part of the system?",
+            "Would a vulnerability scanner be outside too?",
+            "Is one sentence enough to exclude a function?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.functions-outside-boundaries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An unstated gap leaves a customer with false comfort at the worst spot. A clinic that thinks file conversion was examined will not ask who can open its files on the conversion team's laptops. If they leak from there, the clinic finds out that the clean report it kept on file never covered that work.\n\nOne plain sentence shifts the risk back into view. The customer can ask for other evidence, protect the files itself, or accept the risk knowingly. For the service organization, it also heads off the claim that its report misled people.",
+          "followups": [
+            "How does the auditor test the proposed boundaries?",
+            "What other functions do users often assume are covered?",
+            "Can the opinion on the description be modified for this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.functions-outside-boundaries.card-plain": 1,
+        "isc-the-system-description.functions-outside-boundaries.card-example": 1,
+        "isc-the-system-description.functions-outside-boundaries.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.system-event-vs-incident",
+      "hash": "d510eeec5ee4",
+      "answers": [
+        {
+          "id": "isc-the-system-description.system-event-vs-incident.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Things go bump in any system: a server slows down, someone tries a wrong password many times, a storm threatens the power. Each could turn into a broken promise to customers, and that is a system event. Most of them come to nothing, because an automatic safeguard deals with them.\n\nAn event becomes an incident when somebody has to step in to stop it or limit the harm. A smoke alarm going off over burnt toast is an event. If you have to call the fire department, it is an incident.",
+          "followups": [
+            "Must every system incident be disclosed under DC4?",
+            "Is an incident always a security breach?",
+            "What commitments or requirements does the definition refer to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.system-event-vs-incident.card-example.v1",
+          "preset": "card-example",
+          "text": "Two things happen at Bear Co. on Monday. In the morning a disk fails, and a mirrored copy takes over within seconds, as designed. In the afternoon the payroll database fills up and stops accepting hours, so the operations manager calls in two engineers, adds storage, and extends the clients' deadline.\n\nBoth could have kept Bear Co. from meeting its commitments, so both are **system events**. Only the afternoon problem needed management to act, so only that one is a **system incident**. Whether it has to be disclosed is a further question, which turns on whether a control failed or a commitment was significantly missed.",
+          "followups": [
+            "What would make Monday's incident a required disclosure?",
+            "What if nobody logs the afternoon problem?",
+            "Must the description mention the disk failure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.system-event-vs-incident.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The line decides what gets attention. If every event were called an incident, a company that blocks thousands of suspicious login attempts a day would bury its staff, and its readers, in noise. If nothing were called an incident until customers complained, real trouble would go unrecorded.\n\nThe second error is the costly one. An outage that three engineers fixed overnight, logged as \"minor event,\" drops out of the list that management uses to prepare the description. Customers then read a report that says nothing about it, and the auditor has to discover it from complaints or service credits.",
+          "followups": [
+            "Which records reveal incidents missing from the log?",
+            "What does DC4 ask the description to say?",
+            "How does this compare with ordinary security vocabulary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.system-event-vs-incident.card-plain": 1,
+        "isc-the-system-description.system-event-vs-incident.card-example": 1,
+        "isc-the-system-description.system-event-vs-incident.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.incidents-to-disclose",
+      "hash": "33b2ee4974cb",
+      "answers": [
+        {
+          "id": "isc-the-system-description.incidents-to-disclose.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions decide it. Did this happen because one of our safeguards was poorly built or was not working? Or, whatever the cause, did it make us badly break a promise to customers? A yes to either one puts it in the description.\n\nThe second question catches things that have nothing to do with hackers. If a flood takes a data center offline for three days and customers were promised near-constant service, no one stole anything and perhaps no control failed. Customers still need to know.",
+          "followups": [
+            "What details must each disclosure give?",
+            "What signs point toward disclosing an incident?",
+            "Which dates does DC4 cover in a Type 1 report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.incidents-to-disclose.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. lists three incidents from its Type 2 period:\n\n- A developer's old account was never disabled, and someone used it to read customer files. A control did not operate, so it is **disclosed**.\n- A fiber cut took the service down for 30 hours, against a promise of 99.9% uptime. It was a significant failure of a commitment, so it is **disclosed**.\n- A laptop was stolen from a car. It was encrypted, and staff wiped it within the hour, as the procedure requires. The controls worked and no commitment was missed, so it is **ordinarily not disclosed**.",
+          "followups": [
+            "Would the fiber cut lead to a modified opinion?",
+            "How much detail about the old account is safe?",
+            "What if the stolen laptop had not been encrypted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.incidents-to-disclose.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that hears \"incident\" as \"breach\" will leave out its outages. A hospital that picks a records provider because the report shows no incidents may never learn that the system was down for two days in March, and it will build no backup plan of its own.\n\nThe first kind matters for another reason. An incident caused by a failed control is evidence about that control. If it goes undisclosed, readers miss both the event and the warning that the same door may still be open.",
+          "followups": [
+            "Does disclosing an incident fix the related control?",
+            "How does an auditor search for undisclosed incidents?",
+            "Does SOC 1 require incident disclosures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.incidents-to-disclose.card-plain": 1,
+        "isc-the-system-description.incidents-to-disclose.card-example": 1,
+        "isc-the-system-description.incidents-to-disclose.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.incident-disclosure-content",
+      "hash": "8f306f0fba28",
+      "answers": [
+        {
+          "id": "isc-the-system-description.incident-disclosure-content.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A reader needs the short version of any bad news: what happened, when, how bad it was, and how it ended. That covers nature, timing, extent, and disposition.\n\nWhat the reader does not need is a recipe. Naming the exact weak spot, the software version, or the account that was abused could help the next intruder, especially if some of it is still in use. The aim is enough to judge the risk and no more, much as a store can report a break-in without publishing where the spare key was hidden.",
+          "followups": [
+            "Which incidents need this disclosure?",
+            "What does disposition mean here?",
+            "How does the auditor check the disclosure is accurate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.incident-disclosure-content.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. writes this for its SOC 2 description:\n\n\"In August, an unauthorized person used a former contractor's account to view records of 14 customers over three days. The account was disabled on discovery, the affected customers were notified, and accounts of departed contractors are now removed automatically.\"\n\nIt gives the **nature** (unauthorized viewing through an old account), the **timing** (August, three days), the **extent** (14 customers), and the **disposition** (disabled, notified, process changed). It does not give the account's name, the address of the login page, or how the password was guessed.",
+          "followups": [
+            "Would \"a security event occurred\" be enough?",
+            "Does the fix also need a DC9 disclosure?",
+            "Will the auditor still test access removal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.incident-disclosure-content.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Compare \"we experienced a security event during the year\" with \"records of 14 customers were viewed over three days in August.\" The first leaves every customer wondering whether it was one of the unlucky ones, and gives none of them anything to act on. The second lets a customer check its own exposure and ask the right question.\n\nToo much detail harms the same customers in another way. A report goes to many readers, and one that spells out an unpatched flaw can put the instructions in the wrong hands while the data is still sitting there.",
+          "followups": [
+            "What if management will describe the incident only vaguely?",
+            "Who may receive a SOC 2 report?",
+            "How do service credits help confirm the extent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.incident-disclosure-content.card-plain": 1,
+        "isc-the-system-description.incident-disclosure-content.card-example": 1,
+        "isc-the-system-description.incident-disclosure-content.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.disclosed-incident-effect",
+      "hash": "45c54ee4c6a4",
+      "answers": [
+        {
+          "id": "isc-the-system-description.disclosed-incident-effect.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Admitting that you left the door unlocked is honest. It does not mean the door was locked.\n\nThe report asks two separate questions here. Is the story complete and true? Disclosure answers that one, and the description passes. Did the safeguards work? The incident answers that one, and the answer may be no. So the same event can leave the opinion on the description clean while it counts as evidence against the opinion on controls. The auditor goes on to ask which criteria the failed control was supporting and whether anything else covered them.",
+          "followups": [
+            "Can other controls make up for the failed one?",
+            "What is the effect of not disclosing the incident?",
+            "Which opinion would be modified, design or operation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.disclosed-incident-effect.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. discloses that in October a database was copied by an intruder who used an administrator's stolen password. Polar's policy requires a second login step for administrators, but it had been switched off for that account since June.\n\nThe disclosure is complete, so the description meets DC4. The service auditor then turns to the control. For four months the second login step did not operate for an account with full access, and nothing else would have stopped the intruder. The criterion on logical access is evaluated as not met, and the opinion on operating effectiveness is modified, even though Polar hid nothing.",
+          "followups": [
+            "What if the second login step had never existed?",
+            "How would the opinion change if Polar had said nothing?",
+            "Would a quick fix in November change the result?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.disclosed-incident-effect.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Managers sometimes think that confessing buys forgiveness: \"We told readers about it, so why is our opinion modified?\" If it worked that way, a company could fail at anything it was willing to write down, and a customer comparing two clean opinions could not tell a provider with working controls from one with a frank writer.\n\nThe opposite mistake is just as harmful. If managers believe that disclosure brings on the modified opinion, they are tempted to stay quiet, and then the description is wrong as well. The control failure causes the modification; silence only adds a second one.",
+          "followups": [
+            "When would an incident not lead to a modified opinion?",
+            "What does a modified opinion tell customers?",
+            "Is the description's opinion ever affected by a failed control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.disclosed-incident-effect.card-plain": 1,
+        "isc-the-system-description.disclosed-incident-effect.card-example": 1,
+        "isc-the-system-description.disclosed-incident-effect.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.describing-a-control",
+      "hash": "5de2ed0161ce",
+      "answers": [
+        {
+          "id": "isc-the-system-description.describing-a-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Access is reviewed regularly\" sounds fine until you try to check it. Who reviews it? Access to what? By doing what? How often is regularly?\n\nA control has to be described so that a stranger could tell whether it happened. Naming the person, the thing covered, the method, and the timing turns a comforting phrase into a claim that can be tested. And it has to be a thing the company really does today. A control in a policy that nobody has started to follow is a plan, and plans do not belong here.",
+          "followups": [
+            "Which description criterion covers controls?",
+            "What if the control is automated, with no person involved?",
+            "How does an auditor confirm a control is implemented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.describing-a-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s draft says, \"Backups are monitored.\" The rewrite says:\n\n\"Each morning, the operations analyst compares the overnight backup log with the list of production databases, opens a ticket for any backup that failed, and reruns it that day.\"\n\n**Who:** the operations analyst. **What:** the overnight backups of production databases. **How:** compares the log with the list, opens a ticket, reruns. **When:** each morning.\n\nAn auditor can now pick 25 mornings and ask for the log, the comparison, and any tickets. From \"backups are monitored,\" there was nothing to ask for.",
+          "followups": [
+            "How are controls and their tests laid out in the report?",
+            "What if the analyst skips a few mornings?",
+            "Should monitoring of vendors be described the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.describing-a-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A vague control hides a weak one. \"Management reviews security alerts\" could mean that an engineer checks them every hour or that someone glances at a summary in December. Customers read the kinder meaning and may drop a safeguard of their own because of it.\n\nIt also stalls the examination. The service auditor cannot test \"regularly\" or design a sample for \"management,\" so it either sends the draft back or ends up testing something other than what readers think was tested. Describing a control nobody performs is worse still, because then the description itself is misstated.",
+          "followups": [
+            "What are the three kinds of failing statements?",
+            "Which criteria must the controls be linked to?",
+            "Can a description be too detailed about a control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.describing-a-control.card-plain": 1,
+        "isc-the-system-description.describing-a-control.card-example": 1,
+        "isc-the-system-description.describing-a-control.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.cuec-vs-user-responsibility",
+      "hash": "20807e4e8521",
+      "answers": [
+        {
+          "id": "isc-the-system-description.cuec-vs-user-responsibility.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A provider cannot do everything. It can build a good lock, but only the customer knows that Dana left the company on Friday and should not have a key any more. The provider designed its security counting on customers to report or remove leavers. That is a control the design leans on, so it is a CUEC.\n\nSending correct data is something customers should do too, but it is simply part of using the service well. The provider's safeguards do not stop working if someone sends a wrong address; the output is just wrong for that customer.",
+          "followups": [
+            "What other controls are common CUECs?",
+            "Which criterion asks for CUECs?",
+            "What happens if a customer ignores a CUEC?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.cuec-vs-user-responsibility.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. runs an online expense system. Its draft lists four customer duties:\n\n- Turn on the second login step for their own administrators. **CUEC:** Koala's access design assumes it.\n- Restrict who may approve expenses in their account. **CUEC**, for the same reason.\n- Pay invoices within 30 days. A **contract duty**, with no bearing on Koala's commitments.\n- Enter expense amounts correctly. A **user entity responsibility**, covered in the user manual.\n\nThe first two are listed under DC6. For the rest, the description says only that customers' responsibilities are set out in contracts and the user manual.",
+          "followups": [
+            "What makes the list of CUECs complete?",
+            "How should a customer respond to these CUECs?",
+            "Does a SOC 1 description list CUECs too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.cuec-vs-user-responsibility.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Readers use the CUEC list as a to-do list. Pad it with every contract term, and the two items that keep intruders out are buried among 30 that do not. A customer skims it, misses \"remove departed users,\" and a dismissed employee can still open the company's files months later, although the provider's own controls all worked.\n\nLeave a real CUEC out, and it is worse, because the customer was never told that the security design counts on it. Each side believes the other is handling it, and the report gave no warning.",
+          "followups": [
+            "What if a needed CUEC is missing from the description?",
+            "How do CUECs differ from CSOCs?",
+            "Who checks that customers perform the CUECs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.cuec-vs-user-responsibility.card-plain": 1,
+        "isc-the-system-description.cuec-vs-user-responsibility.card-example": 1,
+        "isc-the-system-description.cuec-vs-user-responsibility.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.carve-out-disclosures",
+      "hash": "6dda465eabef",
+      "answers": [
+        {
+          "id": "isc-the-system-description.carve-out-disclosures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Carving out means saying, \"This part is done by someone else, and we did not examine it.\" That is allowed, but the reader must be told enough to go and look elsewhere.\n\nSo the description says what the other company does, which criteria depend on it, and what sort of controls it is assumed to have. It stops there. The detail of how the other company runs its shop belongs in that company's own report. The result reads like a referral note: what it is for, what you need from it, and where to follow up.",
+          "followups": [
+            "How does the inclusive method differ?",
+            "What is a CSOC?",
+            "Does the description still cover monitoring of the vendor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.carve-out-disclosures.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. runs a scheduling application on servers in a carved-out data center run by another company. Its DC7 disclosure says, in short:\n\n- **Services:** the company provides the building, power, and physical servers.\n- **Criteria:** those on physical access and on environmental protection, each named, depend partly on its controls.\n- **Types of controls:** badge access to server rooms, visitor logs, fire suppression, and backup power.\n\nIt does not describe how badges are issued or when generators are tested. It does describe one more thing, which belongs to Cub Co. itself: how its operations manager reviews the data center's SOC 2 report each year.",
+          "followups": [
+            "Why is Cub Co.'s own review described as well?",
+            "Does the auditor test the data center's controls?",
+            "What makes a vendor a subservice organization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.carve-out-disclosures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A carve-out moves part of the risk out of the report. If the description says only \"we use a hosting partner,\" a customer has no idea that physical security and backup power were left untested, and it may believe that the opinion covers them.\n\nWith the three items, the customer can act: it asks for the hosting company's report and checks that report for the very controls that were assumed. When a flood takes out a data center with no backup power, that check is the difference between a risk the customer had weighed and one it hears about on the day.",
+          "followups": [
+            "What if the assumed controls do not operate at the vendor?",
+            "How should the service organization monitor the vendor?",
+            "Does carving out make a criterion not relevant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.carve-out-disclosures.card-plain": 1,
+        "isc-the-system-description.carve-out-disclosures.card-example": 1,
+        "isc-the-system-description.carve-out-disclosures.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.reviewing-a-vendor-report",
+      "hash": "61874b7fae8d",
+      "answers": [
+        {
+          "id": "isc-the-system-description.reviewing-a-vendor-report.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Owning a report is not the same as knowing what it says. This one may cover a different service from the one Bear Co. uses, or stop six months before year-end, or say on page 40 that access removal failed.\n\nUntil somebody reads it, decides what each problem means for Bear Co., and does something about it, nothing has been controlled. All that happened is that a file arrived and was saved. The last step is the one people forget: the report also lists jobs that Bear Co., as the vendor's customer, is expected to do itself.",
+          "followups": [
+            "How should such a review be documented?",
+            "What if the vendor has no SOC report?",
+            "Is a contract clause enough to count as monitoring?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.reviewing-a-vendor-report.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. gets its cloud provider's SOC 2 report each November. This year the security manager reads it and notes three things.\n\nThe report ends September 30, three months before Polar's period does, so the manager asks the provider for a letter about the gap. It shows that 2 of 25 terminated employees kept access too long, so the manager checks whether either could reach Polar's servers. And it lists a CUEC, that customers review their own administrators quarterly, which Polar turns out not to do. Polar starts doing it.\n\nThe manager records all this in a memo. That is a control an auditor can test.",
+          "followups": [
+            "What if the opinion in the provider's report is modified?",
+            "Who at Polar should approve the memo?",
+            "How would the description present this review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.reviewing-a-vendor-report.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Under the carve-out method, this review is often the only control over the vendor that the service auditor gets to test. If it amounts to saving a PDF, there is effectively nothing watching the company that holds the servers.\n\nPicture the vendor's report showing that backups failed for two months. The file sits unread. When Bear Co. needs a restore, the data is gone, and Bear Co. has to explain to its customers that it was told in writing and never looked. Its own opinion on controls is likely to suffer as well, since the vendor monitoring it describes did not happen.",
+          "followups": [
+            "How soon after receipt should the report be reviewed?",
+            "What other forms can vendor monitoring take?",
+            "Which description criterion covers vendor monitoring?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.reviewing-a-vendor-report.card-plain": 1,
+        "isc-the-system-description.reviewing-a-vendor-report.card-example": 1,
+        "isc-the-system-description.reviewing-a-vendor-report.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.cloud-control-placement",
+      "hash": "593bf4aa5ed3",
+      "answers": [
+        {
+          "id": "isc-the-system-description.cloud-control-placement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Renting raw computing power is like renting an empty shop. The landlord guards the building and keeps the power on. Everything you bring in, from the shelves to the alarm on your own door, is your job.\n\nWith infrastructure as a service (IaaS), the provider looks after the building, the machines, and the layer that splits them into virtual servers. The operating system on each virtual server belongs to Kodiak, so keeping it patched does too. With platform as a service (PaaS), the shop comes furnished: the provider also runs and patches the operating system, and Kodiak looks after its own code, data, and access.",
+          "followups": [
+            "Who manages firewall rules under IaaS?",
+            "Why are Kodiak's cloud controls described under DC5?",
+            "What stays with the customer under PaaS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.cloud-control-placement.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries runs its claims application on carved-out IaaS servers. It sorts four controls:\n\n| Control | Whose | Goes under |\n|---|---|---|\n| Guards at the data center | Provider | DC7, a CSOC |\n| Security of the virtualization layer | Provider | DC7, a CSOC |\n| Rules on Panda's virtual firewall | Panda | DC5 |\n| Who can administer Panda's cloud account | Panda | DC5 |\n\nPanda sets the last two through the provider's website, which tempts people to call them the provider's. But Panda chooses the settings, so the service auditor tests them at Panda. If Panda later moves its database to a PaaS service, patching that database becomes the provider's job.",
+          "followups": [
+            "Would moving to PaaS need a DC9 disclosure?",
+            "How would the auditor test the firewall rules?",
+            "What if the provider's report lists CUECs for Panda?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.cloud-control-placement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"It's in the cloud, so they handle it\" is how servers go unpatched for a year. The provider never promised to patch Kodiak's operating systems, and Kodiak assumed it did. An intruder uses a flaw that was fixed months ago, and customers' records are taken from a system that both sides thought the other was watching.\n\nIn the report, the same mix-up hides the hole. If patching is listed as the provider's control, the service auditor does not test it at Kodiak, and readers are told that a control exists when nobody is performing it.",
+          "followups": [
+            "What are the two common errors in cloud descriptions?",
+            "How can Kodiak find out where the line falls?",
+            "Is the cloud provider always a subservice organization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.cloud-control-placement.card-plain": 1,
+        "isc-the-system-description.cloud-control-placement.card-example": 1,
+        "isc-the-system-description.cloud-control-placement.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.outsourced-criterion",
+      "hash": "f213b29bbd91",
+      "answers": [
+        {
+          "id": "isc-the-system-description.outsourced-criterion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you pay a neighbor to walk your dog, the dog still needs walking. Hiring someone changes who does the job, not whether it has to be done.\n\nOld hard drives hold customers' data, so somebody has to destroy it properly. If a vendor does that, the vendor's controls are what meet the criterion, and the description points to them. \"Not relevant\" is for things that never come up in the system at all.\n\nA rule against something is no different. \"We never share personal data\" is a promise. Readers still want to know what would stop an employee from sharing it anyway.",
+          "followups": [
+            "When is a criterion truly not relevant?",
+            "How are the vendor's disposal controls presented?",
+            "Which controls could detect a forbidden disclosure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.outsourced-criterion.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s SOC 2 examination covers security and privacy. Its draft lists two criteria as not relevant: disposal of old backup tapes, because a shredding company does it, and disclosure of personal information to third parties, because company policy prohibits it.\n\nNeither stands. For the tapes, Grizzly keeps the criterion and names the shredding company's assumed controls, such as locked transport and certificates of destruction. For disclosures, it describes what enforces the policy: outgoing email is scanned for personal data, and exports need a manager's approval.\n\nIf Grizzly really had no such enforcement, that would be a gap in its controls, not a reason to drop the criterion.",
+          "followups": [
+            "What are complementary subservice organization controls?",
+            "Which reason would make a privacy criterion not relevant?",
+            "How should Grizzly monitor the shredding company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.outsourced-criterion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Not relevant\" tells a reader, \"Nothing to see here.\" Used for an outsourced job, it hides the very place where the data leaves the building. Retired drives full of customer records go into a vendor's van, and the customers were told that the subject does not arise.\n\nThe proper disclosure sends them the other way: the job is done, a vendor does it, and these are the controls to look for in that vendor's report. If drives later turn up for sale online with the records still on them, customers will ask why the report never mentioned the vendor.",
+          "followups": [
+            "What happens if management insists on calling it not relevant?",
+            "Does carving out a vendor remove its risks?",
+            "Which description criterion covers criteria not relevant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.outsourced-criterion.card-plain": 1,
+        "isc-the-system-description.outsourced-criterion.card-example": 1,
+        "isc-the-system-description.outsourced-criterion.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.significant-change-disclosure",
+      "hash": "b96de7ff4c89",
+      "answers": [
+        {
+          "id": "isc-the-system-description.significant-change-disclosure.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A Type 2 report is a movie, not a snapshot. If the company swapped its login system halfway through, a description of only the new one is wrong for the first half and says nothing about the switch.\n\nSo for each big change, the reader gets three facts: the date, how things worked before, and how they work now. With those, a customer can tell which system was holding its data in any given month. A snapshot has no before. A Type 1 report shows the system on one day, so last month's change is simply part of the picture.",
+          "followups": [
+            "What kinds of changes count as significant?",
+            "Which records show changes the draft missed?",
+            "Does a SOC 1 Type 2 report need this too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.significant-change-disclosure.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s Type 2 period is the calendar year. On May 15 it moved its customer database from its own servers to a cloud provider. The draft describes only the cloud setup.\n\nKodiak adds: \"On May 15, the customer database was moved to a cloud provider. Before that date, it ran on servers in Kodiak's own office, where Kodiak's staff controlled physical access. Since then, the provider controls physical access to the servers.\"\n\nIt leaves out the new chairs in the support center and a small update to the help page. Those changed nothing that customers rely on. For a Type 1 report as of December 31, the May move would not be disclosed as a change at all.",
+          "followups": [
+            "Does the new provider need its own disclosure?",
+            "How would the auditor test controls before May 15?",
+            "What if Kodiak changed its security director in June?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.significant-change-disclosure.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a customer's data was exposed in February, and the report describes only the strong login system installed in July. Reading it, the customer concludes that good controls were in place and looks elsewhere for the cause.\n\nThe date and the \"before\" keep the weaker months in view. They also keep the examination honest: the service auditor has to test the old controls for the first half of the period and the new ones for the second. If the change goes unmentioned, half a year of controls may be reported as if they had been the current ones all along.",
+          "followups": [
+            "Why does copying last year's description miss changes?",
+            "Must minor changes be listed as well?",
+            "How does a Type 1 report treat the July system?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.significant-change-disclosure.card-plain": 1,
+        "isc-the-system-description.significant-change-disclosure.card-example": 1,
+        "isc-the-system-description.significant-change-disclosure.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.not-relevant-vs-not-met",
+      "hash": "8d21b8efa768",
+      "answers": [
+        {
+          "id": "isc-the-system-description.not-relevant-vs-not-met.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bakery without a delivery van needs no rule about safe driving: not relevant. A bakery with a van and no such rule has a problem: not met.\n\nThe test is whether the system does the thing, not whether the company has a control for it. A provider that never collects personal information can skip the criteria on collecting it. A provider that stores confidential files will have to dispose of them one day, so the criterion on disposal applies. If it has no disposal procedure, the honest label is \"not met,\" because the risk is there and nobody is handling it.",
+          "followups": [
+            "Which reasons never make a criterion irrelevant?",
+            "What must the description say about a criterion not relevant?",
+            "How does the auditor evaluate a missing control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.not-relevant-vs-not-met.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' SOC 2 examination covers availability. Its draft calls the criterion on testing the recovery plan \"not relevant,\" because Panda has never tested its plan.\n\nPanda keeps backups and has a written recovery plan, so testing that plan is part of what its system should do. The criterion applies, and with no test, the service auditor evaluates it as a possible design deficiency.\n\nCompare a privacy criterion about offering individuals choices over their data. If Panda's customers collect the data and offer those choices themselves, Panda's system never does it. That one can be listed as not relevant, with the reason.",
+          "followups": [
+            "What happens if Panda refuses to change its draft?",
+            "Would running the test after year-end help?",
+            "Is the wrong label itself a description misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.not-relevant-vs-not-met.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two labels send opposite messages. \"Not relevant\" says that there is no risk here. \"Not met\" says that there is a risk and nothing is dealing with it. Swap them, and a customer whose confidential files sit on a provider's servers for years after the contract ended is told that disposal does not concern it.\n\nThe company suffers as well. A mislabeled criterion is a misstatement in the description on top of the control gap, and if management will not correct it, an applicable criterion has been left out. That can end in a disclaimer of opinion or the auditor's withdrawal, which is far worse than one honest exception.",
+          "followups": [
+            "What question tests whether a criterion is relevant?",
+            "Can an outsourced activity's criterion be not relevant?",
+            "Which opinions does a design deficiency affect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.not-relevant-vs-not-met.card-plain": 1,
+        "isc-the-system-description.not-relevant-vs-not-met.card-example": 1,
+        "isc-the-system-description.not-relevant-vs-not-met.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.attack-absorbed-database-lost",
+      "hash": "f0a656cceb83",
+      "answers": [
+        {
+          "id": "isc-the-system-description.attack-absorbed-database-lost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In (a), the safeguards did what they were built to do, and customers got the service they were promised. There is little to report beyond \"it worked.\"\n\nIn (b), someone who should no longer have had access still did, and customers' data disappeared. No criminal was involved, and that does not matter. A safeguard had failed, and customers probably lost something they had been promised.\n\nThe test is what failed and what it cost customers, not how dramatic the event sounds. \"Attack\" is the scarier word here, and it belongs to the event that ordinarily need not be disclosed.",
+          "followups": [
+            "What must the disclosure of (b) include?",
+            "Is the absorbed attack a system event or an incident?",
+            "What if the attack had caused two hours of downtime?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.attack-absorbed-database-lost.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. had two events during its Type 2 period:\n\n- 5,000 fake emails reached its mail filter, which blocked all of them. The control worked and no customer noticed. It is ordinarily **not disclosed**.\n- A support agent emailed one customer's file to another by mistake. A required check of the recipient had been skipped. A control did not operate, and confidential data went to the wrong company. It is **disclosed**.\n\nThe filter story involves attackers and large numbers, and the second involves one honest mistake. Even so, the second is the one that belongs in the description, with what happened, when, how far it went, and how it was resolved.",
+          "followups": [
+            "Would the skipped check change the opinion on controls?",
+            "What if ten of the emails had got through?",
+            "What must the disclosure of the misdirected file include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.attack-absorbed-database-lost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies tend to tell the story in which they won. An absorbed attack makes good reading; a database lost because nobody removed an engineer's access does not. If the description contains the first and leaves out the second, customers see a company that beats attackers and never learn that its own staff can delete their data by accident.\n\nA customer who knows would ask what has changed in access removal and might keep its own copy of the data. A customer who does not know carries on, and the next accidental deletion costs it hours of transactions again.",
+          "followups": [
+            "How might the auditor discover an omitted deletion?",
+            "Does disclosure settle the access control failure?",
+            "Must a company disclose near misses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.attack-absorbed-database-lost.card-plain": 1,
+        "isc-the-system-description.attack-absorbed-database-lost.card-example": 1,
+        "isc-the-system-description.attack-absorbed-database-lost.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.boundary-question",
+      "hash": "33eea5e1d334",
+      "answers": [
+        {
+          "id": "isc-the-system-description.boundary-question.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask of each item, \"If this vanished tomorrow, could the company still deliver the service and keep its promises?\"\n\nWithout the SIEM tool, which collects activity logs and raises alarms, the company would be blind to intruders, so its security promise would fail. Without the problem-report mailbox, customers could not warn anyone that something was wrong. Both are inside, although neither touches the main service directly.\n\nWithout the billing system, customers would still get the service; they just would not get an invoice. It can stay out, as long as the description says so, because readers might assume otherwise.",
+          "followups": [
+            "What are the five components inside the boundaries?",
+            "How does the auditor test management's proposed boundaries?",
+            "Can one system be partly inside and partly outside?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.boundary-question.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. offers online tax filing. Its team sorts four items by asking whether each is needed to provide the service or meet its commitments:\n\n- **The scanner that checks servers for weaknesses:** inside. Security controls depend on it.\n- **The tool that alerts staff when the site goes down:** inside. Koala promised availability.\n- **The payroll system for Koala's own employees:** outside. Customers' filings never depend on it.\n- **The team that imports new customers' old returns with separate tools:** can be outside, but the description must say so.\n\nThe first two are easy to leave out because customers never see them. They still count, since the promises cannot be kept without them.",
+          "followups": [
+            "Would Koala's payroll provider be a subservice organization?",
+            "What if the import team used the main application?",
+            "Where does a termination notice from HR belong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.boundary-question.card-matters.v1",
+          "preset": "card-matters",
+          "text": "What falls outside is not examined. A company that places its monitoring tool out of scope can receive a report in which nobody asked who watches the alerts, or whether anyone does. Customers read \"security was examined\" and do not notice.\n\nThe mailbox seems trivial until it is the only way a customer can say, \"I can see another client's records.\" If it is out of scope and unread for weeks, the leak goes on. Judging items by need, rather than by whether they look like part of the product, keeps these unglamorous pieces in front of the auditor.",
+          "followups": [
+            "What reason would justify placing a tool outside?",
+            "Are vendor-run tools inside the boundaries too?",
+            "Which criterion covers components and boundaries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.boundary-question.card-plain": 1,
+        "isc-the-system-description.boundary-question.card-example": 1,
+        "isc-the-system-description.boundary-question.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-the-system-description.records-that-reveal-gaps",
+      "hash": "845223bb45db",
+      "answers": [
+        {
+          "id": "isc-the-system-description.records-that-reveal-gaps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "People forget to mention things, but they rarely forget to pay for them. If the company sends a check every month to a hosting firm that its description never names, somebody is running part of the system that readers have not been told about.\n\nThat is the idea behind looking at records kept for other reasons. The person approving invoices was not thinking about the SOC 2 report, so the payment file has no reason to agree with the story in the description. When the two disagree, the auditor has something to ask about.",
+          "followups": [
+            "What if the hosting company only hosts a marketing site?",
+            "Which records reveal significant changes?",
+            "What makes a vendor a subservice organization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.records-that-reveal-gaps.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s draft lists one subservice organization and no system incidents. The service auditor reads three other records:\n\n- Vendor payments show monthly bills from an offsite backup company that is not in the draft. Question for **DC7**.\n- A schedule of refunds shows credits to 200 customers \"for the April outage.\" Question for **DC4**.\n- Board minutes approve replacing the main application in September. Question for **DC9**.\n\nNone of these proves that the draft is wrong. The backup company's controls may turn out not to be necessary to Bear Co.'s commitments. But each one raises something the description must either cover or have a good reason to leave out.",
+          "followups": [
+            "When would the April outage need disclosure?",
+            "What does DC9 require for the September change?",
+            "Why not rely on the incident log alone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-the-system-description.records-that-reveal-gaps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor who checks the description only against the incident log and the vendor list is comparing management's story with management's own notes. An outage nobody logged is missing from both, so everything agrees and everything is wrong.\n\nThe customers of that hosting company's client lose the most. Their data sits with a business they have never heard of, whose controls nobody reviewed, and the report they rely on suggests that no such business exists. A few minutes with the payment file can bring it to light before the report is issued, rather than after a breach there.",
+          "followups": [
+            "How does the auditor follow up on an unlisted vendor?",
+            "What can customer complaints reveal?",
+            "What happens if management will not add the vendor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-the-system-description.records-that-reveal-gaps.card-plain": 1,
+        "isc-the-system-description.records-that-reveal-gaps.card-example": 1,
+        "isc-the-system-description.records-that-reveal-gaps.card-matters": 1
+      }
+    }
+  ]
+}

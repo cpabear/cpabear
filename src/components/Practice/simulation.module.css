@@ -1,4 +1,4 @@
-/* A task-based simulation in the CPA Bear view (Simulation.tsx), set like the
+/* A task-based simulation in the study view (Simulation.tsx), set like the
    book's multiple-choice questions (src/components/MultipleChoice): Inter, a
    little smaller than chapter text, with no card or fill. Sizes are in em, so
    they follow the reader's text size. */
@@ -205,15 +205,20 @@
   flex: none;
   align-items: center;
   justify-content: center;
-  width: 1.2em;
-  height: 1.2em;
+  /* Whole pixels, or the circle is a little oval at some text sizes. */
+  width: round(1.2em, 1px);
+  height: round(1.2em, 1px);
   border-radius: 50%;
   vertical-align: -0.2em;
 }
 
 .mark svg {
-  width: 0.75em;
-  height: 0.75em;
+  /* As large as the circle and then scaled down, so the glyph sits in the
+     circle's middle at any text size: a smaller box would land on whole
+     pixels of its own. */
+  width: 100%;
+  height: 100%;
+  transform: scale(0.625);
 }
 
 .markRight {
@@ -223,7 +228,7 @@
 
 .markWrong {
   background: var(--cpab-wrong-accent);
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-red);
 }
 
 /* A passage of a document to revise. */

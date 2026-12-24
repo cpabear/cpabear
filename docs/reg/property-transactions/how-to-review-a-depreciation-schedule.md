@@ -1,5 +1,6 @@
 ---
 uid: reg-how-to-review-a-depreciation-schedule
+description: "How to review a tax depreciation schedule step by step, with a quick reference to the rules. Free REG chapter with practice questions."
 ---
 
 # How to Review a Depreciation Schedule

@@ -1,5 +1,6 @@
 ---
 uid: isc-security-testing
+description: "Security awareness training, vulnerability scans, penetration tests, and SOC 2 security controls. Free ISC chapter with practice questions."
 ---
 
 # Security Testing

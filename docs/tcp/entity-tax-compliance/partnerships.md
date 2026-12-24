@@ -1,5 +1,6 @@
 ---
 uid: tcp-partnerships
+description: "A partner's basis, partnership elections, partner transactions, and changes in ownership. Free TCP chapter with practice questions."
 ---
 
 # Partnerships

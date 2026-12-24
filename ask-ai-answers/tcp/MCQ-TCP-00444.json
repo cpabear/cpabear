@@ -3,7 +3,7 @@
   "hash": "9da53a89d1cc",
   "answers": [
     {
-      "id": "MCQ-TCP-00444.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00444.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
       "text": "The answer is Polar Trust. A trust is simple for a year only if its instrument requires all accounting income to be distributed currently, it makes no charitable contributions, and it distributes no corpus. Polar Trust fails the first condition.\n\n**Bear Trust.** This trust must distribute all of its income and did. Charging half the trustee fees to corpus is an allocation of an expense, not a distribution of corpus, so all three conditions hold. It is a simple trust.\n\n**Kodiak Trust.** Keeping a $20,000 capital gain looks like accumulating income, but a gain allocated to corpus is not accounting income. The trust still distributed all of its income and no corpus, so it is a simple trust that pays tax on the gain itself.\n\n**Panda Trust.** The grantor can revoke it, so it is a grantor trust under §676. Its income is taxed to the grantor, and it is not taxed as either a simple or a complex trust.\n\n**Polar Trust.** This is the answer. Its trustee may accumulate income, so the instrument does not require all income to be distributed currently. The first condition looks at what the instrument requires, not at what the trustee did, so Polar Trust is complex even though it paid out all of its accounting income in 2026. Its exemption is $100.",
       "followups": [
@@ -12,24 +12,24 @@
         "Would a charitable gift make Bear Trust complex?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00444.mcq-concept.v1",
+      "id": "MCQ-TCP-00444.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a trust is classified for a year. The label matters because it sets the exemption, $300 for a simple trust and $100 for a complex trust, and it decides which distribution rules apply.\n\nA **simple trust** meets three conditions for the year:\n\n1. Its instrument **requires** all accounting income to be distributed currently.\n2. It makes **no charitable contributions**.\n3. It **distributes no corpus**.\n\nAny other trust is **complex**. Two points decide this question. First, the first condition reads the instrument, not the trustee's actions: a trustee who may accumulate makes the trust complex even in a year it pays out every dollar. Second, keeping capital gains in corpus or charging fees to corpus breaks none of the conditions, because gains allocated to corpus are not accounting income, and an expense charged to corpus is not a distribution of corpus.\n\n| Trust | Key fact | Result |\n|---|---|---|\n| Bear | Must pay out all income; fees partly charged to corpus | Simple |\n| Kodiak | Must pay out all income; gain kept in corpus | Simple |\n| Panda | Grantor may revoke | Grantor trust, taxed to the grantor |\n| Polar | Trustee may accumulate | Complex |\n\nPolar Trust is the only complex trust. See [Simple and Complex Trusts](/tcp/entity-tax-compliance/trusts#simple-and-complex-trusts).",
+      "text": "This question tests how a trust is classified for a year. The label matters because it decides which distribution rules apply. It usually goes with the exemption too: $300 for a trust that must distribute all of its income currently, and $100 for any other trust.\n\nA **simple trust** meets three conditions for the year:\n\n1. Its instrument **requires** all accounting income to be distributed currently.\n2. It makes **no charitable contributions**.\n3. It **distributes no corpus**.\n\nAny other trust is **complex**. Two points decide this question. First, the first condition reads the instrument, not the trustee's actions: a trustee who may accumulate makes the trust complex even in a year it pays out every dollar. Second, keeping capital gains in corpus or charging fees to corpus breaks none of the conditions, because gains allocated to corpus are not accounting income, and an expense charged to corpus is not a distribution of corpus.\n\n| Trust | Key fact | Result |\n|---|---|---|\n| Bear | Must pay out all income; fees partly charged to corpus | Simple |\n| Kodiak | Must pay out all income; gain kept in corpus | Simple |\n| Panda | Grantor may revoke | Grantor trust, taxed to the grantor |\n| Polar | Trustee may accumulate | Complex |\n\nPolar Trust is the only complex trust. See [Simple and Complex Trusts](/tcp/entity-tax-compliance/trusts#simple-and-complex-trusts).",
       "followups": [
         "Can Polar Trust ever be a simple trust?",
         "What happens to Panda Trust when its grantor dies?",
         "Do Bear Trust's fees charged to corpus still reduce DNI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00444.mcq-explain-choices": 1,
-    "MCQ-TCP-00444.mcq-concept": 1,
+    "MCQ-TCP-00444.mcq-explain-choices": 2,
+    "MCQ-TCP-00444.mcq-concept": 2,
     "MCQ-TCP-00444.mcq-remember": 1
   }
 }

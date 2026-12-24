@@ -1,0 +1,1462 @@
+{
+  "chapter": "isc-security-testing",
+  "cards": [
+    {
+      "question": "isc-security-testing.awareness-program-elements",
+      "hash": "7880f5ab9ea7",
+      "answers": [
+        {
+          "id": "isc-security-testing.awareness-program-elements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "People forget, and tricks change. A fire drill held once, ten years ago, wouldn't help anyone find the exit today, and neither does a single security video on the first day of work.\n\nSo a good program repeats itself: at the start, then every year at least. It also fits the person. Someone who can send $200,000 with a few clicks is a far better target than someone who can't, and needs more than the general course. And it checks whether any of this sank in, because sitting through a video and spotting a fake email are different skills.",
+          "followups": [
+            "Which topics should the training cover?",
+            "Why isn't a high completion rate enough?",
+            "Who counts as a higher-risk role?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.awareness-program-elements.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. hires a treasury assistant in April. In the first week the assistant takes the general course (**timing**: onboarding). Because they will prepare wire transfers, they also take a short course on fake payment instructions (**tailoring**).\n\nIn June a simulated email \"from the CEO\" asks them to wire money quickly. They report it. A colleague in treasury clicks (**measurement**), and Koala's records show that this colleague joined before the payment course existed and never took it.\n\nKoala now knows one specific thing to fix. With only a list of who had finished the general course, both would have looked the same.",
+          "followups": [
+            "What should happen to the colleague who clicked?",
+            "How often should treasury staff be retrained?",
+            "What records should Koala keep?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.awareness-program-elements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Most attacks on a company start with a message to a person, and technology lets some of them through. At that moment the last control is whoever is reading their mail.\n\nEach missing piece leaves a certain person exposed. Without training at the start, it is the new hire, who doesn't yet know what a normal request looks like. Without tailoring, it is the payments clerk, whose single mistake costs the most. Without measurement, it is the board, which hears \"everyone is trained\" and can't be told whether anyone would notice a fake invoice.",
+          "followups": [
+            "How would a CPA evaluate this program?",
+            "What do phishing simulations measure?",
+            "What are common weaknesses in these programs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.awareness-program-elements.card-plain": 1,
+        "isc-security-testing.awareness-program-elements.card-example": 1,
+        "isc-security-testing.awareness-program-elements.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.awareness-program-procedures",
+      "hash": "2e65a6c56cd0",
+      "answers": [
+        {
+          "id": "isc-security-testing.awareness-program-procedures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To find out whether a driving school is any good, you could read its textbook, check who attended, look at the pass rate, ask a few students what a sign means, and watch them park. The last three tell you the most.\n\nThe five procedures run in that order, from paper to behavior. Materials and attendance show that training was *offered*. Simulation results, conversations, and a walk around the office show whether it *worked*. A CPA needs both ends: fine materials that change nothing are a weakness, and good habits nobody can document can't be shown to anyone else.",
+          "followups": [
+            "Which procedure gives the strongest evidence?",
+            "Why check contractors separately?",
+            "What would you ask staff in an interview?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.awareness-program-procedures.card-example.v1",
+          "preset": "card-example",
+          "text": "A CPA evaluates the program at Cub Co.\n\nThe slides look professional, but they never mention fake voice messages, which Cub was hit with last spring. Completion is 97%, although 14 contractors aren't in the records at all. The click rate in simulations fell from 18% to 9% in a year.\n\nThen the CPA asks six employees how to report a suspicious email. Four don't know. Walking out at noon, the CPA passes nine unlocked screens.\n\nJudged by completion and click rate alone, the program looked healthy. The materials, the contractors, the interviews, and the walk each turned up something that those two numbers had hidden.",
+          "followups": [
+            "What should Cub fix first?",
+            "How would you test whether the contractors were trained?",
+            "How should these findings be written up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.awareness-program-procedures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The easiest evidence to get is the weakest. A completion report arrives in one email, it has a large percentage on it, and it is tempting to stop there. What it proves is that people clicked \"next\" until the end.\n\nIf the CPA stops there too, a customer reads that the company's staff are trained against fraud and trusts them with its data. The staff meanwhile write passwords on notes and wouldn't know whom to call. Asking and watching take an afternoon, and that is where the gap between the report and the office shows.",
+          "followups": [
+            "What does a falling click rate suggest?",
+            "How do you check that completion records are complete?",
+            "Is observation enough evidence by itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.awareness-program-procedures.card-plain": 1,
+        "isc-security-testing.awareness-program-procedures.card-example": 1,
+        "isc-security-testing.awareness-program-procedures.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.phishing-simulation-trends",
+      "hash": "cdf602f806b3",
+      "answers": [
+        {
+          "id": "isc-security-testing.phishing-simulation-trends.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two things should happen when a fake email lands: fewer people fall for it, and more people tell someone.\n\nThe second is easy to forget. An employee who quietly deletes a fake has protected only themselves. One who reports it lets the security team warn everybody and block the sender. So a good program moves two lines on the chart: clicks go down, and reports go up.\n\nIf the click line stays level year after year, while everyone finishes the course, then the course is being completed and not learned.",
+          "followups": [
+            "What could explain a flat click rate?",
+            "Can a click rate fall for the wrong reason?",
+            "How often should simulations run?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.phishing-simulation-trends.card-example.v1",
+          "preset": "card-example",
+          "text": "Two divisions of Polar Inc., over one year:\n\n| | Clicked: first quarter, then last | Reported: first quarter, then last |\n|---|---|---|\n| North | 20%, then 8% | 10%, then 45% |\n| South | 20%, then 19% | 10%, then 11% |\n\nBoth show 98% course completion.\n\nIn the North the training is working. By the fourth quarter a real attack would be reported by nearly half of those who received it, probably within minutes. In the South nothing has moved. Looking at completion alone, Polar would call the two divisions equally safe. The CPA asks what the South does differently, and learns that nobody there has ever been shown how to report an email.",
+          "followups": [
+            "What should Polar change in the South?",
+            "What if the simulated emails had become easier?",
+            "Why does fast reporting matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.phishing-simulation-trends.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One click is all an attacker needs, so the click rate never tells the whole story. In a company of 1,000 people with an excellent 5% rate, 50 people still open the door. What saves it is that somebody else reported the message in the first ten minutes.\n\nA company that tracks clicks alone may even make things worse. Staff who are shamed for clicking learn to keep quiet, and the real incident surfaces weeks later, when customers' accounts are already being used.",
+          "followups": [
+            "How should repeat clickers be handled?",
+            "What other measures show that training works?",
+            "Who should receive employees' reports?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.phishing-simulation-trends.card-plain": 1,
+        "isc-security-testing.phishing-simulation-trends.card-example": 1,
+        "isc-security-testing.phishing-simulation-trends.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.awareness-program-deficiencies",
+      "hash": "ace028f40cc3",
+      "answers": [
+        {
+          "id": "isc-security-testing.awareness-program-deficiencies.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A program can fail in who it reaches, what it says, and what happens afterward.\n\n*Who:* some people never take it, and they are the ones a trick will work on. *What:* the examples are from five years ago, or the warehouse and the treasury get identical slides although thieves treat them very differently. *Afterward:* the same person fails test after test, and nobody speaks to them. Or nobody writes anything down, so the company can't say whether the program does any good, or even that it ran.",
+          "followups": [
+            "Which deficiency is the most serious?",
+            "Which of these are design weaknesses?",
+            "How has AI changed phishing emails?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.awareness-program-deficiencies.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s program looks solid: a yearly course, a quiz, and four simulations a year. A CPA goes through the results by name.\n\nOne accounts payable clerk has clicked in all four simulations. The policy says that anyone who clicks gets an automatic email, and they got it four times. No one talked to them, nobody told their manager, and nothing about their access changed. They can still release vendor payments.\n\nCompletion, current content, and tracking are all in order. The one gap is **follow-up on repeated failures**, and it sits exactly where the money leaves. Grizzly adds a step: after a second click, the manager and the security team meet with the person.",
+          "followups": [
+            "Would role-specific training have helped this clerk?",
+            "What further step might follow a third click?",
+            "Is Grizzly's gap in design or operation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.awareness-program-deficiencies.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An attacker writes to 500 people and needs the weakest one. So the average level of awareness matters less than the untrained contractor, the clerk who always clicks, or the finance team that was never told about changed bank details.\n\nEach deficiency leaves one of these people in place while the program's summary looks fine. And the last one, no tracking, hides the other four. The company can't find its weak spots, can't show a customer that it has a program at all, and learns the names of those people from the fraud.",
+          "followups": [
+            "How would a CPA find untrained contractors?",
+            "What records should the program produce?",
+            "What recommendation fits outdated content?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.awareness-program-deficiencies.card-plain": 1,
+        "isc-security-testing.awareness-program-deficiencies.card-example": 1,
+        "isc-security-testing.awareness-program-deficiencies.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.awareness-design-vs-operation",
+      "hash": "bd7a2c5059b9",
+      "answers": [
+        {
+          "id": "isc-security-testing.awareness-design-vs-operation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two different things can be wrong with a rule: it wasn't followed, or it was never good enough.\n\nIn (a) the rule is fine: everyone must take the course. Some people didn't. Get them to do it, and the problem goes away. That is a failure in **operation**.\n\nIn (b) nobody broke any rule. The program never had a way to find out whether people can recognize a fake email. Even with every seat filled, the company still wouldn't know. That is a hole in the **design**.\n\nA useful question is: if everybody did exactly as told, would the trouble be gone?",
+          "followups": [
+            "Could one program have both problems?",
+            "How would the entity fix each one?",
+            "How serious is a 12% gap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.awareness-design-vs-operation.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' program says: a course every year, and a phishing simulation every quarter. The service auditor makes two notes.\n\n1. The third-quarter simulation wasn't run, because the person in charge was on leave. The plan was sound and wasn't carried out: an **operating deviation**.\n2. The program covers employees only. Panda's 60 contractors use the same email and the same systems, and nothing asks them to take the course. Every step was performed exactly as written: a **design** weakness.\n\nPanda fixes the first by naming a backup person. That does nothing for the second, which needs a change to the program itself.",
+          "followups": [
+            "What if the policy had covered contractors, but nobody enrolled them?",
+            "How would the auditor find the 60 contractors?",
+            "Which one is easier to correct?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.awareness-design-vs-operation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides the repair. Call the missing test an attendance problem, and the company chases the last 12% until every box is ticked. Staff are then fully trained, and still nobody knows whether they would hand their password to a stranger.\n\nIt also changes what a customer should take from the report. A deviation means that a good control slipped, and they will want to know how often. A design weakness means that no amount of care by the company's people would have given the protection they were counting on.",
+          "followups": [
+            "How do design problems affect tests of operation?",
+            "What does a service auditor do with a deviation?",
+            "Can a design weakness be fixed during the period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.awareness-design-vs-operation.card-plain": 1,
+        "isc-security-testing.awareness-design-vs-operation.card-example": 1,
+        "isc-security-testing.awareness-design-vs-operation.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.training-completion-rate",
+      "hash": "a9bb3239bed1",
+      "answers": [
+        {
+          "id": "isc-security-testing.training-completion-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A teacher who reports \"95% of my class passed\" is telling the truth about the class. But if some students were never put on the class list, they aren't in that number at all.\n\nThe training system does the same. It counts from the people it knows about, and 75 people were never entered. They haven't been trained, and the report doesn't call them late, because it doesn't know that they exist.\n\nThe policy says who has to be trained. So that group, everybody the policy covers, is what the trained people must be measured against.",
+          "followups": [
+            "Where do you find everyone the policy covers?",
+            "What if someone enrolled has left the company?",
+            "Why are contractors so often missed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.training-completion-rate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count who should be trained.** The policy covers employees and contractors: 420 + 55 = 475. This is the denominator.\n2. **Take those who finished.** 380 people completed the course.\n3. **Divide.** 380 ÷ 475 = 0.80, so the completion rate is **80%**.\n4. **Explain the system's number.** It divides by the enrolled: 380 ÷ 400 = 95%. The gap comes from the people who were never enrolled: 475 - 400 = 75.\n\nIn all, 475 - 380 = 95 people aren't trained: 20 who enrolled and didn't finish, and 75 nobody enrolled.\n\nThe slip is to accept 400 as the base because it is the number on the report. Start from the policy instead. The second slip is to leave out the 55 contractors, which gives 380 ÷ 420, about 90%.",
+          "followups": [
+            "What if 10 of the trained people had left?",
+            "Which 75 people should be looked at first?",
+            "Is this a design or an operating problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.training-completion-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Management sees 95% and thinks that 20 people need a reminder. The real number is 95 people, and the 75 it can't see are probably the riskiest: new hires and outside contractors, who know the company's habits least.\n\nIf the CPA passes the system's figure along, a customer reading the report believes that nearly everyone who can touch its data has been trained, when one in five hasn't. Nobody lied. The report answered a narrower question than the one being asked, and somebody has to notice that.",
+          "followups": [
+            "How would you compare the two lists?",
+            "How can new hires be enrolled automatically?",
+            "What else can a system report leave out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.training-completion-rate.card-plain": 1,
+        "isc-security-testing.training-completion-rate.card-steps": 1,
+        "isc-security-testing.training-completion-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.training-population-source",
+      "hash": "085429fd19e0",
+      "answers": [
+        {
+          "id": "isc-security-testing.training-population-source.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can't find a missing person by reading a list of the people who are present. The training system knows only those whom somebody typed in. Whoever was forgotten is not marked \"overdue\"; there is simply no line for them.\n\nSo you go to a list made by someone else for another purpose. HR knows everyone on the payroll because they have to be paid. Purchasing knows the contractors because they send bills. Hold those names against the training list, and the ones with no match are the people nobody thought of.",
+          "followups": [
+            "Why does the list have to be independent?",
+            "Where would the contractors be listed?",
+            "What about people on the training list but not HR's?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.training-population-source.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s training report shows 180 people enrolled and 180 trained. It could hardly look better.\n\nThe CPA asks HR for the active roster: 188 names. Purchasing adds 6 contractors with system access, for 194. Compared name by name:\n\n- 14 people are on those lists and not in the training system: 8 hired in the last two months, and all 6 contractors.\n- The other 180 match.\n\nThe rate is 180 ÷ 194, about 93%. More useful than the rate is the pattern. Nobody enrolls contractors, and new hires wait for a yearly batch. Kodiak's perfect report had hidden both.",
+          "followups": [
+            "What would you recommend to Kodiak?",
+            "Would a sample from the training system have found this?",
+            "How does the same idea apply to testing access removal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.training-population-source.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A test is only as good as the list it starts from. If the list itself leaves people out, the CPA can check every single name on it, find no errors, and be wrong.\n\nThe ones left out aren't random. They are recent hires, temps, and contractors brought in by a manager in a hurry, all with working logins and no training, and attackers like to write to such people. If the CPA signs off on \"complete\", nobody will look for them again until one of them opens the wrong attachment.",
+          "followups": [
+            "What other tests need a complete population?",
+            "How would you verify HR's own list?",
+            "How do you calculate the true completion rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.training-population-source.card-plain": 1,
+        "isc-security-testing.training-population-source.card-example": 1,
+        "isc-security-testing.training-population-source.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.flat-click-rate",
+      "hash": "211720556072",
+      "answers": [
+        {
+          "id": "isc-security-testing.flat-click-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If a patient takes the medicine and doesn't improve, a good doctor doesn't just double the dose. Is it the right medicine? The right illness? Is it the same few symptoms each time?\n\nHere people click, they are sent to more training, and next quarter just as many click. More of the same won't help. Perhaps the lesson shows clumsy scams while the tests use polished ones. Perhaps it is always the same 30 people, and nobody but a computer has ever spoken to them. Or perhaps the finance team faces fake invoices that the general course never mentions.",
+          "followups": [
+            "What does escalating follow-up look like?",
+            "What other rate should be measured?",
+            "Is this a design or an operating problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.flat-click-rate.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s click rate has been 16% for four quarters. A CPA breaks it down.\n\nOf the 80 people who clicked last quarter, 52 had clicked before, and half of the 80 work in accounts payable. The emails they fell for were fake vendor invoices. The extra training they were sent to is a video about lottery scams.\n\nThe answers are now plain. The content doesn't match the emails, the repeat clickers get nothing beyond the same video, and the riskiest department has no training of its own. Bear replaces the video with real fake invoices, brings in managers after a second click, and holds a session for accounts payable. Two quarters later the rate is 9%.",
+          "followups": [
+            "How many people had never clicked before?",
+            "What else should Bear measure?",
+            "What if the rate had stayed at 16%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.flat-click-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A flat line is easy to accept. The training runs, people complete it, and management has a program to point to. Meanwhile about one employee in five will open the door to anyone who writes a decent email, and that has been true all year.\n\nAsking *why* protects the budget as well as the data. Without the questions, the usual reaction is to order more hours of the course that isn't working, for everyone. The staff lose time, the finance clerk who keeps getting fake invoices learns nothing about them, and the money a thief takes is the company's.",
+          "followups": [
+            "How do you pick realistic simulations?",
+            "Who should own the fix?",
+            "What would show that the changes worked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.flat-click-rate.card-plain": 1,
+        "isc-security-testing.flat-click-rate.card-example": 1,
+        "isc-security-testing.flat-click-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.finding-five-elements",
+      "hash": "82be2ced6aa3",
+      "answers": [
+        {
+          "id": "isc-security-testing.finding-five-elements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine telling a friend that their car has a problem. \"Your tire is worn\" isn't enough. They need to know how much tread there should be, why it wore out, what could happen, and what to do.\n\nA finding is the same conversation in writing: what we saw, what it should have been, how it got that way, what could come of it, and what we suggest. With all five, the reader can agree, see the urgency, and act. Drop one, and they are left asking \"so what?\" or \"compared with what?\"",
+          "followups": [
+            "Where does the risk rating go?",
+            "Which element is most often missing?",
+            "What makes a good recommendation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.finding-five-elements.card-example.v1",
+          "preset": "card-example",
+          "text": "Testing at Cub Co. turns up a weakness in its backups. The write-up:\n\n- **Condition:** 4 of 12 monthly restore tests were not performed.\n- **Criteria:** the backup policy requires a restore test every month.\n- **Cause:** the test is one person's side task, and no one covers when that person is away.\n- **Effect:** a damaged backup could go unnoticed, and Cub might be unable to recover its orders after an attack.\n- **Recommendation:** give the task to a role with a named backup person, and have the system open a ticket each month that stays open until the test is recorded.\n\nNotice how the recommendation answers the cause. \"Do the 4 missing tests\" would answer only the condition.",
+          "followups": [
+            "How would you rate this finding?",
+            "What if Cub had no policy on restore tests?",
+            "Who should respond to the finding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.finding-five-elements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Findings compete for money and attention. One that says only \"password settings are weak\" goes to the bottom of the pile: the IT manager disputes it because no standard is named, and the CFO skips it because nothing says what it could cost.\n\nThen the weakness stays, and the customers whose data sits behind it carry the risk. A complete finding answers each objection before it is raised. It also protects the person who wrote it, because if the company chooses to do nothing, it does so knowing what could happen.",
+          "followups": [
+            "What happens after management gets the finding?",
+            "How is a finding linked to a control or criterion?",
+            "Who decides what to do about it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.finding-five-elements.card-plain": 1,
+        "isc-security-testing.finding-five-elements.card-example": 1,
+        "isc-security-testing.finding-five-elements.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.assessment-report-sections",
+      "hash": "7e0a73263048",
+      "answers": [
+        {
+          "id": "isc-security-testing.assessment-report-sections.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Different people open the same report. The chief executive will read one page, so the most important things go first. A careful reader wants to know what was looked at, and what wasn't. The IT team needs each problem in detail, how bad it is, and what to do about it.\n\nSo the report goes from short to detailed: the summary, what was covered, what was found, how serious each item is, and how to fix it. Each reader can stop at the point where they have what they need, and the few who want everything can go on to the end.",
+          "followups": [
+            "Why must the scope be stated?",
+            "What does each finding contain?",
+            "How is the risk rating worked out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.assessment-report-sections.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. receives a report on its online store.\n\nThe **summary** says: two serious problems, both fixable in a month. The board reads that and nothing more. **Scope** says that the store and its database were tested, and the warehouse system was not. **Findings** describes each problem: an unencrypted backup, linked to CC6.1, and an unpatched server, linked to CC7.1. **Risk rating** makes the server critical and the backup high. **Recommendations** tells IT what to do about each.\n\nThree months later the warehouse system is hacked, and a director asks why the report missed it. It didn't. The scope section had said plainly that nobody looked.",
+          "followups": [
+            "Who should receive the full report?",
+            "Should the ratings follow a standard scale?",
+            "How are the open findings tracked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.assessment-report-sections.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A report without its scope is dangerous, because silence reads as good news. If nothing is said about the payroll system, a director assumes that it was checked and passed. It may never have been opened.\n\nWithout ratings, twelve findings look equally urgent, and the team starts with the easy ones while the serious one waits. And without a summary, the people with the authority to spend money never get as far as page 30, where the reason to spend it is. In each case the work was done and the company still isn't safer.",
+          "followups": [
+            "What belongs in an executive summary?",
+            "How does a finding differ from a recommendation?",
+            "What do critical and high usually mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.assessment-report-sections.card-plain": 1,
+        "isc-security-testing.assessment-report-sections.card-example": 1,
+        "isc-security-testing.assessment-report-sections.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.finding-element-matching",
+      "hash": "e71a92f3214b",
+      "answers": [
+        {
+          "id": "isc-security-testing.finding-element-matching.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Turn each statement into the question it answers.\n\n\"Weekly backup test policy\" answers *what was supposed to happen?* It is the yardstick, so it is the criteria. \"No test in five weeks\" answers *what did you see?* That is the condition. \"No task owner\" answers *why?* Nobody did it because it was nobody's job. That is the cause.\n\nOne question is still open: *so what?* Nothing here says that if the server failed tomorrow, the backup might not work, and the company could lose its records. Without that, a busy manager may shrug.",
+          "followups": [
+            "What recommendation fits this cause?",
+            "How would you write the effect here?",
+            "Can a policy be the cause of a finding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.finding-element-matching.card-example.v1",
+          "preset": "card-example",
+          "text": "Label these four notes from a test at Panda Industries:\n\n- \"Six of 30 badges belong to people who have left\": what was seen, so **condition**.\n- \"The badge office gets HR's list only once a quarter\": why it happens, so **cause**.\n- \"Former staff could walk into the data center\": what could come of it, so **effect**.\n- \"Badges are to be turned off on the last day\": what should happen, so **criteria**.\n\nThis time it is the recommendation that is missing. The cause points to it: send HR's departures to the badge office daily, automatically. Turning off six badges would leave the quarterly list in place, and the next quarter's leavers with it.",
+          "followups": [
+            "Which CC6 criterion covers old badges?",
+            "How would you rate this finding?",
+            "How do you find the real cause?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.finding-element-matching.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mixing up condition and cause leads straight to the wrong fix. Write \"no test in five weeks\" where the cause belongs, and the repair is to run a test. It passes, the item is closed, and since the job still belongs to nobody, five more weeks go by.\n\nLeaving out the effect does its damage earlier. The reader can't tell a paperwork lapse from a threat to the business, so the finding waits. If the server fails while it waits, the company learns what the missing sentence would have said, and its customers' orders are gone.",
+          "followups": [
+            "What questions help uncover a cause?",
+            "Who reads the effect most closely?",
+            "Which element does the risk rating draw on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.finding-element-matching.card-plain": 1,
+        "isc-security-testing.finding-element-matching.card-example": 1,
+        "isc-security-testing.finding-element-matching.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.recommendation-fixes-cause",
+      "hash": "94372682be0d",
+      "answers": [
+        {
+          "id": "isc-security-testing.recommendation-fixes-cause.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There is water on the kitchen floor. You can mop it up, or you can fix the pipe. Mopping is needed, but if that is all you do, you will be mopping again next week.\n\nThe three old accounts are the water. They should be disabled, today. But they were left open because nobody told IT, and nobody will tell IT about the next person either. An automatic notice from HR's system is the repair to the pipe: when HR records a departure, IT hears about it without anyone having to remember.",
+          "followups": [
+            "Should the report still ask to disable the accounts?",
+            "What makes a recommendation practical?",
+            "How would you test that the notice works?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.recommendation-fixes-cause.card-example.v1",
+          "preset": "card-example",
+          "text": "A test at Polar Inc. finds five laptops without disk encryption. Three recommendations are drafted.\n\n1. \"Encrypt the five laptops.\" That clears the **condition**. Next month's new laptops may arrive just the same.\n2. \"Remind technicians to turn on encryption.\" It is aimed at the cause, but depends on people remembering, which is what failed.\n3. \"Have the device management system refuse network access to any laptop that isn't encrypted, and make the IT manager the owner of the weekly exception list.\" That fixes the **cause** and doesn't rest on memory.\n\nPolar does the first the same afternoon and adopts the third. At the retest, 40 newer laptops are all encrypted.",
+          "followups": [
+            "Why did the auditor retest newer laptops?",
+            "Who decides whether to follow a recommendation?",
+            "What if the third option cost too much?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.recommendation-fixes-cause.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Fixing the examples feels like progress and looks good on a tracker: three found, three closed. Then somebody leaves next month with a working login, and that one is the person with a grudge.\n\nThe company pays twice, once for the cleanup and again for the repeat finding, which looks worse to a customer or a board than the first did, because it shows that management was told and didn't solve it. And the original three accounts were only the ones the sample happened to catch. A fix at the source covers those nobody tested as well.",
+          "followups": [
+            "What is a repeat finding?",
+            "How do you tell a cause from a symptom?",
+            "What if a cause can't be fixed right away?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.recommendation-fixes-cause.card-plain": 1,
+        "isc-security-testing.recommendation-fixes-cause.card-example": 1,
+        "isc-security-testing.recommendation-fixes-cause.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.risk-rating-likelihood-impact",
+      "hash": "329ac166c5ad",
+      "answers": [
+        {
+          "id": "isc-security-testing.risk-rating-likelihood-impact.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two things make a danger serious: how likely it is, and how much it would hurt. A loose roof tile over an empty yard and the same tile over a school gate are equally likely to fall, but you would fix the second one first.\n\nThe company gives each part a number from 1 to 5 and multiplies them. Then it adds monitoring. Watching doesn't make the data any less valuable, so the *hurt* stays the same. It does make it less likely that someone gets away with it, so the *chance* goes down, and the rating with it.",
+          "followups": [
+            "What kind of control would lower the impact?",
+            "Who sets the scale and the bands?",
+            "What is a heat map?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.risk-rating-likelihood-impact.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Rate it as found.** Likelihood 4 × impact 4 = 16. That is in the 10-16 band, so the rating is **high**, at the very top of it.\n2. **Apply the control to the right number.** Monitoring would catch misuse quickly, so it lowers likelihood from 4 to 2. The data at stake is the same, so impact stays at 4.\n3. **Rate it again.** 2 × 4 = 8. That is in the 5-9 band, so the rating is **medium**.\n\nThe slip is to lower both scores because the finding \"feels safer\": 2 × 2 = 4 would make it low. Ask what the control changes. Monitoring affects how likely harm is, not what is in the system.",
+          "followups": [
+            "What would the rating be with an impact of 5?",
+            "Does the finding still need fixing at medium?",
+            "What if the monitoring stops working?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.risk-rating-likelihood-impact.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rating decides who gets attention first, and often how many days the team has. Rate everything high, and the word loses its meaning: thirty \"high\" items get worked in no particular order. Give credit for a control that doesn't really operate, and a dangerous item slides down to medium, with a relaxed deadline.\n\nThat is how a customer's data can stay exposed for months with the paperwork in good order. So a lower rating needs support: someone should have checked that the monitoring runs, and that a person acts on what it shows.",
+          "followups": [
+            "How do you support a likelihood score?",
+            "Why might the same flaw rate differently elsewhere?",
+            "What deadlines go with each rating?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.risk-rating-likelihood-impact.card-plain": 1,
+        "isc-security-testing.risk-rating-likelihood-impact.card-steps": 1,
+        "isc-security-testing.risk-rating-likelihood-impact.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.closing-a-finding",
+      "hash": "cdc9d8495f1e",
+      "answers": [
+        {
+          "id": "isc-security-testing.closing-a-finding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A child says, \"I've tidied my room.\" You believe them, and you still look in. Not because they are lying: \"tidy\" may mean something different to them, or they may have started and been called to dinner.\n\nManagers mean it too when they say that a problem is solved. The patch was installed, as far as they know. But it may have failed on one server, or the new form may exist and nobody uses it. The only way to know is to look again: scan the system, or pick some cases that came after the fix and see whether they went right.",
+          "followups": [
+            "What counts as evidence for each kind of fix?",
+            "Who should do the retest?",
+            "What happens if the retest fails?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.closing-a-finding.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has three open findings, and the IT manager reports that all three are done.\n\n- **An unpatched server.** The auditor asks for a rescan. The flaw is still listed, because the patch was installed and the server never restarted. **Stays open.**\n- **An open port.** The auditor inspects the firewall's current rules and sees it closed. **Closed.**\n- **Changes made without approval.** A new workflow started on June 1. The auditor picks 15 later changes and finds an approval dated before each. **Closed.**\n\nThe manager was honest about all three and right about two. Nobody could have told which two from the email.",
+          "followups": [
+            "Why pick 15 changes instead of one?",
+            "What should the record of the first finding say?",
+            "Is a closed ticket ever enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.closing-a-finding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Once a finding is closed, nobody looks at it anymore. That is why closing one too early is worse than leaving it open: an open item at least warns people.\n\nIf the word of a busy manager is enough, the tracker fills up with green while the flaw sits there. The board tells customers that all critical items have been resolved. An attacker then uses one of them, and the company's own records say that it was fixed. That is a hard thing to explain, and the customers whose data was taken were given a false statement, even though no one meant to deceive them.",
+          "followups": [
+            "How are open findings tracked?",
+            "What does it mean to accept the risk instead?",
+            "When is a finding escalated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.closing-a-finding.card-plain": 1,
+        "isc-security-testing.closing-a-finding.card-example": 1,
+        "isc-security-testing.closing-a-finding.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.retest-after-fix",
+      "hash": "9d8821ef5d79",
+      "answers": [
+        {
+          "id": "isc-security-testing.retest-after-fix.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You replaced a leaky pipe. To see whether the repair holds, you don't check that last week's puddle has been mopped up. You run the water and watch the new pipe.\n\nThe six late removals are the puddle. Of course those accounts are gone now: somebody was handed the list. It tells you nothing about the next person who leaves. The new workflow is the pipe, and only departures that went *through* it can show whether it works.\n\nThat also means waiting. If nobody has left since the change, there is nothing to test yet.",
+          "followups": [
+            "How many later departures should be tested?",
+            "Should someone still check the original six?",
+            "What if no one has left since the fix?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.retest-after-fix.card-example.v1",
+          "preset": "card-example",
+          "text": "At Koala Co., 4 of 20 changes to the website had gone live without testing. On March 1 a new release tool begins to block any change with no test result attached.\n\nIn April the auditor wants to retest. One idea is to look at the 4 old changes, which have since been tested. They would all pass, and would have passed even if the tool had never been switched on.\n\nInstead the auditor lists the 31 changes made after March 1 and picks 15. For 13 the test came first. Two were pushed through with an \"emergency\" option that skips the check, with no reason recorded. The finding stays open, and Koala learns about a gap that the old four could never have shown.",
+          "followups": [
+            "What should Koala do about the emergency option?",
+            "Is this now a design or an operating problem?",
+            "What if the change process ran only quarterly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.retest-after-fix.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Retesting the old exceptions nearly always gives good news. They were on a list, someone cleaned them up, and they pass. The report says \"remediated\", the board relaxes, and the next former employee keeps a working login.\n\nIt misleads honest people most of all, because a test really was done and the evidence is really in the file. It is only evidence about the wrong thing. If the same finding then returns next year, it comes back as a repeat, with the awkward question of how it could have been closed. The customers who read the report in between believed in a fix that nobody had tested.",
+          "followups": [
+            "When can a quarterly control be retested?",
+            "Who normally performs the retest?",
+            "What is reported when a retest fails?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.retest-after-fix.card-plain": 1,
+        "isc-security-testing.retest-after-fix.card-example": 1,
+        "isc-security-testing.retest-after-fix.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.walkthrough-steps",
+      "hash": "63562dae1e70",
+      "answers": [
+        {
+          "id": "isc-security-testing.walkthrough-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The recipe says to let the dough rest for an hour. The only way to know whether the kitchen does so is to stand there, watch one loaf from flour to oven, and ask questions along the way.\n\nThat is a walkthrough. Choose one procedure, read how it is meant to go, follow a real case, and talk to the people doing it. Then hold the two versions side by side and write down where they part.\n\nThe comparison is the reason for the rest. Watching without having read the policy tells you what happens, not whether it is what should happen.",
+          "followups": [
+            "How does a walkthrough differ from testing a control?",
+            "Whom should you question?",
+            "What if practice is better than the policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.walkthrough-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "A CPA walks through how Bear Co. ends a leaver's access.\n\nThe policy says: HR opens a ticket on the last day, IT disables the account within 24 hours, and a supervisor confirms. The CPA picks one person who left in May. The ticket is there, opened on time, and the account was disabled in 5 hours. So far, so good.\n\nThen the CPA asks the technician who confirms it. \"Oh, we stopped doing that. The supervisor's job was cut.\" The ticket has a box for the confirmation, and it is blank.\n\nThe document says three steps, and the company does two. The CPA writes that down and asks what catches a mistake now.",
+          "followups": [
+            "Should Bear change the practice or the policy?",
+            "Would inspecting the ticket alone have been enough?",
+            "How many cases does a walkthrough need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.walkthrough-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Written procedures describe the company as somebody once meant it to be. People leave, systems change, shortcuts grow, and the document stays as it was. A CPA who relies on the document tests a control that may no longer exist.\n\nThere is a limit to respect as well. One case followed from start to finish shows how the process works, and it can reveal a gap in the design. It doesn't show that the process worked all year. If a customer is told that controls \"operated effectively\" because one ticket looked fine, they are relying on a sample of one.",
+          "followups": [
+            "What more is needed to show operating effectiveness?",
+            "Which procedures are most worth walking through?",
+            "How should the differences be documented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.walkthrough-steps.card-plain": 1,
+        "isc-security-testing.walkthrough-steps.card-example": 1,
+        "isc-security-testing.walkthrough-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.practice-differs-from-policy",
+      "hash": "06c85785d65b",
+      "answers": [
+        {
+          "id": "isc-security-testing.practice-differs-from-policy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The sign says \"keep left\", and everyone walks on the right. Maybe they are ignoring it. Maybe the building was rearranged, and the sign points at a wall. Or maybe nobody ever told them what it means.\n\nYou see the same thing in all three cases: people on the right. But the first calls for enforcement, the second for a new sign, and the third for an explanation. So when practice and policy don't match, don't assume that the people are wrong. Ask them why. Now and then the best answer is to change the document.",
+          "followups": [
+            "How do you find out which explanation is right?",
+            "Can more than one be true at once?",
+            "Is an outdated policy itself a finding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.practice-differs-from-policy.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s policy says that staff change passwords every 60 days. In three departments the CPA finds that they don't.\n\n- In sales, they know the rule and click \"remind me later\" for months. They are **not following** it. *Enforce it in the system.*\n- In IT, the sign-in system was replaced last year, and security chose longer passwords plus a second factor, with no 60-day change. **The policy is out of date.** *Update it.*\n- In the warehouse, new staff have never heard of the rule. **Training is inadequate.** *Add it to onboarding.*\n\nOne line in the policy, one observation, and three different repairs. A single recommendation to \"remind all staff\" would have fixed only one of them.",
+          "followups": [
+            "Which of the three is the most serious?",
+            "What cause would you write for each finding?",
+            "Who should approve the updated policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.practice-differs-from-policy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Guess wrong, and the recommendation does harm. Force people back to an outdated procedure, and a company may give up a better control for a worse one. Discipline staff who were never trained, and they learn to hide what they do from the next auditor.\n\nMeanwhile the real problem goes on. The warehouse still doesn't know the rule, or the policy still describes a system that no longer exists, and the customer who was sent a copy believes in every line of it. One question, \"why do you do it this way?\", costs a minute and usually settles it.",
+          "followups": [
+            "How do walkthroughs reveal these differences?",
+            "What if staff give conflicting explanations?",
+            "How often should security policies be reviewed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.practice-differs-from-policy.card-plain": 1,
+        "isc-security-testing.practice-differs-from-policy.card-example": 1,
+        "isc-security-testing.practice-differs-from-policy.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.risk-management-walkthrough",
+      "hash": "2d089b98d98d",
+      "answers": [
+        {
+          "id": "isc-security-testing.risk-management-walkthrough.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To test a smoke alarm, you don't admire the inspection sticker. You make some smoke and see whether anything happens.\n\nA big change is the smoke. When a company buys a rival or switches its core system, its risk process ought to wake up: somebody looks at the new dangers, says how bad they are, takes charge of each, and writes it down. So choose a change that really happened and follow it through.\n\nStarting from the risk register can't do this. The register shows what people remembered to put in it, and what you want to learn is whether anything was forgotten.",
+          "followups": [
+            "What is a risk register?",
+            "What kinds of change count as significant?",
+            "Who should approve accepting a serious risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.risk-management-walkthrough.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. does a risk assessment every January, on time, with the sign-offs in order. In May it moved its order system to a new cloud provider.\n\nThe CPA starts from the move. Was it assessed before going live? The project manager thinks that the provider \"has certificates\". Was it rated? No. Who owns the risk? Nobody is named. Is it in the register? The latest entry is dated January 14.\n\nCub's own policy calls for an assessment \"annually and upon significant change\". The annual half works perfectly. The other half didn't happen, and it concerned the system that now holds every customer order.",
+          "followups": [
+            "How should this finding be written up?",
+            "What could make the process start automatically?",
+            "What if the move had been assessed afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.risk-management-walkthrough.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Most new dangers arrive with changes: the acquired company's old servers, the new vendor with access to the files, the app launched in a hurry. A yearly assessment sees them up to a year late.\n\nSo a punctual process can give a wrong picture. The board gets its report every winter, with all risks owned and rated, and believes that it is seeing everything. The system most likely to hurt the company isn't in it. If something goes wrong there, no one was responsible, no one had accepted the risk, and the customers whose data had moved were never part of anybody's thinking.",
+          "followups": [
+            "What should the board receive about new risks?",
+            "How would you find changes nobody mentioned?",
+            "Which common criteria cover risk assessment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.risk-management-walkthrough.card-plain": 1,
+        "isc-security-testing.risk-management-walkthrough.card-example": 1,
+        "isc-security-testing.risk-management-walkthrough.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.hr-walkthrough",
+      "hash": "fc2b98ef00ec",
+      "answers": [
+        {
+          "id": "isc-security-testing.hr-walkthrough.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two moments decide whether the wrong person holds a key: the day someone arrives and the day they leave. HR controls both, which is why a security review goes to HR at all.\n\nOn arrival, what matters is the order. A background check that comes back a week *after* the person got into the payroll system has told you something you can no longer act on in time. On leaving, what matters is the clock.\n\nFollowing one real person is the way to see it, because the form may say \"check completed\" while the dates tell another story.",
+          "followups": [
+            "Which dates would you compare for a new hire?",
+            "What about contractors HR doesn't handle?",
+            "Why trace only one person?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.hr-walkthrough.card-example.v1",
+          "preset": "card-example",
+          "text": "A CPA traces one new hire at Polar Inc., a billing clerk.\n\n| Step | Date |\n|---|---|\n| Offer accepted | March 1 |\n| Background check ordered | March 3 |\n| First system access | March 10 |\n| Background check returned | March 17 |\n\nThe check was done and came back clean, and every box on the form is ticked. But the policy says that it must be complete **before** access, and for 7 days it wasn't. The CPA documents the difference and asks why. \"Managers want people working on day one.\"\n\nThat answer matters, because it suggests that this clerk isn't the only one.",
+          "followups": [
+            "What would you do to learn how common this is?",
+            "What recommendation fits this cause?",
+            "Does the clean result excuse the timing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.hr-walkthrough.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A check done late protects no one during the days that count. If the person has a record of fraud, they have already spent a week with the customer files, and the company can end the job but can't take back what was copied.\n\nAt the other end, each day an account outlives its owner is a day when an angry former employee, or anybody who has their password, can walk in unnoticed. Customers trust the company to know who can see their data. In both cases it doesn't, and the paperwork says otherwise.",
+          "followups": [
+            "How quickly should access be removed?",
+            "Which criterion covers removing credentials?",
+            "What does the CPA do after finding one exception?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.hr-walkthrough.card-plain": 1,
+        "isc-security-testing.hr-walkthrough.card-example": 1,
+        "isc-security-testing.hr-walkthrough.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.trace-departures-forward",
+      "hash": "c20801eebb10",
+      "answers": [
+        {
+          "id": "isc-security-testing.trace-departures-forward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you want to know whether every letter was answered, you don't read the pile of answers. Every one of those was answered, by definition. You take the letters that came *in* and look for the reply to each.\n\nIT's tickets are the pile of answers. If HR forgot to tell IT that someone had left, no ticket exists, and picking from the tickets could go on all year without turning that person up. HR's list is the incoming mail. It holds everyone who left, whether or not anything was done about it. So start there and look for each person's account.",
+          "followups": [
+            "What if HR's own list is incomplete?",
+            "When would you start from the system instead?",
+            "What do IT's tickets still help with?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.trace-departures-forward.card-example.v1",
+          "preset": "card-example",
+          "text": "At Panda Industries, 40 people left last year.\n\nOne CPA picks 10 of IT's removal tickets. In all 10, the account was disabled within a day. Conclusion: the control works.\n\nAnother CPA picks 10 names from HR's list of 40 departures and looks up each one in the system. Eight are disabled. Two are active, and neither has a ticket. HR's notices had gone to a mailbox that belongs to someone on leave.\n\nIT had only 33 tickets for the year. The first CPA could have tested all 33 and never learned that 7 departures hadn't reached IT.",
+          "followups": [
+            "What should be done about the other departures?",
+            "Why did both CPAs get honest results?",
+            "How would you find a contractor who left?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.trace-departures-forward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The wrong starting point gives a perfect score to a broken process, and it does so every year. The people it misses are the ones who matter: former employees with working logins that nobody knows about.\n\nA clean result then travels. The CPA reports no exceptions, a customer reads that access is removed promptly, and it sends its data. When a former employee signs in and copies it, the working papers will show that the test was carried out with care on a list that couldn't have contained the problem.",
+          "followups": [
+            "What other procedures should be traced forward?",
+            "How does this compare with testing training completion?",
+            "What question does the backward direction answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.trace-departures-forward.card-plain": 1,
+        "isc-security-testing.trace-departures-forward.card-example": 1,
+        "isc-security-testing.trace-departures-forward.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.trace-accounts-backward",
+      "hash": "d9b1d1516822",
+      "answers": [
+        {
+          "id": "isc-security-testing.trace-accounts-backward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you want to know whether anyone is staying at a hotel without having checked in. Reading the guest book won't help, since they aren't in it. You go through the rooms, and for each occupied one you ask, \"Is this person in the book?\"\n\nThe system's active accounts are the rooms. Take each and look for someone who should have it: a current employee or contractor, with an approved request. The ones with no match are the interesting ones, such as a test login from an old project, a supplier's account, or a consultant whom HR never heard of. No staff list would ever have mentioned them.",
+          "followups": [
+            "What does the forward direction find instead?",
+            "What should happen to an account nobody owns?",
+            "Who should supply the list of accounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.trace-accounts-backward.card-example.v1",
+          "preset": "card-example",
+          "text": "A CPA at Kodiak Co. takes 12 active accounts from the general ledger system.\n\n- Nine belong to current staff with approved requests.\n- One belongs to a current employee, but no request can be found.\n- `test_admin` was created when the system was installed, and has full rights. Nobody remembers the password, or who knows it.\n- `vendor_sup` belongs to a software supplier whose contract ended last year.\n\nThe last two aren't people on any HR list, past or present, so a test of departures would have passed over them. Kodiak disables both the same day, and looks into who set up the account with no request.",
+          "followups": [
+            "Which criterion does the missing request affect?",
+            "How could Kodiak prevent accounts like these?",
+            "Should the CPA test more accounts now?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.trace-accounts-backward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Accounts that belong to nobody are ideal for a thief. No one gets the warning emails, no one notices a strange sign-in, and often the password has never been changed. Many have wide rights, because they were made by technicians to get something working.\n\nThey are also invisible to everyone acting in good faith. HR says that all leavers were processed, and it is true. Managers confirm that their staff's access is right, and that is true too. Each has checked the people they know. Meanwhile an account with the run of the ledger is open, and the owners' money is behind it.",
+          "followups": [
+            "How often should accounts be matched to people?",
+            "Why do both directions belong in one test plan?",
+            "What is a service or test account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.trace-accounts-backward.card-plain": 1,
+        "isc-security-testing.trace-accounts-backward.card-example": 1,
+        "isc-security-testing.trace-accounts-backward.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.penetration-test-types",
+      "hash": "83df3b76cbbc",
+      "answers": [
+        {
+          "id": "isc-security-testing.penetration-test-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Hire someone to test the security of your house. You can tell them nothing but the address, like a passing burglar (**black-box**). You can give them the cleaner's key and see how far that gets them (**gray-box**). Or you can hand over the floor plans, the alarm manual, and a full set of keys, so they find every weakness in the time they have (**white-box**).\n\nA user account is the cleaner's key: something, but not everything. The source code would be the floor plans, and these testers don't have it. So this is the middle one.",
+          "followups": [
+            "Which type finds the most weaknesses?",
+            "Which one is closest to a real outside attack?",
+            "What if the testers get only a network diagram?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.penetration-test-types.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. asks three questions about its customer portal and buys a different test for each.\n\n\"Could a stranger break in from the internet?\" The testers get the company's name and nothing else: **black-box**.\n\n\"What could a dishonest customer do once signed in?\" The testers get an ordinary customer login. They find that changing a number in the address shows another customer's invoices. **Gray-box.**\n\n\"Is the new payment module built safely?\" The testers get the design documents and the source code, and they find a password written into the program: **white-box**.\n\nThe first test had found nothing at all. Without a login, the testers never got to the invoice page.",
+          "followups": [
+            "Which test should Bear run every year?",
+            "Does a clean black-box test mean the portal is safe?",
+            "What should happen with the findings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.penetration-test-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We passed a penetration test\" can mean very different things. If the testers had only public information and five days, passing may say no more than that they ran out of time at the front door. What a dishonest employee, or a thief with one stolen password, could do inside was never tried.\n\nCustomers and boards who don't ask which type it was give it too much credit. The company may then leave an inside weakness open for years, because each annual report truthfully says that no one got in from outside.",
+          "followups": [
+            "What should the test's scope say?",
+            "How do stolen passwords relate to gray-box tests?",
+            "What does a CPA check in the test report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.penetration-test-types.card-plain": 1,
+        "isc-security-testing.penetration-test-types.card-example": 1,
+        "isc-security-testing.penetration-test-types.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.scans-and-pen-tests-criteria",
+      "hash": "3de3150cc1fa",
+      "answers": [
+        {
+          "id": "isc-security-testing.scans-and-pen-tests-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The criteria sort these by *what they are for*, not by how technical they are.\n\nScanning is part of running the systems from day to day: keep looking for new weak spots and close them. So it sits with system operations, **CC7.1**, the way checking the oil belongs to driving a car.\n\nA penetration test is a step back. Every so often, somebody other than the usual crew asks whether the whole set of defenses really holds. That is checking on the controls themselves, so it sits with monitoring, **CC4.1**, the way a yearly inspection is a check on how well you have been looking after the car.",
+          "followups": [
+            "What is a separate evaluation?",
+            "What do the CC4 and CC7 series cover?",
+            "Does SOC 2 require a penetration test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.scans-and-pen-tests-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "A service auditor at Koala Co. collects evidence in two folders.\n\nFor **CC7.1**: twelve monthly scan reports, plus one that was run the day after a new payment server went live. For each serious item, a later scan shows that it is gone.\n\nFor **CC4.1**: the report of an outside firm that spent a week in September trying to break in, together with the minutes in which management went through its results.\n\nThen the auditor sees that no scan was run after the August move to a new database. That is a point for the first folder: \"after significant changes\" was missed. The September test, good as it was, doesn't fill that gap, since it did another job.",
+          "followups": [
+            "How would the auditor classify the missed scan?",
+            "Could one report support both criteria?",
+            "What other evidence supports CC4.1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.scans-and-pen-tests-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Evidence filed under the wrong criterion can make a gap look filled. A company with a good annual penetration test and no regular scanning may believe that \"technical testing\" is covered. But nobody is watching for the flaws published in the other fifty-one weeks.\n\nThe opposite also happens: monthly scans run like clockwork, and no independent person ever asks whether the defenses as a whole would stand up. A customer reading the report relies on each criterion having been met for its own reasons. If one of them rests on borrowed evidence, they are trusting something that nobody has checked.",
+          "followups": [
+            "What makes remediation \"timely\"?",
+            "Who should perform a separate evaluation?",
+            "What changes should trigger an extra scan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.scans-and-pen-tests-criteria.card-plain": 1,
+        "isc-security-testing.scans-and-pen-tests-criteria.card-example": 1,
+        "isc-security-testing.scans-and-pen-tests-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.reviewing-test-reports",
+      "hash": "7a7273ac182c",
+      "answers": [
+        {
+          "id": "isc-security-testing.reviewing-test-reports.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The CPA usually isn't the one who tries to break in. The company has had that done, and the CPA reads the report the way you would read a kitchen inspection that a restaurant had ordered for itself.\n\nDid the inspector see the kitchen, or only the dining room? Is it this year's report? Did they know their trade, and was it by any chance the owner's brother? And the faulty fridge they found: has it been repaired, or did the owner at least decide, in writing, to leave it for now?\n\nA thick report can fail every one of these.",
+          "followups": [
+            "What does \"formally accepted\" mean?",
+            "Why must penetration testers be independent?",
+            "What if a scan missed one server?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.reviewing-test-reports.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. hands its service auditor a 90-page penetration test report. The four questions:\n\n1. **Coverage:** the test covered the website. The engagement also covers the mobile app and its database, and neither was tested. *Problem.*\n2. **Frequency:** policy says yearly, and the test was done 8 months ago. *Fine.*\n3. **Testers:** skilled people, but from the team that runs the website. *Problem: they were grading their own work.*\n4. **Follow-up:** 5 serious findings. Four were fixed within the deadline, and one was accepted by the CIO in writing before it. *Fine.*\n\nIt is a thorough report on part of the system, by people too close to it. The auditor can use some of it and needs other evidence for the rest.",
+          "followups": [
+            "What other evidence could the auditor use?",
+            "Is the lack of independence a deviation?",
+            "How would you check the four fixes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.reviewing-test-reports.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A test report is persuasive because it looks technical, and few readers get past the summary. \"No critical findings\" is comforting until you learn that the customer database wasn't on the list of systems.\n\nIf the CPA leans on it without these questions, the weakness passes through two sets of hands and comes out looking verified. The customer who reads the final report has no way to know. They rely on \"tested by specialists\" for a system nobody tested, or on findings that were \"identified\" last spring and are still open today.",
+          "followups": [
+            "How do you compare the test scope with the engagement?",
+            "What makes a tester qualified?",
+            "What if findings were closed without a rescan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.reviewing-test-reports.card-plain": 1,
+        "isc-security-testing.reviewing-test-reports.card-example": 1,
+        "isc-security-testing.reviewing-test-reports.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.remediation-deadline-test",
+      "hash": "f0a14457f4ff",
+      "answers": [
+        {
+          "id": "isc-security-testing.remediation-deadline-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think of a library book due in 30 days. People argue about three things, and the rules settle each.\n\n\"I told them I returned it\" isn't the same as the book being on the shelf. In (b) the ticket says fixed, but the scan on day 40 still sees the flaw, so it wasn't returned, and it is late.\n\nAn extension must be asked for *before* the due date. In (d) it came on day 45, so the book was already overdue.\n\nAnd if someone counts the books on day 12, yours isn't late. It is just still out, as in (c). In (a) it came back on day 21, and the shelf proves it.",
+          "followups": [
+            "When does the clock start?",
+            "What if the acceptance in (d) had come on day 20?",
+            "Should (c) be looked at again later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.remediation-deadline-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. allows 20 days for high-rated flaws. The CPA takes four from the year:\n\n| Finding | What the records show | Result |\n|---|---|---|\n| 1 | Clean rescan on day 18 | Met |\n| 2 | Risk accepted by the CIO on day 10 | Met: policy allows it |\n| 3 | Still open at year-end, day 26 | **Deviation** |\n| 4 | Ticket closed day 9, in the day 19 scan, gone on day 34 | **Deviation** |\n\nFinding 4 is the one people miss. The team believed that it was fixed on day 9. The first evidence of a real fix is the scan on day 34, which is 14 days late. Had the CPA looked only at tickets, it would have been the fastest fix of the four.",
+          "followups": [
+            "What if finding 3 had been open for 15 days?",
+            "What might explain finding 4's early closing?",
+            "Are these design or operating problems?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.remediation-deadline-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Deadlines exist because a published flaw is a race, and every extra day favors the attacker. If a closed ticket were accepted as proof, a team under pressure could meet every deadline by closing tickets. The report would show 100%, and the servers would be as open as before.\n\nSigning off afterward would have the same effect. If an acceptance signed on day 45 could cure a missed day 30, no finding would ever be late, because someone could always sign. The customer reading \"all critical findings were resolved within policy\" would be relying on paperwork, not on closed doors.",
+          "followups": [
+            "Who should be allowed to accept a risk?",
+            "What evidence does the CPA need for each finding?",
+            "How does severity change the deadline?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.remediation-deadline-test.card-plain": 1,
+        "isc-security-testing.remediation-deadline-test.card-example": 1,
+        "isc-security-testing.remediation-deadline-test.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.credentials-vs-access-rights",
+      "hash": "8e54b8f2013f",
+      "answers": [
+        {
+          "id": "isc-security-testing.credentials-vs-access-rights.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two questions about a key. Should this person have one at all? And which doors should it open?\n\nThe consultant's work is finished, so they shouldn't have a key of any kind. That is the first question, **CC6.2**: who gets credentials, on whose approval, and when they are taken back.\n\nThe clerk works here and needs a key. The trouble is that it opens two doors that shouldn't be opened by the same person, creating vendors and paying them. That is the second question, **CC6.3**: what the access allows, once you have it.",
+          "followups": [
+            "Which one covers an employee who changes jobs?",
+            "What is least privilege?",
+            "Can one finding affect both criteria?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.credentials-vs-access-rights.card-example.v1",
+          "preset": "card-example",
+          "text": "Sort three findings from Cub Co.:\n\n- An account was created for a new analyst, and nobody can find an approved request. Should this person have been given credentials? Nobody said so: **CC6.2**.\n- A buyer moved to marketing in March and can still place purchase orders. They still work at Cub and need a login. It just does too much: **CC6.3**.\n- An intern can change salaries, although the job calls only for reading schedules. The login is right, and the rights are wrong: **CC6.3**.\n\nTo sort them, ask what the repair would be. If you would *delete the account*, or shouldn't have made it yet, think CC6.2. If you would *change what it can do*, think CC6.3.",
+          "followups": [
+            "How would the auditor test for each?",
+            "What if the analyst's manager approves it afterward?",
+            "Which controls support CC6.3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.credentials-vs-access-rights.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The auditor's conclusion is drawn criterion by criterion, so a finding put in the wrong place weakens the wrong conclusion. CC6.3 looks troubled, CC6.2 looks clean, and a customer reads that former workers are locked out promptly when they aren't.\n\nThe company's repair goes astray as well. If the consultant's working login is treated as a question of roles, someone will spend a month redesigning roles. The login stays, because the thing that failed was that nobody told IT the work had ended. The clerk's case is the reverse: removing leavers faster does nothing about one person who can invent a supplier and pay it.",
+          "followups": [
+            "What does CC6.1 cover instead?",
+            "How does HR's process affect CC6.2?",
+            "When does a finding mean a criterion isn't met?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.credentials-vs-access-rights.card-plain": 1,
+        "isc-security-testing.credentials-vs-access-rights.card-example": 1,
+        "isc-security-testing.credentials-vs-access-rights.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.architecture-boundary-transmission",
+      "hash": "fca0cdb23583",
+      "answers": [
+        {
+          "id": "isc-security-testing.architecture-boundary-transmission.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture an office building, and ask where the problem is.\n\n*Inside, in how the doors and locks are set up:* everyone uses one name and one key, so the locks can't tell people apart. That is the access system itself, **CC6.1**.\n\n*At the outer wall:* a service door stands open to the street. An administrator's entrance that anyone on the internet can reach is that door, **CC6.6**.\n\n*On the road, after it has left:* papers are sent out in a clear envelope. Client files in ordinary email can be read on the way, **CC6.7**.\n\nInside, edge, or on its way out.",
+          "followups": [
+            "Which one covers files copied to a USB drive?",
+            "Where does a firewall rule belong?",
+            "Could unencrypted stored data fall under CC6.1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.architecture-boundary-transmission.card-example.v1",
+          "preset": "card-example",
+          "text": "Three more findings, at Panda Industries:\n\n- A database answers connections from any address in the world, because of one careless firewall rule. The outside can touch what should be inside: the boundary, **CC6.6**.\n- An employee copies customer records to an unencrypted USB drive to work at home. Nobody broke in, and the data walked out: **CC6.7**.\n- The ledger system lets users sign in with no password from any office computer. The outside can't get in, and nothing leaves, but the system can't tell who is there: **CC6.1**.\n\nThe second one shows that CC6.7 isn't only about email. The words are transmission, *movement*, and *removal*.",
+          "followups": [
+            "What control would address the USB drive?",
+            "Would encryption fix all three?",
+            "What if the shared login is also open to the internet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.architecture-boundary-transmission.card-matters.v1",
+          "preset": "card-matters",
+          "text": "All three are \"access problems\" in casual talk, but each needs another repair. Encrypting email won't close an open port, closing the port won't show which employee changed the invoice, and separate logins won't protect a file that has already been sent.\n\nIf a finding sits under the wrong criterion, the right one looks met. A customer who cares most about how its files travel turns to that part of the report, sees no exceptions, and keeps sending them. Meanwhile staff are mailing its records in plain text, and the finding is a few pages away under another heading.",
+          "followups": [
+            "What do CC6.2 and CC6.3 cover?",
+            "How are findings linked to criteria in the report?",
+            "Which of these three is usually most urgent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.architecture-boundary-transmission.card-plain": 1,
+        "isc-security-testing.architecture-boundary-transmission.card-example": 1,
+        "isc-security-testing.architecture-boundary-transmission.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.facilities-disposal-malware",
+      "hash": "984392562dc5",
+      "answers": [
+        {
+          "id": "isc-security-testing.facilities-disposal-malware.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These three cover things you can touch, things you throw away, and things you let run.\n\nThe propped-open door is about *getting to* the machines. Good passwords mean little if someone can carry the server out: **CC6.4**.\n\nThe sold servers are about *letting go*. A company may stop guarding a machine only when nothing on it can be read anymore. Selling the box with the data inside is like selling a filing cabinet with the files in it: **CC6.5**.\n\nAnd if anyone can install any program, sooner or later someone installs a bad one: **CC6.8**.",
+          "followups": [
+            "Is deleting files enough before selling a drive?",
+            "Which controls support CC6.8?",
+            "What does CC6.4 expect when staff leave?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.facilities-disposal-malware.card-example.v1",
+          "preset": "card-example",
+          "text": "Sort these from Koala Co.:\n\n- An office copier goes back to the leasing company. Its internal drive still holds images of two years of contracts: **CC6.5**. Equipment that has left the building still held readable data.\n- Eleven laptops have had their anti-malware software switched off since a failed update: **CC6.8**.\n- Two former technicians' badges still open the server room: **CC6.4**. What the badges open is a room. If it were their *logins* that still worked, it would be CC6.2.\n\nThe copier is the one that companies overlook. Nobody thinks of it as a computer, so nobody wipes it.",
+          "followups": [
+            "How should Koala handle leased equipment?",
+            "Who should own the badge list?",
+            "Are the laptops a design or an operating problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.facilities-disposal-malware.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Attention goes to hackers, and these three are the quiet ways data gets out. A buyer of used servers plugs one in and finds a payroll. No alarm sounds, and the company learns of it, if ever, from a reporter or from the people whose records were on it. They were promised that their data would be protected, and nobody told them that the promise ended when the hardware was sold.\n\nEach has its own owner, too: whoever runs the building, whoever disposes of equipment, whoever manages the computers. Naming the right criterion sends the finding to the person who can fix it.",
+          "followups": [
+            "What evidence shows that a drive was wiped?",
+            "Does encryption reduce the risk of old drives?",
+            "How would an auditor test physical access?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.facilities-disposal-malware.card-plain": 1,
+        "isc-security-testing.facilities-disposal-malware.card-example": 1,
+        "isc-security-testing.facilities-disposal-malware.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.late-and-missing-access-reviews",
+      "hash": "8bfa2cda645d",
+      "answers": [
+        {
+          "id": "isc-security-testing.late-and-missing-access-reviews.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company has a sensible rule: managers go over their people's access every quarter. No one is saying the rule is bad. In eight cases out of 25 it wasn't carried out as written, so all eight are slips in **operation**, and none is a fault in the design.\n\nThey aren't equally worrying, though. A review done late was still done: someone looked, and wrong access was caught in the end, only later than it should have been. Where there is no record at all, nobody can show that anyone looked. The auditor has to treat that control as not having been performed.",
+          "followups": [
+            "What does the auditor do about the 32% rate?",
+            "What if managers say they did the reviews?",
+            "Would a different rule be a design problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.late-and-missing-access-reviews.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s policy says that the network manager checks the firewall rules every month and signs a form. The auditor looks at all 12 months.\n\nNine forms are signed on time. January's was signed 20 days late. For May and June there is no form, and the manager says, \"I'm sure I did it.\"\n\nThat makes **3 operating deviations** out of 12. January's is the milder: a check took place. For May and June there is only a memory. The auditor finds that a rule opening the database to a supplier was added on May 6 and wasn't questioned until July. So the two missing checks weren't only missing paper.",
+          "followups": [
+            "How does that open rule affect the conclusion?",
+            "What might the auditor recommend?",
+            "What if the form didn't ask what was checked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.late-and-missing-access-reviews.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Between reviews, old access builds up: the transferred clerk, the contractor whose project ended. The review is what clears it out. If it comes six weeks late, those people have six extra weeks. If it never happens, they have as long as they like.\n\nCalling this a design problem would send the company to rewrite a policy that is already right, while managers go on skipping it. And counting the two undocumented reviews as merely \"late\" would tell a customer that a control was slow when, as far as anyone can prove, it wasn't there.",
+          "followups": [
+            "When do deviations mean that a criterion isn't met?",
+            "How should the cause be investigated?",
+            "What evidence should a review leave behind?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.late-and-missing-access-reviews.card-plain": 1,
+        "isc-security-testing.late-and-missing-access-reviews.card-example": 1,
+        "isc-security-testing.late-and-missing-access-reviews.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.security-finding-classification",
+      "hash": "46925cb6a4fb",
+      "answers": [
+        {
+          "id": "isc-security-testing.security-finding-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine that everybody does everything exactly as instructed. Is the company now safe?\n\nIn (a), no. The rule itself says that four characters will do. People can follow it to the letter, and their passwords can still be guessed in moments. The rule is the problem, so it is the **design**.\n\nIn (b), yes. The tool was a good idea, and while it ran, it did its job. Then it was off for three weeks, and during those weeks nobody was watching. The plan was right, and the doing failed, so it is the **operation**.",
+          "followups": [
+            "What if the tool had never been bought?",
+            "Is testing a badly designed control worthwhile?",
+            "What would the auditor ask about the three weeks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.security-finding-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "Try the test on two findings at Bear Co.\n\n**Finding 1:** programmers can put changes live without anyone testing them, since Bear has no test environment. Suppose everyone follows the process perfectly. Untested changes still go live. **Design deficiency**: a needed control isn't there.\n\n**Finding 2:** Bear requires a manager's approval for every change, and the system records it. For 2 of 25 changes there is none. Suppose everyone had followed the process: all 25 would be approved. **Operating deviation.**\n\nBoth concern changes, and both could let a bad change through. But the first is true of *every* change Bear makes, and the second of some.",
+          "followups": [
+            "How would Bear fix each of these?",
+            "Which common criteria cover change management?",
+            "How many deviations are too many?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.security-finding-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each kind calls for its own cure, and the wrong one wastes time while the risk stays. Remind everyone about a password rule that allows four characters, and they will faithfully choose four. Rewrite the monitoring procedure because the tool was off, and you have a new document and the same three-week gap next time somebody forgets to switch it on.\n\nA customer reads them differently too. With a deviation they ask what happened in those weeks. With a design deficiency they have to assume that the protection was never there, for the whole period and for all of their data.",
+          "followups": [
+            "How does each affect the auditor's opinion?",
+            "Can a finding be neither of the two?",
+            "What makes a control suitably designed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.security-finding-classification.card-plain": 1,
+        "isc-security-testing.security-finding-classification.card-example": 1,
+        "isc-security-testing.security-finding-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-security-testing.termination-notice-by-email",
+      "hash": "0e00e8060cf9",
+      "answers": [
+        {
+          "id": "isc-security-testing.termination-notice-by-email.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose a hospital's only way to order urgent medicine were to leave a note on somebody's desk. Everyone might be careful and kind, and one day the note would slide under a folder. You wouldn't blame the nurse. You would ask why the hospital works that way.\n\nIt is the same here. HR sends an email, and that is the end of the process. Nothing shows that it was read, nothing warns anyone as hour 24 approaches, and nobody checks that the account is off. It may go well for months. When it does, that is luck and goodwill, not a control.",
+          "followups": [
+            "What would a well-designed process look like?",
+            "What if every removal so far was on time?",
+            "Which CC6 criterion does this affect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.termination-notice-by-email.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has the same 24-hour rule and a different process. When HR records a departure, the system opens a ticket by itself. If the account is still active after 20 hours, the IT manager gets an alert. Every Monday a report compares HR's leavers with active accounts.\n\nIn August a technician overlooks a ticket, the manager overlooks the alert, and an account stays open for three days, until Monday's report shows it.\n\nThat is an **operating deviation**. The process was able to meet the rule, and two people didn't do their part. With only an email, a missed notice would leave no alert, no report, and no one who knew, and the fault would lie in the process and not in the people.",
+          "followups": [
+            "Why does the weekly report strengthen the design?",
+            "How would the auditor test Grizzly's process?",
+            "What if HR records the departure late?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-security-testing.termination-notice-by-email.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The account that slips through belongs to someone who has just left, perhaps unwillingly, and who still knows the password. They can read the customer list, or delete things, and nobody will be alarmed by a familiar name in the log.\n\nLabeling it an operating problem would lead to a stern reminder: \"HR and IT must be more careful.\" They already are. Next month another email is overlooked, for the same reason. The label also warns the auditor off a tempting shortcut. Ten timely removals show that ten emails were read, not that the process will catch the eleventh.",
+          "followups": [
+            "What fix would address the cause?",
+            "How would you write this as a finding?",
+            "How many former employees might still have access?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-security-testing.termination-notice-by-email.card-plain": 1,
+        "isc-security-testing.termination-notice-by-email.card-example": 1,
+        "isc-security-testing.termination-notice-by-email.card-matters": 1
+      }
+    }
+  ]
+}

@@ -40,7 +40,7 @@ To show what people agreed to, we keep a record of each choice: what you allowed
 
 Your browser keeps a few things on your device: your reader settings, your practice and flashcard options, your privacy choices, where you like the Ask AI panel and how wide, how many of its saved answers you have read today, and, until you close the tab, your chat and a practice test you stepped away from. Clearing your browser's data for cpabear.com removes them from your device.
 
-Like any website, ours receives your IP address and browser type with each request. Our host, Cloudflare, uses them to deliver pages and block attacks. We use the country that Cloudflare works out from your IP address to tell whether we have to ask you first, and the address itself to limit how much data one address can send, and we keep neither for this.
+Like any website, ours receives your IP address and browser type with each request. Our host, Cloudflare, uses them to deliver pages and block attacks. Outside the European Economic Area, the United Kingdom, and Switzerland, Cloudflare also counts page views and measures how fast pages load, without cookies and without keeping IP addresses. We use the country that Cloudflare works out from your IP address to tell whether we have to ask you first, and the address itself to limit how much data one address can send, and we keep neither for this.
 
 ### If you create an account
 
@@ -52,7 +52,7 @@ Like any website, ours receives your IP address and browser type with each reque
 
 While you are signed in, we save:
 
-- **Your history.** Each chapter you stay on for a few seconds, and each run of practice: the questions it drew from, how many you answered, and how many you got right. Your history does not hold which choice you picked on each question.
+- **Your history.** Each chapter you stay on for a few seconds, and each run of practice: the questions it drew from, how many you answered, how many you got right, and the question you were last on, so you can go back to it. Your history does not hold which choice you picked on each question.
 - **Your Ask AI chats.** Your questions, the answers, and what came with each question so that Ask AI could answer it: the page, section, practice questions, or flashcard on your screen, and the choice you picked or the responses you entered. We also save which AI model answered, how long it took, and how much text it read and wrote.
 - **Your ratings** of answers, with any reason or comment you add.
 - **How many questions you ask each day,** for the daily limit.

@@ -1,5 +1,6 @@
 ---
 uid: bar-proprietary-funds-financial-statements
+description: "Enterprise and internal service funds: the three statements and the direct cash flow method. Free BAR chapter with practice questions."
 ---
 
 # Proprietary Funds Financial Statements

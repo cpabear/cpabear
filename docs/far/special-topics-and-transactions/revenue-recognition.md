@@ -1,5 +1,6 @@
 ---
 uid: far-revenue-recognition
+description: "Revenue recognition under ASC 606: the five-step model, variable consideration, and contract balances. Free FAR chapter with practice questions."
 ---
 
 # Revenue Recognition (ASC 606)

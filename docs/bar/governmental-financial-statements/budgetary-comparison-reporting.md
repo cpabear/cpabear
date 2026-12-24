@@ -1,5 +1,6 @@
 ---
 uid: bar-budgetary-comparison-reporting
+description: "Budgetary comparisons: which funds need one, GASB 103, and budget to GAAP differences. Free BAR chapter with practice questions."
 ---
 
 # Budgetary Comparison Reporting

@@ -1,0 +1,1556 @@
+{
+  "chapter": "isc-incident-response",
+  "cards": [
+    {
+      "question": "isc-incident-response.event-vs-incident",
+      "hash": "2abe818b6580",
+      "answers": [
+        {
+          "id": "isc-incident-response.event-vs-incident.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your phone buzzes all day, and most of it does not matter. A security event is any of those buzzes: something happened that a security team might want to know about. An incident is the one that means trouble. Somebody got in, data is at risk, or a security rule was broken.\n\nThe line is drawn by the threat, not by how alarming the message looks. One mistyped password is noise. And the harm need not have happened yet. \"Imminently\" means that an attack about to succeed already counts.",
+          "followups": [
+            "Who decides that an event has become an incident?",
+            "Can several small events add up to an incident?",
+            "Is every incident a data breach?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.event-vs-incident.card-example.v1",
+          "preset": "card-example",
+          "text": "On Tuesday, Koala Co.'s logs show a mistyped password, a laptop joining the office Wi-Fi, and a USB drive plugged into a computer in sales. All three are **events**, and nobody has reason to look twice at the first two.\n\nThe third gets a look, and it turns out that the employee was copying customer files, which Koala's policy forbids. Now it is an **incident**, although nothing has left the building yet. It breaks security policy and puts confidential data at risk. The drive did not change. What Koala knew about it did.",
+          "followups": [
+            "What should Koala do first about the drive?",
+            "What severity level might this get?",
+            "What if the files had been public price lists?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.event-vs-incident.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A security team has a few people and thousands of alerts. If everything is an incident, they are worn out by noon, and the real one waits in line behind 200 typing mistakes. If nothing is an incident until the damage is plain, an intruder gets weeks inside.\n\nThe label also sets things in motion: the response team, a call to the lawyers and the insurer, sometimes a legal deadline. When staff do not know what counts, all of that starts late, and customers whose data was taken hear about it later than they should have.",
+          "followups": [
+            "How does a SIEM help sort events?",
+            "What criteria guide the decision to escalate?",
+            "How does SOC 2 define a security incident?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.event-vs-incident.card-plain": 1,
+        "isc-incident-response.event-vs-incident.card-example": 1,
+        "isc-incident-response.event-vs-incident.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.classifying-occurrences",
+      "hash": "ed75820f8a4e",
+      "answers": [
+        {
+          "id": "isc-incident-response.classifying-occurrences.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both are unwelcome, but ask how far each one got. The port scan is a stranger trying the door handles from the street. The door was locked, and that was the end of it. The malware is already inside the house and on the phone to someone.\n\nThat phone call is the telling detail. Malware often contacts an outside server to take orders or to send data away. So the laptop can no longer be trusted, and neither can anything it is able to reach.",
+          "followups": [
+            "What is a port scan?",
+            "What if antivirus had quarantined the malware?",
+            "What should happen to the infected laptop?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.classifying-occurrences.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. sees two things in one morning:\n\n- The mail filter stops an infected attachment before anyone receives it: **event**. The control did its job.\n- A salesperson typed a password into a fake sign-in page an hour ago: **incident**. No data is known to be missing, but someone outside may now hold a working login, so the threat is immediate.\n\nFor the first, a log entry is enough. For the second, Grizzly resets the password, ends the account's open sessions, and checks everything the account did in the past hour.",
+          "followups": [
+            "What if the stolen login had already been used?",
+            "Would 50 such blocked emails be an incident?",
+            "Which severity level fits the stolen password?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.classifying-occurrences.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Blocked attacks happen constantly, and treating each as an emergency teaches people to ignore emergencies. The opposite error costs more. A technician who deletes the malware and closes the ticket as \"cleaned\" may never ask what it sent out or where else it spread.\n\nThe company then learns the truth months later, when customers' data turns up for sale. By that time, the first hour is long gone, when the laptop could have been cut off and its memory examined. So ask of any alert whether the attack was stopped or merely noticed.",
+          "followups": [
+            "What evidence should be saved from the laptop?",
+            "How do teams avoid being swamped by alerts?",
+            "When would the malware also be a data breach?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.classifying-occurrences.card-plain": 1,
+        "isc-incident-response.classifying-occurrences.card-example": 1,
+        "isc-incident-response.classifying-occurrences.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.escalation-criteria",
+      "hash": "e9b0787e3971",
+      "answers": [
+        {
+          "id": "isc-incident-response.escalation-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone on duty has to decide at 3 a.m. whether to wake the boss. These five questions make the decision, so that it does not depend on who is on duty or how nervous they are.\n\nWhat is harmed, or about to be? How far does it reach? How sensitive is the data? Might the law require us to tell someone? What does it do to the business? Nobody needs complete answers. One serious yes, such as exposed patient records, can be enough to make the call.",
+          "followups": [
+            "What happens right after an event is escalated?",
+            "How do these criteria relate to severity levels?",
+            "Who should write the escalation criteria?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.escalation-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Two alerts reach Cub Co.'s analyst. Thirty office computers keep showing ads from an unwanted browser add-on. None holds customer data, and everyone is still working. The other alert is about a single file: an unfamiliar account opened the bank details of 4,000 customers.\n\nBy number of machines, the first looks bigger. But the second involves sensitive data, may set off a duty to notify, and could drive customers away. The analyst escalates it at once and sends the first to the help desk as a cleanup job.",
+          "followups": [
+            "Which criterion weighs most in the second alert?",
+            "What severity would each alert get?",
+            "What if the 30 computers were payroll machines?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.escalation-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With no written criteria, escalation depends on nerve. A junior analyst who is unsure, and afraid to wake an executive over nothing, waits until morning while ransomware spreads. Another calls everyone about everything, until nobody picks up.\n\nThe legal question is the one technicians tend to overlook. A small leak of personal data can look minor on a screen and still start a deadline, such as the GDPR's 72 hours. If nobody asks on the first day, that deadline may pass before the company's lawyers have heard about the leak.",
+          "followups": [
+            "Which notification deadlines should the analyst know?",
+            "What if the person to call cannot be reached?",
+            "How can a CPA test whether escalation worked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.escalation-criteria.card-plain": 1,
+        "isc-incident-response.escalation-criteria.card-example": 1,
+        "isc-incident-response.escalation-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.incident-severity-levels",
+      "hash": "a4302264f949",
+      "answers": [
+        {
+          "id": "isc-incident-response.incident-severity-levels.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions set the level: how sure are we that they got in, and how bad could it get?\n\nThe quarantined malware was caught, so there is nothing left to do but note it. The hijacked administrator account has the power to do enormous harm, and there may still be time to stop it if people move now. The ransomware has already stopped the business. Each label carries a speed: a line in the log, a team within the hour, or everyone at once.",
+          "followups": [
+            "Can an incident's severity change later?",
+            "What response does a medium incident get?",
+            "Who gets notified for a critical incident?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.incident-severity-levels.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries rates four things in one week:\n\n- Antivirus removes a bad download: **low**. Logged.\n- A server sends far more data than usual overnight, cause unknown: **medium**. Investigated within hours.\n- An outsider is using a system administrator's account: **high**. The team is called within the hour.\n- The order database is encrypted by ransomware, and sales have stopped: **critical**. Everyone, now.\n\nThe analysts then find that the overnight traffic was an intruder copying files, so Panda raises that one too. A rating is a first judgment, and it changes with the facts.",
+          "followups": [
+            "What level should the overnight traffic get now?",
+            "Which of these might require legal notices?",
+            "What if two critical incidents happen at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.incident-severity-levels.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Rate too low, and a hijacked administrator account sits in Monday's queue while the attacker creates spare accounts and deletes logs. Rate too high, and the team spends its nights on quarantined files and is exhausted when the real attack comes.\n\nResponse targets hang on the level as well. If incidents are not rated by the written scheme, nobody can say whether the response was on time. Customers who were promised quick handling then have no way to hold the company to it, and an auditor has nothing to measure against.",
+          "followups": [
+            "How does an auditor test severity ratings?",
+            "What finding results if incidents are never rated?",
+            "Where are the response targets written down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.incident-severity-levels.card-plain": 1,
+        "isc-incident-response.incident-severity-levels.card-example": 1,
+        "isc-incident-response.incident-severity-levels.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.incident-vs-breach",
+      "hash": "97df2c058368",
+      "answers": [
+        {
+          "id": "isc-incident-response.incident-vs-breach.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Incident\" is the security team's word. \"Breach\" is the law's. An incident means that something went wrong or is about to. A breach means that what went wrong fits the definition in a particular law, usually because people's personal data was involved.\n\nDuties come with the second word. A website knocked offline for an afternoon is trouble that the company can handle by itself. Once personal data is affected, someone outside, such as a regulator or the people in the records, may have a right to hear about it.",
+          "followups": [
+            "How does HIPAA define a breach?",
+            "Can data be breached without being stolen?",
+            "Which exceptions does HIPAA allow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.incident-vs-breach.card-example.v1",
+          "preset": "card-example",
+          "text": "Attackers flood Grizzly Inc.'s public website with traffic, and it goes down for six hours. The site holds no personal data. That is an **incident, not a breach**, and no breach law requires a notice.\n\nA month later, someone gets into Grizzly's HR system and copies the names and Social Security numbers of 900 employees. That is an **incident and a breach**, and state laws will likely require Grizzly to tell those employees. The first attack was the noisier one. The second is the one that sends letters.",
+          "followups": [
+            "What if the HR files had been encrypted?",
+            "Would the GDPR apply to the second attack?",
+            "Who else might Grizzly have to notify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.incident-vs-breach.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Miss a breach, and people whose data was stolen are never told. They cannot watch their accounts or change a password, and the company faces penalties on top of the attack. Call everything a breach, and the company alarms thousands of customers and a regulator over something that touched nobody's data.\n\nEach law also draws the line in its own place. One event may be a breach under the GDPR and not under a state's statute. So the question has to be asked once for each law that applies, by someone who has read it.",
+          "followups": [
+            "Which notification deadlines apply to breaches?",
+            "Who on the response team makes this call?",
+            "Must breaches that need no notice be documented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.incident-vs-breach.card-plain": 1,
+        "isc-incident-response.incident-vs-breach.card-example": 1,
+        "isc-incident-response.incident-vs-breach.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.incident-common-criteria",
+      "hash": "cccfbe58585a",
+      "answers": [
+        {
+          "id": "isc-incident-response.incident-common-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The four read like a story told in order. Notice that something is odd. Decide whether it is serious. Deal with it. Get back to normal.\n\nEach is a separate ability, and a company can have one without the next. Some collect alerts that nobody judges, which is the first without the second. Others can stop an attack but have no tested way to rebuild afterward. A SOC 2 examination asks about all four, because customers are protected only if the chain holds from end to end.",
+          "followups": [
+            "How does the SOC 2 wording differ from NIST's?",
+            "Which criterion covers telling customers?",
+            "Are these criteria part of every SOC 2 report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.incident-common-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "At 2 a.m., one of claims processor Kodiak Co.'s servers starts sending data abroad.\n\n- The monitoring tool flags the odd traffic as a possible security event: **CC7.2**.\n- An analyst finds a stolen account behind it and declares an incident: **CC7.3**.\n- The team cuts the server off, removes the intruder, and tells the affected clients: **CC7.4**.\n- It rebuilds the server from a clean backup and checks it: **CC7.5**.\n\nHad the flag sat unread until Thursday, the tool would have done its part, and Kodiak would have fallen short at the second step.",
+          "followups": [
+            "What evidence would show that CC7.3 was met?",
+            "What if the backup had been infected too?",
+            "How are these tested if nothing happened all year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.incident-common-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A customer who hands its data to a service organization cannot watch what happens there. These criteria tell the reader of a SOC 2 report which link is weak. Trouble under monitoring means that attacks may go unseen. Trouble under recovery means that an outage could drag on for days.\n\nFor the company, the split keeps repairs honest. Buying another detection tool does nothing for a firm whose real problem is that nobody judges the alerts it already has. Its customers stay exposed while the budget is spent.",
+          "followups": [
+            "What do the other CC7 controls look like in practice?",
+            "How do the CSF 2.0 Functions line up with these?",
+            "Could one failure affect more than one criterion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.incident-common-criteria.card-plain": 1,
+        "isc-incident-response.incident-common-criteria.card-example": 1,
+        "isc-incident-response.incident-common-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.ransomware-as-gdpr-breach",
+      "hash": "19ba8bdd189c",
+      "answers": [
+        {
+          "id": "isc-incident-response.ransomware-as-gdpr-breach.card-plain.v1",
+          "preset": "card-plain",
+          "text": "People hear \"breach\" and picture data being stolen. The GDPR protects more than secrecy. It also cares whether the data is correct and whether it is there when it is needed.\n\nLocked files fail that last test. The company was trusted to look after the records and can no longer get at them, and for the people described in them, that can hurt as much as a leak. The public website is different only because it held nobody's personal data. Look at what happened to personal data, not at whether it left.",
+          "followups": [
+            "Must this breach be reported within 72 hours?",
+            "Does having good backups change the answer?",
+            "How does HIPAA's definition of a breach differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.ransomware-as-gdpr-breach.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has European customers and a bad month:\n\n- A technician runs the wrong command and wipes the only copy of 2,000 customer files. There was no attacker and no leak, and it is still a **personal data breach**: accidental loss and destruction count.\n- An intruder changes the delivery addresses in some accounts but copies nothing: **breach**, because alteration counts too.\n- Attackers overload Koala's public store-hours page until it goes down. It holds no personal data: **incident only**.",
+          "followups": [
+            "Which of these must Koala document?",
+            "Would Koala have to tell the customers directly?",
+            "What if the wiped files could be restored in an hour?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.ransomware-as-gdpr-breach.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that asks only \"was anything stolen?\" answers no, files nothing, and may let the 72-hour deadline run out. The attack then costs it twice: once to rebuild its systems, and again for the missed notice.\n\nThe people in the records have a real stake as well. A clinic that cannot open its files may have to cancel treatment, and a customer may lose the only proof of a payment. Once the authority knows, someone outside the company is asking how those people will be looked after and why no usable backup existed.",
+          "followups": [
+            "When does a breach not need to be reported?",
+            "What must the notice to the authority say?",
+            "When do the affected people have to be told?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.ransomware-as-gdpr-breach.card-plain": 1,
+        "isc-incident-response.ransomware-as-gdpr-breach.card-example": 1,
+        "isc-incident-response.ransomware-as-gdpr-breach.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.cyber-insurance-role",
+      "hash": "2311b54418d2",
+      "answers": [
+        {
+          "id": "isc-incident-response.cyber-insurance-role.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Fire insurance does not stop a fire. It pays for part of the damage afterward, and only on the policy's terms. Cyber insurance is the same.\n\n\"Transfers\" is about money. Some of the cost moves to the insurer in return for a premium. The outage, the leaked records, and the angry customers all stay with the company. \"Shares\" may be the better word, because after limits, retentions, and exclusions, the company keeps a piece of the bill as well.",
+          "followups": [
+            "What controls do insurers usually require?",
+            "What costs do cyber policies typically cover?",
+            "What common losses are excluded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.cyber-insurance-role.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. buys a cyber policy with a $2,000,000 limit and, feeling safe, drops its plan to improve its backups. Ransomware then shuts its warehouse for nine days. The loss comes to $3,100,000.\n\nThe insurer pays at most $2,000,000, so Grizzly bears at least $1,100,000. It also misses its largest customer's delivery date, and that customer does not come back. The policy moved some of the cost. It did not bring the warehouse back one hour sooner, which better backups might have done.",
+          "followups": [
+            "What could reduce the $2,000,000 further?",
+            "Would lost future sales be covered?",
+            "Could dropping the backups endanger the claim?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.cyber-insurance-role.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treating a policy as protection changes how people behave. Money for updates and training gets cut because \"we have insurance,\" and an attack becomes more likely. When it comes, the claim may be refused, because the controls that were dropped were conditions of the policy.\n\nThe company then has neither a defense nor a payment, and its owners and employees absorb the loss. Insurance is at its best for what is left after sensible controls: the rare, large loss that the company could not survive paying alone.",
+          "followups": [
+            "How should a company choose its policy limit?",
+            "Where does insurance fit in the response plan?",
+            "Which other risk responses are there?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.cyber-insurance-role.card-plain": 1,
+        "isc-incident-response.cyber-insurance-role.card-example": 1,
+        "isc-incident-response.cyber-insurance-role.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.failed-logins-then-success",
+      "hash": "15fd46113748",
+      "answers": [
+        {
+          "id": "isc-incident-response.failed-logins-then-success.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three thousand failures in ten minutes is no forgetful employee. Nobody types that fast, so a program is trying passwords one after another. Each failure alone is only an event. The success at the end changes everything: the program has probably found a password that works, from an address the company does not recognize.\n\nNothing is proven missing yet. But someone who is very likely an attacker may now be inside payroll, and waiting for proof means giving them time.",
+          "followups": [
+            "What is credential stuffing?",
+            "What if all 3,000 attempts had failed?",
+            "What should be done first after escalating?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.failed-logins-then-success.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s expense system shows two patterns. On Monday, one employee fails five times from the office, calls the help desk for a reset, and signs in. That is an **event**.\n\nOn Tuesday, 800 usernames each fail once or twice within minutes, and then three succeed, all from one unfamiliar foreign address. That looks like credential stuffing, in which passwords stolen from some other site are tried here. It is an **incident**. Kodiak locks the three accounts, ends their sessions, and checks what each one opened.",
+          "followups": [
+            "How would multi-factor authentication have helped Kodiak?",
+            "What severity level would Tuesday's pattern get?",
+            "Which logs should Kodiak preserve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.failed-logins-then-success.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Payroll holds Social Security numbers, bank accounts, and salaries, and someone inside it may be able to redirect people's pay. Each hour gives an attacker more to copy or change, and employees may first learn of it when their pay does not arrive.\n\nThe alert is easy to misread, too. An alarm that only counts failures goes quiet once a login works, so the log looks calmer just as the danger peaks. The rule worth having looks for the whole sequence: many failures and then a success.",
+          "followups": [
+            "How does a SIEM link events like these?",
+            "Could this trigger a duty to notify employees?",
+            "What if the unknown address belonged to a traveling employee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.failed-logins-then-success.card-plain": 1,
+        "isc-incident-response.failed-logins-then-success.card-example": 1,
+        "isc-incident-response.failed-logins-then-success.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.first-vs-third-party-coverage",
+      "hash": "3b5557254c2c",
+      "answers": [
+        {
+          "id": "isc-incident-response.first-vs-third-party-coverage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It works like a car policy: one part repairs your own car, and another pays the person you hit. You, the insured, are the first party. Whoever comes after you for money is the third.\n\nSo ask whose loss is being paid. Your investigators, your lost sales, and your letters to customers are your own bills. A customer's lawsuit is somebody else's claim against you. One attack often produces both kinds, and a policy that covers only one leaves the rest of the trouble with you.",
+          "followups": [
+            "Are ransom payments first-party or third-party?",
+            "Can a policy cover regulatory fines?",
+            "Does the retention apply to both kinds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.first-vs-third-party-coverage.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s online store is hacked. Its bills:\n\n| Bill | Amount | Coverage |\n|---|---:|---|\n| Forensic firm | $120,000 | First-party |\n| Letters to customers | $60,000 | First-party |\n| Sales lost during the outage | $90,000 | First-party |\n| Settling a customer lawsuit | $400,000 | Third-party |\n| Payment card assessment | $75,000 | Third-party |\n\nBear's policy has first-party coverage only. At best, it helps with $270,000 and leaves Bear to pay the other $475,000.",
+          "followups": [
+            "What would a waiting period do to the lost sales?",
+            "Who pays Bear's lawyers in the lawsuit?",
+            "Could a sub-limit cut these payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.first-vs-third-party-coverage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lawsuits tend to arrive long after the systems are fixed, when the company thinks that the worst is over. A manager who saw \"cyber coverage\" on the front page, and never checked for claims by others, finds out about the gap when the papers are served.\n\nThe reverse gap hurts sooner. A small online seller with only liability coverage can defend a lawsuit and still run out of cash in the second week of an outage, because nobody is replacing its lost sales. Suppliers and staff then go unpaid.",
+          "followups": [
+            "How does a company estimate how much coverage it needs?",
+            "What do cyber policies commonly exclude?",
+            "Must the insurer approve the lawyers and investigators?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.first-vs-third-party-coverage.card-plain": 1,
+        "isc-incident-response.first-vs-third-party-coverage.card-example": 1,
+        "isc-incident-response.first-vs-third-party-coverage.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.insurer-required-controls",
+      "hash": "ae1c4f38469d",
+      "answers": [
+        {
+          "id": "isc-incident-response.insurer-required-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The premium buys a promise that comes with conditions. The insurer set its price on the understanding that multi-factor authentication, which asks for a second proof beyond the password, was switched on. It was not, so the insurer was carrying a bigger risk than it had agreed to.\n\nPaying on time keeps one promise and does not excuse breaking another. Imagine a home policy priced for a house with a burglar alarm that was never installed. Prompt notice is a condition as well, not a courtesy.",
+          "followups": [
+            "Which controls do insurers commonly require?",
+            "What if the control lapsed for only a week?",
+            "Who should tell the insurer about an incident?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.insurer-required-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s policy requires offline backups, and Cub states on its renewal form that it keeps them. It did, until a technician stopped them in March to free up storage. In August, ransomware destroys its files. The insurer asks for the backup logs, finds nothing after March, and refuses to pay for restoring the data.\n\nCub also waited five weeks to call, although the policy asks for immediate notice, and that puts the rest of the claim at risk. Nobody lied. Nobody had been given the job of checking that the form stayed true.",
+          "followups": [
+            "How could Cub have caught the lapse in March?",
+            "Might other parts of the claim still be paid?",
+            "Which part of the response plan failed here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.insurer-required-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The company finds out that it has no coverage in the worst week of its life, with systems down and forensic bills arriving. Money it was counting on is not coming, and the owners make up the difference.\n\nThe cause can be quite ordinary. Finance signed the form, IT never saw it, and the control lapsed. So one person should own the list of required controls and check it through the year. The insurer's number belongs in the response plan, because nobody goes looking for the policy in the middle of an attack.",
+          "followups": [
+            "How often do insurers ask about controls?",
+            "What other policy terms reduce a payment?",
+            "Does the insurer choose the forensic firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.insurer-required-controls.card-plain": 1,
+        "isc-incident-response.insurer-required-controls.card-example": 1,
+        "isc-incident-response.insurer-required-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.retention-sub-limit-waiting-period",
+      "hash": "33c7ba6c8464",
+      "answers": [
+        {
+          "id": "isc-incident-response.retention-sub-limit-waiting-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The headline limit is the most a policy could ever pay. Each of these three terms takes a bite out of it.\n\nThe retention comes off the front: the first dollars are yours, as with a car deductible. The sub-limit lowers the ceiling for one kind of loss, such as ransom payments, whatever the overall limit says. The waiting period is a deductible measured in time. The insurer starts counting lost income only after the outage has lasted so many hours.",
+          "followups": [
+            "Does a sub-limit add to the overall limit?",
+            "Can one claim involve all three terms?",
+            "What waiting period suits an online retailer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.retention-sub-limit-waiting-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s $1,000,000 policy has a $30,000 retention on costs, a $100,000 sub-limit on ransom payments, and a 10-hour waiting period for lost income. Koala pays a $250,000 ransom, and its store is down for 9 hours.\n\n- **Ransom:** $250,000 - $30,000 = $220,000, but the sub-limit stops the payment at **$100,000**.\n- **Lost income:** the outage ended before the waiting period did, so **nothing**.\n\nKoala bears $150,000 of the ransom and all 9 hours of lost sales, with a policy that says \"$1,000,000\" on the front.",
+          "followups": [
+            "What if the store had been down for 30 hours?",
+            "Would forensic costs fall under the sub-limit?",
+            "Which term should Koala try to renegotiate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.retention-sub-limit-waiting-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Owners remember the big number and plan around it. After an attack, the check is a fraction of what they expected, and the gap has to come out of cash on the day they have the least of it.\n\nThe terms also fit some businesses badly. A store that sells only online can lose its best night of the year inside a 12-hour waiting period, while an office that can work on paper for a day barely notices one. The time to compare the terms with the company's own likely losses is before it signs.",
+          "followups": [
+            "How does a business impact analysis help here?",
+            "How is a payment worked out step by step?",
+            "Which losses do policies exclude entirely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.retention-sub-limit-waiting-period.card-plain": 1,
+        "isc-incident-response.retention-sub-limit-waiting-period.card-example": 1,
+        "isc-incident-response.retention-sub-limit-waiting-period.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.cyber-insurance-exclusions",
+      "hash": "c4dfd2b9511d",
+      "answers": [
+        {
+          "id": "isc-incident-response.cyber-insurance-exclusions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Insurers cover bad luck, and they step back from three kinds of loss. Some are too big for any insurer to carry, such as a war or a failed power grid. Some had already started when you bought the policy. And some you brought on yourself, on purpose or by dropping safeguards you had agreed to keep.\n\nThe middle one is trickier than it sounds. An intruder can be inside for months before anyone notices, so a break-in discovered this week may have begun before the policy did.",
+          "followups": [
+            "Why are some state-backed attacks excluded?",
+            "What if one employee caused the loss on purpose?",
+            "How would the insurer date the start of an incident?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.cyber-insurance-exclusions.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries buys a policy that starts on July 1. In September, it discovers that customer data is being stolen, and the forensic report traces the break-in to May 20. The incident began before the policy did, so the insurer may refuse the claim, although Panda knew nothing until September.\n\nHad the break-in come on July 5, that exclusion would not apply. The insurer would still look at the others, such as whether Panda had kept the required controls running all summer.",
+          "followups": [
+            "Could an earlier policy cover the May break-in?",
+            "What evidence dates a break-in?",
+            "What should Panda check before buying a policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.cyber-insurance-exclusions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company usually meets these after the money is spent. It has hired investigators and lawyers, expecting to be repaid, and a clause it never read says otherwise.\n\nSome exclusions can be managed. Keeping the required controls running is within the company's power, and so is asking before it buys how the policy treats state-backed attacks. Others cannot. Nobody can prevent a power grid from failing, so the company needs its own answer to that, such as cash in reserve, a second site, or a way to work without the network.",
+          "followups": [
+            "Which required controls most often cause trouble?",
+            "Does late notice work like an exclusion?",
+            "Who in the company should read the policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.cyber-insurance-exclusions.card-plain": 1,
+        "isc-incident-response.cyber-insurance-exclusions.card-example": 1,
+        "isc-incident-response.cyber-insurance-exclusions.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.cyber-claim-computation",
+      "hash": "8acb338fe0bb",
+      "answers": [
+        {
+          "id": "isc-incident-response.cyber-claim-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The policy shares the bill, and it splits the two losses in different ways. For the money spent on investigators, the company pays the first $40,000, and the insurer pays the rest. For the sales lost during the outage, the company absorbs the first 8 hours, and the insurer covers the hours after that.\n\nSo each loss is worked out by its own rule, and then the two are added. The $40,000 is taken off only once, because lost income has its own kind of deductible, counted in hours.",
+          "followups": [
+            "What if the outage had lasted only 6 hours?",
+            "How would a sub-limit on forensics change this?",
+            "Why do policies use hours for lost income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.cyber-claim-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the retention off the costs.** $190,000 - $40,000 = $150,000.\n2. **Count the covered hours.** 20 - 8 = 12 hours.\n3. **Price those hours.** 12 × $5,000 = $60,000.\n4. **Add the two.** $150,000 + $60,000 = **$210,000**.\n\nAs a check, the whole loss is $190,000 + (20 × $5,000) = $290,000. The company keeps $290,000 - $210,000 = $80,000: the $40,000 retention and 8 hours at $5,000.\n\nThe usual slip is to pay for all 20 hours because the outage outlasted the 8. That gives $250,000. The waiting period is not a test to pass, and the first 8 hours are never paid.",
+          "followups": [
+            "What if the policy limit were $200,000?",
+            "What would a 12-hour waiting period pay?",
+            "What if the outage had lasted two days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.cyber-claim-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "That $80,000 has to come from somewhere, in the same week as the outage. A company that expected its policy to cover \"the loss\" may have no cash set aside, and it ends up borrowing or paying its suppliers late.\n\nWorking through a claim in advance also shows which term is worth paying to change. In an outage like this one, cutting the wait from 8 hours to 2 would be worth 6 × $5,000 = $30,000. Finance can weigh that against a higher premium now, instead of learning the terms from the insurer's letter.",
+          "followups": [
+            "What information does the insurer need for a claim?",
+            "Which costs count as covered costs?",
+            "Could the insurer still refuse to pay all of it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.cyber-claim-computation.card-plain": 1,
+        "isc-incident-response.cyber-claim-computation.card-steps": 1,
+        "isc-incident-response.cyber-claim-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.response-plan-contents",
+      "hash": "e1b766db8020",
+      "answers": [
+        {
+          "id": "isc-incident-response.response-plan-contents.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The plan answers in advance the questions people ask in a panic. What counts as an emergency? Who is in charge? How bad is this? How do we stop it? Whom do we call, and by when? What do we write down? And afterward, what did we learn?\n\nA fire drill works because everyone has settled where to go before there is smoke. The plan does that for an attack. Midnight, with the systems failing, is a poor time to be working out who may take the online store down.",
+          "followups": [
+            "Who has to approve the plan?",
+            "Which legal deadlines should the plan list?",
+            "How is the plan tested before an incident?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.response-plan-contents.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s plan has 40 pages on how to detect and remove malware. Ransomware hits on a Saturday. The technicians know what to do, but nobody knows who may take the web store offline, so it stays up for five hours while they search for someone to ask. The lawyers hear about it on Wednesday, after the GDPR's 72 hours for its European customers' data have passed.\n\nThe technical steps were fine. The plan lacked two parts: **roles**, which would have named who decides, and **timelines**, which would have listed the legal deadline.",
+          "followups": [
+            "Which role should have called the lawyers?",
+            "Is the missing part a design deficiency?",
+            "What should Grizzly add about evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.response-plan-contents.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Gaps in the plan show up at the worst moment. Without named roles, two people give opposite orders, or nobody gives any. Without a section on evidence, someone wipes a server to get it working again, and the company can never prove what was taken, to a court or to its insurer. Without deadlines, the notice goes out late, and a fine is added to the damage.\n\nCustomers pay as well. Every hour spent settling who is in charge is another hour in which their records can be copied.",
+          "followups": [
+            "How detailed should the response steps be?",
+            "What does the communication section cover?",
+            "How does a CPA test whether the plan was followed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.response-plan-contents.card-plain": 1,
+        "isc-incident-response.response-plan-contents.card-example": 1,
+        "isc-incident-response.response-plan-contents.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.response-plan-upkeep",
+      "hash": "c11ff61520de",
+      "answers": [
+        {
+          "id": "isc-incident-response.response-plan-upkeep.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A plan written three years ago names people who have left and systems that have been replaced, so somebody has to keep it alive.\n\nSenior management approves it because it hands out authority, such as who may shut down a system that earns money, and because it needs a budget. Testing shows whether it works without waiting for a real attack. In a tabletop exercise, the team sits together and talks through a made-up incident, step by step. And each real incident teaches something the authors did not foresee.",
+          "followups": [
+            "Who should take part in a tabletop exercise?",
+            "What does a post-incident review produce?",
+            "How would an auditor check that the plan is current?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.response-plan-upkeep.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. holds a tabletop exercise: \"It is Sunday, and all our files are encrypted. What do you do?\" Within ten minutes, the team learns that the incident commander named in the plan retired in the spring, and that the contact list is stored on a server that, in the story, is locked. Koala fixes both on Monday.\n\nIn October, a real attack comes in through a vendor's login. The response goes well, but the plan said nothing about vendors. The review afterward adds a step, and senior management approves the new version.",
+          "followups": [
+            "Where should Koala keep its contact list?",
+            "What if Koala had skipped the October update?",
+            "What evidence of the exercise should Koala keep?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.response-plan-upkeep.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An untested plan gives false comfort. Directors and customers are told that one exists, and it fails on its first real use because of a wrong phone number. The price is hours of extra outage.\n\nFailing to update it after an incident is worse. The company has already paid for the lesson, and the same weakness stays open to the next attacker. And if senior management never approved the plan, the person who tries to use it at 3 a.m. may find that nobody accepts their authority to take a system down.",
+          "followups": [
+            "What are signs that a plan exists only on paper?",
+            "What counts as a significant incident?",
+            "Is a missing post-incident review a deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.response-plan-upkeep.card-plain": 1,
+        "isc-incident-response.response-plan-upkeep.card-example": 1,
+        "isc-incident-response.response-plan-upkeep.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.incident-commander",
+      "hash": "74dc453e36eb",
+      "answers": [
+        {
+          "id": "isc-incident-response.incident-commander.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At a big fire, one chief stands outside and decides whether to call for more engines, while a captain leads the crew inside. Nobody could do both jobs well at once.\n\nAn attack is the same. The person tracing an intruder through a server cannot also weigh the whole situation, find money for outside help, and decide when the executives need to be woken. So the commander settles the big questions, and the team lead runs the work at the keyboards.",
+          "followups": [
+            "Who does the incident commander report to?",
+            "What does executive management decide?",
+            "Can one person hold both roles in a small company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.incident-commander.card-example.v1",
+          "preset": "card-example",
+          "text": "Attackers are inside Polar Inc.'s network. Priya, the **response team lead**, assigns analysts to trace the stolen accounts, disconnect servers, and examine the malware. The work shows that the intruder has reached the billing system, and that stopping them means taking billing offline for a day.\n\nThat is more than a technical choice, so Priya takes it to Marcus, the **incident commander**. Marcus brings in an outside forensic firm and escalates the shutdown to the executives, who approve it. Priya's team then carries it out.",
+          "followups": [
+            "Why does the shutdown go to the executives?",
+            "What if Marcus could not be reached?",
+            "Who tells Polar's customers about the outage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.incident-commander.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With nobody in overall charge, everyone works hard at something different. One analyst restores a server that another is still examining, the evidence is lost, and two executives hear two stories. If the team lead does both jobs, the technical work stops each time somebody wants an update.\n\nOutside specialists cost money, and someone needs clear authority to say yes to them quickly. An hour spent looking for that person is one more hour for the attacker, and for the customers whose data is within reach.",
+          "followups": [
+            "When does the commander activate the team?",
+            "Who else belongs on the response team?",
+            "How can an auditor confirm people knew their roles?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.incident-commander.card-plain": 1,
+        "isc-incident-response.incident-commander.card-example": 1,
+        "isc-incident-response.incident-commander.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.legal-hr-communications-roles",
+      "hash": "91a6a7d0661c",
+      "answers": [
+        {
+          "id": "isc-incident-response.legal-hr-communications-roles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An attack looks like a computer problem, but much of the lasting damage comes from what people say, sign, and forget to keep.\n\nLawyers know who has to be told, by when, and which records must not be thrown away. The communications team sees to it that customers hear one true story instead of five guesses. Human resources steps in when the person behind it may be an employee, because there are right and wrong ways to question, suspend, or accuse someone.",
+          "followups": [
+            "Who decides when to involve each of them?",
+            "What does executive management do meanwhile?",
+            "When is outside counsel brought in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.legal-hr-communications-roles.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. discovers that a warehouse supervisor has been selling customer lists. The analysts trace the downloads, and then others take over:\n\n- **Legal counsel** works out which customers must be notified and orders the supervisor's laptop to be kept untouched.\n- **Human resources** suspends the supervisor under company rules and sits in on the interview.\n- **Communications** writes to the customers and answers a reporter's call.\n\nHad the thief been an outsider, human resources would have had little to do. The other two would have been needed just the same.",
+          "followups": [
+            "Why keep the laptop untouched?",
+            "What should the letter to customers say?",
+            "Would the insurer need to hear about this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.legal-hr-communications-roles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave these people out, and skilled technicians can do harm without knowing it. One wipes the laptop that was the main evidence. A manager fires a suspect on the spot, who turns out to be innocent and sues. An engineer tells a customer that \"only a few records\" were taken, the number turns out to be 80,000, and nobody believes the next announcement.\n\nMistakes like these can cost more than the break-in, and they are hard to take back. That is why the plan names these roles before anything happens.",
+          "followups": [
+            "What evidence rules should technicians know?",
+            "Who may speak to the media during an incident?",
+            "How do insiders change an investigation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.legal-hr-communications-roles.card-plain": 1,
+        "isc-incident-response.legal-hr-communications-roles.card-example": 1,
+        "isc-incident-response.legal-hr-communications-roles.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.out-of-band-communication",
+      "hash": "13ae39604f84",
+      "answers": [
+        {
+          "id": "isc-incident-response.out-of-band-communication.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You would not plan how to catch a burglar over a phone the burglar is tapping. If the attacker controls email, every message about the investigation goes to them too. They learn what has been found and which account will be closed next.\n\nSo the team moves somewhere the attacker cannot be: phones and services that have nothing to do with the company's network. The phone numbers have to be on paper or already in those phones, because a contact list stored on the broken system helps nobody.",
+          "followups": [
+            "Who decides to switch to the backup channel?",
+            "Is a company chat tool safe to use?",
+            "How should the backup channel be tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.out-of-band-communication.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s team finds an intruder and emails its plan: \"We close the backup account at 6 p.m.\" At 5:40, the intruder, who is reading that mailbox, opens two new accounts and deletes the logs. At 6, the team shuts a door that nobody uses anymore.\n\nAfterward, Bear's plan names a group chat hosted outside its network, reached on company phones, and a printed call list. In the next exercise, the team has to use them, and it turns out that two members never signed up. That was a cheap day to find out.",
+          "followups": [
+            "What should Bear say in normal email meanwhile?",
+            "Who belongs on the printed call list?",
+            "What can Bear do about the deleted logs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.out-of-band-communication.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Tipping off an attacker can undo weeks of careful work. They may hide deeper, destroy evidence, or set off ransomware early, and customers lose data that was about to be saved.\n\nEven with no spy in the mailbox, the channel may simply be dead. When ransomware takes down email and phones together, a team with no alternative cannot reach its own members, its lawyer, or its insurer. The first hours, when cutting off the attacker does the most good, are spent hunting for phone numbers.",
+          "followups": [
+            "What other preparation speeds up the first hours?",
+            "Does the insurer need its own contact route?",
+            "Should employees be told what is happening?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.out-of-band-communication.card-plain": 1,
+        "isc-incident-response.out-of-band-communication.card-example": 1,
+        "isc-incident-response.out-of-band-communication.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.hipaa-discovery-date",
+      "hash": "204e500c6f24",
+      "answers": [
+        {
+          "id": "isc-incident-response.hipaa-discovery-date.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is when the clinic knew, and a clinic knows things through its people. The clerk does not count, because the rule leaves out the person who committed the breach, who may well keep quiet about it. The coworker does count. Once the coworker noticed, on May 5, the clinic is treated as knowing.\n\nMay 20 is only when the news reached the right desk. If that started the clock, an office that passed messages along slowly would earn itself extra time.",
+          "followups": [
+            "What is the last day to notify here?",
+            "What does reasonable diligence require?",
+            "When may a clinic delay its notice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.hipaa-discovery-date.card-example.v1",
+          "preset": "card-example",
+          "text": "At Polar Clinic, a temporary worker looks through a neighbor's medical chart on March 1. No one sees it happen. Polar's policy calls for a review of access logs at the end of each month, and the March review would have shown it. But nobody does that review until July.\n\nNobody else knew before July. Still, reasonable diligence would have found the breach by March 31, so it may be treated as discovered then. In that case, the 60 days ran out on May 30, more than a month before anyone looked.",
+          "followups": [
+            "Whom must Polar notify about one patient?",
+            "Would it matter if a contractor had noticed?",
+            "What finding would an auditor report about the reviews?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.hipaa-discovery-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A clinic that counts from May 20 believes it has until July 19, when the outer limit is July 4. Its letters go out two weeks late, and it faces penalties over a deadline it thought it had met.\n\nPatients carry the delay. Each day without a letter is a day they do not know that their diagnosis or insurance number is in the wrong hands, so they cannot watch for misuse. That is why training has to reach everyone on staff. The person who notices a mistake must know to report it the same day.",
+          "followups": [
+            "Does the GDPR clock start the same way?",
+            "When must HHS and the media be told?",
+            "What if the risk assessment shows low probability of compromise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.hipaa-discovery-date.card-plain": 1,
+        "isc-incident-response.hipaa-discovery-date.card-example": 1,
+        "isc-incident-response.hipaa-discovery-date.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.gdpr-incomplete-facts",
+      "hash": "2c5520a330cb",
+      "answers": [
+        {
+          "id": "isc-incident-response.gdpr-incomplete-facts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The regulator would rather have a rough report on time than a perfect one late. Hardly anyone knows everything three days after a break-in, and the GDPR does not expect it. So send what you have: what happened, roughly how many people are affected, what may follow, what you are doing about it, and whom to call. Then send the rest as the investigation finds it.\n\nThe 72 hours start when the company becomes aware of the breach, not when it finishes looking into it.",
+          "followups": [
+            "When is no notice to the authority required?",
+            "When must the affected people be told?",
+            "What must the record of a breach include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.gdpr-incomplete-facts.card-example.v1",
+          "preset": "card-example",
+          "text": "On Thursday at 2 p.m., Panda Industries becomes aware that an intruder copied files from its European customer system. By Sunday morning, it knows which system was reached but not how many customers were affected: somewhere between 3,000 and 10,000. Two analysts want to wait until Tuesday for the exact count.\n\nPanda notifies the authority on Sunday morning, inside the 72 hours, with the range, the likely consequences, the steps taken so far, and a contact. On Tuesday, it sends the final figure, 6,200. Waiting for that would have missed the deadline.",
+          "followups": [
+            "What if Panda's estimate had been far off?",
+            "Which role should send the notice?",
+            "Would encrypted files have changed Panda's duties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.gdpr-incomplete-facts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Waiting for all the facts feels responsible, and it turns one problem into two: the breach, which may not be the company's fault, and the missed deadline, which is. A fine can follow the second even when the attack itself was handled well.\n\nWriting down every breach, reported or not, pays off as well. When a customer or the authority asks a year later why a smaller breach was never reported, the company can show what it knew and why it judged the risk to people to be unlikely. Without that record, it looks like something hidden.",
+          "followups": [
+            "How does HIPAA's timing compare?",
+            "What does \"without undue further delay\" mean?",
+            "How should the response plan handle phased notices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.gdpr-incomplete-facts.card-plain": 1,
+        "isc-incident-response.gdpr-incomplete-facts.card-example": 1,
+        "isc-incident-response.gdpr-incomplete-facts.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.encryption-and-notification",
+      "hash": "189c51c4f464",
+      "answers": [
+        {
+          "id": "isc-incident-response.encryption-and-notification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A locked box that nobody can open has not given away its contents. If the thief has the laptop but not the key, the records on it are unreadable, so there is nothing to warn patients about.\n\nTape the key to the lid, and the lock means nothing. That is why \"was it encrypted?\" is only half of the question after a loss. The other half is \"where was the key?\", and the answer to that decides what the encryption was worth.",
+          "followups": [
+            "What does \"unsecured\" information mean under HIPAA?",
+            "Does the same reasoning apply under the GDPR?",
+            "Does the loss still have to be documented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.encryption-and-notification.card-example.v1",
+          "preset": "card-example",
+          "text": "Two laptops are stolen from Polar Clinic in one week. Both drives are encrypted as the HHS guidance specifies.\n\nThe first nurse's password was nowhere near the laptop, so the information is still secured, and no HIPAA notice is due. The second nurse had written the password on a sticky note inside the case. That laptop is treated as unencrypted, and Polar has to notify its patients unless a documented risk assessment shows a low probability that their information was compromised. The theft was the same, and one sticky note made the difference.",
+          "followups": [
+            "What would the risk assessment consider?",
+            "How can Polar show the first key was safe?",
+            "When does the 60-day clock start for the second laptop?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.encryption-and-notification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The answer can mean no letters at all, or thousands of them, along with credit monitoring, a call center, and questions from a regulator. A clinic that keeps its keys apart from its devices avoids all of that at almost no cost.\n\nIt can go wrong for patients too. A manager who hears \"it was encrypted\" and stops there may send no letters, although the password was in the same bag. Those patients go on believing that their records are private. So the team has to find out where the key was, and write down how it knows, before it decides that nobody needs to be told.",
+          "followups": [
+            "What do most state laws say about encrypted data?",
+            "How should keys for laptops be stored?",
+            "Who makes the final call on notifying patients?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.encryption-and-notification.card-plain": 1,
+        "isc-incident-response.encryption-and-notification.card-example": 1,
+        "isc-incident-response.encryption-and-notification.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.four-response-phases",
+      "hash": "6678c9236f6d",
+      "answers": [
+        {
+          "id": "isc-incident-response.four-response-phases.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Get ready, notice, deal with it, learn from it. The first phase happens before anything has gone wrong, which is easy to overlook. Much of what makes a response good, such as clean backups, trained people, and a phone list, cannot be arranged once an attack has begun.\n\nThe phases are not a one-way street either. While shutting an intruder out, the team may find a second way in. Then it has to go back and work out again how far the problem reaches.",
+          "followups": [
+            "Which phase includes preserving evidence?",
+            "What replaced Revision 2?",
+            "Why are three activities grouped in one phase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.four-response-phases.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. trains its team and tests its backups (**preparation**). In May, an alert shows files being renamed in bulk, and an analyst confirms ransomware on one server (**detection and analysis**). The team cuts that server off, and while cleaning it finds the same attacker's account on two more. It goes back to analysis, then removes the attacker from all three and restores them (**containment, eradication, and recovery**).\n\nIn June, the team asks how a vendor's stolen password worked for three weeks, and Bear adds a second sign-in step for vendors (**post-incident activity**).",
+          "followups": [
+            "What should Bear's incident report include?",
+            "What if Bear had restored just the first server?",
+            "How would these steps map to CSF 2.0?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.four-response-phases.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies under pressure do the middle and skip the ends. Without preparation, the team is learning how to restore a backup while the business loses money by the hour. Without the last phase, the systems come back, everyone goes home, and the same hole lets in the next attacker.\n\nFailing to loop back is costly as well. If the team cleans the one server it knows about and declares victory, the intruder carries on from another, and customers are told that they are safe when they are not.",
+          "followups": [
+            "How soon should the lessons-learned review happen?",
+            "What does a CPA look for in each phase?",
+            "Which phase does cyber insurance belong to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.four-response-phases.card-plain": 1,
+        "isc-incident-response.four-response-phases.card-example": 1,
+        "isc-incident-response.four-response-phases.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.containment-eradication-recovery",
+      "hash": "042b63a8a9a7",
+      "answers": [
+        {
+          "id": "isc-incident-response.containment-eradication-recovery.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a burst pipe. You turn off the water, repair the pipe, and then dry the floor and move back in. Dry the floor first, and it is wet again in a minute.\n\nDisconnecting the server is the shutoff valve. It fixes nothing, but the damage stops growing. Patching is the repair, so the same attack cannot work again. Restoring the data brings normal life back, and that is safe only once the other two are done.",
+          "followups": [
+            "Where does collecting evidence fit in?",
+            "Is resetting a stolen password containment or eradication?",
+            "How do you know a backup is clean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.containment-eradication-recovery.card-example.v1",
+          "preset": "card-example",
+          "text": "An attacker gets into Kodiak Co.'s claims system with a stolen password. Kodiak:\n\n- Disables the account and takes the server off the network: **containment**.\n- Deletes a hidden program the attacker left behind and closes the login page that let them in: **eradication**.\n- Restores the data from last week's clean backup, checks it, and lets users back in: **recovery**.\n\nSomeone had suggested restoring first, to reopen by noon. The hidden program would still have been there, and the attacker could have walked back in that afternoon.",
+          "followups": [
+            "What happens to claims entered since last week?",
+            "Who approves putting the system back into service?",
+            "What should Kodiak check before letting users in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.containment-eradication-recovery.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The pressure during an outage is always to get back up, and recovery is the part customers can see. Restore too early, though, and the hole is still open or the attacker is still inside. The company goes down a second time, now perhaps with its clean copy spoiled too.\n\nSkipping containment does a different kind of harm. While the team hunts for the cause, the malware spreads from one server to twenty. The order keeps a bad day for one system from becoming a bad month for everyone who depends on the company.",
+          "followups": [
+            "When might a company delay containment on purpose?",
+            "What response targets are typical for containment?",
+            "Which CSF 2.0 Functions cover these steps?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.containment-eradication-recovery.card-plain": 1,
+        "isc-incident-response.containment-eradication-recovery.card-example": 1,
+        "isc-incident-response.containment-eradication-recovery.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.phases-to-csf-functions",
+      "hash": "ef28fb7cfe07",
+      "answers": [
+        {
+          "id": "isc-incident-response.phases-to-csf-functions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The older picture treats an attack as an episode with a beginning and an end. The newer one treats it as part of how a business manages risk every day. The six Functions split evenly. Three describe what you do before trouble: set the rules, know what you have, protect it. Three describe what you do when trouble comes: notice, act, restore.\n\nThe biggest change is about learning. A lesson found halfway through goes straight back into the everyday work instead of waiting for the end.",
+          "followups": [
+            "What does the Govern Function add?",
+            "Where did post-incident activity go?",
+            "Is the four-phase model still used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.phases-to-csf-functions.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sorts last year's work by Function:\n\n- The board approved a policy on cyber risk: **Govern**\n- Staff listed every server: **Identify**\n- Multi-factor authentication went live: **Protect**\n- An alert showed a strange login: **Detect**\n- The account was locked, and customers were told: **Respond**\n- Damaged files were restored: **Recover**\n\nWhile looking into the login, the team came across a server that was missing from the list. It fixed the list that same day, under Identify's Improvement category, rather than waiting for a review months later.",
+          "followups": [
+            "Where does running a tabletop exercise belong?",
+            "Which Function covers notifying a regulator?",
+            "What would the four-phase model call each step?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.phases-to-csf-functions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In the older habit, lessons waited for a meeting after the case closed, and busy teams let that meeting slide. Meanwhile the same weakness sat open on other systems. Passing a lesson on at once can stop a second attack while the first is still being handled.\n\nThe match between the two vocabularies helps people talk to each other as well. A company may describe its plan in four phases while a customer asks about six Functions. If nobody can translate, the customer may think that a piece is missing when it only has another name, or fail to notice one that truly is.",
+          "followups": [
+            "Which NIST publication makes this change?",
+            "Do companies have to follow the CSF?",
+            "How does an auditor use either model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.phases-to-csf-functions.card-plain": 1,
+        "isc-incident-response.phases-to-csf-functions.card-example": 1,
+        "isc-incident-response.phases-to-csf-functions.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.order-of-volatility",
+      "hash": "1a4a5b2c14e1",
+      "answers": [
+        {
+          "id": "isc-incident-response.order-of-volatility.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some evidence is like footprints in falling snow, disappearing while you look at it. A computer's memory holds what is happening right now: running programs, open connections, sometimes even the key that malware is using to lock files. Switch off the power, and all of that is gone. The disk will still be there tomorrow.\n\nSo photograph the footprints first. To stop the attack without losing them, unplug the network cable, not the power cord.",
+          "followups": [
+            "What evidence is collected after memory?",
+            "What if the server cannot be taken off the network?",
+            "Who should capture the memory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.order-of-volatility.card-example.v1",
+          "preset": "card-example",
+          "text": "Malware is running on Polar Inc.'s file server. One technician reaches for the power button. Another stops them, pulls the network cable, and copies the memory to an external drive. Only then do they shut the server down and image its disk.\n\nIn the memory, the analysts find the outside address the malware was reporting to and a key it was using. Neither was on the disk. With the power button, Polar would have stopped the malware just as well and never learned where its data had been going.",
+          "followups": [
+            "How should Polar store and log the external drive?",
+            "What does the disk image add?",
+            "Could the malware spread while the memory is copied?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.order-of-volatility.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Switching a machine off feels decisive, and it can erase the only record of what was taken. The company then has to assume the worst and notify every customer, or guess, and perhaps tell people that they are safe when they are not.\n\nRansomware adds a special reason. The key that locked the files may still be in memory, and turning off the machine can throw away the one chance to recover them. Later, a court or an insurer may ask how the attacker got in, and \"we shut it down\" is not an answer.",
+          "followups": [
+            "How should the plan warn staff about this?",
+            "Does containment ever justify losing evidence?",
+            "What if a panicked employee already shut it down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.order-of-volatility.card-plain": 1,
+        "isc-incident-response.order-of-volatility.card-example": 1,
+        "isc-incident-response.order-of-volatility.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.forensic-image-hash",
+      "hash": "93228efd3523",
+      "answers": [
+        {
+          "id": "isc-incident-response.forensic-image-hash.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It is a photocopy of an entire disk, down to the parts that look empty, where pieces of deleted files may linger. An ordinary copy takes only the files you can see.\n\nThe hash is a seal on the photocopy: a short code worked out from every bit of it. Anyone can work the code out again later. If it comes out the same, nothing in the image has been touched, not even one letter. So analysts work on spare copies and leave the image itself alone.",
+          "followups": [
+            "Which hash algorithm should be used?",
+            "Why not just examine the original disk?",
+            "What is recorded along with the hash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.forensic-image-hash.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. suspects an employee of deleting invoices. An examiner images the laptop's disk and writes down the image's SHA-256 hash. In space the laptop lists as empty, the examiner finds pieces of 14 deleted invoices.\n\nEight months later, the employee's lawyer suggests that someone planted them in the image. The examiner computes its hash again, and it matches the one recorded on the first day. Nothing has been added since. An ordinary copy of the laptop's files would have shown no invoices at all.",
+          "followups": [
+            "Could the invoices have been planted before the imaging?",
+            "What if the two hashes had differed?",
+            "Where should the original laptop be kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.forensic-image-hash.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Simply opening a file can change its dates, so exploring the original destroys part of what you are looking for. A well-meaning IT manager who spends an evening browsing the suspect's laptop hands the other side its best argument.\n\nThe hash has a limit, too. It shows that the image has not changed since it was made, and it says nothing about what happened to the disk before that. So the image has to be made early. Otherwise a company may be unable to prove a theft that it knows took place, and the thief keeps the money.",
+          "followups": [
+            "Who should make a forensic image?",
+            "How does a chain of custody support the hash?",
+            "Is a system backup the same as a forensic image?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.forensic-image-hash.card-plain": 1,
+        "isc-incident-response.forensic-image-hash.card-example": 1,
+        "isc-incident-response.forensic-image-hash.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.chain-of-custody",
+      "hash": "c2635552b79b",
+      "answers": [
+        {
+          "id": "isc-incident-response.chain-of-custody.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It is a diary for one piece of evidence. This person collected the drive, in this room, at this hour, then handed it to that person for this reason, and so on up to today, with nobody left out.\n\nThe point is not to prove that someone tampered with it. The point is to show that nobody could have done so unnoticed. A gap of three days does not mean that anything bad happened, but it leaves a question nobody can answer, and the other side will ask it.",
+          "followups": [
+            "How long must the record be kept?",
+            "Can a hash make up for a gap?",
+            "Does digital evidence need a chain of custody too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.chain-of-custody.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries takes a laptop into custody after product designs are stolen. The form reads: collected in office 214 on March 3 at 4:10 p.m.; given to the forensic firm on March 4 for imaging; returned to Panda's evidence safe on March 9.\n\nOn March 20, an engineer borrows it for an hour to look for a file and writes nothing down. This comes out in court, and the defense argues that the engineer could have put the designs there. Panda can no longer rule that out from the laptop. It has to fall back on the image made on March 4.",
+          "followups": [
+            "What makes the March 4 image trustworthy?",
+            "What should the engineer have done?",
+            "Who should control access to the evidence safe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.chain-of-custody.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can know exactly who robbed it and still lose the case. If the evidence is kept out or doubted, the thief keeps what was taken, and the company may not recover its losses or satisfy its insurer.\n\nThe record has to begin with the first person who touches the item, who may be a junior technician working at night with no idea that a court case lies ahead. Nobody can honestly fill in that first page six months later. So the plan should have the form ready, and everyone who responds should know to use it.",
+          "followups": [
+            "What details should the form ask for?",
+            "How would an auditor check evidence handling?",
+            "What other steps preserve evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.chain-of-custody.card-plain": 1,
+        "isc-incident-response.chain-of-custody.card-example": 1,
+        "isc-incident-response.chain-of-custody.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.testing-plan-compliance",
+      "hash": "71a1505485f6",
+      "answers": [
+        {
+          "id": "isc-incident-response.testing-plan-compliance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A recipe tells you what the cook meant to make, not what came out of the kitchen. To learn whether a plan is followed, look at what people did on the days when they needed it.\n\nSo the CPA picks real incidents and walks through each with the plan alongside. The plan said to rate the incident: did they? It said to call the lawyer: when did that happen? Each difference is a possible finding. Reading the plan still comes first, because it shows what should have happened.",
+          "followups": [
+            "How many incidents should the CPA select?",
+            "What if no incidents occurred all year?",
+            "Does interviewing the team count as evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.testing-plan-compliance.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s CPA selects two of last year's incidents. The first, a stolen laptop, was rated, reported to counsel, and reviewed within 10 days, as the plan requires. The second, a hijacked email account, was fixed by the help desk within an hour. It was never rated, never sent to counsel, and never reviewed.\n\nThe technical repair was quick and good, but it did not follow the plan, and nobody checked whether customers' messages had been read. The CPA reports the skipped steps, even though the problem went away.",
+          "followups": [
+            "Is the second incident a design or operating finding?",
+            "What evidence shows that counsel was told?",
+            "Why might the help desk have skipped the plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.testing-plan-compliance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Customers, directors, and sometimes a regulator are told, \"We have an incident response plan.\" Only the record of a real incident shows whether it is more than a document. A CPA who reads the plan, nods, and stops lets them all rely on a response that may never happen.\n\nThe comparison also turns up quiet failures. A skipped review or an unrated incident sets off no alarm that day. It leaves the door open for the next attack, which is when customers would otherwise learn what the plan was worth.",
+          "followups": [
+            "What are the most common findings?",
+            "What does a missed target say about the plan?",
+            "How does this fit into a SOC 2 examination?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.testing-plan-compliance.card-plain": 1,
+        "isc-incident-response.testing-plan-compliance.card-example": 1,
+        "isc-incident-response.testing-plan-compliance.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.response-test-procedures",
+      "hash": "b1ce7fae2b35",
+      "answers": [
+        {
+          "id": "isc-incident-response.response-test-procedures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each question has its own kind of proof. What did they do? Look at the tickets and work records. When did they do it? Look at the times the systems stamped on them. Did they tell the right people? Look at the letters and filings. Did they learn anything? Look for the review, and then for a change in the plan that came out of it.\n\nWhat these share is that they were made at the time. Someone's memory of a busy night six months ago is useful, but it cannot stand on its own.",
+          "followups": [
+            "What do interviews with the team add?",
+            "Which records show how evidence was handled?",
+            "What if a ticket has no timestamps?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.response-test-procedures.card-example.v1",
+          "preset": "card-example",
+          "text": "The CPA tests Koala Co.'s response to a June break-in.\n\n- **Steps:** the tickets show each one the plan requires.\n- **Timing:** the manager says it was contained \"within the hour.\" The timestamps show detection at 9:05 a.m. and the server disconnected at 1:40 p.m. The plan allows 2 hours.\n- **Notices:** the customer letters are dated and on time.\n- **Lessons:** the review recommended closing an old login page, but the plan was never revised, and the page is still up.\n\nTwo of the four checks fail, and a talk with the manager would have found neither.",
+          "followups": [
+            "How would the CPA report the late containment?",
+            "What evidence would show the page was closed?",
+            "Should the CPA also check the insurer's notice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.response-test-procedures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A CPA who accepts the wrong kind of evidence signs off on something nobody checked. A ticket marked \"closed\" shows that work ended, not that the regulator was told. A lessons-learned report shows that people met, not that anything changed.\n\nThe company's customers rely on that difference. If a late notice goes unspotted, the company will be late again next time, and people whose data was taken will again hear too late. If an unmade repair goes unspotted, there may well be a next time.",
+          "followups": [
+            "What does a late notice cost a company?",
+            "How far back should the CPA look?",
+            "Can SIEM alerts serve as evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.response-test-procedures.card-plain": 1,
+        "isc-incident-response.response-test-procedures.card-example": 1,
+        "isc-incident-response.response-test-procedures.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.slow-response-findings",
+      "hash": "4d19f796164e",
+      "answers": [
+        {
+          "id": "isc-incident-response.slow-response-findings.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two different things went wrong, so there are two findings. The first is about that day: the rule said one hour, and it took six. The second is about the rule itself: it depends on one person answering the phone, and people sleep, travel, and get sick.\n\nAsk whether trying harder would have solved it. Nobody could have reached a manager who was unreachable, so the procedure needs mending. Mending it does not erase the fact that, this time, the target was missed.",
+          "followups": [
+            "What if a backup was named but not called?",
+            "How should the procedure be fixed?",
+            "Can one late incident sink a control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.slow-response-findings.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s plan requires containment within 4 hours. In one incident it took 11, because the analyst on duty had no access to the tool that cuts off a server, and the plan gives no way to get it.\n\n- **Operating deviation:** 11 hours against a target of 4, in that incident.\n- **Design deficiency:** the plan leaves the analyst on duty without the access the job needs.\n\nIn another incident, containment took 6 hours because the analyst had the access and forgot to start. That is an **operating deviation** and nothing more. The plan would have worked.",
+          "followups": [
+            "What would fix the first incident's design problem?",
+            "Should Grizzly lengthen its 4-hour target?",
+            "What evidence shows when containment happened?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.slow-response-findings.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Report only the missed target, and the company tells the manager to keep the phone on. The next time that person is on a plane, six hours pass again, and an intruder uses them. Report only the missing backup, and readers never learn that a real response was late.\n\nCustomers need both facts: that it happened, and that it can go on happening until a second name is added. Naming a backup costs nothing. Five extra hours with an attacker inside the network can cost a great deal.",
+          "followups": [
+            "How are these findings described in the report?",
+            "Would a tabletop exercise have revealed the gap?",
+            "Which other procedures depend on one person?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.slow-response-findings.card-plain": 1,
+        "isc-incident-response.slow-response-findings.card-example": 1,
+        "isc-incident-response.slow-response-findings.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.no-incidents-in-period",
+      "hash": "4fce82f9b54a",
+      "answers": [
+        {
+          "id": "isc-incident-response.no-incidents-in-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A fire extinguisher that was never used has not failed. It has not proved that it works, either. The same goes for a control that says \"contain an attack within two hours\" in a year with no attacks.\n\nSo the honest report is neither \"it worked\" nor \"it failed,\" but \"there was nothing to test.\" The auditor does not stop there. Other controls run whether or not anything goes wrong, such as the daily review of alerts and the practice exercise, and those can be tested.",
+          "followups": [
+            "How does the auditor confirm nothing happened?",
+            "Does this prevent an unmodified opinion?",
+            "Can the design of the control still be evaluated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.no-incidents-in-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries hosts software and has a Type 2 examination covering a full year. One control says that affected customers are notified within 24 hours of an incident. There were no incidents.\n\nIn the test results, the auditor writes that no incidents occurred during the period, so the control did not operate and was not tested. For Panda's daily alert review, the auditor samples 25 days and finds a signed review for 24. The missing day **is** a deviation, because that control had occasion to run on every one of those days.",
+          "followups": [
+            "What if one incident had occurred?",
+            "What evidence would a tabletop exercise provide?",
+            "Why was the alert review sampled over 25 days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.no-incidents-in-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Write \"no exceptions noted,\" and customers believe that the notification control was tried and worked. They may count on a 24-hour warning that has never once been tested. Write it up as a deviation, and a company that had a quiet year looks as if it had failed, and may lose business over it.\n\nThe plain statement lets each reader decide. A customer who cares a great deal about fast notice can ask for the results of the last exercise, or look for an earlier report from a year in which the control did run.",
+          "followups": [
+            "Where in the report does this statement appear?",
+            "Which incident controls operate every day?",
+            "What if management forgot to mention an incident?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.no-incidents-in-period.card-plain": 1,
+        "isc-incident-response.no-incidents-in-period.card-example": 1,
+        "isc-incident-response.no-incidents-in-period.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-incident-response.empty-incident-log",
+      "hash": "db466e05c33f",
+      "answers": [
+        {
+          "id": "isc-incident-response.empty-incident-log.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A blank guest book does not prove that nobody came. Perhaps nobody was asked to sign. An incident log is filled in by people, so it shows only the incidents that someone recognized and wrote down.\n\nThe auditor therefore goes one step back, to something the systems recorded on their own: the alerts. Take the serious ones, see what became of each, and ask whether any met the company's own definition of an incident. If none did, the empty log can be believed.",
+          "followups": [
+            "What is a SIEM?",
+            "What if the SIEM itself missed an attack?",
+            "How does this affect controls that were not tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.empty-incident-log.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. says that it had no incidents all year. The auditor takes the year's 60 high-priority alerts from the SIEM, the system that collects security alerts, and follows each to the ticket that closed it.\n\nFifty-nine were harmless. The last shows an outsider signed in to an employee's mailbox for two days. A technician reset the password and closed the ticket as \"user issue.\" By Cub's own criteria, that was an incident. The log was incomplete, and Cub's incident controls had an occasion to operate after all.",
+          "followups": [
+            "What finding would the auditor report here?",
+            "Did Cub owe anyone a notice?",
+            "What should Cub teach its technicians?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-incident-response.empty-incident-log.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Take the empty log at face value, and the report says \"no incidents occurred\" when one did. Customers read that sentence and rely on it, while somebody may have been reading their messages.\n\nThe empty log can be a symptom in itself. Where staff do not know what counts as an incident, or fear blame for reporting one, nothing gets recorded, and the company learns nothing from its near misses. The quietest log may belong to the company that is looking the least.",
+          "followups": [
+            "What criteria should staff use to recognize incidents?",
+            "How can a company encourage people to report?",
+            "Who should review the incident log regularly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-incident-response.empty-incident-log.card-plain": 1,
+        "isc-incident-response.empty-incident-log.card-example": 1,
+        "isc-incident-response.empty-incident-log.card-matters": 1
+      }
+    }
+  ]
+}

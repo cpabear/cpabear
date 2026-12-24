@@ -1,5 +1,6 @@
 ---
 uid: reg-s-corporation
+description: "S corporation tax: eligibility, the election, separately stated items, AAA, and shareholder basis. Free REG chapter with practice questions."
 ---
 
 # S Corporation

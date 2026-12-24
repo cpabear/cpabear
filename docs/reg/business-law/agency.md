@@ -1,5 +1,6 @@
 ---
 uid: reg-agency
+description: "Agency law: how an agency forms, actual and apparent authority, duties, liability, and termination. Free REG chapter with practice questions."
 ---
 
 # Agency

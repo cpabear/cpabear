@@ -1,0 +1,569 @@
+{
+  "chapter": "aud-special-purpose-frameworks",
+  "cards": [
+    {
+      "question": "aud-special-purpose-frameworks.five-frameworks",
+      "hash": "073b5ffdad6d",
+      "answers": [
+        {
+          "id": "aud-special-purpose-frameworks.five-frameworks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "GAAP is built to suit everyone: lenders, investors, suppliers, people the company has never met. Some businesses have only one or two readers, and those readers want something simpler or more specific.\n\nSo there are other sets of rules. Count money as it moves (cash). Follow the tax return (tax). Follow what the insurance department demands (regulatory). Follow the wording of a loan agreement (contractual). Or follow some other sensible set of rules applied to everything that matters (other).\n\nEach is a legitimate way to keep score, as long as the reader is told which one is in use. The auditor then judges the statements by those rules, not by GAAP.",
+          "followups": [
+            "Which framework do small partnerships usually choose?",
+            "What is an example of the \"other\" basis?",
+            "Is GAAP for private companies a special framework?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.five-frameworks.card-example.v1",
+          "preset": "card-example",
+          "text": "Five clients of one firm, none reporting under GAAP:\n\n- A dentist counts fees when patients pay: **cash**.\n- A family partnership uses the same numbers as its return: **tax**.\n- Grizzly Mutual Insurance files on its state's statutory rules: **regulatory**.\n- Polar Inc. prepares statements the way its loan agreement with a bank spells out: **contractual**.\n- Cub Co. uses the AICPA's framework for small and medium-sized entities: **other**.\n\nGrizzly and Polar look alike, since somebody else wrote the rules for both. The difference is who. A regulator wrote Grizzly's, and a private party to a contract wrote Polar's.",
+          "followups": [
+            "Which of these reports restrict who may use them?",
+            "Do all five reports get a Basis of Accounting paragraph?",
+            "Why is the AICPA's framework not general-purpose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.five-frameworks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sorting a client into the wrong box puts the wrong words in the report. If an auditor takes contract-based statements for \"other basis\", it leaves out the warning that the report is only for the parties to the contract. A supplier who then picks up the report may judge the company by numbers that a bank designed for its own test.\n\nThe list also has an edge. Rules that a company makes up as it goes are not on it. An owner who counts cash for sales and accruals for whatever looks better has no framework at all, and there is nothing to audit the statements against.",
+          "followups": [
+            "What makes criteria definite, logical, and reasonable?",
+            "What must an auditor check before accepting the engagement?",
+            "Which two bases usually call for an alert?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-special-purpose-frameworks.five-frameworks.card-plain": 1,
+        "aud-special-purpose-frameworks.five-frameworks.card-example": 1,
+        "aud-special-purpose-frameworks.five-frameworks.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-special-purpose-frameworks.modified-cash-basis",
+      "hash": "1973b3b00894",
+      "answers": [
+        {
+          "id": "aud-special-purpose-frameworks.modified-cash-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Pure cash accounting has one awkward result: buy a building for $1 million, and the whole price is an expense that day, even though you will use the building for decades. The loan behind it does not show up anywhere.\n\nSo many small businesses patch the cash basis in a few places. They put the building on the books and depreciate it, and they show the loan. Everything else still follows the cash.\n\nThe patches must be ones that are widely used and accepted, and there cannot be many. Patch every hole, and you have rebuilt accrual accounting, which should be judged as GAAP.",
+          "followups": [
+            "What happens if receivables are added too?",
+            "How is the modified basis described in the notes?",
+            "Does the opinion change for a modified cash basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.modified-cash-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Sloth Bear Advisors keeps cash-basis books. In March it pays $60,000 for office equipment, with $45,000 of it borrowed from a bank for five years. It records the equipment as an asset, depreciates it, and shows the loan. Those are accepted changes, so this is a **modified cash basis**.\n\nNow the owner also wants to record $90,000 of unpaid client invoices, because \"the clients are good for it\", with an allowance and the unpaid vendor bills to match. With that, the firm is recording income when earned and costs when owed. It has left the cash basis, and the auditor would have to judge the statements against **GAAP**.",
+          "followups": [
+            "What would an auditor say about the unpaid invoices?",
+            "How much would the equipment cost in Year 1?",
+            "What title would these statements carry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.modified-cash-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A cash-basis label tells a banker how to read the numbers: unpaid bills are not here. If the company quietly added receivables but not payables, the banker would see money coming in and no hint of the bills waiting to be paid. The business would look healthier under a label that promises simplicity.\n\nRequiring support in practice stops that kind of picking and choosing. It also protects the auditor. Without a settled idea of what belongs, any mixture could be called \"modified cash\", and an opinion that the statements follow it would mean nothing.",
+          "followups": [
+            "Who decides that a modification has support?",
+            "Can payables be added without receivables?",
+            "When is the tax basis a better choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-special-purpose-frameworks.modified-cash-basis.card-plain": 1,
+        "aud-special-purpose-frameworks.modified-cash-basis.card-example": 1,
+        "aud-special-purpose-frameworks.modified-cash-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-special-purpose-frameworks.tax-basis-vs-gaap",
+      "hash": "88eaa4434bc5",
+      "answers": [
+        {
+          "id": "aud-special-purpose-frameworks.tax-basis-vs-gaap.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tax rules and GAAP want different things. The tax law wants to collect revenue and sometimes to encourage buying equipment. GAAP wants to show how the business is doing.\n\nSo tax depreciation can be fast, because Congress chose to allow it, while GAAP spreads the cost over the years of use. Under tax rules a bad debt generally counts when it actually goes bad. GAAP wants an estimate up front.\n\nAnd deferred taxes disappear for a neat reason. They measure the gap between the books and the tax return. When the books are the tax return, there is no gap to measure.",
+          "followups": [
+            "Why might a company choose the tax basis?",
+            "Do the notes have to give the dollar differences?",
+            "Which GAAP rule requires the allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.tax-basis-vs-gaap.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners buys a truck for $50,000 and expects to use it for five years. Customers owe it $300,000, and it expects that $9,000 of that will never be paid, though no customer has defaulted yet.\n\n- **Tax basis:** if the truck qualifies for immediate expensing, the full $50,000 is deducted in Year 1. There is no expense for bad debts until an account is written off.\n- **GAAP:** straight-line depreciation is $50,000 ÷ 5 = $10,000 for a full year, and the allowance is $9,000.\n\nThese two items alone make first-year expenses $50,000 on one basis and $19,000 on the other. Neither set is wrong.",
+          "followups": [
+            "What happens to the difference in Year 2?",
+            "Would the auditor adjust the tax-basis figures?",
+            "What title would the tax-basis statements have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.tax-basis-vs-gaap.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender who reads tax-basis statements as if they were GAAP can misjudge the business in both directions. Fast depreciation makes a healthy company look barely profitable in the year it buys equipment. The missing allowance makes receivables look more certain than they are.\n\nThe auditor needs the differences just as clearly. Someone used to GAAP may \"find\" a missing allowance on tax-basis statements and propose an adjustment. Booking it would break the framework that the client chose, and create the only misstatement in the file.",
+          "followups": [
+            "What would a departure from the tax basis look like?",
+            "Which users are happy with tax-basis statements?",
+            "What does the opinion refer to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-special-purpose-frameworks.tax-basis-vs-gaap.card-plain": 1,
+        "aud-special-purpose-frameworks.tax-basis-vs-gaap.card-example": 1,
+        "aud-special-purpose-frameworks.tax-basis-vs-gaap.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-special-purpose-frameworks.ifrs-framework",
+      "hash": "77a11154fdcc",
+      "answers": [
+        {
+          "id": "aud-special-purpose-frameworks.ifrs-framework.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Special-purpose\" is easily misread as \"not U.S. GAAP\". It means something else: the rules were chosen for a narrow use or a small group of readers.\n\nInternational standards are the opposite. They were written for the general public of investors and lenders, just by a different body, and companies in many countries use them. So a U.S. auditor treats them as it treats GAAP. The opinion says which set of rules was used, and nothing more needs explaining.\n\nIt is like a contract in French. It is not a special kind of contract. It is an ordinary one in another language.",
+          "followups": [
+            "What makes a framework general-purpose?",
+            "Why is the FRF for SMEs treated differently?",
+            "Which standard covers the audit of IFRS statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.ifrs-framework.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has investors in Sydney who ask for IFRS statements. Its sister company, Cub Co., reports on the income tax basis. One CPA firm audits both.\n\nKoala's opinion says that its statements are presented fairly \"in accordance with International Financial Reporting Standards as issued by the International Accounting Standards Board\". There is **no Basis of Accounting paragraph** and no alert.\n\nCub's opinion names the income tax basis described in Note 1, and the paragraph follows, saying that this basis is not GAAP. A new assistant who pastes that paragraph into Koala's report has to take it out. It belongs only with special-purpose frameworks.",
+          "followups": [
+            "What if Koala followed IFRS with local changes?",
+            "Do IFRS statements use titles like \"balance sheet\"?",
+            "Is GASB also a general-purpose framework?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.ifrs-framework.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A Basis of Accounting paragraph is a flag that says, \"These are not the usual rules, so read with care.\" Put it on IFRS statements, and foreign investors may think that something is unusual or second-rate about standards that major markets accept. A restricted-use alert would be worse: it would tell shareholders that the report was not written for them.\n\nGoing the other way does harm too. An auditor who reasons that a well-known body wrote the FRF for SMEs, so it must be like IFRS, leaves the flag off statements that really do need it.",
+          "followups": [
+            "Which bodies set general-purpose frameworks?",
+            "What report changes does the tax basis bring?",
+            "Can one company report under both GAAP and IFRS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-special-purpose-frameworks.ifrs-framework.card-plain": 1,
+        "aud-special-purpose-frameworks.ifrs-framework.card-example": 1,
+        "aud-special-purpose-frameworks.ifrs-framework.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-special-purpose-frameworks.statement-titles",
+      "hash": "db6a10ec8955",
+      "answers": [
+        {
+          "id": "aud-special-purpose-frameworks.statement-titles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "People recognize \"Balance Sheet\" at a glance and know what to expect from it: everything the company owns and owes. A cash-basis statement does not deliver that. It leaves out what customers owe and what vendors are waiting for.\n\nUsing the familiar name is like calling a map of the bus routes a street map. It may be a perfectly good map, but someone looking for a side street will think that it does not exist.\n\nSo the statement gets a name that says what it holds: assets and liabilities that came from cash transactions. It is clumsy on purpose. A reader who stumbles over the title will look for the note that explains it.",
+          "followups": [
+            "What titles suit tax-basis statements?",
+            "What if management refuses to change the title?",
+            "Does the opinion use the same special wording?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.statement-titles.card-example.v1",
+          "preset": "card-example",
+          "text": "Sloth Bear Advisors, on the pure cash basis, hands its auditor a \"Balance Sheet\" with one asset, cash of $140,000, and an \"Income Statement\" that shows profit of $180,000. It also has $95,000 of unpaid client invoices and $20,000 of unpaid bills, neither of them shown.\n\nThe numbers are right for the cash basis. The titles are not. The auditor asks for \"**Statement of Assets and Liabilities Arising From Cash Transactions**\" and \"**Statement of Revenues Collected and Expenses Paid**\".\n\nNot one figure changes. But a banker who sees the new title knows to ask, \"And what do clients still owe you?\"",
+          "followups": [
+            "Must the $95,000 be mentioned in the notes?",
+            "Would a modified cash basis need special titles too?",
+            "Who is responsible for choosing the titles?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.statement-titles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Titles travel further than notes. A loan officer copies three lines from a page headed \"Balance Sheet\" into a spreadsheet and compares the borrower with ten GAAP companies. Nothing in the spreadsheet says that this one leaves out its unpaid bills, so it appears to have less debt than any of the others.\n\nThe auditor evaluates titles as part of deciding whether the statements are fairly presented. Accepting GAAP titles on cash-basis numbers means putting an opinion on a page that misleads in its first two words, even though each figure below is correct.",
+          "followups": [
+            "What else does the auditor evaluate for fair presentation?",
+            "Can \"cash basis\" simply be added to the title?",
+            "Which disclosures must cash-basis statements include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-special-purpose-frameworks.statement-titles.card-plain": 1,
+        "aud-special-purpose-frameworks.statement-titles.card-example": 1,
+        "aud-special-purpose-frameworks.statement-titles.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-special-purpose-frameworks.describing-gaap-differences",
+      "hash": "7f4a95669678",
+      "answers": [
+        {
+          "id": "aud-special-purpose-frameworks.describing-gaap-differences.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company has to tell readers, in words, how its rules differ from GAAP. \"We record revenue when customers pay, not when we earn it.\" That is enough for a reader to know what is missing and in which direction.\n\nIt does not have to say, \"and under GAAP revenue would have been $43,000 higher.\" To know that, it would have to keep a second set of books under GAAP, which is exactly the cost that it chose a simpler framework to avoid.\n\nSo the note explains the differences and does not measure them. A reader who needs the amount can ask.",
+          "followups": [
+            "Where in the statements does this description go?",
+            "What if the description is left out?",
+            "What other disclosures must the notes include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.describing-gaap-differences.card-example.v1",
+          "preset": "card-example",
+          "text": "Ursa Security prepares tax-basis statements. Its Note 1 says that depreciation follows the methods used in its tax return, which write off equipment faster than GAAP would; that bad debts are recorded only when an account is written off, while GAAP requires an allowance; and that deferred taxes are not recorded.\n\nThe auditor finds this **adequate**, though there is not one dollar amount in it.\n\nHad Note 1 said only, \"The statements are prepared on the income tax basis\", the auditor would ask for more. That names the framework but does not say **how it differs from GAAP**.",
+          "followups": [
+            "May Ursa add the dollar amounts if it wants?",
+            "What if Ursa refuses to expand the note?",
+            "Does the auditor's report repeat the differences?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.describing-gaap-differences.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If amounts were required, the saving would vanish. A ten-person business would pay for GAAP calculations in order to explain why it does not use GAAP, and many would give up on audited statements altogether. Their banks would then have less to go on, not more.\n\nIf even the words could be skipped, the harm would run the other way. A lender would see no receivables and conclude that customers pay at once, when in fact the framework never shows what they owe. One sentence in the notes prevents that mistake, so it is the part the auditor insists on.",
+          "followups": [
+            "Which bases need this description?",
+            "Could a lender demand GAAP figures anyway?",
+            "How detailed must the description be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-special-purpose-frameworks.describing-gaap-differences.card-plain": 1,
+        "aud-special-purpose-frameworks.describing-gaap-differences.card-example": 1,
+        "aud-special-purpose-frameworks.describing-gaap-differences.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-special-purpose-frameworks.describing-the-purpose",
+      "hash": "79f93c14666a",
+      "answers": [
+        {
+          "id": "aud-special-purpose-frameworks.describing-the-purpose.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Cash and tax statements are simple enough that anyone can make some use of them. Statements built for a regulator or a contract are different: somebody asked for these exact numbers, for a particular reason. Without the reason, they can look strange.\n\nAn insurer's statements might leave out assets that it plainly owns, because the state wants to know what is there to pay claims today. Once you are told that, the odd figures make sense.\n\nSo for these two bases the report says why the statements exist, or points to the note that does. It is like writing \"for the tax office only\" at the top of a form.",
+          "followups": [
+            "Do these reports also restrict their use?",
+            "What does such a purpose statement look like?",
+            "Why not require it for the tax basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.describing-the-purpose.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. borrowed $10 million from First National Bank. The loan agreement tells Polar to measure earnings without gains on property sales. In Year 2 Polar sold a warehouse at a $1.5 million gain, and its contract-basis statements leave it out.\n\nThe auditor's report says that the statements were prepared **to comply with the financial reporting provisions of the loan agreement**, or refers to the note that says so.\n\nCub Co., next door, reports on the income tax basis. Its report names that basis and says that it is not GAAP, but it has **no** sentence about why the statements were prepared.",
+          "followups": [
+            "What else is in Polar's report?",
+            "Why would a bank exclude gains on property?",
+            "Must Polar explain how it read the contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.describing-the-purpose.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Numbers made for one purpose cause trouble when they are used for another. Take a supplier who gets hold of Polar's loan-agreement statements and sees earnings far below what the newspaper reported. Without a word about purpose, it may think that profits have collapsed, and cut off Polar's credit.\n\nThe purpose also tells the regulator or the bank that the auditor understood the assignment. If a report on statutory statements never mentions the filing that they are for, the department has reason to wonder whether the auditor tested them against its rules or somebody else's.",
+          "followups": [
+            "What does the auditor ask about purpose before accepting?",
+            "How does general use change a regulatory report?",
+            "Who are the intended users of contractual statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-special-purpose-frameworks.describing-the-purpose.card-plain": 1,
+        "aud-special-purpose-frameworks.describing-the-purpose.card-example": 1,
+        "aud-special-purpose-frameworks.describing-the-purpose.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-special-purpose-frameworks.basis-of-accounting-paragraph",
+      "hash": "88aafca36067",
+      "answers": [
+        {
+          "id": "aud-special-purpose-frameworks.basis-of-accounting-paragraph.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a road sign: \"Speeds shown in kilometers.\" It does not say that anything is wrong. It stops you from reading 100 as miles.\n\nThis paragraph does that for the statements. It says which rules were used, where they are described, and that they are not GAAP. Everything in it is already in the notes. The auditor points to it because a reader who misses it will misread every number.\n\nIt sits apart from the opinion, and says that the opinion is not modified because of it. Using the cash basis is a choice, not a fault.",
+          "followups": [
+            "When is this paragraph left out?",
+            "Does it make the opinion qualified?",
+            "What is an emphasis-of-matter paragraph?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.basis-of-accounting-paragraph.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP audits Kodiak Partners, which reports on the cash basis described in Note 1. After a clean opinion, its report adds:\n\n> **Basis of Accounting.** We draw attention to Note 1 of the financial statements, which describes the basis of accounting. The financial statements are prepared on the cash basis of accounting, which is a basis of accounting other than accounting principles generally accepted in the United States of America. Our opinion is not modified with respect to this matter.\n\nAll three points are there: the framework, the note, and \"other than GAAP\". If Kodiak reported under GAAP or IFRS, the paragraph would not appear at all.",
+          "followups": [
+            "Would a contractual-basis report have this and an alert?",
+            "What if Note 1 describes the basis poorly?",
+            "Does the opinion itself name the cash basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.basis-of-accounting-paragraph.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The people most likely to be misled are those who read the opinion and skip the notes. They see \"present fairly, in all material respects\" and relax. Without the paragraph, they may never learn that unpaid bills are missing from the page by design.\n\nThere is a cost to misreading the paragraph as well. A bank clerk who takes any extra paragraph for bad news may turn down a sound borrower. The closing words, that the opinion is not modified, are there for that clerk. If the auditor leaves them out, a neutral explanation starts to look like a warning.",
+          "followups": [
+            "Why do general-use regulatory reports leave it out?",
+            "How is it different from a qualified opinion?",
+            "Where does the paragraph go in the report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-special-purpose-frameworks.basis-of-accounting-paragraph.card-plain": 1,
+        "aud-special-purpose-frameworks.basis-of-accounting-paragraph.card-example": 1,
+        "aud-special-purpose-frameworks.basis-of-accounting-paragraph.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-special-purpose-frameworks.restricted-use-alert",
+      "hash": "701466cd372c",
+      "answers": [
+        {
+          "id": "aud-special-purpose-frameworks.restricted-use-alert.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some statements make sense only to the people who wrote the rules. A loan agreement may define \"earnings\" in a way that no outsider would guess. The bank knows the definition, because it negotiated it. A stranger does not.\n\nSo the report carries a notice: this was written for these people, and nobody else should rely on it. The auditor cannot stop the report from being passed around, but the notice tells a stranger that it was not meant for them.\n\nCash and tax rules can be looked up by anybody, so no notice is needed. A regulator's rules sit in between: the notice stays unless the statements are meant for the public.",
+          "followups": [
+            "What happens when regulatory statements go to the public?",
+            "Who is named in the alert?",
+            "Is the auditor liable if a stranger relies on it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.restricted-use-alert.card-example.v1",
+          "preset": "card-example",
+          "text": "Three reports leave the same office in one week.\n\n- Cub Co., income tax basis: **no alert**.\n- Grizzly Mutual, statutory basis, filed only with the state insurance department: **alert**, naming the department and Grizzly's board and management.\n- Panda Industries, prepared under a purchase agreement with Koala Co.: **alert**, naming Panda and Koala.\n\nA month later Panda's landlord asks for a copy, and Panda sends one. The auditor has done nothing wrong and need not chase it. The landlord reads that the report \"is not intended to be and should not be used by anyone other than these specified parties\", and asks for something else.",
+          "followups": [
+            "Could Cub's auditor add an alert anyway?",
+            "What if Grizzly posts its statements on its website?",
+            "Which paragraph type holds the alert?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.restricted-use-alert.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Picture an investor who comes across contract-basis statements that leave out a $4 million loss, because the contract says to. The opinion is clean, since the statements follow the contract. With no alert, that investor has an auditor's \"present fairly\" next to a profit that GAAP would not show.\n\nThe alert keeps the opinion from being used for something it was never tested for. It also has to stay off where it does not belong. A partnership with tax-basis statements may want to show them to several banks, and a needless restriction would tell those banks to ignore the audit that the partnership paid for.",
+          "followups": [
+            "Why does the contractual basis have no exception?",
+            "What wording does the alert use?",
+            "Does the alert modify the opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-special-purpose-frameworks.restricted-use-alert.card-plain": 1,
+        "aud-special-purpose-frameworks.restricted-use-alert.card-example": 1,
+        "aud-special-purpose-frameworks.restricted-use-alert.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-special-purpose-frameworks.regulatory-general-use-opinions",
+      "hash": "5fabd697c391",
+      "answers": [
+        {
+          "id": "aud-special-purpose-frameworks.regulatory-general-use-opinions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A regulator's rules serve the regulator. When the same statements are handed to the public, ordinary readers will assume that they follow the ordinary rules, and they do not.\n\nThe auditor answers two questions, one for each audience. For the public: do these follow GAAP? Usually no, and by a wide margin, hence the adverse opinion. For those who know the regulator's rules: do these follow them? Usually yes.\n\nSo a harsh opinion and a clean one can sit in the same report without contradicting each other. They measure the same statements with two different rulers.",
+          "followups": [
+            "Why is there no restricted-use alert here?",
+            "Does the report still have a Basis of Accounting paragraph?",
+            "How does the auditor explain the adverse opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.regulatory-general-use-opinions.card-example.v1",
+          "preset": "card-example",
+          "text": "A state requires its towns to report on a cash-based regulatory basis. The town of Bear Hollow prepares the statements correctly and posts them on its website as its annual financial report for residents and bondholders.\n\nBecause they are meant for **general use**, the auditor gives:\n\n- an **adverse opinion** on GAAP, since the statements leave out receivables, long-term debt, and capital assets that GAAP requires, and\n- an **unmodified opinion** on the regulatory basis.\n\nIf Bear Hollow had sent them only to the state auditor's office, there would be one opinion, on the regulatory basis, with a Basis of Accounting paragraph and a restricted-use alert.",
+          "followups": [
+            "Must the auditor measure the GAAP differences?",
+            "Is the adverse opinion a sign of poor bookkeeping?",
+            "Which heading goes over the two opinions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.regulatory-general-use-opinions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Look at it from the seat of someone buying the town's bonds. If the report only said \"presented fairly in accordance with the regulatory basis\", the buyer might skim past the last words and assume that all of the town's debt was on the page. The adverse opinion on GAAP is hard to skim past.\n\nAnd if it only said \"adverse\", the town would look careless when it had done exactly what the law told it to do. Officials would be asked to explain a failure that never happened. Giving both opinions is fair to the reader and to the town.",
+          "followups": [
+            "Why are the differences presumed to be pervasive?",
+            "When would the regulatory-basis opinion be modified?",
+            "Can a town choose GAAP instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-special-purpose-frameworks.regulatory-general-use-opinions.card-plain": 1,
+        "aud-special-purpose-frameworks.regulatory-general-use-opinions.card-example": 1,
+        "aud-special-purpose-frameworks.regulatory-general-use-opinions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-special-purpose-frameworks.cash-basis-missing-receivables",
+      "hash": "432267e90da1",
+      "answers": [
+        {
+          "id": "aud-special-purpose-frameworks.cash-basis-missing-receivables.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You cannot break a rule that is not in the game. In soccer, touching the ball with your foot is fine, and nobody calls a foul because basketball forbids it.\n\nThe cash basis says to record money when it arrives. Customers owe $250,000, but the money has not arrived, so leaving it out is what the rules require. Putting it in would be the mistake.\n\nThe auditor's job is to ask whether the statements follow the rules that they claim to follow. They do, and the notes tell readers that unpaid invoices are not shown, so the opinion is clean.",
+          "followups": [
+            "What if the notes did not describe the basis?",
+            "What would be a misstatement on the cash basis?",
+            "Does the size of the receivables matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.cash-basis-missing-receivables.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. uses the pure cash basis. At December 31 it has $180,000 of vendor bills that it has not paid, which is large for a company its size. A reviewer in the audit firm writes, \"Liabilities are understated. Qualify?\"\n\nNo. The cash basis has no payables, so leaving the bills out **follows the framework**. With a note that explains the basis and how it differs from GAAP, the opinion is **unmodified**.\n\nNow change one fact. Cub paid $30,000 of rent on December 30 and left it out of its expenses. Cash went out and was not recorded. That departs from the cash basis, so it is a real misstatement.",
+          "followups": [
+            "What if the missing rent were material?",
+            "Would a modified cash basis show the payables?",
+            "Which paragraph still appears in the report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.cash-basis-missing-receivables.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If every difference from GAAP counted as an error, no cash-basis company could ever get a clean opinion, and small businesses that chose a simpler system would be punished for using it properly. Banks would see \"qualified\" on every one and stop paying attention to the word.\n\nThen the signal would be gone when it was needed. A company that pocketed cash sales would get the same qualified report as one that did everything right. Measuring against the framework keeps a modified opinion for statements that are actually wrong.",
+          "followups": [
+            "How does a reader learn what is missing?",
+            "What would the opinion be under GAAP?",
+            "Who decides whether the cash basis is acceptable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-special-purpose-frameworks.cash-basis-missing-receivables.card-plain": 1,
+        "aud-special-purpose-frameworks.cash-basis-missing-receivables.card-example": 1,
+        "aud-special-purpose-frameworks.cash-basis-missing-receivables.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-special-purpose-frameworks.departure-from-tax-basis",
+      "hash": "63b75ba448fd",
+      "answers": [
+        {
+          "id": "aud-special-purpose-frameworks.departure-from-tax-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company that says it follows the tax rules has to follow them. If one important item does not, the statements are wrong by the company's own standard, even if that item would have been perfectly good under GAAP.\n\nThe auditor handles it as in any other audit. The error is large enough to matter but does not spoil the whole picture, so the opinion says \"except for\" that item.\n\nAnd the sentence still ends with the company's own rules: presented fairly, except for this, on the income tax basis. Bringing GAAP in would answer a question that nobody asked.",
+          "followups": [
+            "What if the departure were pervasive?",
+            "What is an example of departing from the tax basis?",
+            "Does the Basis of Accounting paragraph still appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.departure-from-tax-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners says that its statements are on the income tax basis. It records a $120,000 allowance for customers who might not pay, \"to be prudent\". Its tax return has no such deduction, because none of those accounts has been written off.\n\nUnder GAAP an allowance would be right. On the tax basis it is a **departure**. The amount is material but touches only receivables and one expense, and Kodiak will not remove it.\n\nThe auditor gives a **qualified opinion**: except for the effects of recording the allowance, the statements are presented fairly in accordance with the income tax basis described in Note 1.",
+          "followups": [
+            "How would Kodiak correct the statements?",
+            "What if Note 1 said the allowance was included?",
+            "Would the auditor mention GAAP at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-special-purpose-frameworks.departure-from-tax-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Partners and lenders pick up tax-basis statements expecting them to match the return. If one large item does not, they plan distributions or set loan limits on income that the return will never show. The qualified opinion tells them which figure to correct.\n\nAn auditor who thinks in GAAP can miss this completely. The allowance looks normal, even careful, so it passes without comment, and a clean opinion goes out on statements that break their own rules. The question to ask of each number is whether the return shows it, not whether it looks familiar.",
+          "followups": [
+            "How does the auditor compare statements with the return?",
+            "When would the opinion be adverse instead?",
+            "Can missing evidence lead to a disclaimer here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-special-purpose-frameworks.departure-from-tax-basis.card-plain": 1,
+        "aud-special-purpose-frameworks.departure-from-tax-basis.card-example": 1,
+        "aud-special-purpose-frameworks.departure-from-tax-basis.card-matters": 1
+      }
+    }
+  ]
+}

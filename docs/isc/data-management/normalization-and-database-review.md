@@ -1,5 +1,6 @@
 ---
 uid: isc-normalization-and-database-review
+description: "First, second, and third normal form, and how to review the structure of a database. Free ISC chapter with practice questions."
 ---
 
 # Normalization and Database Review

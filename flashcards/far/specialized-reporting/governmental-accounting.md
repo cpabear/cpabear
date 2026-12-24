@@ -2,21 +2,11 @@
 chapter: far-governmental-accounting
 ---
 
-## fund-definition
-title: Fund definition
-section: fund-accounting
-
-In governmental accounting, what is a fund?
-
-???
-
-A **fiscal and accounting entity with a self-balancing set of accounts** that tracks the resources dedicated to a particular activity or objective. It shows that money that came with strings attached was used as required.
-
 ## focus-vs-basis
 title: Focus vs. basis
 section: measurement-focus-and-basis-of-accounting
 
-For a government's statements, what does the measurement focus decide, and what does the basis of accounting decide?
+Measurement focus vs. basis of accounting
 
 ???
 
@@ -27,7 +17,7 @@ For a government's statements, what does the measurement focus decide, and what 
 title: Governmental funds focus
 section: measurement-focus-and-basis-of-accounting
 
-Which measurement focus and basis of accounting do governmental funds use?
+Governmental funds: measurement focus and basis
 
 ???
 
@@ -37,7 +27,7 @@ The **current financial resources** focus and the **modified accrual** basis. A 
 title: Who uses the economic resources focus
 section: measurement-focus-and-basis-of-accounting
 
-Which three sets of a government's statements use the economic resources focus and the accrual basis?
+Economic resources focus: three sets of statements
 
 ???
 
@@ -51,18 +41,32 @@ They report all assets and liabilities, including capital assets and long-term d
 title: General Fund capital asset purchase
 section: measurement-focus-and-basis-of-accounting
 
-On January 1, a city pays \$500,000 from its General Fund for a fire truck with a 10-year life and no residual value. What do the General Fund and the government-wide statements report for the year?
+General Fund buys a \$500,000 fire truck January 1: 10-year life, no residual value.
+
+General Fund vs. government-wide?
 
 ???
 
 - **General Fund:** a \$500,000 **expenditure**, with no asset and no depreciation.
 - **Government-wide:** a \$500,000 **capital asset**, with \$50,000 of depreciation expense.
 
+## modified-accrual-or-accrual
+title: Modified accrual or full accrual
+section: measurement-focus-and-basis-of-accounting
+
+Basis: capital projects fund, enterprise fund, pension trust fund, government-wide
+
+???
+
+**Modified accrual:** the capital projects fund, like every governmental fund.
+
+**Accrual:** the other three. Proprietary funds, fiduciary funds, and the government-wide statements all use the economic resources focus.
+
 ## measurable-and-available
 title: Revenue under modified accrual
 section: modified-accrual-in-practice
 
-Under the modified accrual basis, when is revenue recognized, and what is the time limit for property taxes?
+Modified accrual: when is revenue recognized?
 
 ???
 
@@ -74,7 +78,9 @@ For property taxes, that is no more than **60 days** after year-end. For other r
 title: Property tax levy entry
 section: modified-accrual-in-practice
 
-A city levies \$2,000,000 of property taxes for the current year. It expects \$40,000 to be uncollectible and \$60,000 to arrive more than 60 days after year-end, with the rest sooner. Record the levy in the General Fund.
+City levies \$2,000,000 of property taxes: \$40,000 uncollectible, \$60,000 arriving over 60 days after year-end.
+
+General Fund entry?
 
 ???
 
@@ -91,7 +97,9 @@ Taxes not available at year-end are a deferred inflow of resources, not revenue.
 title: Property tax: two views
 section: modified-accrual-in-practice
 
-A county levies \$1,000,000 of property taxes for the current year. It expects 2% to be uncollectible, \$30,000 to arrive 90 days after year-end, and the rest sooner. What revenue do the General Fund and the government-wide statements report?
+\$1,000,000 property tax levy: 2% uncollectible, \$30,000 arriving 90 days after year-end.
+
+Revenue: General Fund vs. government-wide?
 
 ???
 
@@ -104,7 +112,7 @@ Accrual accounting has no availability test, so the late \$30,000 is still reven
 title: When debt service is recognized
 section: modified-accrual-in-practice
 
-When does a governmental fund generally recognize principal and interest on general long-term debt?
+Governmental funds: when is debt service recognized?
 
 ???
 
@@ -114,7 +122,9 @@ When they are **due**, as expenditures. This is the main exception to recognizin
 title: Taxes paid early
 section: property-taxes-collected-in-advance
 
-In December, Year 1, owners pay a city \$80,000 of property taxes levied for Year 2. Record the receipt, and say which views report it this way.
+City collects \$80,000 of Year 2 property taxes in December, Year 1.
+
+Entry, and which views report it this way?
 
 ???
 
@@ -125,23 +135,13 @@ Cr. Deferred inflows of resources[di] 80,000
 
 **Both** the General Fund and the government-wide statements. Property taxes are revenue of the year **for which they are levied**, whenever the cash arrives.
 
-## two-deferred-inflows
-title: Two deferred inflows
-section: property-taxes-collected-in-advance
-
-A government may report deferred inflows for property taxes paid early and for property taxes not yet available. Which appears in the government-wide statements?
-
-???
-
-**Only the taxes paid early**, before the levy year, which appear in both views.
-
-Taxes not yet available appear only in the governmental funds, because the government-wide statements have no availability test.
-
 ## claim-in-installments
 title: Claim paid in installments
 section: liabilities-that-are-not-yet-due
 
-A city must pay \$600,000 to settle a claim against its general government, in four yearly installments of \$150,000. The first is due and paid this year. What do the General Fund and governmental activities report?
+\$600,000 claim against a city: four yearly \$150,000 installments, first paid this year.
+
+General Fund vs. governmental activities?
 
 ???
 
@@ -150,11 +150,23 @@ A city must pay \$600,000 to settle a claim against its general government, in f
 
 A governmental fund reports only what has **come due**. The same rule covers compensated absences, such as unused vacation.
 
+## enterprise-fund-capital-asset
+title: Capital asset in an enterprise fund
+section: accrual-accounting-in-proprietary-and-fiduciary-funds
+
+City's water utility (an enterprise fund) buys an \$8,000,000 treatment plant: expenditure or asset?
+
+???
+
+**An asset.** An enterprise fund uses the economic resources focus and the accrual basis, like a company, so the fund itself **capitalizes and depreciates** the plant.
+
+The General Fund would report an expenditure instead.
+
 ## governmental-fund-types
 title: Governmental fund types
 section: governmental-funds-graspp
 
-What are the five governmental fund types?
+Five governmental fund types
 
 ???
 
@@ -170,7 +182,7 @@ What are the five governmental fund types?
 title: Special revenue fund
 section: governmental-funds-graspp
 
-What belongs in a special revenue fund?
+Special revenue fund
 
 ???
 
@@ -180,7 +192,7 @@ Proceeds of specific revenue sources that are **restricted or committed** to a s
 title: Enterprise fund criteria
 section: proprietary-funds-se
 
-A government must report an activity as an enterprise fund if it meets any one of what three criteria?
+Enterprise fund required by any of three criteria
 
 ???
 
@@ -192,7 +204,7 @@ A government must report an activity as an enterprise fund if it meets any one o
 title: Internal service vs. enterprise
 section: internal-service-or-enterprise-fund
 
-A county's motor pool charges at cost and serves both county departments and nearby towns. What decides between an internal service fund and an enterprise fund?
+County motor pool serving towns too: what decides its fund?
 
 ???
 
@@ -202,7 +214,7 @@ Whether the county itself is the **predominant participant**. If it is, the moto
 title: Fiduciary fund types
 section: fiduciary-funds-cippoe
 
-What fiduciary fund types does the mnemonic CIPPOE stand for?
+CIPPOE: fiduciary fund types
 
 ???
 
@@ -214,11 +226,24 @@ What fiduciary fund types does the mnemonic CIPPOE stand for?
 
 GASB counts the last two as one type, so its official count of fiduciary fund types is four.
 
+## four-activities-four-funds
+title: Matching activities to funds
+section: choosing-the-right-fund
+
+Which fund: police salaries, gas tax for roads, water utility, motor pool?
+
+???
+
+- **Police salaries:** General Fund
+- **Gas tax restricted to roads:** special revenue fund
+- **Water utility serving residents:** enterprise fund
+- **Motor pool serving other departments:** internal service fund
+
 ## bond-financed-building-funds
 title: Funds for a bond-financed building
 section: choosing-the-right-fund
 
-A city builds a new city hall with the proceeds of general obligation bonds and sets aside tax money to repay them. Which fund reports the construction, and which the repayment?
+Bond-financed city hall: construction and repayment funds
 
 ???
 
@@ -228,7 +253,7 @@ A city builds a new city hall with the proceeds of general obligation bonds and 
 title: Taxes collected for other governments
 section: choosing-the-right-fund
 
-A county collects property taxes on behalf of the local school district. Which fund reports the resources, and why?
+County collects school district's taxes: which fund?
 
 ???
 
@@ -238,7 +263,7 @@ A **custodial fund**, a fiduciary fund. The county holds the money for another p
 title: Donated scholarship fund
 section: choosing-the-right-fund
 
-A donor gives a city money for scholarships. Which fund type reports it if only the earnings may be spent, and if the gift itself may be spent?
+City's scholarship gift: which fund?
 
 ???
 
@@ -246,22 +271,23 @@ A **permanent fund** if only the earnings may be spent, and a **special revenue 
 
 It is not a private-purpose trust fund, the older textbook answer: under GASB 84, gifts a government receives are never fiduciary activities.
 
-## special-assessment-debt
-title: Special assessment debt
-section: special-assessment-projects
+## money-held-in-trust
+title: Funds for money held in trust
+section: choosing-the-right-fund
 
-Special assessments on property owners repay a city's special assessment bonds. Which fund reports the debt service?
+Which fund: public cemetery endowment, city employees' pensions, unclaimed property?
 
 ???
 
-- City **obligated in some manner** for the debt (such as covering delinquent assessments): **debt service fund**, with the debt a government-wide liability.
-- City **not obligated in any manner**: **custodial fund**, with the debt only disclosed in the notes.
+- **Endowment whose earnings maintain a public cemetery:** permanent fund, a **governmental** fund, because it supports the government's own program
+- **Employees' pensions:** pension trust fund
+- **Unclaimed property held for its owners:** private-purpose trust fund
 
 ## funds-in-government-wide
 title: Funds in the government-wide statements
 section: government-wide-and-fund-financial-statements
 
-Where do internal service, enterprise, and fiduciary funds go in the government-wide statements?
+Government-wide: internal service, enterprise, fiduciary funds
 
 ???
 
@@ -273,7 +299,7 @@ Where do internal service, enterprise, and fiduciary funds go in the government-
 title: Reconciling funds to government-wide
 section: government-wide-and-fund-financial-statements
 
-What four kinds of items reconcile governmental funds to governmental activities in the government-wide statements?
+Governmental funds to government-wide: four reconciling items
 
 ???
 
@@ -282,29 +308,15 @@ What four kinds of items reconcile governmental funds to governmental activities
 3. **Accrued interest.**
 4. **Revenues deferred** in the funds because they were not available.
 
-## bond-issue-fund-entry
-title: Bond issue in a governmental fund
+## bonds-issued-two-views
+title: Bonds issued: two views
 section: bond-premiums-and-issuance-costs
 
-A city issues \$2,000,000 of general obligation bonds at 103 for a building project, and the underwriter withholds \$25,000 of issuance costs. Record the issue in the capital projects fund.
+City issues \$1,000,000 of general obligation bonds at par to build a school.
+
+Governmental fund vs. government-wide?
 
 ???
 
-```journal
-Dr. Cash[a] 2,035,000
-Dr. Expenditures (bond issuance costs)[xp] 25,000
-Cr. Other financing sources (bonds issued)[ofs] 2,000,000
-Cr. Other financing sources (premium on bonds)[ofs] 60,000
-```
-
-The fund reports no debt, so nothing is deferred or amortized.
-
-## bond-issue-government-wide
-title: Bond issue in the government-wide statements
-section: bond-premiums-and-issuance-costs
-
-A city issues \$1,000,000 of general obligation bonds at 104 and pays \$15,000 of issuance costs, none of it for bond insurance. What do its government-wide statements report at issuance?
-
-???
-
-A **\$1,040,000 liability** (face plus unamortized premium) and a **\$15,000 expense**. The premium is amortized over the life of the bonds. Issuance costs are expensed when incurred, not capitalized.
+- **Capital projects fund:** a \$1,000,000 **other financing source**. The fund reports no debt.
+- **Government-wide:** a \$1,000,000 **liability**.

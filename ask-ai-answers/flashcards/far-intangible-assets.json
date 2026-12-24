@@ -1,0 +1,1274 @@
+{
+  "chapter": "far-intangible-assets",
+  "cards": [
+    {
+      "question": "far-intangible-assets.internally-generated-intangibles",
+      "hash": "2b8ae0bd1ca8",
+      "answers": [
+        {
+          "id": "far-intangible-assets.internally-generated-intangibles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A good name grows out of everything a company does: the advertising, the friendly service, the products that do not break. Which dollar built the name, and which one simply sold today's coffee? Nobody can say. With no cost that can be pulled out and pointed to, there is nothing solid to record, so it is all expensed as the money is spent.\n\nBuy the same brand from someone else, and the problem disappears. There is a price, agreed between two parties, and that is what goes on the books.",
+          "followups": [
+            "Which costs of a home-grown brand can be capitalized?",
+            "How is a purchased customer list amortized?",
+            "Why is goodwill recorded only in a business combination?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.internally-generated-intangibles.card-example.v1",
+          "preset": "card-example",
+          "text": "Over ten years, Koala Co. spends $2,000,000 on advertising and promotion for its snack brand. All of it was expensed, and the brand appears nowhere on Koala's balance sheet.\n\nPolar Inc. then buys the brand from Koala for $5,000,000. Polar records an intangible asset of **$5,000,000**, because it has a purchase price.\n\nThe brand is the same the day before the sale and the day after. It moved from $0 on one balance sheet to $5,000,000 on another only because someone paid for it.",
+          "followups": [
+            "Would Polar amortize the brand?",
+            "What if Polar had bought all of Koala instead?",
+            "What does Koala report when it sells the brand?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.internally-generated-intangibles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A balance sheet can leave out a company's most valuable asset. A firm known all over the world for its name may show almost nothing for it, so an investor who treats book value as what the company is worth will be far too low. Comparisons suffer too: a rival that bought its brands shows large intangible assets, while the one that built its own shows none.\n\nThe cost of allowing it would be greater. If advertising could be called an investment in the brand, almost any expense could become an asset, and assets and profit would be overstated whenever managers wished.",
+          "followups": [
+            "How are advertising costs expensed?",
+            "Are employee training costs treated the same way?",
+            "What happens to a brand acquired with a business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.internally-generated-intangibles.card-plain": 1,
+        "far-intangible-assets.internally-generated-intangibles.card-example": 1,
+        "far-intangible-assets.internally-generated-intangibles.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.internally-developed-patent",
+      "hash": "4dcfef05a529",
+      "answers": [
+        {
+          "id": "far-intangible-assets.internally-developed-patent.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Inventing is a gamble. For every idea that works, there may be ten that fail, and while the money is being spent, no one knows which kind this is. So the cost of the search is an expense, even when the search succeeds.\n\nProtecting the invention is a different kind of spending. By then it exists, and the lawyer's and registration fees buy something definite: a legal right to keep others from copying it. That right is what goes on the balance sheet, at the often small amount it cost to secure.",
+          "followups": [
+            "Over how many years is the patent amortized?",
+            "What if the patent application is contested in court?",
+            "How is a patent bought from an inventor recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.internally-developed-patent.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries spends $400,000 developing a new bottle cap. It then pays $12,000 to patent lawyers and $3,000 in registration fees.\n\n- **Expensed:** the $400,000, as research and development, as it was incurred\n- **Capitalized:** $12,000 + $3,000 = **$15,000**\n\nIf the cap should be useful for 10 years, Panda amortizes the patent at $1,500 a year.\n\nHad Panda bought the finished patent from an inventor for $400,000 and paid the same fees, it would have recorded $415,000. How it got the patent makes all the difference.",
+          "followups": [
+            "Why can the $400,000 not be capitalized after success?",
+            "What if the patent's legal life is 20 years?",
+            "What if Panda later defends the patent in court?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.internally-developed-patent.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If development spending could be capitalized, a company with a laboratory full of failing projects would show a growing pile of assets and healthy profits, right up to the day the projects were abandoned. Assets and income would be overstated while the outcome was still unknown.\n\nThe rule has a side effect that readers should know about. A patent carried at $15,000 may bring in millions. A lender sizing up collateral, or a buyer looking at book value, would badly underestimate it, because the number shows what the legal work cost, not what the invention is worth.",
+          "followups": [
+            "What counts as research and development cost?",
+            "How is equipment bought for research treated?",
+            "What happens to R&D acquired with a business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.internally-developed-patent.card-plain": 1,
+        "far-intangible-assets.internally-developed-patent.card-example": 1,
+        "far-intangible-assets.internally-developed-patent.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.patent-defense-costs",
+      "hash": "cc180df8318d",
+      "answers": [
+        {
+          "id": "far-intangible-assets.patent-defense-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A patent is only as good as your ability to stop others from using the idea. When you win the lawsuit, the court confirms that the right is real, and the money spent will help you for all the years that remain. It has become part of what the patent cost.\n\nWhen you lose, you learn that you never had the protection you thought you had. The legal bill bought nothing that lasts, and the patent itself no longer keeps anyone out, so both leave the books.",
+          "followups": [
+            "How are capitalized defense costs amortized?",
+            "What if the patent keeps some value after losing?",
+            "Are the original legal fees also capitalized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.patent-defense-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. holds a patent carried at $80,000 with 5 years of life left. It pays $20,000 to sue a copycat.\n\n- **It wins.** The patent becomes $80,000 + $20,000 = $100,000, amortized over the 5 years at **$20,000 a year** instead of $16,000.\n- **It loses.** The $20,000 is expensed, and the $80,000 patent is written off. Income falls by **$100,000** in one year.\n\nThe legal bill is the same in both cases. The verdict decides whether it bought five more years of protection or none.",
+          "followups": [
+            "What entry records the loss in court?",
+            "Why does the winning case not extend the patent's life?",
+            "Would a loss trigger an impairment test instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.patent-defense-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "After a defeat, there is a strong pull to keep the legal fees on the books and say nothing about the patent. That would leave assets and profit overstated for a right that a court has just denied, and a bank holding the patent as collateral would be relying on something worthless.\n\nExpensing the cost of a win errs the other way: this year's income is too low, and the next several years enjoy protection they did not pay for. Letting the verdict decide puts the cost where the benefit is.",
+          "followups": [
+            "How is a patent's useful life chosen?",
+            "Is a patent written off if a rival's product is better?",
+            "Which other costs are added to a patent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.patent-defense-costs.card-plain": 1,
+        "far-intangible-assets.patent-defense-costs.card-example": 1,
+        "far-intangible-assets.patent-defense-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.asset-acquisition-vs-business-combination",
+      "hash": "147d11cbf851",
+      "answers": [
+        {
+          "id": "far-intangible-assets.asset-acquisition-vs-business-combination.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Buying a stove, some tables, and a sign is not the same as buying a restaurant that is open tonight. The restaurant comes with staff, regular guests, and a way of working, and the whole can be worth more than the pieces. That extra is goodwill.\n\nA set of pieces has no such extra. Whatever you paid, lawyers included, is simply what the pieces cost, so the cost is shared among them.\n\nWhen you buy the running business, its assets come in at what they are worth, and the lawyers' bill is just an expense of making the deal.",
+          "followups": [
+            "What if the price is below the assets' fair value?",
+            "How is the cost shared among the pieces?",
+            "Is goodwill amortized after it is recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.asset-acquisition-vs-business-combination.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. pays $440,000 plus $20,000 of legal fees for a patent worth $240,000 and machinery worth $160,000.\n\n| | Asset acquisition | Business combination |\n|---|---:|---:|\n| Patent | $276,000 | $240,000 |\n| Machinery | $184,000 | $160,000 |\n| Goodwill | $0 | $40,000 |\n| Legal expense | $0 | $20,000 |\n\nIn the first column, the full $460,000 is split 60% and 40%. In the second, the assets are recorded at fair value, the extra $440,000 - $400,000 is goodwill, and the legal fees are expensed. Either way, $460,000 is accounted for.",
+          "followups": [
+            "What if Bear had paid only $360,000?",
+            "Which column gives higher amortization expense?",
+            "What if the business also had liabilities?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.asset-acquisition-vs-business-combination.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label shapes income for years. In a business combination, the legal fees hit profit at once, and the extra price sits in goodwill, which a public company does not amortize. In an asset acquisition, both are buried in the patent and the machine and reach income through amortization and depreciation.\n\nSo calling a purchase of assets a \"business\" would overstate profit in later years, because part of the cost would be parked in goodwill that never wears away. An investor would see better margins that come from the label, not from the deal.",
+          "followups": [
+            "How is goodwill tested for impairment?",
+            "Can a private company amortize the goodwill?",
+            "Which acquisition costs go into the assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.asset-acquisition-vs-business-combination.card-plain": 1,
+        "far-intangible-assets.asset-acquisition-vs-business-combination.card-example": 1,
+        "far-intangible-assets.asset-acquisition-vs-business-combination.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.asset-acquisition-allocation",
+      "hash": "8e7cbe9c8570",
+      "answers": [
+        {
+          "id": "far-intangible-assets.asset-acquisition-allocation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company spent $300,000 in all, since it could not have got the assets without the lawyers. For that, it received things worth $400,000. Lucky, but buying cheaply is not income. It just means that the assets cost less than they are worth.\n\nSo the bargain is spread evenly: each asset is recorded at 75 cents for every dollar it is worth. The patent, worth $300,000, comes in at $225,000, and the machine, worth $100,000, at $75,000.",
+          "followups": [
+            "What if the price had been above fair value?",
+            "Why is there no gain on the bargain?",
+            "What if this had been a business combination?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.asset-acquisition-allocation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the total cost.** $290,000 + $10,000 = $300,000. Direct costs belong to the purchase.\n2. **Find the total fair value.** $300,000 + $100,000 = $400,000.\n3. **Find the patent's share.** $300,000 ÷ $400,000 = 75%.\n4. **Allocate.** Patent: $300,000 × 75% = **$225,000**. Machine: $300,000 × 25% = $75,000.\n5. **Check.** $225,000 + $75,000 = $300,000.\n\nThere are two common slips. One records the patent at its $300,000 fair value. The other expenses the legal fees, which gives $290,000 × 75% = $217,500.",
+          "followups": [
+            "What entry records this purchase?",
+            "What is amortized each year, cost or fair value?",
+            "What if there were a third asset in the deal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.asset-acquisition-allocation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Record both assets at fair value, and the books would show $400,000 of assets for $300,000 of spending. The missing $100,000 would have to be called a gain, so the company would report a profit from shopping. Assets and income would both be overstated on the day of the purchase, and later amortization would be too high.\n\nThe split between the two matters as well. The patent and the machine have different lives, so a dollar shifted from one to the other changes every year's expense until both are used up.",
+          "followups": [
+            "How long would the patent be amortized?",
+            "When does a purchase create goodwill?",
+            "Who decides the assets' fair values?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.asset-acquisition-allocation.card-plain": 1,
+        "far-intangible-assets.asset-acquisition-allocation.card-steps": 1,
+        "far-intangible-assets.asset-acquisition-allocation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.amortization-period",
+      "hash": "ea6024a7f222",
+      "answers": [
+        {
+          "id": "far-intangible-assets.amortization-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two clocks are running. The law will protect the patent for 15 years. The market will lose interest in it after 8. Whichever stops first ends the asset's usefulness: after Year 8, the company holds a right that no longer earns anything, like a ticket to a theater that has closed.\n\nSo the whole cost, including the registration fee that made the right possible, is charged to the 8 years it helps. If the legal clock had been the shorter one, it would have set the period instead.",
+          "followups": [
+            "What if the legal life were only 5 years?",
+            "When is a method other than straight-line used?",
+            "What if the patent could be sold in Year 8?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.amortization-period.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the cost.** The registration fee is needed to secure the right, so it counts: $90,000 + $6,000 = $96,000.\n2. **Choose the period.** Compare the 15-year legal life with the 8 years of expected use, and take the shorter: 8 years.\n3. **Divide.** There is no residual value to subtract, so $96,000 ÷ 8 = **$12,000 a year**.\n\nThe slips are to use the legal life, $96,000 ÷ 15 = $6,400, or to leave out the registration fee, $90,000 ÷ 8 = $11,250.",
+          "followups": [
+            "What entry records the yearly amortization?",
+            "What if the patent were bought on July 1?",
+            "What if expected use later changes to 10 years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.amortization-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the company used 15 years because the law says so. It would charge $6,400 a year instead of $12,000, and overstate income by $5,600 in each of the 8 years. Then, with the product gone from the market, $96,000 - (8 × $6,400) = $44,800 would still be on the balance sheet for a patent nobody needs.\n\nThat amount would have to be written off all at once. Investors would see one terrible year in place of eight ordinary ones, and lenders would have been counting an asset that was fading faster than reported.",
+          "followups": [
+            "How is a change in useful life handled?",
+            "When would this patent be tested for impairment?",
+            "What are typical legal lives of intangibles?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.amortization-period.card-plain": 1,
+        "far-intangible-assets.amortization-period.card-steps": 1,
+        "far-intangible-assets.amortization-period.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.revised-useful-life",
+      "hash": "6d492878d8ad",
+      "answers": [
+        {
+          "id": "far-intangible-assets.revised-useful-life.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Four years ago, ten years looked right. Now the company sees only three more ahead. What does it do about the $60,000 it has not yet charged? It has less time than it thought, so each of those three years carries a bigger share.\n\nNothing is wrong with the past four years. They were based on the best information at the time, and new information is not an error. So the old figures stay, and only the road ahead is recalculated.",
+          "followups": [
+            "What if the life had become longer instead?",
+            "How is a change in estimate different from an error?",
+            "Could a shorter life also mean impairment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.revised-useful-life.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the original yearly amount.** $100,000 ÷ 10 = $10,000.\n2. **Find what has been amortized.** $10,000 × 4 = $40,000.\n3. **Find what is left.** $100,000 - $40,000 = $60,000.\n4. **Spread it over the years that remain.** $60,000 ÷ 3 = **$20,000 a year**.\n\nThe usual slip is to start over from the original cost. Taking 4 + 3 = 7 years and dividing $100,000 ÷ 7 gives $14,286, which would work only if the first four years could be redone. Another is to use the 6 years left under the old estimate.",
+          "followups": [
+            "What is the carrying amount after Year 5?",
+            "What if there were a $6,000 residual value now?",
+            "What entry records Year 5's amortization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.revised-useful-life.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the company kept charging $10,000, it would reach the end of the patent's usefulness with $60,000 - $30,000 = $30,000 still on the books. Income would be overstated by $10,000 in each of the three years, and then a $30,000 loss would appear at once.\n\nGoing back to change the first four years would be just as misleading. Reports that investors had already relied on would seem to have been wrong, when only the outlook had changed. A sudden rise in amortization, by contrast, tells them something true: this patent is running out sooner than expected.",
+          "followups": [
+            "What kinds of events shorten a patent's life?",
+            "Would the change require a recoverability test?",
+            "How is the amortization period chosen at first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.revised-useful-life.card-plain": 1,
+        "far-intangible-assets.revised-useful-life.card-steps": 1,
+        "far-intangible-assets.revised-useful-life.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.amortization-partial-year",
+      "hash": "6f7657a12602",
+      "answers": [
+        {
+          "id": "far-intangible-assets.amortization-partial-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The patent has been working for the company since April 1. By December 31, that is nine months of help, so this year pays for nine months, not twelve. The first three months came before the company owned it.\n\nThe yearly amount comes from the time it will really be useful, 8 years, because the technology will be out of date long before the law stops protecting it. Those 8 years run from April to April, so the last three months will be charged in the ninth calendar year.",
+          "followups": [
+            "What is the amortization in the final year?",
+            "What if the patent had been bought on October 1?",
+            "Why use 8 years rather than 16?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.amortization-partial-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Choose the life.** The shorter of 8 and 16 years is 8.\n2. **Find a full year's amortization.** $96,000 ÷ 8 = $12,000.\n3. **Count the months owned.** April through December is 9 months.\n4. **Prorate.** $12,000 × 9/12 = **$9,000**.\n\nAt December 31, the patent's carrying amount is $96,000 - $9,000 = $87,000.\n\nThe usual slips are to charge a full $12,000, or to miscount the months. Bought on April 1, the patent was held for all of April, so it is 9 months, not 8.",
+          "followups": [
+            "What is the carrying amount after Year 2?",
+            "What if there were legal fees to register it?",
+            "Can the patent account be credited directly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.amortization-partial-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A full year's charge here would overstate expense by $3,000 and understate the patent by the same amount. One patent may not change anyone's mind. But consider a company that makes most of its purchases in the last quarter: charging twelve months on assets owned for two would push its profit well below what it earned, and next year's comparison would look better than it should.\n\nThe error also shifts the end of the schedule. The patent would be fully written off three months before it stopped being useful, and those months would carry no cost at all.",
+          "followups": [
+            "What if the useful life is revised in Year 3?",
+            "When does software amortization begin?",
+            "Does impairment change the yearly amortization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.amortization-partial-year.card-plain": 1,
+        "far-intangible-assets.amortization-partial-year.card-steps": 1,
+        "far-intangible-assets.amortization-partial-year.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.intangible-residual-value",
+      "hash": "61cd46d90e03",
+      "answers": [
+        {
+          "id": "far-intangible-assets.intangible-residual-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a delivery truck is worn out, someone will still give you a few thousand dollars for it. When a patent or a license has run its course, there is usually nothing left to hand over. So the starting point is that an intangible ends at zero, and its whole cost is charged over its life.\n\nThe exception needs more than hope. There has to be someone who has already agreed to buy it, or a real market where its price can be looked up and that should still be there at the end.",
+          "followups": [
+            "How does a residual value change amortization?",
+            "What counts as an existing market?",
+            "Is residual value also zero for equipment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.intangible-residual-value.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. pays $200,000 for an 8-year distribution right that it plans to use for 5 years. Its sales manager is sure that the last three years can be sold for $50,000.\n\n- **With only the manager's opinion,** the residual value is zero: $200,000 ÷ 5 = **$40,000 a year**.\n- **With a signed agreement** from another distributor to buy the right for $50,000 at the end of Year 5: ($200,000 - $50,000) ÷ 5 = **$30,000 a year**.\n\nThe expected price is the same. What changed is that someone else has promised to pay it.",
+          "followups": [
+            "What if the agreed buyer later goes bankrupt?",
+            "What if Cub paid a fee to transfer the right?",
+            "Why amortize over 5 years rather than 8?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.intangible-residual-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Residual value is an easy dial to turn. Each dollar of it is a dollar that never becomes amortization, so a generous guess raises profit every year and nobody outside can check it. When the asset's life ends, no buyer appears, and the leftover amount has to be written off as a loss.\n\nBy then, investors have relied on several years of overstated income, and lenders on an asset that was never going to sell. Asking for a committed buyer or a real market means that the number comes from outside the company.",
+          "followups": [
+            "Which intangibles might have a real market?",
+            "Is the residual value reduced by selling costs?",
+            "What else decides the amortizable amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.intangible-residual-value.card-plain": 1,
+        "far-intangible-assets.intangible-residual-value.card-example": 1,
+        "far-intangible-assets.intangible-residual-value.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.finite-lived-impairment",
+      "hash": "f466fc4a7326",
+      "answers": [
+        {
+          "id": "far-intangible-assets.finite-lived-impairment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Something bad has happened, so the company asks two questions.\n\n**Will the patent earn back what the books say it is worth?** It should bring in $70,000 in total, and the books say $90,000. No. That is the alarm, and it only tells you that there is a problem.\n\n**What is it worth today?** $55,000. That measures the damage, so the patent drops from $90,000 to $55,000.\n\nIf the answer to the first question had been yes, the company would have stopped there, whatever the fair value was.",
+          "followups": [
+            "What if undiscounted cash flows were $95,000?",
+            "What counts as a triggering event?",
+            "Why use undiscounted cash flows for the first test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.finite-lived-impairment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Test recoverability.** Compare the carrying amount with the undiscounted cash flows: $70,000 is less than $90,000, so the patent fails.\n2. **Measure the loss.** Switch to fair value: $90,000 - $55,000 = **$35,000**.\n3. **Record it.**\n\n```journal\nDr. Impairment loss[lo] 35,000\nCr. Accumulated amortization (patent)[ca] 35,000\n```\n\nThe patent is now carried at $55,000, which is amortized over its remaining life.\n\nThe usual slip is to stop at the first comparison and record $90,000 - $70,000 = $20,000. The cash flows decide whether there is a loss, and the fair value decides how much.",
+          "followups": [
+            "What is the new amortization over five years?",
+            "What if fair value recovers to $75,000 next year?",
+            "Is the test different for a trademark?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.finite-lived-impairment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leaving the patent at $90,000 overstates assets and equity by $35,000. The loss does not go away. It leaks out through amortization over several years, so each looks a little weaker and none explains why. A lender who took the patent as security would find out last.\n\nOnce the loss is booked, there is another thing to watch. Amortization now runs on $55,000 instead of $90,000, so later profits look better than they would have. A reader who does not notice the write-down may take that for a recovery, which U.S. GAAP never lets the company record directly.",
+          "followups": [
+            "Why are impairment losses never reversed?",
+            "Where does the impairment loss appear?",
+            "How does this compare with testing equipment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.finite-lived-impairment.card-plain": 1,
+        "far-intangible-assets.finite-lived-impairment.card-steps": 1,
+        "far-intangible-assets.finite-lived-impairment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.indefinite-life-definition",
+      "hash": "f6d338cd6e8a",
+      "answers": [
+        {
+          "id": "far-intangible-assets.indefinite-life-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Indefinite does not mean forever. It means that there is no end in sight.\n\nLook for whatever could stop the asset from earning: a law, a contract, a rival, a change in the market. If you find one, the asset has a finite life, and you count down to it. If you look honestly and find none, you do not make up a date.\n\nA legal end date does not always count. If the right can be renewed again and again for a small fee, and the company plans to do that, the date is only paperwork.",
+          "followups": [
+            "What if renewal is expensive or uncertain?",
+            "How often is the indefinite life reviewed?",
+            "Is goodwill's life indefinite?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.indefinite-life-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has two rights to a name.\n\n- **Its own trademark**, registered for 10 years. Kodiak can renew it for a small fee as often as it likes, and it intends to. Nothing limits its life, so it is **indefinite-lived** and is not amortized.\n- **A license to use another company's brand** for 10 years, with no right to renew. The contract sets an end, so it is **finite-lived**. If it cost $200,000, amortization is $20,000 a year.\n\nBoth papers say \"10 years\". Only one of them really ends.",
+          "followups": [
+            "What if Kodiak plans to drop the trademark soon?",
+            "How is Kodiak's trademark tested for impairment?",
+            "What if the license could be renewed cheaply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.indefinite-life-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label alone can swing profit. A trademark bought for $5,000,000 costs $250,000 a year if its life is 20 years, and nothing if its life is indefinite. A company that ignores a contract limit or a fading market to claim the second overstates its income by $250,000 every year, and its assets by more each time.\n\nThe opposite mistake understates income for a brand that is as strong as ever. Investors cannot see the judgment in the numbers themselves, so it has to rest on reasons, such as renewal terms and competition, that someone else could check.",
+          "followups": [
+            "What happens when the life becomes finite?",
+            "Which factors can limit an intangible's life?",
+            "What replaces amortization for these assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.indefinite-life-definition.card-plain": 1,
+        "far-intangible-assets.indefinite-life-definition.card-example": 1,
+        "far-intangible-assets.indefinite-life-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.indefinite-lived-impairment",
+      "hash": "d45e318680f1",
+      "answers": [
+        {
+          "id": "far-intangible-assets.indefinite-lived-impairment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most intangibles shrink a little on the books each year, so they drift down even if nobody is looking. This one does not. It stays at its full amount until someone checks, so someone has to check at least once a year.\n\nThe check is simple: is it worth what the books say? The cash flow test used for patents would be useless here. An asset with no end in sight has endless years of cash flows, and added up without discounting, they would exceed almost any carrying amount.",
+          "followups": [
+            "What is the optional qualitative assessment?",
+            "Is the written-down trademark then amortized?",
+            "Can the loss be reversed later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.indefinite-lived-impairment.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. carries a renewable trademark at $600,000. At its annual test, fair value is $520,000, and the undiscounted cash flows over the coming decades would total $2,000,000.\n\n- **Impairment loss: $600,000 - $520,000 = $80,000.**\n- The $2,000,000 plays no part. It would have hidden the loss.\n\nThe trademark is now carried at $520,000. Polar still does not amortize it, because nothing limits its life. Next year it is tested again, against the new amount.\n\nIf sales under the brand had collapsed in June, Polar would not have waited for the annual test.",
+          "followups": [
+            "What if fair value rises to $650,000 next year?",
+            "What if fair value had been $610,000?",
+            "What entry records the $80,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.indefinite-lived-impairment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A brand can fade slowly, with no single bad day to set off a test. Without a yearly check, it could stay on the balance sheet at its original price long after shoppers had moved on. Assets and equity would be overstated, and a lender would be the last to know.\n\nUsing the wrong test has the same effect. Undiscounted cash flows from an endless life always look ample, so a company that applied the patent test to its trademark would pass every year and report no loss, however far the brand had fallen.",
+          "followups": [
+            "How are finite-lived intangibles tested instead?",
+            "How is goodwill tested?",
+            "What if the life is no longer indefinite?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.indefinite-lived-impairment.card-plain": 1,
+        "far-intangible-assets.indefinite-lived-impairment.card-example": 1,
+        "far-intangible-assets.indefinite-lived-impairment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.indefinite-becomes-finite",
+      "hash": "231a8b8a6cdd",
+      "answers": [
+        {
+          "id": "far-intangible-assets.indefinite-becomes-finite.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Until now there was no end in sight. Now there is one: perhaps the company has decided to retire the brand, or a contract will take it away.\n\nTwo things follow, in order. First, ask whether the trademark is still worth what the books say, because the news that ended its long life may have cut its value too. Then start counting down, spreading whatever is left over the years that remain.\n\nA drop in value by itself is a different event. A brand can be worth less and still have no end date.",
+          "followups": [
+            "What kinds of events make a life finite?",
+            "Which impairment test applies at the change?",
+            "Is earlier income restated for missed amortization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.indefinite-becomes-finite.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. carries a trademark at $500,000 with an indefinite life. It then decides to phase the brand out over the next 4 years. Fair value is $400,000.\n\n1. **Test first.** $500,000 - $400,000 = a $100,000 impairment loss.\n2. **Then amortize.** $400,000 ÷ 4 = **$100,000 a year**.\n\nSuppose instead that sales weakened and fair value fell to $400,000, but Bear had no plan to stop using the name. It would record the same $100,000 loss and go on testing each year, with no amortization.",
+          "followups": [
+            "What if fair value had been $550,000?",
+            "What if Bear plans to sell the brand after 4 years?",
+            "What entry records the first year's amortization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.indefinite-becomes-finite.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that has decided to retire a brand might prefer to leave the \"indefinite\" label alone. For a $400,000 trademark with four years left, that would keep $100,000 of expense out of income each year and then leave a $400,000 write-off at the end. Investors would see steady profits and then a cliff that management knew about all along.\n\nStarting to amortize without testing first hides something too. A decline that has already happened would be spread quietly over later years instead of being reported as a loss now.",
+          "followups": [
+            "How often must the life be reassessed?",
+            "Is this a change in estimate?",
+            "How is the remaining useful life chosen?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.indefinite-becomes-finite.card-plain": 1,
+        "far-intangible-assets.indefinite-becomes-finite.card-example": 1,
+        "far-intangible-assets.indefinite-becomes-finite.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.goodwill-amortization",
+      "hash": "8e368776a1de",
+      "answers": [
+        {
+          "id": "far-intangible-assets.goodwill-amortization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Goodwill is the extra a buyer pays for a business beyond the things it can list. How long does that extra last? Nobody really knows, and it may grow as well as fade. So a public company does not guess at a yearly charge. It checks at least once a year whether the business is still worth enough to support the goodwill.\n\nThat check takes expert work and money. Private companies, whose owners and bankers often know them well, may choose a simpler route: write the goodwill off evenly, over no more than 10 years.",
+          "followups": [
+            "Does a private company still consider impairment?",
+            "What is a reporting unit?",
+            "How is goodwill measured in the first place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.goodwill-amortization.card-example.v1",
+          "preset": "card-example",
+          "text": "Two companies each have $500,000 of goodwill from similar purchases.\n\n- **Grizzly Inc., private, elects amortization** over 10 years: $500,000 ÷ 10 = **$50,000 of expense a year**. After three years, its goodwill is $350,000.\n- **Panda Industries, public**, records no amortization. It tests the goodwill at least annually. If the reporting unit holds its value, the goodwill is still $500,000 after three years.\n\nThe two deals were alike, yet Grizzly has reported $150,000 less income before tax than Panda.",
+          "followups": [
+            "What if Grizzly had not made the election?",
+            "Could Panda's loss ever exceed $500,000?",
+            "Could Grizzly choose a period of 15 years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.goodwill-amortization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone comparing a private company with a public one, such as a buyer setting a price or a bank setting a loan limit, can be fooled by this. The private company may show lower profit and shrinking assets only because it made an election. Adding the amortization back makes the two comparable.\n\nThe election is closed to public companies for a reason. If one of them amortized its goodwill, income and assets would be understated year after year, and a failing acquisition would never stand out. An impairment loss tells shareholders plainly that management overpaid or that the business has declined.",
+          "followups": [
+            "When is goodwill tested between annual tests?",
+            "Can a goodwill impairment loss be reversed?",
+            "Does an asset acquisition create goodwill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.goodwill-amortization.card-plain": 1,
+        "far-intangible-assets.goodwill-amortization.card-example": 1,
+        "far-intangible-assets.goodwill-amortization.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.finite-vs-indefinite",
+      "hash": "b7a9d9fe0a0e",
+      "answers": [
+        {
+          "id": "far-intangible-assets.finite-vs-indefinite.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A candle burns down, so you can see it getting shorter and only worry if something knocks it over. A finite-lived intangible is like that. Amortization shortens it every year, and you test it only when there is bad news.\n\nAn indefinite-lived one is more like a lamp with no fuel gauge. Nothing on the books shows it running low, so you have to check it on a schedule. And since its cash flows have no end to add up to, you go straight to asking what it is worth today.",
+          "followups": [
+            "What decides whether a life is indefinite?",
+            "Can an asset move from one group to the other?",
+            "Which group does purchased software belong to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.finite-vs-indefinite.card-example.v1",
+          "preset": "card-example",
+          "text": "On January 1, Koala Co. buys a patent with an 8-year life and a trademark it can renew indefinitely, for $80,000 each. Nothing unusual happens during the year. At December 31, the trademark's fair value is $75,000, and so is the patent's.\n\n- **Patent:** amortization of $80,000 ÷ 8 = $10,000. With no triggering event, it is not tested. It ends the year at **$70,000**.\n- **Trademark:** no amortization, but the annual test finds a loss of $5,000. It ends the year at **$75,000**.\n\nBoth assets lost value, and each shows it in its own way.",
+          "followups": [
+            "What if the patent's fair value were $60,000?",
+            "What if a rival's launch hurt the patent?",
+            "What if the trademark's fair value were $90,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.finite-vs-indefinite.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Swapping the treatments produces errors in both directions. Amortize a strong trademark, and expenses are overstated every year for an asset that is not wearing out. Leave a patent unamortized, and income is overstated until the day it expires with its full cost still on the books.\n\nThe tests cannot be swapped either. Undiscounted cash flows would let a declining trademark pass year after year, so an investor would see its full cost long after its value had gone. When reading a balance sheet, it helps to know which intangibles shrink on their own and which wait for someone to notice.",
+          "followups": [
+            "Why does goodwill have its own test?",
+            "Are impairment losses reversed for either group?",
+            "Where do crypto assets fit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.finite-vs-indefinite.card-plain": 1,
+        "far-intangible-assets.finite-vs-indefinite.card-example": 1,
+        "far-intangible-assets.finite-vs-indefinite.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.purchased-software-cost",
+      "hash": "bd4afc6c9404",
+      "answers": [
+        {
+          "id": "far-intangible-assets.purchased-software-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Buy an oven, and what it cost you includes having it installed and tested. The cooking lessons are for you, not the oven.\n\nThe same line runs through a software project. The price, the configuring, and the testing all go into making the program work, so they are part of the asset. Training makes the staff better, and staff can leave. Converting old data tidies up the records. Both are useful, but neither makes the software itself any more ready to run.",
+          "followups": [
+            "When does amortization of the software start?",
+            "What if the company wrote the software itself?",
+            "Is the installation fee capitalized too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.purchased-software-cost.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the price.** $40,000.\n2. **Add what gets the software ready for use.** Configuring and testing: $15,000.\n3. **Total the asset.** $40,000 + $15,000 = **$55,000**.\n4. **Expense the rest.** $4,000 of training + $6,000 of data conversion = $10,000.\n\n```journal\nDr. Software[a] 55,000\nDr. Training and data conversion expense[x] 10,000\nCr. Cash[a] 65,000\n```\n\nThe usual slip is to capitalize data conversion, for a total of $61,000, because the software would be of little use without it. The test is whether the cost prepares the software, not whether the project needed it.",
+          "followups": [
+            "What is the amortization over five years?",
+            "What if the vendor sold it all for one price?",
+            "What if the software were hosted by the vendor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.purchased-software-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Putting the full $65,000 on the books overstates this year's income and the software by $10,000, and then overstates amortization in the years that follow. On a large system, training and data conversion can cost as much as the license, so the distortion can be serious.\n\nIt also blurs a decision owners need to judge. They want to know what the change of system cost this year, disruption included. If the training is folded into an asset, the project looks cheaper than it was, and an asset is left on the books that can walk out of the door when employees do.",
+          "followups": [
+            "How is purchased software tested for impairment?",
+            "How do cloud implementation costs compare?",
+            "Where does a software purchase go in cash flows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.purchased-software-cost.card-plain": 1,
+        "far-intangible-assets.purchased-software-cost.card-steps": 1,
+        "far-intangible-assets.purchased-software-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.bundled-software-allocation",
+      "hash": "fd032643416f",
+      "answers": [
+        {
+          "id": "far-intangible-assets.bundled-software-allocation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company paid one price for three things that will be used up at three different speeds. The license will serve for years, the maintenance for one year, and the training is over in days. So the price has to be divided before any of it can be recorded.\n\nBought separately, they would cost $100,000. The company paid $80,000, so everything came at 20% off. Each item is recorded at 80% of its own price and then follows its own path.",
+          "followups": [
+            "What evidence shows each item's separate price?",
+            "What if the contract lists training as free?",
+            "Over what period is the license amortized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.bundled-software-allocation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the separate prices.** $75,000 + $15,000 + $10,000 = $100,000.\n2. **Find the rate.** $80,000 ÷ $100,000 = 80%.\n3. **Apply it to each.** License: $75,000 × 80% = **$60,000**. Maintenance: $15,000 × 80% = **$12,000**. Training: $10,000 × 80% = **$8,000**.\n4. **Check.** $60,000 + $12,000 + $8,000 = $80,000.\n5. **Record each its own way.** An intangible asset, a prepaid expense, and an expense when the training takes place.\n\nThe usual slip is to capitalize the whole $80,000 as software because it came on one invoice.",
+          "followups": [
+            "What if maintenance covered two years?",
+            "How much is expensed by mid-year?",
+            "What if data conversion were also included?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.bundled-software-allocation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A vendor may write the contract as \"$80,000 license, maintenance and training included at no charge\". Taking that at its word would overstate the software by $20,000 and push a year's maintenance and the training into amortization over many years. This year's expenses would be too low, and later ones too high.\n\nThat is why the split rests on what the items sell for separately, not on how the contract words it. Otherwise two companies that bought the same package could report different assets and profits because one salesperson typed the invoice differently.",
+          "followups": [
+            "Do sellers allocate the price the same way?",
+            "Where is prepaid maintenance reported?",
+            "Which other software costs are expensed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.bundled-software-allocation.card-plain": 1,
+        "far-intangible-assets.bundled-software-allocation.card-steps": 1,
+        "far-intangible-assets.bundled-software-allocation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.cloud-license-or-service",
+      "hash": "91ca4b5a0e90",
+      "answers": [
+        {
+          "id": "far-intangible-assets.cloud-license-or-service.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Owning a DVD is one thing, and watching a film on a streaming site is another. If the site shuts down, the DVD still plays.\n\nAsk the same about the software. Could the customer take a copy home whenever it wants, without a painful penalty? And would the copy run on computers it owns or rents? If both are true, it has something of its own: a license. If either is false, it is only using someone else's software for as long as it pays, which is a service, like electricity.",
+          "followups": [
+            "What makes a penalty significant?",
+            "How is the license recorded if there is one?",
+            "What happens to setup costs in a service contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.cloud-license-or-service.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. considers two hosted accounting systems, each about $50,000 a year.\n\n- **System A.** Kodiak may download the full program at any time at no extra charge, and it runs on ordinary servers. Both conditions are met, so the arrangement includes a **software license**, accounted for like purchased software.\n- **System B.** Kodiak could take a copy only by paying a $200,000 penalty. That is significant, so the first condition fails. It is a **service contract**, and the $50,000 a year is expensed as the service is received.\n\nThe two may look identical on an employee's screen.",
+          "followups": [
+            "What if System A ran only on the vendor's hardware?",
+            "What if Kodiak never plans to take a copy?",
+            "Are System B's configuration costs capitalized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.cloud-license-or-service.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Calling a subscription a license puts an intangible asset on the books that the company does not have. Assets are overstated, and the cost reaches income as amortization rather than as an operating service.\n\nThe cash flow statement is affected too. Payments for a license are investing outflows, while fees for a service are operating ones. A company that mislabels its subscriptions would report stronger operating cash flow than it has, the very number a lender uses to judge whether the business can pay its bills from its own operations.",
+          "followups": [
+            "Where do hosting fees go in cash flows?",
+            "Where are capitalized setup costs reported?",
+            "How is a purchased license amortized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.cloud-license-or-service.card-plain": 1,
+        "far-intangible-assets.cloud-license-or-service.card-example": 1,
+        "far-intangible-assets.cloud-license-or-service.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.cloud-implementation-stages",
+      "hash": "8163c8278a2f",
+      "answers": [
+        {
+          "id": "far-intangible-assets.cloud-implementation-stages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A cloud project has three phases: shopping for a system, building it, and living with it.\n\nShopping leads to a choice, not to a thing, and you might have walked away with nothing. Living with it, which means training people and fixing small problems, just keeps the days running. Only the middle phase creates something that will go on helping: the hosted software set up, connected to your other systems, and tested. So that is the only part whose cost is carried forward.",
+          "followups": [
+            "How long are the capitalized costs amortized?",
+            "Is data conversion capitalized?",
+            "Will ASU 2025-06 change these stages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.cloud-implementation-stages.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries moves its payroll to a hosted service. It spends:\n\n- $8,000 comparing vendors (preliminary stage): expense\n- $30,000 connecting the service to its time clocks and testing it (application development stage): **capitalize**\n- $5,000 teaching supervisors to use it (post-implementation stage): expense\n- $2,000 a month on support after launch (post-implementation stage): expense\n\nThe asset is **$30,000**. The dates on the invoices do not decide this. If a supervisor's class took place in the middle of the testing, it would still be an expense, because it is training.",
+          "followups": [
+            "What if Panda abandons the project during testing?",
+            "Where does the $30,000 appear on the balance sheet?",
+            "How would the hosting fees be recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.cloud-implementation-stages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Expense everything, and the year of the move looks far worse than the years that benefit from it. Capitalize everything, and vendor demonstrations and training courses become assets, so income and assets are overstated.\n\nThe rule also puts two kinds of buyers on the same footing. A company that installs software on its own servers capitalizes the cost of configuring and testing it. Without the same treatment for hosted software, choosing the cloud would hurt this year's profit for accounting reasons alone, and a manager might pick the wrong system because of it.",
+          "followups": [
+            "What is an application development cost?",
+            "How do the rules for purchased software compare?",
+            "Are capitalized implementation costs tested for impairment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.cloud-implementation-stages.card-plain": 1,
+        "far-intangible-assets.cloud-implementation-stages.card-example": 1,
+        "far-intangible-assets.cloud-implementation-stages.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.cloud-implementation-presentation",
+      "hash": "7950b5a2e49a",
+      "answers": [
+        {
+          "id": "far-intangible-assets.cloud-implementation-presentation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The setup work has no life of its own. It exists only to make the hosted service usable, so it goes wherever the service goes.\n\nIt sits on the balance sheet beside hosting fees paid in advance. It is used up over the time the company expects to use the service, renewals included if they are nearly sure. And its cost shows on the same expense line as the fees. It is not an intangible asset, because the company does not own the software. It has only prepared somebody else's.",
+          "followups": [
+            "When does the amortization begin?",
+            "What makes a renewal reasonably certain?",
+            "How are these payments shown in cash flows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.cloud-implementation-presentation.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. signs a three-year hosting contract at $40,000 a year and capitalizes $60,000 of configuration and testing. It is reasonably certain to renew for two more years.\n\n- Period: 3 + 2 = 5 years\n- Amortization: $60,000 ÷ 5 = $12,000 a year\n- Year 1 hosting expense: $40,000 + $12,000 = **$52,000**, on one line\n- Balance after Year 1: $60,000 - $12,000 = **$48,000**, with prepaid hosting fees\n\nNothing here is called amortization of intangible assets, and no software appears on Bear's balance sheet.",
+          "followups": [
+            "What if renewal were only possible, not certain?",
+            "What entry records the yearly amortization?",
+            "What if one module is ready before the others?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.cloud-implementation-presentation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many analysts look at earnings before interest, taxes, depreciation, and amortization. If the setup cost ran through \"amortization expense\", it would drop out of that measure, and a company with a costly cloud system would look cheaper to run than one that simply paid higher hosting fees. Keeping it in the hosting line shows the full cost of the service.\n\nThe label on the balance sheet matters as well. Calling it an intangible asset would suggest that the company owns software it could use or sell, when it would have nothing left if the contract ended.",
+          "followups": [
+            "Which costs are capitalized to begin with?",
+            "What if the hosting contract ends early?",
+            "How is a software license presented instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.cloud-implementation-presentation.card-plain": 1,
+        "far-intangible-assets.cloud-implementation-presentation.card-example": 1,
+        "far-intangible-assets.cloud-implementation-presentation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.hosting-implementation-computation",
+      "hash": "ff195b46981f",
+      "answers": [
+        {
+          "id": "far-intangible-assets.hosting-implementation-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company paid for three things: choosing a system, setting it up, and teaching people to use it. Only the setup goes on working for it through the whole contract. Once the choice is made, the shopping is finished business, and the training went into people's heads.\n\nSo the $48,000 of setup is carried and shared among the four years of service, $12,000 each. It is part of the price of using the hosted system, so it sits with the hosting fees.",
+          "followups": [
+            "What if a two-year renewal were reasonably certain?",
+            "What if the arrangement included a software license?",
+            "Why is the asset not an intangible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.hosting-implementation-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Sort the costs by stage.** Vendor evaluation, $5,000, is preliminary. Configuration and testing, $48,000, is application development. Training, $7,000, is post-implementation.\n2. **Capitalize the middle stage only.** **$48,000**.\n3. **Amortize over the hosting term.** $48,000 ÷ 4 = **$12,000 a year**, starting when the software is ready for use.\n4. **Expense the rest now.** $5,000 + $7,000 = $12,000.\n\nThe usual slip is to capitalize the whole project: $60,000 ÷ 4 = $15,000 a year. Another is to amortize over the life of the software rather than the term of the contract.",
+          "followups": [
+            "What is total expense in the first year?",
+            "What entries record these costs?",
+            "What if the service starts on July 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.hosting-implementation-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Say the service runs for a full first year. Its cost, apart from the fees, is $12,000 expensed at once plus $12,000 of amortization, $24,000 in all. Capitalizing everything would show $15,000, so income would be overstated by $9,000. The next three years would each carry $3,000 too much.\n\nThat flatters the manager who chose the system and penalizes whoever runs it later. It also leaves the balance sheet carrying old vendor meetings as if they were worth something to a creditor.",
+          "followups": [
+            "Which line of the balance sheet holds the asset?",
+            "How are these payments classified in cash flows?",
+            "What would change under ASU 2025-06?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.hosting-implementation-computation.card-plain": 1,
+        "far-intangible-assets.hosting-implementation-computation.card-steps": 1,
+        "far-intangible-assets.hosting-implementation-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.hosting-cash-flows",
+      "hash": "5887bdfaddd9",
+      "answers": [
+        {
+          "id": "far-intangible-assets.hosting-cash-flows.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Paying a hosting company is like paying rent: it keeps the business going from month to month, so it is an operating payment. The money spent setting up that service follows it. Even though the setup cost goes on the balance sheet, it is still part of paying for a service.\n\nBuying a software license is different. The company comes away with something of its own, much as when it buys a machine, so that is an investment.",
+          "followups": [
+            "What decides whether there is a license or a service?",
+            "Where does the asset's amortization go in cash flows?",
+            "How are vendor evaluation costs classified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.hosting-cash-flows.card-example.v1",
+          "preset": "card-example",
+          "text": "Two companies each spend $50,000 on new systems this year.\n\n- **Cub Co.** pays $30,000 to configure a hosted service, which it capitalizes, and $20,000 of hosting fees. All **$50,000 is an operating outflow**.\n- **Grizzly Inc.** pays $50,000 for a perpetual license to run on its own servers. All **$50,000 is an investing outflow**.\n\nEach company's cash fell by the same amount for much the same purpose. Yet if they were otherwise identical, Grizzly's operating cash flow would be $50,000 higher.",
+          "followups": [
+            "What if Grizzly also paid for training?",
+            "What if Cub's arrangement included a license?",
+            "Does Cub's asset change its operating cash flow later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.hosting-cash-flows.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The mistake is an easy one: the cost was capitalized, so it feels like an investment. Moving large implementation costs to investing would overstate operating cash flow, the figure that lenders use to see whether the business can support itself. A company in the middle of a large cloud project might look comfortable when its daily operations were draining cash.\n\nThere is a lesson for readers as well. Between two similar companies, one renting its software and one buying it, operating cash flow alone is not a fair comparison. Look at the investing section too.",
+          "followups": [
+            "Where do the costs appear on the balance sheet?",
+            "How is a purchased license amortized?",
+            "Which other intangible purchases are investing outflows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.hosting-cash-flows.card-plain": 1,
+        "far-intangible-assets.hosting-cash-flows.card-example": 1,
+        "far-intangible-assets.hosting-cash-flows.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.franchise-fee",
+      "hash": "97b236c2a014",
+      "answers": [
+        {
+          "id": "far-intangible-assets.franchise-fee.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A promise to pay $30,000 later is worth less than $30,000 today. Nobody lends for free, so a note \"without interest\" has the interest hidden in its amount.\n\nWhat would the franchise have cost if it had all been paid at signing? $10,000 down plus the $26,000 that the note is worth now: $36,000. That is the price of the franchise. The other $4,000 is the price of being allowed to wait, so it shows up as interest while the note is being paid off.",
+          "followups": [
+            "How is the present value of the note found?",
+            "When is the $4,000 recognized as interest?",
+            "What if the note carried a fair interest rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.franchise-fee.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Value each payment today.** The down payment is already at present value: $10,000. The note is worth $26,000.\n2. **Add them for the franchise's cost.** $10,000 + $26,000 = **$36,000**.\n3. **Find the discount.** $30,000 - $26,000 = **$4,000**, the interest built into the note.\n4. **Check the entry.** Debits: $36,000 + $4,000 = $40,000. Credits: $10,000 + $30,000 = $40,000.\n\nFrom there, the $36,000 is amortized over the franchise term and the $4,000 over the note's.\n\nThe usual slip is to record the franchise at $40,000, the sum of the payments.",
+          "followups": [
+            "What is the note's carrying amount at signing?",
+            "What is yearly amortization on a 12-year term?",
+            "What if the franchisee paid yearly royalties too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.franchise-fee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "At $40,000, the franchise and the net liability would each be overstated by $4,000 on the first day. Then the interest would disappear: instead of $4,000 of interest expense over the few years of the note, the income statement would show it as amortization over the whole franchise term, perhaps 20 years.\n\nA banker looking at the franchisee would see no cost of borrowing and too little expense in the early years. An owner comparing two franchise offers would also be misled, since the one with the longer payment plan is cheaper than its total suggests.",
+          "followups": [
+            "How long is a franchise amortized?",
+            "How is the discount shown on the balance sheet?",
+            "How does the franchisor recognize the fee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.franchise-fee.card-plain": 1,
+        "far-intangible-assets.franchise-fee.card-steps": 1,
+        "far-intangible-assets.franchise-fee.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.start-up-costs",
+      "hash": "4f7d396e8543",
+      "answers": [
+        {
+          "id": "far-intangible-assets.start-up-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Opening a business costs a lot before the first customer walks in, and it feels like an investment. But look at what you have when the money is spent: people have been hired, papers filed, a party held. None of it can be sold, and no one can say how much later income it will bring.\n\nSo it is an expense when it happens. The things you can point to, such as the ovens and the shelves, are assets as usual. The tax rules let owners spread some start-up costs, but that is a tax benefit, not a statement about what the business owns.",
+          "followups": [
+            "Which costs count as organization costs?",
+            "What about equipment bought before opening?",
+            "Are the costs of opening a new branch included?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.start-up-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries forms a new company to run a second store. Before opening, it spends:\n\n- $6,000 in legal fees to set up the company\n- $18,000 to hire and train the staff\n- $12,000 on an opening event\n- $50,000 on shelving\n\nThe first three are start-up and organization costs, so **$36,000 is expensed** this year, though the store has not made a sale. The **shelving is capitalized** as equipment and depreciated.\n\nA loss before opening day is therefore normal. It is not a sign that the plan is failing.",
+          "followups": [
+            "What if the store opens in the next year?",
+            "How would tax law treat the $36,000?",
+            "What if Panda bought a running store instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.start-up-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Capitalizing these costs would hide the losses that a new business always starts with. A lender reading the first balance sheet would see an asset called \"organization costs\", when all that stands behind it is money already spent. If the store closed after six months, the asset would turn out to have been worth nothing.\n\nThe difference from tax trips up small companies in particular. If the bookkeeper copies the tax return, the financial statements show an asset that GAAP does not allow, and income is overstated in exactly the year when lenders are watching most closely.",
+          "followups": [
+            "What other costs are always expensed?",
+            "Does the tax difference affect deferred taxes?",
+            "Is advertising for the opening treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.start-up-costs.card-plain": 1,
+        "far-intangible-assets.start-up-costs.card-example": 1,
+        "far-intangible-assets.start-up-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.research-equipment",
+      "hash": "d79ffad303aa",
+      "answers": [
+        {
+          "id": "far-intangible-assets.research-equipment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Will this equipment be any use once the project is over?\n\nIf it will, it is ordinary equipment that happens to be working in the laboratory for now. Keep it as an asset, and charge its yearly wear to research, because research is what it is wearing out for.\n\nIf it was made for one experiment and is good for nothing else, its fate is tied to that experiment. Research costs are expensed as they are spent, and this is simply one of them, whatever it looks like on the floor.",
+          "followups": [
+            "What counts as an alternative future use?",
+            "What other costs belong in R&D expense?",
+            "What if the equipment's other use never happens?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.research-equipment.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. buys two items for a research project on January 1.\n\n- **A $60,000 microscope**, useful for later projects as well, with a 5-year life. It is capitalized, and $60,000 ÷ 5 = $12,000 of depreciation is R&D expense this year.\n- **A $25,000 test rig**, built for this one experiment, with no other use. All $25,000 is R&D expense now.\n\nYear 1 R&D expense from the two is $12,000 + $25,000 = **$37,000**, and the balance sheet shows equipment of $48,000. The rig does not appear, though it is still standing in the lab.",
+          "followups": [
+            "What if the rig could be sold for scrap?",
+            "What if the microscope moves to the factory later?",
+            "Would a building used for research be treated alike?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.research-equipment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors read the R&D line to see how much a company is betting on ideas that may not work. If the depreciation of laboratory equipment went to general expenses, that bet would look smaller than it is.\n\nA machine with no other use carries the larger risk. Capitalized, it would sit on the balance sheet as if it had value apart from the experiment. If the experiment failed, the company would suddenly have to write it off, and a creditor would learn that the \"equipment\" could never have been sold or used for anything else.",
+          "followups": [
+            "Why is R&D expensed rather than capitalized?",
+            "How is R&D bought with a business treated?",
+            "Is contract research by others expensed too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.research-equipment.card-plain": 1,
+        "far-intangible-assets.research-equipment.card-example": 1,
+        "far-intangible-assets.research-equipment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.advertising-production-costs",
+      "hash": "b2d7e0133b82",
+      "answers": [
+        {
+          "id": "far-intangible-assets.advertising-production-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Making a commercial costs money before anyone sees it. When should that cost count?\n\nA company may count it as the filming goes on, or on the day the commercial first runs. Both are reasonable, so it picks one and sticks with it.\n\nWhat it may not do is spread the cost over the campaign, a bit for each month on the air. That would claim to know how much each month's sales owe to the commercial, and no one can measure that.",
+          "followups": [
+            "How are airtime costs treated?",
+            "What if the advertisement never runs?",
+            "Is a prepaid commercial an intangible asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.advertising-production-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. films a commercial in November, Year 1, for $40,000. It first airs on February 1, Year 2, and runs through June.\n\n- **Policy: as incurred.** The $40,000 is Year 1 expense.\n- **Policy: first time it runs.** At December 31, Year 1, the $40,000 is still an asset. All of it becomes expense on **February 1, Year 2**.\n\nUnder neither policy is it $8,000 a month from February to June. If Bear had paid for airtime as well, that cost would be expensed as the spots ran.",
+          "followups": [
+            "What if the commercial first aired in December?",
+            "Can Bear switch policies for its next campaign?",
+            "What if Bear prepaid $30,000 of airtime?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.advertising-production-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Around year-end, the choice can move a whole campaign's cost from one year to the next. With a free hand for every commercial, a manager could expense the cost early in a good year and hold it back in a poor one. Requiring one policy for similar advertising takes that lever away, and it lets an investor compare this year with last.\n\nThe ban on spreading protects the balance sheet. A half-expensed commercial would be an asset with no way to tell what it was worth, sitting there most comfortably when the campaign had failed.",
+          "followups": [
+            "Why does advertising not create a brand asset?",
+            "Is the design of a print campaign a production cost?",
+            "Where is prepaid advertising reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.advertising-production-costs.card-plain": 1,
+        "far-intangible-assets.advertising-production-costs.card-example": 1,
+        "far-intangible-assets.advertising-production-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "far-intangible-assets.crypto-measurement",
+      "hash": "74329eb2cbb8",
+      "answers": [
+        {
+          "id": "far-intangible-assets.crypto-measurement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What is a bitcoin, in accounting terms? It is not cash, since most suppliers and lenders will not take it as money. It is not a financial instrument, because nobody owes you anything for it. And you cannot touch it. By elimination, it lands among the intangible assets.\n\nBut it is an unusual one, because it trades all day at a price anyone can look up. So it is not left at cost like a patent. It is carried at that price, and the ups and downs go straight into net income.",
+          "followups": [
+            "Which conditions must a crypto asset meet?",
+            "How are NFTs treated?",
+            "Is bitcoin tested for impairment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.crypto-measurement.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. buys 10 ether at $3,000 each, $30,000 in all. At December 31, Year 1, the price is $2,400.\n\n```journal\nDr. Unrealized loss on crypto assets[lo] 6,000\nCr. Crypto assets[a] 6,000\n```\n\nThe ether is reported at **$24,000**, and net income is $6,000 lower, though Koala has sold nothing.\n\nAt the end of Year 2, the price is $3,500. Koala writes the ether up to $35,000 and reports a gain of 10 × ($3,500 - $2,400) = **$11,000**. For most intangibles, no such increase is allowed.",
+          "followups": [
+            "What if Koala sells the ether in Year 3?",
+            "Where are the gains and losses presented?",
+            "What if the asset were a non-fungible token?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-intangible-assets.crypto-measurement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "At cost less impairment, the treatment most intangibles get, a drop would be recorded and a recovery ignored. A company whose bitcoin had tripled could still show it at its lowest price, and shareholders would have no idea what it held. Fair value ends that.\n\nThe price is a bumpier income statement. A good quarter may owe everything to the crypto market and nothing to customers, so the gains and losses are shown apart from changes in other intangibles. Calling the holding \"cash\" would be worse: a creditor would count on money that could lose a fifth of its value in a week.",
+          "followups": [
+            "When did fair value for crypto become testable?",
+            "Why must the asset be fungible?",
+            "What if a company issues its own token?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-intangible-assets.crypto-measurement.card-plain": 1,
+        "far-intangible-assets.crypto-measurement.card-example": 1,
+        "far-intangible-assets.crypto-measurement.card-matters": 1
+      }
+    }
+  ]
+}

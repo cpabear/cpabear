@@ -1,0 +1,1509 @@
+{
+  "chapter": "bar-economic-and-market-influences",
+  "cards": [
+    {
+      "question": "bar-economic-and-market-influences.demand-vs-quantity-demanded",
+      "hash": "7f1c20ce8218",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A price tag and a heat wave can both sell more ice cream, but they do it differently. When the shop cuts its price, people are the same as they were yesterday; they just buy more because it costs less. That is a change in quantity demanded.\n\nWhen the heat arrives, people want more ice cream at **every** price, whether the tag says $3 or $5. Their wanting has changed, not the price, and that is a change in demand.\n\nSo ask one question: did the product's own price cause it? If yes, buyers moved along the same curve. If something else did, the curve itself moved.",
+          "followups": [
+            "Which way does the curve shift when demand increases?",
+            "What shifts the supply curve?",
+            "Can a substitute's price change shift demand?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells running shoes at $100 and moves 1,000 pairs a month.\n\n- **March:** it cuts its price to $90, and sales rise to 1,150 pairs. Koala's own price moved, so the **quantity demanded** rose.\n- **April:** a rival raises the price of a similar shoe. Koala leaves its price at $90 and sells 1,300 pairs. Nothing about Koala's price changed, so this is an increase in **demand**: buyers now want more pairs at $90, and at any other price too.\n\nBoth months show higher sales, but only the first came from Koala's own pricing.",
+          "followups": [
+            "Are the two shoes substitutes or complements here?",
+            "What would happen if Koala's price then rose?",
+            "How would I measure Koala's price elasticity from March?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mix the two up and a manager credits the wrong cause. Suppose sales jump in the month a company cuts its price, but the jump really came from a competitor closing its stores. The manager concludes that customers love low prices and cuts again. The next cut brings few new sales and gives away margin on every unit already being sold.\n\nForecasts suffer the same way. The company controls its own price, but a shift in demand that came from incomes, tastes, or a rival's trouble can reverse without warning. A company that builds a plant on the second kind of growth may be left with empty capacity.",
+          "followups": [
+            "How do companies separate the two effects in practice?",
+            "What happens to equilibrium price when demand falls?",
+            "Do buyers' expectations count as a demand shift?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-plain": 1,
+        "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-example": 1,
+        "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.surplus-vs-shortage",
+      "hash": "e4bff923b8a9",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.surplus-vs-shortage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Set a price too high and sellers are eager while buyers hold back, so goods pile up on the shelf. Set it too low and the reverse happens: everyone wants one, few producers find it worth making, and the shelf is empty.\n\nAt one price in between, the amount people want to buy matches the amount producers want to sell. That is equilibrium.\n\nThe market also pushes back toward it. Unsold stock leads sellers to cut prices, and buyers competing for scarce goods let sellers raise them.",
+          "followups": [
+            "What happens if a government caps the price below equilibrium?",
+            "What shifts the equilibrium price itself?",
+            "Why does supply rise as price rises?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.surplus-vs-shortage.card-example.v1",
+          "preset": "card-example",
+          "text": "In the market for a certain garden chair, the equilibrium price is $22, where buyers want 6,500 chairs and makers offer 6,500.\n\n- **At $30,** makers offer 8,000 but buyers want only 5,000. The surplus is 8,000 - 5,000 = **3,000 chairs** sitting in warehouses.\n- **At $15,** buyers want 9,000 but makers offer only 4,000. The shortage is 9,000 - 4,000 = **5,000 chairs** that people want and cannot get.\n\nKodiak Co., one of the makers, would see markdowns coming in the first case and empty shelves in the second.",
+          "followups": [
+            "Which way will the price move from $30?",
+            "How many chairs actually sell at $15?",
+            "What would change the $22 equilibrium?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.surplus-vs-shortage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A price on the wrong side of equilibrium costs a company money in two very different ways. Above it, the factory keeps producing goods that do not sell, cash is tied up in inventory, and the stock is cleared later at a markdown.\n\nBelow it, the product sells out, which looks like success. In fact the company is turning away customers who would have paid more, and it earns less on every unit it does sell.\n\nA manager who reads a sellout as proof of good pricing, or a full warehouse as weak salesmanship, fixes the wrong thing.",
+          "followups": [
+            "How would a company estimate its equilibrium price?",
+            "Does a surplus always lead to lower prices?",
+            "How does elasticity affect a price correction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.surplus-vs-shortage.card-plain": 1,
+        "bar-economic-and-market-influences.surplus-vs-shortage.card-example": 1,
+        "bar-economic-and-market-influences.surplus-vs-shortage.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.demand-or-supply-increase",
+      "hash": "a8667ac076d8",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.demand-or-supply-increase.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture an auction. If more bidders walk in, the price is bid up, and the higher price brings out more sellers with goods to offer. So more demand means a higher price **and** more sold.\n\nNow let more sellers walk in instead. They compete for the same bidders by asking for less, and the lower price tempts people to buy more. So more supply means a lower price and, again, more sold.\n\nQuantity rises either way. The price is what tells you which side of the market grew.",
+          "followups": [
+            "What happens when demand decreases?",
+            "What happens if both increase at once?",
+            "What kinds of events increase supply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.demand-or-supply-increase.card-example.v1",
+          "preset": "card-example",
+          "text": "Electric bikes sell for $1,000, and the industry sells 50,000 a year. Panda Industries is one of the makers.\n\n- **Commuters' incomes rise.** More people want a bike at every price, so demand increases. The price settles at $1,100, and 58,000 are sold.\n- **New battery technology cuts production costs.** Makers can offer more bikes at every price, so supply increases. The price settles at $850, and 60,000 are sold.\n\nPanda sells into a growing market in both cases, but in the second one each bike brings in $150 less.",
+          "followups": [
+            "What would happen if both events came together?",
+            "Does Panda's profit fall in the second case?",
+            "Which curve shifts when new competitors enter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.demand-or-supply-increase.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"The market grew 15% last year\" sounds like good news, but it hides which curve moved. If demand grew, prices are firm and a new plant may pay for itself. If the growth came from rivals adding capacity, prices are falling, and another plant would add to the glut.\n\nA company that expands on the volume figure alone can end up selling more units at a price that no longer covers the cost of the new plant, and its lenders share that risk. Looking at the price along with the volume settles the question before the money is spent.",
+          "followups": [
+            "What if price and quantity both fell?",
+            "How do new competitors affect supply?",
+            "How does elasticity change the size of the price move?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.demand-or-supply-increase.card-plain": 1,
+        "bar-economic-and-market-influences.demand-or-supply-increase.card-example": 1,
+        "bar-economic-and-market-influences.demand-or-supply-increase.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.supply-decrease-effect",
+      "hash": "889c7d5a88f0",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.supply-decrease-effect.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When flour gets expensive, a loaf sold at yesterday's price earns the baker less. Some bakers cut back, and the least efficient may stop altogether. With fewer loaves on offer, buyers compete for them and the price climbs, and at the higher price some people buy less bread.\n\nSo the price goes up while the quantity goes down. That opposite movement is the mark of a supply change. When demand is the cause, price and quantity travel together: both up or both down.",
+          "followups": [
+            "Can producers pass on the whole cost increase?",
+            "What else decreases supply?",
+            "What happens if input costs fall instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.supply-decrease-effect.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. and its competitors sell insulated bottles for $20, and the market buys 1,000,000 a year. A jump in the price of steel adds $3 to the cost of each bottle.\n\nEvery maker now offers fewer bottles at any given price. The market settles at $22 and 900,000 bottles.\n\nThe price rose by only $2 while the cost rose by $3, so Polar earns **$1 less** on each bottle and the market is smaller too. How much of a cost increase gets passed on depends on how sensitive buyers are to price.",
+          "followups": [
+            "How does elasticity decide how much gets passed on?",
+            "What if demand for bottles rose at the same time?",
+            "Would a subsidy have the opposite effect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.supply-decrease-effect.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Budgets go wrong when a manager assumes that a cost increase can simply be added to the price. The higher price costs the company some sales, so a plan that keeps last year's volume overstates revenue, and staff, inventory, and debt payments are set to match a number that will not arrive.\n\nThere is a second misreading. Seeing market prices rise, a manager may conclude that demand is strong and build up stock. If the cause was higher input costs, fewer units are being sold, and that stock will be hard to move.",
+          "followups": [
+            "How can I tell which curve caused a price rise?",
+            "What can a company do besides raising prices?",
+            "How would a new tax on producers affect the market?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.supply-decrease-effect.card-plain": 1,
+        "bar-economic-and-market-influences.supply-decrease-effect.card-example": 1,
+        "bar-economic-and-market-influences.supply-decrease-effect.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.both-curves-shift",
+      "hash": "d715ede91eb8",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.both-curves-shift.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It is a tug-of-war over quantity, with both teams on the same side for price. Buyers wanting more pushes the price up. Producers offering less also pushes the price up. No argument there: it rises.\n\nQuantity is different. Eager buyers pull sales up, while cautious producers pull them down. Without knowing who pulls harder, nobody can say where it ends. \"Cannot be determined\" is not a dodge here; it is the correct answer until someone gives you the sizes of the two shifts.",
+          "followups": [
+            "What if both demand and supply increase?",
+            "How do I work it out one curve at a time?",
+            "What if the two shifts are the same size?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.both-curves-shift.card-example.v1",
+          "preset": "card-example",
+          "text": "Drones become popular with farmers, so demand increases. In the same year, cheaper sensors let Panda Industries and its rivals supply more drones at every price, so supply increases too.\n\nTake the shifts one at a time:\n\n- **More demand:** price up, quantity up.\n- **More supply:** price down, quantity up.\n\nBoth push quantity up, so more drones will certainly be sold. They disagree on price, so the **price is indeterminate**. If the sensor savings are the larger change, drones get cheaper; if farmers' interest is, they get more expensive.",
+          "followups": [
+            "What information would settle the direction of the price?",
+            "What if demand fell while supply rose?",
+            "Which variable is certain when both curves decrease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.both-curves-shift.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager who looks at only one of the two shifts commits to a forecast that the facts do not support. Say demand is up because of a cold winter, so a jacket maker hires a second shift. Insulation costs are climbing too, though, and the higher price could leave the industry selling fewer jackets than last year. The company is then paying workers it does not need.\n\nKnowing what is certain helps the plan. The price will rise, so the company can count on that. Volume is the open question, so it should budget for both outcomes and keep its staffing flexible.",
+          "followups": [
+            "How would a company estimate which shift is larger?",
+            "Does elasticity help predict the quantity?",
+            "How do I remember the four combinations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.both-curves-shift.card-plain": 1,
+        "bar-economic-and-market-influences.both-curves-shift.card-example": 1,
+        "bar-economic-and-market-influences.both-curves-shift.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.price-elasticity-computation",
+      "hash": "be6fa65f2397",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.price-elasticity-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Customers barely flinched. The price went up by 10%, and only 4% of the units went away. Put another way, each 1% added to the price cost the company 0.4% of its unit sales.\n\nThe minus sign only says that the two moved in opposite directions, as price and quantity nearly always do. The size is what counts. Below 1, buyers give up less than the price increase, which is what \"inelastic\" means. It is typical of things people need or cannot easily replace, such as electricity or an essential medicine.",
+          "followups": [
+            "What makes demand for a product inelastic?",
+            "Does revenue rise or fall here?",
+            "Why is the sign usually ignored?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.price-elasticity-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the percentage change in quantity.** It is what responds, so it goes on top: -4%.\n2. **Find the percentage change in price.** It is the cause, so it goes on the bottom: +10%.\n3. **Divide.** -4% ÷ 10% = **-0.4**\n4. **Classify it.** Drop the sign and compare with 1. Since 0.4 is less than 1, demand is **inelastic**.\n\nTurning the fraction over is the usual slip: 10% ÷ -4% gives -2.5. That does more than miss the number. It changes the conclusion to elastic, and with it the advice about whether to raise the price.",
+          "followups": [
+            "How would the midpoint method change this?",
+            "What if quantity had fallen exactly 10%?",
+            "How do I use -0.4 to forecast another price change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.price-elasticity-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This one number decides whether a price increase is a good idea. At -0.4, raising the price 10% keeps 96% of the units: 1.10 × 0.96 = 1.056, so revenue grows by about 5.6%, and the company makes fewer units to earn it.\n\nTurn the fraction over and read -2.5 instead, and the same manager would believe that customers will flee. The company holds its price down while its costs rise, and its owners give up profit that was there for the taking. The opposite error, treating price-sensitive buyers as loyal ones, sends them to a competitor.",
+          "followups": [
+            "Does inelastic demand mean the price can rise forever?",
+            "How do companies estimate elasticity?",
+            "How would revenue change at an elasticity of -2.5?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.price-elasticity-computation.card-plain": 1,
+        "bar-economic-and-market-influences.price-elasticity-computation.card-steps": 1,
+        "bar-economic-and-market-influences.price-elasticity-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.elasticity-and-revenue",
+      "hash": "2cb1841fcca6",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.elasticity-and-revenue.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Raising a price does two things at once: each sale brings in more, and there are fewer sales. Elasticity tells you which effect wins.\n\nIf buyers are touchy (elastic), so many leave that the extra dollars per sale cannot make up for them, and revenue drops. If buyers mostly stay (inelastic), the extra dollars win and revenue grows. When the two effects cancel out, demand is unit elastic and revenue stays where it was.\n\nA price cut works in reverse: it raises revenue only when buyers are touchy enough to rush in.",
+          "followups": [
+            "What happens to revenue after a price cut?",
+            "Does higher revenue always mean higher profit?",
+            "What makes buyers more price-sensitive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.elasticity-and-revenue.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. raises two prices by 10%.\n\n- **Replacement parts for medical devices,** elasticity -0.3. It sold 1,000 at $50, or $50,000. Quantity falls 3%, so it now sells 970 at $55: 970 × $55 = $53,350. Revenue **rises**.\n- **Snack bars,** elasticity -3. It sold 10,000 at $2, or $20,000. Quantity falls 30%, so it now sells 7,000 at $2.20: 7,000 × $2.20 = $15,400. Revenue **falls**.\n\nIt is the same increase in both cases. Hospitals have nowhere else to go for the part, while snack buyers have a whole shelf of choices.",
+          "followups": [
+            "What if Kodiak cut the snack bar price instead?",
+            "How does profit change for the snack bars?",
+            "Why is quantity down 30% for the snack bars?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.elasticity-and-revenue.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company short of cash often reaches for a price increase. If its demand is elastic, that makes the hole deeper: the riders, diners, or subscribers who leave take more revenue with them than the higher price brings in, and they may not return.\n\nThe opposite mistake is quieter. Putting an inelastic product on sale gives a discount to people who would have paid full price.\n\nRevenue is not the whole story, though. Selling fewer units also saves their variable costs, so a price increase that trims revenue can still raise profit. Work out both before deciding.",
+          "followups": [
+            "How do I estimate the change in profit too?",
+            "Which kinds of companies have pricing power?",
+            "Why does unit elastic demand leave revenue unchanged?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.elasticity-and-revenue.card-plain": 1,
+        "bar-economic-and-market-influences.elasticity-and-revenue.card-example": 1,
+        "bar-economic-and-market-influences.elasticity-and-revenue.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.revenue-after-price-increase",
+      "hash": "79ca8982ea3c",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.revenue-after-price-increase.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Customers of this product care a lot about price: every 1% added to it drives away 1.5% of the units. A 10% increase therefore costs 15% of the sales.\n\nThe company does earn an extra dollar on each unit it still sells. But 850 extra dollars cannot replace the 150 sales it lost, each of which used to bring in $10. That is $1,500 lost against $850 gained, so revenue ends up **$650 lower**.",
+          "followups": [
+            "What price change would raise revenue here?",
+            "What would the result be at an elasticity of -0.5?",
+            "Could profit still rise even though revenue fell?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.revenue-after-price-increase.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find how far quantity falls.** Elasticity times the price change: -1.5 × 10% = -15%.\n2. **Find the new quantity.** 1,000 × 85% = 850 units.\n3. **Find the new price.** $10 × 1.10 = $11.\n4. **Multiply.** 850 × $11 = **$9,350**.\n5. **Compare.** Revenue was 1,000 × $10 = $10,000, so it dropped by $650.\n\nOne slip is to raise the price but leave the quantity at 1,000, which gives $11,000. Another is to net the percentages, +10% and -15%, and take 5% off revenue for $9,500. The changes have to be applied one to the price and one to the quantity, then multiplied.",
+          "followups": [
+            "Why can't I just net the two percentages?",
+            "What happens to revenue if the price falls 10%?",
+            "What elasticity would leave revenue about the same?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.revenue-after-price-increase.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner who ignores the lost units budgets $11,000 of revenue and collects $9,350. The missing $1,650 has usually been promised already, to a new hire, a supplier, or a lender, so the shortfall shows up as a cash problem months after the pricing decision.\n\nRunning the numbers first also shows what kind of move could work. With demand this elastic, a price cut would bring in more revenue, and the owner can then check whether the extra units earn enough to be worth making.",
+          "followups": [
+            "How reliable is an elasticity estimate for a big change?",
+            "How would I check the effect on profit?",
+            "What could make this product's demand less elastic?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.revenue-after-price-increase.card-plain": 1,
+        "bar-economic-and-market-influences.revenue-after-price-increase.card-steps": 1,
+        "bar-economic-and-market-influences.revenue-after-price-increase.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.midpoint-elasticity",
+      "hash": "825fa7105976",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.midpoint-elasticity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Percentages depend on where you start. Going from $9 to $11 is a 22% increase, but going back from $11 to $9 is only an 18% decrease, though it is the same $2 step. Measured from the starting point, one stretch of the demand curve would have two different elasticities.\n\nThe midpoint method settles it by measuring every change against the average of the two ends. The $2 is then 20% of $10 in either direction, and buyers' sensitivity comes out as a single number: here, quantity moves twice as much as price.",
+          "followups": [
+            "When should I use the midpoint method?",
+            "Is demand elastic at -2.0?",
+            "What does \"arc elasticity\" mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.midpoint-elasticity.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Average the quantities.** (120 + 80) ÷ 2 = 100\n2. **Find the percentage change in quantity.** 80 - 120 = -40, and -40 ÷ 100 = -40%.\n3. **Average the prices.** ($9 + $11) ÷ 2 = $10\n4. **Find the percentage change in price.** $11 - $9 = $2, and $2 ÷ $10 = 20%.\n5. **Divide.** -40% ÷ 20% = **-2.0**, which is elastic.\n\nThe common slip is to divide by the starting values out of habit. Quantity then falls 33.3% and price rises 22.2%, for an elasticity of about -1.5. That is the right answer to a different method, so check which one the question names.",
+          "followups": [
+            "What if the price fell from $11 to $9?",
+            "Did total revenue rise or fall here?",
+            "Why do the two methods give different numbers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.midpoint-elasticity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a large price change, the simple method can point the wrong way. Suppose a price goes from $10 to $15 and sales go from 100 units to 60. Measured from the start, elasticity is -40% ÷ 50% = -0.8, which says inelastic, so revenue should have grown. It did not: it fell from $1,000 to $900.\n\nThe midpoint method gives -50% ÷ 40% = -1.25, elastic, which matches what happened. A pricing team that relies on the first figure would raise the price again and lose more. The method also keeps two analysts studying the same data from reporting different answers.",
+          "followups": [
+            "How are the -50% and 40% computed?",
+            "Is the simple method fine for small changes?",
+            "Which method should I use if none is named?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.midpoint-elasticity.card-plain": 1,
+        "bar-economic-and-market-influences.midpoint-elasticity.card-steps": 1,
+        "bar-economic-and-market-influences.midpoint-elasticity.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.cross-price-elasticity",
+      "hash": "64b74397c9cd",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.cross-price-elasticity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some products are rivals and some are partners. When beef gets expensive, people buy more chicken: the two are rivals for the same dinner, so a higher price for one lifts sales of the other. Both move the same way, and the sign is positive.\n\nPrinters and ink are partners. When printers get expensive, fewer people own one, so less ink is sold too. One goes up, the other goes down, and the sign is negative.\n\nSo here, unlike with price elasticity, never drop the sign. It is the whole message.",
+          "followups": [
+            "What does a cross-price elasticity of zero mean?",
+            "Which good goes on top of the fraction?",
+            "Does the size of the number matter too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.cross-price-elasticity.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells video games. It looks at what happened after two other companies changed their prices.\n\n- A rival game maker raised its price 10%, and Cub's sales rose 5%. The elasticity is 5% ÷ 10% = **+0.5**, so the two companies' games are **substitutes**.\n- Panda Industries raised the price of its game console 10%, and Cub's sales fell 8%. The elasticity is -8% ÷ 10% = **-0.8**, so the console and the games are **complements**.\n\nCub changed nothing itself in either case. It gains from the rival's price increase and is hurt by the console maker's.",
+          "followups": [
+            "What if the rival cut its price instead?",
+            "How could Cub reduce its dependence on the console?",
+            "Which of the two relationships is stronger here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.cross-price-elasticity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies often sell both halves of a pair, and pricing each alone loses money. A manager judged on printer profit raises the printer's price, and the ink business, where most of the earnings are, shrinks for years afterward. The negative sign warns of that in advance.\n\nA positive sign carries a different warning: a competitor's price cut will take your customers even if you do nothing wrong. A company that does not know which products are true substitutes for its own can ignore the rival that is about to hurt it and spend money matching one that is not.",
+          "followups": [
+            "Why do some companies sell printers so cheaply?",
+            "How does this relate to the threat of substitutes?",
+            "What data would I need to estimate it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.cross-price-elasticity.card-plain": 1,
+        "bar-economic-and-market-influences.cross-price-elasticity.card-example": 1,
+        "bar-economic-and-market-influences.cross-price-elasticity.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.income-elasticity-types",
+      "hash": "f9f705c72abe",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.income-elasticity-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "People got 5% richer and bought only 2% more of this product. That is how groceries and electricity behave: you need them when money is tight, and a raise does not make you eat twice as much.\n\nCompare a beach resort. A small raise can turn into a first vacation in years, so spending on luxuries grows faster than incomes, and collapses faster when incomes fall. At the other end are goods people buy because they are cheap, such as instant noodles, and give up once they can afford better. Those are inferior goods, with a negative number.",
+          "followups": [
+            "What happens to this product in a recession?",
+            "Is a necessity a normal good?",
+            "How is this different from price elasticity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.income-elasticity-types.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Put the response on top.** Quantity demanded rose 2%.\n2. **Put the cause on the bottom.** Income rose 5%.\n3. **Divide.** 2% ÷ 5% = **0.4**\n4. **Classify it, sign first.** It is positive, so this is a normal good: people buy more as they earn more. It is also below 1, so demand grows more slowly than income, which makes the product a **necessity**.\n\nDividing the other way, 5% ÷ 2% = 2.5, would label it a luxury, the opposite conclusion. The other slip is to answer \"inelastic\", which describes sensitivity to price. The question here is the type of good.",
+          "followups": [
+            "What would -0.4 mean instead?",
+            "What if income elasticity were exactly 1?",
+            "How far would sales fall if incomes dropped 10%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.income-elasticity-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It tells a company how hard the next recession will hit. At 0.4, a 5% drop in incomes should cost this product only about 2% of its volume, so the company can carry steady debt and keep its staff.\n\nMistake it for a luxury with an elasticity of 2.5 and the forecast becomes a 12.5% drop, which could lead to layoffs and canceled projects that were never needed. The dangerous error runs the other way: a resort or theme park that borrows as if its sales were steady may miss loan payments in the first bad year.",
+          "followups": [
+            "Which businesses do better in a recession?",
+            "How does this affect how much a company should borrow?",
+            "Can the same product be a luxury for some buyers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.income-elasticity-types.card-plain": 1,
+        "bar-economic-and-market-influences.income-elasticity-types.card-steps": 1,
+        "bar-economic-and-market-influences.income-elasticity-types.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.price-indexes",
+      "hash": "2d63ebc75c12",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.price-indexes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All three ask how much prices have gone up, but each one checks a different shopping list.\n\nThe CPI fills a household's cart: rent, food, gas, a haircut. The PPI looks further back in the chain, at what producers charge, before goods reach a store. The GDP deflator has no short list at all. It covers everything the economy produces, including things no household buys, such as factory machines.\n\nBecause the lists differ, the three can report different inflation in the same year, and none of them is wrong.",
+          "followups": [
+            "Why might the PPI rise before the CPI?",
+            "Which one would I use to find a real price?",
+            "What does a price index of 1.10 mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.price-indexes.card-example.v1",
+          "preset": "card-example",
+          "text": "In a year when the CPI rises 3% and the PPI rises 6%, Bear Co. updates its budget.\n\n- **Wages of $1,000,000** are tied by contract to the cost of living, so the CPI is the right index: $1,000,000 × 3% = $30,000 more.\n- **Paper and other materials of $2,000,000** are bought at producer prices, so the PPI fits better: $2,000,000 × 6% = $120,000 more.\n\nUsing the CPI for both would add only $60,000 for materials and leave the budget $60,000 short. The GDP deflator would suit neither line. It answers a question about the whole economy.",
+          "followups": [
+            "Who uses the GDP deflator?",
+            "How would I project these costs for three years?",
+            "What if Bear's own input prices rise faster still?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.price-indexes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Contracts that run for years often let the price rise with an index, and naming the wrong one shifts real money. A supplier that agrees to raise its price with the CPI, while its own costs follow producer prices, can lose margin every year until the contract ends. The customer has the opposite problem if producer prices are the ones racing ahead and the contract follows them.\n\nThe same goes for a wage agreement. Employees whose pay follows an index of producer prices may fall behind their own rent and groceries, which only a consumer index tracks.",
+          "followups": [
+            "How do companies hedge rising input costs?",
+            "Can the CPI and PPI move in opposite directions?",
+            "Which index suits a long-term expense forecast?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.price-indexes.card-plain": 1,
+        "bar-economic-and-market-influences.price-indexes.card-example": 1,
+        "bar-economic-and-market-influences.price-indexes.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.real-price",
+      "hash": "7bcabcbd6078",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.real-price.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The sticker went up, but money lost value faster. A price index of 1.20 means that what cost $1.00 in the base year now costs $1.20, so today's dollars are smaller dollars. Converting $90 of today's money into base-year money gives $75.\n\nIn other words, a customer gives up less to own this product today than back then, when it took $80. Relative to everything else in the store, it got cheaper, even though the number on the tag is higher.",
+          "followups": [
+            "What nominal price would keep the real price at $80?",
+            "What does the base year have to do with it?",
+            "Is a real price the same as a discounted one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.real-price.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Remove inflation from today's price.** Divide by the index: $90 ÷ 1.20 = **$75** in base-year dollars.\n2. **Compare like with like.** The base-year price is already in base-year dollars, because the index then was 1.00. So compare $75 with $80: the real price **fell** by $5.\n3. **Check it another way.** To keep pace with inflation, the price would have to be $80 × 1.20 = $96. At $90, it lagged behind.\n\nTwo slips are common: multiplying by the index, which gives $108, and comparing $90 with $80 and calling it an increase. That comparison mixes dollars of different sizes.",
+          "followups": [
+            "By what percentage did the real price fall?",
+            "What if the index were 1.10?",
+            "How do I compute real sales for the whole company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.real-price.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can raise its price every year and still be losing ground. Here management sees a price up by $10, or 12.5%, and feels it has pricing power. If its wages and materials rose along with the 20% general increase, its margin has been shrinking the whole time.\n\nThe same illusion affects sales reports. Revenue that grew 12.5% while prices rose 20% is a business getting smaller in real terms. An investor who looks only at nominal growth pays for a growing company and gets a declining one.",
+          "followups": [
+            "How do I separate price growth from volume growth?",
+            "Which price index should a company use?",
+            "Would raising the price to $96 lose customers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.real-price.card-plain": 1,
+        "bar-economic-and-market-influences.real-price.card-steps": 1,
+        "bar-economic-and-market-influences.real-price.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.real-rate-of-return",
+      "hash": "b90586361cc9",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.real-rate-of-return.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You put $100 away and get back $109.20. That sounds like 9.2% more, but the things you could have bought for $100 now cost $104. Your $109.20 buys only 5% more of them than your $100 did, and that 5% is what you truly gained.\n\nSubtracting inflation gets you close: 5.2%. It is a little too high because it forgets that the gain itself, the $5.20, is also paid in dollars that have shrunk by 4%.",
+          "followups": [
+            "When is the approximation good enough?",
+            "Can a real return be negative?",
+            "What is the Fisher equation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.real-rate-of-return.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Approximate it.** Subtract inflation from the nominal return: 9.2% - 4% = **5.2%**.\n2. **Set up the exact version.** A nominal return compounds the real return and inflation: 1.092 = (1 + real rate) × 1.04.\n3. **Solve for the real rate.** 1.092 ÷ 1.04 = 1.05, and 1.05 - 1 = 0.05, or **5.0%**.\n\nThe two differ by 0.2 points here, and the gap widens as inflation rises. The slip is to divide the rates themselves, 9.2% ÷ 4%, rather than one plus each rate. Report the exact figure when the question asks for it, since both numbers may appear as choices.",
+          "followups": [
+            "How do I find the nominal rate from the real rate?",
+            "Why does the gap grow with inflation?",
+            "What if inflation were higher than the nominal return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.real-rate-of-return.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who lives on an investment, such as a retiree or a scholarship fund, has to know how much can be spent without eating into it. Spending the full 9.2% each year leaves the balance at the same number of dollars while everything it pays for costs 4% more. After ten or fifteen years the fund still shows the same balance and supports far fewer scholarships.\n\nThe amount that can be spent safely is about 5%. The real rate also makes investments comparable: 9% with 8% inflation is a worse deal than 5% with 1%.",
+          "followups": [
+            "Does inflation hurt all fixed-income investors this way?",
+            "How do bond investors protect against inflation?",
+            "Is a real rate also used to value projects?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.real-rate-of-return.card-plain": 1,
+        "bar-economic-and-market-influences.real-rate-of-return.card-steps": 1,
+        "bar-economic-and-market-influences.real-rate-of-return.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.inflation-and-fixed-rate-loans",
+      "hash": "2adde4204e81",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.inflation-and-fixed-rate-loans.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The loan payment stays the same while everything around it goes up. A company borrowing at a fixed rate raises its own prices over the years along with everyone else, yet owes the bank the same number of dollars. Each payment takes a smaller slice of what it earns.\n\nThe bank sees the other side. It gets every dollar it was promised, but those dollars buy fewer goods than the ones it lent. Of the 5% interest it earns, 4% only makes up for the lost buying power.",
+          "followups": [
+            "What about a variable-rate loan?",
+            "Who gains when prices are falling?",
+            "Do borrowers record this gain under GAAP?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.inflation-and-fixed-rate-loans.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. borrows $500,000 at a fixed rate, with the principal due in one payment at the end. Its backpacks sell for $100, so the principal equals the sales value of 5,000 backpacks.\n\nOver the life of the loan, general inflation lifts the price of a backpack to $125. Cub still owes $500,000, which it can now raise by selling $500,000 ÷ $125 = **4,000 backpacks**.\n\nThe lender is paid in full, but the money it gets back buys only four fifths of what it lent. Interest makes up for part or all of that, and less of it the faster prices rise.",
+          "followups": [
+            "What if Cub's own prices had not risen?",
+            "What if Cub had borrowed at a variable rate?",
+            "How much interest would make the lender whole?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.inflation-and-fixed-rate-loans.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lenders set their rates with some inflation in mind, so the damage comes when prices rise faster than they expected. A bank that lent for years at 3% and then faces 7% inflation is losing buying power on every loan it holds, and it cannot change the terms. Its depositors and shareholders bear that.\n\nFor a borrower, it argues for locking in a fixed rate when inflation looks likely to climb. A company that chose a variable rate instead gives that advantage away, because its payments rise with rates. And if prices fall, the fixed-rate borrower is the one squeezed.",
+          "followups": [
+            "Why does deflation hurt borrowers?",
+            "How do lenders protect themselves from inflation?",
+            "Are bondholders hurt the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.inflation-and-fixed-rate-loans.card-plain": 1,
+        "bar-economic-and-market-influences.inflation-and-fixed-rate-loans.card-example": 1,
+        "bar-economic-and-market-influences.inflation-and-fixed-rate-loans.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.projecting-expense-with-inflation",
+      "hash": "04952f578744",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.projecting-expense-with-inflation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each year's increase is calculated on a bill that has already gone up. The first 4% is on $100,000. The second is on $104,000, and the third on $108,160, so every increase is a little bigger than the one before.\n\nIt is the same snowball as interest on a savings account, only here it works against you: prices rise on top of earlier price rises. That is why three years at 4% adds a bit more than 12%.",
+          "followups": [
+            "What if inflation differs from year to year?",
+            "How do I turn a future cost into today's dollars?",
+            "Which price index should the 4% come from?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.projecting-expense-with-inflation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Year 1:** $100,000 × 1.04 = $104,000\n2. **Year 2:** $104,000 × 1.04 = $108,160\n3. **Year 3:** $108,160 × 1.04 = **$112,486** (rounded)\n\nA calculator does it faster by multiplying by 1.04 three times, which is the same as $100,000 × 1.124864.\n\nAdding 4% three times gives 12% and $112,000, which is $486 short because it ignores the increase on earlier increases. Also count the years carefully: a cost three years from now takes three factors of 1.04, not two.",
+          "followups": [
+            "How would I add up all three years' costs?",
+            "What would the cost be after five years?",
+            "What if today's cost is already a year old?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.projecting-expense-with-inflation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Over three years, forgetting to compound costs $486, which hardly seems worth the trouble. Over ten years, $100,000 at 4% grows to about $148,000 rather than $140,000, and the gap keeps widening.\n\nThat hurts a company that has promised a fixed price. A contractor who signs a ten-year maintenance deal using simple increases has understated its costs for most of the contract, and it cannot go back to the customer for the difference. A budget that ignores inflation altogether fails sooner, and the overruns are paid for by cutting something else.",
+          "followups": [
+            "How can a long contract protect against inflation?",
+            "How sensitive is the projection to the inflation rate?",
+            "Do all of a company's costs rise at the same rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.projecting-expense-with-inflation.card-plain": 1,
+        "bar-economic-and-market-influences.projecting-expense-with-inflation.card-steps": 1,
+        "bar-economic-and-market-influences.projecting-expense-with-inflation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.monetary-vs-nonmonetary",
+      "hash": "e1cff69c8ae6",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.monetary-vs-nonmonetary.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask whether inflation can change the number of dollars involved. A customer who owes you $1,000 will pay $1,000 whatever happens to prices. The same goes for bonds you have issued: the amount owed is printed in the contract. Those are monetary, stuck at a fixed number of dollars while each dollar shrinks.\n\nA machine or a shelf of goods is a thing, not a promise of dollars. When prices in general climb, its price tends to climb too, so it holds its value better.",
+          "followups": [
+            "Is cash a monetary item?",
+            "Is common stock held as an investment monetary?",
+            "Why does the split matter during inflation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.monetary-vs-nonmonetary.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. starts the year with a $40,000 note due from a customer and a piece of land worth $40,000. Prices in general rise 10% during the year.\n\n- **The note is monetary.** Cub collects exactly $40,000, which now buys only what $40,000 ÷ 1.10 = $36,364 bought a year ago.\n- **The land is nonmonetary.** If its price rose with everything else, it is now worth about $44,000 and buys as much as before.\n\nHad Cub owed $40,000 on a fixed note of its own, that debt would have become lighter in the same way the receivable did.",
+          "followups": [
+            "Does the land's increase appear on the balance sheet?",
+            "What if the land's price had not risen?",
+            "How do I combine monetary assets and liabilities?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.monetary-vs-nonmonetary.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When prices are rising quickly, where a company keeps its wealth matters as much as how much it has. A business that sits on idle cash and lets customers take 90 days to pay loses buying power each month, while one that holds goods and equipment and owes fixed debt does not.\n\nNo bill arrives for this loss, and the income statement never shows it, so managers tend to miss it. Sorting the balance sheet into monetary and nonmonetary items is the first step in seeing the exposure and deciding whether to hold less cash and more of what the business will use.",
+          "followups": [
+            "How is the purchasing power loss computed?",
+            "What can a company do to reduce the loss?",
+            "Is every liability monetary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.monetary-vs-nonmonetary.card-plain": 1,
+        "bar-economic-and-market-influences.monetary-vs-nonmonetary.card-example": 1,
+        "bar-economic-and-market-influences.monetary-vs-nonmonetary.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.net-monetary-position",
+      "hash": "ea7919a86b32",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.net-monetary-position.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This company has $1,500,000 tied up in cash and in amounts others owe it, and it owes only $500,000. A year of 5% inflation makes every one of those dollars weaker. The weaker dollars hurt it on what it holds and help it on what it owes.\n\nSince it holds $1,000,000 more than it owes, the hurt wins, by 5% of that difference. It still has the same number of dollars at year-end. They just buy about $50,000 less than they did.",
+          "followups": [
+            "Which items count as monetary?",
+            "How could the company avoid this loss?",
+            "What happens under deflation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.net-monetary-position.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the net monetary position.** Liabilities minus assets: $500,000 - $1,500,000 = -$1,000,000. The negative sign means net monetary **assets**.\n2. **Apply the inflation rate.** -$1,000,000 × 5% = **-$50,000**, a loss of purchasing power.\n3. **Check the direction with common sense.** The company mostly holds dollars, and dollars are losing value, so a loss is right.\n\nThe usual slip is to subtract the other way around and report a $50,000 gain. Leave out inventory and equipment too, if a question lists them, because they are nonmonetary.",
+          "followups": [
+            "What if the liabilities were $2,500,000 instead?",
+            "Is this loss exact or approximate?",
+            "Does the interest earned on cash offset the loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.net-monetary-position.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A cash-rich company looks safe, and its GAAP statements will say so, because they are stated in nominal dollars and never report this $50,000. In a year of high inflation the owners are poorer than the statements suggest, and nobody has to explain why.\n\nA treasurer who measures the position can act on it: collect receivables sooner, and turn spare cash into inventory or equipment the business will need instead of leaving it idle. In a country with 40% inflation, the same calculation would show a loss of about $400,000, enough to wipe out a good year's profit.",
+          "followups": [
+            "Why doesn't GAAP record this loss?",
+            "Is it wise to borrow just to gain from inflation?",
+            "How does this relate to the real rate of return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.net-monetary-position.card-plain": 1,
+        "bar-economic-and-market-influences.net-monetary-position.card-steps": 1,
+        "bar-economic-and-market-influences.net-monetary-position.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.duration-price-change",
+      "hash": "0838aa0f33e3",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.duration-price-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bond pays fixed amounts, so its appeal depends on what new bonds pay. When market rates fall, new bonds pay less, and the older, higher-paying ones become worth more. That is why the direction is a gain.\n\nDuration tells you how much. A duration of 5 means that each 1 point move in rates changes the price by about 5%, the opposite way. Rates fell 1 point, so the portfolio gained about 5% of $1,000,000.",
+          "followups": [
+            "What if rates had risen 0.5 points?",
+            "Is duration the same as maturity?",
+            "Why is the result only approximate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.duration-price-change.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Write the rate change as a signed decimal.** A fall of 1 percentage point is -0.01.\n2. **Multiply by negative duration.** -5 × (-0.01) = 0.05, a price increase of about 5%.\n3. **Apply it to the portfolio.** 0.05 × $1,000,000 = **$50,000 gain**\n\nThe sign is where people slip. There are two negatives here, one from the formula and one from the falling rate, and dropping either turns the gain into a loss. Before you calculate, say the direction to yourself: rates down, bond prices up.",
+          "followups": [
+            "What would a duration of 8 give?",
+            "How does modified duration differ from Macaulay duration?",
+            "How could the company lock in this gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.duration-price-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The same 5 that produced a $50,000 gain would produce a $50,000 loss had rates gone up by 1 point, and rates do go up. An investor who bought the bonds because the issuer will surely repay can still be forced to sell at a loss when cash is needed.\n\nDuration puts a number on that risk ahead of time. A treasurer who will need the $1,000,000 next year can see that a portfolio with a 5-year duration is the wrong place for it, and move to shorter bonds or hedge with an interest rate swap before rates move.",
+          "followups": [
+            "How does an interest rate swap reduce this risk?",
+            "Does the loss matter if the bonds are held to maturity?",
+            "What makes a bond's duration longer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.duration-price-change.card-plain": 1,
+        "bar-economic-and-market-influences.duration-price-change.card-steps": 1,
+        "bar-economic-and-market-influences.duration-price-change.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.what-lengthens-duration",
+      "hash": "023594179352",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.what-lengthens-duration.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Duration is about how long, on average, you wait for your money. The longer the wait, the more a change in interest rates affects what the bond is worth today.\n\nA longer maturity means the big payment at the end is further away. A low coupon means little cash comes along the way, so most of your money is in that final payment. A low yield takes less off the value of distant dollars, so they weigh more in the average. A zero-coupon bond is the extreme: you get nothing until the last day.",
+          "followups": [
+            "Why is a coupon bond's duration shorter than its maturity?",
+            "How does duration translate into a price change?",
+            "What is the difference between Macaulay and modified duration?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.what-lengthens-duration.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries can buy one of two zero-coupon bonds, each yielding 4%: one matures in 3 years and the other in 8. With no coupons, their Macaulay durations are 3 and 8 years.\n\nIf rates rise by 1 percentage point, the 3-year bond loses about 3% ÷ 1.04 = 2.9% of its price, and the 8-year bond about 8% ÷ 1.04 = 7.7%. On $1,000,000 invested, that is roughly $29,000 against $77,000.\n\nAn 8-year bond that pays a 6% coupon would fall in between. Some of its cash arrives early, so its duration is less than 8.",
+          "followups": [
+            "Why divide by 1.04?",
+            "What would happen if rates fell instead?",
+            "Which bond would suit cash needed in three years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.what-lengthens-duration.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Safe\" bonds can still lose a lot of money. A buyer comparing two bonds from the same reliable issuer may pick the one with the low coupon and the distant maturity because it is cheap to buy, without noticing that it is far more exposed to rising rates. If rates climb before the money is needed, the bond has to be sold at a loss, even though the issuer never missed a payment.\n\nKnowing the three features lets an investor judge the risk from the bond's description alone. To lower it, choose shorter maturities and higher coupons.",
+          "followups": [
+            "Do higher coupons have any drawback?",
+            "How do derivatives reduce interest rate risk?",
+            "When would an investor want a long duration?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.what-lengthens-duration.card-plain": 1,
+        "bar-economic-and-market-influences.what-lengthens-duration.card-example": 1,
+        "bar-economic-and-market-influences.what-lengthens-duration.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.currency-exposure-types",
+      "hash": "c47d755d0de8",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.currency-exposure-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Exchange rates can reach a company through three doors.\n\nThe first is an unpaid invoice. You are owed euros, and by the time they arrive, they turn into fewer dollars. That is real cash lost.\n\nThe second is bookkeeping. You own a business abroad, and its accounts are converted to dollars every period, so the reported numbers shrink or grow even though nothing was sold.\n\nThe third is competition. A strong dollar makes your products pricier abroad and foreign products cheaper here, year after year, whether or not you have a single foreign invoice.",
+          "followups": [
+            "Which type can a forward contract remove?",
+            "Where do translation gains and losses get reported?",
+            "Which exposure is hardest to measure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.currency-exposure-types.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. makes jackets in Maine. The euro falls from $1.10 to $1.00, and Polar feels it in three ways.\n\n- **Transaction:** a German store owes it €100,000. The payment will now bring in 100,000 × $0.10 = $10,000 less.\n- **Translation:** it owns a subsidiary in France with net assets of €2,000,000, which translate to $200,000 less in the consolidated balance sheet. No cash changes hands.\n- **Economic:** a $110 jacket used to cost a European shopper €100 and now costs €110, so some will buy a local brand instead, this year and in later ones.",
+          "followups": [
+            "What could Polar do about the €100,000 receivable?",
+            "Does the $200,000 go through net income?",
+            "What if the euro had strengthened instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.currency-exposure-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each exposure needs its own response, and a company that treats them as one can feel protected when it is not. A treasurer who covers every foreign invoice with a forward has dealt with transaction exposure only. If the dollar stays strong for five years, the company still loses customers to foreign rivals, and no forward on an invoice brings them back. Moving some production abroad might.\n\nThe reverse mistake wastes money: paying real cash to hedge a translation adjustment that is only a change in reported numbers, while the invoices that do affect cash go uncovered.",
+          "followups": [
+            "Can a purely domestic company have economic exposure?",
+            "How is net transaction exposure measured?",
+            "Why does translation go to other comprehensive income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.currency-exposure-types.card-plain": 1,
+        "bar-economic-and-market-influences.currency-exposure-types.card-example": 1,
+        "bar-economic-and-market-influences.currency-exposure-types.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.forward-contract-outcome",
+      "hash": "776717adaee0",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.forward-contract-outcome.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company agreed ahead of time to sell its euros at $1.12, much as you might lock in a fare months before a trip. If fares later jump, you are glad; if they drop, you still pay what you agreed.\n\nHere the euro climbed to $1.20, so the locked price turned out lower than the market's. The company still gets exactly the $224,000 it planned on. The $16,000 it missed was the price of not having to worry about the euro falling.",
+          "followups": [
+            "What if the euro had fallen to $1.04?",
+            "Which type of currency exposure is this?",
+            "What risk does the forward remove?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.forward-contract-outcome.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the dollars received.** The forward rate applies whatever the market does: 200,000 × $1.12 = **$224,000**.\n2. **Find what it would have received with no hedge.** Use the settlement-date rate: 200,000 × $1.20 = $240,000.\n3. **Compare.** $240,000 - $224,000 = **$16,000** of gain given up.\n\nYou can check the last figure from the rates alone: 200,000 × ($1.20 - $1.12) = $16,000.\n\nThe slip is to answer $240,000 for the cash received. That is what the euros are worth in the market at settlement, but the company has already promised them at $1.12.",
+          "followups": [
+            "What spot rate would make the hedge break even?",
+            "What if the euro had ended at exactly $1.12?",
+            "What if only half the receivable was hedged?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.forward-contract-outcome.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Judged with hindsight, this hedge looks like a $16,000 mistake, and a manager who thinks that way will stop hedging. The next time, the euro may drop to $1.04, and the unhedged €200,000 brings in $208,000, $16,000 less than the forward would have.\n\nWhat the company bought was a known $224,000. It could commit to payroll, a loan payment, or a price for its customer without betting on the euro. Companies get into real trouble when they treat hedging as a way to make money, because they then hedge only when they feel sure, and currency forecasts are often wrong.",
+          "followups": [
+            "When does it make sense not to hedge?",
+            "Should a company hedge its gross or net exposure?",
+            "Does a hedge remove all risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.forward-contract-outcome.card-plain": 1,
+        "bar-economic-and-market-influences.forward-contract-outcome.card-steps": 1,
+        "bar-economic-and-market-influences.forward-contract-outcome.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.net-currency-exposure",
+      "hash": "ea371f52ce25",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.net-currency-exposure.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company will soon receive €800,000 and pay out €1,100,000. The euros coming in can cover part of the euros going out, so the only ones it has to worry about are the €300,000 it is short.\n\nIt will have to buy those with dollars. If each euro costs 10 cents more than before, buying 300,000 of them costs $30,000 more. When you need to buy something, a higher price is bad news, which is why a stronger euro hurts here.",
+          "followups": [
+            "What if the euro had weakened instead?",
+            "How should the company hedge this position?",
+            "Does it matter that the due dates match?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.net-currency-exposure.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the net exposure.** Assets minus liabilities, in euros: 800,000 - 1,100,000 = -300,000, a net liability.\n2. **Multiply by the change in the rate.** -300,000 × $0.10 = **-$30,000**, a loss.\n3. **Check it side by side.** The receivables gain 800,000 × $0.10 = $80,000, and the payables cost 1,100,000 × $0.10 = $110,000 more. $80,000 - $110,000 = -$30,000.\n\nThe trap is to hear \"the euro strengthens\" and answer \"gain\". That is right only for a company that is owed more euros than it owes. Settle which side is larger before you look at the direction of the rate.",
+          "followups": [
+            "What if the payables were in a different currency?",
+            "How many euros should the company buy forward?",
+            "What does \"short\" mean here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.net-currency-exposure.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Hedge each side separately and you can create the very risk you meant to remove. Suppose the treasurer sees €1,100,000 of payables and buys that many euros forward. Together with the €800,000 coming in, the company now has €800,000 more than it needs, and a falling euro costs it money.\n\nBuying €300,000 forward covers the true position. Netting also means paying the bank for one small contract rather than two large ones. A company whose purchasing and sales departments hedge without talking to each other can miss both points.",
+          "followups": [
+            "What if the receipts and payments fall on different dates?",
+            "Can exposures in two currencies offset each other?",
+            "How does a natural hedge work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.net-currency-exposure.card-plain": 1,
+        "bar-economic-and-market-influences.net-currency-exposure.card-steps": 1,
+        "bar-economic-and-market-influences.net-currency-exposure.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.opportunity-cost",
+      "hash": "cfc8ffcf3bf1",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.opportunity-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Choosing one thing means giving up another, and what you gave up is part of the price. If you spend Saturday at a paid job, the cost is the one thing you would otherwise have done, not everything you might have done, because you have only one Saturday.\n\nThe company here has money for one project. If it had not picked A, it would have picked B, the better of the other two, and earned $40,000. C was never next in line, so it does not count.",
+          "followups": [
+            "What is the opportunity cost of picking B?",
+            "How does opportunity cost differ from a sunk cost?",
+            "What if the company could do both B and C?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.opportunity-cost.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take out the option chosen.** Without A, the alternatives are B at $40,000 and C at $25,000.\n2. **Pick the best of what is left.** B is larger, so the opportunity cost is **$40,000**.\n3. **Use it.** A earns $50,000 - $40,000 = $10,000 more than its opportunity cost, so A is the right choice.\n\nThe slip is to add the alternatives: $40,000 + $25,000 = $65,000. That would make A look $15,000 worse than passing it up, when it is in fact the best of the three. The other wrong turn is to pick the worst alternative, $25,000.",
+          "followups": [
+            "What if the projects had different risks?",
+            "How would the answer change if C earned $45,000?",
+            "Can opportunity cost be zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.opportunity-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "No invoice ever arrives for an opportunity cost, so it is easy to forget. A company that owns an old warehouse may call the space free. If the building could be rented for $90,000 a year, using it for storage costs $90,000 a year, and a product line that earns $60,000 there is losing ground while its report shows a profit.\n\nCounting all the forgone options is wrong in the other direction. It makes every choice look bad, and good projects get turned down. The honest comparison is always with the single best alternative.",
+          "followups": [
+            "Where else does opportunity cost show up in decisions?",
+            "Why doesn't accounting record opportunity cost?",
+            "How does it affect a make-or-buy decision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.opportunity-cost.card-plain": 1,
+        "bar-economic-and-market-influences.opportunity-cost.card-steps": 1,
+        "bar-economic-and-market-influences.opportunity-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.special-order-idle-capacity",
+      "hash": "284daf2d86fe",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.special-order-idle-capacity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The factory has room to spare, and the lights and rent are paid whether or not the order comes in. So look only at what changes. Each unit brings in $11 and causes $9 of new spending, which leaves $2. Do that 10,000 times, pay the one-time $5,000 to set up, and the company is $15,000 better off.\n\nThe $3 of fixed cost looks like part of each unit, but it is a share of bills that will not change. Turning the order down would not save a cent of it.",
+          "followups": [
+            "What if the plant were at full capacity?",
+            "What is the lowest price worth accepting here?",
+            "Could fixed costs ever be relevant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.special-order-idle-capacity.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what each unit adds.** Price minus variable cost: $11 - $9 = $2.\n2. **Multiply by the order.** 10,000 × $2 = $20,000.\n3. **Subtract costs the order causes.** $20,000 - $5,000 setup = **$15,000 increase**.\n4. **Leave out the rest.** The $3 of fixed overhead stays the same with or without the order.\n\nComparing the $11 price with the full cost of $12 is the classic slip. It shows a loss of $1 a unit, or $10,000, and $15,000 with the setup, so the company would turn away an order that adds exactly that much to its income.",
+          "followups": [
+            "At what order size does the setup cost break even?",
+            "What if the order needed special packaging?",
+            "What if the fixed cost would rise by $8,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.special-order-idle-capacity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A sales manager with a cost sheet that says $12 will refuse an $11 offer and feel prudent. The plant stays quiet, the fixed costs are paid just the same, and the owners are $15,000 poorer for it.\n\nThe reasoning has a limit, though. It works for a one-time order that uses spare capacity. If every customer paid $11, nobody would be covering the fixed costs, and the company would fail. Managers also have to ask whether regular customers will hear about the lower price and expect it too, a cost that the $15,000 leaves out.",
+          "followups": [
+            "When does a special order become too risky?",
+            "What other qualitative factors should managers weigh?",
+            "How does capacity change the decision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.special-order-idle-capacity.card-plain": 1,
+        "bar-economic-and-market-influences.special-order-idle-capacity.card-steps": 1,
+        "bar-economic-and-market-influences.special-order-idle-capacity.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.special-order-full-capacity",
+      "hash": "2aa40edb6b4c",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.special-order-full-capacity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The factory is full, so every unit made for this customer is one that a regular customer does not get. The regular sale earns $20 - $9 = $11, and the special order has to be at least as good as that.\n\nIt also has to pay for itself: $9 to make each unit and $1 for the extra packaging. Add the $10 of cost to the $11 of lost earnings and you get $21. At any less, the company would rather keep its regular customers.",
+          "followups": [
+            "Why is the minimum higher than the regular price?",
+            "What if only part of the order displaces regular sales?",
+            "What would the minimum be with idle capacity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.special-order-full-capacity.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the incremental cost of a special unit.** Variable cost plus packaging: $9 + $1 = $10.\n2. **Find what each displaced sale was earning.** Regular price minus variable cost: $20 - $9 = $11.\n3. **Add them.** $10 + $11 = **$21**\n4. **Check it.** At $21, a special unit earns $21 - $10 = $11, the same as the regular sale it replaces. The company breaks even on the switch.\n\nStopping at $10 is the usual slip, and it is right only with idle capacity. Another is to answer $20, the regular price, which forgets that the packaging makes these units $1 more expensive.",
+          "followups": [
+            "What if fixed overhead per unit were given?",
+            "How would a setup cost change the minimum?",
+            "What if the plant had room for half the order?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.special-order-full-capacity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An offer of $15 looks attractive against a $10 cost, and a manager who forgets that the plant is full will take it. Each unit earns $5 and pushes out a sale that earned $11, so the company loses $6 a unit. On 10,000 units, that is $60,000, and the order still shows up in the sales report as a profitable win.\n\nThere is a further cost that the formula leaves out. The regular customers who were turned away have to buy somewhere else, and some of them will not come back after the special order is finished.",
+          "followups": [
+            "How can a full plant make room for the order?",
+            "When is opportunity cost zero for a special order?",
+            "Would overtime change the calculation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.special-order-full-capacity.card-plain": 1,
+        "bar-economic-and-market-influences.special-order-full-capacity.card-steps": 1,
+        "bar-economic-and-market-influences.special-order-full-capacity.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.single-supplier-risk",
+      "hash": "492fa2ec6f36",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.single-supplier-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If only one company makes the part you need, its bad day is your bad day. A flood, a strike, or a border closing there stops your factory too.\n\nYou can spread the bet by buying from two or three companies in different places. You will likely pay more, because each gets a smaller order and you no longer buy only from the cheapest. Or you can own the supplier outright. Then nobody else can cut you off, but a large sum of money is now sitting in that business instead of in yours.",
+          "followups": [
+            "Does owning the supplier remove the risk of a disaster?",
+            "What is backward vertical integration?",
+            "Would holding extra inventory help too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.single-supplier-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. builds e-scooters and buys all 500,000 of its battery cells from one factory at $20 each. A flood closes that factory for two months, and Koala's assembly line stops with it.\n\nAfterward, Koala weighs two fixes:\n\n- **Buy half from a second supplier** in another region at $21. The cost is 250,000 × $1 = $250,000 a year.\n- **Buy the battery maker** for $30,000,000. That secures the supply, but the money cannot go into new models, and a single flooded factory would still stop everything.\n\nKoala chooses the second supplier and treats the $250,000 like an insurance premium.",
+          "followups": [
+            "How would Koala decide whether $250,000 is worth it?",
+            "When would buying the supplier be better?",
+            "What if both suppliers are in the same region?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.single-supplier-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The savings from a single supplier appear in every month's cost report, while the risk appears nowhere until the day deliveries stop. A purchasing manager rewarded for a low unit cost will therefore drift toward one source.\n\nWhen it fails, the loss is far larger than the discount ever was: idle workers who still have to be paid, late orders, and customers who go to a competitor and stay. Even without a disaster, a supplier that knows it is the only one can raise its price, and the company has no choice but to pay.",
+          "followups": [
+            "How does this relate to the bargaining power of suppliers?",
+            "What kinds of events disrupt a supply chain?",
+            "How do companies measure concentration risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.single-supplier-risk.card-plain": 1,
+        "bar-economic-and-market-influences.single-supplier-risk.card-example": 1,
+        "bar-economic-and-market-influences.single-supplier-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.diversification-and-integration",
+      "hash": "afef1d911cd3",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.diversification-and-integration.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bakery that wants to grow has three directions to go.\n\nIt can start selling cakes and coffee to the customers it already has: something close to what it knows. That is related diversification. It can buy a car wash, a business with nothing to do with bread, which is unrelated diversification. Or it can buy the flour mill that supplies it, which is backward integration: a step back along the path its own product takes.\n\nThe first two add new things to sell. The third adds nothing new for customers. It secures what the bakery needs to keep baking.",
+          "followups": [
+            "What would forward integration be?",
+            "Which of the three spreads risk the most?",
+            "Why would a company want unrelated businesses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.diversification-and-integration.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. makes bicycles and has $20,000,000 to invest. Its board looks at three deals:\n\n- **A helmet maker.** The product is new, but the stores and the riders are the same: **related** diversification.\n- **A chain of dental offices.** There is no overlap in products, customers, or skills: **unrelated** diversification.\n- **The company that makes its aluminum frames.** Cub already buys from it, so this is **backward vertical integration**.\n\nIf a mild recession hits bicycle sales, the dental offices would cushion the blow best. The frame maker would not help at all, since its orders come from bicycles too.",
+          "followups": [
+            "Which deal is easiest for Cub to manage well?",
+            "What if Cub bought a chain of bike shops?",
+            "How would Cub decide what to pay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.diversification-and-integration.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each move fixes a different problem, and choosing the wrong one spends a great deal of money without fixing yours. A company worried that its market is shrinking gains nothing by buying its supplier, because the supplier depends on the same shrinking market. It has doubled its bet.\n\nUnrelated deals carry another danger: managers who are good at one business pay full price for another they do not understand, and run it worse than its former owners did. Shareholders bear that cost, though they could have spread their own risk by simply buying shares in both companies.",
+          "followups": [
+            "Why do investors often dislike unrelated diversification?",
+            "How much capital does backward integration tie up?",
+            "When should a company divest an unrelated business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.diversification-and-integration.card-plain": 1,
+        "bar-economic-and-market-influences.diversification-and-integration.card-example": 1,
+        "bar-economic-and-market-influences.diversification-and-integration.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.porters-five-forces-list",
+      "hash": "1ff6117bbb14",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.porters-five-forces-list.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine the profit in an industry as a pie, with five groups reaching for a slice. Newcomers want to come in and share it. Suppliers can charge more for what they sell you. Customers can press you to charge less. Other products can do the same job and draw buyers away. And the rivals you already have can start a price war.\n\nWhen all five are weak, companies keep most of the pie. When they are strong, even a well-run company earns little. That explains why whole industries differ, not only the firms in them.",
+          "followups": [
+            "What counts as a barrier to entry?",
+            "How do substitutes differ from rivals?",
+            "Which force matters most?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.porters-five-forces-list.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is thinking about opening coffee shops and runs through the forces.\n\n- **New entrants:** strong. Anyone can rent a storefront.\n- **Suppliers:** weak. Many growers sell beans.\n- **Buyers:** strong. Switching costs a customer only a walk across the street.\n- **Substitutes:** strong. There is tea, energy drinks, and coffee made at home.\n- **Rivalry:** strong. Several shops share every busy block.\n\nFour of the five work against it, so Panda should expect **thin margins** even if its shops are run well. It would need something that is hard to copy, such as a loyal brand, to do better.",
+          "followups": [
+            "How could Panda weaken one of these forces?",
+            "How would a drug company score on the same list?",
+            "Is supplier power always weak with many suppliers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.porters-five-forces-list.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors often chase growth and assume that profit will follow. An industry can double in size and still make nobody rich, if anyone can enter it and customers switch for a dollar. The five forces ask the better question: who will get to keep the money?\n\nIt matters just as much for a company that looks very profitable today. An acquirer who pays for years of high margins, without asking what stops new competitors, may watch those margins disappear soon after the deal closes. The price was based on profits that the industry was never going to protect.",
+          "followups": [
+            "How do patents affect the threat of new entrants?",
+            "Can the forces change over time?",
+            "How would I use this when valuing a target?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.porters-five-forces-list.card-plain": 1,
+        "bar-economic-and-market-influences.porters-five-forces-list.card-example": 1,
+        "bar-economic-and-market-influences.porters-five-forces-list.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.equity-value-from-multiple",
+      "hash": "809d1fc7a6ca",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.equity-value-from-multiple.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It works like buying a house that has a mortgage. The house may be worth $500,000, but if the seller owes the bank $300,000, the seller's own stake is $200,000.\n\nHere the whole business is worth 6 times its yearly earnings before interest, taxes, depreciation, and amortization: $18,000,000. Lenders have first claim on $4,000,000 of that. The $500,000 of cash comes with the company, so it adds to what the owners have. What remains, $14,500,000, is what their shares are worth.",
+          "followups": [
+            "Why is EBITDA used for the multiple?",
+            "Why is cash added back?",
+            "How is a DCF valuation different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.equity-value-from-multiple.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find enterprise value.** EBITDA times the peers' multiple: $3,000,000 × 6 = $18,000,000. EBITDA is measured before interest, so this is the value to lenders and owners together.\n2. **Subtract the debt.** Lenders are paid first: $18,000,000 - $4,000,000 = $14,000,000.\n3. **Add the cash.** A buyer gets it along with the business: $14,000,000 + $500,000 = **$14,500,000**.\n\nTwo slips are common. One is to stop at $18,000,000 and call it the equity. The other is to reverse the signs, adding debt and subtracting cash, which is how you go from equity value to enterprise value.",
+          "followups": [
+            "What if the target had no debt?",
+            "How do I get the value per share?",
+            "What if peers traded at 7 times?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.equity-value-from-multiple.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer who pays $18,000,000 for the shares has overpaid by $3,500,000, because the $4,000,000 of debt does not go away at closing. The buyer now owns the company **and** what it owes.\n\nThe error also distorts comparisons. Two targets with the same EBITDA have the same enterprise value at a given multiple, but the shares of the one loaded with debt are worth far less. A seller has the same reason to be careful: a company with a lot of cash that accepts the plain multiple as the price for its shares gives that cash away.",
+          "followups": [
+            "Which peers should the multiple come from?",
+            "What are the weaknesses of a multiple?",
+            "When is a DCF better than a multiple?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.equity-value-from-multiple.card-plain": 1,
+        "bar-economic-and-market-influences.equity-value-from-multiple.card-steps": 1,
+        "bar-economic-and-market-influences.equity-value-from-multiple.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.acquisition-premium-and-synergies",
+      "hash": "7b240a32c867",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.acquisition-premium-and-synergies.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On its own, the target is worth $30 million. In the buyer's hands it is worth a bit more, because joining the two companies saves or earns another $4 million. So to this buyer it is worth $34 million in all.\n\nPaying $36 million for something worth $34 million loses $2 million on the day of the deal. It is like paying extra for a house because you can combine it with the one next door: fine, as long as the extra you pay is less than what combining them gains you.",
+          "followups": [
+            "What counts as a synergy?",
+            "Should the buyer offer the full $34 million?",
+            "Why are synergies often overestimated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.acquisition-premium-and-synergies.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the premium.** Asking price minus standalone value: $36 million - $30 million = $6 million.\n2. **Compare it with the synergies.** They are worth $4 million, less than the $6 million paid to get them, so **do not buy** at this price.\n3. **Find the most to pay.** Standalone value plus realistic synergies: $30 million + $4 million = **$34 million**.\n4. **Check it.** $36 million - $34 million = $2 million of overpayment.\n\nA common slip is to see that synergies exist and approve the deal. They have to be larger than the premium. Even at $34 million, the seller would get all of their benefit and the buyer none.",
+          "followups": [
+            "What if the synergies were $8 million?",
+            "How are synergies valued in today's dollars?",
+            "What price would split the synergies evenly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.acquisition-premium-and-synergies.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Overpaying for a company hands money from the buyer's shareholders to the seller's. At $36 million, the target's owners collect every dollar of synergy plus $2 million, and the buyer does all the work of combining the businesses.\n\nDeals go wrong this way because the $36 million is certain and the $4 million is a forecast, often made by people who want the deal to happen. If only half the synergies appear, the loss is $4 million, not $2 million. The buyer may later have to write off goodwill, which tells investors what a careful look at the premium would have said earlier.",
+          "followups": [
+            "How can a buyer test a synergy estimate?",
+            "Why do managers push deals like this through?",
+            "Where does the premium appear on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.acquisition-premium-and-synergies.card-plain": 1,
+        "bar-economic-and-market-influences.acquisition-premium-and-synergies.card-steps": 1,
+        "bar-economic-and-market-influences.acquisition-premium-and-synergies.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-economic-and-market-influences.reasons-to-divest",
+      "hash": "87391f34461e",
+      "answers": [
+        {
+          "id": "bar-economic-and-market-influences.reasons-to-divest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Selling part of a company is not always a sign of trouble. It is a bit like clearing out a garage. Some things no longer fit how you live, some are broken and keep costing you money, a few you are told to get rid of, and some are perfectly good but worth more to you as cash.\n\nThe last one surprises people. A healthy unit can still be worth selling when the money would earn more somewhere else in the business.",
+          "followups": [
+            "How does a company set the price for a unit?",
+            "When would a regulator require a sale?",
+            "Is selling a unit better than closing it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.reasons-to-divest.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. makes winter clothing and also owns a small hotel that earns $300,000 a year. A buyer offers $5,000,000 for it.\n\nAt that price, the hotel returns $300,000 ÷ $5,000,000 = 6%. Polar can put the money into its clothing business at 14%, which would earn $5,000,000 × 14% = $700,000.\n\nThe hotel makes a profit, and no regulator has asked for a sale. It still meets two of the reasons: it does not fit a clothing company's **strategy**, and the cash would earn a **higher return** elsewhere, $400,000 more a year.",
+          "followups": [
+            "What price would make Polar indifferent?",
+            "What would Polar lose by selling the hotel?",
+            "What if the clothing business earned only 5%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-economic-and-market-influences.reasons-to-divest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies tend to hold on too long. A unit that shows a small profit is easy to defend, so nobody asks what its capital would earn elsewhere, and owners may earn 6% on money that could be making 14%. An underperformer costs more than its own losses, since it also takes up the time of the best managers.\n\nSelling carelessly has a price too. Shared overhead that the unit was helping to cover does not leave with it, so the remaining units look worse afterward. And a company that waits until it needs the cash has to take whatever a buyer offers.",
+          "followups": [
+            "How do I check that the sale price is fair?",
+            "What risks come with a divestiture?",
+            "How does opportunity cost apply to keeping a unit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-economic-and-market-influences.reasons-to-divest.card-plain": 1,
+        "bar-economic-and-market-influences.reasons-to-divest.card-example": 1,
+        "bar-economic-and-market-influences.reasons-to-divest.card-matters": 1
+      }
+    }
+  ]
+}

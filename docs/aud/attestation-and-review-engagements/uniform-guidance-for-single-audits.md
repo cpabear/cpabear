@@ -1,5 +1,6 @@
 ---
 uid: aud-uniform-guidance-for-single-audits
+description: "Single audits under the Uniform Guidance: the threshold, the SEFA, major programs, findings, and reports. Free AUD chapter with practice questions."
 ---
 
 # Uniform Guidance for Single Audits

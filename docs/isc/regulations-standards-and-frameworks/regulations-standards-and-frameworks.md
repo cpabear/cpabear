@@ -1,5 +1,6 @@
 ---
 uid: isc-regulations-standards-and-frameworks
+description: "HIPAA, GDPR, and PCI DSS: whom each one covers, what it requires, and how they overlap. Free ISC chapter with practice questions."
 ---
 
 # HIPAA, GDPR, and PCI DSS

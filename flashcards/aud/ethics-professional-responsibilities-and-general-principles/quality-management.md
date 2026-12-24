@@ -6,44 +6,40 @@ chapter: aud-quality-management
 title: Objective of the quality system
 section: the-firms-system-of-quality-management
 
-Under the AICPA's quality management standards, a firm's system should give it reasonable assurance of what two things?
+Quality management system: reasonable assurance of what?
 
 ???
 
 1. The firm and its personnel **fulfill their responsibilities** under professional standards and legal and regulatory requirements, and perform engagements in accordance with them.
 2. The engagement **reports issued are appropriate** in the circumstances.
 
-## process-components
-title: The two process components
+## eight-components
+title: Eight components of the system
 section: eight-components
 
-A firm's system of quality management has eight components. Which two are processes that run through all the others?
+Quality management system: eight components
 
 ???
 
-1. The firm's **risk assessment** process.
-2. The **monitoring and remediation** process.
+**Two processes:**
 
-## six-area-components
-title: The six area components
-section: eight-components
+1. The firm's risk assessment
+2. Monitoring and remediation
 
-Besides its two processes, what six components make up an accounting firm's system of quality management under the AICPA's standards?
+**Six areas:**
 
-???
-
-1. Governance and leadership.
-2. Relevant ethical requirements.
-3. Acceptance and continuance of clients and engagements.
-4. Engagement performance.
-5. Resources.
-6. Information and communication.
+3. Governance and leadership
+4. Relevant ethical requirements
+5. Acceptance and continuance
+6. Engagement performance
+7. Resources
+8. Information and communication
 
 ## quality-risk-assessment
 title: Objectives, risks, and responses
 section: a-risk-based-approach
 
-In a risk-based system of quality management, what three steps does the firm's risk assessment process follow, and what counts as a quality risk?
+Quality risk assessment: three steps
 
 ???
 
@@ -57,7 +53,7 @@ A quality risk has a **reasonable possibility** of occurring and could, alone or
 title: Specified responses
 section: a-risk-based-approach
 
-In a system of quality management under the AICPA's standards, what are specified responses, and what are three examples?
+Specified responses in quality management
 
 ???
 
@@ -71,7 +67,7 @@ Responses **every firm must have, whatever its risk assessment shows**. They inc
 title: Ultimate responsibility for the system
 section: a-risk-based-approach
 
-Who has ultimate responsibility and accountability for a firm's system of quality management under the AICPA's standards, and what must that person do at least annually?
+Firm's quality management: who is ultimately responsible?
 
 ???
 
@@ -83,7 +79,7 @@ Others are assigned operational responsibility for the system, for independence,
 title: When a quality review is required
 section: which-engagements-need-one
 
-When is an engagement quality review required for a nonissuer, and when for an issuer?
+Engagement quality review required? Nonissuer vs. issuer
 
 ???
 
@@ -91,11 +87,24 @@ When is an engagement quality review required for a nonissuer, and when for an i
 
 **Issuer:** for **every audit** and every review of interim financial information, regardless of risk.
 
+## reviewer-eligibility
+title: Who can be the quality reviewer
+section: who-can-serve
+
+Engagement quality reviewer: who can serve
+
+???
+
+Someone **not on the engagement team** who:
+
+- has the **competence, time, and authority** for the review; and
+- is **objective and independent**.
+
 ## former-partner-as-reviewer
 title: Former engagement partner as reviewer
 section: who-can-serve
 
-How do the AICPA and PCAOB standards each deal with a former engagement partner who becomes the engagement quality reviewer?
+Ex-engagement partner as quality reviewer: AICPA vs. PCAOB
 
 ???
 
@@ -107,7 +116,7 @@ How do the AICPA and PCAOB standards each deal with a former engagement partner 
 title: Earliest year to serve as reviewer
 section: who-can-serve
 
-A partner led the audits of Grizzly Inc., an issuer, through the Year 5 audit. What is the first audit for which the partner can be the engagement quality reviewer under PCAOB standards?
+PCAOB: lead partner through Year 5, first year as quality reviewer?
 
 ???
 
@@ -117,7 +126,7 @@ A partner led the audits of Grizzly Inc., an issuer, through the Year 5 audit. W
 title: Scope of the reviewer's work
 section: what-the-reviewer-does
 
-What does an engagement quality reviewer evaluate, and is the reviewer expected to reperform audit procedures?
+What an engagement quality reviewer evaluates
 
 ???
 
@@ -129,7 +138,7 @@ The reviewer does **not** reperform procedures. The review is an evaluation, not
 title: Quality review and the report
 section: what-the-reviewer-does
 
-By what point must an engagement quality review be finished under the AICPA standards and under the PCAOB standards?
+Engagement quality review deadline: AICPA vs. PCAOB
 
 ???
 
@@ -141,7 +150,7 @@ By what point must an engagement quality review be finished under the AICPA stan
 title: Reviewer's unresolved concerns
 section: when-the-reviewer-has-concerns
 
-In a nonissuer audit, the engagement quality reviewer has told the engagement partner of a concern about a significant judgment, and it is not resolved. What does the reviewer do next?
+Nonissuer quality reviewer's concern unresolved: next step?
 
 ???
 
@@ -149,11 +158,26 @@ Notifies the individuals named in the firm's policies that the review **cannot b
 
 The reviewer does not take over the team's work, and does not sign off with a note of dissent.
 
+## engagement-partner-areas
+title: Engagement partner's responsibilities
+section: quality-management-on-the-engagement
+
+Engagement partner's quality responsibilities: six areas
+
+???
+
+1. **Leadership**
+2. **Ethical requirements**, including independence
+3. **Acceptance and continuance**
+4. **Resources:** people, time, and technology
+5. **Performance:** direction, supervision, review, and consultation
+6. **Monitoring and remediation** information that affects the engagement
+
 ## significant-engagement-deficiency
 title: Significant engagement deficiency
 section: when-the-reviewer-has-concerns
 
-Under PCAOB standards, what four conditions are a significant engagement deficiency that keeps the reviewer from giving concurring approval?
+PCAOB: four significant engagement deficiencies
 
 ???
 
@@ -166,7 +190,7 @@ Under PCAOB standards, what four conditions are a significant engagement deficie
 title: Engagement partner's final check
 section: quality-management-on-the-engagement
 
-For a nonissuer audit, what must the engagement partner determine about their own role before dating the report?
+Before dating the report: partner's determination on own role
 
 ???
 
@@ -176,7 +200,7 @@ That their **involvement was sufficient and appropriate to take overall responsi
 title: Who is on the engagement team
 section: quality-management-on-the-engagement
 
-Under GAAS, which of these are members of the engagement team: component auditors, the auditor's external specialists, staff at another office who perform audit procedures, internal auditors providing direct assistance?
+Engagement team? Component auditors, external specialists, other office, internal audit
 
 ???
 
@@ -186,7 +210,7 @@ Under GAAS, which of these are members of the engagement team: component auditor
 title: Bad news after acceptance
 section: information-found-after-acceptance
 
-Midway through a nonissuer audit, the team learns something that might have led the firm to decline the engagement. What must the engagement partner do?
+Mid-audit facts that might have barred acceptance: partner's duty
 
 ???
 
@@ -196,7 +220,7 @@ Midway through a nonissuer audit, the team learns something that might have led 
 title: Finishing a consultation
 section: consultation-and-differences-of-opinion
 
-A nonissuer's audit team consults the firm's technical group on a contentious matter. What two things must the engagement partner then determine?
+Team consultation: two things the partner determines
 
 ???
 
@@ -207,29 +231,28 @@ A nonissuer's audit team consults the firm's technical group on a contentious ma
 title: Differences of opinion on the team
 section: consultation-and-differences-of-opinion
 
-In a nonissuer audit, a manager and the engagement partner still disagree about a revenue conclusion. What can the partner not do until the difference is resolved?
+Unresolved difference of opinion: what the partner can't do
 
 ???
 
 **Date the auditor's report.** The team follows the firm's policies for resolving differences of opinion, and the partner determines that the conclusions reached are documented and implemented.
 
 ## qc-1000-vs-sqms-1
-title: PCAOB vs. AICPA firm-level standard
+title: QC 1000 vs. SQMS No. 1
 section: the-pcaobs-qc-1000
 
-Which firms follow the PCAOB's QC 1000, and what must they do with the results of their annual evaluation?
+PCAOB QC 1000 vs. AICPA SQMS No. 1
 
 ???
 
-**Firms registered with the PCAOB.** They evaluate the system annually and **report the results to the PCAOB on Form QC**.
-
-Its risk-based design and eight components match those of the AICPA's SQMS No. 1.
+- **Same:** a risk-based system with eight components, evaluated every year.
+- **Added by QC 1000:** firms with engagements under PCAOB standards **report the results of the evaluation to the PCAOB** on Form QC. Registration alone does not require it.
 
 ## remediation-steps
 title: From finding to remediation
 section: monitoring-and-remediation
 
-Monitoring turns up findings in a firm's system of quality management. What four steps does the firm take, in order?
+Quality management findings: four steps
 
 ???
 
@@ -242,7 +265,7 @@ Monitoring turns up findings in a firm's system of quality management. What four
 title: System vs. engagement peer review
 section: monitoring-and-remediation
 
-In the AICPA's peer review program, which firms get a system review, and which an engagement review?
+AICPA peer review: system review vs. engagement review
 
 ???
 
@@ -254,27 +277,17 @@ In the AICPA's peer review program, which firms get a system review, and which a
 title: PCAOB inspection frequency
 section: monitoring-and-remediation
 
-How often does the PCAOB inspect a registered firm that audits issuers?
+PCAOB inspection frequency
 
 ???
 
 **Annually** if it audits more than 100 issuers, and **at least every three years** otherwise.
 
-## annual-evaluation-conclusion
-title: Conclusion of the annual evaluation
-section: the-annual-evaluation
-
-At its evaluation date, a firm's quality management system has an unremediated deficiency that is severe but confined to one small office. What does the firm conclude under the AICPA's standards?
-
-???
-
-**Except for matters related to that deficiency**, the system provides reasonable assurance that its objectives are being achieved. The effect is severe but **not pervasive**.
-
 ## annual-evaluation-choices
 title: Three possible annual conclusions
 section: the-annual-evaluation
 
-Under the AICPA's standards, what three conclusions can a firm reach in the annual evaluation of its quality management system, and which audit opinion does each mirror?
+Annual quality system evaluation: three conclusions
 
 ???
 
@@ -283,13 +296,3 @@ The system:
 1. **Provides** reasonable assurance (unmodified opinion)
 2. Provides it **except for** matters related to severe but not pervasive deficiencies (qualified)
 3. **Does not provide** it (adverse)
-
-## remediated-severe-deficiency
-title: Severe deficiency fixed in time
-section: the-annual-evaluation
-
-A firm remediates a severe deficiency in its quality management system and corrects its effects before the annual evaluation. Can it still conclude, with no exception, that the system provides reasonable assurance?
-
-???
-
-**Yes.** A severe deficiency that has been **remediated, with its effects corrected**, by the time of the evaluation need not prevent that conclusion.

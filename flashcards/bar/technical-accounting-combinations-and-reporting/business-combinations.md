@@ -6,7 +6,7 @@ chapter: bar-business-combinations
 title: Acquisition method steps
 section: the-acquisition-method
 
-What are the four steps of the acquisition method?
+Acquisition method: four steps
 
 ???
 
@@ -19,7 +19,7 @@ What are the four steps of the acquisition method?
 title: Screen test for a business
 section: business-or-asset-acquisition
 
-What is the required screen test for whether an acquired set is a business?
+Screen test for a business
 
 ???
 
@@ -31,7 +31,7 @@ If the screen is not met, go on to ask whether the set has what a business needs
 title: Minimum elements of a business
 section: business-or-asset-acquisition
 
-The fair value of an acquired set is not concentrated in one asset or group. What must the set include, at a minimum, to be a business?
+Acquired set: minimum elements of a business
 
 ???
 
@@ -41,7 +41,7 @@ An **input and a substantive process** that together significantly contribute to
 title: Business combination vs. asset acquisition
 section: business-or-asset-acquisition
 
-How do a business combination and an asset acquisition differ on an excess price, a price below fair value, and transaction costs?
+Business combination vs. asset acquisition
 
 ???
 
@@ -57,28 +57,19 @@ An asset acquisition allocates its total cost by relative fair value.
 title: Allocating asset acquisition cost
 section: business-or-asset-acquisition
 
-Kodiak Co. pays \$880,000 in cash plus \$20,000 of legal fees for land (fair value \$400,000) and equipment (fair value \$600,000). The set has no substantive process. At what amounts are the land and equipment recorded?
+\$880,000 plus \$20,000 legal fees buys land worth \$400,000 and equipment worth \$600,000, no substantive process.
+
+Amount of each?
 
 ???
 
 **Land \$360,000; equipment \$540,000.** The cost to allocate is \$900,000, fees included, against \$1,000,000 of combined fair value. Each asset is recorded at 90% of its fair value, and there is no gain.
 
-## acquired-in-process-rd
-title: In-process R&D acquired
-section: business-or-asset-acquisition
-
-How is acquired in-process R&D treated in a business combination, and how in an asset acquisition?
-
-???
-
-- **Business combination:** capitalized at fair value, as an indefinite-lived intangible until the project is completed or abandoned.
-- **Asset acquisition:** expensed, unless it has an alternative future use.
-
 ## acquirer-in-share-exchange
 title: Acquirer in a share exchange
 section: identifying-the-acquirer-and-the-acquisition-date
 
-A combination is done mainly by exchanging shares. What four factors help identify the acquirer?
+Share exchange: four factors that identify the acquirer
 
 ???
 
@@ -93,7 +84,7 @@ The acquirer is usually the entity that issues the shares, but not always.
 title: Reverse acquisition
 section: identifying-the-acquirer-and-the-acquisition-date
 
-What is a reverse acquisition?
+Reverse acquisition
 
 ???
 
@@ -103,7 +94,7 @@ A combination in which the entity that issues the shares is **not** the accounti
 title: Acquirer when the acquiree is a VIE
 section: identifying-the-acquirer-and-the-acquisition-date
 
-A deal is done mainly by exchanging equity interests, and the legal acquiree is a VIE that meets the definition of a business. Under the rule that takes effect for 2027, how is the acquirer identified?
+Share exchange, legal acquiree a VIE: identifying the acquirer (2027 rule)
 
 ???
 
@@ -113,7 +104,7 @@ By **the same factors as any other share exchange**: voting rights, board and ma
 title: Intangibles apart from goodwill
 section: recognizing-identifiable-assets-and-liabilities
 
-What two criteria put an acquired intangible asset on the balance sheet separately from goodwill, and how many must be met?
+Intangible apart from goodwill: two criteria
 
 ???
 
@@ -126,37 +117,37 @@ What two criteria put an acquired intangible asset on the balance sheet separate
 title: Assembled workforce
 section: recognizing-identifiable-assets-and-liabilities
 
-The acquirer estimates that the acquiree's trained workforce is worth \$90,000. How is that value reported in a business combination?
+Acquiree's trained workforce, worth \$90,000: how reported in a business combination?
 
 ???
 
 As **part of goodwill**, never as a separate intangible. An assembled workforce meets neither the contractual-legal nor the separability criterion.
 
+## acquired-contract-liabilities
+title: Acquiree's deferred revenue
+section: recognizing-identifiable-assets-and-liabilities
+
+Acquiree's deferred revenue: how the acquirer measures it
+
+???
+
+Under the **revenue standard (ASC 606)**, as if the acquirer had originated the contracts itself. It is an exception to fair value measurement.
+
 ## reacquired-right
 title: Reacquired right
 section: reacquired-rights
 
-An acquirer buys back a license it had granted to the acquiree. The license has 3 years left, and market participants would expect a renewal. Over what period is the reacquired right measured and amortized?
+Reacquired license, 3 years left, renewal expected: period to measure and amortize?
 
 ???
 
 The **3 years remaining in the contract**, for both. Expected renewals are ignored, so a reacquired right is an exception to fair value measurement. It is recognized separately from goodwill.
 
-## defensive-intangible
-title: Defensive intangible asset
-section: defensive-intangible-assets
-
-An acquirer buys a competitor's brand only to retire it. At what amount is the brand recorded, and what happens to it afterward?
-
-???
-
-At **fair value based on how market participants would use it**, not at zero. It is a separate asset, rarely indefinite-lived, and is amortized over the period in which it contributes, directly or indirectly, to the acquirer's cash flows.
-
 ## acquiree-contingencies
 title: Acquiree's pending lawsuit
 section: contingencies-and-indemnification-assets
 
-The acquiree is a defendant in a lawsuit whose loss is only reasonably possible. When does the acquirer record a liability on the acquisition date?
+Acquiree's reasonably possible lawsuit loss: when to record a liability
 
 ???
 
@@ -168,7 +159,7 @@ If fair value cannot be determined, the liability is recorded only if it is prob
 title: Indemnification asset
 section: contingencies-and-indemnification-assets
 
-A seller promises to reimburse the acquirer for a specific acquiree liability. When, and on what basis, does the acquirer recognize an indemnification asset?
+Indemnification asset: when and on what basis recognized
 
 ???
 
@@ -178,7 +169,9 @@ A seller promises to reimburse the acquirer for a specific acquiree liability. W
 title: Deferred taxes and goodwill
 section: deferred-income-taxes
 
-Grizzly Inc. pays \$2,000,000 for all of a target's shares. The identifiable net assets have a fair value of \$1,500,000 and carryover tax bases of \$1,100,000. The tax rate is 25%, and goodwill is not deductible. What is goodwill?
+\$2,000,000 for all shares. Identifiable net assets \$1,500,000, tax bases \$1,100,000. Tax rate 25%, goodwill not deductible.
+
+Goodwill?
 
 ???
 
@@ -194,7 +187,9 @@ No deferred tax liability is recognized on the goodwill itself.
 title: Consideration transferred
 section: measuring-the-consideration-transferred
 
-Polar Co. pays \$200,000 in cash, issues 10,000 shares (\$1 par, fair value \$45), and agrees to an earn-out of up to \$100,000 with a fair value of \$60,000. It also pays \$25,000 of legal fees. What is the consideration transferred?
+\$200,000 cash, 10,000 shares (\$1 par, \$45 fair value), earn-out up to \$100,000 (fair value \$60,000), legal fees \$25,000.
+
+Consideration transferred?
 
 ???
 
@@ -206,7 +201,7 @@ The earn-out counts at fair value, not its maximum, and the legal fees are expen
 title: Deal and issuance costs
 section: measuring-the-consideration-transferred
 
-In a business combination, where do advisory fees, share issuance costs, and debt issuance costs go?
+Business combination: advisory, share issue, debt issue costs
 
 ???
 
@@ -220,7 +215,7 @@ None of them is part of the consideration transferred.
 title: Payments to sellers who stay
 section: transactions-separate-from-the-business-combination
 
-A selling owner stays on as an employee. An earn-out payment is automatically forfeited if the owner's employment ends. How does the acquirer account for it?
+Earn-out forfeited if the seller's employment ends: accounting
 
 ???
 
@@ -230,7 +225,9 @@ As **compensation expense in the postcombination period**, not as contingent con
 title: Replacement share-based awards
 section: transactions-separate-from-the-business-combination
 
-An acquirer must replace an acquiree award worth \$120,000 with its own award worth \$120,000. The employee had completed 2 years of the original 3-year service period and must work 1 more. How much is consideration transferred?
+Acquirer must replace a \$120,000 award with one worth \$120,000. 2 of 3 service years done, 1 more required.
+
+Consideration transferred?
 
 ???
 
@@ -242,7 +239,7 @@ The other \$40,000 is compensation cost after the combination.
 title: Goodwill formula
 section: goodwill
 
-Which amounts are added, and which subtracted, to compute goodwill in a business combination?
+Goodwill formula
 
 ???
 
@@ -254,11 +251,45 @@ Add:
 
 Subtract the **fair value of the identifiable net assets**, not their book value.
 
+## goodwill-from-fair-values
+title: Goodwill when book values differ
+section: goodwill
+
+\$900,000 for 100%. Recorded net assets: book \$560,000, fair value \$700,000. Unrecorded customer list worth \$75,000.
+
+Goodwill?
+
+???
+
+**\$125,000:** \$900,000 - (\$700,000 + \$75,000).
+
+Ignore book values, and count identifiable intangibles the acquiree never recorded.
+
+## acquisition-entry-with-shares
+title: Entry for cash, shares, and an earn-out
+section: goodwill
+
+100% for \$500,000, 10,000 \$1 par shares worth \$30, and an earn-out worth \$50,000. Fair values: assets \$1,000,000, liabilities \$200,000.
+
+Entry?
+
+???
+
+```journal
+Dr. Identifiable Assets[a] 1,000,000
+Dr. Goodwill[a] 50,000
+Cr. Liabilities Assumed[l] 200,000
+Cr. Cash[a] 500,000
+Cr. Common Stock[e] 10,000
+Cr. Additional Paid-In Capital[e] 290,000
+Cr. Contingent Consideration Liability[l] 50,000
+```
+
 ## pushdown-accounting
 title: Pushdown accounting
 section: pushdown-accounting
 
-What does an acquiree show in its own separate statements when it elects pushdown accounting, and how does it treat a bargain purchase gain?
+Pushdown accounting: what the acquiree reports
 
 ???
 
@@ -270,7 +301,9 @@ Once applied to a change-in-control event, the election is irrevocable.
 title: Bargain purchase entry
 section: bargain-purchase
 
-Kodiak Co. pays \$340,000 in cash for 100% of a distressed company. Its identifiable assets have a fair value of \$500,000 and its liabilities \$90,000. What must Kodiak do first, and what does it then record?
+Kodiak pays \$340,000 for 100% of a company. Fair values: assets \$500,000, liabilities \$90,000.
+
+First step, then entry?
 
 ???
 
@@ -287,7 +320,7 @@ Cr. Gain on Bargain Purchase[g] 70,000
 title: Measuring noncontrolling interest
 section: noncontrolling-interest
 
-Under U.S. GAAP, how is a noncontrolling interest measured on the acquisition date, and where is it reported?
+NCI at acquisition: measurement
 
 ???
 
@@ -299,7 +332,9 @@ Measuring NCI at its share of identifiable net assets is allowed under IFRS but 
 title: Acquisition entry with an NCI
 section: noncontrolling-interest
 
-Kodiak Co. pays \$630,000 in cash for 70% of Koala Inc. Koala's identifiable assets have a fair value of \$900,000 and its liabilities \$150,000. The 30% NCI has a fair value of \$250,000. Record the acquisition.
+Kodiak pays \$630,000 for 70% of Koala. Fair values: assets \$900,000, liabilities \$150,000, 30% NCI \$250,000.
+
+Entry?
 
 ???
 
@@ -313,11 +348,28 @@ Cr. Cash[a] 630,000
 Cr. Noncontrolling Interest[e] 250,000
 ```
 
+## goodwill-parent-and-nci
+title: Splitting goodwill with an NCI
+section: example-bear-co-acquires-80-of-grizzly-inc
+
+\$360,000 buys 80%. NCI's fair value \$85,000, identifiable net assets \$400,000.
+
+Goodwill: parent's and NCI's portions?
+
+???
+
+- **Parent: \$40,000** (\$360,000 - 80% × \$400,000)
+- **NCI: \$5,000** (\$85,000 - 20% × \$400,000)
+
+Total goodwill of \$45,000 does not split 80/20, because the parent's price can include a **control premium**.
+
 ## step-acquisition
 title: Combination achieved in stages
 section: business-combinations-achieved-in-stages
 
-Panda Industries holds 25% of a company at a carrying amount of \$150,000 (fair value \$200,000). It pays \$400,000 for another 45%. The NCI's fair value is \$240,000, and identifiable net assets are \$750,000. What gain and goodwill result?
+25% held at \$150,000, worth \$200,000. \$400,000 buys 45% more. NCI \$240,000, identifiable net assets \$750,000.
+
+Gain and goodwill?
 
 ???
 
@@ -329,7 +381,7 @@ Goodwill is \$400,000 + \$240,000 + \$200,000 - \$750,000. Using the old interes
 title: Earn-out classification afterward
 section: contingent-consideration
 
-After the acquisition date, how does the accounting for contingent consideration differ between a liability and equity classification?
+Remeasuring contingent consideration: liability vs. equity
 
 ???
 
@@ -340,7 +392,9 @@ After the acquisition date, how does the accounting for contingent consideration
 title: Earn-out remeasurement entry
 section: contingent-consideration
 
-Polar Co. recorded a cash earn-out at its \$40,000 acquisition-date fair value. By year-end the target looks less likely, and the fair value is \$28,000. What does Polar record, and what happens to goodwill?
+Polar's cash earn-out: \$40,000 at acquisition, \$28,000 at year-end as the target looks less likely.
+
+Entry? Effect on goodwill?
 
 ???
 
@@ -351,11 +405,29 @@ Cr. Gain on Contingent Consideration[g] 12,000
 
 **Goodwill does not change.** A change in fair value from events after the acquisition date goes to earnings.
 
+## earn-out-settlement-entry
+title: Settling an earn-out
+section: example-bear-co-acquires-panda-industries-with-an-earn-out
+
+Earn-out liability carried at \$60,000. The target is met, and \$75,000 is paid.
+
+Entry?
+
+???
+
+```journal
+Dr. Contingent Consideration Liability[l] 60,000
+Dr. Loss on Contingent Consideration[lo] 15,000
+Cr. Cash[a] 75,000
+```
+
+The loss goes to earnings, never to goodwill.
+
 ## measurement-period-limits
 title: Measurement period limits
 section: measurement-period-adjustments
 
-How long can the measurement period last, and what kind of new information qualifies for an adjustment?
+Measurement period: maximum length
 
 ???
 
@@ -363,11 +435,24 @@ Until the acquirer has the information it was seeking (or learns it cannot get i
 
 Only new information about **facts and circumstances that existed at the acquisition date** qualifies. A fire after closing does not.
 
+## adjustment-to-goodwill-or-earnings
+title: Later changes: goodwill or earnings
+section: measurement-period-adjustments
+
+After an acquisition: what adjusts goodwill vs. earnings
+
+???
+
+- **Goodwill:** new information, within the measurement period, about facts that **existed at the acquisition date**, such as a better appraisal.
+- **Earnings:** effects of **later events**, such as an earn-out target becoming more likely.
+
 ## measurement-period-entry
 title: Measurement period adjustment entry
 section: measurement-period-adjustments
 
-Five months after an acquisition, an appraisal shows that equipment was worth \$30,000 less on the acquisition date than its provisional amount. What is recorded, and in which period?
+Five months on, an appraisal shows equipment was worth \$30,000 less at acquisition than its provisional amount.
+
+Entry, and in which period?
 
 ???
 
@@ -377,3 +462,15 @@ Cr. Equipment[a] 30,000
 ```
 
 It is recorded in the **period the adjustment is determined**, with no restatement of prior periods. Depreciation is also caught up in current earnings, as if the accounting had been complete on the acquisition date.
+
+## joint-venture-formation
+title: Forming a joint venture
+section: related-topic-joint-venture-formations
+
+New joint venture's own statements: how contributed net assets are measured
+
+???
+
+At **fair value**, a new basis of accounting. Total net assets are measured at the fair value of 100% of its equity.
+
+Any excess over identifiable net assets is goodwill. A shortfall adjusts additional paid-in capital, not income.

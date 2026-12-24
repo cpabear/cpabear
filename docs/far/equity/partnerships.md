@@ -1,5 +1,6 @@
 ---
 uid: far-partnerships
+description: "Partnership accounting: formation, dividing profits, the bonus and goodwill methods, withdrawal, and liquidation. Free FAR chapter with practice questions."
 ---
 
 # Partnership Accounting

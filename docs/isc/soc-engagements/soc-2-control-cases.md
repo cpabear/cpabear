@@ -1,5 +1,6 @@
 ---
 uid: isc-soc-2-control-cases
+description: "Four SOC 2 cases on processing integrity, availability, security, and confidentiality. Free ISC chapter with practice questions."
 ---
 
 # SOC 2® Control Cases

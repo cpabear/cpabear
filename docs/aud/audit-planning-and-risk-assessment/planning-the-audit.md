@@ -1,5 +1,6 @@
 ---
 uid: aud-planning-the-audit
+description: "Audit planning: preliminary activities, the overall strategy, the audit plan, supervision, and documentation. Free AUD chapter with practice questions."
 ---
 
 # Planning the Audit

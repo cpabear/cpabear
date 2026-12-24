@@ -1,5 +1,6 @@
 ---
 uid: bar-governmental-funds-financial-statements
+description: "The five governmental fund types, modified accrual, and their two financial statements. Free BAR chapter with practice questions."
 ---
 
 # Governmental Funds Financial Statements

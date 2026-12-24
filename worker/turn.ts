@@ -57,6 +57,21 @@ export type TurnRequest = {
   withoutPick?: boolean;
 };
 
+/** Where a reader is when they ask a suggested question about a flashcard: in
+ *  the study view, with the card turned over, which is when it has them. */
+export function turnedCard(key: string): Pick<TurnRequest, "path" | "question" | "view"> {
+  const work = { answerShown: true };
+  return {
+    path: STUDY_PATH,
+    question: { id: key, ...work },
+    view: {
+      sections: [],
+      questions: [{ id: key, label: null, part: "all", share: 1, ...work }],
+      focus: { kind: "question", id: key },
+    },
+  };
+}
+
 /** A question as the model reads it, and what is stored with it. */
 export type BuiltTurn = {
   content: Anthropic.TextBlockParam[];

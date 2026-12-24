@@ -1,0 +1,1368 @@
+{
+  "chapter": "far-public-company-reporting",
+  "cards": [
+    {
+      "question": "far-public-company-reporting.three-sec-forms",
+      "hash": "87e7081c4b07",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.three-sec-forms.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A public company owes its investors regular news. Once a year it tells the whole story, and outside auditors check it thoroughly: that is the 10-K. Three times a year it sends a shorter update that the auditors look over more lightly: the 10-Q.\n\nBut some news cannot wait for the next scheduled report. If the chief executive quits or the company buys a rival, investors should hear within days. The 8-K carries that. The first two come by the calendar, and the third comes when something happens.",
+          "followups": [
+            "What is the difference between audited and reviewed?",
+            "Why is there no fourth-quarter 10-Q?",
+            "Which events require an 8-K?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.three-sec-forms.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has a December 31 year-end. In one year it files:\n\n- a **10-K** early in the year, with audited statements for the year that just ended\n- three **10-Qs**, for the quarters ended March 31, June 30, and September 30, with reviewed statements\n- an **8-K** in July, when it buys a major competitor\n\nThe purchase will also show up in the third-quarter 10-Q, but that is not due until November. Without the 8-K, investors would trade for months without knowing. In a year with no such event, Polar might need no 8-K at all.",
+          "followups": [
+            "When is each of these filings due?",
+            "Does an 8-K include financial statements?",
+            "What goes in a 10-Q besides the statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.three-sec-forms.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People buy and sell shares every day, so stale information costs somebody money. If a company sat on the loss of its largest contract until the annual report, insiders would know and everyone buying in the meantime would overpay.\n\nThe three forms also tell readers how much checking stands behind the numbers. An investor who treats a 10-Q as if it were audited puts too much trust in it. A review consists mainly of questions and comparisons, and it can miss a misstatement that an audit would be expected to catch.",
+          "followups": [
+            "Who requires companies to file these forms?",
+            "What does the auditor do in a review?",
+            "What do Regulations S-X and S-K cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.three-sec-forms.card-plain": 1,
+        "far-public-company-reporting.three-sec-forms.card-example": 1,
+        "far-public-company-reporting.three-sec-forms.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.filer-categories",
+      "hash": "1e34319a874c",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.filer-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The SEC sorts companies by how much money outside investors have riding on them. Shares held by the founder, directors, and other insiders do not count, because insiders already know what is going on. What counts is the value of the shares held by everyone else.\n\nThe more the public has at stake, the more is asked of the company: faster reports and more work from its auditor. The value is taken on one set day, halfway through the fiscal year, so the company knows its category well before the annual report is due.",
+          "followups": [
+            "What does the category change for a company?",
+            "How is a smaller reporting company different?",
+            "Which shareholders count as affiliates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.filer-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has a December 31 year-end and 50 million common shares. Its founders hold 10 million of them. On the last business day of June, the shares trade at $20.\n\nPublic float: 40 million × $20 = **$800 million**, so Kodiak is a **large accelerated filer**.\n\nSuppose the price falls to $12 by December. The category for this year's 10-K does not change, because the measurement day has passed. And if all 50 million shares were counted, the float would come out at $1 billion, which is wrong: the founders are affiliates.",
+          "followups": [
+            "What if the price in June had been $10?",
+            "When is Kodiak's 10-K due?",
+            "Does nonvoting common stock count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.filer-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The category drives real deadlines and real cost. A company that crosses $75 million generally becomes an accelerated filer: it loses 15 days on its 10-K and needs an auditor's report on internal control, which can add a great deal to the audit fee.\n\nGet the measure wrong, and the company may file late without knowing it. The tempting figure is total market value, but that includes insiders' shares, so it can put a company in a higher category than it belongs in. Using the year-end share price is just as risky, because the price in June is the one that counts.",
+          "followups": [
+            "Can a $75 million company be a non-accelerated filer?",
+            "Which filers need an auditor's report on internal control?",
+            "How do 10-Q deadlines differ by category?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.filer-categories.card-plain": 1,
+        "far-public-company-reporting.filer-categories.card-example": 1,
+        "far-public-company-reporting.filer-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.icfr-reports",
+      "hash": "0236db87854a",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.icfr-reports.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Internal control over financial reporting is the set of checks that keeps errors and fraud out of the numbers. Two parties can vouch for it. Management says, \"We tested our own checks, and here is what we found.\" The auditor says, \"We tested them too, and here is our opinion.\"\n\nNearly every public company has to give the first. The second costs far more, so the rules ask for it only from companies with a lot of public money at stake, and they give young companies time to grow into it.",
+          "followups": [
+            "What is an emerging growth company?",
+            "Does the auditor still audit a small filer's statements?",
+            "What makes a company an accelerated filer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.icfr-reports.card-example.v1",
+          "preset": "card-example",
+          "text": "Three companies file their 10-Ks:\n\n| Company | Management's report | Auditor's attestation |\n|---|---|---|\n| Bear Co., public for ten years, large accelerated filer | Yes | Yes |\n| Cub Co., public for ten years, $30 million float | Yes | No |\n| Koala Co., went public this year, first 10-K | No | No |\n\nNext year Koala's management must report. Whether its auditor must attest depends on its filer category and on whether it is an emerging growth company.\n\nAll three have their **financial statements** audited. The table is only about internal control.",
+          "followups": [
+            "When would Cub need the attestation?",
+            "Why are new public companies given a year?",
+            "What else does the 10-K say about risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.icfr-reports.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Weak controls are where misstated numbers begin. After a wave of accounting frauds, the law made managers put their own names to a judgment on controls, so they could no longer say nobody told them.\n\nAn investor who sees management's report and assumes that the auditor agrees may be mistaken. For a small filer, no outsider has given an opinion on the controls. Management may honestly believe they work and still be wrong, and a clean audit of this year's statements does not promise that next quarter's numbers will be right.",
+          "followups": [
+            "Which law requires these reports?",
+            "Can statements be fair when controls are weak?",
+            "Why exempt smaller companies from the attestation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.icfr-reports.card-plain": 1,
+        "far-public-company-reporting.icfr-reports.card-example": 1,
+        "far-public-company-reporting.icfr-reports.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.form-10-k-items",
+      "hash": "1babaf0ba34d",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.form-10-k-items.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three parts of the annual report answer three questions. Item 8 is the numbers themselves: what the company earned, owns, and owes. Item 7 is management telling you why the numbers came out that way and what it sees ahead. Item 7A asks what could hurt the company from outside: rising interest rates, a falling currency, dearer oil.\n\nThe auditor's report sits in Item 8, with the statements it covers. The other two are management speaking. Smaller companies may skip 7A, because working it out can cost more than it tells investors.",
+          "followups": [
+            "Does the auditor audit the MD&A?",
+            "What topics must MD&A cover?",
+            "Which 10-Q items match these three?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-10-k-items.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. lost a large customer this year and carries $50 million of variable-rate debt.\n\n- **Item 7** explains that sales fell because the customer left, how Grizzly will pay its debt next year, and whether it expects sales to recover.\n- **Item 7A** says that a rise of one percentage point in interest rates would add $500,000 a year to interest expense.\n- **Item 8** shows the lower sales, the $50 million of debt, and the notes behind them, with the auditor's report.\n\nThe same debt appears in all three, each time to answer a different question.",
+          "followups": [
+            "What if Grizzly were a smaller reporting company?",
+            "Where would Grizzly describe its critical accounting estimates?",
+            "Which other market risks belong in Item 7A?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-10-k-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Numbers alone can mislead. A 10% rise in profit might come from selling more, or from selling a building once. Item 7 is where management has to say which, along with trends it already knows about, such as a contract that ends next spring.\n\nA reader who looks for trouble only in Item 8 sees mostly the past. Someone who bought shares in a heavily indebted company without reading 7A would learn how much it depends on interest rates only after they rose. And knowing where the audited part ends keeps readers from giving management's story the same trust as the audited statements.",
+          "followups": [
+            "What are known trends and uncertainties?",
+            "Who may leave out Item 7A?",
+            "What does Item 8 include besides the statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.form-10-k-items.card-plain": 1,
+        "far-public-company-reporting.form-10-k-items.card-example": 1,
+        "far-public-company-reporting.form-10-k-items.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.form-10-k-years",
+      "hash": "ed29980641d4",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.form-10-k-years.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A balance sheet is a photograph of one day. Two photographs, this year's and last year's, show what changed, and that is enough.\n\nThe other statements are more like films of a whole year. One year on its own says little, and two years might only show a lucky one after a bad one. A third year starts to show a direction. Smaller companies may stop at two, because auditing and presenting an extra year costs them more than it helps their readers.",
+          "followups": [
+            "Which statements cover three years?",
+            "What makes a company a smaller reporting company?",
+            "How many periods does a 10-Q show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-10-k-years.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. files its 10-K for Year 3. It includes:\n\n- balance sheets at December 31 of **Year 3 and Year 2**\n- statements of income, comprehensive income, cash flows, and stockholders' equity for **Years 3, 2, and 1**\n\nThere is no balance sheet for the end of Year 1. Its cash and equity balances still show up, as the opening figures for Year 2, but a reader who wants the rest looks in last year's 10-K.\n\nIf Polar were a smaller reporting company, everything could cover Years 3 and 2 only.",
+          "followups": [
+            "Are all three years audited?",
+            "What if Polar changes an accounting principle in Year 3?",
+            "Does the 10-K still include five years of selected data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-10-k-years.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Growth rates need a base. With two years of income, an investor gets one growth rate and cannot tell a trend from a rebound. If profit was $10 million, then $4 million, then $8 million, a two-year table shows it doubling. The third year shows that it has not yet returned to where it was.\n\nRequiring the years to appear side by side also puts them on the same footing. When a company corrects a material error, the earlier columns are restated too, so the comparison stays honest.",
+          "followups": [
+            "When are prior years' columns restated?",
+            "Why is two years enough for the balance sheet?",
+            "What scaled disclosures do smaller companies get?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.form-10-k-years.card-plain": 1,
+        "far-public-company-reporting.form-10-k-years.card-example": 1,
+        "far-public-company-reporting.form-10-k-years.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.form-10-k-deadlines",
+      "hash": "2e0cec1d67c4",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.form-10-k-deadlines.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It seems backward that the biggest companies, with the most to add up, get the least time. But they also have the largest finance teams and the best systems, and far more investors are waiting to hear from them. So the SEC asks them to be quick.\n\nA small company may have a handful of accountants, with fewer people hurt by a wait of another month. It gets the longest time: 90 days against 60. The company's public float at midyear decides which group it is in.",
+          "followups": [
+            "How does public float set the category?",
+            "Do 10-Q deadlines follow the same pattern?",
+            "What happens if a company files late?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-10-k-deadlines.card-example.v1",
+          "preset": "card-example",
+          "text": "Three companies have December 31 year-ends, and the following year is not a leap year:\n\n| Company | Category | 10-K due |\n|---|---|---|\n| Bear Co. | Large accelerated | March 1 |\n| Kodiak Co. | Accelerated | March 16 |\n| Cub Co. | Non-accelerated | March 31 |\n\nSuppose Cub grows, and its float at the end of next June is $900 million. The 10-K for that year is due in 60 days, not 90. It loses a month, so its closing process has to speed up long before the deadline arrives.",
+          "followups": [
+            "When would Cub's 10-Qs be due?",
+            "Which day is Cub's float measured on?",
+            "Are proposals to change these deadlines in effect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-10-k-deadlines.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Until the 10-K arrives, investors are working with numbers last updated for the third quarter. Every extra week is a week in which insiders know how the year ended and the public does not.\n\nFor the company, a late filing is costly in itself. The market tends to read it as a sign of trouble, the stock exchange may send a notice, and the company can lose the right to use a shorter registration form when it wants to sell new shares. A company that plans on last year's 75 days when it now has 60 can walk into all of that.",
+          "followups": [
+            "Can a company change category every year?",
+            "What has to be finished before the 10-K is filed?",
+            "What must be reported between scheduled filings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.form-10-k-deadlines.card-plain": 1,
+        "far-public-company-reporting.form-10-k-deadlines.card-example": 1,
+        "far-public-company-reporting.form-10-k-deadlines.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.form-10-q-quarters-and-review",
+      "hash": "804e3ac5d4c7",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.form-10-q-quarters-and-review.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A year has four quarters, but only three get their own report. The fourth ends on the same day as the year, and the annual report covers the whole year in far more detail, so a separate one would add little.\n\nThe auditor's part is lighter in a quarter. In an audit, the auditor gathers evidence: counts, confirmations, documents. In a review, the auditor mostly asks questions and checks whether the numbers make sense beside earlier ones. That is quick enough to do three times a year, but it gives readers less assurance.",
+          "followups": [
+            "How do I find fourth-quarter income?",
+            "Which statements are in a 10-Q?",
+            "When is each 10-Q due?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-10-q-quarters-and-review.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has a June 30 fiscal year-end. Its 10-Qs cover the quarters ended **September 30, December 31, and March 31**. The quarter ended June 30 gets no 10-Q, because the 10-K covers it.\n\nKoala reports net income of $2 million, $3 million, and $1 million in the three 10-Qs, and $10 million for the year in its 10-K. A reader can work out that the fourth quarter earned $4 million: $10 million - $6 million.\n\nThe three quarterly amounts were reviewed. Only the $10 million was audited.",
+          "followups": [
+            "What happens if a 10-Q turns out to be wrong?",
+            "What periods would the March 31 10-Q show?",
+            "Does the fiscal year-end affect the deadlines?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-10-q-quarters-and-review.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone looking for a fourth-quarter 10-Q will not find one, and may wrongly decide that the company failed to file. The fourth quarter has to be worked out as the year less the first three quarters.\n\nThat arithmetic has a weak spot. Adjustments that come out of the year-end audit often land in the fourth quarter, even when they relate partly to earlier ones, so that quarter can look oddly good or bad. A lender who relies on 10-Q figures should remember that they were only reviewed, and that the audit may still change the picture.",
+          "followups": [
+            "Which quarter does the 10-K cover?",
+            "How does a review differ from an audit?",
+            "How are quarterly income taxes estimated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.form-10-q-quarters-and-review.card-plain": 1,
+        "far-public-company-reporting.form-10-q-quarters-and-review.card-example": 1,
+        "far-public-company-reporting.form-10-q-quarters-and-review.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.form-10-q-items",
+      "hash": "48e870c1f01c",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.form-10-q-items.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The front of a 10-Q is a shorter version of the annual report's core. First come the numbers, squeezed into fewer lines than the yearly ones. Then management explains what has changed since the last annual report. Last comes an update on outside risks, such as interest rates and currencies.\n\nThe key idea is \"what is new\". The company assumes you have read the annual report, so it does not repeat every policy and risk. A quarter's report on its own leaves a lot out on purpose.",
+          "followups": [
+            "What does Part II of the 10-Q contain?",
+            "What periods do the condensed statements cover?",
+            "Which 10-K items match these three?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-10-q-items.card-example.v1",
+          "preset": "card-example",
+          "text": "In the second quarter, Panda Industries opens a plant in Canada and its sales jump 20%. In its 10-Q:\n\n- **Item 1** shows condensed income statements for the quarter and the six months, beside the same periods last year, and a balance sheet beside last December's.\n- **Item 2** says that the sales growth came from a new product line and that the plant used up $8 million of cash.\n- **Item 3** says that Panda now has costs in Canadian dollars, a risk that its last 10-K did not have.\n\nA lawsuit filed against Panda in the quarter would go in Part II.",
+          "followups": [
+            "Why compare the balance sheet with last December's?",
+            "What if market risk has not changed?",
+            "Are these statements audited?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-10-q-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A quarter's figures can be read the wrong way without the words beside them. If sales fell 30% from the first quarter to the second, Item 2 is where a seller of snow shovels explains that this happens every spring.\n\nThe focus on change is useful, but it has a price. An investor who reads only the 10-Q may think that the company has few risks, when the details are in the last 10-K and simply have not changed. Read alone, a 10-Q gives too short a list of what there is to worry about.",
+          "followups": [
+            "When does a 10-Q add an extra balance sheet?",
+            "What does \"condensed\" leave out?",
+            "Who reviews the statements in a 10-Q?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.form-10-q-items.card-plain": 1,
+        "far-public-company-reporting.form-10-q-items.card-example": 1,
+        "far-public-company-reporting.form-10-q-items.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.form-10-q-deadlines",
+      "hash": "2ba7e7a2f021",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.form-10-q-deadlines.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Quarterly reports are smaller than annual ones and are reviewed instead of audited, so everybody gets less time: roughly six weeks.\n\nThe spread between company sizes nearly disappears as well. For the annual report, the largest companies have a month less than the smallest. For a quarter, the difference is only five days, and there are two groups instead of three. The work is short enough that a small company does not need much of a head start.",
+          "followups": [
+            "What are the matching 10-K deadlines?",
+            "Which quarter has no 10-Q?",
+            "What decides a company's filer category?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-10-q-deadlines.card-example.v1",
+          "preset": "card-example",
+          "text": "The second quarter ends June 30.\n\n- Grizzly Inc., an accelerated filer, must file by **August 9**: 31 days in July plus 9 in August is 40.\n- Cub Co., a non-accelerated filer, must file by **August 14**, 45 days after the quarter ended.\n\nAt year-end the two are further apart. Grizzly has 75 days for its 10-K and Cub has 90. If Grizzly were a large accelerated filer, its 10-K would be due in 60 days, but its 10-Q would still be due in 40.",
+          "followups": [
+            "When is Grizzly's first-quarter 10-Q due?",
+            "What does the auditor do before a 10-Q is filed?",
+            "What periods appear in a second-quarter 10-Q?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-10-q-deadlines.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Quarterly numbers go stale quickly. By the time a 10-Q arrives, the next quarter is already almost half over, so a longer deadline would leave investors deciding on information a full season old.\n\nMixing up the two sets of deadlines is an easy mistake with a real cost. A finance team that plans for its quarter as it plans for its year-end, with 60 or 75 days in mind, will miss the 40-day limit. A late 10-Q unsettles investors, and it can make it harder for the company to raise money quickly.",
+          "followups": [
+            "Why do 10-Q deadlines vary less than 10-K deadlines?",
+            "Could semiannual reports replace the 10-Q?",
+            "Which events must be reported before the 10-Q?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.form-10-q-deadlines.card-plain": 1,
+        "far-public-company-reporting.form-10-q-deadlines.card-example": 1,
+        "far-public-company-reporting.form-10-q-deadlines.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.interim-integral-view",
+      "hash": "7f70d3ce1fe2",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.interim-integral-view.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A quarter is treated like a chapter of a book, not a short story of its own. Some costs belong to the whole year even though the bill comes on one day. Charge the full property tax to the quarter in which it is paid, and that quarter looks terrible while the other three look too good.\n\nIncome tax works that way too. The company does not know its real tax until the year is over, so it estimates the rate for the whole year and applies it as it goes, correcting the estimate each quarter.",
+          "followups": [
+            "What happens when the estimated tax rate changes?",
+            "Are revenues spread over the quarters too?",
+            "How are inventory losses treated in a quarter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.interim-integral-view.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. expects a 24% tax rate for the year. In the first quarter it earns $100,000 before tax and records tax of $24,000.\n\nBy June 30, pretax income for the six months is $250,000, and Bear now expects 26% for the year:\n\n- tax for the year to date: $250,000 × 26% = $65,000\n- tax for the second quarter: $65,000 - $24,000 = **$41,000**\n\nThe second quarter earned $150,000 and shows tax of more than 27%, because it also catches up the first quarter. Bear does not go back and change the first quarter's 10-Q.",
+          "followups": [
+            "Why isn't the first quarter restated?",
+            "How would a $120,000 property tax bill be treated?",
+            "What if the rate had stayed at 24%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.interim-integral-view.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors use quarters to guess the year. If each one stood alone, a company with one big annual bill would show swings that say nothing about the business, and people would buy on a good quarter and sell on a bad one for no reason.\n\nThe idea has limits, though. It covers costs that truly benefit the whole year. A company that pushes an ordinary loss from the first quarter into later ones \"to smooth things out\" **overstates** first-quarter income and hides bad news from exactly the readers the 10-Q is for.",
+          "followups": [
+            "Must an inventory decline be recorded in its quarter?",
+            "How do LIFO companies treat a temporary liquidation?",
+            "Which costs may be spread across quarters?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.interim-integral-view.card-plain": 1,
+        "far-public-company-reporting.interim-integral-view.card-example": 1,
+        "far-public-company-reporting.interim-integral-view.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.form-8-k-events",
+      "hash": "b3178e8ccae7",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.form-8-k-events.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask one question: would a person deciding today whether to buy the shares want to know this now? Bankruptcy, a big purchase, a change of auditor, a chief executive walking out: yes to all of them.\n\nWhat ties the list together is surprise and size. These are events that can change what the company is worth, or how far its numbers can be trusted, and they do not wait for the end of a quarter. Ordinary business, such as a routine supply order or one more store, does not make the list.",
+          "followups": [
+            "How soon must an 8-K be filed?",
+            "Why does a change of auditor matter so much?",
+            "Does an 8-K contain financial statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-8-k-events.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has a busy month:\n\n- It dismisses its independent auditor and hires another: **8-K**.\n- Its chief financial officer resigns: **8-K**.\n- It hires a manager for one of its 40 warehouses: no 8-K. The person is neither a director nor a principal officer.\n- It finds an error and concludes that last year's statements should not be relied on: **8-K**.\n\nAn investor who sees the first, second, and fourth together learns more than from any one of them. A new auditor, a departing finance chief, and unreliable statements in one month are a strong warning.",
+          "followups": [
+            "How long does Grizzly have to file each one?",
+            "Would a new director also need an 8-K?",
+            "Which acquisitions are reported on an 8-K?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-8-k-events.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Bad news leaks. If companies could hold it until the next 10-Q, managers, bankers, and their friends could sell before the public heard, and ordinary shareholders would be left holding the loss. A short, public notice puts everyone on the same footing.\n\nThe item on earlier statements is the sharpest case. Until the 8-K is filed, lenders and investors are still relying on figures the company itself no longer believes. Each day of silence lets another decision rest on numbers that are known to be wrong.",
+          "followups": [
+            "What happens after a company says statements are unreliable?",
+            "When must an acquired company's statements be filed?",
+            "Is a change in control reported on an 8-K?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.form-8-k-events.card-plain": 1,
+        "far-public-company-reporting.form-8-k-events.card-example": 1,
+        "far-public-company-reporting.form-8-k-events.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.form-8-k-deadline",
+      "hash": "f0b9aa85f064",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.form-8-k-deadline.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Four business days is about as fast as a company can get the facts straight and have its lawyers read a short notice. Weekends and holidays do not count.\n\nA cyberattack is harder, because nobody knows at first how bad it is. A strange login might be nothing, or it might be the theft of every customer's record. So the clock starts when the company decides that the attack is serious enough to matter to investors. It cannot drag its feet over that decision, but it does not have to announce every alarm.",
+          "followups": [
+            "What makes a cyber incident material?",
+            "Which other events use the four-day limit?",
+            "Do the filer categories change this deadline?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-8-k-deadline.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' security team spots an intruder on Monday the 2nd. It investigates, and on Wednesday the 11th management concludes that the stolen data makes the incident material.\n\nThe four business days are Thursday the 12th, Friday the 13th, Monday the 16th, and **Tuesday the 17th**, the deadline. Counting from the discovery would have given Friday the 6th, before Panda understood what had been taken.\n\nCompare a material merger agreement. If Panda signs one on Wednesday the 11th, the deadline is also the 17th, but there the signing itself starts the clock.",
+          "followups": [
+            "What if the company decides the attack is not material?",
+            "Where else are cyber risks described in SEC filings?",
+            "What if one of those days were a holiday?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.form-8-k-deadline.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The gap between an event and the public learning of it is when insiders have their advantage. Four business days keeps it short.\n\nThe cybersecurity rule balances two harms. Report too early, and the company may frighten customers over nothing. Report too late, and investors who face the lawsuits and lost sales find out from someone else. The danger is stalling: a business that suspects a serious breach and puts off \"deciding\" whether it is material only delays the bad news, and it adds a disclosure problem of its own.",
+          "followups": [
+            "Why doesn't the clock start at discovery?",
+            "Which form covers events that can wait?",
+            "What does the 10-K say about cybersecurity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.form-8-k-deadline.card-plain": 1,
+        "far-public-company-reporting.form-8-k-deadline.card-example": 1,
+        "far-public-company-reporting.form-8-k-deadline.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.complex-capital-structure",
+      "hash": "f0c62752a370",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.complex-capital-structure.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a pizza cut for the people at the table. If nobody else is coming, one number is enough: the size of each slice. But if others hold invitations and could sit down at any time, you would like to know how big the slices would be then.\n\nOptions, warrants, and convertibles are those invitations. Their holders can turn them into common shares, and then every share's part of the profit shrinks. A company that has issued them shows both numbers side by side. Ordinary preferred stock cannot turn into common, so it adds no guests.",
+          "followups": [
+            "Can diluted EPS ever equal basic EPS?",
+            "What are contingently issuable shares?",
+            "Where is EPS shown?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.complex-capital-structure.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has 100,000 common shares and some nonconvertible preferred stock. Its capital structure is **simple**, and it reports only basic EPS, $5.00.\n\nThe next year it issues bonds that can be converted into 25,000 common shares. Nothing has been converted, and there are still 100,000 shares. But the structure is now **complex**, so Bear reports basic EPS of $5.20 and, right beside it, diluted EPS of $4.60.\n\nIt may not feature the $5.20 and tuck the $4.60 into a footnote: the two get equal prominence.",
+          "followups": [
+            "How do convertible bonds change the EPS numerator?",
+            "What if the bonds would raise EPS?",
+            "What if Bear had issued warrants instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.complex-capital-structure.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A shareholder who sees only basic EPS may pay for a share of profit that is about to be divided among more people. A young company that pays its staff in options can have millions of shares waiting to appear, and its basic EPS gives no hint of them.\n\nEqual prominence is there because companies would rather feature the bigger number. If diluted EPS is missing or hidden, earnings per share look **higher** than a holder can count on, and so does the price an investor works out from them.",
+          "followups": [
+            "Which method is used for options?",
+            "What does \"potentially dilutive\" include?",
+            "What must be disclosed about excluded securities?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.complex-capital-structure.card-plain": 1,
+        "far-public-company-reporting.complex-capital-structure.card-example": 1,
+        "far-public-company-reporting.complex-capital-structure.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.basic-eps-formula",
+      "hash": "1776a4f412ee",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.basic-eps-formula.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Basic EPS answers a simple question: how much of this year's profit belongs to each common share?\n\nPreferred shareholders stand first in line, so their part comes off before anything is divided. What remains belongs to the common shareholders, whether the company pays it out or keeps it. That is why common dividends are not subtracted: paying a dividend hands owners part of what is already theirs. The share count is an average, because shares sold in December did not help earn the profit all year.",
+          "followups": [
+            "How are the shares weighted?",
+            "What if the preferred dividend was not declared?",
+            "What happens to the formula in a loss year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.basic-eps-formula.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. earns net income of $500,000. It pays $80,000 of dividends on its preferred stock and $150,000 on its common stock. It has 120,000 weighted-average common shares.\n\n($500,000 - $80,000) ÷ 120,000 = **$3.50**\n\nThe $150,000 does not appear anywhere in the calculation. If you subtracted it, you would get $2.25, which only says how much profit per share was kept in the business. EPS measures what was earned for each common share, not what is left after paying some of it out.",
+          "followups": [
+            "What if Grizzly bought back shares during the year?",
+            "What if the preferred stock were noncumulative?",
+            "How would convertible preferred stock change this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.basic-eps-formula.card-matters.v1",
+          "preset": "card-matters",
+          "text": "EPS feeds the price-to-earnings ratio, which is how many investors decide whether a share is dear or cheap. An error in it goes straight into the price they are willing to pay.\n\nLeave out the preferred dividend, and the common shareholders are credited with money that belongs to someone else, so EPS is **overstated**. Subtract common dividends, and it is **understated**, most of all for the generous companies: a business that pays out everything it earns would seem to have earned nothing for its owners.",
+          "followups": [
+            "Why not divide by the year-end share count?",
+            "Which income figure is used with discontinued operations?",
+            "How does basic EPS differ from diluted EPS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.basic-eps-formula.card-plain": 1,
+        "far-public-company-reporting.basic-eps-formula.card-example": 1,
+        "far-public-company-reporting.basic-eps-formula.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.preferred-dividends-in-eps",
+      "hash": "01534a98a4fb",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.preferred-dividends-in-eps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Cumulative preferred stock keeps a tab. If the board skips a dividend, the amount must still be paid before common shareholders get anything. So this year's amount comes out of the common shareholders' part of the profit even if no one has been paid.\n\nLast year's skipped dividend is on the tab too, but it was already taken out of last year's EPS. Take it out again and it counts twice.\n\nNoncumulative stock keeps no tab. A skipped dividend is gone, so only a declared one reduces what is left for common.",
+          "followups": [
+            "What are dividends in arrears?",
+            "What if dividends for two years are paid this year?",
+            "How are paid-in-kind dividends treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.preferred-dividends-in-eps.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has 10,000 shares of $5 preferred stock, so a year's dividend is $50,000. It paid none last year. This year it pays $100,000 to clear both years. Net income is $350,000, with 100,000 common shares.\n\nIf the preferred is **cumulative**, only this year's $50,000 comes off: ($350,000 - $50,000) ÷ 100,000 = **$3.00**. The other $50,000 already reduced last year's EPS.\n\nNow suppose the stock were **noncumulative** and Kodiak declared only $20,000 this year. EPS would be ($350,000 - $20,000) ÷ 100,000 = **$3.30**.",
+          "followups": [
+            "What if Kodiak had declared nothing this year?",
+            "What was the effect on last year's EPS?",
+            "What if the preferred stock is convertible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.preferred-dividends-in-eps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A board can skip a dividend with one vote. If that raised EPS, a struggling company could make its common shares look better simply by not paying the preferred holders, whose claim would still come first later. The cumulative rule closes that door.\n\nSubtracting old arrears again when they are finally paid makes the opposite mistake. The year in which a company recovers and settles its debts to preferred holders would show EPS that is too **low**, and an investor would see a setback in what is really good news.",
+          "followups": [
+            "How does this rule work in a loss year?",
+            "Does the rule apply to income from continuing operations?",
+            "Why treat noncumulative stock differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.preferred-dividends-in-eps.card-plain": 1,
+        "far-public-company-reporting.preferred-dividends-in-eps.card-example": 1,
+        "far-public-company-reporting.preferred-dividends-in-eps.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.basic-eps-computation",
+      "hash": "e5642966e682",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.basic-eps-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company earned $460,000, but not all of it belongs to the common shareholders. The preferred holders have a claim to $60,000 every year, and because their stock is cumulative, the claim stands even when the board pays nothing. It is only postponed.\n\nThat leaves $400,000 for the owners of 100,000 common shares, or $4.00 each. The word \"cumulative\" does all the work here. Without it, an undeclared dividend is simply lost, and common shareholders could count the full $460,000.",
+          "followups": [
+            "What if the dividend had been declared but unpaid?",
+            "What happens when the skipped dividend is paid?",
+            "How would arrears from last year affect this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.basic-eps-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Ask what kind of preferred stock it is.** It is cumulative, so this year's $60,000 counts whether or not it was declared.\n2. **Find the income left for common shareholders.** $460,000 - $60,000 = $400,000.\n3. **Divide by the average common shares.** $400,000 ÷ 100,000 = **$4.00**.\n\nThe usual slip is to read \"none declared\" and stop there. That skips step 1 and gives $460,000 ÷ 100,000 = $4.60, which is right only for noncumulative stock. \"None declared\" settles the question for one kind of preferred and means nothing for the other.",
+          "followups": [
+            "What if the preferred were noncumulative and $30,000 was declared?",
+            "What if the company had a net loss?",
+            "What if shares were issued in midyear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.basic-eps-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reporting $4.60 would **overstate** EPS by 15%. An investor who pays 20 times earnings would value the share at $92 rather than $80, counting $60,000 that preferred holders will collect first.\n\nIt also matters to anyone hoping for a common dividend. The skipped $60,000 has to be paid to the preferred holders before common shareholders receive anything. Someone who bought the common shares for income would find themselves behind a claim that an EPS of $4.60 had left out.",
+          "followups": [
+            "What must be paid before common dividends resume?",
+            "Does skipping a dividend change net income?",
+            "How would diluted EPS treat this preferred stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.basic-eps-computation.card-plain": 1,
+        "far-public-company-reporting.basic-eps-computation.card-steps": 1,
+        "far-public-company-reporting.basic-eps-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.loss-per-share",
+      "hash": "c5d371761871",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.loss-per-share.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The common shareholders are last in line, so they carry the whole loss. The preferred holders do not share it: their claim to $10,000 for the year still stands. Common shareholders have to cover that as well.\n\nSo the common shares are worse off than the $190,000 loss alone suggests. They bear $200,000 in all, $2.00 for each share. The rule is the same one used in a good year, when the preferred dividend also makes common shareholders worse off. It just looks different, because in a loss year \"worse off\" means a bigger number.",
+          "followups": [
+            "Would options reduce this loss per share?",
+            "What if the preferred were noncumulative?",
+            "How do discontinued operations change this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.loss-per-share.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Write the loss as a negative number:** -$190,000.\n2. **Subtract the preferred dividend, as always.** It is cumulative, so it counts though undeclared: -$190,000 - $10,000 = -$200,000.\n3. **Divide by the shares.** -$200,000 ÷ 100,000 = -$2.00, a loss of **$2.00** per share.\n\nThe easy mistake is to drop the minus sign, treat the loss as if it were income, and compute $190,000 - $10,000 = $180,000, or $1.80 a share. That would have the preferred dividend making common shareholders better off, which cannot be right. Keeping the sign prevents it.",
+          "followups": [
+            "What is diluted loss per share here?",
+            "What if there were also discontinued operations?",
+            "What if 20,000 shares were issued on July 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.loss-per-share.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Getting the sign wrong reports a loss of $1.80 a share instead of $2.00, so the year looks **better** than it was for the common shareholders.\n\nUndeclared preferred dividends are also a warning in a losing company. Each skipped year puts a larger claim ahead of the common shares, and the balance sheet does not list it among the liabilities, because nothing is owed until the board declares it. Loss per share is one of the few figures on the face of the statements that takes notice, so an error here removes the signal.",
+          "followups": [
+            "Is last year's undeclared dividend added too?",
+            "How do losses affect the dilution test?",
+            "When would the preferred dividend be ignored?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.loss-per-share.card-plain": 1,
+        "far-public-company-reporting.loss-per-share.card-steps": 1,
+        "far-public-company-reporting.loss-per-share.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.weighted-average-shares",
+      "hash": "8d828e0077e9",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.weighted-average-shares.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Shares that arrived in March had ten months to share in the year's profit, and the money they brought in had ten months to earn it. Counting them as if they had been there all year would be unfair in one direction, and leaving them out would be unfair in the other. So each block counts for the part of the year it was there.\n\nThe buyback works in reverse. Those 30,000 shares were there for eight months and gone for four, so four months' worth comes off.",
+          "followups": [
+            "Why is a stock split not weighted this way?",
+            "How do convertible bonds change the share count?",
+            "What if the buyback had been on January 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.weighted-average-shares.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the shares there at the beginning.** 200,000 × 12/12 = 200,000.\n2. **Add the new shares for the months they were outstanding.** March through December is 10 months: 60,000 × 10/12 = 50,000.\n3. **Take off the buyback for the months the shares were gone.** September through December is 4 months: 30,000 × 4/12 = 10,000.\n4. **Combine.** 200,000 + 50,000 - 10,000 = **240,000**.\n\nThe usual slip is the month count. Shares issued on March 1 are outstanding for all of March, so it is 10 months, not 9. The other is to use 8/12 for the buyback: that is how long the shares were there, not how long they were gone.",
+          "followups": [
+            "How many shares are outstanding at year-end?",
+            "How would I do this period by period instead?",
+            "What if a 2-for-1 split came in October?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.weighted-average-shares.card-matters.v1",
+          "preset": "card-matters",
+          "text": "At year-end there are 230,000 shares. Divide the year's profit by that number, and EPS is **overstated**, because it ignores 30,000 shares that had a claim on eight months of that profit.\n\nWithout weighting, a company could also lift EPS at the last minute. Buying back a large block on December 30 would shrink the year-end count and raise EPS for the full year, although those shares were outstanding for nearly all of it. Weighting gives that trade about two days of credit, which is all it deserves.",
+          "followups": [
+            "Do buybacks always raise EPS?",
+            "What would the year-end count do to EPS here?",
+            "How does the average change for diluted EPS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.weighted-average-shares.card-plain": 1,
+        "far-public-company-reporting.weighted-average-shares.card-steps": 1,
+        "far-public-company-reporting.weighted-average-shares.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.stock-split-in-eps",
+      "hash": "a39261180656",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.stock-split-in-eps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Cut a cake into 16 pieces instead of 8, and there is no more cake. A split is the same: everyone has twice as many shares, each worth half as much, and not a dollar came in.\n\nSo the split does not get a date in the calculation. The company simply restates every share count in the new, smaller pieces, as if they had always been that size. The 10,000 shares sold on July 1 are different. They brought in money, so they still count only from July, but now as 20,000 pieces.",
+          "followups": [
+            "What happens to last year's EPS?",
+            "Is a stock dividend treated the same way?",
+            "What about a split after year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.stock-split-in-eps.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Restate every block for the split.** All shares issued before October 1 double: 50,000 becomes 100,000, and 10,000 becomes 20,000.\n2. **Weight each block by its own date.** 100,000 × 12/12 = 100,000, and 20,000 × 6/12 = 10,000.\n3. **Add.** 100,000 + 10,000 = **110,000**.\n\nThe slip to watch for is to treat the split like a sale of shares and weight the 60,000 extra shares for three months: 50,000 + 5,000 + 15,000 = 70,000. That would spread the profit over far too few shares. The split date affects no fraction here.",
+          "followups": [
+            "What if shares were issued after the split?",
+            "How would a 10% stock dividend change this?",
+            "How is last year's EPS restated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.stock-split-in-eps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose income to common is $220,000, or $2.00 a share here. If last year's EPS were left at its old figure, say $3.80 on unsplit shares, the company would seem to have lost almost half its earning power. Restated for the split, last year was $1.90, so earnings per share actually grew.\n\nThat is why the split reaches back to every period shown, and even covers one that comes after year-end. Readers will hold the new shares by the time they read the report, so EPS has to be measured in the shares they hold.",
+          "followups": [
+            "Must diluted EPS be restated too?",
+            "Why aren't shares sold for cash treated this way?",
+            "What if the split came after the statements were issued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.stock-split-in-eps.card-plain": 1,
+        "far-public-company-reporting.stock-split-in-eps.card-steps": 1,
+        "far-public-company-reporting.stock-split-in-eps.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.if-converted-bonds",
+      "hash": "803d65b9f517",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.if-converted-bonds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine the bondholders had swapped their bonds for shares on the first day of the year. Two things would be different. There would be 20,000 more shares, and the company would not have paid interest, because there would be no bonds.\n\nSaving $40,000 of interest does not add $40,000 to profit, though. Interest lowers the tax bill, so without it the company would pay $10,000 more tax. The real gain in profit is $30,000. Both changes go into diluted EPS together, because one cannot happen without the other.",
+          "followups": [
+            "How do I tell whether these bonds are dilutive?",
+            "What if the bonds were issued in July?",
+            "What if the bonds were issued at a discount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.if-converted-bonds.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the interest the bonds cost.** They were issued at face, so expense equals the coupon: $500,000 × 8% = $40,000.\n2. **Take out the tax effect.** Without the interest, tax would be $40,000 × 25% = $10,000 higher: $40,000 - $10,000 = **$30,000** added to the numerator.\n3. **Add the shares.** The bonds were outstanding all year: 20,000 × 12/12 = **20,000**.\n4. **Test it.** $30,000 ÷ 20,000 = $1.50 a share. The bonds are dilutive if EPS without them is above $1.50.\n\nThe usual slip is to add back the full $40,000, which leaves diluted EPS too high.",
+          "followups": [
+            "What if basic EPS were $1.20?",
+            "What if the bonds were outstanding for six months?",
+            "Why does convertible preferred have no tax step?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.if-converted-bonds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A convertible bond looks like plain debt until the share price rises, and then it can become a large block of stock almost overnight. Diluted EPS shows shareholders in advance what their part of the profit would be.\n\nHalf an adjustment misleads. Add the shares but forget the interest saved, and diluted EPS is **understated**, making the bonds look more harmful than they are. Add back the interest before tax, and it is **overstated**, and shareholders underrate what conversion would cost them.",
+          "followups": [
+            "When are convertible bonds left out of diluted EPS?",
+            "What if the issuer may settle in cash?",
+            "What happens to EPS once the bonds are converted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.if-converted-bonds.card-plain": 1,
+        "far-public-company-reporting.if-converted-bonds.card-steps": 1,
+        "far-public-company-reporting.if-converted-bonds.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.if-converted-preferred",
+      "hash": "38bb7baeff14",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.if-converted-preferred.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Pretend the preferred holders became common shareholders on the first day of the year. They would hold 15,000 common shares, and there would be no preferred dividend to pay, so the $20,000 would go back to the common pot.\n\nThere is no tax to think about. Interest is a cost that lowers a company's tax bill, but a dividend is a payment to owners out of profit already taxed. Skipping it saves exactly $20,000, so the 25% rate has no part in the answer.",
+          "followups": [
+            "Is this preferred stock dilutive?",
+            "What if the preferred dividend was not declared?",
+            "How do convertible bonds differ here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.if-converted-preferred.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the dividend that would not be paid.** 5,000 × $4 = **$20,000**. It was subtracted to get basic EPS, so diluted EPS adds it back.\n2. **Leave tax out.** Dividends never reduced taxable income, so there is no tax to give back.\n3. **Find the new shares.** 5,000 × 3 = **15,000**.\n4. **Test it.** $20,000 ÷ 15,000 = $1.33 a share, so the preferred is dilutive if EPS without it is above $1.33.\n\nThe easy mistake is to multiply by 75%, as for bonds. That adds back only $15,000 and understates diluted EPS.",
+          "followups": [
+            "What if the preferred were issued on April 1?",
+            "What if basic EPS were $1.00?",
+            "What if some preferred was converted during the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.if-converted-preferred.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taking tax off the dividend adds back $15,000 instead of $20,000, so diluted EPS comes out too **low**. A common shareholder would think that conversion hurts more than it does.\n\nThe bigger risk is leaving the preferred out altogether. On the balance sheet it sits quietly in equity and pays a fixed dividend, so it is easy to think of it as separate from the common stock. Holders tend to convert when the common shares are doing well, which is just when the common shareholders least want to share. Diluted EPS puts that on record beforehand.",
+          "followups": [
+            "What if including it would raise EPS?",
+            "Does convertible preferred affect basic EPS?",
+            "How is preferred ranked against other dilutive securities?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.if-converted-preferred.card-plain": 1,
+        "far-public-company-reporting.if-converted-preferred.card-steps": 1,
+        "far-public-company-reporting.if-converted-preferred.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.diluted-eps-with-bonds",
+      "hash": "cdc46904092e",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.diluted-eps-with-bonds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Today 100,000 shares divide $400,000, or $4.00 each. If the bondholders joined them, they would bring $20,000 with them, the interest the company would no longer pay, and take 20,000 seats.\n\nThat is $1.00 for each new seat, far less than the $4.00 everybody has now. Newcomers who bring in less than the average pull the average down, so each share ends up with $3.50. It is like a class average: add students who score below it, and it falls.",
+          "followups": [
+            "What if the new shares brought $5.00 each?",
+            "Where does the $20,000 come from?",
+            "What if the company also had options?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.diluted-eps-with-bonds.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find basic EPS**, the figure to compare with: $400,000 ÷ 100,000 = $4.00.\n2. **Test the bonds.** They would add $20,000 ÷ 20,000 = $1.00 a share, below $4.00, so they are dilutive and go in.\n3. **Adjust the numerator.** $400,000 + $20,000 = $420,000.\n4. **Adjust the denominator.** 100,000 + 20,000 = 120,000.\n5. **Divide.** $420,000 ÷ 120,000 = **$3.50**.\n\nThe usual slip is to add the shares and forget the interest: $400,000 ÷ 120,000 = $3.33. If the bonds had become stock, that interest would not have been paid.",
+          "followups": [
+            "Is the $20,000 taxed again?",
+            "What if the bonds were issued on July 1?",
+            "What would basic EPS be after actual conversion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.diluted-eps-with-bonds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The difference between $4.00 and $3.50 is 12.5%, and it comes out of the present shareholders' part. Someone who pays 15 times earnings would value the share at $60 on the basic figure and $52.50 on the diluted one. If the bonds convert, the second is closer to what they really bought.\n\nThe gap itself is information. A small one says that the claims waiting in the background are minor. A large one says that much of the company's future profit is already promised to people who are not yet shareholders.",
+          "followups": [
+            "Why must both figures have equal prominence?",
+            "What if conversion is unlikely?",
+            "Which note explains the difference between the two figures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.diluted-eps-with-bonds.card-plain": 1,
+        "far-public-company-reporting.diluted-eps-with-bonds.card-steps": 1,
+        "far-public-company-reporting.diluted-eps-with-bonds.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.convertible-bond-discount",
+      "hash": "29bbb4e3a686",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.convertible-bond-discount.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bonds sold for less than their face value, so the company pays for borrowing in two ways: $40,000 in cash now, and the extra it will hand back when the bonds come due. This year's part of that extra is $8,000.\n\nIf the bonds had been converted, both costs would vanish, not just the cash one. So the whole $48,000 comes back, less the tax it was saving. Asking how much cash was paid is the wrong question. Ask how much the bonds reduced this year's profit.",
+          "followups": [
+            "How does a premium change the add-back?",
+            "Do the shares added change because of the discount?",
+            "What if the bonds had been issued at face?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.convertible-bond-discount.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find interest expense.** With a discount, it is the cash interest plus the amortization: $40,000 + $8,000 = $48,000.\n2. **Take off the tax it saved.** $48,000 × 25% = $12,000, and $48,000 - $12,000 = **$36,000**.\n\nThat is the same as $48,000 × 75%.\n\nThe slip to watch for is to add back only the coupon: $40,000 × 75% = $30,000. Pretax income was reduced by the whole $48,000, so $6,000 of after-tax cost would be left in the numerator for bonds that are assumed not to exist. With a premium the slip runs the other way, because expense is less than the coupon.",
+          "followups": [
+            "What if the $8,000 were premium amortization?",
+            "What goes into the denominator?",
+            "When would these bonds be antidilutive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.convertible-bond-discount.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Use the coupon, and the add-back is $6,000 short, so diluted EPS is **understated**. Bonds that cost the company a lot can even land on the wrong side of the dilution test, because their incremental EPS looks lower than it really is.\n\nThe error is largest where the coupon says least. A convertible sold with a very low or zero coupon has almost all its cost in the discount. Judging it by the cash interest would treat borrowed money as nearly free, and shareholders would get the wrong idea of what conversion does to their earnings.",
+          "followups": [
+            "What would a zero-coupon convertible add back?",
+            "How does this change the dilution ranking?",
+            "What if the bonds were converted during the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.convertible-bond-discount.card-plain": 1,
+        "far-public-company-reporting.convertible-bond-discount.card-steps": 1,
+        "far-public-company-reporting.convertible-bond-discount.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.treasury-stock-method",
+      "hash": "8f40b4e8eb17",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.treasury-stock-method.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Option holders would pay $30 for shares worth $40. The company would get $360,000, so these shares are not free, only cheap. The method imagines that the company spends the money at once buying shares in the market at $40. That gets back 9,000 of the 12,000 it issued.\n\nThe 3,000 it could not buy back are the real giveaway, and those are what dilute everybody else. When the exercise price is above the market price, nobody would exercise, so there is nothing to count.",
+          "followups": [
+            "Why use the average price, not the year-end price?",
+            "Why doesn't the numerator change?",
+            "What if the average price were $60?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.treasury-stock-method.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check that the options are in the money.** $30 is below $40, so they are dilutive.\n2. **Find the cash that exercise would bring in.** 12,000 × $30 = $360,000.\n3. **Find the shares that cash would buy back.** $360,000 ÷ $40 = 9,000.\n4. **Keep the difference.** 12,000 - 9,000 = **3,000** shares added to the denominator.\n\nA quick check: 12,000 × ($40 - $30) ÷ $40 = 3,000.\n\nTwo slips are common. One is to add all 12,000. The other is to swap the prices, which \"buys back\" 16,000 shares, more than were issued. That is a sign that something is upside down.",
+          "followups": [
+            "What if the options were outstanding for only three months?",
+            "What happens if the exercise price is $45?",
+            "What if the options are exercised during the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.treasury-stock-method.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many companies pay their people partly in options, and that pay has a cost for the other owners. Leaving options out of diluted EPS would **overstate** it and hide the cost. Adding all 12,000 shares would exaggerate it, as if holders paid nothing.\n\nThe method also shows how dilution grows with success. At an average price of $40 these options add 3,000 shares. At $60 they add 6,000. A shareholder in a company with a rising share price should expect more dilution every year, without a single new option being granted.",
+          "followups": [
+            "Are warrants treated the same way?",
+            "What if the company reports a loss?",
+            "How are options ranked among dilutive securities?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.treasury-stock-method.card-plain": 1,
+        "far-public-company-reporting.treasury-stock-method.card-steps": 1,
+        "far-public-company-reporting.treasury-stock-method.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.antidilution-test",
+      "hash": "b16933be1516",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.antidilution-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Diluted EPS is meant to be a warning: how low could earnings per share go if people claimed the shares they are entitled to? This security would push the number up. It brings in $4.00 for each new share, while each existing share has only $3.00.\n\nA warning that makes things look better is no warning, so the security stays out. Its holders would not gain much by converting either: they would give up $4.00 of income for each share of a stock that earns about $3.00.",
+          "followups": [
+            "What makes a security's incremental EPS high?",
+            "Must the excluded security be disclosed?",
+            "Could it become dilutive next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.antidilution-test.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what each new share would bring.** $40,000 ÷ 10,000 = $4.00, the incremental EPS.\n2. **Compare it with EPS so far.** $4.00 is above $3.00, so the security would raise EPS. It is antidilutive.\n3. **Leave it out.** With nothing else to add, diluted EPS equals basic: **$3.00**.\n\nTo see it work, suppose the $3.00 came from $300,000 and 100,000 shares. Including the security gives $340,000 ÷ 110,000 = $3.09, higher than before.\n\nThe usual slip is to include every convertible because it could convert. The first question is always which way it moves EPS.",
+          "followups": [
+            "What if incremental EPS were $2.50 instead?",
+            "What if options were tested first?",
+            "Does the company still show diluted EPS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.antidilution-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If antidilutive securities were included, the \"worst case\" figure could beat the ordinary one. Here diluted EPS would come out above the $3.00 that basic EPS shows, and a reader who turns to it for a cautious number would be misled **upward**.\n\nExcluded does not mean forgotten. The company describes the securities it left out in the notes, because a rise in profit next year could push basic EPS above $4.00, and the same security would then count.",
+          "followups": [
+            "What must the notes say about excluded securities?",
+            "How does a loss affect the antidilution test?",
+            "Which income figure is the test based on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.antidilution-test.card-plain": 1,
+        "far-public-company-reporting.antidilution-test.card-steps": 1,
+        "far-public-company-reporting.antidilution-test.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.dilution-order",
+      "hash": "16952b517be8",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.dilution-order.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The goal is the lowest EPS that these securities could cause. Each one either pulls the figure down or pushes it up, and which it does depends on where the figure stands when its turn comes.\n\nSo let the strongest go first. Each addition lowers EPS a bit further, until you reach a security that brings in more per share than EPS has fallen to. That one would push it back up, and so would everything after it, because they all bring in even more. Stop there, and you have the lowest point.",
+          "followups": [
+            "Why are options usually first?",
+            "What is the formula for incremental EPS?",
+            "What happens to securities that are left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.dilution-order.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has $600,000 of income for 200,000 common shares, so basic EPS is $3.00. It has convertible bonds (+$20,000, +40,000 shares, $0.50 a share) and convertible preferred (+$56,000, +20,000 shares, $2.80 a share).\n\n1. Bonds first: $620,000 ÷ 240,000 = $2.58.\n2. The preferred's $2.80 is above $2.58, so it would raise EPS. Stop.\n\n**Diluted EPS is $2.58.**\n\nCompared with basic EPS alone, $2.80 looks dilutive, since it is below $3.00. Include both, and you get $676,000 ÷ 260,000 = $2.60, which is not the lowest figure.",
+          "followups": [
+            "What if Koala also had options in the money?",
+            "What if the preferred added only $1.00 a share?",
+            "Why isn't the preferred compared with basic EPS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.dilution-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Test every security against basic EPS alone, and some will slip in that should be out. In a company with several, diluted EPS then comes out **too high**, and it no longer shows the most that shareholders could lose.\n\nA fixed order also removes choice. If managers could add securities in any order, two companies with identical books could report different figures, and each would pick the order that flatters it. Lowest first gives one answer, the same for everyone, and an analyst can follow it in the reconciliation that the company discloses.",
+          "followups": [
+            "What does the EPS reconciliation show?",
+            "Can the ranking change from year to year?",
+            "How does the control number fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.dilution-order.card-plain": 1,
+        "far-public-company-reporting.dilution-order.card-example": 1,
+        "far-public-company-reporting.dilution-order.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.control-number",
+      "hash": "dc5dc777e9d5",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.control-number.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When there is a loss, more shares make it look smaller. A loss of $100 split among 10 people is $10 each; among 20 it is only $5. So adding option shares to a loss would not warn anyone. It would soften the news.\n\nBut this company also has a gain elsewhere, and its net income is positive. Which figure decides? The one from the business that will still be there next year. If continuing operations lost money, no extra shares are added, on that line or on any other, even the ones that show a profit.",
+          "followups": [
+            "Why must every line use the same shares?",
+            "What if continuing operations earn a profit but net income is negative?",
+            "How do preferred dividends affect the control number?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.control-number.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has 100,000 common shares, no preferred stock, and options that would add 25,000 net shares. It loses $200,000 on continuing operations and gains $500,000 on discontinued operations, so net income is $300,000.\n\n| Line | Basic | Diluted |\n|---|---:|---:|\n| Continuing operations | ($2.00) | ($2.00) |\n| Discontinued operations | $5.00 | $5.00 |\n| Net income | $3.00 | $3.00 |\n\nWith the options, the first line would be ($1.60), a smaller loss. That is antidilutive, so they stay out of every line, even though they would have lowered the $3.00 to $2.40.",
+          "followups": [
+            "What if continuing operations had earned $50,000?",
+            "Does Cub still have to disclose the options?",
+            "What if Cub also had cumulative preferred stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.control-number.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A business that loses money on what it still does, and sells a division at a gain, has good news only once. If its continuing loss were spread over extra shares, it would look **smaller**, exactly where readers most need the truth.\n\nOne control number also keeps the lines consistent. If options counted on the net income line and not on the loss line, the per-share amounts would rest on different share counts and would not add up. A reader checking that the lines sum to net income per share could never tie them together.",
+          "followups": [
+            "Can diluted loss per share be smaller than basic?",
+            "Which lines need EPS on the face?",
+            "Does this apply to convertible bonds too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.control-number.card-plain": 1,
+        "far-public-company-reporting.control-number.card-example": 1,
+        "far-public-company-reporting.control-number.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.conversion-during-year",
+      "hash": "d233b51629de",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.conversion-during-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On September 1 the bonds became real shares. Basic EPS counts what truly happened, so it counts them for the four months they existed.\n\nDiluted EPS asks, \"What if they had converted on January 1?\" The last four months are already in, so only the first eight are missing. It adds those, and it adds back the after-tax interest for those eight months, since there would have been no bonds to pay interest on. Put together, the 12,000 shares count for the full year, once and only once.",
+          "followups": [
+            "What if the bonds were issued in March?",
+            "How are options exercised in midyear treated?",
+            "What if the bonds were antidilutive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.conversion-during-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Basic: weight from the conversion date.** September through December is 4 months: 12,000 × 4/12 = **4,000**.\n2. **Diluted: add the months before it.** January through August is 8 months: 12,000 × 8/12 = **8,000**.\n3. **Check the total.** 4,000 + 8,000 = 12,000, a full year.\n4. **Match the numerator.** Add back only the after-tax interest for January through August. After that, no interest was recorded, so there is nothing to undo.\n\nThe easy mistake is to add all 12,000 in diluted EPS. With the 4,000 already in basic, that would count 16,000 shares for bonds that gave only 12,000.",
+          "followups": [
+            "How much interest is added back on $300,000 of 5% bonds?",
+            "What happens to basic EPS next year?",
+            "What if conversion happened on December 31?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.conversion-during-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Converting changes who shares the profit, and a reader needs both views. Basic EPS shows the year as it was. Diluted EPS shows a full year with the new shares, which is what next year will look like.\n\nRely on basic EPS alone, and it flatters: with only a third of the new shares counted, it is **higher** than the company could repeat if the shares had been there all year. Counting the shares twice in diluted EPS does the reverse and makes the conversion look worse than it is. Either way, a forecast built on the wrong count misses.",
+          "followups": [
+            "Will diluted EPS equal basic EPS next year?",
+            "What if the converted security were preferred stock?",
+            "Which average market price is used for options exercised midyear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.conversion-during-year.card-plain": 1,
+        "far-public-company-reporting.conversion-during-year.card-steps": 1,
+        "far-public-company-reporting.conversion-during-year.card-matters": 1
+      }
+    },
+    {
+      "question": "far-public-company-reporting.eps-presentation",
+      "hash": "9a9b18eb153e",
+      "answers": [
+        {
+          "id": "far-public-company-reporting.eps-presentation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Investors care about two profits. One is what the lasting business earned, because that may happen again. The other is the bottom line, everything included. Both must be shown per share right on the income statement, where nobody can miss them.\n\nDiscontinued operations are the difference between the two: a business that has been sold or is on its way out. Its amount per share can be worked out from the other two, so the company may choose whether to print it there or in the notes.",
+          "followups": [
+            "What goes in the EPS reconciliation?",
+            "Is diluted EPS needed on both lines?",
+            "What if there are no discontinued operations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.eps-presentation.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has 100,000 common shares, no preferred stock, and nothing dilutive. It earned $500,000 from continuing operations and lost $100,000 on a division it sold, so net income is $400,000.\n\n**On the face of the income statement:** $5.00 for continuing operations and $4.00 for net income.\n\n**On the face or in the notes:** a loss of $1.00 for the discontinued division.\n\nShowing only $4.00 would hide the fact that the business Kodiak is keeping earned $5.00. If Kodiak had dilutive options, each required line would show basic and diluted EPS.",
+          "followups": [
+            "What must the notes say about EPS?",
+            "Where would preferred dividends be subtracted?",
+            "What if Kodiak's structure were complex?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-public-company-reporting.eps-presentation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "News reports usually quote one EPS figure, and a company would like it to be the best one. In a year when it sold a division at a large gain, net income per share might be $6.00 while the business that remains earned $2.00. Someone who values the shares on $6.00 is paying for a gain that will not come back.\n\nRequiring both on the face keeps the lasting figure from being pushed into the notes. The reverse is covered too: a company cannot show only the good continuing result and leave a large loss on a failed division for readers to find.",
+          "followups": [
+            "Which of the two figures is the control number?",
+            "How is each line's numerator found?",
+            "What else must be disclosed about EPS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-public-company-reporting.eps-presentation.card-plain": 1,
+        "far-public-company-reporting.eps-presentation.card-example": 1,
+        "far-public-company-reporting.eps-presentation.card-matters": 1
+      }
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 ---
 uid: isc-confidentiality-and-privacy
+description: "Encryption, data loss prevention, data breaches, and controls over confidential and private data. Free ISC chapter with practice questions."
 ---
 
 # Confidentiality and Privacy

@@ -6,7 +6,7 @@ chapter: aud-risk-assessment-procedures
 title: Risk assessment procedures
 section: the-procedures
 
-What three kinds of procedures make up risk assessment procedures?
+Risk assessment procedures: three kinds
 
 ???
 
@@ -20,7 +20,7 @@ They are required in every audit.
 title: Evidence from risk assessment
 section: the-procedures
 
-Can risk assessment procedures provide enough evidence for the opinion on their own?
+Risk assessment procedures alone: enough evidence?
 
 ???
 
@@ -30,7 +30,7 @@ Can risk assessment procedures provide enough evidence for the opinion on their 
 title: Topics of the team discussion
 section: the-engagement-team-discussion
 
-For a nonissuer, what two things must the engagement partner and other key team members discuss during risk assessment?
+Engagement team discussion: two required topics
 
 ???
 
@@ -41,7 +41,7 @@ For a nonissuer, what two things must the engagement partner and other key team 
 title: Team members who miss the discussion
 section: the-engagement-team-discussion
 
-Two staff auditors were not at the engagement team discussion. Who decides what they are told about it?
+Missed team discussion: who decides what to pass on?
 
 ???
 
@@ -51,7 +51,7 @@ Two staff auditors were not at the engagement team discussion. Who decides what 
 title: Whom to ask outside management
 section: inquiries-beyond-management
 
-Whom in the entity would the auditor ask about each: customer contract arrangements, system failures, the meaning of contract terms, and the policies applied to a complex transaction?
+Risk inquiries beyond management: whom to ask what
 
 ???
 
@@ -64,7 +64,7 @@ Whom in the entity would the auditor ask about each: customer contract arrangeme
 title: Audit risk
 section: the-audit-risk-model
 
-What is audit risk?
+Audit risk
 
 ???
 
@@ -72,11 +72,37 @@ The risk that the auditor expresses an **inappropriate opinion when the financia
 
 In practice, it is the risk of giving a clean opinion on materially misstated statements.
 
+## rmm-definition
+title: Risk of material misstatement
+section: the-audit-risk-model
+
+Risk of material misstatement (RMM)
+
+???
+
+The risk that the statements are materially misstated **before the audit**. It is the entity's risk, not the auditor's:
+
+$$
+\text{RMM} = \text{Inherent risk} \times \text{Control risk}
+$$
+
+## detection-risk-definition
+title: Detection risk
+section: the-audit-risk-model
+
+Detection risk
+
+???
+
+The risk that the **auditor's procedures will fail to detect** a misstatement that exists and could be material.
+
+It is never zero, because of sampling, the choice of procedures, and human error.
+
 ## audit-risk-model
 title: Audit risk model
 section: the-audit-risk-model
 
-Write the audit risk model, with the risk of material misstatement broken into its parts.
+Audit risk model
 
 ???
 
@@ -94,7 +120,7 @@ Inherent risk × control risk is the risk of material misstatement (RMM).
 title: Risks assessed vs. set
 section: the-audit-risk-model
 
-Which component of the audit risk model does the auditor set, and which does the auditor only assess?
+Audit risk model: set vs. assessed by the auditor
 
 ???
 
@@ -102,11 +128,23 @@ The auditor **sets detection risk**, by choosing the nature, timing, and extent 
 
 Inherent risk and control risk belong to the entity. The auditor only **assesses** them.
 
+## sort-risk-components
+title: Sorting audit risk components
+section: the-audit-risk-model
+
+Inherent, control, or detection risk: complex derivative, no review, small sample
+
+???
+
+- Derivative that is hard to value: **inherent risk**
+- No one reviews journal entries: **control risk**
+- Auditor's sample is too small: **detection risk**
+
 ## inherent-risk-definition
 title: Inherent risk
 section: inherent-risk-and-the-inherent-risk-factors
 
-Define inherent risk.
+Inherent risk
 
 ???
 
@@ -116,7 +154,7 @@ The susceptibility of an assertion to a misstatement that could be material, **b
 title: Inherent risk factors
 section: inherent-risk-and-the-inherent-risk-factors
 
-For a nonissuer, what five inherent risk factors does the auditor consider?
+Nonissuer: five inherent risk factors
 
 ???
 
@@ -126,11 +164,23 @@ For a nonissuer, what five inherent risk factors does the auditor consider?
 4. Uncertainty
 5. Susceptibility to misstatement due to **management bias or other fraud risk factors**
 
+## complexity-subjectivity-uncertainty
+title: Three easily confused risk factors
+section: inherent-risk-and-the-inherent-risk-factors
+
+Inherent risk factors: complexity vs. subjectivity vs. uncertainty
+
+???
+
+- **Complexity:** hard to prepare or calculate, such as a complex consolidation
+- **Subjectivity:** depends on judgment, such as an impairment test
+- **Uncertainty:** cannot be measured precisely, such as the outcome of a lawsuit
+
 ## match-inherent-risk-factors
 title: Matching facts to inherent risk factors
 section: inherent-risk-and-the-inherent-risk-factors
 
-Name the inherent risk factor each fact points to most directly: a new billing system, bonuses tied to earnings, and an unresolved lawsuit.
+Inherent risk factor: new system, bonuses, open lawsuit
 
 ???
 
@@ -142,7 +192,7 @@ Name the inherent risk factor each fact points to most directly: a new billing s
 title: Spectrum of inherent risk
 section: inherent-risk-and-the-inherent-risk-factors
 
-A misstatement is fairly unlikely but would be very large if it occurred. Can its inherent risk be near the upper end of the spectrum?
+Unlikely but huge misstatement: can inherent risk be high?
 
 ???
 
@@ -152,7 +202,7 @@ A misstatement is fairly unlikely but would be very large if it occurred. Can it
 title: Control risk
 section: control-risk
 
-Define control risk.
+Control risk
 
 ???
 
@@ -160,22 +210,48 @@ The risk that a material misstatement will **not be prevented, or detected and c
 
 It can never be zero, because all controls have inherent limitations.
 
+## separate-assessments
+title: Assessing inherent and control risk
+section: control-risk
+
+Nonissuer: assess inherent and control risk separately or combined?
+
+???
+
+**Separately.** SAS 145 requires it.
+
+If the auditor does not plan to test controls, control risk is at the **maximum**, so the risk of material misstatement **equals inherent risk**.
+
 ## two-levels-of-risk
 title: Statement level vs. assertion level
 section: financial-statement-level-and-assertion-level
 
-What response does a risk at the financial statement level call for, and what response does a risk at the assertion level call for?
+Risk responses: statement level vs. assertion level
 
 ???
 
 - **Financial statement level** (pervasive): **overall responses**, such as more experienced staff, closer supervision, and unpredictability
 - **Assertion level:** **further audit procedures** aimed at those assertions
 
+## sort-risk-levels
+title: Sorting risks by level
+section: financial-statement-level-and-assertion-level
+
+Statement or assertion level: doubtful integrity, slow inventory, going concern
+
+???
+
+- Doubts about management's integrity: **financial statement level**
+- Slow-moving inventory: **assertion level** (valuation)
+- Going concern problems: **financial statement level**
+
+Statement-level risks are **pervasive**: they affect many assertions at once.
+
 ## weak-control-environment
 title: Weak control environment
 section: financial-statement-level-and-assertion-level
 
-How does a weak control environment typically change the timing, type, and reach of the auditor's procedures?
+Weak control environment: three changes to procedures
 
 ???
 
@@ -187,7 +263,7 @@ How does a weak control environment typically change the timing, type, and reach
 title: Relevant assertion and significant account
 section: financial-statement-level-and-assertion-level
 
-What makes an assertion relevant, and what makes an account significant?
+Relevant assertion, and significant account
 
 ???
 
@@ -199,7 +275,7 @@ An account is **significant** when it has at least one relevant assertion.
 title: Doubts about auditability
 section: when-the-risks-raise-doubts-about-auditability
 
-What two problems can lead the auditor to doubt whether the statements can be audited at all, and why does more testing not help?
+Auditability in doubt: two causes
 
 ???
 
@@ -211,18 +287,40 @@ More evidence would come from the same doubtful people or records. The auditor c
 title: Significant risk
 section: significant-risks
 
-For a nonissuer, what two routes make an identified risk of material misstatement a significant risk?
+Nonissuer: two routes to a significant risk
 
 ???
 
 1. Its assessed **inherent risk is close to the upper end of the spectrum**.
 2. **Another standard** says it must be treated as significant, as with fraud risks and significant related party transactions outside the normal course of business.
 
+## pcaob-significant-risk
+title: Significant risk for issuers
+section: significant-risks
+
+PCAOB: definition of a significant risk
+
+???
+
+A risk of material misstatement that requires **special audit consideration**. Every **fraud risk** is one.
+
+## significant-risk-requirements
+title: Extra work for significant risks
+section: significant-risks
+
+Significant risk: three extra requirements
+
+???
+
+1. Evaluate the **design and implementation** of the controls that address it.
+2. Perform **substantive procedures that respond specifically** to it.
+3. If relying on those controls, test them in the **current period**.
+
 ## tests-of-details-significant-risk
 title: Tests of details for a significant risk
 section: significant-risks
 
-When must the response to a significant risk include tests of details, for a nonissuer and for an issuer?
+Significant risk, tests of details: nonissuer vs. issuer
 
 ???
 
@@ -233,7 +331,7 @@ When must the response to a significant risk include tests of details, for a non
 title: Relying on controls over a significant risk
 section: significant-risks
 
-The auditor plans to rely on a control over a significant risk. It was tested last year and has not changed. May the auditor rely on last year's test?
+Significant risk: rely on last year's control test?
 
 ???
 
@@ -243,7 +341,7 @@ The auditor plans to rely on a control over a significant risk. It was tested la
 title: Stand-back requirement
 section: the-stand-back-requirement
 
-What does the auditor evaluate in the stand-back requirement?
+Stand-back requirement: what to evaluate
 
 ???
 
@@ -255,7 +353,7 @@ The auditor must perform substantive procedures for every material item either w
 title: RMM and detection risk
 section: detection-risk-and-the-auditors-response
 
-The assessed risk of material misstatement goes up. What happens to acceptable detection risk, and to the nature, timing, and extent of substantive procedures?
+Higher RMM: effect on acceptable detection risk
 
 ???
 
@@ -265,11 +363,26 @@ Acceptable detection risk goes **down**, so the evidence must be more persuasive
 - **Timing:** at or near the balance sheet date
 - **Extent:** larger samples
 
+## compute-audit-risk
+title: Computing audit risk
+section: detection-risk-and-the-auditors-response
+
+Inherent risk 80%, control risk 50%, detection risk 10%.
+
+RMM and audit risk?
+
+???
+
+- **RMM:** 80% × 50% = **40%**
+- **Audit risk:** 40% × 10% = **4%**
+
 ## compute-detection-risk
 title: Computing detection risk
 section: detection-risk-and-the-auditors-response
 
-Audit risk is set at 5%, inherent risk is assessed at 100%, and control risk at 50%. What is planned detection risk?
+Audit risk 5%, inherent risk 100%, control risk 50%.
+
+Planned detection risk?
 
 ???
 
@@ -277,11 +390,24 @@ Audit risk is set at 5%, inherent risk is assessed at 100%, and control risk at 
 
 Detection risk can be low, but never zero.
 
+## when-to-revise-risk
+title: Revising the risk assessment
+section: revising-the-risk-assessment
+
+Risk assessment: two findings that most often force a revision
+
+???
+
+1. **A control fails its tests.** Control risk goes up, often to the maximum.
+2. **Misstatements are larger or more frequent than expected.** Inherent or control risk was probably assessed too low, and a control may be deficient.
+
 ## revised-detection-risk
 title: Control fails its test
 section: revising-the-risk-assessment
 
-Audit risk is 4%, inherent risk 80%, and control risk 50%. Tests then show the control did not operate, so control risk rises to 100%. What are detection risk before and after, and what does the auditor do?
+Audit risk 4%, inherent risk 80%, control risk 50%, then 100% after a failed test.
+
+Detection risk before and after, and response?
 
 ???
 

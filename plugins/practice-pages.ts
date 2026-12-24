@@ -216,7 +216,7 @@ export default function practicePages(context: LoadContext): Plugin {
         };
       };
 
-      catalog = SECTIONS.map((id) => ({
+      const sections = SECTIONS.map((id) => ({
         id,
         parts: (version.sidebars[`${id}Sidebar`] ?? []).flatMap((item): Catalog<PracticeChapter>[number]["parts"] => {
           if (item.type !== "category") return [];
@@ -225,6 +225,22 @@ export default function practicePages(context: LoadContext): Plugin {
             .filter((c): c is PracticeChapter => c !== null);
           return chapters.length > 0 ? [{ label: item.label as string, chapters }] : [];
         }),
+      }));
+      // The highest number of each kind and section, which a session's address
+      // keeps. A question may sit in another section's chapter.
+      const ids = Object.values(indexes).flatMap((index) =>
+        Object.values(index).flatMap(({ mcq, tbs }) => [...mcq, ...tbs].map(([id]) => id)),
+      );
+      const newest = (kind: string, section: string) => {
+        const prefix = `${kind}-${section.toUpperCase()}-`;
+        return ids.reduce(
+          (most, id) => (id.startsWith(prefix) ? Math.max(most, Number(id.slice(prefix.length))) : most),
+          0,
+        );
+      };
+      catalog = sections.map((section) => ({
+        ...section,
+        newest: { mcq: newest("MCQ", section.id), tbs: newest("TBS", section.id) },
       }));
 
       const lost = [...simulations].map(

@@ -6,7 +6,7 @@ chapter: reg-s-corporation
 title: S corporation eligibility requirements
 section: eligibility-requirements
 
-What five requirements must a corporation meet, and keep meeting, to be an S corporation?
+S corporation: five eligibility requirements
 
 ???
 
@@ -20,7 +20,7 @@ What five requirements must a corporation meet, and keep meeting, to be an S cor
 title: Who can own S corporation stock
 section: eligibility-requirements
 
-Which of these can own S corporation stock: a partnership, an estate, a C corporation, a resident alien, a nonresident alien, a charity?
+May own S corp stock: partnership, estate, C corp, resident alien, charity?
 
 ???
 
@@ -32,7 +32,7 @@ Partnerships, corporations, and nonresident aliens can never own the stock direc
 title: Second class of stock
 section: eligibility-requirements
 
-A corporation has voting common stock and nonvoting common stock with identical rights to distributions and liquidation proceeds. Does it have one class of stock for S corporation purposes?
+S corp, voting and otherwise identical nonvoting stock: one class?
 
 ???
 
@@ -40,11 +40,28 @@ A corporation has voting common stock and nonvoting common stock with identical 
 
 What creates a second class is a difference in economic rights, such as a preferred right to dividends. Shareholder "loans" that are really equity can too.
 
+## eligible-trusts
+title: Trusts as shareholders
+section: trusts-as-shareholders
+
+Trusts that may own S corp stock: four kinds
+
+???
+
+1. **Grantor trust**, such as a revocable living trust
+2. **Trust that receives the stock under a will**, for 2 years
+3. **Qualified subchapter S trust (QSST)**, with one income beneficiary
+4. **Electing small business trust (ESBT)**
+
+An IRA cannot own the stock.
+
 ## counting-shareholders
 title: Counting to 100 shareholders
 section: trusts-as-shareholders
 
-An S corporation's stock is held by 70 unrelated individuals, a qualified subchapter S trust (QSST), and an electing small business trust (ESBT) with five unrelated potential current beneficiaries. How many shareholders does it have?
+S corp: 70 unrelated individuals, a QSST, an ESBT with five beneficiaries.
+
+Shareholder count?
 
 ???
 
@@ -56,7 +73,7 @@ Members of one family count as a single shareholder.
 title: S election deadline
 section: filing-form-2553
 
-A calendar-year corporation wants S status for the whole of Year 2. When can it file Form 2553?
+Form 2553 deadline: S status for calendar Year 2
 
 ???
 
@@ -68,18 +85,32 @@ A late election takes effect for the following year, unless the IRS grants relie
 title: Consent to elect vs. to revoke
 section: shareholder-consent
 
-Whose consent does a corporation need to elect S status, and whose to revoke it?
+S status consent: elect vs. revoke
 
 ???
 
 - **Elect:** **every** shareholder who owns stock when the election is filed. For an election filed during the year it takes effect, anyone who sold stock earlier that year must consent too.
 - **Revoke:** holders of **more than 50%** of the shares, voting and nonvoting.
 
+## termination-events
+title: Ways an S election ends
+section: termination-of-the-election
+
+S election: three ways it ends
+
+???
+
+1. **Revocation** by holders of more than 50% of the shares.
+2. **Losing eligibility**, such as an ineligible or 101st shareholder or a second class of stock.
+3. **Excess passive investment income** for three years in a row, but only with E&P from C corporation years.
+
 ## revocation-effective-date
 title: Effective date of a revocation
 section: 1-voluntary-revocation
 
-Shareholders of a calendar-year S corporation revoke the election in Year 1 without naming a date. When does it take effect if they file on February 20? On April 10?
+Calendar-year S corp revokes in Year 1, no date named.
+
+Effective if filed February 20? April 10?
 
 ???
 
@@ -92,7 +123,9 @@ They could instead name a specific future date.
 title: Stock sold to an ineligible owner
 section: 2-ceasing-to-be-eligible
 
-On August 1, a shareholder of a calendar-year S corporation sells stock to a partnership. When does the S year end, and when does the C year begin?
+S corp stock sold to a partnership August 1.
+
+S year ends? C year begins?
 
 ???
 
@@ -104,7 +137,7 @@ Unlike a revocation, losing eligibility never reaches back to the start of the y
 title: Termination for passive income
 section: 3-excess-passive-investment-income-former-c-corporations-only
 
-When does too much passive investment income end an S election?
+Passive investment income: when it ends an S election
 
 ???
 
@@ -116,7 +149,7 @@ A corporation that has always been an S corporation cannot lose its election thi
 title: Splitting income after a mid-year termination
 section: short-years-and-the-5-year-wait
 
-An S election ends mid-year. How is the year's income split between the short S year and the short C year?
+S election ends mid-year: income split
 
 ???
 
@@ -128,7 +161,7 @@ The books must be closed, with or without consent, when 50% or more of the stock
 title: Electing S status again
 section: short-years-and-the-5-year-wait
 
-After an S election is revoked or terminated, how soon can the corporation elect S status again?
+S election ended: wait before electing again
 
 ???
 
@@ -136,33 +169,65 @@ Generally not for **five tax years**, unless the IRS consents.
 
 The IRS can also waive a termination that was inadvertent and promptly corrected.
 
+## s-corporation-ordinary-income
+title: S corporation ordinary business income
+section: ordinary-business-income-and-separately-stated-items
+
+S corp: sales \$600,000, COGS \$250,000, wages \$150,000, dividends \$8,000, donation \$5,000.
+
+Ordinary business income?
+
+???
+
+**\$200,000** = \$600,000 - \$250,000 - \$150,000.
+
+The dividends and the donation are **separately stated**, because they can affect each shareholder's tax differently.
+
+## form-1120-s-page-1
+title: Deductions on Form 1120-S page 1
+section: ordinary-business-income-and-separately-stated-items
+
+Deducted on Form 1120-S page 1: owner's wages, distributions, donations, fines?
+
+???
+
+**Only the owner's wages.**
+
+- **Distributions** are never deductible.
+- **Donations** are separately stated.
+- **Fines** are nondeductible for everyone, but each shareholder's share still reduces stock basis.
+
+## s-corporation-entity-tax
+title: Income tax on the S corporation itself
+section: ordinary-business-income-and-separately-stated-items
+
+When an S corporation itself owes federal income tax
+
+???
+
+Only when it **used to be a C corporation**:
+
+- **Built-in gains tax:** on appreciation from before the conversion, recognized within five years
+- **Tax on excess net passive income:** while E&P from C corporation years remains
+
 ## fringe-benefits-shareholder
 title: Health premiums for a shareholder-employee
 section: fringe-benefits-for-more-than-2-shareholders
+calculation: no
 
-An S corporation pays \$7,000 of health insurance premiums for an employee who owns 5% of its stock. How are the premiums treated for the employee?
+\$7,000 of health premiums for a 5% S corp shareholder-employee: treatment
 
 ???
 
 **Included in W-2 wages.** A more-than-2% shareholder is treated like a partner for fringe benefits, so the premiums are not a tax-free benefit. The shareholder may then deduct them as self-employed health insurance.
 
-## constructive-ownership-2-percent
-title: Relatives and the 2% test
-section: who-is-a-more-than-2-shareholder
-
-Nia owns 10% of an S corporation. Nia's mother and brother both work for it and own no stock. Which of them is treated as a more-than-2% shareholder?
-
-???
-
-**The mother only.** For this test, a person is treated as owning stock owned by a spouse, children, grandchildren, and parents, but **not** by siblings or grandparents.
-
-Owning more than 2% on any one day counts for the whole year.
-
 ## aaa-computation
 title: Accumulated adjustments account for the year
 section: computing-aaa-for-the-year
 
-An S corporation starts the year with an accumulated adjustments account (AAA) of \$20,000. It has \$50,000 of ordinary income, \$4,000 of tax-exempt interest, and a \$3,000 nondeductible fine, and it distributes \$40,000. What is ending AAA?
+S corp: AAA \$20,000, income \$50,000, exempt interest \$4,000, fine \$3,000, distribution \$40,000.
+
+Ending AAA?
 
 ???
 
@@ -174,7 +239,9 @@ Tax-exempt income increases stock basis but **not** AAA.
 title: AAA in a loss year
 section: computing-aaa-for-the-year
 
-An S corporation begins the year with an accumulated adjustments account (AAA) of \$30,000. It has a \$45,000 ordinary loss and distributes \$25,000. How much of the distribution comes from AAA, and what is ending AAA?
+S corp: AAA \$30,000, ordinary loss \$45,000, distribution \$25,000.
+
+Distribution from AAA, and ending AAA?
 
 ???
 
@@ -186,7 +253,7 @@ Losses can take AAA below zero. Distributions cannot.
 title: Distribution order with accumulated E&P
 section: distribution-ordering-when-accumulated-ep-exists
 
-An S corporation has accumulated E&P from C corporation years. From what four sources, in order, do its distributions come, and how is each taxed?
+S corp with accumulated E&P: distribution order
 
 ???
 
@@ -197,11 +264,25 @@ An S corporation has accumulated E&P from C corporation years. From what four so
 
 With no accumulated E&P, distributions are tax free up to stock basis, and the rest is capital gain.
 
+## distribution-without-ep
+title: Distribution above stock basis
+section: distribution-ordering-when-accumulated-ep-exists
+
+S corp with no accumulated E&P distributes \$50,000 to its sole owner. Stock basis \$35,000.
+
+Owner's tax result?
+
+???
+
+**\$35,000 tax free and \$15,000 of capital gain.** With no E&P from C corporation years, no part is a dividend, and AAA does not matter.
+
 ## distribution-computation-with-ep
 title: Taxing a distribution with E&P
 section: distribution-ordering-when-accumulated-ep-exists
 
-An S corporation with an accumulated adjustments account (AAA) of \$30,000 and accumulated E&P of \$20,000 distributes \$70,000 to its sole shareholder, whose stock basis is \$45,000. What income does the shareholder report?
+S corp: AAA \$30,000, E&P \$20,000, sole owner's basis \$45,000. Distributes \$70,000.
+
+Owner's income?
 
 ???
 
@@ -216,7 +297,7 @@ An S corporation with an accumulated adjustments account (AAA) of \$30,000 and a
 title: Order of stock basis adjustments
 section: stock-basis-ordering
 
-In what order is an S corporation shareholder's stock basis adjusted each year?
+S corp stock basis: order of adjustments
 
 ???
 
@@ -227,11 +308,27 @@ In what order is an S corporation shareholder's stock basis adjusted each year?
 
 Basis never falls below zero. Because distributions come before losses, a large one can leave no basis to deduct the year's losses.
 
+## stock-basis-computation
+title: Stock basis for the year
+section: stock-basis-ordering
+
+S corp owner: stock basis \$30,000, income \$40,000, exempt interest \$3,000, fine \$1,000, distribution \$20,000.
+
+Ending stock basis?
+
+???
+
+**\$52,000** = \$30,000 + \$40,000 + \$3,000 - \$20,000 - \$1,000.
+
+Tax-exempt income increases basis, and nondeductible expenses reduce it.
+
 ## stock-basis-loss-computation
 title: Loss after a distribution
 section: stock-basis-ordering
 
-An S corporation's sole shareholder has stock basis of \$20,000 and no debt basis. The year brings an \$18,000 ordinary loss and a \$15,000 distribution. How much of the loss passes the basis limit?
+S corp owner: stock basis \$20,000, no debt basis, loss \$18,000, distribution \$15,000.
+
+Loss within basis?
 
 ???
 
@@ -241,7 +338,7 @@ An S corporation's sole shareholder has stock basis of \$20,000 and no debt basi
 title: What creates debt basis
 section: debt-basis
 
-What creates debt basis for an S corporation shareholder, and how does that differ from a partner's basis?
+S corp debt basis: what creates it?
 
 ???
 
@@ -253,17 +350,21 @@ A partner's outside basis, by contrast, includes a share of the partnership's de
 title: Guaranteed loan vs. re-lent money
 section: payments-on-a-guarantee-and-back-to-back-loans
 
-Which gives an S corporation shareholder debt basis: guaranteeing the corporation's bank loan, or borrowing from a bank personally and lending the money to the corporation?
+S corp debt basis: guarantee its bank loan, or borrow and relend?
 
 ???
 
-**Lending the borrowed money.** What matters is **to whom the corporation owes the debt**, not where the cash came from. Signing a guarantee creates no basis.
+**Borrow personally and lend the money to the corporation.** The corporation then owes the shareholder, so the loan creates debt basis. Guaranteeing the corporation's own bank loan creates none.
+
+What matters is **to whom the corporation owes the debt**, not where the cash came from.
 
 ## payment-on-a-guarantee
 title: Paying on a guarantee
 section: payments-on-a-guarantee-and-back-to-back-loans
 
-An S corporation shareholder guarantees the corporation's \$50,000 bank loan and later pays the bank \$5,000 on the guarantee. How much debt basis results?
+Shareholder guarantees an S corp's \$50,000 bank loan, later pays \$5,000 on it.
+
+Debt basis?
 
 ???
 
@@ -273,17 +374,31 @@ An S corporation shareholder guarantees the corporation's \$50,000 bank loan and
 title: Reducing and restoring debt basis
 section: losses-limited-to-stock-and-debt-basis
 
-In what order do an S corporation's losses reduce a shareholder's stock and debt basis, and which does later net income restore first?
+S corp stock and debt basis: loss and restoration order
 
 ???
 
 Losses reduce **stock basis first**, to zero, and then debt basis. Later net income restores **debt basis first**, before it increases stock basis.
 
+## debt-basis-restoration-computation
+title: Income after debt basis is reduced
+section: losses-limited-to-stock-and-debt-basis
+
+S corp owner: \$15,000 loan with debt basis \$5,000, stock basis \$0. This year's income \$18,000.
+
+New debt and stock basis?
+
+???
+
+**Debt \$15,000, stock \$8,000.** Net income restores debt basis first, up to the face of the loan (\$10,000 here). The rest increases stock basis.
+
 ## prorating-losses
 title: Several losses, not enough basis
 section: allocating-a-loss-that-exceeds-basis
 
-An S corporation passes through a \$45,000 ordinary loss and a \$15,000 long-term capital loss to its sole shareholder, whose stock and debt basis total \$40,000. How much of each loss passes the basis limit?
+S corp owner's basis \$40,000; \$45,000 ordinary loss, \$15,000 long-term capital loss.
+
+Each loss within basis?
 
 ???
 
@@ -295,7 +410,7 @@ The suspended part of each item keeps its character.
 title: Suspended losses when stock is sold
 section: suspended-losses-after-a-sale-or-termination
 
-An S corporation shareholder with losses suspended for lack of basis sells all of the stock to an unrelated buyer. What happens to the suspended losses?
+Suspended S corp losses when all the stock is sold
 
 ???
 
@@ -307,7 +422,9 @@ The one exception is a transfer to a spouse, or to a former spouse incident to a
 title: Repayment of a reduced-basis loan
 section: repayment-of-a-shareholder-loan-with-reduced-basis
 
-A shareholder's \$20,000 loan to an S corporation is evidenced by a written note, and losses have reduced its debt basis to \$8,000. The corporation repays \$5,000. How much gain results, and of what kind?
+Shareholder's \$20,000 note from an S corp, debt basis \$8,000 after losses. \$5,000 repaid.
+
+Gain, and its kind?
 
 ???
 
@@ -319,7 +436,7 @@ On an open account with no note, the gain would be ordinary.
 title: Working shareholder with no salary
 section: compensation-issues
 
-An S corporation's sole shareholder works full time for it, takes large distributions, and draws no salary. What can the IRS do, and why does it matter?
+Working S corp owner takes no salary: IRS response
 
 ???
 

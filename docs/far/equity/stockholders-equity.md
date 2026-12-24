@@ -1,5 +1,6 @@
 ---
 uid: far-stockholders-equity
+description: "Common and preferred stock, treasury stock, dividends, splits, retained earnings, and book value per share. Free FAR chapter with practice questions."
 ---
 
 # Stockholders' Equity

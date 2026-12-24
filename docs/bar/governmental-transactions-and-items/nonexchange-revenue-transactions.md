@@ -1,5 +1,6 @@
 ---
 uid: bar-nonexchange-revenue-transactions
+description: "Derived tax, imposed, government-mandated, and voluntary nonexchange revenue: when to record. Free BAR chapter with practice questions."
 ---
 
 # Nonexchange Revenue Transactions

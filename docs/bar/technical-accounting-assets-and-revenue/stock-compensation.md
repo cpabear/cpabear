@@ -1,5 +1,6 @@
 ---
 uid: bar-stock-compensation
+description: "Stock options, restricted stock, and SARs: fair value, expense over service, and modifications. Free BAR chapter with practice questions."
 ---
 
 # Stock Compensation (Share-Based Payments)

@@ -1,5 +1,6 @@
 ---
 uid: isc-incident-response
+description: "Security events and incidents, the incident response plan and its phases, and cyber insurance. Free ISC chapter with practice questions."
 ---
 
 # Incident Response

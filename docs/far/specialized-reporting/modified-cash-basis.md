@@ -1,5 +1,6 @@
 ---
 uid: far-modified-cash-basis
+description: "Cash basis, modified cash basis, and income tax basis statements, and converting cash basis to accrual. Free FAR chapter with practice questions."
 ---
 
 # Modified Cash Basis and Other Special Purpose Frameworks
@@ -107,7 +108,7 @@ Kodiak Partners, a consulting firm, prepares modified cash basis statements. It 
 | Partners' capital (\$20,000 + \$84,000) | 104,000 |
 | **Total liabilities and partners' capital** | **\$154,000** |
 
-Under the pure cash basis, the \$30,000 equipment purchase would have been an expense, and the loan would not appear at all. The modifications make the statements more useful without requiring full accrual accounting.
+Under the pure cash basis, the \$30,000 equipment purchase would have been an expense, and the \$50,000 loan would have been one of the year's receipts, with no liability on the balance sheet. The modifications make the statements more useful without requiring full accrual accounting.
 
 <MultipleChoice id="MCQ-FAR-00802">
 

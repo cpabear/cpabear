@@ -1,5 +1,6 @@
 ---
 uid: isc-reporting-on-soc-engagements
+description: "SOC reports: opinions, carve-out and inclusive methods, CUECs, and form and content. Free ISC chapter with practice questions."
 ---
 
 # Reporting on SOC Engagements

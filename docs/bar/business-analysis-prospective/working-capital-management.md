@@ -1,5 +1,6 @@
 ---
 uid: bar-working-capital-management
+description: "Working capital strategies, the cash conversion cycle, and managing cash, with formulas. Free BAR chapter with practice questions."
 ---
 
 # Working Capital Management

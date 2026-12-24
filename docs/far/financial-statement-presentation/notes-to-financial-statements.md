@@ -1,5 +1,6 @@
 ---
 uid: far-notes-to-financial-statements
+description: "What the notes must disclose: accounting policies, risks and uncertainties, subsequent events, and account details. Free FAR chapter with practice questions."
 ---
 
 # Notes to Financial Statements

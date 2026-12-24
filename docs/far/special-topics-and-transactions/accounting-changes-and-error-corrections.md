@@ -1,5 +1,6 @@
 ---
 uid: far-accounting-changes-and-error-corrections
+description: "Changes in estimate, principle, and entity, and error corrections: prospective, retrospective, or restated. Free FAR chapter with practice questions."
 ---
 
 # Accounting Changes and Error Corrections

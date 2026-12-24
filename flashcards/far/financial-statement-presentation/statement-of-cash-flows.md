@@ -6,7 +6,7 @@ chapter: far-statement-of-cash-flows
 title: What counts as cash
 section: what-the-statement-explains
 
-The statement of cash flows explains the change in the total of which three items?
+Cash flow statement: three items in its total
 
 ???
 
@@ -15,22 +15,21 @@ The statement of cash flows explains the change in the total of which three item
 Moving cash into or out of a restricted account is therefore not a cash flow, even when restricted cash has its own line on the balance sheet.
 
 ## cash-equivalent-purchase
-title: Cash equivalent purchase
+title: Buying short-term investments
 section: what-the-statement-explains
 
-What makes an investment a cash equivalent, and how is buying one reported?
+Buying a three-month Treasury bill vs. a six-month CD: cash flow statement
 
 ???
 
-It is short-term, highly liquid, and has an **original maturity of three months or less** from the date the entity buys it.
-
-Buying one is **not a cash flow**, because it is already part of the total. Buying a six-month certificate of deposit is an investing outflow.
+- **Three-month Treasury bill:** not a cash flow. It is a **cash equivalent**, so it is already part of the total the statement explains.
+- **Six-month CD:** an **investing** outflow.
 
 ## operating-is-the-default
 title: The default activity
 section: operating-activities
 
-Which section reports a cash flow that is neither an investing nor a financing activity?
+Cash flow neither investing nor financing: which section?
 
 ???
 
@@ -40,7 +39,7 @@ Which section reports a cash flow that is neither an investing nor a financing a
 title: Investing activities
 section: investing-activities
 
-What kinds of transactions are investing activities?
+Investing activities
 
 ???
 
@@ -50,7 +49,7 @@ Acquiring and disposing of **long-term assets** and of **investments that are no
 title: Financing activities
 section: financing-activities
 
-What kinds of transactions are financing activities?
+Financing activities
 
 ???
 
@@ -60,7 +59,9 @@ Obtaining resources from **owners** and **creditors**, returning resources to ow
 title: Dividends paid computation
 section: financing-activities
 
-Kodiak Corp. declares \$50,000 of cash dividends, and its dividends payable rise by \$8,000 during the year. What does it report in financing activities?
+Cash dividends declared \$50,000. Dividends payable up \$8,000.
+
+Amount in financing activities?
 
 ???
 
@@ -68,22 +69,24 @@ Kodiak Corp. declares \$50,000 of cash dividends, and its dividends payable rise
 
 Dividends are reported when **paid**, so the amount declared is adjusted for the change in dividends payable.
 
-## lease-payments
-title: Lease payments
+## three-sections-drill
+title: Sorting four cash payments
 section: classifications-that-are-easy-to-get-wrong
 
-How are payments on a finance lease and on an operating lease classified?
+Cash paid for: bond interest, bond principal, treasury stock, another company's stock
 
 ???
 
-- **Finance lease:** the principal portion is **financing**, and the interest portion is **operating**.
-- **Operating lease:** the whole payment is **operating**.
+- **Bond interest:** operating
+- **Bond principal:** financing
+- **Treasury stock:** financing, a return of cash to owners
+- **Another company's stock:** investing (operating if bought for trading)
 
 ## interest-and-dividends
 title: Interest and dividends
 section: classifications-that-are-easy-to-get-wrong
 
-Under U.S. GAAP, how are interest paid, interest received, dividends received, and dividends paid classified?
+Interest and dividends paid or received: cash flow section?
 
 ???
 
@@ -93,7 +96,7 @@ Interest paid, interest received, and dividends received are all **operating**. 
 title: Taxes on an asset sale
 section: classifications-that-are-easy-to-get-wrong
 
-A company pays income taxes on its gain from selling a building. Which section reports the taxes?
+Taxes on a building sale gain: cash flow section?
 
 ???
 
@@ -103,7 +106,7 @@ A company pays income taxes on its gain from selling a building. Which section r
 title: Trading securities
 section: classifications-that-are-easy-to-get-wrong
 
-How are purchases and sales of trading securities classified?
+Trading securities: cash flow section?
 
 ???
 
@@ -113,7 +116,7 @@ How are purchases and sales of trading securities classified?
 title: Insurance proceeds
 section: classifications-that-are-easy-to-get-wrong
 
-A fire destroys a company's inventory and its warehouse. How are the insurance proceeds for each classified?
+Cash flow section: insurance for inventory vs. warehouse
 
 ???
 
@@ -123,27 +126,17 @@ By the **nature of the loss**: **operating** for the inventory, **investing** fo
 title: Debt extinguishment costs
 section: classifications-that-are-easy-to-get-wrong
 
-A company pays a penalty to retire its bonds early. Which section reports the penalty?
+Bond retirement penalty: cash flow section?
 
 ???
 
 **Financing.** Debt prepayment and extinguishment costs are part of retiring the debt, unlike interest paid, which is operating.
 
-## donor-restricted-cash
-title: Donor-restricted cash gifts
-section: classifications-that-are-easy-to-get-wrong
-
-A nongovernmental, not-for-profit entity receives cash that the donor restricts to buying a building. Which section reports it?
-
-???
-
-**Financing.** Cash contributions restricted by donors for long-term purposes, such as buying a building or adding to an endowment, are financing inflows.
-
 ## customer-note-vs-loan
 title: Customer note vs. loan
 section: receivables-from-customers-versus-loans
 
-A company collects principal on a two-year note from a customer who bought inventory, and on a loan it made to a supplier. How is each classified?
+Cash flow section: customer's note vs. loan to a supplier
 
 ???
 
@@ -157,7 +150,7 @@ The interest on either one is operating.
 title: Factoring vs. pledging
 section: receivables-from-customers-versus-loans
 
-A company raises cash from its trade receivables. How is the cash classified if it sells them to a factor (accounted for as a sale), and if it pledges them for a bank loan?
+Cash flow section: receivables sold vs. pledged
 
 ???
 
@@ -169,7 +162,9 @@ A company raises cash from its trade receivables. How is the cash classified if 
 title: Equity method adjustment
 section: distributions-from-equity-method-investees
 
-Bear Co. reports \$50,000 of equity in an investee's earnings and receives \$20,000 of dividends that are a return on its investment. What is the net adjustment to net income under the indirect method?
+Equity in investee earnings \$50,000. Dividends received \$20,000, a return on investment.
+
+Net indirect method adjustment?
 
 ???
 
@@ -179,7 +174,9 @@ Bear Co. reports \$50,000 of equity in an investee's earnings and receives \$20,
 title: Cumulative earnings approach
 section: distributions-from-equity-method-investees
 
-An investor's share of an investee's earnings to date is \$100,000. It received \$70,000 of distributions in earlier years, all operating, and \$50,000 this year. Under the cumulative earnings approach, how is the \$50,000 classified?
+Share of earnings to date \$100,000. Distributions: \$70,000 earlier (all operating), \$50,000 now.
+
+Cumulative earnings approach: classify the \$50,000.
 
 ???
 
@@ -187,11 +184,24 @@ An investor's share of an investee's earnings to date is \$100,000. It received 
 
 Distributions to date, \$120,000, exceed earnings to date by \$20,000. That excess is a return **of** investment. The rest is a return **on** investment.
 
+## clad
+title: CLAD memory aid
+section: the-indirect-method
+
+CLAD: adjustments under the indirect method
+
+???
+
+- **C**urrent asset and liability changes
+- **L**osses added back, gains subtracted
+- **A**mortization, depreciation, and depletion added back
+- **D**eferred items, such as deferred taxes and unearned revenue, adjusted for their change
+
 ## working-capital-signs
 title: Working capital signs
 section: the-indirect-method
 
-Under the indirect method, which changes in operating assets and liabilities are added to net income, and which are subtracted?
+Indirect method signs: asset vs. liability changes
 
 ???
 
@@ -206,7 +216,9 @@ A growing asset ties up cash. A growing liability conserves it.
 title: Equipment sale, indirect method
 section: the-indirect-method
 
-Equipment with a carrying amount of \$30,000 is sold for \$42,000 cash. How does the sale appear in a statement of cash flows under the indirect method?
+Equipment with a carrying amount of \$30,000 sold for \$42,000 cash.
+
+Indirect method: operating and investing effects?
 
 ???
 
@@ -218,7 +230,9 @@ The full proceeds are in investing, so leaving the gain in net income would coun
 title: Operating cash flow, indirect method
 section: the-indirect-method
 
-Net income is \$200,000, depreciation \$40,000, and loss on sale of equipment \$5,000. Accounts receivable rose \$15,000 and accounts payable fell \$10,000. What is net cash provided by operating activities?
+Net income \$200,000, depreciation \$40,000, loss on equipment sale \$5,000. Receivables up \$15,000, payables down \$10,000.
+
+Operating cash flow?
 
 ???
 
@@ -230,7 +244,9 @@ Depreciation is not a source of cash. It is added back because it reduced net in
 title: Equipment bought on account
 section: payables-for-equipment
 
-Accounts payable rose by \$50,000, of which \$20,000 is owed for a machine bought just before year-end. What is the indirect method adjustment, and how is the machine reported this year?
+Accounts payable up \$50,000, including \$20,000 for a machine bought just before year-end.
+
+Indirect method adjustment, and how to report the machine?
 
 ???
 
@@ -242,17 +258,33 @@ The unpaid \$20,000 is a **noncash investing activity**, disclosed if significan
 title: Seller-financed equipment
 section: payables-for-equipment
 
-A company buys equipment by giving the seller a five-year note. How are its later principal payments classified?
+Principal on seller-financed equipment: cash flow section?
 
 ???
 
 **Financing**, as repayments of debt. Only a payment made at the purchase or soon after it is an investing outflow.
 
+## equipment-with-a-note
+title: Equipment bought partly with a note
+section: payables-for-equipment
+
+\$100,000 machine bought with \$20,000 cash and an \$80,000 long-term note to the seller.
+
+Cash flow statement?
+
+???
+
+**A \$20,000 investing outflow.** The \$80,000 is disclosed as a noncash investing and financing activity.
+
+Later principal payments on the note are financing outflows.
+
 ## cash-from-customers
 title: Cash from customers
 section: the-direct-method
 
-Revenue is \$500,000. Accounts receivable rose \$30,000, and unearned revenue rose \$10,000. How much cash was received from customers?
+Revenue \$500,000. Accounts receivable up \$30,000, unearned revenue up \$10,000.
+
+Cash received from customers?
 
 ???
 
@@ -264,7 +296,9 @@ An increase in receivables means sales not yet collected. An increase in unearne
 title: Cash to suppliers
 section: the-direct-method
 
-Cost of goods sold is \$300,000. Inventory fell \$20,000, and accounts payable fell \$15,000. How much cash was paid to suppliers?
+COGS \$300,000. Inventory down \$20,000, accounts payable down \$15,000.
+
+Cash paid to suppliers?
 
 ???
 
@@ -276,28 +310,73 @@ In general, add an increase in inventory and subtract an increase in accounts pa
 title: Extra schedule under the direct method
 section: the-direct-method
 
-What extra schedule must an entity present when it uses the direct method?
+Direct method: extra schedule required
 
 ???
 
 A **reconciliation of net income to net cash from operating activities**, which is essentially the indirect method. Net cash from operations is the same under both methods.
 
-## net-reporting-exceptions
-title: Net reporting exceptions
-section: when-cash-flows-may-be-reported-net
+## cash-for-operating-expenses
+title: Cash paid for operating expenses
+section: the-direct-method
 
-Cash flows are generally reported gross. In what two cases may they be reported net?
+Operating expenses \$120,000, including \$20,000 depreciation. Prepaids up \$5,000, accrued liabilities up \$3,000.
+
+Cash paid?
 
 ???
 
-1. Investments (other than cash equivalents), loans receivable, and debt with quick turnover, large amounts, and an **original maturity of three months or less**.
-2. Cash the entity is substantively **holding or disbursing for its customers**, such as a bank's demand deposits.
+**\$102,000**: \$120,000 - \$20,000 + \$5,000 - \$3,000.
+
+Take out depreciation first. A growing prepaid used extra cash; a growing accrual saved it.
+
+## net-investing-cash-flow
+title: Net cash from investing activities
+section: a-complete-statement
+
+Equipment bought \$250,000. Building sold for \$190,000 (gain \$40,000). Loan to a supplier \$30,000. Land for stock \$60,000.
+
+Net investing?
+
+???
+
+**\$90,000 outflow**: \$190,000 - \$250,000 - \$30,000.
+
+Use the building's full proceeds, not the gain. Issuing stock for land is a noncash activity.
+
+## net-financing-cash-flow
+title: Net cash from financing activities
+section: a-complete-statement
+
+Paid: bond principal \$150,000, bond interest \$30,000, dividends \$80,000, treasury stock \$20,000. Stock issued \$100,000.
+
+Net financing?
+
+???
+
+**\$150,000 outflow**: \$100,000 - \$150,000 - \$80,000 - \$20,000.
+
+The \$30,000 of interest is **operating**.
+
+## ending-cash-with-restricted
+title: Ending cash on the statement
+section: a-complete-statement
+
+Operating \$300,000 in, investing \$60,000 out, financing \$130,000 out. Beginning cash \$90,000, restricted cash \$10,000.
+
+Ending total?
+
+???
+
+**\$210,000**: \$100,000 + \$300,000 - \$60,000 - \$130,000.
+
+Restricted cash is part of the beginning and ending totals.
 
 ## supplemental-cash-paid
 title: Supplemental cash paid disclosures
 section: supplemental-disclosures
 
-Under the indirect method, which two cash payments must be disclosed separately?
+Indirect method: two cash payments disclosed separately
 
 ???
 
@@ -310,7 +389,9 @@ Interest capitalized into an asset's cost is left out, because it is an investin
 title: Interest paid computation
 section: supplemental-disclosures
 
-Interest expense is \$60,000, including \$4,000 of bond discount amortization. Interest payable rose by \$3,000. How much interest was paid?
+Interest expense \$60,000, including \$4,000 bond discount amortization. Interest payable up \$3,000.
+
+Interest paid?
 
 ???
 
@@ -322,7 +403,7 @@ Discount amortization is expense without cash. Premium amortization would be add
 title: Noncash activities
 section: supplemental-disclosures
 
-How are significant noncash investing and financing activities reported, and what are common examples?
+Noncash investing and financing activities: reporting
 
 ???
 
@@ -337,7 +418,9 @@ They are **excluded from the statement** and disclosed in a supplemental schedul
 title: Income taxes paid computation
 section: computing-income-taxes-paid
 
-Income tax expense is \$80,000. Income taxes payable fell by \$6,000, and the deferred tax liability rose by \$10,000. How much income tax was paid?
+Income tax expense \$80,000. Taxes payable down \$6,000, deferred tax liability up \$10,000.
+
+Income taxes paid?
 
 ???
 

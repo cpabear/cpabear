@@ -1,5 +1,6 @@
 ---
 uid: reg-loss-limitations
+description: "Capital losses, basis, at-risk, and passive limits, hobby losses, wash sales, and NOLs. Free REG chapter with practice questions."
 ---
 
 # Loss Limitations

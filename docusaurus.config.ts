@@ -128,6 +128,14 @@ const config: Config = {
           rehypePlugins: [rehypeKatex],
         },
         blog: false,
+        // Each page's date in sitemap.xml, from git history, so search engines
+        // read again what changed. Left off when the clone is shallow. Google
+        // ignores the other two fields.
+        sitemap: {
+          lastmod: hasFullGitHistory() ? "date" : null,
+          changefreq: null,
+          priority: null,
+        },
         theme: {
           customCss: "./src/css/custom.css",
         },
@@ -220,8 +228,8 @@ const config: Config = {
     homeContent,
     // /practice and /practice/<section>, which the Practice menu opens.
     practicePages,
-    // /flashcards and /flashcards/study (a prototype; see "Flashcards" in
-    // AGENTS.md).
+    // /flashcards, /flashcards/<section>, and /flashcards/study (see
+    // "Flashcards" in AGENTS.md).
     flashcards,
     // /dev/bears: the illustrations in brand/bears, for browsing while working
     // on the book.
@@ -271,9 +279,14 @@ const config: Config = {
   },
 
   themeConfig: {
-    // The image link previews show: the wordmark on white, 1200 by 630
-    // (brand/ has the source, see DESIGN.md)
+    // The image link previews show, 1200 by 630: the 3D logo bear and what is
+    // free (brand/social-card.html is its source, see DESIGN.md).
     image: "img/social-card.png",
+    // The site's name in link previews.
+    metadata: [
+      { property: "og:site_name", content: "CPA Bear" },
+      { property: "og:type", content: "website" },
+    ],
     colorMode: {
       respectPrefersColorScheme: true,
     },
@@ -307,58 +320,26 @@ const config: Config = {
         height: 40,
       },
       items: [
-        // Three menus in the middle of the navbar, Textbook, Practice, and
-        // Flashcards, each listing the six exam sections by code and name
-        // (src/components/SiteNav/SectionLink.tsx). They open on hover, on
-        // desktop only.
+        // Three links in the middle of the navbar, and the phone drawer's menu.
+        // Each opens the page that leads to all six exam sections, and is
+        // marked while the reader is anywhere in its part of the site.
         {
-          type: "dropdown",
           label: "Textbook",
+          to: "/textbook",
           position: "left",
-          className: "navbar-section-menu",
-          items: [
-            { type: "custom-sectionLink", section: "far", kind: "textbook" },
-            { type: "custom-sectionLink", section: "aud", kind: "textbook" },
-            { type: "custom-sectionLink", section: "reg", kind: "textbook" },
-            { type: "custom-sectionLink", section: "bar", kind: "textbook" },
-            { type: "custom-sectionLink", section: "isc", kind: "textbook" },
-            { type: "custom-sectionLink", section: "tcp", kind: "textbook" },
-          ],
+          activeBaseRegex: "^/(textbook|far|aud|reg|bar|isc|tcp)(/|$)",
         },
         {
-          type: "dropdown",
           label: "Practice",
+          to: "/practice",
           position: "left",
-          className: "navbar-section-menu",
-          items: [
-            { type: "custom-sectionLink", section: "far", kind: "practice" },
-            { type: "custom-sectionLink", section: "aud", kind: "practice" },
-            { type: "custom-sectionLink", section: "reg", kind: "practice" },
-            { type: "custom-sectionLink", section: "bar", kind: "practice" },
-            { type: "custom-sectionLink", section: "isc", kind: "practice" },
-            { type: "custom-sectionLink", section: "tcp", kind: "practice" },
-          ],
+          activeBaseRegex: "^/practice(/|$)",
         },
         {
-          type: "dropdown",
           label: "Flashcards",
+          to: "/flashcards",
           position: "left",
-          className: "navbar-section-menu",
-          items: [
-            { type: "custom-sectionLink", section: "far", kind: "flashcards" },
-            { type: "custom-sectionLink", section: "aud", kind: "flashcards" },
-            { type: "custom-sectionLink", section: "reg", kind: "flashcards" },
-            { type: "custom-sectionLink", section: "bar", kind: "flashcards" },
-            { type: "custom-sectionLink", section: "isc", kind: "flashcards" },
-            { type: "custom-sectionLink", section: "tcp", kind: "flashcards" },
-          ],
-        },
-        // The sections in the phone drawer, as book covers and index cards, in
-        // place of the menus there (src/components/SiteNav/DrawerSections).
-        // Shows nothing on desktop.
-        {
-          type: "custom-drawerSections",
-          position: "left",
+          activeBaseRegex: "^/flashcards(/|$)",
         },
         // Reader settings: text size, light or dark mode, and whether practice
         // questions and Ask AI show (src/components/ReaderSettings). Only on

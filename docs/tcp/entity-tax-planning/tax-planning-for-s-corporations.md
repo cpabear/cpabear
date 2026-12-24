@@ -1,5 +1,6 @@
 ---
 uid: tcp-tax-planning-for-s-corporations
+description: "S corporation planning: the built-in gains tax, ending the election, and distributions. Free TCP chapter with practice questions."
 ---
 
 # Tax Planning for S Corporations

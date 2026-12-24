@@ -1,0 +1,522 @@
+{
+  "chapter": "aud-tests-of-controls",
+  "cards": [
+    {
+      "question": "aud-tests-of-controls.ranking-control-tests",
+      "hash": "439ded4fce5d",
+      "answers": [
+        {
+          "id": "aud-tests-of-controls.ranking-control-tests.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You want to know whether your teenager locks the front door at night. You can ask. You can watch once. You can check the lock's log, which records every night. Or you can take the key and try the door yourself.\n\nEach step moves you further from someone's word and closer to the thing itself. The answer may be hopeful. The night you watched may be special. The log covers every night, but only shows that the bolt moved. Trying the lock shows that it holds.\n\nAuditors climb the same ladder, and usually combine steps, with a question always among the first.",
+          "followups": [
+            "Why is inquiry never enough alone?",
+            "Does every control allow reperformance?",
+            "Can two weaker tests replace a stronger one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.ranking-control-tests.card-example.v1",
+          "preset": "card-example",
+          "text": "At Kodiak Co., a manager is supposed to reconcile payables to supplier statements each month. The auditor could:\n\n- **Ask** the manager, who says, \"Every month, without fail.\"\n- **Watch** the November reconciliation being done, carefully.\n- **Inspect** the files for the year: 11 are signed, and May is missing.\n- **Reperform** two of them from the original statements. In August, a $14,000 difference had been labeled \"timing\" and never cleared up.\n\nThe first two gave no hint of trouble. The third found a month that was skipped. Only the fourth showed that a signed reconciliation was not done properly.",
+          "followups": [
+            "What should the auditor do about May?",
+            "Is the $14,000 a deviation or a misstatement?",
+            "How many months should be reperformed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.ranking-control-tests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Whether the auditor may cut back on checking the numbers depends on this evidence. If \"tested\" means that a clerk described the procedure well, the auditor has lowered control risk on a conversation. Payments with no receiving report keep going out, and fewer invoices are pulled to catch them.\n\nThe ranking also decides what the client pays for. Reperformance takes the longest, so it goes to the controls that carry the most weight, and a quick inspection does for the rest. Ranking them helps the auditor put its hours where a failure would hurt.",
+          "followups": [
+            "When is observation the best choice?",
+            "How does the planned reliance affect the test chosen?",
+            "Which test suits an automated control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-tests-of-controls.ranking-control-tests.card-plain": 1,
+        "aud-tests-of-controls.ranking-control-tests.card-example": 1,
+        "aud-tests-of-controls.ranking-control-tests.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-tests-of-controls.matching-a-control-test",
+      "hash": "95760d1e1a3d",
+      "answers": [
+        {
+          "id": "aud-tests-of-controls.matching-a-control-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Let the control tell you how to test it. Ask what it leaves behind.\n\nAn approval on screen leaves a record: who, when, what. So go and read the records. A credit limit block leaves nothing when it works, since the bad order simply never happens. The way to see it work is to try to break it: enter an order that is too big and see whether the system says no. A guard at the gate or two people opening the safe leaves no record at all, and you cannot stand in for the guard. All that is left is to go and look.",
+          "followups": [
+            "How many test orders does an automated block need?",
+            "What if online approvals can be overridden?",
+            "How is an undocumented control covered for the whole year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.matching-a-control-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has three controls over its warehouse.\n\n- Purchase orders over $25,000 need the director's approval in the system. The auditor pulls 40 orders and **inspects** the approval records.\n- The scanner refuses to receive goods with no purchase order. The auditor scans a box with a made-up order number and sees it rejected: **reperformance**.\n- A guard checks each truck's load against its papers. Nothing is written down, so the auditor **observes** it on three days it has not announced.\n\nSwap them around and they fail. Watching the director click \"approve\" once, for example, says little about 40 orders over a year.",
+          "followups": [
+            "Would inquiry be added to each of these?",
+            "Why visit without announcing the days?",
+            "What could the guard do to leave evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.matching-a-control-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A mismatched test gives an answer to the wrong question. Looking through accepted orders to test a credit limit block shows only orders that got through. If the block had been switched off in June, the auditor would find a customer far over the limit only by luck, and the losses on that customer would be the company's.\n\nIt wastes effort as well. An auditor may ask for signatures that were never part of the process, decide that the control failed, and expand testing that the client pays for, when a visit would have settled the matter.",
+          "followups": [
+            "Which procedure is strongest overall?",
+            "What role do IT general controls play here?",
+            "How would I test a two-person inventory count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-tests-of-controls.matching-a-control-test.card-plain": 1,
+        "aud-tests-of-controls.matching-a-control-test.card-example": 1,
+        "aud-tests-of-controls.matching-a-control-test.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-tests-of-controls.observation-weakness",
+      "hash": "0edf96bb0b2f",
+      "answers": [
+        {
+          "id": "aud-tests-of-controls.observation-weakness.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Drivers slow down when they see a police car. Watch the road from that car and you will conclude that everyone obeys the speed limit.\n\nAn auditor in the room has the same effect. People get the checklist out, wait for the second signature, and lock the cage. Even if they always work that way, one visit shows one hour out of some two thousand in the year.\n\nStill, some controls leave nothing on paper: a guard at a door, two people opening the mail together. For those, watching is often the best there is, so the auditor does it and adds something else.",
+          "followups": [
+            "What can the auditor add to an observation?",
+            "Do unannounced visits make it stronger?",
+            "Why isn't reperformance used for physical controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.observation-weakness.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. requires two employees to open the mail and list the checks received. On October 3 the auditor watches, and two employees do it by the book.\n\nAsked about the summer, the receptionist says, \"In July it was just me. Everyone was on vacation.\"\n\nSo the observation was accurate, and it said nothing about July, when the control did not operate at all. The auditor cannot rely on it for that month. Instead it tests July's receipts directly, by comparing what customers say they paid with the bank deposits. It also asks what happened in the other vacation months.",
+          "followups": [
+            "Would two initials on the list change the test?",
+            "What could go wrong with one person opening mail?",
+            "Is July a control deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.observation-weakness.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If one good afternoon stands for the whole year, the auditor lowers control risk for months that nobody has evidence about. Stock can walk out of an unlocked cage from January to September, and the company's own people will tell you that it was locked on the day the auditors came.\n\nShrinkage then sits in inventory as an asset that does not exist, and profit is too high by the same amount. Being honest about what observation shows leads the auditor to ask the next question: what do I have for the other days?",
+          "followups": [
+            "Which controls must be tested by observation?",
+            "How does this apply to inventory counts?",
+            "What does inspection show that observation cannot?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-tests-of-controls.observation-weakness.card-plain": 1,
+        "aud-tests-of-controls.observation-weakness.card-example": 1,
+        "aud-tests-of-controls.observation-weakness.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-tests-of-controls.review-sign-off",
+      "hash": "9f4683cb912a",
+      "answers": [
+        {
+          "id": "aud-tests-of-controls.review-sign-off.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Initials on a page tell you that a pen touched it. You have probably clicked \"I have read the terms\" without reading a word.\n\nA review is worth something only if the reviewer would notice a problem and do something about it. So the auditor asks for the moments when the reviewer had something to notice. What makes you stop and ask? Show me a month when that happened. What did you find, and what changed? If the reviewer has notes, emails, and corrections to show, the review is real. If there are twelve neat sets of initials and nothing else, it may not be.",
+          "followups": [
+            "What makes a review precise enough?",
+            "What if no items met the criteria all year?",
+            "Why does the underlying report need testing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.review-sign-off.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s credit manager initials a monthly list of customers over their credit limits. All 12 lists are initialed.\n\nThe auditor asks what happens next. \"I stop their orders until they pay.\" It picks three months, finds 14 customers over their limits, and looks at what was shipped to each. Eleven were stopped. **Three kept receiving goods for weeks**, with no note explaining why.\n\nThe review happened, but it did not always do its job. The auditor also checks that the list is complete, since a customer that the system leaves off can never be noticed.",
+          "followups": [
+            "Can the auditor still rely on this control?",
+            "How would the three customers affect the allowance?",
+            "What would a good explanation look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.review-sign-off.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reviews by managers are often the control that a small finance team depends on most, and they are the easiest to fake without meaning to. A busy controller signs at the end of the day. If the auditor accepts the signature, it gives credit for a safety net that has never caught anything.\n\nA $600,000 posting error can then pass a budget review, be initialed, and reach the statements, where the owners and the bank find it a year later. A look at how three real variances were handled would have shown how the review is really done.",
+          "followups": [
+            "How does the review threshold compare with materiality?",
+            "What are indirect controls?",
+            "Is a weak review a control deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-tests-of-controls.review-sign-off.card-plain": 1,
+        "aud-tests-of-controls.review-sign-off.card-example": 1,
+        "aud-tests-of-controls.review-sign-off.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-tests-of-controls.deviation-rate-computation",
+      "hash": "0b145ff622e9",
+      "answers": [
+        {
+          "id": "aud-tests-of-controls.deviation-rate-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is how often people skip the rule, not how much money was involved when they did. The auditor decided ahead of time how many misses it could live with: 6 out of 100. The sample shows 8 out of 100, so the control fails the auditor's own test.\n\n\"But they were tiny payments\" does not help. The person who skipped approval on a $40 payment used the same process that handles a $40,000 one. What the auditor learned is that payments can go out without approval. The next one could be of any size.",
+          "followups": [
+            "Who sets the tolerable rate, and how?",
+            "What if the rate had been 5% with a 6% limit?",
+            "Should the auditor look for the cause anyway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.deviation-rate-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the sample deviation rate.** Divide the misses by the items tested, whatever their dollar amounts: 4 ÷ 50 = 0.08, or **8%**.\n2. **Compare it with the tolerable rate.** 8% is more than 6%. In numbers of items, 6% × 50 = 3, so a fourth miss was already one too many.\n3. **Conclude.** The auditor **cannot rely on the control as planned**. Control risk goes up, and more payments are tested directly.\n\nThe slip is to wave off the four because they were small. Size matters for a misstatement in dollars. Here the auditor is measuring how often the control works. And even a rate below 6% would not settle the matter, since the sampling risk has to be considered too.",
+          "followups": [
+            "Why does sampling risk matter below the limit?",
+            "Would testing 50 more items be acceptable?",
+            "Is each missing approval also a misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.deviation-rate-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the auditor excuses the four, it goes on testing payments lightly on the strength of an approval that is skipped about one time in twelve. Over 5,000 payments a year, 8% would mean around 400 that nobody approved. Someone who learns that small payments pass unnoticed can send themselves many of them.\n\nThe company loses that cash, and its expenses include costs that are not its own. The figure of 6% was set before the results came in for this very reason, so that nobody could argue it away afterward.",
+          "followups": [
+            "How do these deviations get reported to management?",
+            "What substantive tests would be expanded?",
+            "When could the deviations be called isolated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-tests-of-controls.deviation-rate-computation.card-plain": 1,
+        "aud-tests-of-controls.deviation-rate-computation.card-steps": 1,
+        "aud-tests-of-controls.deviation-rate-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-tests-of-controls.rolling-forward-interim-tests",
+      "hash": "a9fafb024a4e",
+      "answers": [
+        {
+          "id": "aud-tests-of-controls.rolling-forward-interim-tests.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor tested the control in, say, September, and everything was fine. But the year has three more months, and the opinion covers all twelve. September's evidence is like last week's weather report: good for last week.\n\nSo there are two questions left. Is it still the same control, with the same people, the same system, and the same rules? And if so, how much more do I need to see for the months I have not looked at? A short stretch at a well-run company may need little. A long one, or heavy reliance on the control, needs more.",
+          "followups": [
+            "What factors decide how much more to test?",
+            "What if the control changed in November?",
+            "Is asking management enough for the first step?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.rolling-forward-interim-tests.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is private. In August its auditor tests 30 sales for credit approval, covering January through July. No deviations.\n\nIn January it comes back.\n\n1. **Changes:** the credit manager retired on October 15. The rules and the system stayed the same, which the auditor confirms from the change log.\n2. **More evidence:** five months remain, and there is a new person. The auditor tests 15 sales from August through December, most of them after October 15, and finds all approved.\n\nHad nothing changed and only one month been left, a smaller sample might have been enough. Had it skipped both steps, 5 of the 12 months would have no support.",
+          "followups": [
+            "Would two deviations after October 15 change the conclusion?",
+            "Why test at an interim date at all?",
+            "How does a change log help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.rolling-forward-interim-tests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The last quarter is when controls are under the most strain: holidays, year-end targets, people leaving. It is also when a manager who needs a better result has a reason to go around the rules. An auditor who tested through September and stopped has evidence about the calm part of the year.\n\nIf a new system went live in November with approvals switched off, sales to customers who cannot pay enter the books, and the substantive tests were cut back because \"controls were effective\". The bank that relies on year-end receivables is the one that finds out.",
+          "followups": [
+            "How does the control environment affect the roll forward?",
+            "What if the auditor cannot test the remaining period?",
+            "What if only one month remains?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-tests-of-controls.rolling-forward-interim-tests.card-plain": 1,
+        "aud-tests-of-controls.rolling-forward-interim-tests.card-example": 1,
+        "aud-tests-of-controls.rolling-forward-interim-tests.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-tests-of-controls.prior-audit-evidence-nonissuer",
+      "hash": "2537c281a815",
+      "answers": [
+        {
+          "id": "aud-tests-of-controls.prior-audit-evidence-nonissuer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You tested the smoke alarm last year and it worked. If nobody has touched it, you can reasonably lean on that for a while, but you would still press the button every few years. If someone rewired it, last year's test means nothing. And if it guards the room where you keep the fuel, you press the button every year.\n\nThat is the whole rule for a private company's audit. An unchanged control can go untested for up to two audits in between. A changed one is a new control. A control over a significant risk is too important to take on memory.",
+          "followups": [
+            "Can all controls be tested in the same year?",
+            "What counts as a change to a control?",
+            "How is this rule different for issuers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.prior-audit-evidence-nonissuer.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. is private. Its auditor tested four controls in Year 1 and plans the Year 2 audit.\n\n- **Three-way match:** it asks the staff and walks one purchase through. Nothing has changed, so it may use the Year 1 evidence.\n- **Payroll approval:** moved to new software in May. It must be **tested this year**.\n- **Review of revenue estimates:** addresses a significant risk, so it is **tested this year**, changed or not.\n- **Credit approval:** the manager says, \"Same as before.\" That is only inquiry. The auditor also inspects a few approvals before using last year's results.\n\nIf the three-way match is skipped in Year 2 and Year 3, it has to be tested in Year 4.",
+          "followups": [
+            "Should some controls still be tested every year?",
+            "What if the Year 1 test had found deviations?",
+            "Could the auditor test the match in Year 3 instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.prior-audit-evidence-nonissuer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reusing evidence saves a private client real money, since testing the same steady control every year teaches little. The conditions keep the saving from turning into neglect. A \"same as last year\" note, copied forward for five years, can hide the fact that the person who did the matching left in the second.\n\nThe control risk assessment then rests on someone who no longer works there. Substantive tests stay small, duplicate payments go out, and the owner has been paying for an audit that stopped looking. Asking and seeing each year takes an hour.",
+          "followups": [
+            "Why must inquiry be combined with something else?",
+            "What is a significant risk?",
+            "Can prior substantive evidence be reused the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-tests-of-controls.prior-audit-evidence-nonissuer.card-plain": 1,
+        "aud-tests-of-controls.prior-audit-evidence-nonissuer.card-example": 1,
+        "aud-tests-of-controls.prior-audit-evidence-nonissuer.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-tests-of-controls.prior-audit-evidence-issuer",
+      "hash": "be67f7ef5652",
+      "answers": [
+        {
+          "id": "aud-tests-of-controls.prior-audit-evidence-issuer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For a public company, \"we tested it two years ago\" is not an answer. Each year stands on its own evidence.\n\nWhat the auditor already knows still counts for something. If it has seen a control work well for years, knows the people, and finds the process unchanged, it may need a smaller sample or a simpler test this time. So the past can make this year's test **lighter**, but it cannot make it **disappear**. The three-year schedule belongs to audits of private companies, and carrying it over to a public one leaves some controls with no evidence at all for the year.",
+          "followups": [
+            "How does benchmarking fit with this rule?",
+            "What can prior knowledge reduce exactly?",
+            "Does this apply to controls the auditor doesn't rely on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.prior-audit-evidence-issuer.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is a public company. In Year 1 its auditor tested the approval of new vendors with a sample of 40 and found no deviations. In Year 2 it relies on the control again.\n\nIt may **not** write, \"Tested in Year 1, next test in Year 4.\" It gathers new evidence for Year 2. Because the process, the people, and the results have been steady, it decides that a sample of 25 is enough.\n\nIf Polar were a private company and the control did not address a significant risk, the auditor could confirm that nothing had changed and leave the control untested this year.",
+          "followups": [
+            "How does the auditor justify the smaller sample?",
+            "What if the approver changed in Year 2?",
+            "Would an integrated audit require more?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.prior-audit-evidence-issuer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors in a public company trade on this year's statements and, in many cases, on an opinion about this year's controls. A control that worked in Year 1 may have been weakened by layoffs in Year 2, and nobody buying the shares would know that the auditor's evidence was that old.\n\nAn auditor who applies the wrong rulebook also has a gap that no amount of explanation can fill afterward. An inspector asks for the current year's test of a control that was relied on, and there is none. The work behind the opinion was not done.",
+          "followups": [
+            "Which standards apply to an issuer's control tests?",
+            "What must a nonissuer's auditor confirm each year?",
+            "Why do the two sets of rules differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-tests-of-controls.prior-audit-evidence-issuer.card-plain": 1,
+        "aud-tests-of-controls.prior-audit-evidence-issuer.card-example": 1,
+        "aud-tests-of-controls.prior-audit-evidence-issuer.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-tests-of-controls.benchmarking-conditions",
+      "hash": "b4473bdac7ae",
+      "answers": [
+        {
+          "id": "aud-tests-of-controls.benchmarking-conditions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A calculator that added correctly last year adds correctly this year. It does not get tired or cut corners. The only ways it could go wrong are that someone changed what is inside it, or that the place it runs in broke down.\n\nSo the auditor does not redo the sums. It checks two things: that the locks on the program are working this year, and that nobody has altered this particular program since the day it was tested. Evidence is still gathered each year, only from a different spot. A person can have a bad week without anyone changing a line of code, so this never works for manual controls.",
+          "followups": [
+            "When should a new baseline be set?",
+            "Does benchmarking suit custom-built software?",
+            "What if a rate table was updated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.benchmarking-conditions.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co., a public company, uses purchased software that charges interest on overdue accounts. In Year 1 its auditor tests the calculation with many cases: the **baseline**.\n\nIn Year 2 the auditor tests who can change programs, how changes are approved, and how the nightly jobs are run. All are effective. A production report shows that the interest program was last changed two months before the baseline test. So the auditor does not retest the calculation.\n\nIn Year 3 the report shows an update in April. The second condition fails, so the auditor tests the calculation again, and that sets a new baseline.",
+          "followups": [
+            "What if the Year 2 access controls had failed?",
+            "Why does purchased software make this easier?",
+            "Does the interest rate table need checking too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.benchmarking-conditions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Large companies run hundreds of automated controls, and retesting each one yearly would use up hours that manual controls and estimates need more. Benchmarking frees that time. The saving holds only while both conditions are true.\n\nIf programmers can change live code without approval, \"it worked in Year 1\" means nothing: one altered line could miscalculate every invoice of the year, by the same error each time. An auditor who skipped the check on changes would have no evidence for the current year, and shareholders would be relying on a test of a program that no longer exists.",
+          "followups": [
+            "What are the three areas of IT general controls named here?",
+            "How is this different from three-year rotation?",
+            "How many operations of an automated control need testing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-tests-of-controls.benchmarking-conditions.card-plain": 1,
+        "aud-tests-of-controls.benchmarking-conditions.card-example": 1,
+        "aud-tests-of-controls.benchmarking-conditions.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-tests-of-controls.control-results-and-substantive-work",
+      "hash": "5d0ed48f8292",
+      "answers": [
+        {
+          "id": "aud-tests-of-controls.control-results-and-substantive-work.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor has two ways to be comfortable with a number: trust the process that made it, or check the number itself. The less it can trust the process, the more it has to check.\n\nIt had hoped to trust the process. Then the sample showed that the control was skipped too often. So the hoped-for comfort is gone, and the work that was going to be saved comes back: more items, stronger evidence, tests nearer to year-end. Had the control held up, the auditor could have done less checking. It would never have done none.",
+          "followups": [
+            "How can substantive procedures be expanded?",
+            "Could another control make up for this one?",
+            "Why can substantive work never be eliminated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.control-results-and-substantive-work.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor plans to rely on the approval of customer credits. It tests 60, with a tolerable rate of 9%, and finds 6 without approval: 6 ÷ 60 = 10%.\n\nControl risk for those credits goes to the maximum. The plan had been to examine 20 credits in October. The auditor now examines 70, including those recorded in January that relate to December sales, and matches each to a returned-goods report.\n\nIf only one approval had been missing, 1 ÷ 60 = 1.7%, then after considering sampling risk it could have kept lower control risk and the smaller test.",
+          "followups": [
+            "What do unapproved credits do to receivables?",
+            "Why move the testing closer to year-end?",
+            "Should the 10% rate be reported to governance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.control-results-and-substantive-work.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The plan was built on the belief that the control works. If the test says otherwise and the plan stays as it was, the auditor has found the leak and gone ahead with the smaller bucket. Errors that the control lets through now meet a sample too small to catch them, and the misstatement reaches the lender.\n\nBudgets and deadlines push the other way, because the bad news arrives late and more testing costs money. But the results must change the work. Otherwise testing the control was only for show, and the client paid for it.",
+          "followups": [
+            "What happens to detection risk when control risk rises?",
+            "Does this always mean a significant deficiency?",
+            "What if the deviations were in one month only?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-tests-of-controls.control-results-and-substantive-work.card-plain": 1,
+        "aud-tests-of-controls.control-results-and-substantive-work.card-example": 1,
+        "aud-tests-of-controls.control-results-and-substantive-work.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-tests-of-controls.dual-purpose-test",
+      "hash": "dc7e0ea3f176",
+      "answers": [
+        {
+          "id": "aud-tests-of-controls.dual-purpose-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are already holding the invoice. It takes one more minute to ask it a second question.\n\nThe first question is, \"Did someone approve this, as they should have?\" That is about the process. The second is, \"Is the amount right?\" That is about the money. One trip to the files answers both, so it saves time.\n\nThe two answers still go in separate columns. An invoice can be approved and wrong, or correct and never approved. And the sample has to be big enough for whichever question needs more, or one of the answers will rest on too little.",
+          "followups": [
+            "How do I combine the two sample sizes?",
+            "What if the control part shows deviations?",
+            "Is a wrong amount also a control deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.dual-purpose-test.card-example.v1",
+          "preset": "card-example",
+          "text": "At Honey Entertainment, the test of approvals needs 40 vendor payments. The test of amounts needs 60. The auditor pulls **60** and uses them for both.\n\nResults:\n\n- 2 payments have no approval, but the amounts are right. They are **2 control deviations** and no misstatement.\n- 1 payment was approved and overstated by $3,000. It is **a misstatement** of $3,000 and not a missing approval.\n\nThe auditor does not add them up to \"3 errors\". It compares 2 ÷ 60 = 3.3% with the tolerable rate for the control, and projects the $3,000 to all payments for the amount.",
+          "followups": [
+            "Would 40 payments have been enough for either test?",
+            "What does an approved but wrong payment suggest?",
+            "How is the $3,000 projected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-tests-of-controls.dual-purpose-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Doing both at once cuts the cost of the audit without giving anything up, provided that the results stay apart. Mix them, and each hides the other. A missing approval with a correct amount gets dismissed as \"no error\", and the auditor goes on relying on a control that is being skipped. Next time the amount may not be correct.\n\nSizing the sample for only one purpose fails more quietly. If 60 items were needed for the dollar test and 40 were taken, the conclusion about expenses is weaker than the file claims, and the readers of the statements carry that risk.",
+          "followups": [
+            "When are dual-purpose tests most efficient?",
+            "Do deviations change the planned substantive testing?",
+            "How does this compare with two separate samples?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-tests-of-controls.dual-purpose-test.card-plain": 1,
+        "aud-tests-of-controls.dual-purpose-test.card-example": 1,
+        "aud-tests-of-controls.dual-purpose-test.card-matters": 1
+      }
+    }
+  ]
+}

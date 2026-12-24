@@ -1,5 +1,6 @@
 ---
 uid: aud-misstatements-and-internal-control-deficiencies
+description: "Evaluating misstatements, and telling significant deficiencies from material weaknesses. Free AUD chapter with practice questions."
 ---
 
 # Misstatements and Internal Control Deficiencies

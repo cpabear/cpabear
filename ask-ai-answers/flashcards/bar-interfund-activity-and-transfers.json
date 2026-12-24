@@ -1,0 +1,428 @@
+{
+  "chapter": "bar-interfund-activity-and-transfers",
+  "cards": [
+    {
+      "question": "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity",
+      "hash": "d4b0bee5fd33",
+      "answers": [
+        {
+          "id": "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Money moves between a city's funds for four reasons, much as it does within a family.\n\nYou might lend your sister money and expect it back: a loan. You might pay her to fix your car at the going rate: a service. In both, each side gives something and gets something, so they are reciprocal.\n\nOr you might simply help with her rent and want nothing back: a transfer. Or you might pay for groceries that were hers, and she settles up: a reimbursement. Neither is a trade. The first is a gift, and the second only puts a cost where it belonged.",
+          "followups": [
+            "Which of the four is eliminated government-wide?",
+            "What if a loan will never be repaid?",
+            "How does a reimbursement differ from a transfer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-example.v1",
+          "preset": "card-example",
+          "text": "In one month, Cub City's General Fund:\n\n- sends the bus fund $50,000, to be paid back in six months: a **loan**;\n- pays the water fund $8,000 for water at City Hall, at the rate every customer pays: **services**;\n- sends the debt service fund $200,000 for bond payments, as the budget provides: a **transfer**;\n- receives $3,000 from the library fund for books it had paid for on the library's behalf: a **reimbursement**.\n\nCash moves in all four. But only the water is an expenditure of the General Fund. The loan leaves it with a receivable, the transfer is an other financing use, and the reimbursement erases an expenditure recorded earlier.",
+          "followups": [
+            "How does the water fund record the $8,000?",
+            "What would each item look like government-wide?",
+            "What if the water fund charged double its normal rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides whether a fund seems to have earned, spent, borrowed, or been given money. Call a subsidy a loan, and the General Fund shows a receivable that nobody intends to pay, so its fund balance is overstated. Call a loan a transfer, and a utility looks as if it was given cash that it must in fact repay.\n\nIt affects what services seem to cost, too. If a repayment for supplies were booked as revenue, both funds would show the same spending, and the city would appear to have bought the supplies twice. Residents watching the budget would be arguing over money that was never spent.",
+          "followups": [
+            "What does \"reciprocal\" mean here?",
+            "What do the notes disclose about interfund activity?",
+            "Where does a payment in lieu of taxes fit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-plain": 1,
+        "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-example": 1,
+        "bar-interfund-activity-and-transfers.four-kinds-of-interfund-activity.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-interfund-activity-and-transfers.loan-not-expected-to-be-repaid",
+      "hash": "04e943e2e319",
+      "answers": [
+        {
+          "id": "bar-interfund-activity-and-transfers.loan-not-expected-to-be-repaid.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Calling something a loan does not make it one. A loan is money you expect to get back. If everyone knows that the transit fund will not be able to repay $60,000 any time soon, the General Fund has in effect given it that money.\n\nSo the books say so. The $60,000 is shown as a transfer, which is the word for help with no repayment expected. The $30,000 that will be repaid stays a loan, and the General Fund keeps a claim for it.\n\nWhat matters is what is likely to happen, not what the paperwork is titled.",
+          "followups": [
+            "How is the other $30,000 reported government-wide?",
+            "What if only $20,000 were doubtful?",
+            "How does this change the General Fund's fund balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.loan-not-expected-to-be-repaid.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Split the loan by what is expected to come back:** $90,000 - $60,000 = $30,000.\n2. **Keep the collectible part as a loan.** The General Fund reports $30,000 due from the transit fund.\n3. **Report the rest as a transfer.** For the General Fund it is an other financing use of $60,000.\n\nSeen as one entry in the General Fund:\n\n```journal\nDr. Due from Transit Fund[a] 30,000\nDr. Transfer Out to Transit Fund[ofu] 60,000\nCr. Cash[a] 90,000\n```\n\nThe usual slip is to treat the $60,000 like a bad debt from an outside customer and charge it to expenditures. Money passed between two funds of the same government is a transfer.",
+          "followups": [
+            "What does the transit fund record?",
+            "How is each part shown government-wide?",
+            "What if all $90,000 were due in three years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.loan-not-expected-to-be-repaid.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave the full $90,000 as a receivable, and the General Fund's fund balance is $60,000 too high. A council might budget that $60,000 for next year, waiting for a repayment that will not come.\n\nIt would also hide a policy decision. A city that covers its bus system's losses year after year is subsidizing it. If the money is always called a loan, voters never see the subsidy, and the transit fund's statements carry a growing debt that it cannot pay. Reporting the transfer brings the real cost of the buses into the open, where the council has to defend it.",
+          "followups": [
+            "What do the notes say about slow interfund balances?",
+            "When is an interfund loan called an advance?",
+            "Is a yearly transit subsidy a routine transfer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-interfund-activity-and-transfers.loan-not-expected-to-be-repaid.card-plain": 1,
+        "bar-interfund-activity-and-transfers.loan-not-expected-to-be-repaid.card-steps": 1,
+        "bar-interfund-activity-and-transfers.loan-not-expected-to-be-repaid.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-interfund-activity-and-transfers.interfund-loan-entries",
+      "hash": "a93b59edc85a",
+      "answers": [
+        {
+          "id": "bar-interfund-activity-and-transfers.interfund-loan-entries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Moving money from your left pocket to your right does not make you richer or poorer. The left pocket holds an IOU, and the right pocket owes one.\n\nHere the General Fund has $80,000 less cash and an $80,000 claim on the parking fund. The parking fund has the cash and the debt. Neither has earned or spent anything, so neither shows revenue or spending.\n\n\"Due from\" and \"due to\" are just the names used when the borrower and the lender belong to the same government.",
+          "followups": [
+            "What entries are made when the loan is repaid?",
+            "What changes if the loan is for five years?",
+            "How does this loan appear government-wide?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.interfund-loan-entries.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala City's General Fund lends its capital projects fund $300,000, to be repaid over three years. Because it is long-term, both funds call it an advance.\n\nGeneral Fund:\n\n```journal\nDr. Advance to Capital Projects Fund[a] 300,000\nCr. Cash[a] 300,000\n```\n\nCapital projects fund:\n\n```journal\nDr. Cash[a] 300,000\nCr. Advance from General Fund[l] 300,000\n```\n\nFund balance does not change in either fund. In the General Fund, though, $300,000 of it becomes nonspendable, because the money is out on loan, unless the repayments are already restricted, committed, or assigned to something.",
+          "followups": [
+            "What if the capital projects fund had sold bonds instead?",
+            "What if part of the loan will not be repaid?",
+            "What happens to nonspendable as the loan is repaid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.interfund-loan-entries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the parking fund booked the $80,000 as revenue, it would look like a good year for parking, and the city might put off a rate increase that it needs. The General Fund would show $80,000 of spending on nothing, and next year's repayment would look like a windfall.\n\nKeeping it on the balance sheet also keeps the pressure on. The debt stays visible until it is paid, so nobody can forget that the utility owes the General Fund. That is important to taxpayers, whose money was lent to a service that is supposed to pay for itself through its own charges.",
+          "followups": [
+            "What if the parking fund cannot repay?",
+            "What do the notes disclose about interfund balances?",
+            "Does the loan affect the change in net position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-interfund-activity-and-transfers.interfund-loan-entries.card-plain": 1,
+        "bar-interfund-activity-and-transfers.interfund-loan-entries.card-example": 1,
+        "bar-interfund-activity-and-transfers.interfund-loan-entries.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-interfund-activity-and-transfers.interfund-services-entries",
+      "hash": "0c29a896814a",
+      "answers": [
+        {
+          "id": "bar-interfund-activity-and-transfers.interfund-services-entries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The city's electric utility sells power to anyone who plugs in, and City Hall is one of its customers. It sends the same bill at the same rates as it would to a shop across the street.\n\nSo the utility records a sale, and the General Fund records the cost of the power it used, much as if the bill had come from a private company.\n\nIt is different from handing money over. The General Fund got something worth $40,000, and the utility gave up something worth $40,000. That fair trade is what makes it a service and not a transfer.",
+          "followups": [
+            "What entries are made when the bill is paid?",
+            "Is the sale eliminated government-wide?",
+            "What if the utility charged far more than its normal rates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.interfund-services-entries.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda City's Airport Fund, an enterprise fund, pays the General Fund $70,000 for police officers posted at the airport. The price is what a comparable security service would cost.\n\nAirport Fund:\n\n```journal\nDr. Security Expense[x] 70,000\nCr. Cash[a] 70,000\n```\n\nGeneral Fund:\n\n```journal\nDr. Cash[a] 70,000\nCr. Charges for Services[r] 70,000\n```\n\nThe buyer this time is an enterprise fund, so its cost is an **expense**, not an expenditure. If the council had set the payment at $200,000 simply to help balance the General Fund's budget, with no relation to the service, it would be a transfer.",
+          "followups": [
+            "Would an internal service fund record this the same way?",
+            "How does this appear in the statement of activities?",
+            "What is a payment in lieu of taxes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.interfund-services-entries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A utility that gives City Hall free power has to recover the cost from somebody, and that somebody is every household on the system. Billing the city at standard rates keeps electric customers from quietly paying for the mayor's lights.\n\nIt keeps departments honest as well. A police station that never sees an electric bill has no reason to turn anything off, and the reported cost of public safety is too low. If the sale were recorded as a transfer instead, the utility's revenue would look smaller than its sales, and its rates might be raised without cause.",
+          "followups": [
+            "How are the unpaid $40,000 shown government-wide?",
+            "Which interfund billings are eliminated?",
+            "Does the utility's revenue include sales to other funds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-interfund-activity-and-transfers.interfund-services-entries.card-plain": 1,
+        "bar-interfund-activity-and-transfers.interfund-services-entries.card-example": 1,
+        "bar-interfund-activity-and-transfers.interfund-services-entries.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-interfund-activity-and-transfers.transfer-in-governmental-funds",
+      "hash": "7fce00a311ab",
+      "answers": [
+        {
+          "id": "bar-interfund-activity-and-transfers.transfer-in-governmental-funds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The General Fund collects the taxes, and the debt service fund pays the bondholders. So the General Fund passes money across, with nothing coming back and nothing owed.\n\nFor the General Fund this is not spending, since no salary was paid and no goods arrived. For the debt service fund it is not income, since no taxpayer paid it. The city as a whole has just what it had before.\n\nThat is why both amounts sit in a separate section below revenues and expenditures. Readers can see what each fund took in and spent before the city moved money around.",
+          "followups": [
+            "Where does the bond payment itself appear?",
+            "What happens to this transfer government-wide?",
+            "Are nonroutine transfers reported differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.transfer-in-governmental-funds.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City's General Fund has revenues of $5,000,000 and expenditures of $4,700,000. It transfers $400,000 to a capital projects fund for a new fire station.\n\n| General Fund | Amount |\n|---|---:|\n| Revenues | $5,000,000 |\n| Expenditures | ($4,700,000) |\n| Excess of revenues over expenditures | $300,000 |\n| Transfers out | ($400,000) |\n| Net change in fund balance | ($100,000) |\n\nThe first subtotal shows that taxes more than covered operations. The drop in fund balance came from a choice to help pay for the station. The capital projects fund reports the $400,000 as a transfer in, an other financing source, not as revenue.",
+          "followups": [
+            "What if the money had to be repaid?",
+            "What entries does each fund make?",
+            "What if the transfer went to the bus system instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.transfer-in-governmental-funds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose transfers counted as revenue. Send $150,000 from the General Fund to the debt service fund, then on to a third fund, and the city would seem to have collected $300,000 more than it did. A government could inflate its size just by moving its own money around.\n\nKeeping transfers below the line also reveals dependence. If a fund ends each year with a small surplus only because of a large transfer in, readers can see that the General Fund is holding it up. A council planning to cut that transfer needs to know what would happen to the fund without it.",
+          "followups": [
+            "What must the notes say about significant transfers?",
+            "How do transfers differ from reimbursements?",
+            "Does a transfer change total governmental fund balances?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-interfund-activity-and-transfers.transfer-in-governmental-funds.card-plain": 1,
+        "bar-interfund-activity-and-transfers.transfer-in-governmental-funds.card-example": 1,
+        "bar-interfund-activity-and-transfers.transfer-in-governmental-funds.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-interfund-activity-and-transfers.transfer-in-proprietary-fund",
+      "hash": "272ddbceacc6",
+      "answers": [
+        {
+          "id": "bar-interfund-activity-and-transfers.transfer-in-proprietary-fund.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An enterprise fund is run like a business: it charges customers and tries to cover its costs. When the General Fund sends it money, that money did not come from customers. It lets the fund charge less than it otherwise would, and that is what a subsidy is.\n\nSo it is labeled as one and kept below operating income, where it cannot be mistaken for earnings from fares or fees. Money that may be spent only on buildings or equipment does not help with running costs, so it is listed separately.\n\n\"Other financing source\" belongs to the governmental funds. An enterprise fund does not use that section at all.",
+          "followups": [
+            "How does the General Fund report the same transfer?",
+            "What if the enterprise fund sends money out?",
+            "Is the subsidy included in operating income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.transfer-in-proprietary-fund.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak City's General Fund sends its transit system, an enterprise fund, two amounts:\n\n- **$250,000** to help keep fares low. The Transit Fund reports it as a **noncapital subsidy**, below its operating loss.\n- **$600,000** restricted to buying new buses. It goes among the Transit Fund's **other nonoperating revenues**.\n\nIf fares are $900,000 and operating expenses $1,200,000, the operating loss is $300,000. After the subsidy, the loss is $300,000 - $250,000 = $50,000.\n\nThe General Fund does not make this distinction. It reports $250,000 + $600,000 = $850,000 of transfers out, an other financing use.",
+          "followups": [
+            "What entry does the Transit Fund make?",
+            "Where do these transfers appear government-wide?",
+            "What if the subsidy exceeded the operating loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.transfer-in-proprietary-fund.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A bus system that loses $300,000 on operations and receives a $250,000 subsidy is not nearly breaking even on fares. If the subsidy were mixed into operating revenue, riders and voters could think that it was, and might see no reason to talk about fares, routes, or taxes.\n\nShowing the subsidy on its own tells the council what it costs taxpayers to keep the service at its present price. Mixing in money meant for buses would confuse them the other way: in the year of a big purchase the system would seem awash in operating support that it cannot use to pay a driver.",
+          "followups": [
+            "Which GASB statement brought in noncapital subsidies?",
+            "Is a utility's payment to the General Fund a subsidy?",
+            "How is a loan from the General Fund different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-interfund-activity-and-transfers.transfer-in-proprietary-fund.card-plain": 1,
+        "bar-interfund-activity-and-transfers.transfer-in-proprietary-fund.card-example": 1,
+        "bar-interfund-activity-and-transfers.transfer-in-proprietary-fund.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-interfund-activity-and-transfers.reimbursement-entry",
+      "hash": "094bc2630785",
+      "answers": [
+        {
+          "id": "bar-interfund-activity-and-transfers.reimbursement-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You pay for a friend's lunch because they left their wallet at home, and the next day they pay you back. You did not earn anything, and you did not spend anything on lunch in the end. Your friend did.\n\nThe General Fund stood in for the special revenue fund in the same way. When the money comes back, it erases the spending from its own books, and the special revenue fund puts that spending on its books.\n\nIf the General Fund called the money revenue, it would look as if the city had earned $12,000 by paying itself.",
+          "followups": [
+            "How is this different from a transfer?",
+            "What if the repayment comes next year?",
+            "Is anything eliminated government-wide?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.reimbursement-entry.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar City's General Fund pays a $20,000 consulting bill. The study was for the Street Fund, a special revenue fund, which pays the money back.\n\nGeneral Fund:\n\n```journal\nDr. Cash[a] 20,000\nCr. Expenditures[xp] 20,000\n```\n\nStreet Fund:\n\n```journal\nDr. Expenditures[xp] 20,000\nCr. Cash[a] 20,000\n```\n\nAcross both funds, expenditures total $20,000, which is what the consultant received. Had the city used transfers instead, the total would still be $20,000, but it would sit in the General Fund, and nobody looking at the Street Fund would see that it had paid for a study.",
+          "followups": [
+            "What if the Street Fund were an enterprise fund?",
+            "What if the Street Fund repaid only half?",
+            "Why is there no due to or due from here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.reimbursement-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Costs have to land in the fund that is meant to bear them. A special revenue fund often holds money that a state or a tax law reserves for one purpose. If its supplies stay in the General Fund's books, general taxpayers seem to be paying for the program, and the restricted money looks unspent.\n\nThe grantor may then ask why nothing has been done with its grant. Booking the $12,000 as revenue makes it worse: the city's total revenues and total expenditures are both $12,000 too high, and a department that did nothing but pay a bill early appears to have brought in money.",
+          "followups": [
+            "What would a transfer look like instead?",
+            "Is a reimbursement reciprocal or nonreciprocal?",
+            "What if the special revenue fund never paid it back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-interfund-activity-and-transfers.reimbursement-entry.card-plain": 1,
+        "bar-interfund-activity-and-transfers.reimbursement-entry.card-example": 1,
+        "bar-interfund-activity-and-transfers.reimbursement-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-interfund-activity-and-transfers.loans-and-transfers-government-wide",
+      "hash": "8bb11a37c687",
+      "answers": [
+        {
+          "id": "bar-interfund-activity-and-transfers.loans-and-transfers-government-wide.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The government-wide statements have two main boxes: activities paid for by taxes, and activities run like businesses. If money moved between two funds inside the same box, nothing changed for the box, so the item is wiped out.\n\nIf money crossed from one box to the other, wiping it out would leave both boxes wrong. One really is owed the money, and the other really owes it. So both sides stay, one plus and one minus.\n\nAdd the two boxes together, and the plus and minus cancel. The government as a whole cannot owe money to itself or make itself richer by moving cash.",
+          "followups": [
+            "Which column does an internal service fund go in?",
+            "Are interfund services treated the same way?",
+            "What does the elimination entry look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.loans-and-transfers-government-wide.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly County's General Fund does four things during the year:\n\n| General Fund activity | Government-wide |\n|---|---|\n| Lends $30,000 to the library special revenue fund | Eliminated |\n| Lends $50,000 to the golf enterprise fund | Internal balances: $50,000 governmental, ($50,000) business-type |\n| Transfers $200,000 to the debt service fund | Eliminated |\n| Transfers $120,000 to the airport enterprise fund | Transfers: ($120,000) governmental, $120,000 business-type |\n\nThe library and debt service funds are governmental, so those two items never leave the column. The golf and airport items cross into business-type activities and are reported, and the total column shows zero for each.",
+          "followups": [
+            "What if the golf fund had also billed the county?",
+            "How does the airport fund report its $120,000?",
+            "Which column would a utility garage belong in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.loans-and-transfers-government-wide.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave everything in, and a city's assets are inflated by IOUs from itself. A government with $10,000,000 of loans among its own funds would look $10,000,000 larger on both sides of its balance sheet, and a lender might count money that no outsider owes it.\n\nTake everything out, and something useful disappears. The internal balances line tells taxpayers that the water utility owes the General Fund money. The transfers line tells them how much of their taxes went to keep the airport open. Erase those, and subsidies between taxpayers and customers become invisible.",
+          "followups": [
+            "Do these lines change total net position?",
+            "How do several loans net into one internal balance?",
+            "What happens to transfers between two enterprise funds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-interfund-activity-and-transfers.loans-and-transfers-government-wide.card-plain": 1,
+        "bar-interfund-activity-and-transfers.loans-and-transfers-government-wide.card-example": 1,
+        "bar-interfund-activity-and-transfers.loans-and-transfers-government-wide.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-interfund-activity-and-transfers.interfund-services-government-wide",
+      "hash": "fa829c46b272",
+      "answers": [
+        {
+          "id": "bar-interfund-activity-and-transfers.interfund-services-government-wide.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Loans and transfers between a city's funds are just money changing pockets. This is different. The police used real water, and the utility had to pump and treat it. If the city had no water department, the police would be paying a private company the same amount.\n\nSo the cost stays in the police column and the sale stays in the utility's. Taking them out would make policing look cheaper than it is.\n\nA city garage's bills are removed because the garage's own costs are already in the same column. Keep both, and the same repair is counted twice.",
+          "followups": [
+            "What if the garage mainly served the utilities?",
+            "How is the garage's profit handled?",
+            "What if the bill were unpaid at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.interfund-services-government-wide.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City's police department receives two bills this year.\n\n**Water Fund, $15,000 at standard rates.** Not eliminated. Government-wide, public safety shows $15,000 of expense, and business-type activities show $15,000 of charges for services.\n\n**City garage, $40,000.** The garage is an internal service fund that mainly serves governmental departments, so its mechanics, parts, and depreciation are already in governmental activities. The $40,000 billing is eliminated. If the garage's costs also came to $40,000, public safety ends up with exactly those costs, counted once.\n\nWithout the elimination, governmental activities would report $80,000 for $40,000 of repairs.",
+          "followups": [
+            "What if the garage billed $45,000 for the same repairs?",
+            "Which column holds the Water Fund's costs?",
+            "How does the fund-level entry for water look?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-interfund-activity-and-transfers.interfund-services-government-wide.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The statement of activities exists to show what each service costs. Strip out the water bill, and public safety's cost is too low while the utility seems to serve fewer customers than it does. Someone comparing the utility's revenue with its costs might decide that rates must go up, when City Hall and the police station simply dropped out of the sales figures.\n\nMiss the exception, and the error runs the other way. Governmental activities would report the garage's costs twice, services would look far more expensive than they are, and a council could cut a program because of a cost that existed only on paper.",
+          "followups": [
+            "Are services between two enterprise funds eliminated?",
+            "What makes a price equivalent to an external price?",
+            "How do interfund loans differ here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-interfund-activity-and-transfers.interfund-services-government-wide.card-plain": 1,
+        "bar-interfund-activity-and-transfers.interfund-services-government-wide.card-example": 1,
+        "bar-interfund-activity-and-transfers.interfund-services-government-wide.card-matters": 1
+      }
+    }
+  ]
+}

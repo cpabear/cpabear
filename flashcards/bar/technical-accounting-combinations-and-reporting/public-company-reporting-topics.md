@@ -6,7 +6,7 @@ chapter: bar-public-company-reporting-topics
 title: Regulation S-X vs. Regulation S-K
 section: regulation-s-x-the-financial-statements
 
-What does each of the SEC's Regulation S-X and Regulation S-K govern in a public company's filings?
+Regulation S-X vs. Regulation S-K
 
 ???
 
@@ -19,7 +19,7 @@ S-X governs the numbers, and S-K the words.
 title: Periods in an annual SEC filing
 section: regulation-s-x-the-financial-statements
 
-In an annual SEC filing, how many years does a public company present of each financial statement, and what may a smaller reporting company do instead?
+Annual SEC filing: years of each financial statement
 
 ???
 
@@ -32,7 +32,7 @@ A smaller reporting company may present **two years of each**.
 title: Assurance on interim statements
 section: interim-financial-statements-article-10
 
-What must an independent accountant do with the interim financial statements before a public company files its Form 10-Q?
+Form 10-Q: accountant's work on the interim statements
 
 ???
 
@@ -42,7 +42,7 @@ What must an independent accountant do with the interim financial statements bef
 title: Balance sheets in a Form 10-Q
 section: interim-financial-statements-article-10
 
-A calendar-year public company files its Form 10-Q for the quarter ended June 30, Year 2. As of which two dates does it present balance sheets?
+Form 10-Q for June 30, Year 2, calendar-year company: balance sheet dates?
 
 ???
 
@@ -52,7 +52,7 @@ A calendar-year public company files its Form 10-Q for the quarter ended June 30
 title: Income and cash flow periods in a 10-Q
 section: interim-financial-statements-article-10
 
-In a Form 10-Q, which periods do the income statement and the statement of cash flows cover?
+Form 10-Q periods: income statement vs. cash flows
 
 ???
 
@@ -61,23 +61,25 @@ In a Form 10-Q, which periods do the income statement and the statement of cash 
 
 Each is shown with the same period of the preceding year.
 
-## regulation-s-k-cybersecurity
-title: Cybersecurity disclosures
+## s-x-or-s-k
+title: Sorting SEC topics
 section: regulation-s-k-everything-around-the-financial-statements
 
-What does Regulation S-K require a public company to disclose each year about cybersecurity, and where is a material cybersecurity incident reported?
+Risk factors, auditor independence, legal proceedings: Regulation S-X or S-K?
 
 ???
 
-**Annually, on Form 10-K:** its processes for assessing and managing cybersecurity risks, the board's oversight, and management's role.
+- **Risk factors: S-K**
+- **Auditor independence: S-X**, which covers accountants' reports as well as the statements
+- **Legal proceedings: S-K**
 
-**A material incident:** on **Form 8-K**.
+Cybersecurity, market risk, and executive compensation are S-K topics too.
 
 ## mda-content
 title: Main topics of MD&A
 section: mda-item-303
 
-What three main areas does management's discussion and analysis (MD&A) in an SEC filing cover?
+MD&A: three main areas
 
 ???
 
@@ -91,7 +93,7 @@ Its emphasis is on known trends, events, and uncertainties reasonably likely to 
 title: Critical accounting estimates
 section: mda-item-303
 
-What two features make an estimate a critical accounting estimate in SEC MD&A?
+Critical accounting estimate in MD&A: two features
 
 ???
 
@@ -100,11 +102,23 @@ What two features make an estimate a critical accounting estimate in SEC MD&A?
 
 MD&A explains why the estimate is uncertain and how sensitive it is.
 
+## xbrl-purpose
+title: Purpose of XBRL
+section: xbrl
+
+XBRL: what it is and its purpose
+
+???
+
+An open, XML-based standard for **tagging** business and financial data so that **software can read it**.
+
+It makes data easier to find, **compare across companies**, and analyze, with less rekeying by hand.
+
 ## inline-xbrl
 title: Inline XBRL
 section: xbrl
 
-What is Inline XBRL, and what does it replace?
+Inline XBRL: what it is and replaces
 
 ???
 
@@ -116,7 +130,7 @@ The SEC requires it for the financial statements, notes, and cover page.
 title: XBRL taxonomy and extensions
 section: xbrl
 
-In XBRL, what is a taxonomy, who maintains the one for U.S. GAAP, and when may a company create an extension element?
+XBRL taxonomy
 
 ???
 
@@ -128,31 +142,17 @@ A company may create an extension element **only when no standard element fits**
 title: XBRL and the auditor
 section: xbrl
 
-Does the auditor's opinion on a public company's financial statements cover the XBRL tagging?
+Does the auditor's opinion cover XBRL tagging?
 
 ???
 
 **No.** The opinion covers the financial statements themselves, not the tags.
 
-## xbrl-context
-title: XBRL fact and context
-section: facts-contexts-and-period-types
-
-Two amounts in a filing carry the same Revenues element. What three things in an XBRL fact's context tell software how they differ?
-
-???
-
-1. The reporting **entity**
-2. The **period**
-3. Any **dimension members**, such as a segment
-
-A numeric fact also has a unit, such as U.S. dollars or shares.
-
 ## xbrl-period-type
 title: Instant vs. duration
 section: facts-contexts-and-period-types
 
-In XBRL, which period type goes with each of these: total assets, net income, and the ending cash balance on the statement of cash flows?
+XBRL period type: total assets, net income, ending cash balance
 
 ???
 
@@ -162,11 +162,23 @@ In XBRL, which period type goes with each of these: total assets, net income, an
 
 The period type follows what the amount measures (a point in time or a span of time), not which statement shows it.
 
+## codm
+title: Chief operating decision maker
+section: the-management-approach
+
+Chief operating decision maker (CODM)
+
+???
+
+The person or group that **allocates resources and assesses performance**, often the CEO or an executive committee.
+
+It is a function, not a title. The company discloses the CODM's title and position, and how the CODM uses the segment profit measures.
+
 ## operating-segment-characteristics
 title: Operating segment characteristics
 section: the-management-approach
 
-What three characteristics make a component of a public entity an operating segment?
+Operating segment: three characteristics
 
 ???
 
@@ -178,7 +190,7 @@ What three characteristics make a component of a public entity an operating segm
 title: Judging operating segments
 section: the-management-approach
 
-The CODM regularly reviews discrete results for each of these: (1) corporate headquarters, which earns no revenue, (2) a start-up unit with no revenue yet, and (3) a plant that sells only to other segments. Which can be operating segments?
+Operating segments: (1) headquarters, (2) start-up with no revenue yet, (3) plant selling only to other segments?
 
 ???
 
@@ -188,7 +200,7 @@ The CODM regularly reviews discrete results for each of these: (1) corporate hea
 title: Aggregating operating segments
 section: aggregation
 
-Before the 10% tests, two operating segments with similar economic characteristics may be aggregated if they are similar in **each** of which five areas?
+Aggregating operating segments: five areas of similarity
 
 ???
 
@@ -204,7 +216,7 @@ Aggregation must also be consistent with the objective of segment reporting.
 title: Three 10% segment tests
 section: the-quantitative-tests
 
-An operating segment is reportable if it meets any one of three 10% tests. What is each compared with?
+Three 10% segment tests: what each is compared with
 
 ???
 
@@ -212,11 +224,27 @@ An operating segment is reportable if it meets any one of three 10% tests. What 
 2. **Profit or loss** (absolute amount): the **greater** of total profits of the profitable segments or total losses of the loss segments.
 3. **Assets:** combined assets of all operating segments.
 
+## segment-revenue-test-computation
+title: Segment revenue test computation
+section: the-quantitative-tests
+
+Consolidated revenue \$900,000, intersegment sales \$100,000. A segment sells \$70,000 outside and \$35,000 to other segments.
+
+Revenue test met?
+
+???
+
+**Yes.** Its revenue is \$105,000, and the threshold is 10% × \$1,000,000 = \$100,000.
+
+**Intersegment sales count on both sides:** in the segment's revenue and in the combined revenue of all operating segments.
+
 ## segment-profit-test-computation
 title: Segment profit or loss threshold
 section: the-quantitative-tests
 
-Polar Co.'s four segments report profits of \$300,000 and \$100,000 and losses of \$450,000 and \$42,000. What is the threshold for the 10% profit or loss test, and does the \$42,000 loss segment meet it?
+Segment profits \$300,000, \$100,000; losses \$450,000, \$42,000.
+
+10% profit or loss threshold, and does the \$42,000 segment meet it?
 
 ???
 
@@ -227,8 +255,9 @@ Never use the net amount (here, a \$92,000 loss) as the base.
 ## segment-seventy-five-percent-test
 title: 75% segment test
 section: the-quantitative-tests
+calculation: no
 
-Which segments and which revenue go into the 75% test, and what happens if it is not met?
+75% segment test: what counts, and what if it is not met?
 
 ???
 
@@ -236,11 +265,23 @@ The **external** revenue of the **reportable** segments must total at least 75% 
 
 Intersegment sales count in the 10% revenue test but not here.
 
+## seventy-five-percent-computation
+title: 75% segment test computation
+section: the-quantitative-tests
+
+Consolidated revenue \$800,000. Reportable segments: external sales \$580,000, intersegment \$60,000.
+
+75% test met?
+
+???
+
+**No.** Only external revenue counts: \$580,000 ÷ \$800,000 = 72.5%. The threshold is \$600,000, so the company must report at least one more segment.
+
 ## combining-small-segments
 title: Combining segments below the thresholds
 section: segments-that-fall-below-the-thresholds
 
-Two operating segments each fail all three 10% tests. They have similar economic characteristics. How many of the five aggregation criteria must they share to be combined into one reportable segment?
+Combining segments that fail every 10% test: how many of five criteria?
 
 ???
 
@@ -250,7 +291,7 @@ A **majority** (three of the five). That is looser than ordinary aggregation, wh
 title: Segment that drops below the tests
 section: changes-in-reportable-segments
 
-A segment was reportable last year but meets none of the 10% tests this year. When must the company keep reporting it separately?
+Reportable last year, fails the 10% tests now: when still reported?
 
 ???
 
@@ -260,7 +301,7 @@ When management judges it to be of **continuing significance**.
 title: Newly reportable segment
 section: changes-in-reportable-segments
 
-A segment meets a 10% test for the first time this year. What does the company do with the prior-year segment data it presents for comparison?
+Newly reportable segment: what about prior-year data?
 
 ???
 
@@ -270,7 +311,7 @@ It **restates** the data to show that segment separately, even though the segmen
 title: Segment expense disclosures
 section: updated-requirements-asu-2023-07
 
-Which segment expenses must a public entity disclose for each reportable segment, and what goes in "other segment items"?
+Reportable segment: expenses to disclose
 
 ???
 
@@ -278,21 +319,47 @@ Which segment expenses must a public entity disclose for each reportable segment
 
 **Other segment items** are the difference between segment revenue, less those significant expenses, and segment profit or loss, with a description of what they include.
 
+## other-segment-items-computation
+title: Other segment items computation
+section: updated-requirements-asu-2023-07
+
+Segment revenue \$700,000, profit \$180,000. CODM regularly sees wages \$300,000 and freight \$140,000.
+
+Other segment items?
+
+???
+
+**\$80,000:** \$700,000 - \$300,000 - \$140,000 - \$180,000.
+
+It is whatever lies between revenue less the significant segment expenses and segment profit. The company also describes what it includes.
+
 ## single-segment-entity
 title: Entity with one reportable segment
 section: updated-requirements-asu-2023-07
 
-A public entity has only one reportable segment. Which segment disclosures must it provide?
+Only one reportable segment: which segment disclosures?
 
 ???
 
 **All of them**, including significant segment expenses and other segment items. Having a single segment is no exemption.
 
+## entity-wide-disclosures
+title: Entity-wide disclosures
+section: the-full-set-of-disclosures
+
+Segment note: three entity-wide disclosures
+
+???
+
+1. Revenue by **product or service**
+2. Revenue and long-lived assets by **geographic area**
+3. **Major customers**
+
 ## major-customer
 title: Major customer disclosure
 section: the-full-set-of-disclosures
 
-At what level of revenue is a customer a major customer in segment reporting, and what must the company disclose?
+Major customer: revenue threshold
 
 ???
 
@@ -304,8 +371,23 @@ Entities under common control count as one customer, as does the federal governm
 title: Basis of segment amounts
 section: measuring-and-reconciling-segment-amounts
 
-The CODM reviews a segment's inventory at FIFO, but the consolidated balance sheet uses LIFO. Which amount does the segment note report?
+CODM sees FIFO, consolidation uses LIFO: segment note reports which?
 
 ???
 
 **FIFO.** Each segment amount is the measure reported to the CODM, even when it differs from the consolidated statements. The reconciliation to consolidated totals explains the difference.
+
+## segment-reconciliations
+title: Segment reconciliations
+section: measuring-and-reconciling-segment-amounts
+
+Segment totals: reconciled to which consolidated amounts?
+
+???
+
+1. Revenue
+2. Income **before income taxes**
+3. Assets
+4. Every other significant item disclosed
+
+Significant reconciling items, such as unallocated corporate expenses, are identified and described.

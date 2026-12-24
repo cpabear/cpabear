@@ -40,7 +40,7 @@ export const simulations: TbsQuestion[] = [
 ```
 
 - **ID.** `TBS-<SECTION>-<five digits>`, from the range you were given. Never reuse one.
-- **title.** A few words on what the task is about: "Lessee accounting: finance lease schedule". The exam screen does not show it; it heads the task in the CPA Bear view and names it in the exam's Overview.
+- **title.** A few words on what the task is about: "Lessee accounting: finance lease schedule". The exam screen does not show it; it heads the task in the study view and names it in the exam's Overview.
 - **blueprint.** The area, group and topic code from the section's research note, such as `II-B` or `I-A-5`, for the topic that most of the scored responses test. Where the Blueprint has topics under a group, use the topic: a group code is right only for a group with no topics.
 - **skill.** `Application` or `Analysis` (AUD may use `Evaluation`), and one the Blueprint lists for the code: the skill of the representative task that most of the points test. Simulations test the higher skill levels, so a topic whose tasks are all Remembering and Understanding is not one to write for while another topic covers the content. `blueprint-skills.ts` holds the skills each code lists, and the tests fail on a code it does not have or a skill the code does not list. The few simulations kept on a Remembering and Understanding topic that no other topic covers are listed there, each with its reason, in `SKILL_EXCEPTIONS`.
 - **reference.** The URL of the textbook chapter that teaches the topic, such as `/far/assets/inventory`. It decides which chapter the simulation is picked with, and the build fails when there is no such chapter.

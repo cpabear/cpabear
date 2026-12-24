@@ -1,5 +1,6 @@
 ---
 uid: aud-auditing-debt-and-equity
+description: "Auditing debt, covenants, equity, and payroll: the key assertions, controls, and audit procedures. Free AUD chapter with practice questions."
 ---
 
 # Auditing Debt and Equity

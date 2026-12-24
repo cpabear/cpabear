@@ -6,7 +6,7 @@ chapter: aud-sampling-for-tests-of-controls
 title: Missing approval, correct amount
 section: how-attribute-sampling-works
 
-A sampled payment lacks the required approval, but the amount is right and the vendor is real. Is it a deviation?
+Approval missing, amount right: a deviation?
 
 ???
 
@@ -16,30 +16,18 @@ A sampled payment lacks the required approval, but the amount is right and the v
 title: Controls tested without sampling
 section: how-attribute-sampling-works
 
-How does the auditor test an automated control, and a control that leaves no documents, such as segregation of duties, if not by sampling?
+Testing automated vs. undocumented controls
 
 ???
 
 - **Automated control:** usually test one or a few instances, and rely on effective IT general controls for the rest.
 - **No documentary trail:** use observation and inquiry.
 
-## one-sample-many-attributes
-title: One sample for several controls
-section: testing-several-attributes-with-one-sample
-
-One sample of vouchers will test three controls, which call for 60, 90, and 45 items. How many vouchers must it have, and how are the results evaluated?
-
-???
-
-**90**, the largest size any attribute requires.
-
-The auditor evaluates each attribute **separately**, with its own deviation rate, upper deviation rate, and tolerable rate. One attribute can pass while another fails.
-
 ## population-covers-the-period
 title: Period covered by the population
 section: defining-the-population-and-sampling-unit
 
-The auditor plans to rely on a control for the whole year but samples only documents from January through September. What must the auditor do?
+Control sampled through September, relied on all year: what else?
 
 ???
 
@@ -47,24 +35,11 @@ The auditor plans to rely on a control for the whole year but samples only docum
 
 The population must include every item subject to the control during the period of planned reliance.
 
-## sampling-unit-daily-review
-title: Sampling unit for a daily control
-section: defining-the-population-and-sampling-unit
-
-A supervisor reviews the cash receipts reconciliation each business day. What are the population and the sampling unit for a test of the review?
-
-???
-
-- **Population:** all business days during the year
-- **Sampling unit:** one day's reconciliation
-
-The unit matches the way the control operates, so it is not an individual receipt.
-
 ## control-changes-midyear
 title: Control replaced during the year
 section: when-the-control-changes-during-the-period
 
-On July 1, Polar Inc. replaced a manual approval with an automated one. How does the auditor test approval if it plans to rely on it for the whole year?
+Approval automated on July 1: how to test the full year?
 
 ???
 
@@ -79,7 +54,7 @@ Results from one control cannot stand in for the other.
 title: Tolerable deviation rate
 section: tolerable-deviation-rate
 
-What is the tolerable deviation rate, and how does planned reliance on the control affect it?
+Tolerable deviation rate
 
 ???
 
@@ -91,7 +66,7 @@ The more the auditor plans to rely on the control, the **lower** the tolerable r
 title: Sample size factors for controls
 section: factors-that-drive-sample-size
 
-In attribute sampling, what happens to the sample size when each of these rises: the confidence level, the tolerable deviation rate, and the expected deviation rate?
+Attribute sampling: sample size as three factors rise
 
 ???
 
@@ -105,7 +80,7 @@ Only the tolerable rate moves in the opposite direction.
 title: Effect of population size
 section: factors-that-drive-sample-size
 
-A client's purchase orders double from 20,000 to 40,000, and nothing else changes. What happens to the sample size for a test of controls?
+Population doubles: effect on attribute sample size
 
 ???
 
@@ -115,30 +90,44 @@ A client's purchase orders double from 20,000 to 40,000, and nothing else change
 title: Expected rate above the tolerable rate
 section: factors-that-drive-sample-size
 
-The auditor expects a deviation rate at or above the tolerable rate. Should the auditor test the control?
+Expected deviations above tolerable: test the control?
 
 ???
 
 **No.** The test cannot support reliance, so the auditor assesses control risk at the maximum and does not perform it.
 
+## upper-deviation-rate
+title: Upper deviation rate
+section: step-2-determine-the-upper-deviation-rate
+
+Upper deviation rate: meaning, formula, and use
+
+???
+
+The **highest rate of deviation** the population could have at the chosen confidence level.
+
+It equals the **sample deviation rate + the allowance for sampling risk**.
+
+The auditor relies on the control as planned only if it is **at or below the tolerable rate**.
+
 ## allowance-computation
 title: Computing the allowance for sampling risk
 section: step-2-determine-the-upper-deviation-rate
 
-The auditor finds 3 deviations in a sample of 150. The upper deviation rate from the table is 5.1%. What are the sample deviation rate and the allowance for sampling risk?
+3 deviations in a sample of 150, upper deviation rate 5.1%.
+
+Sample deviation rate, and allowance for sampling risk?
 
 ???
 
 - **Sample deviation rate:** 3 ÷ 150 = **2%**
 - **Allowance for sampling risk:** 5.1% - 2% = **3.1 percentage points**
 
-The upper deviation rate is always the sample rate plus this allowance.
-
 ## zero-deviations
 title: Sample with no deviations
 section: step-2-determine-the-upper-deviation-rate
 
-A sample has no deviations. Is the upper deviation rate zero?
+No sample deviations: is the upper deviation rate zero?
 
 ???
 
@@ -148,7 +137,9 @@ A sample has no deviations. Is the upper deviation rate zero?
 title: Deciding whether to rely
 section: step-3-compare-to-the-tolerable-deviation-rate
 
-A sample of 100 has 3 deviations. The upper deviation rate is 7.6% at 95% confidence, and the tolerable rate is 7%. Can the auditor rely on the control as planned?
+Sample of 100, 3 deviations. Upper deviation rate 7.6% at 95% confidence, tolerable rate 7%.
+
+Rely on the control as planned?
 
 ???
 
@@ -160,7 +151,7 @@ The trap is comparing the 3% sample rate with the tolerable rate. The decision a
 title: Looking beyond the deviation rate
 section: step-4-consider-the-nature-of-the-deviations
 
-The upper deviation rate is below the tolerable rate. What must the auditor still consider before relying on the control?
+Upper deviation rate below tolerable: what else?
 
 ???
 
@@ -168,23 +159,13 @@ The upper deviation rate is below the tolerable rate. What must the auditor stil
 
 A single deviation that points to fraud calls for investigation far beyond what the rate would suggest.
 
-## nonstatistical-yardstick
-title: Judging a nonstatistical control sample
-section: evaluating-a-nonstatistical-sample
-
-A nonstatistical sample has no upper deviation rate. With what does the auditor compare the sample deviation rate instead?
-
-???
-
-The **expected deviation rate** used to plan the sample. If the sample rate exceeds it, the auditor generally does not rely on the control as planned.
-
-Being below the tolerable rate is not enough on its own, because the true rate could be higher than the sample shows.
-
 ## nonstatistical-decision
 title: Nonstatistical sample decision
 section: evaluating-a-nonstatistical-sample
 
-A nonstatistical sample of 50 has 2 deviations. The expected rate was 2%, and the tolerable rate is 8%. Does the auditor rely on the control as planned?
+Nonstatistical sample of 50, 2 deviations. Expected rate 2%, tolerable rate 8%.
+
+Rely on the control as planned?
 
 ???
 
@@ -194,7 +175,7 @@ A nonstatistical sample of 50 has 2 deviations. The expected rate was 2%, and th
 title: Response to a failed control test
 section: when-the-control-fails
 
-The upper deviation rate exceeds the tolerable rate. What four things does the auditor do?
+Upper deviation rate above tolerable: four responses
 
 ???
 
@@ -207,7 +188,7 @@ The upper deviation rate exceeds the tolerable rate. What four things does the a
 title: Extending a failed sample
 section: when-the-control-fails
 
-A sample fails, and the auditor tests more items. How are the results evaluated?
+Failed sample, more items tested: evaluate how?
 
 ???
 
@@ -217,22 +198,10 @@ A sample fails, and the auditor tests more items. How are the results evaluated?
 title: Discovery sampling
 section: discovery-sampling
 
-What is discovery sampling designed to do, and when is it used?
+Discovery sampling
 
 ???
 
 It is attribute sampling designed to find **at least one deviation** if deviations exist at or above a very low (critical) rate.
 
 It is used when the expected rate is near zero and a **single deviation would be significant**, such as an unauthorized wire transfer.
-
-## discovery-sample-clean
-title: Discovery sample with no deviations
-section: sizing-a-discovery-sample
-
-At 95% confidence and a critical rate of 3%, a discovery sample of 99 payments has no deviations. What does the auditor conclude?
-
-???
-
-With **95% confidence, the deviation rate is below 3%.** The auditor has not shown that it is zero.
-
-If even one deviation had appeared, that conclusion would not be possible, and the auditor would typically stop sampling and investigate it directly.

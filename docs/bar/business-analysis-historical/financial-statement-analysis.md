@@ -1,5 +1,6 @@
 ---
 uid: bar-financial-statement-analysis
+description: "Horizontal, vertical, and ratio analysis, DuPont, and comparing actual results to budget. Free BAR chapter with practice questions."
 ---
 
 # Financial Statement Analysis

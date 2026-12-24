@@ -1,0 +1,334 @@
+{
+  "chapter": "reg-reviewing-a-depreciation-schedule",
+  "cards": [
+    {
+      "question": "reg-reviewing-a-depreciation-schedule.assets-in-the-forty-percent-test",
+      "hash": "69b89ce56cdb",
+      "answers": [
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.assets-in-the-forty-percent-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The 40% test looks for businesses that load up on *equipment* late in the year, so it counts the kinds of property that would use the half-year convention. Buildings run on a monthly system of their own, and intangibles like a customer list are spread by the month too. Neither can abuse the half-year shortcut, so both stay out.\n\nThe build-out is the one that surprises people. It is made of walls and ceilings, so it feels like building. But the tax law gives it a 15-year life of its own, which puts it on the equipment side of the line.",
+          "followups": [
+            "At what amount does each addition count?",
+            "Does a parking lot count in the test?",
+            "What about assets placed in service last year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.assets-in-the-forty-percent-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., a calendar-year company, has four additions this year:\n\n| Addition | Month | Counts? |\n|---|---|---|\n| Forklift, $60,000 | April | Yes |\n| Warehouse, $900,000 | November | No, 39-year real property |\n| Parking lot, $50,000 | November | Yes, 15-year land improvement |\n| Goodwill, $200,000 | December | No, amortized |\n\nOnly two count: $60,000 + $50,000 = $110,000. The fourth quarter has $50,000 ÷ $110,000, about 45%, so the mid-quarter convention applies to the forklift and the lot. The warehouse keeps the mid-month convention whatever the test says.",
+          "followups": [
+            "What if the parking lot had been finished in September?",
+            "What if Polar expensed the forklift under Section 179?",
+            "What if the forklift got 100% bonus depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.assets-in-the-forty-percent-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One large building can hide the whole problem. Take a $1,000,000 store bought in April, a $50,000 build-out in May, and a $40,000 truck in November. Counted together, the truck is under 4% of the year's purchases and nothing seems wrong. Leave the store out, as the rule requires, and the truck is $40,000 ÷ $90,000, about 44%.\n\nWithout bonus depreciation, the truck then gets 1.5 months in its first year, not six. A reviewer who runs the test on every addition signs off on four times the depreciation the truck is allowed, and the same wrong rates carry into later years.",
+          "followups": [
+            "How does bonus depreciation limit the effect of the convention?",
+            "What makes a build-out qualified improvement property?",
+            "Who should override a convention in the software?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-a-depreciation-schedule.assets-in-the-forty-percent-test.card-plain": 1,
+        "reg-reviewing-a-depreciation-schedule.assets-in-the-forty-percent-test.card-example": 1,
+        "reg-reviewing-a-depreciation-schedule.assets-in-the-forty-percent-test.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179",
+      "hash": "6b543f2e083b",
+      "answers": [
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At first glance, this company bought most of its equipment in November, which is just what the mid-quarter rule is meant to catch. But it expensed $90,000 of the November purchase on the spot. That part is finished. It will never be depreciated, so there is no reason to count it.\n\nWhat is left to depreciate is $100,000 from May and $60,000 from November. Seen that way, most of the year's equipment came in the spring, and the ordinary half-year treatment stays.",
+          "followups": [
+            "What if bonus depreciation also applied to the rest?",
+            "What if the election were on the May equipment?",
+            "What does exactly 40% give?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take Section 179 off the November purchase:** $150,000 - $90,000 = $60,000.\n2. **Total the year's remaining basis:** $100,000 + $60,000 = $160,000.\n3. **Find the fourth quarter's share:** $60,000 ÷ $160,000 = 37.5%.\n4. **Compare with 40%.** It is not more than 40%, so the **half-year convention** applies to all of it.\n\nTake the $90,000 out of both figures, the quarter's and the year's. Taking it only from the quarter gives $60,000 ÷ $250,000 = 24%, which lands on the right convention here but would fail on closer numbers. Skipping step 1 gives 60% and the wrong convention.",
+          "followups": [
+            "What if only $70,000 had been expensed?",
+            "What is the first-year depreciation on the $160,000?",
+            "Is personal use taken out of the test too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Run the test on full cost, and the reviewer switches a correct schedule to the wrong convention. Say the equipment is 7-year property with no bonus depreciation. Under half-year, the $160,000 gives $160,000 × 2/7 × ½ = $22,857. Under mid-quarter, it would give $17,857 for May and $2,143 for November, or $20,000. The company would lose $2,857 this year.\n\nIt also shows that the election does two jobs. Which asset gets the Section 179 amount can decide the convention for all the others, so a change to the election means running the test again.",
+          "followups": [
+            "Why does bonus depreciation stay in the test?",
+            "How does the business income limit affect the election?",
+            "Which additions are left out of the test entirely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-plain": 1,
+        "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-steps": 1,
+        "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-a-depreciation-schedule.binding-contract-bonus-message",
+      "hash": "4ac6cc51f0a0",
+      "answers": [
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.binding-contract-bonus-message.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The software sees equipment that went into service in 2026 and assumes it was bought recently, so it suggests the full 100%. It does not know that the company committed to the purchase back in November 2024. The contract, not the delivery, is when the equipment was \"acquired,\" and that was under the old, lower rates.\n\nSo the entry is right and the suggestion is wrong. The reviewer changes nothing. But they do not just click the message away: they write down the contract date, so that anyone who asks later can see why.",
+          "followups": [
+            "What if the contract could be canceled freely?",
+            "What rate would apply in 2027?",
+            "Can Section 179 be used on this equipment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.binding-contract-bonus-message.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s software raises the same message on two assets placed in service in 2026, both entered at 20%.\n\n- **Baking line, $300,000.** The file holds a written binding contract signed December 5, 2024. The 20% rate is right: $300,000 × 20% = **$60,000**. The reviewer keeps it and writes a note citing the contract.\n- **Display case, $10,000.** The only paper is an order placed in March 2025. It was acquired after January 19, 2025, so the message is right. The reviewer changes the rate to 100%, and bonus rises from $2,000 to **$10,000**.\n\nIt is the same message with two different answers, and only the documents tell them apart.",
+          "followups": [
+            "How is the rest of the baking line's cost recovered?",
+            "What should the workpaper note say?",
+            "What if the class had been elected out of bonus?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.binding-contract-bonus-message.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reviewer in a hurry may accept the suggestion, since software is usually right about rates. On a $300,000 machine, that raises bonus depreciation from $60,000 to $300,000, a deduction $240,000 larger than the law allows for the year. The client owes the tax later, with interest, on the reviewer's one click.\n\nThe note matters nearly as much as the decision. Without it, next year's reviewer sees an odd 20% rate, or the IRS asks about it, and nobody remembers the contract. With it, the question takes a minute to answer.",
+          "followups": [
+            "Where do I look for the acquisition date?",
+            "Which other messages may be right as reported?",
+            "Why might a company elect Section 179 for this asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-a-depreciation-schedule.binding-contract-bonus-message.card-plain": 1,
+        "reg-reviewing-a-depreciation-schedule.binding-contract-bonus-message.card-example": 1,
+        "reg-reviewing-a-depreciation-schedule.binding-contract-bonus-message.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year",
+      "hash": "72027c8ad2cb",
+      "answers": [
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Congress capped the yearly write-off on ordinary cars so that nobody could deduct a luxury car all at once. It defined those cars partly by weight, and a vehicle rated over 6,000 pounds falls outside the definition. So the cap does not touch this SUV.\n\nWhat does apply is the business share. The SUV works 80% of the time, so 80% of its cost can be written off, and at a 100% bonus rate all of that comes in the first year. The other 20% is the owner's personal cost and is never deducted.",
+          "followups": [
+            "What if business use were 50%?",
+            "What if the SUV weighed 5,500 pounds?",
+            "What if business use drops next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check business use.** 80% is more than 50%, so bonus depreciation is allowed.\n2. **Check the weight.** Over 6,000 pounds, so it is not a passenger automobile and no annual cap applies.\n3. **Find the business portion:** $70,000 × 80% = $56,000.\n4. **Apply the bonus rate:** 100% × $56,000 = **$56,000**.\n\nTwo slips are common. One is to apply the passenger car cap anyway. The other is to hold the bonus to the special limit for heavy SUVs ($32,000 for 2026). That limit is only for Section 179, and this owner did not need to elect it.",
+          "followups": [
+            "When would an owner use Section 179 on an SUV?",
+            "What if the bonus rate were 20%?",
+            "What would ADS allow in the first year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A few hundred pounds can be worth tens of thousands of dollars of deductions. If the same $70,000 SUV were rated at 5,900 pounds and the first-year cap were $20,000, the deduction would be $20,000 × 80% = $16,000, not $56,000. The rating is on the manufacturer's label, and it is not the weight of the empty vehicle, so a guess can go wrong both ways.\n\nThe big deduction also comes with a condition. If business use falls to 50% or less in a later year, most of the $56,000 returns as ordinary income. The mileage log has to be kept every year, not only the first.",
+          "followups": [
+            "How is the recapture amount computed?",
+            "Do commuting miles count as business use?",
+            "What evidence supports the 80%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-plain": 1,
+        "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-steps": 1,
+        "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-a-depreciation-schedule.half-year-disposition",
+      "hash": "c603deceb0fd",
+      "answers": [
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.half-year-disposition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The half-year convention pretends that everything happens in the middle of the year. It did so when the computers were bought, and it does the same when they are sold. Whether the sale was in February or December, the tax law puts it on the midpoint.\n\nSo the last year gets half of what a full year would have been: half of $9,600. Without a sale, the computers would have had the full amount. The schedule needs to be told about the sale, or it will go on as if nothing had changed.",
+          "followups": [
+            "What if they had been on the mid-quarter convention?",
+            "What is the basis at the time of the sale?",
+            "What if they were bought and sold in one year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.half-year-disposition.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find a full third year.** The table rate goes on the original basis, not on what is left: $50,000 × 19.20% = $9,600.\n2. **Take half for the year of sale:** $9,600 × ½ = **$4,800**.\n3. **Use it in the gain or loss.** Earlier depreciation was 20% and 32%, or $10,000 and $16,000. Adjusted basis at sale: $50,000 - $10,000 - $16,000 - $4,800 = $19,200.\n\nThe usual slip is to leave the full $9,600 on the schedule because nobody marked the asset as sold. Another is to count months, such as 9/12 for a September sale. The convention does not look at the month.",
+          "followups": [
+            "What gain results from a $22,000 sale?",
+            "What would Year 4 have been without a sale?",
+            "How does the mid-month rule treat a building sold midyear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.half-year-disposition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A full year's depreciation in the year of sale overstates the deduction by $4,800 here. If the gain was figured separately and correctly, that $4,800 is simply extra, and the company owes tax on it with interest.\n\nIt is also a sign of a larger problem. An asset with a full year of depreciation in the year it was sold was probably never taken off the schedule, so it will turn up again next year with another deduction. Comparing the schedule's total cost with the book register catches it: the difference will be the cost of whatever was sold.",
+          "followups": [
+            "How does the roll-forward reveal a sold asset?",
+            "Where is the gain on the sale reported?",
+            "Does an abandoned asset get a half year too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-a-depreciation-schedule.half-year-disposition.card-plain": 1,
+        "reg-reviewing-a-depreciation-schedule.half-year-disposition.card-steps": 1,
+        "reg-reviewing-a-depreciation-schedule.half-year-disposition.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-a-depreciation-schedule.customer-list-start-date",
+      "hash": "c9d22eb31d95",
+      "answers": [
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.customer-list-start-date.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You cannot write off something you do not own yet. In March, the buyer had only an intention. In April, it had paid a deposit, but either side might still have walked away. The customer list became the buyer's on July 10, at the closing, so that is the month the deductions begin.\n\nJuly counts in full, even though the closing came ten days in. From July through December is six months at $500 each. The rest follows, month by month, until all 180 are used.",
+          "followups": [
+            "What if the closing had been July 31?",
+            "When does the amortization end?",
+            "Is the deposit part of the list's cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.customer-list-start-date.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the acquisition date.** The purchase closed on July 10. The letter of intent and the deposit did not transfer the list.\n2. **Find the monthly amount:** $90,000 ÷ 180 = $500.\n3. **Count the months from the month of closing:** July through December is 6.\n4. **Multiply:** 6 × $500 = **$3,000**.\n\nThe usual slip is to start with the first paper in the file. Starting in March gives 10 months, or $5,000, and starting in April gives 9, or $4,500. A full year, $6,000, is wrong as well. Report the result as amortization, not as depreciation.",
+          "followups": [
+            "What is the deduction in the second year?",
+            "What if a covenant not to compete was included?",
+            "Where is amortization reported on the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.customer-list-start-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A March start gives $2,000 of deductions too many, and no message appears, because March is a perfectly good month as far as the software can tell. On a list that cost $1,800,000, the same mistake is $40,000.\n\nThe way the documents arrive makes it likely. The letter of intent and the deposit come first, so whoever sets up the asset often uses that date, and the closing papers come months later to someone else. The reviewer who reads the purchase agreement is the only safeguard. If nobody does, the client is left with a deduction claimed before the asset was theirs.",
+          "followups": [
+            "Which other errors raise no software message?",
+            "Which documents show when an intangible was acquired?",
+            "How do start-up costs differ in their start month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-a-depreciation-schedule.customer-list-start-date.card-plain": 1,
+        "reg-reviewing-a-depreciation-schedule.customer-list-start-date.card-steps": 1,
+        "reg-reviewing-a-depreciation-schedule.customer-list-start-date.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit",
+      "hash": "c1da41feb2a3",
+      "answers": [
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Section 179 can use up income but cannot create a loss. So it has to wait its turn: first every other deduction comes off, and then it may take whatever income is left, down to zero.\n\nThe corporation starts with $500,000. Regular depreciation and amortization use $270,000 of that, which leaves $230,000. The company asked for $300,000, so it gets $230,000 this year and keeps the other $70,000 for a year with room for it.",
+          "followups": [
+            "What happens to the $70,000 next year?",
+            "Would bonus depreciation be limited the same way?",
+            "What income counts for an individual?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with income before these deductions:** $500,000.\n2. **Subtract all other depreciation, including bonus:** $500,000 - $260,000 = $240,000.\n3. **Subtract amortization:** $240,000 - $10,000 = $230,000. This is the limit.\n4. **Deduct the smaller of the election and the limit:** **$230,000**.\n5. **Carry the rest forward:** $300,000 - $230,000 = $70,000.\n\nThe usual slip is to use $500,000 as the limit, since that is the figure on the income statement before write-offs. All $300,000 would then be deducted, and taxable income would be -$70,000. Section 179 can never produce a loss, so a negative number is the signal to go back.",
+          "followups": [
+            "What if amortization were corrected to $4,000?",
+            "Does the carryforward reduce the asset's basis now?",
+            "What if the election exceeded the dollar limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A return that shows a loss after a Section 179 deduction has almost surely broken this limit. Here the corporation would report a $70,000 loss it does not have, and might use it to reduce tax in other years. All of that has to be undone when it is found.\n\nThe limit also moves whenever another number does. If a reviewer finds $20,000 of depreciation that should not be there, the limit rises by $20,000, and so does the deduction. That is why Section 179 is fixed last. A reviewer who settles it first has to do it again after every other correction, or files a number that is already out of date.",
+          "followups": [
+            "How do I track the carryforward on Form 4562?",
+            "Which income is left out of the limit?",
+            "What does taxable income of exactly zero suggest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-plain": 1,
+        "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-steps": 1,
+        "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-matters": 1
+      }
+    }
+  ]
+}

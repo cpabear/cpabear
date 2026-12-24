@@ -7,7 +7,7 @@ import {
   type HistorySettingsRequest,
   type PracticeResults,
 } from "../src/components/Dashboard/protocol";
-import { readSession, SESSION_PATH } from "../src/components/Practice/session";
+import { readPlace, readSession, SESSION_PATH } from "../src/components/Practice/session";
 import { currentUser } from "./auth";
 import { loadPage, loadPracticeCatalog, pageAtPath } from "./context";
 import type { Env } from "./env";
@@ -33,7 +33,9 @@ import { apiError, fromOwnSite, json, readJson } from "./http";
 //
 // Practice comes with an ID for its run and the results so far. Each request
 // for a run updates its one entry, so an entry's time is when the reader last
-// answered.
+// answered, or left a session. A session's address holds the seed of its order
+// and which questions it was drawn from (session.ts), and its results the
+// question the reader was on, so an entry opens the same questions, there.
 //
 // The table keeps HISTORY.retentionDays of history and a reader's newest
 // HISTORY.maxEntries entries. Each write trims the reader's own entries to
@@ -151,7 +153,8 @@ async function subjectAt(env: Env, sent: string): Promise<Subject | null> {
 
 /** The results a request sent, or null when they do not add up. */
 function readResults(value: unknown): PracticeResults | null {
-  const { mcq, tbs } = (value ?? {}) as Partial<PracticeResults>;
+  const { mcq, tbs, at } = (value ?? {}) as Partial<PracticeResults>;
+  const place = readPlace(at);
   if (!mcq || !tbs) return null;
   const inOrder = (...counts: number[]) =>
     counts.every(
@@ -167,6 +170,7 @@ function readResults(value: unknown): PracticeResults | null {
       responses: tbs.responses,
       correct: tbs.correct,
     },
+    ...(place ? { at: place } : null),
   };
 }
 

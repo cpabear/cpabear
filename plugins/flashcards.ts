@@ -1,9 +1,10 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
+import { isCalculationCard } from "../src/components/AskAI/presets";
 import type { AskAiQuestion } from "../src/components/AskAI/protocol";
 import { cardKey, STUDY_PATH } from "../src/components/Flashcards/address";
-import { ASK_AI_DIR } from "./ask-ai-context";
+import { ASK_AI_DIR, logSavedAnswers, writeCardAnswers } from "./ask-ai-context";
 import { hash, plainText } from "./book-refs";
 import { sectionOf } from "./question-ids";
 
@@ -20,7 +21,9 @@ import { sectionOf } from "./question-ids";
 // "## <card-id>" heading: a "title:" line that names the card in the outline
 // and over the progress bar, a "section: <heading-id>" line naming the part of
 // the chapter it tests, the front, a line of "???", and the back,
-// both in the book's Markdown. A card's ID names it for good: it is part of
+// both in the book's Markdown. A "calculation: yes" or "calculation: no" line
+// beside those two corrects the guess about whether the card is worked with
+// numbers (isCalculationCard). A card's ID names it for good: it is part of
 // the card's address (card=far-inventory.lifo-liquidation), so a link to it
 // keeps working when its wording changes. The build fails on a deck whose
 // chapter, card IDs, titles, sections, or sides are wrong, and on a card that
@@ -34,7 +37,9 @@ import { sectionOf } from "./question-ids";
 // text follows as the reader gets to it.
 //
 // The build also writes each chapter's cards for Ask AI, which reads the card
-// on the reader's screen (ask-ai-context/cards/<uid>.json, for the Worker).
+// on the reader's screen (ask-ai-context/cards/<uid>.json, for the Worker), and
+// its saved answers to their suggested questions
+// (ask-ai-context/card-answers/<uid>.json).
 
 export const FLASHCARDS_DIR = "flashcards";
 
@@ -47,6 +52,9 @@ type DeckCard = {
   back: string;
   /** The heading ID of the part of the chapter it tests. */
   section: string;
+  /** Whether it is worked with numbers, which decides Ask AI's suggested
+   *  questions for it (src/components/AskAI/presets.ts). */
+  calculation: boolean;
 };
 
 export type FlashcardChapter = {
@@ -58,13 +66,16 @@ export type FlashcardChapter = {
   cards: number;
 };
 export type FlashcardPart = { label: string; chapters: FlashcardChapter[] };
-export type FlashcardSection = { id: string; parts: FlashcardPart[] };
+/** A card as the page that picks chapters shows it: text with nothing in it but
+ *  bold. */
+export type SampleCard = { chapter: string; front: string; back: string };
+export type FlashcardSection = { id: string; parts: FlashcardPart[]; sample: SampleCard | null };
 /** Every chapter with cards, by exam section and part, in the book's order. */
 export type FlashcardCatalog = FlashcardSection[];
 
 /** A card in an outline: its ID, its title, and which of its chapter's
  *  headings (by position in `groups`) it is listed under. */
-export type OutlineCard = [id: string, title: string, group: number];
+export type OutlineCard = [id: string, title: string, group: number, calculation: 0 | 1];
 export type ChapterOutline = { groups: string[]; cards: OutlineCard[] };
 /** An exam section's outline: each chapter's, by uid. */
 export type SectionOutline = Record<string, ChapterOutline>;
@@ -102,12 +113,24 @@ type LoadedVersion = { docs: Doc[]; sidebars: Record<string, SidebarItem[]> };
 type DocsContent = { loadedVersions: LoadedVersion[] };
 
 const SECTIONS = ["far", "aud", "reg", "bar", "isc", "tcp"];
+/** The card each exam section shows on /flashcards, by its key: short on both
+ *  sides, and with no Markdown but bold. */
+const SAMPLES: Record<string, string> = {
+  far: "far-financial-ratio-analysis.quick-ratio",
+  aud: "aud-risk-assessment-procedures.inherent-risk-definition",
+  reg: "reg-c-corporation.form-1120-due-date",
+  bar: "bar-budgeting-forecasting-and-projection.rolling-budget",
+  isc: "isc-it-infrastructure.shadow-it",
+  tcp: "tcp-s-corporations.negative-aaa",
+};
+const NOT_PLAIN = /[$|`[\]\n\\]/;
 const HEADING = /^(#{2,6})\s+(.+?)\s*\{\/\*\s*#([A-Za-z0-9-]+)\s*\*\/\}\s*$/;
 const FENCE = /^\s*(```|~~~)/;
 const CARD_HEADING = /^##\s+(\S+)\s*$/;
 const CARD_ID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const TITLE_LINE = /^title:\s*(\S.*?)\s*$/;
 const SECTION_LINE = /^section:\s*(\S+)\s*$/;
+const CALCULATION_LINE = /^calculation:\s*(yes|no)\s*$/;
 const DIVIDER = /^\?\?\?\s*$/;
 
 function docIds(items: SidebarItem[]): string[] {
@@ -138,8 +161,11 @@ function headings(lines: string[]): Record<string, SectionHeading> {
 
 // A card is read at a glance, whole, on a phone. These limits keep its question
 // and answer, which show together once it is turned, to about one screen.
-/** The most characters a front and a back may have, as read. */
-const FRONT_LIMIT = 240;
+/** The most characters a front and a back may have, as read. A front is a term,
+ *  a few keywords, or a clipped question. One that gives amounts, dates, or
+ *  other figures to work with may be longer. */
+const FRONT_LIMIT = 90;
+const FIGURES_FRONT_LIMIT = 150;
 const BACK_LIMIT = 320;
 /** A row of a table, an entry, or a query, or a formula of its own, takes the
  *  room of about this many characters, and a card with any may have this many
@@ -148,8 +174,9 @@ const ROW = 45;
 const FIGURE_LIMIT = 640;
 
 /** The length of one side of a card: the characters of its words, without
- *  Markdown, and its rows of tables, entries, queries, and formulas. */
-function measure(text: string): { characters: number; rows: number } {
+ *  Markdown, its rows of tables, entries, queries, and formulas, and whether
+ *  its words give any figures. */
+function measure(text: string): { characters: number; rows: number; figures: boolean } {
   const words: string[] = [];
   let rows = 0;
   let fence = false;
@@ -177,14 +204,15 @@ function measure(text: string): { characters: number; rows: number } {
     .replace(/[*`\\[\]{}$]/g, "")
     .replace(/\s+/g, " ")
     .trim();
-  return { characters: read.length, rows };
+  return { characters: read.length, rows, figures: /\d/.test(read) };
 }
 
 /** What makes a card too long, if anything does. */
 function tooLong(front: string, back: string): string | null {
   const [f, b] = [measure(front), measure(back)];
-  if (f.characters > FRONT_LIMIT) {
-    return `the front has ${f.characters} characters, over the limit of ${FRONT_LIMIT}`;
+  const frontLimit = f.figures ? FIGURES_FRONT_LIMIT : FRONT_LIMIT;
+  if (f.characters > frontLimit) {
+    return `the front has ${f.characters} characters, over the limit of ${frontLimit}`;
   }
   if (b.characters > BACK_LIMIT) {
     return `the back has ${b.characters} characters, over the limit of ${BACK_LIMIT}`;
@@ -218,7 +246,13 @@ export function parseDeck(
   if (!chapter) errors.push(`${file}: no "chapter:" in its front matter`);
 
   const cards: DeckCard[] = [];
-  let current: { id: string; title: string; section: string | null; lines: string[] } | null = null;
+  let current: {
+    id: string;
+    title: string;
+    section: string | null;
+    calculation: boolean | null;
+    lines: string[];
+  } | null = null;
   let fence = false;
   const finish = () => {
     if (!current) return;
@@ -239,7 +273,8 @@ export function parseDeck(
       if (!back) errors.push(`${at}: the back is empty`);
       const long = tooLong(front, back);
       if (long) errors.push(`${at}: ${long}`);
-      cards.push({ id, title, front, back, section: section ?? "" });
+      const calculation = current.calculation ?? isCalculationCard(front, back);
+      cards.push({ id, title, front, back, section: section ?? "", calculation });
     }
     current = null;
   };
@@ -251,19 +286,22 @@ export function parseDeck(
       const id = heading[1];
       if (!CARD_ID.test(id)) errors.push(`${file}: card ID "${id}" is not lowercase words joined by hyphens`);
       if (cards.some((card) => card.id === id)) errors.push(`${file}: card ID "${id}" is used twice`);
-      current = { id, title: "", section: null, lines: [] };
+      current = { id, title: "", section: null, calculation: null, lines: [] };
       continue;
     }
     if (!current) {
       if (line.trim()) errors.push(`${file}: text before the first card: "${line.trim().slice(0, 40)}"`);
       continue;
     }
-    // Its "title:" and "section:" lines come before the front.
+    // Its "title:" and "section:" lines, and a "calculation:" line if it has
+    // one, come before the front.
     const opening = current.lines.every((l) => !l.trim());
     const title = opening && !current.title ? TITLE_LINE.exec(line) : null;
     const section = opening && current.section === null ? SECTION_LINE.exec(line) : null;
+    const calculation = opening ? CALCULATION_LINE.exec(line) : null;
     if (title) current.title = title[1];
     else if (section) current.section = section[1];
+    else if (calculation) current.calculation = calculation[1] === "yes";
     else current.lines.push(line);
   }
   finish();
@@ -325,7 +363,7 @@ export default function flashcards(context: LoadContext): Plugin {
           if (deck.chapter && deck.chapter !== uid) {
             errors.push(`${shown}: its chapter is "${deck.chapter}", but the chapter at this path is "${uid}"`);
           }
-          for (const { id: cardId, title, front, back, section } of deck.cards) {
+          for (const { id: cardId, title, front, back, section, calculation } of deck.cards) {
             const heading = heads[section];
             if (section && !heading) {
               errors.push(`${shown}, card ${cardId}: no heading "${section}" in ${uid}`);
@@ -333,7 +371,7 @@ export default function flashcards(context: LoadContext): Plugin {
             const { text, group } = heading ?? { text: doc.title, group: doc.title };
             let at = outline.groups.indexOf(group);
             if (at < 0) at = outline.groups.push(group) - 1;
-            outline.cards.push([cardId, title, at]);
+            outline.cards.push([cardId, title, at, calculation ? 1 : 0]);
             cards[cardId] = { front, back, section: [section, text] };
             asked[cardKey(uid, cardId)] = {
               kind: "flashcard",
@@ -343,6 +381,7 @@ export default function flashcards(context: LoadContext): Plugin {
               title,
               front,
               back,
+              calculation,
             };
           }
         }
@@ -360,6 +399,7 @@ export default function flashcards(context: LoadContext): Plugin {
       for (const exam of SECTIONS) {
         const parts: FlashcardPart[] = [];
         const outlines: SectionOutline = {};
+        let sample: SampleCard | null = null;
         for (const item of version.sidebars[`${exam}Sidebar`] ?? []) {
           if (item.type !== "category") continue;
           const chapters: FlashcardChapter[] = [];
@@ -369,10 +409,17 @@ export default function flashcards(context: LoadContext): Plugin {
             chapters.push(found.chapter);
             outlines[found.chapter.uid] = found.outline;
             files.push([`chapters/${found.chapter.uid}.json`, found.cards]);
+            for (const [cardId, { front, back }] of Object.entries(found.cards)) {
+              if (cardKey(found.chapter.uid, cardId) !== SAMPLES[exam]) continue;
+              sample = { chapter: found.chapter.title, front, back };
+            }
           }
           if (chapters.length > 0) parts.push({ label: item.label as string, chapters });
         }
-        catalog.push({ id: exam, parts });
+        if (!sample || NOT_PLAIN.test(sample.front + sample.back)) {
+          errors.push(`the sample card "${SAMPLES[exam]}" is missing or not plain text (SAMPLES in plugins/flashcards.ts)`);
+        }
+        catalog.push({ id: exam, parts, sample });
         files.push([`outlines/${exam}.json`, outlines]);
       }
       files.push(["catalog.json", catalog]);
@@ -396,17 +443,17 @@ export default function flashcards(context: LoadContext): Plugin {
       }
 
       await Promise.all(files.map(([name, data]) => actions.createData(name, JSON.stringify(data))));
-      for (const [route, component] of [
-        ["/flashcards", "PickerPage"],
-        [STUDY_PATH, "StudyPage"],
-      ]) {
+      const page = (route: string, component: string, props?: Record<string, unknown>) =>
         actions.addRoute({
           path: route,
           component: `@site/src/components/Flashcards/${component}.tsx`,
           exact: true,
           modules: { catalog: `${DATA}/catalog.json` },
+          ...(props ? { props } : {}),
         });
-      }
+      page("/flashcards", "IndexPage");
+      page(STUDY_PATH, "StudyPage");
+      for (const id of SECTIONS) page(`/flashcards/${id}`, "PickerPage", { sectionId: id });
     },
 
     async postBuild({ outDir }) {
@@ -415,6 +462,7 @@ export default function flashcards(context: LoadContext): Plugin {
       for (const [uid, cards] of forAskAi) {
         writeFileSync(path.join(dir, `${uid}.json`), JSON.stringify(cards));
       }
+      logSavedAnswers(writeCardAnswers(context.siteDir, outDir, forAskAi), PLUGIN, "flashcard");
     },
   };
 }

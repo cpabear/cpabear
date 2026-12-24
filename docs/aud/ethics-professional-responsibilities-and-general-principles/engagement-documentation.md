@@ -1,5 +1,6 @@
 ---
 uid: aud-engagement-documentation
+description: "Audit documentation: what it must show, assembly and retention periods, and later changes. Free AUD chapter with practice questions."
 ---
 
 # Engagement Documentation

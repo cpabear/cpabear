@@ -2,11 +2,24 @@
 chapter: bar-consolidated-financial-statements
 ---
 
+## controlling-financial-interest
+title: Two routes to control
+section: two-ways-to-have-control
+
+Controlling financial interest: two routes
+
+???
+
+- **Votes** (voting interest model): more than 50% of the voting shares.
+- **Power and economics** (variable interest entity model): being the primary beneficiary.
+
+Whoever has it consolidates the other entity.
+
 ## consolidation-model-order
 title: Which consolidation model comes first
 section: two-ways-to-have-control
 
-A company has a variable interest in another entity. Which consolidation model does it apply first, and when does it use the other one?
+Consolidation: which model applies first?
 
 ???
 
@@ -16,17 +29,44 @@ A company has a variable interest in another entity. Which consolidation model d
 title: Voting interest threshold
 section: the-voting-interest-model
 
-Bear Co. owns exactly 50% of the voting shares of a joint venture that is not a VIE. Does Bear consolidate it?
+Bear owns exactly 50% of the voting shares of a non-VIE joint venture: consolidate?
 
 ???
 
 **No.** The voting interest model requires **more than 50%** of the outstanding voting shares. A 50-50 joint venture is usually accounted for by the equity method.
 
+## ownership-thresholds
+title: Accounting by ownership level
+section: the-voting-interest-model
+
+Owning under 20%, 20% to 50%, or over 50% of voting shares: usual accounting
+
+???
+
+- **Under 20%:** fair value
+- **20% to 50%:** equity method, for significant influence
+- **Over 50%:** consolidate
+
+These are presumptions, which the facts can rebut.
+
+## consolidating-a-partly-owned-subsidiary
+title: Combining and eliminating
+section: the-voting-interest-model
+calculation: no
+
+75%-owned subsidiary: how much to combine and eliminate?
+
+???
+
+**100% of both:** all of its assets, liabilities, revenues, and expenses, and all intercompany balances and transactions.
+
+The other 25% is shown as a **noncontrolling interest** in equity, with its share of net income and comprehensive income attributed to it.
+
 ## protective-vs-participating
 title: Protective vs. participating rights
 section: participating-and-protective-rights
 
-How do noncontrolling owners' protective rights differ from substantive participating rights, and which kind stops the majority owner from consolidating?
+Protective vs. participating rights
 
 ???
 
@@ -37,17 +77,30 @@ How do noncontrolling owners' protective rights differ from substantive particip
 title: Sorting noncontrolling owners' rights
 section: participating-and-protective-rights
 
-A minority investor must approve (1) a merger, (2) the annual operating budget, (3) a new issue of equity, and (4) the hiring and pay of senior managers. Which are participating rights?
+Which are participating rights: approving (1) mergers, (2) the budget, (3) new equity, (4) managers' pay?
 
 ???
 
 **(2) and (4).** Budgets and the selection, firing, and pay of management are ordinary-course decisions. Mergers and equity issues are fundamental changes, so the right to approve them is protective.
 
+## majority-owner-does-not-consolidate
+title: Majority owner without control
+section: participating-and-protective-rights
+
+Owner of over 50% of the votes does not consolidate: two reasons
+
+???
+
+Control does not rest with it, because:
+
+1. The other owners hold **substantive participating rights**, such as approving the budget or managers' pay.
+2. The subsidiary is in **bankruptcy or legal reorganization**.
+
 ## variable-interest-definition
 title: Variable interest
 section: variable-interests-and-vies
 
-What is a variable interest?
+Variable interest
 
 ???
 
@@ -59,7 +112,7 @@ Examples are equity investments, loans and subordinated debt, guarantees of the 
 title: Conditions that make a VIE
 section: variable-interests-and-vies
 
-What four conditions can make an entity a VIE, and how many must be met?
+VIE: four conditions
 
 ???
 
@@ -70,32 +123,11 @@ What four conditions can make an entity a VIE, and how many must be met?
 3. Equity holders who do not bear its expected **losses** or receive its residual **returns**
 4. Nonsubstantive **voting rights**
 
-## insufficient-equity-at-risk
-title: Meaning of insufficient equity
-section: variable-interests-and-vies
-
-An entity is a VIE if its equity at risk is insufficient. Insufficient to do what?
-
-???
-
-To finance the entity's activities **without additional subordinated financial support**.
-
-## nonsubstantive-voting-rights
-title: Nonsubstantive voting rights
-section: variable-interests-and-vies
-
-An entity is a VIE if its voting rights are nonsubstantive. What two things must be true?
-
-???
-
-1. Some investors' votes are **out of proportion** to their economic interests.
-2. Substantially all of the entity's activities involve, or are conducted for, an investor with **disproportionately few votes**.
-
 ## equity-at-risk-exclusions
 title: Equity that is not at risk
 section: measuring-equity-at-risk
 
-In the VIE analysis, which amounts invested as equity do not count as equity at risk?
+VIE analysis: what does not count as equity at risk
 
 ???
 
@@ -107,27 +139,21 @@ Equity that carries no votes can still count, if it participates significantly i
 title: Equity at risk computation
 section: measuring-equity-at-risk
 
-An entity has total assets of \$5,000,000 and equity of \$600,000. It lent one investor \$150,000 to buy part of that equity. Is its equity at risk presumed sufficient?
+VIE test: total assets \$5,000,000, equity \$600,000, of which \$150,000 was bought with a loan from the entity.
+
+Equity at risk presumed sufficient?
 
 ???
 
 **No.** Equity at risk is \$600,000 - \$150,000 = \$450,000, or 9% of total assets. Less than 10% is presumed insufficient, so the entity is a VIE unless it can show otherwise.
 
-## ten-percent-equity
-title: Equity of 10% or more
-section: measuring-equity-at-risk
-
-An entity's equity at risk is 15% of its total assets. Does that settle that its equity is sufficient?
-
-???
-
-**No.** Equity below 10% is presumed insufficient, but 10% or more is **not automatically sufficient**. An entity with risky assets may need more.
+Even 10% or more is **not automatically** sufficient.
 
 ## primary-beneficiary-tests
 title: Primary beneficiary tests
 section: the-primary-beneficiary
 
-What two characteristics must a party have to be the primary beneficiary of a VIE?
+VIE's primary beneficiary: two characteristics
 
 ???
 
@@ -140,7 +166,9 @@ It must have **both**:
 title: Who consolidates a VIE
 section: the-primary-beneficiary
 
-Polar Co. owns 80% of a VIE's equity but makes no operating decisions. Panda Industries owns 5%, directs the VIE's most significant activities, and guarantees most of its debt. Who consolidates the VIE?
+VIE: Polar owns 80%, no operating decisions. Panda owns 5%, directs key activities, guarantees most debt.
+
+Who consolidates?
 
 ???
 
@@ -150,7 +178,7 @@ Polar Co. owns 80% of a VIE's equity but makes no operating decisions. Panda Ind
 title: Holder that is not primary beneficiary
 section: the-primary-beneficiary
 
-A company holds a variable interest in a VIE but is not its primary beneficiary. What must it disclose?
+VIE interest holder, not primary beneficiary: disclosures
 
 ???
 
@@ -160,7 +188,7 @@ The **nature of its involvement** with the VIE and its **maximum exposure to los
 title: First consolidating a VIE that is not a business
 section: the-primary-beneficiary
 
-A primary beneficiary first consolidates a VIE that is not a business. How does it treat the difference that would otherwise be goodwill?
+VIE that is not a business: would-be goodwill
 
 ???
 
@@ -168,22 +196,11 @@ As a **gain or loss**. It still measures the VIE's identifiable assets and liabi
 
 If the VIE is a business, the acquisition method applies.
 
-## vie-scope-exceptions
-title: Entities outside the VIE guidance
-section: the-primary-beneficiary
-
-Which entities are outside the VIE guidance altogether, and which may elect out of it in some cases?
-
-???
-
-- **Outside altogether:** not-for-profit entities and employee benefit plans.
-- **May elect out:** a private company, for a legal entity **under common control** with it, when certain other conditions are met.
-
 ## shared-power
 title: Shared power over a VIE
 section: when-power-is-shared
 
-Every decision about a VIE's most significant activities requires the consent of two unrelated parties. Who is the primary beneficiary?
+VIE decisions need two unrelated parties' consent: primary beneficiary?
 
 ???
 
@@ -195,7 +212,7 @@ If each party instead directs **different** activities, the one that directs the
 title: When to reassess a VIE
 section: reassessment-and-presentation-of-a-vie
 
-After a company first becomes involved with an entity, when does it reassess whether the entity is a VIE, and when who the primary beneficiary is?
+When to reassess: VIE status vs. primary beneficiary
 
 ???
 
@@ -206,22 +223,34 @@ After a company first becomes involved with an entity, when does it reassess whe
 title: Consolidated VIE on the balance sheet
 section: reassessment-and-presentation-of-a-vie
 
-Which assets and liabilities of a consolidated VIE must the primary beneficiary show separately on the face of its balance sheet?
+Consolidated VIE: separate balance sheet items
 
 ???
 
 - Assets that can be used **only to settle the VIE's own obligations**.
 - Liabilities whose creditors have **no recourse** to the primary beneficiary's general credit.
 
+## noncontrolling-interest-definition
+title: Noncontrolling interest
+section: noncontrolling-interest
+
+Noncontrolling interest (NCI)
+
+???
+
+The part of a subsidiary's **equity that the parent does not own**.
+
+On the face of the statements, consolidated net income and comprehensive income are split between the NCI and the parent.
+
 ## nci-presentation
 title: Presenting noncontrolling interest
 section: noncontrolling-interest
 
-Where does the noncontrolling interest appear on the consolidated balance sheet, and what happens when its share of losses exceeds its balance?
+NCI: where on the consolidated balance sheet?
 
 ???
 
-As a **separate line in equity**, apart from the parent's equity. It is not a liability and not mezzanine.
+As a **separate line in equity**, apart from the parent's equity. It is not a liability, and not mezzanine unless an SEC registrant can be made to redeem it.
 
 Losses are still attributed to it, even if that drives its balance **below zero**.
 
@@ -229,7 +258,9 @@ Losses are still attributed to it, even if that drives its balance **below zero*
 title: Income attributable to the parent
 section: example-attributing-net-income
 
-A parent owns 70% of a subsidiary. The parent's own operations earn \$400,000 and the subsidiary earns \$150,000, with no intercompany items. What are consolidated net income and net income attributable to the parent?
+Parent owns 70% of a subsidiary. Parent alone earns \$400,000, subsidiary \$150,000.
+
+Consolidated net income? Attributable to the parent?
 
 ???
 
@@ -241,7 +272,9 @@ The NCI's share is 30% × \$150,000 = \$45,000. As a check, \$400,000 + (70% × 
 title: Selling shares but keeping control
 section: control-is-kept-an-equity-transaction
 
-A parent owns 90% of a subsidiary with consolidated net assets of \$2,000,000. It sells 15% to outsiders for \$350,000 and keeps control. Record the sale in the consolidated statements.
+90% parent sells 15% of a subsidiary (net assets \$2,000,000) for \$350,000 and keeps control.
+
+Consolidated entry?
 
 ???
 
@@ -257,7 +290,9 @@ Cr. Additional Paid-In Capital[e] 50,000
 title: Buying shares from the NCI
 section: control-is-kept-an-equity-transaction
 
-A parent owns 75% of a subsidiary with consolidated net assets of \$800,000. It buys another 10% from the noncontrolling owners for \$95,000. Record the purchase in the consolidated statements.
+75% parent buys 10% more of a subsidiary (net assets \$800,000) from the NCI for \$95,000.
+
+Consolidated entry?
 
 ???
 
@@ -273,7 +308,9 @@ Cr. Cash[a] 95,000
 title: Shares issued by a subsidiary
 section: shares-issued-by-the-subsidiary
 
-A parent holds 60,000 of a subsidiary's 80,000 shares. Net assets are \$800,000 and the NCI \$200,000. The subsidiary issues 20,000 new shares to outsiders for \$300,000. What are the new NCI and the change in the parent's APIC?
+Parent holds 60,000 of 80,000 shares. Net assets \$800,000, NCI \$200,000. Subsidiary sells outsiders 20,000 for \$300,000.
+
+New NCI? APIC change?
 
 ???
 
@@ -285,7 +322,7 @@ The parent keeps control, so there is no gain or loss.
 title: Gain or loss on deconsolidation
 section: control-is-lost-deconsolidation
 
-When a parent loses control of a subsidiary, which three amounts are added together before the carrying amount of the subsidiary's net assets is subtracted?
+Deconsolidation gain or loss: three amounts to add
 
 ???
 
@@ -299,10 +336,20 @@ The result is a gain or loss in **net income**. Related amounts in AOCI, such as
 title: Deconsolidation computation
 section: control-is-lost-deconsolidation
 
-A parent owns 75% of a subsidiary with net assets of \$800,000 and an NCI of \$200,000. It sells 45% for \$450,000 and keeps 30%, with a fair value of \$290,000. What is the gain?
+75% parent sells 45% for \$450,000, keeps 30% worth \$290,000. Subsidiary's net assets \$800,000, NCI \$200,000.
+
+Gain and entry?
 
 ???
 
-**\$140,000:** (\$450,000 + \$290,000 + \$200,000) - \$800,000.
+**Gain \$140,000:**
 
-As a check, \$90,000 comes from the shares sold (\$450,000 - 45% × \$800,000) and \$50,000 from remeasuring the retained shares (\$290,000 - 30% × \$800,000).
+```journal
+Dr. Cash[a] 450,000
+Dr. Investment in Subsidiary[a] 290,000
+Dr. Noncontrolling Interest[e] 200,000
+Cr. Net Assets of Subsidiary[a] 800,000
+Cr. Gain on Deconsolidation[g] 140,000
+```
+
+The retained 30% is remeasured to **fair value**, its new carrying amount.

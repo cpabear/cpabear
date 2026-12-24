@@ -4,6 +4,7 @@ import React, {
   useCallback,
   useEffect,
   useMemo,
+  useRef,
   useState,
 } from "react";
 import { createPortal } from "react-dom";
@@ -22,6 +23,7 @@ import { keepWork, takeWork } from "./keptWork";
 import { useQuestionStore } from "./questionStore";
 import { usePracticeRecord } from "./record";
 import {
+  readPlace,
   readSession,
   sessionExam,
   sessionItems,
@@ -41,9 +43,11 @@ const AHEAD = 4;
 
 /**
  * /practice/session: questions drawn from the chapters its address names
- * (session.ts), in the exam view or the CPA Bear view, as a chapter's practice
- * set is (PracticeSet.tsx). A session can hold a whole exam section, so its
- * questions load chapter by chapter as the reader nears them.
+ * (session.ts), in the exam view or the study view, as a chapter's practice set
+ * is (PracticeSet.tsx). A session can hold a whole exam section, so its
+ * questions load chapter by chapter as the reader nears them. The question the
+ * reader is on goes after the # of the address, so a reload, a bookmark, and
+ * the reader's history go back to it.
  */
 export default function SessionPage({ catalog }: { catalog: PracticeCatalog }): React.JSX.Element {
   const isBrowser = useIsBrowser();
@@ -117,11 +121,26 @@ function PracticeSession({ session }: { session: Session }): React.JSX.Element {
     const tbs = items.filter((item) => item.kind === "tbs").length;
     return { mcq: items.length - tbs, tbs };
   }, [items]);
-  const record = usePracticeRecord(session.url, total);
 
-  /** The question the page goes to, coming back from the exam view, or from
-   *  signing in to Ask AI. */
-  const [target, setTarget] = useState(() => takeWork<string>("place"));
+  /** The question the page goes to: the one its address names, or coming back
+   *  from the exam view, or from signing in to Ask AI. */
+  const [target, setTarget] = useState(
+    () => takeWork<string>("place") ?? readPlace(window.location.hash.slice(1)),
+  );
+  const place = useRef(target);
+  const record = usePracticeRecord(session.url, total, () => place.current);
+  /** The reader is on this question now. */
+  const moveTo = useCallback(
+    (id: string) => {
+      if (id === place.current) return;
+      place.current = id;
+      // Not through the router, which would scroll the page to it. On the first
+      // question the address says nothing.
+      const hash = id === items?.[0]?.id ? "" : `#${id}`;
+      window.history.replaceState(window.history.state, "", session.url + hash);
+    },
+    [items, session.url],
+  );
   const screen = useExamScreen({
     loading: items === null && !lost,
     hasTest: exam !== null,
@@ -131,11 +150,12 @@ function PracticeSession({ session }: { session: Session }): React.JSX.Element {
   const onQuestionChange = useCallback(
     (id: string) => {
       remember(id);
+      moveTo(id);
       const at = items?.findIndex((item) => item.id === id) ?? -1;
       const near = items?.slice(Math.max(at - 1, 0), at + 1 + AHEAD) ?? [];
       request(near.map((item) => item.chapter));
     },
-    [items, remember, request],
+    [items, moveTo, remember, request],
   );
   const questionOf = useCallback((id: string) => questions.get(id)?.exam ?? null, [questions]);
 
@@ -170,6 +190,7 @@ function PracticeSession({ session }: { session: Session }): React.JSX.Element {
           target={target}
           testOpened={screen.opened}
           onResult={record}
+          onPlace={screen.shown ? null : moveTo}
         />
       ) : null}
       {reader}
@@ -181,6 +202,7 @@ function PracticeSession({ session }: { session: Session }): React.JSX.Element {
                 questionOf={questionOf}
                 failed={failed}
                 visible={screen.shown}
+                startAt={place.current ?? undefined}
                 onQuestionChange={onQuestionChange}
                 onResult={record}
                 onSwitchView={() => setPracticeView("book")}

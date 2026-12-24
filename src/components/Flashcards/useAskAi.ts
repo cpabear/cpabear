@@ -23,7 +23,12 @@ export function useAskAi(card: StudyCard, turned: boolean): void {
     setAskScreen({
       kind: "flashcards",
       title: card.chapter.title,
-      question: { id: card.key, kind: "flashcard", label: card.title },
+      question: {
+        id: card.key,
+        kind: "flashcard",
+        label: card.title,
+        calculation: card.calculation,
+      },
       workOn: (id) => (id === card.key ? { answerShown: turned } : {}),
     });
     return onLeaveToSignIn(() => {

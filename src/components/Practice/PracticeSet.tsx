@@ -47,7 +47,7 @@ interface PracticeSetProps {
 /**
  * A practice set's content, which plugins/remark-practice-set.ts wraps in this
  * component. Unless the reader has turned it off, the chapter's own questions
- * join the set's (textbook.tsx). In the CPA Bear view it is the page as
+ * join the set's (textbook.tsx). In the study view it is the page as
  * written. In the exam view, the default, the same questions fill the window as
  * a test on a screen like the exam's (src/components/Exam), and the site is
  * hidden under it. Both stay in place once opened, so a reader who changes

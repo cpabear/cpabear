@@ -1,0 +1,1556 @@
+{
+  "chapter": "bar-capital-structure",
+  "cards": [
+    {
+      "question": "bar-capital-structure.why-debt-is-cheapest",
+      "hash": "2508c730d512",
+      "answers": [
+        {
+          "id": "bar-capital-structure.why-debt-is-cheapest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two people can put money into your business. The first says, \"Pay me 8% every year, whatever happens, and if you fail, I get paid first.\" The second says, \"I'll take whatever is left at the end.\"\n\nThe second is taking a much bigger chance and will want a bigger reward for it. That is why a lender's money costs less than a shareholder's. Then the government lowers the price further, because interest reduces the tax bill and dividends do not.\n\nCheap money has a string attached, though. The 8% is due in bad years too, and each new loan makes a bad year harder to survive.",
+          "followups": [
+            "Why do lenders get paid before shareholders?",
+            "How does preferred stock compare with the two?",
+            "If debt is cheapest, why not borrow everything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.why-debt-is-cheapest.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. needs $1,000,000. Its tax rate is 25%.\n\n- **Bank loan at 8%:** interest is $80,000, but it cuts taxes by $20,000, so the real cost is $60,000, or 6%.\n- **New shares:** investors in a company like Kodiak expect about 13%, or $130,000 a year. Nothing paid to them is deductible.\n\nThe gap is $70,000 a year. Of that, $20,000 comes from the tax deduction and $50,000 from the lender's willingness to accept 8% rather than 13%.\n\nIf Kodiak already owed so much that banks wanted 14%, the loan would cost 10.5% after tax, and shareholders would raise their price as well.",
+          "followups": [
+            "What would the loan cost at a 40% tax rate?",
+            "Is the shareholders' 13% ever paid in cash?",
+            "What if Kodiak has no taxable income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.why-debt-is-cheapest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that never borrows is paying more than it needs to for its money. Projects that would have been worth doing at a 9% cost of capital get turned down at 12%, and the owners are poorer for it.\n\nA company that hears only \"debt is cheapest\" makes the opposite mistake. It loads up on loans in good years. Then sales dip, the interest does not, and the lenders start making the decisions. Employees and shareholders lose most. The two reasons explain why to borrow, and the catch explains when to stop.",
+          "followups": [
+            "What is financial distress?",
+            "How does debt affect the cost of equity?",
+            "What does an optimal mix look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.why-debt-is-cheapest.card-plain": 1,
+        "bar-capital-structure.why-debt-is-cheapest.card-example": 1,
+        "bar-capital-structure.why-debt-is-cheapest.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.optimal-capital-structure",
+      "hash": "2bd59306135c",
+      "answers": [
+        {
+          "id": "bar-capital-structure.optimal-capital-structure.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Blending debt and equity is a bit like adding salt to soup. A little improves it. Too much ruins it, and the best amount is somewhere in between.\n\nA company with no debt is using only its most expensive money, so swapping in some cheap loans brings the average cost down. But as the loans pile up, lenders get nervous and charge more, and shareholders, who are now last in a longer line, want more too. At some point the rising prices outweigh the benefit of the cheaper ingredient. The best mix is just before that happens.",
+          "followups": [
+            "Is the best mix the same for every company?",
+            "How does a company find its own best mix?",
+            "Why does equity get more expensive as debt grows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.optimal-capital-structure.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. estimates its costs at three levels of debt:\n\n| Debt share | After-tax debt | Equity | WACC |\n|---:|---:|---:|---:|\n| 0% | none | 10.0% | 10.00% |\n| 30% | 4.5% | 11.0% | 9.05% |\n| 60% | 7.5% | 16.0% | 10.90% |\n\nAt 30%: (30% × 4.5%) + (70% × 11%) = 1.35% + 7.70% = 9.05%.\n\nGoing from none to 30% helps, even though shareholders ask for a point more. Going to 60% hurts, because both prices jump. Of the three, **30% debt** is the best mix. Even at 60%, debt is still the cheaper of the two sources. It is the blend that matters.",
+          "followups": [
+            "How is the 60% row computed?",
+            "What if Polar's optimum lies between 30% and 60%?",
+            "What would make Polar's lenders raise their price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.optimal-capital-structure.card-matters.v1",
+          "preset": "card-matters",
+          "text": "WACC is the bar that every new project must clear. Lower it by a point and projects that looked too thin become worth doing, so the mix of funding affects how much a company can grow and what its shares are worth.\n\nMiss the best mix on the low side and shareholders give up tax savings and good projects. Miss it on the high side and the harm is worse, because it can be sudden: a covenant breaks, credit dries up, and assets are sold in a hurry. That is why the definition includes \"acceptable\" risk. A slightly higher WACC may be a fair price for sleeping at night.",
+          "followups": [
+            "What is WACC?",
+            "What is the trade-off theory?",
+            "Which kinds of companies can carry more debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.optimal-capital-structure.card-plain": 1,
+        "bar-capital-structure.optimal-capital-structure.card-example": 1,
+        "bar-capital-structure.optimal-capital-structure.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.after-tax-cost-of-debt",
+      "hash": "0e8668f43f13",
+      "answers": [
+        {
+          "id": "bar-capital-structure.after-tax-cost-of-debt.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is what one more borrowed dollar would cost **today**. The 10% on the old bonds was agreed years ago, when rates were higher. If the company went to the market now, lenders would ask for 8%, and that is the price that matters for new decisions.\n\nThen the tax return helps. Every $8 of interest lowers taxable income by $8, which saves $2 at a 25% rate. The company really gives up only $6 for each $100 it borrows.",
+          "followups": [
+            "Why do 10% bonds yield only 8% now?",
+            "What if the company pays no income tax?",
+            "Is the old coupon rate ever useful?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.after-tax-cost-of-debt.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Choose the right rate.** Use the 8% yield, what lenders require now, not the 10% coupon.\n2. **Find the share the company bears:** 100% - 25% = 75%.\n3. **Multiply:** 8% × 75% = **6%**.\n\nUsing the coupon gives 10% × 75% = 7.5%, which is what old borrowing cost rather than what new borrowing would. Another slip is to multiply by the tax rate itself: 8% × 25% = 2% is the tax **saving**, not the cost.",
+          "followups": [
+            "What would a 40% tax rate give?",
+            "Which goes into WACC, 8% or 6%?",
+            "What if the bonds were issued with issuance costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.after-tax-cost-of-debt.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This rate goes into WACC, which decides which projects get approved. A company with old 10% bonds that keeps using the coupon will think money is dearer than it is and pass up investments that a competitor, looking at today's 8%, will make.\n\nWhen rates have risen since the bonds were issued, the same habit is more dangerous. The company thinks it is borrowing at an old 4% when new loans cost 8%, and it approves projects that will not cover their funding. Leaving out the tax saving errs in the first direction again, making debt look worse next to equity than it is.",
+          "followups": [
+            "How does the cost of debt enter WACC?",
+            "Why isn't the cost of preferred stock tax-adjusted?",
+            "What happens to this cost when tax rates fall?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.after-tax-cost-of-debt.card-plain": 1,
+        "bar-capital-structure.after-tax-cost-of-debt.card-steps": 1,
+        "bar-capital-structure.after-tax-cost-of-debt.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.capm-cost-of-equity",
+      "hash": "00af68eb1c94",
+      "answers": [
+        {
+          "id": "bar-capital-structure.capm-cost-of-equity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Shareholders have a safe option: government securities paying 4%. To hold stocks instead, they want extra. For the market as a whole the extra is 5 points, since the market is expected to return 9%.\n\nThis stock is jumpier than the market, 1.4 times as jumpy, so its holders want 1.4 times the extra: 7 points. Add that to the 4% they could get with no risk and you have 11%.\n\nThe 4% is not scaled up, because waiting for your money is worth the same whichever stock you hold. Only the reward for **risk** grows with beta.",
+          "followups": [
+            "What would the cost be with a beta of 0.8?",
+            "What if the question gives the premium directly?",
+            "How does this compare with the dividend growth model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.capm-cost-of-equity.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the market risk premium**, what stocks pay above a safe investment: 9% - 4% = 5%.\n2. **Scale it to this stock:** 1.4 × 5% = 7%.\n3. **Add the risk-free rate:** 4% + 7% = **11%**.\n\nThe trap is 4% + 1.4 × 9% = 16.6%, which counts the risk-free rate inside the market return and then adds it again. A sense check: a stock with a beta of 1.0 should cost exactly the market's 9%, so 1.4 should land somewhat above 9%, and 11% does.",
+          "followups": [
+            "What if the risk-free rate rose to 5%?",
+            "Which figure is the \"market risk premium\"?",
+            "What beta would give a cost of 9%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.capm-cost-of-equity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nobody sends a company a bill for its equity, so it is easy to treat that money as free. It is not. Shareholders who expect 11% and earn 6% sell, the share price falls, and raising more money becomes harder.\n\nGetting the number wrong hurts in both directions. Use 16.6% and the company rejects nearly everything, including projects its owners would have welcomed. Use too low a figure and it spends shareholders' money on projects that pay them less than they could earn elsewhere at the same risk. Since equity is often the largest part of WACC, this estimate moves the result more than any other.",
+          "followups": [
+            "Where does beta come from?",
+            "How does borrowing change the cost of equity?",
+            "How is this used to set a project's rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.capm-cost-of-equity.card-plain": 1,
+        "bar-capital-structure.capm-cost-of-equity.card-steps": 1,
+        "bar-capital-structure.capm-cost-of-equity.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.beta-meaning",
+      "hash": "3d9474b60394",
+      "answers": [
+        {
+          "id": "bar-capital-structure.beta-meaning.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Beta measures how strongly a stock dances to the market's music. At 1.0, it moves in step. At 1.5, it exaggerates every move, up and down. At 0.5, it barely sways.\n\nIt covers only the risk that comes from the economy as a whole, such as recessions and changes in interest rates. A factory fire or a failed product is a company's own problem, and investors can spread that away by holding many stocks. They cannot spread away a recession, so that is the risk they want to be paid for.",
+          "followups": [
+            "What kinds of companies have high betas?",
+            "Can beta be negative?",
+            "Does more debt raise a company's beta?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.beta-meaning.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries sells luxury furniture and has a beta of 1.5. Cub Co. sells groceries and has a beta of 0.6.\n\nThe market falls 10%. Panda's stock tends to fall about 15%, and Cub's about 6%. People put off buying a sofa in a slump, but they still eat.\n\nWith a 4% risk-free rate and a 6% market risk premium:\n\n- **Panda's cost of equity:** 4% + 1.5 × 6% = 13%\n- **Cub's cost of equity:** 4% + 0.6 × 6% = 7.6%\n\nPanda has to offer its shareholders over five points more for riding out the bumps.",
+          "followups": [
+            "What happens to each stock when the market rises 10%?",
+            "Does \"tends to\" mean it always happens?",
+            "Should Panda use its own beta for a grocery project?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.beta-meaning.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager who ignores beta compares projects and companies as if all returns were equally certain. A 10% return is generous from a grocery chain and poor from a luxury brand, and only the risk behind it tells you which you have.\n\nFor the company, a higher beta means dearer equity, a higher WACC, and fewer projects that qualify. For an investor saving for retirement, it means that a 30% fall in the market could take about 45% off this stock. Someone who bought it without knowing that may sell in a panic at the bottom, which turns a swing into a permanent loss.",
+          "followups": [
+            "What is systematic risk?",
+            "How does beta enter the CAPM formula?",
+            "Why use other companies' betas for a new project?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.beta-meaning.card-plain": 1,
+        "bar-capital-structure.beta-meaning.card-example": 1,
+        "bar-capital-structure.beta-meaning.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.dividend-growth-model",
+      "hash": "4ea76e2745c0",
+      "answers": [
+        {
+          "id": "bar-capital-structure.dividend-growth-model.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What does a shareholder get for $42? Two things: cash dividends, and dividends that keep growing, which pulls the share price up along with them.\n\nNext year's dividend is $2.10, and that is 5% of what they paid. The growth adds another 5% a year. Together they expect about 10%, and that expectation is what their money costs the company.\n\nThe dividend just paid does not count, because a buyer today will not receive it. The first check in the mail is next year's, already one step larger.",
+          "followups": [
+            "What if the question gives next year's dividend?",
+            "Does the model work if dividends don't grow?",
+            "What if the stock price rises to $70?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.dividend-growth-model.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Grow the dividend one year.** \"Just paid\" means the buyer has missed it: $2.00 × 1.05 = $2.10.\n2. **Find the dividend yield:** $2.10 ÷ $42 = 5%.\n3. **Add the growth rate:** 5% + 5% = **10%**.\n\nUsing the $2.00 by mistake gives $2.00 ÷ $42 = 4.76%, for a total of 9.76%. The two are close enough that nothing looks wrong, so read the wording. \"Just paid\" or \"current\" calls for growing it, and \"expected next year\" does not.",
+          "followups": [
+            "How would flotation costs change this?",
+            "What would CAPM need to answer the same question?",
+            "What stock price would give an 11% cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.dividend-growth-model.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The model takes the growth rate straight into the answer, point for point. If management claims 7% growth instead of 5%, the cost of equity comes out about two points higher, and the company sets its hurdle too high. If it uses a rate that is too low, it approves projects that disappoint shareholders.\n\nIt also explains something that puzzles managers: when the share price falls, their equity gets **more** expensive, because the same dividends now stand for a higher return on a cheaper share. That is the worst time to issue stock, and companies that need money in a slump find out how costly it is.",
+          "followups": [
+            "Can this model be used for a company paying no dividends?",
+            "Why would CAPM give a different answer?",
+            "How do I estimate a growth rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.dividend-growth-model.card-plain": 1,
+        "bar-capital-structure.dividend-growth-model.card-steps": 1,
+        "bar-capital-structure.dividend-growth-model.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.cost-of-new-shares",
+      "hash": "805fda8b77bc",
+      "answers": [
+        {
+          "id": "bar-capital-structure.cost-of-new-shares.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a company sells a share for $40, the bankers and lawyers take 5%, so only $38 reaches it. The new shareholder, though, paid $40 and expects the same dividends as everyone else.\n\nSo the company has to provide the full return on $40 with only $38 to work with. Each dollar has to work a little harder, and that is why the cost is 13% rather than 12.5%.\n\nProfit the company keeps never passes through the bankers' hands. All of it is available, so it costs only what shareholders require.",
+          "followups": [
+            "What are flotation costs?",
+            "If they cost less, are retained earnings free?",
+            "When does a company run out of retained earnings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.cost-of-new-shares.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what the company receives:** $40 × (1 - 5%) = $40 - $2 = $38.\n2. **Dividend yield on that amount:** $3.80 ÷ $38 = 10%.\n3. **Add growth:** 10% + 3% = **13%**.\n4. **Compare with retained earnings:** $3.80 ÷ $40 = 9.5%, and 9.5% + 3% = 12.5%.\n\nThe difference is half a point. The usual slip is to add the 5% flotation cost to the answer, 12.5% + 5% = 17.5%. The cost is paid once, out of the proceeds. It is not an extra 5% every year.",
+          "followups": [
+            "Should the $3.80 be grown by 3% first?",
+            "What if flotation costs were 10%?",
+            "How does this change WACC?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.cost-of-new-shares.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Half a point looks trivial until it is applied to a large issue. On $10,000,000 of new shares, it is $50,000 a year that projects must earn before the owners are any better off.\n\nA company that forgets it uses the cheaper 12.5% for everything and approves one project too many at the end of its list, the one funded with new shares. Existing shareholders pay for that. It also explains why growing companies hold on to their profits. Paying a large dividend and then selling stock to raise the same money back means handing 5% to the bankers for nothing.",
+          "followups": [
+            "What is the break point in the marginal cost of capital?",
+            "Do other sources of capital have issuance costs?",
+            "What signal does a new stock issue send?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.cost-of-new-shares.card-plain": 1,
+        "bar-capital-structure.cost-of-new-shares.card-steps": 1,
+        "bar-capital-structure.cost-of-new-shares.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.cost-of-preferred-stock",
+      "hash": "0e73e0be4562",
+      "answers": [
+        {
+          "id": "bar-capital-structure.cost-of-preferred-stock.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Preferred stock promises the same payment every year with no end date, a bit like rent. The cost is simply the rent divided by what the company got for agreeing to pay it: $4.50 a year for $50 in hand.\n\nThe buyer paid $52, but $2 went on issuing the shares, so the company has the use of only $50.\n\nThe tax rate is there to tempt you. Interest is a cost of doing business and lowers taxable income. A preferred dividend is a payment to owners out of what is left after tax, so the government gives nothing back.",
+          "followups": [
+            "Why is there no growth rate in this formula?",
+            "Why would a company issue preferred stock at all?",
+            "What if the preferred dividend is skipped one year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.cost-of-preferred-stock.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Net proceeds:** $52 - $2 = $50. This is what the company can actually put to work.\n2. **Divide the yearly dividend by it:** $4.50 ÷ $50 = **9%**.\n3. **Stop there.** There is no tax step, because preferred dividends are not deductible.\n\nTwo slips are common. Taking the tax off gives 9% × 75% = 6.75%, which treats the dividend like interest. Using the $52 price gives 8.65%, which ignores the issuance costs.",
+          "followups": [
+            "Would the par value of the shares matter?",
+            "What pretax interest rate would cost the same as this?",
+            "How does the 9% enter WACC?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.cost-of-preferred-stock.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Set the $4.50 dividend beside a bond paying 9% and they look equal. They are not. At a 25% tax rate, the bond really costs 6.75%, while the preferred stock costs the full 9%. A treasurer who applies the tax adjustment to both will think they tie, and may choose the dearer one. On $10,000,000, that is $225,000 a year.\n\nCompanies still issue preferred stock for good reasons. A missed dividend does not put them in default as missed interest would, and the shares usually carry no votes, so common shareholders keep control. But that safety has a price, and this is the calculation that shows it.",
+          "followups": [
+            "How do preferred dividends affect financial leverage?",
+            "Where does preferred stock rank in a liquidation?",
+            "Is preferred stock counted in debt-to-equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.cost-of-preferred-stock.card-plain": 1,
+        "bar-capital-structure.cost-of-preferred-stock.card-steps": 1,
+        "bar-capital-structure.cost-of-preferred-stock.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.wacc-computation",
+      "hash": "551742bc4698",
+      "answers": [
+        {
+          "id": "bar-capital-structure.wacc-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Of every $10 this company uses, $3 comes from lenders, $1 from preferred shareholders, and $6 from common shareholders. Each group wants its own return. WACC is the average they want together, with the biggest contributor counting the most.\n\nHere the answer is 9.8%. If the company earns that on its projects, everybody gets what they expected. If it earns more, the extra belongs to the common shareholders. If it earns less, they are the ones who go short, because the others are paid first.",
+          "followups": [
+            "Why use market values rather than book values?",
+            "What if the company retired its preferred stock?",
+            "Is WACC the right rate for every project?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.wacc-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Weights, from market values.** The total is $3 million + $1 million + $6 million = $10 million, so debt is 30%, preferred 10%, and common 60%.\n2. **Put debt on an after-tax basis:** 8% × (1 - 25%) = 6%. Leave the other two alone.\n3. **Multiply each weight by its cost.** Debt: 30% × 6% = 1.8%. Preferred: 10% × 8% = 0.8%. Common: 60% × 12% = 7.2%.\n4. **Add them:** 1.8% + 0.8% + 7.2% = **9.8%**.\n\nForgetting the tax step gives 10.4%. Taxing the preferred stock as well gives 9.6%. A plain average of 6%, 8%, and 12% gives about 8.7%, because it ignores how much each group put in.",
+          "followups": [
+            "What if the tax rate fell to 20%?",
+            "What if beta pushed the cost of equity to 14%?",
+            "What would book value weights do here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.wacc-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This one percentage decides which projects live. At 9.8%, a project returning 9% is refused, and one returning 11% goes ahead. An error of a point in either direction reshuffles that list, and the money spent on a wrongly approved plant does not come back.\n\nBook values are a common source of the error. Common stock is often worth several times its book value, so book weights count too much cheap debt and too little equity. WACC comes out too low, and the company feels richer than it is. Shareholders end up funding projects that earn less than they could get elsewhere.",
+          "followups": [
+            "How is WACC used in net present value?",
+            "Why does only debt get a tax adjustment?",
+            "When does WACC step up as a company raises more?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.wacc-computation.card-plain": 1,
+        "bar-capital-structure.wacc-computation.card-steps": 1,
+        "bar-capital-structure.wacc-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.what-raises-wacc",
+      "hash": "64c710b5bf1a",
+      "answers": [
+        {
+          "id": "bar-capital-structure.what-raises-wacc.card-plain.v1",
+          "preset": "card-plain",
+          "text": "WACC is the average price of the company's money, so ask of each change, \"Does it make somebody's money dearer?\"\n\nThe surprise is the tax rate. A **lower** tax rate sounds like good news, and for profits it is. But the discount on interest shrinks with it. When the government takes 30 cents of each dollar of profit, it gives back 30 cents on each dollar of interest. When it takes 20, it gives back 20. The other two are easier to see: riskier stock and higher interest rates both mean that investors want more.",
+          "followups": [
+            "What changes would lower WACC?",
+            "Does a lower tax rate make companies worse off?",
+            "What does higher debt do to WACC?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.what-raises-wacc.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. is 40% debt and 60% equity. It borrows at 7%, its tax rate is 30%, and its equity costs 12%.\n\n**Starting point:** (40% × 7% × 70%) + (60% × 12%) = 1.96% + 7.20% = 9.16%.\n\nNow change one thing at a time:\n\n- **Tax rate falls to 20%:** debt costs 5.6% after tax, and WACC rises to 9.44%.\n- **Beta rises, taking equity to 13%:** WACC rises to 9.76%.\n- **Bear's borrowing rate rises to 8.5%:** debt costs 5.95% after tax, and WACC rises to 9.58%, before any rise in the cost of equity.",
+          "followups": [
+            "What if all three happened together?",
+            "Which change matters most for Bear?",
+            "Would a company with no debt care about the tax rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.what-raises-wacc.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These changes mostly start outside the company, and yet each one can turn a good project into a bad one. A plant that promised 9.5% was worth building when WACC was 9.2%. After interest rates rise and WACC reaches 9.8%, the same plant loses value.\n\nCompanies that set a hurdle rate once and leave it for years miss this. They go on approving projects at an old price for money, and the shareholders absorb the difference. The tax effect is the one most often read backward: a manager who hears of a tax cut and lowers the hurdle rate has moved it the wrong way.",
+          "followups": [
+            "How often should WACC be updated?",
+            "What happens to share prices when WACC rises?",
+            "Which inputs come from the market?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.what-raises-wacc.card-plain": 1,
+        "bar-capital-structure.what-raises-wacc.card-example": 1,
+        "bar-capital-structure.what-raises-wacc.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.capital-break-point",
+      "hash": "a896ca3408d7",
+      "answers": [
+        {
+          "id": "bar-capital-structure.capital-break-point.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company has a limited supply of its cheaper equity: this year's $2,400,000 of retained profit. It always mixes 60 cents of equity with 40 cents of debt, so each dollar it raises uses up 60 cents of that supply.\n\nHow many dollars until it runs out? $4,000,000. It is like mixing paint. If you have 2.4 gallons of blue and the color needs 60% blue, you can make 4 gallons. To make more, you have to buy blue at the store, at a higher price.",
+          "followups": [
+            "How much of the $4,000,000 is debt?",
+            "Can there be more than one break point?",
+            "Does the first $4,000,000 become more expensive too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.capital-break-point.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the source that runs out.** Retained earnings of $2,400,000 supply the equity part, which is 60% of every dollar raised.\n2. **Divide by that share:** $2,400,000 ÷ 60% = **$4,000,000**.\n3. **Check the mix.** Equity: 60% × $4,000,000 = $2,400,000, all of the retained earnings. Debt: 40% × $4,000,000 = $1,600,000.\n\nMany people **multiply** instead: $2,400,000 × 60% = $1,440,000. But the answer has to be larger than the retained earnings, because debt is raised alongside them. Another is to divide by the 40% debt share, which gives $6,000,000.",
+          "followups": [
+            "What if the target were 50% equity?",
+            "How do I compute WACC on each side of the point?",
+            "What happens if dividends are increased?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.capital-break-point.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the company has $5,000,000 of projects to choose from and judges them all at the lower WACC. The last $1,000,000 will be paid for partly with new shares, at a higher cost, so the weakest project on the list may lose value while the report shows a gain.\n\nKnowing the break point helps with timing too. A company that sees it coming can put off a marginal project until next year's profits arrive, or trim the dividend and stay below the line. One that does not know pays flotation costs for a project it could have funded a few months later without them.",
+          "followups": [
+            "Which projects should be charged the higher rate?",
+            "What did Polar Inc.'s two WACC figures look like?",
+            "Could a layer of debt also run out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.capital-break-point.card-plain": 1,
+        "bar-capital-structure.capital-break-point.card-steps": 1,
+        "bar-capital-structure.capital-break-point.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.one-hurdle-rate-for-all",
+      "hash": "cddbb2f2ccea",
+      "answers": [
+        {
+          "id": "bar-capital-structure.one-hurdle-rate-for-all.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine an insurer that charges every driver the same premium. Careful drivers find it too high and leave. Reckless ones think it is a bargain and stay. Before long, it insures only reckless drivers.\n\nA company with one hurdle rate does the same to itself. A steady, low-risk project with a modest return cannot reach the bar. A wild one with a big promised return sails over it, though the return is too small for the danger. Year after year, the safe projects are turned away and the risky ones come in.",
+          "followups": [
+            "How should a rate be set for each project?",
+            "When is the company's WACC the right rate?",
+            "What if a project is only slightly riskier?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.one-hurdle-rate-for-all.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has a WACC of 9% and uses it for everything.\n\n| Project | Expected return | Rate its risk calls for | At 9% | Right answer |\n|---|---:|---:|---|---|\n| Replace delivery vans | 8% | 7% | Reject | Accept |\n| Launch a video game | 11% | 13% | Accept | Reject |\n\nBoth decisions are wrong. The vans earn a point more than an investment that safe needs to, and the game earns two points less than a gamble of that size should. A single rate got both backward, and each mistake pushes Koala toward becoming a riskier company with less to show for it.",
+          "followups": [
+            "How might Koala find the 13%?",
+            "What will happen to Koala's WACC over time?",
+            "What if the video game returned 14%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.one-hurdle-rate-for-all.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The harm is slow, so it often goes unnoticed. No single approval looks foolish, since every one \"beat the company's cost of capital\". After five years, the company is in riskier businesses, its beta has gone up, and its lenders and shareholders want more. The WACC that justified those projects no longer exists.\n\nDivisions feel it first. The safe one is starved of money and shrinks, and its managers leave. The risky one is funded generously until a recession arrives. Setting a rate for each kind of project takes some work, but it stops shareholders from being drawn into a gamble they never chose.",
+          "followups": [
+            "What is the pure-play method?",
+            "Can divisions each have their own hurdle rate?",
+            "How does project risk differ from company risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.one-hurdle-rate-for-all.card-plain": 1,
+        "bar-capital-structure.one-hurdle-rate-for-all.card-example": 1,
+        "bar-capital-structure.one-hurdle-rate-for-all.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.pure-play-method",
+      "hash": "647f2ccf29d9",
+      "answers": [
+        {
+          "id": "bar-capital-structure.pure-play-method.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You want to know what return investors demand for a business you have never been in. You cannot look at your own stock, because it reflects what you do now. So find companies that do only the new thing and see how their stock behaves.\n\nIt is like pricing a house in a town where you have never lived. You do not use prices from your own street. You look at sales of similar houses there. \"Pure\" matters: a giant with twenty business lines tells you about the giant, not about the one line you care about.",
+          "followups": [
+            "What if no pure-play companies exist?",
+            "Why must betas be adjusted for debt?",
+            "Is one comparable company enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.pure-play-method.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. makes furniture, has a beta of 1.0, and uses 20% debt at 5% after tax. It is thinking about a streaming service. Companies that only stream have betas averaging 1.8 and about the same share of debt. The risk-free rate is 4%, and the market risk premium is 5%.\n\n- **Cost of equity for streaming:** 4% + 1.8 × 5% = 13%\n- **Project rate:** (20% × 5%) + (80% × 13%) = 1.0% + 10.4% = **11.4%**\n\nWith its own beta, Grizzly's WACC would be (20% × 5%) + (80% × 9%) = 8.2%. A streaming project returning 10% clears 8.2%, but not the 11.4% its risk calls for, so Grizzly should reject it.",
+          "followups": [
+            "What if the streaming companies had far more debt?",
+            "Would a safer project get a lower rate?",
+            "Whose financing mix goes in the blend?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.pure-play-method.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies expanding into a new field tend to judge it by the standards of the old one. A quiet manufacturer with an 8% cost of capital sees a 10% return in technology and thinks it has found a bargain. Investors in technology know that 10% is poor pay for that risk, and when the deal is announced, the manufacturer's share price falls.\n\nThe method replaces a guess with evidence from the market. Even a rough answer from three comparable companies is more use to a board than a debate about whether the project \"feels\" risky, and it puts a number on what the shareholders are being asked to take on.",
+          "followups": [
+            "How does this fit with one hurdle rate per company?",
+            "Can the method be used to value an acquisition?",
+            "What did Bear Co.'s new line of business require?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.pure-play-method.card-plain": 1,
+        "bar-capital-structure.pure-play-method.card-example": 1,
+        "bar-capital-structure.pure-play-method.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.degree-of-operating-leverage",
+      "hash": "03a36f7e469b",
+      "answers": [
+        {
+          "id": "bar-capital-structure.degree-of-operating-leverage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company's fixed costs of $300,000 do not move when sales do. So when sales rise 10%, the extra $50,000 of margin has no new bills to pay and drops straight through to operating income. On a base of $200,000, that is a 25% jump.\n\nFixed costs act like the long end of a seesaw: a small push on sales becomes a big movement in income, 2.5 times as big. It works the same way going down. Lose 10% of sales and a quarter of the operating income goes with it.",
+          "followups": [
+            "What if fixed costs were only $100,000?",
+            "What does operating leverage say about interest?",
+            "Does the 2.5 hold at every sales level?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.degree-of-operating-leverage.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find EBIT:** $500,000 - $300,000 = $200,000.\n2. **Divide contribution margin by EBIT:** $500,000 ÷ $200,000 = **2.5**.\n3. **Apply it to the change in sales:** 2.5 × 10% = **25%**.\n4. **Check it the long way.** Sales up 10% lift contribution margin to $550,000. EBIT becomes $550,000 - $300,000 = $250,000, up $50,000 on $200,000, which is 25%.\n\nThe mistake to avoid is dividing by fixed costs: $500,000 ÷ $300,000 = 1.67. A quick test is that the answer must be above 1 for a profitable company with any fixed costs.",
+          "followups": [
+            "What would EBIT be if sales fell 20%?",
+            "What is operating leverage after the 10% rise?",
+            "How is contribution margin different from gross profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.degree-of-operating-leverage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It tells you how a good forecast can still produce a bad year. A manager who expects sales to be \"within 10% of plan\" may think that income will be within 10% too. At 2.5, it could be off by 25%, and bonuses, dividends, and loan payments may all have been set on the plan.\n\nIt also bears on borrowing. A business whose operating income already swings this much is a poor candidate for a lot of debt, since interest would sit on top of a shaky base. Airlines and steel mills learn this in every recession, and their lenders do too.",
+          "followups": [
+            "How does financial leverage multiply this effect?",
+            "How can a company lower its operating leverage?",
+            "What is the link to margin of safety?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.degree-of-operating-leverage.card-plain": 1,
+        "bar-capital-structure.degree-of-operating-leverage.card-steps": 1,
+        "bar-capital-structure.degree-of-operating-leverage.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.financial-and-total-leverage",
+      "hash": "c2101f956563",
+      "answers": [
+        {
+          "id": "bar-capital-structure.financial-and-total-leverage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A drop in sales reaches shareholders through two amplifiers in a row.\n\nThe first is the company's fixed operating costs, which here turn a 1% change in sales into 2.5% of EBIT. The second is interest, another bill that never changes, which turns each 1% of EBIT into 1.6% for shareholders. Put them together and 1% of sales becomes 4% of earnings per share.\n\nSo a 10% dip in sales, not unusual in a slow year, would cut earnings per share by about 40%.",
+          "followups": [
+            "What if the company paid off its debt?",
+            "Which amplifier can managers change more easily?",
+            "What does a degree of financial leverage of 1.0 mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.financial-and-total-leverage.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what is left after interest:** $160,000 - $60,000 = $100,000.\n2. **Financial leverage**, from EBIT to EPS: $160,000 ÷ $100,000 = **1.6**.\n3. **Operating leverage**, from sales to EBIT: $400,000 ÷ $160,000 = 2.5.\n4. **Total leverage**, from sales to EPS: 2.5 × 1.6 = **4.0**, or directly, $400,000 ÷ $100,000 = 4.0.\n\nThe usual slip is to **add** the two: 2.5 + 1.6 = 4.1. They multiply, because the second acts on a result that the first has already enlarged. Here the wrong answer is so close to the right one that it is easy to miss.",
+          "followups": [
+            "What happens to EPS if sales rise 5%?",
+            "How would preferred dividends change the figures?",
+            "What if interest doubled to $120,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.financial-and-total-leverage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Managers usually make the two decisions apart. The plant manager wants automation, which adds fixed costs. The treasurer wants cheap debt, which adds interest. Each looks reasonable alone. Together they can leave shareholders with earnings that move four times as fast as sales.\n\nA company should choose where to take its risk. One with heavy fixed costs can keep borrowing low, and one with flexible costs can afford more debt. When nobody multiplies the two, the first recession does it for them: earnings vanish, the dividend is cut, and interest coverage falls toward the covenant limit.",
+          "followups": [
+            "What level of total leverage is too high?",
+            "How does times interest earned relate to this?",
+            "Why would a company want high leverage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.financial-and-total-leverage.card-plain": 1,
+        "bar-capital-structure.financial-and-total-leverage.card-steps": 1,
+        "bar-capital-structure.financial-and-total-leverage.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.preferred-dividends-in-leverage",
+      "hash": "77cd95b443d6",
+      "answers": [
+        {
+          "id": "bar-capital-structure.preferred-dividends-in-leverage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To hand someone $90,000 out of your take-home pay, you have to earn more than $90,000, because tax comes out first. Preferred dividends are paid from the company's take-home pay.\n\nAt a 25% rate, it must earn $120,000. The government takes $30,000, and $90,000 is left for the preferred shareholders. Interest is different: it is paid before tax, so $90,000 of interest needs only $90,000 of earnings. Since the leverage formula works with pretax figures, the dividend has to be restated in the same terms before the two can be added together.",
+          "followups": [
+            "Do preferred dividends really work like interest?",
+            "What if the tax rate were zero?",
+            "Is this adjustment also used in WACC?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.preferred-dividends-in-leverage.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the share of pretax income left after tax:** 100% - 25% = 75%.\n2. **Divide the dividend by it:** $90,000 ÷ 75% = **$120,000**.\n3. **Check:** $120,000 less 25% tax of $30,000 leaves $90,000, exactly the dividend.\n\nThe formula then subtracts this figure, along with interest, from EBIT. The common slips are to subtract the plain $90,000, or to multiply, $90,000 × 75% = $67,500. Both leave too large a denominator and make the leverage look smaller than it is. The pretax amount must always be **more** than the dividend itself.",
+          "followups": [
+            "What is the leverage if EBIT is $500,000 with no interest?",
+            "How would a 40% tax rate change the amount?",
+            "Do common dividends belong in the formula?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.preferred-dividends-in-leverage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Preferred stock is often sold to managers as a way to raise money without adding risk, since it is not debt. The common shareholders know better. They stand behind the preferred holders in line, so in a weak year the $90,000 comes out of their share first, just as interest would.\n\nLeave it out of the leverage figure and the company looks calmer than it is. An investor told that a 10% fall in EBIT costs 13% of EPS may find that it costs 16%. Because the dividend also needs $120,000 of earnings rather than $90,000, preferred stock puts more strain on the common shareholders than interest of the same size.",
+          "followups": [
+            "What did Polar Inc.'s leverage come to?",
+            "Can a company skip its preferred dividends?",
+            "How does preferred stock compare with debt on cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.preferred-dividends-in-leverage.card-plain": 1,
+        "bar-capital-structure.preferred-dividends-in-leverage.card-steps": 1,
+        "bar-capital-structure.preferred-dividends-in-leverage.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.new-debt-and-current-ratio",
+      "hash": "77b1f7878c35",
+      "answers": [
+        {
+          "id": "bar-capital-structure.new-debt-and-current-ratio.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On the day the loan arrives, the company feels rich: there is a pile of cash, and most of the debt is not due for years. The current ratio compares what is available soon with what is owed soon, so it looks great.\n\nThen the cash becomes a machine, which cannot pay next month's bills. And each year another slice of the loan moves into \"due soon\". The good-looking ratio lasted only as long as the money sat in the bank. It said nothing about whether the company could meet the payments ahead.",
+          "followups": [
+            "What if the loan were spent on inventory instead?",
+            "When does a loan payment become a current liability?",
+            "What does the loan do to debt-to-equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.new-debt-and-current-ratio.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has current assets of $500,000 and current liabilities of $250,000, a current ratio of 2.0. It borrows $300,000 for five years, repaying $60,000 of principal a year.\n\n- **The day it borrows:** $800,000 ÷ $310,000 = 2.6. Cash is up $300,000, and the first $60,000 payment is already current.\n- **After it buys the equipment:** $500,000 ÷ $310,000 = 1.6.\n\nThe ratio ends **below** where it began. If Cub had promised another lender to stay at 1.8 or better, it would look safe on the first day and be in breach a week later, though it had not lost a dollar.",
+          "followups": [
+            "What if the loan were due all at once in Year 5?",
+            "How would working capital change at each step?",
+            "What might Cub have done to stay above 1.8?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.new-debt-and-current-ratio.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A balance sheet dated between the borrowing and the spending shows a picture that will not last. A supplier who reads it may extend generous credit just before the cash leaves. Managers can be fooled as well, seeing a strong ratio and approving a dividend with money that is already promised to an equipment maker.\n\nThe repayment schedule is what counts. Two companies with the same $300,000 of debt face very different years if one owes $20,000 next year and the other owes $150,000. An analyst who reads only the total misses which of them is about to be short of cash.",
+          "followups": [
+            "What is the debt service coverage ratio?",
+            "How do covenants use the current ratio?",
+            "Does issuing stock affect the current ratio the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.new-debt-and-current-ratio.card-plain": 1,
+        "bar-capital-structure.new-debt-and-current-ratio.card-example": 1,
+        "bar-capital-structure.new-debt-and-current-ratio.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.debt-service-coverage",
+      "hash": "15786ceafca5",
+      "answers": [
+        {
+          "id": "bar-capital-structure.debt-service-coverage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone with a mortgage does not ask, \"Can I cover the interest?\" They ask, \"Can I make the payment?\", and the payment includes principal.\n\nThis company covers its interest five times over, which sounds very safe. But the bank also expects $300,000 of principal this year, so the full bill is $400,000. The business brings in about $600,000 of cash before that bill. It can pay, with half as much again to spare, but that is a far smaller cushion than five times suggests.",
+          "followups": [
+            "Why is depreciation added back to EBIT?",
+            "What ratio do lenders usually require?",
+            "Why isn't principal shown on the income statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.debt-service-coverage.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cash the business brings in.** Depreciation and amortization use no cash, so add them back: $500,000 + $100,000 = $600,000, which is EBITDA.\n2. **Everything owed to the lender this year:** $100,000 interest + $300,000 principal = $400,000.\n3. **Divide:** $600,000 ÷ $400,000 = **1.5**.\n\nFor comparison, times interest earned is $500,000 ÷ $100,000 = 5.0.\n\nOne slip is to leave principal out of the bottom, which gives 6.0. Another is to forget the add-back, which gives $500,000 ÷ $400,000 = 1.25. The loan agreement has the last word, since some lenders also take off taxes or required capital spending.",
+          "followups": [
+            "How far could EBITDA fall before payments are missed?",
+            "What if $80,000 of taxes were subtracted?",
+            "What would longer repayment terms do to the ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.debt-service-coverage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Loans go bad on principal more often than on interest. A company that reports interest coverage of 5.0 can look like a model borrower and still miss a payment, because the $300,000 of principal appears nowhere on its income statement.\n\nAt 1.5, cash flow can fall by a third before the payments are in danger. A lender with a minimum of 1.25 would step in sooner, after a drop of about 17%. Managers who watch only profit may approve a dividend or a new truck in that zone and trip the covenant. The ratio tells both sides how much bad news the loan can take.",
+          "followups": [
+            "What happens if the ratio falls below the covenant?",
+            "How does this differ from times interest earned?",
+            "What could a company do to improve this ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.debt-service-coverage.card-plain": 1,
+        "bar-capital-structure.debt-service-coverage.card-steps": 1,
+        "bar-capital-structure.debt-service-coverage.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.covenant-types",
+      "hash": "b5ee83953a9a",
+      "answers": [
+        {
+          "id": "bar-capital-structure.covenant-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think of lending someone your car. \"Keep it insured\" is something they must do. \"Don't take it out of the state\" is something they must not do. \"Bring it back with at least half a tank\" is a measure they have to stay above.\n\nLoan covenants come in the same three kinds. The lender has handed over money for years and cannot supervise the business every day, so it writes down the promises it cares about most. If one is broken, it gets a say again while there is still something left to protect.",
+          "followups": [
+            "What happens when a covenant is broken?",
+            "How often are financial covenants tested?",
+            "Can a borrower negotiate its covenants?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.covenant-types.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s bank loan says that Polar must:\n\n- send audited financial statements within 90 days of year-end (**affirmative**),\n- not pay more than $200,000 of dividends a year (**negative**), and\n- keep times interest earned at 3.0 or higher (**financial**).\n\nIn Year 2, Polar sends its statements on day 80 and earns interest coverage of 4.2, but its board declares and pays $300,000 of dividends to reward shareholders after a good year. That breaks the negative covenant. The profits were real, and every loan payment arrived on time. Polar needed the bank's consent first, and it is now in technical default.",
+          "followups": [
+            "What can the bank do to Polar now?",
+            "What if Polar had asked for permission first?",
+            "Which covenant would a new loan threaten?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.covenant-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each kind stops a different way for a lender to get hurt. Without the promise to provide audited statements, trouble stays hidden. Without a limit on dividends or asset sales, the owners can take the money out before the loan is repaid. Without ratio limits, the lender hears about a decline only when a payment is missed.\n\nFor the borrower, the covenants are limits on its own decisions. A controller who tracks the ratios but forgets the list of forbidden actions can watch the company sell a building, or take a second loan, and put itself in default on the first one in an afternoon.",
+          "followups": [
+            "What is a technical default?",
+            "How do covenants affect a choice between debt and stock?",
+            "Do covenants lower the interest rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.covenant-types.card-plain": 1,
+        "bar-capital-structure.covenant-types.card-example": 1,
+        "bar-capital-structure.covenant-types.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.covenant-borrowing-room",
+      "hash": "79f844757f3b",
+      "answers": [
+        {
+          "id": "bar-capital-structure.covenant-borrowing-room.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The covenant says that for every $1 the owners have in the business, lenders may have at most $2. The owners have $1,000,000, so total debt can go up to $2,000,000. The company already owes $1,500,000. What is left is $500,000.\n\nIt is like the limit on a credit card: the room is the limit less what you already owe. The difference is that this limit moves. If the company makes a loss, equity shrinks, and each dollar lost takes away two dollars of room.",
+          "followups": [
+            "What if the company retained $100,000 of profit?",
+            "What if it issued stock along with the loan?",
+            "What happens if it borrows $600,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.covenant-borrowing-room.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the most debt allowed:** 2.0 × $1,000,000 = $2,000,000.\n2. **Subtract the debt already there:** $2,000,000 - $1,500,000 = **$500,000**.\n3. **Check:** $2,000,000 ÷ $1,000,000 = 2.0, right at the limit.\n\nEquity stays at $1,000,000, because borrowing adds to assets and debt only.\n\nThe usual slip is to stop at step 1 and answer $2,000,000. Another is to stop at this one covenant. If there is also a minimum interest coverage, compute it with the new interest included, since that limit may be reached first.",
+          "followups": [
+            "How would I test an interest coverage covenant too?",
+            "How much equity would allow $900,000 of new debt?",
+            "Is it wise to borrow the full $500,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.covenant-borrowing-room.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Borrowing right up to the limit leaves no margin for error. If the company takes the $500,000 and then loses $50,000, equity falls to $950,000, the ratio passes 2.1, and it is in technical default although it has not missed a payment. The lender can then ask for everything at once.\n\nA treasurer who works out the room before the board approves a project can plan for part of the money to come from stock, or ask the lender to change the limit while relations are good. One who works it out afterward is asking for a favor with the breach already on the books.",
+          "followups": [
+            "What did Kodiak Partners do to stay within its covenants?",
+            "How do losses affect debt-to-equity?",
+            "What does a lender want in return for a waiver?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.covenant-borrowing-room.card-plain": 1,
+        "bar-capital-structure.covenant-borrowing-room.card-steps": 1,
+        "bar-capital-structure.covenant-borrowing-room.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.technical-default",
+      "hash": "dbfb937ae794",
+      "answers": [
+        {
+          "id": "bar-capital-structure.technical-default.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A tenant can pay the rent on time every month and still break the lease by bringing in a dog. Nothing is owed, but a promise was broken, and the landlord now has rights they did not have before.\n\n\"Technical\" sounds like a small matter, and it is not. The company made every payment, yet its current ratio slipped below the agreed level, or it paid too large a dividend. The loan agreement treats that as a default, so the lender may demand the whole balance, raise the price, or cut off credit.",
+          "followups": [
+            "Do lenders usually call the loan?",
+            "How is it different from missing a payment?",
+            "What is a waiver?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.technical-default.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. owes $3,000,000, due in Year 8, and has never paid late. Its loan requires a current ratio of at least 1.5. After a slow winter, the ratio at year-end is 1.4.\n\nKoala is in **technical default**. Under the agreement, the bank may demand the $3,000,000 at once, and Koala has $400,000 in the bank.\n\nWhat often follows is a negotiation. The bank agrees not to call the loan, and in return it charges a fee, raises the rate by a point, and freezes the unused part of Koala's credit line until the ratio recovers. That point alone costs Koala $30,000 a year, for a miss of 0.1.",
+          "followups": [
+            "How does this affect Koala's balance sheet?",
+            "What could Koala have done before year-end?",
+            "Can the bank do all three things at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.technical-default.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A healthy business can be brought down this way. It has customers, profits, and a perfect payment record, but almost no company can repay a long-term loan on demand. Even if the lender stays patient, other loans may contain a clause that treats a default on one as a default on all.\n\nManagers who follow only the payment schedule do not see it coming. Those who forecast their covenant ratios each quarter can hold back a purchase, collect receivables faster, or call the bank early. A lender is far more willing to bend before a breach than after a surprise.",
+          "followups": [
+            "How is the debt classified after a violation?",
+            "Which covenants are most often broken?",
+            "What does it mean to accelerate a loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.technical-default.card-plain": 1,
+        "bar-capital-structure.technical-default.card-example": 1,
+        "bar-capital-structure.technical-default.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.covenant-violation-classification",
+      "hash": "3542f3a2018e",
+      "answers": [
+        {
+          "id": "bar-capital-structure.covenant-violation-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A loan is long-term because the company does not have to repay it soon. Break a covenant, and the lender may be able to say, \"Pay it all now.\" Once someone else can demand the money tomorrow, it is no longer a debt for the distant future, whatever date is printed on it.\n\nThe exceptions are cases where that threat is really gone. Either the lender has given up the right for more than a year, or the agreement gives the company time to fix the problem and it probably will. \"They probably won't ask\" is not enough.",
+          "followups": [
+            "Why must the waiver last more than a year?",
+            "What if the waiver comes after the statements are issued?",
+            "What does \"probably be cured\" require?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.covenant-violation-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has a $2,000,000 loan due in Year 6. At December 31, Year 1, it is in breach of a covenant, and the bank may call the loan. Panda has current assets of $1,500,000 and other current liabilities of $500,000. It will issue its statements in March of Year 2.\n\n- **No waiver:** the loan is current. The current ratio drops from 3.0 to $1,500,000 ÷ $2,500,000 = 0.6.\n- **In February, the bank waives its right until June 30, Year 2:** still current, because the waiver covers only six months.\n- **In February, the bank waives its right until January 31, Year 3:** noncurrent, because that is more than one year from the balance sheet date.",
+          "followups": [
+            "What happens to working capital when the loan is reclassified?",
+            "What if the waiver arrived in April instead?",
+            "Could the reclassification break another covenant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.covenant-violation-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A supplier or investor reading the balance sheet needs to know that $2,000,000 could be demanded next week. Leave it under long-term liabilities and the company looks comfortable, with a current ratio several times what it should be. People extend credit or buy shares on that picture, and they lose when the lender calls.\n\nFor the company, the timing is everything. A waiver has to be in hand before the statements are issued, and it has to be long enough. A finance team that takes a friendly phone call from the bank as a waiver, or gets one for six months, ends up with the whole loan in current liabilities.",
+          "followups": [
+            "Does every covenant violation make the debt callable?",
+            "What other consequences follow a technical default?",
+            "Where is this debt shown if a grace period applies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.covenant-violation-classification.card-plain": 1,
+        "bar-capital-structure.covenant-violation-classification.card-example": 1,
+        "bar-capital-structure.covenant-violation-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.convertible-bonds-trade-off",
+      "hash": "f44accad6212",
+      "answers": [
+        {
+          "id": "bar-capital-structure.convertible-bonds-trade-off.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A convertible bond is a loan with a lottery ticket attached. The investor collects interest like any lender, but if the company's stock takes off, they can swap the bond for shares and join in the gain.\n\nPeople will accept a smaller wage for a job that comes with a chance at a big bonus, and bond buyers will accept a smaller coupon for the same reason. The bill arrives later. If the stock does well, the ticket pays off, and existing shareholders find their company divided into more pieces.",
+          "followups": [
+            "What happens if the stock price never rises?",
+            "Who decides when to convert?",
+            "How is a conversion recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.convertible-bonds-trade-off.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. needs $1,000,000. An ordinary bond would cost 8%. Investors will accept 5% if each $1,000 bond can be turned into 40 shares. The stock trades at $20, so converting is not worthwhile yet: 40 × $20 = $800.\n\n**Benefit:** Bear saves 3%, or $30,000 of interest a year.\n\n**Cost:** four years later the stock is at $35. Each bond converts into shares worth 40 × $35 = $1,400, so holders convert, and Bear issues 40,000 new shares. Shares worth $1,400,000 have settled $1,000,000 of debt, and the existing owners hold a smaller part of a more valuable company.",
+          "followups": [
+            "At what stock price does conversion start to pay?",
+            "Would Bear have been better off selling stock at first?",
+            "What if the stock stays at $20?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.convertible-bonds-trade-off.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A low coupon is easy to mistake for a cheap loan. A manager who reports \"we borrowed at 5% instead of 8%\" has left out what was given in exchange. If the stock soars, the shareholders give up far more than the interest saved, and they may be surprised when their earnings per share fall.\n\nIf the stock goes nowhere, a different problem appears. The company hoped the bonds would turn into equity, and instead it has to find $1,000,000 in cash at maturity. Boards should weigh both endings before being charmed by the coupon.",
+          "followups": [
+            "When does conversion lower EPS?",
+            "Why might a young company choose convertibles?",
+            "How does conversion change debt-to-equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.convertible-bonds-trade-off.card-plain": 1,
+        "bar-capital-structure.convertible-bonds-trade-off.card-example": 1,
+        "bar-capital-structure.convertible-bonds-trade-off.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.eps-debt-vs-equity",
+      "hash": "ecd8e39dea2f",
+      "answers": [
+        {
+          "id": "bar-capital-structure.eps-debt-vs-equity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Borrowing means a smaller pie cut into fewer slices. Issuing stock keeps the whole pie but cuts more slices.\n\nWith the loan, lenders take $80,000 off the top, and what is left after tax is shared among 100,000 shares. With new stock, nobody takes anything off the top, but 50,000 more shares want a piece. At $400,000 of EBIT, the lenders' bite is small compared with what the extra shareholders would take, so each original share does better with the loan: $2.40 against $2.00.",
+          "followups": [
+            "At what EBIT would the two plans tie?",
+            "Does higher EPS make borrowing the better choice?",
+            "What did the company earn per share before?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.eps-debt-vs-equity.card-steps.v1",
+          "preset": "card-steps",
+          "text": "**Borrow:**\n\n1. Interest: $1,000,000 × 8% = $80,000.\n2. Pretax income: $400,000 - $80,000 = $320,000.\n3. After 25% tax: $320,000 × 75% = $240,000.\n4. EPS: $240,000 ÷ 100,000 = **$2.40**.\n\n**Issue stock:**\n\n1. No interest, so pretax income is $400,000.\n2. After tax: $400,000 × 75% = $300,000.\n3. EPS: $300,000 ÷ 150,000 = **$2.00**.\n\nNet income is higher with stock and EPS is higher with debt, so stopping at net income points to the wrong plan. The other slip is to divide by 100,000 or by 50,000 shares under the stock plan. It needs **all** the shares outstanding after the issue.",
+          "followups": [
+            "What would each EPS be at $200,000 of EBIT?",
+            "What price were the new shares sold for?",
+            "What if the loan cost 12%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.eps-debt-vs-equity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forty cents a share looks like a simple win, and managers whose bonuses depend on EPS will be glad to take it. But the same loan makes EPS fall faster if EBIT disappoints. At $150,000 of EBIT, borrowing gives $0.53 a share and stock gives $0.75, so the ranking turns over.\n\nA board shown only the good-year figures is choosing a gamble without knowing it. The question to ask next is how low EBIT could go, and whether the company could still pay $80,000 of interest and meet its covenants at that level. Shareholders are the ones who live with the answer.",
+          "followups": [
+            "How do I find the EBIT where the plans tie?",
+            "How does each plan change times interest earned?",
+            "What does the loan do to financial leverage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.eps-debt-vs-equity.card-plain": 1,
+        "bar-capital-structure.eps-debt-vs-equity.card-steps": 1,
+        "bar-capital-structure.eps-debt-vs-equity.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.eps-indifference-point",
+      "hash": "4bc99554064f",
+      "answers": [
+        {
+          "id": "bar-capital-structure.eps-indifference-point.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Borrowing costs a flat $100,000 a year. Issuing stock has no fixed yearly cost, but the new owners take a fifth of whatever the company earns.\n\nIf the company earns little, a fifth of little is cheap, and the flat fee is expensive. If it earns a lot, a fifth of a lot is more than $100,000, and the flat fee is the bargain. The two cost the same when a fifth of earnings equals $100,000, which is at $500,000. That is the whole idea: below it, share the profits. Above it, pay the fee.",
+          "followups": [
+            "Why does the tax rate drop out?",
+            "What if the company already has debt?",
+            "What changes if the new shares sell for more?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.eps-indifference-point.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Write pretax earnings per share for each plan.** Borrow: (EBIT - $100,000) ÷ 400,000. Stock: EBIT ÷ 500,000. Both would be multiplied by the same after-tax share, so tax can be ignored.\n2. **Set them equal and cross-multiply:** 500,000 × (EBIT - $100,000) = 400,000 × EBIT.\n3. **Collect EBIT.** Dividing by 100,000 gives 5 × EBIT - $500,000 = 4 × EBIT, so EBIT = **$500,000**.\n4. **Check.** Borrow: $400,000 ÷ 400,000 = $1.00. Stock: $500,000 ÷ 500,000 = $1.00.\n\nFor which plan wins above the point, try one number. At $600,000, borrowing gives $1.25 and stock gives $1.20, so debt is ahead.",
+          "followups": [
+            "What are the EPS figures at $400,000 of EBIT?",
+            "What if interest were $150,000?",
+            "How do I include interest on existing debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.eps-indifference-point.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It replaces \"is debt better?\" with a question managers can answer: how sure are we of earning more than $500,000? A company that expects $900,000 in a steady business can borrow with some comfort. One that expects $520,000 and sometimes earns $300,000 is betting on being right.\n\nSkip the calculation and the choice is often made on the expected year alone, where debt nearly always looks good. When EBIT then drops below the line, shareholders earn less than they would have with a stock issue, and they carry the risk of default as well.",
+          "followups": [
+            "Does the plan with higher EPS always win?",
+            "How close to the point is too close?",
+            "What else should be weighed besides EPS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.eps-indifference-point.card-plain": 1,
+        "bar-capital-structure.eps-indifference-point.card-steps": 1,
+        "bar-capital-structure.eps-indifference-point.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.bonds-vs-stock-effects",
+      "hash": "8e8b1e86a47a",
+      "answers": [
+        {
+          "id": "bar-capital-structure.bonds-vs-stock-effects.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Lenders and new owners ask for different things. A lender wants fixed payments and an end date, and has no say in running the company. A new shareholder wants no fixed payment, but gets a permanent share of the profits and the votes.\n\nThe ratios simply record that. Bonds add to what is owed and create interest, so the company looks more indebted and has less room to cover its interest bill. Stock adds to what the owners have put in, so it looks sturdier, but the old owners now hold a smaller piece.",
+          "followups": [
+            "What do retained earnings do to the same three measures?",
+            "What happens to EPS under each choice?",
+            "Which choice is easier to undo?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.bonds-vs-stock-effects.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has debt of $2,000,000, equity of $4,000,000, EBIT of $600,000, and interest of $100,000. It needs $1,000,000 and can sell 6% bonds or 25,000 new shares, on top of the 100,000 it has. Measure each on today's EBIT.\n\n| | Now | Bonds | Stock |\n|---|---:|---:|---:|\n| Debt-to-equity | 0.50 | 0.75 | 0.40 |\n| Times interest earned | 6.0 | 3.75 | 6.0 |\n| Current owners' share | 100% | 100% | 80% |\n\nWith a covenant that requires interest coverage of 4.0, the bonds would break it. Stock keeps Grizzly safe, and the price is a fifth of the company.",
+          "followups": [
+            "How was the 3.75 computed?",
+            "What if Grizzly raised half from each?",
+            "What if the project added $200,000 of EBIT?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.bonds-vs-stock-effects.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A founder who holds 55% of a company can lose control with one stock issue, and no ratio on the balance sheet will mention it. A company near its loan limits can put itself in default with one bond issue, however good the project is. Which effect hurts depends on who is asking, so all three have to be on the table together.\n\nChoices made on one measure alone tend to end badly. \"Keep the owners' stake\" leads to too much debt, and \"keep the ratios clean\" leads to giving away more of the company than the money was worth.",
+          "followups": [
+            "How do loan covenants affect the choice?",
+            "When would new stock raise return on equity?",
+            "What do convertible bonds do to these measures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.bonds-vs-stock-effects.card-plain": 1,
+        "bar-capital-structure.bonds-vs-stock-effects.card-example": 1,
+        "bar-capital-structure.bonds-vs-stock-effects.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.debt-and-roe",
+      "hash": "5ea9c3f8bd52",
+      "answers": [
+        {
+          "id": "bar-capital-structure.debt-and-roe.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Borrow from a friend at 6%, invest the money at 9%, and you keep the 3% difference without putting in any money of your own. Your return on what you own goes up. Invest at 4% instead and you still owe 6%, so the shortfall comes out of your own pocket.\n\nThat is all there is to it. The lender takes a fixed amount, and whatever is above or below it belongs to the shareholders. Both sides of the comparison have to be **after tax**, or you are comparing different things.",
+          "followups": [
+            "What happens when the two rates are equal?",
+            "Why does times interest earned fall either way?",
+            "Does raising ROE always help shareholders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.debt-and-roe.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has equity of $1,000,000 and net income of $120,000, a return on equity of 12%. It borrows $500,000 at 8%. With a 25% tax rate, that costs 6% after tax, or $30,000 a year.\n\n- **New assets earn 9% after tax:** $45,000 - $30,000 adds $15,000. Return on equity is $135,000 ÷ $1,000,000 = **13.5%**.\n- **New assets earn 4% after tax:** $20,000 - $30,000 takes away $10,000. Return on equity is $110,000 ÷ $1,000,000 = **11.0%**.\n\nThe loan and its cost are the same in both cases. Only what Kodiak did with the money differs. In a year when the new assets earned nothing, return on equity would fall to 9%.",
+          "followups": [
+            "What would issuing stock have done to ROE?",
+            "What if Kodiak had no tax to pay?",
+            "At what asset return does ROE stay at 12%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.debt-and-roe.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A rising return on equity gets managers praised and promoted, and borrowing is the quickest way to produce one. The operations may be no better than before. An investor who sees the return go from 12% to 18% should ask whether the business improved or the debt doubled, because the second kind of gain disappears, with interest, in a bad year.\n\nThe test also protects a company from itself. A project expected to earn 5% after tax, paid for with a loan that costs 6% after tax, makes the owners poorer each year, however pleased everyone is that \"the bank is paying for it\".",
+          "followups": [
+            "What is the equity multiplier?",
+            "How can I tell leverage from better operations?",
+            "What does more debt do to EPS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.debt-and-roe.card-plain": 1,
+        "bar-capital-structure.debt-and-roe.card-example": 1,
+        "bar-capital-structure.debt-and-roe.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.bond-conversion-entry",
+      "hash": "d0d406fa40aa",
+      "answers": [
+        {
+          "id": "bar-capital-structure.bond-conversion-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bondholders are changing seats, from lender to owner. No cash moves. The company takes the $1,000,000 it owed off the list of debts and puts the same $1,000,000 on the list of what owners have invested.\n\nThe $30 share price makes the new shares worth $1,200,000, and it is tempting to record a $200,000 loss. But the company is only keeping a promise it made when it sold the bonds. The investors turned out to have made a good deal, and an exchange already agreed is not a new loss.",
+          "followups": [
+            "What if the bonds had an unamortized discount?",
+            "What does \"under the original terms\" mean?",
+            "How does the conversion change debt-to-equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.bond-conversion-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Remove the debt at its carrying amount:** $1,000,000.\n2. **Record the par value of the new shares:** 40,000 × $1 = $40,000.\n3. **The rest is additional paid-in capital:** $1,000,000 - $40,000 = $960,000.\n\n```journal\nDr. Convertible bonds payable[l] 1,000,000\nCr. Common stock[e] 40,000\nCr. Additional paid-in capital[e] 960,000\n```\n\nThe $30 market price is a distraction. It would give 40,000 × $30 = $1,200,000 of equity and a $200,000 loss, but under the original terms the entry ignores it. A good habit is to find additional paid-in capital last, as the amount that makes the entry balance.",
+          "followups": [
+            "What if the carrying amount were $980,000?",
+            "What if the shares had no par value?",
+            "What happens to interest expense afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.bond-conversion-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Use the share price and the company reports a $200,000 loss in the very year its stock did well and its debt went away. Lenders and investors would see worse results from an event that made the company stronger. The reverse could happen too, with a gain appearing just because the stock was weak.\n\nRecording the carrying amount keeps income out of it, and the real effects show up where they belong. Debt is down by $1,000,000, equity is up by the same amount, and the interest stops. Shareholders bear a cost, but it is dilution, and it shows in the share count and EPS rather than as a loss.",
+          "followups": [
+            "When does conversion reduce EPS?",
+            "Does conversion affect the cash flow statement?",
+            "How would covenants be affected by the conversion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.bond-conversion-entry.card-plain": 1,
+        "bar-capital-structure.bond-conversion-entry.card-steps": 1,
+        "bar-capital-structure.bond-conversion-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.conversion-effect-on-eps",
+      "hash": "68f2a5aa6aeb",
+      "answers": [
+        {
+          "id": "bar-capital-structure.conversion-effect-on-eps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each new share brings something with it: a slice of the interest the company no longer has to pay. Here every new share brings $0.90 a year.\n\nIf the existing shares earn more than $0.90 each, the newcomers bring less than the average and pull it down. If the existing shares earn less, the newcomers pull it up. A class average works the same way. When a new student joins with a score of 90, whether the average rises or falls depends on what it was before.",
+          "followups": [
+            "What if EPS is exactly $0.90?",
+            "Why use after-tax interest?",
+            "Does lower EPS mean shareholders are worse off?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.conversion-effect-on-eps.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Interest that stops:** $1,000,000 × 6% = $60,000.\n2. **After tax.** The deduction is lost too, so the saving is $60,000 × (1 - 25%) = $45,000.\n3. **Spread it over the new shares:** $45,000 ÷ 50,000 = **$0.90** a share.\n4. **Compare with EPS before conversion.** Above $0.90, conversion lowers EPS.\n\nTry it with 200,000 shares and net income of $400,000, EPS of $2.00. After conversion: $445,000 ÷ 250,000 = $1.78, which is lower, as expected.\n\nThe usual slip is to skip the tax: $60,000 ÷ 50,000 = $1.20. A company with EPS of $1.00 would then expect conversion to help, when it hurts.",
+          "followups": [
+            "What happens if EPS before conversion is $0.60?",
+            "What if the tax rate were 40%?",
+            "What does conversion do to net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.conversion-effect-on-eps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors in a company with convertible bonds own a share of earnings that may be divided further at any time. Someone who values the stock on EPS of $2.00 and does not check may be buying $1.78 instead, about 11% less than they thought they were paying for.\n\nManagers can misread it as well. Conversion makes net income go up, by $45,000 here, so a report that shows only total profit makes it look like good news all round. The current shareholders gave up part of the company to get that saving, and the per-share figure is where they see it.",
+          "followups": [
+            "How does conversion improve the solvency ratios?",
+            "Why issue convertible bonds if they dilute EPS?",
+            "Which companies have the most to lose from dilution?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.conversion-effect-on-eps.card-plain": 1,
+        "bar-capital-structure.conversion-effect-on-eps.card-steps": 1,
+        "bar-capital-structure.conversion-effect-on-eps.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.interest-tax-shield",
+      "hash": "e2f920b00022",
+      "answers": [
+        {
+          "id": "bar-capital-structure.interest-tax-shield.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When the company pays $200,000 of interest, its taxable income drops by $200,000. At a 25% rate, the tax bill drops by $50,000. In effect, the lender receives $200,000, but the company feels only $150,000 of it, and the government picks up the rest.\n\n\"Shield\" is a good word: the interest stands in front of some of the profit and keeps tax from reaching it. Dividends offer no such cover. They are paid out of profit that has already been taxed.",
+          "followups": [
+            "What if the company has no taxable profit?",
+            "How does this link to the after-tax cost of debt?",
+            "What happens to the shield as debt is repaid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.interest-tax-shield.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what the deduction removes from taxable income:** $200,000 of interest.\n2. **Multiply by the tax rate:** $200,000 × 25% = **$50,000** a year.\n\nTo see it at work, take EBIT of $1,000,000. With no debt, tax is $1,000,000 × 25% = $250,000. With the interest, it is $800,000 × 25% = $200,000. The difference is the same $50,000.\n\nDo not confuse it with $200,000 × 75% = $150,000. That is the after-tax **cost** of the interest. The shield is the part the company does not bear.",
+          "followups": [
+            "What would the shield be at a 40% rate?",
+            "How much interest would save $80,000 of tax?",
+            "Do principal payments create a shield?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.interest-tax-shield.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It is why, in theory, two identical businesses can be worth different amounts. The one with debt sends $50,000 less to the government each year, and that money goes to its investors. Owners who refuse all debt on principle are giving it up.\n\nBut the saving is only $50,000, and it takes $200,000 of interest to get it. Borrowing \"for the tax break\" means spending a dollar to save a quarter, which makes sense only if the borrowed money earns its keep. And in a year with no taxable profit, the interest is still due while the immediate tax saving may vanish, just when it is needed most.",
+          "followups": [
+            "What did Modigliani and Miller say about this?",
+            "What offsets the shield at high levels of debt?",
+            "Why do profitable companies often borrow little?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.interest-tax-shield.card-plain": 1,
+        "bar-capital-structure.interest-tax-shield.card-steps": 1,
+        "bar-capital-structure.interest-tax-shield.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.modigliani-miller",
+      "hash": "920c10031d84",
+      "answers": [
+        {
+          "id": "bar-capital-structure.modigliani-miller.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Cut a pizza into six slices or eight, and you still have the same pizza. Without taxes, a company is like that. Its value comes from what its business earns, and dividing those earnings between lenders and shareholders does not create any more of them.\n\nNow let the tax collector take a slice, with one odd rule: anything paid to lenders is not taxed. The more of the pizza you label \"interest\", the smaller the collector's slice, and the more is left for everyone else. Follow that to the end and you would label all of it interest. No real company does, which tells you that something is missing from the model.",
+          "followups": [
+            "What is missing from the model?",
+            "What are perfect capital markets?",
+            "Why does debt make equity costlier in this theory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.modigliani-miller.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. and Panda Industries run identical businesses, each earning $1,000,000 before interest and tax. Bear has no debt. Panda pays $200,000 of interest.\n\n**No taxes:** Bear's shareholders receive $1,000,000. Panda's lenders receive $200,000 and its shareholders $800,000, also $1,000,000 in all. The two companies are worth the same.\n\n**With a 25% tax:** Bear pays $250,000, leaving $750,000 for its investors. Panda pays 25% × $800,000 = $200,000, leaving $800,000 for its lenders and shareholders together. Panda's investors get **$50,000 more** a year, which is the tax on the $200,000 of interest, so Panda is worth more.",
+          "followups": [
+            "What if Panda paid $400,000 of interest?",
+            "What if Panda's debt made bankruptcy likely?",
+            "Who receives the extra $50,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.modigliani-miller.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The first result is a useful antidote. When a banker claims that a clever mix of securities will create value, ask where it comes from. If the business earns the same and the tax bill is the same, somebody is just moving value from one pocket to another, and charging a fee for it.\n\nThe second shows where value can come from, and also how a model can mislead. \"All debt\" is right only in a world with no bankruptcy costs. Managers who remember the conclusion and forget the assumption load a company with loans, and its employees, suppliers, and shareholders find out what was left out.",
+          "followups": [
+            "How does the trade-off theory complete the picture?",
+            "How large is the interest tax shield?",
+            "Does the pecking order theory agree?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.modigliani-miller.card-plain": 1,
+        "bar-capital-structure.modigliani-miller.card-example": 1,
+        "bar-capital-structure.modigliani-miller.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.trade-off-theory",
+      "hash": "5fd834fde9cb",
+      "answers": [
+        {
+          "id": "bar-capital-structure.trade-off-theory.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Debt has a sweet side and a bitter side, and they grow at different speeds. The first loans bring a tax saving and almost no danger. As borrowing grows, each new dollar still brings about the same saving, but the danger climbs faster and faster.\n\nYou stop where the next dollar's saving just equals the next dollar's danger. You do not wait until the danger feels unbearable, and you do not stop at the first worry. Eating works the same way: the last bite that is still worth it comes well before the stomachache.",
+          "followups": [
+            "What are examples of conflicts between lenders and owners?",
+            "Why does the danger grow faster than the debt?",
+            "How is this different from Modigliani-Miller?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.trade-off-theory.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. estimates what each further $1,000,000 of debt would add to its value and what it would cost in expected distress:\n\n| Debt | Tax benefit added | Distress cost added |\n|---|---:|---:|\n| First $1,000,000 | $250,000 | $20,000 |\n| Second | $250,000 | $100,000 |\n| Third | $250,000 | $250,000 |\n| Fourth | $250,000 | $600,000 |\n\nThe first two add far more than they cost. The third breaks even, and the fourth would destroy $350,000 of value, even though it brings the same tax benefit as the others. Cub should stop at **$3,000,000**, where the added benefit equals the added cost.",
+          "followups": [
+            "Would stopping at $2,000,000 be just as good?",
+            "What would make Cub's distress costs lower?",
+            "What if tax rates went up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.trade-off-theory.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Distress costs arrive long before bankruptcy. Suppliers ask for cash in advance, good employees leave, customers worry about warranties, and managers skip maintenance to make the next interest payment. None of that appears in a calculation of tax savings, so a board looking only at the savings will borrow too much.\n\nThe theory also explains why one company's sensible debt would be reckless for another. A water utility, with steady income and pipes it can pledge, faces little danger and can owe a lot. A software start-up, with no assets to sell and unpredictable sales, reaches the tipping point almost at once. Copying a neighbor's debt ratio ignores that.",
+          "followups": [
+            "How does this relate to minimizing WACC?",
+            "Why do some very profitable companies borrow so little?",
+            "What does lost flexibility mean here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.trade-off-theory.card-plain": 1,
+        "bar-capital-structure.trade-off-theory.card-example": 1,
+        "bar-capital-structure.trade-off-theory.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-capital-structure.pecking-order-theory",
+      "hash": "42ed22fd85fa",
+      "answers": [
+        {
+          "id": "bar-capital-structure.pecking-order-theory.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose a friend who is a mechanic offers to sell you their own car. You wonder what they know about it. Investors feel the same when a company offers new shares. The managers know the business best, so if they are selling, perhaps the price is too good.\n\nBecause of that suspicion, the share price tends to drop on the news. Managers would rather avoid it. So they spend their own profits first, which nobody can read anything into. Then they borrow, which raises few eyebrows. They sell stock only when nothing else is left.",
+          "followups": [
+            "Why does borrowing send a weaker signal?",
+            "How does this differ from the trade-off theory?",
+            "What does the theory say about profitable companies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.pecking-order-theory.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. needs $5,000,000 for a new plant. It has $3,000,000 of retained profits in cash, so it uses that and borrows the other $2,000,000. It does not consider issuing stock.\n\nThe next year it needs $10,000,000. It has $4,000,000 from profits, and its bank will lend no more than $5,000,000. Only for the last $1,000,000 does Polar sell shares, and its stock slips 3% on the announcement.\n\nPolar's debt has risen by $7,000,000 in two years, but nobody chose that figure as a target. It is just what Polar needed once its profits ran out. A more profitable Polar would have borrowed less.",
+          "followups": [
+            "What would the trade-off theory have advised Polar?",
+            "Why did Polar's stock fall?",
+            "Do flotation costs lead to the same order?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-capital-structure.pecking-order-theory.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It keeps an analyst from misreading a balance sheet. Under the trade-off theory, a highly profitable company with little debt seems to be wasting a tax advantage. Under this one, it simply never needed to borrow. The advice \"take on more debt\" may miss the point.\n\nFor managers, it is a warning about timing. A company that spends its cash and its borrowing power in good years may have nothing left but a stock issue when trouble comes, and investors will then assume the worst and pay the least. Existing shareholders suffer that discount, so keeping some spare borrowing capacity has real value to them.",
+          "followups": [
+            "Which theory describes real companies better?",
+            "How do investors react to new debt?",
+            "Are retained earnings the cheapest source of capital?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-capital-structure.pecking-order-theory.card-plain": 1,
+        "bar-capital-structure.pecking-order-theory.card-example": 1,
+        "bar-capital-structure.pecking-order-theory.card-matters": 1
+      }
+    }
+  ]
+}

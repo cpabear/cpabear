@@ -1,5 +1,6 @@
 ---
 uid: bar-public-company-reporting-topics
+description: "Regulations S-X and S-K, XBRL, and segment reporting under ASC 280, with the 10% tests. Free BAR chapter with practice questions."
 ---
 
 # Public Company Reporting Topics

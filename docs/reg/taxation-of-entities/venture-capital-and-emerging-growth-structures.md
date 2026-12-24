@@ -1,5 +1,6 @@
 ---
 uid: reg-venture-capital-and-emerging-growth-structures
+description: "How venture funds and startups are set up, and what that means for their taxes. Free REG chapter with practice questions."
 ---
 
 # Venture Capital and Emerging-Growth Structures

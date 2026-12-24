@@ -1,0 +1,428 @@
+{
+  "chapter": "far-types-of-accounts",
+  "cards": [
+    {
+      "question": "far-types-of-accounts.contra-asset-accounts",
+      "hash": "03933fe6e458",
+      "answers": [
+        {
+          "id": "far-types-of-accounts.contra-asset-accounts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a price tag that reads \"$100\" with a sticker next to it: \"$30 off.\" You see the original price, the reduction, and what is left. If someone had only written \"$70,\" you would not know that anything had been taken off.\n\nThis kind of account is the sticker. It sits beside something the company owns and says how much of its value is used up or not expected back. Because it takes away, its balance is on the opposite side from the asset's.",
+          "followups": [
+            "What is the balance sheet amount called after the reduction?",
+            "Is a contra-asset the same as a liability?",
+            "What increases a contra-asset account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.contra-asset-accounts.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. bought a truck for $50,000 and has recorded $20,000 of depreciation. Customers owe it $80,000, and it does not expect to collect $3,000 of that.\n\n| | Truck | Receivables |\n|---|---:|---:|\n| Asset (debit balance) | $50,000 | $80,000 |\n| Contra-asset (credit balance) | (20,000) | (3,000) |\n| **Carrying amount** | **$30,000** | **$77,000** |\n\nAccumulated Depreciation and the Allowance for Credit Losses hold the two reductions. The Truck and Accounts Receivable accounts themselves still show $50,000 and $80,000.",
+          "followups": [
+            "What entry adds to Accumulated Depreciation?",
+            "What happens to these accounts at year-end closing?",
+            "What if Polar expected to lose $5,000 instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.contra-asset-accounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two companies both show equipment of $30,000. One bought it new last month for $30,000. The other paid $300,000 long ago and has used up $270,000 of it. The second will soon need money for new machines, and a lender should know. With only the net figure, the two look the same.\n\nPut the contra account on the wrong side, and the damage is doubled: a $20,000 credit treated as a debit overstates assets by $40,000. That is why its credit balance, on an account listed among the assets, is worth pausing over.",
+          "followups": [
+            "Where do companies show the original cost?",
+            "What other accounts work this way?",
+            "Why not credit the asset account directly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-types-of-accounts.contra-asset-accounts.card-plain": 1,
+        "far-types-of-accounts.contra-asset-accounts.card-example": 1,
+        "far-types-of-accounts.contra-asset-accounts.card-matters": 1
+      }
+    },
+    {
+      "question": "far-types-of-accounts.bond-premium-is-adjunct",
+      "hash": "9c9315425364",
+      "answers": [
+        {
+          "id": "far-types-of-accounts.bond-premium-is-adjunct.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A contra account pulls a number down. A premium pushes one up.\n\nWhen a company sells bonds for more than their face amount, buyers have handed over extra money. On the day of the sale, the company's debt on the books is the face amount plus that extra. So the premium stands next to the bonds and adds to them, on the same side.\n\nIts opposite is the discount: buyers pay less than face, and the amount taken off the debt is a true contra-liability.",
+          "followups": [
+            "Why would buyers pay more than face value?",
+            "What is the normal balance of a bond discount?",
+            "What does \"adjunct\" mean here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.bond-premium-is-adjunct.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. issues two sets of bonds, each with a face amount of $100,000.\n\n**Set A sells for $104,000,** a premium:\n\n```journal\nDr. Cash[a] 104,000\nCr. Bonds payable[l] 100,000\nCr. Premium on bonds payable[l] 4,000\n```\n\n**Set B sells for $97,000,** a discount:\n\n```journal\nDr. Cash[a] 97,000\nDr. Discount on bonds payable[cl] 3,000\nCr. Bonds payable[l] 100,000\n```\n\nThe balance sheet shows $104,000 for Set A and $97,000 for Set B. The credit adds to the debt, and the debit takes away from it. Only the $3,000 is in a contra account.",
+          "followups": [
+            "Are these accounts closed at year-end?",
+            "Would a discount on a note payable work the same way?",
+            "What if the bonds sold for exactly $100,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.bond-premium-is-adjunct.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Subtract a $4,000 premium instead of adding it, and bonds of $104,000 appear as $96,000. Liabilities are understated by $8,000, twice the premium, and a lender checking how much debt the company already carries gets a figure that is too low.\n\nThe mix-up is natural, since premium and discount sit in the same place and their names come as a pair. The balance settles it. Bonds Payable has a credit balance, so another credit adds to it, and only a debit can reduce it.",
+          "followups": [
+            "How do I tell a contra account from an adjunct one?",
+            "Which side increases a contra-liability?",
+            "Is a contra-equity account a debit or a credit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-types-of-accounts.bond-premium-is-adjunct.card-plain": 1,
+        "far-types-of-accounts.bond-premium-is-adjunct.card-example": 1,
+        "far-types-of-accounts.bond-premium-is-adjunct.card-matters": 1
+      }
+    },
+    {
+      "question": "far-types-of-accounts.net-income-from-change-in-equity",
+      "hash": "2a5df7fe4066",
+      "answers": [
+        {
+          "id": "far-types-of-accounts.net-income-from-change-in-equity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose your savings grew by $70 this month. Your parents gave you $40, and you spent $25 on yourself. How much did you earn?\n\nThe gift was not earned, so take it out: $30. The $25 you spent was earned first, or you could not have spent it and still ended up $70 ahead, so put it back: $55.\n\nA business works the same way. Its worth grew by $70,000. Take out what the owners put in, add back what they took out, and what is left is what the business earned.",
+          "followups": [
+            "Why is the withdrawal added instead of subtracted?",
+            "What if the company also had OCI?",
+            "How does buying treasury stock affect this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.net-income-from-change-in-equity.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Change in equity.** Equity is assets minus liabilities, so its change is $120,000 - $50,000 = $70,000.\n2. **Take out what owners contributed.** It raised equity but was not earned: $70,000 - $40,000 = $30,000.\n3. **Add back what owners withdrew.** It lowered equity but was not an expense: $30,000 + $25,000 = **$55,000**.\n4. **Check by going forward.** $40,000 + $55,000 - $25,000 = $70,000, the change in equity.\n\nThe signs are where this goes wrong. Swapping them gives $70,000 + $40,000 - $25,000 = $85,000. The forward check in step 4 takes ten seconds and catches it.",
+          "followups": [
+            "What if there were a net loss?",
+            "What if liabilities rose more than assets?",
+            "How would dividends of a corporation fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.net-income-from-change-in-equity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender may meet a small business that has balance sheets but no reliable income statement. This calculation shows what the business must have earned. Calling the whole $70,000 rise in equity \"profit\" would overstate earnings by $15,000: the $40,000 the owners put in, less the $25,000 they took out.\n\nIt also exposes a business that lives on its owners. If contributions keep equity growing while the calculated income is negative, the company is losing money, however healthy the equity line looks from one year to the next.",
+          "followups": [
+            "Why must OCI be zero for this to work?",
+            "Which other transactions with owners count?",
+            "What does the accounting equation have to do with this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-types-of-accounts.net-income-from-change-in-equity.card-plain": 1,
+        "far-types-of-accounts.net-income-from-change-in-equity.card-steps": 1,
+        "far-types-of-accounts.net-income-from-change-in-equity.card-matters": 1
+      }
+    },
+    {
+      "question": "far-types-of-accounts.contra-revenue-list",
+      "hash": "cf6641f32001",
+      "answers": [
+        {
+          "id": "far-types-of-accounts.contra-revenue-list.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You sell $100 of goods, but you do not always keep $100. Some customers send things back. Some keep a scratched item if you knock a few dollars off. Some pay early and take the small discount you promised.\n\nYou could just lower the sales figure each time. But then you would never see how much is slipping away. So these reductions get accounts of their own, which take away from sales. The top line stays visible, and so does everything subtracted from it.",
+          "followups": [
+            "Are sales commissions a contra-revenue account?",
+            "What entry records a customer's return?",
+            "How are these accounts closed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.contra-revenue-list.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. bills customers $200,000 this year. Customers return or get allowances on $8,000 of it, and early payers take $2,000 of discounts. Cub also spends $5,000 delivering goods to customers.\n\n| | Amount |\n|---|---:|\n| Gross sales | $200,000 |\n| Sales returns and allowances | (8,000) |\n| Sales discounts | (2,000) |\n| **Net sales** | **$190,000** |\n\nThe $5,000 of delivery cost is not in the table. It does not lower what customers pay, so it is an **expense**, reported further down.",
+          "followups": [
+            "What is the normal balance of each account?",
+            "What if Cub also paid sales commissions?",
+            "What is gross profit if cost of goods sold is $120,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.contra-revenue-list.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A jump in returns is often the first sign of trouble: a bad batch, or a sales team pushing goods that customers did not want. If returns are subtracted straight from sales, a manager sees only slightly lower sales, and the warning is lost.\n\nTreating them as expenses is a mistake too. Net income comes out right, but net sales and gross profit are overstated. An investor comparing two companies would think the one with many returns sells more and earns a better margin than it does.",
+          "followups": [
+            "Which amount appears on the income statement?",
+            "Why is freight-out an expense instead?",
+            "What kinds of price cuts count as allowances?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-types-of-accounts.contra-revenue-list.card-plain": 1,
+        "far-types-of-accounts.contra-revenue-list.card-example": 1,
+        "far-types-of-accounts.contra-revenue-list.card-matters": 1
+      }
+    },
+    {
+      "question": "far-types-of-accounts.sales-allowance-entry",
+      "hash": "6688296c2fd7",
+      "answers": [
+        {
+          "id": "far-types-of-accounts.sales-allowance-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The customer got damaged goods and could have sent them back. Instead, both sides agree on a deal: keep them and pay $250 less.\n\nTwo things change for the seller. The customer now owes $2,750, not $3,000. And the sale brought in $250 less than first thought. That reduction is recorded in its own account, so the seller can add up at the end of the year how much damaged goods cost it.",
+          "followups": [
+            "What if the customer had already paid?",
+            "What if the customer returned the whole shipment?",
+            "What is a credit memo?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.sales-allowance-entry.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. sells $1,800 of tables on account. Two are scratched, and the customer agrees to keep them for $120 off:\n\n```journal\nDr. Sales Returns and Allowances[cr] 120\nCr. Accounts Receivable[a] 120\n```\n\nThe customer now owes $1,680, and pays it:\n\n```journal\nDr. Cash[a] 1,680\nCr. Accounts Receivable[a] 1,680\n```\n\nSales Revenue still shows $1,800, and net sales are $1,680. Inventory does not move, because the tables stay with the customer. Had they come back, Grizzly would also record the tables it got back.",
+          "followups": [
+            "What if the customer had paid within a discount period?",
+            "Why isn't the $120 an expense?",
+            "Where does the $120 appear on the income statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.sales-allowance-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the $250 is never recorded, receivables and net sales are both $250 too high, and someone will keep chasing the customer for money it was told it did not have to pay.\n\nRecording it as a debit to Sales Revenue gets the totals right but loses the trail. A year of small allowances then hides inside the sales figure, and nobody notices that one carrier damages a tenth of its loads. The separate account turns scattered apologies to customers into one number that a manager can act on.",
+          "followups": [
+            "How does this entry change net sales?",
+            "Does this entry affect net income?",
+            "How does a sales discount differ from an allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-types-of-accounts.sales-allowance-entry.card-plain": 1,
+        "far-types-of-accounts.sales-allowance-entry.card-example": 1,
+        "far-types-of-accounts.sales-allowance-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-types-of-accounts.temporary-vs-permanent",
+      "hash": "faafe0ec4cc3",
+      "answers": [
+        {
+          "id": "far-types-of-accounts.temporary-vs-permanent.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some accounts are like a trip meter in a car, and others are like the odometer.\n\nThe trip meter measures one journey, so you reset it before the next. Sales, rent, and the money paid out to owners are like that: they tell you about one year, and each new year begins at zero.\n\nThe odometer never resets. What the company owns, owes, and has built up over time does not vanish on New Year's Eve, so those balances carry on into January.",
+          "followups": [
+            "Where do temporary balances go when they are closed?",
+            "Is Income Summary temporary or permanent?",
+            "Why are dividends temporary if they are not an expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.temporary-vs-permanent.card-example.v1",
+          "preset": "card-example",
+          "text": "On December 31, before closing, Koala Co.'s accounts include:\n\n| Account | December 31 | January 1 |\n|---|---:|---:|\n| Service Revenue | $90,000 | $0 |\n| Rent Expense | $12,000 | $0 |\n| Dividends | $5,000 | $0 |\n| Accumulated Depreciation | $30,000 | $30,000 |\n| Treasury Stock | $8,000 | $8,000 |\n\nThe first three measured one year, so they start over. The last two describe where Koala stands, so they stay.\n\nDo not let the debit balance fool you. Treasury Stock and Dividends both have one, and both reduce equity, but only Dividends is closed.",
+          "followups": [
+            "What closing entries does Koala make?",
+            "Is Retained Earnings closed too?",
+            "What about Sales Returns and Allowances?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.temporary-vs-permanent.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forget to close, and next year's sales start on top of this year's. A company that sells $90,000 a year would report $180,000 in its second, with two years of expenses mixed in, and no one could tell how either year went.\n\nClosing something permanent does the opposite harm. If Accumulated Depreciation were reset, old equipment would jump back to its full cost, and the company would charge the same wear a second time. Assets would be overstated, and a lender would see a fleet that looks brand new.",
+          "followups": [
+            "Which account receives the closed balances?",
+            "What do \"nominal\" and \"real\" accounts mean?",
+            "How are drawings closed in a partnership?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-types-of-accounts.temporary-vs-permanent.card-plain": 1,
+        "far-types-of-accounts.temporary-vs-permanent.card-example": 1,
+        "far-types-of-accounts.temporary-vs-permanent.card-matters": 1
+      }
+    },
+    {
+      "question": "far-types-of-accounts.closing-entry-directions",
+      "hash": "989aca821ff3",
+      "answers": [
+        {
+          "id": "far-types-of-accounts.closing-entry-directions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To empty a bucket, you pour out what is in it. To empty an account, you record its balance on the opposite side.\n\nRevenues sit on the credit side, so a debit empties them. Expenses sit on the debit side, so a credit empties them. You are not saying that the sales or costs did not happen. You are moving the year's result into the long-running total of kept profits, so that the next year starts clean.",
+          "followups": [
+            "How are dividends closed?",
+            "What does Income Summary do?",
+            "What if the year ends in a net loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.closing-entry-directions.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. ends the year with sales of $60,000, a $2,000 gain, $1,000 of sales returns, and $45,000 of salaries:\n\n```journal\nDr. Sales Revenue[r] 60,000\nDr. Gain on sale of equipment[g] 2,000\nCr. Sales Returns and Allowances[cr] 1,000\nCr. Salaries Expense[x] 45,000\nCr. Retained Earnings[e] 16,000\n```\n\nEach account is recorded on the side opposite its balance, which brings it to zero. The $16,000 needed to balance the entry is net income: $60,000 + $2,000 - $1,000 - $45,000.\n\nSales Returns is credited, although it has to do with sales, because its own balance is a debit.",
+          "followups": [
+            "How would this look with Income Summary?",
+            "What if Bear also declared $4,000 of dividends?",
+            "What is each account's balance on January 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.closing-entry-directions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Close an account on the wrong side, and it does not go to zero: it doubles. Credit $60,000 of revenue instead of debiting it, and the new year opens with $120,000 already in the sales account.\n\nDividends are the other place to be careful. If they pass through Income Summary with the expenses, the year's income looks smaller by the amount paid to owners. Retained earnings still ends at the right number, so the balance sheet gives no warning, but anyone reading net income from Income Summary gets a figure that is too low.",
+          "followups": [
+            "Which accounts are never closed?",
+            "Why close contra-revenue accounts separately?",
+            "When are closing entries made?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-types-of-accounts.closing-entry-directions.card-plain": 1,
+        "far-types-of-accounts.closing-entry-directions.card-example": 1,
+        "far-types-of-accounts.closing-entry-directions.card-matters": 1
+      }
+    },
+    {
+      "question": "far-types-of-accounts.retained-earnings-after-closing",
+      "hash": "dcc51d1fe498",
+      "answers": [
+        {
+          "id": "far-types-of-accounts.retained-earnings-after-closing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Retained earnings is the profit a company has made and kept since it began. It started this year with $90,000 kept.\n\nThe year itself brought in $75,000: sales, less costs, plus a small extra gain. Of that, $30,000 was handed to the owners. So $45,000 stayed in the business, and the total kept grows to $135,000.\n\nThe payout to owners is not a cost of doing business, which is why it is taken off here and not when working out the profit.",
+          "followups": [
+            "What if dividends were declared but not paid?",
+            "What if the year had a net loss?",
+            "Is retained earnings the same as cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.retained-earnings-after-closing.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Net income.** Close revenues, expenses, and the gain: $400,000 - $330,000 + $5,000 = $75,000.\n2. **Add it to the beginning balance.** $90,000 + $75,000 = $165,000.\n3. **Subtract dividends.** They are closed directly to retained earnings: $165,000 - $30,000 = **$135,000**.\n\nTwo slips are common. Leaving out the gain gives $130,000, though gains are part of net income. Treating dividends as an expense reaches $135,000 by the wrong road, and reports net income as $45,000 along the way, which is the number a follow-up question will ask for.",
+          "followups": [
+            "What if the $5,000 were a loss?",
+            "What if there were also $4,000 of OCI?",
+            "What are the closing entries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.retained-earnings-after-closing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Owners and lenders watch this balance, because many states and loan agreements use it to limit dividends. Forget to subtract the $30,000, and it shows $165,000: the company seems able to pay out money that has already left.\n\nTreat the dividends as an expense, and the ending balance is right, but net income is reported as $45,000 instead of $75,000. An investor would think that the business earned 40% less than it did, only because it was generous to its owners.",
+          "followups": [
+            "Can retained earnings be negative?",
+            "What else can change retained earnings?",
+            "Where is this rollforward reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-types-of-accounts.retained-earnings-after-closing.card-plain": 1,
+        "far-types-of-accounts.retained-earnings-after-closing.card-steps": 1,
+        "far-types-of-accounts.retained-earnings-after-closing.card-matters": 1
+      }
+    },
+    {
+      "question": "far-types-of-accounts.dealer-normal-balances",
+      "hash": "cb0401ce7965",
+      "answers": [
+        {
+          "id": "far-types-of-accounts.dealer-normal-balances.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every account has a side where it grows, left (debit) or right (credit). DEALER tells you which.\n\nThe first three letters grow on the left: what goes to owners, what you spend to run the business, and what you have. The last three grow on the right: what you owe, what the owners have in the business, and what you earn.\n\nA debit is not good or bad. It only means \"left side.\" Whether it adds or takes away depends on which half of the word the account is in.",
+          "followups": [
+            "What is the normal balance of Accumulated Depreciation?",
+            "Where does treasury stock fit?",
+            "Why do debits always equal credits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.dealer-normal-balances.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries sells a piece of land for $9,000. It had paid $10,000. Use DEALER line by line:\n\n- Cash is an **asset**, and it goes up: debit.\n- Land is an **asset**, and it goes down: credit.\n- The $1,000 shortfall is a loss, which behaves like an **expense**: debit.\n\n```journal\nDr. Cash[a] 9,000\nDr. Loss on sale of land[lo] 1,000\nCr. Land[a] 10,000\n```\n\nNothing here had to be memorized as \"the entry for selling land.\" Knowing each account's type and whether it rose or fell was enough.",
+          "followups": [
+            "What if the land had sold for $12,000?",
+            "How would paying a dividend look?",
+            "Do contra accounts follow DEALER?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-types-of-accounts.dealer-normal-balances.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put an amount on the wrong side, and the error is twice its size. A $500 rent payment credited to Rent Expense, for example, leaves expenses $1,000 too low, and income $1,000 too high.\n\nAn odd balance is also a clue worth following. If Accounts Payable shows a debit balance, a bill may have been paid twice. If Cash shows a credit, the account may be overdrawn, or an entry may be backward. Someone who knows the normal side spots these at a glance, before a lender or an owner relies on them.",
+          "followups": [
+            "What are the normal balances of contra accounts?",
+            "Does a credit always increase an account?",
+            "Which statement does each DEALER account appear on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-types-of-accounts.dealer-normal-balances.card-plain": 1,
+        "far-types-of-accounts.dealer-normal-balances.card-example": 1,
+        "far-types-of-accounts.dealer-normal-balances.card-matters": 1
+      }
+    }
+  ]
+}

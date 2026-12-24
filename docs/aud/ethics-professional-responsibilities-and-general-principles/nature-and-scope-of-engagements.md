@@ -1,5 +1,6 @@
 ---
 uid: aud-nature-and-scope-of-engagements
+description: "Audits, attestation, and SSARS engagements: who sets the standards and what each provides. Free AUD chapter with practice questions."
 ---
 
 # Nature and Scope of Engagements
@@ -255,7 +256,7 @@ GAAS distinguish between what the auditor found and what the auditor could not f
 The blueprint asks you to distinguish the kinds of audits performed for issuers and nonissuers. They share the same foundation but have different objectives.
 
 - **Financial statement audit.** An opinion on whether the financial statements are fairly presented. This is the engagement most of the AUD section describes.
-- **Integrated audit of internal control over financial reporting.** An opinion on the effectiveness of internal control, combined with the financial statement audit. Accelerated and large accelerated filers must obtain one under SOX Section 404(b) and PCAOB AS 2201. A nonissuer can be engaged to have one under AU-C 940. See [Reporting on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
+- **Integrated audit of internal control over financial reporting.** An opinion on the effectiveness of internal control, combined with the financial statement audit. Accelerated and large accelerated filers, other than emerging growth companies, must obtain one under SOX Section 404(b) and PCAOB AS 2201. A nonissuer can be engaged to have one under AU-C 940. See [Reporting on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
 - **Compliance audit.** An opinion on whether the entity complied with the requirements of laws, regulations, or grant agreements, performed under AU-C 935 when a law, regulation, or award requires it. See [Reporting on Compliance](/aud/attestation-and-review-engagements/reporting-on-compliance).
 - **Audits under Government Auditing Standards and single audits.** GAGAS adds requirements to GAAS for audits of governments and recipients of government awards. It covers three kinds of engagements: financial audits, attestation engagements and reviews of financial statements, and performance audits of how well a government program works. A nonfederal entity that expends \$1,000,000 or more of federal awards in a fiscal year beginning on or after October 1, 2024 must have a **single audit** under the Uniform Guidance, which covers both the financial statements and compliance for major federal programs. See [Governmental Auditing](/aud/attestation-and-review-engagements/governmental-auditing) and [Uniform Guidance for Single Audits](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits).
 - **Audits of employee benefit plans subject to ERISA.** These follow AU-C 703. In an ERISA section 103(a)(3)(C) audit, plan management may elect to have the auditor exclude from audit procedures investment information certified by a qualified bank or insurance company, but the auditor still performs specified procedures on that information.

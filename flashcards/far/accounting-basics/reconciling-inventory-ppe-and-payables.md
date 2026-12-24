@@ -6,7 +6,7 @@ chapter: far-reconciling-inventory-ppe-and-payables
 title: Finding shrinkage
 section: review-findings-2
 
-A physical count is below the perpetual records. What two corrections come before any of the difference is called shrinkage?
+Count below perpetual records: two corrections before shrinkage
 
 ???
 
@@ -19,7 +19,9 @@ Shrinkage is what is left over.
 title: From the count to goods owned
 section: review-findings-2
 
-A count of \$120,000 includes \$5,000 of goods held on consignment for another company. It excludes \$8,000 of purchases in transit FOB shipping point and \$6,000 of goods at a consignee. What inventory does the company own?
+Count \$120,000, including \$5,000 held on consignment. Not counted: \$8,000 bought FOB shipping point, \$6,000 at a consignee.
+
+Inventory owned?
 
 ???
 
@@ -31,7 +33,9 @@ A count captures what is in the building, which is not the same as what the comp
 title: Purchase shipped FOB destination
 section: review-findings-2
 
-On December 31, Kodiak Partners records a \$7,000 purchase shipped FOB destination. The goods arrive January 4. What entry corrects the December 31 ledger?
+\$7,000 purchase FOB destination, recorded December 31, arrives January 4.
+
+Kodiak's correcting entry?
 
 ???
 
@@ -46,7 +50,9 @@ Cr. Inventory[a] 7,000
 title: Goods received, not invoiced
 section: review-findings-2
 
-Goods with a \$4,000 purchase order price arrive on December 30 and are counted. No invoice has come by year-end, and nothing is recorded. What does the company record at December 31?
+Goods received December 30, purchase order price \$4,000, no invoice yet.
+
+December 31 entry?
 
 ???
 
@@ -61,7 +67,9 @@ Cr. Goods received not invoiced[l] 4,000
 title: Shrinkage entry
 section: corrected-reconciliation-rollforward-and-entries
 
-After all corrections, a company's perpetual records show \$84,000, and the goods it owns, per the count, are \$82,500. What does it record?
+After all corrections: perpetual records \$84,000, goods owned per count \$82,500.
+
+Entry?
 
 ???
 
@@ -74,23 +82,13 @@ Cr. Inventory[a] 1,500
 
 Trace it to the item-level count differences before writing it off.
 
-## periodic-cost-of-goods-sold
-title: Periodic cost of goods sold
-section: rollforwards-under-a-periodic-system
-
-Periodic system: beginning inventory \$40,000, purchases \$300,000, freight-in \$8,000, purchase returns \$5,000, purchase discounts \$3,000, freight-out \$6,000, ending count \$50,000. What is cost of goods sold?
-
-???
-
-**\$290,000.** Net purchases are \$300,000 + \$8,000 - \$5,000 - \$3,000 = \$300,000, and \$40,000 + \$300,000 - \$50,000 = \$290,000.
-
-Freight-out is a selling expense and stays out.
-
 ## periodic-shrinkage-estimate
 title: Periodic shrinkage estimate
 section: rollforwards-under-a-periodic-system
 
-Goods available for sale are \$340,000, net sales \$400,000, and the gross profit rate a steady 30%. The periodic count is \$52,000. What is the likely shrinkage, and where is it recorded?
+Periodic: goods available \$340,000, net sales \$400,000, gross profit 30%, count \$52,000.
+
+Likely shrinkage, and where recorded?
 
 ???
 
@@ -102,7 +100,7 @@ It needs no entry of its own. Under a periodic system, cost of goods sold is a r
 title: Shrinkage vs. write-down
 section: damaged-goods-found-in-the-count
 
-In an inventory rollforward, what is the difference between shrinkage and a write-down?
+Inventory shrinkage vs. write-down
 
 ???
 
@@ -114,7 +112,9 @@ Price the count at the records' unit costs first, to isolate missing goods. Then
 title: Damaged goods write-down
 section: damaged-goods-found-in-the-count
 
-A FIFO company counts 20 damaged units that cost \$100 each. Repaired for \$15 each, they can be sold for \$80. What does it record?
+FIFO, 20 damaged units: cost \$100 each, repair \$15, then sell for \$80.
+
+Entry?
 
 ???
 
@@ -125,21 +125,11 @@ Dr. Loss on inventory write-down[lo] 700
 Cr. Inventory[a] 700
 ```
 
-## sold-goods-in-transit
-title: Sold goods still in transit
-section: review-findings-2
-
-A year-end count leaves out \$2,000 of goods sold FOB destination that are on their way to the customer. Should they be added to the company's inventory?
-
-???
-
-**Yes.** Goods sold FOB destination still belong to the **seller** while they are in transit, even though they have left the warehouse.
-
 ## reconcile-ppe-gross
 title: Reconciling PPE at gross cost
 section: review-findings-3
 
-Why must cost and accumulated depreciation be reconciled separately, rather than as net book value?
+Why not reconcile PP&E at net book value?
 
 ???
 
@@ -151,7 +141,9 @@ Reconcile each asset class separately too.
 title: Fixed asset register error
 section: review-findings-3
 
-The ledger has \$48,000 of equipment that the fixed asset register, its source for depreciation, omits. It went into service July 1, with an eight-year straight-line life and no salvage value. What December 31 entry is needed?
+Equipment in the ledger at \$48,000, not in the register used for depreciation. In service July 1, eight years, no salvage.
+
+December 31 entry?
 
 ???
 
@@ -164,23 +156,13 @@ Cr. Accumulated depreciation[ca] 3,000
 
 The ledger's cost is right, so add the cost to the register only.
 
-## disposal-uses-sale-date-balance
-title: Gain or loss on a machine
-section: review-findings-3
-
-A machine cost \$60,000. Accumulated depreciation was \$36,000 at January 1, and annual depreciation is \$6,000. It is sold June 30 for \$19,000. What is the gain or loss?
-
-???
-
-**A \$2,000 loss.** Accumulated depreciation at the **sale date** is \$36,000 + \$3,000 = \$39,000, so book value is \$21,000.
-
-Using the January 1 balance is the trap: it gives a \$5,000 loss.
-
 ## retire-fully-depreciated-asset
 title: Retiring a fully depreciated asset
 section: corrected-rollforward-and-entries
 
-A fully depreciated machine that cost \$18,000 was scrapped with no proceeds, but the ledger was never updated. What entry is needed?
+Fully depreciated \$18,000 machine scrapped, no proceeds, never recorded.
+
+Entry?
 
 ???
 
@@ -195,7 +177,9 @@ There is no gain or loss, because book value was zero.
 title: Accumulated depreciation rollforward
 section: corrected-rollforward-and-entries
 
-Accumulated depreciation begins at \$300,000. Depreciation is \$50,000, and a \$10,000 impairment is recorded in the account. An asset that cost \$40,000, with a \$15,000 book value when sold, is removed. What is the ending balance?
+Accumulated depreciation \$300,000, plus \$50,000 depreciation, \$10,000 impairment. Sold: cost \$40,000, book value \$15,000.
+
+Ending balance?
 
 ???
 
@@ -205,7 +189,7 @@ Accumulated depreciation begins at \$300,000. Depreciation is \$50,000, and a \$
 title: Testing additions in both directions
 section: testing-additions
 
-PP&E additions are tested in two directions. What does each one do, and what error does it find?
+Testing PP&E additions: two directions
 
 ???
 
@@ -216,7 +200,9 @@ PP&E additions are tested in two directions. What does each one do, and what err
 title: Repair capitalized in error
 section: testing-additions
 
-On April 1, a company capitalized \$10,000 of routine servicing and depreciated it over five years with no salvage value. What is the net effect on the year's income of correcting this at December 31?
+\$10,000 of routine servicing capitalized April 1, five-year life, no salvage.
+
+Effect on income of correcting at December 31?
 
 ???
 
@@ -226,7 +212,9 @@ On April 1, a company capitalized \$10,000 of routine servicing and depreciated 
 title: Finished project left in CIP
 section: construction-in-progress
 
-A \$120,000 packing line began operating on September 1 but is still in construction in progress at December 31. What entry reclassifies its cost?
+\$120,000 packing line in use, still in construction in progress.
+
+Entry for its cost?
 
 ???
 
@@ -241,7 +229,9 @@ The error is easy to miss, because total cost is right. The missing depreciation
 title: When depreciation starts
 section: construction-in-progress
 
-A \$120,000 packing line has a 10-year straight-line life and no salvage value. It began operating on September 1, but its cost is still in construction in progress. How much depreciation is missing at December 31?
+\$120,000 line in use since September 1, still in CIP. 10 years, straight-line, no salvage.
+
+Depreciation missing at December 31?
 
 ???
 
@@ -253,7 +243,9 @@ Depreciation starts when the asset is **placed in service**, even if the books h
 title: Cash paid for PPE
 section: cash-flows-from-the-rollforward
 
-Equipment additions are \$500,000, including an \$80,000 machine bought with a note to the seller. Payables for equipment fell from \$30,000 to \$10,000. How much cash was paid for equipment?
+Equipment additions \$500,000, including \$80,000 by seller's note. Related payables \$30,000 to \$10,000.
+
+Cash paid for equipment?
 
 ???
 
@@ -261,23 +253,13 @@ Equipment additions are \$500,000, including an \$80,000 machine bought with a n
 
 Subtract noncash acquisitions, then subtract an increase in payables for PP&E or add a decrease.
 
-## seller-financed-ppe-in-cash-flows
-title: Seller-financed PPE in cash flows
-section: cash-flows-from-the-rollforward
-
-A company buys a machine by signing a note to the seller. How does the statement of cash flows treat the purchase and the later principal payments?
-
-???
-
-**The purchase:** left out of investing activities and disclosed as a **noncash** investing and financing activity.
-
-**Later principal payments:** **financing** outflows.
-
 ## disposal-proceeds-from-rollforward
 title: Disposal proceeds from rollforward
 section: cash-flows-from-the-rollforward
 
-A PP&E rollforward removes \$70,000 of cost and \$45,000 of accumulated depreciation for equipment sold at a \$6,000 loss. What investing inflow is reported?
+Equipment sold: cost \$70,000, accumulated depreciation \$45,000, loss \$6,000.
+
+Investing inflow?
 
 ???
 
@@ -285,21 +267,11 @@ A PP&E rollforward removes \$70,000 of cost and \$45,000 of accumulated deprecia
 
 Report it separately from purchases of PP&E, never netted.
 
-## accumulated-depreciation-removed
-title: Accumulated depreciation of an asset sold
-section: corrected-rollforward-and-entries
-
-An asset that cost \$50,000 is sold when its book value is \$10,000. How much does the sale take out of the accumulated depreciation rollforward?
-
-???
-
-**\$40,000**, the depreciation recorded on that asset to the date of sale: \$50,000 cost - \$10,000 book value.
-
 ## vendor-statement-differences
 title: Vendor statement differences
 section: review-findings-4
 
-A vendor's statement is higher than the payables subledger because of a check in the mail, a return the vendor has not credited, and an unrecorded invoice for goods shipped FOB shipping point before year-end. Which needs an entry?
+Vendor statement, needs an entry: mailed check, return, or unrecorded invoice?
 
 ???
 
@@ -307,21 +279,13 @@ A vendor's statement is higher than the payables subledger because of a check in
 
 The check is a timing difference. The return is the vendor's to record, so ask for its credit memo.
 
-## grni-cutoff
-title: Cutoff for goods received not invoiced
-section: review-findings-4
-
-Why must the list of goods received not invoiced be run at the same cutoff as the payables balance?
-
-???
-
-**To avoid double counting.** If the list is run first and a vendor's invoice is entered in payables before the cutoff, the same goods are in both balances.
-
 ## search-for-unrecorded-liabilities
 title: Search for unrecorded liabilities
 section: review-findings-4
 
-None of these is recorded at December 31: \$2,000 of goods received December 29, a \$6,000 January invoice for December legal services, and \$9,000 of goods shipped to the company FOB shipping point January 3. How much is accrued?
+Unrecorded: \$2,000 goods received December 29, \$6,000 December legal fees, \$9,000 goods shipped January 3 FOB shipping point.
+
+December 31 accrual?
 
 ???
 
@@ -333,7 +297,9 @@ The test is whether the goods were owned, or the services received, by year-end,
 title: Voided check missing from the ledger
 section: corrected-reconciliations-and-entries
 
-A lost \$3,000 vendor check was stopped, voided in the payables subledger, and replaced by a check that cleared. The ledger recorded both checks but not the void. What entry is needed?
+Lost \$3,000 vendor check replaced. Ledger recorded both checks, but not the void.
+
+Entry?
 
 ???
 
@@ -348,7 +314,9 @@ Cr. Accounts payable[l] 3,000
 title: Withheld health premiums
 section: payroll-liabilities
 
-A company withholds \$1,500 a month for employees' health premiums. It pays the insurer \$5,000 a month, all debited to Employee benefits expense. What entry corrects the accounts after 12 months?
+Health premiums: \$1,500 a month withheld, \$5,000 a month paid, all debited to Employee benefits expense.
+
+Correction after 12 months?
 
 ???
 
@@ -365,7 +333,9 @@ A withholding balance that grows every month is the warning sign.
 title: Vacation expense
 section: payroll-liabilities
 
-Accrued vacation pay began the year at \$20,000. Employees were paid \$35,000 for vacation taken, and the year-end schedule shows \$26,000. What is vacation expense?
+Accrued vacation \$20,000 to \$26,000, vacation paid \$35,000.
+
+Vacation expense?
 
 ???
 
@@ -377,73 +347,12 @@ The liability comes from the schedule of days earned but not used, at current pa
 title: Accrual vs. actual invoice
 section: truing-up-accruals
 
-A company reasonably accrued \$10,000 for December utilities, and the invoice is \$11,500. Which year bears the extra \$1,500 if the invoice arrives before the statements are issued? After?
+Utilities accrued at \$10,000, invoice \$11,500.
+
+Year for the extra \$1,500: invoice before vs. after issuance?
 
 ???
 
 **Before issuance: the year just ended.** It is a recognized subsequent event, so the accrual is raised to \$11,500.
 
 **After issuance: the new year.** It is a change in estimate, with no restatement. Only an accrual that ignored available information, or contained an arithmetic mistake, is an error.
-
-## payables-errors-in-one-record
-title: Payables errors in one record
-section: review-findings-4
-
-A \$2,000 invoice was posted to the payables ledger twice but to the subledger once. A valid \$1,000 vendor credit memo was posted to the ledger but not the subledger. Which error needs a ledger entry?
-
-???
-
-**Only the duplicate invoice.** Reverse it with a \$2,000 debit to accounts payable.
-
-The ledger already has the credit memo, so enter it in the subledger.
-
-## early-invoice-in-both-records
-title: Early invoice in both records
-section: review-findings-4
-
-A \$4,000 invoice for goods shipped FOB destination and received January 3 is in both the payables ledger and the subledger at December 31. Will reconciling the two find the error?
-
-???
-
-**No.** Both records are wrong by the same amount, so they agree.
-
-It is a cutoff error: the company did not own the goods until January 3. Reverse the invoice out of **both** records.
-
-## january-payments-and-accruals
-title: January payments and year-end accruals
-section: review-findings-4
-
-In January, Polar Co. pays \$8,000 for inventory received December 28 and not yet recorded, and \$4,000 on an invoice already in December's payables. How much do these add to its December 31 accruals?
-
-???
-
-**\$8,000**, for goods it owned at year-end. The \$4,000 is already in payables, so accruing it would count it twice.
-
-## goods-shipped-in-january
-title: Goods shipped after year-end
-section: review-findings-4
-
-A company pays \$6,000 on January 12 for goods shipped to it FOB shipping point on January 3, and gets a \$2,500 invoice on January 15 for repairs done in December. Which belongs in December's payables?
-
-???
-
-**The \$2,500 for the repairs**, which were performed in December.
-
-The goods are a January purchase, because title passed when they shipped on January 3.
-
-## checks-held-at-year-end
-title: Checks held at year-end
-section: common-traps
-
-Bear Co. records \$15,000 of vendor checks on December 31 but holds them in the office until January. What entry corrects year-end?
-
-???
-
-Bear still has the cash and still owes the vendors:
-
-```journal
-Dr. Cash[a] 15,000
-Cr. Accounts payable[l] 15,000
-```
-
-Holding checks flatters a current ratio above 1, because it cuts current assets and current liabilities by the same amount.

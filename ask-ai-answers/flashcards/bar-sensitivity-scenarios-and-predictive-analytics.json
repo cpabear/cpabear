@@ -1,0 +1,1086 @@
+{
+  "chapter": "bar-sensitivity-scenarios-and-predictive-analytics",
+  "cards": [
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.tornado-table",
+      "hash": "9ba06f348768",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.tornado-table.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A plan rests on many guesses, and some are much shakier than others. The rent is fixed by a signed lease. Next year's sales are anyone's guess.\n\nA tornado table respects that. It asks of each guess, \"How low and how high could this really go?\" and then measures how much the result moves between the two. The guess that moves it most goes on top.\n\nNudging everything by the same 10% would treat the lease and the sales forecast as equally doubtful. You could end up worrying about a number that will never move and ignoring the one that will.",
+          "followups": [
+            "Why is it called a tornado?",
+            "Who decides what range is plausible?",
+            "What does it mean when a bar crosses zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.tornado-table.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. is weighing a new store with an NPV of $60,000. Moving sales volume by 10% changes the NPV by $30,000, and moving the rent by 10% changes it by $40,000. On equal 10% tests, rent looks like the bigger worry.\n\nNow use realistic ranges. The rent is nearly agreed and could move only 1% either way. Volume could come in 30% lower or 10% higher.\n\n- **Volume:** NPV from -$30,000 to $90,000, a swing of $120,000\n- **Rent:** NPV from $56,000 to $64,000, a swing of $8,000\n\nVolume goes on top of the table, and Koala should spend its time on the sales forecast.",
+          "followups": [
+            "At what volume would Koala's NPV reach zero?",
+            "What if the rent were still being negotiated?",
+            "How do I test two assumptions that move together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.tornado-table.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Checking assumptions takes time and money: market surveys, engineering tests, supplier quotes. A manager cannot check them all, so the ranking decides where the effort goes.\n\nRank them wrongly and the company spends weeks haggling over a service contract that could never change the answer, while nobody asks whether customers will really buy the product. The project then fails for the reason that was never examined. Ranges have to be honest for this to work. If a sales manager says volume could miss by \"2% at most\", the most dangerous guess drops to the bottom of the table and out of the discussion.",
+          "followups": [
+            "What evidence should support each range?",
+            "How does a tornado table lead to flip values?",
+            "What are the limits of sensitivity analysis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.tornado-table.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.tornado-table.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.tornado-table.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.assumption-to-check-first",
+      "hash": "648a0328a202",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.assumption-to-check-first.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are about to make a decision, and three guesses stand behind it. For two of them, the project still makes money even if you are as wrong as you could reasonably be. For the third, volume, a bad miss turns it into a loss.\n\nSo ask of each guess, \"Could being wrong about this change my mind?\" Only for volume is the answer yes. The wider swing says that volume matters most to the size of the result. The minus sign at its low end says that it matters to the decision itself.",
+          "followups": [
+            "What if two ranges crossed zero?",
+            "What if the widest range did not cross zero?",
+            "How would a company verify a volume forecast?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.assumption-to-check-first.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Measure each swing**, the favorable end less the unfavorable end.\n   - Volume: $90,000 - (-$20,000) = $110,000\n   - Price: $80,000 - $10,000 = $70,000\n   - Wages: $60,000 - $30,000 = $30,000\n2. **Rank them:** volume, price, wages.\n3. **Look for a range that includes zero.** Only volume goes from a negative NPV to a positive one. At their worst, price still leaves $10,000 and wages leave $30,000.\n\nSo **volume** comes first on both tests. Mind the minus sign. Computing volume's swing as $90,000 - $20,000 = $70,000 would make it look no more important than price.",
+          "followups": [
+            "Which assumption should be checked second?",
+            "What if price and wages both went badly?",
+            "What is the base-case NPV here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.assumption-to-check-first.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A team that checks the wrong assumption can feel thorough and still be blindsided. Here, a month spent on wage negotiations cannot change the answer: the project is worth doing at either end of that range. A week spent calling customers might stop the company from putting its money into a project worth -$20,000.\n\nIt also tells the board what to ask. \"Are we sure about volume?\" is a better question than \"Are we sure about the plan?\", because someone can go and find out. When the approval is recorded with that condition attached, managers know which number to watch once the money is spent.",
+          "followups": [
+            "How precise does the volume check need to be?",
+            "What is a flip value for volume?",
+            "When is it safe to stop checking assumptions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.assumption-to-check-first.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.assumption-to-check-first.card-steps": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.assumption-to-check-first.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value",
+      "hash": "befebb905f3c",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An NPV tells you that the plan works if your estimate is right. The next question is how wrong you can be before it stops working.\n\nHere the estimate is $125,000 a year. The investment pays its way as long as at least $100,000 comes in, so you could miss by a fifth and still not regret the decision. That is far easier to think about than an NPV. A manager may have no feeling for whether $94,769 is a comfortable NPV, but can say with some confidence whether this business will bring in $100,000 a year.",
+          "followups": [
+            "What if cash flows fall in only one year?",
+            "How do I find the flip value for sales volume?",
+            "Is a 20% cushion large or small?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Say what \"flips\" means.** The decision changes when NPV reaches zero, which happens when the present value of the cash flows equals the investment, $379,079.\n2. **Solve for the yearly amount:** $379,079 ÷ 3.790787 = **$100,000**.\n3. **Compare with the estimate.** The cushion is $125,000 - $100,000 = $25,000, and $25,000 ÷ $125,000 = **20%**.\n\nA check: at $125,000 a year, NPV is $125,000 × 3.790787 - $379,079, or about $94,769, which is positive, as it should be above the flip point.\n\nThe usual slip is to divide the cushion by $100,000, which gives 25%. The drop is measured from the **estimate**. Another is to divide the investment by 5 years, which ignores the required return.",
+          "followups": [
+            "What is the flip value for the investment cost?",
+            "How would a higher discount rate move this point?",
+            "How is this different from accounting breakeven?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Boards are often shown a single positive number and asked to say yes. Nothing in it reveals whether the project survives a small disappointment. A project that flips after a 3% miss and one that flips after a 20% miss can show the same NPV.\n\nThe flip value makes the bet visible before the money is spent. If last year's results swung by 30%, a 20% cushion is thin, and the company might start smaller or ask the seller for better terms. It also gives a warning line afterward. When yearly cash flow drifts down toward $100,000, managers know the original case is close to failing.",
+          "followups": [
+            "What should a company do near the flip point?",
+            "Which assumptions deserve a flip value?",
+            "How do scenarios add to this answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-steps": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.flip-value-of-discount-rate",
+      "hash": "efaa86ecf3ea",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.flip-value-of-discount-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The discount rate is the return you insist on. Ask for a low return and most projects qualify. Keep raising the bar and at some height this project just barely clears it. One notch higher and it fails.\n\nThat height is the return the project actually earns, which is its internal rate of return. So \"at what discount rate does my decision change?\" and \"what does this project earn?\" are the same question asked from two sides. If it earns 17% and your money costs 10%, you have 7 points of room.",
+          "followups": [
+            "How is the internal rate of return computed?",
+            "What if the flip rate is below our required return?",
+            "Why does a higher rate lower the NPV?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.flip-value-of-discount-rate.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. can put $100,000 into a project that returns $115,000 in one year.\n\n| Discount rate | Present value | NPV |\n|---:|---:|---:|\n| 10% | $104,545 | $4,545 |\n| 15% | $100,000 | $0 |\n| 20% | $95,833 | -$4,167 |\n\nThe decision flips at **15%**, which is exactly what the project earns: $15,000 on $100,000. If Polar's required return is 10%, it can accept the project and has 5 points to spare. If lenders and shareholders came to demand 16%, the same cash flows would no longer be enough.",
+          "followups": [
+            "What if the cash came back over two years?",
+            "What could raise Polar's required return?",
+            "Is 5 points of room a comfortable margin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.flip-value-of-discount-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The required return is itself an estimate. It moves with interest rates and with how risky investors think the company is. A project approved at 10% with a flip point of 10.5% can turn into a mistake because of one change in borrowing costs, though nothing about the project went wrong.\n\nKnowing the flip rate tells managers whether arguing over the exact discount rate is worth their time. If the project flips at 17%, a debate over 9% or 11% changes nothing, and the effort belongs on the sales forecast. If it flips at 10.5%, that debate is the decision.",
+          "followups": [
+            "How sensitive was Bear Co.'s NPV to the rate?",
+            "Which rate should a company discount with?",
+            "What other assumptions have flip values?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.flip-value-of-discount-rate.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.flip-value-of-discount-rate.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.flip-value-of-discount-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv",
+      "hash": "86acbbfb25dd",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you could run this project a thousand times. About 300 runs would lose $100,000, 500 would gain $40,000, and 200 would gain $150,000. The average run would come out $20,000 ahead.\n\nBut the company gets only one run, and $20,000 is not among the possible results. It will be one of the other three. So the average is a fair summary for someone making many bets like this, and a poor description of what one company should be ready for: nearly a one-in-three chance of losing $100,000.",
+          "followups": [
+            "Where do the probabilities come from?",
+            "What if the worst case were 40% likely?",
+            "How do I measure the spread of the outcomes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check that the probabilities add up:** 30% + 50% + 20% = 100%.\n2. **Weight each outcome by its probability.**\n   - Worst: 30% × -$100,000 = -$30,000\n   - Base: 50% × $40,000 = $20,000\n   - Best: 20% × $150,000 = $30,000\n3. **Add them:** -$30,000 + $20,000 + $30,000 = **$20,000**.\n\nTwo slips are common. One is to lose the minus sign on the worst case, which gives $80,000. The other is a plain average of the three, $90,000 ÷ 3 = $30,000, which treats a 20% chance and a 50% chance as equal.",
+          "followups": [
+            "What probability of the worst case makes this zero?",
+            "What is the standard deviation of these outcomes?",
+            "Should a company always accept a positive expected NPV?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Shown only \"$20,000 expected\", a board may approve a project it would have refused had it seen the whole table. For a large company with many projects, a $100,000 loss is a bad quarter in one division, and the good outcomes elsewhere make up for it. For a small one, it may mean missing payroll or losing the building pledged to the bank.\n\nThe same average also makes very different projects look alike. A certain $20,000 has the same expected value as this gamble. Whoever presents the number owes the decision makers the odds and the worst case, so that they choose the risk instead of discovering it.",
+          "followups": [
+            "How does the coefficient of variation help here?",
+            "What if the probabilities are only guesses?",
+            "Can the company do anything about the worst case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-steps": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation",
+      "hash": "5223e4d5d637",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A big project naturally moves by bigger amounts. Saying that A is riskier because it swings by $100,000 is like calling an elephant overweight because it outweighs a dog.\n\nTo compare fairly, ask how much uncertainty comes with each dollar you expect to gain. With A, you take on 50 cents of swing for each expected dollar. With B, it is 80 cents. B's swings are smaller, but they are large for what B offers, and that makes A the better deal for the risk.",
+          "followups": [
+            "What does the standard deviation measure?",
+            "Does the lower ratio always win?",
+            "What happens when expected NPV is near zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Project A:** $100,000 ÷ $200,000 = 0.50.\n2. **Project B:** $40,000 ÷ $50,000 = 0.80.\n3. **Compare.** The lower ratio carries less risk per dollar of expected NPV, so **Project A** is the less risky for its size.\n\nThe usual slip is to stop at the standard deviations and pick B, because $40,000 is less than $100,000. Another is to turn the fraction over: expected value ÷ standard deviation gives 2.0 and 1.25, where the **higher** figure is the better one, and it is easy to read the ranking backward.",
+          "followups": [
+            "What would B's standard deviation need to be to tie?",
+            "How is the standard deviation computed?",
+            "Is A better on every measure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Compare projects by standard deviation alone and the small ones always look safe. A company that does so ends up with a drawer full of little projects, each of them shaky for what it returns, and turns down the larger, steadier ones that would have done more for its owners.\n\nThe ratio has a limit that managers should know. It says nothing about whether the company can survive a loss of A's size. An investor with enough capital will prefer A. A small company that a $100,000 swing could bankrupt may sensibly take B, poor ratio and all.",
+          "followups": [
+            "What was the ratio for Bear Co.'s automation?",
+            "How do scenarios feed into this measure?",
+            "When is it fine to compare standard deviations directly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-steps": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.solving-a-decision-tree",
+      "hash": "a9cdc7267af9",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.solving-a-decision-tree.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You cannot judge today's choice until you know what it leads to, so start at the end and walk back.\n\nAt a fork where **luck** decides, you cannot pick, so you use the average of what might happen. At a fork where **you** decide, you simply take the better road, and the worse one can be forgotten.\n\nIt is like planning a drive by asking what each turn leads to. By the time you are back at the first turn, each road carries one number, and choosing is easy. Going forward instead, you would be comparing roads without knowing where they end.",
+          "followups": [
+            "How are the two kinds of points drawn?",
+            "What if two branches have the same value?",
+            "Does the tree show how risky each choice is?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.solving-a-decision-tree.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. will open either a small shop or a large one. Demand is strong with a 60% chance and weak with 40%.\n\n| NPV | Strong (60%) | Weak (40%) |\n|---|---:|---:|\n| Small shop | $80,000 | $30,000 |\n| Large shop | $200,000 | -$90,000 |\n\n**Uncertain points first.** Small: (60% × $80,000) + (40% × $30,000) = $60,000. Large: (60% × $200,000) - (40% × $90,000) = $84,000.\n\n**Then the decision.** $84,000 beats $60,000, so the tree says to open the **large shop**. It also has a 40% chance of losing $90,000, and the small shop never loses, so a cautious owner has something to think about.",
+          "followups": [
+            "What would perfect information be worth to Grizzly?",
+            "At what chance of strong demand do they tie?",
+            "What if Grizzly could expand the small shop later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.solving-a-decision-tree.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Decisions with several stages tempt people to follow the most exciting path: \"if the launch works, we expand, and then we make a fortune.\" The tree makes them give the other branches a number too, and it includes the choices they will still have later, such as stopping after a poor trial.\n\nSkip it and two costly things happen. A company commits to a large launch because nobody weighed the failures, or it walks away from a good idea because nobody noticed that it could test the idea cheaply and quit. The tree also shows a skeptic exactly which probability to argue with.",
+          "followups": [
+            "How does a tree help price a market test?",
+            "Where would the probabilities come from?",
+            "When is a scenario table enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.solving-a-decision-tree.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.solving-a-decision-tree.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.solving-a-decision-tree.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information",
+      "hash": "e113d7534ad3",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine someone who can see the future and will tell you for certain whether the launch will work. What would you pay?\n\nNot $150,000, because you would do fairly well without this person: launching blind is already worth $100,000 on average. What they save you is the bad half, when you would have launched and lost $100,000. That happens half the time, so on average the tip is worth $50,000.\n\nReal forecasts are never certain, so they are worth less than that. If a consultant charges $60,000, you can say no without asking how good they are.",
+          "followups": [
+            "When is perfect information worth nothing?",
+            "What is a less than perfect forecast worth?",
+            "What if launching blind had a negative value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Value of deciding now.** Launch: (50% × $300,000) - (50% × $100,000) = $100,000. That beats $0, so without information the company would launch.\n2. **Value of deciding with perfect information.** It launches only when it will succeed and otherwise stays out: (50% × $300,000) + (50% × $0) = $150,000.\n3. **The difference:** $150,000 - $100,000 = **$50,000**.\n\nA check: it equals the expected loss avoided, 50% × $100,000 = $50,000.\n\nDo not stop at $150,000. That is the value of the whole plan **with** the information, most of which the company would have had anyway.",
+          "followups": [
+            "What if the chance of success were only 20%?",
+            "What if a perfect test cost $15,000?",
+            "Why does the no-launch outcome count as zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies often buy research out of nervousness. A $70,000 market study feels responsible, yet here even a flawless one could not be worth more than $50,000. Finding the ceiling first takes a minute and stops the company from overpaying before anyone discusses the study's quality.\n\nThe opposite error is to refuse all research as a waste. A cheap test that could have stopped a losing launch would have paid for itself many times over. The rule underneath applies anywhere: information is worth paying for only if it could **change what you do**. A study whose result would not alter the decision is worth nothing.",
+          "followups": [
+            "How do I decide whether to buy a real study?",
+            "How does this fit into a decision tree?",
+            "Does a riskier project make information more valuable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-steps": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.sensitivity-vs-scenario",
+      "hash": "5af3bb8c8a5e",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.sensitivity-vs-scenario.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sensitivity analysis is like a mechanic loosening one bolt at a time to find which one matters. Scenario analysis is like taking the car out in a snowstorm, when the road, the brakes, and the view all get worse at once.\n\nThe first tells you where the plan is weakest, but its tests are a little artificial, because trouble seldom comes one piece at a time. The second is closer to life, but you see only the storms you thought to imagine. That is why analysts do both: find the weak spot, then see how it behaves on a bad day.",
+          "followups": [
+            "Which one should be done first?",
+            "How many scenarios are enough?",
+            "Where does Monte Carlo simulation fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.sensitivity-vs-scenario.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is planning a new factory with an NPV of $200,000.\n\n**Sensitivity:** Volume falls 15% and nothing else changes: NPV drops to $80,000. Separately, price falls 5% and nothing else changes: NPV drops to $110,000. Either way, the project survives.\n\n**Scenario:** In a recession, volume falls 15% **and** price falls 5%, because competitors start discounting. Together they cut the NPV by roughly $200,000, to about zero.\n\nTested one at a time, neither assumption looked dangerous. Tested together, as they would really happen, they use up the whole NPV. Yet the sensitivity table was still useful, because it showed that volume does more of the damage.",
+          "followups": [
+            "What might Panda's best case include?",
+            "How would Panda put probabilities on scenarios?",
+            "What if wages also fell in the recession?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.sensitivity-vs-scenario.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A plan can pass every one-at-a-time test and still collapse in the first recession, because sales, prices, and customers' ability to pay all weaken together. A lender who has seen only a sensitivity table may believe that there is a cushion when there is none.\n\nRelying on scenarios alone has its own cost. If management tests a recession and nothing else, it will not hear that a small rise in the price of one material would sink the project, since no story included it. Mixing up the two also leads to bad reporting: \"we tested the downside\" means very different things depending on which was done.",
+          "followups": [
+            "What makes a scenario coherent?",
+            "What does a tornado table add?",
+            "Can an assumption matter for the budget but not the decision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.sensitivity-vs-scenario.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.sensitivity-vs-scenario.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.sensitivity-vs-scenario.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.monte-carlo-simulation-output",
+      "hash": "cfe4ca2b3b02",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.monte-carlo-simulation-output.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three scenarios are three snapshots of the future. A simulation makes a film. The computer rolls dice for every uncertain input, works out the result, writes it down, and starts again, thousands of times.\n\nThe dice are loaded on purpose: likely values come up often, and rare ones seldom. At the end, you count. If 1,200 of 10,000 made-up futures lost value, the chance is about 12%. The answer is no longer \"it might go wrong\" but how often, given what you told the computer about the inputs.",
+          "followups": [
+            "Why must linked inputs be drawn together?",
+            "Does running more trials make the inputs better?",
+            "How is this different from expected value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.monte-carlo-simulation-output.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. is considering a new bakery. It believes that daily customers will most likely be near 400, rarely under 300 or over 500, and that the cost of flour will be somewhere from $0.40 to $0.60 a pound. It also tells the model that slow days bring a lower average sale.\n\nThe computer runs 5,000 trials. The NPVs average $70,000, most of them fall between -$30,000 and $170,000, and 900 are negative.\n\nThe estimated chance of a negative NPV is 900 ÷ 5,000 = **18%**. A base, best, and worst case would have given Cub three NPVs, but not the chance of losing value.",
+          "followups": [
+            "What if Cub guessed the customer range wrongly?",
+            "What can Cub do to lower the 18%?",
+            "How would Cub choose the shape of each distribution?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.monte-carlo-simulation-output.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"There is an 18% chance this loses value\" gives a board something to decide about. \"The worst case is negative\" does not, because nobody knows whether to expect it once in five tries or once in five hundred.\n\nThe danger is trusting the output too much. The result comes from thousands of trials and looks scientific, but it repeats whatever the analyst assumed. Leave out the link between low volume and low prices in a recession, and the simulation will report far less risk than there is. Investors and lenders have lost real money on models that were precise about the wrong inputs, so ask about the inputs first.",
+          "followups": [
+            "When are three scenarios good enough?",
+            "How should management use the probability of loss?",
+            "What is a probability distribution?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.monte-carlo-simulation-output.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.monte-carlo-simulation-output.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.monte-carlo-simulation-output.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.four-kinds-of-analytics",
+      "hash": "37c0e6a86523",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.four-kinds-of-analytics.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A doctor's visit goes through all four. The thermometer says you have a fever: that describes. The test says it is an infection: that diagnoses. Without treatment, it will probably get worse: that predicts. Take this medicine: that prescribes.\n\nBusinesses ask the same questions of their data, in the same order, and each builds on the one before. It is hard to say what to do about falling sales before you know that they are falling, why, and where they are heading. Each step also asks for more judgment, and leaves more room to be wrong.",
+          "followups": [
+            "Which kind does a regression forecast belong to?",
+            "Which kind is variance analysis?",
+            "Can a company skip straight to prescriptive analytics?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.four-kinds-of-analytics.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells shoes online.\n\n- **Descriptive:** a dashboard shows that returns rose from 8% to 14% of orders last quarter.\n- **Diagnostic:** most of the increase comes from one new boot, and customers say that it runs small.\n- **Predictive:** a model estimates that 30% of next month's orders for that boot will be returned.\n- **Prescriptive:** an analysis of the options recommends changing the size guide and shipping a half size up, because that lowers returns at the least cost.\n\nThe dashboard alone would have told Koala it had a problem. Only the fourth step told it what to do.",
+          "followups": [
+            "What kind of model gives the 30%?",
+            "What data would the diagnostic step need?",
+            "How could Koala check that the advice worked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.four-kinds-of-analytics.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Managers often pay for one kind and expect another. A company buys an expensive dashboard, which describes, and is disappointed that it does not say what to do. Or a report shows that customers who use the app spend more, and someone treats it as advice and spends a fortune promoting the app, without asking why those customers spend more.\n\nNaming the question keeps the claim honest. \"Sales will fall 5%\" and \"we should cut prices\" need different evidence, and the second costs far more if it is wrong. Knowing which one you have been given tells you what is still missing before you act.",
+          "followups": [
+            "Why is correlation not enough for a recommendation?",
+            "Where do sensitivity and scenario analysis fit?",
+            "What do machine-learning models usually do?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.four-kinds-of-analytics.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.four-kinds-of-analytics.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.four-kinds-of-analytics.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.regression-vs-classification",
+      "hash": "1573dc2a17bd",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.regression-vs-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Look at the shape of the answer you want. \"How many?\" and \"how much?\" are answered with a number on a scale, where 501 is just a little more than 500. That is a job for regression.\n\n\"Which one?\" is answered with a label: leave or stay, pays or defaults. There is no such thing as being 40% gone. That is a job for classification.\n\nA weather forecast uses both. \"High of 72 degrees\" is a number. \"Rain or no rain\" is a category. Both use past data to look ahead, but they give different kinds of answers and are graded in different ways.",
+          "followups": [
+            "How is a classification model graded?",
+            "Can classification have more than two categories?",
+            "How does a cutoff turn a score into a label?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.regression-vs-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s finance team has two questions about next quarter.\n\n**\"How much will customers pay us in March?\"** The answer is an amount, such as $1,240,000. Polar fits a **regression** on past sales and billing, and checks it by how far its predictions miss, in dollars.\n\n**\"Which invoices will be paid late?\"** The answer for each invoice is late or on time. Polar uses **classification**, and checks it by how many of the late invoices it caught and how many of its warnings were false.\n\nThe same customer records feed both. If Polar asked instead how many **days** late each invoice would be, that would be a number again, and a regression.",
+          "followups": [
+            "What would precision mean for Polar's late invoices?",
+            "Which drivers might predict late payment?",
+            "What does the regression's standard error tell Polar?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.regression-vs-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choose the wrong kind and the output does not fit the decision. A sales team deciding which dealers to visit needs a list of names. A regression that says \"we will lose about 36 dealers\" sends nobody anywhere. A plant setting next month's production needs a quantity, and a label such as \"high demand\" does not say how many to make.\n\nThe grading goes wrong too. Asking a yes-or-no model for its R Square, or a sales forecast for its recall, leaves managers with no real idea of how far to trust it, and a weak model gets used because it was never properly tested.",
+          "followups": [
+            "Why can accuracy mislead for a classification model?",
+            "What does R Square show for a regression?",
+            "Which comes first, choosing the question or the model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.regression-vs-classification.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.regression-vs-classification.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.regression-vs-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.regression-prediction",
+      "hash": "8daa8c8978b9",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.regression-prediction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The model is a recipe for a guess. Start with 40. Add 12 for each dealer. Add 5 for each $1,000 of advertising. For this territory, that comes to 260 units.\n\nEach number describes one ingredient with the others left alone: one more dealer, the same advertising, about 12 more units. The 40 is only where the recipe starts. If no real territory has zero dealers and zero advertising, do not read it as what such a territory would sell.",
+          "followups": [
+            "What if advertising rose by $3,000?",
+            "How close is the prediction likely to be?",
+            "What if the territory had 50 dealers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.regression-prediction.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Put each input in the model's units.** Dealers: 10. Advertising is in thousands of dollars, so $20,000 becomes 20.\n2. **Multiply each by its coefficient.** Dealers: 12 × 10 = 120. Advertising: 5 × 20 = 100.\n3. **Add the intercept:** 40 + 120 + 100 = **260 units**.\n\nEntering 20,000 instead of 20 gives 40 + 120 + 100,000 = 100,160 units, an answer so large that it should send you back to the column headings. A quieter slip is to leave out the intercept, which gives 220, a figure that looks perfectly reasonable.",
+          "followups": [
+            "What would 12 dealers and $15,000 give?",
+            "How do I turn this into a range?",
+            "Which coefficient is most reliable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.regression-prediction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A planner reads the coefficient to decide where the next dollar goes. Here, $1,000 more of advertising predicts 5 more units, and that can be compared with the margin on 5 units. Misread the scale, thinking 5 units for each **dollar**, and advertising looks like a miracle. The company would pour money into it and see almost nothing back.\n\nThe words \"holding the others constant\" matter as well. If new dealers always arrive along with extra advertising, a planner who credits all of the growth to the dealers will count some of it twice and set a sales target nobody can reach.",
+          "followups": [
+            "Does the coefficient prove advertising causes sales?",
+            "How do I test whether a driver is significant?",
+            "What happens when two drivers always move together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.regression-prediction.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.regression-prediction.card-steps": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.regression-prediction.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted",
+      "hash": "e0193452b997",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Give a student enough excuses and they can explain any grade. Give a regression enough variables and it can \"explain\" any data, even if one of them is the manager's shoe size, because by pure chance everything lines up a little with something.\n\nPlain R Square rewards that: each new variable leaves it the same or raises it. Adjusted R Square charges a fee for each one. A variable that earns more than its fee pushes the figure up. One that brings only noise pushes it down. So when two models have different numbers of variables, the adjusted figure is the fair way to compare them.",
+          "followups": [
+            "What does R Square measure in plain terms?",
+            "Can adjusted R Square be higher than R Square?",
+            "What if both models have the same number of variables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. predicts store sales from 30 stores.\n\n| Model | R Square | Adjusted R Square |\n|---|---:|---:|\n| Traffic and store size | 0.800 | 0.785 |\n| Traffic, store size, and paint color code | 0.804 | 0.781 |\n\nGoing by R Square, the second model looks a little better, 0.804 against 0.800. But adjusted R Square fell, which says that the paint color did not earn its place. It picked up a few chance patterns in these 30 stores and will not help with the 31st. Kodiak should keep the **first model**, which is also easier to explain and cheaper to feed with data.",
+          "followups": [
+            "What p-value would you expect for paint color?",
+            "What happened when Bear Co. dropped rep experience?",
+            "What if adjusted R Square rose only slightly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An analyst who keeps adding variables until R Square looks impressive has built a model of the past. It matches last year's stores closely and misses next year's, and the company orders stock, hires, and sets targets from the misses.\n\nEvery extra variable also has to be collected, checked, and forecast, so a useless one costs money every month. And it invites bad decisions: once \"rep experience\" sits in the approved model, somebody will start using it to decide whom to hire. Watching the adjusted figure is a cheap way to stop the pile from growing.",
+          "followups": [
+            "What is overfitting?",
+            "What else should I check before dropping a variable?",
+            "How does a holdout sample test a model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.r-square-vs-adjusted.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate",
+      "hash": "c127642c90e9",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A prediction of 500 is really a prediction of \"around 500\", and the standard error says how wide \"around\" is. This model has typically missed by about 20 units.\n\nMisses bigger than twice the typical size are rare, about one time in 20. So go out 40 units each way and you have a range that should hold about 95% of what really happens. It is like a friend who says they will arrive at 7:00 and is usually off by ten minutes. You would plan for 6:40 to 7:20.",
+          "followups": [
+            "What range would hold about two thirds of results?",
+            "Is a standard error of 20 good or bad?",
+            "Is this the same as a coefficient's standard error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the reach of about 95% of results**, two standard errors: 2 × 20 = 40 units.\n2. **Go down from the prediction:** 500 - 40 = **460**.\n3. **Go up from it:** 500 + 40 = **540**.\n\nThe usual slip is to use one standard error, 480 to 520. That is the typical miss, and actual results fall outside it about a third of the time. Another is to take the standard error printed beside a single driver's coefficient. That one measures how well the driver's effect is known, not how far a prediction may miss.",
+          "followups": [
+            "What if the standard error were 60?",
+            "Where is this number in a regression output?",
+            "Does the range hold outside the data's range?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Planning on exactly 500 units means being caught out nearly every time. With the range, a manager can plan for both ends: enough parts to make 540 if orders are strong, and enough cash to get by at 460.\n\nIt also shows when a model is not good enough for the job. If the company loses money below 480 units, a prediction of 500 sounds safe, but the range says that 460 is quite possible. Someone who reports only the 500 gives the owner a false sense of security, and it is the owner who signs the lease.",
+          "followups": [
+            "How does this range help with a flip point?",
+            "How can a model's standard error be reduced?",
+            "Is a prediction range the same as a scenario?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-steps": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient",
+      "hash": "248897684670",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The model says that this driver lowers the result by 8. But it also admits that its estimate could easily be off by 10 or more. The true effect could be -8, or 0, or +5, so in effect the model is shrugging.\n\nThe t statistic puts that in one number: how many times larger is the estimate than its own uncertainty? Below about 2, the estimate drowns in the noise. A bathroom scale that is accurate only to within ten pounds cannot tell you that you lost eight.",
+          "followups": [
+            "What does the p-value measure?",
+            "What should I do with a driver that fails?",
+            "Could more data make this driver significant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Divide the coefficient by its standard error:** -8 ÷ 10 = **-0.8**.\n2. **Ignore the sign and compare the size with 2.** 0.8 is well below it, so the driver is **not significant**.\n3. **Read nothing into the coefficient.** An estimate of -8 with a standard error of 10 is consistent with no effect at all.\n\nOne slip is to reject every negative t because it is below +2. A t of -4 **is** significant, because its size is 4. The other is to say, \"It isn't significant, but it does show a negative effect.\" If the test fails, the minus sign is not evidence either.",
+          "followups": [
+            "What coefficient would be significant with this standard error?",
+            "What p-value goes with a t of about 2?",
+            "Does a significant driver always matter in practice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the driver is staff training hours. A manager who sees \"-8\" may conclude that training hurts sales and cancel it. The data said nothing of the kind, and the company has just cut something useful because of random noise.\n\nKeeping such a driver in the model does harm more slowly. Forecasts are pushed up and down by a number that means nothing, and someone spends time each month collecting it. Checking the t statistic before discussing what a coefficient means saves the argument, and it protects the people whose budgets would have been decided by it.",
+          "followups": [
+            "What did Bear Co. do about rep experience?",
+            "Can two real drivers both look insignificant?",
+            "What does dropping a weak driver do to R Square?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-steps": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.overfitting",
+      "hash": "6c6926d66869",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.overfitting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A student who memorizes last year's exam gets every question on it right and then fails this year's. They learned the answers rather than the subject.\n\nA model does the same when it has many variables and few examples. It has enough freedom to bend itself around every odd detail of the past, including pure accidents, and those accidents will not repeat.\n\nThe three defenses are ways to catch the memorizer. Prefer the simple explanation, throw out what does not help, and above all test it with questions it has not seen.",
+          "followups": [
+            "How many observations does a model need?",
+            "Is a high R Square a warning sign?",
+            "How is a holdout sample chosen?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.overfitting.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has 15 months of sales data. It sets the last three aside and builds two models on the first 12.\n\n| | Model A | Model B |\n|---|---:|---:|\n| Variables | 9 | 2 |\n| R Square on the 12 months | 0.93 | 0.82 |\n| Average miss on the 3 months set aside | 30% | 6% |\n\nModel A looks brilliant on the months it was built from and falls apart on the ones it never saw. With nine variables and 12 months, it had nearly one explanation for each month. Panda should use **Model B**. Without those three months, it would have found out only after planning a year around Model A.",
+          "followups": [
+            "What would adjusted R Square show for Model A?",
+            "Would more months of data rescue Model A?",
+            "Which variables should Panda drop first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.overfitting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An overfitted model is most convincing at exactly the wrong moment: in the meeting where it is approved. The chart shows its line passing through every past point, so managers trust it with the budget. Then it misses, and the stock, the staff, and the loan have already been arranged around it.\n\nThe damage lasts, because the next good model is not believed either. A test on data held back costs almost nothing and is hard to argue with. If the person selling a model cannot say how it did on data it had never seen, the buyer is the one carrying the risk.",
+          "followups": [
+            "How does overfitting differ from extrapolation?",
+            "Can classification models be overfitted too?",
+            "Why does adding noise raise R Square?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.overfitting.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.overfitting.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.overfitting.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.multicollinearity-symptoms",
+      "hash": "619d6743b2bf",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.multicollinearity-symptoms.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two people always carry boxes together. You can count exactly how many boxes the pair moves, but you cannot say how much each one lifts, because you have never seen either work alone.\n\nThe model is stuck in the same way. It sees that sales are high when both drivers are high and low when both are low, so it predicts well. Ask it which driver deserves the credit and it has nothing to go on. It splits the credit almost at random, gives each share a huge margin of error, and may even hand one of them a minus sign.",
+          "followups": [
+            "Can I still use the model to predict?",
+            "How can I fix it?",
+            "How do I check whether two drivers move together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.multicollinearity-symptoms.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. predicts store revenue from floor space and number of employees. It staffs every store by the same rule, about one employee per 500 square feet, so the two always rise together.\n\nThe output shows an R Square of 0.91, but t statistics of only 1.1 for floor space and -0.7 for employees. Taken literally, extra employees reduce revenue.\n\nThat makes no sense, and it is not what the data say. They cannot separate the two effects. Grizzly keeps floor space alone. R Square stays at about 0.91, and the t statistic for floor space jumps to more than 15.",
+          "followups": [
+            "Could Grizzly keep both drivers and predict sales?",
+            "What data would separate the two effects?",
+            "What if Grizzly combined them into one measure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.multicollinearity-symptoms.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two opposite mistakes start here. One manager sees low t statistics, decides that neither driver matters, and stops paying for something that does. Another reads the odd minus sign as a finding and cuts staff \"because the model says so\". Both act on numbers that the model was never able to work out.\n\nThe tricky part is that the model still predicts well, so it seems trustworthy. It is, for one use: forecasting while the two drivers keep moving together. It cannot answer \"what if we change only one of them?\", and that is usually the question behind a budget decision.",
+          "followups": [
+            "Why do the coefficients swing when data are added?",
+            "How is this different from an insignificant driver?",
+            "Would a controlled test solve the problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.multicollinearity-symptoms.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.multicollinearity-symptoms.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.multicollinearity-symptoms.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall",
+      "hash": "5780bfef0a64",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a smoke alarm. Three people can grade it in three ways.\n\nAccuracy: out of all the days, how often was it right, whether by sounding or by staying quiet? Precision: when it sounds, how often is there really a fire? Recall: out of all the fires, how many did it catch?\n\nThis model is right 85% of the time overall. When it warns about a customer, it is right three times in four. But it misses 20 of the 50 customers who really default, and that weakness hides behind the 85%.",
+          "followups": [
+            "Which measure matters most to a lender?",
+            "What are the 10 and the 20 called?",
+            "Can precision and recall both be high?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Fill in the missing counts.** Flagged and paid: 40 - 30 = 10. Not flagged and paid: 160 - 20 = 140. Defaults in all: 30 + 20 = 50.\n2. **Accuracy**, right calls over everyone: (30 + 140) ÷ 200 = **85%**.\n3. **Precision**, real defaults among those **flagged**: 30 ÷ 40 = **75%**.\n4. **Recall**, flagged among the real **defaults**: 30 ÷ 50 = **60%**.\n\nThe last two are easy to swap. Both have 30 on top, and only the bottom changes: precision divides by what the model flagged, and recall by what really happened. Another is to leave the 140 out of accuracy, though a correct \"no\" counts too.",
+          "followups": [
+            "What accuracy would flagging no one give?",
+            "What if the cutoff were lowered?",
+            "How would I put a cost on the 20 misses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each measure protects someone different. Low precision wastes the credit team's time and insults good customers who are refused for no reason. Low recall means that loans go out to people who will not repay, and the lender takes the loss.\n\nA vendor will quote whichever figure looks best, often accuracy. A buyer who hears \"85% accurate\" and does not ask about recall may expect to avoid most defaults, then watch 40% of them slip through. If each missed default costs $10,000, those 20 cost $200,000, a number the word \"accurate\" never hinted at.",
+          "followups": [
+            "When is a low precision acceptable?",
+            "How does choosing a cutoff change these figures?",
+            "What was the recall of Bear Co.'s dealer model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-steps": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-with-rare-events",
+      "hash": "0aa0a8a3cc52",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-with-rare-events.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose I claim that I can tell whether any given person will be struck by lightning this year. My method is to say no every time. I would be right almost always, and completely useless.\n\nAccuracy counts all the easy calls. When 95 of 100 customers pay, saying \"they'll pay\" gets 95 right without any skill. The model was bought to find the other five, and accuracy barely notices whether it finds them. Precision and recall look straight at those five: how many were caught, and how many warnings were real?",
+          "followups": [
+            "What accuracy would show real skill here?",
+            "What is recall for the rule that flags no one?",
+            "How rare is too rare for accuracy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-with-rare-events.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. screens 1,000 online orders, of which 20 are fraudulent. Its model flags 30 orders, 15 of them real frauds, and misses the other 5.\n\n- **Accuracy:** 15 frauds caught plus 965 good orders left alone, 980 ÷ 1,000 = 98%\n- **Rule that flags nothing:** 980 ÷ 1,000 = 98%\n\nBy accuracy, the two are tied. But the model has a **recall** of 15 ÷ 20 = 75% and a **precision** of 15 ÷ 30 = 50%, and the do-nothing rule catches no fraud at all. For the price of checking 30 orders, Polar stops three quarters of the fraud.",
+          "followups": [
+            "Is a precision of 50% good enough for Polar?",
+            "Can a useful model score below the do-nothing rule?",
+            "What would catching the last 5 require?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-with-rare-events.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The events worth predicting in business are often the rare ones: defaults, fraud, breakdowns, a big customer leaving. Those are exactly the cases where accuracy says the least.\n\nA lender that buys a model for its 95% accuracy may relax its other checks because \"the model handles it\". The losses then arrive in full, and the model's score never moves. It can also work the other way: a useful model that catches most defaults, with some false alarms, may score **below** the do-nothing rule and be thrown out. Judging it on accuracy leaves the lender worse off in both cases.",
+          "followups": [
+            "What questions should a buyer ask a model vendor?",
+            "How do false alarms lower accuracy?",
+            "How should the cutoff be set for rare events?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-with-rare-events.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-with-rare-events.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-with-rare-events.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative",
+      "hash": "f38015d53529",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A \"positive\" is an alarm, so a false positive is a false alarm: the model warned about a borrower who would have paid. A false negative is silence when there should have been an alarm: the borrower looked fine and then defaulted.\n\nYou cannot make both disappear. A jumpier alarm gives fewer misses and more false alarms. So ask which one hurts more. For a lender, turning away or double-checking a good borrower costs a little, while a default can cost the whole loan. It then makes sense to be jumpy, and that is what a lower cutoff does.",
+          "followups": [
+            "When would a higher cutoff be better?",
+            "Which error lowers recall?",
+            "Which error lowers precision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. uses a model to flag machines that are about to break down. An inspection costs $500 and prevents the breakdown. A breakdown costs $15,000.\n\n- **High cutoff:** 20 machines flagged, 5 breakdowns missed. Cost: 20 × $500 + 5 × $15,000 = $85,000.\n- **Low cutoff:** 40 machines flagged, 2 breakdowns missed. Cost: 40 × $500 + 2 × $15,000 = $50,000.\n\nThe low cutoff produces more **false positives**, sound machines inspected for nothing. But it has three fewer **false negatives**, which saves $45,000 for $10,000 of extra inspections. If an inspection cost $5,000 instead, the high cutoff would win.",
+          "followups": [
+            "At what inspection cost do the two cutoffs tie?",
+            "What if an inspection prevented only some breakdowns?",
+            "Why is recall higher at the low cutoff?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone chooses the cutoff, often a programmer who simply left it at 50%. That setting quietly decides who pays: the lender through defaults, or good applicants through refusals they did not deserve.\n\nIf the two errors are treated as equal when one costs 20 times as much, the company loses money every month without seeing why, because the model's accuracy looks fine. And the costs are not only in dollars. In lending, false positives fall on real people who are denied credit, so a cutoff that is cheap for the bank may still be unfair to them. Naming both errors puts that choice in front of managers.",
+          "followups": [
+            "How do I compute the total cost of a cutoff?",
+            "Should every business use the same cutoff?",
+            "How did Bear Co. choose its cutoff for dealers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.lowering-the-cutoff",
+      "hash": "ea1c3c168a1b",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.lowering-the-cutoff.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Lowering the cutoff is like using a net with a finer mesh. Everything you caught before you still catch, plus some of the fish that used to slip through. That is recall, and it cannot get worse.\n\nBut a finer net also brings up more weeds. The cases you add are the ones the model was less worried about, so a bigger part of them turn out to be nothing. The share of the catch that is fish goes down, and that share is precision. \"Usually\" is there because a lucky batch of new flags could be better than the old ones.",
+          "followups": [
+            "What happens if the cutoff drops to zero?",
+            "What does raising the cutoff do?",
+            "How do I know where to stop?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.lowering-the-cutoff.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. scores 500 customers for the chance of paying late. In the end, 50 did.\n\n| Cutoff | Flagged | Really late | Precision | Recall |\n|---|---:|---:|---:|---:|\n| 50% | 40 | 28 | 70% | 56% |\n| 30% | 80 | 40 | 50% | 80% |\n\nAt the lower cutoff, the first 40 flags are all still there, with their 28 late payers. The 40 new ones include 12 more late payers, so recall rises from 28 to 40 out of 50. But only 12 of the 40 new flags were right, a weaker batch than the first, and that pulls precision down from 70% to 50%.",
+          "followups": [
+            "Which cutoff should Cub choose?",
+            "What would recall be if everyone were flagged?",
+            "How would accuracy compare at the two cutoffs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.lowering-the-cutoff.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager who demands \"catch more of them\" should know what is being ordered. Lowering the cutoff doubles the list, and somebody has to work through it. If the credit team can call 40 customers a week and receives 80 names, half of the calls do not happen, perhaps the most important ones.\n\nThe reverse request, \"stop bothering good customers\", means a higher cutoff and more misses. No setting delivers both, short of a better model. Companies that do not see the trade keep swinging from one complaint to the other, and the losses move back and forth between bad debts and annoyed customers.",
+          "followups": [
+            "How do I put a dollar cost on each cutoff?",
+            "What makes a model better rather than just jumpier?",
+            "When does a low precision not matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.lowering-the-cutoff.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.lowering-the-cutoff.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.lowering-the-cutoff.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-sensitivity-scenarios-and-predictive-analytics.extrapolation",
+      "hash": "d7f3db902492",
+      "answers": [
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.extrapolation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The model has only ever met territories with 6 to 15 dealers. Within that range it knows roughly what each added dealer brings. Ask about 25 and it keeps drawing the same straight line, because a straight line is all it has.\n\nBut the world may bend. By the 25th dealer, they may be selling to one another's customers. The model cannot warn you, since it has never seen it happen. Watering a plant twice a week does it more good than once, but nobody concludes that 25 times would be best.",
+          "followups": [
+            "Is 16 dealers also extrapolation?",
+            "Can a model be extrapolated through time?",
+            "What would a pilot look like here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.extrapolation.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. fits a regression to weekly sales of a toy, tested at prices from $8 to $12:\n\nUnits = 2,000 - 100 × price\n\nAt $10 it predicts 2,000 - 1,000 = 1,000 units, which is well inside the data.\n\nA manager wonders about a deluxe price of $25. The formula answers 2,000 - 2,500 = **-500 units**, which is impossible. Here the nonsense is easy to see. At $17 it would say 300 units, which looks reasonable and has just as little behind it. Koala should try the higher price in a few stores before planning around it.",
+          "followups": [
+            "What prices can Koala trust the model for?",
+            "How would a store test improve the model?",
+            "Why might the line bend at higher prices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.extrapolation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies turn to a model precisely when they plan something new: a bigger territory, a higher price, a larger plant. That is where it has the least to say, yet it answers with the same confident decimals as ever.\n\nActing on such a number can mean signing up 25 dealers, stocking for sales that never come, and leaving the dealers themselves short of customers, since they also invested because of the forecast. The output screen gives no warning. Somebody has to compare the inputs with the range of the data, and that check takes less than a minute.",
+          "followups": [
+            "How do I find the range the model was fitted on?",
+            "Does a high R Square make extrapolation safer?",
+            "How does this link to the relevant range?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-sensitivity-scenarios-and-predictive-analytics.extrapolation.card-plain": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.extrapolation.card-example": 1,
+        "bar-sensitivity-scenarios-and-predictive-analytics.extrapolation.card-matters": 1
+      }
+    }
+  ]
+}

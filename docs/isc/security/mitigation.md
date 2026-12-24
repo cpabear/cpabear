@@ -1,5 +1,6 @@
 ---
 uid: isc-mitigation
+description: "Firewalls, access controls, zero trust, least privilege, and vulnerability management. Free ISC chapter with practice questions."
 ---
 
 # Security Mitigation

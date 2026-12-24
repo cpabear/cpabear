@@ -1,0 +1,616 @@
+{
+  "chapter": "aud-auditing-payables-and-expenses",
+  "cards": [
+    {
+      "question": "aud-auditing-payables-and-expenses.expenditure-cycle-duties",
+      "hash": "c5480026ad33",
+      "answers": [
+        {
+          "id": "aud-auditing-payables-and-expenses.expenditure-cycle-duties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine one person who can order goods, sign for the delivery, enter the bill, and write the check. That person can invent a supplier, claim that a delivery arrived, and pay themselves, and every record will agree.\n\nSplit the job among four people and each one becomes a check on the others. The buyer cannot claim that goods arrived, the receiver cannot approve a bill, the bookkeeper cannot send money, and the treasurer pays only when the papers from all three fit together. Stealing now takes several people who trust each other with a crime.",
+          "followups": [
+            "Which two of these duties are most dangerous together?",
+            "Who requests the purchase in the first place?",
+            "What can a small company do with few staff?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.expenditure-cycle-duties.card-example.v1",
+          "preset": "card-example",
+          "text": "At Bear Co., the factory asks for 200 valves. **Purchasing** picks a vendor and issues purchase order 4410 at $30 each. **Receiving** counts 200 valves and writes a receiving report. **Accounts payable** compares the order, the report, and the $6,000 invoice, records the liability, and prepares the voucher. The **treasurer** reviews the package, sends $6,000, and stamps the papers \"paid\".\n\nThen the auditor learns that the purchasing manager also signs receiving reports when the dock is busy. That one overlap would let the manager order from a friend and confirm goods that never came. The auditor tests more of those purchases.",
+          "followups": [
+            "How would the auditor test these controls?",
+            "Why are purchase orders prenumbered?",
+            "Is this overlap a material weakness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.expenditure-cycle-duties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Purchases are how most of a company's money leaves, and a fake one looks like any other. When duties overlap, the loss is usually small at first, a few thousand dollars a month to a supplier with a post office box, and it grows because nothing stops it.\n\nThe owners pay for goods that never came. For the auditor, the split decides how far the client's own records can be trusted. Where one person covers two of these jobs, the receiving report no longer comes from an independent source, and the auditor needs other evidence that the purchases were real.",
+          "followups": [
+            "How does an auditor spot a fictitious vendor?",
+            "What does the three-way match add?",
+            "Which controls protect the payment itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-payables-and-expenses.expenditure-cycle-duties.card-plain": 1,
+        "aud-auditing-payables-and-expenses.expenditure-cycle-duties.card-example": 1,
+        "aud-auditing-payables-and-expenses.expenditure-cycle-duties.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-payables-and-expenses.three-way-match",
+      "hash": "4e8fdf79350e",
+      "answers": [
+        {
+          "id": "aud-auditing-payables-and-expenses.three-way-match.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bill says only what the other side wants. Before paying, it is worth asking, did we order this, and did we get it?\n\nThe purchase order remembers what was agreed, including the price. The receiving report says what came off the truck. The invoice is the request for money. If all three say 50 boxes at $20, pay it. If the invoice says 60, or $22, someone has made a mistake or is trying their luck, and the time to find out is before the money goes, when the company still holds the stronger hand.",
+          "followups": [
+            "Who performs the match?",
+            "What about services that have no receiving report?",
+            "What happens when the documents disagree?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.three-way-match.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. orders 300 fans at $40. The receiving report shows 300 fans. The vendor bills 300 fans at $44, or $13,200.\n\nTwo of the three documents would have agreed on quantity, and a quick look at the delivery would have said \"pay\". The purchase order shows that the agreed price was $40. The clerk holds the invoice, calls the vendor, and pays 300 × $40 = **$12,000**.\n\nThe auditor later tests this control by pulling 60 paid invoices and checking that each has all three documents in agreement, with any difference cleared up before payment.",
+          "followups": [
+            "What if only 280 fans had arrived?",
+            "What if there is no purchase order at all?",
+            "How many deviations would worry the auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.three-way-match.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave out any one document and a different loss gets through. Without the order, the company pays for things nobody wanted, or at a price nobody agreed. Without the receiving report, it pays for goods still on a ship, or that never existed. Vendors make honest mistakes too, and rarely in the buyer's favor.\n\nThe match also protects the figures. A liability recorded from an invoice alone may include goods not received, which overstates payables and inventory together. When the control works, the auditor can test fewer purchases; when it does not, the owner is probably paying too much.",
+          "followups": [
+            "Can software perform the match automatically?",
+            "Which assertions does the match support?",
+            "What stops the same documents being used twice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-payables-and-expenses.three-way-match.card-plain": 1,
+        "aud-auditing-payables-and-expenses.three-way-match.card-example": 1,
+        "aud-auditing-payables-and-expenses.three-way-match.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-payables-and-expenses.canceling-documents",
+      "hash": "2c856e80d2a5",
+      "answers": [
+        {
+          "id": "aud-auditing-payables-and-expenses.canceling-documents.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A movie ticket is torn at the door so that nobody can use it twice. A paid invoice needs the same treatment.\n\nThe papers behind a payment stay convincing after the money has gone. A real invoice, a real order, and a real receiving report could be slipped back into the pile next month and get paid again. Marking them \"paid\" ends that. The job belongs to the person who releases the money, at the moment of release, so the papers never go back through anyone else's hands while they are still usable.",
+          "followups": [
+            "How are electronic invoices canceled?",
+            "Why not let accounts payable do the canceling?",
+            "How does the auditor test for double payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.canceling-documents.card-example.v1",
+          "preset": "card-example",
+          "text": "At Grizzly Inc., the treasurer signs checks and sends the packages back to accounts payable, which files them. Nothing is stamped.\n\nIn May, a $17,500 invoice from a genuine supplier is paid. In July, a clerk pulls the same package from the file and submits it again, planning to intercept the second check. All three documents match, so the treasurer signs.\n\nIf the treasurer had perforated the package \"PAID\" in May, the holes would have stopped it in July. The auditor reports the **control deficiency** and searches the year's payments for other repeats.",
+          "followups": [
+            "Which fields reveal a repeated payment?",
+            "Who should mail the signed checks?",
+            "Could the duplicate also be an honest error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.canceling-documents.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The three-way match has a blind spot: it asks whether the documents agree with each other, not whether they have been used before. Without cancellation, the control the company trusts most will approve the same bill as often as someone presents it.\n\nVendors do not always say that they were paid twice, so the money may never come back. If a dishonest clerk is behind it, it never will. The auditor who sees uncanceled packages knows that agreement among the documents is not enough evidence of a valid payment, and looks for duplicates across the whole year.",
+          "followups": [
+            "How does a double payment appear in payables?",
+            "What if the vendor agrees to a refund?",
+            "What other controls protect payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-payables-and-expenses.canceling-documents.card-plain": 1,
+        "aud-auditing-payables-and-expenses.canceling-documents.card-example": 1,
+        "aud-auditing-payables-and-expenses.canceling-documents.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-payables-and-expenses.vendor-master-file-control",
+      "hash": "a255ae30b30e",
+      "answers": [
+        {
+          "id": "aud-auditing-payables-and-expenses.vendor-master-file-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The vendor master file is the company's address book of who may be paid, and where the money goes. Whoever can edit it can send money anywhere.\n\nSo the pen is kept away from the people who handle bills. A clerk who could add \"Smith Supplies\" with their own bank account in the morning and enter a Smith Supplies invoice in the afternoon would need nobody else. If someone separate has to approve each new name and each changed account number, the invented supplier has to get past a person who will ask who they are.",
+          "followups": [
+            "How does an auditor find fictitious vendors with data?",
+            "What should the approver check before saying yes?",
+            "What if a real vendor asks to change its bank account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.vendor-master-file-control.card-example.v1",
+          "preset": "card-example",
+          "text": "A Kodiak Co. clerk who enters invoices can also edit vendors. In April the clerk adds \"KC Consulting\", with a personal bank account, and submits invoices for $3,000 a month. By December, 9 × $3,000 = $27,000 is gone.\n\nThe auditor compares the vendor file with the employee file and finds that KC Consulting and the clerk share a bank account.\n\nUnder the right control, the clerk's request would have gone to a manager outside the payment process, who would have asked for a contract and a tax form. KC Consulting has neither, and the scheme would have ended in April, before the first **$3,000**.",
+          "followups": [
+            "Would the three-way match have caught KC Consulting?",
+            "Which expense account would hide these payments?",
+            "How else might a fake vendor be spotted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.vendor-master-file-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every later control accepts the vendor file as true. The match compares documents, the treasurer checks the package, the bank follows the account number. If the vendor itself is false, or a real vendor's account number has been swapped for a thief's, all of them work perfectly and deliver the money to the wrong place.\n\nA swapped number also leaves the real supplier unpaid, so the company may pay twice. Because the payments look normal, they can run for years as consulting or supplies expense. One approval, by someone with nothing to gain, stops them at the entrance.",
+          "followups": [
+            "Who should be allowed to approve vendor changes?",
+            "What access rights should payables clerks have?",
+            "Why are services easier to fake than goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-payables-and-expenses.vendor-master-file-control.card-plain": 1,
+        "aud-auditing-payables-and-expenses.vendor-master-file-control.card-example": 1,
+        "aud-auditing-payables-and-expenses.vendor-master-file-control.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-payables-and-expenses.search-for-unrecorded-liabilities",
+      "hash": "1d2981f9b069",
+      "answers": [
+        {
+          "id": "aud-auditing-payables-and-expenses.search-for-unrecorded-liabilities.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You cannot find a missing bill by reading the list of bills. You have to look where it left a mark: the bank account that paid it, the loading dock that took the goods, the mail that arrived later.\n\nBills unpaid on December 31 usually get paid in January or February. So the auditor looks at those payments and asks, what was this for, and when did we get it? If the answer is December, the amount was owed at year-end and should have been on the books. The other three steps catch bills that nobody has paid yet.",
+          "followups": [
+            "How long after year-end does the search run?",
+            "What does an unmatched receiving report tell the auditor?",
+            "Which assertion does this search test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.search-for-unrecorded-liabilities.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries lists payables of $620,000 at December 31. The auditor searches outside that list:\n\n- A January 19 payment of $48,000 was for December electricity and freight. Not recorded at year-end.\n- A receiving report dated December 27 has no invoice attached. The goods, worth $31,000, were counted but no payable was set up.\n- A February invoice for $22,000 covers January work. That one belongs to the new year.\n\nThe first two should have been recorded, so payables are understated by $48,000 + $31,000 = **$79,000**. None of it could have been found by examining the $620,000.",
+          "followups": [
+            "What entries record these two items?",
+            "How does each item affect income?",
+            "What if a payment covers both years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.search-for-unrecorded-liabilities.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leaving a bill in a drawer takes no skill. There is no false document and no fake customer, just silence, and both profit and debt look better. That is what makes it the favorite trick of a company in trouble.\n\nSuppliers ship to it on credit, and a bank renews its loan, because the balance sheet shows so little owed. When the bills surface, they are the ones left waiting. An auditor who tested only the recorded payables would have found every one of them genuine. The search is what gives the opinion any meaning about what is not there.",
+          "followups": [
+            "Why is existence less of a concern for payables?",
+            "Whom does the auditor ask besides management?",
+            "How do vendor statements add to the search?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-payables-and-expenses.search-for-unrecorded-liabilities.card-plain": 1,
+        "aud-auditing-payables-and-expenses.search-for-unrecorded-liabilities.card-example": 1,
+        "aud-auditing-payables-and-expenses.search-for-unrecorded-liabilities.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-payables-and-expenses.confirming-payables-required",
+      "hash": "f0a45ae9b15e",
+      "answers": [
+        {
+          "id": "aud-auditing-payables-and-expenses.confirming-payables-required.card-plain.v1",
+          "preset": "card-plain",
+          "text": "With receivables, the company's records are mostly things it wrote itself, so the auditor needs to hear from the customer. With payables, outsiders have already written to the company: suppliers send invoices and monthly statements without being asked. That is outside evidence, sitting in the file.\n\nSo asking the supplier again is optional. It becomes worth doing when that evidence is missing or in doubt: the company keeps poor records, no statements come, or the auditor wonders whether some of the mail is being kept out of sight.",
+          "followups": [
+            "What does a payables confirmation ask for?",
+            "Which vendors would be selected?",
+            "Why is a statement weaker than a confirmation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.confirming-payables-required.card-example.v1",
+          "preset": "card-example",
+          "text": "Two audits, two answers.\n\nCub Co. has good purchasing controls and keeps every vendor's December statement. Its auditor reconciles the largest ten to the books, searches January payments, and sends **no confirmations**.\n\nKoala Co. is close to breaking a debt limit in its loan. Its controller says that three major suppliers \"don't send statements\". The auditor finds that odd and sends **blank confirmations** to all of its regular suppliers. One of the three replies that Koala owes $215,000. Koala's books show $40,000.\n\nThe same standards applied to both. What differed was how far the auditor could trust the paper in the client's files.",
+          "followups": [
+            "What would the auditor do about the $175,000 difference?",
+            "What if a supplier does not reply?",
+            "Why were the requests left blank?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.confirming-payables-required.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two opposite mistakes come from not knowing this. One auditor sends payables confirmations out of habit, and spends hours on replies that repeat what the vendor statements already said. Another hears \"not required\" and never considers them, even when a struggling client explains away its missing statements.\n\nThe second mistake is the expensive one. Bills held back from the auditor make the company look able to pay its debts, and the suppliers and the bank go on extending credit to it. The choice is left to judgment so that the auditor spends the effort where the client's own files cannot be trusted.",
+          "followups": [
+            "What other procedures test completeness?",
+            "Must receivables be confirmed?",
+            "What signs suggest that invoices are being held back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-payables-and-expenses.confirming-payables-required.card-plain": 1,
+        "aud-auditing-payables-and-expenses.confirming-payables-required.card-example": 1,
+        "aud-auditing-payables-and-expenses.confirming-payables-required.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-payables-and-expenses.selecting-vendors-to-confirm",
+      "hash": "e33c10582310",
+      "answers": [
+        {
+          "id": "aud-auditing-payables-and-expenses.selecting-vendors-to-confirm.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you suspect that a friend left some debts off a list, you would not ask only the people on the list. You would ask everyone your friend does business with.\n\nThe year-end listing names the suppliers the company admits it owes. An unrecorded bill belongs to a supplier who is not there, or who is shown with a tiny balance. To have any chance of meeting that supplier, the auditor picks from a wider group: everybody the company bought from or paid during the year, whatever the books say is owed now.",
+          "followups": [
+            "What size of vendor should be chosen?",
+            "Why ask the vendor to fill in the amount?",
+            "Is the same true when confirming receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.selecting-vendors-to-confirm.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s payables listing shows 85 vendors at December 31. Its cash disbursements for the year went to 140.\n\nThe auditor compares them and notices North Steel. Bear paid it about $50,000 every month through November, and it is not on the listing. The auditor sends North Steel a blank request.\n\nThe reply says that Bear owes $96,000 for deliveries on December 9 and 22. The invoices had been sitting on a manager's desk. Had the auditor picked from the 85, North Steel could never have been chosen, and the **$96,000** would have been missed.",
+          "followups": [
+            "Would the January payments also reveal this?",
+            "What entry records the $96,000?",
+            "How does the auditor know the list of 140 is complete?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.selecting-vendors-to-confirm.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A sample can be large, random, and carefully done, and still have no chance of success if it is drawn from the wrong list. Every vendor on the year-end listing already has a balance recorded. Their replies will mostly agree, and the file will show strong evidence of the thing that was never at risk.\n\nMeanwhile the bill that was left out stays out. Liabilities look lower, profit looks higher, and the supplier who is owed the money is the one party nobody asked. Lenders relying on the audit cannot tell the difference from the report.",
+          "followups": [
+            "What assertion does the wrong list test?",
+            "How is a vendor with a zero balance chosen?",
+            "What does the search for unrecorded liabilities add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-payables-and-expenses.selecting-vendors-to-confirm.card-plain": 1,
+        "aud-auditing-payables-and-expenses.selecting-vendors-to-confirm.card-example": 1,
+        "aud-auditing-payables-and-expenses.selecting-vendors-to-confirm.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-payables-and-expenses.payable-vs-receivable-confirmations",
+      "hash": "3683a22d5018",
+      "answers": [
+        {
+          "id": "aud-auditing-payables-and-expenses.payable-vs-receivable-confirmations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "People brag about what others owe them and go quiet about what they owe. Companies are no different, so the two letters have opposite jobs.\n\nTo a customer, the auditor is really asking, \"Is this debt real?\" The company has every reason to exaggerate it, so stating the amount and asking for agreement works. To a supplier, the question is, \"Is there more?\" If the letter named an amount, the supplier might just agree with it. Leaving a blank makes the supplier look it up, and the true figure, including anything the company left out, comes back.",
+          "followups": [
+            "Which vendors get a request?",
+            "Can a receivable request be blank too?",
+            "Why aren't payables confirmed in every audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.payable-vs-receivable-confirmations.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor sends two letters.\n\nTo Alder Shop, a customer: \"Our client's records show that you owe $75,000 at December 31. Do you agree?\" Alder answers that it owes $55,000. **Receivables may be overstated** by $20,000.\n\nTo Prairie Paper, a supplier whose recorded balance is zero: \"Please state the amount our client owed you at December 31.\" Prairie writes in $38,000. **Payables may be understated** by that amount.\n\nHad the second letter said, \"Our records show nothing owed. Do you agree?\", a busy clerk at Prairie might have signed it.",
+          "followups": [
+            "How does the auditor resolve Alder's difference?",
+            "Would silence from Prairie mean anything?",
+            "What makes blank requests less often returned?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.payable-vs-receivable-confirmations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Copying the receivables approach over to payables feels natural and fails completely. The auditor would pick the vendors with the largest recorded balances, state the amounts, and get back a stack of agreement. All of it would support existence, which was hardly in doubt.\n\nThe company that hid $500,000 of bills gets a clean result. Its lenders think that it owes less than it does, and its suppliers extend more credit. Asking about the wrong direction does no visible harm in the working papers. It appears only later, when somebody demands payment for a debt that no one had seen.",
+          "followups": [
+            "Which vendors have the highest risk of understatement?",
+            "How is an exception on a payable followed up?",
+            "What does each type say about cutoff?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-payables-and-expenses.payable-vs-receivable-confirmations.card-plain": 1,
+        "aud-auditing-payables-and-expenses.payable-vs-receivable-confirmations.card-example": 1,
+        "aud-auditing-payables-and-expenses.payable-vs-receivable-confirmations.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-payables-and-expenses.vendor-statement-vs-confirmation",
+      "hash": "c725a63fa0f8",
+      "answers": [
+        {
+          "id": "aud-auditing-payables-and-expenses.vendor-statement-vs-confirmation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both papers carry the supplier's own numbers. What differs is the route they took.\n\nA statement goes to the company, which opens it, reads it, and files it. If it shows something embarrassing, the company can change a figure, or just say that it never came. A confirmation leaves the auditor's hands and returns to them, so the company never touches it. It is the difference between a student handing you the school's report card and the school mailing it to you.",
+          "followups": [
+            "When is a vendor statement good enough?",
+            "How could the auditor get a statement directly?",
+            "What if the vendor's reply comes through the client?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.vendor-statement-vs-confirmation.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. gives its auditor a December statement from Birch Lumber showing $25,000 owed. It agrees with the books.\n\nThe auditor notices that the page numbers read \"1 of 2\" and that page 2 is missing. Kodiak says that it was blank. Unwilling to rely on that, the auditor writes to Birch directly.\n\nBirch replies to the auditor that Kodiak owes **$110,000**. Page 2 had listed three more invoices, totaling $85,000.\n\nThe statement was genuine as far as it went. The trouble was who got to decide how much of it the auditor saw.",
+          "followups": [
+            "What does this suggest about management's honesty?",
+            "How are the other vendor statements treated now?",
+            "Does this change the assessed fraud risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.vendor-statement-vs-confirmation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A printed statement with a supplier's logo looks as good as any outside evidence, so it is tempting to treat it that way. But the client chose which ones to hand over. The statements that would show unrecorded bills are the ones most likely to be \"missing\".\n\nIf the auditor reconciles only those provided, everything agrees and payables stay understated. The supplier and the bank are relying on that number. Knowing the weakness tells the auditor when to stop accepting statements: when one is absent, looks altered, or comes from a client with a reason to hide its debts.",
+          "followups": [
+            "What else could a missing statement mean?",
+            "How does reconciling a statement work?",
+            "Does the same weakness apply to bank statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-payables-and-expenses.vendor-statement-vs-confirmation.card-plain": 1,
+        "aud-auditing-payables-and-expenses.vendor-statement-vs-confirmation.card-example": 1,
+        "aud-auditing-payables-and-expenses.vendor-statement-vs-confirmation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-payables-and-expenses.vendor-statement-reconciliation",
+      "hash": "14717050759f",
+      "answers": [
+        {
+          "id": "aud-auditing-payables-and-expenses.vendor-statement-reconciliation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two people keeping score of the same game will differ if some news has not reached one of them. Here, each side is missing one piece.\n\nThe vendor has not heard about the $8,000 check, because it is still in the mail. Bear has not recorded the $7,000 of goods, because they are still on the road. Bear is right about the check: it has been sent. The vendor is right about the goods: under FOB shipping point, they became Bear's when they left. Give each side the news it is missing, and both arrive at the same figure.",
+          "followups": [
+            "What if the goods were shipped FOB destination?",
+            "What if the check was written but not mailed?",
+            "Does Bear need an entry for the check?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.vendor-statement-reconciliation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the gap.** Statement less books: $45,000 - $30,000 = $15,000. The two items explain all of it: $8,000 + $7,000 = $15,000.\n2. **Correct the vendor's side.** Bear has already paid the $8,000, which the vendor will record when it arrives: $45,000 - $8,000 = $37,000.\n3. **Correct Bear's side.** Bear owned the $7,000 of goods once they shipped, so it owed for them: $30,000 + $7,000 = $37,000.\n\nThe correct payable is **$37,000**. Only the $7,000 needs an entry on Bear's books. The common slip is to adjust Bear for both items, giving $45,000, which counts a bill that has already been paid.",
+          "followups": [
+            "What entry records the $7,000?",
+            "What if the statement had shown $50,000?",
+            "How does the auditor verify the check in transit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.vendor-statement-reconciliation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Not every difference is an error, and treating them all alike goes wrong in both directions. Brush off the whole $15,000 as \"timing\" and Bear's liabilities and inventory are $7,000 too low. Adjust for all of it and Bear reports owing $8,000 that it has already paid.\n\nA single vendor may be small, but the same reasoning is applied to dozens of them. A habit of calling differences \"timing\" is a comfortable place for unrecorded bills to hide, and the lender who relies on total liabilities will not see them. Each item needs its own answer: who was right on December 31?",
+          "followups": [
+            "What if the check took weeks to reach the vendor?",
+            "How do shipping terms affect payables?",
+            "Which vendors' statements should be reconciled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-payables-and-expenses.vendor-statement-reconciliation.card-plain": 1,
+        "aud-auditing-payables-and-expenses.vendor-statement-reconciliation.card-steps": 1,
+        "aud-auditing-payables-and-expenses.vendor-statement-reconciliation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-payables-and-expenses.vouching-recorded-payables",
+      "hash": "305aee0360ee",
+      "answers": [
+        {
+          "id": "aud-auditing-payables-and-expenses.vouching-recorded-payables.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Take a payable from the books, find its invoice and its receiving report, and you have shown that this debt is real. Do it a thousand times and you have a thousand real debts.\n\nYou still have no idea whether there is a debt number one thousand and one. A bill that was never recorded is not in the stack you picked from. That matters here because companies seldom invent debts. What they do is leave them out. So for payables, this test answers the question fewer people need to ask.",
+          "followups": [
+            "What procedure tests completeness instead?",
+            "When would a payable be overstated?",
+            "Is vouching payables ever worthwhile?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.vouching-recorded-payables.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. records $400,000 of payables. Its auditor vouches items worth $360,000 to purchase orders, receiving reports, and invoices, and finds no exceptions. That is 90% of the balance, and very good evidence of **existence**.\n\nA colleague then looks at payments made in January. One, for $52,000, went to a trucking company for November and December deliveries. It is not among the recorded payables, so no amount of vouching would have reached it.\n\nThe balance should have been $452,000. Even at 100% coverage of the list, the first test would have reported no problem.",
+          "followups": [
+            "How does the direction of a test decide this?",
+            "Which records would show the trucking services?",
+            "What does the $52,000 do to net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.vouching-recorded-payables.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Vouching payables produces a satisfying file: high coverage, matching documents, nothing wrong. An auditor can mistake that for a job well done on the account, though the main risk has not been touched.\n\nThe company that hid its bills passes easily. Its reported debt is all genuine and also incomplete, and that is what its bank reads. If the company then fails, the question put to the auditor will not be whether the recorded bills were real. It will be why nobody looked for the others.",
+          "followups": [
+            "Which assertion matters most for receivables?",
+            "What evidence lies outside the payables ledger?",
+            "Does purchases cutoff help with completeness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-payables-and-expenses.vouching-recorded-payables.card-plain": 1,
+        "aud-auditing-payables-and-expenses.vouching-recorded-payables.card-example": 1,
+        "aud-auditing-payables-and-expenses.vouching-recorded-payables.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-payables-and-expenses.duplicate-payment-analytic",
+      "hash": "a781476d37fe",
+      "answers": [
+        {
+          "id": "aud-auditing-payables-and-expenses.duplicate-payment-analytic.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company may pay the same supplier many times, and may even pay the same amount every month, like rent. Neither is suspicious. But an invoice number is meant to be used once.\n\nSo the computer looks for two payments that share all three: same supplier, same amount, same invoice number. When they do, the likeliest story is that one bill went through twice. Software can run this over every payment of the year in seconds, where a person looking at a sample would need luck to pull both halves of a pair.",
+          "followups": [
+            "What if the invoice number was typed differently?",
+            "What control should have prevented the second payment?",
+            "How is a duplicate payment corrected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.duplicate-payment-analytic.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. made 18,000 payments this year. The auditor's software finds four pairs that share vendor and amount.\n\n- Three pairs are repeat orders of the same size, and each payment has its own invoice number. No problem.\n- The fourth pair is $14,300 to Elm Printing, invoice 7752, paid on March 3 and again on March 24.\n\nThe auditor pulls the documents. The first package had not been stamped \"paid\", and the invoice was submitted again when Elm mailed a second copy. Bear is owed **$14,300**, and the auditor reports that paid documents are not being canceled.",
+          "followups": [
+            "Where does the $14,300 belong on the balance sheet?",
+            "Would vendor and amount alone be a better test?",
+            "How might a thief avoid this test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.duplicate-payment-analytic.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppliers do not always mention that they were paid twice, so the money can sit with them for good. If the bill was for an expense, it was probably recorded twice as well, and profit is too low.\n\nMatching on too few fields buries the real cases under rent and other regular payments, until the reviewer gives up. Matching on all three gives a short list that is worth reading. A repeat may also be no accident: an employee who works with a supplier can send a real bill through a second time and share the proceeds. Either way, the owner gets the money back only if someone looks.",
+          "followups": [
+            "What other fraud can data analytics reveal?",
+            "Why test all payments instead of a sample?",
+            "How does a duplicate appear in accounts payable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-payables-and-expenses.duplicate-payment-analytic.card-plain": 1,
+        "aud-auditing-payables-and-expenses.duplicate-payment-analytic.card-example": 1,
+        "aud-auditing-payables-and-expenses.duplicate-payment-analytic.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-payables-and-expenses.debit-balances-in-payables",
+      "hash": "85e310458919",
+      "answers": [
+        {
+          "id": "aud-auditing-payables-and-expenses.debit-balances-in-payables.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally the company owes its suppliers. When one account goes the other way, that supplier owes the company, perhaps because a bill was paid twice.\n\nYou cannot use money that your plumber owes you to pay your electrician. The electrician still expects the full amount. So the balance sheet shows both facts: everything the company owes, as a liability, and what it is owed or has paid ahead, as an asset. Adding them into one smaller number hides a claim the company ought to be collecting.",
+          "followups": [
+            "When would it be a prepaid expense, not a receivable?",
+            "How does the auditor find these balances?",
+            "Do customers' credit balances work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.debit-balances-in-payables.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s payables ledger totals $275,000. Sorting it by vendor, the auditor finds $290,000 of ordinary balances and one vendor with a debit balance of $15,000: Koala returned defective motors after paying for them, and the refund has not come.\n\nThe auditor proposes a reclassification:\n\n```journal\nDr. Other receivables[a] 15,000\nCr. Accounts payable[l] 15,000\n```\n\nKoala now reports payables of **$290,000** and a receivable of $15,000. Net income is unchanged. The auditor also asks whether the vendor agrees that it owes the refund.",
+          "followups": [
+            "What if the vendor refuses to refund the money?",
+            "What if the $15,000 were an advance payment?",
+            "Does this change the current ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-payables-and-expenses.debit-balances-in-payables.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Netting makes the company look as if it owes less than it does, which is the direction a lender worries about. It also buries a question that somebody should be asking: why does this supplier have our money?\n\nSometimes the answer is a returned shipment. Sometimes it is a double payment nobody has claimed, or money sent to a \"supplier\" that never delivered anything because it does not exist. Folded into one total, none of these is visible. Pulled out as an asset, each has to be explained and collected, or written off.",
+          "followups": [
+            "Which control failure causes double payments?",
+            "What makes a debit balance suspicious?",
+            "Is a debit balance always collectible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-payables-and-expenses.debit-balances-in-payables.card-plain": 1,
+        "aud-auditing-payables-and-expenses.debit-balances-in-payables.card-example": 1,
+        "aud-auditing-payables-and-expenses.debit-balances-in-payables.card-matters": 1
+      }
+    }
+  ]
+}

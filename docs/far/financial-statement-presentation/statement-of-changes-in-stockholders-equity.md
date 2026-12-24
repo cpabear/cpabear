@@ -1,5 +1,6 @@
 ---
 uid: far-statement-of-changes-in-stockholders-equity
+description: "How to prepare the statement of changes in stockholders' equity, column by column, with a full example. Free FAR chapter with practice questions."
 ---
 
 # Statement of Changes in Stockholders' Equity

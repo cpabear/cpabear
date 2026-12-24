@@ -1,0 +1,349 @@
+/* /textbook: six books on the page, bound in the page's own color
+   (--cpab-cover*, in custom.css), so what draws them is the line around the
+   cover, the groove along its spine, and the shadow. A book's sizes are in em,
+   one em being a twelfth of its width, so it keeps its proportions at any
+   size. */
+
+.page {
+  --shelf-quiet: var(--ifm-color-emphasis-700);
+  --shelf-groove: rgb(0 0 0 / 0.07);
+  --shelf-ridge: transparent;
+  --shelf-shadow: rgb(0 0 0 / 0.3);
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 3rem 2rem 0;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+:global([data-theme="dark"]) .page {
+  --shelf-quiet: var(--ifm-color-gray-600);
+  --shelf-groove: rgb(0 0 0 / 0.45);
+  --shelf-ridge: rgb(255 255 255 / 0.11);
+  --shelf-shadow: rgb(0 0 0 / 0.8);
+}
+
+.title {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.lead {
+  max-width: 36rem;
+  margin: 0;
+  color: var(--shelf-quiet);
+  line-height: 1.6;
+}
+
+/* All six in one row where there is room, the core sections and then the
+   disciplines. */
+.shelves {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem 3.5rem;
+  margin-top: 3rem;
+}
+
+.label {
+  margin: 0 0 1.25rem;
+  font-size: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+}
+
+.label span {
+  margin-left: 0.35rem;
+  color: var(--shelf-quiet);
+  font-weight: 400;
+}
+
+.books {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.books li {
+  margin: 0;
+  container-type: inline-size;
+}
+
+.link {
+  display: block;
+  color: inherit;
+}
+
+.link:hover {
+  color: inherit;
+  text-decoration: none;
+}
+
+.caption {
+  display: none;
+}
+
+.detail {
+  display: block;
+  margin-top: 1.5rem;
+  color: var(--shelf-quiet);
+  transition: color 120ms;
+}
+
+/* The back cover, with the shadow the book casts. */
+.book {
+  position: relative;
+  display: block;
+  aspect-ratio: 3 / 4;
+  border-radius: 0.25em 0.5em 0.5em 0.25em;
+  background: var(--cpab-cover-shade);
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 0.1),
+    0 0.8em 1.6em -0.7em var(--shelf-shadow);
+  font-size: calc(100cqw / 12);
+  perspective: 70em;
+}
+
+.pages,
+.leaf {
+  position: absolute;
+  background: var(--cpab-paper);
+}
+
+/* The block of pages, with their edges at the right. */
+.pages {
+  inset: 0.32em 0.32em 0.32em 0.25em;
+  border-radius: 0.1em 0.3em 0.3em 0.1em;
+  background:
+    linear-gradient(to right, rgb(0 0 0 / 0.16), transparent 16%),
+    repeating-linear-gradient(to right, transparent 0 1px, rgb(0 0 0 / 0.1) 1px 2px) right / 6px 100%
+      no-repeat,
+    var(--cpab-paper);
+}
+
+.leaf {
+  inset: 0.36em 0.6em 0.36em 0.25em;
+  border-radius: 0.1em 0.25em 0.25em 0.1em;
+  background:
+    linear-gradient(to right, rgb(0 0 0 / 0.14), transparent 20%),
+    var(--cpab-paper);
+  box-shadow: 0 0 1px rgb(0 0 0 / 0.3);
+}
+
+.leaf,
+.cover {
+  transform-origin: left;
+  transition: transform 550ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.cover {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+}
+
+.front,
+.inside {
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+  border-radius: 0.25em 0.5em 0.5em 0.25em;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+/* The line around the cover, and the groove along its spine. */
+.front {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 1.35em 0.9em 1.3em 1.8em;
+  background:
+    linear-gradient(
+      to right,
+      transparent 0.68em,
+      var(--shelf-groove) 0.68em 0.8em,
+      var(--shelf-ridge) 0.8em 0.87em,
+      transparent 0.87em
+    ),
+    var(--cpab-cover);
+  box-shadow: inset 0 0 0 1px var(--cpab-cover-edge);
+  color: var(--cpab-cover-ink);
+  font-family: var(--cpab-font-body);
+}
+
+/* More room under the bear, which gives way when a name takes three lines, so
+   that the bear moves down from it. */
+.front::after {
+  flex: 0 1 0.6em;
+  content: "";
+}
+
+.inside {
+  border: 0.32em solid var(--cpab-cover);
+  background: var(--cpab-paper);
+  transform: rotateY(180deg);
+}
+
+/* Faint tiles over the cover, right of the groove. */
+.pattern {
+  position: absolute;
+  inset: 0 0 0 0.87em;
+  width: calc(100% - 0.87em);
+  height: 100%;
+  opacity: 0.055;
+}
+
+/* A discipline's: thin lines, one width at any size of book. They start at the
+   groove itself, so the first line does not run beside it. */
+.outlined {
+  left: 0.8em;
+  width: calc(100% - 0.8em);
+  opacity: 0.13;
+}
+
+.outlined * {
+  stroke-width: 1px;
+  vector-effect: non-scaling-stroke;
+}
+
+.code,
+.name,
+.bear {
+  position: relative;
+}
+
+/* Archivo Expanded, loaded by index.tsx. */
+.code {
+  margin-left: -0.03em;
+  font-family: Archivo, var(--ifm-font-family-base);
+  font-size: 1.74em;
+  font-stretch: 125%;
+  font-weight: 600;
+  line-height: 1;
+}
+
+/* Short of the cover's right edge, so a name takes two lines. */
+.name {
+  max-width: 67cqw;
+  margin: 0.55em 0 1.3em;
+  font-size: max(0.78em, 0.75rem);
+  line-height: 1.3;
+}
+
+.bear {
+  flex: none;
+  width: 6.1em;
+  height: 6.1em;
+  margin: auto auto 0;
+  object-fit: contain;
+}
+
+/* Open a little: the cover furthest, and the two leaves after it. */
+.link:focus-visible .cover,
+.link:active .cover {
+  transform: rotateY(-32deg);
+}
+
+.link:focus-visible .leaf:nth-of-type(3),
+.link:active .leaf:nth-of-type(3) {
+  transform: rotateY(-22deg);
+}
+
+.link:focus-visible .leaf:nth-of-type(2),
+.link:active .leaf:nth-of-type(2) {
+  transform: rotateY(-11deg);
+}
+
+@media (hover: hover) {
+  .link:hover .cover {
+    transform: rotateY(-32deg);
+  }
+
+  .link:hover .leaf:nth-of-type(3) {
+    transform: rotateY(-22deg);
+  }
+
+  .link:hover .leaf:nth-of-type(2) {
+    transform: rotateY(-11deg);
+  }
+
+  .link:hover .detail {
+    color: var(--ifm-font-color-base);
+  }
+}
+
+.link:focus-visible {
+  outline: 0;
+}
+
+.link:focus-visible .book {
+  outline: 2px solid var(--ifm-link-color);
+  outline-offset: 6px;
+}
+
+@media (max-width: 1160px) {
+  .shelves {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 44rem;
+  }
+
+  .books {
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 996px) {
+  .page {
+    padding: 2rem 1rem 0;
+  }
+
+  .shelves {
+    margin-top: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .books {
+    gap: 0.9rem;
+  }
+
+  .name {
+    display: none;
+  }
+
+  .front::after {
+    flex-basis: 0.3em;
+  }
+
+  .bear {
+    width: 6.8em;
+    height: 6.8em;
+  }
+
+  .caption {
+    display: block;
+    margin-top: 1rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 1.35;
+  }
+
+  .detail {
+    margin-top: 0.4rem;
+    font-size: 0.8125rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .leaf,
+  .cover {
+    transition: none;
+  }
+}

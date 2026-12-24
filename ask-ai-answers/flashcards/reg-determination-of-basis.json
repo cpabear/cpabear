@@ -1,0 +1,1180 @@
+{
+  "chapter": "reg-determination-of-basis",
+  "cards": [
+    {
+      "question": "reg-determination-of-basis.cost-basis-computation",
+      "hash": "0b3a4d3c695f",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.cost-basis-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Basis is the tax law's record of what you have put into an asset. It is not just the check you wrote to the seller. Taking over the seller's loan costs you money too, since you will be the one paying it off, so it counts as part of the price.\n\nThe same goes for whatever it takes to get the machine running in your shop. A machine sitting in a crate does nothing for the business, so the tax to buy it and the crew that installs it are part of what the machine cost. All of it goes into one number, which the business then deducts over time.",
+          "followups": [
+            "Do later payments on the assumed loan add to basis?",
+            "Which legal fees are included in basis?",
+            "When does the holding period of purchased property start?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.cost-basis-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the cash paid to the seller:** $40,000.\n2. **Add the debt taken over.** Assuming the seller's loan is another way of paying the price: $40,000 + $25,000 = $65,000.\n3. **Add the costs of acquiring the machine and getting it ready.** Sales tax and installation: $3,000 + $2,000 = $5,000.\n4. **Total it:** $65,000 + $5,000 = **$70,000**.\n\nThe usual slip is to leave out the loan because no cash changed hands for it, which gives $45,000. Another is to deduct the installation as an expense of the year. It belongs in basis, since the machine could not be used without it.",
+          "followups": [
+            "What if the buyer borrowed from a bank instead?",
+            "Would freight on the machine be added too?",
+            "How does depreciation change this $70,000 later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.cost-basis-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The $70,000 is the most the buyer can ever deduct for this machine, so every dollar left out of basis is a deduction lost. Forget the $25,000 loan and the business gives up $25,000 of depreciation. For a corporation taxed at 21%, that is $5,250 of extra tax.\n\nThe mistake also follows the machine to its sale. A basis that starts too low stays too low, so a later gain comes out too high. Going the other way, a business that expenses the sales tax and also adds it to basis has deducted the same $3,000 twice, and will owe it back with interest if the return is examined.",
+          "followups": [
+            "How is adjusted basis figured after a few years?",
+            "What costs are deducted rather than added to basis?",
+            "Does basis change if the machine is improved?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.cost-basis-computation.card-plain": 1,
+        "reg-determination-of-basis.cost-basis-computation.card-steps": 1,
+        "reg-determination-of-basis.cost-basis-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.land-and-building-allocation",
+      "hash": "9cc095825d45",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.land-and-building-allocation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The buyer got two things for one price, and at a discount: $600,000 for property worth $640,000. Nobody can say the discount belonged to the land alone or the building alone, so each takes a fair share of it.\n\nThe building makes up three quarters of the total value, so it gets three quarters of what was paid. The land gets the other quarter. It is like splitting the price of a bundle: each item is charged in proportion to what it would have cost by itself.",
+          "followups": [
+            "What is the land's basis here?",
+            "Why can't land be depreciated?",
+            "What if the buyer had paid more than total value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.land-and-building-allocation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up the values.** This is the base for the split: $160,000 + $480,000 = $640,000.\n2. **Find the building's share:** $480,000 ÷ $640,000 = 75%.\n3. **Apply it to the price paid, not to the value:** 75% × $600,000 = **$450,000**.\n4. **Check with the land:** $600,000 - $450,000 = $150,000, which is 25% of the price.\n\nTwo shortcuts go wrong. Using the building's $480,000 value as its basis ignores that the buyer paid less than the total value. Subtracting the land's full $160,000 from the price gives $440,000, which pushes the whole discount onto the building.",
+          "followups": [
+            "How would legal fees on the purchase be allocated?",
+            "What if the buyer assumed a mortgage as well?",
+            "How are gains split when both are sold together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.land-and-building-allocation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Only the building's $450,000 comes back to the owner through yearly depreciation. The land's $150,000 sits untouched until the property is sold.\n\nThat gives owners a reason to call as much of the price \"building\" as they can. An owner who depreciates the full $600,000 will claim $150,000 of deductions that do not exist, and will owe the tax back with interest. The opposite mistake costs the owner: a careless split that puts too much into land gives up deductions every year. A split based on fair market values, such as those in an appraisal, is what stands up when the return is examined.",
+          "followups": [
+            "Over how many years is a building depreciated?",
+            "Does adding a new roof change the building's basis?",
+            "How is the price of a whole business divided?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.land-and-building-allocation.card-plain": 1,
+        "reg-determination-of-basis.land-and-building-allocation.card-steps": 1,
+        "reg-determination-of-basis.land-and-building-allocation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.adjusted-basis",
+      "hash": "0328cd7fcd88",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.adjusted-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a running tab of the money you have in a property that the tax system has not yet given back to you. Buying it opens the tab. Adding a new wing puts more in, so the tab goes up. Each depreciation deduction gives some of your cost back, so the tab goes down.\n\nWhatever is left when you sell is what you can recover tax-free from the price. Anything above it is gain. That is why every write-off counts, whatever its name: a dollar already deducted cannot shelter the sale price as well.",
+          "followups": [
+            "Do ordinary repairs change adjusted basis?",
+            "What happens when adjusted basis reaches zero?",
+            "How does a casualty loss reduce basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.adjusted-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. buys a warehouse for $500,000, counting the building only. Over the next few years it adds a loading dock for $60,000, spends $8,000 on repainting, and claims $90,000 of depreciation.\n\n- The dock is an improvement, so it goes in.\n- The paint is a repair, already deducted, so it stays out.\n- The depreciation comes off.\n\nAdjusted basis: $500,000 + $60,000 - $90,000 = **$470,000**. If Polar then sells the building for $520,000, its gain is $520,000 - $470,000 = $50,000, not the $20,000 it seems to have made over the original price.",
+          "followups": [
+            "What if Polar sold the building for $450,000?",
+            "Would Section 179 expensing reduce basis the same way?",
+            "Is the loading dock depreciated separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.adjusted-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Gain or loss on a sale is measured from adjusted basis, not from what the owner first paid. Miss a $60,000 addition and the owner is taxed on $60,000 that was only their own money coming back. Miss $60,000 of depreciation and the gain is understated by the same amount, so the IRS collects it later with interest.\n\nOwners often hold property for decades, and the receipts for improvements are the only proof of what went in. An owner who cannot support an addition may lose it from basis. Keeping a record of each improvement and each year's depreciation is worth real money on the day of sale.",
+          "followups": [
+            "How do I tell an improvement from a repair?",
+            "Does adjusted basis matter for gifted property?",
+            "How is gain taxed when depreciation was claimed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.adjusted-basis.card-plain": 1,
+        "reg-determination-of-basis.adjusted-basis.card-example": 1,
+        "reg-determination-of-basis.adjusted-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.digital-asset-as-income",
+      "hash": "aacac2f4678e",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.digital-asset-as-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Being paid in crypto is treated as if you had been paid in dollars and then used those dollars to buy the crypto. The first half is income: you earned something worth a certain amount that day. The second half is a purchase: you now own an asset that \"cost\" you that same amount.\n\nSo one number does two jobs. It goes on the return as ordinary income, and it becomes the starting point for measuring any gain or loss when you later sell. Only the change in value after the day you received it is left to be taxed.",
+          "followups": [
+            "What if the crypto falls in value after I receive it?",
+            "Is crypto bought with dollars income when purchased?",
+            "When does the holding period start?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.digital-asset-as-income.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley designs a website for Bear Co. and is paid one unit of a digital asset, worth $4,000 on the day it arrives. Riley keeps it as an investment and sells it eight months later for $4,700.\n\n- **On receipt:** $4,000 of ordinary income, and a $4,000 basis in the unit.\n- **On sale:** $4,700 - $4,000 = **$700** short-term capital gain, since Riley held it for one year or less.\n\nRiley reports $4,700 in all, exactly what the work and the investment brought in. With a basis of zero, Riley would report $8,700 on the same $4,700.",
+          "followups": [
+            "What if Riley sold the unit for $3,000?",
+            "Would a staking reward work the same way?",
+            "How do fees on the sale affect the gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.digital-asset-as-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The tax bill arrives whether or not the person ever turned the crypto into dollars. Suppose someone earns tokens worth $10,000 and holds them while the price drops to $2,000. They still have $10,000 of ordinary income. The $8,000 drop is a capital loss, usable only when they sell and only within the capital loss limits, so it may take years to use.\n\nThe opposite error is just as costly. Someone who reports the $10,000 but later shows a zero basis pays tax on the same $10,000 twice. Recording the dollar value on the day each token arrives prevents both.",
+          "followups": [
+            "How much capital loss can an individual deduct each year?",
+            "How is basis tracked across several wallets?",
+            "Which units are treated as sold first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.digital-asset-as-income.card-plain": 1,
+        "reg-determination-of-basis.digital-asset-as-income.card-example": 1,
+        "reg-determination-of-basis.digital-asset-as-income.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.digital-asset-units-sold",
+      "hash": "2098952c485d",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.digital-asset-units-sold.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One unit of a cryptocurrency looks just like another, but each may have cost you a different amount. When you sell one, the tax law needs to know which one left, because that decides your profit.\n\nYou can say which. If you do not, the law assumes the oldest unit went first. The search stops at the edge of the wallet you sold from: a unit cannot be sold out of a wallet it was never in. So an even older, cheaper unit sitting in your other wallet has nothing to do with this sale.",
+          "followups": [
+            "How does specific identification work?",
+            "When did wallet-by-wallet tracking begin?",
+            "Does an exchange account count as a wallet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.digital-asset-units-sold.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana holds three units of the same coin and sells one from Wallet A for $30,000, without saying which.\n\n| Unit | Bought | Cost |\n|---|---|---:|\n| Wallet A, first | Year 2 | $10,000 |\n| Wallet A, second | Year 3 | $28,000 |\n| Wallet B | Year 1 | $5,000 |\n\nThe default is the oldest unit in Wallet A, so Dana's gain is $30,000 - $10,000 = **$20,000**. The Year 1 unit is older still, but it is in the other wallet. Had Dana identified the $28,000 unit, the gain would have been only $2,000.",
+          "followups": [
+            "What if Dana had sold from Wallet B?",
+            "Are purchase fees part of each unit's basis?",
+            "Would the gain be long-term or short-term?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.digital-asset-units-sold.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When prices have been rising, the oldest units are usually the cheapest, so the default tends to produce the largest gain. An investor who says nothing may be taxed on a $20,000 gain when naming a different unit would have meant $2,000. The choice has to be made by the time of the sale; it cannot be made at tax time, once the result is known.\n\nPooling every wallet together, as some investors used to do, now gives the wrong basis. The gain reported will not match the records of the exchange, and the investor has to rebuild years of purchases to defend it.",
+          "followups": [
+            "Do older units bring long-term gain treatment?",
+            "What is the basis of units received as pay?",
+            "Does the wallet rule apply to NFTs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.digital-asset-units-sold.card-plain": 1,
+        "reg-determination-of-basis.digital-asset-units-sold.card-example": 1,
+        "reg-determination-of-basis.digital-asset-units-sold.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.stock-dividend-same-class",
+      "hash": "399d24ba4d36",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.stock-dividend-same-class.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Cut a pizza into more slices and you still have one pizza. A stock dividend of common on common works that way. The company hands every shareholder more shares, but nobody owns a larger part of the company, and no cash has left it.\n\nSince you received nothing of value, there is nothing to tax. And since you paid nothing, there is no new cost to record. Your original $10,000 simply covers more shares, so each share carries less of it. The new shares are treated as part of the old investment, which is why they share its age too.",
+          "followups": [
+            "Is a stock split treated the same way?",
+            "When is a stock dividend taxable?",
+            "What changes if the new shares are preferred?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.stock-dividend-same-class.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count the new shares.** A 25% dividend on 400 shares: 25% × 400 = 100.\n2. **Count all the shares now held:** 400 + 100 = 500.\n3. **Spread the old basis over them.** Nothing was paid for the new shares, so the total is still $10,000: $10,000 ÷ 500 = **$20 a share**.\n\nBefore the dividend, each share had a basis of $10,000 ÷ 400 = $25. The common slip is to leave the old shares at $25 and give the new ones a basis of zero. All 500 shares are identical, so all of them carry $20.",
+          "followups": [
+            "What is my gain if I sell 100 shares at $30?",
+            "What if it had been a 2-for-1 split?",
+            "How would preferred shares be allocated basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.stock-dividend-same-class.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the shareholder sells the 100 new shares for $2,200. With the right basis, 100 × $20 = $2,000, the gain is $200. Treat the new shares as free and the gain becomes $2,200, so the shareholder is taxed on eleven times the real profit.\n\nThe holding period counts as well. If the original shares are several years old, shares received last month are too, so the gain is long-term and gets the lower rates. A shareholder who dates them from the day they arrived may pay ordinary rates for no reason. And reporting the dividend itself as income means paying tax on something that was never income.",
+          "followups": [
+            "What if I could have chosen cash instead of stock?",
+            "How do long-term rates differ from ordinary rates?",
+            "Does the basis of my old shares go down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.stock-dividend-same-class.card-plain": 1,
+        "reg-determination-of-basis.stock-dividend-same-class.card-steps": 1,
+        "reg-determination-of-basis.stock-dividend-same-class.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.capitalize-or-expense-calls",
+      "hash": "f3c76a17ab75",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.capitalize-or-expense-calls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some spending makes a building better or gives it a new lease on life. Other spending just keeps it as it was. A new heating system or a new roof will serve for many years, so its cost is spread over those years. A coat of paint or a patched wall only puts back what daily use wore away, so it is a cost of running the property this year.\n\nThe question to ask is not how much it cost or how long the job took. It is whether the property is better, restored, or fit for a different use when the work is done, or simply kept in working order.",
+          "followups": [
+            "What does it mean to adapt property to a new use?",
+            "How is a capitalized improvement recovered?",
+            "Can small purchases be deducted even if they last years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.capitalize-or-expense-calls.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. owns a small office building and pays for three jobs in Year 1:\n\n- $80,000 to build an addition with two more offices\n- $900 to fix a leaking pipe\n- $600 to have the carpets cleaned\n\nThe addition gives Cub a larger building, so the $80,000 is **capitalized** and recovered through depreciation. The pipe and the carpets are only kept in ordinary condition, so Cub **deducts** $900 + $600 = $1,500 in Year 1.\n\nIf Cub later sells the building, the $80,000 is in its basis, less depreciation. The $1,500 is not, because it has already been deducted.",
+          "followups": [
+            "What if Cub replaced the whole plumbing system?",
+            "Over how many years is the addition depreciated?",
+            "Do repairs ever increase a building's basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.capitalize-or-expense-calls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides when the owner gets the deduction. Expense a $50,000 roof and this year's income is understated by $50,000. When the IRS moves the cost into basis, the owner owes the tax now, plus interest, and gets the deduction back slowly.\n\nCapitalizing too much hurts as well. An owner who adds a $4,000 paint job to the building's basis waits decades for a deduction that was available at once. The line is worth checking on every large invoice, since one contractor's bill can hold both kinds of work, and the bill's wording is often the only record of what was done.",
+          "followups": [
+            "What is the de minimis safe harbor?",
+            "How are materials and supplies treated?",
+            "Does capitalizing a cost lower gain when I sell?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.capitalize-or-expense-calls.card-plain": 1,
+        "reg-determination-of-basis.capitalize-or-expense-calls.card-example": 1,
+        "reg-determination-of-basis.capitalize-or-expense-calls.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.de-minimis-safe-harbor",
+      "hash": "f07ba6b590b6",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.de-minimis-safe-harbor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody wants to track depreciation on every lamp and keyboard. So the tax rules let a business that elects it simply deduct low-cost items, up to a set price for each one.\n\nThe price works like a height limit at a parking garage: a truck that is too tall does not get to bring part of itself in. A $3,000 tablet is over the $2,500 line, so none of its cost qualifies. The business has to treat it as an asset. A company with audited statements gets a higher line, $5,000, because an outside auditor has already looked over how it handles small purchases.",
+          "followups": [
+            "What counts as an applicable financial statement?",
+            "Does the election have to be made every year?",
+            "What happens to the tablets' cost instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.de-minimis-safe-harbor.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has no applicable financial statement. It elects the safe harbor for the year and expenses small items on its books. It buys 8 desks at $2,200 each and one copier for $2,900.\n\n- **Desks:** each is under $2,500, so Koala deducts all of them: 8 × $2,200 = **$17,600**. The limit is per item, so the total does not matter.\n- **Copier:** it is over $2,500, so **$0** qualifies. Koala capitalizes the full $2,900 and recovers it through the depreciation rules.\n\nWith audited financial statements and a written policy in place at the start of the year, the copier would have qualified too.",
+          "followups": [
+            "Could Koala deduct the copier under Section 179?",
+            "What if the desks had cost $2,500 each?",
+            "Must Koala also expense the desks on its books?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.de-minimis-safe-harbor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treating the limit as an allowance is an expensive misreading. A business that deducts the first $2,500 of each of the 10 tablets claims $25,000 it is not entitled to under this rule.\n\nThe $30,000 is not gone, though. It becomes the basis of the tablets and is recovered through depreciation, often quickly. What the business loses is the simple route, and the time spent keeping each tablet on a depreciation schedule until it is sold or scrapped. An owner who knows the line before buying can see that a $2,400 model and a $3,000 one are treated differently. The election is yearly, so forgetting it gives up the rule for every item bought that year.",
+          "followups": [
+            "What is the $200 rule for materials and supplies?",
+            "Is the limit applied per item or per invoice?",
+            "Who needs a written accounting policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.de-minimis-safe-harbor.card-plain": 1,
+        "reg-determination-of-basis.de-minimis-safe-harbor.card-example": 1,
+        "reg-determination-of-basis.de-minimis-safe-harbor.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.gift-vs-inheritance",
+      "hash": "a39f1cf49226",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.gift-vs-inheritance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "With a gift, you step into the giver's shoes. Whatever they paid is treated as what you paid, and the years they held it count as yours. The profit that built up while they owned it is still waiting to be taxed, only now it will be on your return.\n\nWith an inheritance, the slate is wiped clean. The tax law acts as if you bought the property on the day the owner died, for what it was worth that day. Any gain or loss from the owner's lifetime disappears. And however quickly you sell, you are treated as a long-term holder.",
+          "followups": [
+            "What if a gift is worth less than the donor paid?",
+            "Does an inherited IRA get a new basis?",
+            "Which date sets the value of inherited property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.gift-vs-inheritance.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira's grandparent bought stock years ago for $20,000. It is now worth $100,000, and Mira will sell it for that price soon after receiving it.\n\n| | Gift now, no gift tax paid | Inherited at a $100,000 value |\n|---|---:|---:|\n| Mira's basis | $20,000 | $100,000 |\n| Gain on sale | $80,000 | $0 |\n| Holding period | Grandparent's years count | Always long-term |\n\nIt is the same stock and the same sale price. The only difference is whether it passed during life or at death, and that decides whether $80,000 is taxed to Mira or to no one.",
+          "followups": [
+            "What if the grandparent had paid gift tax?",
+            "What if the stock had fallen to $12,000?",
+            "How does the alternative valuation date change this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.gift-vs-inheritance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mixing up the two moves the taxable gain by the whole change in value during the earlier owner's life. An heir who reports a parent's old $20,000 cost for property worth $100,000 at death pays tax on $80,000 that the law has forgiven. At a 15% rate, that is $12,000 for nothing.\n\nA donee who claims today's value as basis makes the reverse mistake and leaves $80,000 of gain off the return. Both need a different document, too: the heir needs proof of the value at death, and the donee needs the donor's purchase records, which are far easier to get while the donor is alive.",
+          "followups": [
+            "Can a loss be passed on by gift?",
+            "Do spouses follow the ordinary gift rule?",
+            "Is appreciation before death ever taxed as income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.gift-vs-inheritance.card-plain": 1,
+        "reg-determination-of-basis.gift-vs-inheritance.card-example": 1,
+        "reg-determination-of-basis.gift-vs-inheritance.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.gift-tax-basis-increase",
+      "hash": "af1f66b3ca23",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.gift-tax-basis-increase.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The stock grew by $60,000 while the donor owned it, and the donor paid gift tax on a transfer that included that growth. If the donee simply took over the old $30,000 basis, the same growth would be hit again, by income tax, when the stock is sold.\n\nTo soften that, the law lets the donee add part of the gift tax to basis. Only part, because some of the tax was on the donor's original $30,000, which was never a gain. So the tax is divided, and only the slice that belongs to the growth goes to the donee.",
+          "followups": [
+            "How is the taxable gift computed?",
+            "What if the donor paid no gift tax?",
+            "Does the increase apply to property that fell in value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.gift-tax-basis-increase.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the appreciation while the donor held the stock:** $90,000 - $30,000 = $60,000.\n2. **Find its share of the taxable gift.** The gift tax was figured on $75,000, so that is the denominator: $60,000 ÷ $75,000 = 80%.\n3. **Take that share of the gift tax:** 80% × $15,000 = $12,000.\n4. **Add it to the donor's basis:** $30,000 + $12,000 = **$42,000**.\n\nThe usual slip is to divide by the $90,000 value. That gives $10,000 of increase and a basis of $40,000, which is too low. Adding the whole $15,000 of tax goes wrong the other way, at $45,000.",
+          "followups": [
+            "What is the donee's gain on a $95,000 sale?",
+            "Why is the taxable gift less than the stock's value?",
+            "Does the donor's holding period tack on here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.gift-tax-basis-increase.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A donee who does not know about the increase reports a gain that is $12,000 too large. At a 15% long-term rate, that is $1,800 of tax they did not owe, on growth the donor already paid gift tax on.\n\nIt is easy to miss because the information is in someone else's files. The donee sees only the stock. The basis, the value on the gift date, and the gift tax paid are all on the donor's side, on a gift tax return filed perhaps many years before the sale. If nobody passes those papers along, the donee falls back on the $30,000 and overpays without ever knowing it.",
+          "followups": [
+            "What records should a donee ask for?",
+            "Do inherited assets need this adjustment?",
+            "What basis applies when the gift is worth less than cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.gift-tax-basis-increase.card-plain": 1,
+        "reg-determination-of-basis.gift-tax-basis-increase.card-steps": 1,
+        "reg-determination-of-basis.gift-tax-basis-increase.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.dual-basis-rule",
+      "hash": "6cb5a32704d9",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.dual-basis-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The donor is sitting on a $6,000 loss that belongs to the donor. The tax law will not let anyone hand a loss to somebody else by wrapping it as a gift. So for a loss, the donee starts at $14,000, what the stock was worth when they got it, and can deduct only a drop that happens on their own watch.\n\nA gain is another matter. If the stock recovers past the donor's $20,000, only the part above $20,000 is real profit, so that is the starting point. Between the two numbers, the stock has neither beaten the donor's cost nor fallen below the gift value, so nothing is reported.",
+          "followups": [
+            "What happens to the holding period in each case?",
+            "Does this rule apply between spouses?",
+            "What if the value had equaled the donor's basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.dual-basis-rule.card-steps.v1",
+          "preset": "card-steps",
+          "text": "First confirm that the rule applies: the $14,000 value is below the donor's $20,000 basis, so there are two possible bases. Then test each price.\n\n1. **$23,000 is above the donor's basis,** so there is a gain, measured from that basis: $23,000 - $20,000 = **$3,000 gain**.\n2. **$11,000 is below the value at the gift date,** so there is a loss, measured from that value: $14,000 - $11,000 = **$3,000 loss**.\n3. **$17,000 is between the two.** The gain basis gives no gain and the loss basis gives no loss, so the result is **zero**.\n\nThe usual slip is to use $20,000 throughout. That shows a $9,000 loss at $11,000, which passes the donor's $6,000 loss to the donee.",
+          "followups": [
+            "What if the stock is sold for exactly $14,000?",
+            "Is the $3,000 loss long-term or short-term?",
+            "How would the results differ for inherited stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.dual-basis-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without two bases, families could move losses around at will: a parent with no use for a loss could give the stock to a child who has large gains to offset. This rule shuts that down, and the price is that the donor's $6,000 loss can never be deducted by the donee.\n\nDonors often learn this too late. Someone who gives away stock that has fallen from $20,000 to $14,000 wipes out a loss they could have claimed by selling it. Donees get caught too. One who sells for $17,000 and reports a $3,000 loss, using the donor's cost, has claimed a deduction that does not exist.",
+          "followups": [
+            "Can the donee ever benefit from the donor's basis?",
+            "What if the donor sold to the child instead?",
+            "How does property converted to a rental compare?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.dual-basis-rule.card-plain": 1,
+        "reg-determination-of-basis.dual-basis-rule.card-steps": 1,
+        "reg-determination-of-basis.dual-basis-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.gift-holding-period",
+      "hash": "dece275c5826",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.gift-holding-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Holding period and basis travel together. If you use the giver's cost to figure your result, you are treated as carrying on the giver's investment, so the time they owned it counts as yours. Stock they held for ten years is ten years old in your hands on the first day.\n\nIf you use the value on the day of the gift instead, which happens only when you sell at a loss below that value, you are treated as if your own investment began that day. The giver's years drop out, and the clock starts with the gift.",
+          "followups": [
+            "When is the gift-date value used as basis?",
+            "How long must I hold for long-term treatment?",
+            "What is the holding period for inherited property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.gift-holding-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex bought stock five years ago for $9,000. On March 1, when it is worth $6,000, Alex gives it to Jordan. Jordan sells it on August 1 of the same year.\n\n- **Sold for $10,000:** a gain, so Jordan uses Alex's $9,000 basis. Gain: $1,000. Alex's five years count, so it is **long-term**.\n- **Sold for $5,000:** a loss, so Jordan uses the $6,000 gift-date value. Loss: $1,000. The clock started with the gift, five months earlier, so it is **short-term**.\n\nSame stock, same sale date, and the price alone changes the holding period.",
+          "followups": [
+            "What if Jordan sold the stock for $7,500?",
+            "What if the stock had been worth $12,000 when given?",
+            "Does a gift between spouses also tack?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.gift-holding-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The holding period decides whether a gain is taxed at the lower long-term rates or at ordinary rates. Suppose a student sells stock a month after a grandparent who had owned it for years gave it to them, for a $10,000 gain. Tacking makes it long-term. At 15%, the tax is $1,500; treated as short-term in a 24% bracket, it would be $2,400.\n\nMany donees get this wrong because their own account shows only a month of ownership. The error runs the other way on losses: a loss measured from the gift-date value may be short-term even when the donor held the stock for decades, which changes how it nets against other gains.",
+          "followups": [
+            "How are short-term and long-term results netted?",
+            "What proof of the donor's purchase date is needed?",
+            "Does tacking apply to shares from a stock dividend?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.gift-holding-period.card-plain": 1,
+        "reg-determination-of-basis.gift-holding-period.card-example": 1,
+        "reg-determination-of-basis.gift-holding-period.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.transfer-between-spouses",
+      "hash": "9b2e1a48e4e0",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.transfer-between-spouses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For this purpose, the tax law treats a married couple almost as one person with two pockets. Moving stock from one pocket to the other is not a real sale, even if money changes hands, so nothing is reported when Kai \"sells\" it.\n\nThe loss is not wiped out. It moves with the stock. The spouse takes over Kai's $40,000 basis, whatever they paid, and when the stock finally goes to an outsider, the whole decline since Kai bought it shows up in one place: on the sale out of the family.",
+          "followups": [
+            "Does the same rule apply after a divorce?",
+            "What if the stock had gone up in value?",
+            "Does Kai's holding period carry over?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.transfer-between-spouses.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Kai's sale to the spouse.** Kai is down $40,000 - $28,000 = $12,000, but nothing is recognized on a transfer between spouses. **Kai's loss: $0.**\n2. **The spouse's basis.** It is Kai's adjusted basis, $40,000, not the $28,000 price.\n3. **The sale to the outsider.** This one counts: $25,000 - $40,000 = -$15,000. **The spouse's loss: $15,000.**\n\nThe usual slip is to give the spouse a $28,000 basis, as in an ordinary purchase. The loss would then be $3,000, and the $12,000 that built up while Kai held the stock would vanish.",
+          "followups": [
+            "What if the spouse sold for $45,000?",
+            "How would this differ if Kai sold to a child?",
+            "Is the spouse's loss long-term or short-term?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.transfer-between-spouses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule bites hardest in a divorce, where it applies too. Suppose one former spouse takes $100,000 of cash and the other takes stock worth $100,000 with a $20,000 basis. The split looks even, but the one with the stock will be taxed on an $80,000 gain when they sell it. At 15%, that is $12,000 the settlement never mentioned.\n\nBuilt-in losses move the same way. A spouse who takes loss property and uses its value at the transfer as basis gives up a deduction that is theirs. Either way, the basis has to come across with the property, on paper, while both people are still speaking.",
+          "followups": [
+            "How does the ordinary gift rule treat built-in losses?",
+            "Is gain recognized on property transferred in a divorce?",
+            "What basis applies when one spouse dies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.transfer-between-spouses.card-plain": 1,
+        "reg-determination-of-basis.transfer-between-spouses.card-steps": 1,
+        "reg-determination-of-basis.transfer-between-spouses.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.inherited-property",
+      "hash": "039d08dd450f",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.inherited-property.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Death resets the price tag. The heir is treated as though they had bought the land for $45,000, its value on the day the owner died. What the owner paid years ago no longer matters.\n\nMost people know this rule for its happy side, when property has risen and the gain is wiped out. Here it runs the other way: the land fell by $5,000, and that loss is wiped out too. The owner never sold, so never deducted it, and the heir did not own the land while it fell, so cannot deduct it either.",
+          "followups": [
+            "What if the land were worth $90,000 at death?",
+            "Could the owner have deducted the loss by selling?",
+            "How is the value at death chosen by the executor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.inherited-property.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam's aunt bought stock for $15,000. It is worth $70,000 when the aunt dies in March, and Sam inherits it. Sam sells it in June for $72,000.\n\n- **Basis:** $70,000, the value at death. The aunt's $15,000 cost drops out.\n- **Gain:** $72,000 - $70,000 = **$2,000**.\n- **Character:** long-term, although Sam owned the stock for only three months.\n\nThe $55,000 of growth during the aunt's life is never taxed as income to anyone. Sam answers only for the $2,000 that came after.",
+          "followups": [
+            "What if Sam had sold for $66,000?",
+            "What if the aunt had given Sam the stock instead?",
+            "Does the aunt's own holding period matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.inherited-property.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Heirs often reach for the wrong number. Here, one who finds the old deed and sells the land for $45,000 might report a $5,000 loss from the $50,000 cost. That loss does not exist, and the deduction will be disallowed.\n\nWhen property has risen, the same mistake costs the heir instead: using a parent's cost from decades ago means paying tax on growth the law has already forgiven. Either way, the figure to pin down is the value on the date of death. An appraisal made then is simple. Rebuilding that value ten years later, when the heir finally sells, is slow and easy to dispute.",
+          "followups": [
+            "Which inherited assets do not get a new basis?",
+            "What is the alternative valuation date?",
+            "How does joint ownership change the survivor's basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.inherited-property.card-plain": 1,
+        "reg-determination-of-basis.inherited-property.card-example": 1,
+        "reg-determination-of-basis.inherited-property.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.alternative-valuation-date",
+      "hash": "cf69e0fc8dc6",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.alternative-valuation-date.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Estate tax is normally based on what everything was worth on the day the person died. If markets then fall, the family could owe tax on value that no longer exists by the time the bill comes due.\n\nThis election offers relief: the executor may use values from six months later instead. But it is relief from tax, not a chance to shop for better numbers. It is allowed only when it shrinks both the estate and its tax, and it covers everything in the estate, including the assets that went up. If something is sold or handed to an heir sooner, its value on that day is used.",
+          "followups": [
+            "How does the election change an heir's basis?",
+            "Who makes the election?",
+            "What if an asset is sold two months after death?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.alternative-valuation-date.card-example.v1",
+          "preset": "card-example",
+          "text": "An estate large enough to owe estate tax holds two assets, and both are still in the estate six months after death:\n\n| | At death | Six months later |\n|---|---:|---:|\n| Stock | $12,000,000 | $10,000,000 |\n| Land | $8,000,000 | $8,500,000 |\n| Total | $20,000,000 | $18,500,000 |\n\nThe total falls, and the estate tax with it, so the executor may elect. The heirs' bases become $10,000,000 for the stock and $8,500,000 for the land. The executor cannot use the lower value for the stock and keep the date-of-death value for the land.",
+          "followups": [
+            "What if the stock were sold in month three?",
+            "What if both assets had risen in value?",
+            "What basis applies if no election is made?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.alternative-valuation-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The election trades one tax for another. A lower value saves estate tax now, but it also becomes the heirs' basis, so they will report more gain when they sell. Lower the value of an asset by $10,000 and the heir's basis is $10,000 lower too.\n\nThe two-part test exists because of that link. Suppose values rise after death in an estate that owes no estate tax. Without the test, the executor could elect the higher values, and the heirs would get a larger basis at no cost. An executor who makes an election that fails the test leaves the heirs using the wrong basis on every later sale.",
+          "followups": [
+            "Are inherited assets always long-term?",
+            "Can the election cover only some of the assets?",
+            "Does the election affect an inherited IRA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.alternative-valuation-date.card-plain": 1,
+        "reg-determination-of-basis.alternative-valuation-date.card-example": 1,
+        "reg-determination-of-basis.alternative-valuation-date.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.income-in-respect-of-a-decedent",
+      "hash": "dedca4f91e22",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.income-in-respect-of-a-decedent.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some of what people leave behind is not property that grew in value. It is pay they had coming that was never taxed: a last paycheck, or retirement savings that went in before tax. Had they lived to collect it, it would have been on their own return.\n\nDying does not make that income disappear. It passes to whoever collects the money, and they report it as the person who died would have. If it would have been ordinary income then, it is ordinary income now. That is why the fresh start at market value, which stock and land get, is not offered here.",
+          "followups": [
+            "What other items count as this kind of income?",
+            "When does the heir report the income?",
+            "Can the heir deduct estate tax paid on it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.income-in-respect-of-a-decedent.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben dies, and Ava inherits three things:\n\n- **Stock** that cost Ben $10,000, worth $30,000 at death. Ava's basis is $30,000, so the growth is never taxed as income.\n- **A traditional IRA** of $80,000, all from pre-tax contributions and earnings. Ava's basis is $0, and each withdrawal is ordinary income, **$80,000** in all.\n- **Ben's final paycheck** of $4,000. Ava's basis is $0, and the check is $4,000 of ordinary income when it arrives.\n\nThe stock is property that grew in value, so it gets a new basis. The IRA and the wages were income waiting to be counted, so they do not.",
+          "followups": [
+            "What if Ben had made after-tax IRA contributions?",
+            "How is an inherited installment sale receivable taxed?",
+            "Does Ava owe tax before withdrawing anything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.income-in-respect-of-a-decedent.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two inheritances of the same size can be worth quite different amounts. A $100,000 stock portfolio can be sold right after death with little or no income tax. A $100,000 traditional IRA is taxed as it comes out: at 24%, that takes $24,000.\n\nHeirs who assume that everything inherited is tax-free may withdraw the balance, spend it, and meet the bill the next spring. Families dividing an estate \"equally\" can shortchange whoever gets the IRA. And an heir who does report the income may miss the relief that goes with it: if the item also bore estate tax, the tax attributable to it can be deducted.",
+          "followups": [
+            "Why is the heir's basis often zero?",
+            "Does a capital gain stay a capital gain?",
+            "Which inherited assets do get market value basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.income-in-respect-of-a-decedent.card-plain": 1,
+        "reg-determination-of-basis.income-in-respect-of-a-decedent.card-example": 1,
+        "reg-determination-of-basis.income-in-respect-of-a-decedent.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.joint-tenancy-basis",
+      "hash": "38130af9e756",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.joint-tenancy-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each spouse is treated as owning half of the land. When one dies, that spouse's half passes to the survivor, and like other inherited property it gets a new basis: what it was worth that day.\n\nThe survivor's own half was never inherited. They already owned it, so it keeps its old cost. Put a fresh half and an old half together and you get $310,000, which is well above what the couple paid but well below what the land is worth. Community property is the exception, where the law refreshes both halves at once.",
+          "followups": [
+            "Does it matter which spouse paid for the land?",
+            "Which states have community property?",
+            "What does tenancy by the entirety mean here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.joint-tenancy-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **The survivor's own half keeps its cost:** $120,000 ÷ 2 = $60,000.\n2. **The half that came from the decedent takes its value at death:** $500,000 ÷ 2 = $250,000.\n3. **Add the halves:** $60,000 + $250,000 = **$310,000**.\n\nTwo slips are common. One is to step up the whole property to $500,000, which is right only for community property. The other is to forget the step-up and stay at $120,000. It does not help to ask who paid for the land: between spouses who are joint tenants, half is included in the estate of the first to die either way.",
+          "followups": [
+            "What gain follows if the survivor sells for $520,000?",
+            "How would depreciation change this for a rental building?",
+            "What if the land had fallen in value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.joint-tenancy-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the survivor sells the land for $500,000 soon after the death. With the right basis, the gain is $500,000 - $310,000 = $190,000. One who uses the couple's old $120,000 cost reports $380,000, twice as much, and at 15% overpays by $28,500.\n\nAssuming a full step-up is just as wrong in the other direction: it reports no gain at all, and the tax on $190,000 comes due later with interest. How the couple held title decides the answer, so the deed is the first paper to look at. In a community property state, the same land could be sold with no gain.",
+          "followups": [
+            "What does right of survivorship mean?",
+            "When do both halves of community property step up?",
+            "Would a sole owner's land get a full step-up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.joint-tenancy-basis.card-plain": 1,
+        "reg-determination-of-basis.joint-tenancy-basis.card-steps": 1,
+        "reg-determination-of-basis.joint-tenancy-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.partial-wash-sale",
+      "hash": "ddcd40d97e1a",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.partial-wash-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Selling a stock at a loss and buying it right back leaves you where you started, so the tax law does not count the loss yet. But this investor bought back only 100 of the 300 shares. For the other 200, they really did walk away, and the loss on those is real.\n\nSo the loss is split. Two thirds is deducted now. The third that belongs to the 100 repurchased shares is set aside and added to what those shares cost. It is not a penalty, just a delay: the higher basis gives the loss back when the new shares are sold for good.",
+          "followups": [
+            "How long is the wash sale window?",
+            "What if the shares were bought before the sale?",
+            "What if my IRA bought the replacement shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.partial-wash-sale.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the loss on each share sold:** $6,000 ÷ 300 = $20.\n2. **Disallow the loss on the shares bought back.** Twenty days is inside the 30-day limit: 100 × $20 = $2,000.\n3. **Recognize the rest:** $6,000 - $2,000 = **$4,000**.\n4. **Add the disallowed loss to the cost of the new shares:** $3,500 + $2,000 = **$5,500**, or $55 a share.\n\nThe usual slip is to disallow the whole $6,000 as soon as any shares are bought back. Only as many shares as were replaced are caught. The other is to stop after step 3 and leave the new shares at $3,500.",
+          "followups": [
+            "What if all 300 shares had been rebought?",
+            "What is the gain if the new shares bring $6,000?",
+            "When would the new shares become long-term?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.partial-wash-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both halves of the rule have to be applied, and each protects someone different. Claiming the full $6,000 loss takes a $2,000 deduction the investor has not earned yet, and the IRS will reverse it.\n\nForgetting the basis increase hurts the investor. If the 100 new shares are later sold for $6,000, the true gain is $500. Without the added $2,000, it looks like $2,500, and the disallowed loss is gone for good. The window runs across year-end, so a December sale to lock in a loss can be undone by a January purchase, which people tend to notice only when they prepare the return.",
+          "followups": [
+            "What counts as substantially identical stock?",
+            "Is the loss recovered if an IRA rebuys the shares?",
+            "Does the rule apply to gains as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.partial-wash-sale.card-plain": 1,
+        "reg-determination-of-basis.partial-wash-sale.card-steps": 1,
+        "reg-determination-of-basis.partial-wash-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.converted-property-depreciation-basis",
+      "hash": "89f9b6a99356",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.converted-property-depreciation-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "While you live in a house, any drop in its value is your personal loss, like the wear on your own furniture, and the tax law does not share it. Once you rent the house out, it becomes a business asset, and its cost can be deducted a little each year.\n\nThe rule draws a line on the day of the change. If the house has fallen below what you paid, you start from the lower value, so the earlier personal loss cannot sneak in through depreciation. If it has risen, you start from your own basis, because you never paid for the increase.",
+          "followups": [
+            "How is depreciation figured in the first rental year?",
+            "What basis is used when the rental is sold?",
+            "How do I separate the land from the building?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.converted-property-depreciation-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan paid $330,000 for a home, $60,000 of it for the land. When Jordan turns it into a rental, the building alone is worth $220,000.\n\n- **Adjusted basis of the building:** $330,000 - $60,000 = $270,000.\n- **Building's value at conversion:** $220,000.\n- **Depreciable basis:** the lesser, **$220,000**.\n\nA rental home is depreciated over 27.5 years, so a full year's deduction is $220,000 ÷ 27.5 = $8,000. The $50,000 drop while Jordan lived there is never deducted. Had the building been worth $350,000 instead, Jordan would have used the $270,000 basis.",
+          "followups": [
+            "What if Jordan had added a new kitchen first?",
+            "How does the mid-month convention apply here?",
+            "What if Jordan later sells at a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.converted-property-depreciation-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "New landlords tend to start from what they paid, and the error repeats every year. Suppose the building cost $270,000 and was worth $220,000 at conversion. Depreciating the cost claims $50,000 too much over the life of the rental, about $1,818 a year. If the return is examined, several years may be corrected at once.\n\nUsing today's value when the house has gone up is the same error in reverse: it deducts money the owner never spent. The value on the conversion date is needed only once, but it is needed for good, and an appraisal from that month is far easier to defend than a guess made years later.",
+          "followups": [
+            "Is a loss on selling a personal home deductible?",
+            "Can a converted home have different gain and loss bases?",
+            "Does the land ever produce a deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.converted-property-depreciation-basis.card-plain": 1,
+        "reg-determination-of-basis.converted-property-depreciation-basis.card-example": 1,
+        "reg-determination-of-basis.converted-property-depreciation-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.converted-property-sale",
+      "hash": "b29c10268e7b",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.converted-property-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The house lost $40,000 of value while it was still a home. That loss is personal, and turning the place into a rental does not make it deductible. So a loss is measured from the lower number, the value on the day it became a rental.\n\nA gain is measured from what the owner really invested, the higher number, so they are not taxed until they have recovered their full cost. With two starting points, there is a stretch in the middle. A $190,000 price is too low to be a gain and too high to be a loss, so nothing is reported.",
+          "followups": [
+            "Why does depreciation reduce both figures?",
+            "What if the home had risen before conversion?",
+            "Does the same gap arise with gifted property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.converted-property-sale.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the basis for a gain.** Start from the adjusted basis at conversion and take off depreciation: $240,000 - $20,000 = $220,000. The $190,000 price is below it, so there is **no gain**.\n2. **Find the basis for a loss.** Start from the lesser of basis or value at conversion, $200,000, and take off the same depreciation: $200,000 - $20,000 = $180,000. The price is above it, so there is **no loss**.\n3. **Conclude.** $190,000 is between $180,000 and $220,000, so nothing is recognized.\n\nThe usual slip is to stop at step 1 and report $220,000 - $190,000 = $30,000 as a loss. Most of that drop happened while the property was a home.",
+          "followups": [
+            "What would a sale at $170,000 produce?",
+            "What would a sale at $235,000 produce?",
+            "Is land included in these figures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.converted-property-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner looking at this sale sees a house that cost $240,000 and sold for $190,000, and expects a deduction. Reporting a $30,000 loss would cut the tax bill with a loss that is mostly personal, and the IRS would add it back.\n\nOnly the drop after the conversion belongs to the rental business. The price would have to fall below $180,000 before any of it is deductible: at $170,000, the loss is $10,000. Knowing this before listing the property keeps an owner from counting on tax savings that will not come. It is also a reason to document the value on the day the home becomes a rental, since the loss figure rests on it.",
+          "followups": [
+            "What if the owner had sold before renting it out?",
+            "How is depreciable basis set at conversion?",
+            "How is gain taxed if depreciation was claimed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.converted-property-sale.card-plain": 1,
+        "reg-determination-of-basis.converted-property-sale.card-steps": 1,
+        "reg-determination-of-basis.converted-property-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.residual-method-goodwill",
+      "hash": "1b1d5c1d53d1",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.residual-method-goodwill.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone pays $800,000 for a business whose parts, added up one by one, are worth $600,000. The extra $200,000 has to be for something: the reputation, the regular customers, the staff who know the job. That something is goodwill.\n\nNobody can appraise goodwill directly, so the tax law finds it by subtraction. First give each asset you can name its fair value and no more. Whatever part of the price is still unexplained is goodwill. It comes last in line precisely because it is the hardest to value.",
+          "followups": [
+            "In what order are the asset classes filled?",
+            "What if the price is less than the assets' value?",
+            "How is goodwill deducted for tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.residual-method-goodwill.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up the fair market values of the assets you can identify:** $30,000 + $120,000 + $300,000 + $150,000 = $600,000.\n2. **Give each asset its fair market value as basis.** The price is large enough to cover them all, and none may receive more: cash $30,000, inventory $120,000, equipment $300,000, customer list $150,000.\n3. **Send the rest to goodwill:** $800,000 - $600,000 = **$200,000**.\n\nThe usual slip is to spread the $800,000 over the four assets in proportion to value, as with land and a building. That would give inventory a basis of $160,000 and leave no goodwill at all.",
+          "followups": [
+            "How much goodwill is amortized each full year?",
+            "Why is the customer list separate from goodwill?",
+            "What if the buyer had also assumed a loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.residual-method-goodwill.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Where each dollar lands decides when the buyer gets it back. Inventory is deducted as it sells and equipment can be written off quickly, while goodwill takes 15 years: $200,000 ÷ 15 is about $13,333 a year. A buyer therefore wants less in goodwill.\n\nThe seller often wants the opposite, since money for inventory brings ordinary income while goodwill usually brings capital gain. That tug-of-war keeps the numbers honest, and Form 8594 lets the IRS check that both sides told the same story. If the buyer reports $300,000 of inventory and the seller $120,000, one of them has understated income, and both can expect questions.",
+          "followups": [
+            "Are customer lists also amortized over 15 years?",
+            "What is a covenant not to compete?",
+            "Why is cash in the first class?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.residual-method-goodwill.card-plain": 1,
+        "reg-determination-of-basis.residual-method-goodwill.card-steps": 1,
+        "reg-determination-of-basis.residual-method-goodwill.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.organizational-vs-start-up",
+      "hash": "56cca2ddb530",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.organizational-vs-start-up.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before a business opens its doors, it spends money for three different reasons, and each is treated in its own way.\n\nSome spending brings the company into legal existence, such as a lawyer drafting the charter. That is organizational. Some gets it ready to do business: finding out whether customers want the product, teaching the staff. That is start-up. And some goes to raise money from investors, such as commissions on selling shares. That last kind buys neither a company nor a business. It is a cost of getting capital, so it only reduces what the company raised and is never deducted.",
+          "followups": [
+            "How are organizational costs deducted?",
+            "Are state filing fees organizational or start-up?",
+            "Do the two categories share one $5,000 allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.organizational-vs-start-up.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is a new corporation. Before it opens, it pays three bills:\n\n- **$1,500 of state filing fees.** This creates the entity, so it is organizational. It is under $5,000, so Panda deducts all of it in the year business begins.\n- **$6,000 to advertise the opening.** This gets the business ready, so it is a start-up cost. Panda deducts $5,000 and amortizes the other $1,000 over 180 months.\n- **$9,000 of commissions for selling its shares.** Neither. Panda never deducts it.\n\nFirst-year deductions are $1,500 + $5,000 = **$6,500**, plus a few dollars a month on the $1,000.",
+          "followups": [
+            "What if Panda never opened for business?",
+            "Would accounting fees to set up the entity count?",
+            "When does the 180-month period begin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.organizational-vs-start-up.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each category has its own $5,000 deduction and its own $50,000 limit, so the label changes the first-year tax. A company with $5,000 of organizational costs and $5,000 of start-up costs can deduct all $10,000 at once. Lump them together and it deducts only about half that, waiting 15 years for the rest.\n\nThe third category is where founders lose the most. Commissions on a stock offering can run to tens of thousands of dollars, and a company that amortizes them with its other opening costs takes deductions it will never be allowed, month after month, until someone catches it.",
+          "followups": [
+            "How does the $50,000 phase-out work?",
+            "How are partnership syndication costs treated?",
+            "Is a site consultant's fee a start-up cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.organizational-vs-start-up.card-plain": 1,
+        "reg-determination-of-basis.organizational-vs-start-up.card-example": 1,
+        "reg-determination-of-basis.organizational-vs-start-up.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.start-up-phase-out",
+      "hash": "4d7c40671097",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.start-up-phase-out.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Congress gave small new businesses a break: write off the first $5,000 of what it cost to get going right away. It did not mean the break for large ventures, so it fades once start-up costs pass $50,000. For every dollar over that line, a dollar of the break is taken back.\n\nThis business is $2,000 over, so it keeps $3,000 of the $5,000. Nothing is lost for good. Whatever is not deducted now is spread evenly over the next 15 years, starting with the month the doors open.",
+          "followups": [
+            "What if start-up costs were exactly $55,000?",
+            "When does the first month of amortization start?",
+            "Are organizational costs added to the $52,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.start-up-phase-out.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find how far the costs exceed the threshold:** $52,000 - $50,000 = $2,000.\n2. **Reduce the $5,000 allowance dollar for dollar:** $5,000 - $2,000 = **$3,000** deducted at once.\n3. **Amortize what is left:** $52,000 - $3,000 = $49,000 over 180 months, or $49,000 ÷ 180 = $272.22 a month, beginning with the month the business begins.\n\nThe usual slip is to deduct the full $5,000 and amortize $47,000. Another is to pool these with organizational costs before testing the $50,000 line. Each category is tested by itself.",
+          "followups": [
+            "What is the total first-year deduction with a July start?",
+            "What would the answer be with $48,000 of costs?",
+            "What happens when costs reach $60,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.start-up-phase-out.card-matters.v1",
+          "preset": "card-matters",
+          "text": "New owners often expect that everything they spent before opening will offset their first year's income. Here $52,000 has gone out the door, yet only $3,000, plus about $272 for each month in business, comes off that year's income. An owner who set aside too little for tax feels the gap just when cash is shortest.\n\nDeducting the full $5,000 is a small error, $2,000, but it runs through the whole schedule: the monthly amortization is then figured on the wrong balance for 15 years. The phase-out is also why it pays to sort costs carefully, since a cost that belongs to the entity's formation is measured against a separate limit.",
+          "followups": [
+            "What costs count as start-up costs?",
+            "Can the taxpayer deduct everything once the business is running?",
+            "Is market research treated the same as training?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.start-up-phase-out.card-plain": 1,
+        "reg-determination-of-basis.start-up-phase-out.card-steps": 1,
+        "reg-determination-of-basis.start-up-phase-out.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.organizational-cost-amortization",
+      "hash": "0afcdc23e31e",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.organizational-cost-amortization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Setting up the legal entity helps the business for its whole life, so the tax law does not let it deduct the entire bill in year one. It offers a head start of $5,000, then hands back the rest in 180 equal monthly slices.\n\nThe clock starts when the business actually opens, not when the lawyer was paid. Opening in September means only four slices, September through December, fit in the first year. So the first deduction is the $5,000 head start plus four small monthly pieces, and later years get twelve pieces each.",
+          "followups": [
+            "What is the deduction in the second year?",
+            "What if the costs had exceeded $50,000?",
+            "What costs count as organizational?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.organizational-cost-amortization.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check the phase-out.** Total costs of $41,000 are below $50,000, so the full **$5,000** is deductible at once.\n2. **Find what is left to amortize:** $41,000 - $5,000 = $36,000.\n3. **Find the monthly amount:** $36,000 ÷ 180 = $200.\n4. **Count the months.** September, October, November, and December make 4, and the opening month counts in full: 4 × $200 = $800.\n5. **Add the two parts:** $5,000 + $800 = **$5,800**.\n\nThe usual slips are taking a full year of amortization ($2,400) or starting in October and counting only 3 months.",
+          "followups": [
+            "What if the business began on September 30?",
+            "How would $12,000 of start-up costs change the answer?",
+            "What remains unamortized at the end of year one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.organizational-cost-amortization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A new corporation that deducts all $41,000 in its first year overstates its deductions by $41,000 - $5,800 = $35,200. At a 21% rate, that is $7,392 of tax underpaid, plus interest once it is found.\n\nBeing too cautious costs money as well. A company that skips the $5,000 and amortizes everything from the start defers a deduction it could use right away. The start date deserves care: money spent in March for a business that opens in September produces nothing until September, and a company that begins amortizing in March claims six months of deductions too early.",
+          "followups": [
+            "What if the legal fees were paid the year before?",
+            "Do partnerships follow the same rule?",
+            "Do start-up costs use the same 180 months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.organizational-cost-amortization.card-plain": 1,
+        "reg-determination-of-basis.organizational-cost-amortization.card-steps": 1,
+        "reg-determination-of-basis.organizational-cost-amortization.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-determination-of-basis.loan-costs",
+      "hash": "d61c739c20dc",
+      "answers": [
+        {
+          "id": "reg-determination-of-basis.loan-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Paying points or legal fees to get a loan buys you something that lasts: the use of the lender's money for several years. So the cost is spread over those same years, a bit each month, rather than deducted on the day you sign.\n\nIf you pay the loan off early, there is no more borrowed money for the fees to cover. Whatever has not been deducted yet has nothing left to wait for, so you deduct it all at that point.",
+          "followups": [
+            "Which fees count as loan costs?",
+            "Are loan fees added to the property's basis?",
+            "How is the first year's deduction figured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.loan-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., a calendar-year company, pays $9,600 of fees on October 1, Year 1, to obtain a 4-year business loan. The monthly deduction is $9,600 ÷ 48 = $200.\n\n- **Year 1:** 3 months × $200 = $600\n- **Year 2:** 12 months × $200 = $2,400\n\nOn December 31, Year 3, Polar pays the loan off early. It has deducted 27 months, or $5,400, so $9,600 - $5,400 = **$4,200** is left. Polar deducts that in Year 3 too, for a total that year of $2,400 + $4,200 = $6,600.",
+          "followups": [
+            "What if Polar had kept the loan to maturity?",
+            "Why is the term 48 months rather than 15 years?",
+            "Would a commitment fee be treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-determination-of-basis.loan-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Deducting the whole fee up front takes years of deductions too soon. A business that pays $9,600 for a four-year loan late in the year may be entitled to only a few hundred dollars then, and the rest will be pushed back to later years, with tax and interest due on the difference.\n\nThe more common loss is at the other end. When a loan is paid off early, the leftover fees should come off that year's income, but nothing in the payoff paperwork says so. If no one checks the amortization schedule, the balance sits there unnoticed, and the business pays tax on income it could have offset.",
+          "followups": [
+            "How do start-up costs differ from loan costs?",
+            "Are legal fees for buying property treated this way?",
+            "What records support the amortization each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-determination-of-basis.loan-costs.card-plain": 1,
+        "reg-determination-of-basis.loan-costs.card-example": 1,
+        "reg-determination-of-basis.loan-costs.card-matters": 1
+      }
+    }
+  ]
+}

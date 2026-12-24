@@ -1,0 +1,1227 @@
+{
+  "chapter": "tcp-nontaxable-disposition-of-assets",
+  "cards": [
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.like-kind-qualifying-property",
+      "hash": "2e2025d4692a",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-qualifying-property.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The tax law treats a swap of real estate for real estate as staying in the same investment, so it lets the tax wait. For land and buildings it is very relaxed about what counts as \"the same\": a tower downtown and a wheat field are both real property held to earn money, and that is enough.\n\nOutside real estate the door is shut. Two identical trucks do not qualify, because trucks are not real property. Neither do two cryptocurrencies. And land abroad is treated as a different kind of property from land in the United States. Look at what the asset is and how the owner uses it, not at how similar the two items look.",
+          "followups": [
+            "Does a personal home qualify?",
+            "Can a leasehold be exchanged for a building?",
+            "What happens if a dealer trades its lots?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-qualifying-property.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. makes two trades on the same day, neither with any cash.\n\n- It gives a retail store (basis $300,000) for an apartment building it will rent out. Each is worth $450,000. Both are U.S. real property held for business or investment, so the $150,000 gain is **deferred**.\n- It gives an old delivery truck (basis $10,000) for another truck. Each is worth $18,000. Trucks are personal property, so the $8,000 gain is **taxed now**.\n\nThe store and the apartments look nothing alike, and the trucks are nearly twins. Only the first trade qualifies.",
+          "followups": [
+            "What is Polar's basis in the apartment building?",
+            "What is Polar's basis in the new truck?",
+            "Would inventory land qualify for the exchange?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-qualifying-property.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A swap brings in no cash, so an owner who wrongly believes it is tax-free finds out only when the bill comes. Someone who trades one cryptocurrency for another at a $50,000 gain owes tax on $50,000 and may have to sell coins, perhaps after the price has dropped, to pay it.\n\nThe mistake runs the other way too. An owner of an office building who thinks only another office building will do may sell for cash, pay tax on the whole gain, and buy farmland with what is left. A direct exchange would have kept all of that money invested.",
+          "followups": [
+            "When did personal property stop qualifying?",
+            "How is a crypto-for-crypto trade measured?",
+            "How do I check a client's use of the property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.like-kind-qualifying-property.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.like-kind-qualifying-property.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.like-kind-qualifying-property.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.boot-liability-netting",
+      "hash": "c5b6f9697ae2",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.boot-liability-netting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Getting rid of a debt is as good as getting paid, so the law counts it as something received. But a person who drops one mortgage and picks up another has not come out ahead by the whole first loan, so the two are compared and only the difference counts.\n\nCash in hand is different. It has left the real estate and can be spent on anything. Taking on a bigger mortgage does not change the fact that Sam walked away with $20,000, so that $20,000 always counts. The new debt can wipe out the old debt, but it cannot reach across and wipe out the cash.",
+          "followups": [
+            "What if Sam paid cash instead of receiving it?",
+            "Does Sam's extra mortgage increase the new basis?",
+            "Is all boot received taxable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.boot-liability-netting.card-example.v1",
+          "preset": "card-example",
+          "text": "Two owners each make a like-kind exchange with a large realized gain.\n\n- **Ava** sheds a $200,000 mortgage, assumes a $150,000 mortgage, and pays $30,000 in cash. Debt assumed and cash paid both offset debt relief: $200,000 - $150,000 - $30,000 = **$20,000** of boot received.\n- **Kai** sheds a $150,000 mortgage, assumes a $200,000 mortgage, and receives $30,000 in cash. The debts leave no net relief, but the extra $50,000 of debt cannot offset the cash. Boot received is **$30,000**.\n\nCash paid out helps against debt relief. Cash taken in is always boot.",
+          "followups": [
+            "How much gain does Kai recognize?",
+            "What if Ava had paid $60,000 in cash?",
+            "How is Ava's new basis computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.boot-liability-netting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many owners pull cash out of an exchange and assume that a bigger mortgage on the new property covers it. It does not. Sam would owe tax on up to $20,000 of gain that a net figure would have hidden, and a preparer who netted everything together would have understated the income.\n\nKnowing the rule also shows how to avoid the tax. If Sam does not need the cash at closing, leaving it in the deal, with a smaller new loan, removes the boot. On the other side, an owner facing net debt relief can pay cash in and shrink the taxable amount dollar for dollar.",
+          "followups": [
+            "Which closing document shows the liabilities assumed?",
+            "What limits the gain recognized to less than boot?",
+            "Does an involuntary conversion net liabilities too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.boot-liability-netting.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.boot-liability-netting.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.boot-liability-netting.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.boot-given",
+      "hash": "69ebe7a4c1a9",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.boot-given.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Adding something to your side of the trade is simply paying more for the new property. If you add cash, there is nothing to tax: a dollar is worth a dollar, and you have put more into the investment.\n\nIf you add stock that has gone up, you have done two things at once. You swapped real estate, and you used stock to pay for part of the purchase. Paying with stock is the same as selling it and handing over the cash, so its growth is taxed. The real estate gain still waits, because on the real estate itself you took nothing out.",
+          "followups": [
+            "What if the stock had gone down in value?",
+            "Does assuming a mortgage count as giving boot?",
+            "Is the stock gain capital gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.boot-given.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. gives up land with a basis of $200,000, worth $300,000, for a building worth $380,000. It has to add $80,000.\n\n- **Pays cash:** no gain. The building's basis is $200,000 + $80,000 = **$280,000**.\n- **Pays with stock** worth $80,000 that cost $50,000: Grizzly recognizes a $30,000 gain on the stock. The building's basis is $200,000 + $50,000 + $30,000 = **$280,000**.\n\nEither way the $100,000 gain on the land stays deferred, and the basis comes out the same. The only difference is the tax on the stock.",
+          "followups": [
+            "How do I check the $280,000 basis?",
+            "What if Grizzly gave equipment instead of stock?",
+            "When does the land's gain finally get taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.boot-given.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner who throws in appreciated stock to even up an exchange may report no gain at all, on the idea that the whole deal is tax-deferred. The stock's gain belongs on that year's return, and leaving it off means back tax, interest, and perhaps a penalty.\n\nThere is a loss on the other side as well. If the preparer forgets to add boot given to the new basis, the owner depreciates too little and reports too much gain on a later sale, paying tax twice on the same money. Cash is the cleaner way to even up a trade, when the owner has it.",
+          "followups": [
+            "How does boot given affect realized gain?",
+            "Can borrowed cash be used as boot given?",
+            "Does giving boot ever trigger the real estate gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.boot-given.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.boot-given.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.boot-given.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.like-kind-cash-boot",
+      "hash": "2ce0d4d0bd20",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-cash-boot.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The owner swapped land for a building and also walked away with $40,000. The swapped part is still invested in real estate, so its gain can wait. The $40,000 has left the investment, so that slice of the gain is taxed now.\n\nThe other $130,000 of gain is not forgiven. It is hidden inside the building: the tax records carry the building at $120,000 even though it is worth $250,000. When the building is sold one day, that gap comes out as gain. The basis stays at $120,000 because the cash took $40,000 out and the taxed gain put $40,000 back.",
+          "followups": [
+            "What if the cash had been more than the gain?",
+            "Can the building be depreciated on $250,000?",
+            "What if the owner had paid $40,000 instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-cash-boot.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up what came in:** $250,000 + $40,000 = $290,000.\n2. **Find the realized gain,** the whole economic gain: $290,000 - $120,000 = $170,000.\n3. **Find the recognized gain,** the lesser of boot and realized gain. Boot of $40,000 is smaller than $170,000, so **$40,000** is taxed now.\n4. **Find the deferred gain:** $170,000 - $40,000 = $130,000.\n5. **Find the building's basis.** Start with the old basis, take off boot received, and add gain recognized: $120,000 - $40,000 + $40,000 = **$120,000**.\n6. **Check it:** $250,000 - $130,000 = $120,000.\n\nA common slip is to add the $40,000 of gain and forget to subtract the $40,000 of cash. That gives $160,000, which fails the check in step 6.",
+          "followups": [
+            "What if the basis had been $270,000?",
+            "What is the basis of the $40,000 cash?",
+            "How would $10,000 of exchange expenses change this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-cash-boot.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two numbers go on record here, and each has its own cost if it is wrong. Report no gain, and the owner has left $40,000 of income off the return. Report the full $170,000, and the owner pays tax years early on $130,000 that the law would have let wait.\n\nThe basis does its damage slowly. If the building goes on the books at its $250,000 value, the owner claims too much depreciation each year, and on a later sale the $130,000 of deferred gain disappears. The IRS can recover both, with interest.",
+          "followups": [
+            "Where on the closing statement does boot appear?",
+            "How could the owner have avoided the $40,000 gain?",
+            "How is the building's basis split with its land?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.like-kind-cash-boot.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.like-kind-cash-boot.card-steps": 1,
+        "tcp-nontaxable-disposition-of-assets.like-kind-cash-boot.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.like-kind-basis-formula",
+      "hash": "6a74d1e9203e",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-basis-formula.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Basis is the tax system's record of how much you have already put in and been taxed on. An exchange moves that record from the old property to the new one.\n\nThe first way updates it item by item. Take out what you were handed, add what you paid in, and add any gain you were taxed on, because taxed money counts as your own. The second way works backward from today: start with what the new property is worth and take off the gain that has not been taxed yet. The two must agree, since both describe the same thing, value with the untaxed gain left out.",
+          "followups": [
+            "Why is recognized gain added to basis?",
+            "What basis does boot property received take?",
+            "How does a deferred loss change the second formula?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-basis-formula.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. gives land with a basis of $150,000 and $40,000 of cash for a building worth $300,000.\n\n- Realized gain: $300,000 - $150,000 - $40,000 = $110,000\n- Recognized gain: $0, since Bear received no boot\n- Deferred gain: $110,000\n\n**First way:** $150,000 - $0 + $40,000 + $0 = $190,000\n\n**Second way:** $300,000 - $110,000 = $190,000\n\nThey match, so the basis is **$190,000**. Had Bear forgotten to add its $40,000 of cash, the first way would give $150,000, and the mismatch would show the error at once.",
+          "followups": [
+            "What was Bear's land worth in this trade?",
+            "What if Bear had received $40,000 instead?",
+            "How do exchange expenses enter the formula?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-basis-formula.card-matters.v1",
+          "preset": "card-matters",
+          "text": "No one sends a bill when basis is wrong. The mistake sits on the depreciation schedule and grows. A building recorded $100,000 too high gives extra deductions year after year, all of which the IRS can take back. One recorded $100,000 too low makes the owner pay tax on $100,000 that was never gain.\n\nBecause the sale may come decades later, with a different preparer and lost papers, the time to catch it is the year of the exchange. Working the number both ways takes a minute and exposes most errors, such as boot left out or added twice.",
+          "followups": [
+            "Which form reports a like-kind exchange?",
+            "How is the new basis split among several properties?",
+            "Does basis work this way in an involuntary conversion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.like-kind-basis-formula.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.like-kind-basis-formula.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.like-kind-basis-formula.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.like-kind-loss",
+      "hash": "f9db8ad4358d",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The rule that lets a gain wait makes a loss wait too. In the law's eyes the owner still holds business land, just a different piece of it, so nothing has ended yet and there is no loss to claim.\n\nThe $40,000 is not thrown away. The new land goes on the tax records at $180,000, though it is worth only $140,000. If the owner later sells it for $140,000, the loss finally shows up. The deferral is automatic, so an owner who wants the deduction today has to do a real sale for cash rather than a swap.",
+          "followups": [
+            "Would receiving cash boot let part of the loss through?",
+            "Can the owner opt out of like-kind treatment?",
+            "Is a loss treated the same in a condemnation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-loss.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the realized result:** $140,000 received - $180,000 basis = a $40,000 realized loss.\n2. **Decide how much is recognized.** Losses are never recognized in a like-kind exchange, so the recognized loss is **$0** and all $40,000 is deferred.\n3. **Find the new basis.** No boot moved either way and no gain was recognized, so the old basis carries over: $180,000 - $0 + $0 + $0 = **$180,000**.\n4. **Check it.** A deferred loss is added to value: $140,000 + $40,000 = $180,000.\n\nThe usual slip is to record the new land at its $140,000 value. That wipes out the $40,000 loss for good, because no later sale could ever show it.",
+          "followups": [
+            "What if the owner had received $20,000 of boot?",
+            "What gain or loss follows a $150,000 sale later?",
+            "What would a cash sale have given instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner whose land has fallen in value usually wants the deduction now, when it can lower this year's tax. Swapping the land gives that up without anyone deciding to. At a 21% corporate rate, a deductible $40,000 loss on business land would save $8,400 this year. In the swap it saves nothing until the new land is sold.\n\nSo the advice turns on which way the property has moved. With a gain, an exchange postpones tax. With a loss, a cash sale and a separate purchase usually serve the client better, as long as the buyer is not a related party, whose purchase would block the loss.",
+          "followups": [
+            "Can the owner rebuy similar land right after selling?",
+            "What records keep the $180,000 basis from being lost?",
+            "Does the holding period carry over with a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.like-kind-loss.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.like-kind-loss.card-steps": 1,
+        "tcp-nontaxable-disposition-of-assets.like-kind-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.like-kind-holding-period",
+      "hash": "9789b6d33996",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-holding-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a like-kind exchange the law pretends the owner never let go of the investment. So the time already spent holding the old property comes along: six years on the old building become six years on the new one, on the first day.\n\nBoot is outside that story. If the owner also receives a truck or some stock, that item was simply bought in the deal, at what it is worth, on the day of the deal. Its clock starts at zero and its cost is its value, just as if the owner had paid cash for it.",
+          "followups": [
+            "Does the holding period tack in an involuntary conversion?",
+            "Why does boot property get an FMV basis?",
+            "How long must property be held for long-term gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-holding-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira has held investment land for 5 years. Mira exchanges it for a smaller parcel of investment land plus a truck worth $20,000. Eight months later, unexpected offers come in, and Mira sells both.\n\n- **The new land** counts as held for 5 years and 8 months, so its gain is long-term.\n- **The truck** has been held for only 8 months, with a basis of $20,000. If it sells for $23,000, the $3,000 gain is short-term.\n\nThe two items arrived in the same trade on the same day, yet one brings its history with it and the other does not.",
+          "followups": [
+            "How much gain did the truck trigger in the exchange?",
+            "What is Mira's basis in the new land?",
+            "What if the exchange had been with Mira's sibling?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-holding-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The holding period decides the tax rate. An individual's long-term capital gains are taxed at no more than 20% in most cases, while short-term gains are taxed like wages. On a $100,000 gain, treating land as held for 8 months instead of 5 years could cost the owner many thousands of dollars in tax that was never due.\n\nThe opposite error hurts later. If the preparer gives boot property the old holding period, its short-term gain is reported as long-term, and the client owes the difference when it is found. The fixed asset record should therefore show the original acquisition date for the new real estate only.",
+          "followups": [
+            "Does cash received have a holding period?",
+            "What happens to the holding period in a failed exchange?",
+            "Does holding period affect Section 1231 treatment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.like-kind-holding-period.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.like-kind-holding-period.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.like-kind-holding-period.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.like-kind-two-mortgages",
+      "hash": "a2d07ed8fcb2",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-two-mortgages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Priya owed $120,000 before the swap and owes $70,000 after it. Being $50,000 less in debt is the same as being handed $50,000 to pay down a loan, so it counts as money taken out of the deal, and that much gain is taxed now.\n\nThe rest of the gain stays inside the new building. Its tax cost is still $150,000 though it is worth $300,000. The debt relief lowered the basis by $50,000, and the tax on $50,000 of gain raised it by the same amount, which is why the number did not move.",
+          "followups": [
+            "What if the new mortgage had been larger than the old?",
+            "How could Priya have avoided the taxed gain?",
+            "What does the other party recognize?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-two-mortgages.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Net the mortgages.** Priya sheds $120,000 and assumes $70,000: $120,000 - $70,000 = $50,000 of net relief, which is boot received.\n2. **Find the realized gain:** $300,000 + $50,000 - $150,000 = $200,000.\n3. **Recognize the lesser** of boot ($50,000) and realized gain ($200,000): **$50,000**. The other $150,000 is deferred.\n4. **Find the new basis.** Take off debt shed, add debt assumed, and add gain recognized: $150,000 - $120,000 + $70,000 + $50,000 = **$150,000**.\n5. **Check it:** $300,000 - $150,000 = $150,000.\n\nWatch step 1. Treating the whole $120,000 as boot more than doubles the taxable gain, and it ignores the $70,000 of debt Priya took on.",
+          "followups": [
+            "What was Priya's old building worth?",
+            "What if Priya also paid $20,000 in cash?",
+            "What if Priya also received $20,000 in cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.like-kind-two-mortgages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Debt relief creates taxable gain with no cash to pay it. Priya leaves the closing with a new building and an empty envelope, yet owes tax on $50,000. Owners who are surprised by this may have to borrow to pay the bill.\n\nSomeone who sees it before closing has choices. If Priya pays $50,000 of cash toward the new building or takes on a new mortgage as large as the old one, there is no net relief and nothing to recognize. After closing, the choice is gone. That is why a preparer asks for the loan balances on both properties while the deal is still being drafted.",
+          "followups": [
+            "Which documents show the mortgage balances?",
+            "Does cash paid offset the debt relief?",
+            "When will Priya's deferred gain be taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.like-kind-two-mortgages.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.like-kind-two-mortgages.card-steps": 1,
+        "tcp-nontaxable-disposition-of-assets.like-kind-two-mortgages.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.related-party-exchange-holding",
+      "hash": "fbdb4669e849",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.related-party-exchange-holding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Families could play a trick with swaps. One sibling owns land with a big untaxed gain, the other owns a building with almost none. They trade, the basis figures switch places, and the second sibling sells the land for cash with hardly any tax. The family has cashed out, and the gain has vanished from view.\n\nThe 2-year rule stops that. Relatives may trade, but if either one sells too soon, the law treats the swap as a step in a sale and taxes the gain that had been put off. Waiting 2 years shows that the trade was real. Death or a fire is not a trick, so those are excused.",
+          "followups": [
+            "Which relatives count as related parties?",
+            "Do two companies with the same owner count?",
+            "Can a qualified intermediary get around the rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.related-party-exchange-holding.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben exchanges investment land (basis $80,000) with Ben's mother for a rental building. Each property is worth $200,000, so Ben defers a gain of $120,000.\n\nSixteen months later, the mother sells the land to a stranger. The 2 years had not passed, so Ben's **$120,000** gain becomes taxable in the year of that sale, even though Ben still owns the building and sold nothing.\n\nHad the mother sold in month 25, the deferral would have held. It would also have held if the county had condemned the land in month 16, because an involuntary conversion is an exception.",
+          "followups": [
+            "Is Ben's original return amended?",
+            "What is Ben's basis after the gain is taxed?",
+            "What if the mother had died in month 16?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.related-party-exchange-holding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Your tax bill can depend on what a relative does. One sibling keeps every promise, the other sells at month 20, and the first one owes tax on the whole deferred gain, with no sale proceeds to pay it from.\n\nFor that reason related parties often agree in writing not to sell within 2 years, or to make the other whole if they do. The preparer has a job here too: ask each year whether both properties are still held, since the client may not know that a brother's or a sister's sale matters. If it is missed, the income is left off the return, and the back tax comes with interest.",
+          "followups": [
+            "What if tax avoidance was not a purpose?",
+            "Which transactions does the tax avoidance exception cover?",
+            "How are related parties defined for this rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.related-party-exchange-holding.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.related-party-exchange-holding.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.related-party-exchange-holding.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.deferred-exchange-deadlines",
+      "hash": "534840fa7177",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.deferred-exchange-deadlines.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Finding someone who wants your building and owns exactly the one you want is rare. So the law lets you sell first and buy later, as long as a middleman holds the money and you move quickly.\n\n\"Quickly\" has two parts. Within 45 days you must put in writing which property you want. Within 180 days you must own it. Both clocks start on the day you hand over the old property, so the 180 days include the first 45. If the tax return for that year comes due before day 180, the return date ends the period instead. The law allows a delay in the swap, not an open-ended search.",
+          "followups": [
+            "What does a qualified intermediary do?",
+            "Can I extend the deadline by extending my return?",
+            "How many properties can I identify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.deferred-exchange-deadlines.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co., a calendar-year corporation, transfers a warehouse on June 1. A qualified intermediary holds the $600,000 of proceeds.\n\n- Day 45 is July 16. Cub names an office building in writing on July 10, which is in time.\n- Day 180 is November 28, well before its return is due the next spring. Cub receives the building on November 20, which is also in time.\n\nThe exchange qualifies. Had Cub first named the building on August 1, the exchange would have **failed**, even with the same building and the same November closing. The second deadline cannot make up for missing the first.",
+          "followups": [
+            "What if the seller backs out after day 45?",
+            "What would Cub recognize if the exchange failed?",
+            "When would the return due date matter instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.deferred-exchange-deadlines.card-matters.v1",
+          "preset": "card-matters",
+          "text": "There is no partial credit. An owner with a $400,000 gain who names the new property on day 46 owes tax on all $400,000, the same as if there had been no plan at all. Meanwhile the cash may be tied up with the intermediary or already committed to the new purchase.\n\nBecause the first deadline is so short, careful owners start looking before they sell, and they name a backup or two in case a seller backs out. The preparer's part is to keep the dated identification notice in the file. Without it, the client cannot show that day 45 was met.",
+          "followups": [
+            "What if I receive the sale proceeds myself?",
+            "Which records prove the 180-day deadline was met?",
+            "What if the new property must be bought first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.deferred-exchange-deadlines.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.deferred-exchange-deadlines.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.deferred-exchange-deadlines.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.deferred-exchange-return-due-date",
+      "hash": "fb6e1a918d29",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.deferred-exchange-return-due-date.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Riley sold in December, so the year of the sale is about to end and its tax return comes due in April. The government wants the exchange settled by the time that return is filed, since the return has to say whether the gain is taxed or deferred.\n\nThat leaves two alarm clocks running, and the first to ring ends the period. For a sale in, say, May, day 180 rings first, in the same year. For a sale in December, the April due date rings first and cuts the period to about four months. Filing an extension moves that alarm back, so the full 180 days are available again.",
+          "followups": [
+            "Does the 45-day deadline change as well?",
+            "For which transfer dates does this problem arise?",
+            "What happens to the gain if the exchange fails?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.deferred-exchange-return-due-date.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, a calendar-year C corporation, transfers a store on November 1. Its return is due April 15, and day 180 falls at the end of April. The new building is ready to close on April 22.\n\n- **No extension:** the exchange period ended April 15. The closing is a week late, and the whole gain is **taxable**.\n- **Extension filed by April 15:** the due date moves back several months, so day 180 controls. The April 22 closing is **in time**, and the gain is deferred.\n\nThe same building and the same closing date give opposite results. The only difference is one form.",
+          "followups": [
+            "Who holds the money during the exchange period?",
+            "Would a transfer on September 1 have this problem?",
+            "When must Panda have identified the building?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.deferred-exchange-return-due-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Riley may be counting on early June and arrange a May closing. If nobody files an extension, that closing comes too late, and the entire gain is taxed in the year of the December transfer. An exchange that did everything else right is lost over a form that costs nothing to file.\n\nThe preparer is the person placed to catch it. Any client who starts an exchange in the last part of the year should have the return extended before April 15, not filed early and not left to lapse. If the preparer forgets, the client will want to know who pays the tax.",
+          "followups": [
+            "How do I count the 180 days?",
+            "What else can make a deferred exchange fail?",
+            "What if the replacement closes on April 10?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.deferred-exchange-return-due-date.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.deferred-exchange-return-due-date.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.deferred-exchange-return-due-date.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.replacement-identification-limits",
+      "hash": "2df804ebdcb7",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.replacement-identification-limits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "After selling, you have 45 days to say what you plan to buy. If you could list every building in town, the list would mean nothing, so the law caps it.\n\nYou get your choice of two caps. Keep the list to three properties, and their prices do not matter: name three towers if you like. Or list as many as you want, but then their total value may not be more than twice what you sold. One cap counts properties, the other counts dollars, and you need to fit only one. You do not have to buy everything on the list, either.",
+          "followups": [
+            "Do I have to buy all the properties I identify?",
+            "What if I identify four properties?",
+            "What if I miss the 45-day deadline?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.replacement-identification-limits.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. transfers a building worth $1,000,000, so its dollar cap is 200% × $1,000,000 = $2,000,000. Compare three possible lists:\n\n- **Three properties** worth $2,000,000, $1,500,000, and $900,000. The total is well over the cap, but three is allowed at any value. **Fine.**\n- **Five properties** at $350,000 each, $1,750,000 in all. That is more than three, but under the cap. **Fine.**\n- **Five properties** at $450,000 each, $2,250,000 in all. That is more than three and over the cap, so the list meets **neither** rule, and the deferral is in danger.",
+          "followups": [
+            "What could Kodiak drop to fix the third list?",
+            "How many properties does Kodiak have to buy?",
+            "What if Kodiak buys only one for $350,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.replacement-identification-limits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A cautious owner may think that a longer list is safer. Past three properties, it can do the opposite. If the list goes over both limits, the identification can fail as a whole, and a $500,000 gain that was going to be deferred becomes taxable, even if the owner buys a building that was on the list.\n\nUsed well, the limits still leave room. Naming three properties gives two backups if the first seller backs out or the inspection goes badly. The value cap mostly helps an owner who wants to spread the money over several small properties. Settle which rule you rely on before you sign the notice.",
+          "followups": [
+            "What if none of the identified properties works out?",
+            "How long do I have to receive the property?",
+            "What is identified in a reverse exchange?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.replacement-identification-limits.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.replacement-identification-limits.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.replacement-identification-limits.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.cash-sale-then-purchase",
+      "hash": "dcd57ee37d00",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.cash-sale-then-purchase.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Reese's money went from land to land in a month, so it feels like a swap. But for those 30 days Reese held cash and could have bought anything with it. That is what a sale is, and what someone does with the money afterward does not change it.\n\nAn exchange means never having the choice. The money must sit with an independent middleman, who uses it to buy the new land for you. \"Constructive receipt\" closes a loophole: money you could take whenever you liked counts as received, even if you never touched it.",
+          "followups": [
+            "What does the intermediary do with the money?",
+            "What deadlines apply once an intermediary holds the cash?",
+            "When must the intermediary be in place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.cash-sale-then-purchase.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai sells a rental building (basis $250,000) for $400,000. The buyer's wire goes to Kai's own bank account. A week later Kai sends the money to an intermediary, who buys a similar building for $400,000 within all the deadlines.\n\nKai had the cash, so the exchange **fails**. The $150,000 gain is taxed this year, and the new building's basis is its cost, $400,000.\n\nHad the intermediary been hired before closing and received the wire directly, Kai would have deferred the $150,000 and taken a $250,000 basis. One week in the wrong account made the difference.",
+          "followups": [
+            "What records show who held the proceeds?",
+            "Does Kai get any benefit from the higher basis?",
+            "What if only part of the cash went to Kai?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.cash-sale-then-purchase.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Clients often mention the new purchase after both deals have closed, sure that reinvesting made the sale tax-free. By then nothing can be done: the gain is taxable in the year of the sale. If the land cost $90,000 and sold for $160,000, Reese owes tax on $70,000 and has already spent the cash on the new land.\n\nHiring an intermediary before the first closing would have cost a fee and deferred all of it. For the preparer, the closing statement tells the story. If the proceeds were paid to the seller, the deferral claimed on the return cannot stand, whatever the client intended.",
+          "followups": [
+            "What counts as constructive receipt?",
+            "Can reinvesting in an opportunity fund still help Reese?",
+            "When does reinvesting cash proceeds defer gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.cash-sale-then-purchase.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.cash-sale-then-purchase.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.cash-sale-then-purchase.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.reverse-exchange",
+      "hash": "56ad53ec1508",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.reverse-exchange.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sometimes the right building comes up for sale before you have sold your old one. If you simply buy it, you have made a purchase and, later, a separate sale. There is no swap, and the sale is taxed.\n\nThe way around it is to have an independent company buy the building and hold it for you, a bit like a friend holding your seat. You then have 45 days to say which property you will give up, and 180 days to sell it and take over the building. Once both are done, you have traded one for the other, and the order of events no longer hurts you.",
+          "followups": [
+            "Can a family member act as the titleholder?",
+            "Where does the titleholder get the purchase money?",
+            "Is a qualified intermediary still needed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.reverse-exchange.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. finds an $800,000 building it cannot afford to lose, but its old warehouse (basis $300,000) has no buyer yet.\n\n- **March 1:** an independent titleholder buys the building with money Bear lends it, under a written agreement.\n- **By April 15** (day 45): Bear names the warehouse in writing as the property it will give up.\n- **By August 28** (day 180): the warehouse must be sold and the building transferred to Bear.\n\nThe warehouse sells in July for $800,000 through an intermediary, who acquires the parked building for Bear. The $500,000 gain is **deferred**. Had Bear bought the building itself on March 1, all $500,000 would have been taxed.",
+          "followups": [
+            "What is Bear's basis in the new building?",
+            "What if the warehouse does not sell by August 28?",
+            "When must the parking agreement be signed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.reverse-exchange.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The ordinary deferred exchange protects only owners who sell first. An owner who grabs a good building in a hot market and sells the old one two months later has lost the deferral, however close together the two deals were. On a $500,000 gain, that mistake costs a six-figure tax bill in many cases.\n\nParking the property avoids it, at a price: fees, extra closings, and a loan to the titleholder. It also carries a risk. If the old property has not sold by day 180, the plan falls outside the safe harbor, and the owner may be left with two buildings and a taxable sale to come.",
+          "followups": [
+            "How do these deadlines compare with a deferred exchange?",
+            "How is basis computed in a reverse exchange?",
+            "What makes a titleholder independent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.reverse-exchange.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.reverse-exchange.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.reverse-exchange.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.exchange-expenses",
+      "hash": "9e3dcfd55907",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.exchange-expenses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Commissions, title fees, and legal bills are part of the price of making the trade. The owner did not really get $25,000 in cash if $15,000 of it went straight to the broker and the title company.\n\nSo the costs come off what the owner received, which shrinks the whole gain. They also come off the cash first, which shrinks the part taxed today: only the $10,000 the owner truly kept counts as money taken out. If there is no cash left to absorb the costs, the rest are treated as money put into the new land and raise its basis.",
+          "followups": [
+            "What if the expenses were $40,000 instead?",
+            "Which costs count as exchange expenses?",
+            "Can the expenses be deducted instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.exchange-expenses.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the amount realized,** after expenses: $380,000 + $25,000 - $15,000 = $390,000.\n2. **Find the realized gain:** $390,000 - $150,000 = **$240,000**.\n3. **Reduce the boot by the expenses:** $25,000 - $15,000 = $10,000.\n4. **Recognize the lesser** of net boot ($10,000) and realized gain ($240,000): **$10,000**.\n5. **Find the new basis,** as a check. Deferred gain is $240,000 - $10,000 = $230,000, so the new land's basis is $380,000 - $230,000 = $150,000. The formula agrees: $150,000 - $10,000 + $10,000 = $150,000.\n\nMany preparers use the expenses once, in the realized gain, and still tax the full $25,000 of cash. They reduce both figures.",
+          "followups": [
+            "What if no cash had been received?",
+            "What is the basis if expenses exceed the boot?",
+            "Which form applies this order?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.exchange-expenses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The costs of an exchange can run to many thousands of dollars, and they are easy to lose. A client who hands over only the cash figure may be taxed on $25,000 when the right number is $10,000. That is $15,000 of extra income, for money that went to a broker.\n\nDeducting the fees as a business expense is the opposite mistake, and it gives an immediate write-off the law does not allow. The closing statement lists each fee, so read it line by line: every qualifying cost lowers the taxable cash first and then builds basis for later.",
+          "followups": [
+            "Is the intermediary's fee an exchange expense?",
+            "How do leftover expenses help the owner later?",
+            "Do selling expenses work this way in a cash sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.exchange-expenses.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.exchange-expenses.card-steps": 1,
+        "tcp-nontaxable-disposition-of-assets.exchange-expenses.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.basis-split-land-and-building",
+      "hash": "ebf21c95e4f7",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.basis-split-land-and-building.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The owner brought a $200,000 tax cost into the trade and came out with two things, a building and the ground under it. That one cost has to cover both.\n\nThe fair way to share it is by value. The building makes up three quarters of what was received, so it gets three quarters of the cost. The land gets the rest. The split counts because buildings wear out and land does not: the building's share can be written off over the years, while the land's share just sits there until the land is sold.",
+          "followups": [
+            "Why not use the building's $300,000 value?",
+            "What if boot had been received too?",
+            "How would two rental houses share the basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.basis-split-land-and-building.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the total basis.** With no boot and no gain recognized, the old basis carries over: $200,000.\n2. **Add up the values received:** $300,000 + $100,000 = $400,000.\n3. **Find the building's share:** $300,000 ÷ $400,000 = 75%.\n4. **Apply it to the basis:** 75% × $200,000 = **$150,000**, which is depreciable.\n5. **Give the land the rest:** $200,000 - $150,000 = $50,000, which is not.\n\nTwo slips are common: depreciating the building's $300,000 value, or subtracting the land's $100,000 value from the $200,000 basis to get $100,000. Values set the percentages. Only the carried-over basis is divided.",
+          "followups": [
+            "How much gain was deferred in this exchange?",
+            "What if the land were worth $300,000 instead?",
+            "Which document supports the two values?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.basis-split-land-and-building.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This one split sets the depreciation deduction for decades. Give the building the full $200,000, and the owner deducts $50,000 too much over its life, which the IRS can disallow with interest. Give it only $100,000, and the owner overpays tax every year on $50,000 of deductions never claimed.\n\nIt is easy to skip, because the exchange itself seems finished once the total basis is known. An appraisal, or another sound measure of the two values at the time of the trade, protects the owner. Values guessed years later, when an examiner asks, are much harder to defend.",
+          "followups": [
+            "How is the total basis found when boot is received?",
+            "How is boot property kept out of the split?",
+            "When does the owner recover the land's basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.basis-split-land-and-building.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.basis-split-land-and-building.card-steps": 1,
+        "tcp-nontaxable-disposition-of-assets.basis-split-land-and-building.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.conversion-events",
+      "hash": "077072338d63",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-events.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some owners do not choose to sell. A fire burns the store, a thief takes the truck, or the city takes the land for a road, and a check arrives for property they wanted to keep. Taxing the gain right away would leave them too little to replace what they lost, so the law lets them put the tax off if they rebuild.\n\nSelling to the city just before it takes the land counts too, since that owner is not really choosing either. But the pressure has to be real, such as a letter or an official's statement. Neighborhood gossip about a new highway is not pressure.",
+          "followups": [
+            "How much must be reinvested to defer the gain?",
+            "Does the deferral happen automatically?",
+            "What if the owner has a loss instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-events.card-example.v1",
+          "preset": "card-example",
+          "text": "Two companies sell land next to a busy road, each at a $70,000 gain, and each buys similar land a year later for the full sale price.\n\n- **Koala Co.** had a letter from the county saying it would take the land for a wider road. Its sale was made under threat of condemnation, so Koala can elect to **defer** the $70,000.\n- **Panda Industries** sold after a neighbor said the county \"might want\" the area someday. No official had contacted anyone. Its sale was voluntary, so the $70,000 is **taxed now**.\n\nThe letter, not the reinvestment, separates the two.",
+          "followups": [
+            "How long does Koala have to replace the land?",
+            "What kind of property may Koala buy?",
+            "Could Panda have used a like-kind exchange?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-events.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Whether an event is on this list decides whether reinvesting helps at all. An owner who sells voluntarily for cash and buys a similar property owes tax on the whole gain. One who sold the same property because the city was about to take it can owe nothing now.\n\nOwners miss this in both directions. Some never tell their preparer about the city's letter, so a $100,000 gain is taxed that could have waited. Others claim a threat with nothing to show for it, and the deferral is lost in an examination, with interest added. Keep the notice in the file.",
+          "followups": [
+            "What documents prove a threat of condemnation?",
+            "How is a stolen asset's gain computed?",
+            "When does the replacement period begin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.conversion-events.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.conversion-events.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.conversion-events.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.conversion-vs-exchange-election",
+      "hash": "10f9932a2fc5",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-vs-exchange-election.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One of these is a rule and the other is an offer. Swap business real estate for business real estate, and the tax waits whether you like it or not. You cannot choose to be taxed, and you cannot choose to claim a loss.\n\nWhen a fire or a condemnation turns your property into cash, you decide. Replace the property and elect, and the gain waits. Do nothing, and it is taxed. The offer covers gains only. If the insurance paid less than your basis, you have a loss, and whether you can deduct it depends on the usual rules for losses, not on this election.",
+          "followups": [
+            "Why would anyone choose not to defer?",
+            "How is the election made?",
+            "What if replacement property comes instead of cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-vs-exchange-election.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley's rental house (basis $100,000) burns down. Insurance pays $160,000, and Riley buys a similar rental for $160,000.\n\n- **Elects to defer:** no gain now, and the new house has a $100,000 basis.\n- **Does not elect:** a $60,000 gain now, and the new house has a $160,000 basis, with more to depreciate.\n\nRiley might pick the second in a year when other losses would absorb the gain.\n\nHad Riley instead traded the old house for the new one in a like-kind exchange, there would be **no choice**: the $60,000 would be deferred.",
+          "followups": [
+            "What if Riley's basis had been $180,000?",
+            "How could an owner avoid like-kind treatment?",
+            "What is Riley's holding period in the new house?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-vs-exchange-election.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forgetting that one deferral is automatic can cost a deduction. An owner who swaps land with a $50,000 loss has no loss to claim, and a return that shows one is wrong. The loss could have been had by selling for cash.\n\nWith insurance money, the danger is assuming that deferral takes care of itself. The owner has to elect and replace in time. The choice also has value: someone with losses to use this year may do better to pay tax on the gain now and take a full-cost basis, with larger depreciation later. Nobody weighs that if the preparer defers out of habit.",
+          "followups": [
+            "When should an owner skip the election?",
+            "Can the election be made before buying a replacement?",
+            "How are business casualty losses treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.conversion-vs-exchange-election.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.conversion-vs-exchange-election.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.conversion-vs-exchange-election.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.direct-conversion",
+      "hash": "029cab25732a",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.direct-conversion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The city took one building and handed over another. The owner never held any cash and made no decisions, so there is nothing to tax and nothing to choose. The new building steps into the old one's shoes.\n\nThat includes the old one's tax cost. The building is worth $500,000, but the owner is treated as having $320,000 in it. The $180,000 difference is a gain that has not been taxed yet, and it will show up if the building is sold. Being given something more valuable is not free of tax forever. The tax just waits.",
+          "followups": [
+            "What if the city had paid cash instead?",
+            "What is the depreciable basis of the new building?",
+            "Does the holding period carry over?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.direct-conversion.card-example.v1",
+          "preset": "card-example",
+          "text": "The county takes Kodiak Co.'s parking lot, which has a basis of $90,000, and gives Kodiak another lot worth $150,000.\n\nKodiak recognizes **no gain** and files no election. Its basis in the new lot is **$90,000**. If it sells the lot five years later for $170,000, its gain is $170,000 - $90,000 = $80,000, which includes the $60,000 that went untaxed today.\n\nHad the county paid $150,000 in cash, Kodiak would have to elect deferral and buy like-kind property costing at least $150,000 within its replacement period to get the same result.",
+          "followups": [
+            "How long would Kodiak have to replace the lot?",
+            "Is the new lot treated as newly acquired?",
+            "What if Kodiak had a loss on the lot?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.direct-conversion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A new building with a $500,000 appraisal tempts people to record it at $500,000. Doing so would give the owner $180,000 of basis that was never paid for or taxed, along with depreciation that is too high from the first year. On a later sale, the gain would be $180,000 too low.\n\nThe opposite worry is just as real. An owner who hears \"the city gave you $500,000 of property\" may think tax is due now and pay it. No gain is recognized here, and no election has to be found or filed, so there is no deadline for the owner to miss.",
+          "followups": [
+            "Which documents show a direct conversion?",
+            "When is deferral elective instead?",
+            "Why is deferral mandatory in this case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.direct-conversion.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.direct-conversion.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.direct-conversion.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.conversion-replacement-periods",
+      "hash": "4ac13404fd4f",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-replacement-periods.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions follow a lost property: what must you buy, and by when? The usual answer is strict. The new property has to do the same job as the old one, and you have 2 years.\n\nWhen the government takes business or investment real estate, the answer is kinder on both points. Any business or investment real estate will do, and you have 3 years. An owner forced out by a road may not find the same kind of place nearby. The clock is generous in one more way: it starts running at the end of the tax year in which the gain arises, not on the day of the loss.",
+          "followups": [
+            "What does \"similar or related in service or use\" mean?",
+            "Can property bought before the fire qualify?",
+            "Does a condemned truck get 3 years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-replacement-periods.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. uses a warehouse in its business. It loses the building in Year 1, is paid that year at a gain, and uses the calendar year.\n\n- **If a fire destroyed it:** Bear must buy another warehouse for its own use, or property with the same function, by December 31, Year 3. An apartment building to rent out would not do.\n- **If the city condemned it:** Bear may buy the apartment building, a farm, or an office, since all are like-kind real property, and it has until December 31, Year 4.\n\nThe same loss of the same building leads to a wider choice and an extra year when the government is the cause.",
+          "followups": [
+            "What if the insurance were paid in Year 2?",
+            "Would a sale under threat get the longer period?",
+            "What if Bear buys the wrong kind of property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-replacement-periods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mixing up the two columns costs the whole deferral. A company whose store burned down may buy rental apartments, thinking any real estate will do. The apartments do not serve the same function, so the gain is taxed after all, and the money is already spent.\n\nThe error also runs the safe way and still hurts. An owner whose land was condemned might rush into a poor purchase within 2 years, unaware that a third year, and any other business or investment real estate, was available. Ask first what caused the loss, then look up the standard and the date.",
+          "followups": [
+            "When is gain first realized?",
+            "Why does a principal residence get different treatment?",
+            "What happens if the period runs out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.conversion-replacement-periods.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.conversion-replacement-periods.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.conversion-replacement-periods.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.conversion-partial-reinvestment",
+      "hash": "ca96ffc734e2",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-partial-reinvestment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The insurer paid $500,000, and $460,000 of it went into a new warehouse. The owner kept $40,000. That money is no longer tied up in a warehouse, so the owner can afford tax on it, and that is what is taxed.\n\nThe other $240,000 of gain moves into the new building. The owner paid $460,000, but the tax records show $220,000, as if the untaxed gain had been cut out of the price. It is the same basis as the building that burned, because the owner took out exactly the gain that was taxed.",
+          "followups": [
+            "What if the replacement had cost $510,000?",
+            "Why is the insurance more than the basis?",
+            "What if the owner did not elect deferral?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-partial-reinvestment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the realized gain:** $500,000 - $220,000 = $280,000.\n2. **Find the proceeds not reinvested:** $500,000 - $460,000 = $40,000.\n3. **Recognize the lesser** of the two: $40,000 is less than $280,000, so **$40,000** is taxed now.\n4. **Find the deferred gain:** $280,000 - $40,000 = $240,000.\n5. **Find the new basis,** cost less deferred gain: $460,000 - $240,000 = **$220,000**.\n\nThe slip to avoid is comparing the replacement with the old basis. The new warehouse cost far more than $220,000, but that is not the test. To defer everything, its cost has to reach the **proceeds**, here $500,000.",
+          "followups": [
+            "What would the basis be with full reinvestment?",
+            "How much more spending would remove the tax?",
+            "Does the holding period tack here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-partial-reinvestment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A gain of $280,000 taxed at once could take a large bite out of the money needed to rebuild. The election cuts the taxable part to $40,000, but only down to what was really reinvested. An owner who spends the last $40,000 on inventory and reports no gain has underreported income.\n\nIt also puts a price on the last dollars. Each dollar spent on the replacement, up to $500,000, moves one dollar of gain from now to later. An owner planning a $40,000 addition to the new warehouse anyway may want to do it within the replacement period.",
+          "followups": [
+            "What counts as the cost of the replacement?",
+            "By what date must the money be reinvested?",
+            "How is the lower basis recovered or taxed later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.conversion-partial-reinvestment.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.conversion-partial-reinvestment.card-steps": 1,
+        "tcp-nontaxable-disposition-of-assets.conversion-partial-reinvestment.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.conversion-with-mortgage",
+      "hash": "fa050df0ea62",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-with-mortgage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The owner saw only $300,000, but the building brought in $400,000. The other $100,000 paid off the owner's loan, and having your debt paid is the same as being paid and then writing the check yourself.\n\nSo the target is $400,000. How the owner pays for the new building is nobody's concern. The insurance money can go to payroll or inventory, and the new building can be bought with a loan. The law asks one question: did the new property cost at least as much as the old one brought in?",
+          "followups": [
+            "What if the new building costs $350,000?",
+            "Does a bigger mortgage count as reinvesting?",
+            "Why does a like-kind exchange net the debts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-with-mortgage.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up the proceeds,** wherever they went: $100,000 to the lender + $300,000 to the owner = $400,000.\n2. **Set the target.** Gain is recognized only to the extent that proceeds exceed the cost of the replacement. For that excess to be zero, the cost must be **at least $400,000**.\n3. **Test it with a loan.** Say the owner pays $80,000 down and borrows $320,000. The cost is $80,000 + $320,000 = $400,000, and $400,000 - $400,000 = $0 is not reinvested. All the gain is deferred, so borrowing works.\n\nThe usual slip is to aim for $300,000, the check the owner received. That leaves $400,000 - $300,000 = $100,000 not reinvested, and gain up to that amount is taxed.",
+          "followups": [
+            "What if the realized gain is only $60,000?",
+            "How is the new building's basis found?",
+            "Must the owner prove where the money went?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-with-mortgage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner who gets a $300,000 check and buys a $300,000 building feels fully reinvested. The return says otherwise: up to $100,000 of gain is taxed, for money that went to the bank and never reached the owner. That is a painful surprise in the year after a fire.\n\nKnowing that loans count opens the way out. An owner whose cash is needed for wages and stock can still defer the entire gain by borrowing to buy a building that costs $400,000 or more. Someone who thinks the insurance money itself must go into the building may give up a deferral that was well within reach.",
+          "followups": [
+            "What document shows the payment to the lender?",
+            "Can the owner use the insurance cash for inventory?",
+            "What if the insurer pays in two different years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.conversion-with-mortgage.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.conversion-with-mortgage.card-steps": 1,
+        "tcp-nontaxable-disposition-of-assets.conversion-with-mortgage.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.conversion-gain-cap",
+      "hash": "7deec7372318",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-gain-cap.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Morgan kept $80,000 of the insurance money, but Morgan did not make $80,000. The rental had a tax cost of $140,000 and brought in $200,000, so the profit was $60,000. The other $20,000 Morgan kept is simply part of the original investment coming back.\n\nYou cannot be taxed on more profit than you made, so the tax stops at $60,000. With the whole gain taxed, nothing is left to carry into the new property, and it goes on the records at what Morgan paid, $120,000.",
+          "followups": [
+            "What if Morgan had spent $150,000 on the new one?",
+            "What happens to the extra $20,000 Morgan kept?",
+            "Is there any reason to elect deferral here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-gain-cap.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the realized gain:** $200,000 - $140,000 = $60,000.\n2. **Find the proceeds not reinvested:** $200,000 - $120,000 = $80,000.\n3. **Recognize the lesser** of the two. $60,000 is less than $80,000, so the gain is **$60,000**, all of it.\n4. **Find the deferred gain:** $60,000 - $60,000 = $0.\n5. **Find the new basis:** $120,000 - $0 = **$120,000**.\n\nThe trap is to report $80,000 because that is what Morgan kept. Compare it with the realized gain before you stop. Reinvesting starts to help only once the replacement costs more than $140,000, the old basis.",
+          "followups": [
+            "What gain would a $170,000 replacement leave?",
+            "Does the holding period tack in this case?",
+            "How does boot follow the same cap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.conversion-gain-cap.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skipping the comparison would have Morgan pay tax on $80,000, including $20,000 that is just the return of Morgan's own money. Most software will catch this only if someone enters the old basis correctly.\n\nThere is a planning point too. The first $140,000 spent on a replacement defers nothing, because it only puts back the old basis. A $120,000 purchase therefore gets Morgan no deferral at all, while a $200,000 one would defer the full $60,000. An owner choosing between a cheap replacement and a full one should see both tax bills before signing.",
+          "followups": [
+            "How much gain would a $180,000 replacement defer?",
+            "What must Morgan spend to defer the whole gain?",
+            "Would Morgan's gain be capital or ordinary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.conversion-gain-cap.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.conversion-gain-cap.card-steps": 1,
+        "tcp-nontaxable-disposition-of-assets.conversion-gain-cap.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.replacement-period-dates",
+      "hash": "1a62ec69267a",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.replacement-period-dates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two ends of this period hang on different events. It opens when the property is lost, since only then does the owner need a new one. It closes by reference to when the owner made a gain, and that happens when the insurer pays more than the property's tax cost.\n\nHere the fire was in Year 1 but the money came in Year 2. So the 2 years start counting at the end of Year 2, and the owner has through December 31, Year 4. Slow insurers do not eat into the owner's time.",
+          "followups": [
+            "What if the insurer paid in both years?",
+            "Would a purchase before the fire count?",
+            "What is the end date for condemned land?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.replacement-period-dates.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. uses the calendar year and owns land held for investment.\n\n- **June, Year 1:** the county notifies Polar that it will take the land.\n- **March, Year 2:** the county condemns it.\n- **May, Year 2:** Polar receives an award larger than its basis.\n\nThe replacement period **starts in June, Year 1**, when condemnation was first threatened. The gain is realized in Year 2, and condemned investment real property gets 3 years, so the period **ends December 31, Year 5**.\n\nLand that Polar bought in September, Year 1, before the condemnation, can therefore be its replacement. Land bought in April, Year 1, cannot.",
+          "followups": [
+            "What if the award had come in Year 3?",
+            "What standard must Polar's new land meet?",
+            "What counts as a real threat of condemnation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.replacement-period-dates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counting from the fire would give this owner a deadline of December 31, Year 3, a year too soon. Someone who believed it might overpay for a hurried replacement, or give up and pay tax on a gain that could still have been deferred.\n\nCounting too long is worse. A purchase in January, Year 5, does not qualify, and the owner has to amend the Year 2 return and pay the tax with interest. The date the insurance first exceeded the basis is what sets the deadline, so the file needs every payment and its date, not just the total.",
+          "followups": [
+            "When does a partial payment realize gain?",
+            "Which return reports the election?",
+            "What if the replacement costs less than the proceeds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.replacement-period-dates.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.replacement-period-dates.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.replacement-period-dates.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.failed-replacement",
+      "hash": "c118eff321c9",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.failed-replacement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Deferral is granted on a promise. The owner tells the government, \"I will replace this property,\" and leaves the gain off the return before buying anything. If the promise is not kept, in whole or in part, the law goes back to the year the promise was made.\n\nThe income belonged to that year all along, so that year's return gets corrected. It is not a new event in the year the plan fell through. An owner who replaces the property but spends less than the proceeds is in the same position for the part that fell short.",
+          "followups": [
+            "What if the owner spends more than the proceeds?",
+            "How long does the owner have to replace?",
+            "When is the election to defer made?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.failed-replacement.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 1, Morgan's rental burns down. Insurance pays $300,000, the realized gain is $80,000, and Morgan elects to defer it, planning to spend the full $300,000.\n\nIn Year 3, still within the replacement period, Morgan buys a similar rental for $250,000. That leaves $300,000 - $250,000 = $50,000 not reinvested, so $50,000 of the gain should have been recognized.\n\nMorgan **amends the Year 1 return** to add $50,000. The Year 3 return shows none of it. The other $30,000 stays deferred, and the new rental's basis is $250,000 - $30,000 = $220,000.",
+          "followups": [
+            "What if Morgan had never bought a replacement?",
+            "At which year's rates is the $50,000 taxed?",
+            "What if Morgan had spent $310,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.failed-replacement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Putting the gain in the wrong year changes the bill. It may be taxed at a different rate, and interest on the late tax runs from the earlier year. Reporting it in the year the plan fell through leaves the first year's return wrong, and the IRS can still ask for that year's tax.\n\nFor the owner, it means that the deferral is not settled until the replacement is bought. Setting aside the tax on the gain until then is wise. For the preparer, it means a note in the file to check back each year, because the client who quietly gave up on rebuilding will rarely think to mention it.",
+          "followups": [
+            "What is the last date to buy a replacement?",
+            "What if the replacement comes from a relative?",
+            "What must the replacement property be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.failed-replacement.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.failed-replacement.card-example": 1,
+        "tcp-nontaxable-disposition-of-assets.failed-replacement.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-nontaxable-disposition-of-assets.opportunity-fund-deferral",
+      "hash": "7997ce1d432c",
+      "answers": [
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.opportunity-fund-deferral.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The government wants money to flow into struggling neighborhoods, so it offers a trade. Put your profit into a fund that invests there, and you can wait up to 5 years to pay tax on it. Stay the full 5 years, and a tenth of that profit is never taxed.\n\nOnly the profit has to go in. The $300,000 that was the seller's own cost can be kept and spent, since it was never taxable. But the wait does end. After 5 years the tax comes due whether or not the investment has been sold.",
+          "followups": [
+            "What happens after holding the fund for 10 years?",
+            "What kinds of property can produce the gain?",
+            "How did the rule work before 2027?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.opportunity-fund-deferral.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the amount to invest.** Only the gain has to go in, not the $500,000 of proceeds: **$200,000**. The seller's $300,000 cost can be kept.\n2. **Find the basis increase for holding 5 years:** 10% × $200,000 = $20,000.\n3. **Find the gain taxed:** $200,000 - $20,000 = **$180,000**, in the year that contains the 5-year date.\n\nFor a qualified rural opportunity fund, the increase would be 30% × $200,000 = $60,000, leaving $140,000 taxed.\n\nTwo slips are common. One is to invest the whole $500,000, which defers no more than $200,000. The other is to treat the 5 years as forgiving the gain, when only a tenth of it goes away.",
+          "followups": [
+            "What if only $120,000 were invested?",
+            "What if the fund were sold after 3 years?",
+            "How soon must the money be invested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-nontaxable-disposition-of-assets.opportunity-fund-deferral.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The tax bill arrives on a date, not when cash does. Five years in, the investor owes tax on $180,000 even though the money is still locked in the fund. Someone who has not planned for it may have to sell the investment early and lose the tax-free growth that comes with a 10-year hold.\n\nMissing the roughly 180-day window at the start costs more: the full $200,000 is taxed in the year of the sale. And an investor who thinks all $500,000 must go in may turn down a deferral that needed only $200,000.",
+          "followups": [
+            "How is appreciation in the fund itself taxed?",
+            "How does this compare with a like-kind exchange?",
+            "Does the investment have to be like-kind?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-nontaxable-disposition-of-assets.opportunity-fund-deferral.card-plain": 1,
+        "tcp-nontaxable-disposition-of-assets.opportunity-fund-deferral.card-steps": 1,
+        "tcp-nontaxable-disposition-of-assets.opportunity-fund-deferral.card-matters": 1
+      }
+    }
+  ]
+}

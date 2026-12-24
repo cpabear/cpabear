@@ -1,5 +1,6 @@
 ---
 uid: reg-other-individual-taxes
+description: "Self-employment tax, Additional Medicare Tax, NIIT, the kiddie tax, and estimated payments. Free REG chapter with practice questions."
 ---
 
 # Other Individual Taxes

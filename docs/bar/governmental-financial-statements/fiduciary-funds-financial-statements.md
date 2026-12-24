@@ -1,5 +1,6 @@
 ---
 uid: bar-fiduciary-funds-financial-statements
+description: "Fiduciary funds: pension, investment, private-purpose, and custodial, with statements. Free BAR chapter with practice questions."
 ---
 
 # Fiduciary Funds Financial Statements

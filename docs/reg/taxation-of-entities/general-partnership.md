@@ -1,5 +1,6 @@
 ---
 uid: reg-general-partnership
+description: "Partnership tax: formation, outside basis, separately stated items, and guaranteed payments. Free REG chapter with practice questions."
 ---
 
 # General Partnership

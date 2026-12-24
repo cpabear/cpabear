@@ -1,0 +1,1321 @@
+{
+  "chapter": "far-financial-ratio-analysis",
+  "cards": [
+    {
+      "question": "far-financial-ratio-analysis.current-ratio-paying-payables",
+      "hash": "837cf6970dbe",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.current-ratio-paying-payables.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company uses $100,000 of cash to clear $100,000 of bills. Its cushion, what would be left after paying everyone, is $100,000 before and after, so working capital doesn't move.\n\nThe ratio does, because it measures the cushion against the size of the debts. Before, there was $1.50 for each dollar owed. Afterward there are fewer dollars owed, and the same cushion is spread over them, so each has $2.00 behind it. Paying down debts always flatters a ratio that starts above 1.",
+          "followups": [
+            "What if the ratio had started below 1?",
+            "What would short-term borrowing do here?",
+            "What happens to the quick ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.current-ratio-paying-payables.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Before the payment.** Current ratio: $300,000 ÷ $200,000 = 1.5. Working capital: $300,000 - $200,000 = $100,000.\n2. **Move both sides.** Cash falls by $100,000 and payables fall by $100,000, leaving $200,000 of current assets and $100,000 of current liabilities.\n3. **After the payment.** Current ratio: $200,000 ÷ $100,000 = **2.0**. Working capital: $200,000 - $100,000 = **$100,000**.\n\nThe slip is to change only one side. Lower the liabilities and forget the cash, and you get $300,000 ÷ $100,000 = 3.0 and working capital that seems to have doubled.",
+          "followups": [
+            "What if it paid only $50,000?",
+            "What if it collected a receivable instead?",
+            "What would buying inventory on credit do?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.current-ratio-paying-payables.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager can lift the current ratio from 1.5 to 2.0 in one afternoon, without earning a dollar, by paying suppliers on the last day of the year. If a loan requires a ratio of at least 1.75, that payment turns a violation into a pass.\n\nA lender who watches only the ratio is fooled. One who also checks working capital sees that it hasn't changed, and that the company now holds $100,000 less cash for next month's payroll.",
+          "followups": [
+            "What is a loan covenant?",
+            "What else moves the ratio but not working capital?",
+            "Can a current ratio be too high?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.current-ratio-paying-payables.card-plain": 1,
+        "far-financial-ratio-analysis.current-ratio-paying-payables.card-steps": 1,
+        "far-financial-ratio-analysis.current-ratio-paying-payables.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.current-ratio-below-one",
+      "hash": "5dbadb03c398",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.current-ratio-below-one.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a company owes more than it has, each payment uses up a bigger share of what it has than of what it owes. Picture $8 in your pocket and $10 of debts. Pay $4, and you have $4 against $6: the coverage has slipped from 80 cents per dollar to 67.\n\nBorrowing works the other way. Add the same amount to both sides and the two get closer in proportion, so the ratio drifts up toward 1. The shortfall, $2, is the same throughout, which is why working capital doesn't move.",
+          "followups": [
+            "What happens when the ratio is exactly 1.0?",
+            "Can borrowing push the ratio above 1?",
+            "How does this look when the ratio starts above 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.current-ratio-below-one.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has $80,000 of current assets and $100,000 of current liabilities, a ratio of 0.80.\n\n- **Pays $40,000 of payables:** $40,000 ÷ $60,000 = **0.67**, lower\n- **Borrows $100,000 short term instead:** $180,000 ÷ $200,000 = **0.90**, higher\n\nWorking capital is -$20,000 at the start and after either choice. Cub is no safer after borrowing. It has more cash today and just as much more to repay.",
+          "followups": [
+            "What if Cub borrowed long term instead?",
+            "What would raise Cub's working capital?",
+            "What does negative working capital mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.current-ratio-below-one.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a company in trouble, this creates a bad incentive. Paying its suppliers on time makes the ratio worse, while piling on short-term debt makes it look better. A manager trying to hold on to a loan could be tempted to stall the suppliers and borrow at year-end.\n\nA banker who doesn't know how the ratio behaves below 1 may read 0.90 as a recovery from 0.80, when the company is as short of funds as before and owes twice as much.",
+          "followups": [
+            "What shows a company's liquidity better here?",
+            "What does the operating cash flow ratio add?",
+            "Is a current ratio below 1 always bad?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.current-ratio-below-one.card-plain": 1,
+        "far-financial-ratio-analysis.current-ratio-below-one.card-example": 1,
+        "far-financial-ratio-analysis.current-ratio-below-one.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.quick-ratio",
+      "hash": "149920509f37",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.quick-ratio.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If every bill came due this week, what could the company pay with? Cash, of course. Investments it can sell right away. Money that customers already owe it. That is the quick ratio's list.\n\nInventory is left out because it has to find a buyer first, and then the buyer has to pay. Prepaid insurance or rent is left out because it will never turn into cash at all: it has been spent, and the company is just using it up. So the quick ratio asks the same question as the current ratio, with less hope in it.",
+          "followups": [
+            "How is the cash ratio stricter still?",
+            "What does a quick ratio below 1.0 tell me?",
+            "Why are receivables counted net?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.quick-ratio.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has $100,000 of current liabilities and these current assets: cash $25,000, marketable securities $15,000, net receivables $50,000, inventory $100,000, prepaid expenses $10,000.\n\n- Current ratio: $200,000 ÷ $100,000 = 2.0\n- Quick ratio: ($25,000 + $15,000 + $50,000) ÷ $100,000 = **0.90**\n\nThe current ratio looks comfortable, but more than half of it is inventory and prepaids. If Kodiak couldn't sell its goods, it would have 90 cents for each dollar coming due.",
+          "followups": [
+            "What is Kodiak's cash ratio?",
+            "What if Kodiak collected $30,000 of receivables?",
+            "What if it sold some inventory for cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.quick-ratio.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A current ratio treats a warehouse of last season's coats like money in the bank. A lender who relies on it could approve a loan to a store that can't pay unless the coats sell, and when sales stop, that is exactly when the store needs cash.\n\nA wide gap between the two ratios is the warning. It says that the company's ability to pay depends on its stock. A supplier deciding whether to ship on credit should ask how fast that stock really moves.",
+          "followups": [
+            "How do I measure how fast inventory sells?",
+            "Which industries normally have low quick ratios?",
+            "What does the operating cash flow ratio show instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.quick-ratio.card-plain": 1,
+        "far-financial-ratio-analysis.quick-ratio.card-example": 1,
+        "far-financial-ratio-analysis.quick-ratio.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.operating-cash-flow-ratio",
+      "hash": "26744cff13cd",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.operating-cash-flow-ratio.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most liquidity ratios look at what a company owns and ask whether it could cover the bills. This one looks at what the business brings in: is a year of ordinary operations producing enough cash to pay what is due soon?\n\nA result of 1.0 means that a year's operating cash would just cover the current liabilities. The bills measured are the ones outstanding at the end of the year, because those are the ones that still have to be paid. What the company owed in January has probably been settled already.",
+          "followups": [
+            "Which other ratios use ending balances?",
+            "What does a ratio below 1.0 mean?",
+            "How does it differ from the current ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.operating-cash-flow-ratio.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries generated $180,000 of cash from operations. Its current liabilities were $90,000 at the start of the year and $150,000 at the end.\n\n$180,000 ÷ $150,000 = **1.2**\n\nPanda's operations bring in $1.20 for each dollar it now owes in the short term. Using the average of $120,000 would give 1.5, which flatters the company: it divides by a debt level that Panda has already grown past.",
+          "followups": [
+            "What if operating cash flow were negative?",
+            "Why might the current ratio tell a different story?",
+            "Where do I find cash flow from operations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.operating-cash-flow-ratio.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can report a healthy current ratio because its shelves are full and its customers haven't paid. Neither pays a bill. If little cash comes in from operations, the company has to borrow or sell something to cover its debts, and this ratio is where that shows.\n\nProfit is no substitute, either: a sale on credit adds to net income at once and to operating cash only when the customer pays. A lender who sees 0.3 here and 2.0 on the current ratio should ask why.",
+          "followups": [
+            "What could cause 0.3 here and 2.0 there?",
+            "What would raise a company's operating cash flow?",
+            "Which liquidity ratio is the strictest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.operating-cash-flow-ratio.card-plain": 1,
+        "far-financial-ratio-analysis.operating-cash-flow-ratio.card-example": 1,
+        "far-financial-ratio-analysis.operating-cash-flow-ratio.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.cash-ratio",
+      "hash": "23db161b8bf0",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.cash-ratio.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both ratios ask how much of the bills the company could pay soon. They differ in how much they trust customers.\n\nThe quick ratio assumes that customers will pay what they owe. On that basis the company has $1.20 for each dollar due. The cash ratio assumes nothing: it counts only money already in hand or a phone call away, and that covers 50 cents of each dollar. The distance between the two, 0.70, is what the company needs its customers to come through with.",
+          "followups": [
+            "Is a cash ratio of 0.50 bad?",
+            "Why do few companies have a cash ratio near 1.0?",
+            "What would the current ratio be here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.cash-ratio.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Sort the assets by how fast they become cash.** Cash and securities now, receivables when customers pay, inventory only after a sale.\n2. **Quick ratio: everything but inventory.** $30,000 + $20,000 + $70,000 = $120,000, and $120,000 ÷ $100,000 = **1.20**.\n3. **Cash ratio: take out receivables too.** $30,000 + $20,000 = $50,000, and $50,000 ÷ $100,000 = **0.50**.\n\nTwo slips to watch for: letting the $90,000 of inventory into the quick ratio, which gives the current ratio of 2.10, and leaving the $20,000 of securities out of the cash ratio, which gives 0.30.",
+          "followups": [
+            "What if there were $15,000 of prepaid expenses?",
+            "Can the cash ratio ever exceed the quick ratio?",
+            "What if customers paid $40,000 tomorrow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.cash-ratio.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When customers are slow or shaky, receivables are the soft spot. A lender who stops at the quick ratio of 1.20 sees full coverage. If the biggest customer fails, the company is suddenly working with something closer to 0.50.\n\nA very high cash ratio has a cost as well. Money sitting in the bank earns little, so an investor might ask why it isn't being used in the business or returned to the owners. The ratio is most useful for watching a company whose customers are in doubt.",
+          "followups": [
+            "How do I tell whether receivables are being collected?",
+            "Which balance of current liabilities does it use?",
+            "How does the operating cash flow ratio compare?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.cash-ratio.card-plain": 1,
+        "far-financial-ratio-analysis.cash-ratio.card-steps": 1,
+        "far-financial-ratio-analysis.cash-ratio.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.receivable-turnover",
+      "hash": "f1220b8ab222",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.receivable-turnover.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine that receivables are a bucket. Credit sales pour in, and customer payments drain it. Turnover counts how many times a year the bucket fills and empties.\n\nIf it happens 12 times, customers take about a month to pay. If it happens 4 times, they take about three months. Cash sales never go into the bucket, so they don't belong in the count. And because sales flow all year while the bucket's level keeps changing, the fair comparison is with its average level.",
+          "followups": [
+            "How do I turn this into days?",
+            "Why net receivables instead of gross?",
+            "What if the question gives only total sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.receivable-turnover.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has net sales of $1,000,000, of which $400,000 were for cash. Net receivables were $50,000 at the start of the year and $70,000 at the end.\n\nNet credit sales: $1,000,000 - $400,000 = $600,000\n\nAverage receivables: ($50,000 + $70,000) ÷ 2 = $60,000\n\nTurnover: $600,000 ÷ $60,000 = **10 times**\n\nDividing all $1,000,000 by $60,000 gives 16.7 times, which would credit Grizzly's customers with paying far faster than they do.",
+          "followups": [
+            "How many days do Grizzly's customers take?",
+            "What if sales were seasonal?",
+            "What might push the turnover down next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.receivable-turnover.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sales on credit aren't worth much until someone pays. If turnover falls from 10 to 6 while sales grow, the company may be winning those sales by giving credit to customers who can't afford the goods. The income statement looks great, and the bank account doesn't.\n\nIt is an early warning of losses, too. Receivables that sit longer are more likely to go bad, so a falling turnover with no increase in the allowance for credit losses suggests that assets and income are overstated.",
+          "followups": [
+            "How does turnover relate to the credit terms offered?",
+            "Can turnover be too high?",
+            "How does it fit in the cash conversion cycle?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.receivable-turnover.card-plain": 1,
+        "far-financial-ratio-analysis.receivable-turnover.card-example": 1,
+        "far-financial-ratio-analysis.receivable-turnover.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.days-sales-outstanding",
+      "hash": "2191efc6e03e",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.days-sales-outstanding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "After a sale on credit, how long does the company wait for its money? Here, a little over five weeks.\n\nThe company collected its receivables about 10 times during the year. If something happens 10 times in 365 days, it takes 36.5 days each time. Saying it in days makes the number easy to judge: hold it next to the payment terms on the invoice. If customers are supposed to pay in 30 days, they are running about a week late.",
+          "followups": [
+            "What if the terms were 60 days?",
+            "Why average the two receivable balances?",
+            "What makes DSO go up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.days-sales-outstanding.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Average the receivables.** Sales happened all year, so use a typical balance: ($80,000 + $100,000) ÷ 2 = $90,000.\n2. **Find the turnover.** $900,000 ÷ $90,000 = 10.0 times.\n3. **Turn it into days.** 365 ÷ 10.0 = **36.5 days**.\n\nThe usual slip is using the ending balance. $900,000 ÷ $100,000 gives 9.0 times and about 40.6 days, which makes collection look four days slower than it was. Another is stopping at 10.0, which is the turnover, not the days.",
+          "followups": [
+            "What if $200,000 of the sales were for cash?",
+            "Is there a way to compute DSO in one step?",
+            "How is days in inventory computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.days-sales-outstanding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each day of waiting costs money. With credit sales of $900,000, about $2,466 of sales go out each day, so cutting DSO by 10 days would free roughly $24,700 of cash that the company now lends its customers without interest.\n\nA rising DSO is also something a lender watches for. If it creeps from 36 to 55 days while the terms stay at 30, customers are struggling, or sales are being pushed on people who won't pay. Either way, the loan is backed by weaker receivables.",
+          "followups": [
+            "Where does DSO go in the cash conversion cycle?",
+            "Should DSO be compared across industries?",
+            "What does a very low DSO suggest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.days-sales-outstanding.card-plain": 1,
+        "far-financial-ratio-analysis.days-sales-outstanding.card-steps": 1,
+        "far-financial-ratio-analysis.days-sales-outstanding.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.days-in-inventory",
+      "hash": "412095a1b7ff",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.days-in-inventory.card-plain.v1",
+          "preset": "card-plain",
+          "text": "How long does an item sit on the shelf before someone buys it? For this company, 73 days, or about ten weeks.\n\nThe company went through its stock five times in the year, and 365 days split into five rounds is 73 days each. Cost goes with cost: inventory is carried at what the goods cost, so it has to be compared with the cost of what was sold. Sales include the company's markup, and mixing in markup makes the goods seem to move faster than they do.",
+          "followups": [
+            "What would make days in inventory rise?",
+            "Is a high inventory turnover always good?",
+            "How does LIFO affect this measure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.days-in-inventory.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Average the inventory.** ($90,000 + $110,000) ÷ 2 = $100,000.\n2. **Find the turnover.** Cost of goods sold ÷ average inventory: $500,000 ÷ $100,000 = **5.0 times**.\n3. **Convert to days.** 365 ÷ 5.0 = **73 days**.\n\nThe $800,000 of sales isn't needed. If you use it, turnover becomes 8.0 times and days in inventory about 45.6, almost four weeks too fast. Sales belong in receivable turnover, where the balance is at selling price.",
+          "followups": [
+            "What if I used ending inventory instead?",
+            "What is the gross profit margin here?",
+            "How do I combine this with DSO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.days-in-inventory.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Goods on a shelf are cash the company can't use, and they can spoil, go out of style, or be overtaken by a new model. A phone maker with 73 days of stock is in danger. A furniture store may be doing well. The number means something only beside the business it describes.\n\nCompute it with sales and the 73 days shrink to 46. An investor would think that the goods are fresh, and might miss a write-down that is coming because they aren't.",
+          "followups": [
+            "What write-down might slow inventory lead to?",
+            "How does inventory affect the quick ratio?",
+            "What does fast turnover say about stock shortages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.days-in-inventory.card-plain": 1,
+        "far-financial-ratio-analysis.days-in-inventory.card-steps": 1,
+        "far-financial-ratio-analysis.days-in-inventory.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.days-payables-outstanding",
+      "hash": "6c301df6996d",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.days-payables-outstanding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company buys about $1,000 of goods a day and owes suppliers $40,000, so it is holding 40 days' worth of bills it hasn't paid. In effect, suppliers are lending it money for 40 days, usually for free.\n\nThat is good for the company's cash, up to a point. Taking 40 days when suppliers allow 45 is smart. Taking 40 when they allow 30 may mean that the company can't pay on time.",
+          "followups": [
+            "Why does this ratio use the ending balance?",
+            "Is a higher DPO always better?",
+            "How does DPO affect the cash conversion cycle?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.days-payables-outstanding.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find a day's cost of goods sold.** $365,000 ÷ 365 = $1,000.\n2. **See how many days the payables represent.** $40,000 ÷ $1,000 = **40 days**.\n\nPayables come from buying goods, so they are measured against cost of goods sold, not sales. The slip most people make is reaching for an average, as with receivables and inventory. Here the ratio asks how many days of purchases are unpaid right now, so the year-end balance is used, unless a question gives average payables.",
+          "followups": [
+            "What if purchases were given instead?",
+            "What if payables rose to $50,000?",
+            "Which other ratios use ending balances?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.days-payables-outstanding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A jump in DPO can look like good cash management when it is really distress. If it goes from 40 to 70 days and the suppliers' terms haven't changed, the company may be paying one bill by putting off another. Suppliers respond by demanding cash up front, and the free financing disappears just when it is needed.\n\nOperating cash flow gets a one-time lift from the stretch, which can fool an investor. The lift can't be repeated once suppliers have run out of patience.",
+          "followups": [
+            "How does stretching payables affect the current ratio?",
+            "What does a very low DPO suggest?",
+            "How do DPO and DSO compare?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.days-payables-outstanding.card-plain": 1,
+        "far-financial-ratio-analysis.days-payables-outstanding.card-steps": 1,
+        "far-financial-ratio-analysis.days-payables-outstanding.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.cash-conversion-cycle",
+      "hash": "4f2b4cdcfb30",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.cash-conversion-cycle.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Follow one dollar. The company buys goods, and they sit for 70 days before they sell. The customer then takes 40 more days to pay. So 110 days pass from the arrival of the goods to the arrival of the cash.\n\nThe company doesn't pay for the goods at once, though. Its supplier waits 35 days. So the company's own money is tied up only for the remaining 75 days. A shorter gap means less cash stuck in the business.",
+          "followups": [
+            "Can the cycle be negative?",
+            "Which of the three is easiest to improve?",
+            "How is each of the three computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.cash-conversion-cycle.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count the days until cash comes in.** Goods wait 70 days to be sold, then 40 days for payment: 70 + 40 = 110 days.\n2. **Take off the days the supplier waits.** The company pays on day 35, so it is out of pocket from day 35 to day 110: 110 - 35 = **75 days**.\n\nAdding all three is the classic slip, and it gives 145 days. Paying suppliers later *helps* cash, so payables days shorten the cycle. If a question gives balances instead of days, compute the three pieces first, then combine them.",
+          "followups": [
+            "What if suppliers were paid after 50 days?",
+            "What balances would I need to compute all three?",
+            "Is rounding the three pieces a problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.cash-conversion-cycle.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A growing company can go broke while it makes a profit, and this number explains how. Every extra sale needs goods paid for 75 days before the customer's cash arrives. Double the sales, and roughly twice as much cash is stuck in the cycle, so the money has to come from a bank or the owners.\n\nA lender uses the cycle to judge how big a credit line a company needs. If the line is sized for 75 days and the cycle slips to 100, the company runs out before it notices.",
+          "followups": [
+            "What usually makes the cycle longer?",
+            "How do cash-only stores have such short cycles?",
+            "Does a longer DPO have any risks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.cash-conversion-cycle.card-plain": 1,
+        "far-financial-ratio-analysis.cash-conversion-cycle.card-steps": 1,
+        "far-financial-ratio-analysis.cash-conversion-cycle.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.asset-turnover-ratios",
+      "hash": "eecda1ab3c62",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.asset-turnover-ratios.card-plain.v1",
+          "preset": "card-plain",
+          "text": "How hard are the assets working? Each ratio tells you how many dollars of sales come from each dollar tied up.\n\nThe total version counts everything: cash, inventory, buildings, goodwill. The fixed version looks only at the physical plant, such as stores, machines, and trucks. If the total figure falls, something is less productive, but you can't tell what. The fixed figure narrows it down. A half-empty factory costs as much as a full one, so when sales don't fill it, the ratio drops.",
+          "followups": [
+            "Why use average rather than ending assets?",
+            "Which industries care most about fixed asset turnover?",
+            "How does asset turnover enter the DuPont model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.asset-turnover-ratios.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has net sales of $3,000,000, average total assets of $2,000,000, and average net fixed assets of $1,000,000. Total asset turnover is 1.5, and fixed asset turnover is 3.0.\n\nIt then builds a new plant. The next year, sales are still $3,000,000, average total assets are $2,500,000, and average net fixed assets are $1,500,000:\n\n- Total asset turnover: **1.2**\n- Fixed asset turnover: **2.0**\n\nBoth fell, but the fixed ratio fell by a third and points straight at the cause: capacity that isn't producing sales yet.",
+          "followups": [
+            "What could Polar do to raise the ratios?",
+            "Would a drop always be bad news?",
+            "What would leasing the plant change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.asset-turnover-ratios.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can grow its profit every year and still waste its owners' money, if each new dollar of profit needs far more assets than the last. These ratios catch that. An investor looking only at income would cheer an expansion that never pays for itself.\n\nRead them with care, though. Net fixed assets shrink as they are depreciated, so a company with a worn-out plant can show a high fixed asset turnover, and one that has just modernized can show a low one. The better number may belong to the company that is about to need new machines.",
+          "followups": [
+            "How do these relate to return on assets?",
+            "What does underused capacity look like in the ratios?",
+            "Should I compare them across industries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.asset-turnover-ratios.card-plain": 1,
+        "far-financial-ratio-analysis.asset-turnover-ratios.card-example": 1,
+        "far-financial-ratio-analysis.asset-turnover-ratios.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.lifo-effect-on-ratios",
+      "hash": "9586709881e5",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.lifo-effect-on-ratios.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two stores buy the same goods, sell the same goods, and charge the same prices. One uses LIFO and one uses FIFO. When costs are climbing, LIFO sends the newest, highest costs to the income statement and leaves old, low costs on the balance sheet.\n\nSo the LIFO store seems to have less inventory and thinner profits. Small inventory makes turnover look quick and current assets look low. None of that happened in the store. It is the same business seen through a different lens.",
+          "followups": [
+            "How does the LIFO reserve undo the difference?",
+            "What if prices were falling?",
+            "What happens to days in inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.lifo-effect-on-ratios.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. uses FIFO and Cub Co. uses LIFO. Everything else is identical, with $500,000 of sales each and rising prices.\n\n| | Bear (FIFO) | Cub (LIFO) |\n|---|--:|--:|\n| Cost of goods sold | $300,000 | $320,000 |\n| Average inventory | $100,000 | $64,000 |\n| Inventory turnover | 3.0 | **5.0** |\n| Gross profit margin | 40% | **36%** |\n\nCub seems to move its goods much faster and earn less on each sale. Both sold the same units on the same days. Cub's current ratio is lower too, because its inventory is carried at older costs.",
+          "followups": [
+            "How would I restate Cub to FIFO?",
+            "Which company's inventory is closer to current cost?",
+            "What is each company's days in inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.lifo-effect-on-ratios.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Rank competitors by turnover and the LIFO company may come out as the best-run, when it only counts differently. Rank them by gross margin or current ratio and the same company comes out worst. An investor could buy the wrong stock for either reason.\n\nLenders have a practical problem. A loan that requires a current ratio of 1.5 is harder on a LIFO borrower, because its inventory is carried far below what it would cost today. Adding back the LIFO reserve puts everyone on the same footing before any comparison.",
+          "followups": [
+            "Where do I find the LIFO reserve?",
+            "How is FIFO cost of goods sold worked out?",
+            "What happens to net profit margin under LIFO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.lifo-effect-on-ratios.card-plain": 1,
+        "far-financial-ratio-analysis.lifo-effect-on-ratios.card-example": 1,
+        "far-financial-ratio-analysis.lifo-effect-on-ratios.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.debt-ratios",
+      "hash": "1ae465dda2f0",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.debt-ratios.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Who paid for this company's assets? For every $1.00 of them, lenders and suppliers put up 75 cents and the owners 25 cents.\n\nThe two ratios say the same thing from different angles. One compares what is owed with everything the company has: 75%. The other compares it with the owners' stake: creditors have $3 in for every $1 of theirs. Everything owed counts, including supplier bills and taxes, because all of it stands ahead of the owners.",
+          "followups": [
+            "How does the equity multiplier fit with these?",
+            "What counts as total liabilities?",
+            "Is a debt-to-equity ratio of 3.0 high?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.debt-ratios.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find total liabilities.** They aren't given, but assets equal liabilities plus equity: $1,000,000 - $250,000 = $750,000.\n2. **Debt-to-assets.** $750,000 ÷ $1,000,000 = **0.75**.\n3. **Debt-to-equity.** $750,000 ÷ $250,000 = **3.0**.\n\nAs a check, if 0.75 of the assets come from creditors, 0.25 come from owners, and 0.75 ÷ 0.25 = 3.0.\n\nThe slip is using only loans and bonds in the numerator when a problem lists them separately. In these two ratios \"debt\" means *all* liabilities. Only debt-to-EBITDA narrows it to borrowed money.",
+          "followups": [
+            "What is the equity multiplier here?",
+            "What happens if the company issues $250,000 of stock?",
+            "How would a new lease change these ratios?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.debt-ratios.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The owners' share is the cushion that protects everyone else. This company's cushion is 25% of its assets, so if they lost a quarter of their value, the owners would have nothing left and any further loss would fall on the lenders. At 0.40, the same loss would leave the lenders well covered.\n\nThat is why banks write these ratios into loan agreements. Leave accounts payable out of the calculation and the company looks safer than it is, and a breach of the agreement may go unnoticed until the lender finds it.",
+          "followups": [
+            "Which ratios do loan agreements usually limit?",
+            "How does borrowing affect return on equity?",
+            "Which ratio tells whether interest can be paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.debt-ratios.card-plain": 1,
+        "far-financial-ratio-analysis.debt-ratios.card-steps": 1,
+        "far-financial-ratio-analysis.debt-ratios.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.equity-multiplier",
+      "hash": "d1c98a8a7e4b",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.equity-multiplier.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Buying a $400,000 house with $100,000 of your own money gives you a multiplier of 4: each dollar you put in controls four dollars of house. The bank supplies the rest.\n\nA company works the same way. A multiplier of 1 would mean that the owners paid for everything. The higher it climbs, the more of the assets rest on borrowed money. It is called a multiplier because it multiplies results: whatever the assets earn or lose, the owners feel it several times over.",
+          "followups": [
+            "How does it relate to debt-to-equity?",
+            "Where does it fit in the DuPont model?",
+            "Can the multiplier be less than 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.equity-multiplier.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has average total assets of $900,000 and average total equity of $300,000.\n\n$900,000 ÷ $300,000 = **3.0**\n\nEach dollar from the owners supports $3 of assets, and creditors provide the other $2. That matches debt-to-equity: $600,000 ÷ $300,000 = 2.0, and 1 + 2.0 = 3.0.\n\nIf Kodiak then paid off $300,000 of debt with cash, assets would be $600,000 against the same $300,000 of equity, and the multiplier would fall to 2.0.",
+          "followups": [
+            "What would a share buyback do to it?",
+            "Is 3.0 risky?",
+            "What is Kodiak's debt-to-assets ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.equity-multiplier.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Borrowing makes good years better and bad years worse for the owners. With a return on assets of 5% and a multiplier of 3, return on equity is 15%. If the assets lose 5% instead, the owners lose 15%.\n\nSo a high return on equity isn't always a sign of a good business. An investor comparing two companies that both earn 15% should check the multiplier. The one at 1.5 earns it from operations, and the one at 5 is taking on debt that could turn a weak year into a disaster.",
+          "followups": [
+            "What are the other two DuPont ratios?",
+            "How do lenders limit this kind of risk?",
+            "What happens to ROE when debt is repaid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.equity-multiplier.card-plain": 1,
+        "far-financial-ratio-analysis.equity-multiplier.card-example": 1,
+        "far-financial-ratio-analysis.equity-multiplier.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.times-interest-earned",
+      "hash": "4cce9773e3e2",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.times-interest-earned.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is how many times over the business could pay its interest from what it earns. So look at the profit available *before* interest and taxes have been taken out.\n\nNet income is what is left after both, so it understates what was on hand. The company had $210,000 of operating profit. It paid $30,000 to its lenders and $40,000 in taxes, and kept $140,000. With $210,000 to cover a $30,000 bill, it is covered seven times. Taxes go back in because interest is deducted before tax is figured.",
+          "followups": [
+            "What is a safe level for this ratio?",
+            "What does a ratio below 1.0 mean?",
+            "How does EBITDA differ from EBIT?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.times-interest-earned.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Work back to EBIT.** Net income has already lost interest and taxes, so add both back: $140,000 + $30,000 + $40,000 = $210,000.\n2. **Divide by the interest.** $210,000 ÷ $30,000 = **7.0 times**.\n\nThere are two common slips. Using net income gives $140,000 ÷ $30,000, about 4.7 times. Adding back only the interest gives $170,000 ÷ $30,000, about 5.7 times. Both make the company look less able to pay its lenders than it is.",
+          "followups": [
+            "What if interest expense doubled?",
+            "What would EBITDA be with $20,000 of depreciation?",
+            "How far could EBIT fall before coverage hits 3.0?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.times-interest-earned.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Missing an interest payment can hand a company to its lenders, even if it owns plenty of assets. This ratio shows how much bad luck it could take first. At 7.0, operating profit could drop by six sevenths and still cover the interest. At 1.5, a drop of one third uses up the whole margin.\n\nLoan agreements often set a minimum. A company that computes its ratio from net income would report 4.7 instead of 7.0, and might tell its bank that it had broken a 5.0 minimum when it had plenty of room.",
+          "followups": [
+            "What is a loan covenant?",
+            "Which other ratios appear in loan agreements?",
+            "Does rising debt always lower this ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.times-interest-earned.card-plain": 1,
+        "far-financial-ratio-analysis.times-interest-earned.card-steps": 1,
+        "far-financial-ratio-analysis.times-interest-earned.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.which-ratio",
+      "hash": "fa2765ba7610",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.which-ratio.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start with who is asking and what they are afraid of.\n\nA lender fears that the interest won't be paid, so compare the interest with the profit that has to cover it. A supplier, or a manager watching cash, fears that customers are paying slowly, so measure how often receivables are collected, or how many days that takes. An owner wants to know what the money put in is earning, so compare income with equity. Each ratio has one half that is the worry and one half that answers it.",
+          "followups": [
+            "Which ratio shows whether short-term bills can be paid?",
+            "Which ratio shows how fast inventory sells?",
+            "What do investors use to judge the stock price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.which-ratio.card-example.v1",
+          "preset": "card-example",
+          "text": "Three people are looking at Grizzly Inc., which has EBIT of $120,000, interest of $40,000, net income of $60,000, net credit sales of $730,000, average receivables of $100,000, and average equity of $400,000.\n\n- **Its banker** computes times interest earned: $120,000 ÷ $40,000 = **3.0**.\n- **Its credit manager** computes receivable turnover: $730,000 ÷ $100,000 = **7.3**, or 50 days.\n- **A shareholder** computes return on equity: $60,000 ÷ $400,000 = **15%**.\n\nThe shareholder may be happy with 15%, while the banker is uneasy about 3.0. Both are right about the same company.",
+          "followups": [
+            "What would Grizzly's suppliers want to know?",
+            "Is 50 days a good result?",
+            "Which ratio would show Grizzly's leverage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.which-ratio.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A correct number can still answer the wrong question. Suppose a bank judges a borrower by its return on equity of 30%. Heavy borrowing is one way to get there, because it shrinks the equity underneath. The same borrowing adds interest, so the company with the best return may be the one least able to pay.\n\nIt works the other way for owners. A company with no debt at all looks perfect on interest coverage, and may be earning them less than a savings account would.",
+          "followups": [
+            "What four groups do the ratios fall into?",
+            "How does debt raise return on equity?",
+            "What does the DuPont model add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.which-ratio.card-plain": 1,
+        "far-financial-ratio-analysis.which-ratio.card-example": 1,
+        "far-financial-ratio-analysis.which-ratio.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.profit-margins",
+      "hash": "778010c71e21",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.profit-margins.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Take one dollar of sales and follow it through the business. First pay for the goods themselves. What remains is the gross margin, and it shows how well the company prices and buys.\n\nThen pay for everything else: rent, salaries, advertising, interest, taxes. What finally remains is the net margin. The space between the two is the cost of running the company. A shop can earn 60 cents on each dollar at the first stage and still be down to 2 cents at the second.",
+          "followups": [
+            "What if gross margin holds but net margin falls?",
+            "How does net margin fit into the DuPont model?",
+            "How does LIFO change these margins?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.profit-margins.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has net sales of $500,000, cost of goods sold of $300,000, and net income of $25,000 after all other expenses.\n\n- Gross profit margin: ($500,000 - $300,000) ÷ $500,000 = **40%**\n- Net profit margin: $25,000 ÷ $500,000 = **5%**\n\nNext year, sales and cost of goods sold are the same, but net income falls to $10,000, a 2% net margin. Gross margin is still 40%, so Koala's prices and product costs are fine. The trouble is lower down, in rent, payroll, interest, or taxes, and that is where to look.",
+          "followups": [
+            "What would a falling gross margin suggest instead?",
+            "What was the total of Koala's other expenses?",
+            "How do margins relate to return on assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.profit-margins.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two margins point to different problems and different fixes. If the gross margin shrinks, the company is paying more for its goods or cutting prices to sell them. If only the net margin shrinks, cutting overhead or paying down debt might help. A manager who sees just the bottom line may raise prices when the real problem is rent.\n\nFor an investor, a thick gross margin leaves room to survive a bad year. A company that keeps only 10 cents after paying for its goods can be pushed into a loss by one jump in costs.",
+          "followups": [
+            "Why do grocers have low net margins?",
+            "Which expenses separate EBIT from net income?",
+            "Can a low-margin company still have a high ROE?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.profit-margins.card-plain": 1,
+        "far-financial-ratio-analysis.profit-margins.card-example": 1,
+        "far-financial-ratio-analysis.profit-margins.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.roa-and-roe",
+      "hash": "d99bbf032264",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.roa-and-roe.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both ratios take the year's profit and ask, \"compared with what?\" Return on assets compares it with everything the business has to work with, whoever paid for it. That shows how well the managers use the resources.\n\nReturn on equity compares it only with the owners' share. That shows what the owners are earning on their money. If the company has any debt, the owners' share is smaller than the total, so a profitable company's return on equity is the higher of the two. The balances are averages because profit builds up all year.",
+          "followups": [
+            "What does a big gap between ROA and ROE mean?",
+            "When would the two be equal?",
+            "What changes if there is preferred stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.roa-and-roe.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. earns net income of $80,000. Its total assets were $900,000 at the start of the year and $1,100,000 at the end. Its equity was $350,000 and $450,000.\n\nAverage total assets are $1,000,000, and average equity is $400,000:\n\n- ROA: $80,000 ÷ $1,000,000 = **8%**\n- ROE: $80,000 ÷ $400,000 = **20%**\n\nThe owners supplied 40% of the assets and received all of the profit, so their return is 2.5 times the return on the assets. That 2.5 is Bear's equity multiplier.",
+          "followups": [
+            "What would ROE be with no debt?",
+            "What if I used ending balances instead?",
+            "How would a loss change both ratios?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.roa-and-roe.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Look at the two together and you can tell skill from borrowing. If return on equity climbs from 15% to 20% while return on assets stays at 8%, the managers didn't get better at running the business. They used more debt.\n\nAn investor who sees only the 20% may pay more for shares that have just become riskier. Averages matter here as well: a company that sold a large block of stock in December would look like a poor earner if a full year's income were divided by equity it had held for a few days.",
+          "followups": [
+            "How does the DuPont model separate these effects?",
+            "What does interest expense do to ROA?",
+            "What counts as total equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.roa-and-roe.card-plain": 1,
+        "far-financial-ratio-analysis.roa-and-roe.card-example": 1,
+        "far-financial-ratio-analysis.roa-and-roe.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.return-on-common-equity",
+      "hash": "8d066fc53b4d",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.return-on-common-equity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This company has two kinds of owners. The preferred stockholders get a fixed amount, $30,000, and that's the end of it. Whatever is left belongs to the common stockholders.\n\nSo to see what the common stockholders earn, look only at their share: the $200,000 left after the preferred dividend, on the $1,000,000 that is really theirs. The $50,000 paid to them as common dividends isn't a cost to them. It is part of their own return, paid in cash instead of kept in the business.",
+          "followups": [
+            "Why is this higher than plain ROE here?",
+            "How is basic EPS similar?",
+            "What if the company paid no common dividends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.return-on-common-equity.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Income for the common stockholders.** Take out what goes to preferred: $230,000 - $30,000 = $200,000.\n2. **Equity of the common stockholders.** Take out the preferred stock: $1,500,000 - $500,000 = $1,000,000.\n3. **Divide.** $200,000 ÷ $1,000,000 = **20%**.\n\nThe tempting slip is to subtract the common dividends too, which gives $150,000 and 15%. The other is to fix only one half of the fraction. $200,000 ÷ $1,500,000 is about 13.3%, which charges the common stockholders for the preferred dividend and also counts the preferred stock against them.",
+          "followups": [
+            "What is ordinary ROE for this company?",
+            "What return do the preferred stockholders earn?",
+            "Why is average equity used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.return-on-common-equity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone thinking of buying the common stock wants to know what common stock earns. Plain return on equity mixes in the preferred holders, who get $30,000 on $500,000, only 6%. That drags the figure down to about 15%, when the common stockholders are really earning 20%.\n\nIt can work the other way. In a weak year the preferred dividend still comes first, so the common return falls faster than plain return on equity shows. A buyer of common shares who misses that thinks the risk is shared equally. It isn't.",
+          "followups": [
+            "Does preferred stock work like debt here?",
+            "How do preferred dividends affect EPS?",
+            "When do both measures give the same answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.return-on-common-equity.card-plain": 1,
+        "far-financial-ratio-analysis.return-on-common-equity.card-steps": 1,
+        "far-financial-ratio-analysis.return-on-common-equity.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.dupont-components",
+      "hash": "247c8b7ba274",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.dupont-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are three ways to earn more for the owners. Keep more of every sales dollar. Get more sales out of the same assets. Or run the business on more borrowed money, so that the owners put in less.\n\nThe DuPont model gives each its own number and multiplies them. When return on equity changes, you can see which of the three moved. It is like finding out why a trip took longer: was it the distance, the speed, or the stops?",
+          "followups": [
+            "Why do the three multiply to ROE?",
+            "Which of the three is the riskiest way to grow?",
+            "What do margin and turnover give on their own?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.dupont-components.card-example.v1",
+          "preset": "card-example",
+          "text": "Two companies each earn 18% on equity:\n\n| | Margin | Turnover | Multiplier | ROE |\n|---|--:|--:|--:|--:|\n| Grizzly Inc., a grocer | 2% | 3.0 | 3.0 | **18%** |\n| Panda Industries, a furniture designer | 12% | 1.0 | 1.5 | **18%** |\n\nGrizzly earns pennies on each sale, but it sells a lot from few assets and borrows heavily. Panda earns a rich margin, turns its assets over slowly, and carries little debt. If interest rates rise, or sales dip for a few months, Grizzly's owners have far more to lose.",
+          "followups": [
+            "What is each company's return on assets?",
+            "What would raise Panda's ROE?",
+            "How much debt does Grizzly have per equity dollar?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.dupont-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A rising return on equity gets managers praised and stock prices lifted, so it matters where the rise came from. If a company borrows to buy back its shares, equity shrinks and the return goes up, although it sells nothing more and keeps no more of each sale.\n\nAn investor who sees only 12% become 18% might call that a turnaround. The three pieces show the same margin, the same turnover, and a larger multiplier: more debt, more interest to pay, and less protection if next year goes badly.",
+          "followups": [
+            "Can higher debt lower the profit margin?",
+            "How do I compute each of the three?",
+            "Which balances in the model are averages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.dupont-components.card-plain": 1,
+        "far-financial-ratio-analysis.dupont-components.card-example": 1,
+        "far-financial-ratio-analysis.dupont-components.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.dupont-computation",
+      "hash": "03cf90ba8b2e",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.dupont-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each piece tells part of the story. The company keeps 5 cents from each dollar of sales. Each dollar of assets brings in $2 of sales. So each dollar of assets earns 10 cents.\n\nBut the owners paid for only 40% of those assets. Every dollar of theirs is working alongside $1.50 of other people's money, so it earns the 10 cents two and a half times over: 25 cents. More than half of that comes from using debt, not from the business itself.",
+          "followups": [
+            "What would ROE be with no debt?",
+            "Which component looks strongest here?",
+            "What if the margin rose to 6%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.dupont-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Profit from each sales dollar.** $60,000 ÷ $1,200,000 = 5%.\n2. **Sales from each asset dollar.** $1,200,000 ÷ $600,000 = 2.0.\n3. **Assets for each equity dollar.** $600,000 ÷ $240,000 = 2.5.\n4. **Multiply.** 5% × 2.0 = 10%, which is return on assets, and 10% × 2.5 = **25%**.\n5. **Check it directly.** $60,000 ÷ $240,000 = 25%.\n\nThe slip is turning a fraction upside down, usually the last one. Equity over assets is 0.4, which gives a return of 4%. The check in step 5 catches that at once, because net sales and average assets cancel out.",
+          "followups": [
+            "What if average equity were $300,000?",
+            "What would happen if sales rose with no new assets?",
+            "Why must the denominators be averages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.dupont-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A return of 25% sounds superb. Broken down, it is a modest 5% margin, a decent turnover, and a good deal of leverage. An investor who knows that will ask what happens if the margin slips to 3%: the return becomes 3% × 2.0 × 2.5 = 15%, a fall of 10 points from a slip of 2.\n\nIt also tells managers where to push. Raising turnover from 2.0 to 2.4 would lift the return to 30% without a dollar of new debt.",
+          "followups": [
+            "How could the company raise its turnover?",
+            "Is a multiplier of 2.5 high?",
+            "What is the debt-to-equity ratio here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.dupont-computation.card-plain": 1,
+        "far-financial-ratio-analysis.dupont-computation.card-steps": 1,
+        "far-financial-ratio-analysis.dupont-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.ebitda",
+      "hash": "7919a46a6f2f",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.ebitda.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Net income has had many things taken out of it. Some depend on how the company is financed (interest), some on where it pays tax, and some are costs of things bought years ago (depreciation and amortization).\n\nEBITDA puts all four back, to show roughly what the operations themselves bring in before any of that. It lets you compare two businesses with different debts, tax bills, and ages of equipment. It is only a rough picture of cash, and companies define it for themselves, since GAAP doesn't.",
+          "followups": [
+            "How is EBITDA different from operating cash flow?",
+            "What is debt-to-EBITDA used for?",
+            "How does a lease affect EBITDA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.ebitda.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Undo financing and taxes.** Add interest and income taxes back to net income: $90,000 + $20,000 + $30,000 = $140,000. That is EBIT.\n2. **Undo the noncash charges.** Add depreciation and amortization: $140,000 + $35,000 = **$175,000**.\n\nKnow where you are starting. If a problem gives EBIT, add only depreciation and amortization, because interest and taxes are already in it. Adding them again would give $225,000 here. And start from *net* income only after checking that all four items were really deducted in reaching it.",
+          "followups": [
+            "What is times interest earned here?",
+            "What would debt-to-EBITDA be with $350,000 of debt?",
+            "Why is depreciation called a noncash charge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.ebitda.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lenders and buyers of businesses use EBITDA to compare companies and set prices, so a number inflated by $10,000 can add several times that to what a buyer pays.\n\nIts weak spot is what it leaves out. A trucking company with $175,000 of EBITDA still has to replace its trucks, pay its interest, and pay its taxes. Someone who treats the whole $175,000 as money to spend may lend more than the company can ever repay. The $35,000 of depreciation isn't a cash cost this year, but the trucks are wearing out all the same.",
+          "followups": [
+            "Why isn't EBITDA a GAAP measure?",
+            "Why does an operating lease lower EBITDA?",
+            "What ratio uses EBIT instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.ebitda.card-plain": 1,
+        "far-financial-ratio-analysis.ebitda.card-steps": 1,
+        "far-financial-ratio-analysis.ebitda.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.debt-to-ebitda",
+      "hash": "dd44755b12ed",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.debt-to-ebitda.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If the company put every dollar of its operating earnings toward its loans, how long would it take to clear them? Here, two years.\n\nOnly borrowed money counts: bank loans, notes, and bonds, including the piece due this year. What the company owes suppliers is left out, because that is part of daily business, paid and replaced every few weeks. It is a rough yardstick, since real earnings also have to cover interest, taxes, and new equipment.",
+          "followups": [
+            "How does this differ from debt-to-assets?",
+            "What level do lenders usually allow?",
+            "Is EBITDA the same as cash available for debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.debt-to-ebitda.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Gather the borrowed money.** The long-term debt and the part of it due within a year: $350,000 + $50,000 = $400,000.\n2. **Leave out operating debts.** The $60,000 of accounts payable isn't borrowing.\n3. **Divide by EBITDA.** $400,000 ÷ $200,000 = **2.0**.\n\nIncluding the payables gives $460,000 ÷ $200,000 = 2.3. Forgetting the current portion gives $350,000 ÷ $200,000 = 1.75. The second slip is the easier one to make, because the $50,000 sits among the current liabilities, away from the rest of the loan.",
+          "followups": [
+            "What if EBITDA fell to $160,000?",
+            "What if a question gives net income instead of EBITDA?",
+            "Is year-end or average debt used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.debt-to-ebitda.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can break this limit without borrowing a cent. Suppose that its loan agreement caps the ratio at 3.0. With $400,000 of debt and $200,000 of EBITDA it has room. If a bad year cuts EBITDA to $130,000, the ratio jumps to about 3.1, and the bank may demand its money at the worst moment.\n\nLeaving out the current portion hides how close that point is. Managers would report 1.75, plan a new loan on the strength of it, and find out too late that the bank counts the full $400,000.",
+          "followups": [
+            "Does the loan agreement's own definition of EBITDA matter?",
+            "How is EBITDA computed from net income?",
+            "What could the company do to lower the ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.debt-to-ebitda.card-plain": 1,
+        "far-financial-ratio-analysis.debt-to-ebitda.card-steps": 1,
+        "far-financial-ratio-analysis.debt-to-ebitda.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.price-earnings-ratio",
+      "hash": "8ab6db2c246d",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.price-earnings-ratio.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The ratio is a price tag: how many dollars do investors pay for each dollar of yearly profit?\n\nAt a P/E of 10, they pay $10 for $1 of this year's earnings. At 40, they pay $40 for the same dollar. Nobody does that for this year's profit alone. They expect that dollar to become two or three. So the ratio tells you less about the company today than about what people think it will become, and people can be wrong.",
+          "followups": [
+            "What if the company has a loss?",
+            "How does P/E connect to the dividend yield?",
+            "How is earnings per share computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.price-earnings-ratio.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s stock trades at $48 and its EPS is $3.00. Cub Co.'s stock trades at $45 and its EPS is $1.50.\n\n- Polar: $48 ÷ $3.00 = **16**\n- Cub: $45 ÷ $1.50 = **30**\n\nCub's share costs $3 less, yet it is the more expensive stock. Investors pay almost twice as much for a dollar of its earnings, most likely because they expect Cub to grow faster. If that growth doesn't come, its price has much further to fall.",
+          "followups": [
+            "What price would Cub have at a P/E of 16?",
+            "Does a low P/E mean a bargain?",
+            "Which EPS figure goes in the ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.price-earnings-ratio.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Share price alone says nothing about value. A $20 stock that earns 20 cents a share costs 100 times its earnings, and a $200 stock that earns $20 costs 10 times. A beginner who buys the first because it is \"cheaper\" has it backward.\n\nThe bottom half can mislead as well. If a one-time write-down cuts this year's EPS in half, the P/E doubles with no change in what anyone expects. An investor would see enthusiasm where there is only a bad year, so look at what is inside the earnings first.",
+          "followups": [
+            "Why are preferred dividends taken out of EPS?",
+            "What other measures use the market price?",
+            "Can P/E be compared across industries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.price-earnings-ratio.card-plain": 1,
+        "far-financial-ratio-analysis.price-earnings-ratio.card-example": 1,
+        "far-financial-ratio-analysis.price-earnings-ratio.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.payout-vs-yield",
+      "hash": "370527800aa3",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.payout-vs-yield.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The same $2 dividend answers two different questions. The company's question is: how much of our profit did we give away? It earned $5 a share and paid $2, so 40%. The rest stayed in the business.\n\nThe investor's question is: what does my money earn me in cash? A share costs $50 and pays $2 a year, so 4%, much like the interest rate on a savings account. The first depends on what the company earned, the second on what the share costs today.",
+          "followups": [
+            "What happened to the other 60% of earnings?",
+            "What happens to the yield if the price falls?",
+            "How does P/E link the two?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.payout-vs-yield.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Payout ratio: dividend over earnings.** $2.00 ÷ $5.00 = **40%**.\n2. **Dividend yield: dividend over price.** $2.00 ÷ $50 = **4%**.\n3. **Check one against the other.** The P/E ratio is $50 ÷ $5.00 = 10, and 40% ÷ 10 = 4%.\n\nThe slip is swapping the denominators. A quick test helps: the payout ratio is about the company's own profit, so it needs no stock price at all. If the price dropped to $40 tomorrow, the payout would still be 40%, and the yield would be 5%.",
+          "followups": [
+            "What share of earnings does the company retain?",
+            "What if EPS fell to $1.60 with the same dividend?",
+            "Which price is used if several are given?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.payout-vs-yield.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A high yield can be a trap. If the price falls from $50 to $20 because the business is in trouble, the yield jumps to 10% although the dividend hasn't changed. Someone buying for income sees a bargain just before the dividend is cut.\n\nThe payout ratio gives the warning. If earnings have dropped to $1.80 a share and the dividend is still $2.00, the payout is 111%: the company is paying out more than it earns, and that can't last. Mix up the two ratios and the warning is lost.",
+          "followups": [
+            "Why do growing companies often pay little?",
+            "What payout is normal for a mature company?",
+            "Do preferred dividends enter these ratios?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.payout-vs-yield.card-plain": 1,
+        "far-financial-ratio-analysis.payout-vs-yield.card-steps": 1,
+        "far-financial-ratio-analysis.payout-vs-yield.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.new-lease-effect",
+      "hash": "6c4b2c3363d6",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.new-lease-effect.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Signing a five-year lease means promising years of payments, so the promise goes on the balance sheet as a debt, with the right to use the space beside it as an asset. Both sides grow by the same amount. When you owe half of what you have, adding equal amounts to each pushes the share you owe higher.\n\nThe current ratio suffers for another reason. Next year's payments are partly a short-term debt, but the right to the space is a long-term asset. So the bottom of that ratio grows and the top doesn't.",
+          "followups": [
+            "Does working capital change too?",
+            "Which leases stay off the balance sheet?",
+            "How does lease type affect EBITDA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.new-lease-effect.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has total assets of $800,000 and total liabilities of $400,000. Current assets are $300,000 and current liabilities $200,000.\n\nIt signs a five-year lease with a right-of-use asset and a lease liability of $200,000 each, $40,000 of it due within a year.\n\n- Debt-to-assets: $600,000 ÷ $1,000,000 = **0.60**, up from 0.50\n- Current ratio: $300,000 ÷ $240,000 = **1.25**, down from 1.5\n\nKodiak hasn't paid anything yet, and its business is the same as yesterday. The signature alone moved both ratios.",
+          "followups": [
+            "What happens to Kodiak's debt-to-equity ratio?",
+            "Would a finance lease give different numbers here?",
+            "How do the ratios change as the lease is paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.new-lease-effect.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A store chain that opens three rented locations may think that it hasn't borrowed anything. Its lender's formulas may disagree. If the loan agreement caps debt-to-assets at 0.55, one lease can carry the company past it, and the bank could then demand repayment of a loan the company never missed a payment on.\n\nThe time to work this out is before signing. A manager who knows the effect can ask the bank for room first, or sign for a shorter term, which means a smaller liability.",
+          "followups": [
+            "Is a 12-month lease treated the same way?",
+            "Which other ratios do loan agreements use?",
+            "How does the lease affect net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.new-lease-effect.card-plain": 1,
+        "far-financial-ratio-analysis.new-lease-effect.card-example": 1,
+        "far-financial-ratio-analysis.new-lease-effect.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.variance-direction",
+      "hash": "a54d14c67716",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.variance-direction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Forget \"over\" and \"under\" for a moment and ask one question: did this push profit up or down compared with the plan?\n\nSelling more than planned pushes profit up. So does spending less. Those are favorable, even though one is above budget and the other below. The words describe only the direction of profit. Spending less on repairs is \"favorable\" today, and it may mean a broken machine next month.",
+          "followups": [
+            "Is the income variance the sum of the others?",
+            "What can cause a favorable cost variance?",
+            "How can a poor budget mislead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.variance-direction.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries compares one month with its budget:\n\n| | Budget | Actual | Variance |\n|---|--:|--:|---|\n| Revenue | $90,000 | $84,000 | $6,000 unfavorable |\n| Advertising | $20,000 | $14,000 | $6,000 favorable |\n\nBoth actual amounts are *below* budget, yet one is bad for income and one is good. Together they cancel, so income is exactly on plan. The picture underneath is less comforting: Panda may have sold less *because* it advertised less.",
+          "followups": [
+            "Why is it risky to net these two?",
+            "What would Panda look at next?",
+            "What if advertising had been $25,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.variance-direction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Managers are often rewarded for favorable variances. If the word is taken to mean \"good\", a manager can earn a bonus by skipping maintenance, training, or safety checks, and the bill comes later, usually to someone else.\n\nA label in the wrong direction does harm at once. Report a $40,000 cost overrun as favorable because the number is positive, and the owner believes that costs are under control. The next budget is then built on that belief, and the overspending goes on.",
+          "followups": [
+            "What makes a budget unrealistic?",
+            "How do sales volume changes affect cost variances?",
+            "What can one period's variance not tell me?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.variance-direction.card-plain": 1,
+        "far-financial-ratio-analysis.variance-direction.card-example": 1,
+        "far-financial-ratio-analysis.variance-direction.card-matters": 1
+      }
+    },
+    {
+      "question": "far-financial-ratio-analysis.variance-computation",
+      "hash": "24d7d78c90f0",
+      "answers": [
+        {
+          "id": "far-financial-ratio-analysis.variance-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company sold more than it planned, which is good news of $30,000. But it also spent $40,000 more than it planned. The extra spending ate all of the extra sales and $10,000 more, so profit ended up $10,000 short.\n\nThat is the whole idea: line up plan and result, item by item, and see which way each one pushed profit. Here a better sales year turned into a worse profit year, and the costs are where to look for the reason.",
+          "followups": [
+            "Could the extra costs come from the extra sales?",
+            "Would a favorable cost variance be shown as positive?",
+            "What should the company examine first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.variance-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Revenue.** $430,000 - $400,000 = $30,000 more than planned. More revenue raises income: **favorable**.\n2. **Costs.** $360,000 - $320,000 = $40,000 more than planned. More cost lowers income: **unfavorable**.\n3. **Operating income.** Budget: $400,000 - $320,000 = $80,000. Actual: $430,000 - $360,000 = $70,000. Income is **$10,000 unfavorable**.\n4. **Tie them together.** $30,000 favorable less $40,000 unfavorable is $10,000 unfavorable.\n\nThe slip is adding the two because both actual amounts are over budget, which gives $70,000. They push income in opposite directions, so they offset.",
+          "followups": [
+            "What if costs had come in at $310,000?",
+            "What percentage over budget were the costs?",
+            "How would this look split into more cost lines?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-financial-ratio-analysis.variance-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Seen alone, the revenue line calls for a celebration. Sales beat the plan by 7.5%. But costs ran 12.5% over, so each extra dollar of sales came with $1.33 of extra cost. If those costs came with the extra sales, chasing even more of them would lower income further.\n\nThe single income figure would mislead in another way. A $10,000 shortfall sounds small. It hides a $40,000 overrun that needs an explanation: higher prices from suppliers, overtime, or waste.",
+          "followups": [
+            "When is a variance large enough to investigate?",
+            "Can offsetting variances hide problems?",
+            "Does the variance explain why costs rose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-financial-ratio-analysis.variance-computation.card-plain": 1,
+        "far-financial-ratio-analysis.variance-computation.card-steps": 1,
+        "far-financial-ratio-analysis.variance-computation.card-matters": 1
+      }
+    }
+  ]
+}

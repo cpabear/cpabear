@@ -1,5 +1,6 @@
 ---
 uid: reg-limited-partnership
+description: "Limited partnerships: general and limited partners, loss limits, and distributions. Free REG chapter with practice questions."
 ---
 
 # Limited Partnership

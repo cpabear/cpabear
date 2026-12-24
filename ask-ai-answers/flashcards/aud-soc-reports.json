@@ -1,0 +1,1274 @@
+{
+  "chapter": "aud-soc-reports",
+  "cards": [
+    {
+      "question": "aud-soc-reports.four-parties",
+      "hash": "ff6f2572c3a6",
+      "answers": [
+        {
+          "id": "aud-soc-reports.four-parties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two businesses are involved, and each has its own accountant. One business buys a service, so it is the \"user\". The other sells it, so it is the \"service\" one. Each auditor then takes the name of the business whose side it is on.\n\nSo start with who is buying. The company that hands its payroll to someone else uses the service, and the CPA auditing that company is the user auditor. The outfit that runs the payroll provides the service, and the CPA who examines its controls is the service auditor. The two CPAs seldom work together. What passes between them is a report.",
+          "followups": [
+            "Who hires the service auditor?",
+            "Which of the four writes the system description?",
+            "Whose controls does a SOC report describe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.four-parties.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. sells ski gear and has a custodian, Kodiak Trust, hold its investments and price them each month. Polar's financial statements are audited by Honeycomb LLP. Kodiak Trust hires Hollow LLP to examine and report on its controls.\n\n- Polar Inc. is the **user entity**.\n- Kodiak Trust is the **service organization**.\n- Honeycomb LLP is the **user auditor**.\n- Hollow LLP is the **service auditor**.\n\nHoneycomb reads Hollow's report when it plans the investment work, but it signs the opinion on Polar alone. Kodiak Trust may have its own year-end audit too, and that is a separate matter from the report on its controls.",
+          "followups": [
+            "How many user entities can one custodian have?",
+            "Does Honeycomb have to visit Kodiak Trust?",
+            "What does Hollow LLP give an opinion on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.four-parties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each name carries duties, so mixing them up assigns work to the wrong party. If the user auditor assumes that the service auditor has checked Polar's own reconciliations, nobody has: the service auditor looked only at the provider. If the company believes that the provider's CPA watches over its payroll, it may stop reviewing the register.\n\nThe error then falls in the space between them. A payroll file with ghost employees goes in, is processed perfectly, and comes out as a wrong expense. The user auditor answers for the opinion on those statements, and \"the other firm looked at it\" is no defense.",
+          "followups": [
+            "What must the user entity do itself?",
+            "Who tests the user entity's controls?",
+            "Can the user auditor share responsibility with the service auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.four-parties.card-plain": 1,
+        "aud-soc-reports.four-parties.card-example": 1,
+        "aud-soc-reports.four-parties.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.degree-of-interaction",
+      "hash": "b4be7026f69f",
+      "answers": [
+        {
+          "id": "aud-soc-reports.degree-of-interaction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is whether the customer is in a position to catch the provider's mistakes.\n\nWith payroll, the company knows who works there, sets the pay rates, and can compare the register that comes back with what it sent. If the processor slips, someone can notice. That is high interaction.\n\nA manager with full discretion decides what to buy and sell, then reports what it did. The client had no part in the decision and may have no other record to compare. If the manager's statement is wrong, the client has little to check it against. That is low interaction, so any protection has to come from the manager's own controls.",
+          "followups": [
+            "Can a client choose to raise the degree of interaction?",
+            "Does low interaction always require a Type 2 report?",
+            "How does this affect what the user auditor tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.degree-of-interaction.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. outsources two things. A billing company prints invoices from shipping data that Grizzly approves each day, and Grizzly compares the invoice total with its own shipping log. An investment manager trades Grizzly's $8 million bond portfolio as it sees fit, and its monthly statement is Grizzly's only record.\n\nFor billing, interaction is **high**. The auditor may be able to test Grizzly's daily comparison and rely on that.\n\nFor the bonds, it is **low**. Grizzly has nothing of its own to test, so the auditor turns to the manager's SOC 1 report for evidence about the controls over trades and pricing.",
+          "followups": [
+            "What if Grizzly stopped comparing the invoice totals?",
+            "What substantive evidence could support the bonds?",
+            "Which assertions does the manager's report address?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.degree-of-interaction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The answer decides where the audit effort goes. An auditor who treats a discretionary manager like a payroll processor will test the client's review of the monthly statement and feel covered. That review only shows that someone read the manager's own figures. Trades that never happened, or prices set too high, would pass straight through.\n\nThe opposite mistake costs money rather than safety: the auditor digs through a payroll processor's controls when a well-run client review of the register would have given good evidence. The client pays for the extra hours in its fee.",
+          "followups": [
+            "What makes a client's review of payroll effective?",
+            "Where does a cloud accounting platform fall?",
+            "When is an institution outside these requirements entirely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.degree-of-interaction.card-plain": 1,
+        "aud-soc-reports.degree-of-interaction.card-example": 1,
+        "aud-soc-reports.degree-of-interaction.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.bank-clearing-checks",
+      "hash": "76d34f355039",
+      "answers": [
+        {
+          "id": "aud-soc-reports.bank-clearing-checks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You write a check, and the bank pays it. The bank made no decision and keeps no books for you: you ordered that exact payment and wrote it in your own books. If the bank gets it wrong, your reconciliation shows it at month-end.\n\nA service organization is different because it does part of your bookkeeping or decides things for you. The bank does neither here. It simply carries out orders, one at a time, in an account that is yours. So the auditor does not need a report on the bank's controls and audits cash in the ordinary way.",
+          "followups": [
+            "When would a bank be a service organization?",
+            "Does a broker executing ordered trades count?",
+            "Why do the company's own records matter here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.bank-clearing-checks.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. uses one bank for two things. Its checking account pays the checks and transfers that Cub's treasurer approves, and Cub records each one. The bank's trust department also manages $3 million of Cub's bonds, buying and selling at its own discretion.\n\nFor the checking account, the bank is **not** a service organization. The auditor confirms the December 31 balance and tests the reconciliation.\n\nFor the bonds, it **is** one. The trust department starts the transactions and Cub's records come from its statements, so the auditor looks for a SOC 1 report. The label follows the service, not the name on the building.",
+          "followups": [
+            "Would one report cover both bank departments?",
+            "What does the auditor test in the reconciliation?",
+            "What if Cub ordered each bond trade itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.bank-clearing-checks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nearly every company has a bank account. If each bank counted as a service organization, every audit would need evidence about the inner workings of a bank, for a risk that a confirmation and a reconciliation already cover. The line keeps effort where the client truly depends on someone else's controls.\n\nStretching the exception is the dangerous side. An auditor who hears \"it is only a bank\" and stops there may miss that the bank's trust arm runs the company's portfolio or pension assets. A confirmation of the cash balance says nothing about whether those trades and prices are right.",
+          "followups": [
+            "What controls over cash sit at the company?",
+            "How is interaction measured for a custodian?",
+            "What makes a provider's service significant to the audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.bank-clearing-checks.card-plain": 1,
+        "aud-soc-reports.bank-clearing-checks.card-example": 1,
+        "aud-soc-reports.bank-clearing-checks.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.soc-1-subject",
+      "hash": "dc39e73a27a7",
+      "answers": [
+        {
+          "id": "aud-soc-reports.soc-1-subject.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A payroll company may serve thousands of businesses, and its work ends up in all of their financial statements. Each of those businesses has an auditor who wants to know the same thing: can the numbers this company sends back be relied on? Rather than let every auditor visit, the provider hires one CPA to examine the controls and shares the result.\n\nThat is a SOC 1 report. It sticks to controls that could make a customer's financial statements wrong. The provider's cafeteria, marketing, and even much of its cybersecurity are outside it. And because it takes some background to read, it goes only to the provider, its customers, and their auditors.",
+          "followups": [
+            "What is a control objective in a SOC 1?",
+            "Why can't a potential customer simply be given one?",
+            "Does a SOC 1 cover the provider's own statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.soc-1-subject.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sends its customer orders to a fulfillment company that ships the goods and keeps the inventory records. Koala's inventory balance, $4 million, comes from those records.\n\nThe fulfillment company's SOC 1 report includes objectives such as \"controls provide reasonable assurance that inventory receipts and shipments are recorded completely and accurately\". Those tie to assertions Koala's auditor cares about: completeness and accuracy of inventory and sales.\n\nThe report leaves out the company's delivery speed and its call center. Those matter to Koala as a customer, but a slow truck does not misstate Koala's balance sheet.",
+          "followups": [
+            "Which assertion does a pricing control address?",
+            "What if the report omits an objective Koala needs?",
+            "Would late deliveries ever affect cutoff?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.soc-1-subject.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When a company hands its loan servicing or payroll to someone else, the risk of a wrong number leaves the building, but the company's statements still carry it. Without a report built for financial reporting, the user auditor would have to visit the provider or rely on the provider's word.\n\nA general comfort letter about \"strong controls\" would not help either. A lender reading the client's statements needs to know that interest income of $2 million was calculated properly, and only controls over that calculation speak to it. SOC 1 exists to answer that one question once, for every customer's auditor.",
+          "followups": [
+            "Who decides which control objectives are included?",
+            "What standard does the service auditor follow for SOC 1?",
+            "How does the user auditor match objectives to assertions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.soc-1-subject.card-plain": 1,
+        "aud-soc-reports.soc-1-subject.card-example": 1,
+        "aud-soc-reports.soc-1-subject.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.soc-2-categories",
+      "hash": "47247f9040f0",
+      "answers": [
+        {
+          "id": "aud-soc-reports.soc-2-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine renting a storage unit. You care that nobody breaks in, that you can get in when you need to, that things put away come back as they were, that the owner does not tell others what you keep there, and that your personal details are handled properly. Those five worries match the five categories: security, availability, processing integrity, confidentiality, and privacy.\n\nBreak-ins come first because the others lean on it. If strangers can get into a system, nothing in it is dependable, private, or sure to be there. So security is always examined, and a provider adds the others when its promises to customers make them relevant.",
+          "followups": [
+            "How do confidentiality and privacy differ?",
+            "Who picks which optional categories to include?",
+            "What are the Trust Services Criteria?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.soc-2-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is choosing a provider to back up its design files. The provider's SOC 2 report covers **security** and **availability** only.\n\nThat suits part of what Panda needs: someone examined the controls that keep intruders out and the controls that keep the service running. But Panda's files include secret product designs, and the report does not cover **confidentiality**. Nothing in it says whether controls limit who inside the provider can see or share those files.\n\nPanda should ask about that before signing. A SOC 2 report speaks only to the categories it names, so its cover page is worth reading first.",
+          "followups": [
+            "Would privacy matter for product design files?",
+            "What if security controls had deviations?",
+            "Is a two-category SOC 2 report incomplete?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.soc-2-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A customer that sees \"SOC 2\" on a sales page may assume that everything was examined. It was not. A hospital that stores patient records with a provider whose report covers security and availability has no evidence about how personal information is collected, used, or destroyed. If records are misused, the hospital faces the patients and the regulators.\n\nNaming the categories lets the provider pay only for what is relevant and lets the customer see the holes. The CPA is protected too, since the opinion covers the categories listed and no more.",
+          "followups": [
+            "How does a customer find which categories are covered?",
+            "When is processing integrity relevant?",
+            "Does a SOC 3 use the same categories?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.soc-2-categories.card-plain": 1,
+        "aud-soc-reports.soc-2-categories.card-example": 1,
+        "aud-soc-reports.soc-2-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.soc-2-vs-soc-3",
+      "hash": "6f878e8b6496",
+      "answers": [
+        {
+          "id": "aud-soc-reports.soc-2-vs-soc-3.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both reports come from the same kind of examination, with the same yardstick. The difference is who the reader is expected to be.\n\nSOC 2 is the full version: how the system works, each control tested, what the tests found. Someone who knows the system can use that. Someone who does not could misread it, and a stranger with bad intentions could learn where to push. So it goes to named kinds of readers who understand it.\n\nSOC 3 is the short version. It gives the conclusion without the inner detail, which makes it safe to show anybody, including on a home page.",
+          "followups": [
+            "Does a SOC 3 examination involve less testing?",
+            "Who counts as a knowledgeable specified party?",
+            "Is a SOC 1 report ever for general use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.soc-2-vs-soc-3.card-example.v1",
+          "preset": "card-example",
+          "text": "A cloud storage provider has both reports. Bear Co.'s security manager is deciding whether to renew the contract, signs a nondisclosure agreement, and gets the **SOC 2**. It shows that 2 of 25 former employees kept access for several days after they left. Bear asks what was done about it.\n\nThe same week, a visitor to the provider's website clicks a seal and reads the **SOC 3**. It says that the controls met the criteria, in a few pages. The visitor learns nothing about the two late removals.\n\nBoth are true. Only one lets the reader ask a good follow-up question.",
+          "followups": [
+            "Could the opinion be clean with those two exceptions?",
+            "Can Bear pass the SOC 2 to its own customers?",
+            "Which report would help Bear's financial statement auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.soc-2-vs-soc-3.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that accepts a SOC 3 when it needed a SOC 2 has bought on a headline. It never sees the exceptions, the controls it is supposed to perform itself, or the parts of the system left out of the examination. The first it hears of them may be a breach of its customers' data.\n\nThe restriction protects in the other direction. A SOC 2 posted publicly hands attackers a map of the system, and general readers may take the listed exceptions for a failure, or the opinion for a promise. The provider and its CPA then deal with the fallout.",
+          "followups": [
+            "What makes a report restricted use?",
+            "What does a SOC 3 leave out exactly?",
+            "Can a SOC 3 support a financial statement audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.soc-2-vs-soc-3.card-plain": 1,
+        "aud-soc-reports.soc-2-vs-soc-3.card-example": 1,
+        "aud-soc-reports.soc-2-vs-soc-3.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.which-soc-report",
+      "hash": "072ac97a2ce0",
+      "answers": [
+        {
+          "id": "aud-soc-reports.which-soc-report.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what the reader is worried about, and how much the reader already knows.\n\nAn auditor worries that numbers in the client's statements are wrong. That is SOC 1. A customer worries about its data: could it be stolen, will the service be up? It wants detail and can handle it. That is SOC 2. The general public wants a quick sign that someone independent took a look, and should not get the detail. That is SOC 3.\n\nSo money questions lead to SOC 1, and system questions lead to 2 or 3, with the audience deciding which.",
+          "followups": [
+            "Can one provider have all three reports?",
+            "Which report would a regulator receive?",
+            "Do these reports also come as Type 1 and Type 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.which-soc-report.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Payroll gets three requests in one week.\n\n- Grizzly Inc.'s auditor wants evidence that withholdings are calculated correctly: **SOC 1**.\n- Koala Co. is about to send 900 employees' Social Security numbers and wants to know how they are protected: **SOC 2**.\n- The marketing team wants something to link from the home page: **SOC 3**.\n\nIf Honey sent its SOC 2 to Grizzly's auditor, the auditor would learn about passwords and backups but not whether pay was computed properly. If it put the SOC 1 on the home page, it would be releasing a restricted report.",
+          "followups": [
+            "Which SOC 2 categories would Koala want covered?",
+            "Would Grizzly's auditor want Type 1 or Type 2?",
+            "Who may read the SOC 1 report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.which-soc-report.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The wrong report can look perfectly official and still answer a question nobody asked. An audit file holding a clean SOC 2 seems complete until someone looks for evidence that loan interest or payroll was calculated correctly, and finds none. The auditor has then relied on controls it knows nothing about, and an error in the client's expense could sit in the statements a bank uses to set a credit line.\n\nFor a customer, a SOC 1 is just as poor a guide to data protection. A provider can process every paycheck correctly and still leave its database open.",
+          "followups": [
+            "What are control objectives in a SOC 1?",
+            "When could a SOC 2 still help an auditor?",
+            "What if the provider has no SOC 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.which-soc-report.card-plain": 1,
+        "aud-soc-reports.which-soc-report.card-example": 1,
+        "aud-soc-reports.which-soc-report.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.soc-2-as-substitute",
+      "hash": "064de18f31fd",
+      "answers": [
+        {
+          "id": "aud-soc-reports.soc-2-as-substitute.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A SOC 2 report tells you the vault is locked. The auditor needs to know that the money was counted correctly.\n\nA provider can have strong passwords, steady uptime, and good backups, and still calculate every client's payroll with last year's tax table. SOC 2 is written around system qualities such as security, so it never sets out to ask whether the amounts flowing into a customer's books are complete, accurate, and in the right period. That was not the question, so its answer cannot fill the hole.\n\nIt is still worth reading for background on how the provider guards its systems.",
+          "followups": [
+            "What about a SOC 2 covering processing integrity?",
+            "What IT information could the auditor take from it?",
+            "What if only a SOC 2 is available?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.soc-2-as-substitute.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. uses an online system that calculates its sales commissions, about $6 million a year. Polar's controller sends the auditor the vendor's SOC 2 Type 2 report, unmodified, covering security and availability.\n\nThe auditor learns that access to the system is limited and that changes to programs are approved. That is useful. But nothing in it speaks to whether commission rates match the contracts or whether every sale is picked up.\n\nSo the auditor asks for a SOC 1. The vendor has none. The auditor then recalculates commissions for a sample of employees from Polar's own sales records and signed rate sheets.",
+          "followups": [
+            "Could the auditor test controls at the vendor instead?",
+            "Which assertions does the recalculation address?",
+            "What if Polar kept no sales records of its own?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.soc-2-as-substitute.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The swap is tempting because the reports look alike: same firm letterhead, same \"Type 2\", same clean opinion. If the auditor accepts it, control risk is set low for payroll or loan balances with no evidence about how those amounts are produced, and substantive work is cut back on the strength of it.\n\nA calculation error that repeats every pay period then runs all year with nobody looking. When it surfaces, the company corrects its statements, employees or tax agencies are owed money, and the auditor's file shows a report that never addressed the risk.",
+          "followups": [
+            "How does control risk change the substantive work?",
+            "What are the alternatives when no SOC 1 exists?",
+            "Which standard governs each report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.soc-2-as-substitute.card-plain": 1,
+        "aud-soc-reports.soc-2-as-substitute.card-example": 1,
+        "aud-soc-reports.soc-2-as-substitute.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.type-1-vs-type-2",
+      "hash": "60bef85966b0",
+      "answers": [
+        {
+          "id": "aud-soc-reports.type-1-vs-type-2.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A Type 1 report is like looking over a fire drill plan on a given day: is it written down honestly, and would it work if people followed it? A Type 2 report also watches whether people followed it, month after month.\n\nSo Type 1 looks at a single date and stops at design. Type 2 covers a stretch of time, and the service auditor picks samples, tests them, and tells you what it found. You can judge a plan in one day. You can judge a habit only over a period, which is why the dates on the two reports look so different.",
+          "followups": [
+            "Which type is more useful for reducing control risk?",
+            "Why would a provider ever get a Type 1?",
+            "Does a Type 2 list every test performed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.type-1-vs-type-2.card-example.v1",
+          "preset": "card-example",
+          "text": "A payroll processor's control says that a supervisor approves every pay rate change before it is entered.\n\n- Its **Type 1** report, as of June 30, Year 2, says that the control is described fairly and would do the job if followed. The service auditor did not check whether supervisors approved anything over the year.\n- Its **Type 2** report, for January 1 through September 30, Year 2, says the same, and adds: 40 rate changes tested, 1 without approval.\n\nBear Co.'s auditor gets from the first a picture of how the process works. The second gives it evidence, including the one miss, to weigh.",
+          "followups": [
+            "Does one miss in 40 change the opinion?",
+            "What about October through December?",
+            "Can a Type 1 be used for planning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.type-1-vs-type-2.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A control can look excellent on paper and be ignored every Friday afternoon. An auditor who misses the word \"Type 1\" on the cover may take a well-designed control for a working one and trim its own testing. Payroll or loan income then goes into the statements with no one having checked that the approvals ever happened.\n\nThe difference also affects what companies pay for. A provider that offers only a Type 1 leaves each customer's auditor to find the missing evidence some other way, and those customers see the added work in their audit fees.",
+          "followups": [
+            "What other tests could replace a Type 2?",
+            "What makes a Type 2 period appropriate for my audit?",
+            "Do SOC 3 reports come in types?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.type-1-vs-type-2.card-plain": 1,
+        "aud-soc-reports.type-1-vs-type-2.card-example": 1,
+        "aud-soc-reports.type-1-vs-type-2.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.type-1-reliance",
+      "hash": "860334980165",
+      "answers": [
+        {
+          "id": "aud-soc-reports.type-1-reliance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Below the maximum\" is the auditor's way of saying: I have evidence that this control catches errors, so I will do less checking of the numbers. That evidence has to be about the control actually working.\n\nA Type 1 report shows a sensible plan on one day. Nobody pulled samples to see whether people followed it during the year. So the auditor knows what is supposed to happen and has nothing on what did happen.\n\nThat leaves two choices: find real evidence of operation, or assess control risk at the maximum and test the numbers harder.",
+          "followups": [
+            "What is the Type 1 report still good for?",
+            "What other tests of the controls are possible?",
+            "Must control risk be assessed below the maximum?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.type-1-reliance.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. outsources payroll of $12 million. Its processor supplies a SOC 1 **Type 1** report as of September 30, Year 2, with a clean opinion.\n\nKodiak's auditor uses it to learn how rate changes are entered and who approves them. It had planned to test only a handful of paychecks, counting on the processor's approvals. It cannot do that on this report.\n\nThe auditor finds that Kodiak's HR director compares every payroll register with approved rates, and tests that review for the year. Had Kodiak had no such control, the auditor would have sampled more paychecks and recalculated them.",
+          "followups": [
+            "Why does the client's own review count as evidence?",
+            "What if the report had been a Type 2?",
+            "Could the auditor test controls at the processor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.type-1-reliance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lowering control risk is a trade: the auditor gives up some direct checking in return for evidence that a control works. With a Type 1 report the auditor gives up the checking and receives nothing. If the processor stopped approving rate changes in March, no test anywhere in the audit would show it.\n\nThe misstatement could be large, since payroll errors repeat every pay period. The shareholders then hold statements with a wrong expense, and an inspector who opens the file finds reliance on controls that no one ever tested.",
+          "followups": [
+            "How does a Type 2 report describe its tests?",
+            "What happens to substantive testing at maximum control risk?",
+            "Does a clean Type 1 opinion mean controls worked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.type-1-reliance.card-plain": 1,
+        "aud-soc-reports.type-1-reliance.card-example": 1,
+        "aud-soc-reports.type-1-reliance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.using-soc-1-steps",
+      "hash": "231b0426bd77",
+      "answers": [
+        {
+          "id": "aud-soc-reports.using-soc-1-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Using someone else's report is like using a used car's inspection sheet. You ask what the car will be used for, whether the mechanic is any good, whether the sheet is about this car and recent enough, what the mechanic found, what may have happened since, and what upkeep was left to the owner.\n\nThe six steps are the same questions in that order. The first two decide whether the report is worth reading. The middle two look at what it says. The last two cover what it does not: the months after it ends and the controls the customer was supposed to perform.",
+          "followups": [
+            "What if the report fails at step 3?",
+            "How does step 5 differ for a long gap?",
+            "Which steps apply to a Type 1 report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.using-soc-1-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc., with a December 31 year-end, uses a loan servicer. Its auditor works through the servicer's Type 2 report:\n\n1. The servicer calculates interest on $30 million of loans, so it is significant.\n2. The service auditor is a licensed CPA firm, independent of the servicer.\n3. The objectives cover interest and payments, from January 1 through October 31.\n4. One relevant control had 2 deviations in 45 items, both explained.\n5. November and December are uncovered, so the auditor asks about changes.\n6. The report assumes that Grizzly reviews the delinquency list monthly. **Grizzly stopped in May.**\n\nFive steps went well. The sixth means more testing.",
+          "followups": [
+            "What testing would the sixth step lead to?",
+            "Do 2 deviations in 45 items matter?",
+            "What would a bridge letter say here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.using-soc-1-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The easy mistake with a SOC report is to stop early. The opinion is near the front, it says the controls worked, and the report goes in the file. Steps 3, 5, and 6 are where trouble hides: a report that ends in June, one that covers a different product, or one that assumes a reconciliation the client never does.\n\nAny of those leaves a hole in the evidence while the file looks complete. The user auditor signs the opinion alone, so an investor who loses money on misstated loan income will look to that firm, not to the author of the report.",
+          "followups": [
+            "Where in the report are the user's controls listed?",
+            "Who is responsible for finding the gap period?",
+            "Can a report cover the wrong service?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.using-soc-1-steps.card-plain": 1,
+        "aud-soc-reports.using-soc-1-steps.card-example": 1,
+        "aud-soc-reports.using-soc-1-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.evaluating-service-auditor",
+      "hash": "908a97039727",
+      "answers": [
+        {
+          "id": "aud-soc-reports.evaluating-service-auditor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before you act on an expert's letter, you want to know three things. Does this person know the field? Do they have a reason to be kind to the one paying them? And did they follow recognized rules, or make up their own?\n\nThe same goes here. The user auditor is about to rest part of its opinion on work it did not see, done by a firm it did not choose. It cannot redo the examination, so it judges the examiner. If the firm is capable, has no ties to the provider beyond the engagement, and worked under proper standards, its report is worth using.",
+          "followups": [
+            "How does the auditor check a firm's competence?",
+            "Must the service auditor be independent of Bear Co.?",
+            "What if the firm fails one of these checks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.evaluating-service-auditor.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s auditor receives a SOC 1 report on Koala's benefits administrator, signed by a firm it has never heard of.\n\nIt looks up the firm's license and finds it active, with experience in this kind of work. It reads that the examination followed the AICPA's attestation standards. Then a news item shows that one of the firm's partners owns 10% of the administrator.\n\nCompetence and standards pass. **Independence from the service organization** does not. The auditor does not rely on the report and looks for other evidence, such as having procedures performed at the administrator.",
+          "followups": [
+            "Would a partner's ownership of Koala stock matter here?",
+            "What if a foreign firm used different standards?",
+            "Who else could perform procedures at the administrator?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.evaluating-service-auditor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The provider picks and pays the service auditor, and the provider wants a clean report to show its customers. Most firms hold their ground. A weak or friendly one may not, and its report looks the same as anyone else's in the file.\n\nIf the user auditor never asks who signed it, a poor examination passes its errors to every customer at once. One processor's unchecked mistake could sit in the payroll expense of hundreds of companies, each with an auditor who relied on the same page. A few inquiries about the firm are cheap next to that.",
+          "followups": [
+            "Can the user auditor contact the service auditor?",
+            "Which standard covers a SOC 1 examination?",
+            "Does a well-known firm still need checking?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.evaluating-service-auditor.card-plain": 1,
+        "aud-soc-reports.evaluating-service-auditor.card-example": 1,
+        "aud-soc-reports.evaluating-service-auditor.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.modified-control-objective",
+      "hash": "1516096caf5f",
+      "answers": [
+        {
+          "id": "aud-soc-reports.modified-control-objective.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The provider's own examiner has said that, on this point, the controls did not do their job. If the user auditor was counting on that point, the plan has lost one of its legs.\n\nIt does not mean that the client's numbers are wrong, only that a safeguard the auditor hoped to lean on is not dependable. So the auditor looks for support closer to home. Perhaps the client checks the provider's output itself, and that check can be tested. If not, the auditor goes straight to the amounts and tests more of them.",
+          "followups": [
+            "What if the modified objective is irrelevant to my client?",
+            "Does this force a modified opinion on the client?",
+            "How is this different from a few deviations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.modified-control-objective.card-example.v1",
+          "preset": "card-example",
+          "text": "A payroll processor's SOC 1 Type 2 report is qualified on one objective: \"changes to pay rates are authorized\". Bear Co.'s auditor had planned to rely on that control for $9 million of wages.\n\nIt drops that plan. Bear's HR manager compares each payroll register with signed rate forms, so the auditor tests that comparison for a sample of pay periods. For two months when the manager was away, it traces 30 employees' rates to their signed forms.\n\nEverything agrees. Bear gets an unmodified opinion even though the processor did not: the evidence simply came from a different place.",
+          "followups": [
+            "What if the rates had not agreed?",
+            "Can the auditor still rely on the other objectives?",
+            "What if Bear did no comparison at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.modified-control-objective.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A qualified report is a warning about a specific control, given before the auditor signs. Ignoring it means keeping a reduced sample that was justified by a control now known to have failed. If unauthorized raises went through, the client's wages are overstated by real cash paid to the wrong people, and the audit was the last chance to notice that year.\n\nOverreacting has a cost too. One bad objective does not spoil the whole report, and testing everything at the client from scratch bills it for work the sound objectives already support.",
+          "followups": [
+            "Should management at the client act on this too?",
+            "How does control risk change for that assertion?",
+            "Where does the report describe the failed tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.modified-control-objective.card-plain": 1,
+        "aud-soc-reports.modified-control-objective.card-example": 1,
+        "aud-soc-reports.modified-control-objective.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.no-report-available",
+      "hash": "f1697486b7a3",
+      "answers": [
+        {
+          "id": "aud-soc-reports.no-report-available.card-plain.v1",
+          "preset": "card-plain",
+          "text": "No report does not mean no audit. It means that the evidence has to be fetched some other way.\n\nThe report was a convenience: one CPA did the looking so that dozens of others need not. Without it, someone has to look. The auditor can go in person, or send another firm that is closer or already there. Or it can leave the provider's controls alone and test the numbers from the client's side, using whatever the client keeps: contracts, time sheets, bank records. The last way works only if the client's own records are good enough.",
+          "followups": [
+            "What if the provider refuses to let anyone in?",
+            "Does the third way give evidence about controls?",
+            "What makes a SOC report unsuitable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.no-report-available.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. uses a small firm to run its rental billing, $2 million a year. The firm has never had a SOC examination.\n\nThe auditor could spend two days there watching how rents are billed, or ask a CPA firm in that city to do it. First it looks at what Cub has. Cub keeps every signed lease and all of its bank statements, so the auditor recalculates rent for 40 leases and compares the year's deposits with the expected total.\n\nThat gives enough evidence without a visit. Had Cub kept no leases, someone would have needed to go to the billing firm.",
+          "followups": [
+            "What does the recalculation say about completeness?",
+            "When would a visit be the better choice?",
+            "What happens if none of the three ways works?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.no-report-available.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two bad shortcuts beckon when there is no report. One is to accept the provider's own statement that its controls are fine. The other is to give up and limit the opinion when evidence was within reach. The first can let misstated billing or payroll into the client's statements. The second can put a client in breach of a loan agreement that calls for a clean opinion, for no good reason.\n\nKnowing the three routes early also saves money. An auditor who finds out in March that there is no report has little time left to arrange a visit.",
+          "followups": [
+            "When should the auditor ask about SOC reports?",
+            "What opinion follows if evidence cannot be obtained?",
+            "Can the client's own controls be tested instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.no-report-available.card-plain": 1,
+        "aud-soc-reports.no-report-available.card-example": 1,
+        "aud-soc-reports.no-report-available.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.asking-about-the-provider",
+      "hash": "afe6057a508f",
+      "answers": [
+        {
+          "id": "aud-soc-reports.asking-about-the-provider.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The client talks to its provider all year. The auditor does not. So if something went wrong over there, such as an employee stealing, a law broken, or a mistake that nobody fixed, the client may have had a phone call about it that the auditor will never hear of unless it asks.\n\nThe question is not about gossip. It is limited to the kinds of news that could change the client's own numbers or disclosures. One conversation can turn up something that a SOC report, written months earlier for many customers, says nothing about.",
+          "followups": [
+            "What if management says nothing was reported?",
+            "Should the auditor ask the provider directly too?",
+            "How does the auditor evaluate a reported matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.asking-about-the-provider.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Panda Industries asks its controller whether the payroll processor has reported any trouble. The controller remembers a letter from August: the processor had used the wrong state unemployment rate since January, and a credit of about $85,000 was \"on its way\". It never came, and Panda recorded nothing.\n\nThat is an **uncorrected misstatement** by the provider that sits in Panda's payroll tax expense. The auditor gets the letter, recalculates the overcharge, and asks Panda to correct it. It also asks what else ran at the wrong rate, and why nobody at Panda followed up on the missing credit.",
+          "followups": [
+            "Would the processor's SOC 1 report show this error?",
+            "What if the amount were immaterial?",
+            "What does the auditor do about suspected fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.asking-about-the-provider.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A provider that discovers a theft or a calculation error usually tells its customers, by letter or a line in a service notice. That message often reaches someone in operations who has no idea that it affects the financial statements. If the auditor never asks, a known error stays in the books with a paper trail showing that the company had been told.\n\nThat is hard to explain later to a lender or a regulator. It is hard for the auditor as well, because the information was one question away, and the standards call for asking it.",
+          "followups": [
+            "Who at the client should be asked?",
+            "How does provider fraud affect the client's risks?",
+            "Is management's answer enough evidence by itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.asking-about-the-provider.card-plain": 1,
+        "aud-soc-reports.asking-about-the-provider.card-example": 1,
+        "aud-soc-reports.asking-about-the-provider.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.gap-period",
+      "hash": "ba04423cb541",
+      "answers": [
+        {
+          "id": "aud-soc-reports.gap-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The report is a window on certain months. It shows what the provider's controls did up to October 31 and then the window closes. The client's income statement, though, keeps going through December 31. For those last two months, the auditor has no view.\n\nNothing bad need have happened. The provider may have carried on exactly as before. But transactions from November and December are in the statements too, and evidence about October does not speak for them. The longer the unseen stretch, the more could have changed: new software, new staff, a control dropped.",
+          "followups": [
+            "What if the report starts after the client's year begins?",
+            "Is a two-month gap considered short?",
+            "Who writes the letter covering those months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.gap-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s fiscal year ends June 30, Year 2. Its payroll processor's SOC 1 Type 2 report runs from April 1, Year 1, through March 31, Year 2.\n\nPolar's year began July 1, Year 1, so the report covers July through March: nine months. **April, May, and June, Year 2,** are the gap. The report's first three months fall in Polar's previous year and do nothing for this one.\n\nThe auditor asks the processor about changes since March 31 and tests Polar's own review of the payroll registers for the three open months.",
+          "followups": [
+            "Did last year's audit use this report too?",
+            "What if a new system went live in May?",
+            "Would heavier reliance change the work on those months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.gap-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Year-end is when mistakes hurt most. Bonuses, accruals, and holiday sales often land in the last months, which are just the ones the report leaves out. A processor that changed its software on November 15 could miscalculate every bonus, and a report ending October 31 would still look spotless.\n\nAn auditor who glances at \"Year 2\" on the cover and not at the dates relies on controls for months nobody examined. If something did change, the statements carry the error, and the auditor's file cannot show why those months were trusted.",
+          "followups": [
+            "What evidence covers a gap period?",
+            "Does a gap mean the report cannot be used?",
+            "Why don't providers match each customer's year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.gap-period.card-plain": 1,
+        "aud-soc-reports.gap-period.card-example": 1,
+        "aud-soc-reports.gap-period.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.gap-period-evidence",
+      "hash": "703c06443631",
+      "answers": [
+        {
+          "id": "aud-soc-reports.gap-period-evidence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two places to look: over there and over here.\n\nOver there, you ask the provider, \"Has anything changed since your report ended?\" If the same people run the same controls on the same system, what the report found probably still holds.\n\nOver here, you see whether the client itself kept an eye on what came back. If the client compared the provider's figures with its own records in November and December and nothing was off, that is evidence about those very months, and the auditor can test it directly. Asking is quick. Testing is firmer. Longer gaps need more of the second.",
+          "followups": [
+            "What if the provider reports a significant change?",
+            "Can the auditor use both ways together?",
+            "What if the client does no reconciliations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.gap-period-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s investment custodian has a Type 2 report through September 30, Year 2. Koala's year ends December 31.\n\nThe auditor gets a letter from the custodian: no significant changes since September 30. Then it takes Koala's own reconciliations of its holdings to the custodian's statements for October, November, and December, and reperforms them. A $40,000 difference in November was a trade settled late, and Koala had followed it up in two days.\n\nThe letter says that the custodian believes nothing changed. The reconciliations show that its output was right. Together they carry the auditor from September to year-end.",
+          "followups": [
+            "Would the letter alone have been enough here?",
+            "How long a gap is too long?",
+            "What if November's difference was never explained?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.gap-period-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A gap is easy to fill badly. The letter arrives by email, it says that all is well, and the file gets a check mark. But the people who wrote it are the ones whose work is in question, and nobody examined what they said.\n\nTesting something at the client puts independent evidence beside the claim. Without it, a control that lapsed in October would go unseen through the busiest quarter, and a misstatement in, say, year-end investment values would reach the shareholders under a clean opinion that rested on a courtesy letter.",
+          "followups": [
+            "How strong is inquiry as audit evidence?",
+            "What factors decide how much more to do?",
+            "Which client controls are worth testing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.gap-period-evidence.card-plain": 1,
+        "aud-soc-reports.gap-period-evidence.card-example": 1,
+        "aud-soc-reports.gap-period-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.bridge-letter",
+      "hash": "28ef46b95a6c",
+      "answers": [
+        {
+          "id": "aud-soc-reports.bridge-letter.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The formal report stopped on a certain date. A bridge letter is the provider saying, in its own words, \"Since then, nothing important has changed.\" It reaches across the months between the report and the customer's year-end, hence the name.\n\nIt is a statement by the people being asked about. No outside CPA checked it, so it carries about the weight of an answer to a question: worth having, since they know their own operation, but not enough to lean on heavily. How much more the auditor needs depends on how long the gap is and how much it is counting on those controls.",
+          "followups": [
+            "What should a good bridge letter mention?",
+            "What if the letter reports a system change?",
+            "Can the service auditor sign a bridge letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.bridge-letter.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s payroll processor has a Type 2 report through November 30, Year 2. Its operations vice president writes that there have been no significant changes to controls through December 31.\n\nThe gap is one month, Bear reviews every payroll register, and the auditor plans only modest reliance. The letter, plus a look at Bear's December review, is reasonable.\n\nNow suppose that the report ended on **April 30** instead. The same letter would have to speak for eight months, two thirds of the year. The auditor would need much more, such as testing Bear's reviews for those months or sampling paychecks.",
+          "followups": [
+            "What would heavy reliance change in the first case?",
+            "What else could cover an eight-month gap?",
+            "What if the vice president's letter mentioned a deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.bridge-letter.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The letter comes on official paper, often in the same envelope as the SOC report, and it is easy to give it the same standing. Then a manager's unverified sentence ends up supporting months of transactions.\n\nIf a control had in fact broken down, management might not know, or might prefer to describe it as minor. The user auditor who relied on the letter alone has no other evidence for those months. A payroll or custody error made in the gap goes into the client's statements, and responsibility for the opinion does not pass to whoever signed the letter.",
+          "followups": [
+            "What evidence should go alongside the letter?",
+            "Is a bridge letter required for every gap?",
+            "Does the letter have to mention known deficiencies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.bridge-letter.card-plain": 1,
+        "aud-soc-reports.bridge-letter.card-example": 1,
+        "aud-soc-reports.bridge-letter.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.deviations-unmodified-opinion",
+      "hash": "ac231f804c39",
+      "answers": [
+        {
+          "id": "aud-soc-reports.deviations-unmodified-opinion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The service auditor is grading the result, not each try. The goal might be \"only approved trades are processed\". Several controls work toward it. If one person missed a few reviews but a second check caught the same kind of error, the goal was still met, so the opinion can be clean.\n\nThe misses are not hidden, though. They are listed, test by test, further back in the report. The summary says that the goal was reached. The details say how smoothly. A reader who wants the whole story has to turn those pages.",
+          "followups": [
+            "How many deviations would modify the opinion?",
+            "Where in the report are deviations listed?",
+            "Is a deviation the same as a misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.deviations-unmodified-opinion.card-example.v1",
+          "preset": "card-example",
+          "text": "A warehouse company's report includes the objective \"shipments are recorded accurately\". The service auditor tests 60 shipments for a supervisor's sign-off and finds 2 without it, both on one day when the supervisor was sick.\n\nA second control, a nightly computer match of shipments to orders, also supports the objective. It worked on every night tested, that day included.\n\nThe service auditor concludes that the objective was achieved and issues an **unmodified** opinion. The two missing sign-offs still appear in the test results. Had the nightly match failed as well, the same two misses would have carried far more weight.",
+          "followups": [
+            "What would a modified opinion have said?",
+            "Would Grizzly's auditor worry about these two sign-offs?",
+            "Why does the cause of a deviation matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.deviations-unmodified-opinion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Readers tend to treat a clean opinion as \"no problems found\". A client's auditor who stops there never learns that the very control it depends on was skipped for several weeks. The information was in the report, a few pages on, and the auditor would struggle to explain why it was not read.\n\nThe rule is sensible from the other side as well. If any slip at all sank the opinion, almost every provider would have a modified report, and nobody could tell a sick day from a control that had collapsed. Listing the slips keeps both facts in view.",
+          "followups": [
+            "What does the user auditor do with the list?",
+            "Which deviations suggest a deeper problem?",
+            "Do Type 1 reports show deviations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.deviations-unmodified-opinion.card-plain": 1,
+        "aud-soc-reports.deviations-unmodified-opinion.card-example": 1,
+        "aud-soc-reports.deviations-unmodified-opinion.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.user-auditor-and-deviations",
+      "hash": "39cc8beb1446",
+      "answers": [
+        {
+          "id": "aud-soc-reports.user-auditor-and-deviations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two auditors are answering different questions. The service auditor asks, \"Overall, were the provider's goals met for its customers?\" The user auditor asks, \"Can I count on this one control, for this one client, for this one number?\"\n\nThe first answer can be yes while the second is no. Other controls may have saved the overall goal, but if the user auditor was leaning on the one that slipped, it needs to know why it slipped. One forgotten form is different from a reviewer's job left empty all spring. The answer may be to lean less and check more at the client.",
+          "followups": [
+            "What makes a deviation isolated?",
+            "What evidence at the client could replace the control?",
+            "Could the auditor rely on the other controls instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.user-auditor-and-deviations.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor plans to rely on its loan servicer's monthly check of interest rates against the loan contracts. The servicer's Type 2 opinion is clean. The test results say that, of 25 loans tested, the check was missing for 3, and all 3 were new loans added in May.\n\nThe cause: new loans skipped the check until the servicer fixed the process in June. Grizzly added 80 loans before that fix.\n\nThe auditor still relies on the check for older loans. For the 80 new ones it compares contract rates with the servicer's records itself, since the control did not cover them.",
+          "followups": [
+            "Why not drop reliance on the control entirely?",
+            "What if the cause had been unknown?",
+            "Does the clean opinion still help Grizzly's auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.user-auditor-and-deviations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The risk assessment belongs to the user auditor, and so do its consequences. Suppose that it keeps control risk low because \"the opinion was clean\", while the custodian's price review was skipped for a quarter. It tests few prices. An investment carried $500,000 too high passes through, and the fund's investors buy in at an inflated value.\n\nReading the deviations takes an hour. It also points the extra work to the right place, the months, locations, or transactions where the control failed, instead of spreading it thinly over the whole year.",
+          "followups": [
+            "How does the auditor document this evaluation?",
+            "Does reduced reliance raise control risk?",
+            "What if deviations affect a control nobody relies on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.user-auditor-and-deviations.card-plain": 1,
+        "aud-soc-reports.user-auditor-and-deviations.card-example": 1,
+        "aud-soc-reports.user-auditor-and-deviations.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.cuec-definition",
+      "hash": "78f284c4f7e2",
+      "answers": [
+        {
+          "id": "aud-soc-reports.cuec-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A dishwasher's maker assumes that you will scrape the plates and add soap. The machine can be flawless, and the plates still come out dirty if you skip your part. Service providers design their systems the same way. They count on each customer to do certain things: send correct data, decide who gets a login, look over what comes back.\n\nThose assumed tasks are written down in the report's description, so each customer can see its share. \"Complementary\" means that they complete the provider's controls. They are the customer's job to perform, and the service auditor does not test whether any customer did.",
+          "followups": [
+            "Who tests these controls?",
+            "What happens if a customer skips them?",
+            "Are they the same for every customer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.cuec-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Payroll's SOC 1 report says that it assumes each customer:\n\n- approves new hires before entering them in the portal, and\n- removes portal access when an HR employee leaves.\n\nBear Co. does the first faithfully. The second it forgot: a former HR clerk's login stayed active for five months.\n\nHoney's own controls worked. It processed whatever came from a valid login, as designed. But Bear's auditor cannot assume that every change in those months came from an authorized person. It tests the changes entered under that login before counting on the payroll system.",
+          "followups": [
+            "Would this appear in Honey's report as a deviation?",
+            "Should the auditor tell Bear's management?",
+            "What if the old login was never used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.cuec-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Outsourcing gives people the feeling that the whole job has gone somewhere else. Part of it has not. If the customer never compares the provider's statement with its own records, an error that the system was designed to have the customer catch goes uncaught, and both sides believe that the other is watching.\n\nFor the user auditor, the list is a set of controls to look for at its own client. Missing it means relying on a chain with a link nobody has checked. The wrong balance ends up in the client's statements, not the provider's.",
+          "followups": [
+            "Where exactly does the report list them?",
+            "Must the auditor always test these controls?",
+            "What are typical examples for an investment custodian?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.cuec-definition.card-plain": 1,
+        "aud-soc-reports.cuec-definition.card-example": 1,
+        "aud-soc-reports.cuec-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.cuec-not-performed",
+      "hash": "2e669da1cb7a",
+      "answers": [
+        {
+          "id": "aud-soc-reports.cuec-not-performed.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The provider's report says, in effect, \"This works, provided that you do your part.\" If the customer does not, the promise is off for that customer. It still holds for the others who did.\n\nSo a clean report can be perfectly true and still not help. The system had two halves, the half at the provider was examined, and the half at the client is missing. The auditor cannot count on a control that only works with both. It has to test further, at the client or in the numbers, before deciding how much comfort is left.",
+          "followups": [
+            "What kinds of extra testing would help?",
+            "Could the client start the control late in the year?",
+            "Does the service auditor's opinion change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.cuec-not-performed.card-example.v1",
+          "preset": "card-example",
+          "text": "A custodian prices Polar Inc.'s $20 million of securities. Its report assumes that each customer compares the custodian's monthly statement with its own list of holdings. Polar's treasurer was busy and did no comparisons after February.\n\nIn August the custodian posted another customer's 5,000 shares to Polar's account. Under the design, Polar would have noticed within the month. Nobody did.\n\nThe auditor cannot rely on the custodian's controls over holdings for Polar. It confirms the year-end holdings directly and traces the year's purchases and sales to Polar's own trade orders, and that work turns up the extra shares.",
+          "followups": [
+            "Is Polar's missed comparison a control deficiency?",
+            "Can other customers' auditors still rely on the report?",
+            "What if Polar had done half the comparisons?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.cuec-not-performed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The same clean report can support one company's audit and not the next one's, and nothing in the report tells you which case you have. Only a look at the client does. An auditor who files the report without that look relies on a safeguard that was never switched on.\n\nThe loss usually falls on the client first: duplicated payments, a stranger with access, holdings that do not exist. Pointing it out gives management a cheap repair, since the provider has already written down exactly what the client should be doing.",
+          "followups": [
+            "How does the auditor find out whether they were done?",
+            "Can substantive testing replace the missing controls?",
+            "Who monitors the provider during the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.cuec-not-performed.card-plain": 1,
+        "aud-soc-reports.cuec-not-performed.card-example": 1,
+        "aud-soc-reports.cuec-not-performed.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.inclusive-vs-carve-out",
+      "hash": "73b5c12b4c3c",
+      "answers": [
+        {
+          "id": "aud-soc-reports.inclusive-vs-carve-out.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your provider has a provider of its own. You hire a payroll company, and it rents its computers from a data center. When the payroll company's CPA writes the report, what about the data center?\n\nOne way is to go there too, describe its controls, and test them. The report then covers both. That is inclusive. The other is to say, \"A data center is used for this, and we did not look at it.\" That is carve-out: the place is mentioned, and its controls are cut out. Neither is wrong. The second leaves the reader with a piece still to find.",
+          "followups": [
+            "How do I tell which method a report used?",
+            "Why would a provider choose to carve out?",
+            "What are complementary subservice organization controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.inclusive-vs-carve-out.card-example.v1",
+          "preset": "card-example",
+          "text": "Two claims administrators each use the same company to store their data.\n\nThe first one's SOC 1 report describes the storage company's backup and access controls and shows the tests of them: **inclusive**. Koala Co.'s auditor reads one report and has evidence on both companies.\n\nThe second one's report has a paragraph naming the storage company and saying that its controls are excluded: **carve-out**. Panda Industries' auditor has evidence on the administrator alone. If the storage controls matter to Panda's claims expense, it asks for the storage company's own SOC 1 report.",
+          "followups": [
+            "What if the storage company has no report?",
+            "When would the storage controls not matter?",
+            "Does carve-out make the opinion qualified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.inclusive-vs-carve-out.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Under a carve-out, the opinion can be clean while the place where the data actually sits was never examined. A reader who misses the paragraph believes that the whole chain was tested. If the data center lets outsiders change files, wrong claims or pay amounts flow through a well-controlled processor into the client's expense.\n\nThe user auditor needs to know the edge of its evidence. With the method identified, it can go after the missing part. Without that, it learns of the gap when something breaks, after the opinion has gone out to lenders.",
+          "followups": [
+            "Which method is less work for the user auditor?",
+            "What evidence fills the gap under a carve-out?",
+            "Who decides which method the report uses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.inclusive-vs-carve-out.card-plain": 1,
+        "aud-soc-reports.inclusive-vs-carve-out.card-example": 1,
+        "aud-soc-reports.inclusive-vs-carve-out.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.carve-out-response",
+      "hash": "1d2c86db29be",
+      "answers": [
+        {
+          "id": "aud-soc-reports.carve-out-response.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The report has told you plainly where it stops: \"We did not look at the data center.\" If the data center matters to your client's numbers, someone still has to look, or someone else must already have looked. The easiest source is a report on the data center itself, by its own CPA.\n\nThere is help in the first report. It lists what the processor counts on the data center to do, such as limiting who can enter or keeping backups. That list tells the auditor what to look for in the second report, so the two can be fitted together.",
+          "followups": [
+            "What if the data center will not share a report?",
+            "Must the periods of the two reports match?",
+            "When is a carved-out service not important?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.carve-out-response.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s payroll processor carves out its data center. The processor's report says that it assumes the data center (1) limits physical access to its servers and (2) tests program changes before they go live.\n\nCub's auditor gets the data center's own SOC 1 Type 2 report. It covers physical access, with no deviations. It says nothing about program changes.\n\nThe first assumption is supported, the second is not. The auditor asks how changes are tested, and since payroll is significant, it also recalculates a sample of pay for the months after each major change. Getting the second report was only half the job.",
+          "followups": [
+            "Could the processor's own controls cover program changes?",
+            "What if the second report covered different months?",
+            "Would the inclusive method have avoided this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.carve-out-response.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Data centers and cloud hosts sit under hundreds of systems, so a failure there reaches many companies at once. If a user auditor treats the processor's clean report as covering everything, then no one in that audit has any evidence about the machines on which the payroll is calculated and stored.\n\nShould records be altered or lost there, the client's wages expense may be wrong and may not even be possible to rebuild. The company bears the cost of reconstruction, and the auditor has to account for relying on controls that the report expressly said it had left out.",
+          "followups": [
+            "How does the auditor judge whether the center is key?",
+            "What other procedures work without a second report?",
+            "What if no evidence can be obtained at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.carve-out-response.card-plain": 1,
+        "aud-soc-reports.carve-out-response.card-example": 1,
+        "aud-soc-reports.carve-out-response.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.who-prepares-description",
+      "hash": "4ced504a8564",
+      "answers": [
+        {
+          "id": "aud-soc-reports.who-prepares-description.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each party speaks for what it runs or what it checked.\n\nThe provider runs the system, so the provider writes how it works and states that the description and controls are as they say. Its CPA did not build the system, so it only gives an opinion on that. The customer runs its own office, so the controls left to customers are the customer's to perform. And the customer's auditor is the only one with a reason to be in that office, so it tests those controls if it wants to count on them.\n\nDoing and checking are kept in different hands on both sides.",
+          "followups": [
+            "What does the provider's written assertion cover?",
+            "Why doesn't the service auditor write the description?",
+            "Who follows up on the gap period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.who-prepares-description.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Payroll processes wages for Koala Co. In the SOC 1 report:\n\n- Honey's **management** writes 30 pages on how pay is calculated and asserts that the controls worked all year.\n- Honey's CPA, the **service auditor**, tests them and signs the opinion.\n- **Koala's** payroll manager reviews each register before payment, as Honey's report assumes.\n- Koala's CPA, the **user auditor**, tests that review for a sample of pay periods.\n\nIf a page of the description is wrong, Honey has to fix it. If Koala's manager signed registers without reading them, that is for Koala to fix and for Koala's CPA to find.",
+          "followups": [
+            "What if Koala's CPA doesn't rely on the review?",
+            "Who describes a subservice organization's role?",
+            "Would the service auditor ever test Koala's review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.who-prepares-description.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When four parties share one process, the gaps come from assumptions about who is doing what. The most common is that the service auditor checked the customer's side. It did not, and its report says so. The controls at the client then go untested by everyone.\n\nAnother is to treat the description as the CPA's own account of the system. It is management's. If the provider overstates what it does, the service auditor's job is to say so, which it can do only because someone else wrote it. An examiner who also wrote the description would be checking its own work.",
+          "followups": [
+            "What happens if the description is not fairly presented?",
+            "Who identifies the control objectives?",
+            "What must user entity management monitor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.who-prepares-description.card-plain": 1,
+        "aud-soc-reports.who-prepares-description.card-example": 1,
+        "aud-soc-reports.who-prepares-description.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.no-evidence-opinion",
+      "hash": "d2df7d172c7a",
+      "answers": [
+        {
+          "id": "aud-soc-reports.no-evidence-opinion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor wanted to look and could not. The provider has no report and will not open its doors, and the client's own records are too thin to test. Nobody has found an error. The trouble is that nobody can say whether there is one.\n\nSo the report has to admit it. If the unknown part is big but contained, the auditor says, \"Everything is fine except for this area, which we could not check.\" If it could affect nearly everything, no opinion is honest, and the auditor says that it gives none. An adverse opinion does not fit, because that requires a known misstatement.",
+          "followups": [
+            "What makes possible effects pervasive?",
+            "Which alternatives should be tried first?",
+            "When may the auditor withdraw instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.no-evidence-opinion.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., a private company, has a separate firm handle its rental income of $3 million out of total revenue of $40 million. The firm has no SOC report, refuses a visit, and Polar has only a monthly total with no tenant detail. The amount is material but affects one line, so the auditor issues a **qualified opinion**.\n\nAt Cub Co., also private, an outside firm runs sales, purchasing, and payroll, with the same refusal and no usable records at Cub. The unknown now touches almost every account. The auditor issues a **disclaimer**, or withdraws when practicable.",
+          "followups": [
+            "What would the basis paragraph say for Polar?",
+            "Could better records at Polar have avoided this?",
+            "Would a Type 1 report have helped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.no-evidence-opinion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A bank or an investor reads \"present fairly\" as covering all the numbers. If the auditor signs a clean opinion while the outsourced sales were never tested, the reader takes on a risk that nobody mentioned. The qualified or disclaimed opinion moves that risk into the open.\n\nIt hurts the client: loan agreements often call for an unmodified opinion. That pressure is useful. A company that sees the danger early can put a right to a SOC report, or a right to audit, into its contract with the provider, which is far cheaper than explaining a disclaimer to its lender.",
+          "followups": [
+            "Why is this a scope limitation, not a misstatement?",
+            "When should the auditor raise the problem with management?",
+            "What procedures could the user entity's records support?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.no-evidence-opinion.card-plain": 1,
+        "aud-soc-reports.no-evidence-opinion.card-example": 1,
+        "aud-soc-reports.no-evidence-opinion.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-soc-reports.referring-to-service-auditor",
+      "hash": "e2a084c0008b",
+      "answers": [
+        {
+          "id": "aud-soc-reports.referring-to-service-auditor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Used in a clean report, a line such as \"we relied on the payroll processor's CPA\" would make readers wonder. Is this auditor vouching for all of it, or only part? Is something wrong with payroll? Neither is meant, so the line stays out.\n\nThe user auditor made up its own mind about how much the other report was worth, so the whole opinion is its own. When the opinion is modified because of the provider, the mention can help readers see what happened. Then the report adds that naming the other CPA takes nothing off the user auditor's shoulders.",
+          "followups": [
+            "How is this different from a group audit?",
+            "When might law require the reference?",
+            "May the auditor mention the service organization itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.referring-to-service-auditor.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s auditor relied on a clean SOC 1 report for payroll and found nothing wrong. Its opinion on Kodiak is **unmodified**, and it says nothing about the service auditor.\n\nAt Panda Industries, the custodian's service auditor disclaimed its opinion on controls over securities pricing, and no other evidence could be had. Panda's opinion is **qualified**. The basis paragraph may mention the service auditor's report to explain why evidence was missing, and it states that the reference does not diminish the user auditor's responsibility for the opinion.",
+          "followups": [
+            "Must the qualified report mention the service auditor?",
+            "What is a referred-to auditor?",
+            "Does the SOC report go to Kodiak's shareholders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-soc-reports.referring-to-service-auditor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An investor who loses money needs to know whose opinion they relied on. If the report spread the responsibility over two firms, each could point at the other, and the service auditor never agreed to answer for Kodiak's statements. It examined a processor for many customers and has not seen Kodiak's books.\n\nThe rule also stops a quiet kind of warning. An auditor who is uneasy about the processor's report cannot hint at it by naming the other firm in a clean opinion. It has to get more evidence or modify the opinion, so that readers get a clear answer.",
+          "followups": [
+            "When can a group auditor divide responsibility?",
+            "What should an uneasy user auditor do instead?",
+            "Does a reference count as a qualification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-soc-reports.referring-to-service-auditor.card-plain": 1,
+        "aud-soc-reports.referring-to-service-auditor.card-example": 1,
+        "aud-soc-reports.referring-to-service-auditor.card-matters": 1
+      }
+    }
+  ]
+}

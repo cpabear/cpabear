@@ -16,7 +16,7 @@
      brighter accents: the label and end lines and a hovered ring
      (--cpab-link-accent), and the picked choice's mark and the bars beside
      the explanations (--cpab-right-accent with --cpab-on-green, and
-     --cpab-wrong-accent with --cpab-on-accent). The rows' fills are
+     --cpab-wrong-accent with --cpab-on-red). The rows' fills are
      --cpab-right-fill and --cpab-wrong-fill.
      Dataslope's grays and its lighter and darker tints of green and red
      are written in place, from its app/brand.css.
@@ -365,9 +365,14 @@
   box-shadow: inset 0 0 0 1.5px var(--mc-text);
 }
 
-/* Once answered, the rings of the choices that get no mark fade back. */
+/* Once answered, the rings of the choices that get no mark fade back, and the
+   others go, since a mark can let what is behind it through. */
 .choice[data-locked="true"][data-verdict="neutral"] .choiceInput {
   opacity: 0.6;
+}
+
+.choice[data-locked="true"]:not([data-verdict="neutral"]) .choiceInput {
+  opacity: 0;
 }
 
 /* The choice, with Try again beside it on the picked row. */
@@ -438,17 +443,24 @@
    size. */
 .choiceMark {
   position: absolute;
-  inset: 0;
   display: flex;
   align-items: center;
   justify-content: center;
+  /* The slot's size in whole pixels, or the circle is a little oval at some
+     text sizes. */
+  width: round(1.2857em, 1px);
+  height: round(1.2857em, 1px);
   border-radius: 50%;
   animation: mcMarkIn 0.16s ease-out;
 }
 
 .choiceMark svg {
-  width: 0.7857em; /* 11px */
-  height: 0.7857em;
+  /* As large as the circle and then scaled down, so the glyph sits in the
+     circle's middle at any text size: a smaller box would land on whole
+     pixels of its own. */
+  width: 100%;
+  height: 100%;
+  transform: scale(0.61); /* 11px */
 }
 
 @keyframes mcMarkIn {
@@ -464,8 +476,8 @@
   }
 }
 
-/* The picked choice's circle takes the bright accent, with white on green
-   and near black on red, in both modes. */
+/* The picked choice's circle takes the bright accent, with a white glyph, in
+   both modes. */
 .choice[data-verdict="correct-selected"] .choiceMark {
   background: var(--cpab-right-accent);
   color: var(--cpab-on-green);
@@ -473,7 +485,7 @@
 
 .choice[data-verdict="wrong-selected"] .choiceMark {
   background: var(--cpab-wrong-accent);
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-red);
 }
 
 .choice[data-verdict="correct-missed"] .choiceMark {

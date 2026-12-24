@@ -5,8 +5,11 @@ chapter: reg-gross-income
 ## filing-requirement-self-employed
 title: Filing requirement for a side business
 section: who-must-file
+calculation: no
 
-A single taxpayer's gross income is far below the standard deduction, but it includes \$700 of net self-employment earnings. Is a return required?
+Gross income below the standard deduction, with \$700 of net self-employment earnings.
+
+Return required?
 
 ???
 
@@ -18,17 +21,43 @@ A married taxpayer filing separately must file with gross income of just \$5.
 title: Pay received in property
 section: wages-salaries-bonuses-and-tips
 
-Honey Inc. pays an employee a bonus in stock worth \$4,000. A year and a half later the employee sells it for \$5,500. How much is compensation, and how much is gain?
+Stock bonus worth \$4,000, sold a year and a half later for \$5,500.
+
+Compensation and gain?
 
 ???
 
 **\$4,000 of compensation and \$1,500 of gain.** Pay in property is income at its fair market value when received, and that value becomes the employee's basis, so only later appreciation is gain.
 
+## fringe-benefits-sorted
+title: Which fringe benefits are taxable
+section: fringe-benefits
+
+Employer pays health insurance, moving costs, transit pass, golf club dues: which taxable?
+
+???
+
+**The moving costs and the club dues.** A fringe benefit is wages unless a specific exclusion covers it.
+
+Health insurance is fully excluded, and a transit pass up to a monthly limit. Moving reimbursements are excluded only for the Armed Forces and some intelligence employees.
+
+## educational-assistance
+title: Employer educational assistance
+section: fringe-benefits
+
+Employer pays an employee's tuition or student loan: excluded amount
+
+???
+
+Up to **\$5,250** a year, tuition and student loan payments combined (indexed starting in 2027). Anything above that is wages.
+
 ## group-term-life-inclusion
 title: Group-term life insurance
 section: group-term-life-insurance-above-50000
 
-An employer provides \$130,000 of group-term life coverage all year. The IRS Table I rate for the employee's age is \$0.10 a month per \$1,000 of coverage. How much is taxable wages?
+\$130,000 of employer group-term life all year. Table I rate \$0.10 a month per \$1,000.
+
+Taxable wages?
 
 ???
 
@@ -40,7 +69,9 @@ Use the Table I rate, not what the employer actually pays for the policy, and su
 title: Employee discounts
 section: qualified-employee-discounts
 
-A store with a 40% gross profit percentage sells an employee merchandise priced at \$500 for \$200. How much of the discount is taxable?
+40% gross profit percentage. Employee pays \$200 for \$500 merchandise.
+
+Taxable discount?
 
 ???
 
@@ -48,11 +79,23 @@ A store with a 40% gross profit percentage sells an employee merchandise priced 
 
 For services, the limit is 20% of the customer price.
 
+## no-additional-cost-service
+title: No-additional-cost service
+section: qualified-employee-discounts
+
+No-additional-cost service
+
+???
+
+A fringe benefit **excluded with no dollar limit**: a service the employer sells to customers in the employee's own line of business that costs nothing substantial to provide.
+
+Example: a standby seat for an airline employee.
+
 ## municipal-vs-treasury-interest
 title: Municipal vs. Treasury interest
 section: interest
 
-How are interest on municipal bonds and interest on U.S. Treasury obligations each treated on a federal return, and what is different about Treasury interest at the state level?
+Municipal bond interest vs. Treasury interest
 
 ???
 
@@ -63,7 +106,9 @@ How are interest on municipal bonds and interest on U.S. Treasury obligations ea
 title: Bond bought between interest dates
 section: bonds-bought-between-interest-dates
 
-On April 1, Juniper buys a \$50,000, 8% bond at par plus \$1,000 of interest accrued since January 1. The bond pays \$2,000 each June 30 and December 31. How much interest does Juniper report for the year, and what is the basis of the bond?
+Juniper buys a \$50,000, 8% bond April 1 at par plus \$1,000 accrued interest, collects \$4,000 by year-end.
+
+Interest income and basis?
 
 ???
 
@@ -75,7 +120,7 @@ The seller reports the \$1,000 as interest income.
 title: Holding period for qualified dividends
 section: dividends
 
-How long must a shareholder hold stock for its dividends to be qualified, and what do they gain?
+Qualified dividends: holding period
 
 ???
 
@@ -83,11 +128,23 @@ How long must a shareholder hold stock for its dividends to be qualified, and wh
 
 Qualified dividends are taxed at the long-term capital gain rates of 0%, 15%, or 20%. The dividend must also come from a U.S. corporation or a qualifying foreign corporation.
 
+## credit-union-dividends
+title: Credit union dividends
+section: dividends
+
+Credit union "dividends" on a share account: how taxed?
+
+???
+
+As **interest**, at ordinary rates. They are never qualified dividends.
+
 ## advance-rent-and-deposits
 title: Advance rent and security deposits
 section: rents
 
-In December of Year 1, a new tenant pays an accrual-method landlord \$2,000 for December, \$2,000 for the last month of the lease, and a \$2,000 refundable security deposit. What is the landlord's Year 1 rental income?
+December, Year 1: \$2,000 for December, \$2,000 for the lease's last month, \$2,000 refundable deposit. Accrual landlord.
+
+Year 1 rental income?
 
 ???
 
@@ -99,7 +156,7 @@ A deposit the landlord must return is not income. Any part kept for a broken lea
 title: Tax-free Roth distributions
 section: retirement-income-and-social-security
 
-What two conditions make a distribution of earnings from a Roth account tax free?
+Tax-free Roth earnings: two conditions
 
 ???
 
@@ -110,7 +167,7 @@ What two conditions make a distribution of earnings from a Roth account tax free
 title: Provisional income
 section: retirement-income-and-social-security
 
-What three amounts make up provisional income, and what is the largest share of Social Security benefits that can be taxable?
+Provisional income: three parts
 
 ???
 
@@ -120,11 +177,29 @@ What three amounts make up provisional income, and what is the largest share of 
 
 At most **85%** of the benefits is taxable. Tax-exempt interest is the item most often left out: it is not taxed itself, but it can make benefits taxable.
 
+## social-security-base-amounts
+title: Social Security base amounts
+section: retirement-income-and-social-security
+
+Social Security: provisional income ranges and the most that is taxable
+
+???
+
+| Single | Joint | Taxable |
+|---|---|---|
+| Under \$25,000 | Under \$32,000 | None |
+| To \$34,000 | To \$44,000 | Up to 50% |
+| Over \$34,000 | Over \$44,000 | Up to 85% |
+
+Spouses who file separately but lived together at any time have a base amount of **zero**.
+
 ## taxable-social-security
 title: Computing taxable Social Security
 section: retirement-income-and-social-security
 
-Orson is single, with \$20,000 of pension income, \$3,000 of tax-exempt interest, and \$12,000 of Social Security benefits. The base amounts for a single taxpayer are \$25,000 and \$34,000. How much of the benefits is taxable?
+Single: pension \$20,000, tax-exempt interest \$3,000, Social Security \$12,000. Base amounts \$25,000 and \$34,000.
+
+Taxable benefits?
 
 ???
 
@@ -137,7 +212,9 @@ Orson is single, with \$20,000 of pension income, \$3,000 of tax-exempt interest
 title: Annuity exclusion ratio
 section: annuities-and-the-exclusion-ratio
 
-A retiree pays \$60,000 for a commercial annuity that pays \$500 a month for life. Life expectancy under the IRS tables is 20 years. How much of a full year's payments is taxable?
+\$60,000 annuity pays \$500 a month for life. Life expectancy 20 years.
+
+Taxable part of a full year's payments?
 
 ???
 
@@ -145,11 +222,28 @@ A retiree pays \$60,000 for a commercial annuity that pays \$500 a month for lif
 
 Once the whole \$60,000 has been recovered, every later payment is fully taxable.
 
+## early-distribution-both-plans
+title: Exceptions for IRAs and employer plans
+section: exceptions-to-the-10-additional-tax
+calculation: no
+
+10% early distribution tax: four exceptions for IRAs and employer plans alike
+
+???
+
+1. Death
+2. Disability
+3. Substantially equal periodic payments
+4. Medical expenses above 7.5% of AGI
+
+The tax applies before age **59½**, on top of income tax, and only to the taxable part.
+
 ## early-distribution-exceptions
 title: Early distributions, IRA vs. employer plan
 section: exceptions-to-the-10-additional-tax
+calculation: no
 
-Which three exceptions to the 10% additional tax on early distributions apply only to IRAs, and which two apply only to employer plans?
+10% early distribution tax: three exceptions only for IRAs, two only for employer plans
 
 ???
 
@@ -164,11 +258,25 @@ Which three exceptions to the 10% additional tax on early distributions apply on
 - Separation from service in or after the year the employee turns 55
 - Payment to a former spouse under a qualified domestic relations order
 
+## other-income-sorted
+title: Prizes, unemployment, and inheritances
+section: other-common-inclusions
+
+Taxable: unemployment compensation, lottery prize, inheritance, gambling winnings?
+
+???
+
+**All but the inheritance.** Gambling winnings are included in full, before any losses.
+
+Gifts and inheritances are excluded, but the income they later earn is taxable.
+
 ## taxable-damages
 title: Damages from a lawsuit
 section: other-common-inclusions
 
-A jury awards a plaintiff \$200,000 for a broken back, \$90,000 of punitive damages, and, in a separate claim against an employer, \$40,000 of back pay. How much is gross income?
+\$200,000 for a broken back, \$90,000 punitive damages, \$40,000 back pay.
+
+Gross income?
 
 ???
 
@@ -176,23 +284,41 @@ A jury awards a plaintiff \$200,000 for a broken back, \$90,000 of punitive dama
 
 Damages for emotional distress not caused by a physical injury are taxable too.
 
+## canceled-debt-exclusions
+title: Exclusions for canceled debt
+section: other-common-inclusions
+
+Canceled debt: main exclusions from gross income
+
+???
+
+1. Discharge in a **Title 11 bankruptcy**
+2. **Insolvency**, but only to its extent
+3. Qualified farm debt
+4. Qualified real property business debt
+5. Student loans discharged because of death or total disability
+
+Otherwise, canceled debt is income to the borrower.
+
 ## canceled-debt-insolvency
 title: Canceled debt outside bankruptcy
 section: other-common-inclusions
 
-A lender cancels \$50,000 of a taxpayer's debt outside of bankruptcy. Just before, the taxpayer had assets of \$300,000 and liabilities of \$330,000. How much is gross income?
+\$50,000 debt canceled outside bankruptcy. Assets \$300,000, liabilities \$330,000 just before.
+
+Gross income?
 
 ???
 
 **\$20,000.** Canceled debt is excluded only **to the extent of the insolvency**, here \$30,000.
 
-A discharge in a Title 11 bankruptcy case has its own exclusion. A taxpayer who excludes canceled debt generally reduces tax attributes such as NOLs and basis.
+A taxpayer who excludes canceled debt generally reduces tax attributes such as NOLs and basis.
 
 ## digital-assets-received
 title: Digital assets received as income
 section: digital-assets
 
-How is each of these reported: tokens paid to an employee, tokens paid to an independent contractor, and staking rewards?
+How tokens are reported: employee, contractor, staking
 
 ???
 
@@ -202,11 +328,24 @@ How is each of these reported: tokens paid to an employee, tokens paid to an ind
 
 Each is measured at **fair market value** when received, and that value becomes the basis of the tokens.
 
+## life-insurance-at-death
+title: Life insurance proceeds
+section: major-exclusions
+
+Life insurance proceeds: beneficiary vs. someone who bought the policy from the insured
+
+???
+
+- **Beneficiary:** excluded, whatever the amount.
+- **Buyer for value:** taxable above the price paid plus the premiums paid later.
+
 ## life-insurance-installments
 title: Life insurance paid in installments
 section: major-exclusions
 
-A \$100,000 life insurance benefit is paid to the beneficiary as 10 annual installments of \$12,000. How much of each payment is taxable?
+\$100,000 life insurance benefit paid as 10 annual installments of \$12,000.
+
+Taxable part of each?
 
 ???
 
@@ -216,7 +355,9 @@ A \$100,000 life insurance benefit is paid to the beneficiary as 10 annual insta
 title: Taxable part of a scholarship
 section: major-exclusions
 
-A degree candidate receives a \$30,000 scholarship: \$22,000 for tuition, \$1,000 for required books, and \$7,000 for room and board. How much is gross income?
+Degree candidate's scholarship: \$22,000 tuition, \$1,000 required books, \$7,000 room and board.
+
+Gross income?
 
 ???
 
@@ -226,7 +367,7 @@ A degree candidate receives a \$30,000 scholarship: \$22,000 for tuition, \$1,00
 title: Holiday gifts from an employer
 section: gifts-and-awards-from-an-employer
 
-At year-end, an employer gives each employee a holiday turkey and a \$25 grocery gift card. Which is taxable?
+Employer's holiday turkey and \$25 grocery gift card: which is taxable?
 
 ???
 
@@ -238,7 +379,7 @@ The turkey is a de minimis fringe, so it is excluded. The general exclusion for 
 title: Employee achievement awards
 section: gifts-and-awards-from-an-employer
 
-For what two reasons can an employee achievement award be excluded from income, in what form must it be given, and up to what amounts?
+Excludable employee achievement award: reasons and form
 
 ???
 
@@ -250,7 +391,7 @@ The exclusion is limited to **\$400** a year per employee, or **\$1,600** in tot
 title: Constructive receipt
 section: constructive-receipt
 
-A cash-method employee's bonus check is ready for pickup on December 29 of Year 1, but the employee waits until January 4 of Year 2 to collect it. In which year is it income?
+Cash-method bonus check ready December 29, Year 1, picked up January 4: income when?
 
 ???
 
@@ -262,17 +403,29 @@ A bonus approved in December that cannot be paid or drawn on until Year 2 is Yea
 title: Assignment of income
 section: assignment-of-income
 
-A consultant tells a client to pay a \$10,000 fee directly to the consultant's adult son. Who is taxed on the fee?
+Consultant has a client pay a \$10,000 fee to the consultant's son: who is taxed?
 
 ???
 
 **The consultant.** Income is taxed to the person who **earns** it, and directing that it be paid to someone else does not shift it.
 
+## community-income
+title: Income in a community property state
+section: community-property
+
+Community property state, separate returns: who reports one spouse's wages?
+
+???
+
+**Each spouse reports half.** Income earned during the marriage belongs half to each.
+
 ## state-refund-tax-benefit
 title: Taxable state income tax refund
 section: the-tax-benefit-rule
 
-A single taxpayer receives a \$1,200 state income tax refund. Last year's itemized deductions, which were not limited by the SALT cap, exceeded the standard deduction by \$700. How much of the refund is taxable?
+\$1,200 state tax refund. Last year's itemized deductions, not SALT-capped, exceeded the standard deduction by \$700.
+
+Taxable refund?
 
 ???
 
@@ -280,11 +433,23 @@ A single taxpayer receives a \$1,200 state income tax refund. Last year's itemiz
 
 Had the taxpayer taken the standard deduction last year, none of the refund would be taxable, because the state tax was never deducted.
 
+## final-form-1040
+title: Final return of a decedent
+section: income-in-the-year-of-death
+
+Cash-method decedent's final Form 1040: period, and whether a joint return is allowed
+
+???
+
+**January 1 through the date of death**, reporting income received by then. A surviving spouse who has not remarried by year-end may file jointly, with the survivor's own income for the whole year.
+
 ## income-in-respect-of-decedent
 title: Paycheck received after death
 section: income-in-the-year-of-death
 
-A cash-method employee dies on August 10. The final \$3,000 paycheck is paid to the estate on August 25. Who reports the \$3,000, and what is it called?
+Cash-method employee dies August 10. Final \$3,000 paycheck goes to the estate August 25.
+
+Who reports it, and as what?
 
 ???
 

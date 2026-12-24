@@ -1,0 +1,1227 @@
+{
+  "chapter": "isc-data-management",
+  "cards": [
+    {
+      "question": "isc-data-management.extraction-methods",
+      "hash": "c8c6885d55a3",
+      "answers": [
+        {
+          "id": "isc-data-management.extraction-methods.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The data you want is sitting inside someone's system, and these are four ways to get it out.\n\nWith a manual export, a person clicks a button, much as you would download a bank statement. With a query, you ask the database a precise question and get back only the rows that fit. With an API, one program asks another for the data, with nobody in the middle. ETL is a standing delivery route: on a schedule, it picks the data up, cleans it, and drops it off somewhere new.\n\nThe more a method leans on a person, the more it can vary from one run to the next.",
+          "followups": [
+            "Which method suits a cloud application?",
+            "How do I know an export is complete?",
+            "What is a full extraction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.extraction-methods.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. needs data in four places this month:\n\n- The controller clicks \"Export to spreadsheet\" to get the trial balance: a **manual export**.\n- An auditor wants every journal entry over $50,000, so an analyst writes SQL: a **query**.\n- The payroll provider's cloud software sends pay data when Koala's program asks for it: an **API**.\n- Each night a job gathers sales from three stores, puts the dates in one format, and loads them into the warehouse: **ETL**.\n\nOnly the first depends on someone remembering to do it and choosing the right settings every time.",
+          "followups": [
+            "What could go wrong with the controller's export?",
+            "What does the ETL job check before loading?",
+            "Could the auditor's query miss some entries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.extraction-methods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each method fails in its own way, so knowing which one was used tells you where to look.\n\nA person exporting by hand can pick the wrong month or leave a filter on, and the file will look normal. A query can carry a condition that drops rows. An automated job repeats the same mistake every night until someone compares its totals with the source.\n\nAn auditor who assumes a spreadsheet \"came from the system\" and tests it may be testing a population with a region missing. Errors in that region are never sampled, and the client's investors read an opinion with a hole in its evidence.",
+          "followups": [
+            "What two checks should I run on an extract?",
+            "Why is incremental extraction riskier than full?",
+            "Who should produce the control totals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.extraction-methods.card-plain": 1,
+        "isc-data-management.extraction-methods.card-example": 1,
+        "isc-data-management.extraction-methods.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.etl-steps",
+      "hash": "c26327fd84a7",
+      "answers": [
+        {
+          "id": "isc-data-management.etl-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine three branch offices mailing you their sales lists. One writes dates day first, one spells customers three ways, and one sent the same page twice. You would collect the lists, fix them up on your desk, and only then copy them into the master book.\n\nETL does the same by computer. Extract collects, transform fixes, and load files the finished version where people will use it. The order matters: cleaning happens **before** the data reaches the place that reports read from, so users never see the mess.",
+          "followups": [
+            "At which step are duplicate customers removed?",
+            "What changes if data is loaded before transforming?",
+            "What kind of check belongs in the transform step?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.etl-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. loads sales from two stores every night.\n\n1. **Extract:** the job copies 600 sales from the Denver store and 400 from the Boise store.\n2. **Transform:** Boise's dates are changed to Denver's layout, \"BIRCH CAFE\" and \"Birch Cafe\" become one customer, and 10 sales that Boise sent twice are removed.\n3. **Load:** 600 + 390 = 990 sales go into the warehouse.\n\nThe job should also report why 1,000 came in and 990 went out. If it cannot explain the 10, nobody knows whether they were duplicates or lost sales.",
+          "followups": [
+            "Which totals would prove the load is complete?",
+            "What if the job had loaded the raw files first?",
+            "How would incremental extraction change step 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.etl-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reports from a warehouse are only as good as the weakest of the three steps, and the person reading the report cannot see any of them.\n\nIf extract skips a file, sales are **understated**. If transform fails to merge two spellings of a customer, that customer looks like two small accounts, and the credit manager may allow far more credit than intended. If load stops halfway, last night's figures are partial and still look finished.\n\nNaming the step that failed also points to the fix. Adding a cleaning rule does nothing for a file that never arrived.",
+          "followups": [
+            "How do record counts catch a failed load?",
+            "Is deduplication ever done at extraction?",
+            "Who should be told when a nightly job fails?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.etl-steps.card-plain": 1,
+        "isc-data-management.etl-steps.card-example": 1,
+        "isc-data-management.etl-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.full-vs-incremental-extraction",
+      "hash": "3dbd69160d33",
+      "answers": [
+        {
+          "id": "isc-data-management.full-vs-incremental-extraction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A full extraction photocopies the whole filing cabinet every time. It takes a while, but nothing can be left behind. An incremental extraction copies only the folders with a new \"last changed\" stamp since your previous visit. That is quick, and it works as long as everyone stamps what they touch.\n\nIf someone edits a folder and forgets the stamp, you will walk right past it, and your copy will be out of date without any warning. Change data capture solves this by reading the log the database itself keeps of every change, so it does not rely on a stamp at all.",
+          "followups": [
+            "How often should a full extraction still be run?",
+            "Why might a timestamp not be updated?",
+            "What check would show that a change was missed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.full-vs-incremental-extraction.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has 2,000,000 invoices. A full extraction copies all of them and takes most of the night. The incremental run takes minutes, because only about 3,000 invoices are new or changed each day.\n\nOn Tuesday, a repair script lowers the amounts on 200 old invoices but does not update their timestamps. That night's incremental run skips all 200, so the warehouse still shows the old, higher amounts.\n\nThe record counts agree, since no invoice was added or removed. Only a comparison of the **total amounts**, or a full extraction, shows the difference.",
+          "followups": [
+            "Would change data capture have caught the 200 invoices?",
+            "Why did the record counts still agree?",
+            "When is a full extraction worth the time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.full-vs-incremental-extraction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A missed change leaves no blank and no error message. The warehouse simply keeps an old figure while the source system holds the new one, and the two drift apart a little more with every skipped record.\n\nManagement then sets prices or pays commissions on amounts that were corrected weeks ago. An auditor who draws a sample from the warehouse tests entries that no longer match the ledger.\n\nThe speed of incremental runs is usually worth having. It just has to be paired with a periodic full run or a comparison of totals, so that the drift is found in days and not at year-end.",
+          "followups": [
+            "What is change data capture?",
+            "Which totals should be compared with the source?",
+            "Do small tables need incremental extraction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.full-vs-incremental-extraction.card-plain": 1,
+        "isc-data-management.full-vs-incremental-extraction.card-example": 1,
+        "isc-data-management.full-vs-incremental-extraction.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.checking-an-extract",
+      "hash": "616f48fa40ac",
+      "answers": [
+        {
+          "id": "isc-data-management.checking-an-extract.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone hands you a file and says, \"Here are all of this year's entries.\" You did not see it being made, so you need to test two claims: that everything is there, and that it is the right \"everything\".\n\nThe first check compares the file's size and totals with figures that came from somewhere else, such as the ledger itself. The second reads the instructions behind the file: which months, which companies, what was filtered out.\n\nYou need both. A file can agree perfectly with a total that was cut down by the same wrong filter.",
+          "followups": [
+            "What is a hash total?",
+            "Why must the source figures be produced independently?",
+            "What if the totals agree but the period is wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.checking-an-extract.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s accountant sends the auditor a file of Year 2 journal entries.\n\n| | File | Ledger |\n|---|---:|---:|\n| Entries | 11,400 | 12,000 |\n| Total debits | $46,000,000 | $48,500,000 |\n\nThe file is short by 600 entries and $2,500,000 of debits. Reading the extraction settings shows why: the date range ended on November 30 for one of the three subsidiaries.\n\nThe file's own debits and credits balanced, so nothing inside it looked wrong. Only the comparison with the ledger, and then the **parameters**, revealed the missing month.",
+          "followups": [
+            "Why did the file still balance?",
+            "Who should run the ledger totals?",
+            "What other filters should the auditor ask about?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.checking-an-extract.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor searches a journal entry file for signs of fraud. If the entries that would show it never made it into the file, the search comes back clean, and the clean result is worse than no result because people rely on it.\n\nThe gap may be an accident, such as a filter left on. It may also be deliberate: whoever prepared the file could have left out entries they would rather not discuss. Agreeing the count and totals to an independent source, and reading the filters, is quick. Skipping it can make every later test on that file **worthless**.",
+          "followups": [
+            "Do these checks also apply to data I extract myself?",
+            "Which control totals suit a customer list?",
+            "What if the source total itself is wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.checking-an-extract.card-plain": 1,
+        "isc-data-management.checking-an-extract.card-example": 1,
+        "isc-data-management.checking-an-extract.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.etl-vs-elt",
+      "hash": "086064654142",
+      "answers": [
+        {
+          "id": "isc-data-management.etl-vs-elt.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both do the same three jobs. What differs is where the cleaning happens.\n\nETL washes the vegetables at the back door, so only clean ones ever reach the kitchen. ELT carries the crates straight in and washes them inside. The kitchen is messier, but the original crates are still there if you want to prepare something differently tomorrow.\n\nThat is the practical gain of ELT. If the business changes how it wants data grouped or calculated, it can go back to the raw copy it already holds. With ETL, the raw version was never kept in the target, so changing the recipe usually means fetching everything from the source again.",
+          "followups": [
+            "Why does ELT suit a data lake?",
+            "Where does ETL do its transforming?",
+            "Which one gives reports cleaner data by default?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.etl-vs-elt.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries decides in Year 3 to report revenue by five regions, not three, for the past two years.\n\nIf its warehouse is fed by **ETL**, the sales were already summed into three regions before loading. The store-level detail is not in the warehouse, so Panda must extract two years of sales from the source systems again.\n\nIf it uses **ELT**, the raw sales are still in the target beside the summed version. The analysts change the grouping and rerun it there the same day, and the source systems are never touched.",
+          "followups": [
+            "What if the source systems no longer hold old detail?",
+            "Does ELT remove the need for control totals?",
+            "What extra controls would Panda need with ELT?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.etl-vs-elt.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice decides what you can fix later, and what you have to guard in the meantime.\n\nWith ETL, a mistake in a transformation may be hard to undo. If the source system has since purged its old detail, the correct version of last year's figures may be gone for good. With ELT the raw data is there to rerun, but so are its duplicates and errors, and an analyst who opens the wrong table can put them straight into a board report.\n\nA company that switches to ELT for the flexibility and keeps its old ETL controls has left the raw data unguarded.",
+          "followups": [
+            "How are raw and validated tables kept apart?",
+            "Which one do cloud warehouses usually use?",
+            "Are record counts still needed inside the target?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.etl-vs-elt.card-plain": 1,
+        "isc-data-management.etl-vs-elt.card-example": 1,
+        "isc-data-management.etl-vs-elt.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.elt-control-risk",
+      "hash": "719e29aa8d5e",
+      "answers": [
+        {
+          "id": "isc-data-management.elt-control-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "With ELT, the uncleaned data lives in the same place as the finished data. It is a little like storing unpacked, uninspected returns on the same floor as the goods ready for sale: sooner or later, someone picks from the wrong shelf.\n\nSo the company needs a clear line between the two areas, a lock on the uninspected side, and a rule that anything going to a customer comes only from the finished side.\n\nETL has less of this problem because the checking happens before the data ever arrives.",
+          "followups": [
+            "Who should have access to the raw tables?",
+            "Why keep the raw data at all?",
+            "Does ETL need these controls too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.elt-control-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. loads raw orders into its cloud warehouse each night in a table called orders_raw. A job then removes duplicates and writes the result to orders_validated.\n\nAn analyst in a hurry builds the sales dashboard on orders_raw. The raw table holds 5,200 orders for the month, 200 of them duplicates worth $80,000, so the dashboard **overstates sales by $80,000**.\n\nAny of the three controls could have stopped it: raw tables kept in a separate area, no access for report writers, or a rule that dashboards read only validated tables. Bear had none of them.",
+          "followups": [
+            "How would control totals have shown the error?",
+            "Which of the three controls prevents the mistake outright?",
+            "Who should approve access to raw data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.elt-control-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The person who reads a dashboard has no way of telling which table fed it. A sales figure built on raw data looks exactly like one built on validated data, except that it counts duplicates and carries errors nobody has caught.\n\nTwo reports of the same month then disagree, and the finance team spends days finding out why. Or worse, there is only one report, and it is the wrong one.\n\nThere is a privacy side as well. Raw tables often hold every field the source had, such as customers' full details, that the cleaned version would have left out. Open access exposes them to people who never needed them.",
+          "followups": [
+            "How can I tell which tables a report uses?",
+            "What happens to raw data after it is validated?",
+            "Is this risk the same in a data lake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.elt-control-risk.card-plain": 1,
+        "isc-data-management.elt-control-risk.card-example": 1,
+        "isc-data-management.elt-control-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.warehouse-vs-lake",
+      "hash": "f91d1ff0ec5c",
+      "answers": [
+        {
+          "id": "isc-data-management.warehouse-vs-lake.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two ways to keep things: a pharmacy's shelves and a storage unit. A pharmacy checks and labels every bottle before it goes on the shelf, so anyone can find what they need and trust the label. A storage unit takes whatever you bring, as it is, and you sort through it on the day you need something.\n\nA data warehouse is the pharmacy, and a data lake is the storage unit. The lake is cheap to fill and keeps everything, even things nobody has a use for yet. The price is that the sorting still has to be done, and until then nobody has vouched for what is in there.",
+          "followups": [
+            "What does \"native format\" mean?",
+            "Can a company use both?",
+            "How does ELT relate to a data lake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.warehouse-vs-lake.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells camping gear online. It keeps two stores of data:\n\n- Orders, returns, and payments are cleaned, matched to the product list, and loaded into a **data warehouse**. The controller's monthly sales report runs from there.\n- Product photos, chat transcripts, and the website's click records go into a **data lake** exactly as they arrive.\n\nSix months later, the marketing team wants to know which pages people visit before they buy tents. Only then does an analyst give the click records a structure: customer, page, and time. Nobody had to plan that question in advance.",
+          "followups": [
+            "Could the photos go in the warehouse instead?",
+            "Should the controller ever report from the lake?",
+            "Where does a data mart fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.warehouse-vs-lake.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Pick the wrong one and it costs you at one end or the other.\n\nRun financial reports from a lake, and two analysts can structure the same raw records differently and reach two different revenue figures, with nobody having checked either. Force everything into a warehouse, and data that does not fit its tables gets thrown away at the door, so the question someone asks next year can no longer be answered.\n\nFor an auditor, the difference says how much checking is still to be done. Warehouse data has at least been through a cleaning step whose controls can be tested. Data taken straight from a lake has not.",
+          "followups": [
+            "Which one is better for machine learning?",
+            "What controls does a data lake need?",
+            "Is warehouse data always accurate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.warehouse-vs-lake.card-plain": 1,
+        "isc-data-management.warehouse-vs-lake.card-example": 1,
+        "isc-data-management.warehouse-vs-lake.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.data-mart",
+      "hash": "7a95f4fe37a7",
+      "answers": [
+        {
+          "id": "isc-data-management.data-mart.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A warehouse holds the whole company's data, and most people need only one corner of it. A data mart is that corner, set apart for one team: finance gets the finance data, sales gets the sales data, and so on.\n\nSearching a small, familiar set is quicker than searching the whole collection, for the computer and for the person. The figures still come from the warehouse, so the finance team and the sales team are working from the same cleaned data, each with its own slice.",
+          "followups": [
+            "How is a data mart different from a data lake?",
+            "Can a data mart answer any company question?",
+            "Where does a data mart get its data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.data-mart.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s warehouse holds eight years of sales, purchasing, payroll, and inventory data. The human resources team only ever asks about headcount, pay, and turnover.\n\nGrizzly builds an HR **data mart** with just the employee and payroll tables. A turnover report that took ten minutes against the full warehouse now takes seconds, and HR staff no longer scroll past hundreds of tables they never use.\n\nWhen HR asks how overtime relates to sales volume, though, the mart cannot help. It has no sales data, so that question goes back to the warehouse.",
+          "followups": [
+            "Could Grizzly add sales data to the HR mart?",
+            "Does the mart need its own access controls?",
+            "How detailed should the mart's data be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.data-mart.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Speed is the obvious gain: a finance team that closes the books in a few days cannot wait on queries that crawl through every table in the company.\n\nThe other gain is access. If the sales team works from a sales mart, its tools never reach payroll data. Give everyone the full warehouse because it is easier, and anybody with a login may be able to look up a colleague's salary.\n\nThe catch is that a mart is a **subset**. An analyst who treats the sales mart as the whole company may miss returns or costs recorded elsewhere, and report a margin that is too high.",
+          "followups": [
+            "What if two marts show different sales totals?",
+            "Is a data mart always summarized?",
+            "What is the grain of a data mart?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.data-mart.card-plain": 1,
+        "isc-data-management.data-mart.card-example": 1,
+        "isc-data-management.data-mart.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.storage-type-scenario",
+      "hash": "df00082320d4",
+      "answers": [
+        {
+          "id": "isc-data-management.storage-type-scenario.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two clues settle it. First, these things are not rows and columns. A photo or a scanned contract cannot be dropped neatly into a table with set fields. Second, nobody has decided what to do with them yet.\n\nA warehouse asks you to choose the shape of the data before you put it in, which you cannot do if you do not know the question. A lake takes each item as it is and lets you decide later. So when the data is raw, mixed, and waiting for a purpose, it belongs in a **lake**.",
+          "followups": [
+            "What makes web logs semi-structured?",
+            "What if we later need reports from this data?",
+            "Which clue would point to a data warehouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.storage-type-scenario.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has two sets of data to store:\n\n1. Ten years of invoices, payments, and product costs, which finance wants to query every month for margin reports.\n2. Recordings of customer service calls, drone photos of its warehouses, and temperature readings from its trucks, which the operations team thinks may be useful someday.\n\nThe first is structured, has a known use, and must be reliable, so it goes in a **data warehouse**. The second is a mix of file types with no plan yet, so it goes in a **data lake**, untouched, until someone has a question for it.",
+          "followups": [
+            "Could the truck readings move to the warehouse later?",
+            "Where would a sales-only data set go?",
+            "Who should be able to open the call recordings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.storage-type-scenario.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the company picks a warehouse. To load photos and logs, someone must first decide which fields to pull out, and everything else is dropped. Two years later, a fraud investigation needs the very detail that was left behind, and it no longer exists.\n\nSuppose it picks a lake and then forgets about it. Scanned documents often contain names, signatures, and account numbers, and a lake nobody watches is an easy place for them to leak from.\n\n\"Undecided uses\" is a good reason to choose a lake. It is not a reason to skip access controls or an owner.",
+          "followups": [
+            "Does data in a lake need a retention schedule?",
+            "How is raw data given structure later?",
+            "Can a lake hold structured tables as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.storage-type-scenario.card-plain": 1,
+        "isc-data-management.storage-type-scenario.card-example": 1,
+        "isc-data-management.storage-type-scenario.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.oltp-vs-olap",
+      "hash": "9eeb471f92a5",
+      "answers": [
+        {
+          "id": "isc-data-management.oltp-vs-olap.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A store's checkout lane and its head office planning team both work with sales, but in opposite ways. The checkout needs to record one sale, right now, with a line of people waiting. The planners want to look at every sale for five years and spot a pattern, and nobody minds if that takes a minute.\n\nAn OLTP database is built for the checkout: tiny, constant updates, each fact kept in one place so it is changed once. An OLAP database is built for the planners: huge amounts of history, arranged so that reading is quick, with some repetition allowed to save steps.",
+          "followups": [
+            "What does denormalized mean here?",
+            "How does data get from OLTP to OLAP?",
+            "Can users edit data in the warehouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.oltp-vs-olap.card-example.v1",
+          "preset": "card-example",
+          "text": "At Polar Inc. on a Monday morning:\n\n- A clerk changes a customer's shipping address, another enters an order for 12 lamps, and a third posts a $900 payment. Each touches a row or two in the ERP system's **OLTP** database, and the change is visible at once.\n- The sales director asks for units sold by region and quarter for the last six years. The query reads millions of rows in the **OLAP** warehouse and changes none.\n\nThe new address is saved in one row of the ERP database. In the warehouse, a region name may repeat on thousands of customer rows, which makes the director's query simpler.",
+          "followups": [
+            "Would today's order appear in the director's report?",
+            "Why is repeated data acceptable in the warehouse?",
+            "What if the director ran the query on the ERP system?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.oltp-vs-olap.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each design is good at one job and poor at the other, and the business feels it when they are mixed up.\n\nRun the big analysis on the operational database, and order entry slows while customers wait. Take today's cash position from the warehouse, and you get last night's figure, because the warehouse is loaded in batches. A treasurer who pays suppliers on that number can overdraw the account.\n\nIt also shapes what an auditor asks. In an OLTP system, the worry is who can change a transaction. In a warehouse, the worry is whether every transaction was loaded.",
+          "followups": [
+            "Which database should support the monthly close?",
+            "How often is a warehouse usually loaded?",
+            "Why are operational tables normalized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.oltp-vs-olap.card-plain": 1,
+        "isc-data-management.oltp-vs-olap.card-example": 1,
+        "isc-data-management.oltp-vs-olap.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.analysis-off-operational-database",
+      "hash": "c62bd14d1ea1",
+      "answers": [
+        {
+          "id": "isc-data-management.analysis-off-operational-database.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The operational database is busy running the business. Ask it to add up five years of sales, and it has to do that on the same computer, at the same moment, as everyone entering orders. It slows down for all of them, like a highway lane closed for a survey at rush hour.\n\nAnd even if you waited, you might not get your answer. Old detail may already have been cleared out, and the other half of the picture, such as marketing or payroll data, lives in a different system. A warehouse solves all three problems by keeping a separate, longer, combined copy.",
+          "followups": [
+            "How current is the warehouse copy?",
+            "Would running the query at night be enough?",
+            "What is an operational database used for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.analysis-off-operational-database.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s sales manager wants profit by customer for the past four years and asks an analyst to query the order system at noon.\n\nThe query runs for 40 minutes, and the warehouse crew's screens freeze while it does. When it finishes, it covers only the last 18 months, because older order lines were purged. It also shows sales but no profit, since product costs are in the accounting system.\n\nWith a nightly load into a data warehouse, the same question is answered from four years of history, with costs already joined in, and nobody's screen freezes.",
+          "followups": [
+            "Which of the three problems is hardest to work around?",
+            "Would a full extraction help Bear's analyst?",
+            "Who decides how long order detail is kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.analysis-off-operational-database.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The first cost lands on people outside the analysis: the shopper whose checkout hangs, or the clerk who enters an order twice because the first seemed to fail.\n\nThe second cost is quieter. A trend drawn from a system that keeps only recent detail can look complete when it is not. If purged years are simply absent, \"sales began in Year 4\" is what the chart will say, and management may read it as growth.\n\nSeparate copies do bring one duty: someone has to confirm that each load into the warehouse matched the source.",
+          "followups": [
+            "How do you confirm the nightly load matched?",
+            "What is lost if data is loaded only nightly?",
+            "What kinds of queries belong in the warehouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.analysis-off-operational-database.card-plain": 1,
+        "isc-data-management.analysis-off-operational-database.card-example": 1,
+        "isc-data-management.analysis-off-operational-database.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.fact-vs-dimension-table",
+      "hash": "cb8b16abdc93",
+      "answers": [
+        {
+          "id": "isc-data-management.fact-vs-dimension-table.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Take the sentence \"On May 3, the Boise store sold 4 tents to Ana Ruiz for $800.\" The numbers, 4 and $800, are the facts. Everything else tells you about them: when, where, what, and to whom.\n\nA fact table holds the numbers, usually one short row after another, with ID codes pointing to the rest. The dimension tables hold what those codes stand for: the store's name and city, the product's category, the customer's region.\n\nA quick test: if you would **add it up**, it belongs in the fact table. If you would say \"**by**\" in front of it (sales by city, by month), it belongs in a dimension.",
+          "followups": [
+            "How are the two kinds of table linked?",
+            "Why not keep everything in one table?",
+            "Which table has more rows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.fact-vs-dimension-table.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries records a sale like this in its **fact table**:\n\n| date_id | product_id | store_id | quantity | amount |\n|---|---|---|---:|---:|\n| 503 | 17 | 4 | 6 | $240 |\n\nOn its own, the row says that 6 of something brought in $240. The **dimension tables** fill in the story: product 17 is a bamboo planter in the Garden category, store 4 is in Portland, and date 503 falls in May.\n\nTo report Garden sales in Portland for May, a query picks the matching rows using the dimensions, then sums the amount column of the fact table.",
+          "followups": [
+            "Would the planter's list price go in a dimension?",
+            "What does one row of this fact table represent?",
+            "What makes this a star schema?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.fact-vs-dimension-table.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Keep the two apart, and a change is made once. If product 17 moves to a new category, one row in the product table changes, and every past and future report follows. If the category had been typed on each sale, thousands of rows would need editing, and the ones missed would split the category's sales between two names.\n\nThe links between them are also where reports go wrong. When a sale carries a store ID that is missing from the store table, a query that joins the two can drop the sale without a word, and total sales come out **too low**.",
+          "followups": [
+            "What happens to a sale with no matching store?",
+            "How does this design speed up queries?",
+            "What is a snowflake schema's dimension like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.fact-vs-dimension-table.card-plain": 1,
+        "isc-data-management.fact-vs-dimension-table.card-example": 1,
+        "isc-data-management.fact-vs-dimension-table.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.star-vs-snowflake",
+      "hash": "9f2191ca7a03",
+      "answers": [
+        {
+          "id": "isc-data-management.star-vs-snowflake.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both designs put the sales figures in the middle and the descriptions around them. The question is how tidy the descriptions should be.\n\nA star keeps everything about a product on one row, even if \"Outdoor Furniture\" is then typed on 300 products. Any question is one hop away from the center. A snowflake takes the repeated part out into its own table, so \"Outdoor Furniture\" is written once, and the products point to it. That saves space and is easier to update, but the answer is now two or three hops away.\n\nSo it is a trade: **fewer steps** in a star, **less repetition** in a snowflake.",
+          "followups": [
+            "What does it mean to normalize a dimension?",
+            "Which one is easier for report writers?",
+            "Does the fact table change between the two?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.star-vs-snowflake.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. wants sales by product category.\n\nIn a **star**, the product table has a category column, with \"Lighting\" repeated on 150 rows. The query joins two tables: sales and product.\n\nIn a **snowflake**, the product table holds only category_id 7, and a separate category table says that 7 is \"Lighting\". The query joins three tables: sales, product, and category.\n\nThen Kodiak renames the category \"Lamps and Lighting\". The snowflake changes one row. The star changes 150, and any row it misses will show up in reports as a second category.",
+          "followups": [
+            "Why is the star still popular for reporting?",
+            "Could Kodiak split out only some dimensions?",
+            "What happens if category 7 is missing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.star-vs-snowflake.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In a warehouse, people read far more than they write, so most of the cost sits in the reading. A star keeps each question to a few joins, which means quicker reports and fewer chances for a report writer to join tables wrongly.\n\nA bad join does real damage: it can drop sales or count them twice, and the regional manager whose bonus depends on the total has no way of seeing why.\n\nA snowflake earns its extra joins where descriptions are large or change often. There, repeated copies can fall out of step, and one category appears under two names in the same report.",
+          "followups": [
+            "How do extra joins slow a query?",
+            "Is a star schema badly designed because data repeats?",
+            "Which design uses less storage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.star-vs-snowflake.card-plain": 1,
+        "isc-data-management.star-vs-snowflake.card-example": 1,
+        "isc-data-management.star-vs-snowflake.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.fact-table-grain",
+      "hash": "7eed9b9685d6",
+      "answers": [
+        {
+          "id": "isc-data-management.fact-table-grain.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Grain is how closely the data was photographed. A picture taken from across the street shows the whole building, and no amount of zooming in afterward will let you read the name on a doorbell. A close-up of every doorbell can always be pieced together into the whole building.\n\nIn a fact table, the question is \"What does one row stand for?\" One item on one receipt is a close-up. One store's sales for a whole day is the view from across the street. Adding close-ups together is easy. Getting back detail that was added together is impossible, because it is no longer there.",
+          "followups": [
+            "What grain should a company choose?",
+            "How do I find out a table's grain?",
+            "Does a finer grain have any drawback?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.fact-table-grain.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has two sales tables for the same store and day.\n\n**Table A, one row per sale line:** Lamp $40, Rug $90, Lamp $40.\n\n**Table B, one row per store per day:** $170.\n\nFrom A, you can get the day's total, $40 + $90 + $40 = $170, and also lamp sales of $80. From B, you can get the $170, and by adding other days, the month. But nothing in B says how much of the $170 was lamps. The two tables agree on the total, and only A can explain it.",
+          "followups": [
+            "Why would anyone keep Table B at all?",
+            "Can Table B show sales by quarter?",
+            "What would a row per product per month allow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.fact-table-grain.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The grain is chosen once, when the table is built, and it quietly limits every question asked afterward. If daily totals are all the warehouse keeps, and the source system purges its detail after a year, then sales by customer for past years are gone, whatever anyone is willing to pay for them.\n\nGetting the grain wrong when reading is just as costly. An analyst who takes \"one row per sale line\" for \"one row per order\" will count an order with five lines as five orders, and report an average order value far **below** the real one.",
+          "followups": [
+            "How do I count orders in a sale-line table?",
+            "Can two fact tables have different grains?",
+            "What does GROUP BY do to the grain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.fact-table-grain.card-plain": 1,
+        "isc-data-management.fact-table-grain.card-example": 1,
+        "isc-data-management.fact-table-grain.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.grain-scenario",
+      "hash": "32a6205c1109",
+      "answers": [
+        {
+          "id": "isc-data-management.grain-scenario.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each row says one thing: \"This store sold this much on this day.\" It names a store and a day, and nothing else.\n\nMonthly sales by store work, because a month is just its days added together. Sales by customer do not, because the row never mentions a customer. The customers were all blended into one number before the table was filled, and you cannot separate them again any more than you can take the eggs back out of a cake.\n\nSo check what the row names. If the question asks about something the row does not name, this table cannot answer it.",
+          "followups": [
+            "Could this table report sales by region?",
+            "Where would the customer detail come from?",
+            "Is this table still useful for anything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.grain-scenario.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s inventory table has one row per **product per warehouse per week**, with the units on hand. The operations manager asks three questions:\n\n1. How many lamps were in the Reno warehouse each week? Yes: that is one row.\n2. How many units of all products were in Reno last week? Yes: add up the products.\n3. Which day did the lamps run out? **No.** A week is the smallest unit of time in the table.\n\nFor the third question, Koala needs a table built from daily or individual stock movements. No query on the weekly table can produce it.",
+          "followups": [
+            "Could we estimate the day from weekly figures?",
+            "What if the manager asks by shelf location?",
+            "Should Koala keep both levels of detail?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.grain-scenario.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nobody notices this problem until a report is needed in a hurry. The company has spent a year loading daily store totals, and now a customer is suspected of returning goods they never bought. The table shows only that returns were high at one store.\n\nThere is also a temptation to force an answer, such as splitting a store's total across products by an average mix. The result looks like real data and is a guess, and a buyer who orders stock from it will order the wrong products.\n\nAsking which questions the table must answer **before** choosing its grain costs an hour. Rebuilding it later may not be possible.",
+          "followups": [
+            "What does it take to rebuild at a finer grain?",
+            "How should a report flag estimated figures?",
+            "Who decides the grain of a warehouse table?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.grain-scenario.card-plain": 1,
+        "isc-data-management.grain-scenario.card-example": 1,
+        "isc-data-management.grain-scenario.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.life-cycle-stages",
+      "hash": "684262191244",
+      "answers": [
+        {
+          "id": "isc-data-management.life-cycle-stages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Data has a life much like a paper file's. Someone fills in the form, it goes into a drawer, people take it out and work with it, it moves to a box in the basement once the matter is closed, and one day it is shredded.\n\nThe reason to name the stages is that the danger changes from one to the next. While the form is being filled in, the worry is mistakes. In the drawer, it is who has the key. In the basement, it is whether anyone can still find it. At the shredder, it is whether it was really destroyed.",
+          "followups": [
+            "What is the difference between storage and archival?",
+            "Who decides when data moves to the next stage?",
+            "What protects data while it is in use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.life-cycle-stages.card-example.v1",
+          "preset": "card-example",
+          "text": "Follow one customer application at Cub Co.:\n\n1. **Creation:** Ana Ruiz fills in the online form. The page rejects a birth date in the future.\n2. **Storage:** the record is saved in an encrypted database.\n3. **Active use:** credit staff review it and bill Ana each month.\n4. **Archival:** two years after she closes the account, the record moves to long-term storage, still searchable.\n5. **Disposition:** when the retention period ends, it is securely destroyed, and the destruction is logged.\n\nAt step 3, Ana's record is read by many people. By step 4, hardly anyone needs it, so access should shrink too.",
+          "followups": [
+            "What if Ana sued Cub during step 4?",
+            "Why not destroy the record when the account closes?",
+            "Does the backup copy follow the same stages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.life-cycle-stages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies put most of their effort into the middle stages and forget the two ends.\n\nAt the start, a wrong value let in at creation is copied into every report that follows, and it costs far more to correct later. At the end, data that nobody needs any longer still sits on some server. If that server is breached, the company has to tell customers from ten years ago that their details were stolen, and explain why it still had them.\n\nWalking through the stages in order is a way of asking, for each data set, \"What protects this now?\" A stage with no answer is where the trouble starts.",
+          "followups": [
+            "Which stage is neglected most often?",
+            "What is a data owner's role in this?",
+            "Which controls belong to active use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.life-cycle-stages.card-plain": 1,
+        "isc-data-management.life-cycle-stages.card-example": 1,
+        "isc-data-management.life-cycle-stages.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.life-cycle-controls",
+      "hash": "c7e275e9fb22",
+      "answers": [
+        {
+          "id": "isc-data-management.life-cycle-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each control answers the worry of its stage.\n\nWhen data is first entered, the danger is garbage, so you check it at the door. While it is stored, the danger is theft or loss, so you lock it, scramble it so that a thief cannot read it, and keep a spare copy. Once it is archived, the danger is keeping it too long, too briefly, or where nobody can find it, so you set a time limit and a way to look things up. When it is no longer needed, the danger is that it survives, so you destroy it properly and write down that you did.",
+          "followups": [
+            "What controls apply during active use?",
+            "Why must destruction be documented?",
+            "What sets the length of the retention period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.life-cycle-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. reviews its vendor bank details:\n\n- **Creation:** the entry screen checks that an account number has the right number of digits. Good.\n- **Storage:** the table is encrypted, but all 90 people in finance can open it. **Gap:** access is too wide.\n- **Archival:** details of old vendors are kept seven years under a written policy and can be searched. Good.\n- **Disposition:** after seven years they are deleted, but nobody records it. **Gap:** Polar cannot show that it happened.\n\nGood controls at two stages do not make up for the gaps at the others. The details are only as safe as the weakest stage.",
+          "followups": [
+            "How should Polar fix the storage gap?",
+            "What would a destruction record contain?",
+            "Does the digit check prove the account is right?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.life-cycle-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A control used at the wrong stage protects nothing. Encrypting a table does not help if the wrong amount was keyed into it: the error is now safely encrypted. Careful entry checks do not help if old records are thrown out on a disk that someone buys online and reads.\n\nFor a service company, the stage that failed also decides who gets hurt. A failure at creation means customers are billed wrongly. One at storage or disposition means their data is in a stranger's hands. One at archival means the company cannot produce a contract it needs in court.",
+          "followups": [
+            "Which stage does backup belong to?",
+            "Can one control cover several stages?",
+            "How does an auditor test the disposition control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.life-cycle-controls.card-plain": 1,
+        "isc-data-management.life-cycle-controls.card-example": 1,
+        "isc-data-management.life-cycle-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.deleting-a-file",
+      "hash": "5098f07bead0",
+      "answers": [
+        {
+          "id": "isc-data-management.deleting-a-file.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A computer keeps an index of where each file sits on the disk. When you delete a file, it usually just crosses out the line in the index. The contents stay where they were, and the space is marked as free to be used again.\n\nIt is like taking a book's card out of a library catalog. Visitors will no longer find the book that way, but it is still on the shelf, and anyone who walks along the shelves can pick it up. Until something else is written over that spot, or the disk is destroyed, the right software can read it.",
+          "followups": [
+            "Does emptying the recycle bin solve this?",
+            "What counts as secure deletion?",
+            "Do backups also hold the deleted file?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.deleting-a-file.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. replaces 40 laptops used by its payroll team. Before selling them, a technician deletes the payroll folders and checks that they no longer appear.\n\nA buyer runs ordinary recovery software and reads the names, pay rates, and bank details of several hundred employees.\n\nThe folders were gone from view, but their contents had never been overwritten. Bear should have securely wiped or physically destroyed the drives, and kept a record of **which drives, when, how, and by whom**. The record is what lets Bear show later that laptop 23 was dealt with too.",
+          "followups": [
+            "Who is accountable for the payroll data?",
+            "Why keep a record of the destruction?",
+            "When does the retention schedule allow destruction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.deleting-a-file.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We deleted it\" is what a company tells its customers, its regulator, and itself. If the data is still sitting on a disk in a resale shop, that statement is untrue, and the people whose names and account numbers are on it have no idea they are exposed.\n\nIt is an unusual kind of leak, because there is no break-in to detect. The company handed the data over. Often it learns of it only when the buyer, or a reporter, calls.\n\nDocumentation matters for the same reason: without it, nobody can tell a drive that was wiped from one that was merely emptied.",
+          "followups": [
+            "Which life cycle stage does this belong to?",
+            "What must happen before data may be destroyed?",
+            "What if the data is under a legal hold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.deleting-a-file.card-plain": 1,
+        "isc-data-management.deleting-a-file.card-example": 1,
+        "isc-data-management.deleting-a-file.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.data-owner-vs-steward",
+      "hash": "fd84334d387f",
+      "answers": [
+        {
+          "id": "isc-data-management.data-owner-vs-steward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One person answers for the data, and another looks after it.\n\nThe owner is like the head of a household who decides who gets a key and what is thrown out. They may never open the database, but if the wrong person is let in, it was their call. The steward is the one who notices that two customers have the same number, or that \"active\" means one thing in sales and another in billing, and gets it sorted out.\n\nThe owner is usually a business manager and not someone in IT, because the decisions are about the business: who needs this, and for how long?",
+          "followups": [
+            "Why isn't the IT department the data owner?",
+            "Can one person be both owner and steward?",
+            "What is data governance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.data-owner-vs-steward.card-example.v1",
+          "preset": "card-example",
+          "text": "At Kodiak Co., the vice president of human resources **owns** the employee data. An HR analyst is its **steward**.\n\nA recruiter asks for access to salary history. The vice president decides: no, since recruiting does not need it. The same week, the analyst finds that \"hire date\" is blank for 60 people and that two offices define it differently. The analyst writes one definition and gets the blanks filled in.\n\nIf the analyst had approved the recruiter's access, the wrong person would have made the decision, even if the answer had been sensible. Granting access is the owner's job.",
+          "followups": [
+            "Who then sets up the access in the system?",
+            "Who decides how long salary history is kept?",
+            "Who owns the general ledger data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.data-owner-vs-steward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When nobody owns a data set, requests for access go to whoever can grant them, usually someone in IT who has no way of judging whether the request makes sense. They say yes, because no one told them to say no. Years later, half the company can read the customer file.\n\nThe same vacuum shows up at the end of the data's life. With no owner to say \"destroy it\", old records pile up, and a breach exposes far more people than it had to.\n\nFor an auditor, an access approval signed by the wrong person is a **control that did not do its job**, whether or not anyone misused the access.",
+          "followups": [
+            "How does an auditor find out who owns the data?",
+            "What happens when the owner leaves the company?",
+            "Which life cycle controls does the owner set?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.data-owner-vs-steward.card-plain": 1,
+        "isc-data-management.data-owner-vs-steward.card-example": 1,
+        "isc-data-management.data-owner-vs-steward.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.archive-vs-backup",
+      "hash": "1f16e753d3cb",
+      "answers": [
+        {
+          "id": "isc-data-management.archive-vs-backup.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A backup is a spare tire: you carry it so you can keep going after a blowout, and you only care that it works today. An archive is the box of tax papers in the attic: you do not expect to need it, but you must be able to find one particular page years from now.\n\nBecause a backup is only for recovery, old ones are written over by newer ones, often within weeks. So a record deleted last year is probably not in any backup. An archive is meant to last, so it is indexed for searching and locked against changes.",
+          "followups": [
+            "How long are backups usually kept?",
+            "Why must an archive be protected from change?",
+            "Does an archive replace the need for backups?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.archive-vs-backup.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries backs up its accounting system every night and overwrites each backup after 60 days. It has no archive. To save space, it purges invoices from the system after two years.\n\nIn Year 6, a tax examiner asks for a Year 2 invoice. The system purged it in Year 4, and the last backup that held it was overwritten about 60 days later. The invoice is **gone**, although not one nightly backup was missed.\n\nIf Panda had moved old invoices to an indexed archive for their full retention period, someone could have found it in minutes.",
+          "followups": [
+            "What if Panda kept one backup from each year?",
+            "How is the retention period decided?",
+            "What would a legal hold have changed here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.archive-vs-backup.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The mix-up hurts in both directions.\n\nA company that treats its backups as an archive finds out when a court, a tax authority, or a customer asks for an old record, and the backup that held it was recycled long ago. It then faces the dispute without its own evidence.\n\nA company that treats its archive as a backup finds out on the day a server fails. The archive holds closed records from past years, not this morning's orders, so there is nothing current to restore, and the business stays **down** while customers go elsewhere.",
+          "followups": [
+            "What makes a backup good enough to restore from?",
+            "Can backups be searched for one record?",
+            "Which life cycle stage includes backups?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.archive-vs-backup.card-plain": 1,
+        "isc-data-management.archive-vs-backup.card-example": 1,
+        "isc-data-management.archive-vs-backup.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.legal-hold",
+      "hash": "a230ce960fd0",
+      "answers": [
+        {
+          "id": "isc-data-management.legal-hold.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most companies have a timetable for throwing records away. A legal hold is a stop sign placed on part of it: \"There is a dispute coming, so nobody destroys anything to do with this.\"\n\nThe sign goes up when trouble is reasonably expected, not only once papers are served. A furious letter from a customer's lawyer can be enough. After that, following the normal timetable is no excuse, because the timetable was set for quiet times.\n\nOnly the relevant records are frozen. Everything else can still be destroyed on schedule, and the frozen ones go back to normal once the hold is released.",
+          "followups": [
+            "Who issues the hold notice?",
+            "What happens to automatic deletion during a hold?",
+            "When does a hold end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.legal-hold.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. deletes employee email after one year. In March, a former manager's lawyer writes that the manager plans to sue over their dismissal the previous June.\n\nNo lawsuit exists yet, but one is **reasonably anticipated**. Grizzly's general counsel sends a hold notice covering the manager's email and personnel file, and IT switches off automatic deletion for those mailboxes.\n\nIf nobody told IT, the emails from June would vanish on schedule about three months later, and a judge could sanction Grizzly for destroying evidence. Email about other matters keeps expiring after a year as usual.",
+          "followups": [
+            "What if the emails were deleted before the letter arrived?",
+            "Does the hold cover backups too?",
+            "Who tells IT when the hold is lifted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.legal-hold.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Deletion today is mostly automatic, which is what makes this dangerous. No one has to decide to destroy evidence. A scheduled job does it at 2 a.m. while the lawyers are still reading the complaint.\n\nA court may not care that it was routine. Sanctions can follow, and the company may also lose the very emails that would have proved it right.\n\nSo the link between the legal department and whoever runs the deletion jobs has to work the same day. A hold notice that sits in someone's inbox for a month protects nobody.",
+          "followups": [
+            "How would you test that a hold is working?",
+            "Does a hold stop all scheduled deletion?",
+            "What is a retention schedule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.legal-hold.card-plain": 1,
+        "isc-data-management.legal-hold.card-example": 1,
+        "isc-data-management.legal-hold.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.integration-challenges",
+      "hash": "a89110cd859d",
+      "answers": [
+        {
+          "id": "isc-data-management.integration-challenges.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two people keep separate address books. One writes birthdays month first, the other day first. Both have your cousin, under \"Kate\" and \"Katherine\". One has an old phone number, and one was last updated in spring. And \"family\" means close relatives in one book and everybody at the wedding in the other.\n\nMerging them is not hard typing. It is a string of small decisions about what matches what, and which version to believe. Company systems have the same five problems, with thousands of customers in place of cousins. The last one, meaning, is the hardest to spot, because the labels look identical.",
+          "followups": [
+            "What is a mapping table?",
+            "How do you decide which value is right?",
+            "At which ETL step are these resolved?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.integration-challenges.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. buys Cub Co. and combines their sales data for December.\n\n- Bear counts a sale as revenue when goods **ship**. Cub's sales system counts it when the order is **placed**. That is a difference in **meaning**.\n- Bear's file runs through December 31, while Cub's was exported on December 28. That is **timing**.\n\nAn analyst who fixes only the date layouts and customer spellings will get one neat table whose total means nothing: it includes Cub orders that never shipped and leaves out Cub's last three days. Those two problems show up only by asking how each system defines and cuts off its figures.",
+          "followups": [
+            "How would Bear bring Cub's figures into line?",
+            "What total could the combined data be checked against?",
+            "What if the two companies share customers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.integration-challenges.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A file that failed to combine gets noticed. A file that combined badly does not, and it goes straight into someone's decision.\n\nIf one customer sits in the data under two IDs, each half looks small, and the company gives a volume discount to the wrong buyer or lends twice what it meant to. If amounts in euros are added to dollars as if they were the same, the total is simply false. If \"revenue\" means orders in one system and shipments in the other, the combined growth rate describes neither.\n\nNaming the five kinds gives the analyst a list to check **before** anyone sees a chart.",
+          "followups": [
+            "How do I prove the combined data is complete?",
+            "Which integration method makes the most errors?",
+            "How does profiling a source help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.integration-challenges.card-plain": 1,
+        "isc-data-management.integration-challenges.card-example": 1,
+        "isc-data-management.integration-challenges.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.integration-methods",
+      "hash": "0f616542580f",
+      "answers": [
+        {
+          "id": "isc-data-management.integration-methods.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three of the four methods move or copy data. Data virtualization does not. It works like a wall of security screens: you see every room at once from one chair, but each item is still in its own room, looked after by its own system.\n\nThe other three: ETL carries copies into one big storeroom, an API lets two systems pass data back and forth as things happen, and manual consolidation has a person copying and pasting into a spreadsheet. The last is the riskiest because every paste, sort, and formula is a chance to slip, and nothing in the sheet complains when one does.",
+          "followups": [
+            "Which method is used most often?",
+            "When does real-time exchange make sense?",
+            "Does virtualization fix data quality problems?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.integration-methods.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. wants customer orders and support tickets on one screen. The orders live in its ERP system and the tickets in a help desk application.\n\n- With **data virtualization**, a screen fetches from both when someone looks. No third copy exists.\n- With **manual consolidation**, an assistant exports both each Friday and pastes them together. One Friday, they sort the order column but not the customer column beside it, and every order now belongs to the wrong customer.\n\nThe second result looks as tidy as the first, and no formula shows an error. Only a comparison with the source systems reveals it.",
+          "followups": [
+            "What would ETL look like for Polar?",
+            "How can a spreadsheet consolidation be made safer?",
+            "When would Polar use an API instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.integration-methods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "How the data was combined tells you what could have gone wrong and how much checking it needs.\n\nA spreadsheet that a company relies on for its consolidation can carry one broken formula for years, and every quarter's report repeats it. An auditor who hears \"we do it in a spreadsheet\" should plan to rebuild the totals.\n\nCopying has its own cost: each new copy of customer data is one more place it can leak from and one more place to destroy it later. Leaving data where it is avoids that, though every screen then depends on all of the source systems being up.",
+          "followups": [
+            "Why is ETL the most common approach?",
+            "Do virtualized results still need reconciling?",
+            "Can a company use more than one method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.integration-methods.card-plain": 1,
+        "isc-data-management.integration-methods.card-example": 1,
+        "isc-data-management.integration-methods.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.integration-control-total",
+      "hash": "ebf86073a18a",
+      "answers": [
+        {
+          "id": "isc-data-management.integration-control-total.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two buckets of water went into a tub, and the tub now holds less than the two buckets did. Some was spilled on the way. You do not know where yet, but you know how much.\n\nThe likely spill here is the list that matches customers in one system to customers in the other. If a customer is not on the list, their sales have nothing to match with, and the computer simply leaves them out. It gives no warning, because it was never told that everyone should match.\n\nThat is why you compare totals **before** using the file: the file itself cannot tell you what it lost.",
+          "followups": [
+            "How do I find which customers were dropped?",
+            "What does an inner join do with unmatched rows?",
+            "What if the combined total were too high?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.integration-control-total.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Work out what the total should be.** Every sale from both systems should be in the combined file: $2,400,000 + $5,100,000 = $7,500,000.\n2. **Compare it with what you got.** $7,500,000 - $7,350,000 = **$150,000 missing**.\n3. **Ask how it got lost.** The files were matched through a customer mapping table. A customer missing from that table finds no match, and an inner join keeps only matches, so their sales fall away. List the customers in each source who are not in the table, and see whether their sales add up to $150,000.\n\nThe usual slip is to shrug it off because it is only 2% of sales ($150,000 ÷ $7,500,000). The 2% may be all of a few customers' business, and those customers' margins are now wrong or absent.",
+          "followups": [
+            "Which kind of join would keep the unmatched sales?",
+            "What if the missing customers explain only $100,000?",
+            "Should record counts be compared as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.integration-control-total.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose nobody compares the totals. Management ranks customers by profit and cuts off service to the ones at the bottom. A customer whose online sales were dropped looks half as valuable as it is, and it loses its discount or its account manager because of a gap in a lookup table.\n\nThe whole company also appears to have sold $150,000 less than its ledger says, and someone will find that out later, in a meeting, with the wrong decision already made.\n\nThe check takes one addition and one subtraction. It works because the source totals were produced **separately** from the combined file.",
+          "followups": [
+            "What should the total also agree with?",
+            "How can a mapping table be kept complete?",
+            "Can totals agree when the data is still wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.integration-control-total.card-plain": 1,
+        "isc-data-management.integration-control-total.card-steps": 1,
+        "isc-data-management.integration-control-total.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.data-quality-dimensions",
+      "hash": "0ca9d206869d",
+      "answers": [
+        {
+          "id": "isc-data-management.data-quality-dimensions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"The data is bad\" is like telling a doctor \"I feel ill.\" These six words say where it hurts.\n\nTake a customer's phone number. It might belong to someone else (accuracy), be blank (completeness), differ between two systems (consistency), be last year's number (timeliness), have only six digits (validity), or appear on two records for the same person (uniqueness).\n\nEach has its own cure. A blank needs someone to ask the customer, a six-digit number needs an entry rule, and a double record needs merging. Until you can name the problem, you cannot choose the fix.",
+          "followups": [
+            "Which of the six can input validation catch?",
+            "Can one record fail several dimensions at once?",
+            "How do you measure these before combining data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.data-quality-dimensions.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. checks three rows of its vendor list:\n\n| ID | Name | Tax ID | Terms |\n|---|---|---|---|\n| 11 | Birch Supply | (blank) | 30 days |\n| 12 | Aspen Paper | on file | -5 days |\n| 19 | Aspen Paper | on file | 30 days |\n\n- Vendor 11 has no tax ID: **completeness**.\n- Vendor 12's terms cannot be negative: **validity**.\n- Vendors 12 and 19 are the same company set up twice: **uniqueness**.\n\nAll three rows could still hide an accuracy problem. If Birch really agreed to 45 days, nothing in the table would show it. Someone would have to read the contract.",
+          "followups": [
+            "What risk does a duplicate vendor create?",
+            "How could Koala prevent negative terms?",
+            "What would a timeliness failure look like here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.data-quality-dimensions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Fixing the wrong dimension wastes money and leaves the damage in place. A company that has duplicate vendors and responds with stricter format rules still has duplicate vendors, and it goes on paying the same invoice twice.\n\nEach dimension also hurts someone different. Untimely stock counts leave a shopper with an order that cannot be filled. Missing tax IDs hold up the filings a company owes for its vendors. A customer marked active in one system and closed in another keeps receiving bills for a closed account.\n\nThe six names turn a complaint into a **work order**: which records, which fault, which fix.",
+          "followups": [
+            "Which dimension matters most when paying vendors?",
+            "Why does combining systems expose these problems?",
+            "Is consistent data always accurate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.data-quality-dimensions.card-plain": 1,
+        "isc-data-management.data-quality-dimensions.card-example": 1,
+        "isc-data-management.data-quality-dimensions.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-data-management.validity-vs-accuracy",
+      "hash": "d7299d39a760",
+      "answers": [
+        {
+          "id": "isc-data-management.validity-vs-accuracy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask two separate questions. \"Could this be a real answer?\" and \"Is it the true answer?\"\n\nSixty days could be a real payment term. It is a number, it is in the allowed range, and plenty of customers have it. So it passes the first question, which is validity. But the contract says 30, so it fails the second, which is accuracy.\n\nThe computer can only ask the first question, because it knows the rules and not the facts. To answer the second, something has to look outside the system, at the signed contract. That is why more entry rules would not have helped here.",
+          "followups": [
+            "What would make the term invalid?",
+            "Who should compare terms with the contract?",
+            "What if two systems both show 60 days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.validity-vs-accuracy.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s payroll screen accepts hourly rates from $15 to $90. A clerk handles two new hires, both hired at $24.\n\n- For the first, the clerk types $240. The screen rejects it: outside the range, a failure of **validity**, caught at once.\n- For the second, the clerk types $42. The screen accepts it. The rate is allowed and wrong, a failure of **accuracy**.\n\nFor a 40-hour week, the second mistake overpays 40 × ($42 - $24) = $720. The range check will never find it. Comparing the rate with the signed offer letter will.",
+          "followups": [
+            "Would a narrower range have caught the $42?",
+            "What other independent checks could Polar use?",
+            "Is the $24 rate now inconsistent across systems?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-data-management.validity-vs-accuracy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the term is a customer's, an invoice due on day 30 now falls due on day 60, and the company waits an extra month for its cash without knowing why. No report flags it, because by the system's own rules nothing is wrong. The late invoice does not even show as overdue.\n\nThe bigger danger is false comfort. A manager told that \"all the data passed validation\" may hear \"all the data is right.\" Validation proves only that the values are **possible**.\n\nSomeone has to agree a sample of the values, or all of the important ones, to the documents behind them. Otherwise the errors that look most ordinary last the longest.",
+          "followups": [
+            "What does input validation do well?",
+            "How could a customer's own reaction reveal this?",
+            "Which data deserves a check against documents?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-data-management.validity-vs-accuracy.card-plain": 1,
+        "isc-data-management.validity-vs-accuracy.card-example": 1,
+        "isc-data-management.validity-vs-accuracy.card-matters": 1
+      }
+    }
+  ]
+}

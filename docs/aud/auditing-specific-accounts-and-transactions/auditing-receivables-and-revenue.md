@@ -1,5 +1,6 @@
 ---
 uid: aud-auditing-receivables-and-revenue
+description: "Auditing revenue and receivables: revenue cycle controls, cutoff, confirmations, and the allowance. Free AUD chapter with practice questions."
 ---
 
 # Auditing Receivables and Revenue

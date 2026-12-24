@@ -4,7 +4,7 @@ import styles from "./pages.module.css";
 // Small pictures of a question in each view, for the choice between them on
 // the practice pages. The exam view's is always light, like the screen it
 // stands for, and takes that screen's colors (src/components/Exam/exam.css);
-// the CPA Bear view's follows the color mode.
+// the study view's follows the color mode.
 
 /** A line of text. */
 const Line = ({ x, y, width, className }: { x: number; y: number; width: number; className?: string }) => (

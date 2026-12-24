@@ -1,0 +1,1650 @@
+{
+  "chapter": "tcp-health-accounts-deductions-and-estimated-tax",
+  "cards": [
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.health-fsa-funds",
+      "hash": "cc8d290ac771",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.health-fsa-funds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You choose an amount for the year, and your employer takes it out of your pay a little at a time. But you do not have to wait for it to build up. The plan stands ready to pay the full year's amount from the first day, even if only one paycheck has been docked.\n\nThe other side of the bargain is that the money is meant for this year's bills. Whatever you do not spend is usually lost. So the account rewards people who can predict their medical costs and punishes those who guess high.",
+          "followups": [
+            "What happens if I leave my job midyear?",
+            "How much can be put into a health FSA?",
+            "Can I have an FSA and an HSA together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.health-fsa-funds.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben works for Polar Inc. and elects $2,400 for the year, taken from pay at $200 a month.\n\nIn February, Ben has $2,000 of dental work. Only $400 has been withheld so far, but the plan reimburses the full **$2,000**, because the whole election was available on January 1.\n\nBy December, Ben has spent $2,100. The remaining $300 is forfeited, unless Polar's plan allows a carryover or a grace period. With a grace period, Ben could still use the $300 for costs in the first two and a half months of the next year.",
+          "followups": [
+            "How much tax did Ben's election save?",
+            "Can a plan offer both a carryover and grace period?",
+            "Which expenses can the account pay for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.health-fsa-funds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The election is a forecast, and the client bears the cost of a bad one. But a small forfeiture is not always a loss. Someone in the 24% bracket who elects $2,000 saves 24% plus 7.65% of FICA, or 31.65% × $2,000 = $633. Even if $500 goes unspent, they come out $133 ahead.\n\nElect $3,000 with only $1,500 of real costs, though, and the forfeited $1,500 is more than the tax saved.\n\nEarly access matters as well. A family facing a large bill in January can pay it at once from the account rather than on a credit card, and repay it through the year's paychecks.",
+          "followups": [
+            "How do I estimate next year's medical costs?",
+            "When is an HSA the better choice?",
+            "Can I change my election during the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.health-fsa-funds.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.health-fsa-funds.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.health-fsa-funds.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.fsa-vs-hsa-balance",
+      "hash": "e69b511dee28",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.fsa-vs-hsa-balance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An HSA is your own savings account, in your name, that happens to have tax breaks. Nobody can take the balance back. It moves with you to a new job, waits for years if you stay healthy, and can be invested like other savings.\n\nA health FSA is part of your employer's benefit plan. You get the use of a certain amount for the year, and when the year or the job ends, the arrangement does too.\n\nSo with an HSA, not spending is saving. With an FSA, not spending is usually losing.",
+          "followups": [
+            "Why would anyone choose an FSA then?",
+            "What can the HSA balance be used for later?",
+            "Can an FSA balance be moved into an HSA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.fsa-vs-hsa-balance.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava and Sam both leave Bear Co. on June 30, each with $1,800 unspent.\n\n**Ava's** is in an HSA. The account is Ava's, so the $1,800 stays there. Ava can spend it on medical bills five years from now, or invest it and leave it alone.\n\n**Sam's** is in a health FSA. The balance belongs to the plan, and unless Sam has costs from before leaving to submit, the $1,800 is generally forfeited.\n\nSame employer, same date, same amount. What differs is who owns the money.",
+          "followups": [
+            "Can Ava keep contributing after leaving Bear?",
+            "What if Sam had bills from May?",
+            "What did each of them save in tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.fsa-vs-hsa-balance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Because the balance never expires, an HSA can grow into a second retirement account. Someone who pays small medical bills out of pocket and leaves $3,000 a year invested at 5% has about $99,000 after 20 years, for medical costs that tend to come late in life. No FSA can do that.\n\nTreating the two alike leads to mistakes in both directions. FSA holders let money lapse because they think it carries over. HSA holders rush to spend the balance in December, or leave it behind at a former employer's bank, because they think it will not.",
+          "followups": [
+            "How are HSA earnings taxed?",
+            "What happens to HSA money after age 65?",
+            "What are the yearly contribution limits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.fsa-vs-hsa-balance.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.fsa-vs-hsa-balance.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.fsa-vs-hsa-balance.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-credit",
+      "hash": "8847e998066a",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-credit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Congress offers two kinds of help with day care, but it does not want to help twice with the same dollars. The credit looks at up to $6,000 of costs for two children. Any amount already excluded through the FSA uses up part of that $6,000.\n\nThis family excluded $4,000, so only $2,000 of space is left for the credit. They did pay another $5,000 from their own pocket, but most of it no longer fits. The credit is figured on the space, not on what was spent.",
+          "followups": [
+            "What if they had only one child?",
+            "What if the FSA had covered $7,500?",
+            "How is the 20% credit rate determined?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-credit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the costs the FSA did not cover.** $9,000 - $4,000 = $5,000.\n2. **Reduce the cap by the exclusion.** $6,000 - $4,000 = $2,000.\n3. **Take the smaller amount.** $2,000 is less than $5,000, so only $2,000 counts.\n4. **Apply the rate.** 20% × $2,000 = **$400**.\n\nThe tempting mistake is to take the exclusion off the expenses alone. That leaves $5,000, which fits under the $6,000 cap, and gives a credit of $1,000. The $4,000 has to come off the cap too.",
+          "followups": [
+            "How much tax did the $4,000 exclusion save?",
+            "Would the credit alone have been better?",
+            "What if total day care had been $5,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-credit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A family that forgets the FSA claims 20% × $6,000 = $1,200, which is $800 too much. The IRS can see the problem, because the employer reports the excluded amount on the W-2, so the family usually gets a notice asking for the $800 back with interest.\n\nFor planning, it means that the two benefits cannot simply be added together. At a 24% tax rate, the $4,000 exclusion saves $960 of income tax plus FICA, and the credit adds $400. Knowing how they interact lets the family decide in the fall, when elections are made, whether to put more into the FSA.",
+          "followups": [
+            "When does the credit beat the FSA?",
+            "Is it worth raising the FSA election to $7,500?",
+            "Does the FSA exclusion also save payroll tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-credit.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-credit.card-steps": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-credit.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-vs-credit",
+      "hash": "cb91f1f7da02",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-vs-credit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two benefits work in different ways. The FSA lets the family pay for day care with money that was never taxed, so it saves whatever rate they would have paid. The credit is a flat percentage taken off the tax bill, whatever the bracket.\n\nAt a 24% tax rate against a 20% credit, the FSA wins on each dollar. It also covers more dollars, $7,500 against $6,000, and it avoids FICA, which the credit does not touch.\n\nAnd once $7,500 goes through the FSA, there is no room left for the credit, so the family has to choose.",
+          "followups": [
+            "When would the credit win?",
+            "What is the FICA saving on $7,500?",
+            "What if they put only $5,000 in the FSA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-vs-credit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **FSA.** Only $7,500 of the $12,000 can go through it. Income tax saved: 24% × $7,500 = **$1,800**.\n2. **Credit.** Only $6,000 counts for two children. Tax saved: 20% × $6,000 = **$1,200**.\n3. **Check whether they can be combined.** The exclusion comes off the credit's cap. $7,500 is more than $6,000, so nothing is left and the credit is $0.\n4. **Compare.** The FSA saves $1,800 - $1,200 = $600 more, before counting FICA. At 7.65%, FICA adds about $574.\n\nWatch the caps: applying either rate to the full $12,000 overstates both answers.",
+          "followups": [
+            "What if the family were in the 12% bracket?",
+            "What about the other $4,500 of day care?",
+            "Is the $7,500 limit indexed for inflation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-vs-credit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For this family, the wrong choice costs $600 a year in income tax and more in FICA, every year until the children outgrow day care. And it has to be made in advance, during the employer's enrollment period. A preparer who sees it in April can only advise about next year.\n\nThe advice turns around for lower incomes. A family in the 12% bracket whose credit rate is 35% saves 12% × $7,500 = $900 plus FICA of about $574 with the FSA, but up to 35% × $6,000 = $2,100 with the credit, if they owe that much tax. Telling every client to \"max out the FSA\" would hurt them.",
+          "followups": [
+            "What credit rate applies at my income?",
+            "Can both spouses have a dependent care FSA?",
+            "Is it better to split costs between the two?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-vs-credit.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-vs-credit.card-steps": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-vs-credit.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.hsa-triple-advantage",
+      "hash": "330d4db2cce6",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-triple-advantage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most accounts give you one tax break: either the money goes in untaxed, as in a traditional IRA, or it comes out untaxed, as in a Roth. An HSA gives you both, plus no tax on the growth in between. Money that pays for medical care can go from your paycheck to the doctor without ever being taxed.\n\nThe condition is that it does pay for medical care. Use it for something else and the tax comes back, with a penalty on top until you are 65, because the breaks were given for health costs.",
+          "followups": [
+            "Who is allowed to have an HSA?",
+            "What counts as a qualified medical expense?",
+            "How is an HSA used after 65?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-triple-advantage.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana, in the 22% bracket, puts $4,000 into an HSA through payroll at Kodiak Co.\n\n1. **Going in:** Dana saves 22% × $4,000 = $880 of income tax and 7.65% × $4,000 = $306 of FICA.\n2. **Growing:** over several years, the account grows to $6,000. The $2,000 of earnings is not taxed.\n3. **Coming out:** Dana pays a $6,000 hospital bill from it and owes nothing.\n\nIf Dana took the $6,000 at age 50 to buy a boat instead, all of it would be taxable income, and the 20% penalty would add $1,200.",
+          "followups": [
+            "What if Dana had contributed directly instead?",
+            "What if Dana were 66 when buying the boat?",
+            "How much can Dana contribute each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-triple-advantage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Paying a $6,000 medical bill from ordinary wages takes about $7,900 of pay for someone taxed at 24%, because the tax comes out first. From an HSA it takes $6,000. Over a lifetime of medical bills, that is a lot of money, and people who qualify but never open an account simply give it up.\n\nThe penalty is the other half of the lesson. A client who treats the account as an emergency fund can lose close to half of a withdrawal to tax. Before contributing heavily, they should have ordinary savings for ordinary emergencies.",
+          "followups": [
+            "How does an HSA compare with a 401(k)?",
+            "Should I pay medical bills now or let it grow?",
+            "What records should I keep for withdrawals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-triple-advantage.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-triple-advantage.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-triple-advantage.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.hsa-payroll-vs-direct",
+      "hash": "4754c71c12c7",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-payroll-vs-direct.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Money sent through payroll never becomes wages, so no tax on wages applies to it: not income tax, and not social security or Medicare tax.\n\nIf you put in your own money from the bank, those dollars have already been through your paycheck, and FICA has already been taken. The deduction on your tax return gives back the income tax. There is no line anywhere that gives back the FICA.\n\nSo the account ends up with the same balance, but the payroll route leaves you a little richer.",
+          "followups": [
+            "Do self-employed people lose this advantage?",
+            "Does the employer save anything too?",
+            "Can I do some of each?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-payroll-vs-direct.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai is single, in the 22% bracket, and wants to put $4,000 into an HSA this year. Wages are below the social security wage base.\n\n- **Through payroll at Panda Industries:** saves 22% × $4,000 = $880 of income tax, plus 7.65% × $4,000 = $306 of FICA, for **$1,186**.\n- **Directly from a bank account:** a $4,000 deduction for AGI saves **$880**. Kai gets it even when taking the standard deduction.\n\nThe $306 difference is gone for good if Kai chooses the second route. Kai cannot claim it on the return.",
+          "followups": [
+            "What if Kai is above the social security wage base?",
+            "When would paying directly make sense?",
+            "Does Panda save FICA on Kai's contribution?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-payroll-vs-direct.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing payroll is free money: $306 a year on a $4,000 contribution, every year, for filling out one form at work.\n\nThe direct route still has a use. Contributions for a year can be made until April 15 of the next year, long after the last paycheck, so it is the way to fill whatever room is left.\n\nOn the return, the two must not be confused. Payroll contributions are already missing from the wages on the W-2. A preparer who also deducts them gives the client the same break twice, and the IRS will want the tax back.",
+          "followups": [
+            "How do I know what went through payroll?",
+            "Do employer contributions count toward my limit?",
+            "How late can I contribute for last year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-payroll-vs-direct.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-payroll-vs-direct.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-payroll-vs-direct.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.hsa-nonqualified-withdrawal",
+      "hash": "ff33be684b93",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-nonqualified-withdrawal.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The money went into the account untaxed on the understanding that it would pay for health care. A vacation breaks that understanding, so two things happen. The tax that was skipped comes due, at the owner's current rate. And because the owner is under 65, a 20% penalty is added to discourage using the account as a spending fund.\n\nAt 65 the penalty goes away, and the HSA acts much like a traditional IRA for anything that is not medical: taxed, but not punished.",
+          "followups": [
+            "Is medical spending still tax free after 65?",
+            "Are there other exceptions to the penalty?",
+            "Does the withdrawal raise my AGI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-nonqualified-withdrawal.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Income tax.** The whole $5,000 is taxable, contributions and earnings alike: 24% × $5,000 = $1,200.\n2. **Penalty.** The owner is under 65 and the money did not go to medical care: 20% × $5,000 = $1,000.\n3. **Total.** $1,200 + $1,000 = **$2,200**.\n\nSo $5,000 from the account leaves $5,000 - $2,200 = $2,800 for the trip.\n\nThe usual slip is to use 10%, the penalty on early withdrawals from an IRA or a 401(k). The HSA's penalty is twice that.",
+          "followups": [
+            "What if the owner were 66?",
+            "What if $2,000 had gone to dental bills?",
+            "How much must be withdrawn to keep $5,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-nonqualified-withdrawal.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Losing 44 cents of every dollar makes an HSA one of the most expensive places to find cash. An IRA withdrawal at the same age would cost 34%, and ordinary savings nothing at all. A client who is short of money should hear that order before touching the account.\n\nThere is often a better way out. If the client has paid medical bills out of pocket since opening the HSA and was never reimbursed, the account can repay those bills now, tax free, and the cash can go anywhere. That is a good reason to keep receipts.",
+          "followups": [
+            "How long can I wait to reimburse myself?",
+            "Which costs count as qualified medical expenses?",
+            "What if I withdrew money by mistake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-nonqualified-withdrawal.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-nonqualified-withdrawal.card-steps": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-nonqualified-withdrawal.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.hsa-eligibility",
+      "hash": "7235c587b622",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-eligibility.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The HSA is meant for people whose insurance leaves them to pay the first few thousand dollars of care themselves. That is why the high-deductible plan is required.\n\nIt is also why other coverage gets in the way. If Medicare or a general health FSA would pay those first dollars, there is no gap for the account to fill. A dental and vision FSA is fine because it pays for things the health plan is not about.\n\nThe third rule keeps parents from opening extra accounts through children they still claim.",
+          "followups": [
+            "Can I still spend my HSA after losing eligibility?",
+            "Which plans count as HDHPs?",
+            "What if I become eligible partway through the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-eligibility.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan is covered by a high-deductible plan at Grizzly Inc., is not on Medicare, and cannot be claimed as anyone's dependent. That sounds like a yes.\n\nBut at enrollment, Morgan also signed up for $1,000 in Grizzly's **general-purpose health FSA**. That counts as other coverage, so Morgan cannot contribute to an HSA while it is in force, even though the HDHP is exactly right.\n\nHad Morgan chosen Grizzly's limited-purpose FSA, which pays only for dental and vision care, all three requirements would be met.",
+          "followups": [
+            "When does Morgan become eligible again?",
+            "What if Morgan's spouse has the general FSA?",
+            "What happens to money Morgan already put in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-eligibility.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Contributing without being eligible is not a harmless extra. The deduction is lost, the money has to be taken back out, and an excise tax applies for each year it stays in the account.\n\nThe people who get caught usually did nothing unusual. One spouse picks a health FSA without telling the other. An employee turns 65, signs up for Medicare, and lets the payroll contributions run on. A 20-year-old with a job and an HDHP is still a dependent on a parent's return.\n\nOne question each fall, \"Has anything about your coverage changed?\", prevents most of this.",
+          "followups": [
+            "How do I correct a contribution made by mistake?",
+            "Can I delay Medicare to keep contributing?",
+            "Does a direct primary care plan disqualify me?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-eligibility.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-eligibility.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-eligibility.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.hsa-partial-year",
+      "hash": "7ef7b98ac894",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-partial-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The yearly limit is really twelve monthly limits added together. You earn one for each month in which you have the right coverage on the first day. This person had it on the first of January through the first of August, which is eight months, so eight twelfths of the yearly amount is allowed.\n\nWhat you did later in the month does not matter; only the first day is checked. And the deposit itself can wait. As long as it is made by April 15 of the next year, it still counts for this year.",
+          "followups": [
+            "What if coverage had begun in the middle of January?",
+            "Does the catch-up amount get prorated too?",
+            "What if coverage had included December 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-partial-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count the eligible months.** Coverage was in place on the first day of January through August: 8 months.\n2. **Find the monthly amount.** $4,500 ÷ 12 = $375.\n3. **Multiply.** 8 × $375 = **$3,000**.\n4. **Rule out the exception.** The last-month rule needs eligibility on December 1. Coverage ended in August, so it does not help.\n\nThe slip is to use the full $4,500 because the person was covered \"that year.\" That puts in $1,500 more than the law allows.",
+          "followups": [
+            "What if the person had already contributed $4,500?",
+            "What if the person were 57 years old?",
+            "What if coverage had run from May to December?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-partial-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People tend to set their payroll contributions in January for the full year. When they change jobs or plans in the summer, the amount already contributed can be more than the reduced limit. Here $1,500 would have to come back out, and an excise tax applies for each year that it does not.\n\nCounting too low hurts as well. A client who assumes that a partial year means no contribution at all gives up a $3,000 deduction, worth $720 at a 24% rate. Since the deadline is April 15, a preparer can still catch that while working on the return.",
+          "followups": [
+            "How is an excess contribution removed?",
+            "Do employer contributions count toward the $3,000?",
+            "How does Medicare enrollment change the month count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-partial-year.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-partial-year.card-steps": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-partial-year.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.hsa-last-month-rule",
+      "hash": "c3d4faa17ea8",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-last-month-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally you earn the HSA limit month by month. This rule offers a shortcut to people who join late: have the right coverage on December 1, and the law pretends you had it all year.\n\nIt is a loan against the future, though. In exchange for the months you did not have, you promise to keep the coverage for all of the next year. Keep the promise and the extra room was free. Break it, and the extra amount is taxed after all.",
+          "followups": [
+            "What happens if I break the promise?",
+            "Is the full contribution required under this rule?",
+            "Does the rule include the catch-up amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-last-month-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley, age 35, starts self-only HDHP coverage at Koala Co. on November 1, Year 1. Suppose the annual limit is $4,500.\n\n- **Month by month:** Riley is eligible in November and December, so 2/12 × $4,500 = $750.\n- **Last-month rule:** Riley is eligible on December 1, so the limit is the full **$4,500**, which is $3,750 more.\n\nTo keep the extra $3,750, Riley must stay eligible from December 1, Year 1, through **December 31, Year 2**. If Riley had started coverage on December 15 instead, December 1 would have been missed, and the rule would not apply at all.",
+          "followups": [
+            "What if Riley changes jobs in Year 2?",
+            "When must Riley make the Year 1 contribution?",
+            "Could Riley contribute only $750 and avoid the test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-last-month-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a client who will keep the plan, the rule is worth real money: $3,750 of extra deduction saves $900 at a 24% rate.\n\nThe danger is that the promise starts just as many employers hold open enrollment. Someone who uses the rule for this year and then picks a different kind of plan starting January 1 has broken the promise a month after making it. The extra amount becomes income, with a 10% tax on top.\n\nSo before suggesting it, an adviser should ask what coverage the client expects next year, including a new job, Medicare, or a spouse's plan.",
+          "followups": [
+            "What exactly is taxed if the test is failed?",
+            "Is it still worth using if I might switch?",
+            "Does turning 65 break the testing period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-last-month-rule.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-last-month-rule.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-last-month-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.hsa-testing-period-failure",
+      "hash": "59ad5bf2ccb3",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-testing-period-failure.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The last-month rule let you put in more than your months of coverage had earned, in return for a promise to keep the coverage. When the promise is broken, the law takes back the break on the extra part. You add that amount to your income and pay another 10% for having used the shortcut.\n\nOnly the extra is affected. The part you earned month by month stays deducted.\n\nAnd you do not take the money out. It stays in the account and can still pay medical bills tax free.",
+          "followups": [
+            "Which year's return reports the income?",
+            "Why not just withdraw the extra amount?",
+            "What counts as losing eligibility?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-testing-period-failure.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam's coverage under an HDHP began on December 1, Year 1. Suppose the annual limit is $4,800. Counting months, Sam could contribute 1/12 × $4,800 = $400, but under the last-month rule, Sam contributed all $4,800.\n\nIn May of Year 2, Sam takes a job with Cub Co. and joins a plan that is not an HDHP. The testing period fails.\n\n- Income added in **Year 2:** $4,800 - $400 = $4,400\n- Additional tax: 10% × $4,400 = $440\n\nAt a 24% rate, the income costs another 24% × $4,400 = $1,056. Sam's $400 for December is untouched.",
+          "followups": [
+            "What if Sam had switched plans because of a disability?",
+            "Did Sam come out behind overall?",
+            "Would switching in January of Year 3 matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.hsa-testing-period-failure.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Most of the cost is the deduction being handed back; the real loss is the 10%. But it arrives in a year when the client did nothing with the HSA except change jobs, so nobody expects it. No form from the new employer says that last year's contribution is now income.\n\nClients can make it worse by \"fixing\" it. Pulling the money out for nonmedical use does not cure the failure, and it brings its own tax and a 20% penalty.\n\nA preparer who used the last-month rule last year should ask about coverage this year. It takes one question.",
+          "followups": [
+            "How do I track the testing period?",
+            "Is the 10% tax the same as the 20% penalty?",
+            "Which kinds of plan changes are safe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-testing-period-failure.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-testing-period-failure.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.hsa-testing-period-failure.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.temporary-deductions-list",
+      "hash": "6b4e34f85f63",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.temporary-deductions-list.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For four years, Congress gave a deduction to four groups: people who earn tips, people who work overtime, people paying off a new American-assembled car, and people 65 or older.\n\nYou do not have to itemize. The deduction is added to whichever you use, the standard deduction or your itemized list.\n\nBut it comes off late in the computation. Your taxable income falls, while your AGI does not, so any benefit or limit that is measured by AGI stays just where it was.",
+          "followups": [
+            "Do higher incomes lose these deductions?",
+            "Are tips and overtime still subject to FICA?",
+            "What happens to these deductions after 2028?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.temporary-deductions-list.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben is single and works by the hour at Cub Co. Wages are $60,000, which include $2,500 of qualified overtime premium. Ben also pays $1,500 of interest on a qualifying car loan and takes the standard deduction, suppose $16,000.\n\n- **AGI:** $60,000. The two deductions do not touch it.\n- **Taxable income:** $60,000 - $16,000 - $2,500 - $1,500 = **$40,000**\n\nIf Ben itemized $20,000 instead, both temporary deductions would still come off, for $36,000. And Ben's FICA is the same either way, since it is figured on all $60,000 of wages.",
+          "followups": [
+            "Would Ben's income trigger a phase-out?",
+            "What makes a car loan qualify?",
+            "How is Ben's overtime premium measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.temporary-deductions-list.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A preparer who thinks \"standard deduction, so nothing else to deduct\" can cost a client real money. Missing $4,000 of overtime and car loan interest is $880 of extra tax at a 22% rate.\n\nThe opposite error is to expect too much. These deductions do not lower AGI, so they do not reduce the medical expense floor or help with a credit that phases out by AGI. They do not cut payroll tax either.\n\nThey also end after 2028. A worker who can choose when to take on heavy overtime, or a buyer deciding when to finance a car, gets the benefit only inside that window.",
+          "followups": [
+            "Which benefits depend on AGI?",
+            "What are the dollar limits on each one?",
+            "Can married couples filing separately claim them?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.temporary-deductions-list.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.temporary-deductions-list.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.temporary-deductions-list.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.temporary-deduction-maximums",
+      "hash": "329ec0b36791",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.temporary-deduction-maximums.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each of the four deductions has a ceiling, and the ceilings are counted in different ways. Tips and car loan interest go by the tax return, so a couple gets the same limit as a single person. Overtime doubles for a joint return. The senior amount goes by the person, so a couple can have two.\n\nThe figures are written into the law and do not rise with prices. That makes them worth a little less each year, until they end after 2028.",
+          "followups": [
+            "At what income does each one shrink?",
+            "Can a couple with two tipped jobs deduct more?",
+            "Is the senior amount a flat deduction or a cap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.temporary-deduction-maximums.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana and Alex file jointly with MAGI of $130,000, below every phase-out for a joint return. Both are 67. Dana earned $28,000 of qualified tips, and Alex earned $4,000 of qualified overtime.\n\n- **Tips:** limited to **$25,000**, even on a joint return\n- **Overtime:** the full **$4,000**, well under the $25,000 joint limit\n- **Senior:** 2 × $6,000 = **$12,000**\n\nTogether that is $25,000 + $4,000 + $12,000 = $41,000 off taxable income. Only the tips ran into a ceiling, and Dana's other $3,000 of tips is taxed like any wages.",
+          "followups": [
+            "What if they filed separately?",
+            "What if their MAGI were $170,000?",
+            "Do they still owe FICA on the tips?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.temporary-deduction-maximums.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The tips limit surprises couples. Two servers who are married to each other and earn $20,000 of tips apiece have $40,000 of tips and a $25,000 deduction. The other $15,000 is taxed, which costs $1,800 at a 12% rate. A couple who planned on \"no tax on tips\" and set their withholding that way will owe in April.\n\nFiling separately does not get around it. The tips, overtime, and senior deductions are not available on a separate return at all.\n\nSo it pays to run these numbers when setting withholding, not when filing.",
+          "followups": [
+            "How should withholding be adjusted for these deductions?",
+            "Which occupations qualify for the tips deduction?",
+            "Does car loan interest have a joint limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.temporary-deduction-maximums.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.temporary-deduction-maximums.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.temporary-deduction-maximums.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.qualified-overtime",
+      "hash": "90ee65208c68",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.qualified-overtime.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An hour of overtime pays $45, and it has two parts. The first $30 is just the normal wage for an hour's work. The other $15 is the bonus the law requires for working long hours. The deduction is for the bonus only.\n\nSo 200 hours of overtime at $15 gives $3,000. The slogan \"no tax on overtime\" promises more than the law does: two thirds of the overtime pay is still taxed like any other wages, and all of it still bears social security and Medicare tax.",
+          "followups": [
+            "What if the employer pays double time?",
+            "Does overtime a union contract requires count?",
+            "At what income does the deduction shrink?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.qualified-overtime.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the required premium per hour.** $45 - $30 = $15, the \"half\" in time-and-a-half.\n2. **Multiply by the hours.** 200 × $15 = **$3,000**.\n3. **Check the limits.** $3,000 is under the $12,500 maximum ($25,000 on a joint return), and MAGI is below the phase-out, so nothing is cut.\n\nThe slip is to deduct everything the overtime hours paid, 200 × $45 = $9,000. The other 200 × $30 = $6,000 is regular pay for extra hours, and it stays taxable.",
+          "followups": [
+            "How much income tax does $3,000 save?",
+            "What if the worker had 1,000 overtime hours?",
+            "Where does the worker find the qualified amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.qualified-overtime.card-matters.v1",
+          "preset": "card-matters",
+          "text": "At a 22% rate, the right deduction saves 22% × $3,000 = $660. A worker who expected to deduct the whole $9,000 was counting on $1,980, and the missing $1,320 can turn a refund into a balance due.\n\nA return that claims the full $9,000 understates the tax by the same $1,320, and the client pays it back with interest.\n\nIt also bears on a real choice. Someone deciding whether to accept extra shifts because \"overtime is tax free now\" should know that most of each overtime hour is taxed just as before.",
+          "followups": [
+            "Do salaried employees ever qualify?",
+            "Is state income tax affected?",
+            "How does a phase-out reduce the deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.qualified-overtime.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.qualified-overtime.card-steps": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.qualified-overtime.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.tips-phase-out",
+      "hash": "a485340891ae",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.tips-phase-out.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The deduction was meant for workers of modest means, so it shrinks as income climbs. For a single person, the shrinking starts at $150,000: each $1,000 above that takes away $100 of the deduction.\n\nThis server is $30,000 over the line. That is 30 steps of $1,000, each costing $100, so $3,000 of the $12,000 is gone and $9,000 is left. It is a slope, not a cliff. Going a little over the threshold costs only a little.",
+          "followups": [
+            "At what income would the deduction disappear?",
+            "What does MAGI include here?",
+            "Does the phase-out work differently for car loans?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.tips-phase-out.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check the cap first.** $12,000 of tips is under the $25,000 maximum, so all of it is eligible.\n2. **Find the excess MAGI.** $180,000 - $150,000 = $30,000.\n3. **Count the thousands.** $30,000 ÷ $1,000 = 30.\n4. **Find the reduction.** 30 × $100 = $3,000.\n5. **Subtract it from the eligible tips.** $12,000 - $3,000 = **$9,000**.\n\nA common slip is to take the $3,000 off the $25,000 maximum. That leaves $22,000, more than the tips, and seems to allow the full $12,000. The cap comes first, and the reduction comes off what is left after it.",
+          "followups": [
+            "What if the server had $30,000 of tips?",
+            "What if this were a joint return?",
+            "What happens with $30,500 of excess MAGI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.tips-phase-out.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Inside the phase-out, income is taxed a little more heavily than the bracket suggests. Another $1,000 of income also takes away $100 of deduction, so $1,100 is added to taxable income. At a 24% rate, that is $264, not $240.\n\nThe practical risk is a one-time gain. A server with $80,000 of pay who sells a rental house for a $100,000 gain can find that part of the tips deduction has vanished. If withholding assumed the full deduction, the shortfall shows up in April. Spreading or timing the gain might keep it.",
+          "followups": [
+            "Can a 401(k) contribution lower MAGI?",
+            "Is the overtime deduction reduced separately?",
+            "Which tips qualify in the first place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.tips-phase-out.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.tips-phase-out.card-steps": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.tips-phase-out.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.car-loan-interest",
+      "hash": "4feb2c1f8cd0",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.car-loan-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Interest on a personal loan is normally not deductible. This is a narrow exception, written to encourage people to buy new cars built in the United States.\n\nEach condition serves that aim. The car must be new, because a used one brings no work to a factory. It must be assembled here, whatever the badge on the hood says. It must be for personal use, because business cars already have their own deductions. And the loan must be recent and secured by the car, so it really is a car loan.",
+          "followups": [
+            "Do lease payments count?",
+            "At what income does the deduction shrink?",
+            "How do I find where a car was assembled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.car-loan-interest.card-example.v1",
+          "preset": "card-example",
+          "text": "In 2026, Kai finances a new SUV that was assembled in Ohio. The loan is secured by the SUV, which Kai drives only for personal trips. The interest for the year is $2,800.\n\n- **With MAGI of $95,000,** Kai deducts all **$2,800** and lists the VIN on the return.\n- **With MAGI of $105,000,** Kai is $5,000 over the $100,000 single threshold. The reduction is 5 × $200 = $1,000, and Kai deducts $1,800.\n\nKai's friend Sam buys the same model used, from the same Ohio plant. Sam's interest is not deductible, because the vehicle is not new.",
+          "followups": [
+            "Must Kai itemize to claim it?",
+            "What if Kai refinances the loan later?",
+            "What if Kai uses the SUV for work too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.car-loan-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Buyers hear \"car loan interest is deductible\" at the dealership and work it into what they can afford. If the car turns out to be used, leased, or assembled abroad, the deduction is zero. On $2,800 of interest at a 22% rate, that is $616 a year they were counting on.\n\nThe income limit catches others. The deduction shrinks by $200 for each $1,000 over the threshold, so a single buyer with MAGI of $150,000 gets nothing: 50 × $200 is the whole $10,000 maximum.\n\nAnd a preparer who leaves the VIN off the return can lose the client a deduction that was otherwise good.",
+          "followups": [
+            "What is the threshold for a joint return?",
+            "Does the deduction last for the whole loan?",
+            "Is a home equity loan used for a car deductible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.car-loan-interest.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.car-loan-interest.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.car-loan-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.senior-deduction-phase-out",
+      "hash": "650566dcd37f",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.senior-deduction-phase-out.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each person who is 65 or older gets an extra $6,000 off taxable income for a few years, whether they itemize or not. Working or retired makes no difference; only age and income count.\n\nIt is aimed at people of moderate means, so it fades as income rises. Every $100 of income over the threshold takes away $6. A single person loses all of it by $175,000, which is $100,000 past the starting point.",
+          "followups": [
+            "Is this on top of the larger standard deduction?",
+            "Does this make social security tax free?",
+            "What income counts in MAGI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.senior-deduction-phase-out.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan, 70, and Riley, 62, file jointly with MAGI of $170,000.\n\n1. **Who counts:** only Morgan is 65 or older, so they start with one $6,000 amount.\n2. **Excess MAGI:** $170,000 - $150,000 = $20,000.\n3. **Reduction:** 6% × $20,000 = $1,200.\n4. **Deduction:** $6,000 - $1,200 = **$4,800**.\n\nIf both were 65 or older, each $6,000 would be cut by $1,200, and the deduction would be 2 × $4,800 = $9,600. If they filed separately, they would get nothing.",
+          "followups": [
+            "What if their MAGI were below $150,000?",
+            "At what MAGI does a couple lose it all?",
+            "What if Riley turns 65 in December?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.senior-deduction-phase-out.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many retirees believe that this made social security tax free. It did not. Their benefits are taxed under the same rules as before; this is a separate $6,000 that offsets some income. Someone who stops withholding on that belief can owe in April.\n\nIt also adds a cost to extra income. A single 68-year-old with MAGI of $75,000 who converts $50,000 of a traditional IRA to a Roth loses 6% × $50,000 = $3,000 of the deduction, which is $660 more tax at a 22% rate. That may still be worth doing, but the client should see the number first.",
+          "followups": [
+            "How can a retiree keep MAGI under the threshold?",
+            "When does this deduction end?",
+            "Do qualified charitable distributions help here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.senior-deduction-phase-out.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.senior-deduction-phase-out.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.senior-deduction-phase-out.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.salt-phase-down",
+      "hash": "ec9e0fcda1ed",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.salt-phase-down.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law sets a ceiling on how much state and local tax you can deduct, and then lowers the ceiling for people with high incomes. This person earned $60,000 more than the threshold, and 30% of that, $18,000, comes off the ceiling. It drops from $40,000 to $22,000.\n\nThey paid $36,000, which would have fit under the full ceiling but not under the lowered one, so $22,000 is all they can deduct. However high the income, the ceiling never goes below $10,000.",
+          "followups": [
+            "At what income does the cap reach $10,000?",
+            "What if the taxes paid were only $20,000?",
+            "Is the cap the same for joint filers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.salt-phase-down.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the excess MAGI.** $560,000 - $500,000 = $60,000.\n2. **Find the cut in the cap.** 30% × $60,000 = $18,000.\n3. **Lower the cap.** $40,000 - $18,000 = $22,000. This is above the $10,000 minimum, so it stands.\n4. **Compare with the taxes paid.** The deduction is the smaller of $36,000 or $22,000, which is **$22,000**.\n\nThe slip is to take the $18,000 off the taxes paid: $36,000 - $18,000 = $18,000. The reduction belongs to the cap. If this person had paid only $20,000 of tax, all of it would be deductible.",
+          "followups": [
+            "What if MAGI were $620,000?",
+            "How do the 2026 figures differ?",
+            "How is this figured on a separate return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.salt-phase-down.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In this income range, extra income is taxed far more heavily than the bracket shows. Another $1,000 also removes $300 of deduction, so $1,300 is added to taxable income. At a 35% rate that is $455, or 45.5 cents on the dollar.\n\nThat makes the timing of a bonus or a stock sale valuable. If this taxpayer could move $60,000 of income into another year, the full $36,000 would be deductible, $14,000 more, which saves $4,900 at 35%.\n\nOwners of partnerships and S corporations have another route: when the entity itself pays the state tax, the cap does not apply.",
+          "followups": [
+            "How does a pass-through entity tax work?",
+            "When does the higher cap expire?",
+            "What counts toward MAGI for this rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.salt-phase-down.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.salt-phase-down.card-steps": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.salt-phase-down.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.itemized-agi-floors",
+      "hash": "3c8a35346152",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.itemized-agi-floors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A floor works like an insurance deductible: you absorb the first part yourself, and only what is above it counts. The size depends on your income, because a $5,000 medical bill is a crisis for one household and an ordinary cost for another.\n\nThe three floors show how much help Congress meant to give. Medical costs count once they are unusually heavy, casualty losses only when they are severe, and gifts almost from the first dollar.",
+          "followups": [
+            "What does AGI include?",
+            "Is mortgage interest subject to a floor?",
+            "Does each medical bill face the floor separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.itemized-agi-floors.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex itemizes, and AGI is $100,000. This year Alex had:\n\n| Item | Amount | Floor | Deductible |\n|---|---:|---:|---:|\n| Medical bills | $9,000 | $7,500 | $1,500 |\n| Cash gifts to charity | $4,000 | $500 | $3,500 |\n| Uninsured storm loss, after $100 | $12,000 | $10,000 | $2,000 |\n\nThe storm was a federally declared disaster and the loss was $12,100. A burst pipe that did the same damage at home would give Alex **no** deduction, whatever the size.\n\nThe storm loss was the largest of the three and lost the most to its floor, which is the highest.",
+          "followups": [
+            "What if insurance had paid part of the storm loss?",
+            "What if Alex takes the standard deduction?",
+            "What if Alex's AGI rose to $150,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.itemized-agi-floors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Since the floors rise with AGI, extra income quietly shrinks these deductions. With $100,000 of AGI, adding $40,000 of IRA withdrawals raises the medical floor by $3,000. Someone who takes the money out to pay a hospital bill makes the bill less deductible.\n\nTiming can work in the client's favor too. Medical bills of $7,000 in each of two years deduct nothing at $100,000 of AGI. Paid in one year, the same $14,000 clears the floor by $6,500. If a surgery can be scheduled, the calendar decides whether there is a deduction at all.",
+          "followups": [
+            "Which medical costs can be moved between years?",
+            "Is an HSA a way around the medical floor?",
+            "How does the charitable floor affect small gifts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.itemized-agi-floors.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.itemized-agi-floors.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.itemized-agi-floors.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.mortgage-interest-limits",
+      "hash": "33edd60cc0cc",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.mortgage-interest-limits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The deduction supports owning a home, not borrowing in general. So the question is what the money was spent on, not what secures the loan.\n\nIf the loan bought the house, built it, or added a new wing, its interest counts. If the bank lent money against the house and it went to a car or a wedding, the interest does not count, even though the paperwork calls it a mortgage.\n\nThere is also a size limit. Interest on the part of the debt above $750,000 is not deductible.",
+          "followups": [
+            "How is interest figured on a loan above the limit?",
+            "Does refinancing change what counts?",
+            "Can a second home's mortgage count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.mortgage-interest-limits.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan bought a home with a $600,000 mortgage. Two years later Jordan takes a $60,000 home equity loan at 8% and spends $40,000 on a new bedroom and $20,000 to pay off a car.\n\n- **Debt that counts:** $600,000 + $40,000 = $640,000, which is under $750,000.\n- **Home equity interest that counts:** 8% × $40,000 = **$3,200**\n- **Home equity interest that does not:** 8% × $20,000 = **$1,600**\n\nIt is one loan with one monthly payment, but the interest is split by how the money was used. Jordan can also deduct the interest on the original $600,000.",
+          "followups": [
+            "What records should Jordan keep?",
+            "What if the original mortgage were $740,000?",
+            "Could Jordan use the car loan deduction instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.mortgage-interest-limits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The lender's year-end form shows how much interest was paid, not what the loan was for. A preparer who copies the figure can deduct interest on a loan that paid for tuition, and the client owes the tax back later. Someone has to ask.\n\nThe size limit matters in expensive cities. On a $1,000,000 purchase loan, only 75% of the interest counts, so $60,000 of interest gives a $45,000 deduction. A buyer who figured the monthly cost after tax on the full $60,000 has overestimated the saving by $5,250 at a 35% rate, every year.",
+          "followups": [
+            "How does the limit work for separate filers?",
+            "Are points and mortgage insurance deductible?",
+            "Is it worth itemizing just for the mortgage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.mortgage-interest-limits.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.mortgage-interest-limits.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.mortgage-interest-limits.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.wagering-losses",
+      "hash": "531682322541",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.wagering-losses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Winnings are income. Losses can offset them, but since 2026 not in full: only 90 cents of each dollar lost counts. And losses can never do more than cancel the winnings, so they cannot reduce wages or other income.\n\nThe odd result is that breaking even is not breaking even for tax. Win $10,000 and lose $10,000, and you can deduct only $9,000. You are taxed on $1,000 that you never had.",
+          "followups": [
+            "Do I have to itemize to deduct losses?",
+            "Can unused losses carry over to next year?",
+            "What was the rule before 2026?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.wagering-losses.card-example.v1",
+          "preset": "card-example",
+          "text": "Two gamblers each itemize, and each lost $50,000 this year. 90% of that is $45,000.\n\n- **Casey won $50,000.** The deduction is $45,000, so Casey is taxed on **$5,000**, after a year of no profit at all.\n- **Sam won $20,000.** The $45,000 is more than Sam's winnings, so the deduction stops at **$20,000**. Sam is taxed on nothing from gambling, and the rest of the losses are wasted.\n\nFor Casey, the 90% rule bites. For Sam, the older limit does, and the 90% rule changes nothing.",
+          "followups": [
+            "What if Casey took the standard deduction?",
+            "At what level of winnings would Sam owe tax?",
+            "Can Casey net wins and losses before reporting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.wagering-losses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The more money that passes through a gambler's hands, the worse this gets. Someone who wins $1,000,000 and loses $1,000,000 over a year has no profit and $100,000 of taxable income. At a 35% rate, that is $35,000 of tax to be paid from somewhere else.\n\nCasual players face a different trap. The losses are an itemized deduction, so a person who takes the standard deduction reports every dollar of winnings and gets nothing for the losses.\n\nEither way, the client needs a record of losses. Casinos report large wins to the IRS, and nobody reports the bad nights.",
+          "followups": [
+            "What records prove gambling losses?",
+            "Do winnings raise AGI even if losses match?",
+            "Are sports bets treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.wagering-losses.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.wagering-losses.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.wagering-losses.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.top-bracket-limit",
+      "hash": "b691e52c6c8d",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.top-bracket-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In the top bracket, a dollar of deduction would save 37 cents. Congress decided that itemized deductions should save at most about 35. So it shaves off a small slice, 2/37, which is exactly the share that brings 37 cents down to 35.\n\nThe slice applies only to deductions that land in the top bracket. To find out how many do, the rule first puts the deductions back into income and sees how far that reaches past the bracket line. Here it reaches $74,000 past, so only $74,000 of the $111,000 is shaved.",
+          "followups": [
+            "Does this apply to the standard deduction?",
+            "Where does the 37% bracket start?",
+            "Does the limit apply before the SALT cap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.top-bracket-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **List the two amounts.** Total itemized deductions are $111,000. Taxable income plus those deductions runs $74,000 past the start of the 37% bracket.\n2. **Take the lesser:** $74,000.\n3. **Multiply by 2/37.** $74,000 ÷ 37 = $2,000, and 2 × $2,000 = **$4,000**.\n4. **Reduce the deductions.** $111,000 - $4,000 = $107,000 allowed.\n\nOne slip is to use all $111,000, which gives $6,000. The other is to say the limit cannot apply because taxable income is below the bracket. It is below here, by $37,000, once the deductions come off. The test adds them back first.",
+          "followups": [
+            "What if the excess had been $200,000?",
+            "What if the excess were zero?",
+            "How much tax does the $4,000 cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.top-bracket-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A top-bracket donor who gives $100,000 and expects to save $37,000 will save about $35,000. The gift is still a good one, but the projection was off by $2,000.\n\nThe limit also changes which deductions are worth the most. It touches **itemized** deductions only. State tax paid by the client's own partnership or S corporation reduces business income instead, so it escapes both this limit and the SALT cap.\n\nThe clients most likely to be missed are those just under the bracket. Large deductions can hide the fact that income reached the 37% level, and the return is wrong by a few thousand dollars.",
+          "followups": [
+            "Should a gift be moved to a lower-bracket year?",
+            "How does the 0.5% floor combine with this?",
+            "Is this the same as the old Pease limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.top-bracket-limit.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.top-bracket-limit.card-steps": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.top-bracket-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.bunching-deductions",
+      "hash": "5f1fe2623a40",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.bunching-deductions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Everyone gets the standard deduction for free. Your own list of deductions helps only to the extent that it is longer than that, so a gift made in a year when the list falls short saves little or nothing.\n\nBunching stacks two years of giving into one. In the big year, the list is well over the standard deduction and the extra counts. In the off year, you take the standard deduction, which you were going to get anyway. You give away the same total and deduct more of it.",
+          "followups": [
+            "Which deductions can I actually move?",
+            "What does the charity do in the off year?",
+            "Does the 0.5% floor apply every year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.bunching-deductions.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana and Alex file jointly, with AGI of $200,000. They have $22,000 a year of state taxes and mortgage interest and give $10,000 a year in cash to a public charity. Suppose the standard deduction is $32,000. The 0.5% floor on gifts is $1,000 in a year they itemize.\n\n- **Same gifts every year:** itemizing gives $22,000 + ($10,000 - $1,000) = $31,000. The standard deduction plus $2,000 for cash gifts is better: $34,000 a year, or **$68,000**.\n- **Bunched:** Year 1 is $22,000 + ($20,000 - $1,000) = $41,000. Year 2 is the $32,000 standard deduction. Total: **$73,000**.\n\nThe charity gets $20,000 either way, and the couple deducts $5,000 more.",
+          "followups": [
+            "What if they had no mortgage?",
+            "How much tax does the extra $5,000 save?",
+            "Would a donor-advised fund change the numbers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.bunching-deductions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A couple who give the same amount each year and land just under the standard deduction get almost nothing for their generosity. Moving next year's gifts into this December might add $5,000 of deductions, worth $1,200 at a 24% rate, with no change in what the charity receives over the two years.\n\nIt does not suit everyone. The client has to have the cash a year early, and someone whose other deductions are far below the standard deduction may not clear it even with two years of gifts. A client who is already well over it gains little, because every gift counts now.\n\nA donor-advised fund can smooth out the payments to the charity.",
+          "followups": [
+            "How do I know if bunching will work for me?",
+            "Can state taxes be bunched too?",
+            "What are the downsides of a donor-advised fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.bunching-deductions.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.bunching-deductions.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.bunching-deductions.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.non-itemizer-charitable-deduction",
+      "hash": "31d6750609cf",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.non-itemizer-charitable-deduction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most people take the standard deduction, so for years their gifts to charity brought no tax benefit. Starting in 2026, they get a small one: the first $1,000 of cash gifts in the year, or $2,000 for a couple, comes off on top of the standard deduction.\n\nThe limits keep it simple. Cash is easy to verify, unlike a bag of old clothes. And the gift has to go to a working charity, not to a donor-advised fund, where the money could sit for years before anyone is helped.",
+          "followups": [
+            "Does the 0.5% floor apply to this deduction?",
+            "Does a check or card payment count as cash?",
+            "Can unused gifts carry over to next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.non-itemizer-charitable-deduction.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira is single and takes the standard deduction in 2026. During the year Mira gave:\n\n- $700 in cash to a food bank, a public charity\n- $900 to a donor-advised fund\n- used clothing worth $300 to a thrift shop run by a public charity\n\nOnly the **$700** counts. The $900 went to the wrong kind of recipient, and the $300 was not cash.\n\nIf the food bank gift had been $1,400, Mira would deduct $1,000 and lose the rest. Taking the standard deduction does not give the $400 a second chance.",
+          "followups": [
+            "What if Mira itemized instead?",
+            "What if Mira were married and filed jointly?",
+            "Should Mira save larger gifts for one year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.non-itemizer-charitable-deduction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People who have not itemized for years no longer mention their gifts, and a preparer who does not ask leaves money behind: $220 for a single person giving $1,000 at a 22% rate, or $440 for a couple giving $2,000. It is small, but it comes back every year.\n\nIt also shifts the bunching decision a little. Spreading gifts now has some value, because $1,000 a year counts even without itemizing. A client who bunches gives that up in the off year.\n\nProof matters too. Without a receipt or a bank record, a cash gift is not deductible, however real it was.",
+          "followups": [
+            "How does this change the bunching math?",
+            "Does this deduction lower AGI?",
+            "What proof of a gift do I need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.non-itemizer-charitable-deduction.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.non-itemizer-charitable-deduction.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.non-itemizer-charitable-deduction.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.required-annual-payment",
+      "hash": "c25cb46bb808",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.required-annual-payment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The tax system expects to be paid during the year, not all at once in April. But nobody knows this year's tax until the year is over, so the law offers two targets and lets you use the lower.\n\nOne is close to this year's real number, 90% of it. The other is last year's tax, which you already know to the dollar. For high earners, that second target is a bit more than last year's tax: 110% of it.\n\nHit either target on time and there is no penalty, even if you owe a great deal in April.",
+          "followups": [
+            "How is the penalty calculated?",
+            "What if I had no tax last year?",
+            "Does withholding count toward the target?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.required-annual-payment.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai expects this year's tax to be $30,000. Last year's was $20,000, on AGI of $120,000, for a full year with a return filed.\n\n- 90% of this year: 90% × $30,000 = $27,000\n- 100% of last year: $20,000\n\nKai must pay in **$20,000** during the year, through withholding and estimates. The other $10,000 can wait until the return is due.\n\nIf last year's AGI had been $160,000, the second figure would be 110% × $20,000 = $22,000. It is still the lesser, but Kai would need to pay in $2,000 more.",
+          "followups": [
+            "What if Kai's income falls this year instead?",
+            "How would Kai split this into installments?",
+            "What if Kai did not file last year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.required-annual-payment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who sells a business or a block of stock may owe many times their usual tax. The prior-year target tells them they can pay in 100% or 110% of last year's tax, keep the rest invested, and settle up in April with no penalty.\n\nNot knowing it costs people in two ways. Some rush a huge payment to the IRS in the spring that was not due for a year. Others pay nothing, assuming that April is the deadline, and are charged what amounts to interest on every missed installment.\n\nAnd the 110% is easy to overlook. Paying exactly last year's tax can leave a high earner short.",
+          "followups": [
+            "Which AGI decides between 100% and 110%?",
+            "Can December withholding fix a shortfall?",
+            "What if my income comes late in the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.required-annual-payment.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.required-annual-payment.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.required-annual-payment.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.estimated-tax-due-dates",
+      "hash": "273e287e49cb",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.estimated-tax-due-dates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These are called quarterly payments, but the gaps are not even quarters. After April 15 comes June 15, only two months later. Then three months pass until September, and four until January.\n\nEach payment covers a quarter of what must be paid in for the year, whatever the season. The January date falls after year end, so an individual can see the whole year's income before making the last payment. A calendar-year corporation gets no such extra time: its last installment is due in December.",
+          "followups": [
+            "What if a due date falls on a weekend?",
+            "How large must each payment be?",
+            "Can I pay everything in April?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.estimated-tax-due-dates.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam is self-employed, has no withholding, and must pay in $24,000 for Year 1. Each installment is $24,000 ÷ 4 = $6,000:\n\n- April 15, Year 1\n- June 15, Year 1\n- September 15, Year 1\n- January 15, **Year 2**\n\nSam's January payment still counts for Year 1. Sam pays the second $6,000 just two months after the first, which is the one people tend to miss.\n\nIf the taxpayer were Cub Co., a calendar-year C corporation, the first three dates would be the same, but the fourth $6,000 would be due December 15, Year 1.",
+          "followups": [
+            "What if Sam skips the June payment?",
+            "What if Sam's income mostly comes in the fall?",
+            "Would withholding from a job change the dates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.estimated-tax-due-dates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The penalty is figured separately for each installment, so making it up later does not erase a missed one. Someone who sends the whole $24,000 on January 15 has paid in full, yet was late three times, and owes a charge that works like interest on each.\n\nThe June date does the most damage. A new freelancer who thinks \"quarterly\" means every three months waits until July.\n\nFor cash planning, April is the hard month: the balance for last year and the first installment for this year fall on the same day. A client who has not been warned may not have the money for both.",
+          "followups": [
+            "How can withholding cure a missed installment?",
+            "Is any amount too small to matter?",
+            "How does the annualized method change the installments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.estimated-tax-due-dates.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.estimated-tax-due-dates.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.estimated-tax-due-dates.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.quarterly-estimate-computation",
+      "hash": "ef5edd25e78c",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.quarterly-estimate-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Morgan's tax is going up by $20,000, but the law does not insist that Morgan pay the higher amount during the year. Paying a little more than last year's tax is enough.\n\nThat sets a target of $55,000. The employer's withholding covers $35,000 of it, and four estimates of $5,000 cover the rest. Morgan is then safe from the penalty, though not finished: the real tax is $70,000, so $15,000 is still owed in April. The safe harbor changes when Morgan pays, not how much.",
+          "followups": [
+            "Why 110% rather than 100%?",
+            "What if Morgan's withholding were $60,000?",
+            "What if this year's tax turns out higher?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.quarterly-estimate-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Current-year test.** 90% × $70,000 = $63,000.\n2. **Prior-year test.** AGI last year was $180,000, over $150,000, so use 110%: 110% × $50,000 = $55,000.\n3. **Take the lesser:** $55,000 must be paid in.\n4. **Subtract withholding.** $55,000 - $35,000 = $20,000.\n5. **Divide by four.** $20,000 ÷ 4 = **$5,000** a quarter.\n\nAs a check on April: $70,000 - $35,000 - $20,000 = $15,000 still due with the return.\n\nThe usual slip is to use 100% of last year's tax. That gives $3,750 a quarter and leaves Morgan $5,000 short for the year, with a penalty.",
+          "followups": [
+            "What if last year's AGI had been $140,000?",
+            "What if Morgan misses the first installment?",
+            "What is the smallest payment that avoids a penalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.quarterly-estimate-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the prior-year test, Morgan would have to aim at 90% of this year's tax, which takes ($63,000 - $35,000) ÷ 4 = $7,000 a quarter. The safe harbor leaves $2,000 more in Morgan's hands every quarter, to earn interest until April.\n\nBut it has to come with a warning. If the adviser says only \"pay $5,000 a quarter and you're fine,\" Morgan may spend the rest and face a $15,000 bill in April with no money set aside. Two numbers belong in that conversation: what avoids the penalty, and what will still be due.",
+          "followups": [
+            "What happens if Morgan cannot pay the $15,000?",
+            "Is it better to raise withholding instead?",
+            "How does next year's safe harbor look?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.quarterly-estimate-computation.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.quarterly-estimate-computation.card-steps": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.quarterly-estimate-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.estimate-in-a-falling-income-year",
+      "hash": "ca30eabab25a",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.estimate-in-a-falling-income-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Last year's tax is the popular target because it is known in advance. But when income drops, that target is too high. Here it would have this person pay in $99,000 toward a $60,000 tax bill.\n\nThe law lets you use whichever target is lower. This year it is 90% of the current year's tax, or $54,000. After $30,000 of withholding, $24,000 is left, or $6,000 a quarter. The catch is that this target rests on a forecast, so it is only as good as the guess about this year's income.",
+          "followups": [
+            "What if my income recovers in the fall?",
+            "Would I get a refund if I used the higher target?",
+            "Why is last year's tax multiplied by 110%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.estimate-in-a-falling-income-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Current-year test.** 90% × $60,000 = $54,000.\n2. **Prior-year test.** Last year's AGI of $250,000 is over $150,000: 110% × $90,000 = $99,000.\n3. **Take the lesser:** $54,000.\n4. **Subtract withholding.** $54,000 - $30,000 = $24,000.\n5. **Divide by four.** $24,000 ÷ 4 = **$6,000** a quarter.\n\nWith the return, $60,000 - $30,000 - $24,000 = $6,000 is still due.\n\nThe slip is to use the prior-year test out of habit. It gives ($99,000 - $30,000) ÷ 4 = $17,250 a quarter, and overpays the year's tax by $39,000.",
+          "followups": [
+            "What if withholding were $54,000 or more?",
+            "What if this year's tax ends up at $80,000?",
+            "What is the penalty if I guess too low?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.estimate-in-a-falling-income-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client whose income has fallen is often short of cash, and the habit of paying 110% of last year's tax would drain $11,250 more each quarter than the law requires. It comes back as a refund, but only the next spring, and without interest for the wait.\n\nThe lower target has its own risk. It depends on this year's tax, which nobody knows yet. If income recovers and the tax turns out to be $80,000, the required payment becomes $72,000, and the client is $18,000 short. So it should be checked again before each due date, not set once in April and forgotten.",
+          "followups": [
+            "Can a shortfall be fixed in December?",
+            "Which clients should prefer the prior-year target?",
+            "Does a refund count toward next year's estimates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.estimate-in-a-falling-income-year.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.estimate-in-a-falling-income-year.card-steps": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.estimate-in-a-falling-income-year.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.annualized-income-installment",
+      "hash": "a1f4c6ec4238",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.annualized-income-installment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Equal installments assume that you earn the same amount every month. If most of your money comes in the fall, paying a full quarter of the tax in April means paying with money you do not have yet.\n\nThis method asks instead, \"If the whole year went like the first three months, what would the tax be?\" You pay your share of that smaller number, $2,700 instead of $8,000.\n\nIt is a delay, not a discount. The $5,300 you did not pay in April is added to the next installment.",
+          "followups": [
+            "How is the second installment figured?",
+            "What if my income comes early in the year?",
+            "Do I have to file anything to use it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.annualized-income-installment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Annualize the income.** Three months at this pace for a full year: $15,000 × 4 = $60,000.\n2. **Find the tax on it.** 20% × $60,000 = $12,000.\n3. **Take the first installment's share.** 22.5% × $12,000 = $2,700.\n4. **Compare with the regular installment.** The lesser of $2,700 or $8,000 is **$2,700**.\n5. **Carry the difference.** $8,000 - $2,700 = $5,300 is added to the next regular installment.\n\nThe slip is to use 25% in step 3, which gives $3,000. The method aims at 90% of the year's tax, and a quarter of 90% is 22.5%.",
+          "followups": [
+            "What percentage applies in June?",
+            "How are three, five, and eight months annualized?",
+            "What if the taxpayer took the standard deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.annualized-income-installment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a holiday shop or a person who sells stock in November, equal installments mean borrowing in April to pay tax on income that may never arrive. Here the method leaves $5,300 in the business during its slow months.\n\nIt also protects people after the fact. Someone with a large gain late in the year, who paid little in the spring, looks late on three installments. Showing the IRS when the income was really earned, on Form 2210, can wipe out the penalty for those early dates.\n\nThe paperwork is heavy, and it brings no benefit to someone who earns most of the year's income in the spring.",
+          "followups": [
+            "Is December withholding a simpler fix?",
+            "Does the method lower my total tax?",
+            "What does the form ask for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.annualized-income-installment.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.annualized-income-installment.card-steps": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.annualized-income-installment.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.charitable-agi-limits",
+      "hash": "9cd864cd82d0",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.charitable-agi-limits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "However generous you are, there is a limit to how much of one year's income you can wipe out with gifts. The limit depends on how good a deal the gift already is.\n\nCash gets the highest limit because nothing special is going on. Appreciated stock deducted at full value is an unusually good deal, since the growth was never taxed, so the limit is lowest. If you agree to deduct only what the stock cost you, the deal is ordinary again and the limit goes up.\n\nAnything over the limit is not lost right away: you have five more years to use it.",
+          "followups": [
+            "What are the limits for a private foundation?",
+            "When does electing basis make sense?",
+            "What if I give both cash and stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.charitable-agi-limits.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley has AGI of $200,000 and makes one gift of $130,000 to a public charity. Ignore the 0.5% floor.\n\n- **In cash:** the limit is 60% × $200,000 = $120,000. Riley deducts $120,000 now and carries $10,000 forward.\n- **In stock held 3 years, deducted at FMV:** the limit is 30% × $200,000 = $60,000. Riley deducts $60,000 now and carries **$70,000** forward.\n\nThe stock gift may still be the better one, because Riley avoids tax on the growth. But half as much of it helps this year, and the rest depends on Riley's income over the next five years.",
+          "followups": [
+            "How fast could Riley use the $70,000?",
+            "What if Riley's stock had been held 6 months?",
+            "What happens to unused amounts after 5 years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.charitable-agi-limits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Large gifts often come at the wrong time. Suppose a client sells a business with $2,000,000 of income in Year 1, retires, and has AGI of $80,000 from then on. In Year 2 the client gives $300,000 in cash. Leaving the 0.5% floor aside, the limit is 60% × $80,000 = $48,000 a year. Over the year of the gift and five more, that is 6 × $48,000 = $288,000, so $12,000 is never deducted, and the rest saves tax at retirement-level rates.\n\nMade one year earlier, the gift would have been far below the limit, and deductible at once against income taxed at the top rates. The charity would have received the same amount.",
+          "followups": [
+            "Does a donor-advised fund help with this timing?",
+            "How are carryforwards ordered with new gifts?",
+            "How does the 0.5% floor affect large gifts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.charitable-agi-limits.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.charitable-agi-limits.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.charitable-agi-limits.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.thirty-percent-limit-computation",
+      "hash": "f565db2cad70",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.thirty-percent-limit-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two separate questions are being asked. How big is the gift? $45,000, because long-term stock counts at its full value. How much of it can be used this year? Only up to 30% of income, which is $30,000. The other $15,000 waits in line for up to five years.\n\nThere is a way to raise the limit: agree to count the stock at its $20,000 cost. But then the gift itself shrinks to $20,000, and the growth of $25,000 is never deducted by anyone. Getting less, sooner, is rarely worth it here.",
+          "followups": [
+            "When would electing basis be the better choice?",
+            "What if next year's AGI is much lower?",
+            "Is tax ever owed on the $25,000 of growth?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.thirty-percent-limit-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Measure the gift.** Stock held long term and given to a public charity counts at FMV: $45,000.\n2. **Find this year's limit.** 30% × $100,000 = $30,000.\n3. **Deduct the smaller amount:** **$30,000**.\n4. **Carry the rest.** $45,000 - $30,000 = $15,000, usable over the next 5 years.\n5. **Test the election.** At basis, the gift is $20,000, well under the 50% limit of $50,000, so all of it would be deducted now. But the total is $20,000 rather than $45,000.\n\nUsing the 60% cash limit is the common slip. It would allow the whole $45,000 this year.",
+          "followups": [
+            "What if the stock's basis were $43,000?",
+            "What if the donor also gave $40,000 in cash?",
+            "How would the 0.5% floor change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.thirty-percent-limit-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client who gives $45,000 of stock and expects a $45,000 deduction this year may have set withholding or estimates too low. At a 24% rate, the $15,000 that has to wait means $3,600 more tax this April than planned.\n\nThe election is the larger trap. It looks attractive on this year's return because it raises the limit to 50%, but with this stock it cuts the deduction by $25,000, for good. It makes sense when there is little growth to give up, or when the donor will not have enough income in the next five years to use the carryforward.",
+          "followups": [
+            "Does the election apply to every gift that year?",
+            "Could the gift be split over two years?",
+            "What proof of value does the donor need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.thirty-percent-limit-computation.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.thirty-percent-limit-computation.card-steps": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.thirty-percent-limit-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.basis-only-gifts",
+      "hash": "70c387847b02",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.basis-only-gifts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A painting is worth $90,000 to a museum that will hang it. To a hospital it is just something to sell. The law gives the full-value deduction only when the charity will use the object in its own work. If the charity will simply turn it into cash, the donor is treated as having given what the painting cost, $20,000.\n\nInventory and things owned a year or less get the same treatment for another reason. Selling them would have produced ordinary income, and deducting their full value would let that income escape tax entirely.",
+          "followups": [
+            "Does the same rule apply to stock?",
+            "What if the hospital hangs it in the lobby?",
+            "Which AGI limit applies to this gift?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.basis-only-gifts.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan has owned an antique telescope for 8 years. It cost $3,000 and is worth $12,000.\n\n- **Given to a science museum that will display it:** the use fits the museum's purpose, so the deduction is **$12,000**.\n- **Given to a youth charity that will auction it:** the use has nothing to do with the charity's work, so the deduction is **$3,000**.\n\nIf Jordan had bought the telescope only 6 months ago, the deduction would be $3,000 in both cases, because property held 1 year or less is limited to basis whatever the charity does with it.",
+          "followups": [
+            "What if it were worth less than Jordan paid?",
+            "Would an appraisal be needed for $12,000?",
+            "Which AGI limit applies to the museum gift?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.basis-only-gifts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Giving the painting to the wrong charity wastes $70,000 of deduction. At a 35% rate, that is $24,500, for a donor who may have thought a gift is a gift.\n\nIt can be fixed only beforehand. The donor can ask the charity in writing how it will use the object, offer the painting to a museum, and give the hospital appreciated stock instead, which has no such condition. Then each gift is deducted at full value.\n\nA preparer who deducts $90,000 without asking what the hospital did with the painting has put the client's return at risk.",
+          "followups": [
+            "What if the museum later sells the painting?",
+            "Would selling it and giving cash work better?",
+            "What about giving inventory from my business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.basis-only-gifts.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.basis-only-gifts.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.basis-only-gifts.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.loss-property-gift",
+      "hash": "c89c42c99223",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.loss-property-gift.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both routes put $30,000 in the charity's hands and give the client a $30,000 deduction. The difference is the $15,000 the client lost on the stock.\n\nA loss counts for tax only when you sell. Give the stock away and there is no sale, so the loss is never claimed: not by the client, and not by the charity, which pays no tax and has no use for it. Sell first, and the client keeps the loss to use against other gains.\n\nIt is the mirror image of appreciated stock, where giving the shares themselves is best.",
+          "followups": [
+            "What can the $15,000 loss offset?",
+            "What if the client wants to keep owning the stock?",
+            "What if the stock had been worth $60,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.loss-property-gift.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Sell the stock.** $30,000 - $45,000 = a **$15,000 capital loss** the client can use.\n2. **Give the cash.** The deduction is **$30,000**, the amount given.\n3. **Compare with giving the stock.** The deduction is its FMV, also $30,000, and no loss is recognized.\n4. **Find the difference.** Selling first leaves the client with the same deduction plus a $15,000 loss. Used against long-term gains taxed at 15%, the loss is worth 15% × $15,000 = $2,250.\n\nThe slip is to think the stock can be deducted at its $45,000 basis. A gift is never worth more than the property's value.",
+          "followups": [
+            "How is the loss used if there are no gains?",
+            "Does the AGI limit differ between the two routes?",
+            "Does the holding period matter here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.loss-property-gift.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Charities welcome gifts of stock, and \"give your stock, not your cash\" is good advice so often that people apply it to every holding. With this one, it throws away a $15,000 loss, worth $2,250 against gains taxed at 15%, and more against short-term gains. The charity gains nothing from the client's mistake.\n\nThe better approach is to look at the client's whole portfolio. Give away the shares that have grown the most, sell the ones that have fallen, and use the losses. The mistake cannot be undone once the shares have been transferred.",
+          "followups": [
+            "Which holdings are best to give away?",
+            "How much loss can offset ordinary income?",
+            "Could the client buy the stock back afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.loss-property-gift.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.loss-property-gift.card-steps": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.loss-property-gift.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.charity-bargain-sale",
+      "hash": "cf5920d3d1c3",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.charity-bargain-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Selling $200,000 of land for $50,000 is really two transactions at once: a quarter of the land is sold at full price, and three quarters is given away.\n\nSo the cost has to be split the same way. Only a quarter of the $60,000 basis, $15,000, belongs to the part that was sold. That part brought in $50,000, so there is a $35,000 gain, even though the owner received less than the land cost.\n\nThe rest of the basis went along with the gift, whose $150,000 of value is the charitable part.",
+          "followups": [
+            "How is the $150,000 deducted?",
+            "What if the owner sold it for exactly $60,000?",
+            "Does the same split apply to a sale to family?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.charity-bargain-sale.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the gift.** $200,000 - $50,000 = **$150,000**.\n2. **Find the share sold.** $50,000 ÷ $200,000 = 25%.\n3. **Give the sale its share of basis.** 25% × $60,000 = $15,000.\n4. **Compute the gain.** $50,000 - $15,000 = **$35,000**.\n\nThe other $45,000 of basis goes with the gift part and is not used against the price.\n\nThe slip is to subtract the whole basis: $50,000 - $60,000 looks like a loss, or at least no gain. In a bargain sale to charity, the price can be set only against the basis of the part that was sold.",
+          "followups": [
+            "What if the land also carried a mortgage?",
+            "Which AGI limit applies to the $150,000?",
+            "What would the gain be at a $100,000 price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.charity-bargain-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Clients choose this when they want to help but need some cash back. If they plan on keeping all $50,000, the tax on a $35,000 gain comes as a shock: $5,250 at a 15% rate. The deduction may more than cover it, but only if there is enough income to use it.\n\nDebt makes it sharper. If the client gives the same land outright while it carries a $50,000 mortgage that the charity takes over, the gain is also $35,000, and this time there is no cash at all to pay the tax. A donor who thought of it as a simple gift needs to know that before signing.",
+          "followups": [
+            "Should the mortgage be paid off first?",
+            "Would a full sale and a cash gift be better?",
+            "Is an appraisal required for the land?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.charity-bargain-sale.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.charity-bargain-sale.card-steps": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.charity-bargain-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-health-accounts-deductions-and-estimated-tax.private-foundation-gifts",
+      "hash": "a1f7ce9f89bb",
+      "answers": [
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.private-foundation-gifts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A private foundation is usually run by the family that funds it, so the law is less generous with gifts to it than with gifts to a public charity. The donor normally deducts only what the property cost, not what it has grown to be worth.\n\nPublicly traded stock gets better treatment because there can be no argument about its value: the market prints it every day. A closely held company has no such price, and a donor could be tempted to name a high one. So its shares count only at the $15,000 cost.",
+          "followups": [
+            "What happens to a gift of land to a foundation?",
+            "Why is there a 10% limit on the company's stock?",
+            "Who counts as a public charity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.private-foundation-gifts.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan has AGI of $300,000 and owns two assets, each held 3 years with a basis of $10,000 and a value of $50,000: publicly traded shares of Kodiak Co. and a piece of land. Morgan wants to support a family foundation and a public charity.\n\n- **Shares to the foundation, land to the charity:** $50,000 + $50,000 = **$100,000** deductible, within the limits of 20% ($60,000) and 30% ($90,000).\n- **Land to the foundation, shares to the charity:** $10,000 + $50,000 = **$60,000**.\n\nThe recipients get the same value either way. Swapping the two costs Morgan $40,000 of deductions.",
+          "followups": [
+            "What if Morgan gave cash to the foundation?",
+            "Do unused amounts carry forward?",
+            "Does Morgan pay tax on the land's growth?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.private-foundation-gifts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Putting closely held shares into a family foundation is a natural idea for a business owner, and it can waste most of the deduction. Here $45,000 disappears, worth $15,750 at a 35% rate, compared with giving traded stock of the same value.\n\nThe fix is a matter of matching: traded stock to the foundation, and land, art, or private company shares to a public charity, where they can be deducted at full value.\n\nEven with traded stock, the 20% limit is low. A large gift to a foundation may take years to deduct, where cash given to a public charity would be used up much sooner.",
+          "followups": [
+            "When is a donor-advised fund a better vehicle?",
+            "How do carryforwards work under the 20% limit?",
+            "Can the foundation sell the donated stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-health-accounts-deductions-and-estimated-tax.private-foundation-gifts.card-plain": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.private-foundation-gifts.card-example": 1,
+        "tcp-health-accounts-deductions-and-estimated-tax.private-foundation-gifts.card-matters": 1
+      }
+    }
+  ]
+}

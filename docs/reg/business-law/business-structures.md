@@ -1,5 +1,6 @@
 ---
 uid: reg-business-structures
+description: "Sole proprietorships, partnerships, LLCs, and corporations: formation, liability, and fiduciary duties. Free REG chapter with practice questions."
 ---
 
 # Business Structures

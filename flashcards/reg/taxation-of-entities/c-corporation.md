@@ -6,17 +6,42 @@ chapter: reg-c-corporation
 title: Form 1120 due date
 section: core-legal-and-tax-profile
 
-When is a C corporation's Form 1120 due?
+Form 1120 due date
 
 ???
 
 The **15th day of the 4th month** after year end: April 15 for a calendar-year corporation.
 
+## cash-method-c-corporation
+title: C corporations on the cash method
+section: the-basic-formula
+
+When may a C corporation use the cash method?
+
+???
+
+When it meets the **gross receipts test**: average annual gross receipts for the prior three years at or below a threshold indexed for inflation. Otherwise it must use the accrual method.
+
+The same test exempts it from the business interest limit.
+
+## lifo-conformity
+title: LIFO conformity
+section: the-basic-formula
+
+LIFO conformity rule
+
+???
+
+A corporation that uses LIFO for tax must also use it in its **financial statements**.
+
 ## covered-employee-pay
 title: Public company executive pay
 section: compensation
+calculation: no
 
-Bear Co., a publicly held corporation, pays its CFO a reasonable salary and bonus of \$1,700,000. How much can it deduct?
+Publicly held corporation pays its CFO \$1,700,000.
+
+Deductible?
 
 ???
 
@@ -28,17 +53,43 @@ Tax years beginning after 2026 add the next five highest-paid employees.
 title: Accrued year-end bonus
 section: compensation
 
-An accrual-method C corporation accrues a bonus at year end for an employee who owns none of its stock. By when must it pay the bonus to deduct it in the year accrued?
+Accrued bonus to a nonshareholder: payment deadline
 
 ???
 
 Within **2½ months** after the year ends: by March 15 for a calendar-year corporation. Paid later, the bonus is not deductible in the year it was accrued.
 
+## majority-owner-accrual
+title: Bonus accrued to a majority owner
+section: compensation
+calculation: no
+
+C corp accrues a bonus to a cash-method 60% shareholder: deductible when?
+
+???
+
+When the **shareholder includes it in income**, the year it is paid.
+
+The 2½-month rule does not help here. A shareholder who owns **more than 50%** of the stock is a related person.
+
+## unreasonable-compensation
+title: Excessive pay to an owner
+section: compensation
+
+C corp pays a shareholder-employee an unreasonably high salary: tax result
+
+???
+
+The excess is recharacterized as a **nondeductible dividend**.
+
+An S corporation has the opposite problem: a salary that is unreasonably low.
+
 ## worthless-stock
 title: Worthless stock held by a corporation
 section: worthless-stock-and-bonds
+calculation: no
 
-Kodiak Inc. owns 5% of one company as an investment and 100% of an operating subsidiary that earns only sales revenue. The stock of both becomes wholly worthless in May. What kind of loss is each?
+C corp's worthless stock: 5% investment vs. 100% operating subsidiary
 
 ???
 
@@ -49,7 +100,9 @@ Kodiak Inc. owns 5% of one company as an investment and 100% of an operating sub
 title: Business interest expense limit
 section: business-interest-expense-limitation
 
-Panda Industries has \$400,000 of business interest expense, no business interest income, and \$1,000,000 of adjusted taxable income. It is not exempt from the limit. How much interest can it deduct?
+Business interest: \$400,000 paid, none earned. Adjusted taxable income \$1,000,000.
+
+Interest deduction?
 
 ???
 
@@ -61,7 +114,9 @@ The other \$100,000 **carries forward indefinitely**.
 title: Adjusted taxable income
 section: business-interest-expense-limitation
 
-Before business interest and NOLs, a corporation's taxable income is \$700,000, after deducting \$300,000 of depreciation. What is its adjusted taxable income for the business interest limit?
+Income \$700,000 before business interest and NOLs, after \$300,000 of depreciation.
+
+Adjusted taxable income?
 
 ???
 
@@ -71,7 +126,9 @@ Before business interest and NOLs, a corporation's taxable income is \$700,000, 
 title: Charitable deduction, floor and cap
 section: charitable-contributions
 
-In a tax year after 2025, Grizzly Inc., a C corporation, has \$500,000 of modified taxable income and gives \$30,000 cash to charity. How much does it deduct, and how much carries forward?
+C corp after 2025: modified taxable income \$500,000, gives \$30,000 cash.
+
+Deduction and carryforward?
 
 ???
 
@@ -83,7 +140,7 @@ The \$5,000 under the floor is lost, because the cap was not exceeded.
 title: Income base for corporate giving limits
 section: charitable-contributions
 
-A C corporation's charitable floor and cap are percentages of modified taxable income. Which three items are left out in figuring it?
+C corp charitable limit base: three items left out
 
 ???
 
@@ -91,11 +148,15 @@ A C corporation's charitable floor and cap are percentages of modified taxable i
 2. The **dividends-received deduction**
 3. Any NOL or capital loss **carryback**
 
+A **carryforward** is not left out: it reduces the base.
+
 ## charitable-over-cap
 title: Charitable deduction and carryforward
 section: charitable-contributions
 
-In a tax year after 2025, Polar Co., a C corporation, has \$500,000 of modified taxable income and gives \$60,000 cash to charity. How much does it deduct, and how much carries forward?
+C corp after 2025: modified taxable income \$500,000, gives \$60,000 cash.
+
+Deduction and carryforward?
 
 ???
 
@@ -107,7 +168,7 @@ The carryforward is the \$10,000 over the cap plus the \$5,000 under the floor, 
 title: Contribution authorized but not yet paid
 section: charitable-contributions
 
-The board of an accrual-method C corporation authorizes a cash contribution in December. By when must it be paid to be deducted for that year?
+Accrued charitable gift, C corp: payment deadline
 
 ???
 
@@ -119,7 +180,7 @@ Do not confuse it with the 2½ months allowed for accrued bonuses.
 title: Measuring a gift of property
 section: contributions-of-property
 
-Before the floor and cap, at what amount does a C corporation's gift of property to charity generally count if it is (a) inventory, or (b) stock held for more than one year?
+C corp gift to charity: inventory vs. long-term stock
 
 ???
 
@@ -128,21 +189,11 @@ Before the floor and cap, at what amount does a C corporation's gift of property
 
 Exception: tangible personal property the charity puts to an unrelated use, such as a painting it sells, counts only at basis.
 
-## enhanced-inventory-contribution
-title: Inventory given to help the needy
-section: contributions-of-property
-
-A C corporation gives inventory with a basis of \$10,000 and a fair market value of \$40,000 to a public charity that uses it solely for the needy and confirms that in writing. What is the amount of its contribution?
-
-???
-
-**\$20,000.** The enhanced amount is basis plus half the appreciation, \$10,000 + ½ × \$30,000 = \$25,000, but never more than **twice the basis**, 2 × \$10,000 = \$20,000.
-
 ## corporate-capital-loss
 title: Net capital loss of a corporation
 section: capital-gains-and-losses
 
-How does a C corporation use a net capital loss?
+C corp's net capital loss: use and carryovers
 
 ???
 
@@ -150,11 +201,23 @@ How does a C corporation use a net capital loss?
 
 The carryback is mandatory and goes to the earliest of the 3 years first.
 
+## corporate-capital-loss-computation
+title: Capital loss in taxable income
+section: capital-gains-and-losses
+
+C corp: \$200,000 operating income, \$10,000 capital gains, \$25,000 capital losses.
+
+Taxable income?
+
+???
+
+**\$200,000.** The losses offset the \$10,000 of gains, but the other \$15,000 cannot reduce ordinary income. It carries back 3 years, then forward 5.
+
 ## drd-percentages
 title: Dividends-received deduction percentages
 section: dividends-received-deduction
 
-What percentage of a domestic corporation's dividends does a corporate shareholder deduct at each level of ownership?
+DRD percentage by ownership
 
 ???
 
@@ -168,7 +231,9 @@ What percentage of a domestic corporation's dividends does a corporate sharehold
 title: DRD taxable income limit
 section: dividends-received-deduction
 
-Polar Co. owns 40% of a domestic corporation and receives \$100,000 of dividends from it. Polar's taxable income before the dividends-received deduction (DRD) is \$90,000. What is its DRD?
+\$100,000 of dividends from a 40%-owned corporation, \$90,000 of taxable income before the DRD.
+
+DRD?
 
 ???
 
@@ -178,7 +243,9 @@ Polar Co. owns 40% of a domestic corporation and receives \$100,000 of dividends
 title: DRD when income is low
 section: dividends-received-deduction
 
-Kodiak Inc. owns 30% of a domestic corporation and receives \$200,000 of dividends from it. Kodiak's taxable income before the dividends-received deduction (DRD) is \$120,000. What is its DRD?
+\$200,000 of dividends from a 30%-owned corporation, \$120,000 of taxable income before the DRD.
+
+DRD?
 
 ???
 
@@ -190,7 +257,7 @@ Test the full DRD first, and use the limit only if income stays positive.
 title: Dividends outside the DRD
 section: dividends-that-do-not-qualify
 
-A C corporation receives dividends from a real estate investment trust (REIT), a bond mutual fund, and a domestic manufacturer whose stock it has held for years. Which qualify for the dividends-received deduction?
+Dividends eligible for DRD: REIT, bond fund, manufacturer?
 
 ???
 
@@ -202,17 +269,31 @@ Dividends from tax-exempt corporations do not qualify either.
 title: DRD holding period
 section: dividends-that-do-not-qualify
 
-How long must a corporation hold common stock for its dividends to qualify for the dividends-received deduction?
+DRD: holding period for common stock
 
 ???
 
 **More than 45 days** during the 91-day period that begins 45 days before the ex-dividend date. A dividend that fails the test is fully taxable.
 
+## corporate-casualty-loss
+title: Casualty loss on business property
+section: business-casualty-losses
+
+Corporation's machine destroyed: basis \$30,000, FMV \$20,000, insurance \$12,000.
+
+Casualty loss?
+
+???
+
+**\$18,000** = \$30,000 - \$12,000. For business property that is **completely destroyed**, start with adjusted basis. If it is only damaged, start with the lesser of the drop in FMV or adjusted basis.
+
+No \$100 floor or 10%-of-AGI limit applies.
+
 ## nol-after-2017
 title: NOLs arising after 2017
 section: net-operating-losses
 
-A C corporation has a net operating loss (NOL) from a year after 2017. How far does it carry, and how much income can it offset?
+Corporate NOL after 2017: carryover and limit
 
 ???
 
@@ -222,11 +303,25 @@ A C corporation has a net operating loss (NOL) from a year after 2017. How far d
 
 NOLs from before 2018 carried back 2 years and forward 20, and can offset 100% of taxable income.
 
+## nol-carryforward-computation
+title: Using an NOL carryforward
+section: net-operating-losses
+
+C corp: \$300,000 of income before NOLs, \$400,000 NOL carryforward from after 2017.
+
+Taxable income, and NOL left?
+
+???
+
+**\$60,000 taxable, \$160,000 carried forward.** The deduction is limited to 80% × \$300,000 = \$240,000.
+
 ## nol-items-left-out
 title: Computing the current-year NOL
 section: net-operating-losses
 
-A C corporation has \$500,000 of ordinary income and \$540,000 of ordinary deductions. It also has a \$20,000 net capital loss and gave \$5,000 to charity. What is its net operating loss?
+C corp: income \$500,000, deductions \$540,000, net capital loss \$20,000, charitable gift \$5,000.
+
+NOL?
 
 ???
 
@@ -234,35 +329,50 @@ A C corporation has \$500,000 of ordinary income and \$540,000 of ordinary deduc
 
 Both follow their own carryover rules.
 
-## nol-old-and-new
-title: Using old and new NOLs together
-section: using-nols-from-before-2018-and-after-2017
-
-A C corporation has \$350,000 of taxable income before NOLs, a \$100,000 NOL from before 2018, and a \$300,000 NOL from after 2017. What is its NOL deduction?
-
-???
-
-**\$300,000.** The older NOL comes first, in full: \$100,000. The newer NOL is then limited to 80% of what remains: 80% × (\$350,000 - \$100,000) = \$200,000.
-
-Taxable income is \$50,000, and \$100,000 of the newer NOL carries forward.
-
 ## deduction-order
 title: Order of the limited deductions
 section: putting-it-together
 
-In what order does a C corporation compute its dividends-received deduction, NOL deduction, and charitable deduction?
+C corp deduction order: DRD, NOL, charitable
 
 ???
 
-1. **Charitable deduction**, on taxable income before the charitable deduction and the DRD.
+1. **Charitable deduction**, on taxable income before the charitable deduction and the DRD, but after any NOL carryforward.
 2. **Dividends-received deduction**, with its limit tested on taxable income **after** the charitable deduction.
 3. **NOL deduction**, last.
+
+## taxable-income-computation
+title: Taxable income with gifts and dividends
+section: putting-it-together
+
+C corp after 2025: \$400,000 before gifts and DRD, \$100,000 of it dividends (15% owned). Gives \$50,000 cash.
+
+Taxable income?
+
+???
+
+**\$314,000.**
+
+1. Gifts: between the 1% floor, \$4,000, and the 10% cap, \$40,000, so \$36,000 is deductible. That leaves \$364,000.
+2. DRD: 50% × \$100,000 = \$50,000, under the limit of 50% × \$364,000.
+
+## corporate-tax-rate
+title: C corporation tax rate
+section: the-21-flat-rate
+
+C corp tax rate: ordinary income vs. capital gains
+
+???
+
+**21% on both.** The rate is flat, with no brackets and no preferential rate for capital gains.
 
 ## general-business-credit-limit
 title: General business credit limit
 section: tax-credits
 
-Grizzly Inc., a C corporation, has net income tax and net regular tax liability of \$125,000 and no tentative minimum tax. What is the most general business credit it can use this year?
+C corp net income tax and regular tax \$125,000, no minimum tax.
+
+Maximum general business credit?
 
 ???
 
@@ -274,7 +384,9 @@ Unused credit carries back 1 year and forward 20.
 title: Alternative simplified research credit
 section: the-alternative-simplified-credit
 
-Bear Co. has \$300,000 of qualified research expenses this year and \$150,000, \$200,000, and \$250,000 in the three preceding years. What is its credit under the alternative simplified method?
+Research expenses \$300,000; prior three years \$150,000, \$200,000, \$250,000.
+
+Alternative simplified credit?
 
 ???
 
@@ -286,7 +398,9 @@ With no qualified expenses in any one of the three years, the credit is 6% of th
 title: Foreign tax credit limit
 section: the-foreign-tax-credit-limit
 
-A C corporation has \$1,000,000 of worldwide taxable income, \$200,000 of it foreign-source income in one category, and U.S. tax of \$210,000 before credits. It paid \$50,000 of foreign income tax. What is its foreign tax credit?
+Taxable income \$1,000,000, \$200,000 of it foreign. U.S. tax \$210,000, foreign tax \$50,000.
+
+Foreign tax credit?
 
 ???
 
@@ -298,7 +412,7 @@ The other \$8,000 carries back 1 year and forward 10.
 title: Corporate estimated tax installments
 section: estimated-tax-payments
 
-At what level of expected tax must a C corporation make estimated payments, and when are the installments due?
+C corp estimated tax: threshold and due dates
 
 ???
 
@@ -306,12 +420,16 @@ When it expects to owe **\$500 or more**. The four installments are due on the 1
 
 For a calendar-year corporation, the last falls on December 15, inside the tax year.
 
-## large-corporation-estimates
-title: Large corporations and estimated tax
-section: estimated-tax-payments
+## corporate-distribution-tiers
+title: Shareholder tax on a distribution
+section: distributions
 
-Which corporation is a "large corporation" for estimated tax, and what does that change?
+C corp nonliquidating distribution: three tiers for the shareholder
 
 ???
 
-One with taxable income of **\$1 million or more in any of the three preceding years**. It may base only its **first** installment on the prior year's tax. The rest must follow the current year's tax, and whatever the first installment saved is added to the second.
+1. **Dividend**, up to current and accumulated earnings and profits
+2. **Tax-free return of capital**, up to stock basis
+3. **Capital gain** on the rest
+
+The corporation cannot deduct the dividends, so its profits are taxed twice.

@@ -1,5 +1,6 @@
 ---
 uid: bar-mix-yield-and-sales-variances
+description: "Materials mix and yield variances, and sales price, volume, mix, and quantity variances. Free BAR chapter with practice questions."
 ---
 
 # Mix, Yield, and Sales Variances

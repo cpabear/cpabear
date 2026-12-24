@@ -1,5 +1,6 @@
 ---
 uid: reg-sales-article-of-the-ucc
+description: "UCC Article 2 sales: merchant rules, risk of loss, warranties, remedies, and entrusting. Free REG chapter with practice questions."
 ---
 
 # Sales Article of the UCC

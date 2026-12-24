@@ -1,5 +1,6 @@
 ---
 uid: aud-understanding-the-entity-and-its-environment
+description: "Understanding the entity: industry, regulation, operations, accounting policies, IT, and walkthroughs. Free AUD chapter with practice questions."
 ---
 
 # Understanding the Entity and Its Environment

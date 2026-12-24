@@ -5,8 +5,9 @@ chapter: reg-other-individual-taxes
 ## self-employment-tax-rates
 title: Self-employment tax formula
 section: self-employment-tax
+calculation: no
 
-What share of a sole proprietor's net profit is subject to self-employment tax, and what two rates make up the 15.3%?
+Self-employment tax: taxable share of net profit, and the two rates in 15.3%
 
 ???
 
@@ -17,11 +18,27 @@ What share of a sole proprietor's net profit is subject to self-employment tax, 
 
 No tax is due if net earnings after the 92.35% factor are less than \$400.
 
+## self-employment-tax-computation
+title: Self-employment tax computation
+section: self-employment-tax
+
+Sole proprietor, \$100,000 net profit, no wages, below the wage base.
+
+Self-employment tax, and deduction for it?
+
+???
+
+**\$14,130, and a \$7,065 deduction.** \$100,000 × 92.35% × 15.3% = \$14,130.
+
+**Half** is an adjustment to income.
+
 ## wages-use-wage-base
 title: Wages and the Social Security wage base
 section: self-employment-tax
 
-Assume the Social Security wage base is \$180,000. A taxpayer has \$150,000 of W-2 wages and \$50,000 of self-employment earnings (after the 92.35% factor). To how much of the self-employment earnings does each rate apply?
+Wage base \$180,000. Wages \$150,000, self-employment earnings \$50,000 after the 92.35% factor.
+
+Earnings taxed at each rate?
 
 ???
 
@@ -32,7 +49,9 @@ Assume the Social Security wage base is \$180,000. A taxpayer has \$150,000 of W
 title: Losses across businesses and spouses
 section: several-businesses-and-self-employed-spouses
 
-On a joint return, one spouse has two sole proprietorships, one with a \$60,000 profit and one with a \$20,000 loss. The other spouse's business has a \$15,000 loss. What net profit goes into the self-employment tax, before the 92.35% factor?
+Joint return: one spouse has a \$60,000 profit and a \$20,000 loss, the other a \$15,000 loss.
+
+Net profit for self-employment tax, before 92.35%?
 
 ???
 
@@ -44,7 +63,7 @@ For income tax, all three results are combined on the joint return.
 title: Additional Medicare tax thresholds
 section: additional-medicare-tax
 
-At what rate, and above what three thresholds, does the additional Medicare tax apply to wages and self-employment income?
+Additional Medicare tax: rate and three thresholds
 
 ???
 
@@ -60,7 +79,9 @@ These amounts are fixed by statute and are not indexed.
 title: Additional Medicare tax on two paychecks
 section: additional-medicare-tax
 
-Two spouses filing jointly each earn \$180,000 of wages from different employers. How much additional Medicare tax do they owe, and how much did their employers withhold?
+Joint filers each earn \$180,000 of wages from different employers.
+
+Additional Medicare tax owed and withheld?
 
 ???
 
@@ -68,21 +89,11 @@ Two spouses filing jointly each earn \$180,000 of wages from different employers
 
 An employer withholds only on an employee's wages above \$200,000, whatever the filing status. There is no employer match for this tax.
 
-## self-employment-loss-ignored
-title: Side business loss and the 0.9% tax
-section: self-employment-losses-and-the-threshold
-
-A single taxpayer has \$260,000 of wages and a \$30,000 self-employment loss. What is the additional Medicare tax?
-
-???
-
-**\$540:** 0.9% × (\$260,000 - \$200,000). Self-employment income above zero is added to wages for the threshold, but a self-employment **loss is ignored**.
-
 ## half-se-tax-deduction
 title: Deducting self-employment taxes
 section: self-employment-losses-and-the-threshold
 
-A self-employed taxpayer owes the 15.3% self-employment tax and the 0.9% additional Medicare tax. How much of each is deductible as an adjustment to income?
+15.3% self-employment tax and 0.9% additional Medicare tax: deductible share of each
 
 ???
 
@@ -94,7 +105,9 @@ The deduction for half of self-employment tax lowers AGI, but it does not lower 
 title: Net investment income tax
 section: net-investment-income-tax-niit
 
-A single taxpayer has MAGI of \$230,000, including \$50,000 of net investment income. What is the net investment income tax?
+Single: MAGI \$230,000, including \$50,000 of net investment income.
+
+Net investment income tax?
 
 ???
 
@@ -102,11 +115,26 @@ A single taxpayer has MAGI of \$230,000, including \$50,000 of net investment in
 
 The threshold is \$250,000 for joint filers and also for a qualifying surviving spouse, who uses \$200,000 for the 0.9% Medicare tax.
 
+## total-tax-with-niit
+title: Total tax with the 3.8% tax
+section: net-investment-income-tax-niit
+
+Single, MAGI \$240,000: \$45,000 regular tax, \$1,000 nonrefundable credit, \$60,000 net investment income.
+
+Total tax?
+
+???
+
+**\$45,520.**
+
+- Regular tax less the credit: \$44,000
+- Net investment income tax: 3.8% × \$40,000 = \$1,520, on the lesser of \$60,000 or MAGI over \$200,000
+
 ## not-net-investment-income
 title: Income outside net investment income
 section: net-investment-income-tax-niit
 
-Which six kinds of income are not net investment income for the 3.8% tax?
+Not net investment income: six kinds
 
 ???
 
@@ -123,7 +151,7 @@ Income from a business without material participation does count.
 title: Home sales and the 3.8% tax
 section: gain-on-the-sale-of-a-home
 
-How much of the gain counts as net investment income when a taxpayer sells a principal residence that qualifies for the exclusion, and when a taxpayer sells a vacation home?
+NIIT: gain on a principal residence vs. a vacation home
 
 ???
 
@@ -134,7 +162,7 @@ How much of the gain counts as net investment income when a taxpayer sells a pri
 title: Children subject to the kiddie tax
 section: kiddie-tax
 
-At what ages can a child with enough unearned income be subject to the kiddie tax, and what earned income test applies?
+Kiddie tax: ages covered
 
 ???
 
@@ -148,7 +176,9 @@ The child must also have a living parent and not file a joint return.
 title: Kiddie tax layers
 section: kiddie-tax
 
-Assume the indexed base amount is \$1,350. A 15-year-old dependent has \$7,700 of interest and dividends and no earned income. How much is taxed at the parents' rate?
+Age 15, dependent: \$7,700 of interest and dividends, no earned income. Base amount \$1,350.
+
+Taxed at the parents' rate?
 
 ???
 
@@ -164,7 +194,7 @@ Earned income, such as summer wages, is always taxed at the child's own rate.
 title: Estimated tax due dates
 section: estimated-tax-and-the-underpayment-penalty
 
-When are a calendar-year individual's four estimated tax installments due?
+Individual estimated tax: four due dates
 
 ???
 
@@ -179,7 +209,9 @@ The second falls only two months after the first, because it covers just April a
 title: Estimated tax safe harbors
 section: when-the-penalty-applies
 
-A taxpayer expects tax of \$30,000 this year. Last year's tax was \$20,000, on AGI of \$200,000, for a full 12-month year. What is the least the taxpayer can pay during the year and avoid an underpayment penalty?
+Tax: \$30,000 expected this year, \$20,000 last year on AGI of \$200,000.
+
+Least to pay in to avoid an underpayment penalty?
 
 ???
 
@@ -194,7 +226,7 @@ The prior-year figure is 100% instead when last year's AGI was \$150,000 or less
 title: When no estimated tax penalty applies
 section: when-the-penalty-applies
 
-Apart from paying enough to meet a safe harbor, what two situations free a U.S. citizen from the underpayment penalty?
+Underpayment penalty: two exceptions besides safe harbors
 
 ???
 
@@ -205,22 +237,10 @@ Apart from paying enough to meet a safe harbor, what two situations free a U.S. 
 title: Catching up late in the year
 section: when-the-penalty-applies
 
-A taxpayer realizes in November that the first three installments were too small. Which fixes the earlier shortfalls: a large January estimate, or extra withholding from December wages?
+Early estimates too small: fix with a January payment or December withholding?
 
 ???
 
 **Extra withholding.** Withholding is treated as paid evenly through the year, unless the taxpayer elects otherwise.
 
 The penalty is figured separately for each installment, so a large fourth estimate does not cure an earlier underpayment.
-
-## farmers-and-fishermen
-title: Estimated tax for farmers and fishermen
-section: farmers-and-fishermen
-
-A farmer gets at least two-thirds of gross income from farming. How many estimated payments are required, what is the current-year safe harbor, and how can the farmer skip estimates entirely?
-
-???
-
-- **One** installment, due January 15 of the next year.
-- The current-year safe harbor is **two-thirds** of the year's tax, not 90%. The 110% rule does not apply.
-- No penalty applies if the farmer files the return and pays all the tax by **March 1**.

@@ -1,5 +1,6 @@
 ---
 uid: isc-the-system-description
+description: "What a SOC 1 or SOC 2 system description must contain, and how its criteria work. Free ISC chapter with practice questions."
 ---
 
 # The System Description

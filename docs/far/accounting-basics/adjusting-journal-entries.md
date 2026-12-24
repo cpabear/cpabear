@@ -1,5 +1,6 @@
 ---
 uid: far-adjusting-journal-entries
+description: "Adjusting journal entries for accruals and deferrals, with examples, and how correcting entries differ. Free FAR chapter with practice questions."
 ---
 
 # Adjusting Journal Entries

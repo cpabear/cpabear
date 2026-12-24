@@ -6,7 +6,7 @@ chapter: aud-external-confirmations
 title: Cash confirmation, issuer vs. nonissuer
 section: when-confirmations-are-required
 
-Must the auditor confirm cash held by third parties in the audit of an issuer? Of a nonissuer?
+Cash confirmation required: issuer vs. nonissuer?
 
 ???
 
@@ -18,7 +18,7 @@ Must the auditor confirm cash held by third parties in the audit of an issuer? O
 title: Nonissuer receivables confirmation exceptions
 section: nonissuers-aicpa-standards
 
-For a nonissuer, the auditor should confirm accounts receivable unless one of three exceptions applies. What are they?
+Nonissuer: three exceptions to confirming receivables
 
 ???
 
@@ -32,40 +32,30 @@ The auditor documents the reason for relying on an exception.
 title: Issuer receivables when confirmation fails
 section: issuers-pcaob-as-2310
 
-For an issuer, neither confirming accounts receivable nor directly accessing external information is feasible. What must the auditor do?
+Issuer receivables, no confirmation or direct access
 
 ???
 
 Perform **other substantive procedures**, including tests of details that obtain external evidence **indirectly**, such as examining subsequent cash receipts and comparing them with remittance advices and shipping documents.
 
-## issuer-audit-committee-communication
-title: Significant risk without confirmation
-section: issuers-pcaob-as-2310
-
-For an issuer, the auditor responds to a significant risk in receivables without confirming them or using direct access. Who must be told?
-
-???
-
-**The audit committee.** The auditor must communicate how it responded to the risk. The same rule covers a significant risk involving cash.
-
 ## positive-vs-negative
 title: Positive vs. negative confirmations
 section: forms-of-confirmation-requests
 
-When does the recipient respond to a positive confirmation, and when to a negative one? Which gives weaker evidence?
+Positive vs. negative confirmations
 
 ???
 
-- **Positive:** in every case, whether or not it agrees.
-- **Negative:** only if it disagrees.
+- **Positive:** asks for a reply **in every case**, whether or not the recipient agrees.
+- **Negative:** asks for a reply **only if the recipient disagrees**.
 
-The **negative** form is weaker. The auditor cannot tell whether a silent recipient agreed or never opened the request.
+The negative form is weaker: a silent recipient may have agreed or may never have opened the request.
 
 ## blank-vs-formatted
 title: Blank vs. formatted requests
 section: positive-confirmations
 
-Compare a blank (open) positive confirmation with a formatted (closed) one: which is more reliable, and which gets more responses?
+Blank vs. formatted confirmations
 
 ???
 
@@ -73,23 +63,11 @@ Compare a blank (open) positive confirmation with a formatted (closed) one: whic
 
 **Formatted:** more responses, because it shows the balance and asks for agreement, but a busy respondent may sign without checking.
 
-## invoices-instead-of-balances
-title: Customers that pay by voucher
-section: confirming-invoices-instead-of-balances
-
-A city pays its suppliers through a voucher system and never computes a total owed to each one. How should the auditor design its confirmation request?
-
-???
-
-Ask the city to confirm the **individual invoices** that make up the balance: their numbers, dates, and amounts, and whether each was unpaid at year-end.
-
-The city's records can answer that, so replies are more likely and more reliable.
-
 ## negative-only-conditions
 title: Negative confirmations as sole evidence
 section: negative-confirmations
 
-For a nonissuer, what four conditions must be met for negative confirmations to be the only substantive procedure for an assertion?
+Nonissuer, negative confirmations alone: four conditions
 
 ???
 
@@ -102,44 +80,21 @@ For a nonissuer, what four conditions must be met for negative confirmations to 
 title: Negative confirmations for an issuer
 section: negative-confirmations
 
-For an issuer with thousands of small, low-risk receivables, can negative confirmations be the only substantive procedure?
+Issuer: are negative confirmations alone enough?
 
 ???
 
 **No.** Under PCAOB standards, negative confirmations are never enough on their own. They may be used only together with other substantive procedures.
 
-## mixed-request-design
-title: Matching the form to the balance
-section: what-auditors-commonly-confirm
-
-A nonissuer has 15 customers that owe large amounts and 600 similar customers that owe under \$2,000 each. Risk is low, and tested controls are effective. Which form of confirmation suits each group?
-
-???
-
-- **Positive** for the 15 large balances.
-- **Negative** for the 600 small ones, if few exceptions are expected and nothing suggests that customers would ignore the requests.
-
-## confirming-accounts-payable
-title: Confirming accounts payable
-section: what-auditors-commonly-confirm
-
-Which assertion do confirmations of accounts payable mainly test, and which vendors should receive them?
-
-???
-
-**Completeness.** Requests go especially to **major suppliers, even if the recorded balance is small or zero**, since the risk is an amount left out.
-
-Blank forms are common, so that the vendor states what it is owed.
-
 ## side-agreement-confirmation
 title: Confirming side agreements
 section: confirming-terms-and-side-agreements
 
-The auditor suspects that distributors may have side agreements to return unsold goods. What should the request ask, and who should receive it?
+Suspected side agreements: what to confirm, and with whom
 
 ???
 
-It should ask about the **terms** of the sale, including that **no side agreements exist**. It should go to someone knowledgeable about those terms, such as the person who negotiated or approved them, not an accounts payable clerk.
+Confirm the **terms** of the sale, including that **no side agreements exist**, with someone who knows them, such as the person who negotiated or approved the sale, not an accounts payable clerk.
 
 A balance can be confirmed in full while a side agreement makes the revenue premature.
 
@@ -147,7 +102,7 @@ A balance can be confirmed in full while a side agreement makes the revenue prem
 title: Control over confirmations
 section: maintaining-control-over-the-process
 
-What may the client do in the confirmation process, and what must the auditor do itself?
+Confirmations: client's role vs. auditor's
 
 ???
 
@@ -159,7 +114,7 @@ The auditor selects the items, prepares the requests, verifies addresses indepen
 title: Electronic confirmation platforms
 section: electronic-confirmations-and-intermediaries
 
-An auditor sends bank confirmations through an intermediary's secure electronic platform. What three things about the intermediary does the auditor evaluate?
+Confirmation intermediary: three things to evaluate
 
 ???
 
@@ -171,7 +126,7 @@ An auditor sends bank confirmations through an intermediary's secure electronic 
 title: Steps when management refuses
 section: when-management-refuses-to-allow-a-confirmation
 
-Management asks the auditor not to confirm a customer's balance. What three things must the auditor do?
+Management refuses a confirmation: three duties
 
 ???
 
@@ -183,7 +138,7 @@ Management asks the auditor not to confirm a customer's balance. What three thin
 title: Unreasonable refusal to confirm
 section: when-management-refuses-to-allow-a-confirmation
 
-Management's refusal to allow a confirmation is unreasonable, but alternative procedures give sufficient evidence. What are the reporting consequences?
+Unreasonable refusal to confirm, alternatives work: reporting?
 
 ???
 
@@ -195,7 +150,7 @@ If alternative procedures had failed, the result would usually be a scope limita
 title: Oral response to a request
 section: is-the-response-reliable
 
-A customer phones the auditor and says the balance on the confirmation request is right. Is that an external confirmation?
+Is a phoned reply an external confirmation?
 
 ???
 
@@ -205,7 +160,7 @@ A customer phones the auditor and says the balance on the confirmation request i
 title: Disclaimers in a bank's response
 section: disclaimers-and-restrictive-language
 
-Two bank replies carry these notes: (a) "provided as a courtesy, without liability" and (b) "may not include all accounts." Which one undermines the response?
+Undermines a bank reply: (a) no liability, (b) may omit accounts?
 
 ???
 
@@ -213,11 +168,25 @@ Two bank replies carry these notes: (a) "provided as a courtesy, without liabili
 
 Wording like (a) only limits the bank's legal exposure and does not ordinarily make a response unreliable.
 
+## suspicious-response
+title: Reply from an unexpected source
+section: is-the-response-reliable
+
+Confirmation reply from an unexpected email address: next step
+
+???
+
+**Contact the confirming party directly** to verify the reply before relying on it.
+
+A reply that was routed through the client, or that shows signs of alteration, calls for the same kind of follow-up.
+
 ## payment-in-transit-exception
 title: Payment in transit at year-end
 section: exceptions
 
-Panda Industries' records show that a customer owes \$80,000. The customer confirms \$50,000, saying it mailed a \$30,000 check on December 30. What type of exception is this, and what does the auditor do?
+Recorded \$80,000, confirmed \$50,000. Customer mailed \$30,000 on December 30.
+
+Exception type, and auditor's step?
 
 ???
 
@@ -229,7 +198,9 @@ An exception is any response that differs from the entity's records. Not every o
 title: Dispute over returned goods
 section: exceptions
 
-A customer of Bear Co. confirms \$25,000 against a recorded \$40,000, saying it returned \$15,000 of goods in November. Receiving records show the goods arrived. What should the auditor propose?
+Bear's records: \$40,000. Customer confirms \$25,000. Receiving shows its \$15,000 November return arrived.
+
+Adjustment?
 
 ???
 
@@ -237,11 +208,21 @@ A **\$15,000 reduction of receivables**. The dispute turned out to be a misstate
 
 If the receiving records had not supported the claim, the auditor would keep investigating whether the recorded balance is correct.
 
+## incomplete-response
+title: Incomplete response
+section: incomplete-responses
+
+Customer confirms only some of the listed invoices: next steps
+
+???
+
+**Follow up with the customer**, and perform **alternative procedures** on the unconfirmed portion, such as examining cash received after year-end.
+
 ## nonresponse-procedures
 title: No reply to a positive request
 section: nonresponses
 
-A customer does not answer a positive receivable confirmation. What does the auditor do, and which alternative procedure is strongest?
+No reply to a positive confirmation: what next?
 
 ???
 
@@ -249,23 +230,11 @@ Send a **second request**, and perhaps contact the customer. If there is still n
 
 The strongest is examining **subsequent cash receipts**. Others are examining shipping documents, invoices, and orders, and reviewing correspondence.
 
-## response-necessary
-title: Response the auditor considers necessary
-section: nonresponses
-
-The auditor decides that a response to a positive confirmation is necessary to obtain sufficient evidence, and none arrives. Are alternative procedures enough?
-
-???
-
-**No.** They will not provide the evidence needed, so the auditor must consider the effect on the audit and the opinion.
-
-An example is a request to confirm the terms of a large, unusual sale.
-
 ## undelivered-requests
 title: Request returned undelivered
 section: requests-returned-undelivered
 
-A positive confirmation comes back marked "addressee unknown." How is it treated, and what added risk does it raise?
+Confirmation returned "addressee unknown": how to treat it
 
 ???
 

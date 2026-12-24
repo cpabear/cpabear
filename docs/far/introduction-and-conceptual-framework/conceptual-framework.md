@@ -1,5 +1,6 @@
 ---
 uid: far-conceptual-framework
+description: "The FASB Conceptual Framework: qualitative characteristics, elements, recognition, and measurement. Free FAR chapter with practice questions."
 ---
 
 # Conceptual Framework for Financial Reporting

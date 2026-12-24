@@ -2,11 +2,23 @@
 chapter: isc-business-process-models
 ---
 
+## three-process-notations
+title: Three process notations
+section: which-notation-answers-which-question
+
+Flowchart vs. data flow diagram vs. BPMN diagram: what each shows best
+
+???
+
+- **Flowchart:** the **order** of the steps, the documents, and the decisions.
+- **Data flow diagram (DFD):** what **data** each process reads and writes, and where it is kept.
+- **BPMN diagram:** **who** performs each step, in lanes, as well as the order.
+
 ## document-vs-system-flowchart
 title: Document vs. system flowchart
 section: flowcharts
 
-What does a document flowchart show, and what does a system flowchart show?
+Document flowchart vs. system flowchart
 
 ???
 
@@ -19,7 +31,7 @@ Most flowcharts in audit files mix the two.
 title: Flowchart symbols for work
 section: flowcharts
 
-In a flowchart, what shape stands for each: a step performed by a computer, a step performed by hand, data keyed in by a person, a question that splits the flow?
+Flowchart shapes: computer step, hand step, keyed data, decision
 
 ???
 
@@ -28,11 +40,24 @@ In a flowchart, what shape stands for each: a step performed by a computer, a st
 - **Manual input** (keyed data): a shape with a sloped top.
 - **Decision:** diamond.
 
+## flowchart-other-symbols
+title: Flowchart symbols for records
+section: flowcharts
+
+Flowchart shapes: document, database, start or end, paper file
+
+???
+
+- **Document:** a shape with a wavy bottom.
+- **Database:** cylinder.
+- **Terminal** (start or end): rounded-end box.
+- **Offline file** (paper): inverted triangle, marked A, N, or D for alphabetical, numerical, or by date.
+
 ## dfd-elements
 title: Elements of a data flow diagram
 section: data-flow-diagrams
 
-What are the four elements of a data flow diagram (DFD)?
+Data flow diagram (DFD): four elements
 
 ???
 
@@ -45,7 +70,7 @@ What are the four elements of a data flow diagram (DFD)?
 title: What a data flow diagram can answer
 section: data-flow-diagrams
 
-An auditor wants to know whether an invoice is approved before it is paid. Can a data flow diagram answer that?
+Can a DFD show that approval came before payment?
 
 ???
 
@@ -55,7 +80,7 @@ An auditor wants to know whether an invoice is approved before it is paid. Can a
 title: Context diagram
 section: data-flow-diagrams
 
-What does the context diagram in a set of data flow diagrams show?
+Context diagram (data flow diagrams)
 
 ???
 
@@ -65,7 +90,7 @@ The **whole process as one process**, numbered 0, with the external entities aro
 title: Balancing data flow diagrams
 section: data-flow-diagrams
 
-What does the balancing rule require between a context diagram and the level 0 diagram?
+DFD balancing rule
 
 ???
 
@@ -75,7 +100,7 @@ The level 0 diagram's **inputs and outputs must match the context diagram's**. O
 title: Arrow from an entity to a data store
 section: data-flow-diagrams
 
-A DFD draws an arrow straight from the external entity "Customer" to the data store "D1 Orders". What is wrong?
+DFD arrow from entity to data store: what is wrong?
 
 ???
 
@@ -85,7 +110,7 @@ A DFD draws an arrow straight from the external entity "Customer" to the data st
 title: Black hole vs. miracle
 section: data-flow-diagrams
 
-In a data flow diagram, what is a black hole, and what is a miracle?
+Data flow diagrams: black hole vs. miracle
 
 ???
 
@@ -98,7 +123,7 @@ Either is an error in the diagram or a sign of a pointless step.
 title: Logical vs. physical DFD
 section: logical-and-physical-dfds
 
-How does a logical data flow diagram differ from a physical one?
+Logical vs. physical data flow diagram
 
 ???
 
@@ -109,7 +134,7 @@ How does a logical data flow diagram differ from a physical one?
 title: Choosing a logical or physical DFD
 section: logical-and-physical-dfds
 
-Which data flow diagram, logical or physical, do you compare with what a walkthrough observes, and which do you start from when redesigning a process?
+Logical vs. physical DFD: walkthrough or redesign?
 
 ???
 
@@ -119,7 +144,7 @@ Which data flow diagram, logical or physical, do you compare with what a walkthr
 title: Pool vs. lane
 section: bpmn-diagrams
 
-In a BPMN diagram, what is the difference between a pool and a lane?
+BPMN: pool vs. lane
 
 ???
 
@@ -127,11 +152,23 @@ A **pool** is a participant, such as a company or a vendor. A **lane** is a role
 
 Each activity sits in the lane of the role that performs it, so an auditor can see whether one role does too much.
 
+## bpmn-shapes
+title: Basic BPMN shapes
+section: bpmn-diagrams
+
+BPMN shapes: circle, rounded rectangle, diamond
+
+???
+
+- **Circle:** an **event**, something that happens, such as a start or an end.
+- **Rounded rectangle:** an **activity**, work performed.
+- **Diamond:** a **gateway**, where the flow splits or merges.
+
 ## sequence-vs-message-flow
 title: Sequence flow vs. message flow
 section: bpmn-diagrams
 
-In BPMN, a vendor and Polar Inc. are separate pools. Which kind of flow carries the vendor's invoice to Polar, and which kind connects Polar's own activities?
+BPMN message flow vs. sequence flow
 
 ???
 
@@ -141,7 +178,7 @@ A **message flow** (dashed arrow) carries communication between pools. A **seque
 title: Gateway types
 section: gateway-types
 
-In BPMN, what do gateways marked X, +, and O mean when the flow splits?
+BPMN gateways: X, +, and O
 
 ???
 
@@ -149,22 +186,11 @@ In BPMN, what do gateways marked X, +, and O mean when the flow splits?
 - **+, parallel:** every path is taken, with no conditions.
 - **O, inclusive:** every path whose condition is true is taken, one or more.
 
-## two-approvals-gateway
-title: Gateway before two approvals
-section: gateway-types
-
-A BPMN diagram splits at a gateway into "Controller approves" and "Treasurer approves", and merges before "Release payment". What does the control require if the gateways are marked X, and if they are marked +?
-
-???
-
-- **X:** one approval **or** the other.
-- **+:** **both** approvals, and the payment waits until both are done.
-
 ## parallel-path-time
 title: Time through a parallel split
 section: gateway-types
 
-After a parallel gateway, "Verify references" takes 5 hours and "Check insurance" takes 2 hours. A second parallel gateway merges them. How long do the two take together?
+Parallel BPMN activities of 5 and 2 hours: total time?
 
 ???
 
@@ -174,7 +200,7 @@ After a parallel gateway, "Verify references" takes 5 hours and "Check insurance
 title: Event circles in BPMN
 section: intermediate-and-boundary-events
 
-In BPMN, how do the circles for a start event, an intermediate event, and an end event differ?
+BPMN circles: start, intermediate, end
 
 ???
 
@@ -188,7 +214,7 @@ A symbol inside gives the kind, such as a clock for a timer or an envelope for a
 title: Boundary timer events
 section: intermediate-and-boundary-events
 
-A boundary timer event reading "2 days" sits on the activity "Approve credit". What happens when the time runs out if its border is solid, and if it is dashed?
+BPMN boundary timer runs out: solid vs. dashed border
 
 ???
 
@@ -199,48 +225,24 @@ A boundary timer event reading "2 days" sits on the activity "Approve credit". W
 title: Matching the notation to the question
 section: which-notation-answers-which-question
 
-Which model best answers each question?
-
-1. Which files does each process read and write?
-2. Does one role hold incompatible duties?
-3. Where does each copy of a form go?
+Best process model: files used, incompatible duties, form copies
 
 ???
 
-1. **A data flow diagram**, at level 0 or below.
-2. **A BPMN diagram with lanes**, or a flowchart in department columns.
-3. **A document flowchart.**
-
-## store-named-approved
-title: Data store named "Approved timesheets"
-section: data-flow-diagrams
-
-A payroll DFD shows the process "Calculate pay" reading a data store named "Approved timesheets". Does this show that supervisors approve timesheets before pay is calculated?
-
-???
-
-**No.** The name says what the data should be, not who approved it or when. A flowchart or BPMN diagram with the approval in its own lane would show it, and a walkthrough would confirm it.
-
-## report-with-no-outgoing-flow
-title: Report process with no output
-section: data-flow-diagrams
-
-A sales DFD shows the process "Prepare commission report" reading two data stores, with no flow leaving it. What is this called, and what are the two possible explanations?
-
-???
-
-A **black hole**. Either the diagram leaves out the output, such as the report going to sales managers, or the step produces nothing anyone uses and can be eliminated.
+- **Files used:** a data flow diagram, at level 0 or below.
+- **Incompatible duties:** a BPMN diagram with lanes, or a flowchart in department columns.
+- **Form copies:** a document flowchart.
 
 ## problems-on-the-page
 title: Process problems on a diagram
 section: reading-a-model-for-improvements
 
-What problem does each of these suggest?
+Process diagram: problem suggested?
 
-1. Many flows converge on one person.
-2. An arrow runs back to an earlier step.
-3. A report has no arrow leaving it.
-4. The same data is keyed into two places.
+1. Many flows to one person
+2. Arrow back to an earlier step
+3. Report with no arrow out
+4. Same data keyed twice
 
 ???
 
@@ -253,7 +255,7 @@ What problem does each of these suggest?
 title: Conflicting duties in one lane
 section: reading-a-model-for-improvements
 
-Which three duties for the same asset should not all sit in one lane, and what is the fix when they do?
+Three duties that should not share a lane
 
 ???
 
@@ -263,7 +265,7 @@ Which three duties for the same asset should not all sit in one lane, and what i
 title: Three classes of process steps
 section: value-added-analysis
 
-In value-added analysis, what are the three classes of steps, and what is the response to each?
+Value-added analysis: three classes of steps
 
 ???
 
@@ -275,7 +277,7 @@ In value-added analysis, what are the three classes of steps, and what is the re
 title: Classifying steps by value added
 section: value-added-analysis
 
-Classify these purchase-to-pay steps by value added: the three-way match, retyping data from a vendor's electronic invoice, paying the vendor on time, waiting for a signature.
+Value-added class: three-way match, retyping, timely payment, waiting
 
 ???
 
@@ -287,7 +289,9 @@ Classify these purchase-to-pay steps by value added: the three-way match, retypi
 title: Cycle time efficiency
 section: cycle-time-and-capacity
 
-An expense report takes 4 working days of 8 hours to approve, but only 48 minutes of actual work. What is its cycle time efficiency, and what would shorten the cycle most?
+4 working days of 8 hours, 48 minutes of actual work.
+
+Cycle time efficiency?
 
 ???
 
@@ -299,7 +303,9 @@ An expense report takes 4 working days of 8 hours to approve, but only 48 minute
 title: Capacity and the bottleneck
 section: cycle-time-and-capacity
 
-Orders are entered at 100 an hour, checked at 70, and approved at 40. How many can the process handle in an hour? What if more approvers raise approval to 85?
+Orders per hour: entry 100, checking 70, approval 40.
+
+Capacity now, and with approval at 85?
 
 ???
 
@@ -307,23 +313,15 @@ Orders are entered at 100 an hour, checked at 70, and approved at 40. How many c
 
 Adding staff anywhere but the bottleneck only lengthens the queue in front of it.
 
-## payroll-in-one-lane
-title: Payroll process in one lane
-section: reading-a-model-for-improvements
-
-One payroll clerk's lane holds "Add new employee", "Enter hours", "Calculate pay", and "Release direct deposits". What fraud could the clerk commit, and why?
-
-???
-
-**Adding and paying a fictitious employee.** The clerk authorizes (adds employees), records (enters hours and calculates pay), and controls the payment, a segregation of duties conflict.
-
 ## separating-payroll-duties
 title: Separating payroll duties
 section: reading-a-model-for-improvements
 
-At Panda Industries, one clerk adds employees, calculates pay, and releases direct deposits. What four changes would fix the conflict?
+One clerk adds employees and releases pay: fraud risk, and four fixes
 
 ???
+
+**A fictitious (ghost) employee.**
 
 1. **HR** adds employees.
 2. **Someone else** approves and releases each payroll.

@@ -1,5 +1,6 @@
 ---
 uid: far-current-liabilities-and-contingencies
+description: "Current liabilities: accounts payable, accrued liabilities, unearned revenue, and compensated absences. Free FAR chapter with practice questions."
 ---
 
 import Tabs from '@theme/Tabs';

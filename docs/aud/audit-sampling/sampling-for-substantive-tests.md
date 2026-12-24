@@ -1,5 +1,6 @@
 ---
 uid: aud-sampling-for-substantive-tests
+description: "Variables sampling: PPS, mean-per-unit, ratio, and difference methods, sample size, and projecting errors. Free AUD chapter with practice questions."
 ---
 
 # Sampling for Substantive Tests

@@ -1,0 +1,1133 @@
+{
+  "chapter": "reg-loss-limitations",
+  "cards": [
+    {
+      "question": "reg-loss-limitations.capital-gain-loss-netting",
+      "hash": "188c263d032a",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.capital-gain-loss-netting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The tax law sorts investment sales into two piles by how long you owned the investment: a year or less, or more than a year. Each pile is settled by itself first, because the two are taxed differently.\n\nOnly then do the piles meet. Here the short pile lost $7,000 and the long pile made $6,000, so the long pile's gain covers most of the short pile's loss, and $1,000 of loss is left. What remains came from the short pile, since that was the bigger number, so it is still called short-term.",
+          "followups": [
+            "What if both groups had ended in a gain?",
+            "Does a carryforward from last year join this netting?",
+            "How much of the net loss is deductible now?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.capital-gain-loss-netting.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Net the short-term group.** $2,000 - $9,000 = a $7,000 net short-term loss.\n2. **Net the long-term group.** $10,000 - $4,000 = a $6,000 net long-term gain.\n3. **Offset the two, because one is a gain and the other a loss.** $6,000 - $7,000 = a **$1,000 loss**.\n4. **Name its term.** The short-term loss was the larger of the two, so what is left is **short-term**.\n\nAdding everything at once gives the same total, $12,000 - $13,000 = a $1,000 loss, but it hides the character. That matters whenever a gain survives or a loss carries forward.",
+          "followups": [
+            "What if the long-term gain had been $15,000?",
+            "Is the $1,000 loss deductible against wages?",
+            "Which loss is used first when both groups lose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.capital-gain-loss-netting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Character decides the tax rate. A net long-term gain is taxed at preferential rates, while a net short-term gain is taxed like wages. An investor who stops after step two may pay 15% on the $6,000 long-term gain, or $900, when nothing is owed on it: the short-term loss has already absorbed it.\n\nThe netting also shows where the investor stands before the year ends. With a $1,000 net loss, they could still sell something at a $1,000 gain and owe no tax on it, or leave things alone and deduct the $1,000 against other income.",
+          "followups": [
+            "What are the rates on long-term gains?",
+            "How long must an investment be held to be long-term?",
+            "What happens to a net loss above $3,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.capital-gain-loss-netting.card-plain": 1,
+        "reg-loss-limitations.capital-gain-loss-netting.card-steps": 1,
+        "reg-loss-limitations.capital-gain-loss-netting.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.capital-loss-carryforward",
+      "hash": "284c9a7fc643",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.capital-loss-carryforward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Investment losses can wipe out investment gains without limit. Against a paycheck, though, the law lets only a trickle through: $3,000 a year. The rest waits in line, for as many years as it takes.\n\nThis person lost $9,000 in all. Three thousand counts now, and it comes from the short-term loss. What waits is $2,000 of short-term loss and $4,000 of long-term loss, still labeled separately, because next year each goes back into its own pile to meet that year's gains.",
+          "followups": [
+            "Why is the short-term loss used first?",
+            "What if next year brings a large capital gain?",
+            "Do losses on personal property count here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.capital-loss-carryforward.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Total the net capital loss.** $5,000 + $4,000 = $9,000. Both groups are losses, so there is nothing to offset between them.\n2. **Apply the annual limit.** A single filer deducts **$3,000** against ordinary income.\n3. **Take it from the short-term loss first.** $5,000 - $3,000 = **$2,000 short-term** left.\n4. **Leave the long-term loss alone,** since the limit is used up: **$4,000 long-term** carries forward.\n\nCheck: $3,000 + $2,000 + $4,000 = $9,000.\n\nThe slip is to split the $3,000 between the two groups, or to take it from the long-term loss.",
+          "followups": [
+            "What if the short-term loss had been only $1,000?",
+            "How would married filing separately change this?",
+            "How is the carryforward used next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.capital-loss-carryforward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A big investment loss gives far less relief than people expect. Someone who loses $90,000 in the market and has no gains needs 30 years to deduct it at $3,000 a year, and there is no going back to recover tax paid on last year's gains.\n\nThe carryforward is easy to lose, too. It does not show up on any broker's form, so a taxpayer who changes software or preparers can drop it. The $6,000 here would shelter $6,000 of next year's gains, or cut other income for two more years. Forgetting it means paying tax that was never owed.",
+          "followups": [
+            "Can a carryforward offset gains without any limit?",
+            "Why can't individuals carry capital losses back?",
+            "Is the $3,000 limit adjusted for inflation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.capital-loss-carryforward.card-plain": 1,
+        "reg-loss-limitations.capital-loss-carryforward.card-steps": 1,
+        "reg-loss-limitations.capital-loss-carryforward.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.four-hurdles-order",
+      "hash": "23afe0cf3277",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.four-hurdles-order.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A loss from a partnership or S corporation has to get through four gates before it can lower the tax on your other income. Each gate asks a different question.\n\nDid you put that much into the business? Could you really lose that much yourself? Do you work in it, or are you only an investor? And is the total simply too big for one year? A loss that fails one question stops there and waits for the answer to change. Whatever gets past goes on to the next gate, so each one looks only at what the one before it let through.",
+          "followups": [
+            "What frees a loss stopped at each limit?",
+            "Does a loss stopped as passive still reduce basis?",
+            "Do these limits apply to a sole proprietor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.four-hurdles-order.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai, a partner in Polar Partners, is allocated a $30,000 loss. Kai's basis is $45,000 and the amount at risk is $30,000. Kai does no work in the business and has no passive income.\n\n- **Basis:** $45,000 covers the loss, so all of it passes.\n- **At risk:** $30,000 covers it exactly, so all of it passes.\n- **Passive activity:** there is no passive income to offset, so the whole **$30,000 is suspended here**.\n- **Excess business loss:** never tested, because nothing got this far.\n\nIf Kai worked full time in the business, the loss would clear the third limit and go on to the fourth.",
+          "followups": [
+            "When could Kai deduct the suspended loss?",
+            "What is Kai's basis after this year?",
+            "How large must a loss be to fail the fourth limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.four-hurdles-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The place where a loss stops tells the owner what would free it. Someone whose loss is stuck at basis can invest more or lend money to an S corporation. Someone stuck at the passive limit gains nothing by doing that: putting in another $15,000 of cash leaves the loss just as suspended, because only passive income or a sale of the interest releases it.\n\nSkipping a step costs money as well. An owner who checks only the passive rule may deduct a loss larger than their investment, and then owes the tax back with interest once the IRS asks for the basis computation.",
+          "followups": [
+            "How does an S corporation shareholder increase basis?",
+            "Which sales release suspended passive losses?",
+            "Where does an excess business loss go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.four-hurdles-order.card-plain": 1,
+        "reg-loss-limitations.four-hurdles-order.card-example": 1,
+        "reg-loss-limitations.four-hurdles-order.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.three-limits-in-order",
+      "hash": "eb311b6bf98a",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.three-limits-in-order.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture the loss walking through three doors, each narrower than the last. The partner has $50,000 invested for tax purposes, so $10,000 of the $60,000 loss stops at the first door. Only $35,000 of that investment is money the partner could personally lose, so another $15,000 stops at the second.\n\nThe last door is only as wide as the partner's income from other businesses they do not work in, $20,000. That much gets through and lowers this year's tax. The remaining $40,000 has not disappeared. It sits at three different doors, and each opens for a different reason.",
+          "followups": [
+            "Why is the at-risk amount lower than basis?",
+            "What if the partner worked in the business?",
+            "Which suspended amount is the easiest to free?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.three-limits-in-order.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Basis.** The loss can't exceed $50,000. Stopped: $60,000 - $50,000 = $10,000.\n2. **At risk.** Test the $50,000 that passed against $35,000. Stopped: $50,000 - $35,000 = $15,000.\n3. **Passive.** Test the $35,000 that passed against $20,000 of other passive income. Stopped: $35,000 - $20,000 = $15,000.\n4. **Deduct what is left: $20,000.**\n\nCheck: $10,000 + $15,000 + $15,000 + $20,000 = $60,000.\n\nBecause $20,000 is the smallest limit, it is tempting to jump straight to it and call the other $40,000 a passive carryforward. The deduction would be right, but the suspended amounts would be wrong.",
+          "followups": [
+            "What if at-risk were larger than basis?",
+            "What is the partner's basis after the loss?",
+            "What happens if the partner contributes $10,000 next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.three-limits-in-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Next year's deduction depends on this year's sorting. Suppose the partner earns $15,000 from another passive business next year. That frees the $15,000 waiting at the passive limit. It does nothing for the $10,000 stopped by basis or the $15,000 stopped by at-risk, which need more invested or more put at risk.\n\nA return that lumps all $40,000 together as passive would let the partner deduct losses that are still blocked, and the IRS can take back the tax saved, with interest. Lose track in the other direction, and the partner never claims a deduction they have a right to.",
+          "followups": [
+            "How does a partner increase the amount at risk?",
+            "Does selling the interest release every suspended amount?",
+            "Which kinds of income count as passive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.three-limits-in-order.card-plain": 1,
+        "reg-loss-limitations.three-limits-in-order.card-steps": 1,
+        "reg-loss-limitations.three-limits-in-order.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.s-corporation-loss-basis-limit",
+      "hash": "c4c447ce2a8d",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.s-corporation-loss-basis-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can deduct only what you have put into the business. For an S corporation's owner, that means money paid for stock, adjusted over the years, plus money lent to the company out of the owner's own pocket.\n\nA guarantee is only a promise to pay if the company does not. No money has left the owner's hands, so the law treats it as nothing invested so far. That feels harsh to someone who signed for $40,000, but the bank lent the money to the corporation, and the corporation is the one that owes it.",
+          "followups": [
+            "What if the shareholder borrowed and lent the money instead?",
+            "Why do partners get basis from partnership debt?",
+            "What changes stock basis from year to year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.s-corporation-loss-basis-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with stock basis:** $30,000.\n2. **Add debt basis,** which comes only from the shareholder's own loan to the corporation: $30,000 + $5,000 = $35,000.\n3. **Leave out the bank loan.** The $40,000 is the corporation's debt, and guaranteeing it adds nothing.\n4. **Compare with the loss.** $50,000 is more than $35,000, so **$35,000** clears the basis limit.\n5. **Suspend the rest:** $50,000 - $35,000 = $15,000.\n\nThe slip is to count the guarantee, which would make basis $75,000 and let the whole loss through. Clearing basis is also only the first limit: at-risk, passive activity, and excess business loss come next.",
+          "followups": [
+            "What is the shareholder's basis after this loss?",
+            "Is stock basis or debt basis used up first?",
+            "How would a partner's answer differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.s-corporation-loss-basis-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "How a loan is arranged decides who gets the deduction. Had the shareholder borrowed the $40,000 personally and lent it to the corporation, basis would be $75,000 and the full $50,000 loss would clear this limit. By guaranteeing the bank's loan instead, they carry the same risk, yet $15,000 of the loss is stuck. In the 24% bracket, that is $3,600 of tax savings put off, perhaps for years.\n\nAn owner who finds this out at tax time is too late, because the loan has to be in place before the corporation's year ends. The choice between an S corporation and a partnership can turn on this point too.",
+          "followups": [
+            "What restores basis for a suspended loss?",
+            "Do distributions reduce the basis available for losses?",
+            "Does money lent to the corporation count as at risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.s-corporation-loss-basis-limit.card-plain": 1,
+        "reg-loss-limitations.s-corporation-loss-basis-limit.card-steps": 1,
+        "reg-loss-limitations.s-corporation-loss-basis-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.debt-at-risk",
+      "hash": "31c62efcd0d0",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.debt-at-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At risk means money you could truly lose. If a business fails and a lender can come after your savings, or take something you own outside the business, that borrowed money is your problem, so it counts. If the lender can take only the business's own equipment and must then walk away, the loss is the lender's, not yours, so it does not count.\n\nReal estate gets a special exception. Loans on buildings often leave the owner free of personal liability, and an ordinary mortgage from a commercial lender is allowed to count anyway.",
+          "followups": [
+            "What besides debt adds to the amount at risk?",
+            "Why is real estate treated differently?",
+            "Does a partner's share of partnership debt count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.debt-at-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana starts a delivery business with $10,000 of savings and two loans:\n\n- a $25,000 bank loan that Dana must repay personally\n- a $40,000 loan secured only by the delivery vans, with no personal liability\n\nThe amount at risk is $10,000 + $25,000 = **$35,000**. The van loan does not count, because if the business failed, the lender could take the vans and nothing more.\n\nNow suppose that the $40,000 loan were secured by a piece of land that Dana owns, worth $60,000 and not used in the business. Dana could lose the land, so the loan would count, and the amount at risk would be $75,000.",
+          "followups": [
+            "How much of a $50,000 loss could Dana deduct?",
+            "What if the loan had bought a rental building?",
+            "Does repaying the van loan raise the amount at risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.debt-at-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule stops people from deducting losses that somebody else will bear. Investors once bought into equipment deals with $10,000 of cash and $90,000 of nonrecourse loans, then deducted losses many times the size of their own money.\n\nAn owner who misses the distinction claims too much. With $35,000 truly at risk and a $50,000 loss, $15,000 has to wait, and deducting it now brings a bill for the tax plus interest. The rule also puts a price on a signature: becoming personally liable for a loan opens the deduction, but it also puts the owner's savings within the lender's reach.",
+          "followups": [
+            "When does a suspended at-risk loss become deductible?",
+            "Which real estate loans count as at risk?",
+            "Does the at-risk limit come before the passive limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.debt-at-risk.card-plain": 1,
+        "reg-loss-limitations.debt-at-risk.card-example": 1,
+        "reg-loss-limitations.debt-at-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.basis-vs-at-risk",
+      "hash": "f8483e2b5dc7",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.basis-vs-at-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions sound alike but are not. Basis asks how much of the partnership's money, including borrowed money, is credited to you. At risk asks how much you would personally lose if everything went wrong.\n\nThis partner put in $20,000 and is credited with $30,000 of the equipment loan, so basis is $50,000. But the lender can take only the equipment. If the partnership collapsed, the partner would be out the $20,000 and nothing more. Losses past that point fall on the lender, so the partner can't deduct them yet.",
+          "followups": [
+            "Why does nonrecourse debt add to a partner's basis?",
+            "What if the partner were personally liable for the loan?",
+            "Can the amount at risk be larger than basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.basis-vs-at-risk.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Basis:** $20,000 cash + $30,000 share of the loan = $50,000. The $35,000 loss is smaller, so **all $35,000 clears**.\n2. **At risk:** the cash counts, and the nonrecourse equipment loan does not, so the amount is $20,000. Of the $35,000, only **$20,000 clears**.\n3. **Suspended at the at-risk limit:** $35,000 - $20,000 = $15,000, until the partner has more at risk.\n\nThe $20,000 still has to pass the passive activity limit before it reaches the return.\n\nThe slip is to stop after basis, because $50,000 looks like plenty. Watch for the word \"nonrecourse\": it usually means that the two limits give different answers.",
+          "followups": [
+            "What is the partner's basis after this year?",
+            "What if the loan were a mortgage on a building?",
+            "What could free the $15,000 next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.basis-vs-at-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A partner who tests only basis deducts $35,000 when $20,000 is allowed. In the 24% bracket, that is $3,600 of tax saved too soon ($15,000 × 24%), to be paid back with interest.\n\nThe gap also shows investors what a deal is worth. A promoter may promise $35,000 of write-offs for $20,000 of cash. The basis figure on the K-1 seems to support that, but the last $15,000 stays locked until the partner adds money, takes on personal liability, or the business starts to earn income. Someone who counted on the deduction this year has already overspent.",
+          "followups": [
+            "Which debts count as at risk?",
+            "Does a K-1 show recourse and nonrecourse debt separately?",
+            "Would an S corporation shareholder have this gap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.basis-vs-at-risk.card-plain": 1,
+        "reg-loss-limitations.basis-vs-at-risk.card-steps": 1,
+        "reg-loss-limitations.basis-vs-at-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.passive-activity",
+      "hash": "beb0186b73bf",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.passive-activity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law separates owners who work in a business from owners who only put money in. If you are not really involved, the business is passive for you, even if it is a busy place for everyone else. The label belongs to the person, not the business: two owners of one restaurant can get different answers.\n\nRentals skip the question. Collecting rent is treated as investing, so a rental is passive even for a landlord who spends every weekend fixing sinks. The one way out is to make real estate your main work, under strict tests.",
+          "followups": [
+            "What does material participation require?",
+            "What can a passive loss offset?",
+            "What is the $25,000 rental allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.passive-activity.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan works full time as a nurse and has three sideline ventures:\n\n- **20% of a restaurant,** where Morgan never works. Passive, because there is no material participation.\n- **A duplex** that Morgan manages for 600 hours a year. Passive anyway: it is a rental, and with a full-time job outside real estate, Morgan can't be a real estate professional.\n- **A photography business** that Morgan runs for 700 hours a year. Not passive, because more than 500 hours is material participation.\n\nA loss from the photography business can offset Morgan's wages. Losses from the restaurant and the duplex generally offset only passive income, apart from the allowance for rental real estate.",
+          "followups": [
+            "Could Morgan use the $25,000 allowance for the duplex?",
+            "What if Morgan worked 550 hours at the restaurant?",
+            "Can restaurant income absorb the duplex loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.passive-activity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides whether a loss helps this year. A $25,000 loss from a business you run cuts tax by $6,000 at a 24% rate. The same loss from a business you only invested in cuts nothing until passive income comes along or you sell out.\n\nLandlords are the ones caught most often. They count their hours, pass 500, and deduct the full loss against their salary, not knowing that hours do not help with a rental. The IRS disallows the loss, and they owe the tax with interest. The label has a good side as well: a profitable passive business can use up losses that would otherwise sit idle.",
+          "followups": [
+            "Is interest from a passive partnership also passive?",
+            "What happens to suspended losses on a sale?",
+            "How do limited partners show material participation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.passive-activity.card-plain": 1,
+        "reg-loss-limitations.passive-activity.card-example": 1,
+        "reg-loss-limitations.passive-activity.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.material-participation-hours",
+      "hash": "6921117bfe30",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.material-participation-hours.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A hundred and twenty hours is little more than two hours a week, which does not sound like running a business. But some businesses are small. If nobody puts in more time than you, then you are the one running it, and the law accepts that.\n\nThere are seven ways to qualify, and you need only one. The best known is simply working more than 500 hours a year. The one used here is for smaller operations: more than 100 hours, with nobody else ahead of you.",
+          "followups": [
+            "What are the other five tests?",
+            "Do an employee's hours count against the owner?",
+            "Which tests can a limited partner use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.material-participation-hours.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex buys a food truck in Year 1 and puts 120 hours into it. Ben, an employee, works 900 hours.\n\nAlex has more than 100 hours, but Ben has more than Alex, so the test that compares hours fails. Alex is under 500 hours, does not do substantially all the work, and has no earlier years to rely on. Unless all the facts show regular, continuous, and substantial work, the truck is a **passive activity** for Alex, and its loss can't offset Alex's wages.\n\nIf Ben had worked only 110 hours, Alex's 120 would have been enough.",
+          "followups": [
+            "What if Alex worked 510 hours?",
+            "Would Alex's results be passive if the truck made money?",
+            "How do prior years of work help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.material-participation-hours.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A few hours can flip the answer. With 120 hours and nobody else over 90, a $20,000 loss offsets the owner's wages and saves $4,800 at a 24% rate. If a helper had put in 130 hours, the same loss would be passive and could be stuck for years.\n\nThat makes records valuable. Owners who guess at their hours after the IRS asks usually lose, while a calendar or log kept during the year settles it, including the hours other people worked. And an owner who falls short in December still has time to do the work that counts.",
+          "followups": [
+            "Does material participation matter for rental property?",
+            "What happens to a loss when the owner fails every test?",
+            "Does participation in several businesses add up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.material-participation-hours.card-plain": 1,
+        "reg-loss-limitations.material-participation-hours.card-example": 1,
+        "reg-loss-limitations.material-participation-hours.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.real-estate-professional",
+      "hash": "db1ffa6d99b1",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.real-estate-professional.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Rentals are treated as investments, however hard the landlord works. That would be unfair to people whose whole career is property: builders, developers, full-time landlords. So there is a way out for them, with two tests that keep out the hobbyists.\n\nOne test compares: real estate must take up more than half of all your working time. The other is a minimum: more than 750 hours a year. You need both. Someone with another full-time job can't get past the first, because the other job already takes the bigger half.",
+          "followups": [
+            "Are rentals automatically nonpassive after passing both tests?",
+            "What if real estate is exactly half of my work?",
+            "What help is there for landlords who don't qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.real-estate-professional.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan spends 1,000 hours a year running a home-building company, 400 hours managing rental houses, and 900 hours teaching. Jordan materially participates in both real estate businesses.\n\n- Real estate hours: 1,000 + 400 = 1,400, more than 750.\n- Share of all work: 1,400 of 2,300 hours, more than half.\n\nJordan **qualifies**, so losses from the rental houses are not automatically passive.\n\nRiley works 2,000 hours as an engineer and 800 hours on rentals. Riley passes 750 hours, but 800 is far less than half of 2,800. Riley **does not qualify**, and the rental losses are passive.",
+          "followups": [
+            "Could Riley still use the $25,000 allowance?",
+            "What if Jordan's rental hours dropped to 100?",
+            "What could Riley do with the suspended losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.real-estate-professional.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a landlord with high income, everything rides on this status. At modified AGI of $200,000, the $25,000 rental allowance is gone, so a $40,000 rental loss gives an ordinary landlord no deduction this year. A real estate professional who materially participates can deduct all of it, which saves $9,600 at a 24% rate.\n\nThat gap tempts people with day jobs to claim the status, and the IRS checks it often. An accountant with 2,000 office hours would need more than 2,000 real estate hours in the same year. Without a believable log, the losses come back out, with tax, interest, and often a penalty.",
+          "followups": [
+            "When does the $25,000 allowance phase out?",
+            "What happens to rental losses that stay suspended?",
+            "Does material participation still have to be shown?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.real-estate-professional.card-plain": 1,
+        "reg-loss-limitations.real-estate-professional.card-example": 1,
+        "reg-loss-limitations.real-estate-professional.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.active-participation-rental",
+      "hash": "91eda8b9a22f",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.active-participation-rental.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Many people own one rental, hold another job, and lose a little money on the property each year. The law gives them a break: up to $25,000 of that loss can offset their other income, if they are real landlords and not just names on a deal.\n\nThe bar is low on purpose. You do not have to unclog the drains. You need a meaningful stake, at least 10%, and a real say in decisions such as who rents and at what price. Hiring a manager is fine, as long as those decisions are yours.",
+          "followups": [
+            "How does income reduce the $25,000?",
+            "How is this different from material participation?",
+            "Does a married couple get two allowances?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.active-participation-rental.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava is single, owns half of a rental condo, and has modified AGI of $80,000. A management company collects the rent and handles repairs, while Ava approves each tenant and sets the rent. Ava's share of the loss is $9,000.\n\nAva spends perhaps 20 hours a year on the condo, nowhere near material participation. But Ava owns more than 10% and makes the main decisions, which is active participation, so Ava deducts the full **$9,000** against wages.\n\nBen owns 5% of an apartment building and votes on every rent increase. Because Ben's share is under 10%, there is **no allowance**, and the loss waits for passive income.",
+          "followups": [
+            "What if Ava's modified AGI were $130,000?",
+            "What if Ava left every decision to the manager?",
+            "When could Ben use the suspended loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.active-participation-rental.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This is often the only way a small landlord can use a rental loss before selling. A $12,000 loss in the 22% bracket is worth $2,640 this year if the owner qualifies, and nothing yet if not.\n\nTwo ordinary choices can throw it away. Buying a 5% slice of a larger building instead of 10% ends the allowance, however involved the owner is. So does handing every decision to a manager and signing whatever arrives. An owner who keeps the emails that approve tenants and set rents has the proof ready if the IRS asks.",
+          "followups": [
+            "What income level ends the allowance entirely?",
+            "What happens to losses above the allowance?",
+            "Do separate filers get the allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.active-participation-rental.card-plain": 1,
+        "reg-loss-limitations.active-participation-rental.card-example": 1,
+        "reg-loss-limitations.active-participation-rental.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.rental-allowance-phase-out",
+      "hash": "2d019e47497f",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.rental-allowance-phase-out.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The rental break is meant for middle-income landlords, so it shrinks as income grows. Up to $100,000 of income, the whole $25,000 is available. After that, every extra $2 of income takes away $1 of the allowance, until nothing is left at $150,000.\n\nThis landlord is $36,000 over the line, so $18,000 of the allowance is gone and $7,000 remains. The loss was $20,000, but only $7,000 of it can be used now. The other $13,000 keeps for later years, or until the property is sold.",
+          "followups": [
+            "At what income is the allowance gone?",
+            "What if the loss were only $5,000?",
+            "How do the amounts change for married filing separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.rental-allowance-phase-out.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Income over the line:** $136,000 - $100,000 = $36,000.\n2. **Reduction:** 50% × $36,000 = $18,000.\n3. **Allowance left:** $25,000 - $18,000 = $7,000.\n4. **Deduct the smaller** of the loss, $20,000, and the allowance, $7,000: **$7,000**.\n5. **Suspend the rest:** $20,000 - $7,000 = $13,000.\n\nThe common slip is to take the $18,000 off the loss instead of the allowance, which gives $2,000. The reduction always comes off the $25,000, whatever the size of the loss. Check for passive income first as well: any would absorb some of the loss before the allowance is needed.",
+          "followups": [
+            "What if modified AGI were $155,000?",
+            "What would the answer be with $4,000 of passive income?",
+            "Is the phase-out the same on a joint return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.rental-allowance-phase-out.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Between $100,000 and $150,000, extra income costs more than the tax table suggests. A landlord in the 22% bracket who earns another $1,000 pays $220 on it and loses $500 of rental deduction, which costs another $110. The real rate on that $1,000 is 33%.\n\nThe thresholds are written into the statute and do not rise with inflation, so more landlords lose the break every year. Someone near the edge can plan around it, since a retirement contribution that lowers income can bring part of the allowance back. Someone who claims the full $25,000 without checking income repays the tax with interest.",
+          "followups": [
+            "When are the suspended losses finally deductible?",
+            "What must the owner do to qualify at all?",
+            "Do real estate professionals face this phase-out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.rental-allowance-phase-out.card-plain": 1,
+        "reg-loss-limitations.rental-allowance-phase-out.card-steps": 1,
+        "reg-loss-limitations.rental-allowance-phase-out.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.passive-disposition-release",
+      "hash": "3eacd810a344",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.passive-disposition-release.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Losses on paper are easy to doubt while you still own the thing. The property might recover, and then there was no loss at all. So the law holds the deductions back until the story is over.\n\nIt is over when you sell everything, to someone outside your circle, in a sale that is fully taxed. At that point nobody can argue about whether you really lost the money, and the stored-up losses can finally offset any kind of income, including wages. Keep a piece, sell to a relative, or trade in a tax-deferred deal, and the story is still going.",
+          "followups": [
+            "Who counts as a related party?",
+            "What if only part of the interest is sold?",
+            "Can released losses offset wages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.passive-disposition-release.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai has $18,000 of suspended losses from a limited partnership interest and sells the whole interest for cash equal to its basis, so the sale itself has no gain or loss.\n\n**Sold to Mira, a stranger:** all three conditions are met. The $18,000 is released and offsets Kai's wages this year.\n\n**Sold to Kai's sister at the same price:** the whole interest is gone and the sale is taxable, but the buyer is related. The $18,000 stays suspended. If she sells to an outsider in Year 4, Kai can deduct it then.",
+          "followups": [
+            "What if Kai had a gain on the sale?",
+            "What if Kai sold only half the interest?",
+            "Would a gift to the sister work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.passive-disposition-release.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Years of suspended losses can turn on one term of a sale. With $60,000 stored up, a clean sale to an outsider saves $14,400 in the 24% bracket. Keep a 5% stake for old times' sake, or sell to a daughter, and those losses do not come free with the sale.\n\nOwners who do not know the rule miss it in the other direction, too. They sell the property, report the gain, and forget the losses from years past, because nobody kept the list. A seller should ask for that total before signing, since it can decide both the timing and the buyer.",
+          "followups": [
+            "What does a gift do to the suspended losses?",
+            "What happens to suspended losses at death?",
+            "Which condition fails when a relative buys?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.passive-disposition-release.card-plain": 1,
+        "reg-loss-limitations.passive-disposition-release.card-example": 1,
+        "reg-loss-limitations.passive-disposition-release.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.passive-gift-and-death",
+      "hash": "2f5c6d3a9db1",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.passive-gift-and-death.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone holds an investment with losses they have not been allowed to deduct yet. What becomes of those losses if the investment leaves their hands without a sale?\n\nGive it away, and nobody ever deducts them. Instead they raise the starting cost of the person who receives it, which means less gain when that person sells. Die owning it, and the heirs usually get a fresh cost equal to today's value. That increase already wipes out some gain, so only losses larger than the increase can still be deducted, one last time, on the final return.",
+          "followups": [
+            "What is a step-up in basis?",
+            "When would the losses be deductible at death?",
+            "Why doesn't a gift release the losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.passive-gift-and-death.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana owns a partnership interest with a $30,000 basis and $12,000 of suspended passive losses. It is worth $50,000.\n\n**A gift to Sam:** Dana deducts nothing. Sam's basis is $30,000 + $12,000 = $42,000, so a sale for $50,000 gives Sam a gain of $8,000 rather than $20,000.\n\n**Dana dies owning it:** the basis steps up by $50,000 - $30,000 = $20,000. That is more than the $12,000 of losses, so none are deductible.\n\nHad it been worth only $35,000 at death, the step-up would be $5,000, and $12,000 - $5,000 = **$7,000** would be deductible on Dana's final return.",
+          "followups": [
+            "What if Dana had sold it before dying?",
+            "What basis would Dana's heirs have?",
+            "What if Sam sells to a stranger?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.passive-gift-and-death.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Generosity can be expensive. An owner in the 24% bracket with $40,000 of suspended losses who gives the property to a child gives up a deduction worth $9,600. The child gets only a higher basis, which at a 15% capital gains rate saves $6,000, and not until a sale. Selling to an outsider and giving away the cash would have kept the deduction.\n\nAt death, the risk is that nobody knows the losses exist. Any part above the step-up belongs on the final return and nowhere else, so if the executor's preparer never asks for the old returns, the family loses it.",
+          "followups": [
+            "How does a sale to a child compare with a gift?",
+            "Which sales release suspended losses in full?",
+            "What if the interest has lost value at death?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.passive-gift-and-death.card-plain": 1,
+        "reg-loss-limitations.passive-gift-and-death.card-example": 1,
+        "reg-loss-limitations.passive-gift-and-death.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.passive-loss-offset",
+      "hash": "581f13622ce5",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.passive-loss-offset.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Income comes in three buckets: pay for work, earnings on investments such as interest and dividends, and results from businesses you own but do not work in. A loss from the third bucket can be used only against income in that same bucket.\n\nThis partner has $65,000 of income altogether, but only $5,000 of it is in the right bucket. So $5,000 of the loss is used, and the rest waits. The rule keeps people from buying losses in businesses they never set foot in, just to erase the tax on a salary.",
+          "followups": [
+            "Which bucket holds a gain on selling a passive interest?",
+            "Are royalties portfolio income?",
+            "When does the suspended loss become usable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.passive-loss-offset.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Sort the income.** The $50,000 of wages is active, the $10,000 of dividends is portfolio, and the $5,000 is passive.\n2. **Match the loss to the passive bucket only.** The smaller of $20,000 and $5,000 is **$5,000**, so that is the deduction.\n3. **Suspend the rest.** $20,000 - $5,000 = $15,000 carries forward.\n\nThe slip is to count the dividends as passive because the taxpayer did nothing to earn them, which gives $15,000. In everyday speech that is passive income, but for this rule it is portfolio income, even when the dividends arrive on a K-1 from a passive partnership.",
+          "followups": [
+            "What if the $5,000 were interest instead?",
+            "Can the $25,000 allowance help a limited partner?",
+            "What if the partner sold the interest this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.passive-loss-offset.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An investor who deducts the whole $20,000 against wages saves $3,600 too much at a 24% rate ($15,000 × 24%) and will have to give it back with interest. That was the appeal of the old tax shelters: high earners bought into partnerships built to lose money and paid little tax on their salaries.\n\nThe rule delays the deduction rather than ending it. The $15,000 stays available for any later year with passive income, or for the year the whole interest is sold to an outsider. An investor choosing between two deals should value a passive loss at what it saves later, not today.",
+          "followups": [
+            "Why does a K-1 list dividends separately?",
+            "What makes someone's participation material?",
+            "Can a passive loss offset a passive gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.passive-loss-offset.card-plain": 1,
+        "reg-loss-limitations.passive-loss-offset.card-steps": 1,
+        "reg-loss-limitations.passive-loss-offset.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.excess-business-loss",
+      "hash": "e303c82d5db9",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.excess-business-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Even a loss from a business you run yourself, with your own money, has a ceiling. In one year, a couple may use business losses only up to a set amount against their other income, such as investments and wages. Anything above it moves to a later year.\n\nThis couple lost $600,000, and the ceiling is $520,000, so $80,000 has to wait. Their $100,000 of wages does not shrink the business loss first, because the test looks at business results alone. The $80,000 is not lost. It joins the loss they carry into future years.",
+          "followups": [
+            "Does this limit apply to corporations?",
+            "Which limits come before this one?",
+            "What if they owned a second, profitable business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.excess-business-loss.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the net business loss.** Combine all of the couple's businesses and leave the wages out: $600,000.\n2. **Subtract the threshold for a joint return.** $600,000 - $520,000 = **$80,000** excess business loss.\n3. **Deduct the rest this year:** $520,000.\n4. **Carry the excess forward** as part of the net operating loss: $80,000.\n\nThe slip is to net the wages first. $600,000 - $100,000 = $500,000, which is under the threshold, so it looks as if there is no excess at all. Wages count as business income when an individual's NOL is computed, but not here.",
+          "followups": [
+            "What if the couple filed as single taxpayers?",
+            "How is the $80,000 used next year?",
+            "Is the threshold the same every year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.excess-business-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The cap is aimed at people with large income from other sources. Take a couple with $700,000 of investment income and a $600,000 loss from a business they run. Without a cap, they would pay tax on about $100,000. With it, they pay on about $180,000, so the $80,000 is taxed this year at high rates.\n\nWhat they lose is time, and a little more. Next year the $80,000 comes back as a net operating loss, and that deduction can't exceed 80% of taxable income. Owners who set aside no cash because \"the business lost money\" are surprised by the bill.",
+          "followups": [
+            "How does the 80% limit work?",
+            "Did the 2025 tax act change this limit?",
+            "Are passive losses counted in the net business loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.excess-business-loss.card-plain": 1,
+        "reg-loss-limitations.excess-business-loss.card-steps": 1,
+        "reg-loss-limitations.excess-business-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.hobby-profit-presumption",
+      "hash": "f39a9f4b44bf",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.hobby-profit-presumption.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law lets you deduct losses from a business, not from a pastime. But how can anyone tell whether you meant to make money? Results are good evidence. If you made a profit in three of the last five years, the IRS starts by assuming that you were in it for profit.\n\nHorses take longer to pay off, so there the count is two years out of seven. Falling short does not make the activity a hobby. It only means that you no longer get the benefit of the doubt, and have to show your intent in other ways.",
+          "followups": [
+            "What other facts show a profit motive?",
+            "How are a hobby's expenses treated?",
+            "Who has to rebut the presumption?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.hobby-profit-presumption.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira weaves and sells rugs. The business made money in Years 1, 3, and 5 and lost money in Years 2 and 4. In Year 5, Mira has a profit in **3 of the last 5** years, so the profit motive is presumed.\n\nRiley breeds show dogs and made money in 2 of the last 7 years. The 2-of-7 test is only for horses, so Riley has **no presumption**. Riley can still win by pointing to the facts: separate books, advice from experienced breeders, prices raised after a bad year, and long hours of work that nobody would do for fun.",
+          "followups": [
+            "What if Riley bred racehorses instead?",
+            "Does the size of the profits matter?",
+            "Could the IRS still challenge Mira?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.hobby-profit-presumption.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The presumption decides who has to do the persuading. With it, the IRS must show that a losing year was part of a pastime. Without it, the owner has to prove the opposite, often years later and from memory.\n\nThe stakes go past the losses. Suppose a sideline takes in $8,000 and spends $15,000. As a business, it gives a $7,000 loss that can offset wages. As a hobby, the $8,000 is fully taxed and none of the $15,000 is deductible. In the 22% bracket, the difference is $3,300 for that one year ($15,000 × 22%), and an audit may cover several.",
+          "followups": [
+            "What are the nine factors?",
+            "Where is hobby income reported?",
+            "Does having a high salary hurt the taxpayer's case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.hobby-profit-presumption.card-plain": 1,
+        "reg-loss-limitations.hobby-profit-presumption.card-example": 1,
+        "reg-loss-limitations.hobby-profit-presumption.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.hobby-income-computation",
+      "hash": "4bfdd1c3de92",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.hobby-income-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Selling pots that cost $2,000 to make for $6,000 means that you gained $4,000 on the pots. Tax applies to that gain, hobby or not. The clay and glaze inside each pot sold are not really an expense of the hobby; they are what the pot cost you, so they come off the price before there is any income.\n\nEverything else, such as booth fees and kiln repairs, is treated like the cost of any other pastime. Nobody deducts greens fees, and the potter does not deduct these. That is how someone who lost $1,000 overall is taxed on $4,000.",
+          "followups": [
+            "Where does the $4,000 go on the return?",
+            "Could hobby expenses be deducted in earlier years?",
+            "What would turn the hobby into a business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.hobby-income-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find gross income.** Take the cost of the goods off sales: $6,000 - $2,000 = **$4,000**.\n2. **Look at the other expenses.** The $5,000 is **not deductible at all**, so the deduction is $0.\n3. **Taxable effect:** $4,000 - $0 = $4,000 added to income.\n\nThe slip is to deduct expenses up to the hobby's income, which would leave $0 of the $4,000 taxed. The other slip is to report all $6,000, forgetting that cost of goods sold is not a deduction but a part of figuring gross income.\n\nIn cash, the potter is behind: $6,000 - $2,000 - $5,000 = -$1,000. The tax return shows $4,000 of income anyway.",
+          "followups": [
+            "What if this were a business instead?",
+            "Does an itemizer get any deduction for the $5,000?",
+            "How does a hobby that sells services compute income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.hobby-income-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A money-losing hobby can raise your tax bill. In the 22% bracket, the $4,000 costs $880, so a year that already lost $1,000 ends up costing $1,880. If the same pottery were a business, it would show a $1,000 loss, with no tax and a small deduction against other income.\n\nTwo groups pay for not knowing this. Some people leave hobby sales off the return because \"I lost money anyway\", and the IRS finds the payments on information returns. Others file a Schedule C with losses every year, and later owe the tax, interest, and perhaps a penalty when the activity is found to be a hobby.",
+          "followups": [
+            "How is a profit motive shown?",
+            "Did the 2025 tax act bring hobby deductions back?",
+            "What if the hobby makes money most years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.hobby-income-computation.card-plain": 1,
+        "reg-loss-limitations.hobby-income-computation.card-steps": 1,
+        "reg-loss-limitations.hobby-income-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.wash-sale-across-year-end",
+      "hash": "837e74625724",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.wash-sale-across-year-end.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Selling a stock and buying it back a couple of weeks later leaves you just where you were: you still own it. The law treats that as no real loss yet, so it won't let you deduct one.\n\nThe window is measured in days, 30 on each side of the sale, and New Year's Eve makes no difference. January 5 is only 16 days after December 20. The loss has not vanished, though. It is added to the cost of the new shares, so you get the benefit when you finally sell them for good.",
+          "followups": [
+            "What is the first safe day to buy back?",
+            "What happens to the holding period?",
+            "What if only some of the shares are bought back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.wash-sale-across-year-end.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai bought 100 shares of Panda Industries for $10,000 and sells them on December 28, Year 1, for $7,000. On January 10, Year 2, Kai buys 100 shares again for $7,200.\n\nThe purchase comes 13 days after the sale, so the $3,000 loss is **disallowed on the Year 1 return**. Kai's basis in the new shares is $7,200 + $3,000 = **$10,200**, and the holding period of the old shares is added to theirs.\n\nDay 30 after the sale is January 27. Had Kai waited until January 28 to buy, the $3,000 loss would have counted in Year 1.",
+          "followups": [
+            "What if Kai had bought only 40 shares?",
+            "What if Kai had bought shares on December 10?",
+            "Would the answer change if Kai had a gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.wash-sale-across-year-end.card-matters.v1",
+          "preset": "card-matters",
+          "text": "December is when investors sell losers to cut this year's tax, so it is also when this rule catches the most people. Someone who sold at a $10,000 loss to cancel a $10,000 long-term gain, then bought back in early January, still owes tax on the whole gain: $1,500 at a 15% rate, due in April.\n\nThe loss comes back through the higher basis, but perhaps not for years. And nobody may warn the investor, because a sale at one broker and a purchase at another can look unrelated on both statements. The taxpayer still has to report it correctly.",
+          "followups": [
+            "Do purchases by a spouse count?",
+            "Does the rule apply to bitcoin?",
+            "Can I buy a similar company's stock right away?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.wash-sale-across-year-end.card-plain": 1,
+        "reg-loss-limitations.wash-sale-across-year-end.card-example": 1,
+        "reg-loss-limitations.wash-sale-across-year-end.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.wash-sale-other-buyers",
+      "hash": "047ca841806b",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.wash-sale-other-buyers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The rule asks whether you have really let go of the investment. If your spouse buys the same shares days after you sell, the household still owns them. If your own retirement account buys them, so do you, just in a different pocket. In both cases the loss does not count.\n\nThe retirement account is the worst case. Normally the lost deduction is added to the cost of the new shares, but cost does not matter inside an IRA, so there is nowhere for it to go. Buying a rival company's stock is a real change, because you now own something else.",
+          "followups": [
+            "What makes securities substantially identical?",
+            "How is the window counted for a spouse's purchase?",
+            "Does buying before the sale also trigger it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.wash-sale-other-buyers.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam bought 100 shares of Grizzly Inc. for $9,000 and sells them for $7,000, a $2,000 loss. A week later, one of these happens:\n\n- **Sam's spouse buys 100 Grizzly shares.** The $2,000 loss is disallowed, just as if Sam had bought them.\n- **Sam's IRA buys 100 Grizzly shares.** The loss is disallowed and gone for good, with no basis increase to recover it later.\n- **Sam buys 100 shares of Kodiak Inc., a competitor.** Kodiak is a different company, so this is not a wash sale, and Sam deducts the **$2,000** under the usual capital loss rules.",
+          "followups": [
+            "What if the spouse bought only 50 shares?",
+            "What if a corporation Sam controls bought them?",
+            "Would a purchase two months later matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.wash-sale-other-buyers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Couples and their accounts often act without talking. One spouse sells at a loss for the tax deduction while the other's account buys the same stock, and the deduction is gone for now. On a joint return, the IRS can see both sides.\n\nThe IRA version is worse, because the money never comes back. A $20,000 loss that would have offset long-term gains is worth $3,000 at a 15% rate, and one purchase inside an IRA within the window destroys it. An IRA set to buy the same stock automatically every month can do it without anyone noticing, so it is worth checking first.",
+          "followups": [
+            "Why can't an IRA use the higher basis?",
+            "How long is the whole wash sale window?",
+            "Do gains get disallowed too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.wash-sale-other-buyers.card-plain": 1,
+        "reg-loss-limitations.wash-sale-other-buyers.card-example": 1,
+        "reg-loss-limitations.wash-sale-other-buyers.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.vacation-home-residence-test",
+      "hash": "35b590714081",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.vacation-home-residence-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A beach house can be your getaway, a rental business, or some of each. The tax result depends on which it mostly is, and the law decides by counting the days you use it yourself.\n\nTwo weeks of personal use is always allowed. If you rent the place a lot, you get more: one personal day for every ten rented. With 200 rental days, the line is 20 days, and 18 is under it. So this house counts as a rental rather than a home, and a rental loss is at least possible.",
+          "followups": [
+            "Which days count as personal use?",
+            "Do days spent on repairs count?",
+            "What if the house were rented for 100 days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.vacation-home-residence-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava rents out a cabin for 90 days at a fair price and stays there for 16 days. The limit is the greater of 14 days or 10% × 90 = 9 days, so it is 14. Sixteen is more, so the cabin **is used as a residence**.\n\nThe rent is $9,000, and the expenses for the rental days are $12,000. Ava deducts only $9,000 of them, and the other $3,000 carries forward.\n\nHad Ava stayed 14 days, the cabin would not be a residence. All $12,000 would be deductible, and the $3,000 loss would go on to the passive activity rules.",
+          "followups": [
+            "In what order are the expenses deducted?",
+            "What if Ava's brother used it for a week?",
+            "Can Ava still itemize the personal share of property taxes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.vacation-home-residence-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One extra weekend can cost a deduction. At 200 rental days, 20 personal days keep a rental loss alive, and an owner with moderate income might deduct $8,000 of it against wages through the $25,000 allowance. On day 21, the house becomes a residence, and that $8,000 can only wait for rent from the same house in later years.\n\nOwners also undercount. A free week for a sister is personal use, and so is a week rented to friends at half price. An owner who leaves those days out claims a loss that the IRS can disallow after comparing the calendar with the booking records.",
+          "followups": [
+            "Does the $25,000 allowance apply to a residence?",
+            "What happens with fewer than 15 rental days?",
+            "How are expenses split between rental and personal days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.vacation-home-residence-test.card-plain": 1,
+        "reg-loss-limitations.vacation-home-residence-test.card-example": 1,
+        "reg-loss-limitations.vacation-home-residence-test.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.vacation-home-short-rental",
+      "hash": "9786c98e1ba2",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.vacation-home-short-rental.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Renting out your place for a week or two is too small to bother with, so the law ignores it, and that cuts both ways. You keep the rent tax-free, and you can't deduct what the renting cost you, such as cleaning or advertising.\n\nThe line is 15 days. Twelve days is under it, so the whole $6,000 stays off the return, however high the nightly price. Rent the house for 15 days or more, and the free pass is gone for all of the rent, not only for the extra days.",
+          "followups": [
+            "Can the owner still deduct mortgage interest and property taxes?",
+            "What if the house were rented for 15 days?",
+            "Does the house have to be a vacation home?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.vacation-home-short-rental.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben lives in a house near a stadium and rents it out for 10 days during a tournament, for $8,000. Cleaning and a listing fee cost $900. The house is Ben's home for the rest of the year.\n\nBen reports **none** of the $8,000 and deducts **none** of the $900. If Ben itemizes, the mortgage interest and property taxes are still deductible under the usual rules.\n\nNext year Ben rents it for 16 days and collects $12,800. All $12,800 is income, and the expenses for the rental days are deductible, but only up to the rent.",
+          "followups": [
+            "What if Ben never used the house personally?",
+            "Which expenses come off the rent first?",
+            "Can Ben carry forward expenses above the rent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.vacation-home-short-rental.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule works like a cliff. At $500 a day, 14 days bring in $7,000, tax-free. A fifteenth day adds $500 of rent and makes all $7,500 taxable. In the 24% bracket, that is up to $1,800 of tax, less whatever the rental expenses save, in exchange for one more day.\n\nHomeowners near big events gain the most from knowing where the edge is. Those who don't know may report rent they never had to report, or may deduct repairs against rent they left out. The second mistake understates income, and the IRS can bill it with interest.",
+          "followups": [
+            "How are the rental days counted?",
+            "What if the home is not used as a residence?",
+            "What happens to expenses above the rent after 15 days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.vacation-home-short-rental.card-plain": 1,
+        "reg-loss-limitations.vacation-home-short-rental.card-example": 1,
+        "reg-loss-limitations.vacation-home-short-rental.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.nol-80-percent-limit",
+      "hash": "142dd52547ae",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.nol-80-percent-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bad year in business can shrink the tax on good years that follow. But it can't wipe a good year out completely. The law lets old losses cover at most 80% of a year's taxable income, so at least a fifth of it is always taxed.\n\nThis person has $90,000 of old losses and $100,000 of income. The most they can use is $80,000. The last $10,000 waits, and it can wait forever, until there is income to use it against.",
+          "followups": [
+            "Do NOLs from before 2018 have this limit?",
+            "Can any NOLs be carried back?",
+            "How is an individual's NOL computed in the first place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.nol-80-percent-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the ceiling.** 80% × $100,000 = $80,000, using taxable income before the NOL deduction.\n2. **Deduct the smaller** of the carryforward, $90,000, and the ceiling, $80,000: **$80,000**.\n3. **Carry the rest forward:** $90,000 - $80,000 = $10,000, with no expiration.\n\nTaxable income after the deduction is $100,000 - $80,000 = $20,000.\n\nThe slip is to apply 80% to the loss instead: 80% × $90,000 = $72,000. The percentage belongs to income. If the carryforward had been $70,000, all of it would be deductible, because it is under the ceiling.",
+          "followups": [
+            "What if part of the NOL arose before 2018?",
+            "What if next year's taxable income is $5,000?",
+            "Is the ceiling figured before the QBI deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.nol-80-percent-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner coming out of a terrible year may think that no tax is due until the old losses run out. Suppose the carryforward is $500,000 and this year's taxable income is $100,000. Tax is still due on $20,000. If nobody made estimated payments, there may be an underpayment penalty as well.\n\nTiming hurts too. Because losses generally can't be carried back, the owner gets no refund of tax paid in the good years before, just when cash is short. The losses still have value, but only once profits return, and a business that closes may never use them.",
+          "followups": [
+            "What is the exception for farming losses?",
+            "Does an excess business loss become part of the NOL?",
+            "Do capital losses have the same limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.nol-80-percent-limit.card-plain": 1,
+        "reg-loss-limitations.nol-80-percent-limit.card-steps": 1,
+        "reg-loss-limitations.nol-80-percent-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-loss-limitations.individual-nol-computation",
+      "hash": "8023acc9ba53",
+      "answers": [
+        {
+          "id": "reg-loss-limitations.individual-nol-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The tax law lets you save a business loss for other years. It does not let you save the standard deduction. Everyone gets that deduction each year, and any part you can't use is simply gone.\n\nSo the amount to save has to be the business loss alone. This person lost $50,000 in business and earned $15,000 at a job. Work counts as business, so $35,000 of the loss is left over. The standard deduction may cancel the $2,000 of interest, since both are personal items, but it can't make the saved loss any bigger.",
+          "followups": [
+            "Which other items are nonbusiness income?",
+            "Do itemized deductions follow the same rule?",
+            "When can the $35,000 be used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.individual-nol-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Taxable income:** $15,000 + $2,000 - $50,000 - $16,000 = -$49,000.\n2. **Nonbusiness deduction allowed:** the standard deduction counts only up to the $2,000 of interest.\n3. **Add back the rest:** $16,000 - $2,000 = $14,000.\n4. **NOL:** -$49,000 + $14,000 = -$35,000, an NOL of **$35,000**.\n\nA shortcut proves it: the business loss less the wages is $50,000 - $15,000 = $35,000, because the interest and the $2,000 of standard deduction cancel out.\n\nThe slip is to carry forward the full $49,000 of negative taxable income.",
+          "followups": [
+            "What if interest income were $20,000?",
+            "Does the QBI deduction enter this computation?",
+            "What if there were also a capital loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-loss-limitations.individual-nol-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Negative taxable income is the number printed on the tax worksheet, so it is the one people copy into next year. Here it would overstate the carryforward by $14,000. In the 22% bracket, deducting that later saves $3,080 that isn't owed to the taxpayer, and the mistake shows up only when the IRS asks how the loss was computed, possibly years afterward.\n\nThe error can also hurt the taxpayer. Someone who thinks that wages don't count, because they don't in the excess business loss rule, would expect a $50,000 carryforward and plan next year's tax payments around $15,000 of deductions that do not exist.",
+          "followups": [
+            "How much of next year's income can the NOL offset?",
+            "Why do wages count as business income here?",
+            "Can this NOL be carried back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-loss-limitations.individual-nol-computation.card-plain": 1,
+        "reg-loss-limitations.individual-nol-computation.card-steps": 1,
+        "reg-loss-limitations.individual-nol-computation.card-matters": 1
+      }
+    }
+  ]
+}

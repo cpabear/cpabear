@@ -1,5 +1,6 @@
 ---
 uid: bar-expenditures-and-expenses
+description: "Expenditures under modified accrual and expenses under accrual, and converting between them. Free BAR chapter with practice questions."
 ---
 
 # Expenditures and Expenses

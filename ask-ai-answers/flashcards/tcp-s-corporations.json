@@ -1,0 +1,1415 @@
+{
+  "chapter": "tcp-s-corporations",
+  "cards": [
+    {
+      "question": "tcp-s-corporations.s-corporation-eligibility",
+      "hash": "2e294fe6cead",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.s-corporation-eligibility.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An S corporation is a deal with the tax system: the company pays no income tax, and its owners pay instead. That works only if the IRS can find the owners and split the income among them easily.\n\nEach requirement serves that. A small number of owners keeps the split manageable. People who file U.S. returns can be taxed on their share, while a partnership, a corporation, or a foreign person living abroad could slip the income somewhere else. And with a single class of stock, every share gets the same slice, so dividing by shares always gives the right answer.",
+          "followups": [
+            "Which trusts can own S corporation stock?",
+            "Who counts as one shareholder in a family?",
+            "What happens if an ineligible person buys shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.s-corporation-eligibility.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. is a domestic S corporation with three owners. Ava and Ben are U.S. citizens. Kai is a citizen of another country who lives in the United States and is a U.S. resident for tax. The company has voting and nonvoting shares with identical rights to distributions.\n\nIt qualifies. A resident is an eligible shareholder whatever their citizenship, and a difference in voting rights alone does not make a second class of stock.\n\nThen Kai moves home and becomes a nonresident alien. Nothing about the business changed, but it now has an ineligible shareholder, and the S election ends on that day.",
+          "followups": [
+            "How is the year split when the election ends?",
+            "What if the nonvoting shares had a distribution preference?",
+            "Could Kai's shares be held by a partnership instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.s-corporation-eligibility.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The penalty for breaking a rule falls on every owner, not only the one who broke it. If one shareholder sells a few shares to a partnership, the company becomes a C corporation. On $500,000 of income it now owes 21%, or $105,000, and the shareholders are taxed again when the rest is paid out as dividends.\n\nNobody may notice for years, while the owners keep filing as if the election still stood. This is why shareholder agreements usually bar transfers to anyone who is not eligible, and why a preparer asks who owns the stock every year.",
+          "followups": [
+            "Can the IRS forgive an accidental termination?",
+            "What tax return covers the months after termination?",
+            "How does a C corporation's past affect distributions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.s-corporation-eligibility.card-plain": 1,
+        "tcp-s-corporations.s-corporation-eligibility.card-example": 1,
+        "tcp-s-corporations.s-corporation-eligibility.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.s-and-c-short-years",
+      "hash": "fa62e78eed22",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.s-and-c-short-years.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On the day the election ends, the company stops being one kind of taxpayer and becomes another. The calendar year is cut in two at that point, and each part gets its own return.\n\nThe day of the change belongs to the new life, not the old one. An election that ends on September 1 makes September 1 the first C day, so the S part stops on August 31. The S return would normally be due before the C return, but in a split year the two are due together, on the later C date.",
+          "followups": [
+            "How is the year's income divided between them?",
+            "What usually causes an election to end midyear?",
+            "Who reports the S short year's income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.s-and-c-short-years.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., a calendar-year S corporation, has a shareholder who sells stock to a partnership on April 1, Year 1. A partnership cannot be a shareholder, so the election ends that day.\n\n- **S short year:** January 1 through March 31, on Form 1120-S. The shareholders report its income on their own returns.\n- **C short year:** April 1 through December 31, on Form 1120. Polar pays 21% itself.\n\nBoth returns are due April 15, Year 2, the C return's date. An ordinary calendar-year Form 1120-S would have been due a month earlier.",
+          "followups": [
+            "Can both returns be extended?",
+            "What if the books are closed on April 1?",
+            "Does Polar need a new tax year afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.s-and-c-short-years.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone has to pay tax on every day of the year, and the cut decides who. Income in the S part is taxed to the shareholders at their own rates. Income in the C part costs the corporation 21%, with a second tax when it is distributed.\n\nA company that misses the change files one Form 1120-S for the full year. The shareholders then report income that is not theirs, the corporation has an unpaid tax bill, and both sets of returns must be redone, with interest on the corporation's tax.",
+          "followups": [
+            "What happens to distributions after the election ends?",
+            "When must the books be closed at the change?",
+            "What happens to shareholders' suspended losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.s-and-c-short-years.card-plain": 1,
+        "tcp-s-corporations.s-and-c-short-years.card-example": 1,
+        "tcp-s-corporations.s-and-c-short-years.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.closing-books-on-termination",
+      "hash": "109452882e06",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.closing-books-on-termination.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two ways to cut a year's income in two. The simple one treats every day alike: add up the year and give each part its share of the days. The exact one looks at what the company really earned before and after the change.\n\nThe simple way is standard because it needs no extra records. It can be unfair, though, when a business earns most of its money in one season. And when half the company or more has changed hands, new owners and old should not be paying tax on each other's results, so the law insists on the exact way.",
+          "followups": [
+            "Whose consent is needed to close the books?",
+            "Does a gift of stock count as a sale?",
+            "How is the S part split among the shareholders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.closing-books-on-termination.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Retail, a calendar-year S corporation, earns $730,000 for the year, or $2,000 a day. Its election ends October 1, so the S short year has 273 days and the C short year 92.\n\n- **By days:** 273 × $2,000 = $546,000 to the S year and 92 × $2,000 = $184,000 to the C year.\n- **Closing the books:** the store actually earned $500,000 in October through December, so the S year gets only $230,000.\n\nIf the election ended because one owner sold 10% of the stock to a partnership, the shareholders can choose. If that owner had sold 60%, the second split would be **required**.",
+          "followups": [
+            "Which split would the shareholders prefer here?",
+            "What if one shareholder refuses to consent?",
+            "How is income allocated when stock is just sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.closing-books-on-termination.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice can move hundreds of thousands of dollars between two very different tax bills. Income in the S part is taxed once, to the shareholders. Income in the C part is taxed at 21% and again when it is paid out. A company that did badly at the start of the year and well at the end can save or lose a great deal on the method alone.\n\nUsing the daily split after a sale of half the stock is simply wrong. The former owners would then pay tax on profits earned for the new owners, or the reverse, and every K-1 for the year would have to be corrected.",
+          "followups": [
+            "How does the 50% test count several small sales?",
+            "How do shareholders make the election?",
+            "What is the default when only stock changes hands?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.closing-books-on-termination.card-plain": 1,
+        "tcp-s-corporations.closing-books-on-termination.card-example": 1,
+        "tcp-s-corporations.closing-books-on-termination.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.stock-basis-order",
+      "hash": "53824d65803d",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.stock-basis-order.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Basis is like a bank balance that is not allowed to go below zero. When deposits and withdrawals happen in the same year, the order decides which ones bounce, so the law fixes the order for everyone.\n\nDeposits come first: money put in and income earned. Then the owner's own withdrawals, which is generous, because a withdrawal the balance covers is not taxed. Losses come last, so if the balance runs short, it is a deduction that gets held back, not a distribution that gets taxed. A held-back loss can be used later.",
+          "followups": [
+            "Why does tax-exempt income increase basis?",
+            "What are examples of nondeductible expenses?",
+            "Where does debt basis come into this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.stock-basis-order.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira owns all of Cub Inc., an S corporation with no earnings from C years. Stock basis starts the year at $20,000. Cub distributes $15,000 of cash and has a $12,000 ordinary loss.\n\n- **In order:** the distribution comes first, tax-free, leaving $5,000. The loss then uses that $5,000, and $7,000 is suspended.\n- **Backwards:** the loss would leave $8,000, and the $15,000 distribution would then exceed basis, for a $7,000 capital gain.\n\nThe correct order gives Mira no taxable income from the distribution and a $7,000 loss to use later.",
+          "followups": [
+            "When could Mira use the suspended $7,000?",
+            "What if Mira had also lent Cub money?",
+            "What if Cub had earned income that year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.stock-basis-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Running the steps out of order creates tax that is not owed. Taking a $12,000 loss before a $15,000 distribution can turn a tax-free payment into a capital gain, and the shareholder pays this year instead of keeping a loss for later.\n\nIt also corrupts the years that follow. Each year opens with last year's ending basis, so one misplaced step carries into every later loss limit and into the gain when the stock is sold. A preparer may be untangling it a decade later, from K-1s that nobody kept.",
+          "followups": [
+            "Which form reports these adjustments?",
+            "How does the partnership order compare?",
+            "What happens to nondeductible expenses above basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.stock-basis-order.card-plain": 1,
+        "tcp-s-corporations.stock-basis-order.card-example": 1,
+        "tcp-s-corporations.stock-basis-order.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.stock-basis-computation",
+      "hash": "77320da8f4e4",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.stock-basis-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The shareholder started with $20,000 at stake, and the year's $35,000 of income raised that to $55,000. Taking out $45,000 was fine, since there was enough to cover it. The $4,000 of costs the tax law ignores also came out of the shareholder's stake.\n\nThat left $6,000. A loss can be deducted only against money still at stake, so $6,000 of the $10,000 loss counts now. The other $4,000 is not gone. It waits for the stake to be rebuilt.",
+          "followups": [
+            "Is any of the $45,000 distribution taxable?",
+            "What if the shareholder had lent the company $10,000?",
+            "What would restore basis next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.stock-basis-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add income.** $20,000 + $35,000 = $55,000.\n2. **Subtract distributions.** $55,000 - $45,000 = $10,000. The distributions are covered in full, so none is taxed.\n3. **Subtract nondeductible expenses.** $10,000 - $4,000 = $6,000.\n4. **Test the loss.** Only $6,000 of basis is left for the $10,000 loss, so **$6,000 is allowed** and basis falls to $0.\n5. **Suspend the rest.** $10,000 - $6,000 = $4,000 carries forward.\n\nThe usual slip is to test the loss before the nondeductible expenses, or to leave those expenses out, which allows the full $10,000. They use up basis even though nobody gets a deduction for them.",
+          "followups": [
+            "What if distributions had been $60,000?",
+            "Does the $6,000 face any other limits?",
+            "What happens if the stock is sold next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.stock-basis-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Deducting the full $10,000 claims $4,000 too much, which at a 24% rate, say, is $960 of tax plus interest and possibly a penalty. The K-1 will not warn anyone. It shows a $10,000 loss and says nothing about basis, because the corporation does not track it.\n\nThe opposite slip costs the shareholder quietly. The suspended $4,000 is a deduction already paid for, and it appears on no document but the shareholder's own basis schedule. If that is not carried to next year, the deduction is lost.",
+          "followups": [
+            "Which form shows the suspended $4,000?",
+            "Who is responsible for tracking stock basis?",
+            "Do the at-risk rules apply after this limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.stock-basis-computation.card-plain": 1,
+        "tcp-s-corporations.stock-basis-computation.card-steps": 1,
+        "tcp-s-corporations.stock-basis-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.suspended-loss-above-basis",
+      "hash": "6cb79347813e",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.suspended-loss-above-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A shareholder can deduct losses only up to what they have put into the company and left there. When the losses run past that, the extra has so far been borne by someone else, such as the bank.\n\nThe law does not cancel the extra loss. It puts it in a drawer with the shareholder's name on it. As soon as the shareholder has something at stake again, through profits left in the company, new money, or a loan, the drawer opens by that amount. It belongs to that shareholder alone, so a buyer of the shares gets an empty drawer.",
+          "followups": [
+            "Does the suspended loss keep its original character?",
+            "Is there a limit on how long it lasts?",
+            "Does basis from a guarantee release the loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.suspended-loss-above-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai's stock basis in Honey Supply, an S corporation, is $8,000, and Kai has made no loans to it. Kai's share of the Year 1 loss is $20,000.\n\n- **Year 1:** $8,000 clears the basis limit, and $12,000 is suspended.\n- **Year 2:** Kai's share of income is $5,000. It rebuilds basis, which lets $5,000 of the suspended loss through. $7,000 is left.\n- **Year 3:** Kai sells all the stock to Mira for its value. The remaining $7,000 does not go with it, so Mira cannot use it.\n\nLending Honey Supply $7,000 before the sale could have released it.",
+          "followups": [
+            "What is Mira's starting basis in the stock?",
+            "What other limits apply once basis is restored?",
+            "What if Kai had contributed $12,000 in Year 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.suspended-loss-above-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A suspended loss is money the shareholder can still save, if they act while they own the stock. With $40,000 suspended and a 32% rate, say, putting $40,000 into the company before year-end is worth $12,800 of tax now, provided the loss also clears the at-risk and passive activity limits. Selling the shares first can throw that away.\n\nIt affects the price too. A buyer who is told that the company comes with $40,000 of unused losses is being offered something that cannot be sold. And a shareholder with no basis records cannot show that a suspended loss exists at all.",
+          "followups": [
+            "Is contributing cash or lending it better?",
+            "How does a partner's suspended loss compare?",
+            "What happens to it in a gift of the stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.suspended-loss-above-basis.card-plain": 1,
+        "tcp-s-corporations.suspended-loss-above-basis.card-example": 1,
+        "tcp-s-corporations.suspended-loss-above-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.charitable-gift-of-property",
+      "hash": "af9264429a00",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.charitable-gift-of-property.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose the company paid $20 for something now worth $50 and gives it to charity. The owner may deduct $50, but the company gave up only $20 that was ever counted in the owner's basis. The other $30 is growth that was never taxed, so it was never added to basis.\n\nTaking $50 out of basis would therefore remove $30 that was never there, and the owner would pay for it later as extra gain on the stock. Reducing basis by $20 keeps the promise of the charitable rules: the growth is deducted, and never taxed.",
+          "followups": [
+            "Does the same rule apply to partnerships?",
+            "How is a cash gift treated instead?",
+            "When is the deduction less than FMV?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.charitable-gift-of-property.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan owns all of Bear Co., an S corporation, with a stock basis of $60,000. Bear gives a public charity investment land it has held for years, worth $50,000 with an adjusted basis of $20,000.\n\n- **Deduction:** $50,000 passes through to Morgan, subject to the limits on individual charitable gifts.\n- **Stock basis:** it falls by Bear's $20,000 basis, to **$40,000**.\n\nIf Bear had sold the land and given the cash, Morgan would have been taxed on a $30,000 gain first.",
+          "followups": [
+            "What if Morgan owned only half of Bear?",
+            "Where does this fall in the order of adjustments?",
+            "What if the land were worth less than its basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.charitable-gift-of-property.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reducing basis by the full value punishes the shareholder for the gift. In a gift of property worth $50,000 with a $20,000 basis, that mistake leaves stock basis $30,000 too low. When the stock is sold, the shareholder pays tax on $30,000 of gain that never happened, or $6,000 at a 20% rate.\n\nIt can hurt sooner as well. A basis that is too low can suspend this year's losses or make an ordinary distribution taxable. The K-1 shows the deduction at fair market value, so whoever prepares the return has to ask for the property's basis.",
+          "followups": [
+            "Where would a preparer find the property's basis?",
+            "How do nondeductible expenses affect stock basis?",
+            "How is property distributed to a shareholder treated instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.charitable-gift-of-property.card-plain": 1,
+        "tcp-s-corporations.charitable-gift-of-property.card-example": 1,
+        "tcp-s-corporations.charitable-gift-of-property.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.contributed-property-with-a-liability",
+      "hash": "b511c202fa6c",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.contributed-property-with-a-liability.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The owner handed over equipment with $60,000 of basis in it, but also handed over a $25,000 debt. Being relieved of a debt is like receiving cash, so the owner's investment in the company is the difference, $35,000.\n\nThere is no gain because the debt is smaller than the basis: the owner got back less than they had in the equipment. The company steps into the owner's shoes and carries the equipment at the same $60,000. The current value, $90,000, plays no part.",
+          "followups": [
+            "What if the liability were $70,000?",
+            "Why does a partner get basis back for debt?",
+            "What control does the owner need for this treatment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.contributed-property-with-a-liability.card-steps.v1",
+          "preset": "card-steps",
+          "text": "The owner controls the corporation, so this is a §351 contribution.\n\n1. **Test for gain.** Compare the liability with basis: $25,000 is less than $60,000, so there is **no gain**.\n2. **Find the stock basis added.** Start with the property's basis and subtract the debt the corporation took on: $60,000 - $25,000 = **$35,000**.\n3. **Find the corporation's basis.** It carries over the owner's basis plus any gain: $60,000 + $0 = **$60,000**.\n\nThe slip is to use the equipment's value: $90,000 - $25,000 = $65,000. The $30,000 of growth has not been taxed, so it cannot be in anyone's basis yet.",
+          "followups": [
+            "What if the owner also received $10,000 in cash?",
+            "Who is taxed on the $30,000 of growth?",
+            "How is the result different without control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.contributed-property-with-a-liability.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forgetting the $25,000 overstates the owner's stock basis, and the error shows up in the years that go badly. With a $50,000 loss, the owner may deduct $35,000 on this contribution, not $50,000. The extra $15,000 would be disallowed later, with interest.\n\nIt surprises people who come from partnerships. A partner who contributes the same equipment keeps basis for the share of the debt they still carry as a partner. In an S corporation the debt is simply gone from the owner's basis, even if the owner still guarantees it.",
+          "followups": [
+            "How could the owner restore the lost basis?",
+            "Does guaranteeing the liability help the owner?",
+            "How does a partnership contribution compare?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.contributed-property-with-a-liability.card-plain": 1,
+        "tcp-s-corporations.contributed-property-with-a-liability.card-steps": 1,
+        "tcp-s-corporations.contributed-property-with-a-liability.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.liability-above-basis",
+      "hash": "5ff8cba57060",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.liability-above-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Jordan had only $30,000 of tax cost left in the equipment but was let off a $42,000 debt. Jordan has come out $12,000 ahead of that cost, usually because money was borrowed against the equipment, or depreciation was taken, faster than the debt was paid down. The tax law collects on that $12,000 now.\n\nAfter that, Jordan has nothing invested in the stock: everything put in was matched by debt relief. Bear Co. gets basis for what Jordan had plus what Jordan was just taxed on, so the $12,000 is not taxed again.",
+          "followups": [
+            "What if the liability were below the basis?",
+            "Could Jordan have avoided the gain?",
+            "What does zero stock basis mean next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.liability-above-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "Jordan controls Bear Co., so §351 applies.\n\n1. **Find the gain.** The liability is more than the basis, and the excess is taxed: $42,000 - $30,000 = **$12,000**.\n2. **Find the stock basis added.** Property basis, less the liability, plus the gain: $30,000 - $42,000 + $12,000 = **$0**.\n3. **Find Bear Co.'s basis.** The carryover basis plus the gain: $30,000 + $12,000 = **$42,000**.\n\nStep 2 always comes to zero when the liability exceeds basis, because the gain is exactly the amount that keeps basis from going negative. The slip is to leave the gain out of step 3 and carry the equipment at $30,000, which costs Bear Co. $12,000 of depreciation.",
+          "followups": [
+            "What if Jordan added $12,000 of cash?",
+            "What if the liability were exactly $30,000?",
+            "Who gets the benefit of Bear's higher basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.liability-above-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Jordan owes tax and has received no money to pay it. At a 24% rate, say, the $12,000 gain costs $2,880. Many owners who move equipment into a new corporation do not see it coming, because they think of it as putting their own property into their own company.\n\nIt is avoidable if someone checks first. Contributing $12,000 of cash along with the equipment raises the total basis to $42,000, equal to the debt, and the gain disappears. The zero basis also matters: until Jordan builds some, losses are suspended and a cash distribution can be taxed.",
+          "followups": [
+            "Why does the added cash eliminate the gain?",
+            "Would lending to Bear Co. help with losses?",
+            "How would the result differ for a partnership?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.liability-above-basis.card-plain": 1,
+        "tcp-s-corporations.liability-above-basis.card-steps": 1,
+        "tcp-s-corporations.liability-above-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.sources-of-debt-basis",
+      "hash": "ec909c7d6449",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.sources-of-debt-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is always the same: whose money is in the company? When the bank lends to the corporation, it is the bank's money. A guarantee is only a promise to pay if things go wrong, and a promise is not money. When the shareholder writes a check, whether as a loan or to make good on the guarantee, the shareholder is really out of pocket, and that is what gives basis.\n\nPartners are treated differently because partnership law treats the business's debts as, in effect, the partners' own. A corporation stands between its owners and its creditors.",
+          "followups": [
+            "What if the shareholder borrows and relends the money?",
+            "Does a loan from the shareholder's other company count?",
+            "When does debt basis get used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.sources-of-debt-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley owns all of Kodiak Co., an S corporation that needs $100,000 and expects a $60,000 loss. Riley's stock basis is zero.\n\n- **Kodiak borrows from the bank, and Riley guarantees it.** Riley has no debt basis, so the whole $60,000 loss is suspended.\n- **Riley borrows from the bank and lends the $100,000 to Kodiak.** Riley has $100,000 of debt basis, so the $60,000 clears the basis limit.\n\nThe risk is nearly the same either way. If Riley had guaranteed the loan and later had to pay the bank $15,000 on it, debt basis would be $15,000 from then on.",
+          "followups": [
+            "Do the at-risk rules still limit the $60,000?",
+            "What happens when Kodiak repays Riley?",
+            "Should Riley's loan be put in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.sources-of-debt-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner who has guaranteed a $100,000 bank loan feels every dollar of the risk, and it seems natural to deduct losses against it. For an S corporation that deduction fails. On a $60,000 loss at a 32% rate, say, the difference is $19,200 of tax this year.\n\nThe paperwork has to be right before the loss year ends. The money must go from the lender to the shareholder and then to the corporation as the shareholder's own loan. Relabeling a bank's loan to the company afterward does not create basis.",
+          "followups": [
+            "How do partners get basis from entity debt?",
+            "Is a capital contribution better than a loan?",
+            "What proof of the loan should be kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.sources-of-debt-basis.card-plain": 1,
+        "tcp-s-corporations.sources-of-debt-basis.card-example": 1,
+        "tcp-s-corporations.sources-of-debt-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.stock-then-debt-basis",
+      "hash": "0114e038b764",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.stock-then-debt-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The shareholder has money in the company in two forms: $15,000 as an owner and $20,000 as a lender. Losses eat the owner's money first, just as they would in real life, since lenders are repaid before owners. When that is gone, they eat into the loan.\n\nTogether that is $35,000 of the shareholder's own money, so $35,000 of losses can go through. The last $15,000 of loss is beyond anything this shareholder has at stake, and it waits.",
+          "followups": [
+            "Which basis is restored first by later income?",
+            "What if the loan is repaid while basis is zero?",
+            "What do the at-risk rules add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.stock-then-debt-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Use stock basis.** $15,000 of the loss goes through, and stock basis falls to $0. Loss remaining: $50,000 - $15,000 = $35,000.\n2. **Use debt basis.** Another $20,000 goes through, and debt basis falls to $0. Loss remaining: $35,000 - $20,000 = $15,000.\n3. **Add up.** $15,000 + $20,000 = **$35,000** clears the basis limit, and $15,000 is suspended.\n\nThe slip is to stop after stock basis and suspend $35,000, forgetting that the shareholder's own loan counts. The opposite slip is to call the $35,000 deductible at once: it still has to pass the at-risk and passive activity limits.",
+          "followups": [
+            "What if the corporation earns $25,000 next year?",
+            "What if there had also been a distribution?",
+            "Does a zero debt basis cancel the loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.stock-then-debt-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using debt basis buys a deduction now and leaves a tax bill waiting. The company still owes the shareholder $20,000, but the shareholder's basis in that loan is zero. If the company repays it before earning income that restores the basis, all $20,000 is taxable gain.\n\nA shareholder who does not know this may take repayment in January after a loss year and be taxed on getting their own money back. Waiting until the company has had net income, which rebuilds debt basis first, can make the same repayment tax-free.",
+          "followups": [
+            "Is the gain on repayment capital or ordinary?",
+            "How is a partial repayment taxed?",
+            "Where are the two bases reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.stock-then-debt-basis.card-plain": 1,
+        "tcp-s-corporations.stock-then-debt-basis.card-steps": 1,
+        "tcp-s-corporations.stock-then-debt-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.order-of-restoring-basis",
+      "hash": "871bcedb6a41",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.order-of-restoring-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Losses peeled the layers off from the outside in: the ownership stake first, then the loan. When the company makes money again, the layers go back on in the opposite order, so the loan is repaired first.\n\nThat order protects the shareholder as a lender. The company may repay the loan soon, and a repayment is tax-free only to the extent the loan's basis has been rebuilt. Once the loan is back to its full amount, any further income builds up the stock.",
+          "followups": [
+            "When during the year is debt basis restored?",
+            "What if the company has two shareholder loans?",
+            "Can debt basis rise above the loan amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.order-of-restoring-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley lent Cub Inc., an S corporation, $30,000 on a written note. Past losses cut Riley's stock basis to zero and debt basis to $12,000. This year Riley's share of net income is $25,000, and there are no distributions.\n\n- **Debt basis first:** it needs $30,000 - $12,000 = $18,000 to return to its original amount, so it rises to $30,000.\n- **Stock basis next:** the other $25,000 - $18,000 = $7,000 goes there.\n\nIf Cub repays the $30,000 at year-end, Riley has no gain, because the year's income is counted just before the repayment.",
+          "followups": [
+            "What if income had been only $10,000?",
+            "What if Cub had another loss the next year?",
+            "What if the note were repaid the year before?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.order-of-restoring-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The order decides which payment from the company is safe. After a year of income that only rebuilds the loan, stock basis is still zero. If the next year brings no income, a distribution to the shareholder is a capital gain, while the same cash paid as a loan repayment is tax-free.\n\nSomeone who restores stock basis first gets both answers wrong. They treat a distribution as tax-free when it is taxable, and report a gain on a repayment that has none. Put $18,000 of basis in the wrong place, and up to $18,000 of income is misreported either way.",
+          "followups": [
+            "What if the loan is repaid before basis is restored?",
+            "How is gain figured on a partial repayment?",
+            "How does Form 7203 show the restoration?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.order-of-restoring-basis.card-plain": 1,
+        "tcp-s-corporations.order-of-restoring-basis.card-example": 1,
+        "tcp-s-corporations.order-of-restoring-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.partial-loan-repayment",
+      "hash": "33ee6da46b4b",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.partial-loan-repayment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The shareholder lent $50,000 but has already deducted $20,000 of losses against that loan. So only 60 cents of every dollar owed is money the shareholder has not yet been given credit for. The other 40 cents was deducted before.\n\nWhen a dollar comes back, it comes back as that same mix: 60 cents is the shareholder's own money, and 40 cents is a return of what was deducted, so it is taxed. On $20,000, that is $12,000 tax-free and $8,000 of gain. The shareholder does not get to say that the tax-free part comes first.",
+          "followups": [
+            "Why is the gain capital here?",
+            "What happens when the last $30,000 is repaid?",
+            "What if the company had income this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.partial-loan-repayment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the tax-free share.** Basis over the amount owed: $30,000 ÷ $50,000 = 60%.\n2. **Split the repayment.** Tax-free: 60% × $20,000 = $12,000. Gain: $20,000 - $12,000 = **$8,000**, which is capital because the loan is on a written note.\n3. **Update the loan.** Still owed: $50,000 - $20,000 = $30,000. Basis left: $30,000 - $12,000 = $18,000, which is again 60%.\n\nThe slip is to compare the $20,000 with the $30,000 of basis and report nothing. That would work only if basis came out first, and it does not: gain is spread over the whole loan.",
+          "followups": [
+            "What if $25,000 had been repaid?",
+            "What is the total gain if all is repaid?",
+            "What if the loan were an open advance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.partial-loan-repayment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Timing can erase this tax. If the shareholder's share of the company's net income for the year of repayment were $20,000, debt basis would be back to $50,000 just before the payment, and none of it would be taxed. The same $20,000 paid in a year with no income costs tax on $8,000, or $1,200 at a 15% rate.\n\nReporting nothing is the common error, since getting back part of your own loan does not feel like income. The return is then short by $8,000, and the leftover basis is overstated as well, so later repayments go wrong too.",
+          "followups": [
+            "Does a repayment require filing Form 7203?",
+            "How does net income restore debt basis?",
+            "Could the company distribute cash instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.partial-loan-repayment.card-plain": 1,
+        "tcp-s-corporations.partial-loan-repayment.card-steps": 1,
+        "tcp-s-corporations.partial-loan-repayment.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.character-of-repayment-gain",
+      "hash": "694e87589aad",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.character-of-repayment-gain.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The gain is the same either way. What changes is the rate, and a sheet of paper decides it. With a written note, the shareholder owns a debt instrument, and being repaid on it is treated like selling an investment, so the gain is capital.\n\nWith an informal advance, there is no such instrument, only money owed on an account. Collecting it is like collecting any ordinary bill, and the gain is ordinary. Small running advances and repayments are lumped together, so nobody has to track each transfer as a loan of its own.",
+          "followups": [
+            "What if advances total more than $25,000 at year-end?",
+            "Is the gain long-term or short-term?",
+            "What should the written note contain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.character-of-repayment-gain.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava and Ben each own an S corporation, and each lent it $20,000 more than a year ago. Losses cut the basis of both loans to $5,000. This year neither company has net income, and both loans are repaid in full. Each has a gain of $20,000 - $5,000 = $15,000.\n\n- **Ava** holds a signed note. The gain is a **long-term capital gain**, which at a 15% rate, say, costs $2,250.\n- **Ben** just moved cash to the company's account. The gain is **ordinary**, which at a 32% rate, say, costs $4,800.",
+          "followups": [
+            "Could Ben sign a note before the repayment?",
+            "What if both companies had $15,000 of net income?",
+            "How would a partial repayment be split?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.character-of-repayment-gain.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Owners of small companies move money in and out of the business all the time, and few stop to write a note. After loss years, that can roughly double the tax on being repaid. On a $15,000 gain, the difference between 15% and 32% is $2,550.\n\nA CPA who learns that a client has just put $20,000 into the company can fix this in five minutes, with a dated note that states the amount and terms. After the money has been repaid, there is nothing left to put in writing, and the preparer has to report what actually happened.",
+          "followups": [
+            "Does a written note change the amount of debt basis?",
+            "How is interest on the shareholder's loan taxed?",
+            "Is a capital contribution simpler than a loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.character-of-repayment-gain.card-plain": 1,
+        "tcp-s-corporations.character-of-repayment-gain.card-example": 1,
+        "tcp-s-corporations.character-of-repayment-gain.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.distribution-layers",
+      "hash": "2cea73c36557",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.distribution-layers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company that used to be a C corporation has two kinds of money in it. Some was earned as an S corporation, and the owners already paid tax on it, so they can take it out free. That comes first.\n\nSome was earned in the C years, and the owners never paid their part of the tax on it. When a distribution reaches that money, it is a dividend. After that come the owner's original investment, returned tax-free, and then profit on the investment, taxed as capital gain.\n\nA company that was always an S corporation has no old layer, so the question of a dividend never comes up.",
+          "followups": [
+            "Can the corporation change the order of the layers?",
+            "What adds to AAA during the year?",
+            "Does the dividend reduce stock basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.distribution-layers.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. was a C corporation before its S election. After this year's income, it has AAA of $12,000 and accumulated E&P of $8,000. Mira, the only shareholder, has a stock basis of $20,000 and receives $30,000 in cash.\n\n- **First $12,000:** AAA, tax-free. Basis falls to $8,000.\n- **Next $8,000:** accumulated E&P, a taxable **dividend**. Basis stays at $8,000.\n- **Next $8,000:** the remaining basis, tax-free.\n- **Last $2,000:** **capital gain**.\n\nMira reports an $8,000 dividend and a $2,000 gain, and $20,000 is tax-free.",
+          "followups": [
+            "What if Grizzly had distributed only $12,000?",
+            "What if Grizzly had no accumulated E&P?",
+            "What are the account balances afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.distribution-layers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing where the first layer ends lets the owner stop there. A distribution equal to AAA costs nothing when basis covers it. The next dollar is a dividend, taxed at up to 20%, and it could have waited for a year with more S income.\n\nThe layers are also easy to miss, because the owner's own basis schedule does not show them. A preparer who tests a distribution against stock basis alone can call a dividend tax-free. The C corporation years may be long past, but their earnings stay in the company until they are distributed.",
+          "followups": [
+            "How long can accumulated E&P stay in the company?",
+            "When would paying the dividend first make sense?",
+            "How is the distribution split among several shareholders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.distribution-layers.card-plain": 1,
+        "tcp-s-corporations.distribution-layers.card-example": 1,
+        "tcp-s-corporations.distribution-layers.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.distribution-without-ep",
+      "hash": "49219ff276e5",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.distribution-without-ep.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This company has never been a C corporation, so there are no old untaxed earnings inside it. The only question is how much of the owner's own already-taxed money is there to take out.\n\nThe owner had $20,000 in and was taxed on another $10,000 of income this year, so $30,000 can come out free. The last $6,000 is more than the owner ever put in or paid tax on. That is profit on the investment, taxed the way a gain on selling part of the stock would be.",
+          "followups": [
+            "What is the stock basis after the distribution?",
+            "Is the $6,000 long-term capital gain?",
+            "What if the company had a loss this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.distribution-without-ep.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the year's income to basis.** Income always comes before distributions: $20,000 + $10,000 = $30,000.\n2. **Take the tax-free part.** The distribution is tax-free up to that basis: **$30,000**. Basis falls to $0.\n3. **Tax the excess.** $36,000 - $30,000 = **$6,000** of capital gain.\n\nThe slip is to test the $36,000 against the opening $20,000, which gives a $16,000 gain. The owner is already paying tax on the $10,000 of income, so taxing the cash it produced would tax it twice.",
+          "followups": [
+            "Does the date of the distribution matter?",
+            "What if $5,000 of the income were tax-exempt?",
+            "Would a shareholder loan's basis cover the excess?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.distribution-without-ep.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The owner could have paid nothing. Leaving $6,000 in the company until next year's income arrives avoids the gain. So does taking it as repayment of a loan, if the company owes the owner one. At a 15% rate that is $900, and the only thing required was to compute basis before writing the check.\n\nThere is a trap on the other side as well. An owner who thinks every S corporation distribution is tax-free, because the company \"already paid through the K-1,\" reports nothing. The IRS can compare the K-1 with Form 7203, which must be attached for a distribution like this one.",
+          "followups": [
+            "What does Form 7203 show for this distribution?",
+            "How would accumulated E&P change the result?",
+            "Is salary treated the same way as a distribution?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.distribution-without-ep.card-plain": 1,
+        "tcp-s-corporations.distribution-without-ep.card-steps": 1,
+        "tcp-s-corporations.distribution-without-ep.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.aaa-vs-aep",
+      "hash": "a2f0ba7d4655",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.aaa-vs-aep.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine two jars in the company's safe. One is labeled \"tax already paid by the owners\" and holds the profits of the S years. The other is labeled \"owners still owe tax\" and holds what is left from the years as a C corporation.\n\nA distribution empties the first jar before it touches the second. Money from the first is the owners' own, so it is free as long as their basis covers it. Money from the second is taxed as a dividend, because electing S status did not settle the old bill. It only stopped the jar from filling up.",
+          "followups": [
+            "Can an S corporation still add to accumulated E&P?",
+            "What happens to AAA if the S election ends?",
+            "Where are these accounts reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.aaa-vs-aep.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Retail ended its C corporation years with $50,000 of accumulated E&P and then elected S status. In its first S year it earns $70,000, all taxed to Ava, the only shareholder, whose stock basis rises to $110,000. It then distributes $90,000.\n\n- **From AAA:** $70,000, tax-free. Ava has already been taxed on it.\n- **From accumulated E&P:** $20,000, a taxable dividend, leaving $30,000 in that account.\n\nAva's basis would have covered the entire $90,000. That does not help, because the second layer is reached as soon as AAA runs out.",
+          "followups": [
+            "What is Ava's stock basis afterward?",
+            "What if Panda Retail earned $90,000 instead?",
+            "Could Panda Retail choose to pay out E&P first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.aaa-vs-aep.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On the company's books the two are usually one number, retained earnings. An owner who sees $120,000 of retained earnings and takes $90,000 may believe it was all taxed on past K-1s. If $20,000 of it came from the C years, that part is a dividend, and leaving it off the return understates income by $20,000.\n\nThe records are the weak point. Accumulated E&P comes from tax returns filed before the election, perhaps by another firm. If nobody can produce it, neither the owner nor the preparer can support calling a large distribution tax-free.",
+          "followups": [
+            "How is accumulated E&P computed for the C years?",
+            "What reduces AAA besides distributions?",
+            "Why might a company want to clear out its E&P?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.aaa-vs-aep.card-plain": 1,
+        "tcp-s-corporations.aaa-vs-aep.card-example": 1,
+        "tcp-s-corporations.aaa-vs-aep.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.distribution-computation",
+      "hash": "8d855730b21f",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.distribution-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Follow the $45,000 as it leaves. The first $25,000 is S corporation profit the owner has already paid tax on, so it is free. The next $10,000 dates from the C corporation years and was never taxed to the owner, so it is a dividend.\n\nTen thousand dollars is still to be explained. The owner has $5,000 of investment left, which comes back free, and the last $5,000 is gain. In all, $30,000 is tax-free and $15,000 is taxed.",
+          "followups": [
+            "Why doesn't the dividend use up stock basis?",
+            "What are the balances after the distribution?",
+            "What if there were two equal shareholders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.distribution-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **AAA.** $25,000 comes out tax-free, because basis of $30,000 covers it. Basis: $30,000 - $25,000 = $5,000. Still to go: $45,000 - $25,000 = $20,000.\n2. **AE&P.** The next **$10,000 is a dividend**. Basis stays at $5,000. Still to go: $10,000.\n3. **Remaining basis.** $5,000 comes out tax-free, and basis falls to $0. Still to go: $5,000.\n4. **Excess.** The last **$5,000 is capital gain**.\n\nCheck: $25,000 + $10,000 + $5,000 + $5,000 = $45,000. The usual slip is to let the dividend reduce basis in step 2, which leaves nothing for step 3 and doubles the capital gain to $10,000.",
+          "followups": [
+            "What if the distribution were only $35,000?",
+            "What if stock basis were $20,000 instead?",
+            "How would next year's distribution be taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.distribution-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Three different tax results come out of one check, and the corporation's bank record shows none of them. The dividend and the gain are reported separately, and only the gain can absorb a capital loss, so lumping the $15,000 together misreports both.\n\nIt is also a case where the size of the payment was a choice. A $25,000 distribution would have cost nothing. The next $20,000 brought $15,000 of taxable income, $2,250 at a 15% rate, and a year's wait would have let new S corporation income cover at least part of it.",
+          "followups": [
+            "What form tells the shareholder about the dividend?",
+            "Can the corporation elect a different order?",
+            "Does current-year income always enter AAA first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.distribution-computation.card-plain": 1,
+        "tcp-s-corporations.distribution-computation.card-steps": 1,
+        "tcp-s-corporations.distribution-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.aaa-vs-stock-basis",
+      "hash": "4b23b43bd9f9",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.aaa-vs-stock-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two accounts answer different questions. Stock basis asks how much the owner has in the company in total. AAA asks only how much taxable profit from the S years is still sitting there.\n\nNew money from the owner counts for the first but not the second, because it is not profit. Tax-exempt interest counts for the first, so that it stays tax-free, but not the second, because nobody was taxed on it. So basis can be large while AAA is small, and it is AAA that stands between a distribution and the old C corporation earnings behind it.",
+          "followups": [
+            "What is the other adjustments account for?",
+            "Does any of this matter with no accumulated E&P?",
+            "Where are AAA and the OAA reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.aaa-vs-stock-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Den Builders, once a C corporation, has $15,000 of accumulated E&P and starts the year with no AAA. Morgan owns all the stock, with a $5,000 basis. During the year Den Builders earns $10,000 of taxable income, and Morgan puts in $25,000 of cash.\n\n- **AAA:** $10,000\n- **Stock basis:** $5,000 + $10,000 + $25,000 = $40,000\n\nDen Builders then distributes $30,000. Basis covers all of it, yet only $10,000 comes from AAA. The next $15,000 is a **dividend**, and the last $5,000 is a tax-free return of basis. Morgan has been taxed for taking back what was mostly their own cash.",
+          "followups": [
+            "What if Morgan had lent the $25,000 instead?",
+            "What is Morgan's stock basis afterward?",
+            "What if part of the income were tax-exempt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.aaa-vs-stock-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The surprise falls on owners who put money in and take it back within a year or two. They expect their own cash to come out free, and with old C corporation earnings in the company, it can come out as a dividend instead. On $15,000 at a 15% rate, that is $2,250.\n\nA loan avoids this, since repaying a loan is not a distribution. The records matter as well. If Schedule M-2 shows tax-exempt income or a contribution in AAA, the account is too high, and dividends will be reported as tax-free until someone finds the error.",
+          "followups": [
+            "How should a reviewer check Schedule M-2?",
+            "Can AAA fall below zero while basis is positive?",
+            "Is there an election to pay out E&P first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.aaa-vs-stock-basis.card-plain": 1,
+        "tcp-s-corporations.aaa-vs-stock-basis.card-example": 1,
+        "tcp-s-corporations.aaa-vs-stock-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.aaa-and-basis-computation",
+      "hash": "c97c9fa7546b",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.aaa-and-basis-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three amounts came in, and each has to pass a different test. To get into AAA, an amount must be S corporation profit that the owner is taxed on. Only the $30,000 of ordinary income passes.\n\nTo get into stock basis, it is enough that the owner's stake grew. The ordinary income, the tax-exempt interest, and the owner's own cash all did that. So basis rises by $54,000, AAA by only $30,000, and the two end far apart.",
+          "followups": [
+            "Where does the $4,000 of tax-exempt income go?",
+            "How much could be distributed tax-free?",
+            "What would a $10,000 loss do to each?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.aaa-and-basis-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **AAA: add taxable income only.** $10,000 + $30,000 = **$40,000**. The tax-exempt $4,000 goes to the other adjustments account, and a contribution is not income at all.\n2. **Stock basis: add everything that increases the owner's investment.** $15,000 + $30,000 + $4,000 + $20,000 = **$69,000**.\n\nThe gap has grown from $5,000 to $29,000, which is the $24,000 AAA left out plus the $5,000 that was there before. The slip is to add the tax-exempt income to AAA, for $44,000, because it raises basis and looks like income.",
+          "followups": [
+            "How is a $50,000 distribution taxed with $8,000 of E&P?",
+            "What if the owner had lent the $20,000?",
+            "Do nondeductible expenses reduce AAA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.aaa-and-basis-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the company has old C corporation earnings, the gap between $40,000 and $69,000 is where the dividends hide. A distribution of $60,000 is within basis, but only $40,000 of it comes from AAA. The next dollars are a dividend until accumulated E&P runs out. An owner who plans around $69,000 will be taxed on money they expected to be free.\n\nIf the company has no such earnings, AAA changes nothing, and basis alone decides. So the first thing to ask about any S corporation is whether it was ever a C corporation.",
+          "followups": [
+            "What if there is no accumulated E&P?",
+            "Which schedule reports AAA and OAA?",
+            "Does each shareholder have a separate AAA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.aaa-and-basis-computation.card-plain": 1,
+        "tcp-s-corporations.aaa-and-basis-computation.card-steps": 1,
+        "tcp-s-corporations.aaa-and-basis-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.negative-aaa",
+      "hash": "b48d802f0287",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.negative-aaa.card-plain.v1",
+          "preset": "card-plain",
+          "text": "AAA is a scorecard for the corporation, not a measure of what any owner has at stake. A losing year counts against the score, and nothing stops the score from going negative.\n\nA distribution is different. It can only take out what is in the account, so once AAA reaches zero, the rest of the payment comes from the next layer. Stock basis belongs to a shareholder and limits their deductions, so it stops at zero, and any extra loss is suspended.",
+          "followups": [
+            "What happens to a negative AAA when profits return?",
+            "Where would a reviewer see a negative AAA?",
+            "Can debt basis go below zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.negative-aaa.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co., an S corporation with $30,000 of accumulated E&P, starts Year 1 with AAA of $10,000. Its only shareholder, Sam, has a stock basis of $40,000. Koala makes no distributions in Year 1.\n\n- **Year 1:** a $25,000 loss takes AAA to **-$15,000** and Sam's basis to $15,000.\n- **Year 2:** $20,000 of income brings AAA up to only $5,000, and basis to $35,000.\n\nKoala then distributes $12,000. Only $5,000 comes from AAA tax-free. The other $7,000 is a dividend, although Koala earned more than $12,000 in Year 2 and Sam's basis covers the whole payment.",
+          "followups": [
+            "What if Koala had no accumulated E&P?",
+            "How large must Year 2 income be to avoid dividends?",
+            "What is Sam's stock basis after the distribution?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.negative-aaa.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A loss year leaves a hole that later profits must fill before distributions are free again. Owners tend to look at this year's profit: we earned $20,000, so we can take out $20,000. If AAA began the year at -$15,000 and there are old C corporation earnings, only $5,000 comes out tax-free and the rest is a dividend.\n\nA preparer who resets a negative AAA to zero, treating it like basis, makes that mistake for them. The next return shows a tax-free distribution where there was a dividend.",
+          "followups": [
+            "When does a negative AAA not matter?",
+            "Which items reduce AAA besides losses?",
+            "How do several shareholders share AAA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.negative-aaa.card-plain": 1,
+        "tcp-s-corporations.negative-aaa.card-example": 1,
+        "tcp-s-corporations.negative-aaa.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.appreciated-property-distribution",
+      "hash": "8289f3c4f4a7",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.appreciated-property-distribution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When the company hands over land that has grown in value, the tax law pretends it sold the land first. The $50,000 of growth is taxed to the shareholder, and like any income of the company, it adds to the shareholder's basis.\n\nThen the shareholder receives something worth $80,000, and basis drops by that amount. Because the growth was added first, basis is large enough to cover it, so nothing more is taxed. The shareholder owns land with an $80,000 basis, since all of its value has now been counted.",
+          "followups": [
+            "Is the $50,000 gain capital or ordinary?",
+            "What if the land were worth $20,000?",
+            "How would a partnership distribution differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.appreciated-property-distribution.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Tax the growth.** The corporation is treated as selling the land: $80,000 - $30,000 = $50,000 of gain, which passes through to the shareholder.\n2. **Raise stock basis.** $45,000 + $50,000 = $95,000.\n3. **Subtract the distribution at fair market value.** $95,000 - $80,000 = **$15,000**. Basis covers it, so the distribution itself is tax-free.\n4. **Set the land's basis.** Fair market value: **$80,000**.\n\nThe slip is to subtract the distribution before adding the gain. Then $80,000 against $45,000 of basis shows a false $35,000 gain, on top of the $50,000 already passed through.",
+          "followups": [
+            "What if stock basis had started at $20,000?",
+            "What if the company had accumulated E&P?",
+            "When does the land's new holding period begin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.appreciated-property-distribution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The shareholder receives land and a tax bill, and no cash. At a 15% rate, the $50,000 gain costs $7,500, for moving a property from their own company to their own name. An owner who expects it to be free, as it often would be from a partnership, may find out only when the K-1 arrives.\n\nThis is why advisers warn against putting real estate into an S corporation. Getting it in is easy, and getting it out triggers tax on every dollar of growth, even though nobody has sold anything.",
+          "followups": [
+            "What happens if loss property is distributed?",
+            "Would waiting for a liquidation avoid the gain?",
+            "Which records prove the land's fair market value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.appreciated-property-distribution.card-plain": 1,
+        "tcp-s-corporations.appreciated-property-distribution.card-steps": 1,
+        "tcp-s-corporations.appreciated-property-distribution.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.loss-property-by-distribution-type",
+      "hash": "c2b47ee7b3bf",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.loss-property-by-distribution-type.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If a company could hand its worst assets to its owners and deduct the drop in value, it could pick its losses while keeping its winners. So during its life, it may not: a gain on distributed property is taxed, but a loss is ignored.\n\nWhen the company is closing down, there is nothing left to pick. Everything goes, winners and losers alike, so the loss counts, as it would in a sale to a stranger. Exceptions remain where the loss looks arranged, such as property put in shortly before the end and handed to a majority owner.",
+          "followups": [
+            "What are the related-shareholder limits?",
+            "Should the company sell the property instead?",
+            "What happens to stock basis in each case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.loss-property-by-distribution-type.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava and Ben, who are unrelated, each own 50% of Polar Inc., an S corporation. Polar bought land years ago for $100,000, and it is now worth $40,000.\n\n- **Polar distributes the land and stays in business.** The $60,000 loss is never recognized, by anyone. The owners take the land with a $40,000 basis.\n- **Polar liquidates and distributes the land.** The $60,000 loss is recognized and passes through, $30,000 to each owner, lowering each one's stock basis.\n\nIf Polar had instead sold the land to a stranger and distributed the $40,000 of cash, the loss would have counted without closing the company.",
+          "followups": [
+            "What if Ava owned 80% of Polar?",
+            "Would the $60,000 loss be capital?",
+            "How does the lower stock basis affect their gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.loss-property-by-distribution-type.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A loss of $60,000 can disappear because of how a transfer is papered. Distribute the land from a continuing company, and nobody ever deducts it: the shareholder's basis is reset to today's value, so the drop is not even preserved for later. Sell it to an outsider and distribute the cash, and the loss passes through to the owners.\n\nThe rule is unforgiving, because it cannot be repaired after the deed is signed. A client who asks about \"moving a property out of the company\" needs one question first: is it worth more or less than its basis?",
+          "followups": [
+            "How is appreciated property treated in each case?",
+            "What limits apply to a majority shareholder?",
+            "How is the shareholder's holding period determined?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.loss-property-by-distribution-type.card-plain": 1,
+        "tcp-s-corporations.loss-property-by-distribution-type.card-example": 1,
+        "tcp-s-corporations.loss-property-by-distribution-type.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.liquidating-gain",
+      "hash": "a6ae4846bfc5",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.liquidating-gain.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two gains are built into this company: the building grew by $100,000, and the shareholder's stock is worth more than its cost. In a C corporation, both would be taxed in full, and the same growth would be hit twice.\n\nIn an S corporation, the first gain is taxed to the shareholder and then added to the stock basis, so it cannot be taxed again on the stock. What remains is the rest of the shareholder's profit, $30,000. The total, $130,000, is just what the shareholder received less what they had in.",
+          "followups": [
+            "What is the shareholder's basis in the building?",
+            "What if stock basis had been $180,000?",
+            "When could the built-in gains tax apply?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.liquidating-gain.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Corporation's gain.** It is treated as selling the building: $250,000 - $150,000 = $100,000, which passes through.\n2. **Adjust stock basis.** $120,000 + $100,000 = $220,000.\n3. **Shareholder's gain on the stock.** $250,000 - $220,000 = $30,000 of capital gain.\n4. **Total.** $100,000 + $30,000 = **$130,000**.\n\nAs a check, the total always equals the value received less the starting stock basis: $250,000 - $120,000 = $130,000. The slip is to skip step 2 and tax $250,000 - $120,000 on top of the $100,000. That makes $230,000, because the building's growth is counted twice.",
+          "followups": [
+            "What if the building carried a mortgage?",
+            "Is the $100,000 gain capital gain too?",
+            "What if the shareholder's basis were $300,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.liquidating-gain.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Compare the same facts in a C corporation. It would pay 21% × $100,000 = $21,000 on the building's growth, and the shareholder would then be taxed on what was left after that tax: $229,000 - $120,000 = $109,000. In the S corporation, $130,000 is taxed once, to the shareholder. Saving the corporate layer is a main reason people choose S status for a business they will one day close or sell.\n\nThe saving depends on the basis step. A preparer who forgets to raise stock basis by the $100,000 taxes that growth twice.",
+          "followups": [
+            "How does a recent C corporation past change this?",
+            "What if the corporation sold the building first?",
+            "How is a loss on the stock treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.liquidating-gain.card-plain": 1,
+        "tcp-s-corporations.liquidating-gain.card-steps": 1,
+        "tcp-s-corporations.liquidating-gain.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.liability-above-fmv",
+      "hash": "44f3b4946d58",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.liability-above-fmv.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The building is worth only $70,000, but it leaves the company together with a $90,000 debt. Being rid of $90,000 of debt is worth $90,000 to the company, whatever the building would fetch.\n\nThe company also had the use of that borrowed money: at some point it received loan dollars it is not going to repay itself. Counting the sale at the building's lower value would let $20,000 of that slip by untaxed. So the price is set at the debt, and the gain is measured from there.",
+          "followups": [
+            "Who pays tax on the $40,000?",
+            "What does the shareholder receive in this case?",
+            "What if the mortgage were $60,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.liability-above-fmv.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Set the deemed sale price.** Take the larger of the building's value and the liability: $90,000 is more than $70,000, so use $90,000.\n2. **Subtract basis.** $90,000 - $50,000 = **$40,000** of gain.\n3. **Pass it through.** The gain goes to the shareholders and raises their stock basis before their own gain or loss on the stock is figured.\n\nThe slip is to use the building's value: $70,000 - $50,000 = $20,000. Value is the right starting point only when the liability is not larger.",
+          "followups": [
+            "How does this affect the shareholder's loss on stock?",
+            "Does it matter that the mortgage is nonrecourse?",
+            "What if the building's basis were $95,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.liability-above-fmv.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Owners of a property worth less than its mortgage usually think of it as a loss. For tax, closing the company can bring $40,000 of income and not a dollar of cash. At a 24% rate, say, that is $9,600 due from the shareholders personally.\n\nUsing the $70,000 value would report only half the gain. It pays to run this before voting to liquidate, because the owners may prefer to hold the property, negotiate with the lender, or set money aside for the tax.",
+          "followups": [
+            "How is the shareholder's stock gain or loss computed?",
+            "Would a sale to a third party change the gain?",
+            "Is part of the gain taxed as recapture?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.liability-above-fmv.card-plain": 1,
+        "tcp-s-corporations.liability-above-fmv.card-steps": 1,
+        "tcp-s-corporations.liability-above-fmv.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.liability-in-liquidation-shareholder",
+      "hash": "3873ab5d0253",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.liability-in-liquidation-shareholder.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine buying a $300,000 house with $200,000 down and taking over a $100,000 mortgage. You paid $200,000 today, but the house cost you $300,000, because you will pay the mortgage too.\n\nThe shareholder's position is the same. What they got for their stock is worth $200,000 after the debt, so that is what is measured against stock basis. But the building is theirs at its full $300,000 cost: $200,000 of value given up in stock and $100,000 of debt taken on.",
+          "followups": [
+            "What is the shareholder's gain if stock basis is $150,000?",
+            "What if the shareholder also received cash?",
+            "What if the mortgage exceeded the building's value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.liability-in-liquidation-shareholder.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Amount realized for the stock.** Value of the property less the debt that comes with it: $300,000 - $100,000 = **$200,000**. This is compared with the shareholder's adjusted stock basis to find the gain or loss.\n2. **Basis in the building.** Its full fair market value: **$300,000**. The mortgage is not subtracted, because the shareholder will be the one paying it.\n\nThe slip is to use the same number twice, either $200,000 or $300,000. The debt lowers what the stock brought in, not what the building cost. Check: $200,000 of net value + $100,000 of debt assumed = $300,000.",
+          "followups": [
+            "How does the corporation's gain affect stock basis?",
+            "How is depreciation figured on the building afterward?",
+            "Does paying down the mortgage change the basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.liability-in-liquidation-shareholder.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each mix-up costs $100,000 in one place. Using $300,000 as the amount realized taxes the shareholder on $100,000 they never received. Using $200,000 as the building's basis throws away $100,000 of cost, which would have been depreciated over the years or reduced the gain on a later sale. At a 20% rate, either is worth $20,000.\n\nThe second is harder to catch, because nothing goes wrong until the building is sold, perhaps decades later, by someone relying on the first depreciation schedule.",
+          "followups": [
+            "What if the building is worth less than the mortgage?",
+            "What records support the building's basis?",
+            "Would a nonliquidating distribution work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.liability-in-liquidation-shareholder.card-plain": 1,
+        "tcp-s-corporations.liability-in-liquidation-shareholder.card-steps": 1,
+        "tcp-s-corporations.liability-in-liquidation-shareholder.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.per-share-per-day",
+      "hash": "1d20292edce2",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.per-share-per-day.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company's income is treated as if it arrived in equal daily portions all year, $1,000 a day, no matter when it was really earned. Each day's portion goes to whoever owned the stock that day.\n\nOne day has two owners, the day of the sale, and the rule gives it to the seller. So the seller has days 1 through 100, and the buyer has everything from day 101 on, which is 265 days.",
+          "followups": [
+            "Can the parties use the actual results instead?",
+            "What if only part of the stock is sold?",
+            "Are capital gains and deductions prorated too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.per-share-per-day.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the daily amount.** $365,000 ÷ 365 = $1,000 a day.\n2. **Count the seller's days.** Days 1 through 100, including the day of the sale: 100 days.\n3. **Seller's share.** 100 × $1,000 = **$100,000**.\n4. **Buyer's share.** 365 - 100 = 265 days, and 265 × $1,000 = **$265,000**.\n\nCheck: $100,000 + $265,000 = $365,000. The slip is to give the sale date to the buyer, which shifts a day's income: $99,000 and $266,000. With less than all the stock, multiply each day's income by the percentage owned as well.",
+          "followups": [
+            "What if the seller had owned 40% of the stock?",
+            "How does the $100,000 affect the seller's gain?",
+            "What if the books were closed on day 100?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.per-share-per-day.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A seller can be taxed on profit made after they left. If the company earned $20,000 through day 100 and the rest later, the seller still reports $100,000. At a 32% rate, say, that is $25,600 more tax than on what the business had really earned by then.\n\nThe higher income raises the seller's basis and lowers the gain on the stock, so part of it comes back, though at the lower capital gain rate. That is why the purchase contract should say which method will be used, and whether the seller can take cash out to pay the tax.",
+          "followups": [
+            "Who has to agree to close the books?",
+            "How does a partnership allocate the year instead?",
+            "Does the buyer report anything for days before the sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.per-share-per-day.card-plain": 1,
+        "tcp-s-corporations.per-share-per-day.card-steps": 1,
+        "tcp-s-corporations.per-share-per-day.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.electing-to-close-the-books",
+      "hash": "15b1f753558e",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.electing-to-close-the-books.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally the year's income is smeared evenly over every day, and each owner takes the days they held the stock. The other choice is to stop the clock on the sale date, see what the company had really earned, and give the seller exactly that.\n\nIt takes a clean break, with the seller out entirely, and it takes agreement, because every dollar moved off the seller's return lands on the buyer's. The company has to go along too, since it must cut off its books in the middle of the year.",
+          "followups": [
+            "Who counts as an affected shareholder?",
+            "What if the seller keeps a few shares?",
+            "What if the election ends because of the sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.electing-to-close-the-books.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Supply, an S corporation, earns $365,000 for the year. Kai owns 40% and sells every share to Mira on day 146. Honey Supply had actually earned only $40,000 by then.\n\n- **Default, by days:** 40% × 146 × $1,000 = $58,400 to Kai.\n- **Books closed:** 40% × $40,000 = $16,000 to Kai, and the other $42,400 moves to Mira.\n\nThe election needs Honey Supply, Kai, and Mira to agree. Mira may ask for a lower price in return for the extra income. If Kai had kept even a few shares, this election would not be available.",
+          "followups": [
+            "How does the choice change Kai's gain on the stock?",
+            "What if Honey Supply had a loss before the sale?",
+            "Does the choice affect the other shareholders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.electing-to-close-the-books.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In a seasonal business the two methods can differ by tens of thousands of dollars of income. A seller who leaves in May, before the busy season, pays under the default for profits the buyer will earn. In a business that lost money early, the default also deprives the seller of losses that really were theirs.\n\nThe seller has leverage only before closing. Once the price is paid, the buyer has no reason to sign an election that raises their own tax. An adviser who raises it with the contract can get it written in, and one who raises it at tax time usually cannot.",
+          "followups": [
+            "How do partnerships handle a partner's sale midyear?",
+            "What happens when 50% of the stock is sold?",
+            "How does closing the books affect the buyer's basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.electing-to-close-the-books.card-plain": 1,
+        "tcp-s-corporations.electing-to-close-the-books.card-example": 1,
+        "tcp-s-corporations.electing-to-close-the-books.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.sellers-basis-on-sale",
+      "hash": "de8f4778e690",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.sellers-basis-on-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before measuring the seller's profit, bring their account up to date. They were taxed on $25,000 of income this year, so that part of the price is not new profit. They also took out $5,000, so that much of their stake is already gone.\n\nTheir updated stake is $60,000. They sold it for $100,000, so $40,000 is gain. Between the income on the K-1 and the gain on the sale, the seller is taxed once on everything the stock earned them this year.",
+          "followups": [
+            "What if the seller had a share of loss instead?",
+            "How is the seller's $25,000 share worked out?",
+            "What is the buyer's starting basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.sellers-basis-on-sale.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the seller's share of income for the days up to the sale.** $40,000 + $25,000 = $65,000.\n2. **Subtract distributions received before the sale.** $65,000 - $5,000 = $60,000.\n3. **Compute the gain.** $100,000 - $60,000 = **$40,000**.\n\nThe slip is to use the January 1 basis: $100,000 - $40,000 = $60,000. That adds a false $20,000, because the $25,000 is already on the seller's K-1 and the $5,000 already came out. The seller's total for the year is $25,000 of income + $40,000 of gain = $65,000.",
+          "followups": [
+            "What if the books had been closed at the sale?",
+            "Is the $40,000 all long-term capital gain?",
+            "What if the distribution came after the sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.sellers-basis-on-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip the update and the seller pays tax twice on the same money, once as income on the K-1 and again as gain. Here the gain would be $20,000 too high, or $3,000 at a 15% rate.\n\nIt is an easy step to miss, because the final K-1 arrives months after the closing. A seller who computed the gain from their own records at the time of the sale has to redo it once the K-1 comes. The sale also requires Form 7203 with the return, which shows the adjusted basis the gain is measured from.",
+          "followups": [
+            "Which form supports the seller's basis?",
+            "How does the buyer adjust basis after the purchase?",
+            "What happens to the seller's suspended losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.sellers-basis-on-sale.card-plain": 1,
+        "tcp-s-corporations.sellers-basis-on-sale.card-steps": 1,
+        "tcp-s-corporations.sellers-basis-on-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-s-corporations.when-to-attach-form-7203",
+      "hash": "607bad72ded2",
+      "answers": [
+        {
+          "id": "tcp-s-corporations.when-to-attach-form-7203.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Form 7203 is the shareholder showing their work. The K-1 says what the company allocated, but not whether the shareholder had enough basis to deduct a loss or take money out tax-free. The IRS asks for that proof only when basis changes the answer.\n\nAll four situations share this. A loss is allowed only up to basis, a distribution is tax-free only up to basis, a sale is measured against basis, and a loan repayment is taxed when debt basis has been reduced. In a year with only income, basis just goes up, and there is nothing to prove.",
+          "followups": [
+            "Does the corporation file any part of Form 7203?",
+            "Should basis be tracked in years without the form?",
+            "What do the form's three parts cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.when-to-attach-form-7203.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben owns 20% of Sun Bear Sporting, an S corporation, and starts with a $15,000 stock basis.\n\n- **Year 1:** Ben's share of income is $20,000, and there are no distributions, sales, or loan repayments. No Form 7203 is required. Basis rises to $35,000 all the same, so Ben should record it.\n- **Year 2:** Ben's share of income is $10,000, and Ben receives $5,000 in cash that is not a dividend. The distribution is well within basis and tax-free, but the form **is** required.\n\nThe Year 2 form opens with $35,000, a figure Ben has only if Year 1 was tracked.",
+          "followups": [
+            "What if Ben sold one share with no gain?",
+            "Would a guaranteed loan show up on the form?",
+            "What is Ben's basis at the end of Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-s-corporations.when-to-attach-form-7203.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A missing form invites a letter about exactly the items a shareholder wants to defend. If someone deducts a $30,000 loss with no basis schedule, the IRS can ask for one, and a shareholder who cannot rebuild ten years of K-1s may lose the deduction.\n\nThe burden is on the shareholder, not the company, and many do not realize it. A preparer who takes over a client with gaps in the history has to ask for every earlier schedule, because each year starts where the last one ended, and signing a return with a guessed basis puts the preparer at risk too.",
+          "followups": [
+            "How can missing basis history be rebuilt?",
+            "What errors does a reviewer look for on it?",
+            "How does the form handle more than one loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-s-corporations.when-to-attach-form-7203.card-plain": 1,
+        "tcp-s-corporations.when-to-attach-form-7203.card-example": 1,
+        "tcp-s-corporations.when-to-attach-form-7203.card-matters": 1
+      }
+    }
+  ]
+}

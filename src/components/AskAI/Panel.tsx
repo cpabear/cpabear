@@ -14,7 +14,6 @@ import { createPortal } from "react-dom";
 import clsx from "clsx";
 import { useLocation } from "@docusaurus/router";
 import { Drawer } from "@base-ui/react/drawer";
-import { Popover } from "@base-ui/react/popover";
 import {
   ArrowLeftToLine,
   ArrowRightToLine,
@@ -33,11 +32,12 @@ import {
   ThumbsDown,
   ThumbsUp,
   Undo2,
+  UserPlus,
   X,
 } from "lucide-react";
 import useBaseUrl from "@docusaurus/useBaseUrl";
+import InfoTip from "@site/src/components/InfoTip";
 import Answer from "./Answer";
-import InfoIcon from "./InfoIcon";
 import { holdReadingPlace } from "./keepPlace";
 import { band } from "./page";
 import { SHEET_FULL, SHEET_HALF, setHalfSheet, type SheetHeight } from "./sheet";
@@ -577,29 +577,9 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
  */
 function AboutAnswers(): React.JSX.Element {
   return (
-    <Popover.Root>
-      <Popover.Trigger
-        className={clsx(styles.iconButton, styles.info)}
-        aria-label={`About ${ASK_AI_NAME}'s answers`}
-        openOnHover
-        delay={150}
-      >
-        <InfoIcon />
-      </Popover.Trigger>
-      <Popover.Portal>
-        <Popover.Positioner
-          className={styles.infoPositioner}
-          side="bottom"
-          align="start"
-          sideOffset={6}
-          collisionPadding={12}
-        >
-          <Popover.Popup className={styles.infoPopup}>
-            Answers can be wrong. Check them against the chapter.
-          </Popover.Popup>
-        </Popover.Positioner>
-      </Popover.Portal>
-    </Popover.Root>
+    <InfoTip label={`About ${ASK_AI_NAME}'s answers`}>
+      Answers can be wrong. Check them against the chapter.
+    </InfoTip>
   );
 }
 
@@ -656,17 +636,20 @@ function presetsOf(question: QuestionAttachment | null): AnyPreset[] {
     case "simulation":
       return simulationPresets(hasResponses(question.id));
     case "flashcard":
-      return flashcardPresets(workOn(question.id).answerShown ?? false);
+      return flashcardPresets({
+        turned: workOn(question.id).answerShown ?? false,
+        calculation: question.calculation ?? false,
+      });
     default:
       return [];
   }
 }
 
 /** Whether only a live answer can answer a question's presets, as with a
- *  simulation's or a flashcard's, so a reader who is not signed in signs in to
- *  ask one. */
-function isLiveOnly(question: QuestionAttachment): boolean {
-  return question.kind !== "multiple-choice";
+ *  simulation's, or those of a flashcard with no saved answers, so a reader
+ *  who is not signed in signs in to ask one. */
+function isLiveOnly(state: AskState, question: QuestionAttachment): boolean {
+  return question.kind === "simulation" || state.unsaved.includes(question.id);
 }
 
 /** Whether some of a question's presets are not asked yet. */
@@ -793,7 +776,7 @@ function FollowUps({
           used={state.used}
           disabled={state.busy}
           caption={nameOf(target)}
-          signIn={guest && isLiveOnly(target)}
+          signIn={guest && isLiveOnly(state, target)}
         />
       </div>
     );
@@ -809,7 +792,7 @@ function FollowUps({
           question={target}
           used={state.used}
           disabled={state.busy}
-          signIn={guest && isLiveOnly(target)}
+          signIn={guest && isLiveOnly(state, target)}
         />
       </div>
     );
@@ -915,6 +898,9 @@ function Conversation({
   const presets =
     target && state.quotes.length === 0 ? presetsOf(target).slice(0, FIRST_PRESETS) : [];
 
+  // A card's come with its answer, once the reader turns it over.
+  const faceUp = target?.kind === "flashcard" && !workOn(target.id).answerShown;
+
   // The view stays at the end until the reader scrolls up, and returns to it
   // when they scroll back down. Only scrolling up lets go: by the time a
   // scroll event arrives, more of the conversation may have appeared below,
@@ -978,7 +964,12 @@ function Conversation({
         {count === 0 ? (
           <div className={styles.intro}>
             <p className={styles.lead}>
-              {!guest && screen ? (
+              {faceUp ? (
+                <>
+                  Turn the card over for questions to ask about it
+                  {guest ? "." : ", or type your own."}
+                </>
+              ) : !guest && screen ? (
                 <>
                   Ask about the {screen === "exam" ? "question" : "card"} on your
                   screen, or anything else in the book.
@@ -989,12 +980,12 @@ function Conversation({
                   your screen, practice questions included, so you can ask about
                   "this table" or "question 3".
                 </>
-              ) : screen === "flashcards" ? (
+              ) : target?.kind === "flashcard" && isLiveOnly(state, target) ? (
                 <>
-                  {ASK_AI_NAME} can give you a hint for a card, explain its
-                  answer, and show you an example.
+                  {ASK_AI_NAME} can explain a card in plain English, work through
+                  an example, and tell you why it matters.
                 </>
-              ) : target && isLiveOnly(target) ? (
+              ) : target && isLiveOnly(state, target) ? (
                 <>
                   {ASK_AI_NAME} can help you get started on a simulation, check
                   your responses, and explain its answers.
@@ -1015,7 +1006,7 @@ function Conversation({
                 question={target}
                 disabled={state.busy}
                 caption={nameOf(target)}
-                signIn={guest && isLiveOnly(target)}
+                signIn={guest && isLiveOnly(state, target)}
               />
             ) : null}
             <div className={styles.introArt} aria-hidden="true">
@@ -1471,11 +1462,13 @@ function GuestBar({ state }: { state: AskState }): React.JSX.Element {
         Sign in to ask your own questions. It is free, for up to{" "}
         {state.status?.limit ?? 0} a day.
       </p>
-      <div className={styles.guestButtons}>
-        <button type="button" className={styles.signInButton} onClick={() => goToSignIn("sign-in")}>
+      <div className={styles.guestLinks}>
+        <button type="button" onClick={() => goToSignIn("sign-in")}>
+          <LogIn aria-hidden />
           Sign in
         </button>
-        <button type="button" className={styles.providerButton} onClick={() => goToSignIn("sign-up")}>
+        <button type="button" onClick={() => goToSignIn("sign-up")}>
+          <UserPlus aria-hidden />
           Create an account
         </button>
       </div>

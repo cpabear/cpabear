@@ -6,7 +6,7 @@ chapter: aud-information-technology-controls
 title: IT environment
 section: the-it-environment
 
-An entity's IT environment has three parts, together with the personnel who manage them. What are they?
+IT environment: three parts
 
 ???
 
@@ -18,7 +18,7 @@ An entity's IT environment has three parts, together with the personnel who mana
 title: Applications relevant to the audit
 section: the-it-environment
 
-Give two reasons an auditor would identify an IT application as relevant to the audit.
+IT application relevant to the audit: two common reasons
 
 ???
 
@@ -31,18 +31,18 @@ For those applications, the auditor identifies the risks arising from the use of
 title: Packaged vs. custom software
 section: the-it-environment
 
-Koala Co. uses a packaged application whose source code it cannot change. Panda Industries' own programmers maintain its billing system. Where does the auditor's work on IT controls focus in each case?
+Packaged vs. custom software: which IT controls the auditor focuses on
 
 ???
 
-- **Koala (packaged):** access, and how the entity configures the software. The risk of unauthorized program changes is low.
-- **Panda (custom):** program change controls need more attention, because its own programmers can change the code.
+- **Packaged** (source code cannot be changed): access, and how the entity configures the software. The risk of unauthorized program changes is low.
+- **Custom:** program change controls need more attention, because the entity's own programmers can change the code.
 
 ## cloud-models
 title: Three cloud service models
 section: cloud-computing-arrangements
 
-In IaaS, PaaS, and SaaS arrangements, what does the cloud provider manage?
+IaaS vs. PaaS vs. SaaS
 
 ???
 
@@ -54,7 +54,7 @@ In IaaS, PaaS, and SaaS arrangements, what does the cloud provider manage?
 title: What a SaaS customer still manages
 section: cloud-computing-arrangements
 
-Kodiak Inc. moves its accounting to a SaaS application. What three things does Kodiak still manage itself?
+SaaS customer: three things it still manages
 
 ???
 
@@ -68,7 +68,7 @@ Moving to the cloud never shifts all general IT controls to the provider. For th
 title: General IT vs. application controls
 section: general-it-controls-and-application-controls
 
-Classify each as a general IT control or an application control: approval of every program change, rejection of an invoice with no customer number, and removal of a departed employee's access.
+ITGC or application control? Change approval, invoice edit check, access removal
 
 ???
 
@@ -82,7 +82,7 @@ General IT controls apply across many applications. An application control works
 title: Dependence on general IT controls
 section: general-it-controls-and-application-controls
 
-Grizzly Inc.'s system automatically blocks orders over a customer's credit limit, and the control is well designed. Program change controls are ineffective. Can the auditor rely on the block?
+Program change controls fail: rely on an automated control?
 
 ???
 
@@ -90,11 +90,23 @@ Grizzly Inc.'s system automatically blocks orders over a customer's credit limit
 
 An automated control can be trusted only if nobody could have changed the program that runs it or bypassed it through unauthorized access.
 
+## sort-itgc-processes
+title: Sorting general IT controls
+section: general-it-controls
+
+ITGC process: leaver's login disabled, change tested, nightly backup
+
+???
+
+- Disabling the login: **managing access**
+- Testing the change: **managing program and other changes**
+- Running the backup: **managing IT operations**
+
 ## access-principles
 title: Principles of access management
 section: managing-access
 
-What five principles does effective access management rest on?
+Access management: five principles
 
 ???
 
@@ -104,11 +116,22 @@ What five principles does effective access management rest on?
 4. Prompt **removal** when employees leave or change jobs
 5. **Periodic reviews** in which managers confirm that access is still appropriate
 
+## incompatible-access
+title: Incompatible system access
+section: managing-access
+
+Incompatible system access: vendor files, program changes
+
+???
+
+- Whoever can **create vendors** should not be able to **approve payments**.
+- Whoever **writes a program change** should not **move it into production**.
+
 ## privileged-access-risk
 title: Privileged access
 section: privileged-access
 
-Why is privileged access, such as a database administrator's, the most dangerous access an entity grants?
+Danger of privileged access
 
 ???
 
@@ -116,11 +139,24 @@ A privileged user can **go around application controls entirely**: change a vend
 
 It cannot simply be taken away, so controls limit it and watch it.
 
+## privileged-access-controls
+title: Controls over privileged access
+section: privileged-access
+
+Privileged access: four controls
+
+???
+
+1. **Few accounts**, each assigned to a named person rather than shared
+2. Ordinary accounts for **ordinary work**
+3. Elevated access **approved, then removed** after the task
+4. Activity **logged**, with the log reviewed by someone independent
+
 ## privileged-activity-review
 title: Reviewing administrator activity
 section: privileged-access
 
-At Bear Co., a system administrator reviews the log of the administrator's own activity each week. What is wrong, and what would a sound control look like?
+Administrator reviews own activity log: what is wrong?
 
 ???
 
@@ -132,7 +168,7 @@ The log should be **protected from the administrators** and reviewed by **someon
 title: Program change controls
 section: managing-program-and-other-changes
 
-What are the key elements of controls over program changes?
+Program change controls: key elements
 
 ???
 
@@ -146,27 +182,19 @@ What are the key elements of controls over program changes?
 title: Emergency program changes
 section: emergency-changes
 
-A programmer fixes a failed payment program overnight without the usual testing and approvals. What must happen afterward?
+Emergency program fix, untested: what must follow
 
 ???
 
-The programmer's temporary production access is disabled as soon as the fix is in place. Then the change promptly goes **back through the normal controls**: it is tested, and the IT manager and the business owner review and approve it after the fact.
+Temporary production access is **disabled** once the fix is in place. Then the change promptly goes **back through the normal controls**: testing, and approval by IT and the business owner after the fact.
 
-## emergency-change-count
-title: Rising number of emergency changes
-section: emergency-changes
-
-Management sees the number of emergency changes rising each quarter. What does that suggest?
-
-???
-
-People may be using the emergency path **to avoid the normal change process**.
+A rising count of emergency changes suggests people are avoiding the normal process.
 
 ## parallel-run
 title: Parallel run
 section: data-conversion
 
-In a change of systems, what is a parallel run?
+Parallel run
 
 ???
 
@@ -176,7 +204,7 @@ Running the **old and new systems side by side** for a period and **comparing th
 title: Relying on controls after a conversion
 section: data-conversion
 
-Polar Inc. replaced its receivables system on May 1. The auditor wants to rely on controls for the whole year. What three kinds of evidence are needed?
+System replaced May 1, full-year control reliance: three kinds of evidence
 
 ???
 
@@ -190,7 +218,7 @@ Evidence about one system says nothing about the other.
 title: IT operations controls
 section: managing-it-operations
 
-What four kinds of controls keep IT operations running as intended day to day?
+IT operations: four kinds of controls
 
 ???
 
@@ -203,7 +231,7 @@ What four kinds of controls keep IT operations running as intended day to day?
 title: Naming the input check
 section: application-controls
 
-Name the input check: a payroll system rejects 95 hours in one week, a sales system rejects a customer number not on file, and a purchasing system rejects an order with no delivery date.
+Input check? 95 hours in a week, customer number not on file, no delivery date
 
 ???
 
@@ -215,7 +243,7 @@ Name the input check: a payroll system rejects 95 hours in one week, a sales sys
 title: Swapped digits in a customer number
 section: application-controls
 
-A clerk swaps two digits in a customer number, and the result is another customer's valid number. Which input control catches the error?
+Input control for swapped digits that form a valid number
 
 ???
 
@@ -227,7 +255,7 @@ A **validity check** misses the error, because the wrong number is on the approv
 title: Input, processing, or output control
 section: application-controls
 
-Classify each as an input, processing, or output control: restricting who receives the payroll report, run-to-run totals, and comparing batch totals before and after entry.
+Input, processing, or output? Report access, run-to-run totals, batch totals
 
 ???
 
@@ -237,11 +265,43 @@ Classify each as an input, processing, or output control: restricting who receiv
 
 Sequence checks that flag missing or duplicate document numbers are processing controls too.
 
+## batch-totals
+title: Batch totals
+section: application-controls
+
+Batch totals: what is compared, and when
+
+???
+
+**Record counts, dollar totals, or hash totals** of a batch, **before and after entry**. A difference shows that items were lost, added, or keyed wrong.
+
+## sequence-check
+title: Sequence check
+section: application-controls
+
+Sequence check: errors it flags
+
+???
+
+**Missing or duplicate document numbers**, such as an invoice that was never processed or was processed twice.
+
+## output-controls
+title: Output controls
+section: application-controls
+
+Output controls: three examples
+
+???
+
+1. **Reconciling** output totals to input totals
+2. **Restricting distribution** of sensitive reports
+3. Management's review of **exception reports**
+
 ## automated-vs-manual
 title: Automated vs. manual controls
 section: automated-and-manual-controls
 
-Which kind of control, automated or manual, is better for a large volume of similar transactions, and which for unusual or complex items?
+Automated or manual control? High volume; unusual or complex items
 
 ???
 
@@ -254,7 +314,7 @@ Manual controls are subject to error and fatigue and become less reliable as vol
 title: Testing an automated control once
 section: automated-and-manual-controls
 
-When can an auditor test an automated control once and rely on it for the whole period?
+One test of an automated control for the whole period: when?
 
 ???
 
@@ -266,7 +326,7 @@ If those controls are weak, the auditor must test the automated control more ext
 title: End-user computing
 section: spreadsheets-and-other-end-user-computing
 
-Why does a reserve calculated in an accountant's spreadsheet usually carry more risk than one calculated in the ERP system?
+Why a spreadsheet is riskier than the ERP system
 
 ???
 
@@ -278,7 +338,7 @@ Formulas change without review, anyone may be able to edit the file, several ver
 title: Risks of AI tools
 section: artificial-intelligence-and-other-emerging-technologies
 
-What four features make the risks of an AI tool used in financial reporting different from those of an ordinary program?
+AI in financial reporting: four distinct risk features
 
 ???
 
@@ -291,7 +351,7 @@ What four features make the risks of an AI tool used in financial reporting diff
 title: Controls over an AI tool
 section: artificial-intelligence-and-other-emerging-technologies
 
-An entity uses an AI tool to code vendor invoices to accounts. What controls should it have over the tool?
+AI tool that codes invoices: four controls
 
 ???
 
@@ -304,7 +364,7 @@ An entity uses an AI tool to code vendor invoices to accounts. What controls sho
 title: Ransomware during the year
 section: cybersecurity
 
-Ransomware locks Honey Entertainment's billing system for ten days. Which assertion about the period's billings most needs testing, and what else does the auditor evaluate?
+Ransomware locks billing system: assertion most at risk
 
 ???
 
@@ -312,11 +372,24 @@ Ransomware locks Honey Entertainment's billing system for ten days. Which assert
 
 The auditor also asks how transactions were recorded during the outage and how data was restored, and evaluates the accounting for and disclosure of costs, customer claims, and insurance recoveries.
 
+## cybersecurity-considerations
+title: Considering cybersecurity in an audit
+section: cybersecurity
+
+Cybersecurity: four things the auditor considers
+
+???
+
+1. Has the entity **assessed** its cyber risks?
+2. How do **access and network controls** protect financial systems?
+3. Did any significant **incidents** occur during the period?
+4. How were they **reflected in the statements**?
+
 ## pervasive-itgc-weakness
 title: Reach of a general IT control weakness
 section: how-it-controls-affect-the-audit
 
-Program change controls over an ERP system are ineffective. Which of the system's automated controls and reports are in question?
+Weak ERP change controls: which automated controls in doubt?
 
 ???
 
@@ -324,11 +397,22 @@ Program change controls over an ERP system are ineffective. Which of the system'
 
 The auditor generally moves toward a substantive approach for the affected applications.
 
+## itgc-effect-on-approach
+title: IT controls and the audit approach
+section: how-it-controls-affect-the-audit
+
+Audit approach: effective vs. ineffective general IT controls
+
+???
+
+- **Effective:** a **combined approach** is possible. Test and rely on automated controls, and reduce substantive work.
+- **Ineffective:** a more **substantive approach**, or testing the data itself. The auditor cannot simply rely on automated controls or system reports.
+
 ## substantive-not-enough
 title: Limit of a substantive approach
 section: how-it-controls-affect-the-audit
 
-When must an auditor test the controls over electronic processing, rather than fall back on a fully substantive approach?
+When must controls over electronic processing be tested?
 
 ???
 

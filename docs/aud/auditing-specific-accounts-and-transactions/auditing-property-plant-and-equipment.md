@@ -1,5 +1,6 @@
 ---
 uid: aud-auditing-property-plant-and-equipment
+description: "Auditing PP&E: the rollforward, vouching additions, disposals, depreciation, and repairs expense. Free AUD chapter with practice questions."
 ---
 
 # Auditing Property, Plant, and Equipment

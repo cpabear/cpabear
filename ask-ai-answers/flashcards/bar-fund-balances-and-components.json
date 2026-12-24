@@ -1,0 +1,428 @@
+{
+  "chapter": "bar-fund-balances-and-components",
+  "cards": [
+    {
+      "question": "bar-fund-balances-and-components.five-classifications",
+      "hash": "9a831c145b29",
+      "answers": [
+        {
+          "id": "bar-fund-balances-and-components.five-classifications.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Knowing that a city's General Fund holds $4,000,000 does not tell you how much of it the city could spend tomorrow. These five labels do.\n\nFirst ask whether the resource can be spent at all. Boxes of supplies cannot, so they are nonspendable. For the rest, ask who tied it down and how tightly. An outsider or the law is the tightest knot. Next comes the council by formal vote, then a plan that an official has made. Last is money that nobody has tied to anything.\n\nMoving down the list, the government needs less and less permission to change its mind.",
+          "followups": [
+            "Which funds use all five classifications?",
+            "How do these differ from the components of net position?",
+            "Where does a rainy day amount go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.five-classifications.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub City's General Fund has $2,000,000 of fund balance.\n\n| What it is | Classification | Amount |\n|---|---|---:|\n| Supplies on the shelf | Nonspendable | $40,000 |\n| Unspent federal grant for shelters | Restricted | $260,000 |\n| Set aside by ordinance for a pool | Committed | $500,000 |\n| Earmarked by the finance director for software | Assigned | $100,000 |\n| Everything else | Unassigned | $1,100,000 |\n\nIf a storm hits, the unassigned $1,100,000 is ready at once. The finance director can release the $100,000, and the council can vote to release the $500,000. The grant cannot be touched, whatever the emergency.",
+          "followups": [
+            "How is the unassigned amount computed?",
+            "What gives the finance director authority to assign?",
+            "Would these labels appear in the government-wide statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.five-classifications.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Union negotiators, council members, and lenders all look at fund balance and ask the same thing: how much is really available? A single total invites everyone to answer in their own favor.\n\nSuppose a city shows $4,000,000 and $3,500,000 of it is grant money. A council that promises raises on the strength of the total will find that it cannot legally pay for them. The opposite happens when a city describes ordinary savings as if they were locked away, and residents pay higher taxes while spendable money sits idle. Sorting by constraint puts both claims to the test.",
+          "followups": [
+            "Which classification is positive only in the General Fund?",
+            "How does a government change a classification?",
+            "Can fund balance be spendable but restricted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fund-balances-and-components.five-classifications.card-plain": 1,
+        "bar-fund-balances-and-components.five-classifications.card-example": 1,
+        "bar-fund-balances-and-components.five-classifications.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fund-balances-and-components.nonspendable-amounts",
+      "hash": "83de6e8cabf7",
+      "answers": [
+        {
+          "id": "bar-fund-balances-and-components.nonspendable-amounts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some of what a fund owns simply cannot be handed to a cashier. A storeroom full of road salt has value, but you cannot pay a salary with it. Insurance paid through next spring is worth something too, but the cash is gone.\n\nOther money could be spent, except that somebody said \"never touch this part\". A gift whose principal must last forever is the usual case.\n\nBoth are set apart so that nobody mistakes them for available money. The label can change with time: once the salt is on the roads or the insurance period has passed, that part of the balance is gone.",
+          "followups": [
+            "What about long-term loans receivable?",
+            "Are the earnings of a permanent fund nonspendable?",
+            "What is the entry for year-end inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.nonspendable-amounts.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak City has two funds with nonspendable balances.\n\n- The **General Fund** has $45,000 of supplies on hand and $20,000 of prepaid insurance. Neither is in spendable form, so $45,000 + $20,000 = $65,000 is nonspendable.\n- The **Library Endowment Fund**, a permanent fund, holds a donor's $500,000 gift that must be kept intact and $30,000 of earnings that may be spent on books. The $500,000 is nonspendable. The $30,000 is restricted, because the donor's terms allow it to be spent, but only on books.\n\nThe gift is in cash and investments, yet it is still nonspendable. Its form is not the reason. The duty to keep it is.",
+          "followups": [
+            "What if the supplies are used up next year?",
+            "How is the $500,000 shown in the government-wide statements?",
+            "What if a loan's repayments are restricted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.nonspendable-amounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A General Fund can look healthy with very little cash. If $400,000 of a $500,000 balance is road salt, fuel, and prepaid insurance, only $100,000 can meet a payroll. Lumped together, the figure would tell the council that it has five times what it can use.\n\nFor a permanent fund, the label guards a promise. Report a donor's principal as spendable, and a later council may use it to close a budget gap. That breaks the terms of the gift, invites a lawsuit, and ends the income that was supposed to buy books for good.",
+          "followups": [
+            "Which classification do I pull out first?",
+            "Is property held for resale nonspendable?",
+            "Can a debt service fund have nonspendable amounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fund-balances-and-components.nonspendable-amounts.card-plain": 1,
+        "bar-fund-balances-and-components.nonspendable-amounts.card-example": 1,
+        "bar-fund-balances-and-components.nonspendable-amounts.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fund-balances-and-components.restricted-sources",
+      "hash": "f4f7bd60f75d",
+      "answers": [
+        {
+          "id": "bar-fund-balances-and-components.restricted-sources.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Restricted money comes with strings that the government cannot cut by itself. Ask who is holding the other end. It may be a lender who required a reserve, a state agency that gave a grant for buses only, or a donor who gave for a playground.\n\nThe government can also tie its own hands, but only in a serious way. If the law that creates a tax also says what the tax must be used for, and outsiders could go to court to enforce it, the money is restricted too.\n\nAn ordinary vote to save money for something is not enough, since the next vote could undo it.",
+          "followups": [
+            "How is enabling legislation different from a commitment?",
+            "Is restricted money always spent first?",
+            "Can restricted amounts sit in the General Fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.restricted-sources.card-example.v1",
+          "preset": "card-example",
+          "text": "Three amounts in Grizzly County's governmental funds:\n\n1. **$300,000** of a hotel tax. The county ordinance that created the tax also requires its use for tourism, and citizens could enforce that in court. Restricted, by enabling legislation.\n2. **$200,000** in a reserve that the bond agreement requires. Restricted, by creditors.\n3. **$150,000** of general property tax that the county board set aside for tourism by ordinance. The board can repeal it, so it is **committed**, not restricted.\n\nThe first and third both began with a county ordinance and both help tourism. The difference is that the first came with a revenue whose use the law dictates.",
+          "followups": [
+            "What if the $150,000 were only the finance director's plan?",
+            "What happens if the county spends the hotel tax elsewhere?",
+            "Which fund would report the hotel tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.restricted-sources.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Spend restricted money on the wrong thing and someone outside the government can act. A grantor can demand its money back. Bondholders can declare a covenant broken. The repayment then comes out of the General Fund, which means police and parks pay for the mistake.\n\nLabeling also works as a promise kept in public. A donor or a state agency can open the report and see that its money is still set aside. If the county called that money unassigned, the council would have every reason to believe that it was free to spend, and might learn otherwise only after it was gone.",
+          "followups": [
+            "What happens when a restriction is met?",
+            "Does restricted fund balance equal restricted net position?",
+            "Can a government's own board create a restriction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fund-balances-and-components.restricted-sources.card-plain": 1,
+        "bar-fund-balances-and-components.restricted-sources.card-example": 1,
+        "bar-fund-balances-and-components.restricted-sources.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fund-balances-and-components.committed-requirements",
+      "hash": "ea1bd9745ecd",
+      "answers": [
+        {
+          "id": "bar-fund-balances-and-components.committed-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A commitment is the strongest promise a government can make to itself. The top body, such as the city council, takes an official vote to set money aside for something. To take it back, the same body has to go through the same kind of vote, in public.\n\nThat makes it firmer than a plan by the finance office and weaker than a grantor's condition, because the council still holds the key.\n\nThe timing matters because the balance sheet is a picture of year-end. A vote in the following month did not bind anything on that date. The exact dollar figure can be worked out later, as long as the decision was made in time.",
+          "followups": [
+            "What if the mayor alone sets money aside?",
+            "How can the amount be determined after year-end?",
+            "How does a council remove a commitment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.committed-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda City's fiscal year ends June 30. On June 20, the council passes an ordinance committing whatever this year's sales tax brings in above budget to a new bridge. The amount, $420,000, is worked out in August.\n\nIt is **committed** at June 30: the highest body acted formally before year-end, and the amount could follow.\n\nA second ordinance, passed July 8, sets aside $100,000 for sidewalks. The action came too late, so that $100,000 is not committed at June 30. Unless someone with authority had already expressed the intent to use it that way, it stays in unassigned.\n\n```journal\nDr. Fund Balance (Unassigned)[e] 420,000\nCr. Fund Balance (Committed)[e] 420,000\n```",
+          "followups": [
+            "What if the city manager had approved the bridge money?",
+            "How is the $420,000 shown government-wide?",
+            "What entry reverses the commitment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.committed-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The test keeps \"committed\" from becoming a word anyone can use. If a department head's memo could commit money, a city could make its free balance look small whenever a union or a taxpayers' group asked about it. The need for a public vote means that there is a record, and people who can be held to it.\n\nThe year-end cutoff blocks the other trick. Without it, a council that disliked the look of its June 30 balance could pass ordinances in August, after seeing the numbers, and present a reserve that did not exist when the year closed.",
+          "followups": [
+            "What must the notes say about commitments?",
+            "Can a rainy day fund be committed?",
+            "Is committed money spent before assigned money?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fund-balances-and-components.committed-requirements.card-plain": 1,
+        "bar-fund-balances-and-components.committed-requirements.card-example": 1,
+        "bar-fund-balances-and-components.committed-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fund-balances-and-components.assigned-intent",
+      "hash": "a9394065d0af",
+      "answers": [
+        {
+          "id": "bar-fund-balances-and-components.assigned-intent.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Assigned money is money with a plan. Someone with the authority to say so has decided what it is for, but nobody has passed a law about it, and the plan can change with a memo.\n\nIt is like putting cash in an envelope marked \"vacation\". You mean it, but no one will stop you if the car breaks down.\n\nThe one condition is who does the marking. It has to be the governing body or someone it has authorized, such as the finance director. A department that simply hopes to use the money next year has not assigned anything.",
+          "followups": [
+            "Are encumbrances reported as assigned?",
+            "What if next year's budget uses existing fund balance?",
+            "Why do other governmental funds use assigned as the residual?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.assigned-intent.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala County's board has given its finance director written authority to assign General Fund money. Before year-end:\n\n- The finance director earmarks **$120,000** for new accounting software. This is **assigned**: the intent is specific, and the director has the authority.\n- The parks manager tells staff that **$60,000** should go to new benches. No one gave the manager that authority, so the $60,000 stays **unassigned**.\n\n```journal\nDr. Fund Balance (Unassigned)[e] 120,000\nCr. Fund Balance (Assigned)[e] 120,000\n```\n\nIf the board itself later passes a resolution setting aside the software money, the $120,000 becomes committed.",
+          "followups": [
+            "Can the finance director undo the assignment alone?",
+            "Can assignments make unassigned negative?",
+            "What if the software were already ordered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.assigned-intent.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This category gives honest shape to money that is neither free nor locked. A county that plans to use $2,000,000 of savings to balance next year's budget should not show it as available to everyone, because it is about to be spent.\n\nIt is also the easiest label to stretch. Assigning takes no vote, so an official could make most of the fund balance look spoken for while bargaining over wages. That is why the authority must come from the governing body, and why the notes have to name who may assign and under what policy. A reader can then judge how firm the plans are.",
+          "followups": [
+            "What do the notes disclose about assigned amounts?",
+            "Is a rainy day amount assigned?",
+            "Where do assigned amounts go in net position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fund-balances-and-components.assigned-intent.card-plain": 1,
+        "bar-fund-balances-and-components.assigned-intent.card-example": 1,
+        "bar-fund-balances-and-components.assigned-intent.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fund-balances-and-components.unassigned-by-fund",
+      "hash": "91971885f1fd",
+      "answers": [
+        {
+          "id": "bar-fund-balances-and-components.unassigned-by-fund.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The General Fund is where money lives when it has no particular home. So whatever is left after the other labels is simply unassigned, meaning free for any purpose.\n\nEvery other governmental fund was opened for a reason, such as roads or a new school. Money sitting in the road fund is meant for roads just by being there, so its leftovers are assigned to roads. Calling them \"free for anything\" would contradict the fund's existence.\n\nA negative number is different. If the road fund spent more than it had for roads, no plan can be attached to money that is not there, and the shortfall is shown as unassigned.",
+          "followups": [
+            "Can the General Fund's unassigned balance be negative?",
+            "What is left in a capital projects fund at year-end?",
+            "Which revenue must support a special revenue fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.unassigned-by-fund.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City has two special revenue funds at year-end.\n\n- **Street Fund:** total fund balance of $350,000, with $300,000 restricted by state law. The remaining $50,000 is investment income with no other constraint. It is **assigned** to streets, not unassigned.\n- **Festival Fund:** total fund balance of -$20,000. Its costs exceeded everything restricted, committed, and assigned to festivals, so it reports **unassigned of -$20,000**.\n\nIf the General Fund had the same extra $50,000 with no constraint, it would be unassigned. The dollars are alike. What differs is the fund they are in.",
+          "followups": [
+            "How would the Festival Fund's deficit be covered?",
+            "What revenue does a special revenue fund need?",
+            "What if the Street Fund held supplies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.unassigned-by-fund.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A positive unassigned figure tells readers \"this can go to anything\". If a street fund or a school construction fund could claim it, a city's free resources would seem to be scattered across a dozen funds, and a council might count on road money to pay for police.\n\nA negative figure does a different job. It shows that a fund spent money it did not have, and that some other fund, usually the General Fund, will have to make up the difference. Hide the shortfall under \"assigned\", and the overspending is easy to miss until the lending fund runs short too.",
+          "followups": [
+            "Can a fund assign more than it has?",
+            "Does a minimum fund balance policy change unassigned?",
+            "How do proprietary funds show what is left?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fund-balances-and-components.unassigned-by-fund.card-plain": 1,
+        "bar-fund-balances-and-components.unassigned-by-fund.card-example": 1,
+        "bar-fund-balances-and-components.unassigned-by-fund.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fund-balances-and-components.spending-order-computation",
+      "hash": "307bb62d063b",
+      "answers": [
+        {
+          "id": "bar-fund-balances-and-components.spending-order-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three jars could pay this bill, and the question is which to open first. The city's policy says to start with the jar that has outside strings, because that money is good for little else. Then GASB's default takes over: the council's jar, then the finance director's.\n\nSo the city empties the first jar, empties the second, and takes what is still needed from the third. The logic is the same at each step. Use the least flexible money first and keep the most flexible for surprises.",
+          "followups": [
+            "What if the city's policy were unrestricted first?",
+            "What if the bill did not qualify for the grant?",
+            "Does the government have to disclose its policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.spending-order-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Use the restricted money first,** as the policy says. All $30,000 goes, and $100,000 - $30,000 = $70,000 is still to be paid.\n2. **Move to committed,** the first of the unrestricted amounts under the default order. All $50,000 goes, and $70,000 - $50,000 = $20,000 remains.\n3. **Take the rest from assigned:** $20,000 of the $60,000, which leaves $60,000 - $20,000 = $40,000.\n4. **Check:** $30,000 + $50,000 + $20,000 = **$100,000**.\n\nOne slip is to run the default order backward and use assigned before committed. Another is to split the $100,000 among the three in proportion to their balances, which GASB 54's default never does.",
+          "followups": [
+            "What if the city spent only $25,000?",
+            "Can a government choose a different order?",
+            "What is left in each classification afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.spending-order-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The order decides what is left at year-end, and that is what readers see. Here $40,000 stays assigned, money the city can redirect easily. Had the city spent its assigned money first, more of what remained would be locked in by a grantor or an ordinance, and the city would look and be less flexible.\n\nIt also protects grants. Many must be used within a certain time, so a city that pays from its own savings while a grant sits unused may have to give the grant back. And without a stated order, two cities with identical spending could report quite different balances for no reason a reader could see.",
+          "followups": [
+            "Does the same policy question arise for net position?",
+            "Where is the spending policy disclosed?",
+            "When is unassigned money used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fund-balances-and-components.spending-order-computation.card-plain": 1,
+        "bar-fund-balances-and-components.spending-order-computation.card-steps": 1,
+        "bar-fund-balances-and-components.spending-order-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fund-balances-and-components.year-end-reclassification",
+      "hash": "dd56ed8ace77",
+      "answers": [
+        {
+          "id": "bar-fund-balances-and-components.year-end-reclassification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nothing was bought, sold, or earned here. The money is only being relabeled so that the labels match the facts on the last day of the year.\n\nThe city spent $80,000 of what the council had set aside, so $80,000 of the \"council's promise\" label is no longer needed. It also has $15,000 more in supplies, which cannot be spent, so that label must grow. During the year all the activity ran through unassigned, so unassigned takes the other side of both changes.\n\nIn equals out, which is why the total is untouched.",
+          "followups": [
+            "Why is the year's activity closed to unassigned?",
+            "What if supplies had fallen instead?",
+            "Does this entry affect revenues or expenditures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.year-end-reclassification.card-steps.v1",
+          "preset": "card-steps",
+          "text": "Fund balance accounts carry credit balances, so an increase is a credit and a decrease is a debit.\n\n1. **Lower committed** by the $80,000 that was spent: debit $80,000.\n2. **Raise nonspendable** by the $15,000 growth in supplies: credit $15,000.\n3. **Send the difference to unassigned:** $80,000 - $15,000 = $65,000, a credit.\n\n```journal\nDr. Fund Balance (Committed)[e] 80,000\nCr. Fund Balance (Nonspendable)[e] 15,000\nCr. Fund Balance (Unassigned)[e] 65,000\n```\n\nThe slip to avoid is posting the ending balances instead of the changes. Each account already holds last year's amount, so the entry moves only the difference.",
+          "followups": [
+            "Why does unassigned rise after the city spent money?",
+            "How do I find the required ending balances?",
+            "What would the entry be if committed had to rise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.year-end-reclassification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip the entry, and the balance sheet says that the council still has $80,000 set aside for a project it has already paid for. A council member may announce it as money in hand, and a contractor may be told it is there.\n\nUnassigned would be wrong too. The spending was closed against it, so it looks $65,000 smaller than it is, and the city may cut a service it could afford. Total fund balance is right all along, which is what makes the mistake easy to miss: the statement balances, and only the labels mislead.",
+          "followups": [
+            "Which other events call for a reclassification?",
+            "Who can approve a change to committed amounts?",
+            "Do encumbrances need an entry like this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fund-balances-and-components.year-end-reclassification.card-plain": 1,
+        "bar-fund-balances-and-components.year-end-reclassification.card-steps": 1,
+        "bar-fund-balances-and-components.year-end-reclassification.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fund-balances-and-components.classifying-a-general-fund",
+      "hash": "c91c53fb6f40",
+      "answers": [
+        {
+          "id": "bar-fund-balances-and-components.classifying-a-general-fund.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Unassigned is never measured directly. You find it by taking away everything that has a claim on it and seeing what is left.\n\nOf the $1,000,000, some is supplies on shelves, some belongs to a state program, some was set aside by the council's vote, and some is earmarked by an official. Those claims use up $550,000. The other $450,000 has no strings, so the city could spend it on whatever comes up.\n\nThat makes it the closest thing in the report to the city's own savings account.",
+          "followups": [
+            "What if an informal rainy day amount were listed?",
+            "Could the $450,000 already be budgeted for next year?",
+            "What if the claims came to more than $1,000,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.classifying-a-general-fund.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Nonspendable:** the $30,000 of inventory is not in spendable form. $1,000,000 - $30,000 = $970,000.\n2. **Restricted:** the state controls the $150,000 grant. $970,000 - $150,000 = $820,000.\n3. **Committed:** the $300,000 was set by ordinance. $820,000 - $300,000 = $520,000.\n4. **Assigned:** $520,000 - $70,000 = **$450,000 unassigned**.\n\nThe usual slip is to leave the inventory in, which gives $480,000, because supplies feel like something the city can use. They can be used, but they cannot be spent, so they come out first.",
+          "followups": [
+            "What if the grant were for next year only?",
+            "How would a special revenue fund report its residual?",
+            "What is unrestricted net position for these amounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fund-balances-and-components.classifying-a-general-fund.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Of everything in the governmental funds, this is the figure that rating agencies and council members reach for first, since it shows how long the city could carry on after a shock such as a plant closing or a flood.\n\nEach misplaced item moves it dollar for dollar. Forget the state grant, and the city seems to have $600,000 of savings when a quarter of it belongs to a state program. It might skip a tax increase that it needs. Treat an informal wish list as a commitment, and the cushion looks too thin, which could raise what the city pays to borrow.",
+          "followups": [
+            "Where does a minimum fund balance policy appear?",
+            "What happens to unassigned if the council rescinds its ordinance?",
+            "Can the finance director assign the remaining $450,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fund-balances-and-components.classifying-a-general-fund.card-plain": 1,
+        "bar-fund-balances-and-components.classifying-a-general-fund.card-steps": 1,
+        "bar-fund-balances-and-components.classifying-a-general-fund.card-matters": 1
+      }
+    }
+  ]
+}

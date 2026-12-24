@@ -1,0 +1,851 @@
+{
+  "chapter": "bar-planning-techniques",
+  "cards": [
+    {
+      "question": "bar-planning-techniques.nominal-vs-real-discounting",
+      "hash": "31984c0a061f",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.nominal-vs-real-discounting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Investors ask for two things in a rate of return: a real gain, and enough extra to make up for prices going up. A normal (\"nominal\") rate has both built in.\n\nIf the rate allows for rising prices, the savings have to rise with prices too. A machine that saves $100,000 of wages this year will save more next year, because wages will be higher. Leave the savings flat at today's prices and still use that rate, and inflation is counted against the project but never for it. The project looks worse than it is.",
+          "followups": [
+            "How do I get a real rate from a nominal one?",
+            "Do both correct methods give the same NPV?",
+            "Is a company's required return usually nominal or real?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.nominal-vs-real-discounting.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. can save $50,000 of labor a year at today's wages. Wages rise 4% a year, and its required return, a nominal rate, is 12%. Take the first year's saving, received at the end of Year 1.\n\n- **Nominal with nominal:** $50,000 × 1.04 = $52,000, and $52,000 ÷ 1.12 = $46,429.\n- **Real with real:** the real rate is 1.12 ÷ 1.04 - 1, about 7.69%, and $50,000 ÷ 1.0769 is again about $46,429.\n- **Mixed:** $50,000 ÷ 1.12 = $44,643.\n\nThe mix undervalues the saving by $1,786 in the first year alone. The gap grows in later years, as more inflation is left out.",
+          "followups": [
+            "What would the Year 2 saving be worth?",
+            "What if some costs rise faster than wages?",
+            "Which method is easier to use in practice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.nominal-vs-real-discounting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The error always leans the same way: against projects whose payoff comes later. Year 1 savings lose a little value, and Year 8 savings lose a lot. So a company that makes this mistake keeps turning down long-lived equipment that would have paid for itself, and keeps the old plant running at a higher labor cost.\n\nNobody sees the loss, because a rejected project leaves no trace in the accounts. A competitor that got the comparison right buys the machine, and a few years later its costs are lower. The opposite mix, inflated savings at a real rate, can approve projects that lose value.",
+          "followups": [
+            "Which cash flows should not be raised for inflation?",
+            "How large was the error in Bear Co.'s example?",
+            "What if inflation is higher than expected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.nominal-vs-real-discounting.card-plain": 1,
+        "bar-planning-techniques.nominal-vs-real-discounting.card-example": 1,
+        "bar-planning-techniques.nominal-vs-real-discounting.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.depreciation-tax-savings-inflation",
+      "hash": "5ca9d69bbe83",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.depreciation-tax-savings-inflation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some dollars grow with prices and some are locked in on the day you buy.\n\nWages and selling prices are set again and again, so they drift up with everything else. A deduction for depreciation is different. The tax law spreads the price you paid for the machine, and that price is history. If the deduction is $120,000 a year and the tax rate is 25%, it saves $30,000 in the first year and $30,000 in the last, however expensive life has become. It works like a fixed-rate mortgage payment, which stays the same while your pay goes up.",
+          "followups": [
+            "How is the tax saved by depreciation computed?",
+            "What other cash flows are fixed in dollars?",
+            "How would this change if real cash flows were used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.depreciation-tax-savings-inflation.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. pays $200,000 for a sorting machine and deducts $50,000 a year for four years. Its tax rate is 25%. The machine saves $80,000 of labor a year at today's wages, and wages rise 5% a year.\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Labor saving | $84,000 | $88,200 |\n| Tax saved by depreciation | $12,500 | $12,500 |\n\nThe labor saving climbs with wages. The tax saving, $50,000 × 25%, does not move, because the $50,000 comes from a price already paid. Koala then discounts both rows at its nominal rate.",
+          "followups": [
+            "What is the after-tax labor saving in Year 1?",
+            "What if the tax rate changed in Year 3?",
+            "Why is depreciation itself not a cash flow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.depreciation-tax-savings-inflation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Raise every line of the project by the same inflation rate and you credit it with tax savings the government will never give. In a business that buys a lot of equipment, that can be a large part of the benefits, so a losing project can slip through with a positive net present value.\n\nIt also explains something managers notice in years of high inflation: the deduction, stuck at the old price, buys back less and less of what a new machine costs. Someone who inflates the tax saving misses that, and sets aside too little to replace the asset when it wears out.",
+          "followups": [
+            "What happens if nothing is raised for inflation?",
+            "How does inflation affect the discount rate?",
+            "Would a service contract with a fixed price be raised?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.depreciation-tax-savings-inflation.card-plain": 1,
+        "bar-planning-techniques.depreciation-tax-savings-inflation.card-example": 1,
+        "bar-planning-techniques.depreciation-tax-savings-inflation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.intangible-benefit-threshold",
+      "hash": "258b6e3acd73",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.intangible-benefit-threshold.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On the benefits you can measure, this project loses $39,927 in today's money. But it may also do things nobody can put a price on, such as happier customers or fewer injuries. Rather than invent a price, turn the question around: how much would those benefits have to be worth to close the gap?\n\nSpread over five years at 8%, the gap is $10,000 a year. Now managers have a question they can answer. \"What is employee morale worth?\" is hopeless. \"Is it worth at least $10,000 a year to us?\" is not.",
+          "followups": [
+            "How do I state the threshold before tax?",
+            "What if the benefits start only in Year 2?",
+            "Can this be used when NPV is positive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.intangible-benefit-threshold.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Size the gap.** An NPV of -$39,927 means the project needs $39,927 more of present value to reach zero.\n2. **Spread it over the years.** Each $1 a year for five years at 8% is worth $3.992710 today, so divide: $39,927 ÷ 3.992710 = **$10,000 a year**, after tax.\n\nTwo slips are common. One is to divide by 5, which gives $7,985 and ignores the time value of money: benefits that arrive later are worth less, so they must be larger. The other is to multiply by the factor. The factor turns yearly amounts into a present value, so going the other way means dividing.",
+          "followups": [
+            "What is the before-tax amount at a 25% rate?",
+            "How does a higher discount rate change the threshold?",
+            "Why is the answer an after-tax amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.intangible-benefit-threshold.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a threshold, projects like this are decided by whoever argues hardest. The supporter says that customer goodwill is priceless, the skeptic says that the numbers are negative, and neither can move the other. Safety equipment gets refused, or a pet project gets waved through as \"strategic\".\n\nA figure of $10,000 a year changes the conversation. If better service would keep three customers a year, each worth $5,000 after tax, the project clears the bar easily. If nobody can name benefits anywhere near that size, the owners are being asked to subsidize a nice idea, and they can at least see the price.",
+          "followups": [
+            "Which intangible costs should be weighed as well?",
+            "How did Bear Co. use a threshold for automation?",
+            "When should a benefit be measured instead of described?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.intangible-benefit-threshold.card-plain": 1,
+        "bar-planning-techniques.intangible-benefit-threshold.card-steps": 1,
+        "bar-planning-techniques.intangible-benefit-threshold.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.control-cost-benefit",
+      "hash": "8a9c79ab27f7",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.control-cost-benefit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You would not pay $500 a year to insure a $200 bicycle. A control is a purchase like any other. It costs money, in wages, software, and slower work, and what it buys is fewer or smaller losses.\n\n\"Expected\" loss means the size of the loss weighed by how likely it is. A theft of $100,000 that happens about once in 20 years costs about $5,000 a year on average. A control that would stop it entirely is worth up to that much a year, and a $30,000 guard is not the answer.",
+          "followups": [
+            "What costs of a control are easy to overlook?",
+            "What if the loss is unlikely but could ruin the company?",
+            "How does this resemble a net present value test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.control-cost-benefit.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. sometimes falls for fake supplier invoices. It estimates a 4% chance each year of a $1,000,000 loss, so the expected loss is $40,000. Calling back every supplier who changes bank details would cost $25,000 a year in staff time and cut the chance to 1%.\n\n- Expected loss with the control: 1% × $1,000,000 = $10,000\n- Loss prevented: $40,000 - $10,000 = $30,000\n- Cost: $25,000\n\nThe control prevents $5,000 a year more than it costs, so it is worth adding. At a cost of $35,000 it would not be, even though the original expected loss was $40,000. What counts is the loss it **prevents**.",
+          "followups": [
+            "How could Kodiak estimate the 4%?",
+            "What intangible benefits might tip a close case?",
+            "What if two controls prevent the same loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.control-cost-benefit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies go wrong here in both directions. After a fraud, a shaken management may add approvals to everything, and staff spend hours signing off on $40 purchases. The controls cost more than thieves ever could, and people learn to work around them.\n\nThe other failure is to refuse a cheap control because \"it has never happened here\". A bookkeeper who both writes the checks and reconciles the bank account can take years of small amounts before anyone looks, and the owners pay. Putting the prevented loss beside the cost makes both kinds of mistake visible before the money is gone.",
+          "followups": [
+            "Does a control ever remove a risk completely?",
+            "How do nonfinancial factors enter this decision?",
+            "What makes a cost incremental?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.control-cost-benefit.card-plain": 1,
+        "bar-planning-techniques.control-cost-benefit.card-example": 1,
+        "bar-planning-techniques.control-cost-benefit.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.composite-unit-breakeven",
+      "hash": "b78f0cd85a8f",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.composite-unit-breakeven.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two products with different margins make breakeven slippery: is it 5,000 units of the cheap one, or 5,000 of the dear one? The way out is to pretend the company sells gift boxes, each holding two A's and one B, because that is how its customers buy on average.\n\nEach box contributes $90 toward the $270,000 of fixed costs, so 3,000 boxes cover them. Nobody really sells boxes, though, so open them: 3,000 boxes hold 6,000 A's and 3,000 B's.",
+          "followups": [
+            "How does this compare with the weighted-average method?",
+            "What if customers start buying more A?",
+            "How do I get breakeven in sales dollars?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.composite-unit-breakeven.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Build one bundle.** The mix is 2 A for every B, so it earns (2 × $20) + (1 × $50) = $90 of contribution margin.\n2. **Find the bundles that cover fixed costs:** $270,000 ÷ $90 = 3,000 bundles.\n3. **Open the bundles.** A: 3,000 × 2 = **6,000 units**. B: 3,000 × 1 = **3,000 units**.\n4. **Check:** (6,000 × $20) + (3,000 × $50) = $120,000 + $150,000 = $270,000.\n\nStopping at 3,000 is the usual slip. Another is to average the margins without the mix: ($20 + $50) ÷ 2 = $35 gives 7,714 units in total rather than 9,000.",
+          "followups": [
+            "What would a 1-to-1 mix need?",
+            "How many of each for a $90,000 profit?",
+            "What is the weighted-average margin per unit here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.composite-unit-breakeven.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A production manager told that breakeven is \"3,000\" makes 3,000 units, not 9,000, and the company loses money while everyone believes the plan is safe. Even with the right total, the split matters: 9,000 units that are nearly all A would contribute about $180,000 and leave $90,000 of fixed costs uncovered.\n\nSo the answer comes with a condition. It holds only while customers keep buying two A's for every B. A sales team paid by the unit will push whichever product is easier to sell, and that can turn a breakeven year into a loss without one missed unit target.",
+          "followups": [
+            "How do I spot a change in the sales mix?",
+            "Should salespeople be paid on contribution margin?",
+            "What if one product could be dropped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.composite-unit-breakeven.card-plain": 1,
+        "bar-planning-techniques.composite-unit-breakeven.card-steps": 1,
+        "bar-planning-techniques.composite-unit-breakeven.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.breakeven-sales-dollars-mix",
+      "hash": "ce0e45155b02",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.breakeven-sales-dollars-mix.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Of every dollar customers spend, how much is left to cover fixed costs? For X it is 20 cents, and for Y it is 40 cents. For the company as a whole it lies between the two, but not halfway, because three quarters of the dollars come in through Y.\n\nWeighing by where the dollars come from gives 35 cents. To cover $105,000 at 35 cents on the dollar, the company needs $300,000 of sales. A plain average would treat X as equally important, when it brings in only a quarter of the money.",
+          "followups": [
+            "How much of the $300,000 comes from each product?",
+            "What if X's sales grew faster than Y's?",
+            "When would I use units instead of dollars?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.breakeven-sales-dollars-mix.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Contribution margin of each product.** X: $100,000 × 20% = $20,000. Y: $300,000 × 40% = $120,000.\n2. **Weighted ratio.** Total margin over total sales: $140,000 ÷ $400,000 = 35%.\n3. **Breakeven sales:** $105,000 ÷ 35% = **$300,000**.\n4. **Check at the same mix.** A quarter is X, $75,000, and the rest is Y, $225,000. Margin: ($75,000 × 20%) + ($225,000 × 40%) = $15,000 + $90,000 = $105,000.\n\nA simple average of the ratios, (20% + 40%) ÷ 2 = 30%, would give $105,000 ÷ 30% = $350,000, overstating breakeven by $50,000.",
+          "followups": [
+            "What is the margin of safety at current sales?",
+            "What would breakeven be with a 50/50 dollar mix?",
+            "How do I add a target profit to this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.breakeven-sales-dollars-mix.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The simple average is off by $50,000 of sales here, and the direction depends on which product sells more. When the higher-margin product dominates, as it does here, the shortcut sets breakeven too high, and a manager may shut down or pass up a plan that would have made money. When the lower-margin product dominates, the shortcut sets it too low, and the company thinks it is covering its costs when it is not.\n\nThe second case is the dangerous one. A shop whose sales are mostly thin-margin goods can hit its \"breakeven\" month after month while its bank balance shrinks.",
+          "followups": [
+            "How often should the weighted ratio be updated?",
+            "What does a falling weighted ratio tell managers?",
+            "Which costs belong in the contribution margin ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.breakeven-sales-dollars-mix.card-plain": 1,
+        "bar-planning-techniques.breakeven-sales-dollars-mix.card-steps": 1,
+        "bar-planning-techniques.breakeven-sales-dollars-mix.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.sales-mix-shift",
+      "hash": "b3d503f2f58a",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.sales-mix-shift.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Selling the same number of units is not the same as earning the same money. If a coffee shop sells 500 drinks a day but customers switch from lattes to plain coffee, the count is unchanged and the till is lighter.\n\nThe rent has not gone down, though. With less earned on the average cup, more cups are needed before the rent is paid, which is what a higher breakeven means. And of the 500 cups, fewer are left over to make a profit.",
+          "followups": [
+            "How do I compute the weighted-average margin?",
+            "What if the mix shifts toward the better product?",
+            "Which variance captures this effect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.sales-mix-shift.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. plans to sell 10,000 units, half Basic (contribution margin $10) and half Deluxe ($30). Fixed costs are $150,000.\n\n**Plan:** the average margin is $20. Breakeven is $150,000 ÷ $20 = 7,500 units, and income is 10,000 × $20 - $150,000 = $50,000.\n\n**Actual:** 10,000 units, but three quarters are Basic. The average margin is (75% × $10) + (25% × $30) = $15. Breakeven is $150,000 ÷ $15 = 10,000 units, so income is **zero**.\n\nCub met its unit target exactly, with no price cuts and no cost overruns, and its whole profit disappeared.",
+          "followups": [
+            "What could Cub do to win back Deluxe buyers?",
+            "How many units would restore the $50,000?",
+            "How would this appear in a variance report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.sales-mix-shift.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A shift in the mix hides from the usual reports. Unit sales are on target, prices held, costs are on budget, and still the profit is missing. Managers who do not think of the mix go looking for waste in the factory or press for more volume, and more volume of the low-margin product may barely help.\n\nThe cause is often the company's own doing: a commission paid per unit, or a promotion that steers customers to the cheaper model. A recession does it too. A lender who relies on the old breakeven point will believe there is more cushion than there really is.",
+          "followups": [
+            "Should commissions be based on units or margin?",
+            "Does a mix shift change fixed costs?",
+            "What happens to operating leverage when the mix worsens?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.sales-mix-shift.card-plain": 1,
+        "bar-planning-techniques.sales-mix-shift.card-example": 1,
+        "bar-planning-techniques.sales-mix-shift.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.after-tax-target-profit",
+      "hash": "335d42618f68",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.after-tax-target-profit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The owners want $150,000 in their pocket after tax. But the government takes a quarter of the profit first, so the business has to earn more than $150,000. It has to earn the amount that leaves $150,000 once 25% is gone, which is $200,000.\n\nIt is like asking what salary gives you a certain take-home pay. You work backward from what you keep. After that, the $200,000 is one more thing the units must pay for, on top of the $300,000 of fixed costs, at $50 each.",
+          "followups": [
+            "Why divide by 75% rather than add 25%?",
+            "Does tax affect the breakeven point itself?",
+            "What if the target were stated before tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.after-tax-target-profit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Gross up the target.** After a 25% tax the company keeps 75%, so pretax income must be $150,000 ÷ 75% = $200,000.\n2. **Add fixed costs:** $300,000 + $200,000 = $500,000 of contribution margin needed.\n3. **Divide by the margin per unit:** $500,000 ÷ $50 = **10,000 units**.\n4. **Check:** 10,000 × $50 - $300,000 = $200,000, less 25% tax of $50,000, leaves $150,000.\n\nOne slip is to skip step 1, which gives 9,000 units. A subtler one is to add 25% to the target: $150,000 × 1.25 = $187,500, which is still too low, because the tax is 25% of the larger, pretax figure.",
+          "followups": [
+            "How many units at a 40% tax rate?",
+            "What net income would 9,000 units produce?",
+            "How does this work with two products?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.after-tax-target-profit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "At 9,000 units the company would earn $450,000 - $300,000 = $150,000 before tax and keep only $112,500. Everyone would have hit the sales target, and the owners would still be $37,500 short.\n\nThat gap turns into broken promises. The $150,000 may already be spoken for: a dividend, a loan payment, the down payment on a building. Because the tax bill comes due after the selling season, the company learns of the shortfall when it is too late to sell another 1,000 units. The higher the tax rate, the wider the miss.",
+          "followups": [
+            "What if the tax rate rose to 30%?",
+            "Which target should a sales team be given?",
+            "How does an after-tax target work as a percentage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.after-tax-target-profit.card-plain": 1,
+        "bar-planning-techniques.after-tax-target-profit.card-steps": 1,
+        "bar-planning-techniques.after-tax-target-profit.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.target-percentage-of-sales",
+      "hash": "1044f1d7696f",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.target-percentage-of-sales.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A fixed target, such as $50,000, stays put while you sell toward it. A target of 10% of sales moves away as you approach: every extra unit sold raises the profit you are supposed to have.\n\nSo give each unit its own share of the job. A $50 unit must keep $5 as profit, and that $5 is spoken for, just like the cost of materials. Of its $20 margin, $15 is left to help pay the $150,000 of fixed costs. Once enough units have paid that off, the $5 set aside from each one adds up to exactly 10% of sales.",
+          "followups": [
+            "What if the target were 40% of sales?",
+            "How do I solve this in sales dollars?",
+            "What if the goal is net income, not operating income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.target-percentage-of-sales.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn the target into dollars per unit:** 10% × $50 = $5.\n2. **Take it out of the margin:** $20 - $5 = $15 left for fixed costs.\n3. **Divide:** $150,000 ÷ $15 = **10,000 units**.\n4. **Check:** sales are 10,000 × $50 = $500,000. Contribution margin is $200,000, and operating income is $200,000 - $150,000 = $50,000, which is 10% of sales.\n\nThe usual slip is to compute 10% of some other sales figure, such as breakeven sales, and add it to fixed costs. Breakeven is 7,500 units, or $375,000, so that gives ($150,000 + $37,500) ÷ $20 = 9,375 units, and $37,500 is only 8% of the sales at that volume.",
+          "followups": [
+            "How many units for 20% of sales?",
+            "What is the highest percentage this company could earn?",
+            "How does a price change affect the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.target-percentage-of-sales.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many owners think in margins: \"we want to clear 10%.\" If someone turns that into a fixed dollar amount using last year's sales, the target is out of date as soon as sales grow. The company can beat the dollar figure and still earn a thinner margin than the owners asked for.\n\nThe method also shows when a goal is impossible. This product keeps 40 cents of each dollar before fixed costs, so no volume will ever produce 40% of sales as profit. Better to learn that from a calculation than from a year of chasing it with overtime and discounts, both of which make the margin worse.",
+          "followups": [
+            "Why can't volume alone reach a 40% margin?",
+            "How would lower fixed costs change the answer?",
+            "When is a dollar target better than a percentage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.target-percentage-of-sales.card-plain": 1,
+        "bar-planning-techniques.target-percentage-of-sales.card-steps": 1,
+        "bar-planning-techniques.target-percentage-of-sales.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.margin-of-safety-and-dol",
+      "hash": "e834ed4c6d81",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.margin-of-safety-and-dol.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Breakeven is the edge of a cliff, and the margin of safety is how far back you are standing. Here the company plans 10,000 units and falls into a loss below 8,000, so sales can drop by a fifth.\n\nOperating leverage describes the same position from another angle: how hard does a stumble hit? If a 20% drop in sales wipes out **all** of the income, then each 1% drop takes away 5% of it. That is the 5.0. Standing closer to the edge means that every step back costs a larger part of what you have.",
+          "followups": [
+            "What would a 10% rise in sales do to income?",
+            "What margin of safety goes with leverage of 2.0?",
+            "Is high operating leverage always bad?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.margin-of-safety-and-dol.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Room in units:** 10,000 - 8,000 = 2,000.\n2. **As a share of budgeted sales:** 2,000 ÷ 10,000 = **20%**.\n3. **Turn it into leverage:** 1 ÷ 0.20 = **5.0**.\n\nYou can check step 3 with any margin per unit. At $10 a unit, contribution margin is $100,000, fixed costs are 8,000 × $10 = $80,000, and operating income is $20,000. $100,000 ÷ $20,000 = 5.0.\n\nMany people divide the 2,000 by breakeven units, which gives 25% and a leverage of 4.0. The base is **budgeted** sales, because the question is how far those can fall.",
+          "followups": [
+            "What happens to income if sales fall 10%?",
+            "What is the leverage at 9,000 units?",
+            "How would lower fixed costs change both measures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.margin-of-safety-and-dol.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With leverage of 5.0, a 10% dip in sales cuts operating income in half. A lender who sees a profitable company but not that figure may set a loan payment that one slow season makes impossible.\n\nThe two measures also stop managers from relying on profit alone. Two companies can each earn $1,000,000, one with a 40% margin of safety and one with 10%. In a downturn the first has a poor year, and the second has a loss and layoffs. Knowing which one you run should shape how much you borrow, how much cash you hold, and whether to take on another fixed cost.",
+          "followups": [
+            "How does financial leverage add to this risk?",
+            "How can a company widen its margin of safety?",
+            "Why does automation usually raise operating leverage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.margin-of-safety-and-dol.card-plain": 1,
+        "bar-planning-techniques.margin-of-safety-and-dol.card-steps": 1,
+        "bar-planning-techniques.margin-of-safety-and-dol.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.operating-leverage-near-breakeven",
+      "hash": "975022620b8c",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.operating-leverage-near-breakeven.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine you have $1,000 of profit and lose $100. That is 10%. If you have $200 of profit and lose the same $100, half is gone. The loss was the same size. What you had to lose got smaller.\n\nThat is what happens as sales slide toward breakeven. Each lost sale takes away the same margin, but it comes out of a profit that keeps shrinking, so the percentage damage keeps growing. At breakeven the profit is zero, and the ratio cannot be computed at all.",
+          "followups": [
+            "What does operating leverage look like far above breakeven?",
+            "What happens to the ratio below breakeven?",
+            "How is it linked to the margin of safety?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.operating-leverage-near-breakeven.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. earns a contribution margin of $40 a unit and has fixed costs of $200,000, so it breaks even at 5,000 units.\n\n| Units | Contribution margin | Operating income | Leverage |\n|---:|---:|---:|---:|\n| 10,000 | $400,000 | $200,000 | 2.0 |\n| 6,000 | $240,000 | $40,000 | 6.0 |\n| 5,250 | $210,000 | $10,000 | 21.0 |\n\nAt 10,000 units, a 1% drop in sales costs 2% of income. At 5,250 units, the same 1% costs 21%. Prices, costs, and the product never changed. Only the distance to breakeven did.",
+          "followups": [
+            "What would leverage be at 20,000 units?",
+            "Which form of the formula works fastest here?",
+            "How does the margin of safety change across the rows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.operating-leverage-near-breakeven.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A ratio worked out in a good year gives false comfort in a bad one. Suppose a manager notes that leverage is 2.0 and assumes that any 10% fall in sales will cost 20% of income. After sales have already dropped 40%, the next 10% can erase more than half of what is left.\n\nCompanies in that position are often the ones asking a bank for more time. A banker using last year's ratio will expect a mild decline and get a collapse. Working out the ratio again at today's sales tells both sides how little room there is while they can still cut costs.",
+          "followups": [
+            "When should operating leverage be recomputed?",
+            "Which cost changes lower operating leverage?",
+            "Does high leverage help when sales recover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.operating-leverage-near-breakeven.card-plain": 1,
+        "bar-planning-techniques.operating-leverage-near-breakeven.card-example": 1,
+        "bar-planning-techniques.operating-leverage-near-breakeven.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.cost-structure-indifference-point",
+      "hash": "1d1669d8b399",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.cost-structure-indifference-point.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This is the choice between a gym membership and paying per visit. The membership costs more up front and less each time. Go rarely and paying per visit wins. Go often and the membership does. Somewhere between is a number of visits where they cost the same.\n\nHere the automated line is the membership: $80,000 more in fixed costs, and $4 less for every unit. It takes 20,000 units at $4 each to earn back the $80,000. Every unit after that puts the automated line $4 further ahead.",
+          "followups": [
+            "Why doesn't the selling price matter here?",
+            "How far ahead is automation at 30,000 units?",
+            "What about the risk of each line?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.cost-structure-indifference-point.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Extra fixed cost of automating:** $180,000 - $100,000 = $80,000.\n2. **Extra margin on each unit.** The price is the same for both lines, so the gain is the drop in variable cost: $12 - $8 = $4.\n3. **Volume that earns it back:** $80,000 ÷ $4 = **20,000 units**.\n4. **Check the total costs there.** Manual: $100,000 + 20,000 × $12 = $340,000. Automated: $180,000 + 20,000 × $8 = $340,000.\n\nTo pick a line above that point, look at the margin rather than the fixed costs. The **automated** line saves $4 on every added unit, so it pulls ahead. Choosing the line with the lower fixed costs at every volume is the common mistake.",
+          "followups": [
+            "What is the difference in income at 15,000 units?",
+            "What if the automated line's variable cost were $10?",
+            "Is this also the breakeven point?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.cost-structure-indifference-point.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Cost structure is hard to undo. A company that automates and then sells 12,000 units earns 8,000 × $4 = $32,000 less than it would have with the old line, every year, and cannot send the equipment back. One that keeps the manual line while sales climb to 50,000 gives up $120,000 a year, and a rival with lower unit costs can undercut its price.\n\nThe calculation turns an argument about technology into a question about demand: are we confident of selling more than 20,000? If the sales forecast sits near that number, the choice is really about risk, and the two lines do not share it equally.",
+          "followups": [
+            "Which line is safer if demand is uncertain?",
+            "Does this point show when automating pays off?",
+            "How would new fixed costs move the point?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.cost-structure-indifference-point.card-plain": 1,
+        "bar-planning-techniques.cost-structure-indifference-point.card-steps": 1,
+        "bar-planning-techniques.cost-structure-indifference-point.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.indifference-point-limit",
+      "hash": "90835f97f013",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.indifference-point-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At the indifference point, the two choices show the same profit on paper. But one of them needed a pile of cash on day one, and the other did not.\n\nDepreciation spreads the machine's price over its life without charging anything for the wait. If you lend a friend $600 and get back $120 a year for five years, you have been repaid, but you have earned nothing for being without your money. A project that only ties on operating income is in that position. To be worth doing, it must also pay the return investors require, and that takes more volume.",
+          "followups": [
+            "Why is the volume that pays always higher?",
+            "How do I find the volume where NPV is zero?",
+            "What is the indifference point useful for, then?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.indifference-point-limit.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. can buy a $400,000 machine that lasts five years and saves $4 a unit. Straight-line depreciation is $80,000 a year. Leave taxes aside.\n\n**Indifference point:** $80,000 ÷ $4 = 20,000 units. There the machine saves $80,000 a year, or $400,000 over its life, exactly its price.\n\nBut Grizzly requires 10%, and the annuity factor is 3.79079. Those savings are worth only $80,000 × 3.79079 = $303,263 today, so net present value is about **-$96,737**.\n\nTo reach zero, savings must be $400,000 ÷ 3.79079 = $105,519 a year, or about **26,380 units**. Between 20,000 and 26,380, operating income is higher and the investment still falls short.",
+          "followups": [
+            "How would taxes change this example?",
+            "What if Grizzly required only 5%?",
+            "What does the $80,000 of depreciation stand for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.indifference-point-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager judged on operating income has every reason to stop at the indifference point: above it, next year's profit goes up. The owners' money may still be earning less than it would elsewhere. In the gap between the two volumes, the income statement applauds a purchase that lowers the value of the company.\n\nThe error grows with the size of the investment, the length of its life, and the required return. That is why boards ask for net present value on equipment decisions, and why a presentation that shows only \"profit rises at our expected volume\" deserves another question.",
+          "followups": [
+            "At what volume do Bear Co.'s two plants tie?",
+            "How do sensitivity and breakeven analysis fit together?",
+            "Would a lower required return narrow the gap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.indifference-point-limit.card-plain": 1,
+        "bar-planning-techniques.indifference-point-limit.card-example": 1,
+        "bar-planning-techniques.indifference-point-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.breakeven-assumptions",
+      "hash": "4e1a442f0ddc",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.breakeven-assumptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Breakeven analysis draws a business with a ruler: a straight line for sales, a straight line for costs, and one crossing point. Real businesses have bends. Big orders get discounts, a second shift needs another supervisor, and customers change what they buy.\n\nThe five assumptions are the conditions under which the straight lines are close enough. Within the range of volume the company normally works in, they usually are. When one fails, the lines move, and the old crossing point belongs to a business that no longer exists. Draw new lines.",
+          "followups": [
+            "What is the relevant range?",
+            "Why does it matter that production equals sales?",
+            "Which assumption fails most often in practice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.breakeven-assumptions.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has a contribution margin of $20 a unit and fixed costs of $200,000, so breakeven looks like 10,000 units.\n\nBut making more than 9,000 units takes a second shift, which adds $60,000 of fixed costs. At 10,000 units Panda would earn $200,000 of margin against $260,000 of fixed costs, a **loss of $60,000**.\n\nThe assumption that broke is \"fixed costs stay fixed\". The answer is to recompute with the costs that apply at that volume: $260,000 ÷ $20 = **13,000 units**. The other four still hold, so nothing else has to change.",
+          "followups": [
+            "What if the second shift also cost more per hour?",
+            "Could Panda make a profit below 9,000 units?",
+            "What if Panda cut its price to sell 13,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.breakeven-assumptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A single breakeven number sounds so certain that people forget what it rests on. An owner told \"you break even at 10,000 units\" may sign a lease or promise a lender repayments on the strength of it. If reaching 10,000 means cutting the price or adding a shift, the real figure is higher, and the owner finds out from a year of losses.\n\nKnowing the assumptions gives you the questions to ask first. Will the price hold at that volume? Is there capacity? Will customers keep buying the same mix? A minute spent on those is cheaper than a commitment built on the wrong number.",
+          "followups": [
+            "How does absorption costing complicate breakeven?",
+            "How would a volume discount on materials change things?",
+            "What does recomputing look like when the mix changes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.breakeven-assumptions.card-plain": 1,
+        "bar-planning-techniques.breakeven-assumptions.card-example": 1,
+        "bar-planning-techniques.breakeven-assumptions.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.price-cut-volume",
+      "hash": "10de99763216",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.price-cut-volume.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A $5 discount sounds small next to a $50 price. But $30 of that price goes straight out again to make the product. What the company keeps is $20, and the discount comes entirely out of that. It gives away a quarter of its margin.\n\nEvery unit now does only three quarters of its old job, so it takes a third more of them, 8,000 rather than 6,000, to bring in the same $120,000. The discount also goes to the 6,000 buyers who were happy to pay $50.",
+          "followups": [
+            "What if the price went up $5 instead?",
+            "What if the cut needs an advertising campaign?",
+            "Why don't fixed costs appear in the calculation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.price-cut-volume.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Margin per unit now:** $50 - $30 = $20.\n2. **Total margin to protect:** 6,000 × $20 = $120,000.\n3. **Margin per unit after the cut:** $45 - $30 = $15.\n4. **Volume that brings in the same total:** $120,000 ÷ $15 = **8,000 units**.\n\nThat is 2,000 more, and 2,000 ÷ 6,000 is a third.\n\nThe usual slip is to compare revenue: 6,000 × $50 = $300,000, and $300,000 ÷ $45 = 6,667 units. That keeps sales dollars level, but the extra 667 units cost $30 each to make, so operating income would fall by about $20,000.",
+          "followups": [
+            "What if fixed costs also rose by $15,000?",
+            "How many units would raise income by $30,000?",
+            "How many sales could a $5 increase lose safely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.price-cut-volume.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Price cuts are easy to announce and hard to take back. A sales manager who expects \"10% off, maybe 15% more volume\" has just proposed a loss: 6,900 units at $15 is $103,500, down $16,500 from the $120,000 the company makes today.\n\nThe factory will be busier than ever while this happens, and sales reports will show growth, so it can take months for anyone to see the damage. Meanwhile customers have learned to expect $45. Businesses with thin margins feel it most, because the same discount eats a larger share of what they keep.",
+          "followups": [
+            "How might competitors react to the cut?",
+            "When does a price cut make sense?",
+            "Does spare capacity affect this decision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.price-cut-volume.card-plain": 1,
+        "bar-planning-techniques.price-cut-volume.card-steps": 1,
+        "bar-planning-techniques.price-cut-volume.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.cash-breakeven-point",
+      "hash": "9e7f0aa137d4",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.cash-breakeven-point.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two ways to be in trouble: losing money on paper, and being unable to pay the bills. They happen at different volumes.\n\nDepreciation of $100,000 counts as a cost, but nobody sends an invoice for it, since the equipment is already paid for. So the bills that must be paid come to $300,000, and 12,000 units cover them. Between 12,000 and 16,000 units, the company reports a loss and still pays everyone on time. It can live that way for a while. But it is wearing out its equipment without earning the money to replace it.",
+          "followups": [
+            "What happens below 12,000 units?",
+            "Why are income taxes left out?",
+            "Do loan repayments count in cash breakeven?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.cash-breakeven-point.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take out the noncash cost:** $400,000 - $100,000 = $300,000 of fixed costs paid in cash.\n2. **Cash breakeven:** $300,000 ÷ $25 = **12,000 units**.\n3. **Accounting breakeven, for comparison.** All fixed costs count: $400,000 ÷ $25 = 16,000 units.\n4. **Test a volume in between, 14,000 units.** The margin is 14,000 × $25 = $350,000. Operating result: $350,000 - $400,000 = a $50,000 **loss**. Cash: $350,000 - $300,000 = $50,000 **in**.\n\nDo not add depreciation to fixed costs, as if converting income to cash. Here you start from costs, so the noncash part comes off.",
+          "followups": [
+            "What is the cash result at 10,000 units?",
+            "What if amortization were another $25,000?",
+            "How does this relate to depreciation in a cash budget?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.cash-breakeven-point.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In a slump, the two numbers support different decisions. An owner selling 14,000 units sees a loss and may close the business in a panic, although it brings in $50,000 more cash a year than it pays out. Closing would throw that away.\n\nThe opposite mistake is slower. An owner who watches only the bank balance feels fine at 13,000 units for years, until the machines wear out and there is nothing set aside to replace them. Whoever paid for the plant has earned nothing on it in the meantime. Cash breakeven tells you whether you can survive the year, not whether you should be in the business.",
+          "followups": [
+            "How long can a company operate between the two points?",
+            "Should a lender look at cash or accounting breakeven?",
+            "How does automation change cash breakeven?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.cash-breakeven-point.card-plain": 1,
+        "bar-planning-techniques.cash-breakeven-point.card-steps": 1,
+        "bar-planning-techniques.cash-breakeven-point.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.risk-of-automated-line",
+      "hash": "d99466a4138b",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.risk-of-automated-line.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Workers' hours can be cut when orders dry up. The payments and upkeep on a machine cannot. An automated line swaps a cost that shrinks with sales for one that does not.\n\nIn good times that is a gift: each unit costs less to make, and the profit piles up quickly. In bad times the same swap works against you. Each lost sale takes away a bigger margin, while the fixed costs stay where they are. And since there are more fixed costs to cover, the company runs out of profit at a higher level of sales.",
+          "followups": [
+            "Does automation always raise the breakeven point?",
+            "How does operating leverage measure this risk?",
+            "Can a company reduce this risk after automating?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.risk-of-automated-line.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. compares two lines for the same product:\n\n| | Manual | Automated |\n|---|---:|---:|\n| Fixed costs | $100,000 | $300,000 |\n| Margin per unit | $10 | $20 |\n| Breakeven | 10,000 units | 15,000 units |\n| Income at 25,000 units | $150,000 | $200,000 |\n| Income at 15,000 units | $50,000 | $0 |\n\nAt the planned 25,000 units, automation looks better by $50,000. If sales come in at 15,000, the manual line still earns $50,000 and the automated line earns nothing. Below that, it is losing $20 on every missing unit, against $10 on the manual line.",
+          "followups": [
+            "At what volume do Polar's two lines tie?",
+            "What is each line's operating leverage at 25,000 units?",
+            "How likely must a slump be to change the choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.risk-of-automated-line.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The plan for a new line is usually drawn up at the expected sales volume, where automation looks best. The risk sits in the volumes nobody put on the slide. A company that automates just before a downturn can go from its best margins to its first loss in one year, and it cannot lay off a machine.\n\nBorrowing for the equipment makes it worse, because interest is one more cost that ignores sales. Lenders, employees, and shareholders all bear that. A company with steady, predictable demand can accept the trade more safely than one whose orders swing with the economy.",
+          "followups": [
+            "How does debt add to operating leverage?",
+            "Which businesses suit high fixed costs?",
+            "How would a worst-case scenario show this risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.risk-of-automated-line.card-plain": 1,
+        "bar-planning-techniques.risk-of-automated-line.card-example": 1,
+        "bar-planning-techniques.risk-of-automated-line.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-planning-techniques.gross-margin-in-breakeven",
+      "hash": "9b28fe7da84a",
+      "answers": [
+        {
+          "id": "bar-planning-techniques.gross-margin-in-breakeven.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Breakeven asks one thing: when I sell one more unit, how much more money do I have for my fixed bills? To answer, take off only the costs that the extra unit causes.\n\nGross margin takes off more than that. Under the costing used in financial statements, a slice of the factory's rent is loaded onto each unit. But the rent does not go up when one more is sold. Subtracting it from the margin and then asking the margin to cover it charges the same rent twice.",
+          "followups": [
+            "Are variable selling costs in gross margin?",
+            "When are the two margins the same?",
+            "Which margin appears in published financial statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.gross-margin-in-breakeven.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells a chair for $50. Variable costs are $25 to make and $5 to sell. Fixed costs are $200,000 of factory overhead, or $10 a chair at 20,000 chairs, and $100,000 of administration.\n\n- **Contribution margin:** $50 - $25 - $5 = $20\n- **Gross margin:** $50 - $25 - $10 = $15\n\nBreakeven is $300,000 ÷ $20 = **15,000 chairs**. Check: 15,000 × $20 = $300,000.\n\nWith the gross margin, $300,000 ÷ $15 = 20,000 chairs. That is wrong twice over: the factory overhead is counted both in the margin and in the fixed costs, and the $5 selling cost is missing.",
+          "followups": [
+            "What would income be at 20,000 chairs?",
+            "Where do variable selling costs go in each format?",
+            "What happens if Koala makes more than it sells?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-planning-techniques.gross-margin-in-breakeven.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Gross margin is the figure on the income statement, so it is the one people reach for. Used for breakeven, it usually sets the bar too high, and a company may turn down an order or drop a product that would have helped pay the rent.\n\nIt can also mislead the other way. When commissions or shipping rise with every sale, gross margin leaves them out, and breakeven may come out too low. The owner then thinks each sale helps more than it does. Either way, a price or a product decision rests on a margin that was never meant to answer the question.",
+          "followups": [
+            "How do I separate fixed costs from variable ones?",
+            "Why does financial reporting put fixed overhead in inventory?",
+            "Can a product with negative gross margin be worth keeping?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-planning-techniques.gross-margin-in-breakeven.card-plain": 1,
+        "bar-planning-techniques.gross-margin-in-breakeven.card-example": 1,
+        "bar-planning-techniques.gross-margin-in-breakeven.card-matters": 1
+      }
+    }
+  ]
+}

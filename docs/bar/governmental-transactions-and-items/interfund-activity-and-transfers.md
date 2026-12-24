@@ -1,5 +1,6 @@
 ---
 uid: bar-interfund-activity-and-transfers
+description: "Interfund loans, services, transfers, and reimbursements, with entries and eliminations. Free BAR chapter with practice questions."
 ---
 
 # Interfund Activity and Transfers

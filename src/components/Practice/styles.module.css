@@ -1,4 +1,4 @@
-/* In the CPA Bear view of a practice set, the way to the exam view, above the
+/* In the study view of a practice set, the way to the exam view, above the
    set. The practice pages' own styles are in pages.module.css. */
 .viewSwitch button {
   display: inline-flex;

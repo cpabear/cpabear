@@ -1,0 +1,898 @@
+{
+  "chapter": "aud-communications-with-audit-committees",
+  "cards": [
+    {
+      "question": "aud-communications-with-audit-committees.those-charged-with-governance",
+      "hash": "6c76d5fa7b5a",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.those-charged-with-governance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some people run a business, and others watch over the people who run it. \"Those charged with governance\" are the watchers: the ones who set the direction and make sure that management answers for what it does and what it reports.\n\nThe auditor needs to know who they are because they get the news that should not stop with management. In a big public company it is a committee of directors. In a family firm the watcher and the runner may be the same person.\n\nSo the phrase names a role, not a job title. The auditor has to ask who fills it each time.",
+          "followups": [
+            "What if the owner is also the only manager?",
+            "Can the auditor speak to only part of the board?",
+            "What does the auditor have to tell them?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.those-charged-with-governance.card-example.v1",
+          "preset": "card-example",
+          "text": "Three clients, three answers to \"Whom do we report to?\"\n\n- **Polar Inc.** is public. The board's **audit committee** oversees financial reporting, so most communications go there.\n- **Koala Co.** is private, with a board of five and no committees. The **full board** has the role.\n- **Cub Co.** is a bakery with one owner, who is also its president. **The owner** has both roles.\n\nAt Koala, the auditor's assistant suggests sending the findings to the controller, \"who handles the audit.\" The controller is management. Findings that reach only the controller have not reached governance at all.",
+          "followups": [
+            "What if Koala's board members are all executives?",
+            "When should the whole board of Polar be told?",
+            "May the auditor talk to management first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.those-charged-with-governance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Pick the wrong people and the warning dies on the way. Suppose the auditor finds that the CFO pushed revenue into the wrong year and reports it to the CFO's own department. The directors, who could act, go on trusting the figures, and so do the lenders who rely on the directors.\n\nLater, \"we told the company\" will not help the firm. The question will be whether it told the people whose job was to oversee the company. Working that out at the start, before there is bad news, is much easier than doing it in the middle of a dispute.",
+          "followups": [
+            "What are the required communications?",
+            "Does two-way communication mean that they must report back?",
+            "How do issuers' rules differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.those-charged-with-governance.card-plain": 1,
+        "aud-communications-with-audit-committees.those-charged-with-governance.card-example": 1,
+        "aud-communications-with-audit-committees.those-charged-with-governance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.explaining-the-audits-assurance",
+      "hash": "4a7f626f6e56",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.explaining-the-audits-assurance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before work starts, the auditor tells the board what it is getting, in three plain sentences.\n\nWe will be fairly sure, not certain. We test samples, and people can hide things.\n\nYou still have your own job. Hiring us does not make the statements ours or the controls ours, just as hiring a building inspector does not make the inspector the owner.\n\nWe will look at your controls to plan our tests, but we won't be grading them. In an integrated audit that third sentence changes, because there the auditor does give an opinion on the controls.",
+          "followups": [
+            "Where are these points usually written down?",
+            "How does this change in an integrated audit?",
+            "What else is communicated during planning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.explaining-the-audits-assurance.card-example.v1",
+          "preset": "card-example",
+          "text": "At a planning meeting for Grizzly Inc., a private company, a new director says, \"So after this audit we can be sure that the numbers are right, and our controls will have been checked.\"\n\nThe partner corrects both halves:\n\n- The audit gives **reasonable assurance**, a high level but not a guarantee.\n- The team will study Grizzly's controls to **design its tests**. It will not give an opinion on them, though it will report significant problems it comes across.\n\nThe partner adds that the board and management remain responsible for the statements and the controls. The director asks management to have someone review the bank reconciliations, which nobody had been doing.",
+          "followups": [
+            "Can the engagement letter serve as this communication?",
+            "Must these points be made in writing?",
+            "What are the board's own responsibilities?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.explaining-the-audits-assurance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Expectations set in September decide who is blamed in June. If a board thinks that an audit catches every fraud, it stops asking its own questions, and a dishonest treasurer has fewer people to fool. When the theft surfaces, the directors believe that the auditor failed them, even if the audit was done well.\n\nThe point about controls does the same work. A board that believes its controls have been approved may never fix them. Three sentences at the start keep the directors on guard, and they keep the firm from answering for a promise it never made.",
+          "followups": [
+            "What if a director still expects a guarantee?",
+            "How does the auditor describe materiality to the board?",
+            "What does the auditor keep back about its plans?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.explaining-the-audits-assurance.card-plain": 1,
+        "aud-communications-with-audit-committees.explaining-the-audits-assurance.card-example": 1,
+        "aud-communications-with-audit-committees.explaining-the-audits-assurance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.disagreements-with-management",
+      "hash": "bcefcee05de0",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.disagreements-with-management.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The argument is over, so why bring it up? Because the board is not being asked to settle it. It is being told what kind of people it has running the finances.\n\nIf management pushed hard for a treatment that made profits look better and gave way only when the auditor would not sign, the statements are right, but the board ought to know how they got that way. A parent would want to hear that a child tried to change a grade, even if the teacher put it back.",
+          "followups": [
+            "What counts as a disagreement rather than a question?",
+            "What if the disagreement was never resolved?",
+            "What else goes in the significant findings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.disagreements-with-management.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' CFO wants to recognize all of a $2,400,000 three-year service contract in Year 1. The auditor says that only one year's share, $800,000, has been earned. After two weeks of argument, the CFO agrees and changes the entry.\n\nThe statements now show $800,000, and the opinion is unmodified. The auditor still tells Panda's board that there was a disagreement about when to recognize revenue, what each side argued, and how it ended.\n\nA first misunderstanding over the contract's dates, cleared up in one phone call when the CFO sent the signed copy, was not a disagreement and goes unmentioned.",
+          "followups": [
+            "Would the corrected amount be communicated too?",
+            "What if the CFO had refused to change it?",
+            "Is the board told in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.disagreements-with-management.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If only open disputes were reported, a CFO could fight every hard question, lose quietly, and look faultless. The directors would approve bonuses and renew contracts without knowing that their finance chief tries for the aggressive answer each year.\n\nThey also need it to protect the audit. An auditor who keeps winning such arguments is not always popular, and management may suggest a change of firms \"for a fresh look.\" A board that has heard about the disputes can ask what the fresh look is really for. One that has not may lose its best defense.",
+          "followups": [
+            "Are discussions about keeping the auditor also reported?",
+            "What are management's consultations with other accountants?",
+            "When must this be communicated for an issuer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.disagreements-with-management.card-plain": 1,
+        "aud-communications-with-audit-committees.disagreements-with-management.card-example": 1,
+        "aud-communications-with-audit-committees.disagreements-with-management.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.significant-difficulties",
+      "hash": "209e07b1a412",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.significant-difficulties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A difficulty here is not a hard accounting question. It is something that got in the way of doing the audit.\n\nFiles promised for Monday arrive three weeks later. The bank's deadline is moved up so far that the work can barely be done. The auditor asks management how it knows the company can survive the year, and management won't show its thinking.\n\nThe board hears about these because it can clear the path. It can tell the finance department to answer. It also ought to wonder why someone was slow, since delay may be a sign of too few staff, or of something to hide.",
+          "followups": [
+            "When does a difficulty become a scope limitation?",
+            "What if management causes the delay on purpose?",
+            "Is this communicated in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.significant-difficulties.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. was to give its auditor the inventory listing on January 20. It arrives on March 2, after five reminders, and the lender's deadline is March 15.\n\nThe auditor adds staff, works weekends, and finishes with all the evidence it needs. The opinion is unmodified.\n\nThe auditor still tells Kodiak's board about the six-week delay and the pressure it put on the work. The board learns that the warehouse has been without an inventory accountant since October, which management had not mentioned, and approves a hire.\n\nA single invoice that took two days to find would not have been a **significant** difficulty.",
+          "followups": [
+            "What if the listing had never arrived?",
+            "Would the delay change the auditor's risk assessment?",
+            "What else counts as a significant finding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.significant-difficulties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An audit squeezed into too few days looks the same from outside: one report, one signature. The board has no way to know that its auditor was working at midnight and was refused documents, unless the auditor says so.\n\nA refusal to share a going concern evaluation is the most telling of the three. The company may be months from running out of cash, and management may be hoping that nobody notices until a loan closes. If the auditor keeps the refusal to itself, the lender and the directors find out together, when it is too late for either to act.",
+          "followups": [
+            "What can the board do about a difficulty?",
+            "Could these difficulties lead to a modified opinion?",
+            "How are disagreements different from difficulties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.significant-difficulties.card-plain": 1,
+        "aud-communications-with-audit-committees.significant-difficulties.card-example": 1,
+        "aud-communications-with-audit-committees.significant-difficulties.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.qualitative-aspects",
+      "hash": "a009de314daf",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.qualitative-aspects.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two sets of statements can both follow the rules and yet differ in how honest they feel. One explains things clearly. The other picks the rosiest allowed answer each time and buries the bad news in a long note.\n\nAn audit opinion does not show that difference: both get \"present fairly.\" So the auditor tells the board privately about the quality. Do the policies suit this business? How were the estimates made, and do they lean one way? Are the notes easy to follow and even-handed? Was there an odd, large deal, and what was it for?",
+          "followups": [
+            "What if a policy is allowed but a poor fit?",
+            "What makes a transaction \"significant and unusual\"?",
+            "Do these views appear in the auditor's report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.qualitative-aspects.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s statements are fairly presented. In its meeting with the board, the auditor still raises two points of quality:\n\n- **Estimates.** The allowance for credit losses, the warranty liability, and the lawsuit accrual each sit within a reasonable range, but all three are at the end that raises income.\n- **Disclosures.** The note on debt mentions a loan covenant that Grizzly nearly broke, in the ninth paragraph, in very general words.\n\nIt proposes no adjustment. The board asks the CFO to explain the pattern in the estimates and to rewrite the note. The auditor's opinion would have been the same either way.",
+          "followups": [
+            "When would the pattern in estimates be management bias?",
+            "Would an unusual year-end sale be discussed too?",
+            "What if the CFO refuses to rewrite the note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.qualitative-aspects.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A board can approve figures that are legal and still be steering by a tilted map. If every estimate leans toward profit, this year looks better than it was, and next year has to absorb the difference. Directors who set dividends or bonuses on those profits pay out money that the company may need back.\n\nNothing in the public report warns them, since the opinion says only that the statements are fair. The auditor is the one outsider who has seen how each number was chosen. If it says nothing, the directors hear about the choices from the people who made them.",
+          "followups": [
+            "Must the auditor give these views in writing?",
+            "How do issuers' communications go further on policies?",
+            "Can the board make management change an acceptable policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.qualitative-aspects.card-plain": 1,
+        "aud-communications-with-audit-committees.qualitative-aspects.card-example": 1,
+        "aud-communications-with-audit-committees.qualitative-aspects.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.governance-separate-from-management",
+      "hash": "e1b51f0f29e0",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.governance-separate-from-management.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All four are things that management already knows. Management made the corrections, had the conversations with the auditor, called the other accountant, and is about to sign the representation letter.\n\nTelling them again would be pointless if the board and management are the same people. But if even one director is not a manager, that person knows none of it, and the auditor has to say so.\n\nSo ask, \"Is there anyone here who oversees but does not run the business?\" If yes, all four are communicated. If no, everybody has already heard.",
+          "followups": [
+            "Which communications are always required?",
+            "Why is a consultation with other accountants of interest?",
+            "Does this split apply to issuers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.governance-separate-from-management.card-example.v1",
+          "preset": "card-example",
+          "text": "**Cub Co.** is run by two sisters, who are also its only directors. The audit turned up a $90,000 material error in inventory, which they corrected, and the auditor asked them for a representation letter. They were there for all of it, so these four communications are not required.\n\n**Koala Co.** has the same facts, except that a retired banker also sits on the board. The banker takes no part in running Koala. Now the auditor must tell the board about the $90,000 correction, the significant findings discussed with management, any other accountant that management consulted, and the representations requested.\n\nOne outside director makes the difference.",
+          "followups": [
+            "Would immaterial corrected errors be communicated at Koala?",
+            "Must uncorrected misstatements be communicated at Cub?",
+            "What would a public company's auditor communicate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.governance-separate-from-management.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An outside director is often there for someone else: a lender, an investor, a family member who does not work in the business. Management has little reason to mention that the auditor found a material error, or that it asked a second firm for a friendlier answer.\n\nIf the auditor assumes that \"the company knows,\" the one person who would have asked hard questions never gets the chance. That second opinion is worth hearing about in particular, because shopping among accountants for a treatment is an early sign that the first answer was unwelcome.",
+          "followups": [
+            "What does the auditor say about other accountants' views?",
+            "Why tell the board about corrected errors?",
+            "Who counts as charged with governance in a small firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.governance-separate-from-management.card-plain": 1,
+        "aud-communications-with-audit-committees.governance-separate-from-management.card-example": 1,
+        "aud-communications-with-audit-committees.governance-separate-from-management.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.fraud-to-governance",
+      "hash": "7855c404dfb7",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.fraud-to-governance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions decide it: who did it, and how big was it?\n\nIf a manager was involved, or someone who runs a key control, size does not matter. A person in that seat can hide other things, so even a small theft says that something the auditor and the board were relying on may be rotten.\n\nIf it was someone else, such as a warehouse worker, then size counts: it goes to the board if it makes the statements materially wrong. Minor theft by a junior employee goes to a suitable level of management and does not have to go further.",
+          "followups": [
+            "What if the auditor only suspects fraud?",
+            "When should the whole board be told?",
+            "Does the auditor speak to management first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.fraud-to-governance.card-example.v1",
+          "preset": "card-example",
+          "text": "At Polar Inc. the auditor finds three thefts. Materiality is $800,000.\n\n- The **treasurer** charged $4,000 of family travel to the company. Management is involved, so the audit committee is told, tiny as it is.\n- The **clerk who prepares the bank reconciliations** took $6,000. That is a significant role in internal control, so the committee is told.\n- A **store cashier** took $1,500. There is no such role and no material effect, so the auditor tells the store's management.\n\nIf a ring of cashiers had taken $1,000,000 and the sales figures were materially wrong, that would go to the committee as well.",
+          "followups": [
+            "Would these thefts be control deficiencies too?",
+            "How would the treasurer's theft change the audit?",
+            "Should the whole board hear about the treasurer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.fraud-to-governance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"It was only $4,000\" is how a board ends up surprised. A treasurer who cheats on travel also signs the representation letter and explains the odd journal entries. If the auditor treats the sum as trivial and drops it, the directors go on trusting someone they would have dismissed, and the auditor goes on relying on that person's word.\n\nReporting everything would blunt the message. A committee that receives a list of forty shoplifting cases may not notice the forty-first line, which is about the controller.",
+          "followups": [
+            "What does fraud by senior management say about controls?",
+            "Can fraud findings be communicated orally?",
+            "What if the audit committee chair is involved?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.fraud-to-governance.card-plain": 1,
+        "aud-communications-with-audit-committees.fraud-to-governance.card-example": 1,
+        "aud-communications-with-audit-committees.fraud-to-governance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.acceptable-not-most-appropriate",
+      "hash": "5e34e069c059",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.acceptable-not-most-appropriate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There is a gap between \"wrong\" and \"what I would have done.\" The rules often allow several methods. Management has picked one that is allowed, and the auditor thinks another would show this business more truthfully.\n\nThe auditor cannot call it an error, because it isn't one, and has no business changing the opinion over a matter of taste. But the board is entitled to a frank view. So the auditor explains: \"This is permitted. We would prefer the other one, and here is why.\" What happens next is up to the board and management.",
+          "followups": [
+            "What if the method were not permitted at all?",
+            "Can the board direct management to change it?",
+            "What must an issuer's auditor say about alternatives?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.acceptable-not-most-appropriate.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. depreciates its delivery vans by the straight-line method over eight years. That is acceptable. But Cub's records show that the vans lose most of their usefulness in the first three years, when they run daily, and then mostly sit as spares.\n\nThe auditor tells Cub's board that the method is acceptable but, in its view, not the most appropriate, because an accelerated method would follow the pattern of use more closely.\n\nIt proposes no entry, puts nothing on the list of misstatements, and issues an unmodified opinion. The board may ask management to reconsider, or may leave things as they are.",
+          "followups": [
+            "When would the depreciation become a misstatement?",
+            "Would a change of method affect the auditor's report?",
+            "What other qualitative matters might come up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.acceptable-not-most-appropriate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Silence here lets \"allowed\" pass for \"good.\" Directors who hear only that the opinion is clean will assume that the auditor likes the method, and may repeat that to investors. When profits later drop because the easy method pushed costs into the future, they will ask why nobody said so.\n\nOverreacting is a mistake too. If the auditor modified its opinion over a permitted method, the company could be charged more for its loans although its statements follow GAAP. A private explanation puts the matter before the people who can change it and harms nobody.",
+          "followups": [
+            "Is this communication required to be in writing?",
+            "Is a preference the same as a disagreement?",
+            "What are the qualitative aspects of accounting practices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.acceptable-not-most-appropriate.card-plain": 1,
+        "aud-communications-with-audit-committees.acceptable-not-most-appropriate.card-example": 1,
+        "aud-communications-with-audit-committees.acceptable-not-most-appropriate.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.extra-items-for-issuers",
+      "hash": "c72a34594dac",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.extra-items-for-issuers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A public company has many owners who will never meet the auditor. The audit committee stands in for them, so the PCAOB wants it told more.\n\nWhich accounting rules matter most to this company's picture? Which figures rest on hard guesses? Did deals with insiders look right to you? And what exactly are you going to publish about us?\n\nThe last one is the most practical. The report of a public company's auditor discusses the hardest parts of the audit in public, and the committee should see that text as a draft, while there is still time to discuss it.",
+          "followups": [
+            "Does the auditor discuss the draft with the committee?",
+            "Which items on the issuer list aren't really extra?",
+            "What must an issuer's auditor say about alternative treatments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.extra-items-for-issuers.card-example.v1",
+          "preset": "card-example",
+          "text": "One firm audits Koala Co., which is private, and Grizzly Inc., a large public company. Both meetings with governance cover uncorrected misstatements and any difficulties with management. Grizzly's audit committee also hears about:\n\n- revenue recognition on bundled sales, a **critical accounting policy**;\n- the reserve for product recalls, a **critical accounting estimate**;\n- the auditor's evaluation of the warehouse that Grizzly rents from its chair, a **related party transaction**;\n- a **draft of the report**, which treats the recall reserve as a critical audit matter.\n\nIf Koala had an unusual year-end deal, its board would hear about that too. That item is on both lists.",
+          "followups": [
+            "Must all this happen before the report is issued?",
+            "Can the committee ask for changes to the draft?",
+            "What independence communication does Grizzly need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.extra-items-for-issuers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The items point at the places where public company failures tend to start: an estimate that one executive controls, a policy that suits this quarter, a deal with a director's company. A committee that has never been told which estimates are critical will spend its hour on the ones that are easy to discuss.\n\nIf the draft report is not shared, the directors read about a critical audit matter when shareholders do. They may then discover that the note it refers to is thin or out of date, too late to have management improve it before investors see both.",
+          "followups": [
+            "What does AU-C 260 already require of nonissuers?",
+            "Why single out related party transactions?",
+            "Is the communication oral or written?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.extra-items-for-issuers.card-plain": 1,
+        "aud-communications-with-audit-committees.extra-items-for-issuers.card-example": 1,
+        "aud-communications-with-audit-committees.extra-items-for-issuers.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.alternative-treatments",
+      "hash": "318963e7e795",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.alternative-treatments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Management and the auditor talked over two acceptable ways to account for something, and management chose one. The audit committee was not in the room. This rule brings it in.\n\nThe auditor tells it what the choices were, what each would do to the statements, and which one the auditor would have picked. With only the first, the committee knows that there was a choice but not whether it matters. With only the first two, it lacks an expert's view.\n\nIt is a report of a conversation, not a complaint. The company may keep its choice.",
+          "followups": [
+            "Which rule requires this communication?",
+            "Does it apply to nonissuers?",
+            "What else must be passed on to the committee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.alternative-treatments.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc., a public company, buys a fleet of trucks for $10,000,000. Its CFO and the auditor discuss how to depreciate them. The CFO chooses straight-line.\n\nThe auditor tells the audit committee:\n\n1. **The alternatives:** straight-line and an accelerated method, both acceptable under GAAP.\n2. **The ramifications:** straight-line reports less expense and more income in the first years, and the reverse later.\n3. **Its preference:** accelerated, because the trucks are used hardest when new.\n\nThe statements are fairly presented under straight-line, and the opinion does not change. The committee may leave the choice alone or ask the CFO to defend it.",
+          "followups": [
+            "What if the item were immaterial?",
+            "What if one alternative was not allowed by GAAP?",
+            "Would this also be reported as a disagreement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.alternative-treatments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A choice between two permitted methods can move a public company's income by millions, and bonuses along with it. If the only people who know about the choice are the ones who gain from it, nobody asks whether it was made for the right reason.\n\nThe committee can ask, but only about what it has heard of. An auditor who preferred another method and kept quiet leaves the directors to learn of it from an analyst, or from a regulator who wonders why the higher number won. Then \"nobody told us\" is true, and the auditor has to explain why.",
+          "followups": [
+            "What are \"material written communications\" with management?",
+            "Who has the final say on the method?",
+            "How is this different from a nonissuer's rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.alternative-treatments.card-plain": 1,
+        "aud-communications-with-audit-committees.alternative-treatments.card-example": 1,
+        "aud-communications-with-audit-committees.alternative-treatments.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.uncorrected-misstatements-to-governance",
+      "hash": "042e70526d00",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.uncorrected-misstatements-to-governance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Management has looked at a list of errors and decided to leave them. The board should know what is on that list and get the chance to overrule the decision.\n\nSo the auditor shows each error and what it does, with big ones standing out rather than buried in a total. Then it adds them up, along with leftovers from earlier years, because small errors left alone year after year can pile up. And then it asks plainly: please fix these.\n\nThe board does not have to. But from then on, leaving them is the board's choice too.",
+          "followups": [
+            "What if the errors are all immaterial?",
+            "Are corrected errors communicated as well?",
+            "What does management say about them in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.uncorrected-misstatements-to-governance.card-example.v1",
+          "preset": "card-example",
+          "text": "At the end of Panda Industries' audit, management declines to correct two errors: $40,000 of unrecorded utility bills and $25,000 of revenue recorded a week early. Last year a $30,000 understatement of accrued wages was also left uncorrected. Materiality is $400,000.\n\nThe auditor gives the board:\n\n1. each error and its effect on income and on the balance sheet;\n2. the effect of all of them together, last year's included;\n3. a request that they be corrected.\n\nIt adds why it considers them immaterial. The board tells management to record them anyway, since the entries take ten minutes.",
+          "followups": [
+            "Why does last year's error still matter?",
+            "What if one error were $500,000?",
+            "Would a $200 error be on the list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.uncorrected-misstatements-to-governance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Management sometimes says, \"It's immaterial, don't bother the board with it.\" If the auditor agrees, the directors never see that all of this year's errors happen to raise income, or that the same one has been waved through for four years.\n\nThe running total is where the damage hides. An expense left $90,000 short every year becomes a liability that is $450,000 short after five. Somebody will have to record it, in a year when it hurts, and shareholders will ask why the board let it grow. It can answer only if it was told.",
+          "followups": [
+            "How are prior-period errors evaluated?",
+            "Can the auditor give a clean opinion with errors uncorrected?",
+            "What extra does an issuer's auditor hand over?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.uncorrected-misstatements-to-governance.card-plain": 1,
+        "aud-communications-with-audit-committees.uncorrected-misstatements-to-governance.card-example": 1,
+        "aud-communications-with-audit-committees.uncorrected-misstatements-to-governance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.clearly-trivial-cutoff",
+      "hash": "b12d7e0ed17e",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.clearly-trivial-cutoff.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two lines, and it is easy to grab the wrong one.\n\nMateriality is the high line. Above it, an error could change a reader's mind, and the opinion is at stake. \"Clearly trivial\" is a much lower line. Below it are amounts so small that nobody could care about them, alone or added together: crumbs.\n\nEverything between the two lines goes to the board. Each of those errors may be harmless, but together, or with next month's, they might not be. The board gets to see them because management decided to leave them.",
+          "followups": [
+            "Who sets the clearly trivial amount?",
+            "Does the same cutoff apply to issuers?",
+            "Must the auditor record trivial errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.clearly-trivial-cutoff.card-example.v1",
+          "preset": "card-example",
+          "text": "For Kodiak Co.'s audit, materiality is $500,000, and the auditor treats amounts under $20,000 as clearly trivial. Management leaves three errors uncorrected:\n\n| Error | Amount | Tell the board? |\n|---|---:|---|\n| Rounding in a supplies account | $300 | No |\n| Unrecorded repair invoice | $35,000 | Yes |\n| Overstated inventory count | $110,000 | Yes |\n\nNeither of the last two comes near $500,000, and a new staff member marks both \"immaterial, pass.\" The senior puts them back on the list. The question was never whether they were material, only whether they were crumbs.",
+          "followups": [
+            "What if fifty $300 errors turned up?",
+            "Would the board's list include corrected errors?",
+            "Does the $110,000 error affect the opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.clearly-trivial-cutoff.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Use materiality as the cutoff and the board gets a blank page every year, however many errors management refuses to fix. Kodiak could carry $400,000 of known errors, all pushing income up, and its directors would sign off believing that there were none.\n\nA dishonest manager can use that gap by keeping each trick just under the line. A low cutoff shows the pattern: nine errors, all in the same direction, is a story that no single one tells. It also spares the board a list of coffee receipts, so what it does get is worth reading.",
+          "followups": [
+            "Can an error below materiality still be material?",
+            "What does the auditor ask the board to do?",
+            "How are uncorrected errors added up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.clearly-trivial-cutoff.card-plain": 1,
+        "aud-communications-with-audit-committees.clearly-trivial-cutoff.card-example": 1,
+        "aud-communications-with-audit-committees.clearly-trivial-cutoff.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.corrected-misstatements-issuer-vs-nonissuer",
+      "hash": "801489b7bde0",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.corrected-misstatements-issuer-vs-nonissuer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If the error has been fixed, why mention it? Because the company did not catch it. The auditor did. The board should know that its own accounting department would have let it through.\n\nFor a private company, only the big ones are worth that conversation, and only if there is a director who was not already in on it. For a public company the net is finer: anything beyond trivial that the company's own people probably would not have found.\n\nThe lesson is about the company's process, not the number, which is now right.",
+          "followups": [
+            "Do uncorrected misstatements follow the same split?",
+            "What does \"clearly trivial\" mean here?",
+            "Could a corrected error point to a control deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.corrected-misstatements-issuer-vs-nonissuer.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor finds a $70,000 billing error, and management corrects it the same day. Materiality is $900,000. Nobody at the company had noticed.\n\n- If the company is **Cub Co.**, private with outside directors: the error is not material, so this communication is not required.\n- If it is **Polar Inc.**, public: the error might not have been detected except through the audit, and it is not clearly trivial. The audit committee **is told**.\n\nChange the amount to $1,200,000. Now it is material, and Cub's directors have to be told as well. If Cub's only directors were the managers who fixed it, they would not.",
+          "followups": [
+            "What if Polar's staff had found the error first?",
+            "What if Cub's management had refused to correct it?",
+            "Would the $1,200,000 error suggest a material weakness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.corrected-misstatements-issuer-vs-nonissuer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that relies on its auditor to find its mistakes looks fine once a year and may be wrong the rest of the time. Quarterly figures are not audited. If the committee of a public company never hears that the audit turned up fourteen errors at year-end, it has no reason to doubt the numbers that go out in April.\n\nShareholders who buy on the April numbers carry that risk. Telling the committee lets it ask for better staff or better controls. An auditor who lets the corrections pass without a word may seem helpful, but it is covering for a weakness.",
+          "followups": [
+            "What schedule does an issuer's auditor give the committee?",
+            "Why are nonissuers held to material errors only?",
+            "When must the communication take place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.corrected-misstatements-issuer-vs-nonissuer.card-plain": 1,
+        "aud-communications-with-audit-committees.corrected-misstatements-issuer-vs-nonissuer.card-example": 1,
+        "aud-communications-with-audit-committees.corrected-misstatements-issuer-vs-nonissuer.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.independence-nonissuers",
+      "hash": "af2b7390b86b",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.independence-nonissuers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor of a private company has to be independent, but no rule in the communication standard says that it must put that in a letter to the board each year. That formal letter is a PCAOB requirement, written for companies whose shares the public buys.\n\nLeaving out the letter does not mean leaving out the subject. If the firm also does the client's tax returns or helped with its bookkeeping software, a careful auditor will talk that over with the board: what the threat was, and what was done about it.",
+          "followups": [
+            "What must an issuer's auditor put in writing?",
+            "How often is the issuer communication made?",
+            "Who pre-approves nonaudit services for issuers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.independence-nonissuers.card-example.v1",
+          "preset": "card-example",
+          "text": "**Grizzly Inc.**, private, hires its audit firm to prepare its tax returns as well. The standards for private companies do not call for a written independence communication to the board. The partner raises it anyway and explains the safeguard: a tax partner who is not on the audit team reviews the returns.\n\n**Polar Inc.**, public, uses the same firm for the same service. Now the firm must, at least once a year, describe the relationship to the audit committee **in writing**, discuss its possible effect on independence, document the discussion, and affirm in writing that it is independent.\n\nSame relationship, different duty.",
+          "followups": [
+            "What happens before a firm accepts a new issuer client?",
+            "Must Polar's committee approve the tax work?",
+            "What if Grizzly later goes public?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.independence-nonissuers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taking the public company rule for a universal one wastes a private client's money and can put a firm in the odd position of \"correcting\" a file that had nothing wrong with it.\n\nThe other mistake is to hear \"not required\" as \"not relevant.\" A lender to a private company trusts its audited statements just as an investor trusts a public one's. If the firm designed the client's inventory system and nobody on the board was told, the lender may learn of it only after a loss, and will ask how the firm could judge its own system. A short conversation would have been cheap.",
+          "followups": [
+            "What does an issuer's auditor affirm each year?",
+            "Is independence itself required for nonissuer audits?",
+            "Which relationships must be described for issuers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.independence-nonissuers.card-plain": 1,
+        "aud-communications-with-audit-committees.independence-nonissuers.card-example": 1,
+        "aud-communications-with-audit-committees.independence-nonissuers.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.inadequate-two-way-communication",
+      "hash": "59423d7fba14",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.inadequate-two-way-communication.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The auditor needs the board to talk back. Directors hear rumors, complaints, and worries that never appear in the ledger.\n\nIf they won't return calls, or answer every question with \"ask the CFO,\" the auditor loses more than information. It learns something: nobody seems to be watching management. That makes trouble more likely, so the risk goes up. It may also mean that the auditor cannot get all the evidence it needs.\n\nThe response depends on how bad it is, from doing more tests to telling readers that the audit was limited, or walking away.",
+          "followups": [
+            "What should the board be telling the auditor?",
+            "How does the auditor judge whether communication is adequate?",
+            "When would withdrawal make sense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.inadequate-two-way-communication.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' board has five members. The auditor asks to meet them about a $3,000,000 payment to a company owned by the president. The chair cancels three times, then writes, \"The president can answer for us.\"\n\nThe auditor concludes that the two-way communication is not adequate. It raises its assessment of fraud risk and tests the president's transactions more closely. It still cannot learn whether the board approved the payment or knew who owned the company.\n\nIf that leaves it without sufficient evidence about the payment, it modifies the opinion for a scope limitation, or, if the problem runs deeper, considers withdrawing.",
+          "followups": [
+            "Would the opinion be qualified or a disclaimer?",
+            "Is poor oversight also a control deficiency?",
+            "What if the board finally answers in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.inadequate-two-way-communication.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A board that does not talk to the auditor often does not talk to anyone, and that is when executives get away with things. An auditor who shrugs and carries on with its original plan is testing for the risks of a well-run company in one that is not.\n\nLenders see the result: a clean report on a business where the president's private deals were never questioned. When they come out, the file will show three unanswered requests and no change in the audit. That is hard to defend, because the silence was itself a warning.",
+          "followups": [
+            "What matters does the auditor raise with the board?",
+            "What if only one director is responsive?",
+            "Does the auditor's risk assessment change late in an audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.inadequate-two-way-communication.card-plain": 1,
+        "aud-communications-with-audit-committees.inadequate-two-way-communication.card-example": 1,
+        "aud-communications-with-audit-committees.inadequate-two-way-communication.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.communicating-with-a-subgroup",
+      "hash": "6b690e5f26bb",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.communicating-with-a-subgroup.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A committee is a few members of the board, picked to handle one subject. Telling them is usually enough, because they pass on what the others need.\n\nBut some news is too big to leave to that. If the chief executive has been stealing, the whole board has to decide what to do: suspend, investigate, tell the bank. The auditor cannot simply assume that three people will tell the other six. The CEO may even have a friend among the three.\n\nSo after telling the committee, it asks: does everyone who has to act on this know?",
+          "followups": [
+            "What kinds of matters can stop at the committee?",
+            "Who decides whether to tell the full board?",
+            "Does all executive fraud go to governance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.communicating-with-a-subgroup.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s auditor finds that the chief operating officer approved $600,000 of invoices from a company that does not exist. The auditor tells the audit committee, three of Bear's nine directors.\n\nThen it weighs whether that is enough. Only the full board can remove an officer, and it meets in two days to vote on that officer's promotion. The committee chair suggests \"keeping it in the family until spring.\" The auditor decides that the governing body as a whole needs to hear it, before the vote.\n\nA routine matter, such as the timing of inventory counts, would have stopped with the committee.",
+          "followups": [
+            "Should the auditor warn the officer first?",
+            "Does the auditor also report a control deficiency?",
+            "What if the board does nothing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.communicating-with-a-subgroup.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The people hurt by a stalled message are the directors who were never told. They sign the annual report, vote on pay, and assure a bank that all is well, while two colleagues know that an executive has been faking invoices. Later they can lose their seats, or be sued, over something kept from them.\n\nThe auditor is exposed as well. \"We informed the audit committee\" is a weak answer if the auditor knew that the board was about to act on false information. Checking how far the message should go takes one more decision.",
+          "followups": [
+            "What if a committee member is involved in the fraud?",
+            "Is a written communication required here?",
+            "How does this work in a company with no board?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.communicating-with-a-subgroup.card-plain": 1,
+        "aud-communications-with-audit-committees.communicating-with-a-subgroup.card-example": 1,
+        "aud-communications-with-audit-committees.communicating-with-a-subgroup.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.owner-who-manages",
+      "hash": "188795562f9d",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.owner-who-manages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Telling the president, then walking around the desk to tell the owner, makes no sense when both are the same person.\n\nThe rule exists to make sure that someone other than management hears the news. In a one-owner business there is no one else, so a single conversation does both jobs.\n\nThere is a check to make first, though: is it really everyone? A silent partner, a parent with half the shares and a say in things, or an outside director would be a second person with a governance role who has not been told.",
+          "followups": [
+            "What if there are two owners and one manages?",
+            "Must control weaknesses still be communicated in writing?",
+            "Which communications fall away entirely in this case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.owner-who-manages.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. belongs to Robin Marsh, who is also its president, and there is no board. The auditor meets Robin to go over a significant finding about how Cub estimates returns. Nothing more is needed: Robin has heard it both as manager and as owner.\n\nSuppose instead that Robin's cousin owns 40%, does not work at Cub, and has to approve its budget and its loans. The cousin has a governance role. The auditor's talk with Robin does not inform the cousin, so the auditor communicates the finding to the cousin as well.\n\nThe titles matter less than whether someone is overseeing without managing.",
+          "followups": [
+            "How does the auditor find out who has a governance role?",
+            "What if Robin promises to tell the cousin?",
+            "Would the cousin hear about material corrected errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.owner-who-manages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Small audits run on small budgets, and repeating every matter to the same person in two letters would cost the owner money for nothing.\n\nThe risk is in assuming. Many \"sole owner\" businesses turn out to have a second person with a say: a sibling, an investor, a retired founder. If the auditor tells only the one who runs the shop that cash is missing, and that person took it, the investor goes on putting money in. The auditor asked nobody else, so nobody else knew. Finding out who governs is what makes the shortcut safe.",
+          "followups": [
+            "Who are \"those charged with governance\"?",
+            "What if the finding is about the owner's own honesty?",
+            "Does this ever apply to a public company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.owner-who-manages.card-plain": 1,
+        "aud-communications-with-audit-committees.owner-who-manages.card-example": 1,
+        "aud-communications-with-audit-committees.owner-who-manages.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.when-to-skip-management",
+      "hash": "a627b7690d63",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.when-to-skip-management.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally you talk to management first. It knows the facts, and many alarming things have a dull explanation.\n\nThat stops making sense when management is the subject. Ask a CFO, \"Did you fiddle this estimate?\" and you give the CFO time to fix the file, prepare a story, or lean on the staff. And if the question is whether a manager is up to the job, that manager is not the one to judge it.\n\nSo this news goes straight to the people above, who can look into it without a warning having been sent ahead.",
+          "followups": [
+            "Why does the auditor usually go to management first?",
+            "What if the CEO, not the CFO, is involved?",
+            "Should the full board hear about it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.when-to-skip-management.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Koala Co. finds two things in one week.\n\n**A strange $200,000 credit in freight expense.** It asks the controller, who shows that a carrier refunded overcharges. Asking management first was right, and there is nothing left to report.\n\n**An email in which the CFO tells a clerk to \"get the returns reserve down to where the bonus works.\"** The auditor does not call the CFO for comments. It takes the matter to Koala's board and changes its fraud risk assessment.\n\nOne question was about a number, and the other was about the honesty of the person who would have answered it.",
+          "followups": [
+            "What if the auditor only suspects the CFO?",
+            "Could the auditor ask the chief executive instead?",
+            "How would the audit plan change after this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.when-to-skip-management.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A preview for the wrong person can wreck the case. Emails disappear, a clerk is told what to remember, and by the time the board hears of it there is a tidy memo explaining everything. The statements may then go to the bank with the manipulated estimate still in them.\n\nSkipping management every time would be a mistake of a different kind. Directors would be called in over refunds and typing errors, and staff would stop being open with the auditor. The exception is narrow because it has to be: it is about competence or integrity, and not every awkward question.",
+          "followups": [
+            "What do those charged with governance do next?",
+            "Is evidence of manipulation also a control matter?",
+            "What else must be reported about fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.when-to-skip-management.card-plain": 1,
+        "aud-communications-with-audit-committees.when-to-skip-management.card-example": 1,
+        "aud-communications-with-audit-committees.when-to-skip-management.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communications-with-audit-committees.issuer-communication-deadline",
+      "hash": "e6b2c9840b3b",
+      "answers": [
+        {
+          "id": "aud-communications-with-audit-committees.issuer-communication-deadline.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The committee needs the information while it can still use it. Once the report is out, the statements are public, and a director who would have asked for a correction can only ask for a restatement.\n\nSo the PCAOB sets a clear line: before the report is issued. How it is said is more flexible. A meeting is fine, and so is a letter. A few things must be on paper because a rule says so, such as the yearly letter on the auditor's independence and any significant deficiencies or material weaknesses.",
+          "followups": [
+            "What timing applies to nonissuers?",
+            "Must oral communications be documented?",
+            "When does the independence letter go out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.issuer-communication-deadline.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., a public company, plans to issue its annual report, with the auditor's report in it, on February 26.\n\n- **February 20:** the auditor meets the audit committee and goes over critical estimates, uncorrected misstatements, and the draft report. Oral, and in time.\n- **February 20:** it hands over a **letter** describing relationships that bear on its independence and affirming that it is independent. This one has to be written.\n- **March 5:** it remembers a significant unusual transaction and calls the chair. **Too late.** This had to be communicated before February 26.\n\nFor a private company, the standard would ask only that such a finding be communicated on a timely basis.",
+          "followups": [
+            "What if Polar had a significant deficiency to report?",
+            "Could the auditor hold back its report instead?",
+            "Is the plan for the audit communicated separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-communications-with-audit-committees.issuer-communication-deadline.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Say the auditor disagreed with a $5,000,000 revenue entry, let it pass as immaterial, and planned to mention it \"at the next meeting,\" in April. The report comes out in February. Investors buy, and in April the committee says that it would have insisted on a correction.\n\nIts only choices now are to live with it or to explain a change to the market. The February conversation would have cost nothing. For the firm, a missed deadline is a plain violation of PCAOB standards, easy for an inspector to spot from two dates.",
+          "followups": [
+            "Which other communications are due before the report?",
+            "What does the committee do with the draft report?",
+            "Why is independence singled out for writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-communications-with-audit-committees.issuer-communication-deadline.card-plain": 1,
+        "aud-communications-with-audit-committees.issuer-communication-deadline.card-example": 1,
+        "aud-communications-with-audit-committees.issuer-communication-deadline.card-matters": 1
+      }
+    }
+  ]
+}

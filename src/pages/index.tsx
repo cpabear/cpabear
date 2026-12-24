@@ -1,6 +1,9 @@
 import React from "react";
 import clsx from "clsx";
+import Head from "@docusaurus/Head";
+import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import Layout from "@theme/Layout";
+import { homeData } from "@site/src/components/seo";
 import { BlurFade } from "@site/src/components/magicui/blur-fade";
 import { FlickeringGrid } from "@site/src/components/magicui/flickering-grid";
 import { Highlighter } from "@site/src/components/magicui/highlighter";
@@ -12,7 +15,13 @@ import StatsBento from "@site/src/components/Home/StatsBento";
 import SimulationPreview from "@site/src/components/Home/SimulationPreview";
 import Pricing from "@site/src/components/Home/Pricing";
 import Faq from "@site/src/components/Home/Faq";
-import { AnimationPauseGate, SectionHeading, usePalette } from "@site/src/components/Home/shared";
+import {
+  AnimationPauseGate,
+  SectionHeading,
+  floorTo,
+  useHomeContent,
+  usePalette,
+} from "@site/src/components/Home/shared";
 import styles from "@site/src/components/Home/styles.module.css";
 
 // The home page, after Dataslope's: two scrolling rows and a question to try
@@ -42,7 +51,8 @@ function Hero() {
     <section className={styles.heroSection}>
       {/* The rows are the visible heading; this is the page's h1. */}
       <h1 className={styles.srOnly}>
-        CPA Bear: a free textbook and practice environment for all six sections of the CPA exam
+        CPA Bear: free CPA exam prep for all six sections, with a textbook, practice questions,
+        task-based simulations, and flashcards
       </h1>
       <AnimationPauseGate>
         <BlurFade delay={0.05}>
@@ -51,11 +61,11 @@ function Hero() {
         <BlurFade delay={0.12}>
           <p className={styles.heroLine}>
             <AnimatedShinyText className={styles.heroShiny}>
-              A free textbook and practice environment for the USCPA exam,
-              following the 2027 blueprints.{" "}
+              A 100% free textbook, practice questions, simulations, and
+              flashcards for the USCPA exam, following the 2027 blueprints.{" "}
               <span className={styles.nowrap}>
                 <Highlighter action="underline" color={palette.right} padding={-2} isView>
-                  <span className={styles.heroHighlight}>No account needed</span>
+                  <span className={styles.heroHighlight}>No paywall, no account needed</span>
                 </Highlighter>
                 .
               </span>
@@ -98,11 +108,21 @@ function Sections() {
 }
 
 export default function Home(): React.JSX.Element {
+  const { counts } = useHomeContent();
+  const { siteConfig } = useDocusaurusContext();
+  const questions = floorTo(counts.multipleChoice, 1000).toLocaleString("en-US");
+  const simulations = Object.values(counts.simulations).reduce((sum, count) => sum + count, 0);
+  const description = `100% free CPA exam prep for FAR, AUD, REG, BAR, ISC, and TCP: a textbook, ${questions}+ questions, ${simulations} simulations (TBS), and flashcards. No paywall.`;
   return (
     <Layout
-      title="Free CPA Exam Textbook and Practice"
-      description="A free, open-source textbook and practice environment for all six sections of the CPA Exam: chapters to read and exam-style practice questions, kept current with the 2027 CPA Exam Blueprints."
+      title="Free CPA Exam Prep: Textbook, Questions, TBS, Flashcards"
+      description={description}
     >
+      <Head>
+        <script type="application/ld+json">
+          {JSON.stringify(homeData(siteConfig.url, description))}
+        </script>
+      </Head>
       <main className={clsx("landing", styles.page)}>
         <Hero />
         <Sections />

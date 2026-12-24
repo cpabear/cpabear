@@ -36,7 +36,7 @@ import type {
 import { keepWork, takeWork } from "./keptWork";
 import styles from "./simulation.module.css";
 
-// A task-based simulation in the CPA Bear view: the task the exam view shows
+// A task-based simulation in the study view: the task the exam view shows
 // (src/components/Exam/simulation), from the same data and checked by the same
 // rules, set like a practice question on the page. Its exhibits fold open above
 // the task, and its responses are ordinary fields, which work on a phone.

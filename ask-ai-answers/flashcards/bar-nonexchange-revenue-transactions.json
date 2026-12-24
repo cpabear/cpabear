@@ -1,0 +1,522 @@
+{
+  "chapter": "bar-nonexchange-revenue-transactions",
+  "cards": [
+    {
+      "question": "bar-nonexchange-revenue-transactions.four-classes",
+      "hash": "fa55627e5057",
+      "answers": [
+        {
+          "id": "bar-nonexchange-revenue-transactions.four-classes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most of a government's money does not come from selling things. People and other governments hand it over without getting something of equal value back. The four classes sort that money by why it was handed over.\n\nEither somebody else made a deal and the government takes a slice (sales tax). Or the government simply orders payment because you own a house or parked badly (property tax, a fine). Or a higher government says \"you must run this program, and here is the money\". Or someone gives by choice, as with a grant or a gift.\n\nThe reason matters because it tells you which event makes the money the government's own.",
+          "followups": [
+            "When is revenue recognized for each class?",
+            "Is a water bill a nonexchange transaction?",
+            "Which class does a shared state sales tax fall into?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.four-classes.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City collects five things in a week:\n\n- $40,000 of hotel tax, a percentage of what guests paid their hotels: **derived tax revenue**.\n- $900 of parking fines: **imposed**.\n- $75,000 from the state for a recycling program that every city is required to run: **government-mandated**.\n- $20,000 from a resident for new park benches: **voluntary**.\n- $6,000 in water bills: **none of the four**. The customers got water worth about what they paid, so it is an exchange.\n\nThe hotel tax and the parking fine both come from people who had no choice. The difference is that the tax rides on a sale between two other parties, and the fine does not.",
+          "followups": [
+            "When is the hotel tax revenue?",
+            "What if the resident's gift had conditions?",
+            "Does a property tax depend on any sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.four-classes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put an item in the wrong class, and it lands in the wrong year. Sales tax belongs to the period in which people shopped, property tax to the year it was levied for, a grant to the moment its conditions are met. Apply the property tax rule to a grant, and a city might report millions before it has any right to keep them.\n\nIf the council then spends that money, a grantor can ask for it back. The class also tells a budget officer what could go wrong: sales tax falls when shoppers stay home, while a mandated program's cost stays even if the state is late in paying.",
+          "followups": [
+            "Which classes use eligibility requirements?",
+            "What does modified accrual add to these rules?",
+            "How are donated capital assets classified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-nonexchange-revenue-transactions.four-classes.card-plain": 1,
+        "bar-nonexchange-revenue-transactions.four-classes.card-example": 1,
+        "bar-nonexchange-revenue-transactions.four-classes.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-nonexchange-revenue-transactions.derived-tax-recognition",
+      "hash": "b22aebd04233",
+      "answers": [
+        {
+          "id": "bar-nonexchange-revenue-transactions.derived-tax-recognition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A sales tax rides on somebody else's sale. The moment a shopper buys a coat, the city's share of that purchase exists, even though the store will send the money next month. So that is when the city has earned it.\n\nIf a store sends money before the sale happens, the city has cash but has not earned anything. It records the cash, and it owes the money back until the sale takes place.\n\nThat is why the asset can come first and the revenue cannot. Cash is an asset whenever it arrives. Revenue waits for the sale.",
+          "followups": [
+            "What is recorded if cash arrives before the sale?",
+            "What is the underlying exchange for an income tax?",
+            "What does the General Fund require in addition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.derived-tax-recognition.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala City's year ends December 31. A furniture store owes the city $5,000 of tax on December sales and pays it on January 20.\n\nOn the accrual basis, the sales happened in December, so Year 1 gets both:\n\n```journal\nDr. Sales Tax Receivable[a] 5,000\nCr. Sales Tax Revenue[r] 5,000\n```\n\nAnother store pays $2,000 in December toward tax on its January sales. The city has the cash, but those sales have not happened, so the $2,000 is a **liability** at December 31. It becomes revenue in January.",
+          "followups": [
+            "What if the city expects to refund part of the tax?",
+            "Would the General Fund report the $5,000 in Year 1?",
+            "What if the state collects the tax and shares it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.derived-tax-recognition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sales tax arrives a month or more after the sales, and the biggest shopping month often falls right before year-end. Count the tax when the cash comes, and December's holiday sales land in the next year. A city could look poor in a strong year and flush in a weak one.\n\nA council acting on that picture would cut services when the local economy was doing well, and expand them just as shoppers pulled back. Matching the tax to the sales shows how the tax base is really doing. It also stops a city from dressing up a bad year by asking stores to pay early.",
+          "followups": [
+            "How does the 60-day test affect sales tax?",
+            "Is motor fuel tax treated the same way?",
+            "How are estimated refunds handled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-nonexchange-revenue-transactions.derived-tax-recognition.card-plain": 1,
+        "bar-nonexchange-revenue-transactions.derived-tax-recognition.card-example": 1,
+        "bar-nonexchange-revenue-transactions.derived-tax-recognition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-nonexchange-revenue-transactions.imposed-revenue-recognition",
+      "hash": "6a69336d5906",
+      "answers": [
+        {
+          "id": "bar-nonexchange-revenue-transactions.imposed-revenue-recognition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A property tax bill says which year it is for. The money is meant to run the city in that year, so that is when it counts, whether people pay early, on time, or late.\n\nA fine is not for any year. Someone broke a rule, and at some point, such as when a judge rules, the city gains the right to collect. From then on, the money is legally the city's, so it counts then.\n\nIn both cases, the day the cash arrives is not the trigger. One follows the calendar printed on the levy, and the other follows the legal right.",
+          "followups": [
+            "What happens to property tax collected a year early?",
+            "What does the General Fund add to these rules?",
+            "How are uncollectible fines handled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.imposed-revenue-recognition.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar City's year ends December 31.\n\n- In December of Year 1, a homeowner pays $4,000 of property tax **levied for Year 2**. It is a deferred inflow at year-end and revenue in Year 2.\n- On December 10, Year 1, a court orders a factory to pay a $25,000 fine. The factory pays on March 20, Year 2. The city had an enforceable claim in December, so it is **Year 1 revenue** on the accrual basis.\n\nThe cash that came first belongs to the later year, and the cash that came last belongs to the earlier one. In the General Fund, the $25,000 would also have to be available, and with a 60-day period, March 20 is too late.",
+          "followups": [
+            "What if part of the fine will never be collected?",
+            "What is the entry for the early $4,000?",
+            "When is a receivable recorded for property tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.imposed-revenue-recognition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Property tax is often the largest check a city gets, and many owners pay before the year starts to get it out of the way. If early payments counted at once, a city could report two years of tax in one, and the council could spend next year's police budget before the year began.\n\nFines carry the opposite risk. If a city waits for cash, it reports nothing for judgments it has already won, and unpaid fines go unnoticed. Recording the claim puts the uncollected amount on the books, where someone will ask why nobody is collecting it.",
+          "followups": [
+            "What does levied for a period mean?",
+            "What is a lien date?",
+            "How long can property tax be available after year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-nonexchange-revenue-transactions.imposed-revenue-recognition.card-plain": 1,
+        "bar-nonexchange-revenue-transactions.imposed-revenue-recognition.card-example": 1,
+        "bar-nonexchange-revenue-transactions.imposed-revenue-recognition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-nonexchange-revenue-transactions.eligibility-requirements",
+      "hash": "ff9be154499c",
+      "answers": [
+        {
+          "id": "bar-nonexchange-revenue-transactions.eligibility-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before a grant is truly yours, you may have to pass some gates. The rules name four.\n\nAre you the kind of recipient it is for? Is it the right time to use the money? If the grantor pays only for costs already incurred, have you incurred them? If it said \"first do this\", have you done it?\n\nUntil every gate that applies is open, any money you hold is not yours yet. Once they are all open, it is revenue, even if you have not spent it.\n\nWhat the money must be spent on is not a gate. It says how to use the grant, not whether you have earned it.",
+          "followups": [
+            "Why do contingencies apply only to voluntary transactions?",
+            "What is recorded if cash comes before a gate opens?",
+            "Does the grantor use the same requirements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.eligibility-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "A foundation offers Cub City $1,000,000 for a library, on condition that the city first raises $500,000 from other donors. The city is already the kind of recipient the foundation supports, and there is no time limit.\n\n- **June, Year 1:** the city has raised $350,000. The contingency is not met, so it reports none of the $1,000,000 as revenue.\n- **February, Year 2:** gifts reach $500,000. The last requirement is met, and the city recognizes the full **$1,000,000**, although not a brick has been laid.\n\nIf the foundation had sent the money in June, the city would have shown it as a liability until February.",
+          "followups": [
+            "Is spending it only on a library an eligibility requirement?",
+            "Are the $350,000 of gifts revenue in Year 1?",
+            "What would the General Fund need as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.eligibility-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Money can sit in a city's bank account that the city has no right to keep. If a requirement goes unnoticed, the city reports revenue, perhaps spends it, and then gets a letter asking for it back. General taxpayers end up repaying a grant that was supposed to help them.\n\nRead the terms too strictly, and the harm is the reverse. A city that waits until a library is built to report the gift hides $1,000,000 that it already controls. The four categories give both sides of a grant the same checklist, so the giver's expense and the receiver's revenue appear at the same time.",
+          "followups": [
+            "What happens when only time is missing?",
+            "How does a reimbursement grant earn revenue?",
+            "What is a government-mandated transaction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-nonexchange-revenue-transactions.eligibility-requirements.card-plain": 1,
+        "bar-nonexchange-revenue-transactions.eligibility-requirements.card-example": 1,
+        "bar-nonexchange-revenue-transactions.eligibility-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-nonexchange-revenue-transactions.purpose-restriction",
+      "hash": "d8a5d0ea3678",
+      "answers": [
+        {
+          "id": "bar-nonexchange-revenue-transactions.purpose-restriction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone gives you a gift card that works only at a hardware store. You are better off the moment you get it, even before you buy a hammer. You just cannot use it for groceries.\n\nThe county is in that position. It has met every condition for keeping the $350,000, so the money is its own now. The rule that it must go to roads limits how it can be used, not whether the county has it.\n\nSo the revenue counts today, and the label \"restricted\" does the reminding until the roads are repaired.",
+          "followups": [
+            "What happens to restricted net position when roads are repaired?",
+            "What if the grant could be used only next year?",
+            "How would a governmental fund report this grant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.purpose-restriction.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda City receives two $100,000 state grants in Year 1. It has met the state's required characteristics for both.\n\n- **Grant A** must be spent on playgrounds. That is only a purpose restriction, so the city reports $100,000 of revenue in Year 1, and restricted net position until the playgrounds are built.\n- **Grant B** pays for playground costs *after* the city incurs them, and the $100,000 was sent in advance. That is a reimbursement requirement. With no costs incurred, the city reports a $100,000 liability and no revenue.\n\nBoth grants are for playgrounds. One is the city's to spend, and the other still has to be earned.",
+          "followups": [
+            "When does Grant B become revenue?",
+            "How is Grant A shown in fund balance?",
+            "What if Grant A also had a time requirement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.purpose-restriction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If purpose restrictions delayed revenue, a city could choose the year in which its grants showed up just by choosing when to do the work. A slow building season would look like a drop in funding.\n\nReporting it at once also shows people that the money is there. Residents driving on broken roads can see $350,000 of restricted net position and ask when the repairs will begin. Treat it as unearned, and it looks like something owed to the state, so nobody asks. The restricted label still protects the grantor by keeping the money out of the unrestricted total.",
+          "followups": [
+            "How do you tell a purpose restriction from a requirement?",
+            "What if the money is spent on something else?",
+            "Does spending the grant change total net position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-nonexchange-revenue-transactions.purpose-restriction.card-plain": 1,
+        "bar-nonexchange-revenue-transactions.purpose-restriction.card-example": 1,
+        "bar-nonexchange-revenue-transactions.purpose-restriction.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-nonexchange-revenue-transactions.early-grant-cash",
+      "hash": "6c7cfbea7b42",
+      "answers": [
+        {
+          "id": "bar-nonexchange-revenue-transactions.early-grant-cash.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what stands between the city and the money.\n\nIf the answer is only \"next year has to arrive\", the city does not have to do anything. The money will become its own by itself, so it is not really a debt. It waits as a deferred inflow, something received for a later period.\n\nIf the answer is \"we still have to do something\", such as incur the costs the grant pays for, the city might never do it. Then the money would have to go back. That makes it a debt for now, so it is a liability.",
+          "followups": [
+            "What if both time and another requirement are missing?",
+            "How does the grantor record its side?",
+            "Where do early sales tax payments go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.early-grant-cash.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly County, whose year ends June 30, receives two checks from the state in June of Year 1.\n\nThe first is $200,000 that may be used only in Year 2, with no other conditions. Only time is missing:\n\n```journal\nDr. Cash[a] 200,000\nCr. Deferred Inflows of Resources[di] 200,000\n```\n\nThe second is a $150,000 advance on a grant that pays only for costs the county has incurred. It has incurred none:\n\n```journal\nDr. Cash[a] 150,000\nCr. Unearned Revenue (Grant Advance)[l] 150,000\n```\n\nOn July 1 the first becomes revenue with no further effort. The second still waits for the county to spend money on the program.",
+          "followups": [
+            "What if $60,000 of eligible costs came in July?",
+            "Do both entries apply in the governmental funds?",
+            "What if the second grant were also limited to Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.early-grant-cash.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender reading a balance sheet treats a liability as something that may have to be paid. An advance on a reimbursement grant fits: if the program is never carried out, the grantor wants its money back. Labeling it a deferred inflow tells the lender that nothing is at risk.\n\nThe opposite mistake makes a county look more in debt than it is. State aid that arrived a month early will never be repaid, and counting it among the liabilities could push up a debt ratio that a lender watches. Total net position is the same either way, which is why the error can go unnoticed.",
+          "followups": [
+            "How do property taxes collected early fit in?",
+            "When does unearned revenue become revenue?",
+            "What is a deferred inflow of resources?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-nonexchange-revenue-transactions.early-grant-cash.card-plain": 1,
+        "bar-nonexchange-revenue-transactions.early-grant-cash.card-example": 1,
+        "bar-nonexchange-revenue-transactions.early-grant-cash.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-nonexchange-revenue-transactions.sales-tax-not-available",
+      "hash": "e8c0856fd767",
+      "answers": [
+        {
+          "id": "bar-nonexchange-revenue-transactions.sales-tax-not-available.card-plain.v1",
+          "preset": "card-plain",
+          "text": "People shopped in December, so the city earned its tax in December. Nobody disputes that. The question for the General Fund is whether the money can help pay December's bills.\n\nIt arrives in April, long after those bills are due. So the fund notes that it is owed $80,000 but parks the other side as \"not available yet\" and leaves it out of revenue.\n\nThe government-wide statements do not ask about timing. The sales happened this year, so the revenue is this year's, whenever the cash turns up.",
+          "followups": [
+            "What entry does the General Fund make in April?",
+            "What if the tax were due on February 15?",
+            "How does this appear in the reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.sales-tax-not-available.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak City also has a December 31 year-end and a 60-day availability period. For December sales, large stores owe $50,000, due January 31, and small shops owe $10,000, due March 31.\n\n**General Fund:** the first amount arrives in time, and the second does not.\n\n```journal\nDr. Sales Tax Receivable[a] 60,000\nCr. Sales Tax Revenue[r] 50,000\nCr. Deferred Inflows of Resources (Unavailable Revenue)[di] 10,000\n```\n\n**Government-wide:** all $60,000 is revenue, since every sale took place in December. When the shops pay in March, the General Fund moves the $10,000 into revenue of the new year. The government-wide statements only collect a receivable.",
+          "followups": [
+            "What if the city used a 90-day period?",
+            "Does the allowance for uncollectible tax matter here?",
+            "Which statement's revenue is higher in the new year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.sales-tax-not-available.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The General Fund's caution protects payday. A city that counts April's money in December may commit it to December's bills, and then has to borrow for three months to cover them.\n\nBut if only the fund's figure were published, readers would think that December shopping had collapsed. The government-wide revenue shows that the tax base is fine and the cash is just slow. Someone who mixes up the two entries causes one problem or the other: a fund balance that is $80,000 too high to rely on, or a revenue figure that is $80,000 too low to judge the economy by.",
+          "followups": [
+            "Who sets the availability period?",
+            "Is the 60-day limit the same for grants?",
+            "What other revenues can be unavailable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-nonexchange-revenue-transactions.sales-tax-not-available.card-plain": 1,
+        "bar-nonexchange-revenue-transactions.sales-tax-not-available.card-example": 1,
+        "bar-nonexchange-revenue-transactions.sales-tax-not-available.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-nonexchange-revenue-transactions.property-tax-computation",
+      "hash": "0ca76621842e",
+      "answers": [
+        {
+          "id": "bar-nonexchange-revenue-transactions.property-tax-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The city billed $4,000,000 for this year and knows from experience that some owners will never pay. What it can truly expect is $3,880,000, and all of it is for this year. That is the government-wide answer.\n\nThe General Fund is fussier. It counts only money that arrived this year or within 60 days, soon enough to pay this year's bills. The last $130,000 comes later than that, so it has to wait for next year's statements.\n\nOne figure tells you how much tax this year produced, and the other how much of it could be used in time.",
+          "followups": [
+            "What happens to the $130,000 next year?",
+            "How is the allowance for uncollectible taxes recorded?",
+            "Is the $130,000 a liability of the General Fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.property-tax-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Estimate what will never come in:** 3% × $4,000,000 = $120,000.\n2. **Government-wide revenue is the net levy:** $4,000,000 - $120,000 = **$3,880,000**. The taxes were levied for this year, so when they are collected does not matter.\n3. **For the General Fund, take out what arrives after 60 days:** $3,880,000 - $130,000 = **$3,750,000**. The $130,000 is a deferred inflow (unavailable revenue).\n4. **Check it from the cash side:** $3,500,000 + $250,000 = $3,750,000.\n\nA common mistake is to count only the $3,500,000 collected during the year. Money that arrives within 60 days is still this year's revenue in the fund.",
+          "followups": [
+            "What are the General Fund's year-end entries?",
+            "What if some taxes were collected for next year?",
+            "How does the reconciliation treat the $130,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.property-tax-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A council setting next year's tax rate needs to know what this year's rate really produced. The answer is $3,880,000. If it works from the $3,500,000 of cash collected by year-end, it may raise the rate to fix a shortfall that does not exist, and homeowners pay for the mistake.\n\nThe fund figure answers a different need: how much of the levy can cover bills falling due now. Spend against the full net levy, and the city is $130,000 short in the weeks after year-end. Two true numbers, and each one does damage in the other's place.",
+          "followups": [
+            "Why is revenue reported net of uncollectible taxes?",
+            "Can the availability period for property tax exceed 60 days?",
+            "What does the receivable look like at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-nonexchange-revenue-transactions.property-tax-computation.card-plain": 1,
+        "bar-nonexchange-revenue-transactions.property-tax-computation.card-steps": 1,
+        "bar-nonexchange-revenue-transactions.property-tax-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-nonexchange-revenue-transactions.lien-date-entry",
+      "hash": "8e47dbec0632",
+      "answers": [
+        {
+          "id": "bar-nonexchange-revenue-transactions.lien-date-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On November 1 the law gives the city a claim on every property in town for next year's tax. From that day, owners owe the money, so the city has something of value: a right to collect. That is the receivable.\n\nBut the tax is meant to pay for next year's services. Counting it now would make this year look richer with money that belongs to next year. So the other side waits as a deferred inflow, and turns into revenue when Year 2 arrives.\n\nThe small allowance is there because a few owners will never pay.",
+          "followups": [
+            "What if the lien date were January 1, Year 2?",
+            "What happens when taxes are collected in December?",
+            "Do the governmental funds make this entry too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.lien-date-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Record the claim.** The lien gives the city an enforceable right to the whole levy: debit the receivable for $2,000,000.\n2. **Estimate what will not be collected:** 2% × $2,000,000 = $40,000, credited to the allowance.\n3. **Defer the rest:** $2,000,000 - $40,000 = $1,960,000. The levy is for Year 2, so credit deferred inflows, not revenue.\n\n```journal\nDr. Property Taxes Receivable[a] 2,000,000\nCr. Allowance for Uncollectible Taxes[ca] 40,000\nCr. Deferred Inflows of Resources[di] 1,960,000\n```\n\nThe usual slip is to credit revenue on November 1 because the claim is enforceable. For property tax, the claim creates the asset, and the levy year decides the revenue.",
+          "followups": [
+            "What is the entry in Year 2?",
+            "What if $300,000 is collected before year-end?",
+            "Does the deferred inflow appear in the reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.lien-date-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Credit revenue in November, and Year 1 reports two years of property tax, its own and Year 2's. A council might read that as a surplus and hand out raises, and then Year 2 opens with its main source of money already counted.\n\nLeave out the entry altogether, and the balance sheet hides a legal right worth nearly $2,000,000. A bank deciding whether to lend the city cash until the taxes come in would want to see exactly that claim. Recording the receivable with a deferred inflow shows both facts: the city has the claim, and the money is for next year.",
+          "followups": [
+            "Who decides the lien date?",
+            "When is the receivable for a fine recorded?",
+            "What does the General Fund report as revenue in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-nonexchange-revenue-transactions.lien-date-entry.card-plain": 1,
+        "bar-nonexchange-revenue-transactions.lien-date-entry.card-steps": 1,
+        "bar-nonexchange-revenue-transactions.lien-date-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-nonexchange-revenue-transactions.reimbursement-grant-entry",
+      "hash": "dd0ad70a093b",
+      "answers": [
+        {
+          "id": "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "With this kind of grant, the government earns each dollar by spending a dollar on the right things. It spent $450,000 this year, so it earned $450,000.\n\nIt already had $200,000 of that from last year's advance. That money was a debt until now, because it had not been earned. This year's spending cancels the debt. The other $250,000 has been earned but not received, so the grantor owes it.\n\nHow much cash came in this year does not enter into it. The spending is what counts.",
+          "followups": [
+            "What if the costs had been only $150,000?",
+            "What if some costs were not eligible?",
+            "How would a governmental fund record this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Revenue follows eligible costs.** The government incurred $450,000, so it credits grant revenue for $450,000.\n2. **Use up the advance.** The $200,000 received last year was a liability, unearned revenue. It has now been earned, so debit it for $200,000.\n3. **Bill the rest:** $450,000 - $200,000 = $250,000, a receivable from the grantor.\n\n```journal\nDr. Unearned Revenue (Grant Advance)[l] 200,000\nDr. Intergovernmental Receivable[a] 250,000\nCr. Grant Revenue[r] 450,000\n```\n\nIt is tempting to report only $250,000 because the advance \"was last year's\". It was received last year, but none of it was revenue until the costs were incurred.",
+          "followups": [
+            "What was last year's entry for the advance?",
+            "What if the $250,000 arrives after the availability period?",
+            "What if the grant had a maximum of $400,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reported on a cash basis, this program would show $200,000 of revenue and no costs last year, then $450,000 of costs against little or no revenue this year. A reader would think that it went from windfall to loss, when it simply broke even.\n\nIt also tells the finance office to send a bill. The $250,000 receivable is money the government has already laid out from its own cash. If nobody records it, the claim may be filed late, and the General Fund carries the program's costs in the meantime.",
+          "followups": [
+            "Which costs count as eligible?",
+            "Is unspent advance money ever a deferred inflow?",
+            "How does the grantor record its expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-plain": 1,
+        "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-steps": 1,
+        "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-nonexchange-revenue-transactions.grant-revenue-two-bases",
+      "hash": "2aa460d7b325",
+      "answers": [
+        {
+          "id": "bar-nonexchange-revenue-transactions.grant-revenue-two-bases.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The government did the work and spent $400,000 on it, so it has earned the whole $400,000. That is what the government-wide statements report.\n\nThe governmental fund asks one more thing: did the money come in time to pay this year's bills? For $320,000, yes. The last $80,000 will arrive too late, so the fund shows that it is owed the money but holds it out of revenue for now.\n\nNothing is in doubt about the $80,000. It is earned and it is coming. It is only late.",
+          "followups": [
+            "When does the fund recognize the $80,000?",
+            "What are the two entries for the $80,000?",
+            "What if the fund's availability period were longer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.grant-revenue-two-bases.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear County's road grant reimburses eligible costs. This year the county spends $600,000. It is paid $450,000 during the year, $90,000 thirty days after year-end, and the last $60,000 five months later. Its availability period for grants is 90 days.\n\n- **Government-wide revenue:** $600,000, all of the eligible costs.\n- **Capital projects fund revenue:** $450,000 + $90,000 = **$540,000**. The remaining $60,000 is a deferred inflow.\n\nThe fund reports $600,000 of expenditures against $540,000 of revenue, so the project appears to run $60,000 short this year. Next year the fund reports $60,000 of revenue with no spending, and the project evens out.",
+          "followups": [
+            "What if $20,000 of the costs were not eligible?",
+            "Would a 60-day period change the answer?",
+            "How is the $60,000 shown in the reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-nonexchange-revenue-transactions.grant-revenue-two-bases.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A program manager who sees only the fund statements could be blamed for overspending a grant by $80,000, though every dollar will be reimbursed. A grant officer who sees only the accrual figure could assume that the money is in hand and approve new work before it is.\n\nThe deferred inflow is the signal that connects the two. It says that the fund is lending its own cash to the grantor until the payment comes. When that amount keeps growing from year to year, the government is financing somebody else's program, and it may have to borrow to do it.",
+          "followups": [
+            "What if the last payment had arrived sooner?",
+            "How does an advance change this picture?",
+            "Which other revenues differ between the two bases?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-nonexchange-revenue-transactions.grant-revenue-two-bases.card-plain": 1,
+        "bar-nonexchange-revenue-transactions.grant-revenue-two-bases.card-example": 1,
+        "bar-nonexchange-revenue-transactions.grant-revenue-two-bases.card-matters": 1
+      }
+    }
+  ]
+}

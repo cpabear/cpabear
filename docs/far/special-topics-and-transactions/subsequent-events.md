@@ -1,5 +1,6 @@
 ---
 uid: far-subsequent-events
+description: "Subsequent events: recognized (Type I) and nonrecognized (Type II), the evaluation period, and disclosure. Free FAR chapter with practice questions."
 ---
 
 # Subsequent Events

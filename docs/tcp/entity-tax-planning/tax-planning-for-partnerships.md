@@ -1,5 +1,6 @@
 ---
 uid: tcp-tax-planning-for-partnerships
+description: "Partnership planning: built-in gain property, payments to partners, and selling an interest. Free TCP chapter with practice questions."
 ---
 
 # Tax Planning for Partnerships

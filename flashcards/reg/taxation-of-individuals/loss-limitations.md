@@ -6,7 +6,9 @@ chapter: reg-loss-limitations
 title: Netting capital gains and losses
 section: netting-capital-gains-and-losses
 
-An individual has a \$2,000 short-term gain, a \$9,000 short-term loss, a \$10,000 long-term gain, and a \$4,000 long-term loss. What is the net result, and is it short-term or long-term?
+Short-term: \$2,000 gain, \$9,000 loss. Long-term: \$10,000 gain, \$4,000 loss.
+
+Net result and its term?
 
 ???
 
@@ -20,7 +22,9 @@ An individual has a \$2,000 short-term gain, a \$9,000 short-term loss, a \$10,0
 title: Capital loss limit and carryforward
 section: annual-deduction-limit-and-carryforward
 
-A single taxpayer has a \$5,000 net short-term capital loss and a \$4,000 net long-term capital loss. How much is deductible against ordinary income this year, and what carries forward?
+Single: \$5,000 net short-term capital loss, \$4,000 net long-term capital loss.
+
+Deductible now, and carryforward?
 
 ???
 
@@ -32,7 +36,7 @@ It lasts indefinitely and keeps its character. Individuals cannot carry capital 
 title: Order of the pass-through loss limits
 section: pass-through-losses-the-four-hurdles
 
-What four limits must a loss from a partnership or S corporation clear before it reduces the owner's other income, in order?
+Pass-through loss: four limits in order
 
 ???
 
@@ -47,7 +51,9 @@ A loss stopped at one limit is suspended there and does not reach the next one t
 title: Loss taken through the limits
 section: pass-through-losses-the-four-hurdles
 
-An owner's share of a partnership loss is \$60,000. The owner has basis of \$50,000, \$35,000 at risk, and \$20,000 of passive income from elsewhere, and does not materially participate. How much is deductible, and how much stops at each limit?
+Passive partner: \$60,000 loss share, \$50,000 basis, \$35,000 at risk, \$20,000 of other passive income.
+
+Deductible, and stopped at each limit?
 
 ???
 
@@ -65,7 +71,9 @@ Each suspended amount waits at its own limit: for new basis, a larger amount at 
 title: S corporation loss and basis
 section: hurdle-1-basis
 
-A shareholder has \$30,000 of stock basis in an S corporation, has lent it \$5,000, and has guaranteed its \$40,000 bank loan. The shareholder's share of its loss is \$50,000. How much clears the basis limit?
+S corp shareholder: \$30,000 stock basis, \$5,000 lent, \$40,000 bank loan guaranteed, \$50,000 loss share.
+
+Loss clearing the basis limit?
 
 ???
 
@@ -77,7 +85,7 @@ A partner is different. A partner's basis includes a share of the partnership's 
 title: Debt that counts as at risk
 section: hurdle-2-at-risk-465
 
-Besides cash and property contributed, which three kinds of borrowing generally count toward the amount a taxpayer has at risk in an activity?
+At-risk amount: three kinds of debt that count
 
 ???
 
@@ -87,11 +95,34 @@ Besides cash and property contributed, which three kinds of borrowing generally 
 
 Other nonrecourse debt does not count. A partner's share of it adds to basis but not to the amount at risk, which is the usual gap between the two.
 
+## basis-vs-at-risk
+title: Basis vs. amount at risk
+section: hurdle-2-at-risk-465
+
+Partner: \$20,000 cash contributed, \$30,000 share of a nonrecourse equipment loan, \$35,000 loss share.
+
+Loss clearing each limit?
+
+???
+
+**Basis: all \$35,000. At risk: only \$20,000.** Basis is \$50,000, because it includes a share of all partnership debt. A nonrecourse loan on equipment is not at risk.
+
+## passive-activity
+title: Passive activity
+section: hurdle-3-passive-activity-losses-469
+
+Passive activity: two kinds
+
+???
+
+1. A trade or business in which the taxpayer does **not materially participate**
+2. **Any rental activity**, whatever the hours, unless the owner is a real estate professional
+
 ## material-participation-hours
 title: Material participation by hours
 section: material-participation
 
-A taxpayer works 120 hours in a business during the year, and no other individual works more than 90. Does the taxpayer materially participate?
+120 hours in the business, no one else over 90: material participation?
 
 ???
 
@@ -103,7 +134,7 @@ The test asked about most often is **more than 500 hours** in the year.
 title: Real estate professional
 section: material-participation
 
-Rental activities are passive however many hours the owner works, unless the owner is a real estate professional. What two hour tests must a real estate professional meet?
+Real estate professional: two hour tests
 
 ???
 
@@ -117,8 +148,9 @@ Someone with a full-time job outside real estate cannot qualify.
 ## active-participation-rental
 title: Active vs. material participation
 section: the-25000-rental-real-estate-allowance
+calculation: no
 
-What must an owner of rental real estate do and own to use the \$25,000 rental loss allowance?
+\$25,000 rental loss allowance: what the owner must do and own
 
 ???
 
@@ -130,7 +162,9 @@ Active participation is a lower bar than material participation.
 title: Rental loss allowance phase-out
 section: the-25000-rental-real-estate-allowance
 
-A single taxpayer who actively participates in a rental house has a \$20,000 loss from it, no passive income, and modified AGI of \$136,000. How much of the loss is deductible?
+Single, active participant: \$20,000 rental loss, no passive income, modified AGI \$136,000.
+
+Deductible loss?
 
 ???
 
@@ -142,7 +176,7 @@ The allowance is gone at \$150,000.
 title: Selling a passive activity
 section: disposing-of-a-passive-activity
 
-What three conditions must a sale meet to release all of the suspended losses from a passive activity?
+Sale that releases suspended passive losses: three conditions
 
 ???
 
@@ -156,7 +190,7 @@ After a sale to a related party, the losses stay suspended until that buyer sell
 title: Suspended losses on a gift or at death
 section: disposing-of-a-passive-activity
 
-What happens to suspended passive losses when the owner gives the interest away, and when the owner dies holding it?
+Suspended passive losses: gift vs. death
 
 ???
 
@@ -167,7 +201,9 @@ What happens to suspended passive losses when the owner gives the interest away,
 title: Income that absorbs passive losses
 section: passive-active-and-portfolio-income
 
-A limited partner has a \$20,000 passive loss, \$5,000 of net income from another passive activity, \$10,000 of dividends, and \$50,000 of wages. How much of the loss is deductible?
+Limited partner: \$20,000 passive loss, \$5,000 other passive income, \$10,000 dividends, \$50,000 wages.
+
+Deductible loss?
 
 ???
 
@@ -175,24 +211,13 @@ A limited partner has a \$20,000 passive loss, \$5,000 of net income from anothe
 
 The other \$15,000 is suspended and carried forward.
 
-## rental-allowance-separate-filers
-title: Rental allowance on separate returns
-section: the-rental-allowance-for-married-taxpayers
-
-What rental loss allowance does a married taxpayer filing separately get if the spouses lived together at any time during the year, and if they lived apart all year?
-
-???
-
-- **Lived together at any time:** none.
-- **Lived apart all year:** up to **\$12,500**, reduced by 50% of modified AGI over **\$50,000**, so it is gone at \$75,000.
-
-A couple filing jointly shares one \$25,000 allowance, measured with their combined modified AGI.
-
 ## excess-business-loss
 title: Excess business loss
 section: hurdle-4-excess-business-loss-461l
 
-Joint filers have a \$600,000 net business loss that clears the other limits, and \$100,000 of wages. Assume the excess business loss threshold for joint filers is \$520,000. What is the excess, and what happens to it?
+Joint return: \$600,000 net business loss, \$100,000 wages. Excess business loss threshold \$520,000.
+
+Excess, and what happens to it?
 
 ???
 
@@ -204,7 +229,7 @@ Wages do not count as business income here, so they do not reduce the net busine
 title: Presumption of a profit motive
 section: hobby-losses-183
 
-How many profitable years make an activity presumed to be engaged in for profit, and what is the rule for horse racing or breeding?
+Presumed profit motive: profitable years needed
 
 ???
 
@@ -216,29 +241,29 @@ The presumption can be rebutted, and a taxpayer who misses it can still prove a 
 title: Hobby income and expenses
 section: hobby-losses-183
 
-A taxpayer makes pottery as a hobby. Sales are \$6,000, the cost of the goods sold is \$2,000, and other expenses are \$5,000. What does the hobby add to gross income, and what is deductible?
+Hobby pottery: sales \$6,000, cost of goods sold \$2,000, other expenses \$5,000.
+
+Gross income and deductions?
 
 ???
 
 **\$4,000 of income and no deductions.** Cost of goods sold reduces gross receipts, but a hobby's other expenses are **not deductible at all**, even for a taxpayer who itemizes.
 
-## wash-sale-basis
-title: Wash sale replacement basis
+## wash-sale-across-year-end
+title: Wash sale around year-end
 section: wash-sales-1091
 
-Tundra sells 100 shares at a \$2,500 loss and buys 100 shares of the same stock 20 days later for \$7,000. How much loss is deductible, and what is the basis of the new shares?
+Stock sold at a loss December 20, bought back January 5: loss deductible this year?
 
 ???
 
-**No loss is deductible, and basis is \$9,500.** Buying substantially identical stock within **30 days before or after** the sale disallows the loss, which is added to the new shares' basis.
-
-The old shares' holding period also tacks on to the new ones.
+**No.** The 30 days before or after the sale run across the end of the year, so this is a wash sale. The disallowed loss is added to the basis of the replacement shares.
 
 ## wash-sale-other-buyers
 title: Purchases that trigger a wash sale
 section: partial-replacements-and-purchases-by-a-spouse
 
-A taxpayer sells stock at a loss. Which of these purchases a week later make it a wash sale: the same stock bought by a spouse, the same stock bought in the taxpayer's IRA, a competitor's stock bought by the taxpayer?
+Wash sale: same stock bought by spouse? By own IRA? Competitor's stock?
 
 ???
 
@@ -250,7 +275,9 @@ Stock of a different company is ordinarily not substantially identical, even in 
 title: Vacation home used as a residence
 section: vacation-homes-rented-part-of-the-year
 
-An owner rents a vacation home at a fair rental for 200 days and uses it personally for 18 days. Is it used as a residence, and what limit applies to the rental expenses?
+Vacation home: 200 days rented, 18 days of personal use.
+
+Used as a residence?
 
 ???
 
@@ -261,8 +288,11 @@ If it were used as a residence, rental expenses would be deductible only up to t
 ## vacation-home-short-rental
 title: Renting a home for two weeks
 section: vacation-homes-rented-part-of-the-year
+calculation: no
 
-An owner uses a lake house as a residence and rents it out for 12 days, for \$6,000. How are the rent and the rental expenses treated?
+Lake house used as a residence, rented for 12 days for \$6,000.
+
+Treatment of rent and rental expenses?
 
 ???
 
@@ -272,7 +302,9 @@ The rent is **excluded** from income, and the rental expenses are **not deductib
 title: NOL deduction limit
 section: net-operating-losses-for-individuals
 
-An individual has a \$90,000 NOL carryforward from last year. This year's taxable income before the NOL deduction is \$100,000. What is the NOL deduction, and what happens to the rest?
+Individual: \$90,000 NOL carryforward from last year, \$100,000 taxable income before it.
+
+NOL deduction, and the rest?
 
 ???
 
@@ -284,7 +316,9 @@ NOLs that arose after 2017 generally cannot be carried back.
 title: Computing an individual's NOL
 section: computing-an-individuals-nol
 
-An individual has a \$50,000 sole proprietorship loss, \$15,000 of wages, \$2,000 of interest income, and a \$16,000 standard deduction. What is the NOL?
+Sole proprietorship loss \$50,000, wages \$15,000, interest income \$2,000, standard deduction \$16,000.
+
+Individual's NOL?
 
 ???
 

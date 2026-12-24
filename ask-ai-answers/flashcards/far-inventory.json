@@ -1,0 +1,1556 @@
+{
+  "chapter": "far-inventory",
+  "cards": [
+    {
+      "question": "far-inventory.costs-in-inventory",
+      "hash": "35aba449483f",
+      "answers": [
+        {
+          "id": "far-inventory.costs-in-inventory.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what it took to get the goods onto the shelf, ready to sell. The price paid, the shipping to bring them in, and the insurance on the way all belong to the goods, so they wait in inventory until the goods are sold.\n\nOnce the goods are ready, further spending is about selling them or running the business. Advertising and delivery to customers fall in that group. So does waste far beyond the usual amount: spoiling twice as much wood does not make the finished chairs worth more.",
+          "followups": [
+            "What happens when a company misses a purchase discount?",
+            "Which kinds of inventory does a manufacturer carry?",
+            "How is factory overhead assigned to units?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.costs-in-inventory.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. buys goods with an invoice price of $20,000 and takes a $400 discount. It pays $600 of freight-in and $100 for insurance in transit. Later it pays $500 to deliver goods to customers and $900 for advertising.\n\nInventory: $20,000 - $400 + $600 + $100 = **$20,300**\n\nExpensed now: $500 + $900 = **$1,400**\n\nBoth freight bills came from trucking companies. The first brought the goods to Koala, so it is part of their cost. The second took them to customers, so it is a selling cost.",
+          "followups": [
+            "When does the $20,300 become an expense?",
+            "What if Koala had paid too late for the discount?",
+            "How would the net method record this purchase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.costs-in-inventory.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A cost placed in inventory is not an expense until the goods sell, so the sorting decides which year's income it reduces. If a company puts $50,000 of selling costs into goods that are unsold at year-end, inventory and this year's income are both $50,000 too high. Next year pays for it with lower income.\n\nA growing company could repeat this every year and keep pushing costs forward. A bank lending against that inventory would be relying on money that was spent on advertising, which adds nothing to what the goods will sell for.",
+          "followups": [
+            "What if freight-in is expensed by mistake?",
+            "Is abnormal waste ever part of inventory?",
+            "How does an inventory error affect the next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.costs-in-inventory.card-plain": 1,
+        "far-inventory.costs-in-inventory.card-example": 1,
+        "far-inventory.costs-in-inventory.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.fixed-overhead-normal-capacity",
+      "hash": "f9c91b32fd97",
+      "answers": [
+        {
+          "id": "far-inventory.fixed-overhead-normal-capacity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A factory's rent is the same whether it makes 10,000 chairs or 4,000. In a normal year, each chair carries a fair share of that rent.\n\nIn a year with a long strike, spreading the full rent over a few chairs would make each one look expensive, but they are the same chairs. The extra is the price of an idle factory, and that is a cost of the year, not of the chairs. So each chair keeps its normal share, and the rest of the rent is expensed now.",
+          "followups": [
+            "Which other costs go into a manufacturer's inventory?",
+            "Why is the rate lowered when production is very high?",
+            "Is idle capacity ever added to inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.fixed-overhead-normal-capacity.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has $200,000 of fixed overhead a year and a normal capacity of 50,000 units, so its normal rate is $4 a unit.\n\nA strike cuts production to 30,000 units. Inventory gets 30,000 × $4 = **$120,000**, and the other **$80,000** is expensed this year.\n\nIn an abnormally busy year, Panda makes 80,000 units. At $4 each it would allocate $320,000, more than it spent. So the rate drops to $200,000 ÷ 80,000 = $2.50.",
+          "followups": [
+            "What if every unit made during the strike was sold?",
+            "What rate would apply at exactly 50,000 units?",
+            "How much would each unit carry if the rate were raised?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.fixed-overhead-normal-capacity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose fixed overhead is $200,000 and a strike leaves $80,000 of it unallocated at the normal rate. If the company raised the rate to absorb all of it and the goods were still unsold at year-end, inventory and income would each be $80,000 too high. The more idle the factory, the more valuable its stock would appear.\n\nThat gets things backward for anyone judging the business. Owners and lenders should see the cost of a bad year in that year, not later, when the goods finally sell at a poor margin.",
+          "followups": [
+            "What goes wrong if the rate isn't lowered in busy years?",
+            "What else is expensed instead of added to inventory?",
+            "Does this rule apply to a retailer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.fixed-overhead-normal-capacity.card-plain": 1,
+        "far-inventory.fixed-overhead-normal-capacity.card-example": 1,
+        "far-inventory.fixed-overhead-normal-capacity.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.fob-shipping-point",
+      "hash": "335bbf2a00ca",
+      "answers": [
+        {
+          "id": "far-inventory.fob-shipping-point.card-plain.v1",
+          "preset": "card-plain",
+          "text": "FOB terms name the place where ownership changes hands. \"Shipping point\" is the seller's end, usually its loading dock. Once the carrier takes the goods there, they are the buyer's, even though the buyer has not seen them yet.\n\nIt is like buying a sofa and sending your own movers to fetch it. From the moment it leaves the store, it is your sofa on that truck. So on December 31, goods still on the road count in the buyer's inventory.",
+          "followups": [
+            "When does the seller take the goods off its books?",
+            "Is the freight part of the buyer's inventory cost?",
+            "Do consigned goods follow the same rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.fob-shipping-point.card-example.v1",
+          "preset": "card-example",
+          "text": "On December 29, Bear Co. ships goods to Polar Inc., FOB shipping point. They cost Bear $7,000, and the price is $10,000. The truck arrives January 3.\n\nOn December 31, the goods are Polar's. Polar adds **$10,000** to its inventory, plus any freight it pays to bring them in, and records what it owes. Bear has made its sale: it reports $10,000 of revenue and takes the $7,000 out of its inventory.\n\nPolar's year-end count will miss these goods, since they are not in its warehouse, so someone has to add them.",
+          "followups": [
+            "What would change under FOB destination?",
+            "What entry does Polar make on December 29?",
+            "What if the goods had arrived on December 31?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.fob-shipping-point.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The people counting the warehouse on December 31 cannot count a truck two states away. If the buyer forgets a $10,000 shipment altogether, its inventory and its accounts payable are both $10,000 too low, and a lender does not see a debt the company already owes.\n\nIf it recorded the purchase but left the goods out of the count, the damage reaches income: cost of goods sold is $10,000 too high and profit $10,000 too low. Next year the error turns around, so two years are wrong because of one truck.",
+          "followups": [
+            "How does an inventory error reverse next year?",
+            "What does the seller get wrong if it misses this?",
+            "How do cutoff errors show up in a reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.fob-shipping-point.card-plain": 1,
+        "far-inventory.fob-shipping-point.card-example": 1,
+        "far-inventory.fob-shipping-point.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.fob-destination",
+      "hash": "14e33642a4ec",
+      "answers": [
+        {
+          "id": "far-inventory.fob-destination.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Here the named place is the buyer's end. Until the goods reach the buyer, they still belong to the seller, however far they have traveled.\n\nOrdering a meal for delivery works much the same way. While the driver is on the road, it is the restaurant's problem, and it becomes yours at your door. So on December 31, goods on the truck stay in the seller's inventory at the seller's cost, and the seller waits until they arrive to record a sale.",
+          "followups": [
+            "Does the buyer record anything while goods are in transit?",
+            "Is freight-out part of the seller's inventory cost?",
+            "Why does the seller use its cost, not the price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.fob-destination.card-example.v1",
+          "preset": "card-example",
+          "text": "On December 30, Grizzly Inc. ships goods to Cub Co., FOB destination. They cost Grizzly $14,000, and the price is $20,000. They arrive January 2.\n\nAt December 31, Grizzly still owns them. It keeps **$14,000** in inventory, its own cost rather than the selling price, and records no revenue. Cub records nothing yet: no inventory and no payable.\n\nOn January 2, Grizzly records the $20,000 sale and moves the $14,000 to cost of goods sold. The $6,000 of gross profit belongs to the new year.",
+          "followups": [
+            "What entries does Grizzly make on January 2?",
+            "What if the truck had arrived on December 31?",
+            "How would FOB shipping point change this example?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.fob-destination.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Recording a sale when the goods leave the dock is a well-known way to rescue a weak quarter. If a seller books a $20,000 shipment on December 30 under these terms, revenue is $20,000 too high, and if the goods cost $14,000, gross profit is $6,000 too high. The sale has only been borrowed from January.\n\nInvestors comparing the two years would see growth that did not happen. The buyer can err too: counting goods it does not own yet makes its inventory and its debts look larger than they are.",
+          "followups": [
+            "What happens to the seller's inventory if it books early?",
+            "How do these terms affect a year-end count?",
+            "Can goods stay with the seller after a real sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.fob-destination.card-plain": 1,
+        "far-inventory.fob-destination.card-example": 1,
+        "far-inventory.fob-destination.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.consignment",
+      "hash": "153f85d6ffed",
+      "answers": [
+        {
+          "id": "far-inventory.consignment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A consignment store sells other people's things. The sweater you leave there is still yours while it hangs on the rack. The store never bought it; it only agreed to sell it for you and keep a share.\n\nPanda is in your position. It sent $18,000 of goods to the retailer's shelves, but nobody has bought them. Moving goods from one building to another is not a sale, so they stay in Panda's inventory until a customer takes them home.",
+          "followups": [
+            "When does Panda record revenue?",
+            "What does the retailer do with these goods in its count?",
+            "What if half of the goods had been sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.consignment.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. ships goods that cost $30,000 to Bear Co.'s store on consignment. By year-end, Bear has sold two-thirds of them for $32,000 and earns a 10% commission.\n\n- **Koala** reports $32,000 of sales, $20,000 of cost of goods sold, and $3,200 of commission expense. The unsold third, **$10,000**, stays in its inventory.\n- **Bear** reports $3,200 of commission revenue. It never shows the goods as inventory or the $32,000 as its own sales.",
+          "followups": [
+            "What is Koala's gross profit here?",
+            "What if none of the goods had sold?",
+            "How would Bear handle these goods in its count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.consignment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manufacturer that treated these shipments as sales could report whatever revenue it liked by filling retailers' stockrooms. If Panda booked its shipment, revenue and receivables would appear with no customer behind them, and inventory would be $18,000 too low. When unsold goods came back, the sales would have to be reversed.\n\nThe retailer can go wrong too. Counting goods that belong to Panda makes its inventory look $18,000 larger, and a bank lending against that inventory would be relying on goods it could never claim.",
+          "followups": [
+            "How do consigned goods cause count differences?",
+            "Is a buyback agreement a similar problem?",
+            "Who owns goods in transit to a consignee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.consignment.card-plain": 1,
+        "far-inventory.consignment.card-example": 1,
+        "far-inventory.consignment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.goods-in-year-end-inventory",
+      "hash": "458bd8f250a9",
+      "answers": [
+        {
+          "id": "far-inventory.goods-in-year-end-inventory.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Counting tells you what is in the building. Inventory on the balance sheet is what the company owns. The two differ in both directions here.\n\nOf the goods in the building, $8,000 belong to someone else who left them to be sold. Meanwhile, $5,000 of goods the company already owns are still on a truck, because they became its property when the seller handed them to the carrier. The $7,000 shipment is on a truck too, but the seller owns it until it arrives.",
+          "followups": [
+            "What if the company had goods out on consignment?",
+            "How would goods it sold and shipped be handled?",
+            "Would freight on the $5,000 purchase be added?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.goods-in-year-end-inventory.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the count:** $100,000, everything in the building.\n2. **Remove what belongs to others.** The consigned goods are the consignor's: $100,000 - $8,000 = $92,000.\n3. **Add what is owned but not there.** Goods bought FOB shipping point became the buyer's when they shipped: $92,000 + $5,000 = **$97,000**.\n4. **Leave out the $7,000.** Bought FOB destination, those goods are the seller's until they arrive.\n\nAdding both shipments gives $104,000, the common wrong answer. Goods in transit are not in the count, so each shipment needs its own decision, and the shipping terms make it.",
+          "followups": [
+            "What if both shipments were FOB destination?",
+            "What if these were sales in transit, not purchases?",
+            "Does accounts payable change along with inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.goods-in-year-end-inventory.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reporting the raw count would overstate inventory by $3,000, the net of two larger mistakes: $8,000 too much and $5,000 too little. A wrong ending inventory passes straight into cost of goods sold, so income can be wrong this year and wrong in the opposite direction next year.\n\nThe $8,000 deserves special care. A lender that takes inventory as security for a loan would be counting on goods the company has no right to pledge. If the company failed, the consignor could claim them as its own.",
+          "followups": [
+            "How does an inventory error reverse in the next year?",
+            "How should a count compare with perpetual records?",
+            "What other differences can a count reveal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.goods-in-year-end-inventory.card-plain": 1,
+        "far-inventory.goods-in-year-end-inventory.card-steps": 1,
+        "far-inventory.goods-in-year-end-inventory.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.buyback-at-higher-price",
+      "hash": "de8b63ece525",
+      "answers": [
+        {
+          "id": "far-inventory.buyback-at-higher-price.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine leaving a watch at a pawnshop for $80 and having to return in three months with $83 to get it back. You have not really sold the watch. You have borrowed $80 and will pay $3 for the loan.\n\nThat is what happened here on a bigger scale. The company must take the goods back, so the \"buyer\" never gets to use them as its own. The company keeps the goods on its books, shows the cash as money it owes, and treats the extra $3,000 as interest over the three months.",
+          "followups": [
+            "What if the company had only the right to buy back?",
+            "Why does control matter more than title here?",
+            "What if the buyback price were lower than $80,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.buyback-at-higher-price.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compare the two prices.** The buyback price of $83,000 is at least the $80,000 selling price, so this is a financing.\n2. **Leave the goods alone.** They stay in inventory at cost, **$60,000**.\n3. **Record the cash as a debt:** a liability of $80,000.\n4. **Accrue the interest.** The excess is $83,000 - $80,000 = $3,000 over three months, or $1,000 a month. One month has passed: $80,000 + $1,000 = **$81,000**.\n\nThe usual slip is to record a sale, with $20,000 of gross profit. The buyer never obtained control of the goods, so there is no revenue at all.",
+          "followups": [
+            "What entry records the December interest?",
+            "What happens on March 1?",
+            "What would the liability be at January 31?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.buyback-at-higher-price.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Booked as a sale, this deal would add $80,000 of revenue and $20,000 of gross profit in December, just in time for year-end, and hide an $80,000 loan. Three months later the goods would quietly come back.\n\nA bank reading those statements would see strong sales and little debt in a company that was in fact short of cash and borrowing against its own stock. Reporting a liability of $81,000 puts the debt where the next lender will look for it.",
+          "followups": [
+            "How much interest is recognized in total?",
+            "How is this different from a bill-and-hold sale?",
+            "What does the finance company record?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.buyback-at-higher-price.card-plain": 1,
+        "far-inventory.buyback-at-higher-price.card-steps": 1,
+        "far-inventory.buyback-at-higher-price.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.periodic-vs-perpetual",
+      "hash": "ba4ef6cc9dc2",
+      "answers": [
+        {
+          "id": "far-inventory.periodic-vs-perpetual.card-plain.v1",
+          "preset": "card-plain",
+          "text": "FIFO always charges the oldest cost still in line. New purchases join the back of the line, so it makes no difference whether you work out the cost at each sale or once at year-end: the same units were at the front.\n\nLIFO charges the newest cost, and \"newest\" depends on when you look. On the day of a March sale, it is the latest purchase up to March. Looking back from December, it is the December purchase. Averages have the same problem, because each new purchase changes the average.",
+          "followups": [
+            "How does a periodic system find cost of goods sold?",
+            "What is the difference between the two average methods?",
+            "Why might periodic LIFO give a higher cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.periodic-vs-perpetual.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. buys 10 units at $5, sells 6, and then buys 10 more at $8.\n\n| Cost of goods sold | Perpetual | Periodic |\n|---|---:|---:|\n| FIFO | 6 × $5 = $30 | 6 × $5 = $30 |\n| LIFO | 6 × $5 = $30 | 6 × $8 = $48 |\n\nFIFO reaches back to the first purchase either way. Perpetual LIFO can use only the $5 units, because those were all Cub had on the day of the sale. Periodic LIFO waits until the end of the period and uses the $8 units, which had not been bought when the sale was made.",
+          "followups": [
+            "What is ending inventory under each method?",
+            "What would the two averages be?",
+            "What if the sale had come after both purchases?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.periodic-vs-perpetual.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two LIFO companies can buy and sell exactly the same goods on the same days and still report different profits, purely because one updates its records at each sale and the other waits for year-end. An investor who assumed \"both use LIFO\" settled the matter would blame or credit managers for a difference in bookkeeping.\n\nFor a FIFO company, that worry disappears. It also makes a year-end check easier: costing the units counted at the latest purchase prices should reproduce the balance in the perpetual records.",
+          "followups": [
+            "Does a perpetual system still need a physical count?",
+            "Which differences can a count reveal?",
+            "Which entries does a perpetual system make at a sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.periodic-vs-perpetual.card-plain": 1,
+        "far-inventory.periodic-vs-perpetual.card-example": 1,
+        "far-inventory.periodic-vs-perpetual.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.moving-average",
+      "hash": "4efe136c2a1d",
+      "answers": [
+        {
+          "id": "far-inventory.moving-average.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a fuel tank. You fill it with $10 fuel, burn more than half, and then pour in some at $15. What is in the tank now is a blend of what was left and what you added. The fuel you already burned is not part of it.\n\nThe moving average works the same way. After the sale, 40 units at $10 remained. Adding 40 at $15 makes an even blend, so each unit now costs $12.50, and that is what the next sale is charged.",
+          "followups": [
+            "Does selling units change the average?",
+            "When does the average get recalculated?",
+            "What did the 60 units sold earlier cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.moving-average.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start:** 100 units × $10 = $1,000, an average of $10.\n2. **Sell 60 units at $10:** $600 goes to cost of goods sold, leaving 40 units × $10 = $400. A sale does not change the average.\n3. **Buy 40 units at $15:** 40 × $15 = $600.\n4. **Average what is on hand:** ($400 + $600) ÷ (40 + 40) = $1,000 ÷ 80 = **$12.50**.\n\nIncluding the 60 units already sold gives $1,600 ÷ 140 = $11.43. That is the periodic weighted average, which waits until the end of the period and uses every unit that was available.",
+          "followups": [
+            "What if another 20 units were bought at $20?",
+            "What is ending inventory if 30 more units sell?",
+            "What would perpetual LIFO charge the next sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.moving-average.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A shop owner who prices goods from the records needs the $12.50. At a selling price of $12, the periodic figure of $11.43 would suggest a small profit on each unit, while the goods on the shelf carry an average cost of $12.50, so each sale loses money.\n\nIn the accounts, charging $11.43 to later sales would leave too little in cost of goods sold and too much in inventory. Selling all 80 units would then leave about $86 on the books with nothing on the shelf to show for it.",
+          "followups": [
+            "How does an average method compare with FIFO when prices rise?",
+            "Which write-down test applies to average cost?",
+            "Why do the two average methods differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.moving-average.card-plain": 1,
+        "far-inventory.moving-average.card-steps": 1,
+        "far-inventory.moving-average.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.perpetual-lifo",
+      "hash": "e0e62ed7a1a8",
+      "answers": [
+        {
+          "id": "far-inventory.perpetual-lifo.card-plain.v1",
+          "preset": "card-plain",
+          "text": "LIFO charges the newest cost to each sale. The question is: newest as of when?\n\nA perpetual system answers on the day of the sale. Only the $10 units were on the shelf, so the 70 units sold cost $10 each. A periodic system waits until the period ends and looks back over all of it at once. By then the $14 units are the newest, so they are charged first, even though they arrived after the sale. The goods and the sale are the same, but the two systems look at different moments.",
+          "followups": [
+            "Why doesn't FIFO have this problem?",
+            "Which version gives lower income when prices rise?",
+            "What is ending inventory under each?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.perpetual-lifo.card-steps.v1",
+          "preset": "card-steps",
+          "text": "**Perpetual:**\n\n1. At the sale, only the $10 units are on hand: 70 × $10 = **$700**.\n2. Ending inventory is what remains: 30 × $10 + 50 × $14 = $1,000.\n\n**Periodic:**\n\n1. Look at all 150 units together and take the newest first: 50 × $14 = $700.\n2. The other 20 units sold come from the $10 purchase: 20 × $10 = $200.\n3. Total: $700 + $200 = **$900**, leaving 80 × $10 = $800 in inventory.\n\nBoth account for the $1,700 of goods available: $700 + $1,000 and $900 + $800. The trap is to use the $14 units in the perpetual version, before they had been bought.",
+          "followups": [
+            "What if the $14 units were bought before the sale?",
+            "What if a second sale followed?",
+            "How would FIFO cost this sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.perpetual-lifo.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The same sale shows $200 more gross profit under the perpetual version. Nothing in the business explains it. An investor comparing two LIFO companies could take that $200 for better management.\n\nThe periodic version also leaves a door open. Because it looks at the whole period at once, a big purchase in the last week of December changes the cost of a sale made in March. When prices are rising, buying extra stock before year-end lowers that year's income, and usually its tax bill, without any change in sales.",
+          "followups": [
+            "How does a year-end purchase prevent a LIFO liquidation?",
+            "What are LIFO layers?",
+            "Must the tax return and the books both use LIFO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.perpetual-lifo.card-plain": 1,
+        "far-inventory.perpetual-lifo.card-steps": 1,
+        "far-inventory.perpetual-lifo.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.rising-prices-ranking",
+      "hash": "d699c51dc6cd",
+      "answers": [
+        {
+          "id": "far-inventory.rising-prices-ranking.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When prices are climbing, the oldest goods were the cheapest. FIFO charges those cheap, old costs against today's sales, so profit looks large, and the expensive new goods are left in inventory.\n\nLIFO does the opposite. It charges the newest, most expensive costs first, so profit looks small, and the cheap old costs stay behind in inventory. The average sits between them, since it blends all the prices. The goods and the sales are identical in all three. Only the assumption about which cost left first changes.",
+          "followups": [
+            "Does the ranking hold when prices are falling?",
+            "Which method gives the highest cost of goods sold?",
+            "Why would a company choose the lower income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.rising-prices-ranking.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. buys 10 units at $20 and later 10 more at $30. It sells 10 units for $50 each, so sales are $500 under every method.\n\n| | Cost of goods sold | Gross profit | Ending inventory |\n|---|---:|---:|---:|\n| FIFO | $200 | $300 | $300 |\n| Average ($25) | $250 | $250 | $250 |\n| LIFO | $300 | $200 | $200 |\n\nFIFO is highest on both profit and inventory, LIFO is lowest on both, and the average is in the middle. In each row, cost of goods sold and ending inventory add up to the $500 Koala paid.",
+          "followups": [
+            "What would happen if the second price had been $10?",
+            "How large is the LIFO reserve here?",
+            "What if Koala sold all 20 units?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.rising-prices-ranking.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two companies can run equally well and report different profits because of this choice alone. An investor who picks the FIFO company for its higher margin may be paying for rising prices, not for skill. Part of that profit is not free to spend either, because replacing the goods costs more than the goods sold did.\n\nBalance sheets tilt the same way. LIFO can leave inventory at prices from many years ago, so a lender may see far less collateral than there is. LIFO companies commonly disclose a reserve, which lets readers adjust.",
+          "followups": [
+            "How do I put a LIFO company on a FIFO basis?",
+            "What happens when old LIFO layers are sold?",
+            "Does specific identification fit into this ranking?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.rising-prices-ranking.card-plain": 1,
+        "far-inventory.rising-prices-ranking.card-example": 1,
+        "far-inventory.rising-prices-ranking.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.falling-prices",
+      "hash": "2addfba77e93",
+      "answers": [
+        {
+          "id": "far-inventory.falling-prices.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The methods do not change; the prices do. LIFO always charges the newest costs to the goods sold, and FIFO always charges the oldest.\n\nWhen prices are falling, the newest costs are the cheap ones. LIFO puts those against sales, so its profit is higher, and it leaves the older, dearer costs in inventory. FIFO charges the expensive old costs first and shows less profit. If you know the rule for rising prices, turn it around.",
+          "followups": [
+            "What if prices stay the same all year?",
+            "Which method gives higher ending inventory now?",
+            "Where does weighted average rank?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.falling-prices.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. sells computer memory, which keeps getting cheaper. It buys 10 units at $30 and later 10 more at $20, then sells 10 for $50 each.\n\n- **LIFO:** cost of goods sold is 10 × $20 = $200, so gross profit is $500 - $200 = **$300**. Ending inventory is $300.\n- **FIFO:** cost of goods sold is 10 × $30 = $300, so gross profit is $500 - $300 = **$200**. Ending inventory is $200.\n\nLIFO reports more profit and more inventory, the opposite of what it does when prices rise.",
+          "followups": [
+            "What would weighted average report?",
+            "Might Bear have to write its inventory down?",
+            "What if prices had risen to $40 instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.falling-prices.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"LIFO means lower income\" is true only while prices rise. In businesses such as electronics, where costs drop year after year, that shortcut leads an analyst to adjust in the wrong direction and widen the difference between two companies instead of removing it.\n\nIt can cost the company real money as well. LIFO's usual attraction is a lower tax bill. With falling costs it raises taxable income, and it leaves older, higher costs in inventory, where a write-down becomes more likely.",
+          "followups": [
+            "Which write-down test applies to LIFO inventory?",
+            "What happens to the LIFO reserve when prices fall?",
+            "When does falling cost force a write-down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.falling-prices.card-plain": 1,
+        "far-inventory.falling-prices.card-example": 1,
+        "far-inventory.falling-prices.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.fifo-ending-inventory",
+      "hash": "f3f1ef4555c6",
+      "answers": [
+        {
+          "id": "far-inventory.fifo-ending-inventory.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think of milk in a store, where the oldest cartons go out first. FIFO assumes costs leave in that order, so the first costs in are the first charged to sales.\n\nThat makes ending inventory easy to find: whatever is left must be the most recent purchases. Here 120 units remain, so they carry the last 100 at $14 and 20 from the batch before, at $12. Everything else, including all the $10 units, went to cost of goods sold.",
+          "followups": [
+            "Would a perpetual system change the answer?",
+            "Which method tracks the actual cost of each item?",
+            "What would LIFO report for the same facts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.fifo-ending-inventory.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the units left:** 300 - 180 = 120.\n2. **Cost them from the newest purchase back:** 100 × $14 = $1,400, then 20 × $12 = $240. Ending inventory is **$1,640**.\n3. **Find the cost of everything available:** $1,000 + $1,200 + $1,400 = $3,600.\n4. **Subtract:** $3,600 - $1,640 = **$1,960** of cost of goods sold.\n\nTo check it, cost the 180 units sold from the oldest: 100 × $10 + 80 × $12 = $1,960.\n\nThe name misleads people into giving the units left the first costs. FIFO describes what goes out, so what stays is the last in.",
+          "followups": [
+            "What if 220 units had been sold?",
+            "What would weighted average give?",
+            "What if the last purchase had been at $9?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.fifo-ending-inventory.card-matters.v1",
+          "preset": "card-matters",
+          "text": "FIFO's balance sheet figure is close to what the goods would cost today, since most of the units left carry the latest price. A lender looking at inventory as collateral gets a fairly current number.\n\nThe income statement pays for that. Sales made at today's prices are matched with the earlier $10 and $12 costs, so profit includes a gain from holding goods while prices rose. Costing the units left at the oldest prices by mistake would give $1,240, understating inventory by $400 and overstating cost of goods sold by the same amount.",
+          "followups": [
+            "How does an inventory error affect the next year?",
+            "Which method charges sales with the latest costs?",
+            "When would FIFO inventory need a write-down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.fifo-ending-inventory.card-plain": 1,
+        "far-inventory.fifo-ending-inventory.card-steps": 1,
+        "far-inventory.fifo-ending-inventory.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.lifo-ending-inventory",
+      "hash": "05c6a0926c11",
+      "answers": [
+        {
+          "id": "far-inventory.lifo-ending-inventory.card-plain.v1",
+          "preset": "card-plain",
+          "text": "LIFO assumes the latest goods in are the first ones out, like taking coal from the top of a pile. The bottom of the pile stays where it is.\n\nSo the 120 units left are assumed to be the earliest ones bought: all 100 at $10 and 20 of the $12 batch. The $14 units, bought last, are all charged to cost of goods sold. The goods need not really move this way. LIFO is a rule about which costs leave first.",
+          "followups": [
+            "What is a LIFO liquidation?",
+            "What are LIFO layers?",
+            "How would a perpetual system change this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.lifo-ending-inventory.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the units left:** 300 - 180 = 120.\n2. **Cost them from the oldest purchase forward:** 100 × $10 = $1,000, then 20 × $12 = $240. Ending inventory is **$1,240**.\n3. **Find the cost of goods available:** $1,000 + $1,200 + $1,400 = $3,600.\n4. **Subtract:** $3,600 - $1,240 = **$2,360** of cost of goods sold.\n\nTo check it, cost the 180 units sold from the newest: 100 × $14 + 80 × $12 = $2,360.\n\nIf you get $1,640, you costed the 120 units left at the newest prices, which is the FIFO answer.",
+          "followups": [
+            "What would the LIFO reserve be here?",
+            "What if only 90 units were left?",
+            "What does a new layer look like next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.lifo-ending-inventory.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The $1,240 on the balance sheet covers goods that would cost 120 × $14 = $1,680 at the latest price. That gap widens as prices keep rising, so a lender reading a LIFO balance sheet can badly underestimate the inventory behind a loan.\n\nThe income statement is where LIFO helps. Cost of goods sold is $400 higher than under FIFO, close to what the goods cost now, so gross profit is $400 lower. The same lower income appears on the tax return, which is why companies facing rising costs put up with the outdated balance sheet figure.",
+          "followups": [
+            "What happens when old layers are finally sold?",
+            "Must a company use LIFO for both tax and books?",
+            "Which write-down test applies under LIFO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.lifo-ending-inventory.card-plain": 1,
+        "far-inventory.lifo-ending-inventory.card-steps": 1,
+        "far-inventory.lifo-ending-inventory.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.lifo-liquidation",
+      "hash": "883d41fe8b86",
+      "answers": [
+        {
+          "id": "far-inventory.lifo-liquidation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "LIFO assumes the goods bought last are sold first, so the goods bought years ago sit untouched on the books, still carrying prices from years ago. As long as the company keeps restocking, nobody notices them.\n\nWhen it sells more than it buys, it has to reach back into that old stock. Today's selling price is then matched with a cost from another decade, so each sale looks far more profitable than it is. Nothing about the business improved: the profit comes from old prices.",
+          "followups": [
+            "How do I tell which layer is used first?",
+            "What happens to the LIFO reserve in a liquidation?",
+            "Can this happen under FIFO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.lifo-liquidation.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. uses LIFO. It has an old layer of 100 units at $10. This year it buys 500 units at $25 and sells 540 at $40.\n\nThe 500 units bought this year go to cost of goods sold first, then 40 from the old layer:\n\n(500 × $25) + (40 × $10) = $12,900\n\nHad Grizzly bought 40 more units at $25, cost of goods sold would be 540 × $25 = $13,500. Dipping into the old layer raised gross profit by **$600** without a single extra sale.",
+          "followups": [
+            "What is ending inventory in this example?",
+            "What if prices had been falling instead?",
+            "Would the periodic and perpetual systems agree here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.lifo-liquidation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reader of the income statement sees gross margin jump and may conclude that the company raised prices or cut costs. It did neither. The gain cannot be repeated either, because an old layer can be used up only once.\n\nIt also gives managers a lever: by putting off December purchases until January, they can lift this year's income on purpose. And because LIFO companies use the same method for tax, the extra income brings a real tax bill. An analyst who spots the liquidation takes its effect out before comparing margins from year to year.",
+          "followups": [
+            "How does dollar-value LIFO handle a decrease?",
+            "Why must books and tax both use LIFO?",
+            "How does the LIFO reserve help compare companies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.lifo-liquidation.card-plain": 1,
+        "far-inventory.lifo-liquidation.card-example": 1,
+        "far-inventory.lifo-liquidation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.lifo-conformity-reserve",
+      "hash": "a9d09ff22835",
+      "answers": [
+        {
+          "id": "far-inventory.lifo-conformity-reserve.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When prices rise, LIFO lowers profit, which lowers tax. Companies would love to show that smaller profit to the government and a bigger one to their shareholders. The conformity rule says no: use LIFO on the tax return, and you must use it in your financial statements too.\n\nThe LIFO reserve tells readers how much difference the choice makes. It is the gap between what inventory would be under FIFO or at current cost and the amount LIFO shows, which is lower when prices have risen.",
+          "followups": [
+            "Is the LIFO reserve cash set aside?",
+            "How does the reserve change cost of goods sold?",
+            "What makes the reserve grow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.lifo-conformity-reserve.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. uses LIFO on its federal tax return, so its financial statements must use LIFO too. It cannot switch them to FIFO just because FIFO net income looks better.\n\nIts inventory is $300,000 under LIFO and would be $380,000 under FIFO. The LIFO reserve is $380,000 - $300,000 = **$80,000**, which Grizzly discloses.\n\nA reader can now compare it with a FIFO company by adding the $80,000 back to inventory. At a 25% tax rate, the reserve also stands for about $20,000 of tax that Grizzly has put off over the years.",
+          "followups": [
+            "What was the reserve's effect on this year's income?",
+            "What if prices had been falling?",
+            "What if the reserve fell next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.lifo-conformity-reserve.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The conformity rule makes a company pick one story. If it wants the tax savings, its shareholders see the lower income as well. A company that breaks the rule risks losing LIFO for tax, which could make years of postponed tax fall due.\n\nThe reserve protects readers from the side effect. LIFO inventory may be carried at prices decades old, so a balance sheet showing $300,000 could cover goods that cost far more today. Without the reserve, a lender or an analyst could not see that, or compare the company with a competitor on FIFO.",
+          "followups": [
+            "How do I use the reserve to get FIFO income?",
+            "What does a LIFO liquidation do to the reserve?",
+            "Which method gives higher income when prices rise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.lifo-conformity-reserve.card-plain": 1,
+        "far-inventory.lifo-conformity-reserve.card-example": 1,
+        "far-inventory.lifo-conformity-reserve.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.lifo-to-fifo",
+      "hash": "2f10c485e7a8",
+      "answers": [
+        {
+          "id": "far-inventory.lifo-to-fifo.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The LIFO reserve says how much lower inventory is because the company uses LIFO. Add it back, and you have FIFO inventory at that date: $45,000 more at year-end.\n\nCost of goods sold covers a whole year, so it depends on how the gap moved. The gap was already $30,000 when the year began and widened by $15,000. That widening is the extra cost LIFO charged this year. Take it out, and you have FIFO cost of goods sold.",
+          "followups": [
+            "What if the reserve had fallen during the year?",
+            "How much higher is gross profit under FIFO?",
+            "What is FIFO beginning inventory if LIFO's was $180,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.lifo-to-fifo.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Restate ending inventory.** Add the ending reserve: $200,000 + $45,000 = **$245,000**.\n2. **See what the reserve does to cost of goods sold.** Under FIFO, beginning inventory is $30,000 higher, which raises cost of goods sold, and ending inventory is $45,000 higher, which lowers it: $30,000 - $45,000 = -$15,000.\n3. **Restate cost of goods sold:** $900,000 - $15,000 = **$885,000**.\n\nThe usual slip is to subtract the whole $45,000, which gives $855,000. Of that gap, $30,000 built up in earlier years and already affected their income. Only this year's change belongs to this year.",
+          "followups": [
+            "What if the reserve had dropped to $20,000?",
+            "What does a rising reserve say about prices?",
+            "Do purchases change in the conversion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.lifo-to-fifo.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put a LIFO company beside a FIFO competitor without converting, and the LIFO company looks weaker than it is: here, gross profit is $15,000 lower and inventory $45,000 lower than on the competitor's basis. An investor could reject the better business because of an accounting choice.\n\nRatios bend too. Low LIFO inventory makes turnover look fast and the current ratio look weak. With the reserve disclosed, anyone can undo this in two short sums, without seeing the company's records.",
+          "followups": [
+            "Why do LIFO companies disclose the reserve?",
+            "Can I convert FIFO to LIFO the same way?",
+            "Could the company simply report FIFO instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.lifo-to-fifo.card-plain": 1,
+        "far-inventory.lifo-to-fifo.card-steps": 1,
+        "far-inventory.lifo-to-fifo.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.dollar-value-lifo-steps",
+      "hash": "b982994c6167",
+      "answers": [
+        {
+          "id": "far-inventory.dollar-value-lifo-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Inventory went from $100,000 to $132,000. Part of that is more goods, and part is the same goods costing more. LIFO needs to know which is which.\n\nTaking out the 10% price rise shows the inventory at old prices: $120,000. So the company really added $20,000 of goods, measured in old prices. Those new goods were bought at this year's prices, so they go on top at $22,000. The original goods stay at $100,000, since LIFO leaves old costs alone.",
+          "followups": [
+            "Which layer shrinks first when inventory falls?",
+            "What does an index of 1.10 mean?",
+            "Why not track the layers unit by unit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.dollar-value-lifo-steps.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take out inflation.** Convert to base-year prices: $132,000 ÷ 1.10 = $120,000.\n2. **Find the real growth:** $120,000 - $100,000 = $20,000, a new layer at base-year prices.\n3. **Price each layer at its own year's index.** Base layer: $100,000 × 1.00 = $100,000. Year 1 layer: $20,000 × 1.10 = $22,000.\n4. **Add the layers:** $100,000 + $22,000 = **$122,000**.\n\nOne slip is to stop at $120,000 and forget to price the new layer at 1.10. Another is to call the whole $32,000 increase a new layer, though $10,000 of it is only the old goods costing more.",
+          "followups": [
+            "What would Year 2 look like with an index of 1.20?",
+            "What happens to the Year 1 layer in a decrease?",
+            "What is the LIFO reserve in this example?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.dollar-value-lifo-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip the first step, and price increases pass for growth in stock. Reporting $132,000 instead of $122,000 would leave $10,000 of higher prices on the old goods sitting in inventory, so inventory and income before tax would both be $10,000 too high. Keeping that inflation out of inventory is the reason companies use LIFO.\n\nMeasuring in dollars also helps a company whose products change. When an old model is replaced by a new one, a layer based on units would vanish and release old, low costs into income. A layer in dollars can carry on.",
+          "followups": [
+            "What is a LIFO liquidation?",
+            "Does the conformity rule apply to dollar-value LIFO?",
+            "Which write-down test applies to this inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.dollar-value-lifo-steps.card-plain": 1,
+        "far-inventory.dollar-value-lifo-steps.card-steps": 1,
+        "far-inventory.dollar-value-lifo-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.which-measurement-rule",
+      "hash": "cb402741ae2f",
+      "answers": [
+        {
+          "id": "far-inventory.which-measurement-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both tests ask whether the goods are still worth what the company paid. They differ in how they measure \"worth.\"\n\nFor most companies, the measure is simple: what will we clear when we sell these goods? That is net realizable value. Companies on LIFO or the retail method keep an older test, which starts from what it would cost to buy the goods again today and holds that figure between two limits. So before testing for a write-down, find out which cost flow method the company uses.",
+          "followups": [
+            "What are the two limits in the older test?",
+            "What makes goods worth less than their cost?",
+            "Can the two tests give the same answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.which-measurement-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. uses FIFO and Grizzly Inc. uses LIFO. Each has an item that cost $80, with a replacement cost of $60, a net realizable value of $75, and a normal profit of $10.\n\n- **Bear** compares $80 with $75 and reports **$75**.\n- **Grizzly** finds a ceiling of $75 and a floor of $75 - $10 = $65. Replacement cost of $60 is below the floor, so market is $65, and it reports **$65**.\n\nThe goods are identical, yet Grizzly's write-down is $15 a unit and Bear's is $5, because replacement cost never enters Bear's test.",
+          "followups": [
+            "What if replacement cost were $70?",
+            "What if Bear used weighted average cost?",
+            "What entry records each write-down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.which-measurement-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The wrong test puts the wrong loss in income. A LIFO company that used net realizable value could carry goods at $75 that belong on the balance sheet at $65. On 10,000 units, inventory and income would be $100,000 too high.\n\nThe mistake runs the other way for a FIFO company. Testing against replacement cost could force a loss on goods it can still sell for more than they cost, making a sound year look poor to its owners and its bank.",
+          "followups": [
+            "Which test does the conventional retail method approximate?",
+            "Does weighted average use the simpler test?",
+            "Can either write-down be reversed later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.which-measurement-rule.card-plain": 1,
+        "far-inventory.which-measurement-rule.card-example": 1,
+        "far-inventory.which-measurement-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.nrv-definition",
+      "hash": "efa794542ce9",
+      "answers": [
+        {
+          "id": "far-inventory.nrv-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Net realizable value is what you will really pocket from a sale. Suppose you sell a house for $300,000 but must fix the roof first and pay an agent. What matters to you is what remains after those bills, not the price in the listing.\n\nInventory works the same way. Take the price customers are expected to pay, and subtract what it will still cost to finish the goods, sell them, and ship them. Costs already spent do not count, because the question is only what lies ahead.",
+          "followups": [
+            "Is a normal profit subtracted too?",
+            "How does NRV fit into the lower of cost or market test?",
+            "What if NRV is above cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.nrv-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has 100 unfinished desks that have cost $150 each so far. A finished desk sells for $220. Panda still has to spend $50 to finish each one, and will pay a $15 sales commission and $10 for delivery.\n\nNRV: $220 - $50 - $15 - $10 = **$145** a desk\n\nThat is $5 below the $150 cost, so Panda writes the desks down by 100 × $5 = **$500**. The $220 price looked safely above cost until the remaining bills came off.",
+          "followups": [
+            "What if the desks were already finished?",
+            "What entry records the $500?",
+            "What if the price rises to $230 next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.nrv-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Comparing cost with the full selling price misses losses that are already on the way. Goods that cost $150 and sell for $220 look healthy, but if $75 of finishing, selling, and shipping is still to come, each one will lose $5.\n\nLeave that out, and inventory and income are overstated now, and the loss surprises everyone when the goods sell. A bank that lent against the inventory would find that selling it brings in less than the balance sheet promised, just when the company may need the money.",
+          "followups": [
+            "When is an NRV loss recognized?",
+            "What usually pushes NRV below cost?",
+            "Does the test use NRV under LIFO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.nrv-definition.card-plain": 1,
+        "far-inventory.nrv-definition.card-example": 1,
+        "far-inventory.nrv-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.write-down-entry",
+      "hash": "7f4a48e4feff",
+      "answers": [
+        {
+          "id": "far-inventory.write-down-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company has goods that cost $48,000. After finishing and selling them, it expects to keep only $41,500. So $6,500 of what it paid is already gone, even though nothing has been sold.\n\nThe entry admits that now. It shows a $6,500 loss and lowers the inventory to the amount the company can still recover. If the goods then sell as expected, they will bring in neither a profit nor a further loss.",
+          "followups": [
+            "What if NRV had been above cost?",
+            "What if only half of the goods lost value?",
+            "Can the write-down be undone if prices recover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.write-down-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what the goods will bring in.** Subtract the costs still to come from the selling price: $45,000 - $2,000 - $1,500 = $41,500, the net realizable value.\n2. **Compare it with cost.** $41,500 is below $48,000, so a write-down is needed.\n3. **Measure the loss:** $48,000 - $41,500 = **$6,500**.\n4. **Record it.** Debit the loss and credit Inventory, which leaves $41,500 on the books, the new cost basis.\n\nComparing cost with the selling price alone gives a loss of only $3,000. The $3,500 of remaining costs is part of the loss too.",
+          "followups": [
+            "What if the selling price were $53,000?",
+            "What happens when the goods are sold?",
+            "Would a LIFO company reach the same amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.write-down-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the entry, inventory and income are both $6,500 too high, and a loss that has already happened is saved up for next year. Managers might prefer that. A lender would not, because it would be counting on $48,000 of goods that will bring in $41,500.\n\nRecording it on time also shows who was in charge when the value was lost. A new manager who inherited overpriced goods would otherwise take the blame for a purchase someone else made.",
+          "followups": [
+            "Which goods are most likely to need a write-down?",
+            "Does this rule cover goods not yet delivered?",
+            "How does the write-down affect next year's gross margin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.write-down-entry.card-plain": 1,
+        "far-inventory.write-down-entry.card-steps": 1,
+        "far-inventory.write-down-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.item-by-item-write-down",
+      "hash": "598a9aa7bd68",
+      "answers": [
+        {
+          "id": "far-inventory.item-by-item-write-down.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Test each item alone. Item A cost $50 but will bring in only $42, so the company has lost $8 and shows A at $42. Item B cost $30 and should bring in $38, but that $8 of profit has not been earned yet, because no one has bought it. B stays at $30.\n\nLosses are recorded as soon as they appear, and gains wait for a sale. That is why the $8 up and the $8 down do not cancel.",
+          "followups": [
+            "When will B's $8 be recorded?",
+            "Why does the company use NRV and not replacement cost?",
+            "What entry records A's write-down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.item-by-item-write-down.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Item A:** compare $50 with $42. NRV is lower, so report **$42**, a loss of $8.\n2. **Item B:** compare $30 with $38. Cost is lower, so report **$30**, and record nothing.\n3. **Add the results:** $42 + $30 = **$72**.\n\nComparing totals is where this goes wrong. Cost is $50 + $30 = $80 and NRV is $42 + $38 = $80, so the totals suggest no write-down at all. Testing item by item stops B's unearned profit from covering A's loss.",
+          "followups": [
+            "What if B's NRV fell to $28?",
+            "What would change if the company used LIFO?",
+            "What is A's cost basis next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.item-by-item-write-down.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the two were netted, inventory would stay at $80 and the $8 loss on A would go unreported. Multiply that by thousands of products, and a retailer could hide a warehouse of goods nobody wants behind a few that sell well.\n\nOwners and lenders would find out only later, when the poor sellers were cleared out at a discount. Item by item, the income statement shows trouble while there is still time to stop buying more of item A.",
+          "followups": [
+            "What causes an item's NRV to drop?",
+            "Can A be written back up next year?",
+            "What profit appears when each item is sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.item-by-item-write-down.card-plain": 1,
+        "far-inventory.item-by-item-write-down.card-steps": 1,
+        "far-inventory.item-by-item-write-down.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.write-down-reversal",
+      "hash": "98daddcf48b9",
+      "answers": [
+        {
+          "id": "far-inventory.write-down-reversal.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Once inventory is written down, the lower amount becomes its cost for good, as if the company had bought the goods at that price. If the market recovers next year, the books do not move back up.\n\nThe recovery is not lost. It shows up as a larger profit when the goods are sold. Quarterly reports get one exception: if the value drops in one quarter and comes back later in the same year, the recovery can be recorded, because for the year as a whole that value was never lost.",
+          "followups": [
+            "How much of a recovery can interim reports record?",
+            "What if the value drops again next year?",
+            "Does the rule apply to LIFO companies too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.write-down-reversal.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 1, Bear Co. writes goods that cost $50,000 down to $42,000. In Year 2 the market recovers, and the goods could be sold for $55,000 after selling costs.\n\nBear leaves them at $42,000. When it sells them, it reports a profit of $55,000 - $42,000 = **$13,000**, which includes the $8,000 it wrote off a year earlier.\n\nSuppose instead that the drop came in the first quarter and the recovery in the third quarter of the same year. In its third-quarter report, Bear could recognize a recovery of up to $8,000, back to the original $50,000.",
+          "followups": [
+            "Why can't the interim recovery exceed $8,000?",
+            "What does the Year 1 balance sheet show?",
+            "What if only some of the goods were sold in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.write-down-reversal.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If write-downs could be reversed at will, they would become a savings account for profit. A company could take a large write-down in a year that was already bad and release it in later years whenever earnings fell short. Income would then follow management's wishes.\n\nThe rule leaves one effect for readers to watch. After a write-down, the goods carry a lower cost, so later sales show unusually high margins. An investor who misses that may take the rebound for a real improvement in the business.",
+          "followups": [
+            "Which test decides the size of the write-down?",
+            "What entry recorded the original write-down?",
+            "Does a purchase commitment loss work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.write-down-reversal.card-plain": 1,
+        "far-inventory.write-down-reversal.card-example": 1,
+        "far-inventory.write-down-reversal.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.lcm-ceiling-floor",
+      "hash": "d3745ece1557",
+      "answers": [
+        {
+          "id": "far-inventory.lcm-ceiling-floor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This test starts with what it would cost to buy the goods again today. On its own, that number can mislead, so it is kept within a sensible range.\n\nThe top of the range is what the company will clear by selling the goods, because they should never be carried for more than that. The bottom is that amount less a normal profit, because writing them down further would only set up an oversized profit later. Whichever of the three numbers falls in the middle is \"market,\" and the company reports market or cost, whichever is lower.",
+          "followups": [
+            "Which companies still use this test?",
+            "What if replacement cost is above the ceiling?",
+            "What if market is higher than cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.lcm-ceiling-floor.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. uses LIFO. One item cost $60, has a net realizable value of $58, and normally earns a $12 profit. The ceiling is $58 and the floor is $58 - $12 = $46.\n\n| Replacement cost | Market | Reported |\n|---:|---:|---:|\n| $63 | $58 (ceiling) | $58 |\n| $50 | $50 | $50 |\n| $40 | $46 (floor) | $46 |\n\nEach time, market is the middle of the three numbers, and it is compared with the $60 cost. Had the item cost $45, it would stay at $45 in all three cases.",
+          "followups": [
+            "What would a FIFO company report here?",
+            "What is the write-down in the middle case?",
+            "What if the normal profit were $20?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.lcm-ceiling-floor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each limit prevents a different error. Without the ceiling, goods with a high replacement cost could stay on the books for more than they will ever bring in, overstating inventory and saving the loss for next year.\n\nWithout the floor, a sharp drop in supplier prices would force too large a loss now. Next year those same goods would sell at an unusually fat margin, so investors would see a bad year followed by a brilliant one when the business had been steady. The floor holds next year's profit to about its normal level.",
+          "followups": [
+            "Is a floor used under FIFO?",
+            "When does replacement cost fall below the floor?",
+            "Does the write-down become the new cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.lcm-ceiling-floor.card-plain": 1,
+        "far-inventory.lcm-ceiling-floor.card-example": 1,
+        "far-inventory.lcm-ceiling-floor.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.lcm-example",
+      "hash": "b8188fdd8a5d",
+      "answers": [
+        {
+          "id": "far-inventory.lcm-example.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The goods could be bought again for $70, which looks like the natural figure to write them down to. But the company expects to sell them for $110 and spend $20 doing so, leaving $90. A normal profit is $15, so carrying the goods at $75 already allows for that profit.\n\nGoing all the way down to $70 would record a loss now only to show an extra $5 of profit later. So the rule stops at $75, and since that is less than the $100 cost, $75 is reported.",
+          "followups": [
+            "What if replacement cost were $80?",
+            "What entry records the write-down?",
+            "What would a FIFO company report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.lcm-example.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Ceiling:** what the sale will clear, $110 - $20 = $90.\n2. **Floor:** the ceiling less a normal profit, $90 - $15 = $75.\n3. **Market:** replacement cost of $70 is below the floor, so market is the floor, $75. It is also the middle of $70, $75, and $90.\n4. **Compare with cost:** $75 is lower than $100, so report **$75**, a write-down of $25.\n\nIt is tempting to report $70 because it is the lowest number in sight. \"Lower\" refers to cost and market, and market has to be settled first.",
+          "followups": [
+            "What if the item had cost $72?",
+            "What if costs to sell rose to $30?",
+            "What profit appears when the item is sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.lcm-example.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reporting $70 would overstate this year's loss by $5 a unit and hand the same $5 to next year. When the item sells for $110 with $20 of selling costs, the profit would be $20 instead of the usual $15, and readers would credit managers with an improvement that came from the write-down.\n\nSkipping the test altogether is worse. At $100, the item sits on the balance sheet for $10 more than it can bring in, and the owners are told that a losing product has held its value.",
+          "followups": [
+            "Can the write-down be reversed if prices recover?",
+            "Why does LIFO use this test?",
+            "What does the ceiling protect against?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.lcm-example.card-plain": 1,
+        "far-inventory.lcm-example.card-steps": 1,
+        "far-inventory.lcm-example.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.lcm-market-is-middle",
+      "hash": "eaaaa644d38e",
+      "answers": [
+        {
+          "id": "far-inventory.lcm-market-is-middle.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company would clear $47 by selling the item. Allowing for its usual $8 profit gives $39. Buying the item again would cost $44, which sits between those two, so nothing stops the company from using it: $44 is market.\n\nThe item cost $50, more than $44, so it comes down to $44. A FIFO company with the same item would stop at $47, because its test asks only what the sale will bring in and ignores replacement cost.",
+          "followups": [
+            "What if replacement cost were $48?",
+            "Why do the two methods give different answers?",
+            "What is the write-down under each method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.lcm-market-is-middle.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Ceiling:** net realizable value, $47.\n2. **Floor:** $47 - $8 = $39.\n3. **Market:** replacement cost of $44 falls between $39 and $47, so market is $44.\n4. **Compare with cost:** $44 is lower than $50, so report **$44**, a write-down of $6.\n\nUnder FIFO, there is only one comparison: $50 with $47, so the item is reported at $47, a write-down of $3.\n\nThe usual slip is to use $47 here as well. For a LIFO company, net realizable value is only the upper limit on market. It would be market only if replacement cost were $47 or more.",
+          "followups": [
+            "What if replacement cost were $36?",
+            "What if the item had cost $43?",
+            "Does the retail method use the same steps?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.lcm-market-is-middle.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Applying the simpler FIFO test to this LIFO item would carry it at $47, overstating inventory by $3 a unit. With 20,000 units, that is $60,000 of loss kept out of income, and a lender would see $60,000 of inventory value that GAAP does not allow.\n\nIt also shows why two companies holding the same goods can report different losses in a falling market. An analyst who does not check the cost flow method might think the LIFO company's buyers did a worse job.",
+          "followups": [
+            "What if both companies' goods had cost $40?",
+            "Does the $44 become the new cost?",
+            "What if replacement cost recovers next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.lcm-market-is-middle.card-plain": 1,
+        "far-inventory.lcm-market-is-middle.card-steps": 1,
+        "far-inventory.lcm-market-is-middle.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.purchase-commitment-loss",
+      "hash": "743d8581fe4d",
+      "answers": [
+        {
+          "id": "far-inventory.purchase-commitment-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company has signed a contract it cannot escape. It must pay $90,000 for goods that anyone else can now buy for $74,000. The extra $16,000 is lost, whether the goods arrive tomorrow or in six months.\n\nSo the company records the loss when the price drops, together with a liability for the overpayment it is stuck with. When the goods come in, they go on the books at the $74,000 they are worth, and the other $16,000 of the payment settles that liability.",
+          "followups": [
+            "What if the contract could be canceled?",
+            "What if the price had gone up instead?",
+            "What if the goods are already promised to a customer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.purchase-commitment-loss.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Measure the loss:** the contract price less market value, $90,000 - $74,000 = **$16,000**.\n2. **Record it in the period the price fell.** Debit the loss and credit the estimated liability for $16,000.\n3. **On delivery, use up the liability:**\n\n```journal\nDr. Inventory[a] 74,000\nDr. Estimated liability on purchase commitment[l] 16,000\nCr. Cash[a] 90,000\n```\n\nA common mistake is to wait and put the goods into inventory at $90,000. That overstates the inventory and moves the loss into a later year. One check comes first: if firm sales contracts ensure that the company will recover the contract price, there is no loss to record.",
+          "followups": [
+            "What if the price fell further before delivery?",
+            "How do sales contracts protect a commitment?",
+            "What if the company pays for the goods later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.purchase-commitment-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nothing has been delivered or paid for, so this loss is easy to overlook. If the company says nothing at year-end, income is $16,000 too high and liabilities are $16,000 too low, though it is bound to overpay. A supplier or bank extending credit would not know.\n\nWaiting also misplaces the blame. The loss would surface next year, inside the cost of goods sold, and look like a problem with next year's sales. Recorded on time, it points to the real cause: a fixed price agreed before the market fell.",
+          "followups": [
+            "Does the rule cover contracts that can be canceled?",
+            "How is this like an inventory write-down?",
+            "When is a commitment protected from a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.purchase-commitment-loss.card-plain": 1,
+        "far-inventory.purchase-commitment-loss.card-steps": 1,
+        "far-inventory.purchase-commitment-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.gross-profit-method",
+      "hash": "718b5e1768ad",
+      "answers": [
+        {
+          "id": "far-inventory.gross-profit-method.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When you cannot count the goods, perhaps because a fire destroyed them, you can still reason out what was there.\n\nYou know what was available to sell: $250,000 at cost. You know what customers paid: $275,000. If the company usually keeps 40 cents of each sales dollar as gross profit, the other 60 cents is the cost of the goods. So about $165,000 of goods went out the door, and the rest, $85,000, should have been on the shelves.",
+          "followups": [
+            "Why isn't this allowed for annual statements?",
+            "Where does the 40% come from?",
+            "What if the percentage is a markup on cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.gross-profit-method.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn gross profit into a cost percentage:** 100% - 40% = 60% of sales.\n2. **Estimate cost of goods sold:** $275,000 × 60% = $165,000.\n3. **Subtract it from goods available:** $250,000 - $165,000 = **$85,000**.\n\nThe usual slip is to multiply sales by 40% and subtract that: $250,000 - $110,000 = $140,000. The $110,000 is the estimated profit, not the cost of what was sold. Goods available are at cost, so what you subtract has to be at cost too.",
+          "followups": [
+            "What if gross profit were 25% of cost?",
+            "What if some sales had been returned?",
+            "How would I find a fire loss with $10,000 salvaged?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.gross-profit-method.card-matters.v1",
+          "preset": "card-matters",
+          "text": "After a fire, this estimate may be all a company has to support its insurance claim, so the percentage is worth real money. If the true gross profit had slipped to 35%, cost of goods sold would be $178,750 and inventory $71,250. Using 40% would claim $13,750 too much.\n\nThat weakness is why annual statements need something firmer. The method assumes this year's margins match the past and that no goods were stolen, so it can never reveal shrinkage. Owners would be reading an expectation instead of a result.",
+          "followups": [
+            "How is it used as a reasonableness check?",
+            "Can it be used in quarterly reports?",
+            "How does the retail method differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.gross-profit-method.card-plain": 1,
+        "far-inventory.gross-profit-method.card-steps": 1,
+        "far-inventory.gross-profit-method.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.markup-to-gross-profit",
+      "hash": "3673f96ca309",
+      "answers": [
+        {
+          "id": "far-inventory.markup-to-gross-profit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The profit is the same number of dollars either way. What changes is what you compare it with.\n\nBuy something for $4 and sell it for $5. The $1 of profit is a quarter of what you paid, so the markup on cost is 25%. It is a fifth of what the customer paid, so the gross profit on sales is 20%. When there is a profit, the selling price is larger than the cost, so the percentage of sales is the smaller one.",
+          "followups": [
+            "How do I convert the other way?",
+            "Which percentage does the gross profit method need?",
+            "How can I tell which percentage a problem gives?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.markup-to-gross-profit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Pick an easy cost:** $100.\n2. **Add the markup:** 25% × $100 = $25, so the selling price is $125.\n3. **Divide the profit by the selling price:** $25 ÷ $125 = **20%**.\n\nThe formula does the same thing with cost set at 1: 0.25 ÷ 1.25 = 0.20.\n\nThe danger is using 25% as if it were a percentage of sales. On sales of $125,000, that estimates cost of goods sold at $93,750, when it is really $100,000, or 80% of sales.",
+          "followups": [
+            "What is a 50% markup on cost as gross profit?",
+            "What markup equals a 40% gross profit?",
+            "What cost percentage goes with a 20% gross profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.markup-to-gross-profit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mixing up the two throws off every estimate built on them. Suppose a store with $500,000 of sales marks goods up 25% on cost. Its cost of goods sold is 80% of sales, or $400,000. Treating the 25% as gross profit on sales gives $375,000, so estimated ending inventory comes out $25,000 too high.\n\nOn an insurance claim, that is $25,000 the store cannot support. In a monthly report, it is $25,000 of profit that will vanish when someone counts the shelves.",
+          "followups": [
+            "What gross profit goes with a 100% markup?",
+            "How does the estimate change with the right percentage?",
+            "Does the retail method use a markup too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.markup-to-gross-profit.card-plain": 1,
+        "far-inventory.markup-to-gross-profit.card-steps": 1,
+        "far-inventory.markup-to-gross-profit.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.conventional-retail",
+      "hash": "d734e3cbb16f",
+      "answers": [
+        {
+          "id": "far-inventory.conventional-retail.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Retailers track goods at shelf prices and use a ratio to turn those prices back into cost. The question is which prices to put in the ratio.\n\nMarkups go in, because they raise the prices of the goods. Markdowns are left out on purpose. Leaving them out keeps the total of prices high, which makes the ratio low, and a low ratio gives a cautious inventory figure. That fits, since goods marked down have usually lost some of their value.",
+          "followups": [
+            "Do markdowns still reduce ending inventory at retail?",
+            "Which costs go into the top of the ratio?",
+            "What does including both give?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.conventional-retail.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has goods that cost $66,000 and were first priced at $100,000. It adds $10,000 of net markups and later takes $10,000 of net markdowns. Sales are $70,000.\n\nEnding inventory at retail: $100,000 + $10,000 - $10,000 - $70,000 = $30,000\n\n- **Conventional ratio:** $66,000 ÷ $110,000 = 60%, so inventory is **$18,000**\n- **With markdowns included:** $66,000 ÷ $100,000 = 66%, so inventory is $19,800\n\nLeaving the markdowns out of the ratio lowers inventory by $1,800. They still came off the $30,000 of ending retail in both versions.",
+          "followups": [
+            "What is cost of goods sold under each version?",
+            "What if there were no markdowns at all?",
+            "How would freight-in change the ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.conventional-retail.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A store marks goods down because they are not selling at the old price. If those markdowns went into the ratio, inventory would come out higher, and part of the lost value would stay on the balance sheet until the goods were finally cleared.\n\nWith the conventional ratio, the drop reaches this year's income. For a chain with millions in seasonal clothing, that decides whether last winter's coats are reported as a loss now or as a surprise next spring, after investors and the bank have already relied on the higher number.",
+          "followups": [
+            "Why does the retail method use lower of cost or market?",
+            "Is the retail method allowed in annual statements?",
+            "What happens to theft under the retail method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.conventional-retail.card-plain": 1,
+        "far-inventory.conventional-retail.card-example": 1,
+        "far-inventory.conventional-retail.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.retail-method-computation",
+      "hash": "e20338470d52",
+      "answers": [
+        {
+          "id": "far-inventory.retail-method-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The store knows its goods by their price tags. Goods priced at $250,000 cost it $150,000, so each dollar on a price tag stands for 60 cents of cost.\n\nNext, work out what should still be on the shelves at tag prices: $250,000, less $10,000 cut from the tags, less $210,000 sold, leaves $30,000. At 60 cents on the dollar, that is $18,000 of cost.",
+          "followups": [
+            "Why aren't markdowns part of the 60%?",
+            "What would the average cost version give?",
+            "Can $18,000 be used in annual statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.retail-method-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the ratio.** Cost over retail, with markups in and markdowns out: $150,000 ÷ $250,000 = 60%.\n2. **Find what is left at retail.** Everything that lowered the shelves' total comes off: $250,000 - $10,000 - $210,000 = $30,000.\n3. **Convert to cost:** $30,000 × 60% = **$18,000**.\n\nTwo slips are common. Putting the markdowns into the ratio gives $150,000 ÷ $240,000 = 62.5% and $18,750, the average cost version. Forgetting the markdowns in step 2 leaves $40,000 at retail and $24,000 at cost.",
+          "followups": [
+            "What is cost of goods sold here?",
+            "Where would employee discounts go?",
+            "What if there were $2,000 of normal shrinkage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.retail-method-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A large store cannot cost thousands of different items one by one, so this ratio carries the whole inventory figure. Forgetting the markdowns when working out ending retail would report $24,000 instead of $18,000, overstating inventory and gross profit by $6,000, a third more inventory than the right number.\n\nIt also gives the store a check on theft. If the shelves add up to $25,000 at tag prices when the records say $30,000, $5,000 of goods have gone missing at retail, and managers know to look.",
+          "followups": [
+            "How is normal shrinkage handled in this method?",
+            "How are abnormal losses treated differently?",
+            "Where do sales returns fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.retail-method-computation.card-plain": 1,
+        "far-inventory.retail-method-computation.card-steps": 1,
+        "far-inventory.retail-method-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.shrinkage-entry",
+      "hash": "0fc1b3422f9b",
+      "answers": [
+        {
+          "id": "far-inventory.shrinkage-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The computer says $52,000 of goods should be there. People who counted the shelves found $50,500. The missing $1,500 was stolen, broken, or spoiled, and it is not coming back.\n\nThe count wins, because the balance sheet should show goods that exist. The company lowers inventory by $1,500 and charges it to cost of goods sold. Losing some goods is a normal part of selling them, so the loss joins the cost of those that were sold.",
+          "followups": [
+            "What if the count is higher than the records?",
+            "Which errors should be ruled out first?",
+            "How does a periodic system treat missing goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.shrinkage-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the difference:** $52,000 - $50,500 = $1,500 more on the books than on the shelves.\n2. **Ask why.** Look first for purchases in transit, sales not yet recorded, and pricing errors. Here all of it is shrinkage.\n3. **Write it off:** debit Cost of Goods Sold and credit Inventory for **$1,500**, which brings the books to $50,500.\n\nDo not go straight to step 3. Suppose $1,000 of the gap were goods bought FOB shipping point and still on a truck. They belong in inventory, so writing them off would be wrong, and only $500 would be shrinkage.",
+          "followups": [
+            "What if a sale had been recorded without its cost entry?",
+            "How much does this entry lower gross profit?",
+            "Do consigned goods affect the count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.shrinkage-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip the entry, and the company reports $1,500 of goods that are not there and $1,500 too much profit. The gap does not go away: next year's losses pile on top of it, and one day a much larger write-off lands in a single year.\n\nSkipping the search for a cause hurts in another way. A recording error written off as theft leaves the faulty process running, and a real theft dismissed as \"timing\" lets it continue. For an owner, the reason behind the $1,500 is often worth more than the amount.",
+          "followups": [
+            "Should the ledger, subledger, and count all agree?",
+            "Does the gross profit method reveal shrinkage?",
+            "How does an inventory error carry into next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.shrinkage-entry.card-plain": 1,
+        "far-inventory.shrinkage-entry.card-steps": 1,
+        "far-inventory.shrinkage-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-inventory.perpetual-sale-entries",
+      "hash": "13057b3330d1",
+      "answers": [
+        {
+          "id": "far-inventory.perpetual-sale-entries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A sale is two events at once. The customer owes the company $1,000, which is the money side. Goods that cost $600 have left the shelf, which is the goods side. Each gets its own entry, one at the selling price and one at cost.\n\nThe $400 of gross profit is never recorded as such. It is simply the difference between the two. A perpetual system makes the second entry at every sale, so the inventory balance is always up to date.",
+          "followups": [
+            "How does a periodic system find cost of goods sold?",
+            "What entry records a purchase?",
+            "How does the company know the goods cost $600?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.perpetual-sale-entries.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells goods that cost $1,800 for $2,500 in cash. Its perpetual system records:\n\n```journal\nDr. Cash[a] 2,500\nCr. Sales revenue[r] 2,500\n```\n\n```journal\nDr. Cost of goods sold[x] 1,800\nCr. Inventory[a] 1,800\n```\n\nGross profit is $2,500 - $1,800 = **$700**, and the inventory balance drops at once. Under a periodic system, Cub would make only the first entry. It would learn the cost at the end of the period, from beginning inventory plus purchases less the goods counted.",
+          "followups": [
+            "What if the customer returned half the goods?",
+            "What entry recorded Cub's purchase of the goods?",
+            "What if the goods were shipped FOB destination?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-inventory.perpetual-sale-entries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave out the second entry, and a sale that earned $400 shows $1,000 of profit. Inventory still lists $600 of goods that a customer has taken home, so assets and income are both $600 too high.\n\nThe mistake then disguises itself. At the year-end count, the goods are missing, and someone may write them off as theft. The owner goes looking for a thief when the real problem is a register that recorded the money and not the goods.",
+          "followups": [
+            "How would this error show up in a reconciliation?",
+            "What if only the cost entry were recorded?",
+            "Why keep perpetual records if counts are still needed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-inventory.perpetual-sale-entries.card-plain": 1,
+        "far-inventory.perpetual-sale-entries.card-example": 1,
+        "far-inventory.perpetual-sale-entries.card-matters": 1
+      }
+    }
+  ]
+}

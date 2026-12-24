@@ -191,6 +191,19 @@
   display: grid;
   flex: 1;
   grid-template-columns: minmax(3.5rem, 1fr) minmax(0, 46rem) minmax(3.5rem, 1fr);
+  /* A finger moves the page up and down, and the card from side to side. */
+  touch-action: pan-y;
+}
+
+/* While the card is dragged, from it or from the space around it, the sides
+   keep still. */
+.table[data-dragging],
+.table[data-dragging] * {
+  cursor: grabbing;
+}
+
+.table[data-dragging] .side {
+  pointer-events: none;
 }
 
 /* The space beside the card, which goes to the card on that side. At rest it
@@ -259,8 +272,6 @@
   outline: 0;
   perspective: 90rem;
   cursor: pointer;
-  /* A finger moves the page up and down, and the card from side to side. */
-  touch-action: pan-y;
   transition: transform 200ms ease-out;
   animation: from-right 280ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
@@ -270,7 +281,6 @@
 }
 
 .stage[data-dragging] {
-  cursor: grabbing;
   transition: none;
 }
 

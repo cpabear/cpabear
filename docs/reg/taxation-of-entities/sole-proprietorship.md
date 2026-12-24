@@ -1,5 +1,6 @@
 ---
 uid: reg-sole-proprietorship
+description: "Schedule C income and deductions, self-employment tax, the QBI deduction, and hobby losses. Free REG chapter with practice questions."
 ---
 
 # Sole Proprietorship

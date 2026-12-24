@@ -1,5 +1,6 @@
 ---
 uid: isc-sql-joins-and-query-review
+description: "SQL joins, string functions, and checking a query for relevance and completeness. Free ISC chapter with practice questions."
 ---
 
 # SQL Joins and Query Review

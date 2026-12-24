@@ -1,5 +1,6 @@
 ---
 uid: far-sample-financial-statements
+description: "A full set of sample financial statements for one company, showing how each statement ties to the others. Free FAR chapter with practice questions."
 ---
 
 # Sample Financial Statements

@@ -1,5 +1,6 @@
 ---
 uid: tcp-reviewing-basis-schedules
+description: "Three review exercises on stock, debt, and partner basis schedules and loss limitations. Free TCP chapter with practice questions."
 ---
 
 # Review Exercise: Basis Schedules

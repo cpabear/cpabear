@@ -1,0 +1,1979 @@
+{
+  "chapter": "far-lease-accounting",
+  "cards": [
+    {
+      "question": "far-lease-accounting.control-the-use",
+      "hash": "784265eee1ae",
+      "answers": [
+        {
+          "id": "far-lease-accounting.control-the-use.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Rent a car and you have the keys: you decide where it goes and when, and nobody else gets any use out of it. Take a taxi and the company picks the car, picks the driver, and may send a different one tomorrow. All you bought is a ride.\n\nAccounting draws the same line. When the customer calls the shots on a particular asset and gets nearly all of the good from it, the customer holds that asset for a while, so the contract is a lease. When the supplier keeps those decisions and only has to deliver a result, the customer has bought a service.",
+          "followups": [
+            "What makes an asset \"identified\"?",
+            "What if the supplier can swap the asset?",
+            "Can part of a larger asset be leased?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.control-the-use.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. signs a three-year contract for one warehouse, named in the contract. Kodiak decides what to store there and when it opens, and nobody else may use the building. It directs the use and gets all the benefits, so the contract is a **lease** of the warehouse.\n\nCub Co. pays a storage company to keep 500 pallets wherever it finds room. The storage company picks the building, moves the pallets as it likes, and stores other customers' goods beside them. Cub directs nothing and gets only a small part of any building's benefits. It has bought a **service**, with no lease asset or liability.",
+          "followups": [
+            "What if the owner could move Kodiak to another building?",
+            "Which amounts would Kodiak put in its lease liability?",
+            "What if Kodiak's contract also covered cleaning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.control-the-use.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lease puts an asset and a liability on the customer's balance sheet. A service contract does not: its cost is simply expensed as the service arrives. So a company that labels a five-year truck lease a \"delivery service\" leaves a debt-like obligation out of its liabilities, and a lender working out debt to equity sees a safer borrower than the real one.\n\nThe mistake runs the other way too. Treating a plain service contract as a lease inflates both assets and liabilities with trucks the company does not control and could never use as it pleases.",
+          "followups": [
+            "What if a contract has both a lease and a service?",
+            "Is there an exception for short leases?",
+            "When is a supplier's right to substitute substantive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.control-the-use.card-plain": 1,
+        "far-lease-accounting.control-the-use.card-example": 1,
+        "far-lease-accounting.control-the-use.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.non-lease-components",
+      "hash": "345f2dedc508",
+      "answers": [
+        {
+          "id": "far-lease-accounting.non-lease-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One monthly check can pay for two things: the use of a building and someone to look after it. Only the first is a lease. The second is a service, used up month by month like any cleaning contract. So the lessee divides the check according to what each part would cost if bought alone.\n\nDividing takes work, so the lessee may choose to skip it and treat the whole check as rent.\n\nProperty taxes and insurance are different. They are the landlord's own costs of owning the building. Paying them brings the tenant no extra service, so there is nothing separate to split off.",
+          "followups": [
+            "What does \"by class of underlying asset\" mean?",
+            "Where do payments for property taxes end up?",
+            "How are standalone prices used in the split?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.non-lease-components.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries rents an office floor for $6,000 a month, cleaning included. Bought alone, the floor would rent for $5,600 and the cleaning would cost $1,400, or $7,000 together.\n\n- Lease: $6,000 × 5,600/7,000 = **$4,800**\n- Cleaning: $6,000 × 1,400/7,000 = **$1,200**\n\nThe $4,800 is the lease payment used to measure the liability, and the $1,200 is expensed each month as the cleaning is done.\n\nIf Panda had elected the practical expedient for office space, the full $6,000 would be a lease payment. That election would cover all of its office leases, not this one alone.",
+          "followups": [
+            "Why not just subtract the $1,400 from the rent?",
+            "How would combining affect the ROU asset?",
+            "Could combining change the lease's classification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.non-lease-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice changes how much debt a company shows. Leave the maintenance in the rent, and both the lease liability and the ROU asset grow. Split it out, and the service stays off the balance sheet until it is performed.\n\nIt can even change the classification, because larger lease payments push the present value closer to 90% of the asset's fair value. An investor comparing two retailers with identical stores should know which one combines the components: that company looks more indebted for exactly the same space and the same monthly check.",
+          "followups": [
+            "What is the 90% test?",
+            "Which costs of the lessor are not a component?",
+            "Can a lessee combine components for one lease only?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.non-lease-components.card-plain": 1,
+        "far-lease-accounting.non-lease-components.card-example": 1,
+        "far-lease-accounting.non-lease-components.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.lease-component-allocation",
+      "hash": "f5a524f35d32",
+      "answers": [
+        {
+          "id": "far-lease-accounting.lease-component-allocation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Bought separately, the space and the maintenance would cost $12,000. Bought together, they cost $10,000, so the bundle comes with a $2,000 discount. Whose discount is it?\n\nNothing says that it belongs only to the rent or only to the maintenance, so each takes a share in proportion to its size. The lease makes up three quarters of the separate prices, so it gets three quarters of the actual payment. That is why neither piece ends up at its standalone price: both come out cheaper.",
+          "followups": [
+            "What if the bundle cost exactly $12,000?",
+            "Would property taxes be a third piece?",
+            "What happens if the lessee combines the two?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.lease-component-allocation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the standalone prices.** $9,000 + $3,000 = $12,000. This is the base for the split, not the amount paid.\n2. **Find the lease's share.** 9,000 ÷ 12,000 = 75%.\n3. **Apply it to the actual payment.** 75% × $10,000 = **$7,500**. This is the monthly lease payment that the liability is built on.\n4. **The rest is maintenance.** $10,000 - $7,500 = $2,500, expensed as the service is received.\n\nThe tempting shortcut is $10,000 - $3,000 = $7,000. It hands the whole $2,000 discount to the lease and leaves the maintenance at full price. Both parts have to share it.",
+          "followups": [
+            "What is the maintenance share as a percentage?",
+            "How would the practical expedient change these numbers?",
+            "Is the $7,500 discounted to present value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.lease-component-allocation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Only the lease part becomes a liability, so this split decides how much debt appears. A small monthly error grows over a long lease. Using the $9,000 standalone price instead of $7,500 would add $1,500 a month, or $90,000 of undiscounted payments over five years, to what the balance sheet treats as owed.\n\nMaintenance would be wrong by the same amount in the other direction, showing $1,000 a month instead of $2,500. A manager comparing building upkeep across locations would think this one was remarkably cheap to maintain.",
+          "followups": [
+            "Which counts as a component: insurance or maintenance?",
+            "Does the split affect the 90% test?",
+            "What does the lessee do with the lease part next?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.lease-component-allocation.card-plain": 1,
+        "far-lease-accounting.lease-component-allocation.card-steps": 1,
+        "far-lease-accounting.lease-component-allocation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.ownes-criteria",
+      "hash": "562e3d3ecd2e",
+      "answers": [
+        {
+          "id": "far-lease-accounting.ownes-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The real question is whether the company is renting the asset or buying it in installments. Each letter is a clue that it is buying: it ends up owning the asset, it will almost surely buy it, it pays for nearly all of it, it uses up most of its life, or the asset is useless to anyone else.\n\nOne clue is enough, because each shows on its own that the owner has given up most of what ownership is worth. With no clue at all, the owner gets back something valuable at the end, and that is an ordinary rental.",
+          "followups": [
+            "Do operating leases go on the balance sheet?",
+            "What does \"reasonably certain\" mean for a purchase option?",
+            "When is the economic life test skipped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.ownes-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. leases a forklift for 4 years. It has 10 years of life left and a fair value of $50,000, and the present value of the payments is $21,000. Any warehouse could use it, and it goes back at the end.\n\nThe term is 40% of the remaining life, the present value is 42% of fair value, and the other three criteria do not apply. None is met, so this is an **operating lease**.\n\nNow add an option to buy the forklift at the end for $1,000, when it should be worth about $25,000. Cub is reasonably certain to use it, and that one change makes it a **finance lease**.",
+          "followups": [
+            "What happens to the $1,000 option price?",
+            "Over what period would Cub amortize the ROU asset?",
+            "What if the option price were $25,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.ownes-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Either way, the lease goes on the balance sheet, so classification does not hide the debt. What it moves is profit and cash flow.\n\nA finance lease charges more expense in the early years and shows its principal payments as financing. Call it an operating lease by mistake, and early net income is too high, no interest expense appears, and operating cash flow is too low, because the whole payment lands there. Anyone comparing this company's margins or cash flow with a competitor's would be comparing two different things.",
+          "followups": [
+            "How does the entry at commencement differ between the two?",
+            "Does total expense differ over the whole lease?",
+            "Where does the interest on a finance lease go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.ownes-criteria.card-plain": 1,
+        "far-lease-accounting.ownes-criteria.card-example": 1,
+        "far-lease-accounting.ownes-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.ownership-option-specialized",
+      "hash": "2bf58400a6b2",
+      "answers": [
+        {
+          "id": "far-lease-accounting.ownership-option-specialized.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These three tests need no arithmetic. They ask what the asset will be to its owner once the lease ends.\n\nIf title passes to the lessee, or the lessee is all but sure to buy, the owner never sees the asset again. If it was built so specially that nobody else could use it, the owner gets it back but can do nothing with it. In all three cases the lessee ends up with practically everything the asset has to give, and that is a purchase, whatever the contract is called.",
+          "followups": [
+            "What are the other two criteria?",
+            "Does an unlikely purchase option count?",
+            "Which of these changes the amortization period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.ownership-option-specialized.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. leases three assets:\n\n- **A press.** The contract passes title to Grizzly after the last payment. The ownership test is met, so it is a finance lease.\n- **A mold** shaped for Grizzly's own bottle, which no other company could use. It has no alternative use to the lessor, so it is a finance lease.\n- **A van**, with an option to buy it at its market price when the lease ends. Paying full price gives Grizzly no strong reason to buy, so exercise is not reasonably certain. The van passes none of these three tests, and the 90% and economic life tests will decide.",
+          "followups": [
+            "What if the van's option price were far below market?",
+            "Over what period is the press amortized?",
+            "What would make the van an operating lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.ownership-option-specialized.card-matters.v1",
+          "preset": "card-matters",
+          "text": "They catch purchases that the numbers miss. A four-year lease of a machine with a ten-year life can fail both the 75% and the 90% tests, yet still hand the machine to the lessee at the end.\n\nTreat that as an operating lease and its whole cost is spread over four years. Expense is too high while the lease runs, and then the company uses the machine for six more years with nothing on its books and no cost in its income statement. A lender looking for collateral would not even know that the machine is there.",
+          "followups": [
+            "How long would the machine be amortized under a finance lease?",
+            "Is the option's price part of the lease payments?",
+            "Are 75% and 90% written into ASC 842?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.ownership-option-specialized.card-plain": 1,
+        "far-lease-accounting.ownership-option-specialized.card-example": 1,
+        "far-lease-accounting.ownership-option-specialized.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.ninety-percent-test",
+      "hash": "fecfe30cb4c6",
+      "answers": [
+        {
+          "id": "far-lease-accounting.ninety-percent-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Take everything the lessee has committed to pay, put it in today's dollars, and see how close it comes to the price of the asset. Someone who pays for nearly all of a machine has bought it, whatever the contract says.\n\nThe guaranteed residual counts because it is a promise about value too. Between the payments and the guarantee, the owner is assured of getting almost all its money back and has little riding on the machine. The payments are discounted because fair value is a price today, while the payments arrive over years.",
+          "followups": [
+            "How much of the guarantee goes in the lease liability?",
+            "Is 90% an official rule or a convention?",
+            "Which discount rate does the lessee use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.ninety-percent-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. leases a machine with a fair value of $200,000. The present value of its payments is $170,000, which is only 85% of fair value.\n\nPolar has also guaranteed what the machine will be worth at the end, and the present value of the guaranteed amount is $14,000:\n\n($170,000 + $14,000) ÷ $200,000 = **92%**\n\nThat passes 90%, so this is a finance lease. Without the guarantee, it would fail this test at 85%, and the other four criteria would have to decide.",
+          "followups": [
+            "Does it matter if Polar expects to owe nothing?",
+            "What if the present value were exactly 90%?",
+            "How would Polar's Year 1 expense be recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.ninety-percent-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave out the guarantee, and a lease in which the lessee carries nearly all of the asset's risk passes as an operating lease. The company then shows level lease cost and no interest expense, so its early net income is too high.\n\nSkip the discounting, and the error reverses. Raw payments include interest, so on a long lease they can add up to more than the asset is worth even when the lessee is only renting it. An ordinary rental would be reported as a purchase, with extra expense piled into the first years.",
+          "followups": [
+            "Which other tests could still make it a finance lease?",
+            "Does the choice of discount rate affect this test?",
+            "How does classification change the cash flow statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.ninety-percent-test.card-plain": 1,
+        "far-lease-accounting.ninety-percent-test.card-example": 1,
+        "far-lease-accounting.ninety-percent-test.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.economic-life-test",
+      "hash": "220d7676773a",
+      "answers": [
+        {
+          "id": "far-lease-accounting.economic-life-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every machine has a limited amount of work in it. A lessee that uses up most of what is left returns something close to scrap, so it has consumed the machine much as an owner would.\n\nThe yardstick is the life **remaining** when the lease begins, not the life when new. That breaks down for a very old asset. Leasing a machine for its last two years covers 100% of what remains, but only a sliver of its whole life, and nobody would call that buying the machine. So for assets near the end, the test is dropped and the other criteria decide.",
+          "followups": [
+            "What are the other four criteria?",
+            "Does the lease term include renewal options?",
+            "Is meeting this test alone enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.economic-life-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. leases a press that is 4 years into a 12-year life, so 8 years remain. The lease runs 6 years:\n\n6 ÷ 8 = **75%**, so the test is met and this is a finance lease.\n\nMeasured against the original 12 years, the term would be only 50%, and Kodiak would wrongly conclude that the test fails.\n\nNow suppose Kodiak had instead leased the press at age 10, for its last 2 years. That is 100% of the remaining life, but the press is within the last 25% of its life (its final 3 years), so the test is skipped.",
+          "followups": [
+            "How would the second lease be classified, then?",
+            "Over what period is the ROU asset amortized here?",
+            "What if a renewal option were reasonably certain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.economic-life-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the exception, almost any lease of an old machine would be reported as a finance lease, with interest expense and front-loaded cost, though the lessee is only getting a few last months out of worn equipment.\n\nThe more common error is dividing by the original life of a used asset. That makes the percentage too small, and a lease that uses up nearly everything left is reported as an operating lease. Expense in the early years is then too low, and an investor sees profit that the finance lease pattern would not have shown.",
+          "followups": [
+            "Why is finance lease expense front-loaded?",
+            "What percentage does the 90% test look at?",
+            "Does an operating lease still create a liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.economic-life-test.card-plain": 1,
+        "far-lease-accounting.economic-life-test.card-example": 1,
+        "far-lease-accounting.economic-life-test.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.classify-by-present-value",
+      "hash": "5a82021e2643",
+      "answers": [
+        {
+          "id": "far-lease-accounting.classify-by-present-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In today's dollars, this lessee is paying $92 out of every $100 the asset is worth. That is close to paying the whole price, so the deal is a purchase on installments, even though the asset goes back with three years of life in it.\n\nThe tests are not votes. Each asks about buying from a different angle, and a single yes settles it. Falling short on economic life does not cancel the answer that the present value gives.",
+          "followups": [
+            "What if the present value were $88,000?",
+            "Which rate should the lessee use for the $92,000?",
+            "What entry records this lease at commencement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.classify-by-present-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Set aside what the facts rule out.** No ownership transfer, no purchase option the lessee is reasonably certain to use, no specialized asset.\n2. **Economic life test.** 5 ÷ 8 = 62.5%, below 75%. Not met.\n3. **90% test.** $92,000 ÷ $100,000 = 92%, above 90%. Met.\n4. **Conclude.** One criterion is enough, so this is a **finance lease**.\n\nThe slip is to stop after step 2, or to think that most of the criteria must agree. Keep going until one is met or none is left.",
+          "followups": [
+            "Would a residual value guarantee change step 3?",
+            "How is Year 1 expense computed for this lease?",
+            "What if the asset had only six years left?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.classify-by-present-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who looked only at the 62.5% would report an operating lease. The income statement would then show one level lease cost and no interest, so Year 1 expense would be too low and net income too high. A bank checking how many times earnings cover interest would get a flattering answer, because the interest on this lease would be missing.\n\nThe cash flow statement would be wrong as well: the principal in each payment would sit in operating activities instead of financing.",
+          "followups": [
+            "Would the balance sheet differ on day one?",
+            "When does the expense difference reverse?",
+            "How is each payment split between interest and principal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.classify-by-present-value.card-plain": 1,
+        "far-lease-accounting.classify-by-present-value.card-steps": 1,
+        "far-lease-accounting.classify-by-present-value.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.classify-operating",
+      "hash": "d81eb24da091",
+      "answers": [
+        {
+          "id": "far-lease-accounting.classify-operating.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This lessee uses the machine for a while and gives it back. The owner receives a standard machine with four good years in it, which someone else will want, and has collected payments worth only 70% of its value. The owner still has a lot riding on what the machine is worth later. That is renting.\n\nRenting still creates a commitment, though. The lessee has promised six years of payments and holds the right to use the machine for six years, so both go on its balance sheet.",
+          "followups": [
+            "How is the cost of this lease recognized each year?",
+            "Which single change would make it a finance lease?",
+            "How is the lease liability measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.classify-operating.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Economic life.** 6 ÷ 10 = 60%, below 75%. Not met.\n2. **Present value.** 70% of fair value, below 90%. Not met.\n3. **Ownership and purchase option.** The machine goes back, and there is no option. Not met.\n4. **Specialized asset.** It is a standard machine, so the lessor can lease or sell it to someone else. Not met.\n5. **Conclude.** None of the five is met, so it is an **operating lease**.\n\nThe slip comes after step 5: assuming that \"operating\" means off the balance sheet. The lessee still records an ROU asset and a lease liability.",
+          "followups": [
+            "What if the lease ran for eight years?",
+            "What if the machine were built only for this lessee?",
+            "Which leases can stay off the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.classify-operating.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Operating\" once meant off the balance sheet, and people who still read it that way leave out six years of promised payments. Assets and liabilities are both too low, and a lender may lend against income that is already committed to the lessor.\n\nThe label does decide how the cost is spread. Calling this a finance lease would put extra expense in the early years and understate net income for a company that is only renting a machine, and it would move part of each payment out of operating cash flows.",
+          "followups": [
+            "How did lessees report such leases before ASC 842?",
+            "Why is an operating lease's cost straight-line?",
+            "How are the ROU asset and liability reduced each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.classify-operating.card-plain": 1,
+        "far-lease-accounting.classify-operating.card-steps": 1,
+        "far-lease-accounting.classify-operating.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.lease-term",
+      "hash": "4755fa109226",
+      "answers": [
+        {
+          "id": "far-lease-accounting.lease-term.card-plain.v1",
+          "preset": "card-plain",
+          "text": "How long will the lessee really be there? The length printed in the contract is only the start.\n\nFirst count the years it cannot get out of. Then look at each option and ask what the lessee is all but sure to do. A renewal it will surely use adds years. An early exit it will surely not use takes none away.\n\n\"Reasonably certain\" is a high bar. A hope or a plan does not reach it. There is usually an economic reason, such as a bargain renewal rent, or costly improvements that the lessee would lose by leaving.",
+          "followups": [
+            "How does the lease term affect classification?",
+            "What if the lessee expects to terminate early?",
+            "Does a longer term raise the lease liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.lease-term.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. rents a store for 5 years that it cannot cancel, with two options to renew for 5 years each. It is spending heavily on a build-out that will last 10 years and that it would lose by leaving after 5.\n\n- **First renewal:** reasonably certain, because leaving would waste the build-out. Add 5 years.\n- **Second renewal:** nothing compels Koala to stay by then. Leave it out.\n\nThe lease term is 5 + 5 = **10 years**. Koala's lease liability covers ten years of rent, and rent for Years 11 to 15 is not in it.",
+          "followups": [
+            "How long would Koala amortize the build-out?",
+            "What if Koala could cancel after Year 3?",
+            "What if neither renewal were reasonably certain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.lease-term.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The term decides how many payments count as debt. A retailer that signs for 5 years but is certain to stay for 10, and reports only 5, leaves half of its payments out of the lease liability. A lender would see far less committed rent than there is.\n\nStretching the term is just as wrong: it loads the balance sheet with rent the company could walk away from. And the error spreads, because the same number of years feeds the economic life test, the straight-line lease cost, and the life of leasehold improvements.",
+          "followups": [
+            "Which payments go in the lease liability?",
+            "How does the term affect the short-term exception?",
+            "What is the economic life test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.lease-term.card-plain": 1,
+        "far-lease-accounting.lease-term.card-example": 1,
+        "far-lease-accounting.lease-term.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.residual-value-guarantee",
+      "hash": "e6779c27bcdf",
+      "answers": [
+        {
+          "id": "far-lease-accounting.residual-value-guarantee.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lessee has promised: \"If this is worth less than $25,000 when you get it back, I will pay the difference.\" That promise answers two different questions.\n\n**How much does the lessee owe?** It expects to pay $6,000, so that is what belongs in a debt.\n\n**Who carries the risk that the asset loses value?** The lessee does, for everything below $25,000. Classification is about who bears the risks of owning the asset, so the full promise counts there, whether or not the lessee expects to pay it.",
+          "followups": [
+            "What if the asset is expected to be worth $26,000?",
+            "Why is the amount discounted?",
+            "What else goes into the lease payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.residual-value-guarantee.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what the lessee expects to pay.** $25,000 guaranteed - $19,000 expected value = $6,000.\n2. **Put it in the lease liability.** The $6,000 would be paid at the end of the lease, so the liability includes its present value. No rate is given, so there is nothing further to compute.\n3. **Run the 90% test on the whole guarantee.** The test uses the present value of the full $25,000. The $6,000 already in the lease payments is part of that amount, so do not count it twice.\n\nThe usual slip is to use one amount for both. The liability asks what will be paid; the test asks what was promised.",
+          "followups": [
+            "How is the 90% test calculated?",
+            "How would the guarantee affect the ROU asset?",
+            "What if the expected value were $25,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.residual-value-guarantee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put the full $25,000 in the liability, and the company shows $19,000 (before discounting) of debt that it never expects to pay. A lender could turn it down for leverage it does not have.\n\nPut only the $6,000 in the 90% test, and the opposite happens: the test misses most of the risk the lessee has taken on. A lease that passes nearly all of the asset's risk to the lessee could be reported as an operating lease, with too little expense in its first years.",
+          "followups": [
+            "Which criteria besides the 90% test should I check?",
+            "Which rate discounts the $6,000?",
+            "Is a purchase option treated in a similar way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.residual-value-guarantee.card-plain": 1,
+        "far-lease-accounting.residual-value-guarantee.card-steps": 1,
+        "far-lease-accounting.residual-value-guarantee.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.variable-payments",
+      "hash": "f6a179ad9182",
+      "answers": [
+        {
+          "id": "far-lease-accounting.variable-payments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some rents move on their own, and others move because of what you do.\n\nRent tied to a price index is owed whatever happens. Nobody knows next year's index, but today's gives a fair starting figure, so the payments go into the liability at that level, and later increases are expensed as they come.\n\nRent tied to sales or mileage depends on the lessee's own future activity. If it sells nothing, it owes nothing. Until the sales happen there is no debt, so nothing goes into the liability.",
+          "followups": [
+            "Is the liability remeasured when the index rises?",
+            "What if the rent has a fixed yearly increase?",
+            "Is usage-based rent spread straight-line?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.variable-payments.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. leases a store. Rent is $50,000 a year, adjusted each year for the consumer price index, plus 1% of the store's sales.\n\n- **At commencement:** the liability is built on $50,000 a year. Bear does not guess at inflation.\n- **Year 2:** the index lifts the rent to $51,500. Bear expenses the extra $1,500 and leaves the liability alone.\n- **Sales rent:** on $800,000 of sales, Bear owes $8,000. It is expensed that year and never enters the liability.",
+          "followups": [
+            "What if the index falls instead?",
+            "What is Bear's total lease cost in Year 2?",
+            "What if the rent were only a percentage of sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.variable-payments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A store whose rent is mostly a share of its sales can pay a great deal of rent and still show a tiny lease liability. An investor who takes the small liability as a sign of low rent is misled unless they also look at the lease cost.\n\nThe rule can be missed in both directions. Forecasting sales-based rent into the liability reports a debt that nobody is owed yet. Leaving out index-linked rent because \"it varies\" is worse: payments that the company cannot avoid vanish from its liabilities.",
+          "followups": [
+            "What other payments go in the lease liability?",
+            "Does sales-based rent count in the 90% test?",
+            "What do lessees disclose about lease cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.variable-payments.card-plain": 1,
+        "far-lease-accounting.variable-payments.card-example": 1,
+        "far-lease-accounting.variable-payments.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.payments-in-liability",
+      "hash": "889811a87dae",
+      "answers": [
+        {
+          "id": "far-lease-accounting.payments-in-liability.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One idea runs through the list: what can the lessee not realistically avoid paying? Fixed rent, clearly. Rent that follows an index, which is owed no matter what the lessee does. The purchase price, if it is all but sure to buy. The exit penalty, if the plan is to leave early. And whatever it expects to pay to make good on a guarantee.\n\nWhat is missing tells you as much: rent based on sales, an option it may never use, and the part of a guarantee it does not expect to pay. Those may never be owed, so they are not debt.",
+          "followups": [
+            "What are lease incentives receivable?",
+            "Is a first payment made at commencement included?",
+            "Why is a guarantee counted differently for classification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.payments-in-liability.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. leases a truck for three years at $12,000 a year, paid at each year-end. It also pays $0.10 a mile, has an option to buy the truck that it does not expect to use, and guarantees that the truck will be worth $10,000 at the end. It expects $8,000.\n\n- **In:** three payments of $12,000, and the $2,000 it expects to owe on the guarantee\n- **Out:** the mileage charge and the option price\n\nThe lease payments total $36,000 + $2,000 = $38,000. The liability is their present value, with the $2,000 discounted from the end of Year 3.",
+          "followups": [
+            "When does Polar expense the mileage charge?",
+            "What if Polar were certain to buy the truck?",
+            "Which discount rate would Polar use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.payments-in-liability.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every item on the list is a place where debt can go missing. Take a lease with low rent and a large purchase price at the end that the lessee is certain to pay. Leave out that price, and the liability and the ROU asset are both understated, perhaps by the largest single payment in the contract. The company may also miss that it has a finance lease.\n\nAdding what does not belong, such as forecast sales-based rent, makes a borrower look deeper in debt than it is and could put it in breach of a loan covenant for no reason.",
+          "followups": [
+            "How is each payment's present value found?",
+            "How does the ROU asset differ from this liability?",
+            "When does a termination penalty count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.payments-in-liability.card-plain": 1,
+        "far-lease-accounting.payments-in-liability.card-example": 1,
+        "far-lease-accounting.payments-in-liability.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.purchase-option",
+      "hash": "e59a7121d7c7",
+      "answers": [
+        {
+          "id": "far-lease-accounting.purchase-option.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you already know that you will buy the asset when the lease ends, the lease is just how you are paying for it. So everything is treated as a purchase: the final price is one more payment, the lease is a finance lease, and the cost is spread over all the years you will use the asset, including the years after the lease is over.\n\nWhat makes exercise nearly certain is usually a price far below what the asset will be worth. If you might or might not buy, the option is only a choice, and a choice is not a debt.",
+          "followups": [
+            "What if the lessee is not sure it will buy?",
+            "Does ownership transfer have the same effects?",
+            "How is the option price discounted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.purchase-option.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. leases a printing press for 4 years at $30,000 a year. It may then buy the press for $5,000, when it should be worth about $45,000. The useful life is 10 years.\n\nNobody walks away from that price, so:\n\n1. The $5,000 joins the lease payments, discounted from the end of Year 4.\n2. The lease is a finance lease.\n3. Kodiak amortizes the ROU asset over 10 years, not 4.\n\nWith an option price of $45,000, nothing would push Kodiak to buy. The option would be ignored, and the other criteria would classify the lease.",
+          "followups": [
+            "What is Kodiak's total of undiscounted payments?",
+            "What happens to the ROU asset after Year 4?",
+            "How would an ignored option affect amortization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.purchase-option.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Miss it, and several numbers go wrong at once. The liability leaves out the final price, so debt is too low. The asset is written off over the lease term, so expense is too high while the lease runs, and then the company keeps using an asset that its books show at zero.\n\nAn investor would see profit jump in the year after the lease ends and might credit the managers. All that happened is that the amortization stopped too early.",
+          "followups": [
+            "Which OWNES letter does the option belong to?",
+            "What if the option price equals expected market value?",
+            "How long is the ROU asset amortized if returned?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.purchase-option.card-plain": 1,
+        "far-lease-accounting.purchase-option.card-example": 1,
+        "far-lease-accounting.purchase-option.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.percentage-rent",
+      "hash": "b9c5fce6b1e6",
+      "answers": [
+        {
+          "id": "far-lease-accounting.percentage-rent.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The landlord charges a base rent and takes a small cut of whatever the store sells. The $60,000 is owed even if the doors never open, so it is a debt from the first day. The 3% is owed only once a sale is made. Before that, there is nothing to owe.\n\nOnce this year's sales have happened, the rent on them is as real as the base rent, and it belongs to this year. So the cost is the sum of both, while the liability holds only the part that was certain all along.",
+          "followups": [
+            "What if the store sells nothing next year?",
+            "Would rent tied to inflation be treated the same way?",
+            "Does the 3% rent change the ROU asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.percentage-rent.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Fixed rent.** $60,000 a year. It is level, so the straight-line cost is also $60,000.\n2. **Variable rent.** 3% × $500,000 = $15,000, expensed this year because this year's sales triggered it.\n3. **Lease cost.** $60,000 + $15,000 = **$75,000**.\n4. **Lease liability.** The present value of the remaining $60,000 payments only.\n\nThe slip is to forecast future sales and put 3% of them in the liability. No amount of confidence in the forecast makes that rent a debt before the sales are made.",
+          "followups": [
+            "What would lease cost be on sales of $700,000?",
+            "How would a fixed yearly increase change step 1?",
+            "What entry records the $15,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.percentage-rent.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reader who looks only at the lease liability misses a fifth of this store's rent: $15,000 of $75,000. For a chain that pays mostly percentage rent, the gap is far wider, and its low lease debt says little about what its stores cost to run.\n\nKeeping sales-based rent out also protects the balance sheet from guesswork. If it were estimated, the debt would swing with every sales forecast, and a manager could shrink it just by predicting a bad year.",
+          "followups": [
+            "What do lessees disclose about lease cost?",
+            "Which variable payments do go in the liability?",
+            "Does percentage rent affect lease classification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.percentage-rent.card-plain": 1,
+        "far-lease-accounting.percentage-rent.card-steps": 1,
+        "far-lease-accounting.percentage-rent.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.lessee-discount-rate",
+      "hash": "522718000537",
+      "answers": [
+        {
+          "id": "far-lease-accounting.lessee-discount-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To turn future rent into today's dollars, you need an interest rate. The best one is the rate built into the deal itself, the return the lessor earns. But that depends on the lessor's own estimates, such as what the asset will be worth afterward, so the lessee often cannot work it out.\n\nThe fallback is a question that the lessee can answer: what would we pay to borrow this much, for about this long, with collateral behind the loan? That is the incremental borrowing rate. For a private company even that may be hard to pin down, so it may use a risk-free rate, such as that of U.S. Treasury securities.",
+          "followups": [
+            "Can a public company elect the risk-free rate?",
+            "Does a lower rate make the liability larger?",
+            "What does electing by class of asset mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.lessee-discount-rate.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc., a public company, will pay $10,000 at the end of each of five years to lease equipment. The lessor does not share its rate, and Grizzly cannot work it out. A bank would lend to Grizzly on similar terms at 6%, so it uses 6%:\n\n$10,000 × 4.21236 = **$42,124**\n\nCub Co., a private company with the same lease, elects a risk-free rate of 3% for its equipment:\n\n$10,000 × 4.57971 = **$45,797**\n\nSame payments, different debt. The lower the rate, the larger the liability.",
+          "followups": [
+            "Which company has more interest in Year 1?",
+            "What if the implicit rate were known to be 5%?",
+            "How would the rate affect the 90% test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.lessee-discount-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nobody sees the rate on the balance sheet, but it moves the debt. A rate that is too high shrinks the lease liability and the ROU asset, and a lender sees less leverage than there is. It can even drop a lease below the 90% threshold and change its classification.\n\nA private company that takes the easy risk-free rate pays for the convenience with a larger liability, which could matter for a loan covenant. That is why lessees disclose their weighted-average discount rate: a reader can judge whether the debt was measured on reasonable terms.",
+          "followups": [
+            "What else do lessees disclose about leases?",
+            "Is the same rate used for interest each year?",
+            "Who may elect the risk-free rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.lessee-discount-rate.card-plain": 1,
+        "far-lease-accounting.lessee-discount-rate.card-example": 1,
+        "far-lease-accounting.lessee-discount-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.rou-asset-formula",
+      "hash": "40b3220050f9",
+      "answers": [
+        {
+          "id": "far-lease-accounting.rou-asset-formula.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The ROU asset is what it cost to get the right to use something. The lease liability covers only the part of that cost still to be paid.\n\nSo add what has already been handed over: a first payment, or a commission to the broker who arranged the deal. Then take off what came back from the landlord as an incentive for signing.\n\nIt works like the price of a car: the loan, plus the down payment, plus the fees, less the rebate. The loan alone does not tell you what the car cost.",
+          "followups": [
+            "When are the asset and the liability equal?",
+            "Do legal fees for negotiating count?",
+            "What if the incentive will be paid later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.rou-asset-formula.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. leases an office. The present value of the payments still to be made is $150,000. On the first day it pays $4,000 of rent and a $3,000 commission that was due only if the lease was signed, and the landlord gives it $10,000 in cash for signing.\n\n$150,000 + $4,000 + $3,000 - $10,000 = **$147,000**\n\nThe ROU asset is $147,000, while the lease liability stays at $150,000. The three adjustments change the asset, not the debt.",
+          "followups": [
+            "Why doesn't the commission change the liability?",
+            "How would these amounts affect yearly lease cost?",
+            "What if Koala had also paid its own staff?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.rou-asset-formula.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the lessee simply set the asset equal to the liability. The first payment and the commission would have nowhere to go but expense, and the landlord's cash would look like income, all on the day the lease begins. The first year's profit would be distorted, and the later years would get the reverse.\n\nRunning them through the asset spreads them over the lease instead. It also explains why the two balances often differ from the very first day, which a reader might otherwise take for a mistake.",
+          "followups": [
+            "What makes the two balances drift apart later?",
+            "Which costs qualify as initial direct costs?",
+            "How is a tenant improvement allowance treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.rou-asset-formula.card-plain": 1,
+        "far-lease-accounting.rou-asset-formula.card-example": 1,
+        "far-lease-accounting.rou-asset-formula.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.rou-asset-computation",
+      "hash": "9a6971ce03d3",
+      "answers": [
+        {
+          "id": "far-lease-accounting.rou-asset-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Add up everything the lessee gives for the use of this asset: $90,000 still to be paid, $10,000 just paid, and $4,000 to the broker. That comes to $104,000. Then the landlord hands back $6,000 for signing, so the right to use the asset really costs $98,000.\n\nThe liability stays at $90,000, because the first payment and the commission are already paid and the landlord's cash is already received. None of them changes what is still owed.",
+          "followups": [
+            "What if the landlord will pay the $6,000 later?",
+            "Why is a commission part of the asset?",
+            "How is the $98,000 expensed over the lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.rou-asset-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the liability.** $90,000. It is stated after the first payment, so the $10,000 is not in it.\n2. **Add the payment at commencement.** $90,000 + $10,000 = $100,000.\n3. **Add the initial direct cost.** The broker's commission: $100,000 + $4,000 = $104,000.\n4. **Subtract the incentive.** $104,000 - $6,000 = **$98,000**.\n\nThe usual slip is to leave out the $10,000 because it has \"already been paid\". That gives $88,000. Paid or not, it is part of what the lessee gave for the right to use the asset.",
+          "followups": [
+            "What entry records this lease at commencement?",
+            "What if the $4,000 were staff salaries instead?",
+            "What if there were no payment at commencement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.rou-asset-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The $98,000 is what reaches the income statement over the years of the lease, so an error here follows the company to the end of it.\n\nExpense the commission at once, and the first year absorbs $4,000 that belongs to the whole term. Book the incentive as income, and the company reports a $6,000 profit just for signing a lease. An investor would read that as better performance, when the landlord has only made the lease a little cheaper.",
+          "followups": [
+            "How do these adjustments change operating lease cost?",
+            "Does an incentive ever reduce the lease liability?",
+            "When would the asset be larger than the liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.rou-asset-computation.card-plain": 1,
+        "far-lease-accounting.rou-asset-computation.card-steps": 1,
+        "far-lease-accounting.rou-asset-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.payment-at-commencement",
+      "hash": "1e9acbca419f",
+      "answers": [
+        {
+          "id": "far-lease-accounting.payment-at-commencement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The liability is what you **still** owe. Of the four payments, one was handed over the moment the lease began, so three are left, and the nearest of them is a year away.\n\nEach of the three is worth less than $20,000 today, because the lessee keeps the money in the meantime. That is why the debt is $51,542 and not $60,000. The $8,458 between them is interest that will build up over the next three years.",
+          "followups": [
+            "How much of the first payment is interest?",
+            "What is the ROU asset in this lease?",
+            "What is interest for Year 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.payment-at-commencement.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Lay out the dates.** Payments fall at commencement and at the end of Years 1, 2, and 3.\n2. **Drop the one already made.** Three payments remain.\n3. **Pick the factor.** The first of the three is a year away, so they form an ordinary annuity of three periods: 2.57710.\n4. **Discount.** $20,000 × 2.57710 = **$51,542**.\n\nThe trap is 3.31213, because the lease has four payments. That gives $66,243, which counts a payment that has already been made and pretends that every payment comes a year later than it does.",
+          "followups": [
+            "What if all payments came at year-end instead?",
+            "How do I get the ROU asset from this?",
+            "What is an annuity due?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.payment-at-commencement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With the wrong factor, the balance sheet would show a debt of $66,243, which is $14,701 more than the company owes. The error does not stay put: interest is computed on that balance, so interest is too high as well.\n\nRent is very often due at the start of a period, so the timing of the first payment comes up in lease after lease. A chain that made this mistake on every store would overstate its debt on every one of them, and a lender would think it owed far more than it did.",
+          "followups": [
+            "Which discount rate does the lessee use?",
+            "When does interest start to accrue?",
+            "What goes into the ROU asset here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.payment-at-commencement.card-plain": 1,
+        "far-lease-accounting.payment-at-commencement.card-steps": 1,
+        "far-lease-accounting.payment-at-commencement.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.rou-asset-with-first-payment",
+      "hash": "6cbcfd52845e",
+      "answers": [
+        {
+          "id": "far-lease-accounting.rou-asset-with-first-payment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lessee gets four years of use, and it costs four payments, not three. The liability counts only the three still to come. The asset has to count the fourth as well, the one just paid, or the right to use the machine would look cheaper than it was.\n\nA down payment on a house works the same way. The mortgage is smaller than the price, but the house is recorded at the full price.",
+          "followups": [
+            "When would the asset equal the liability?",
+            "What if a commission had been paid too?",
+            "How would this lease look with payments at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.rou-asset-with-first-payment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the liability.** $51,542, the present value of the three payments still to come.\n2. **Add the payment at commencement.** $51,542 + $20,000 = **$71,542**.\n3. **Other adjustments.** No direct costs and no incentives, so stop there.\n\nThe entry on the first day:\n\n```journal\nDr. Right-of-use asset[a] 71,542\nCr. Lease liability[l] 51,542\nCr. Cash[a] 20,000\n```\n\nThe slip is to record the asset at $51,542 because \"the asset equals the liability\". That holds only when nothing is paid, spent, or received at the start.",
+          "followups": [
+            "What is Year 1 amortization if this is a finance lease?",
+            "How would a $2,000 incentive change the entry?",
+            "How much of the first payment is interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.rou-asset-with-first-payment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Assume that the asset and the liability always match, and the $20,000 payment has no home. It would most likely be charged to expense on the first day.\n\nAssets would then be $20,000 too low, and the first year would carry the whole of a payment that helps to buy four years of use. Year 1 net income would look poor, the next three would look better than they should, and an investor would see an improvement that never happened.",
+          "followups": [
+            "How does prepaid rent affect the ROU asset?",
+            "What else is added to the liability?",
+            "How is the asset amortized in an operating lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.rou-asset-with-first-payment.card-plain": 1,
+        "far-lease-accounting.rou-asset-with-first-payment.card-steps": 1,
+        "far-lease-accounting.rou-asset-with-first-payment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.interest-in-first-payment",
+      "hash": "d5233714fe91",
+      "answers": [
+        {
+          "id": "far-lease-accounting.interest-in-first-payment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Interest is the price of using someone else's money for a while. At the moment a lease begins, no time has gone by, so there is nothing to charge for. A payment on that day works like a down payment on a car: every dollar goes toward the price.\n\nThe clock starts on what is left. By the second payment a full period has passed, so part of that payment is interest and only the rest reduces the debt.",
+          "followups": [
+            "Does the first payment go in the ROU asset?",
+            "How is the second payment split?",
+            "What if payments are due at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.interest-in-first-payment.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. leases a van for three yearly payments of $9,000, the first on January 1, the day the lease begins. Its rate is 7%.\n\n- **January 1:** Cub pays $9,000, with no interest in it. The two payments left are worth $9,000 × 1.80802 = $16,272, and that is the liability.\n- **December 31:** a year has passed on that balance. Interest is $16,272 × 7% = **$1,139**.\n- **Next January 1:** the second $9,000 pays the $1,139 of interest and $7,861 of principal.",
+          "followups": [
+            "What is Cub's ROU asset at commencement?",
+            "What is the liability after the second payment?",
+            "Would an operating lease show interest expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.interest-in-first-payment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lessee that splits the first payment like any other records interest that nobody has earned yet. Expense is too high, and the payment reduces the debt by too little.\n\nThe mistake then feeds on itself. The next period's interest is computed on a balance that is too large, and so is the one after. By the last payment the schedule does not reach zero, and the company's books still show a debt to a lessor who has been paid in full.",
+          "followups": [
+            "How do I build the amortization schedule?",
+            "Which factor fits the remaining payments?",
+            "Is the first payment ever part of the liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.interest-in-first-payment.card-plain": 1,
+        "far-lease-accounting.interest-in-first-payment.card-example": 1,
+        "far-lease-accounting.interest-in-first-payment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.initial-direct-costs",
+      "hash": "bc8d3381016b",
+      "answers": [
+        {
+          "id": "far-lease-accounting.initial-direct-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine that the deal collapses an hour before signing. Which of these bills do you still have to pay?\n\nThe lawyers have done their negotiating, so you owe them $4,000. Your staff get their salaries whatever happens. Only the broker walks away with nothing, because the commission was due only on signing.\n\nSo the lease itself caused just the $9,000. That is a cost of getting the lease, and it joins the asset. The rest is the cost of running a company that looks for leases, and it is expensed now.",
+          "followups": [
+            "Does a payment to an existing tenant qualify?",
+            "How is the $9,000 expensed over time?",
+            "What if the broker were paid win or lose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.initial-direct-costs.card-steps.v1",
+          "preset": "card-steps",
+          "text": "Put each cost to one test: would it have been avoided if the lease had not been signed?\n\n1. **Commission, $9,000.** Yes, it was due only on signing. Include it.\n2. **Legal fees, $4,000.** No, the negotiating was done either way. Expense them.\n3. **Salaries, $2,000.** No, the staff are paid anyway. Expense them.\n4. **Totals.** The ROU asset gets **$9,000**. Expense now is $4,000 + $2,000 = $6,000.\n\nThe slip is to add all $15,000 because every cost relates to the lease. Relating to it is not enough: the lease has to be what caused the cost.",
+          "followups": [
+            "Is advice on the lease's tax effects included?",
+            "What other amounts adjust the ROU asset?",
+            "Does the commission raise the lease liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.initial-direct-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Capitalizing all $15,000 would move $6,000 of this year's costs into later years. Net income would be too high now and too low afterward, and the ROU asset would be overstated.\n\nThe temptation is real for a company that is opening many locations. If salaries counted, it could park the payroll of a whole leasing department on its balance sheet and look more profitable the faster it signed leases. The incremental test shuts that door: an investor sees overhead in the year it was spent.",
+          "followups": [
+            "Which three items adjust the ROU asset?",
+            "How do direct costs change operating lease cost?",
+            "When does paying off an existing tenant qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.initial-direct-costs.card-plain": 1,
+        "far-lease-accounting.initial-direct-costs.card-steps": 1,
+        "far-lease-accounting.initial-direct-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.commencement-entry",
+      "hash": "77b99b7866d4",
+      "answers": [
+        {
+          "id": "far-lease-accounting.commencement-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On the first day no money has moved, but two things now exist: the right to use the asset for three years, and a promise to pay $20,000 three times. Both are recorded at what those payments are worth today, $54,465. The other $5,535 of the $60,000 is interest, which has not been incurred yet.\n\nThere is no expense, because no time has passed. And nothing here depends on finance or operating, because on day one the two look the same. The label starts to matter when the first year's cost is recorded.",
+          "followups": [
+            "How do the Year 1 entries differ by lease type?",
+            "What if a payment were made at commencement?",
+            "Why is the ROU asset equal to the liability here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.commencement-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check the timing.** Payments come at the end of each year, so this is an ordinary annuity of three periods, and nothing has been paid yet.\n2. **Discount.** $20,000 × 2.72325 = $54,465. This is the lease liability.\n3. **Adjust for the asset.** No payment at commencement, no direct costs, and no incentives, so the ROU asset is also $54,465.\n4. **Record.** Debit the right-of-use asset and credit the lease liability for **$54,465**.\n\nTwo slips are common: recording the undiscounted $60,000, and recording nothing at all because the lease is \"only\" an operating one.",
+          "followups": [
+            "What is the liability at the end of Year 1?",
+            "How would a $3,000 commission change the entry?",
+            "Which rate would the lessee use to discount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.commencement-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Before today's rules, a lessee could keep a lease like this off its balance sheet, and a reader had to look elsewhere to find three years of promised payments. This entry puts a $54,465 obligation where a lender will see it.\n\nThe amount matters as much as the entry. Recording $60,000 would overstate the debt by $5,535 of interest that has not built up yet, and the company would seem to owe more today than it does.",
+          "followups": [
+            "Which leases are still kept off the balance sheet?",
+            "Where is the undiscounted total disclosed?",
+            "How is the liability split into current and noncurrent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.commencement-entry.card-plain": 1,
+        "far-lease-accounting.commencement-entry.card-steps": 1,
+        "far-lease-accounting.commencement-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.operating-lease-cost",
+      "hash": "1682ba685fd5",
+      "answers": [
+        {
+          "id": "far-lease-accounting.operating-lease-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company gets the same use of the asset every year, so every year should carry the same cost. The rising payments are only a schedule for the cash. They do not mean that the asset does more for the company in Year 4 than in Year 1.\n\nThe commission works the same way. It was paid once, but it bought all four years, so each year takes a quarter of it. Total everything the lease costs, divide by the years, and the payment schedule drops out of sight.",
+          "followups": [
+            "What happens to the ROU asset when payments rise?",
+            "How would a landlord incentive change the cost?",
+            "Is a finance lease's cost also level?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.operating-lease-cost.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the payments.** $30,000 + $32,000 + $34,000 + $36,000 = $132,000.\n2. **Add the commission.** It is an initial direct cost, part of what the lease costs: $132,000 + $8,000 = $140,000.\n3. **Spread it evenly.** $140,000 ÷ 4 = **$35,000** a year.\n\nTwo slips to avoid: leaving out the commission, which gives $33,000, and expensing each year's payment as it is made, which gives $30,000 in Year 1 and $36,000 in Year 4.",
+          "followups": [
+            "How much accrued rent is there after Year 1?",
+            "What would a $4,000 incentive do to the cost?",
+            "Is the commission in the lease liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.operating-lease-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If expense followed the cash, rent would climb from $30,000 to $36,000 over the four years, and profit would seem to slip by $6,000 with nothing about the business having changed.\n\nIt would also open a door. Landlords will often trade a low first year for higher rent later. A company could flatter its opening results just by asking for payments that start small, and an investor would mistake a payment schedule for a profitable launch. Straight-line cost makes the schedule irrelevant to profit.",
+          "followups": [
+            "How are rent-free months handled?",
+            "Is sales-based rent also spread evenly?",
+            "What ends the straight-line pattern?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.operating-lease-cost.card-plain": 1,
+        "far-lease-accounting.operating-lease-cost.card-steps": 1,
+        "far-lease-accounting.operating-lease-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.operating-year-one-entries",
+      "hash": "440fd3a2e73c",
+      "answers": [
+        {
+          "id": "far-lease-accounting.operating-year-one-entries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The income statement sees something simple: a year of rent, $20,000. Behind it, the liability behaves like a loan. A year's interest builds up on it, and the payment covers that interest first. Only what is left, $17,277, reduces the debt.\n\nThe asset comes down by the same amount, so that the interest and the using up of the asset together equal exactly $20,000. That is why there are two entries: one for the rent the reader sees, and one to bring both balances down behind the scenes.",
+          "followups": [
+            "What are both balances at the end of Year 1?",
+            "How would the entries look for a finance lease?",
+            "When do the asset and liability stop matching?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.operating-year-one-entries.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Lease cost.** The payments are level and nothing else was paid, so cost is $20,000. That is the first entry.\n2. **Interest on the liability.** $54,465 × 5% = $2,723.\n3. **Reduction of the liability.** $20,000 - $2,723 = **$17,277**.\n4. **Reduction of the asset.** Straight-line cost less interest: $20,000 - $2,723 = $17,277. Steps 3 and 4 make up the second entry.\n\nBoth balances end the year at $54,465 - $17,277 = $37,188.\n\nThe usual slip is to debit interest expense for the $2,723. In an operating lease, it stays inside the single lease cost.",
+          "followups": [
+            "What is the Year 2 entry for the liability?",
+            "What if payments rose each year?",
+            "Why does the interest shrink each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.operating-year-one-entries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip the second entry, and the balance sheet still shows $54,465 on both sides at year-end, as if no payment had been made. Assets and liabilities are each overstated by $17,277.\n\nBreak out the $2,723 as interest expense, and the income statement is wrong in a quieter way. Lease cost belongs among operating expenses, so moving part of it below the line makes operating income look $2,723 better. An analyst comparing this company's operating margin with a rival's would be misled by a label.",
+          "followups": [
+            "Where does this payment go in cash flows?",
+            "How is the liability split into current and noncurrent?",
+            "How would an impairment change the yearly cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.operating-year-one-entries.card-plain": 1,
+        "far-lease-accounting.operating-year-one-entries.card-steps": 1,
+        "far-lease-accounting.operating-year-one-entries.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.rent-free-period",
+      "hash": "627a90c14345",
+      "answers": [
+        {
+          "id": "far-lease-accounting.rent-free-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The first six months are not really free. The tenant occupies the space from the first day, and the landlord counted on the later rent when it offered them. What the tenant agreed to is $90,000 for 36 months of use.\n\nEach of those months gives the same use of the space, so each carries the same cost, $2,500. During the free months the tenant records a cost without paying anything. Later it pays $3,000 and records $2,500, and by the last month the two have evened out.",
+          "followups": [
+            "How much accrued rent is there after six months?",
+            "How does this affect the ROU asset?",
+            "What if the last six months were free instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.rent-free-period.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count the paying months.** 36 - 6 = 30.\n2. **Total the rent.** 30 × $3,000 = $90,000.\n3. **Spread it over the whole term.** $90,000 ÷ 36 = **$2,500** a month.\n\nAs a check, after six months the tenant has recorded 6 × $2,500 = $15,000 of cost and paid nothing. It then pays $500 a month more than its cost for 30 months: 30 × $500 = $15,000. The gap closes exactly.\n\nThe slip is to divide by 30, which gives $3,000 a month and no cost at all while the space is free.",
+          "followups": [
+            "What if the tenant also paid a commission?",
+            "How is the lease liability measured with free months?",
+            "Would a finance lease cost be level too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.rent-free-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Follow the cash, and the first six months show no rent at all. A new store could report a profitable opening only because its landlord has not started charging, and costs would be understated by $15,000.\n\nThen the free months end, $3,000 a month appears, and the store seems to get worse overnight. An owner deciding whether to open more locations would be reading the payment schedule, not the business. At $2,500 from the first month, the store's results can be compared from one month to the next.",
+          "followups": [
+            "Why is operating lease cost straight-line?",
+            "What other incentives do landlords offer?",
+            "How do rising payments affect the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.rent-free-period.card-plain": 1,
+        "far-lease-accounting.rent-free-period.card-steps": 1,
+        "far-lease-accounting.rent-free-period.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.operating-rou-amortization",
+      "hash": "4c1583683bf4",
+      "answers": [
+        {
+          "id": "far-lease-accounting.operating-rou-amortization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In an operating lease, the total cost for the year is settled first: here, $48,000. Part of it is the interest building up on what the lessee owes, $9,000, which the liability decides on its own. Whatever is left must come from using up the asset.\n\nSo nobody works out the amortization by itself. It is the amount that fills the gap. As the debt is paid down, interest shrinks and the amortization grows to take its place, and the total stays at $48,000 every year.",
+          "followups": [
+            "What if the liability were $160,000 next year?",
+            "Why doesn't the payment amount matter here?",
+            "How is a finance lease's ROU asset amortized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.operating-rou-amortization.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Interest on the liability.** $180,000 × 5% = $9,000. The payment comes at year-end, so the whole balance was owed all year.\n2. **Amortization.** $48,000 - $9,000 = **$39,000**.\n3. **Check.** $9,000 + $39,000 = $48,000, the straight-line cost.\n\nOne slip is to divide the ROU asset by the years of the lease, which is how a finance lease works. Another is to subtract the interest from the **payment** instead of the cost. That gives the drop in the liability, and it matches the amortization only when payments are level and nothing else adjusts the asset.",
+          "followups": [
+            "How do I find the drop in the liability?",
+            "What if the payments were rising?",
+            "Which entry records the amortization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.operating-rou-amortization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Amortize the asset evenly, as in a finance lease, and the interest sits on top of it. Total cost would be high in the first years and fall later, so early net income would be too low for a lease that is supposed to cost the same every year.\n\nOr shrink the asset by the same amount as the liability when payments rise. Then the expense simply follows the cash, and a company with low early rent reports profit that it has not earned. Setting the amortization last is what keeps both errors out.",
+          "followups": [
+            "When do the ROU asset and liability stay equal?",
+            "What does accrued rent do to the asset?",
+            "What happens to this pattern after an impairment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.operating-rou-amortization.card-plain": 1,
+        "far-lease-accounting.operating-rou-amortization.card-steps": 1,
+        "far-lease-accounting.operating-rou-amortization.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.accrued-rent",
+      "hash": "cd5c416b32f8",
+      "answers": [
+        {
+          "id": "far-lease-accounting.accrued-rent.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When rent starts low and climbs, the tenant records the same cost every year but pays less than that at first. It has used more than it has paid for. You might expect a separate \"rent owed\" line, but GAAP takes the difference off the ROU asset instead, so the asset falls faster than the liability.\n\nLater, the payments run above the yearly cost, and the gap closes. By the end of the lease both balances are zero.",
+          "followups": [
+            "Why is the cost level when payments rise?",
+            "What would falling payments do?",
+            "How is the ROU asset amortized each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.accrued-rent.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries leases a shop for three years, paying $40,000, $50,000, and $60,000 at each year-end. Its straight-line cost is $150,000 ÷ 3 = $50,000 a year.\n\n| End of | Cost so far | Paid so far | Accrued rent |\n|---|--:|--:|--:|\n| Year 1 | $50,000 | $40,000 | $10,000 |\n| Year 2 | $100,000 | $90,000 | $10,000 |\n| Year 3 | $150,000 | $150,000 | $0 |\n\nAt the end of Years 1 and 2, the ROU asset is **$10,000 below** the lease liability. At the end of Year 3 the gap is gone, and so are both balances.",
+          "followups": [
+            "What if the payments ran from high to low?",
+            "How would a commission change the comparison?",
+            "Is accrued rent shown as its own liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.accrued-rent.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A preparer who expects the two balances to match might \"correct\" the asset upward by the difference. That would reverse rent cost already recorded, so net income and assets would both be overstated by the accrued rent.\n\nThe gap also carries news. An asset well below its liability can mean that the company is paying less than its rent really costs, and that its cash payments will rise. A lender who projects cash flow from this year's payments would be too optimistic about the years ahead.",
+          "followups": [
+            "What else can make the asset lower than the liability?",
+            "Where can I see future payments by year?",
+            "When do the two balances stay equal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.accrued-rent.card-plain": 1,
+        "far-lease-accounting.accrued-rent.card-example": 1,
+        "far-lease-accounting.accrued-rent.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.rou-impairment",
+      "hash": "e97e2030ba1b",
+      "answers": [
+        {
+          "id": "far-lease-accounting.rou-impairment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company closes a leased store. The right to use that space is suddenly worth much less, so the asset is written down. But the landlord still expects every payment. A failed store does not shrink the debt.\n\nIt also breaks what kept the cost level. Until now, amortization was adjusted each year to fit around the interest. From here on, the smaller asset is usually spread evenly, and the interest is simply added. Interest is highest while the debt is largest, so the yearly cost starts high and falls.",
+          "followups": [
+            "How do I know whether an ROU asset is impaired?",
+            "How is this cost like a finance lease's?",
+            "What events call for an impairment test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.rou-impairment.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. closes a leased store with four years left. The ROU asset and the lease liability are each $80,000, and the rate is 5%. The undiscounted cash flows fall short of the asset's carrying amount, and its fair value is $30,000.\n\n- **Impairment loss:** $80,000 - $30,000 = $50,000. The liability stays at $80,000.\n- **Next year's lease cost:** amortization of $30,000 ÷ 4 = $7,500, plus interest of $80,000 × 5% = $4,000, or **$11,500**.\n\nThe year after, the payment has reduced the liability, so the interest is smaller and the cost is lower.",
+          "followups": [
+            "What entry records the $50,000 loss?",
+            "Why compare undiscounted cash flows first?",
+            "What if the cash flows had covered the carrying amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.rou-impairment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Write the liability down with the asset, and the loss disappears, along with debt that the landlord will still collect. A lender would see a company that closed a store at no cost and owes less than before. Neither is true.\n\nKeeping the old straight-line cost after the write-down is a quieter error. Part of the asset's cost has already been charged as an impairment loss, so charging the full lease cost again counts it twice, and net income is too low for the rest of the lease.",
+          "followups": [
+            "What events suggest an ROU asset is impaired?",
+            "How is the remaining asset amortized?",
+            "Is a finance lease's ROU asset tested too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.rou-impairment.card-plain": 1,
+        "far-lease-accounting.rou-impairment.card-example": 1,
+        "far-lease-accounting.rou-impairment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.finance-lease-payment",
+      "hash": "72b84a0ff301",
+      "answers": [
+        {
+          "id": "far-lease-accounting.finance-lease-payment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This is a loan payment. First, the year's charge for using the lessor's money: 6% of the $100,000 owed, or $6,000. Whatever is left of the $25,000 brings down the debt.\n\nThe word \"rent\" never appears, because a finance lease is treated as buying an asset with borrowed money. The interest is the cost of the borrowing. The cost of the asset itself comes through amortization, recorded separately. Next year the debt is smaller, so less of the same payment goes to interest and more to principal.",
+          "followups": [
+            "How is next year's payment split?",
+            "How is the ROU asset amortized?",
+            "Where do the two parts go in cash flows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.finance-lease-payment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Interest for the year.** $100,000 × 6% = $6,000. The payment comes at year-end, so the full balance was owed all year.\n2. **Principal.** $25,000 - $6,000 = $19,000, which reduces the liability.\n3. **Record.** Debit interest expense **$6,000** and lease liability **$19,000**, and credit cash $25,000.\n4. **New balance.** $100,000 - $19,000 = $81,000, the starting point for next year's interest.\n\nThe slip is to debit the liability for the whole $25,000, or to call the whole payment lease expense, which is how a level operating lease works.",
+          "followups": [
+            "What if the payment were made on January 1?",
+            "What is the current portion of the $81,000?",
+            "What else is expensed this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.finance-lease-payment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Charge the whole $25,000 to the liability, and the debt looks $6,000 smaller than it is, while a year of interest is missing and pretax income is $6,000 too high.\n\nCharge the whole payment to expense, and the opposite happens. The debt never goes down, and because the ROU asset is amortized as well, much of the lease's cost is counted twice. The split also feeds the cash flow statement: $19,000 is financing and $6,000 is operating, so an error here misstates operating cash flow too.",
+          "followups": [
+            "Why is finance lease principal a financing cash flow?",
+            "How does total expense change over the lease?",
+            "How do I build the full schedule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.finance-lease-payment.card-plain": 1,
+        "far-lease-accounting.finance-lease-payment.card-steps": 1,
+        "far-lease-accounting.finance-lease-payment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.finance-rou-amortization-period",
+      "hash": "b684ab051488",
+      "answers": [
+        {
+          "id": "far-lease-accounting.finance-rou-amortization-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Spread the cost over the years you will actually have the asset.\n\nIf it goes back when the lease ends, that is the lease term, however long the machine might last afterward for somebody else. If you will keep it, through a title transfer or an option you are sure to use, the end of the lease is only the last payment, not the end of your use, so you spread the cost over the asset's whole useful life.\n\nAnd if the asset will wear out before the lease ends, stop when it does.",
+          "followups": [
+            "Does an operating lease amortize its asset evenly too?",
+            "What if a purchase option is unlikely to be used?",
+            "What if ownership transfers but the lease is short?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.finance-rou-amortization-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. and Cub Co. each lease the same machine for 5 years, and it has an 8-year useful life. Each has a finance lease and an ROU asset of $80,000.\n\n- **Kodiak returns the machine.** (Its lease met the 90% test.) $80,000 ÷ 5 = **$16,000** a year.\n- **Cub has a bargain purchase option it is reasonably certain to use.** $80,000 ÷ 8 = **$10,000** a year.\n\nWhen the lease ends, Kodiak has nothing left on its books. Cub still carries $30,000, for the three years it will go on using the machine.",
+          "followups": [
+            "Is the option price part of Cub's ROU asset?",
+            "What if the machine lasted only four years?",
+            "How is the yearly interest computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.finance-rou-amortization-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Write off over the lease term an asset that you will keep, and expense is too high for years. After that, a working machine sits on the books at zero, and profit is flattered by equipment that seems to cost nothing.\n\nUse the longer useful life for an asset that must go back, and there is still a balance on the books on the day the truck comes to collect it. That balance becomes a loss all at once, in a year that did nothing to cause it, and every earlier year was reported as more profitable than it was.",
+          "followups": [
+            "How is the yearly amortization recorded?",
+            "Do leasehold improvements follow a similar rule?",
+            "What are the OWNES criteria?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.finance-rou-amortization-period.card-plain": 1,
+        "far-lease-accounting.finance-rou-amortization-period.card-example": 1,
+        "far-lease-accounting.finance-rou-amortization-period.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.rou-amortization-computation",
+      "hash": "32a78e78ab6c",
+      "answers": [
+        {
+          "id": "far-lease-accounting.rou-amortization-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Same asset, same $60,000, but a different number of years to get the good out of it.\n\nA lessee that hands the machine back has four years and no more, even though the machine could run for six. All $60,000 must be used up by then. A lessee that receives title goes on using it for two years after the lease is over, so those years take a share of the cost as well. More years to share it means less each year.",
+          "followups": [
+            "Would a purchase option give the same answer?",
+            "What if the useful life were three years?",
+            "What is the carrying amount after Year 4?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.rou-amortization-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Ask who has the machine after Year 4.** That decides the period.\n2. **It returns to the lessor.** The lessee benefits for four years: $60,000 ÷ 4 = **$15,000** a year.\n3. **It passes to the lessee.** The lessee benefits for all six years: $60,000 ÷ 6 = **$10,000** a year. After four years the machine still stands at $60,000 - (4 × $10,000) = $20,000, for its last two years.\n\nThe slip is to use the useful life for every finance lease. The lease term is the usual period; a transfer of title, or a purchase option that is reasonably certain to be used, is what changes it.",
+          "followups": [
+            "What is total Year 1 expense with 5% interest?",
+            "How is the amortization entry written?",
+            "Why is the interest computed separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.rou-amortization-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The gap is $5,000 a year. Suppose title passes, but the lessee uses four years anyway. Pretax income is $5,000 too low in each year of the lease. Then the machine works for two more years at no recorded cost, and pretax income is $10,000 too high in each.\n\nNothing about the machine or the business changed in Year 5, yet the trend says that the company became more profitable. A buyer pricing the company on those last two years would pay too much.",
+          "followups": [
+            "What are the two exceptions to using the lease term?",
+            "How does interest add to this expense?",
+            "Can this asset share a line with operating ROU assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.rou-amortization-computation.card-plain": 1,
+        "far-lease-accounting.rou-amortization-computation.card-steps": 1,
+        "far-lease-accounting.rou-amortization-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.finance-first-year-expense",
+      "hash": "f7667538c458",
+      "answers": [
+        {
+          "id": "far-lease-accounting.finance-first-year-expense.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A finance lease is treated as buying an asset with a loan, so it has two costs. One is the asset wearing down, the same amount every year. The other is interest on the loan.\n\nInterest depends on how much is still owed, and nothing has been paid off yet, so the first year has the most. Add a flat amount and a shrinking one, and the total is highest in Year 1. By Year 4 the interest is small, and the expense is not much more than the amortization alone.",
+          "followups": [
+            "How does Year 2 expense compare?",
+            "What would an operating lease show in Year 1?",
+            "Does the total over four years differ by lease type?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.finance-first-year-expense.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Amortization.** $80,000 ÷ 4 = $20,000, with the asset going back when the lease ends.\n2. **Interest.** $80,000 × 5% = $4,000. The first payment comes at year-end, so the full $80,000 was owed all year.\n3. **Total.** $20,000 + $4,000 = **$24,000**.\n\nThe slip is to report the cash paid as the expense, which is how a level operating lease works, or to stop at the amortization and forget the interest. The payment appears in neither step: it reduces the liability, and so affects only the interest of later years.",
+          "followups": [
+            "What if the first payment were at commencement?",
+            "How do I find Year 2 interest?",
+            "What would change if title passed to the lessee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.finance-first-year-expense.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that signs a batch of finance leases in one year takes its heaviest cost right away. Level payments on this lease would be about $22,561, so Year 1 expense runs roughly $1,400 above the cash paid. Profit dips even though the leases are no worse than they will be in Year 4.\n\nInvestors who know the pattern do not mistake it for trouble. Leaving out the interest is the costlier error: pretax income would be $4,000 too high in the first year, and the cost of borrowing would be hidden.",
+          "followups": [
+            "Why does the total equal the payments in the end?",
+            "How is the first payment recorded?",
+            "Which leases show a level expense instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.finance-first-year-expense.card-plain": 1,
+        "far-lease-accounting.finance-first-year-expense.card-steps": 1,
+        "far-lease-accounting.finance-first-year-expense.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.finance-second-year-interest",
+      "hash": "67659e9a36ad",
+      "answers": [
+        {
+          "id": "far-lease-accounting.finance-second-year-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Interest is charged on what you still owe, and by Year 2 you owe less. The first payment of $25,000 did two jobs: $6,000 paid for a year of borrowing, and the other $19,000 reduced the debt. So Year 2 starts from $81,000.\n\nThe interest drops from $6,000 to $4,860, and since the payment does not change, more of it goes to principal this time. A home mortgage works the same way: slow progress on the balance at first, then faster.",
+          "followups": [
+            "How much principal does the Year 2 payment cover?",
+            "What is the liability at the end of Year 2?",
+            "What is total Year 2 expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.finance-second-year-interest.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Year 1 interest.** $100,000 × 6% = $6,000.\n2. **Year 1 principal.** $25,000 - $6,000 = $19,000.\n3. **Balance on January 1, Year 2.** $100,000 - $19,000 = $81,000.\n4. **Year 2 interest.** $81,000 × 6% = **$4,860**.\n\nTwo slips to watch for. Subtracting the whole payment gives a $75,000 balance and interest of $4,500, which forgets that $6,000 of it went to interest. Using the original $100,000 again gives $6,000, as if the first payment had done nothing.",
+          "followups": [
+            "What would Year 3 interest be?",
+            "What if payments were made each January 1?",
+            "How does the schedule end at zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.finance-second-year-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An error in one year's balance rolls into every year after it. Subtract the whole $25,000, and Year 2 interest is $360 too low, the liability is $6,000 too low, and the gap widens from there.\n\nA lender reading that balance sheet would think that the company had paid down more debt than it has. The falling interest is also the reason a finance lease costs more in its early years. Charge the same interest every year, and that pattern disappears from the income statement.",
+          "followups": [
+            "How does this interest affect cash flow reporting?",
+            "What is the current portion at the end of Year 1?",
+            "Does an operating lease liability shrink the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.finance-second-year-interest.card-plain": 1,
+        "far-lease-accounting.finance-second-year-interest.card-steps": 1,
+        "far-lease-accounting.finance-second-year-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.current-portion",
+      "hash": "b72d21627363",
+      "answers": [
+        {
+          "id": "far-lease-accounting.current-portion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A balance sheet shows what you owe **today**. Next year's $22,000 payment will cover some of today's debt, plus $3,000 for a year of borrowing that has not happened yet.\n\nToday's debt is $60,000, with none of next year's interest in it. So only $19,000 of the coming payment belongs to the $60,000 already owed, and that is the part due within a year. The $3,000 becomes a liability only as the months go by.",
+          "followups": [
+            "Are operating lease liabilities split the same way?",
+            "Where does the interest go next year?",
+            "Does a lease with yearly payments always have a current portion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.current-portion.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Next year's payment.** $22,000.\n2. **Take out the interest.** $22,000 - $3,000 = **$19,000**. This is how much the $60,000 will fall in the next 12 months, so it is the current portion.\n3. **The rest is noncurrent.** $60,000 - $19,000 = $41,000.\n\nThe slip is to call the full $22,000 current, which leaves $38,000 as noncurrent. Checking that the two parts add up to $60,000 will not catch it, because they still do. Take the interest out first.",
+          "followups": [
+            "What interest rate do these numbers imply?",
+            "How do I find next year's current portion?",
+            "Does the maturity analysis include the interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.current-portion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Short-term lenders and suppliers look at current liabilities to judge whether a company can pay its bills this year. Report $22,000 instead of $19,000, and current liabilities are $3,000 too high, so working capital and the current ratio look worse than they are. For a company near a covenant limit, that could mean a breach on paper only.\n\nReport the whole $60,000 as noncurrent, and the error is more dangerous: suppliers extend credit without seeing that $19,000 of lease debt comes due this year.",
+          "followups": [
+            "How is the noncurrent part found from a schedule?",
+            "Can finance and operating portions share a line?",
+            "Where are the full undiscounted payments shown?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.current-portion.card-plain": 1,
+        "far-lease-accounting.current-portion.card-steps": 1,
+        "far-lease-accounting.current-portion.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.lease-presentation",
+      "hash": "f464b91bacc5",
+      "answers": [
+        {
+          "id": "far-lease-accounting.lease-presentation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two kinds of lease debt behave differently. A finance lease liability acts like a loan: it brings interest expense and principal payments. An operating lease liability is closer to promised rent, with one level cost. Mix them, and a reader can no longer tell which costs and cash flows belong to which debt.\n\nA company has room to choose where each balance goes. It may give each its own line or tuck each into another line and say so in the notes. The one thing it may not do is put the two together.",
+          "followups": [
+            "Does this apply to ROU assets as well?",
+            "What must the notes say without separate lines?",
+            "Are both liabilities split into current and noncurrent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.lease-presentation.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. owes $120,000 on finance leases and $340,000 on operating leases.\n\n- **Allowed:** two lines, one for each amount.\n- **Allowed:** the $120,000 within long-term debt and the $340,000 within other liabilities, as long as the notes give the amounts and name those lines.\n- **Not allowed:** one line, \"Lease liabilities, $460,000\", even if a note gives the split.\n\nThe same goes for the assets. Bear cannot add its finance lease ROU assets to its operating lease ROU assets in one line.",
+          "followups": [
+            "How would Bear show the current portions?",
+            "Which other lease disclosures does Bear need?",
+            "Why are the two costs reported differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.lease-presentation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Loan agreements often count finance lease liabilities as debt but leave operating lease liabilities out. Given one combined number, a bank could not tell whether the borrower had kept its promises, and an analyst who treated the whole amount as borrowing would overstate the company's leverage.\n\nA combined line also hides change. If a company moved from operating leases toward finance leases, its interest expense and financing outflows would grow while the lease line on the balance sheet stayed flat, and nobody could see why.",
+          "followups": [
+            "Where do finance lease payments go in cash flows?",
+            "What is in the maturity analysis?",
+            "How does classification affect early expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.lease-presentation.card-plain": 1,
+        "far-lease-accounting.lease-presentation.card-example": 1,
+        "far-lease-accounting.lease-presentation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.operating-vs-finance-cost",
+      "hash": "5871b7e6cf1b",
+      "answers": [
+        {
+          "id": "far-lease-accounting.operating-vs-finance-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The same payments can tell two stories. In an operating lease, the company is renting, and a year of rent costs the same as any other year. In a finance lease, it is treated as having bought the asset with a loan, so there is the asset wearing down and there is interest on the loan.\n\nInterest is largest when nothing has been paid off, so the finance lease costs more at first and less later. Over the whole lease, both add up to the cash paid, so only the timing and the labels differ.",
+          "followups": [
+            "What decides which type a lease is?",
+            "How do the cash flow statements differ?",
+            "What does each type put on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.operating-vs-finance-cost.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. pays $10,000 at the end of each of three years. At 6%, the liability and the ROU asset start at $26,730. As a finance lease, amortization is $8,910 a year, with interest on top:\n\n| Year | Operating | Finance |\n|---|--:|--:|\n| 1 | $10,000 | $8,910 + $1,604 = $10,514 |\n| 2 | $10,000 | $8,910 + $1,100 = $10,010 |\n| 3 | $10,000 | $8,910 + $566 = $9,476 |\n| Total | $30,000 | $30,000 |\n\nThe finance lease costs $514 more in Year 1 and gives it back by the end of Year 3.",
+          "followups": [
+            "How was the Year 2 interest found?",
+            "What would a purchase option do to these numbers?",
+            "What does each balance sheet show after Year 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.operating-vs-finance-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two companies with identical payments can report different profits. The one with the finance lease shows higher cost in the early years. It also shows part of that cost as interest, below operating income, so less of it counts against operating income.\n\nAn investor who compares operating margins without checking the lease type would credit the finance lessee with a better-run business. One who compares first-year net income would think the opposite. Both would be looking at accounting, not performance.",
+          "followups": [
+            "What do lessees disclose about each type's cost?",
+            "Which criteria decide the lease type?",
+            "What happens to operating lease cost after an impairment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.operating-vs-finance-cost.card-plain": 1,
+        "far-lease-accounting.operating-vs-finance-cost.card-example": 1,
+        "far-lease-accounting.operating-vs-finance-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.lease-cash-flows",
+      "hash": "606ab87d1d03",
+      "answers": [
+        {
+          "id": "far-lease-accounting.lease-cash-flows.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The cash flow statement sorts payments by what they were for. Rent is a cost of running the business, so an operating lease payment stays in operating activities.\n\nA finance lease is treated as an asset bought with borrowed money. Paying down borrowed money is a financing activity, so the principal goes there, next to repayments of bank loans. The interest stays in operating, where interest on any other loan goes. The bank account sees the same check either way; only the label changes.",
+          "followups": [
+            "How do I split a finance lease payment?",
+            "Does the financing part grow each year?",
+            "How does each lease type's expense look?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.lease-cash-flows.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. makes two lease payments this year: $30,000 on an operating lease, and $20,000 on a finance lease, of which $4,000 is interest.\n\n- **Operating activities:** $30,000 + $4,000 = $34,000 out\n- **Financing activities:** $20,000 - $4,000 = $16,000 out\n\nTogether they are $50,000, the cash that left the bank. Had both been operating leases, all $50,000 would have been in operating activities, and operating cash flow would be $16,000 lower.",
+          "followups": [
+            "How would next year's split change?",
+            "What does the income statement show for each lease?",
+            "How is the $4,000 of interest computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.lease-cash-flows.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many investors judge a company by the cash its operations bring in. Finance leases flatter that number, because the principal in each payment is reported somewhere else. Two companies with the same stores and the same rent can show quite different operating cash flow.\n\nPut the principal in operating activities by mistake, and the business looks as if it earns less cash than it does, while its debt repayments look smaller than they are. A lender checking how fast the company pays down its obligations would get the wrong answer.",
+          "followups": [
+            "Which lease type raises operating cash flow?",
+            "Does classification change total cash paid?",
+            "What makes a lease a finance lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.lease-cash-flows.card-plain": 1,
+        "far-lease-accounting.lease-cash-flows.card-example": 1,
+        "far-lease-accounting.lease-cash-flows.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.short-term-exception",
+      "hash": "05b6d20a3c43",
+      "answers": [
+        {
+          "id": "far-lease-accounting.short-term-exception.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Measuring an asset and a liability for a copier rented for ten months is a lot of work for very little information. So GAAP lets a lessee treat truly short rentals as plain rent expense.\n\nThe conditions keep it honest. \"Twelve months\" means the lease term as GAAP counts it, including any renewal the lessee is reasonably certain to use. There can be no purchase option it is all but sure to take. And the choice covers a whole class of assets, such as all vehicles, so a company cannot keep only the inconvenient leases off its books.",
+          "followups": [
+            "What if a renewal option is reasonably certain?",
+            "How is the lease term determined?",
+            "Is the exception required or optional?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.short-term-exception.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has elected the exception for vehicles.\n\n- **A van** for 9 months at $800 a month, with no options. Koala records $800 of lease expense each month and no asset or liability.\n- **A truck** for 6 months, with an option to renew for 12 more that Koala is reasonably certain to use. The lease term is 6 + 12 = 18 months, so the exception does not apply, and the truck goes on the balance sheet, though the contract says six months.\n\nOffice equipment is another class. Koala may elect the exception for it or not.",
+          "followups": [
+            "What if the van had a bargain purchase option?",
+            "What entry records the van's rent each month?",
+            "How would Koala measure the truck's liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.short-term-exception.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company could write a twelve-month lease on a store that it means to occupy for ten years and renew it every January. Judged by the paper alone, none of that rent would ever appear as a liability, and a lender would have no idea of the commitment.\n\nBecause renewals that are reasonably certain count in the term, that store belongs on the balance sheet. The class rule closes the other gap: without it, a company near a debt limit could pick just enough leases to leave out.",
+          "followups": [
+            "Which options count in the lease term?",
+            "How are short-term lease payments expensed?",
+            "What goes on the balance sheet for longer leases?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.short-term-exception.card-plain": 1,
+        "far-lease-accounting.short-term-exception.card-example": 1,
+        "far-lease-accounting.short-term-exception.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.leasehold-improvement-life",
+      "hash": "6ff0ace37823",
+      "answers": [
+        {
+          "id": "far-lease-accounting.leasehold-improvement-life.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You build walls in a building that belongs to someone else. When the lease ends, you leave and the walls stay. So you can use them only until you move out or until they wear out, whichever comes first, and the cost is spread over that time.\n\nBetween companies with the same owner, it is different. When the lease ends, the walls pass to a sister company, so the group as a whole goes on using them. That is why the lessee spreads the cost over their full useful life to the group.",
+          "followups": [
+            "What if the lessee stops controlling the leased asset?",
+            "Do renewal options lengthen the lease term here?",
+            "What if the landlord pays for the improvements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.leasehold-improvement-life.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. leases a building with 8 years left on the lease. It spends:\n\n- **$120,000 on interior walls** that would last 12 years. The lease ends first: $120,000 ÷ 8 = **$15,000** a year.\n- **$10,000 on carpet** that will last 5 years. The carpet wears out first: $10,000 ÷ 5 = **$2,000** a year.\n\nIf the landlord were a company with the same parent as Grizzly, the walls would be amortized over their 12-year life to the group, $10,000 a year, for as long as Grizzly controls the use of the building.",
+          "followups": [
+            "What if Grizzly is certain to renew for five years?",
+            "What if the landlord owned the walls?",
+            "What happens if Grizzly loses control of the building?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.leasehold-improvement-life.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a tenant spends heavily on a build-out that would last ten years, in space leased for four, and spreads the cost over ten. On moving day, 60% of the cost is still on its books, for walls it can neither take nor sell. The write-off lands all at once, and the four years before it were reported as more profitable than they were.\n\nA lender may have counted those improvements as something to fall back on. They were worth nothing to the company beyond the lease.",
+          "followups": [
+            "Which leases follow the common control exception?",
+            "How is the lease term decided?",
+            "Does a landlord's allowance reduce the improvements' cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.leasehold-improvement-life.card-plain": 1,
+        "far-lease-accounting.leasehold-improvement-life.card-example": 1,
+        "far-lease-accounting.leasehold-improvement-life.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.improvement-allowance",
+      "hash": "e9de8b5d49ff",
+      "answers": [
+        {
+          "id": "far-lease-accounting.improvement-allowance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The landlord's $30,000 is a discount on the rent, paid up front. It is one more way to persuade a tenant to sign, like a few free months.\n\nThe walls still cost $90,000 to build, whoever chipped in, and the lessee owns all of them. So the improvements go on the books at the full $90,000. What became cheaper is the lease, so the $30,000 comes off the asset that stands for the lease, the right-of-use asset.",
+          "followups": [
+            "What if the landlord owned the improvements?",
+            "What if the allowance is paid later?",
+            "Over what period are the improvements amortized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.improvement-allowance.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Ask who owns the improvements.** The lessee does, so it records them at full cost: **$90,000**.\n2. **Name the $30,000.** It is a payment from the lessor to the lessee in connection with the lease, so it is a lease incentive.\n3. **Take it off the ROU asset.** $300,000 - $30,000 = **$270,000**. The lease liability stays at $300,000.\n\nThe slip is to net the allowance against the improvements, $90,000 - $30,000 = $60,000, because that is what the lessee spent of its own money. The total of the two assets comes out the same, but each is wrong.",
+          "followups": [
+            "How does the allowance change yearly lease cost?",
+            "What if a commission had been paid as well?",
+            "What if the improvements outlast the lease?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.improvement-allowance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Net the allowance against the improvements, and total assets still look right: $60,000 + $300,000 is the same as $90,000 + $270,000. That is why the error is easy to miss.\n\nThe costs are what go wrong. Amortization of improvements is too low, and lease cost is too high, every year. An analyst who compares rent per square foot would think that this tenant had negotiated a poor deal, when the landlord had in fact given it $30,000. If the improvements wear out before the lease ends, cost lands in the wrong years as well.",
+          "followups": [
+            "How are other lease incentives treated?",
+            "Can an allowance reduce the lease liability?",
+            "What is the ROU asset formula?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.improvement-allowance.card-plain": 1,
+        "far-lease-accounting.improvement-allowance.card-steps": 1,
+        "far-lease-accounting.improvement-allowance.card-matters": 1
+      }
+    },
+    {
+      "question": "far-lease-accounting.maturity-analysis",
+      "hash": "7177ac066907",
+      "answers": [
+        {
+          "id": "far-lease-accounting.maturity-analysis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The balance sheet gives one number: what all the remaining payments are worth today. It does not say when the money has to go out. The maturity analysis is the calendar behind that number, with the actual dollars due in each year.\n\nThe dollars add up to more than the liability, because each payment includes interest that has not built up yet. Subtract that interest, and you are back at the number on the balance sheet. The last lines of the table show exactly that.",
+          "followups": [
+            "What is imputed interest?",
+            "How many years get their own line?",
+            "What else do lessees disclose about leases?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.maturity-analysis.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has one operating lease, with $25,000 due at the end of each of the next seven years. Its rate is 6%.\n\n| Payments due | Amount |\n|---|--:|\n| Years 1 to 5, $25,000 each | $125,000 |\n| After Year 5 | $50,000 |\n| Total undiscounted payments | $175,000 |\n| Less imputed interest | ($35,440) |\n| Lease liability | $139,560 |\n\nIn the note, each of the first five years has its own line. The last line, $25,000 × 5.58238, matches the balance sheet.",
+          "followups": [
+            "Where would a finance lease go in this table?",
+            "How much of the liability is current?",
+            "What will the table look like next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-lease-accounting.maturity-analysis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two companies can report the same $500,000 lease liability, one with most of it due next year and the other with it spread over fifteen. A lender deciding on a loan needs to know which is which, and the balance sheet alone does not say.\n\nIf the table used discounted amounts, it would understate the cash going out in every year, most of all in the distant ones, and someone planning around it would come up short. The reconciliation guards against a different gap: it ties the promised cash to the debt reported.",
+          "followups": [
+            "How does this relate to the current portion?",
+            "Are finance and operating leases shown together?",
+            "Is the lessee's discount rate disclosed too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-lease-accounting.maturity-analysis.card-plain": 1,
+        "far-lease-accounting.maturity-analysis.card-example": 1,
+        "far-lease-accounting.maturity-analysis.card-matters": 1
+      }
+    }
+  ]
+}

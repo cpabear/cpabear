@@ -19,7 +19,7 @@ function useItems(): Item[] {
   return [
     {
       q: "Is it free?",
-      a: "Yes, everything is free today: the textbook, the practice questions and simulations, the flashcards, and an account, which lets you ask Ask AI your own questions. We may add paid features later. If we do, you will see the price before you buy, and we will charge you only for what you choose.",
+      a: "Yes, 100% free, with no paywall: every chapter of the textbook, every practice question, every task-based simulation (TBS), and every flashcard. An account is free too, and lets you ask Ask AI your own questions. We may add paid features later. If we do, you will see the price before you buy, and we will charge you only for what you choose.",
     },
     {
       q: "Can I pass the exam with CPA Bear alone?",
@@ -59,7 +59,7 @@ function useItems(): Item[] {
     },
     {
       q: "Are there task-based simulations?",
-      a: `Yes, ${simulations} of them, for all six sections: cases with exhibits that ask for amounts, journal entries, choices from a list, or changes to a document. Pick Simulations as the question type on a section's practice page. When you check your answers, each response shows whether it is right and why.`,
+      a: `Yes, ${simulations} of them, for all six sections: cases with exhibits that ask for amounts, journal entries, choices from a list, or changes to a document. Pick TBS as the question type on a section's practice page. When you check your answers, each response shows whether it is right and why.`,
     },
     {
       q: "Can I read it on my phone?",

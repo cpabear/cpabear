@@ -5,7 +5,7 @@ import { showExam, usePracticeView } from "./settings";
 
 /**
  * Whether a practice page shows its questions on the exam's screen, which
- * covers the site. The static page has the CPA Bear view, and so does the
+ * covers the site. The static page has the study view, and so does the
  * first render over it. The screen covers the site while the questions load,
  * and once opened it stays in place under the page, so a reader who changes
  * views and comes back finds the answers, and the clock, as they were.

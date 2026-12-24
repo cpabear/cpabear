@@ -1,0 +1,2026 @@
+{
+  "chapter": "tcp-partnerships",
+  "cards": [
+    {
+      "question": "tcp-partnerships.outside-vs-inside-basis",
+      "hash": "30f313bab2d5",
+      "answers": [
+        {
+          "id": "tcp-partnerships.outside-vs-inside-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two sets of books. One belongs to the partner and answers, \"How much of my own already-taxed money is tied up in this interest?\" The other belongs to the partnership and answers, \"What did we pay for the things we own?\"\n\nWhen a partnership is new and has no debt, the two usually add up to the same total. They drift apart when an interest is sold, because the buyer's book starts at the price paid while the partnership's book does not change. The partner's own tax questions are answered from the partner's book.",
+          "followups": [
+            "Who keeps track of each kind of basis?",
+            "What can bring the two back in line?",
+            "Where does partnership debt fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.outside-vs-inside-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava and Ben form Panda Partners, which has no debt. Ava puts in $50,000 of cash. Ben puts in land worth $50,000 that cost Ben $30,000.\n\n- **Outside basis:** Ava $50,000, Ben $30,000.\n- **Inside basis:** cash $50,000 + land $30,000 = $80,000. The totals match.\n\nA year later, Ava sells the interest to Kai for $70,000. Kai's outside basis is **$70,000**, but the partnership still carries the same assets at the same inside basis, as if nothing had happened. If the land is sold tomorrow, Kai's gain is figured from that old number.",
+          "followups": [
+            "How would a Section 754 election help Kai?",
+            "Who is taxed on the land's built-in gain?",
+            "What if Panda Partners borrowed money?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.outside-vs-inside-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reach for the wrong one and the tax is wrong. Suppose a partner paid $70,000 for an interest whose share of inside basis is $50,000, then sells it for $75,000. The gain is $5,000. Someone who takes the figure from the partnership's balance sheet reports $25,000, and at a 20% rate the partner overpays $4,000.\n\nThe K-1 invites the mistake, because it shows the partner's capital account and not their outside basis. The partner has to keep that record, and many first learn of it when they try to deduct a loss.",
+          "followups": [
+            "Why is the capital account different from outside basis?",
+            "Which events change outside basis each year?",
+            "Does outside basis limit losses by itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.outside-vs-inside-basis.card-plain": 1,
+        "tcp-partnerships.outside-vs-inside-basis.card-example": 1,
+        "tcp-partnerships.outside-vs-inside-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.outside-basis-changes",
+      "hash": "413a8cb62d06",
+      "answers": [
+        {
+          "id": "tcp-partnerships.outside-basis-changes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Outside basis goes up when more of the partner's own money is at work in the business and down when some comes out. Putting in cash raises it. So does income left in the business, because the partner has been taxed on it.\n\nTwo items surprise people. Tax-exempt income raises basis so that it stays tax-free: otherwise the partner would be taxed on it when selling the interest. And debt counts as if the partner had put in their share of the borrowed money. When the partnership repays it, the partner is treated as taking that money back out.",
+          "followups": [
+            "What are examples of nondeductible expenses?",
+            "How is each partner's share of debt decided?",
+            "Does depreciation reduce outside basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.outside-basis-changes.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira owns 25% of Polar Partners, with an outside basis of $30,000. This year Polar earns $40,000 of ordinary income and $4,000 of tax-exempt interest, has $2,000 of nondeductible expenses, and borrows $20,000 that the partners share in the same percentages. Mira receives $8,000 in cash.\n\n- **Up:** $10,000 of income + $1,000 of tax-exempt interest + $5,000 of debt = $16,000\n- **Down:** $8,000 distribution + $500 of nondeductible expenses = $8,500\n\nMira's basis is $30,000 + $16,000 - $8,500 = **$37,500**.",
+          "followups": [
+            "What happens to Mira when the $20,000 is repaid?",
+            "What if Polar had lost $40,000 instead?",
+            "In what order are these items applied?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.outside-basis-changes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each item left out has its own cost. Skip a $20,000 share of new debt, and a partner suspends $20,000 of losses they could have deducted this year. Skip the drop when the debt is repaid, and a taxable deemed distribution goes unreported. Leave out tax-exempt interest, and it is taxed after all when the interest is sold.\n\nNobody else will catch it. The items sit in different boxes of the K-1, and the partnership does not add them up for the partner. A year that was skipped stays wrong in every year that follows.",
+          "followups": [
+            "Which parts of the K-1 show these amounts?",
+            "How do S corporation shareholders treat entity debt?",
+            "What happens if decreases exceed basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.outside-basis-changes.card-plain": 1,
+        "tcp-partnerships.outside-basis-changes.card-example": 1,
+        "tcp-partnerships.outside-basis-changes.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.outside-basis-order",
+      "hash": "69a40339b3b6",
+      "answers": [
+        {
+          "id": "tcp-partnerships.outside-basis-order.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A year is settled in the order that is kindest to the partner. First everything that adds to basis goes in, even if it was earned on the last day of the year. Then the cash the partner took out is tested, so it has the best chance of being covered. Losses get whatever is left.\n\nThe reason losses can wait is that they keep. A loss without basis is stored for a later year. Cash without basis is taxed on the spot. So when there is not enough basis for both, the law spends it on the cash.",
+          "followups": [
+            "What if distributions alone exceed basis?",
+            "How long can a suspended loss be carried?",
+            "Is the S corporation order the same?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.outside-basis-order.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai's outside basis in Den Partners is $10,000 on January 1. For the year, Kai's share of a capital gain is $5,000 and of the ordinary loss $9,000. Kai also receives $12,000 in cash.\n\n1. **Increase:** $10,000 + $5,000 = $15,000.\n2. **Distribution:** $15,000 - $12,000 = $3,000, so the cash is tax-free.\n3. **Loss:** $3,000 is allowed, basis is $0, and $6,000 is suspended.\n\nTesting the cash first, before the gain, would have shown a $2,000 taxable gain that does not exist.",
+          "followups": [
+            "When can Kai deduct the suspended $6,000?",
+            "Is the $5,000 capital gain still taxed?",
+            "What if Kai's share of debt also fell?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.outside-basis-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taking a loss ahead of a distribution trades a small benefit for a real cost. The loss is deducted sooner, but the cash then exceeds basis, and the partner reports a gain that the correct order would have avoided.\n\nPartnership software follows the order only if the opening basis is right and every item is entered. When a partner's basis is kept on a spreadsheet, a reviewer should follow the steps line by line. One loss entered above a distribution changes this year's tax, the suspended loss, and the basis carried into next year.",
+          "followups": [
+            "What limits apply after the basis limit?",
+            "Where do nondeductible expenses fall in the order?",
+            "What other errors do reviewers find in basis schedules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.outside-basis-order.card-plain": 1,
+        "tcp-partnerships.outside-basis-order.card-example": 1,
+        "tcp-partnerships.outside-basis-order.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.outside-basis-computation",
+      "hash": "b2ffe7cff104",
+      "answers": [
+        {
+          "id": "tcp-partnerships.outside-basis-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The partner had $40,000 at stake, and tax-exempt interest added $5,000. Taking out $25,000 left $20,000. The partner's share of the loss was $30,000, which is more than they still had in the business.\n\nYou can only deduct losing money you actually have in it, so $20,000 counts this year and the stake is down to nothing. The other $10,000 is set aside. Once the partner earns income, adds money, or takes on more of the partnership's debt, it can be used.",
+          "followups": [
+            "Why does tax-exempt interest add to basis?",
+            "What if the partner's share of debt rose $10,000?",
+            "Do other limits apply to the $20,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.outside-basis-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Increases first.** $40,000 + $5,000 = $45,000.\n2. **Then the distribution.** $45,000 - $25,000 = $20,000. Basis covers the cash, so it is tax-free.\n3. **Then the loss.** Only $20,000 of basis is left for a $30,000 loss, so **$20,000 is allowed** and ending basis is **$0**.\n4. **Suspend the rest.** $30,000 - $20,000 = $10,000.\n\nTwo slips are common. Leaving out the tax-exempt interest allows only $15,000. Taking the loss before the distribution allows the full $30,000, but then the $25,000 of cash meets $15,000 of basis and creates a $10,000 gain.",
+          "followups": [
+            "What happens if the partner earns $15,000 next year?",
+            "What if the distribution had been land?",
+            "Does the ending basis of zero affect a sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.outside-basis-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The K-1 will show a $30,000 loss, and a partner who copies it onto the return deducts $10,000 too much. At a 32% rate, say, that is $3,200, to be paid back with interest.\n\nKnowing the number before December 31 gives the partner a choice. Adding $10,000 to the partnership, or putting off part of the distribution until January, would free the rest of the loss this year, if it also clears the at-risk and passive limits. After the year ends, only the calculation is left.",
+          "followups": [
+            "Would lending money to the partnership help too?",
+            "What does the at-risk limit check?",
+            "Does the suspended loss pass to a buyer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.outside-basis-computation.card-plain": 1,
+        "tcp-partnerships.outside-basis-computation.card-steps": 1,
+        "tcp-partnerships.outside-basis-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.partnership-contribution-rules",
+      "hash": "60a3813b7364",
+      "answers": [
+        {
+          "id": "tcp-partnerships.partnership-contribution-rules.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Moving property into a partnership is treated as changing its container, not selling it. You still own the value, only through an interest now, so nobody is taxed yet.\n\nBecause nothing was sold, nothing is reset. The partnership takes the property at your old cost and counts your years of ownership as its own. The growth that built up while you owned it is still in there, waiting to be taxed. And it does not matter how small your interest is. A corporation asks whether the contributors together control it, but a partnership does not.",
+          "followups": [
+            "Who is taxed when the partnership sells the property?",
+            "What if the property has a mortgage?",
+            "What is the partner's own outside basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.partnership-contribution-rules.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava contributes land held for four years as an investment to Kodiak Partners for a 10% interest. The land cost $30,000 and is worth $100,000.\n\n- **Gain:** none, although Ava owns only 10%.\n- **Kodiak's basis in the land:** $30,000.\n- **Holding period:** if Kodiak sells the land two months later for $100,000, its $70,000 gain is long-term, and it is allocated to Ava, who brought it in.\n\nHad Ava alone given the land to a corporation for 10% of its stock, Ava would have failed the 80% control test and been taxed on $70,000 at once.",
+          "followups": [
+            "Why does the $70,000 go to Ava?",
+            "What is Ava's holding period in the interest?",
+            "What if Ava had contributed inventory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.partnership-contribution-rules.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A new partner can usually join an existing business with appreciated property and owe nothing, at any percentage. Joining an existing corporation the same way can mean tax on the full growth, with no cash to pay it. On $70,000 of growth at 15%, that is $10,500, and it often decides which kind of entity a business chooses.\n\nThe price of deferral is the old basis. A partnership that records the land at its $100,000 value will depreciate or deduct too much and miss the gain when it sells.",
+          "followups": [
+            "When can a contribution be treated as a sale?",
+            "How do book and tax capital accounts differ here?",
+            "Does relief from debt break the no-gain rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.partnership-contribution-rules.card-plain": 1,
+        "tcp-partnerships.partnership-contribution-rules.card-example": 1,
+        "tcp-partnerships.partnership-contribution-rules.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.mortgaged-property-contribution",
+      "hash": "c98174809ea6",
+      "answers": [
+        {
+          "id": "tcp-partnerships.mortgaged-property-contribution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Morgan put in land with $80,000 of cost and walked away from a $60,000 debt. But not entirely: as a partner, Morgan still stands behind a quarter of it, or $15,000. So the real relief is $45,000.\n\nBeing freed of a debt is like being handed cash, so it comes out of Morgan's basis: $80,000 less $45,000 leaves $35,000. No tax is due, because Morgan had more cost in the land than the relief. The other partners each picked up a piece of the debt, and their bases rise by it.",
+          "followups": [
+            "What happens to the other partners' bases?",
+            "What is the partnership's basis in the land?",
+            "What if Morgan bore all of the risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.mortgaged-property-contribution.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the land's basis.** $80,000.\n2. **Subtract the whole mortgage.** The partnership took it over, which counts as cash paid to Morgan: $80,000 - $60,000 = $20,000.\n3. **Add back Morgan's share.** Morgan bears 25% of the risk on this recourse debt, which counts as cash put in: 25% × $60,000 = $15,000, and $20,000 + $15,000 = **$35,000**.\n4. **Check for gain.** Net relief is $60,000 - $15,000 = $45,000, less than the $80,000 basis, so there is none.\n\nThe slip is to stop at step 2 with $20,000, which is how a contribution to a corporation would work.",
+          "followups": [
+            "What if the land's basis were only $40,000?",
+            "Does the land's fair market value matter?",
+            "What if the mortgage were nonrecourse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.mortgaged-property-contribution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An outside basis of $35,000 rather than $80,000 changes what Morgan can do. A $50,000 loss in the first year would be cut to $35,000, and a $40,000 cash distribution would bring $5,000 of gain. A partner who thinks of basis as \"what I paid for the land\" is caught by both.\n\nLeaving out the add-back hurts Morgan the other way. It sets basis $15,000 too low, so losses are suspended that should have been deducted, and too much gain is reported on a later sale.",
+          "followups": [
+            "How does basis change as the mortgage is paid down?",
+            "What does the partnership's risk-sharing agreement affect?",
+            "How would an S corporation contribution compare?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.mortgaged-property-contribution.card-plain": 1,
+        "tcp-partnerships.mortgaged-property-contribution.card-steps": 1,
+        "tcp-partnerships.mortgaged-property-contribution.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.net-debt-relief-above-basis",
+      "hash": "2764aeeea41a",
+      "answers": [
+        {
+          "id": "tcp-partnerships.net-debt-relief-above-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The partner had only $40,000 of cost in the land but had borrowed $100,000 against it. Handing the land to the partnership lifts half of that debt off their shoulders. Being relieved of $50,000 is like receiving $50,000 in cash, and only $40,000 of it can be treated as getting their own cost back.\n\nThe other $10,000 is profit they have already enjoyed, so it is taxed now. The remaining growth in the land, which is worth $150,000, is not taxed yet.",
+          "followups": [
+            "What kind of gain is the $10,000?",
+            "What is the partnership's basis in the land?",
+            "What if the partner took 80% of the debt risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.net-debt-relief-above-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the net debt relief.** The partnership takes over $100,000, and the partner keeps half the risk: $100,000 - $50,000 = $50,000.\n2. **Compare it with basis.** $50,000 - $40,000 = **$10,000** of gain.\n3. **Find the outside basis.** $40,000 - $100,000 + $50,000 + $10,000 = **$0**.\n\nThe slip is to apply the corporate rule, which tests the entire debt: $100,000 - $40,000 = $60,000. A shareholder gets no credit for a share of the corporation's debt, but a partner does. The land's $150,000 value is not used in either test.",
+          "followups": [
+            "What if the land's basis were $55,000?",
+            "How could the partner avoid the $10,000 gain?",
+            "What do the other partners add to their bases?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.net-debt-relief-above-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The same land and the same mortgage produce $10,000 of gain in a partnership and $60,000 in a corporation. At a 15% rate, that is $1,500 against $9,000, and no cash arrives in either case. For anyone holding real estate that was refinanced after it rose in value, this can settle the choice of entity.\n\nThe answer also depends on who bears the risk. If the other partners took on all of the debt, the net relief would be the full $100,000 and the gain $60,000 here too. A clause about guarantees can change the tax.",
+          "followups": [
+            "What if the debt were nonrecourse?",
+            "Would contributing extra cash reduce the gain?",
+            "What does zero outside basis mean for next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.net-debt-relief-above-basis.card-plain": 1,
+        "tcp-partnerships.net-debt-relief-above-basis.card-steps": 1,
+        "tcp-partnerships.net-debt-relief-above-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.divided-holding-period",
+      "hash": "f924aae9398a",
+      "answers": [
+        {
+          "id": "tcp-partnerships.divided-holding-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sam bought the interest with two kinds of payment, so it is treated as two pieces with different ages. The piece that came from the land is as old as Sam's ownership of the land, three years and counting. The piece bought with cash was born on the day after the contribution.\n\nWhen Sam sells after six months, one piece is long-term and the other is short-term. Value decides how big each piece is, because value is what Sam gave for it. The land was 80% of what went in, so 80% of the gain is long-term.",
+          "followups": [
+            "What if Sam had contributed inventory instead of cash?",
+            "What if Sam waited more than a year?",
+            "Does the land's basis matter for anything here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.divided-holding-period.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the value of the whole interest.** $20,000 of cash + $80,000 of land = $100,000.\n2. **Find the part that keeps an old holding period.** Section 1231 land held three years qualifies: $80,000 ÷ $100,000 = 80%.\n3. **Split the gain.** Long-term: 80% × $30,000 = **$24,000**. Short-term: 20% × $30,000 = $6,000.\n\nThis assumes that the partnership has no hot assets, whose share of the gain would be ordinary and taken out first. The slips are to call the entire gain short-term because the interest is six months old, or to divide by the land's basis instead of its value.",
+          "followups": [
+            "How would hot assets change the answer?",
+            "What if the land were held for eight months?",
+            "What if Sam sold only half the interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.divided-holding-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Short-term gain is taxed at ordinary rates and long-term gain at lower ones. If Sam's rates are 32% and 15%, calling the $24,000 short-term costs 17% × $24,000 = $4,080 more than is owed.\n\nIt cuts the other way for someone who assumes that the land's age covers the entire interest. The $6,000 tied to the cash is short-term, and reporting it as long-term underpays. The only proof of the split is the value of what went in on the day of the contribution, so the appraisal belongs in the partner's own file.",
+          "followups": [
+            "Which contributed assets start a new holding period?",
+            "What is the partnership's holding period in the land?",
+            "How is the gain on the sale itself computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.divided-holding-period.card-plain": 1,
+        "tcp-partnerships.divided-holding-period.card-steps": 1,
+        "tcp-partnerships.divided-holding-period.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.recourse-vs-nonrecourse-sharing",
+      "hash": "a9e6be9faa50",
+      "answers": [
+        {
+          "id": "tcp-partnerships.recourse-vs-nonrecourse-sharing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask who would have to pay if the partnership went broke. With recourse debt, the lender can come after certain partners personally, so those partners get the basis. Their own money is truly on the line, which is why it counts as at risk.\n\nWith nonrecourse debt, the lender can take only the property. No partner would ever pay, so there is no one in particular to assign it to, and it is shared the way profits are, since profits will repay it. It gives basis, but nobody could lose that money personally, so it is usually not at risk.",
+          "followups": [
+            "What is qualified nonrecourse financing?",
+            "Can a limited partner share recourse debt?",
+            "What if a limited partner guarantees the loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.recourse-vs-nonrecourse-sharing.card-example.v1",
+          "preset": "card-example",
+          "text": "Den Partners LP has a general partner, Riley, and a limited partner, Sam, who split profits equally. It borrows $60,000 from a bank with recourse to Riley, and $40,000 on a nonrecourse loan secured only by its equipment.\n\n- **Riley:** basis rises $60,000 + $20,000 = $80,000, and $60,000 of that is at risk.\n- **Sam:** basis rises $20,000, none of it at risk.\n\nIf Sam put in nothing else, a $20,000 loss would clear Sam's basis and then stop at the at-risk limit. Had the $40,000 been qualified financing on a building, it could have gone through.",
+          "followups": [
+            "What if Riley were relieved of the bank loan?",
+            "Which limit comes after the at-risk limit?",
+            "What if profits were split 70/30?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.recourse-vs-nonrecourse-sharing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A deduction has to pass two gates here, and nonrecourse debt opens only the first. An investor in a partnership that borrows without recourse may see plenty of basis on their schedule, deduct a $20,000 loss, and find it disallowed because none of it was at risk. At 32%, say, that is $6,400 plus interest.\n\nSplitting recourse debt by profit percentages is the other common error. It gives limited partners basis they do not have, and it takes basis from the general partner, whose money really is exposed.",
+          "followups": [
+            "Where does the K-1 show each partner's debt share?",
+            "What happens to basis when the debt is repaid?",
+            "Why does real estate get a special rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.recourse-vs-nonrecourse-sharing.card-plain": 1,
+        "tcp-partnerships.recourse-vs-nonrecourse-sharing.card-example": 1,
+        "tcp-partnerships.recourse-vs-nonrecourse-sharing.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.liability-shares",
+      "hash": "51ec45173086",
+      "answers": [
+        {
+          "id": "tcp-partnerships.liability-shares.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two loans are shared by two different questions. For the $50,000 loan, the question is who would have to pay it. Kim would, as the general partner, and Pat, as a limited partner, would not. So Kim gets all of it.\n\nFor the $100,000 loan, the lender can look only to the property, so nobody would pay. It is expected to be repaid out of profits, and profits are split 60/40, so the loan is too. Kim's total is much larger than 60% because the first loan did not follow the profit split at all.",
+          "followups": [
+            "How much of each amount is at risk?",
+            "What if Pat guaranteed half the recourse loan?",
+            "What if Pat also lent the partnership money?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.liability-shares.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Recourse loan: follow the risk.** Only Kim, the general partner, would have to repay it. Kim: $50,000. Pat: $0.\n2. **Nonrecourse loan: follow profits.** Kim: 60% × $100,000 = $60,000. Pat: 40% × $100,000 = $40,000.\n3. **Add them.** Kim: $50,000 + $60,000 = **$110,000**. Pat: $0 + $40,000 = **$40,000**.\n\nCheck: $110,000 + $40,000 = $150,000, the total debt. The slip is to split the whole $150,000 by 60/40, which gives Kim $90,000 and Pat $60,000, and hands Pat $20,000 of basis for a loan Pat will never repay.",
+          "followups": [
+            "What if the nonrecourse loan were real estate financing?",
+            "What if the recourse loan is repaid next year?",
+            "How do losses use up this basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.liability-shares.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These shares decide how much of a bad year each partner can use. If the partnership loses money, Kim has $110,000 of extra room under the basis limit and Pat only $40,000. Give Pat $60,000 by mistake, and Pat may deduct $20,000 too much, then owe the tax and interest when it is caught.\n\nThe shares also come back as deemed cash when the debt is repaid. A partner whose share was overstated on the way up can be charged with a taxable distribution that never happened on the way down.",
+          "followups": [
+            "What is a deemed cash distribution?",
+            "Which debt also counts for the at-risk limit?",
+            "How would an S corporation treat these loans?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.liability-shares.card-plain": 1,
+        "tcp-partnerships.liability-shares.card-steps": 1,
+        "tcp-partnerships.liability-shares.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.repaying-partnership-debt",
+      "hash": "19b4cb179fdb",
+      "answers": [
+        {
+          "id": "tcp-partnerships.repaying-partnership-debt.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When the partnership borrowed, each partner got basis for half the debt, as if they had put cash in. Repaying the debt undoes that, as if the partnership had paid each of them $30,000.\n\nThis partner has only $20,000 of basis left, probably because losses already used up the rest. A pretend payment of $30,000 is $10,000 more than that, so the extra is gain. No money reached the partner. The tax is catching up with deductions they took earlier on borrowed money.",
+          "followups": [
+            "Is the $10,000 capital gain?",
+            "What about the other partner?",
+            "Would income in the same year prevent the gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.repaying-partnership-debt.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the drop in the partner's share of debt.** Two partners shared it equally: $60,000 ÷ 2 = $30,000.\n2. **Treat it as cash received.** The partner has a deemed distribution of $30,000.\n3. **Compare it with basis.** $30,000 - $20,000 = **$10,000** of gain.\n4. **Reduce basis.** The first $20,000 is tax-free and brings basis to **$0**.\n\nThe slip is to see no distribution at all because no check was written, or to compare the partnership's full $60,000 with this partner's basis. Only this partner's share counts.",
+          "followups": [
+            "What if the partner had $12,000 of income this year?",
+            "What if a new loan replaced the old one?",
+            "What if actual cash was distributed as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.repaying-partnership-debt.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The partner owes tax with nothing in hand to pay it: at a 15% rate, $1,500 on money that went to a bank. It tends to happen to partners who deducted years of losses against debt-financed basis and thought that chapter was closed.\n\nIt can be planned for. If the partnership repays the loan in a year with enough income, or refinances it instead, basis covers the deemed payment and no gain arises. The partners making the decision are often not the ones who will be taxed, so a partner with low basis needs to ask before the loan is paid off.",
+          "followups": [
+            "Where does the K-1 report a deemed distribution?",
+            "Does admitting a new partner cause the same effect?",
+            "How can a partner rebuild basis beforehand?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.repaying-partnership-debt.card-plain": 1,
+        "tcp-partnerships.repaying-partnership-debt.card-steps": 1,
+        "tcp-partnerships.repaying-partnership-debt.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.partners-own-loan",
+      "hash": "847735318a7d",
+      "answers": [
+        {
+          "id": "tcp-partnerships.partners-own-loan.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Pat plays two roles: partner and lender. As the lender, Pat is the one who loses if the partnership cannot repay. Basis from a debt follows the person who bears the loss, and here that is Pat for the whole $20,000.\n\nBeing a limited partner does not matter, because this is Pat's own money, not a bank's. Nor does the 40% profit share, which is used only for loans that no partner stands behind. The other partners have nothing at stake in this loan, so they get no basis from it.",
+          "followups": [
+            "Does the loan also raise Pat's amount at risk?",
+            "What happens to Pat's basis on repayment?",
+            "Is interest paid to Pat deductible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.partners-own-loan.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai, a limited partner with 25% of profits, lends Grizzly Partners $40,000. A bank also lends it $40,000 on a nonrecourse mortgage.\n\n- **Kai's own loan:** all $40,000 goes to Kai.\n- **The bank's loan:** shared by profits, so Kai gets 25% × $40,000 = $10,000, and the other partners share $30,000.\n\nKai's outside basis rises by **$50,000**. The two loans are the same size and paid for the same building, but one is Kai's risk and the other is nobody's.",
+          "followups": [
+            "What if Kai had only guaranteed the bank's loan?",
+            "What if Kai had contributed the $40,000 instead?",
+            "What is Kai's share if two partners lent money?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.partners-own-loan.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A loan can help a partner who has run out of basis. If Pat has a $20,000 share of loss and no basis to deduct it, lending $20,000 before year-end makes room for it, while keeping Pat's right to be repaid ahead of the owners.\n\nSplitting the loan 40/60 gets everyone wrong. Pat would claim only $8,000 and suspend losses that could be used, while the other partners would deduct losses against $12,000 of basis they do not have.",
+          "followups": [
+            "What other limits must Pat's loss pass?",
+            "How would an S corporation shareholder's loan work?",
+            "What happens if the partnership cannot repay Pat?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.partners-own-loan.card-plain": 1,
+        "tcp-partnerships.partners-own-loan.card-example": 1,
+        "tcp-partnerships.partners-own-loan.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.required-tax-year",
+      "hash": "af910d050083",
+      "answers": [
+        {
+          "id": "tcp-partnerships.required-tax-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Partners report partnership income in the year in which the partnership's year ends. If a partnership could choose any year-end, it would pick one just after the partners' own, and they would put off tax on most of a year's income.\n\nSo the law ties the partnership to its partners. If partners with more than half the profits and capital share a year, that is the year. If not, look at all the sizable partners, and if they agree, use theirs. If they do not, use the year-end that puts off the least income overall. Most partnerships with individual partners end up on the calendar year.",
+          "followups": [
+            "What is least aggregate deferral, in practice?",
+            "How can a partnership use a different year?",
+            "What happens if partners' ownership changes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.required-tax-year.card-example.v1",
+          "preset": "card-example",
+          "text": "- **Panda Partners:** Cub Co., a corporation with a June 30 year, owns 60% of profits and capital. Mira, a calendar-year individual, owns 40%. The first test settles it: Panda Partners must use **June 30**.\n- **Polar Partners:** Cub Co. (June 30) owns 40%, Grizzly Inc. (September 30) owns 30%, and Mira (December 31) owns 30%. No year has a majority. All three are principal partners, and they do not share a year. Polar Partners must use whichever year gives the **least aggregate deferral**.",
+          "followups": [
+            "How is the deferral measured for each partner?",
+            "What if Mira owned only 4% of Polar Partners?",
+            "When does Mira report Panda Partners' income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.required-tax-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A January 31 year-end shows what is at stake. Calendar-year partners would report income earned from February of Year 1 through January of Year 2 on their Year 2 returns, putting off tax on eleven months of income by a full year, every year. On $1,000,000 of income, that is a large free loan from the government.\n\nA partnership that picks its own year without permission has filed for the wrong period. Its return, every K-1, and every partner's return for that year may have to be redone.",
+          "followups": [
+            "What does a Section 444 election cost?",
+            "What counts as a natural business year?",
+            "Do S corporations face similar tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.required-tax-year.card-plain": 1,
+        "tcp-partnerships.required-tax-year.card-example": 1,
+        "tcp-partnerships.required-tax-year.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.section-444-election",
+      "hash": "562c112f7940",
+      "answers": [
+        {
+          "id": "tcp-partnerships.section-444-election.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A partnership that wants a year-end different from its partners' has two doors. The first is for a business with a real reason, such as one whose busy season ends in April and that wants to close its books then. It has to show the reason, and then nothing is charged.\n\nThe second needs no reason, but the government takes back the advantage. The partners may put off at most three months of income, and the partnership makes a payment about equal to what the delay is worth. So it buys convenience, not a tax saving.",
+          "followups": [
+            "How is a natural business year tested?",
+            "What is the required payment meant to offset?",
+            "Can a corporation make this election?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.section-444-election.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Partners has only calendar-year partners, so its required year ends December 31.\n\n- **It wants September 30.** Income earned in October through December of Year 1 would be reported in Year 2, a three-month deferral. That is within the limit, so a Section 444 election works, with the required payment.\n- **It wants April 30.** That would defer eight months, too much for the election. But Bear Partners runs a ski lodge and regularly earns well over 25% of its receipts in March and April. It can ask for April 30 as its **natural business year**.",
+          "followups": [
+            "Why is April 30 a deferral of eight months?",
+            "What if only 20% of receipts came in those months?",
+            "When would partners report the October to December income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.section-444-election.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For some businesses, a December 31 year-end means counting inventory and closing the books in the busiest week of the year. These rules offer a way out, and the partners should know what it costs. The required payment ties up cash that a small partnership may need, for a benefit designed to be close to zero.\n\nMissing it is worse. A partnership that uses September 30 without the payment or a proven business purpose is on the wrong year, and its partners have been reporting three months of income a year late.",
+          "followups": [
+            "What is the partnership's required year without an election?",
+            "Who makes the election, the partnership or partners?",
+            "How does a year change affect partners' K-1s?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.section-444-election.card-plain": 1,
+        "tcp-partnerships.section-444-election.card-example": 1,
+        "tcp-partnerships.section-444-election.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.who-makes-the-election",
+      "hash": "47cf2dc61d0e",
+      "answers": [
+        {
+          "id": "tcp-partnerships.who-makes-the-election.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A partnership files one return, with one income figure to split. If each partner could pick a different depreciation method for the same truck, there would be no single figure. So decisions that shape that income are made once, for everyone.\n\nA few items are not part of that figure at all. Foreign taxes are passed through separately, and whether a credit or a deduction is better depends on each partner's own tax situation. That choice stays with the partner.",
+          "followups": [
+            "Why does Section 754 belong to the partnership?",
+            "What can a partner do if they disagree?",
+            "Who chooses the Section 704(c) method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.who-makes-the-election.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava and Ben are equal partners in Polar Partners, which buys equipment and pays $4,000 of foreign tax on overseas income.\n\n- **Depreciation:** Polar elects the straight-line method. Ben would have liked faster deductions, but Ben's K-1 reflects straight-line all the same.\n- **Foreign tax:** each partner receives a $2,000 share as a separate item. Ava claims it as a **credit**, which cuts Ava's tax by up to $2,000. Ben chooses to **deduct** it.\n\nDifferent choices on the second item do not affect the other partner. On the first, only one choice exists.",
+          "followups": [
+            "Why might Ben prefer a deduction?",
+            "What if Ben sold the interest next year?",
+            "Which other elections does the partnership make?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.who-makes-the-election.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An election filed by the wrong party does not count. A buyer who pays well over their share of inside basis and puts a Section 754 election on a personal return has elected nothing. Without the partnership's election, that buyer goes on being taxed on growth already paid for.\n\nSo the time to raise it is before signing. A buyer can make the seller, or the partnership, promise in the contract to file the election. Afterward, the other partners have no duty to agree, and they may refuse because it adds work to every later return.",
+          "followups": [
+            "What does a Section 754 election commit the partnership to?",
+            "When must the Section 754 election be filed?",
+            "Does a partner ever need the partnership's consent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.who-makes-the-election.card-plain": 1,
+        "tcp-partnerships.who-makes-the-election.card-example": 1,
+        "tcp-partnerships.who-makes-the-election.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.section-754-transfers-vs-distributions",
+      "hash": "c7d4f45e88d2",
+      "answers": [
+        {
+          "id": "tcp-partnerships.section-754-transfers-vs-distributions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The election repairs a mismatch between what partners have in the partnership and what the partnership has in its assets. The mismatch arises in two ways, and each is repaired where it occurred.\n\nWhen someone buys in, only that buyer paid a new price, so only the buyer gets a new number, a private adjustment attached to their share. When the partnership hands out money or property, the mismatch is left in the assets that stay behind. Those belong to everyone who stays, so the assets themselves are adjusted, and all the remaining partners share the effect.",
+          "followups": [
+            "How is the buyer's adjustment computed?",
+            "What two amounts trigger a distribution adjustment?",
+            "Can either adjustment reduce basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.section-754-transfers-vs-distributions.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners has no debt and a Section 754 election in effect.\n\n- **Transfer:** Kai buys a 25% interest for $100,000. Kai's share of inside basis is $70,000. The $30,000 difference is added for **Kai only**. The other partners' depreciation and gains do not change.\n- **Distribution:** later, Kodiak pays Riley cash that exceeds Riley's outside basis by $8,000, and Riley reports the gain. Kodiak raises the basis of its **remaining property** by $8,000, which lowers future gain for every remaining partner, Kai included.",
+          "followups": [
+            "Which assets receive Kai's $30,000?",
+            "What if Kodiak had no election?",
+            "What if Kai had paid only $50,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.section-754-transfers-vs-distributions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Giving an adjustment to the wrong people moves tax from one partner to another. If Kai's $30,000 is spread over all the partners, the others deduct depreciation that Kai paid for, and Kai is taxed on gain already built into the price.\n\nThe records differ too. A buyer's adjustment has to be tracked separately for that one partner for as long as they own the interest, and it comes on top of the partnership's regular books. After several sales, a partnership may be running several sets, which is the main reason some hesitate to elect.",
+          "followups": [
+            "How long does the election stay in effect?",
+            "What happens to the adjustment if the buyer sells?",
+            "When is an adjustment required without an election?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.section-754-transfers-vs-distributions.card-plain": 1,
+        "tcp-partnerships.section-754-transfers-vs-distributions.card-example": 1,
+        "tcp-partnerships.section-754-transfers-vs-distributions.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.section-754-duration",
+      "hash": "e9dad10e0b9f",
+      "answers": [
+        {
+          "id": "tcp-partnerships.section-754-duration.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Making this election is like joining, not like buying a ticket. The partnership may file it because one new partner asked for it, but from then on every sale of an interest and every distribution that creates a mismatch must be adjusted.\n\nThat includes the unwelcome ones. When values fall, someone may buy in for less than their share of the partnership's old costs, and their basis is then adjusted down. If a partnership could elect only for the good years, it would always choose the direction that saves tax. Only the IRS can let it out.",
+          "followups": [
+            "When will the IRS agree to revoke it?",
+            "Does the election survive the sale of most interests?",
+            "What does a downward adjustment do to the buyer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.section-754-duration.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Partners, which has no debt, elects in Year 1 because Ava is buying in. Ava pays $140,000 for a share of inside basis of $100,000, and gets a **$40,000 increase**.\n\nBy Year 4, property values have fallen. Ben buys a 20% interest for $60,000, and that share of inside basis is $85,000. The election still applies, so Ben gets a **$25,000 decrease**: smaller depreciation deductions, and a smaller loss if the property is sold.\n\nWithout the Year 1 election, and with a built-in loss too small to make the adjustment mandatory, Ben would have had no decrease.",
+          "followups": [
+            "How could Ben have known about the election?",
+            "Does Ben's decrease affect Ava?",
+            "When is a downward adjustment mandatory anyway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.section-754-duration.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The partner who asks for the election gets the benefit, and the partnership gets the obligation for good. Every later sale brings another calculation and another set of depreciation records, and a buyer in a weak market may pay more tax because of an election made for someone else years before.\n\nA purchaser should ask whether one is in effect. If the price is below the share of inside basis, it lowers their deductions, which is a reason to pay less. Forgetting to apply an old election is an error too, in either direction.",
+          "followups": [
+            "What are the costs and benefits of electing?",
+            "Does the election end when partners change?",
+            "How does the election apply when a partner dies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.section-754-duration.card-plain": 1,
+        "tcp-partnerships.section-754-duration.card-example": 1,
+        "tcp-partnerships.section-754-duration.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.mandatory-basis-adjustment",
+      "hash": "bb1a26397288",
+      "answers": [
+        {
+          "id": "tcp-partnerships.mandatory-basis-adjustment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Usually the partnership decides whether to adjust its basis, and it will naturally decline when the adjustment would go down. That leaves an opening. If the partnership holds property that has lost a lot of value, a partner can sell out and deduct the loss, and the buyer can deduct the same loss again when the property is sold.\n\nFor small amounts, the law lets it go to save everyone the trouble. Above $250,000, it does not, and basis must come down whether or not anyone elected.",
+          "followups": [
+            "What are the two tests for a transfer?",
+            "Does a mandatory adjustment apply to later sales too?",
+            "How does the downward adjustment affect the buyer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.mandatory-basis-adjustment.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Partners has no debt and no Section 754 election. Its property has an inside basis of $1,200,000 and is worth $900,000. Sam sells a 10% interest to Kai for $90,000.\n\nThe built-in loss is $1,200,000 - $900,000 = $300,000, more than $250,000, so an adjustment is **mandatory**. Kai's share of inside basis falls from $120,000 to $90,000, a $30,000 decrease.\n\nIf the property were worth $1,000,000, the built-in loss would be $200,000. Kai's own share of it would be only $20,000, so neither test would be met and no adjustment would be made.",
+          "followups": [
+            "Why does the test use the partnership's total loss?",
+            "When could only the buyer's own loss exceed $250,000?",
+            "What if Grizzly had gains on some properties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.mandatory-basis-adjustment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We never made the election\" is not a full answer. A buyer into a partnership with a large built-in loss who keeps the old inside basis will deduct a loss the seller has already deducted. On a $30,000 share at 32%, say, that is $9,600 of tax to pay back with interest.\n\nIt means that somebody has to value the property whenever an interest changes hands. A partnership that skips the valuation cannot show it was under $250,000, and its buyer finds out at the worst time, in an audit after the loss has been claimed.",
+          "followups": [
+            "Who is responsible for reporting the adjustment?",
+            "When is a distribution's basis reduction substantial?",
+            "Does the partnership still have the option to elect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.mandatory-basis-adjustment.card-plain": 1,
+        "tcp-partnerships.mandatory-basis-adjustment.card-example": 1,
+        "tcp-partnerships.mandatory-basis-adjustment.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.audit-regime-election-out",
+      "hash": "5a4331297153",
+      "answers": [
+        {
+          "id": "tcp-partnerships.audit-regime-election-out.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally the IRS audits a partnership as a unit: one audit, at the partnership's level, for everyone. That is efficient for the IRS and can be awkward for the partners. A small partnership whose partners are easy to identify may choose the older way, in which each partner's return is examined separately.\n\nThe limits keep that choice for simple cases. No more than 100 owners, counting the people behind an S corporation, and no partner that is itself a partnership or a trust, because then the IRS would have to dig through more layers to find who owes the tax.",
+          "followups": [
+            "Why do an S corporation's shareholders count?",
+            "Which kinds of partners make a partnership ineligible?",
+            "What if the election is missed one year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.audit-regime-election-out.card-example.v1",
+          "preset": "card-example",
+          "text": "Three partnerships want to elect out:\n\n- **Polar Partners** has 30 individuals and one C corporation. It **can**.\n- **Den Partners** has 60 individuals and an S corporation with 45 shareholders. Those 45 count too, which puts it over 100, so it **cannot**.\n- **Cub Partners** has only three partners: Ava, Ben, and a family trust. A trust is not on the list of eligible partners, so it **cannot**, however small it is.\n\nPolar Partners must make the election again on next year's return.",
+          "followups": [
+            "What if the trust distributed its interest to a person?",
+            "Would a partnership partner be allowed?",
+            "Does a late return lose the election?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.audit-regime-election-out.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Under the centralized system, the partnership itself generally pays the tax that an audit turns up, in the year the audit ends. Someone who joined last year can bear part of the cost of a mistake made three years ago, while the partner who benefited has left.\n\nElecting out keeps each year's tax with the people who were partners that year. Since it must be made annually on a timely return, one late filing puts the partnership back in the system for that year. Admitting a trust as a partner has the same effect, and few people think of audits when they do that.",
+          "followups": [
+            "Who represents the partnership in a centralized audit?",
+            "Should the partnership agreement address audit costs?",
+            "Is electing out always better for partners?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.audit-regime-election-out.card-plain": 1,
+        "tcp-partnerships.audit-regime-election-out.card-example": 1,
+        "tcp-partnerships.audit-regime-election-out.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.organization-vs-syndication",
+      "hash": "c03f5277685d",
+      "answers": [
+        {
+          "id": "tcp-partnerships.organization-vs-syndication.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One kind of cost brings the partnership into being, and the other sells it to investors. Drafting the agreement and registering with the state help the business exist for its whole life, so the law lets the partnership deduct a little at once and the rest over 15 years.\n\nCommissions and offering documents are the price of raising money. Tax law sees them as a reduction in what was raised, not a cost of doing business. If investors put in $100 and a broker keeps $7, the partnership simply raised $93, and there is nothing to deduct.",
+          "followups": [
+            "Which category does printing an offering memorandum fall in?",
+            "When does the 180-month period begin?",
+            "What if organization costs exceed $55,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.organization-vs-syndication.card-example.v1",
+          "preset": "card-example",
+          "text": "In its first year, Panda Partners pays:\n\n- $4,000 to a lawyer for drafting the partnership agreement, and $500 in state filing fees\n- $12,000 in commissions to a broker who sold interests to investors, and $3,000 to print the offering memorandum\n\nThe first two are organization costs, $4,500 in total. That is under $5,000, so Panda Partners deducts **all $4,500** in the year it begins business. The other $15,000 is syndication cost. It is recorded on the books and **never deducted**, not even when the partnership winds up its business.",
+          "followups": [
+            "What if the legal fees had been $9,000?",
+            "What if the lawyer also drafted the offering memorandum?",
+            "Are start-up costs treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.organization-vs-syndication.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Invoices rarely make the distinction for you. A law firm may send one bill for the partnership agreement and the offering documents, and a preparer who codes it all as organization cost deducts something the law never allows. The partners' K-1s are then wrong every year for 15 years.\n\nPutting everything in syndication has the opposite cost: real deductions are lost for good. The fix is cheap if someone asks early. A law firm can split its bill between the two kinds of work while the job is fresh.",
+          "followups": [
+            "How is the first-year deduction phased out?",
+            "Is an election needed to deduct organization costs?",
+            "How do syndication costs affect partners' basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.organization-vs-syndication.card-plain": 1,
+        "tcp-partnerships.organization-vs-syndication.card-example": 1,
+        "tcp-partnerships.organization-vs-syndication.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.organization-cost-computation",
+      "hash": "f1c357d3f15f",
+      "answers": [
+        {
+          "id": "tcp-partnerships.organization-cost-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A new partnership gets a small head start: up to $5,000 of its organization costs can be deducted right away. The head start is meant for small partnerships, so it shrinks dollar for dollar once costs pass $50,000. This one is $3,600 over, which leaves $1,400.\n\nEverything else is spread evenly over 180 months. The clock starts in October, when business begins, so the first calendar year gets only three of those months. The two pieces together make $2,270.",
+          "followups": [
+            "What is the deduction in the second year?",
+            "What if costs had been $56,000?",
+            "Would broker commissions change the total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.organization-cost-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the reduction.** $53,600 - $50,000 = $3,600.\n2. **Find the immediate deduction.** $5,000 - $3,600 = $1,400.\n3. **Find what is left to amortize.** $53,600 - $1,400 = $52,200.\n4. **Find the monthly amount.** $52,200 ÷ 180 = $290.\n5. **Count the months.** October, November, December: 3 × $290 = $870.\n6. **Add.** $1,400 + $870 = **$2,270**.\n\nWatch two things. The month business begins counts in full. And the base for amortization is the cost less the $1,400 actually deducted, not less the full $5,000.",
+          "followups": [
+            "What if business began on October 20?",
+            "When does the amortization end?",
+            "What happens to unamortized costs if it winds up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.organization-cost-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taking the full $5,000 without the reduction overstates the first-year deduction by $3,600 and understates the later ones. The partners feel it, since their K-1 shares are wrong in opposite directions for years.\n\nThe date matters as much as the amount. Costs paid in the spring for a partnership that opens on October 1 give no deduction until it opens, and a partnership that never begins business gets none of this. Partners who expect a large write-off in the first year should see how small it is: $2,270 on $53,600 spent.",
+          "followups": [
+            "How do syndication costs differ?",
+            "Does the rule work the same for corporations?",
+            "Can the partnership choose to capitalize the costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.organization-cost-computation.card-plain": 1,
+        "tcp-partnerships.organization-cost-computation.card-steps": 1,
+        "tcp-partnerships.organization-cost-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.guaranteed-payment-vs-outsider-payment",
+      "hash": "5684aff869af",
+      "answers": [
+        {
+          "id": "tcp-partnerships.guaranteed-payment-vs-outsider-payment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A partner can wear two hats. Wearing the partner hat, they help run the business, and a fixed payment for that is a guaranteed payment. Wearing the hat of an outside professional, they do a job the partnership could have hired anyone to do, and they are paid like anyone else.\n\nThe hat decides the timing. A partner's pay follows the partnership's calendar and lands in the partner's year in which the partnership's year ends. An outsider's bill follows the outsider's own books, so a cash-method partner reports it when it is paid.",
+          "followups": [
+            "What makes work done \"as a partner\"?",
+            "When does the partnership deduct each kind?",
+            "Is self-employment tax due on both?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.guaranteed-payment-vs-outsider-payment.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava is an architect and a partner in Den Partners, whose tax year ends June 30. Ava uses the cash method and the calendar year.\n\n- **Managing the partnership for $5,000 a month.** This is a guaranteed payment. The $60,000 for July of Year 1 through June of Year 2 goes on Ava's **Year 2** return, although half was paid in Year 1.\n- **Designing a building for Den Partners,** on the same terms Ava offers other clients. The $20,000 fee, paid in December of Year 1, is a Section 707(a) payment, and Ava reports it in **Year 1**.",
+          "followups": [
+            "Can Den Partners deduct the design fee right away?",
+            "What if both tax years ended December 31?",
+            "What if Ava's fee depended on partnership profits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.guaranteed-payment-vs-outsider-payment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Getting the hat wrong puts income in the wrong year. Treat a partner's outside fee as a guaranteed payment, and it may be reported a year late. Do the reverse, and tax is paid a year early.\n\nIt also invites a disguise. A partnership may give a partner a share of profit and a matching cash distribution for what is really an outside job. That way, a fee it would have had to capitalize, for designing a building, say, lowers the other partners' income at once. The law treats that as a payment to a nonpartner: when the paperwork says one thing and the work another, the work decides.",
+          "followups": [
+            "What is a disguised payment for services?",
+            "How should an engagement letter support an outside fee?",
+            "What happens if a payment depends on income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.guaranteed-payment-vs-outsider-payment.card-plain": 1,
+        "tcp-partnerships.guaranteed-payment-vs-outsider-payment.card-example": 1,
+        "tcp-partnerships.guaranteed-payment-vs-outsider-payment.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.guaranteed-payment-tax-treatment",
+      "hash": "968b762d021e",
+      "answers": [
+        {
+          "id": "tcp-partnerships.guaranteed-payment-tax-treatment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A partner cannot be their own employee, so fixed pay for running the business is not a paycheck. There is no Form W-2 and nothing is withheld. The partner is taxed on it like a self-employed person, including self-employment tax.\n\nFor the partnership, it is a cost of doing business, like any other pay. It comes off the top, and only then is the remaining profit or loss divided among the partners. So the partner who receives the payment also bears part of its cost, through a smaller share of what is left.",
+          "followups": [
+            "When must a guaranteed payment be capitalized?",
+            "Can a guaranteed payment create a loss?",
+            "In which year does the partner report it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.guaranteed-payment-tax-treatment.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira is a 50% partner in Honey Partners and receives a $70,000 guaranteed payment for managing it. The partnership earns $100,000 before the payment.\n\n- **Partnership:** $100,000 - $70,000 = $30,000 of ordinary income is left to divide.\n- **Mira:** the $70,000 payment plus half of the $30,000, or $15,000. Mira reports **$85,000** in all.\n- **The other partner:** $15,000.\n\nMira's $70,000 is subject to self-employment tax. Nothing was withheld, so Mira has to cover that and the income tax with estimated payments.",
+          "followups": [
+            "What if the partnership earned only $40,000 before it?",
+            "Is Mira's $15,000 share subject to self-employment tax?",
+            "How does the payment affect Mira's outside basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.guaranteed-payment-tax-treatment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Partnerships that put a partner on the payroll get several things wrong together. They withhold and match payroll taxes that do not apply, issue a W-2 that has to be undone, and leave the partner thinking the tax is handled.\n\nA partner who receives $70,000 and does not know about self-employment tax faces a bill of about $9,900 for that alone, before income tax. If nobody made estimated payments, a penalty comes with it. A new partner who was promoted from employee is the one most often caught, because last year everything was withheld.",
+          "followups": [
+            "How are estimated payments figured for a partner?",
+            "Why can't a partner be an employee?",
+            "How is a Section 707(a) fee taxed instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.guaranteed-payment-tax-treatment.card-plain": 1,
+        "tcp-partnerships.guaranteed-payment-tax-treatment.card-example": 1,
+        "tcp-partnerships.guaranteed-payment-tax-treatment.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.guaranteed-payment-creates-loss",
+      "hash": "21a07f137f0f",
+      "answers": [
+        {
+          "id": "tcp-partnerships.guaranteed-payment-creates-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sam is promised $50,000 no matter what, and the partnership made only $30,000. Paying Sam puts it $20,000 in the red.\n\nThat loss belongs to all the partners, and Sam is one of them. So Sam has $50,000 of income from the payment and a 40% share of the loss that the payment caused, $8,000. In effect, Sam pays for part of their own salary, and the other partners cover the rest: they made no money and have a $12,000 loss to share.",
+          "followups": [
+            "Can Sam always deduct the $8,000?",
+            "What do the other partners report?",
+            "Is self-employment tax figured on $42,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.guaranteed-payment-creates-loss.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Deduct the payment first.** $30,000 - $50,000 = -$20,000, an ordinary loss.\n2. **Find Sam's share of the loss.** 40% × $20,000 = $8,000.\n3. **Combine Sam's two items.** $50,000 - $8,000 = **$42,000**.\n\nCheck with the other partners, who share 60% × $20,000 = $12,000 of loss: $42,000 - $12,000 = $30,000, exactly what the partnership earned. The slip is to give Sam 40% of the $30,000 on top of the payment, $62,000, as if the payment cost nothing. Sam's share of the loss also has to clear Sam's outside basis.",
+          "followups": [
+            "What if the partnership had earned $80,000 before it?",
+            "What if Sam's outside basis were only $5,000?",
+            "How does this change Sam's outside basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.guaranteed-payment-creates-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A guarantee moves the risk of a bad year from one partner to the others. Here the business made $30,000, yet the others have a loss, and the cash to pay Sam's last $20,000 has to come from their capital or from a loan. Partners who agree to one in a good year should run the numbers for a poor one.\n\nOn the return, the mistake is to stop at $50,000. Sam then overstates income by $8,000, or $2,560 at a 32% rate, by forgetting the loss reported on the same K-1.",
+          "followups": [
+            "How does a minimum guarantee work instead?",
+            "Must a guaranteed payment be paid in cash?",
+            "Does the loss carry over if basis runs out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.guaranteed-payment-creates-loss.card-plain": 1,
+        "tcp-partnerships.guaranteed-payment-creates-loss.card-steps": 1,
+        "tcp-partnerships.guaranteed-payment-creates-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.capital-vs-profits-interest",
+      "hash": "60747ad41286",
+      "answers": [
+        {
+          "id": "tcp-partnerships.capital-vs-profits-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what the new partner would get if the partnership closed tomorrow and paid everyone out. With a capital interest, they would walk away with money: a slice of what is already there. That is pay for their work, so it is taxed like pay.\n\nWith a profits interest, they would get nothing tomorrow. They share only in what the business earns or gains from now on. Since they have received nothing of value they could cash in today, there is generally no tax yet. They are taxed later, as the profits come.",
+          "followups": [
+            "How is a capital interest valued?",
+            "What does the partnership deduct in each case?",
+            "When might a profits interest be taxed at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.capital-vs-profits-interest.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners has net assets worth $500,000. It rewards two people for their work.\n\n- **Riley** gets a 10% **capital interest**. If Kodiak closed today, Riley would receive $50,000, so Riley has $50,000 of ordinary income now.\n- **Sam** gets 10% of future profits and of growth above $500,000. If Kodiak closed today, Sam would receive nothing, and generally reports nothing.\n\nSuppose Kodiak later sells everything for $700,000. Sam's share is 10% × $200,000 = $20,000, taxed to Sam at that point as a share of the partnership's gain.",
+          "followups": [
+            "What is Riley's outside basis afterward?",
+            "What would Riley receive in that later sale?",
+            "Is Sam a partner for tax from the start?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.capital-vs-profits-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Riley's $50,000 is taxed in the year it is granted, although it cannot be spent. At a 32% rate, say, that is $16,000 to find elsewhere, plus self-employment tax. A key person who thought of the interest as a gift from grateful partners may have to borrow to keep it.\n\nThat is why growing businesses usually grant profits interests. The trade-off is real: the holder has no claim on what already exists. If the agreement is drafted loosely and gives a share of today's value, the tax follows what it says, not what the partners meant.",
+          "followups": [
+            "How does equity for services work in a corporation?",
+            "What wording makes an interest a profits interest?",
+            "Can a capital interest be subject to vesting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.capital-vs-profits-interest.card-plain": 1,
+        "tcp-partnerships.capital-vs-profits-interest.card-example": 1,
+        "tcp-partnerships.capital-vs-profits-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.minimum-guaranteed-amount",
+      "hash": "91e6e1aec93b",
+      "answers": [
+        {
+          "id": "tcp-partnerships.minimum-guaranteed-amount.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Riley was promised a floor, not a salary. Riley's 25% share came to $40,000, which is Riley's own slice of the profits, like any partner's. The promise only had to do any work for the last $20,000.\n\nSo only that top-up is a guaranteed payment. The partnership deducts it, and it comes entirely out of the other partners' part of the profits. In a good year, when 25% is more than $60,000, the promise would do nothing and there would be no guaranteed payment.",
+          "followups": [
+            "At what income does the guarantee stop mattering?",
+            "What does Riley report in total?",
+            "What if the partnership had a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.minimum-guaranteed-amount.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find Riley's share.** 25% × $160,000 = $40,000.\n2. **Find the shortfall.** $60,000 - $40,000 = **$20,000**. This is the guaranteed payment.\n3. **Deduct it.** $160,000 - $20,000 = $140,000 of ordinary income to divide.\n4. **Give Riley the $40,000 share.** The others report $140,000 - $40,000 = **$100,000**.\n\nCheck: Riley's $60,000 + $100,000 = $160,000. The slip is to call the full $60,000 a guaranteed payment and then also give Riley 25% of the $100,000 left, which pays Riley $85,000. The agreement promised a minimum of $60,000, not $60,000 plus a share.",
+          "followups": [
+            "What if income were $300,000?",
+            "What if income were $100,000?",
+            "Is the share figured before or after the payment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.minimum-guaranteed-amount.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two parts of Riley's $60,000 are taxed differently. The $20,000 is ordinary income from a guaranteed payment. The $40,000 is a share of whatever the partnership earned, so if part of that was capital gain or tax-exempt interest, Riley's share keeps that character. Labeling it all guaranteed payment can cost Riley a lower rate.\n\nThe other partners should see what they agreed to. They own 75% of the profits, which would be $120,000 this year, but they report $100,000. In a poor year the floor takes a larger part of what they would have had.",
+          "followups": [
+            "How does this differ from a flat guaranteed payment?",
+            "Does self-employment tax apply to Riley's amounts?",
+            "How should the agreement define partnership income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.minimum-guaranteed-amount.card-plain": 1,
+        "tcp-partnerships.minimum-guaranteed-amount.card-steps": 1,
+        "tcp-partnerships.minimum-guaranteed-amount.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.nonliquidating-gain",
+      "hash": "49c33cc461ce",
+      "answers": [
+        {
+          "id": "tcp-partnerships.nonliquidating-gain.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Taking money out of a partnership is usually taking out your own. You were taxed when it was earned, or you put it in, so it comes out free until your basis is used up. Cash beyond that is profit, and it is taxed.\n\nProperty is different because there is a way to wait. If you receive land, the old basis goes with it, and the gain is taxed when you sell. Cash cannot carry a gain into the future. A loss is never allowed at this stage, because you are still a partner and do not know yet how the investment will end.",
+          "followups": [
+            "What character does the gain have?",
+            "What basis does the partner take in property?",
+            "When can a partner deduct a loss on leaving?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.nonliquidating-gain.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai's outside basis in Polar Partners is $12,000. During the year Polar pays Kai $9,000 in cash. It also repays a loan, which lowers Kai's share of partnership debt by $5,000. Kai has no share of income or loss.\n\nThe drop in debt counts as cash, so Kai is treated as receiving $14,000. That is $2,000 more than basis, so Kai has a **$2,000 gain**, and basis falls to zero.\n\nIf Polar had instead given Kai land worth $50,000 and kept the loan, Kai would have no gain at all. The land would take a basis of no more than $12,000.",
+          "followups": [
+            "What if Kai had $3,000 of income that year?",
+            "What if Kai had received publicly traded stock?",
+            "Would Polar report any gain on the land?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.nonliquidating-gain.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A partner who looks only at the check misses the rest of the cash. In a year when $9,000 is paid out and the partner's debt share drops by $5,000, a $12,000 basis is not enough, though the bank deposit suggests that it is. The unreported gain surfaces when the partner's basis no longer adds up.\n\nThe form of a payment is also a choice. A partner with little basis can take property with no tax now, or cash with tax now. That gives them a reason to speak up before the partnership decides what to hand out.",
+          "followups": [
+            "Which K-1 box shows the debt decrease?",
+            "Is a distribution ever treated as a sale?",
+            "How does a liquidating distribution differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.nonliquidating-gain.card-plain": 1,
+        "tcp-partnerships.nonliquidating-gain.card-example": 1,
+        "tcp-partnerships.nonliquidating-gain.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.cash-above-outside-basis",
+      "hash": "02e8e14f6520",
+      "answers": [
+        {
+          "id": "tcp-partnerships.cash-above-outside-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The partner had $30,000 at stake and took out $38,000 of cash. The first $30,000 was their own money coming back. The last $8,000 was profit, and since cash cannot be put aside to tax later, it is taxed now.\n\nBy the time the land is handed over, there is no basis left to give it. So the land comes in at zero. That is not a tax, but a promise of one: whatever the land is sold for will all be gain.",
+          "followups": [
+            "What if the land had been distributed first?",
+            "What if the partner sells the land for $25,000?",
+            "Does the partnership get a basis adjustment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.cash-above-outside-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the cash first.** $38,000 - $30,000 = **$8,000** of gain. Outside basis is now $0.\n2. **Then the land.** Its basis is the lesser of the partnership's $20,000 or the partner's remaining $0: **$0**. No more gain is recognized.\n\nTo see that nothing escaped, suppose the partner sells the land for its $25,000 value. The total gain is $8,000 + $25,000 = $33,000, which equals the $63,000 received less the $30,000 basis. The slip is to add the land's value to the cash at once and report $33,000 now.",
+          "followups": [
+            "What if the cash had been $10,000?",
+            "What if the partner's share of debt also fell?",
+            "How long has the partner held the land?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.cash-above-outside-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two mistakes are waiting. Taxing the land as well reports $33,000 instead of $8,000, so the partner pays tax on $25,000 years before it is due. And writing the land down at the partnership's $20,000, or at its $25,000 value, hides that gain when it is sold later.\n\nThe second is the more likely one, because the partnership's records say $20,000 and nobody tells the partner to use zero. The partner should put the basis in writing in the year of the distribution, while the figures are at hand.",
+          "followups": [
+            "How does a Section 754 election affect the partnership here?",
+            "Is the $8,000 capital gain?",
+            "What if the partner contributed cash before year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.cash-above-outside-basis.card-plain": 1,
+        "tcp-partnerships.cash-above-outside-basis.card-steps": 1,
+        "tcp-partnerships.cash-above-outside-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.cash-and-property-distribution",
+      "hash": "505fbe8b29b1",
+      "answers": [
+        {
+          "id": "tcp-partnerships.cash-and-property-distribution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The partner has $45,000 of basis to spend. Cash takes the first $15,000, because cash is always worth its face amount. That leaves $30,000 for the land.\n\nThe partnership's own cost in the land was $50,000, but the partner cannot bring more basis out than they have. So the land gets $30,000. The missing $20,000 is not taxed today. It shows up later as extra gain, because the partner's cost in the land is lower than the partnership's was. The $70,000 value matters only on the day the land is sold.",
+          "followups": [
+            "What if outside basis had been $80,000?",
+            "What gain results if the land sells for $70,000?",
+            "What happens to the missing $20,000 inside the partnership?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.cash-and-property-distribution.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Subtract the cash.** $45,000 - $15,000 = $30,000. Basis covers the cash, so there is no gain.\n2. **Set the land's basis.** The lesser of the partnership's $50,000 or the partner's remaining $30,000: **$30,000**.\n3. **Reduce outside basis by the same amount.** $30,000 - $30,000 = **$0**.\n\nThe slip is to use the land's $70,000 value, or to give it the partnership's $50,000 and treat the $20,000 difference as gain. Gain comes only from cash. If the partner later sells the land for $70,000, the gain is $70,000 - $30,000 = $40,000, which includes that $20,000.",
+          "followups": [
+            "What if this were a liquidating distribution?",
+            "What if inventory had been distributed too?",
+            "Would a Section 754 election adjust the partnership's basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.cash-and-property-distribution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The partner now owns land with a hidden tax bill. At its $70,000 value there is $40,000 of gain in it, not the $20,000 the partnership would have had. A partner choosing between the land and $70,000 of other property should take that into account.\n\nWith outside basis at zero, the next step is risky as well. Any further cash is taxable, and any loss is suspended, until income or a contribution rebuilds basis. A partnership that hands out property without asking about each partner's basis can leave one of them in this position without meaning to.",
+          "followups": [
+            "Which properties take basis first when there are several?",
+            "How can the partner restore outside basis?",
+            "Is the partner's holding period in the land new?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.cash-and-property-distribution.card-plain": 1,
+        "tcp-partnerships.cash-and-property-distribution.card-steps": 1,
+        "tcp-partnerships.cash-and-property-distribution.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.order-of-basis-to-property",
+      "hash": "bef8f887f579",
+      "answers": [
+        {
+          "id": "tcp-partnerships.order-of-basis-to-property.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The partner's basis is like a limited amount of paint for several rooms. Cash gets its full coat first, since a dollar is always worth a dollar. Next come receivables and inventory, up to what the partnership had in them. Land, buildings, and the rest get whatever is left in the can.\n\nThe order protects the partner. An asset that comes up short on basis produces more income when it is sold. For receivables and inventory, that income is ordinary, taxed at higher rates, so they are covered before property that would usually give capital gain.",
+          "followups": [
+            "What if several other properties share what is left?",
+            "Can inventory ever get more than the partnership's basis?",
+            "What are unrealized receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.order-of-basis-to-property.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava's outside basis in Den Partners is $40,000. In a nonliquidating distribution, Ava receives $10,000 of cash, inventory (partnership's basis $18,000), and land (partnership's basis $25,000).\n\n1. **Cash:** $40,000 - $10,000 = $30,000 left.\n2. **Inventory:** its full $18,000, leaving $12,000.\n3. **Land:** the $12,000 that remains, not $25,000.\n\nAva's outside basis is now zero, and there is no gain. The $13,000 the land gave up will be extra gain when Ava sells it, most likely capital gain.",
+          "followups": [
+            "What if basis had been $20,000?",
+            "What if this had ended Ava's interest?",
+            "How is basis split between two parcels of land?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.order-of-basis-to-property.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The order decides what kind of income the partner has later. Suppose $30,000 of basis is left for inventory the partnership carried at $18,000 and land it carried at $25,000. Filling the land first would leave the inventory $13,000 short, and selling the inventory would add $13,000 of ordinary income: at 32%, say, $4,160, against $1,950 at a 15% capital gain rate.\n\nSpreading the basis evenly over everything is the natural guess, and it is wrong. The partnership's list of what it distributed may show only its own bases, so the partner needs the split worked out before selling the first item.",
+          "followups": [
+            "What character does later-sold inventory have?",
+            "How does the order work in a liquidation?",
+            "Does the partnership report this split to the partner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.order-of-basis-to-property.card-plain": 1,
+        "tcp-partnerships.order-of-basis-to-property.card-example": 1,
+        "tcp-partnerships.order-of-basis-to-property.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.section-734b-increase",
+      "hash": "6471d475bc78",
+      "answers": [
+        {
+          "id": "tcp-partnerships.section-734b-increase.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a partner takes something out on terms that do not match the partnership's books, some basis gets lost. There are two ways. The partner may be taxed on a gain because the cash was more than their basis. Or property may leave with less basis than the partnership had in it.\n\nEither way, value that has been taxed, or cost that was really spent, is no longer recorded anywhere. If the partnership has the election in effect, it adds that amount to the assets it still holds, so the remaining partners are not taxed on it again.",
+          "followups": [
+            "Which remaining assets receive the increase?",
+            "When would the adjustment be a decrease?",
+            "What happens without a Section 754 election?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.section-734b-increase.card-example.v1",
+          "preset": "card-example",
+          "text": "Den Partners has a Section 754 election in effect and makes two nonliquidating distributions.\n\n- **Ben** has a $15,000 outside basis and receives $25,000 in cash. Ben's $10,000 gain raises the basis of Den's remaining property by **$10,000**.\n- **Mira** has a $35,000 outside basis and receives land that Den carried at $50,000. Mira can take only $35,000 of basis in it, so $15,000 would disappear. Den raises the basis of its remaining property by **$15,000**.\n\nWithout the election, neither increase would be made, and Den would have $25,000 more gain when it sells what is left.",
+          "followups": [
+            "Do Ben and Mira share in the increases?",
+            "What if Mira's basis had been $60,000?",
+            "Does the increase produce more depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.section-734b-increase.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The remaining partners pay when this is missed. If a $25,000 increase is not made, the partnership reports $25,000 of extra gain, or takes less depreciation over the years, on amounts another partner has already been taxed on or will be. At 15%, that is $3,750 spread among people who had no part in the distribution.\n\nThey often do not notice, because the trigger is on the departing cash or property and not on their own K-1. The person preparing the return has to ask for the distributee's outside basis, which the partnership may not have.",
+          "followups": [
+            "How is a buyer's adjustment different?",
+            "When is a decrease mandatory?",
+            "Could the partnership elect in the year of the distribution?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.section-734b-increase.card-plain": 1,
+        "tcp-partnerships.section-734b-increase.card-example": 1,
+        "tcp-partnerships.section-734b-increase.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.nonliquidating-vs-liquidating-partner",
+      "hash": "92610fe3a7b2",
+      "answers": [
+        {
+          "id": "tcp-partnerships.nonliquidating-vs-liquidating-partner.card-plain.v1",
+          "preset": "card-plain",
+          "text": "While you stay a partner, any basis you do not use today can stay in your interest. So there is no rush: property comes out at the partnership's own cost, if you have that much, and the rest of your basis waits.\n\nWhen you leave for good, there is no interest left to hold it. Every dollar of basis has to land somewhere. It goes onto the property you received, even if that makes the property's basis higher than the partnership ever had. If there is no property that can take it, it becomes a loss.",
+          "followups": [
+            "Which properties cannot take extra basis?",
+            "How is leftover basis split among several properties?",
+            "Is the loss capital or ordinary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.nonliquidating-vs-liquidating-partner.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan's outside basis in Kodiak Partners is $60,000. Morgan receives $20,000 of cash and land that Kodiak carries at $25,000. The cash leaves $40,000 of basis.\n\n- **Morgan stays a partner.** The land takes the lesser amount, $25,000, and Morgan keeps an outside basis of $15,000.\n- **This ends Morgan's interest.** The land takes all **$40,000**, although Kodiak's basis was $25,000.\n\nNeither gives a gain or a loss. If Morgan sells the land for $40,000, the first case shows a $15,000 gain and the second shows none.",
+          "followups": [
+            "What if Morgan had received only the cash?",
+            "What if the land were inventory?",
+            "What happens to Morgan's $15,000 in the first case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.nonliquidating-vs-liquidating-partner.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using the wrong rule loses basis or invents it. A departing partner who takes property at the partnership's $25,000, out of habit from earlier distributions, throws away $15,000 of cost and pays tax on it when the property is sold. At 20%, that is $3,000.\n\nA partner who is staying and claims a loss has the opposite problem: the deduction is disallowed. So the first question about any distribution is whether it ends the partner's **entire** interest. A payment that is one of a series meant to retire the partner may count as part of a liquidation.",
+          "followups": [
+            "How are payments to a retiring partner taxed?",
+            "What triggers a loss in a liquidation?",
+            "How is the holding period of the property figured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.nonliquidating-vs-liquidating-partner.card-plain": 1,
+        "tcp-partnerships.nonliquidating-vs-liquidating-partner.card-example": 1,
+        "tcp-partnerships.nonliquidating-vs-liquidating-partner.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.liquidating-loss-condition",
+      "hash": "261902d8433c",
+      "answers": [
+        {
+          "id": "tcp-partnerships.liquidating-loss-condition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A departing partner with basis left over has lost money on the investment. The only question is when to count it. If they received anything that can carry the extra basis, such as land or a truck, the loss waits inside that property until it is sold.\n\nCash cannot carry extra basis, and receivables and inventory are not allowed to, because that would turn a capital loss on the interest into a bigger ordinary deduction later. When those are all the partner gets, the leftover has nowhere to go, and it is deducted as a capital loss.",
+          "followups": [
+            "Why is the loss capital rather than ordinary?",
+            "What if the partner receives a nearly worthless asset?",
+            "Can the partner choose what to receive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.liquidating-loss-condition.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana's outside basis is $50,000. Kodiak Partners, which uses the cash method, ends Dana's interest by paying $20,000 in cash and handing over receivables with a basis of zero.\n\nThe two carry $20,000 of basis in all, which is less than $50,000, so Dana has a **$30,000 capital loss**.\n\nNow suppose Dana also takes home an office desk that Kodiak carries at $500. A desk is other property, so it absorbs everything left: its basis becomes $30,000, and Dana has **no loss** until the desk is sold or written off.",
+          "followups": [
+            "What income does Dana have when collecting the receivables?",
+            "What if Dana sells the desk for $200?",
+            "What if the cash were $55,000 instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.liquidating-loss-condition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One small asset can decide when a large loss is deducted. A partner owed $20,000 who also accepts a used computer has pushed a $30,000 loss into the future. Leaving the computer behind, or buying it separately, would have kept the loss available this year against capital gains.\n\nClaiming the loss anyway is an error the IRS can find easily, since the partnership's records list what was distributed. A departing partner needs that list and their own basis figure before agreeing to the final package, not after.",
+          "followups": [
+            "Which assets count as unrealized receivables?",
+            "Does a loss trigger an adjustment for the partnership?",
+            "What if the partner sells the interest instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.liquidating-loss-condition.card-plain": 1,
+        "tcp-partnerships.liquidating-loss-condition.card-example": 1,
+        "tcp-partnerships.liquidating-loss-condition.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.liquidating-loss-computation",
+      "hash": "4ca37536647c",
+      "answers": [
+        {
+          "id": "tcp-partnerships.liquidating-loss-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The partner had $80,000 invested and leaves with cash of $25,000 and inventory the partnership had $35,000 in. That accounts for $60,000. The other $20,000 has nowhere to go, because inventory may not take on more basis than it had. So it is a loss, right now.\n\nLand would have been different. It can hold extra basis, so it would have swallowed the entire $55,000 left after the cash, and the partner would wait to see any loss until the land was sold.",
+          "followups": [
+            "Why isn't the inventory's $40,000 value used?",
+            "What if the partner sells the inventory for $40,000?",
+            "Is the $20,000 long-term?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.liquidating-loss-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Subtract the cash.** $80,000 - $25,000 = $55,000.\n2. **Give the inventory the partnership's basis.** It takes **$35,000** and no more: $55,000 - $35,000 = $20,000.\n3. **Recognize what is left.** Only cash and inventory were received, so the **$20,000** is a capital loss.\n\nThe slip is to measure the inventory at its $40,000 value, which gives a loss of $15,000. If the partner later sells it for $40,000, there is $5,000 of income then, ordinary if the sale comes within five years. Over time the totals agree: a $20,000 loss and $5,000 of income make $15,000.",
+          "followups": [
+            "What if a truck had been included too?",
+            "What if the cash had been $90,000?",
+            "What does the partnership's own basis do?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.liquidating-loss-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "What a partner receives on the way out decides when their loss counts. With inventory, $20,000 is deductible this year, subject to the limits on capital losses. With land, it would be nothing until the land was sold, perhaps ten years later. A partner who has capital gains this year has a reason to prefer the first.\n\nThe character is a cost. The loss is capital while the inventory's later profit is ordinary, so for an individual with no capital gains, $20,000 of loss may take years to use while the inventory's income is taxed in full.",
+          "followups": [
+            "What if the partner had received only cash?",
+            "Must the partnership reduce its own basis?",
+            "How long does the inventory stay ordinary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.liquidating-loss-computation.card-plain": 1,
+        "tcp-partnerships.liquidating-loss-computation.card-steps": 1,
+        "tcp-partnerships.liquidating-loss-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.liquidating-distribution-basis",
+      "hash": "30147694f4bf",
+      "answers": [
+        {
+          "id": "tcp-partnerships.liquidating-distribution-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The partner is leaving with $90,000 of basis, and all of it has to go somewhere. Cash takes $20,000. Inventory takes the $10,000 the partnership had in it, which is the most it is allowed.\n\nThat leaves $60,000 and one asset to put it on. The land takes it all, even though the partnership had only $40,000 in it. The extra $20,000 is the partner's own cost, moved from the old interest onto the land, so it is not lost and it is not deducted now.",
+          "followups": [
+            "What if the land is sold for $50,000?",
+            "What if there had been no land?",
+            "Can the land's basis exceed its value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.liquidating-distribution-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Subtract the cash.** $90,000 - $20,000 = $70,000.\n2. **Cover the inventory at the partnership's basis.** $70,000 - $10,000 = $60,000.\n3. **Give the rest to the land.** It is the only other property, so it takes **$60,000**.\n\nNo gain, because the cash was less than basis, and no loss, because the land absorbed what was left. The slip is to stop the land at the partnership's $40,000 and claim a $20,000 loss. The lesser-of rule is for a partner who stays. In a liquidation, other property takes everything that remains.",
+          "followups": [
+            "What if two parcels had been distributed?",
+            "What if the distribution were nonliquidating?",
+            "What is the partner's holding period in the land?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.liquidating-distribution-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The extra $20,000 is real money to the partner: at a 20% rate, $4,000 less tax when the land is sold. The partnership's schedule will list the land at $40,000, and a partner who copies that number gives the saving away.\n\nThe remaining partners are touched too. If a Section 754 election is in effect, the $20,000 step-up in the departing partner's hands means an equal decrease in the basis of what the partnership still owns. A departing partner's good result can lower the others' depreciation.",
+          "followups": [
+            "When is that decrease required without an election?",
+            "What records should the partner keep?",
+            "How would a sale of the interest compare?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.liquidating-distribution-basis.card-plain": 1,
+        "tcp-partnerships.liquidating-distribution-basis.card-steps": 1,
+        "tcp-partnerships.liquidating-distribution-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.basis-decrease-among-properties",
+      "hash": "29cfd64d279b",
+      "answers": [
+        {
+          "id": "tcp-partnerships.basis-decrease-among-properties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The partnership had $90,000 in the two parcels, but the partner has only $60,000 of basis to cover them. So $30,000 has to be cut, and the question is from which parcel.\n\nThe first cuts go where they do the least harm. Parcel A is already worth $15,000 less than its cost, so trimming it to its value is just facing facts. Parcel B is worth more than its cost, so it is spared at first. Only when A is down to its value is the rest of the cut shared, in proportion to what each still has.",
+          "followups": [
+            "What if both parcels were worth less than basis?",
+            "How would an increase be spread?",
+            "Why not split the decrease by value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.basis-decrease-among-properties.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start from the partnership's basis.** A $60,000 + B $30,000 = $90,000.\n2. **Find the decrease.** $90,000 - $60,000 = $30,000.\n3. **Take it first from property worth less than its basis.** Only A qualifies: $60,000 - $45,000 = $15,000. A is now $45,000, and $15,000 of the decrease is left.\n4. **Spread the rest by the bases as reduced.** They are $45,000 and $30,000, $75,000 in all. A: $15,000 × 45/75 = $9,000. B: $15,000 × 30/75 = $6,000.\n5. **Final bases.** A: $45,000 - $9,000 = **$36,000**. B: $30,000 - $6,000 = **$24,000**.\n\nCheck: $36,000 + $24,000 = $60,000. The slip is to use the original 60:30 in step 4, which gives $35,000 and $25,000.",
+          "followups": [
+            "What if the partner's basis were $80,000?",
+            "What gain results if both parcels are sold?",
+            "Does this method apply to nonliquidating distributions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.basis-decrease-among-properties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The total is $60,000 whatever method is used, so an error here does not show up as a missing number. It shows up when one parcel is sold before the other. Splitting the basis evenly, $30,000 each, would add $6,000 to the gain on A and take $6,000 off the gain on B.\n\nIf A is sold this year and B in twenty years, the partner has reported $6,000 of gain two decades early. The method also depends on what each parcel was worth on the day of the distribution, so an appraisal at that time is worth its cost.",
+          "followups": [
+            "What if one property is depreciable?",
+            "How is an increase allocated instead?",
+            "What if cash had been distributed as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.basis-decrease-among-properties.card-plain": 1,
+        "tcp-partnerships.basis-decrease-among-properties.card-steps": 1,
+        "tcp-partnerships.basis-decrease-among-properties.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.distributed-inventory-character",
+      "hash": "eebb0d818e88",
+      "answers": [
+        {
+          "id": "tcp-partnerships.distributed-inventory-character.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A business that sells its stock in trade has ordinary income. If handing the goods to a partner first could change that, every partnership would do it: distribute the inventory, let the partner \"invest\" in it, and report capital gain.\n\nSo the old label sticks. Receivables are simply income waiting to be collected, and they stay ordinary forever. Inventory stays ordinary for five years. After that, the partner has held it long enough that the law looks at what it is to them. If they hold it as an investment, it can be capital.",
+          "followups": [
+            "Does the rule apply to a loss as well?",
+            "Whose holding period counts toward five years?",
+            "What about land the partnership held for investment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.distributed-inventory-character.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Partners sells building lots. It distributes one to Morgan, with a basis of $30,000, and Morgan, who is not a dealer, keeps it as an investment.\n\n- **Morgan sells it 3 years later for $45,000.** The $15,000 gain is **ordinary**, because five years have not passed.\n- **Morgan sells it 6 years later for $45,000.** The $15,000 gain is **capital**, because the lot is an investment in Morgan's hands.\n\nMorgan also received an $8,000 receivable with a basis of zero. The $8,000 is ordinary income when collected, whether that is next month or in year 7.",
+          "followups": [
+            "What if Morgan were a dealer in lots?",
+            "What if Morgan traded the lot for another property?",
+            "When does the five-year period start?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.distributed-inventory-character.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Selling a few months too early can be expensive. On a $15,000 gain, the difference between a 32% ordinary rate and a 15% capital rate, say, is $2,550, and it turns on one date. The five years run from the distribution, not from when the partnership bought the goods, so that date has to be on file.\n\nA new preparer may see a lot held as an investment for four years and report a long-term capital gain without a second thought. Only the distribution papers show where it came from.",
+          "followups": [
+            "What other property tacks the partnership's holding period?",
+            "How does the rule treat contributed inventory?",
+            "Does the partnership report the asset's character?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.distributed-inventory-character.card-plain": 1,
+        "tcp-partnerships.distributed-inventory-character.card-example": 1,
+        "tcp-partnerships.distributed-inventory-character.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.interim-closing-vs-proration",
+      "hash": "1a8fe2585ae6",
+      "answers": [
+        {
+          "id": "tcp-partnerships.interim-closing-vs-proration.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two people owned the same 30% in different halves of the year, and the business did better in the second. The usual rule is to stop on the day of the sale and look at what was really earned. Alex gets 30% of the first half's profit, and Dana gets 30% of the second's.\n\nThe other way is to pretend the year's profit arrived evenly, a little each day. It is simpler, since nobody has to close the books in June, but it would move some of Dana's income to Alex. That is why the partners have to agree to it.",
+          "followups": [
+            "What would proration give each of them?",
+            "How does Alex's $18,000 affect the gain?",
+            "Which partners have to agree to proration?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.interim-closing-vs-proration.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Split the year at the sale.** Through June 30 the partnership earned $60,000, and afterward $100,000.\n2. **Alex's share.** 30% × $60,000 = **$18,000**.\n3. **Dana's share.** 30% × $100,000 = **$30,000**.\n\nCheck: $18,000 + $30,000 = $48,000, which is 30% of $160,000. The slip is to split the $48,000 in half, or by days. Proration by days would give Alex about $23,800, and it is allowed only if the partners agree. An S corporation works the other way: daily proration is its default.",
+          "followups": [
+            "What if the partnership had lost money before June 30?",
+            "What if Alex had sold only half the interest?",
+            "When does Alex report the $18,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.interim-closing-vs-proration.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The method moves about $5,800 of income between two people who now have opposite interests. Proration would have Alex paying tax on profits earned after leaving, and Dana paying less. In a business with a strong season, the gap can be far wider.\n\nIt belongs in the sale contract, along with the price. If the parties say nothing, actual results are used, and the partnership has to be able to close its books at the sale date. A seller who assumes an even split may set aside the wrong amount for tax.",
+          "followups": [
+            "How does closing the year affect the seller's basis?",
+            "Why does an S corporation's default differ?",
+            "How is a new partner's share handled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.interim-closing-vs-proration.card-plain": 1,
+        "tcp-partnerships.interim-closing-vs-proration.card-steps": 1,
+        "tcp-partnerships.interim-closing-vs-proration.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.retroactive-allocation",
+      "hash": "32ad1642a3df",
+      "answers": [
+        {
+          "id": "tcp-partnerships.retroactive-allocation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Pat was not a partner when most of the money was lost. The first $90,000 was gone before Pat arrived, and it belongs to the people who were there.\n\nPartners can agree to split profits and losses in many ways, but they cannot rewrite the past. Otherwise a business with a bad year behind it could sell the losses in December to whoever has the highest tax rate. Pat shares only in what happened from October on, which is 20% of $30,000.",
+          "followups": [
+            "Who deducts the other $18,000?",
+            "Could Pat get a larger share of later losses?",
+            "Does it matter how Pat acquired the interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.retroactive-allocation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the loss after Pat joined.** $30,000, from October 1 on.\n2. **Apply Pat's percentage.** 20% × $30,000 = **$6,000**.\n3. **Reject the agreement's figure.** The year's loss is $90,000 + $30,000 = $120,000, and 20% × $120,000 = $24,000. Of that, 20% × $90,000 = $18,000 arose before Pat was a partner, so it stays with the earlier partners.\n\nThe slip is to accept $24,000 because the partners all signed it. If the partners had agreed to prorate by day instead, Pat would get 20% of the loss for 92 of 365 days, about $6,050. That is allowed, because it still counts only Pat's days.",
+          "followups": [
+            "What if Pat had joined on January 1?",
+            "How does the $6,000 change Pat's basis?",
+            "What limits apply to Pat's $6,000 loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.retroactive-allocation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Late-year investors are sometimes offered exactly this: put in cash in the fall and take a share of the whole year's loss. Pat would deduct $24,000, and the IRS would allow $6,000. At a 32% rate, the extra $18,000 is $5,760 of tax, plus interest and probably a penalty.\n\nThe earlier partners are hurt as well. They gave up $18,000 of loss on their own returns, and by the time the mistake is found, some may no longer be able to file a claim to get it back.",
+          "followups": [
+            "How can partners compensate a late investor instead?",
+            "Does the rule apply to income as well?",
+            "What is the varying interests rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.retroactive-allocation.card-plain": 1,
+        "tcp-partnerships.retroactive-allocation.card-steps": 1,
+        "tcp-partnerships.retroactive-allocation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.price-plus-liabilities",
+      "hash": "3fc91da7254b",
+      "answers": [
+        {
+          "id": "tcp-partnerships.price-plus-liabilities.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Pat pays Dana $70,000 and also takes over Dana's place behind $15,000 of partnership debt. For Dana, being let off that debt is worth $15,000, just like more cash. So Dana really received $85,000 for something with a $50,000 basis.\n\nFor Pat, the interest cost $85,000 too: $70,000 today and $15,000 of debt to answer for. Both sides use the same figure, the way a house sold with its mortgage has one price that includes the loan.",
+          "followups": [
+            "What are hot assets?",
+            "Why is Dana's debt share already in the $50,000?",
+            "What if Dana's basis were $90,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.price-plus-liabilities.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find Dana's amount realized.** Cash plus relief from the debt share: $70,000 + $15,000 = $85,000.\n2. **Subtract outside basis.** $85,000 - $50,000 = **$35,000** of gain.\n3. **Find Pat's basis.** The same two pieces: $70,000 + $15,000 = **$85,000**.\n\nThe slip is to leave out the debt and report $20,000. Dana's $50,000 basis already includes the $15,000 share, so leaving it out of the price counts it on one side only. Any part of the $35,000 that comes from receivables, inventory, or depreciation recapture is ordinary, and the rest is capital gain.",
+          "followups": [
+            "How is the ordinary part computed?",
+            "What if Dana had a share of income before the sale?",
+            "How would a Section 754 election help Pat?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.price-plus-liabilities.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sellers look at the check. Dana gets $70,000, subtracts $50,000, and expects tax on $20,000. The return shows $35,000. At 15%, the difference is $2,250, and in a heavily mortgaged real estate partnership it can be larger than the cash received.\n\nPat loses out by making the same omission. Starting at $70,000 instead of $85,000 suspends losses too soon and overstates gain when Pat sells. The K-1 shows each partner's share of the debt, so both have the number in front of them.",
+          "followups": [
+            "Can a partner owe tax with no cash received?",
+            "Which K-1 line shows the debt share?",
+            "What happens to Dana's suspended losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.price-plus-liabilities.card-plain": 1,
+        "tcp-partnerships.price-plus-liabilities.card-steps": 1,
+        "tcp-partnerships.price-plus-liabilities.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.sale-after-part-year-income",
+      "hash": "93d48159a908",
+      "answers": [
+        {
+          "id": "tcp-partnerships.sale-after-part-year-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The partner earned $15,000 of partnership profit in the first half of the year and will pay income tax on it. That profit is part of what made the interest worth $100,000.\n\nIf the gain were measured from the old $60,000 basis, the same $15,000 would be taxed again as part of the sale. So the profit is added to basis first, bringing it to $75,000, and only what is above that is gain. The total taxed is $40,000: $15,000 as income and $25,000 as gain.",
+          "followups": [
+            "What if the partner's share had been a loss?",
+            "When does the partner report the $15,000?",
+            "What if the partnership had debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.sale-after-part-year-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Close the year for the seller.** Selling the whole interest ends the partner's year on June 30, so the $15,000 is theirs to report.\n2. **Add it to basis.** $60,000 + $15,000 = $75,000.\n3. **Compute the gain.** $100,000 - $75,000 = **$25,000**.\n\nThe slip is to use the January 1 basis: $100,000 - $60,000 = $40,000, and then report the $15,000 as well, for $55,000 in all. A cash distribution before the sale would have lowered basis in the same way that the income raised it.",
+          "followups": [
+            "What if the partner sold only half the interest?",
+            "How does the buyer's basis start?",
+            "Is part of the $25,000 ordinary income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.sale-after-part-year-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the adjustment, the seller pays tax twice on the same $15,000: $2,250 at a 15% rate, on top of the income tax already owed on it.\n\nTiming makes this easy to miss. The sale closes in June, but the final K-1 comes the next spring, so anyone who estimates the gain at closing is working without it. The seller should expect two items on the return, the income and the gain, and should not be surprised by income tax on profits that the buyer may have received in cash.",
+          "followups": [
+            "How is the seller's share of the year figured?",
+            "Which form reports the sale of a partnership interest?",
+            "Does the partnership's year close for everyone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.sale-after-part-year-income.card-plain": 1,
+        "tcp-partnerships.sale-after-part-year-income.card-steps": 1,
+        "tcp-partnerships.sale-after-part-year-income.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.section-743b-adjustment",
+      "hash": "a0d95f26d315",
+      "answers": [
+        {
+          "id": "tcp-partnerships.section-743b-adjustment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Kim paid $110,000 for a slice of assets that the partnership carries at $80,000, because they have gone up in value. Without a fix, Kim would be taxed on that $30,000 of growth when the assets are sold, although Kim got no benefit from it: the growth happened before, and Kim paid the seller for it.\n\nThe adjustment gives Kim a private extra $30,000 of basis. When the assets are sold or depreciated, Kim's share is measured from what Kim paid. The other partners' numbers do not change.",
+          "followups": [
+            "What if Kim had paid less than $80,000?",
+            "Does the extra basis give Kim more depreciation?",
+            "What happens to the adjustment if Kim sells?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.section-743b-adjustment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find Kim's outside basis.** The price paid, since there are no liabilities: $110,000.\n2. **Find Kim's share of inside basis.** 20% × $400,000 = $80,000.\n3. **Take the difference.** $110,000 - $80,000 = **$30,000** increase, for Kim only.\n4. **Assign it to the assets.** It is divided by the gain or loss Kim would have had in each, first between ordinary income property and capital gain property.\n\nThe slip is to add the $30,000 to the partnership's own $400,000 for everyone. If there were liabilities, Kim's share would be part of outside basis in step 1.",
+          "followups": [
+            "How is the $30,000 split between inventory and land?",
+            "What if there were $50,000 of liabilities?",
+            "What if no election is in effect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.section-743b-adjustment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the partnership sells everything the next month for what Kim's price implied. Without the adjustment, Kim is allocated $30,000 of gain on assets that have not risen a dollar since Kim bought in. At 15%, that is $4,500 of tax on no profit. Kim's outside basis goes up, so it evens out when Kim leaves, but that may be twenty years later.\n\nOnly the partnership can make the election, so a buyer should ask for it before paying. The seller has nothing to lose by agreeing, and the buyer has no leverage afterward.",
+          "followups": [
+            "When is the adjustment mandatory?",
+            "What does the election mean for later buyers?",
+            "How does the partnership report Kim's adjustment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.section-743b-adjustment.card-plain": 1,
+        "tcp-partnerships.section-743b-adjustment.card-steps": 1,
+        "tcp-partnerships.section-743b-adjustment.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-partnerships.partnership-termination",
+      "hash": "475ef569af7b",
+      "answers": [
+        {
+          "id": "tcp-partnerships.partnership-termination.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A partnership is a business carried on by two or more people together, and changing the people does not end it. A new partner can buy 70%, or even 95%, and the same business goes on, with the same tax year, elections, and depreciation schedules.\n\nIt ends in two cases: the business stops, or only one owner is left, since nobody can be partners with themselves. Before 2018, a sale of half or more reset everything, which is why older materials and older partners still expect it.",
+          "followups": [
+            "What happens to the partners who sold?",
+            "Does the Section 754 election carry on?",
+            "What does a single remaining owner file?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.partnership-termination.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava, Ben, and Kai each own a third of Honey Partners.\n\n- **March, Year 1:** Kai buys Ben's third. Kai now owns two-thirds and Ava one-third. Honey Partners **continues**. Ben's own year closes on the sale date, and Ben's K-1 covers January through then.\n- **March, Year 2:** Kai buys Ava's third too. The shop opens the next morning as usual, but it has one owner, so no part of the business is carried on in a partnership. Honey Partners **terminates**, and its final Form 1065 covers the year to that date.",
+          "followups": [
+            "What if Kai's spouse had bought Ava's interest?",
+            "How is Ava's gain computed?",
+            "What if Ava had died instead of selling?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-partnerships.partnership-termination.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treating a large sale as a termination starts everything over for nothing: a short-year return that was not due, depreciation restarted on old assets, and elections made again that never lapsed. Each partner's K-1 for the year would be wrong.\n\nMissing a real termination costs more. When the last partner is bought out, the partnership's final return is due earlier than anyone expects, because its year ended on that date. Late partnership returns carry a penalty for each partner and each month, whether or not any tax is owed.",
+          "followups": [
+            "When does a partner's own tax year close early?",
+            "When is the final partnership return due?",
+            "How does the remaining owner take the assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-partnerships.partnership-termination.card-plain": 1,
+        "tcp-partnerships.partnership-termination.card-example": 1,
+        "tcp-partnerships.partnership-termination.card-matters": 1
+      }
+    }
+  ]
+}

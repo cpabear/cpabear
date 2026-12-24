@@ -1,5 +1,6 @@
 ---
 uid: isc-planning-and-performing-soc-engagements
+description: "SOC 1, SOC 2, and SOC 3: the parties, trust services criteria, assertions, and planning. Free ISC chapter with practice questions."
 ---
 
 # Planning and Performing SOC Engagements

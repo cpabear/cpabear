@@ -12,7 +12,8 @@ import type { QuestionResult } from "@site/src/components/Exam/ExamShell";
 // answered and how many they got right. One visit to a page is one run, which
 // the Worker (worker/history.ts) keeps as one entry and updates as the reader
 // goes on. The first answer to each question counts, so trying again does not
-// change the result. As with chapters (src/clientModules/history.ts), nothing
+// change the result. A session's entry also keeps the question the reader was
+// on, which its link goes back to. As with chapters (src/clientModules/history.ts), nothing
 // is sent for a reader who is not signed in or while an admin browses as one,
 // and the Worker skips a reader who has paused their history.
 
@@ -53,33 +54,46 @@ function tally(
 }
 
 /**
- * Records practice on one page. `path` is the page's address, and `total` how
- * many questions it has, or null while they load. Returns the function to call
- * with each question's result.
+ * Records practice on one page. `path` is the page's address, `total` how many
+ * questions it has, or null while they load, and `place` gives the question the
+ * reader is on. Returns the function to call with each question's result.
  */
 export function usePracticeRecord(
   path: string,
   total: { mcq: number; tbs: number } | null,
+  place?: () => string | null,
 ): (result: QuestionResult) => void {
   const run = useRef<{ id: string; results: Map<string, QuestionResult> } | null>(null);
   const timer = useRef<number | undefined>(undefined);
   const flush = useRef<() => void>(() => {});
   const mcq = total?.mcq ?? 0;
   const tbs = total?.tbs ?? 0;
+  const at = useRef(place);
+  at.current = place;
 
   useEffect(() => {
     if (mcq + tbs === 0) return undefined;
+    /** The place the entry has, once there is an entry. */
+    let sent: string | null | undefined;
     run.current = { id: crypto.randomUUID(), results: run.current?.results ?? new Map() };
     flush.current = () => {
       window.clearTimeout(timer.current);
       timer.current = undefined;
       const { id, results } = run.current!;
-      void send({ path, run: id, results: tally(results.values(), { mcq, tbs }) });
+      sent = at.current?.() ?? null;
+      void send({
+        path,
+        run: id,
+        results: { ...tally(results.values(), { mcq, tbs }), ...(sent ? { at: sent } : null) },
+      });
     };
     timer.current = window.setTimeout(() => flush.current(), DWELL_MS);
-    // Answers still waiting go out as the reader leaves.
+    // Answers still waiting go out as the reader leaves, and so does a place
+    // the entry does not have yet.
     const leave = () => {
-      if (timer.current !== undefined && run.current!.results.size > 0) flush.current();
+      const waiting = timer.current !== undefined && run.current!.results.size > 0;
+      const moved = sent !== undefined && (at.current?.() ?? null) !== sent;
+      if (waiting || moved) flush.current();
       window.clearTimeout(timer.current);
       timer.current = undefined;
     };

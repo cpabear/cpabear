@@ -1,5 +1,6 @@
 ---
 uid: tcp-personal-financial-planning
+description: "Retirement plans, investment risk, education funding, insurance, and how assets are titled. Free TCP chapter with practice questions."
 ---
 
 # Personal Financial Planning

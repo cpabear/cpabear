@@ -1,5 +1,6 @@
 ---
 uid: bar-consolidated-financial-statements
+description: "Voting interests and VIEs, noncontrolling interest, ownership changes, and foreign subsidiaries. Free BAR chapter with practice questions."
 ---
 
 # Consolidated Financial Statements
@@ -331,7 +332,7 @@ When a subsidiary is not wholly owned, the outside shareholders' stake is presen
 
 | Statement | NCI presentation |
 | --- | --- |
-| **Balance sheet** | A separate line in equity, apart from the parent's equity (not a liability and not mezzanine) |
+| **Balance sheet** | A separate line in equity, apart from the parent's equity (not a liability). The exception is an SEC registrant's redeemable NCI, which its holders can make the group buy: it goes in temporary (mezzanine) equity, between liabilities and equity |
 | **Income statement** | Consolidated net income, then the amounts attributable to the NCI and to the parent, shown on the face |
 | **Statement of comprehensive income** | Comprehensive income attributable to the NCI and to the parent |
 

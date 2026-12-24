@@ -6,7 +6,9 @@ chapter: reg-gains-and-losses
 title: Sale with a mortgage assumed
 section: computing-gain-or-loss
 
-Bear Co. sells land for \$150,000 cash, and the buyer assumes its \$60,000 mortgage. Bear pays a \$10,000 commission. The land's basis is \$120,000. What is the gain?
+Land (basis \$120,000) sold for \$150,000 cash plus its \$60,000 mortgage assumed; \$10,000 commission.
+
+Gain?
 
 ???
 
@@ -18,7 +20,7 @@ Debt the buyer takes over counts as if it were cash, and selling expenses reduce
 title: Which asset is a capital asset
 section: assets-that-are-not-capital
 
-Which one of these is a capital asset: a store's inventory, a delivery van used in a business, a painting held by the artist who made it, or an individual's personal car?
+Capital asset: inventory, work van, artist's own painting, personal car?
 
 ???
 
@@ -26,11 +28,23 @@ Which one of these is a capital asset: a store's inventory, a delivery van used 
 
 Inventory, depreciable business property, and creative works held by their creator are all excluded.
 
+## section-1231-property
+title: Section 1231 property
+section: assets-that-are-not-capital
+
+Section 1231 property
+
+???
+
+**Depreciable property and real property** used in a trade or business and held **more than one year**, such as equipment or a warehouse.
+
+It is **not** a capital asset. Inventory is neither one: it is ordinary income property.
+
 ## section-1231-character
 title: Net Section 1231 gain or loss
 section: assets-that-are-not-capital
 
-Business equipment held for more than a year is Section 1231 property. How is a net Section 1231 gain for the year taxed, and how is a net loss treated?
+Net Section 1231 gain vs. net Section 1231 loss: character
 
 ???
 
@@ -41,39 +55,43 @@ Business equipment held for more than a year is Section 1231 property. How is a 
 title: Nonbusiness bad debt
 section: nonbusiness-bad-debts
 
-Three years ago, an individual made a bona fide personal loan to a friend, and this year it became wholly worthless. What is the character of the loss?
+Worthless loan to a friend: character of loss
 
 ???
 
-A **short-term capital loss**, however long the loan was outstanding, deducted in the year the debt becomes completely worthless.
+A **short-term capital loss**, however long the loan was outstanding, in the year the debt becomes **completely** worthless.
 
-A nonbusiness debt that is only partly worthless gives no deduction. A business bad debt is an ordinary loss and can be deducted even when partly worthless.
-
-## bad-debt-needs-basis
-title: Bad debt for unpaid fees
-section: nonbusiness-bad-debts
-
-A cash-method consultant bills a client \$8,000 and is never paid. How much is the consultant's bad debt deduction?
-
-???
-
-**\$0.** The lender must have **basis** in the debt. A cash-method taxpayer never included the unpaid fee in income, so there is nothing to deduct.
+A business bad debt is an ordinary loss, even when partly worthless. Either way, the lender must have basis, so fees a cash-method taxpayer was never paid do not count.
 
 ## one-year-holding-period
 title: Counting the holding period
 section: holding-period
 
-An investor buys stock on June 10 of Year 1 and sells it on June 10 of Year 2. Is the gain short-term or long-term?
+Bought June 10, Year 1; sold June 10, Year 2: short- or long-term?
 
 ???
 
 **Short-term.** The holding period begins the day after acquisition and includes the day of sale, so the stock was held for exactly one year. Long-term means **more than** one year.
 
+## taxable-digital-asset-events
+title: Taxable uses of a digital asset
+section: digital-assets
+
+Digital asset: buy, hold, swap for another, spend, move to own wallet: which are taxable?
+
+???
+
+**Swapping it and spending it**, along with selling it for cash. Each is a disposition that triggers gain or loss.
+
+Buying with dollars, holding, and moving between one's own wallets are not taxable. No like-kind treatment applies.
+
 ## spending-a-digital-asset
 title: Paying with cryptocurrency
 section: digital-assets
 
-An investor bought cryptocurrency for \$3,000, including fees, and two years later uses it to buy a laptop worth \$4,200. What does the investor report?
+Crypto bought for \$3,000 buys a \$4,200 laptop two years later.
+
+What is reported?
 
 ???
 
@@ -81,24 +99,11 @@ An investor bought cryptocurrency for \$3,000, including fees, and two years lat
 
 The amount realized is the value of the laptop.
 
-## digital-asset-reporting
-title: Reporting a digital asset sale
-section: digital-assets
-
-On which form does a broker report an investor's sale of a digital asset, and on which forms does the investor report it?
-
-???
-
-- **Broker:** Form 1099-DA.
-- **Investor:** Form 8949, with totals carried to Schedule D, whether or not a Form 1099-DA was received.
-
-Form 1040 also asks every filer whether they received or disposed of any digital asset during the year.
-
 ## bitcoin-wash-sale
 title: Selling and rebuying bitcoin
 section: digital-assets
 
-An investor sells bitcoin at a loss and buys it back two days later. Is the loss disallowed under current law?
+Bitcoin loss, rebought in two days: disallowed?
 
 ???
 
@@ -107,81 +112,36 @@ An investor sells bitcoin at a loss and buys it back two days later. Is the loss
 ## special-rate-gains
 title: Long-term gains above the 20% rate
 section: rates
+calculation: no
 
-Which long-term capital gains are taxed at a maximum of 25%, and which at a maximum of 28%?
+Long-term gains taxed at a maximum of 25% vs. 28%
 
 ???
 
 - **25%:** unrecaptured §1250 gain, the part of a gain on depreciable real estate that reflects straight-line depreciation.
 - **28%:** gains on collectibles (art, antiques, coins, stamps, collectible NFTs) and the taxable part of gain on qualified small business stock.
 
-## qsbs-exclusion
-title: Qualified small business stock exclusion
-section: rates
-
-For qualified small business stock acquired after July 4, 2025, what share of an individual's gain is excluded after 3, 4, and 5 years?
-
-???
-
-**50% after 3 years, 75% after 4, and 100% after 5.** The exclusion is capped per issuing corporation, and the taxable part of a partial exclusion is taxed at up to 28%.
-
-Older stock, acquired after September 27, 2010 and before July 5, 2025, must be held more than 5 years to qualify.
-
-## short-term-loss-netting-order
-title: Order for a net short-term loss
-section: netting-gains-and-losses
-
-After netting within each group, an individual has a net short-term capital loss. In what order does it offset the long-term groups?
-
-???
-
-The most heavily taxed gains first:
-
-1. The **28%** group
-2. The **25%** group
-3. The **0/15/20%** group
-
-The \$3,000 deduction against ordinary income comes only after all netting is finished.
-
 ## netting-computation
 title: Netting computation
 section: netting-gains-and-losses
 
-An individual has a \$30,000 short-term loss, an \$18,000 long-term gain on antiques, and a \$20,000 long-term gain on stock. What gain is left, and at what rate is it taxed?
+\$30,000 short-term loss, \$18,000 long-term gain on antiques, \$20,000 on stock.
+
+Gain left, and its rate?
 
 ???
 
-**An \$8,000 net long-term gain at 0%, 15%, or 20%.** The loss first absorbs the whole \$18,000 collectibles gain, which would be taxed at up to 28%. The other \$12,000 reduces the stock gain.
+**An \$8,000 net long-term gain at 0%, 15%, or 20%.** A net short-term loss offsets the most heavily taxed gains first:
 
-## capital-loss-limit
-title: Individual capital loss limit
-section: the-3000-loss-limit-and-carryforwards
-
-A single individual has a \$4,000 short-term capital gain and a \$15,000 long-term capital loss. How much is deducted against ordinary income, and what carries forward?
-
-???
-
-**\$3,000 is deducted, and an \$8,000 long-term loss carries forward.** The net loss is \$11,000.
-
-The limit is \$1,500 for married filing separately. The carryforward never expires and keeps its character.
-
-## both-groups-loss-carryforward
-title: Carryforward when both groups have losses
-section: which-losses-carry-forward
-
-An individual has a net short-term capital loss of \$1,000 and a net long-term capital loss of \$10,000. After the \$3,000 deduction, what carries forward?
-
-???
-
-**An \$8,000 long-term loss and no short-term loss.** The deduction uses the short-term loss first (\$1,000), then \$2,000 of the long-term loss.
-
-Next year, a long-term carryforward is netted in the 28% group first.
+1. **28% group** (collectibles): \$18,000 absorbed
+2. **25% group** (unrecaptured §1250 gain): none here
+3. **0/15/20% group:** the other \$12,000
 
 ## worthless-securities
 title: Worthless stock
 section: worthless-securities-and-section-1244-stock
 
-An investor buys stock on November 1 of Year 1, and it becomes wholly worthless in April of Year 2. Is the capital loss short-term or long-term?
+Stock bought November 1, Year 1, worthless April, Year 2: loss type?
 
 ???
 
@@ -193,7 +153,9 @@ A security that has only fallen in value gives no deduction until it is sold or 
 title: Loss on Section 1244 stock
 section: worthless-securities-and-section-1244-stock
 
-A married couple filing jointly loses their \$130,000 investment in Section 1244 stock bought directly from the corporation. What is the character of the loss?
+Joint filers lose \$130,000 on Section 1244 stock bought from the corporation.
+
+Character of the loss?
 
 ???
 
@@ -204,8 +166,9 @@ Only the original owner qualifies. Stock bought from another shareholder or rece
 ## home-sale-exclusion-tests
 title: Home sale exclusion for a joint return
 section: sale-of-a-principal-residence-121
+calculation: no
 
-What must spouses filing jointly meet to exclude up to \$500,000 of gain on their principal residence?
+\$500,000 home sale exclusion on a joint return: tests to meet
 
 ???
 
@@ -220,7 +183,9 @@ The two years need not be consecutive, and the exclusion is available only once 
 title: Home sold early for a new job
 section: sale-of-a-principal-residence-121
 
-A single homeowner sells after owning and using the home for 12 months, because of a change in place of employment. The gain is \$90,000. How much is excluded?
+Single, sells for a new job after 12 months of owning and using the home. Gain \$90,000.
+
+Excluded?
 
 ???
 
@@ -232,7 +197,7 @@ Health and unforeseen circumstances also qualify for a partial exclusion.
 title: Depreciation on a home that is sold
 section: depreciation-and-nonqualified-use
 
-A homeowner who meets the exclusion tests once claimed depreciation on a home office inside the house. How is the gain on the sale affected?
+Home office depreciation: effect on home sale gain
 
 ???
 
@@ -240,23 +205,11 @@ Gain equal to the **depreciation claimed cannot be excluded**. It is taxed as un
 
 The rest of the gain is not split between the office and the home, so it can still be excluded.
 
-## nonqualified-use
-title: Vacation home turned main home
-section: depreciation-and-nonqualified-use
-
-A single taxpayer uses a house as a vacation home for 3 years, then as a principal residence for 7 years until selling it at a \$200,000 gain. All 10 years are after 2008, and no depreciation was claimed. How much gain is taxed?
-
-???
-
-**\$60,000.** Gain is allocated by time to nonqualified use before the move-in: \$200,000 × 3 ÷ 10. The other \$140,000 is excluded.
-
-Renting out a former home within the 5 years before the sale does not count as nonqualified use.
-
 ## wash-sale-window
 title: Wash sale window
 section: wash-sales
 
-What purchase turns a loss on stock into a wash sale, and is the loss gone for good?
+Wash sale: triggering purchase
 
 ???
 
@@ -268,19 +221,21 @@ The loss is disallowed but generally not gone: it is added to the basis of the r
 title: Family members under the loss rule
 section: related-party-losses-267
 
-An individual sells stock at a loss to a brother, a cousin, a mother-in-law, and a grandchild. Which sales produce a disallowed related party loss?
+Loss on a sale to a brother, cousin, mother-in-law, grandchild: which are disallowed?
 
 ???
 
-**The sales to the brother and the grandchild.** Related family members are a spouse, brothers and sisters, ancestors, and lineal descendants.
+**The sales to the brother and the grandchild.** Related parties are a spouse, siblings, ancestors, and lineal descendants, plus a **corporation more than 50% owned** by the seller.
 
-In-laws, aunts, uncles, nieces, nephews, and cousins are not on the list.
+In-laws, aunts, uncles, nieces, nephews, and cousins are not.
 
 ## related-party-later-sale
 title: Resale after a related party loss
 section: related-party-losses-267
 
-A father sells land with a \$70,000 basis to his daughter for \$50,000. She later sells it to an unrelated buyer for \$62,000. What gain does she recognize?
+Father sells land (basis \$70,000) to daughter for \$50,000. She sells to an outsider for \$62,000.
+
+Her gain?
 
 ???
 
@@ -292,7 +247,9 @@ Had she sold at a loss, the disallowed loss could not have increased it.
 title: Selling personal-use property
 section: personal-use-property
 
-An individual sells a personal car for \$6,000 less than its cost and an old necklace for \$2,000 more than its cost. What is reported?
+Personal car sold at a \$6,000 loss, old necklace at a \$2,000 gain.
+
+What is reported?
 
 ???
 

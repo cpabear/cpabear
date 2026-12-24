@@ -1,5 +1,6 @@
 ---
 uid: reg-reviewing-forms-1120-s-and-1065
+description: "Review exercises for Forms 1120-S and 1065: clear diagnostics and fix classifications. Free REG chapter with practice questions."
 ---
 
 # Review Exercise: Forms 1120-S and 1065

@@ -1,0 +1,381 @@
+{
+  "chapter": "reg-limited-partnership",
+  "cards": [
+    {
+      "question": "reg-limited-partnership.liability-by-partner-type",
+      "hash": "2f99b46413df",
+      "answers": [
+        {
+          "id": "reg-limited-partnership.liability-by-partner-type.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A limited partnership is a trade between two kinds of people. One kind runs the business, makes the decisions, and stands behind its debts with everything they own. The other kind puts in money, stays out of the way, and can lose that money but no more.\n\nIt is a bargain that makes sense to both. Investors would not hand money to a stranger if a bad decision could cost them their homes. The person in charge gets their capital, and in return carries the risk of the decisions.",
+          "followups": [
+            "Why would anyone agree to be the general partner?",
+            "Does a limited partner pay tax on undistributed income?",
+            "What kinds of ventures use limited partnerships?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.liability-by-partner-type.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Apartments LP has one general partner, Ava, and one limited partner, Ben, who invested $50,000. The business fails. After everything is sold, it still owes its suppliers $400,000.\n\nThe suppliers can go after **Ava** for the full $400,000, including savings that have nothing to do with the business. **Ben** loses the $50,000 already invested, and the suppliers cannot ask Ben for more.\n\nBen also had no hand in the decisions that led here. That was Ava's job, which is why the unlimited risk was Ava's too.",
+          "followups": [
+            "What if Ben had personally guaranteed a loan?",
+            "What if there were two general partners?",
+            "How does this risk affect each partner's basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.liability-by-partner-type.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who signs on as a general partner because the business is called a *limited* partnership can lose a house over a debt they never discussed. The word describes only some of the partners.\n\nThe split also drives the tax results. Because general partners carry the recourse debt, it adds to *their* basis. Because limited partners stand back, their losses are usually passive and their share of income usually escapes self-employment tax. Get a partner's status wrong and each of those comes out wrong on the return.",
+          "followups": [
+            "How are losses treated for each kind of partner?",
+            "Which partner pays self-employment tax?",
+            "What return does a limited partnership file?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-partnership.liability-by-partner-type.card-plain": 1,
+        "reg-limited-partnership.liability-by-partner-type.card-example": 1,
+        "reg-limited-partnership.liability-by-partner-type.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-partnership.recourse-vs-nonrecourse-sharing",
+      "hash": "c94e0c35c580",
+      "answers": [
+        {
+          "id": "reg-limited-partnership.recourse-vs-nonrecourse-sharing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask who would suffer if the business could not pay.\n\nWith **recourse** debt, the lender can chase a person. In a limited partnership that is the general partner, so the debt counts as the general partner's.\n\nWith **nonrecourse** debt, the lender can take only the property. No partner would pay, so the loan has no natural owner. It will be repaid out of the business's profits, though, and those belong to everyone. So the law splits this debt the way profits are split, and limited partners get a share.",
+          "followups": [
+            "Why does a share of debt add to basis?",
+            "What if a limited partner guarantees a recourse loan?",
+            "Is a share of nonrecourse debt also at risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.recourse-vs-nonrecourse-sharing.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Lodge LP has a general partner, Morgan, with 10% of profits, and two limited partners, Riley and Sam, with 45% each. It owes $100,000 on a recourse loan and $300,000 on a nonrecourse mortgage.\n\n| Partner | Recourse | Nonrecourse | Total added to basis |\n|---|---:|---:|---:|\n| Morgan | $100,000 | $30,000 | $130,000 |\n| Riley | $0 | $135,000 | $135,000 |\n| Sam | $0 | $135,000 | $135,000 |\n\nMorgan has the smallest profit share but carries the whole recourse loan alone.",
+          "followups": [
+            "How much of the mortgage would be at risk?",
+            "What happens to these amounts when a loan is repaid?",
+            "What if Morgan had no money to pay the lender?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.recourse-vs-nonrecourse-sharing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A share of debt is room to deduct losses. Give a limited partner $50,000 of recourse debt they are not liable for, and the K-1 invites them to deduct $50,000 of losses they are not entitled to. The IRS takes that back with interest. The general partner, meanwhile, was shorted by the same amount and may have held back losses for no reason.\n\nReal estate shows it best. These deals run mostly on mortgages, so whether a loan is recourse or nonrecourse can decide who gets hundreds of thousands of dollars of basis.",
+          "followups": [
+            "What does a drop in the debt share do?",
+            "Which other limits apply after basis?",
+            "How do I tell which kind a loan is?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-partnership.recourse-vs-nonrecourse-sharing.card-plain": 1,
+        "reg-limited-partnership.recourse-vs-nonrecourse-sharing.card-example": 1,
+        "reg-limited-partnership.recourse-vs-nonrecourse-sharing.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-partnership.limited-partner-basis",
+      "hash": "a36d8d5007b3",
+      "answers": [
+        {
+          "id": "reg-limited-partnership.limited-partner-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A partner's basis is the money they put in plus their part of what the partnership owes. The question is which debts have a part that belongs to this partner.\n\nThe $100,000 loan does not. If it goes bad, the bank turns to the general partner, so the general partner gets all the credit for it. The $200,000 loan is different: nobody is personally on the hook, so everyone shares it by profit share. This partner's 20% of it is $40,000, added to the $30,000 they paid in.",
+          "followups": [
+            "What would the general partner's basis include?",
+            "How much of this basis is at risk?",
+            "What happens as the $200,000 is paid down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.limited-partner-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cash contributed:** $30,000.\n2. **Share of recourse debt:** $0. A limited partner does not bear the risk of loss on it.\n3. **Share of nonrecourse debt,** by profit share: 20% × $200,000 = $40,000.\n4. **Outside basis:** $30,000 + $0 + $40,000 = **$70,000**.\n\nThe usual slip is to take 20% of all the debt: 20% × $300,000 = $60,000, for a basis of $90,000. The opposite slip is to treat a limited partner like a shareholder and stop at $30,000. A limited partner gets basis from some of the debt, just not from the debt that others must repay.",
+          "followups": [
+            "What if the partner had guaranteed the recourse loan?",
+            "What if the partner contributed land instead of cash?",
+            "How large a loss could pass the basis test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.limited-partner-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With $70,000 of basis, this partner can receive up to $70,000 of cash without tax and can take losses up to that amount past the first limit. Miss the nonrecourse share and the figure is $30,000, so a $50,000 refinancing distribution looks like $20,000 of gain that is not really there.\n\nBasis is only the first gate, however. If the $200,000 is an ordinary nonrecourse loan, only the $30,000 is at risk, and losses above that wait. An investor promised \"deductions of more than twice your money\" should ask about the second test.",
+          "followups": [
+            "When does nonrecourse debt count as at risk?",
+            "What limit comes after at risk?",
+            "Could a drop in debt cause a taxable gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-partnership.limited-partner-basis.card-plain": 1,
+        "reg-limited-partnership.limited-partner-basis.card-steps": 1,
+        "reg-limited-partnership.limited-partner-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-partnership.amount-at-risk",
+      "hash": "e93b0debe29d",
+      "answers": [
+        {
+          "id": "reg-limited-partnership.amount-at-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Basis asks how much tax investment you have. At risk asks a blunter question: if everything goes wrong, how much of *your own* money is gone?\n\nYour cash is gone. Property you put in is gone. A loan you promised to repay yourself still has to be paid. All of that counts. But a loan where the lender can take only the partnership's equipment costs you nothing more, so it does not count.\n\nThe law then says that you may deduct only losses you could actually suffer. Mortgages from banks on real estate get a special pass.",
+          "followups": [
+            "What is that special pass for real estate loans?",
+            "What happens to losses over the amount at risk?",
+            "Which comes first, basis or at risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.amount-at-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley is a limited partner in Koala Printing LP. Riley contributed $25,000 of cash and has a $40,000 share of a nonrecourse loan on its presses.\n\n- **Basis:** $25,000 + $40,000 = $65,000\n- **At risk:** $25,000, because the lender can take the presses but cannot collect from Riley\n\nRiley's share of this year's loss is $45,000. It passes the basis test, but only **$25,000** passes the at-risk test. The other $20,000 is suspended until Riley's amount at risk grows. The $25,000 must still get past the passive loss rules.",
+          "followups": [
+            "How could Riley increase the amount at risk?",
+            "What if the loan were a bank mortgage on a building?",
+            "Would the $25,000 be a passive loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.amount-at-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This limit was a response to tax shelters. Investors would put in a little cash, let the partnership borrow a lot with no one liable, and deduct several dollars of loss for each dollar they could really lose. Everyone else's taxes paid for it.\n\nFor an honest investor today, the surprise is in the K-1. It may show a basis large enough to cover a loss, and a preparer who stops there deducts too much. In a 24% bracket, $20,000 of loss taken too early means $4,800 to pay back, plus interest.",
+          "followups": [
+            "Do suspended at-risk losses ever expire?",
+            "Why is real estate treated more kindly?",
+            "How does the K-1 show each kind of debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-partnership.amount-at-risk.card-plain": 1,
+        "reg-limited-partnership.amount-at-risk.card-example": 1,
+        "reg-limited-partnership.amount-at-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-partnership.qualified-nonrecourse-financing",
+      "hash": "c91dbb77b7f6",
+      "answers": [
+        {
+          "id": "reg-limited-partnership.qualified-nonrecourse-financing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally a loan you cannot be chased for does not count as your risk. Real estate gets an exception, but only for loans that look honest: made by someone in the business of lending, for real property, with that property as security, and with no right to turn the loan into ownership.\n\nA professional lender will not lend more than a building is worth, so the numbers can be trusted. A seller might. By \"lending\" the buyer an inflated price that nobody ever has to pay, a seller can create deductions out of paper, so seller loans are left out.",
+          "followups": [
+            "Would a loan from a city agency qualify?",
+            "Why does the right to convert into equity matter?",
+            "What if a bank loan buys equipment instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.qualified-nonrecourse-financing.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Offices LP buys a building for $1,000,000: $100,000 of cash, a $700,000 nonrecourse bank mortgage on the building, and a $200,000 nonrecourse note to the seller. Sam, a limited partner, put in $10,000 and has 10% of profits.\n\n- **Basis:** $10,000 + 10% × $900,000 = **$100,000**. Both loans count.\n- **At risk:** $10,000 + 10% × $700,000 = **$80,000**. The seller's note does not.\n\nIf Sam's losses reached $95,000, basis would cover all of it, but $15,000 would be suspended at the at-risk step.",
+          "followups": [
+            "What if the property were equipment, not a building?",
+            "How do Sam's amounts change as the mortgage is repaid?",
+            "Would Sam's losses still be passive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.qualified-nonrecourse-financing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For most real estate investors, this exception is what lets their share of the mortgage support deductions. A limited partner with $50,000 invested and a $180,000 share of a bank mortgage has $230,000 at risk. If the same money had been borrowed from the seller, the figure would be $50,000.\n\nSo the source of the loan can matter as much as its size, and investors often learn that only after closing. A preparer has to look at the loan papers: \"nonrecourse\" on a K-1 does not say whether the lender was the bank or the seller.",
+          "followups": [
+            "How does the K-1 label this financing?",
+            "Does personal liability for a loan make it at risk?",
+            "Which test do these losses face next?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-partnership.qualified-nonrecourse-financing.card-plain": 1,
+        "reg-limited-partnership.qualified-nonrecourse-financing.card-example": 1,
+        "reg-limited-partnership.qualified-nonrecourse-financing.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-partnership.limited-partner-material-participation",
+      "hash": "5e64b78784c4",
+      "answers": [
+        {
+          "id": "reg-limited-partnership.limited-partner-material-participation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Losses from a business you work in are treated better than losses from one you just own. There are seven ways to show that you really work in a business, but the law assumes that a limited partner is an investor, and leaves only three of them open.\n\nThey are the ones that are hard to fake: a lot of hours this year, a long history of real work there, or years in a profession such as law or accounting. Lighter tests, such as doing more than anyone else does, are closed to limited partners.",
+          "followups": [
+            "What can a passive loss offset?",
+            "What happens to the losses if the interest is sold?",
+            "Do the same tests apply to a general partner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.limited-partner-material-participation.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana is a limited partner in Kodiak Brewing LP, and Ben in Panda Cafe LP. Each has a $15,000 share of a loss, with enough basis and amount at risk.\n\n- **Dana** worked 550 hours in the brewery this year. That is more than 500, so Dana materially participated, and the loss is not passive. It can offset Dana's salary from another job.\n- **Ben** worked 300 hours in the cafe, more than anyone else, but had never worked there before. That could be enough for a general partner. None of the three tests open to a limited partner fits, so Ben's $15,000 is **passive** and waits for passive income.",
+          "followups": [
+            "What records would Dana need to prove the hours?",
+            "Would Ben qualify as a general partner?",
+            "What counts as passive income for Ben?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.limited-partner-material-participation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides whether a loss is worth anything now. A $40,000 loss in a 24% bracket saves $9,600 this year if the partner materially participated. If not, and the partner has no passive income, it saves nothing until later.\n\nA limited partner who helps out on weekends may feel involved, deduct the loss, and lose it on examination, with interest due. The record of hours decides it. Someone close to 500 hours who kept no log can do the work and still not be able to show it.",
+          "followups": [
+            "When are suspended passive losses finally deductible?",
+            "Is interest from the partnership passive income?",
+            "Does material participation affect self-employment tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-partnership.limited-partner-material-participation.card-plain": 1,
+        "reg-limited-partnership.limited-partner-material-participation.card-example": 1,
+        "reg-limited-partnership.limited-partner-material-participation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-partnership.rental-allowance-limited-partner",
+      "hash": "075fe866280d",
+      "answers": [
+        {
+          "id": "reg-limited-partnership.rental-allowance-limited-partner.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Rental losses are normally locked up until there is passive income to use them. The $25,000 allowance is a key for the small landlord: the person who picks the tenants, sets the rent, and gets the call about the broken heater.\n\nA limited partner is, by the law's definition, not that person. It does not matter if they do help choose tenants, or if their income is low. The key goes with the *kind of interest* they hold, not with what they do. The loss stays locked until there is passive income or the interest is sold.",
+          "followups": [
+            "What counts as active participation?",
+            "How does the allowance shrink as income rises?",
+            "What share must a general partner own?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.rental-allowance-limited-partner.card-example.v1",
+          "preset": "card-example",
+          "text": "Maple Court LP owns a small apartment building. Alex is a general partner with 30%, and Jordan is a limited partner with 20%. Both help approve tenants and set rents, both have modified AGI of $70,000, and neither has passive income.\n\n- **Alex's** $12,000 share of the rental loss is fully deductible against wages. Alex owns at least 10%, actively participates, and has income under $100,000.\n- **Jordan's** $8,000 share is **not deductible this year**. Jordan does the same work, but holds a limited partnership interest.\n\nJordan's $8,000 carries forward.",
+          "followups": [
+            "What if Alex's modified AGI were $130,000?",
+            "What if Jordan had $5,000 of passive income?",
+            "What if Jordan owned the building directly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.rental-allowance-limited-partner.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two people can put the same money into the same building and get different tax results because of one word in the agreement. With a $20,000 loss in a 22% bracket, a qualifying owner saves $4,400 this year. A limited partner saves nothing until there is passive income or a sale.\n\nInvestors are sometimes sold rental partnerships with talk of deductions against their salary. For a limited partner, that promise is false at any income level. A preparer who applies the allowance out of habit, because the K-1 says \"rental,\" has given the client a refund to return.",
+          "followups": [
+            "What can the suspended loss offset later?",
+            "When would the suspended loss be released?",
+            "Is rental income passive for a limited partner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-partnership.rental-allowance-limited-partner.card-plain": 1,
+        "reg-limited-partnership.rental-allowance-limited-partner.card-example": 1,
+        "reg-limited-partnership.rental-allowance-limited-partner.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-partnership.limited-partner-se-income",
+      "hash": "923839d81651",
+      "answers": [
+        {
+          "id": "reg-limited-partnership.limited-partner-se-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Self-employment tax is a tax on work. A limited partner's $50,000 share of profit comes from having invested, the way a dividend does, so it is generally left out.\n\nThe $20,000 is different. The partnership paid it because this partner *did something*: kept the books, say, or managed a project. That is pay for work, no matter what kind of partner did it, so it counts.\n\nGeneral partners get no such split. They run the business, so the law treats their whole share as the product of their work.",
+          "followups": [
+            "What if a limited partner really runs the business?",
+            "Are both amounts still subject to income tax?",
+            "What about interest or rent on the K-1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.limited-partner-se-income.card-example.v1",
+          "preset": "card-example",
+          "text": "Three partners in Polar Freight LP each have a $30,000 share of its ordinary business income:\n\n| Partner | Guaranteed payment for services | Self-employment income |\n|---|---:|---:|\n| Alex, general | $0 | $30,000 |\n| Kai, limited, an investor only | $0 | $0 |\n| Mira, limited, does the bookkeeping | $12,000 | $12,000 |\n\nMira's $30,000 share stays out, because Mira is still an investor as far as the profit goes. Only the pay for bookkeeping counts. All three pay income tax on everything.",
+          "followups": [
+            "What if Mira managed the whole company?",
+            "What if Alex also had a guaranteed payment?",
+            "How would a loss change Alex's figure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-limited-partnership.limited-partner-se-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On $50,000, self-employment tax is about $7,065. A preparer who treats every partner alike charges a true investor that amount for nothing.\n\nBut the savings invite abuse. If someone who runs the business every day calls themselves a limited partner to avoid the tax, courts have looked past the title to what the person does, and the partner's whole share can become self-employment income. The bill then covers several years at once, with interest. The exception is for people who really are investors, so the facts have to match the name.",
+          "followups": [
+            "What facts suggest a partner is not just an investor?",
+            "Does an LLC member get the same treatment?",
+            "How is the 92.35% step applied to $20,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-limited-partnership.limited-partner-se-income.card-plain": 1,
+        "reg-limited-partnership.limited-partner-se-income.card-example": 1,
+        "reg-limited-partnership.limited-partner-se-income.card-matters": 1
+      }
+    }
+  ]
+}

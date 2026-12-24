@@ -1,0 +1,1321 @@
+{
+  "chapter": "far-fair-value-measurement",
+  "cards": [
+    {
+      "question": "far-fair-value-measurement.fair-value-definition",
+      "hash": "db94977c5616",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.fair-value-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you sold this today, in an ordinary sale to a well-informed stranger, what would you get for it? That is fair value.\n\nIt is not what you paid, and not what a shop would charge you for another one. It is also not what a pawnbroker would offer when your rent is due tonight, because that price says more about your trouble than about the thing you are selling.\n\nFor a debt, turn the question around: what would you have to pay someone else to take it over and make the payments?",
+          "followups": [
+            "What makes a transaction orderly?",
+            "Who counts as a market participant?",
+            "Why isn't the purchase price always fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.fair-value-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. owns a used delivery van, and three prices are on the table:\n\n- $24,000, what a dealer would charge for a similar van\n- $20,000, what another company would pay Cub after the van has had a normal time on the market\n- $15,000, what Cub would get if it had to sell by tomorrow\n\nFair value is **$20,000**. The first is a price to buy, not to sell. The third comes from a forced sale, which is not orderly. Only the second is what Cub would receive in an ordinary sale.",
+          "followups": [
+            "Would delivery costs reduce the $20,000?",
+            "What if Cub plans to keep the van for years?",
+            "Which valuation approach does this use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.fair-value-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each of the other prices would mislead in its own way. Value assets at what it costs to buy them, and a company reports amounts it could never collect. A lender would count on collateral that would bring less.\n\nValue them at forced-sale prices, and a healthy company looks close to failure every time the market has a bad week, though nobody is making it sell anything. An ordinary selling price keeps assets and equity tied to what holders could really get, whether times are good or bad.",
+          "followups": [
+            "Where in the financial statements is fair value used?",
+            "How does this apply to a liability?",
+            "What if no market price exists?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.fair-value-definition.card-plain": 1,
+        "far-fair-value-measurement.fair-value-definition.card-example": 1,
+        "far-fair-value-measurement.fair-value-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.market-participant-assumptions",
+      "hash": "f0fc67cf04b9",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.market-participant-assumptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The price of a house does not depend on whether you mean to repaint it, rent it out, or leave it empty. It depends on what buyers would pay, given what **they** could do with it.\n\nFair value works the same way. The owner's plans and preferences belong to the owner and disappear when the asset is sold. If every company used its own, the same machine would have as many values as it had owners, and none of them would be a market price.",
+          "followups": [
+            "Do market participants have to be named companies?",
+            "What does \"able and willing to transact\" mean?",
+            "Does this rule apply to liabilities too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.market-participant-assumptions.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. buys a competitor, and one of the things it acquires is the competitor's brand. Kodiak plans never to use it: it wants customers to switch to its own label.\n\nOther companies in the industry would gladly sell under that brand, and they would pay $600,000 for it. Its fair value is **$600,000**, not zero. Kodiak's plan to shelve the brand is a decision about Kodiak's business. It does not change what the brand would bring from a buyer who wanted to use it.",
+          "followups": [
+            "What if no other company wanted the brand?",
+            "How would the $600,000 itself be estimated?",
+            "What is highest and best use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.market-participant-assumptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If a company's own intentions counted, managers could choose their asset values by choosing what to announce. A bold plan would raise a number, and a plan to abandon the asset would erase it.\n\nThe harm shows most clearly after an acquisition. An acquirer that gave no value to a brand it plans to drop would understate its intangible assets and report the difference as goodwill. Investors would then see a company that had paid for vague future benefits, when part of the money had bought something others would pay for.",
+          "followups": [
+            "What if the entity's own data is all there is?",
+            "How does this affect Level 3 inputs?",
+            "Whose view of risk goes into the price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.market-participant-assumptions.card-plain": 1,
+        "far-fair-value-measurement.market-participant-assumptions.card-example": 1,
+        "far-fair-value-measurement.market-participant-assumptions.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.transaction-price-differs",
+      "hash": "60f768d9fb82",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.transaction-price-differs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Usually, what you just paid is good evidence of what a thing is worth. The four situations are the times when something bent the price.\n\nA relative gave you a favor. The seller had to have cash by Friday. The price also paid for something else, or for a broker's fee. Or you bought in one market and would sell in another, as a dealer does. In each case, the amount you paid answers a different question from \"what would this bring in an ordinary sale?\", so you have to ask that question separately.",
+          "followups": [
+            "Can a related party price ever be used?",
+            "Where does the difference go?",
+            "What is a unit of account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.transaction-price-differs.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. must measure a bond investment at fair value when it buys it. The seller is about to run out of cash and takes $70,000 for bonds that would bring $85,000 in an orderly sale.\n\nFair value is **$85,000**, because the seller was under duress. Polar recognizes the $15,000 difference in earnings, unless the standard that calls for fair value says otherwise.\n\nIf Polar had paid an ordinary dealer $85,500, with a $500 commission included, fair value would still be $85,000. That price covered more than the bonds.",
+          "followups": [
+            "What counts as duress?",
+            "What if Polar had bought from its own parent?",
+            "Are transaction costs ever part of fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.transaction-price-differs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company could buy shares from its owner's family for double what they are worth. If the price paid counted as fair value, the overpayment would sit on the balance sheet as an asset, and no reader would learn that money had gone out the door. Measuring the shares at what an ordinary buyer would pay brings the difference to light on the first day.\n\nA desperate seller causes the opposite error. Record the bargain price as fair value, and assets are understated, with a gain left waiting to appear in some later year.",
+          "followups": [
+            "What if the price paid equals fair value?",
+            "What is an entry price?",
+            "What makes a sale forced rather than orderly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.transaction-price-differs.card-plain": 1,
+        "far-fair-value-measurement.transaction-price-differs.card-example": 1,
+        "far-fair-value-measurement.transaction-price-differs.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.liability-fair-value",
+      "hash": "0551796da908",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.liability-fair-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine paying someone to take this debt off your hands and make every payment as promised. What would they charge? Nobody quotes that price, but investors quote the other side of it every day: what they would pay to **receive** exactly those payments. The same cash flows are the company's debt and the investor's asset, so one price serves for both.\n\nThe call price answers a different question: what it would cost to end the debt early. The company has not done that, so 103 does not count.",
+          "followups": [
+            "Why might these bonds trade below face value?",
+            "What if the bonds did not trade actively?",
+            "Does the company's own credit risk affect the price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.liability-fair-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Choose the price.** Fair value is a transfer price, and the investors' quoted price for the identical bonds measures it: 96. Leave out the 103 call price, which is the cost of settling early.\n2. **Convert it to dollars.** Bond prices are a percentage of face value: $1,000,000 × 96% = **$960,000**.\n3. **Find the level.** It is a quoted price for the identical item in an active market, used without adjustment, so it is Level 1.\n\nThe slip is to use what the company would have to pay the bondholders: $1,030,000 to call the bonds, or $1,000,000 at maturity. Both are settlement amounts.",
+          "followups": [
+            "What if the bonds traded at 104?",
+            "What if only similar bonds had a quoted price?",
+            "Where would a change in this fair value go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.liability-fair-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Measuring the bonds at the call price would show a debt $70,000 larger than the market puts on it, and a loss for a step the company has not decided to take. Using the face amount would miss by $40,000 and hide the fact that interest rates, or investors' view of the company, had changed since the bonds were sold.\n\nAn investor who compares two borrowers wants to know what the market makes of each one's promises. Only the traded price says that.",
+          "followups": [
+            "What is nonperformance risk?",
+            "What if the bonds traded in an inactive market?",
+            "When would a company measure its bonds at fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.liability-fair-value.card-plain": 1,
+        "far-fair-value-measurement.liability-fair-value.card-steps": 1,
+        "far-fair-value-measurement.liability-fair-value.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.principal-market",
+      "hash": "26af2c7c4887",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.principal-market.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Where does this kind of thing normally change hands? Use the price there. A market where most of the trading happens gives the best evidence of what buyers as a whole think, and one eager buyer in a small market does not overturn that.\n\nOnly when no market stands out do you ask the seller's question instead: where would I end up with the most money after paying to get the goods there and to sell them? That market then stands in for the principal one.",
+          "followups": [
+            "How do I tell which market is principal?",
+            "Which costs count in choosing the best market?",
+            "How does this work for a liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.principal-market.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. holds 5,000 units of lumber. About 90% of all trading takes place on one large exchange, at $200 a unit. A small regional exchange pays $210.\n\nThe large exchange is the principal market, so Grizzly starts from **$200**, even though it could sell for more elsewhere.\n\nNow suppose that the two exchanges had about the same volume and activity, so neither was the principal market. Grizzly would compare what it would keep from each after transaction and transport costs, and use the price in the better one.",
+          "followups": [
+            "Would transport costs reduce the $200?",
+            "What if Grizzly always sells on the small exchange?",
+            "Is the better market always the higher price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.principal-market.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a rule about which market to use, a company could search for the best quote it could find on December 31 and value everything at it. For 5,000 units, a price $10 higher in a thin market adds $50,000 to assets and to income, and that market might not have enough buyers to take even a tenth of them.\n\nA lender would be counting on money the company could not raise. Tying the measurement to the busiest market leaves little to shop for.",
+          "followups": [
+            "When is the most advantageous market used?",
+            "Why aren't commissions deducted from fair value?",
+            "Which hierarchy level is a quoted market price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.principal-market.card-plain": 1,
+        "far-fair-value-measurement.principal-market.card-example": 1,
+        "far-fair-value-measurement.principal-market.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.principal-market-computation",
+      "hash": "4351188b19c2",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.principal-market-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The asset is worth what it fetches where most of its trading happens, and that is $50. But the asset is not there yet. Something that has to be hauled to its buyers is worth less than the same thing on their doorstep, so the $2 of transport comes off.\n\nThe $3 commission says nothing about the asset. It is the price of a broker's help, and another seller might pay less or nothing. So it stays out, even though it does reduce what this owner would take home.",
+          "followups": [
+            "What if there were no principal market?",
+            "Why is location part of the asset?",
+            "When would the $58 matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.principal-market-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Choose the market.** There is a principal market, so use its $50 and set aside the $58, whatever it might net.\n2. **Deduct transport.** $50 - $2 = **$48**.\n3. **Leave the commission alone.** It is a transaction cost, so the answer stays at $48.\n\nTwo slips are common. Deducting both costs gives $45, which is what the owner would pocket, not what the asset is worth. Starting from $58 rewards a better price in a smaller market, which matters only when no principal market exists.",
+          "followups": [
+            "What if transport to the principal market were free?",
+            "When do both costs enter the calculation?",
+            "What would change if neither market were principal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.principal-market-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Deduct the commission too, and every unit is carried $3 too low. On 10,000 units, assets are understated by $30,000, and the owner shows a loss just for holding goods whose price has not moved.\n\nChase the $58, and the error runs the other way: the value comes from a market where few trades take place, and an investor would see a gain that the company could not repeat on its whole holding. The $48 stays close to what most buyers and sellers agree on.",
+          "followups": [
+            "What makes a market the principal one?",
+            "Would $45 ever be a useful figure?",
+            "Does the size of the holding affect fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.principal-market-computation.card-plain": 1,
+        "far-fair-value-measurement.principal-market-computation.card-steps": 1,
+        "far-fair-value-measurement.principal-market-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.transaction-vs-transport-costs",
+      "hash": "23211f82b6f7",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.transaction-vs-transport-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Wheat in a barn 500 miles from the market is not the same as wheat at the market. Where it sits is part of what it is, so the cost of moving it comes off its value.\n\nA broker's commission tells you nothing about the wheat. It depends on how you choose to sell. So it stays out of the value.\n\nDeciding **where** to sell is another matter. There you care about what ends up in your pocket, and both costs reduce that, so both count.",
+          "followups": [
+            "Are legal fees on a sale a transaction cost?",
+            "What if the asset has no location, like shares?",
+            "When do I need to choose a market at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.transaction-vs-transport-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries owns a machine. In the city where such machines are sold, buyers pay $90,000. Trucking it there would cost $4,000, and a broker would charge $6,000.\n\nFair value is $90,000 - $4,000 = **$86,000**.\n\nPanda would keep only $80,000 from an actual sale, because the broker must be paid as well. That $6,000 is a cost of selling, not a feature of the machine, so it does not reduce fair value.",
+          "followups": [
+            "What if Panda could sell without a broker?",
+            "What if another city paid $95,000?",
+            "What if the buyers lived next door?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.transaction-vs-transport-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If commissions came off, two investors holding the same share would report different fair values because their brokers charge different fees. And a company would show a loss the moment it bought an investment at a perfectly fair price.\n\nForgetting transport does the opposite harm. A mining company with ore far from any buyer would value it as if it were already at the port. Its assets would be overstated by the cost of a long haul, and a lender would find that out only when the ore had to be moved.",
+          "followups": [
+            "How do both costs affect the choice of market?",
+            "Can transaction costs make price differ from fair value?",
+            "Does the principal market rule ignore these costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.transaction-vs-transport-costs.card-plain": 1,
+        "far-fair-value-measurement.transaction-vs-transport-costs.card-example": 1,
+        "far-fair-value-measurement.transaction-vs-transport-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.most-advantageous-computation",
+      "hash": "8d9037efe0d1",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.most-advantageous-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions, asked one after the other. First, where would a sensible seller go? To the market that leaves the most money in hand after every cost. Market A's higher price is eaten up by its $6 commission, so that is Market B.\n\nSecond, what is the asset worth there? Its price of $77, less only the $1 it takes to get the asset to that market. The commission helped to choose the market, and its job is done.",
+          "followups": [
+            "What if Market A were the principal market?",
+            "Why count the commission in one step only?",
+            "What is the $75 used for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.most-advantageous-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find net proceeds, using both costs.** Market A: $80 - $6 - $2 = $72. Market B: $77 - $1 - $1 = $75.\n2. **Choose the market.** $75 is more than $72, so Market B is the most advantageous.\n3. **Measure fair value, using transport only.** $77 - $1 = **$76**.\n\nThe slip is to report $75, the figure from step 1. It answers \"where?\", not \"how much?\", and still has the commission in it. The other slip is to pick Market A for its $80 price, which would give $80 - $2 = $78.",
+          "followups": [
+            "What if A's transaction costs were only $1?",
+            "What if this were a liability instead?",
+            "Would a principal market change the steps?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.most-advantageous-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Pick the market with the higher price tag, and the asset is carried at $78, or $2 a unit too high. On 10,000 units, that is $20,000 of value based on a market that a sensible seller would avoid, and it goes straight into the balance sheet that a lender relies on.\n\nStop at $75, and the value is $1 too low, because the broker's fee has been treated as a flaw in the goods. Two owners with different brokers would then report different values for identical goods.",
+          "followups": [
+            "What makes a cost a transport cost?",
+            "How is a principal market identified?",
+            "When is there no principal market?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.most-advantageous-computation.card-plain": 1,
+        "far-fair-value-measurement.most-advantageous-computation.card-steps": 1,
+        "far-fair-value-measurement.most-advantageous-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.highest-and-best-use",
+      "hash": "04f258ba0503",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.highest-and-best-use.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What could a buyer do with this property? Cross off anything that cannot be built there, anything the law forbids, and anything that would not earn back its cost. Of the uses left, the most valuable one sets the price, because a buyer with that use in mind would outbid all the others.\n\nThe idea fits only things that can be used in more than one way, such as land, buildings, and machines. A share of stock or a debt has no \"use\" to choose. It is worth its cash flows, whoever holds it.",
+          "followups": [
+            "Is the current use assumed to be the best?",
+            "Can assets be valued in combination?",
+            "What if zoning forbids the better use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.highest-and-best-use.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. owns an old warehouse worth $900,000 as a warehouse. People suggest other uses:\n\n- **A 30-story tower:** the ground cannot support one. Not physically possible.\n- **A casino:** the city forbids them. Not legally permissible.\n- **An aquarium:** allowed and possible, but it would never earn back its cost. Not financially feasible.\n- **Apartments:** it passes all three tests, and buyers would pay $1,300,000 for the building, after allowing for the cost of converting it.\n\nFair value is **$1,300,000**, even if Polar goes on using it as a warehouse.",
+          "followups": [
+            "What if no other use passed the tests?",
+            "What if Polar plans never to convert it?",
+            "Which valuation approach would give the $1,300,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.highest-and-best-use.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer of a company often pays for land that the seller was using badly. Value that land only for its current use, and it goes on the buyer's books too low, with the difference reported as goodwill. An investor would not see that a good part of the price bought real estate.\n\nThe three tests prevent the opposite abuse. Without them, a company could value a cornfield as if a skyscraper stood on it, and a bank might lend against a building that nobody could ever put up.",
+          "followups": [
+            "Whose view decides what is feasible?",
+            "Does this apply to a patent or a brand?",
+            "Why are financial assets left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.highest-and-best-use.card-plain": 1,
+        "far-fair-value-measurement.highest-and-best-use.card-example": 1,
+        "far-fair-value-measurement.highest-and-best-use.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.current-use-vs-best-use",
+      "hash": "a5130e2c6e8f",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.current-use-vs-best-use.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Put a \"for sale\" sign on the land and see who comes. Storage companies would bid up to $800,000, developers would go to $1,100,000, and the developer would get it. That is the market price, whether or not Grizzly ever puts up the sign.\n\nKeeping the yard is Grizzly's choice, and it may be a good one. But it does not make the land worth less. It only means that Grizzly is passing up a higher price in order to go on storing things there.",
+          "followups": [
+            "What if zoning did not allow apartments?",
+            "What are the three tests for best use?",
+            "Would the developers' building costs matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.current-use-vs-best-use.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. uses a downtown lot for customer parking. As parking, it would sell for $500,000. Zoning allows offices, and builders would pay $750,000 for the lot, after allowing for the cost of preparing it.\n\nFair value is **$750,000**, whatever Kodiak means to do with it.\n\nChange one fact: zoning forbids offices, and nothing suggests that the city will change its mind. Offices are no longer legally permissible, so parking is the best use left, and fair value is **$500,000**.",
+          "followups": [
+            "What if an office would cost too much to build?",
+            "How do I know a use is financially feasible?",
+            "When is current use presumed to be best?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.current-use-vs-best-use.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose another company bought Grizzly. It would record the land at fair value. At $800,000 the land would be $300,000 too low and goodwill $300,000 too high, so the buyer's shareholders would not learn that they now own valuable building land.\n\nAn impairment write-down has the same weak spot. Write land down to what it is worth as a storage yard, and the company reports a loss that no buyer would recognize, while a lender undervalues the best collateral it has.",
+          "followups": [
+            "Do an owner's plans ever affect fair value?",
+            "When is land measured at fair value?",
+            "Does highest and best use apply to equipment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.current-use-vs-best-use.card-plain": 1,
+        "far-fair-value-measurement.current-use-vs-best-use.card-example": 1,
+        "far-fair-value-measurement.current-use-vs-best-use.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.blockage-factor",
+      "hash": "eec707a0d056",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.blockage-factor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone who owns 100 of these shares could sell them today at $30. The holder of 200,000 has exactly the same shares, only more of them. If selling all of them at once would push the price down, that is a problem of owning so many, not a flaw in any share.\n\nSo fair value is measured one share at a time and then multiplied. The number says what the shares are worth. It does not promise what a hurried sale of the whole block would bring.",
+          "followups": [
+            "What is the unit of account for these shares?",
+            "Would a lock-up agreement lower the value?",
+            "Which level of the hierarchy is this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.blockage-factor.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Identify the unit.** For a stock quoted in an active market, it is the single share, not the block.\n2. **Take the quoted price.** $30, without adjustment.\n3. **Multiply by the number held.** 200,000 × $30 = **$6,000,000**.\n4. **Ignore the 5%.** It would take off $6,000,000 × 5% = $300,000, and that discount is the blockage factor GAAP does not allow.\n\nThe slip is to report $5,700,000 because it is what a quick sale might really bring. That may be good planning, but it is not fair value.",
+          "followups": [
+            "What if the shares traded in an inactive market?",
+            "Would selling commissions reduce the $6,000,000?",
+            "Why is size a trait of the holder?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.blockage-factor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If holders could take a discount for size, each would pick its own percentage. Two funds with the same stock would report different prices per share on the same day, and a price that anyone can look up would be replaced by a guess. Here the guess would cut assets by $300,000, and a manager could raise or lower income just by changing it.\n\nThe rule does leave something for a careful reader to notice: a company that has to sell a huge holding quickly may not collect the full amount shown.",
+          "followups": [
+            "Is a blockage factor allowed at Level 3?",
+            "Who sets the unit of account?",
+            "Do buyers care how many shares I hold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.blockage-factor.card-plain": 1,
+        "far-fair-value-measurement.blockage-factor.card-steps": 1,
+        "far-fair-value-measurement.blockage-factor.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.sale-restrictions",
+      "hash": "155e5a02c589",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.sale-restrictions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask one question: if I sold this today, would the buyer be stuck with the same limit?\n\nIf yes, the limit is part of the security, like a car that may legally be driven only on weekends. Buyers would pay less, so it lowers fair value.\n\nIf no, it is only a promise that the holder made to somebody. The promise does not travel with the shares. A buyer would get ordinary shares and pay the ordinary price, so fair value stays where it is.",
+          "followups": [
+            "Will this rule change for investment companies?",
+            "What is a lock-up agreement?",
+            "How is this like a blockage factor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.sale-restrictions.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. holds two lots of shares in the same listed company, whose ordinary shares close at $20.\n\n- **Lot 1** was issued under terms that let any holder resell only to certain qualified investors. Whoever buys these shares is bound too, so buyers pay only $18. Fair value is **$18** a share.\n- **Lot 2** is ordinary shares, but Bear promised the underwriter not to sell for 180 days. A buyer would not be bound by that promise. Fair value is **$20** a share, with no discount.",
+          "followups": [
+            "What happens to Lot 2's value when the lock-up ends?",
+            "What if Bear had made no promise?",
+            "Would the size of either lot matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.sale-restrictions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Discount locked-up shares, and the holder reports assets and income that are too low. Then on the day the lock-up ends, a gain appears, though nothing about the shares or the company behind them has changed. An investor would read news into the end of a private promise.\n\nIgnore a restriction that is part of the security, and the holder carries shares at a price no buyer would pay. Someone lending against them would discover the gap only when trying to sell the collateral.",
+          "followups": [
+            "What is a unit of account?",
+            "Does the lock-up change the hierarchy level?",
+            "What other holder traits are ignored?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.sale-restrictions.card-plain": 1,
+        "far-fair-value-measurement.sale-restrictions.card-example": 1,
+        "far-fair-value-measurement.sale-restrictions.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.three-approaches",
+      "hash": "b3e8e6700f09",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.three-approaches.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are three ways to put a price on a used taxi. Look up what similar taxis have sold for. Or work out what it would cost to replace what this one can still do, allowing for its wear. Or add up the fares it should bring in and ask what that future money is worth today.\n\nThose are the market, cost, and income approaches. They look at other people's deals, at the replacement, and at the future. None is best for everything: use whichever has the most solid evidence behind it.",
+          "followups": [
+            "Must an entity use all three approaches?",
+            "Are results from several techniques averaged?",
+            "Which approach suits a patent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.three-approaches.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. values a printing press that it rents to customers.\n\n- **Market:** similar used presses sell for about $100,000.\n- **Cost:** a new equivalent costs $160,000. Less $65,000 for wear and obsolescence, that is $95,000.\n- **Income:** the rentals expected over its remaining life, discounted, come to $98,000.\n\nCub does not simply average the three. It considers how reasonable the range is and picks the point in it that best represents fair value. With good evidence of recent sales, that would be close to **$100,000**.",
+          "followups": [
+            "What if no similar press had been sold?",
+            "What kinds of obsolescence are there?",
+            "What hierarchy level would comparable sales give?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.three-approaches.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many assets have no price to look up. A patent is never traded twice, and a machine built for one factory may have no resale market. With only one approach allowed, those assets would get a weak number or none at all.\n\nThe danger is using the wrong one. A company could spend $1,000,000 developing a patent that will earn almost nothing. What it cost to create would flatter the balance sheet, while a present value of the income it will bring shows investors that the money is gone.",
+          "followups": [
+            "Which inputs should an entity prefer?",
+            "Can the entity change approaches later?",
+            "Does the approach decide the hierarchy level?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.three-approaches.card-plain": 1,
+        "far-fair-value-measurement.three-approaches.card-example": 1,
+        "far-fair-value-measurement.three-approaches.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.approaches-examples",
+      "hash": "83ffe4130d2b",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.approaches-examples.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask where the number comes from.\n\nIf it comes from **somebody else's deal**, it is the market approach. A price-to-earnings multiple belongs here, because it takes what buyers pay for similar companies and applies it to yours.\n\nIf it comes from **the asset's own future**, it is the income approach. Option pricing models fit here because they turn possible future payoffs into one amount today.\n\nIf it comes from **what a replacement would take**, it is the cost approach.",
+          "followups": [
+            "What is matrix pricing?",
+            "What is the excess earnings method used for?",
+            "Which approach suits a specialized machine?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.approaches-examples.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has three things to value:\n\n- **A private company** that earns $400,000 a year. Similar public companies sell for 10 times earnings, so 10 × $400,000 = $4,000,000. **Market approach.**\n- **A customer contract** expected to bring in $30,000 a year for three years. Panda discounts those amounts to today. **Income approach.**\n- **A custom conveyor.** A new equivalent costs $90,000, and one third of its useful life is gone, so $90,000 - $30,000 = $60,000. **Cost approach.**\n\nThe first uses earnings, but the price comes from what others paid, which makes it a market technique.",
+          "followups": [
+            "What if Panda discounted the private company's earnings instead?",
+            "Is an option pricing model a market technique?",
+            "What level would the contract's value be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.approaches-examples.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies describe their techniques in the notes, and each approach can fail in its own way. A multiple misleads when the \"comparable\" companies are not alike. A discounted forecast misleads when it is too hopeful. Replacement cost misleads when nobody would bother to replace the asset.\n\nA lender who reads \"market approach\" will think that real prices stand behind the number. If it was a discounted forecast, the lender is really relying on management's optimism and does not know it.",
+          "followups": [
+            "Which fair value measurements need these disclosures?",
+            "Can one measurement use two techniques?",
+            "How do approaches relate to Levels 1, 2, and 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.approaches-examples.card-plain": 1,
+        "far-fair-value-measurement.approaches-examples.card-example": 1,
+        "far-fair-value-measurement.approaches-examples.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.cost-approach-computation",
+      "hash": "edb897254380",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.cost-approach-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Why would anyone buy this used machine instead of a new one? Only for the right discount. A new one costs $200,000 and gives a full working life. This one has 40% of a working life left, so a buyer would pay about 40% of the price of new.\n\nWhat the owner paid years ago does not enter into it. The buyer is comparing two ways to get the same work done today, so today's price is the one that matters.",
+          "followups": [
+            "What is functional obsolescence?",
+            "When is the cost approach the best choice?",
+            "What if a new machine worked twice as fast?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.cost-approach-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with today's replacement cost.** $200,000 for a new equivalent.\n2. **Measure the wear.** 40% of the useful life remains, so 60% is used up: $200,000 × 60% = $120,000 of physical deterioration.\n3. **Subtract it.** $200,000 - $120,000 = **$80,000**, the same as $200,000 × 40%.\n4. **Check for other obsolescence.** There is none here. If the machine were outdated or its market had shrunk, you would subtract for that too.\n\nThe slip is to multiply by the 60% that is gone, which gives $120,000, or to start from the machine's original cost.",
+          "followups": [
+            "What if economic obsolescence were $15,000?",
+            "Is this measurement Level 2 or Level 3?",
+            "How would the market approach value this machine?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.cost-approach-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Book value can be far from what a machine is worth. The owner may have depreciated it almost to zero while it still has years of work in it. A company that acquired the business and copied that book value would understate its equipment, record too little depreciation afterward, and look more profitable than it is.\n\nReplacement cost without the 60% of wear would do the reverse: the balance sheet would show a worn machine at the price of a new one, and a lender would take it for much better collateral.",
+          "followups": [
+            "What is current replacement cost?",
+            "Which assets have no market price to use?",
+            "What are the three kinds of obsolescence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.cost-approach-computation.card-plain": 1,
+        "far-fair-value-measurement.cost-approach-computation.card-steps": 1,
+        "far-fair-value-measurement.cost-approach-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.discounted-cash-flow-value",
+      "hash": "8f683fc0d416",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.discounted-cash-flow-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The patent is worth the money it will bring in. That is $250,000 over five years, but money that arrives later is worth less than money today. At 8%, the five payments are worth just under $200,000 now, and a buyer who wants an 8% return would pay no more than that.\n\nThe arithmetic is exact, but the $50,000 is not. The owner forecast it, and no outsider can look it up. A measurement that rests on the owner's own forecast sits at the lowest level, 3.",
+          "followups": [
+            "What if the cash flows were set by a contract?",
+            "How would a higher discount rate change the value?",
+            "Is the income approach always Level 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.discounted-cash-flow-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Read the pattern.** Equal amounts at each year-end make an ordinary annuity of five periods. The factor at 8% is 3.99271.\n2. **Discount.** $50,000 × 3.99271 = **$199,636**.\n3. **Find the level.** The cash flows are the owner's own forecast. They are unobservable, and they drive the whole value, so the measurement is Level 3.\n\nTwo slips: reporting the undiscounted 5 × $50,000 = $250,000, and calling it Level 2 because the 8% came from market rates. The lowest level input that is significant decides, and here that is the forecast.",
+          "followups": [
+            "What if the cash came at the start of each year?",
+            "How would uncertain cash flows be handled?",
+            "What must be disclosed about the forecast?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.discounted-cash-flow-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the forecast is 10% too hopeful, the patent is carried about $20,000 too high, and nothing in the number itself gives that away. The Level 3 label is the warning. It tells an investor that this value came from the company's own model, and it brings extra disclosure about the assumptions inside.\n\nLabel it Level 2, and readers will think that market evidence supports it. When the cash fails to arrive, the write-down will seem to come from nowhere.",
+          "followups": [
+            "Which disclosures apply only to Level 3?",
+            "Whose assumptions should the forecast reflect?",
+            "What other techniques belong to the income approach?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.discounted-cash-flow-value.card-plain": 1,
+        "far-fair-value-measurement.discounted-cash-flow-value.card-steps": 1,
+        "far-fair-value-measurement.discounted-cash-flow-value.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.expected-cash-flow",
+      "hash": "9fb0b697fdcc",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.expected-cash-flow.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine 100 contracts just like this one. About 30 would pay $10,000, 50 would pay $30,000, and 20 would pay $50,000. Together they would bring $2,800,000, an average of $28,000 each.\n\nNo single contract pays $28,000. But someone pricing the deal before the outcome is known has to give each possibility its due weight, and the average does that. The most likely amount looks at one outcome and forgets the other two, which together are just as likely.",
+          "followups": [
+            "How is risk reflected after this step?",
+            "What is the discount rate adjustment technique?",
+            "What if there were ten possible outcomes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.expected-cash-flow.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Weight each outcome.** $10,000 × 30% = $3,000. $30,000 × 50% = $15,000. $50,000 × 20% = $10,000.\n2. **Add them.** $3,000 + $15,000 + $10,000 = **$28,000**.\n3. **Check the odds.** 30% + 50% + 20% = 100%, so no outcome is missing.\n4. **Then discount, taking account of risk once.** Either use a rate that includes a risk premium, or subtract a risk adjustment from the $28,000 and use the risk-free rate.\n\nThe slips are to discount the most likely $30,000, or to do both parts of step 4 and count the risk twice.",
+          "followups": [
+            "What is fair value if the rate is 5%?",
+            "What if all three outcomes were equally likely?",
+            "What hierarchy level would this measurement be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.expected-cash-flow.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Here the most likely amount is $2,000 too high, because the poor outcome is likelier than the good one. The gap can be much worse. Take a claim with an 80% chance of paying nothing and a 20% chance of paying $1,000,000: its most likely amount is zero, while its expected cash flow is $200,000. A company using the most likely amount would leave a valuable asset off its balance sheet.\n\nCounting risk twice does its own damage. The asset comes out too low, and income seems to appear from nowhere when the cash arrives.",
+          "followups": [
+            "What happens if risk is left out entirely?",
+            "When is a single set of cash flows enough?",
+            "Is this part of the income approach?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.expected-cash-flow.card-plain": 1,
+        "far-fair-value-measurement.expected-cash-flow.card-steps": 1,
+        "far-fair-value-measurement.expected-cash-flow.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.change-in-technique",
+      "hash": "ef9dcf70ecc8",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.change-in-technique.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A valuation technique is a tool for finding a price. When a tool that works as well or better becomes available, a company may pick it up. What it may not do is switch because the new tool gives a number it likes more.\n\nLast year's value was a fair estimate made with what was known last year. It was not a mistake, so nobody goes back and changes it. The new technique applies from now on, the same way a company treats any other improved estimate.",
+          "followups": [
+            "What events can justify a new technique?",
+            "What must be disclosed about the change?",
+            "Is a change in weights also a change in estimate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.change-in-technique.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has valued an investment with a cash flow model, because nothing similar was traded. In Year 4, an active market develops for very similar shares, and Kodiak switches to prices from that market. The old model gives $600,000, and the new technique gives $620,000.\n\n- The $20,000 increase is part of the change in fair value for **Year 4**.\n- The Year 1 to Year 3 statements stay as they were.\n- The notes describe the change and the reason for it.\n\nNew market evidence is a good reason. Liking the extra $20,000 would not be.",
+          "followups": [
+            "Would the hierarchy level change too?",
+            "What if the new value had been lower?",
+            "Could Kodiak use both techniques together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.change-in-technique.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the condition, a company could change its method every December to whichever gave the best number, and its gains would measure its creativity. Requiring the new value to be at least as representative puts the burden on the company to explain itself.\n\nRestating the past would mislead in another way, by suggesting that earlier statements had been wrong. And if the switch went unmentioned, an investor would take a gain that came from a new method for a gain that came from the investment. That is why the notes describe it.",
+          "followups": [
+            "Must techniques be applied consistently each period?",
+            "Are the usual change-in-estimate disclosures required?",
+            "How is a value picked from several techniques?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.change-in-technique.card-plain": 1,
+        "far-fair-value-measurement.change-in-technique.card-example": 1,
+        "far-fair-value-measurement.change-in-technique.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.hierarchy-levels",
+      "hash": "0d73065e10d5",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.hierarchy-levels.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The levels answer one question: how much of this number could an outsider check?\n\n**Level 1**, all of it. The price is on a screen for anyone to see. **Level 2**, most of it. The exact price is not available, but it was worked out from facts that others can look up. **Level 3**, not much. An important part of it is the company's own estimate.\n\nThe level grades the evidence, not the asset. A wonderful private company can be Level 3, and a failing one with traded shares is Level 1.",
+          "followups": [
+            "What if inputs come from two levels?",
+            "Does Level 3 mean the value is wrong?",
+            "Which level needs the most disclosure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.hierarchy-levels.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. holds three investments:\n\n- **Shares of a listed company** that closed at $42 on the exchange. The price is for the identical share in an active market: **Level 1**.\n- **A corporate bond** that rarely trades. Bear values it from Treasury rates plus the credit spread seen on similar bonds. Everything can be looked up, but it is not a price for this bond: **Level 2**.\n- **A stake in a private bakery chain**, valued from Bear's own forecast of its profits: **Level 3**.",
+          "followups": [
+            "What would move the bond to Level 1?",
+            "What would move the bond to Level 3?",
+            "What would Bear disclose about the bakery stake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.hierarchy-levels.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two companies can each report $1,000,000 of investments at fair value. One could sell everything tomorrow at the prices shown. The other worked out every number with its own model. On the balance sheet they look the same, and only the hierarchy tells a lender which is which.\n\nIt matters most when markets fall. Model-based values are the first that people doubt, because the company that benefits from a high number is the one that chose the assumptions. Knowing how much sits in Level 3 shows how much there is to doubt.",
+          "followups": [
+            "Can an asset move between levels?",
+            "Are NAV investments assigned a level?",
+            "Does the valuation approach decide the level?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.hierarchy-levels.card-plain": 1,
+        "far-fair-value-measurement.hierarchy-levels.card-example": 1,
+        "far-fair-value-measurement.hierarchy-levels.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.level-2-inputs",
+      "hash": "dd641b26e2b9",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.level-2-inputs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Say your neighbor's house just sold. That tells you a lot about yours, and it is a public fact, but it is not the price of your house.\n\nEach of these inputs falls short of Level 1 in its own way. A price for a **similar** item belongs to something else. A price from an **inactive** market is for the right item but may be weeks old. A **yield curve** is not a price at all, only something to build one from. Still, anyone can look all three up, and that keeps them out of Level 3.",
+          "followups": [
+            "How is an interest rate swap valued?",
+            "What if a similar item's price needs big adjustments?",
+            "Is a credit spread also a Level 2 input?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.level-2-inputs.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. owns a bond issued by Koala Co. Its level depends on what evidence there is:\n\n- The same bond last sold three weeks ago, in a market with few trades: **Level 2**.\n- A similar bond from another company trades actively, and Polar uses its price: **Level 2**.\n- The same bond trades all day in an active market, and Polar uses its price unadjusted: **Level 1**.\n\nIf Polar took the similar bond's price and adjusted it with its own guess about Koala's future, and that guess were significant, the measurement would drop to **Level 3**.",
+          "followups": [
+            "Can the bond's level change from year to year?",
+            "How would a yield curve be used here?",
+            "Does Polar have to describe its technique?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.level-2-inputs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Report such a value as Level 1, and readers will assume that the holder could sell tomorrow at that price. For a bond that changes hands once a month, that is not so, and a company short of cash could find out the hard way. The label also skips the note that Level 2 requires, describing how the value was worked out.\n\nReport it as Level 3, and the reverse is lost: readers would think that the company had made up assumptions, when real market evidence stands behind the number.",
+          "followups": [
+            "What does Level 1 require that Level 2 lacks?",
+            "What is matrix pricing?",
+            "Which disclosures apply to Level 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.level-2-inputs.card-plain": 1,
+        "far-fair-value-measurement.level-2-inputs.card-example": 1,
+        "far-fair-value-measurement.level-2-inputs.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.level-classification-drill",
+      "hash": "202dd3388a05",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.level-classification-drill.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions sort them all. Is there a quoted price for exactly this item in a busy market? For the NYSE stock, yes, so it is Level 1. If not, was the value built from facts that outsiders can look up? For the bond and the building, yes, so they are Level 2.\n\nA building practically never reaches Level 1, because no two are identical. What the property down the street sold for is a public fact, but it is the price of a different property. Only when the company's own forecast carries the value do you reach Level 3.",
+          "followups": [
+            "What if the building were valued from forecast rents?",
+            "What if the bond itself traded actively?",
+            "How are commodity futures classified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.level-classification-drill.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. classifies four other measurements:\n\n- **Commodity futures** traded on an exchange, at the quoted price: **Level 1**\n- **An interest rate swap** valued from a published yield curve: **Level 2**\n- **A reporting unit** valued from internal forecasts for a goodwill impairment test: **Level 3**\n- **A building** valued by discounting Grizzly's own forecast of future rents: **Level 3**\n\nThe building is the one to notice. Valued from comparable sales, it would be Level 2. The asset did not change, only the evidence did.",
+          "followups": [
+            "What if comparable sales needed major adjustments?",
+            "Could a swap ever be Level 3?",
+            "What must Grizzly disclose about the reporting unit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.level-classification-drill.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Classify by the type of asset, and you will mislead someone. \"Buildings are Level 2\" is true only while comparable sales carry the value. Once management's own rent forecast does, a bank that lends against the building needs to know that it is relying on that forecast.\n\nThe label brings disclosures with it too. A measurement wrongly placed in Level 2 leaves out the numbers behind the unobservable inputs, and those are what the bank would most want to question.",
+          "followups": [
+            "Which inputs count as observable?",
+            "What must be shown for Level 3 measurements?",
+            "How are mixed inputs handled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.level-classification-drill.card-plain": 1,
+        "far-fair-value-measurement.level-classification-drill.card-example": 1,
+        "far-fair-value-measurement.level-classification-drill.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.lowest-significant-input",
+      "hash": "ee743e1450c4",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.lowest-significant-input.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Take nine facts that anyone can check and one big guess, and put them in the same calculation. The answer is still a guess. A chain is only as strong as its weakest link, and the hierarchy grades the chain by that link.\n\nThe word \"significant\" keeps this sensible. A tiny guess that hardly moves the answer does not drag the whole measurement down. The question is whether the value would change much if the unobservable input changed.",
+          "followups": [
+            "What if the Level 3 input is not significant?",
+            "Can part of a measurement be Level 2?",
+            "What if a Level 1 price is adjusted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.lowest-significant-input.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. values a loan it made to a private company. It uses published interest rates, which are Level 2, and its own estimate of how likely the borrower is to default, which is Level 3.\n\nWhen Kodiak tries other reasonable default estimates, the value moves between $340,000 and $400,000. The estimate is clearly significant, so the **whole measurement is Level 3**.\n\nHad the value moved by only a few hundred dollars, the estimate would not have been significant, and the measurement would have been Level 2.",
+          "followups": [
+            "What would Kodiak disclose about the default estimate?",
+            "What if the borrower's debt began trading actively?",
+            "Would a third input change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.lowest-significant-input.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If a measurement could be called \"mostly Level 2\", a company could bury one decisive assumption among a dozen published rates and nobody would look for it. An investor who checked the rates would come away reassured, while the number that mattered went unquestioned.\n\nGrading the whole by its weakest important input brings that assumption out. The company must then give numbers about it in the notes, so a reader can ask what the asset would be worth if the assumption were less kind.",
+          "followups": [
+            "What quantitative information does Level 3 require?",
+            "Does the valuation technique affect the level?",
+            "Can a measurement move out of Level 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.lowest-significant-input.card-plain": 1,
+        "far-fair-value-measurement.lowest-significant-input.card-example": 1,
+        "far-fair-value-measurement.lowest-significant-input.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.level-follows-inputs",
+      "hash": "035961d0cb88",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.level-follows-inputs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A discounted cash flow model is a recipe, and the level depends on the ingredients.\n\nPut in payments fixed by a contract and interest rates that anyone can look up, and any two people would get nearly the same answer. That is Level 2. Put in your own forecast of next year's sales, and the answer depends on how hopeful you are. That is Level 3, though the arithmetic is the same.\n\nIt is easy to hear \"model\" and think \"guess\". The model is not the guess. What goes into it may be.",
+          "followups": [
+            "Can a discounted cash flow ever be Level 1?",
+            "What if only the discount rate is unobservable?",
+            "Is the market approach always Level 1 or 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.level-follows-inputs.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. uses discounted cash flows twice.\n\n- **A corporate bond.** The payments are fixed by the bond, and Cub discounts them at Treasury rates plus a credit spread seen in the market. Every significant input is observable: **Level 2**.\n- **A private start-up.** Cub forecasts five years of its sales and costs, then discounts the cash flows. The forecast is Cub's own and drives the value: **Level 3**.\n\nThe same technique, on the same day, by the same company, lands on two different levels.",
+          "followups": [
+            "What if the start-up's shares became listed?",
+            "How do market multiples fit into the hierarchy?",
+            "Which of the two needs more disclosure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.level-follows-inputs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Assume that every model is Level 3, and a portfolio of ordinary bonds looks far shakier than it is, while the company prepares disclosures it does not need. Assume that every model is Level 2, and the reverse happens: a value that rests on management's hopes is presented as if the market had confirmed it.\n\nThe second error is the dangerous one. An investor in a company full of start-up stakes would have no hint that the reported gains came from the company's own forecasts.",
+          "followups": [
+            "What makes an input observable?",
+            "What if just one input is the company's own?",
+            "What does the note say about valuation techniques?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.level-follows-inputs.card-plain": 1,
+        "far-fair-value-measurement.level-follows-inputs.card-example": 1,
+        "far-fair-value-measurement.level-follows-inputs.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.level-3-disclosures",
+      "hash": "f064e487b74b",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.level-3-disclosures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The more a number depends on the company's own judgment, the more the company has to show.\n\nFirst, it puts figures on its key assumptions, such as the growth rate it used, so a reader can judge whether they are reasonable. Second, for items measured at fair value every period, a public company shows how the balance moved during the year: what it bought, what it sold, and what it gained or lost. That way, a rise that came from the company's own model cannot be mistaken for new money invested.",
+          "followups": [
+            "What does recurring mean here?",
+            "Do private companies provide the reconciliation?",
+            "What does Level 2 disclosure include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.level-3-disclosures.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, a public company, holds stakes in private companies at fair value, all Level 3. Its note gives the discount rates it used, 12% to 15%, and this reconciliation:\n\n| Level 3 investments | Amount |\n|---|--:|\n| Beginning balance | $500,000 |\n| Purchases | 100,000 |\n| Sales | (50,000) |\n| Gains in earnings | 30,000 |\n| Ending balance | $580,000 |\n\nThe balance rose by $80,000, but the table shows that only $30,000 of that came from higher values. The rest was new money, net of sales.",
+          "followups": [
+            "What if an investment moved into Level 3?",
+            "Would a private company show this table?",
+            "What if the fair value were measured only once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.level-3-disclosures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Level 3 gains come out of the company's own model, and the company benefits when they are large. Without the reconciliation, a balance that grew from $500,000 to $580,000 could be new investment or could be optimism, and an investor could not tell.\n\nThe figures behind the assumptions let that investor push back. If a value depends on a 12% discount rate, a skeptic can work out how much of it would be left at 15%. With no figures, all that remains is to take management's word.",
+          "followups": [
+            "Which inputs count as unobservable?",
+            "What is disclosed for a nonrecurring measurement?",
+            "What are transfers into Level 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.level-3-disclosures.card-plain": 1,
+        "far-fair-value-measurement.level-3-disclosures.card-example": 1,
+        "far-fair-value-measurement.level-3-disclosures.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.nav-expedient",
+      "hash": "bc425720733d",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.nav-expedient.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A fund adds up what it owns, subtracts what it owes, and divides by its shares. That is net asset value per share. An investor in the fund may simply use that figure rather than build a valuation of its own.\n\nThe hierarchy grades the inputs behind a measurement. An investor who takes the shortcut has not chosen any inputs. It has accepted the fund's number. There is nothing of its own to grade, so the investment is left out of all three levels.",
+          "followups": [
+            "Which funds qualify for this expedient?",
+            "Is the expedient required?",
+            "Would a private equity fund qualify too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.nav-expedient.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. owns 10,000 shares of a hedge fund whose shares have no published market price. The fund reports a NAV of $52 a share. Polar uses the expedient and carries the investment at 10,000 × $52 = **$520,000**, outside Levels 1, 2, and 3.\n\nPolar also owns listed stock worth $300,000. That goes in Level 1 as usual.\n\nIf the fund had been one whose shares have a readily determinable fair value, such as a quoted price, the expedient would not have been available, and Polar would have classified the investment by its inputs.",
+          "followups": [
+            "What if Polar valued the fund with its own model?",
+            "Could Polar use NAV for the listed stock?",
+            "How would the $300,000 be described in the notes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.nav-expedient.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put a hedge fund in Level 1 or 2, and a reader will think that it could be sold at that price whenever the holder likes. Many such funds let investors withdraw only at certain times. Put it in Level 3, and the reader will think that the holder made up the assumptions, which it did not.\n\nKeeping it apart tells the truth: this number came from the fund's manager. A donor looking at a charity whose money is mostly in private funds can see how much depends on figures the charity did not produce itself.",
+          "followups": [
+            "What do the three levels measure?",
+            "Which measurements fall outside ASC 820 altogether?",
+            "Which level do listed shares belong in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.nav-expedient.card-plain": 1,
+        "far-fair-value-measurement.nav-expedient.card-example": 1,
+        "far-fair-value-measurement.nav-expedient.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.fair-value-option",
+      "hash": "428daf7c3116",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.fair-value-option.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company may choose to carry certain financial items at market value, with the ups and downs going through profit. The catch is that it must choose at the start and can never take it back.\n\nIt is like a bet that has to be placed before the race. Choose afterward, and you would only ever pick winners.\n\nEach item gets its own decision. A company can elect the option for one loan and not for another made the same day, so a reader has to check which ones it chose.",
+          "followups": [
+            "Which items cannot use the option?",
+            "When can the option be elected?",
+            "Why does own credit risk go to OCI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.fair-value-option.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. lends $200,000 to each of two customers and elects the fair value option for the first loan only. By year-end, interest rates have risen, and each loan would sell for $190,000. Both borrowers are sound.\n\n- **First loan:** carried at $190,000, with a **$10,000 loss** in earnings.\n- **Second loan:** no fair value change is recorded. It stays at its cost basis, $200,000.\n\nNext year, Grizzly cannot elect the option for the second loan, and it cannot drop the option for the first.",
+          "followups": [
+            "What if rates fell the next year?",
+            "What entry records the $10,000 loss?",
+            "Could Grizzly elect it for a note it owes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.fair-value-option.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the irrevocable part, a company could elect fair value after a price had risen, collect the gain, and drop the option before the price fell. Its earnings would show only good news. Fixing the choice at the start takes that away.\n\nChoosing item by item leaves something for readers to watch. Two identical loans can sit on one balance sheet at different amounts, with only one of them affecting profit. An analyst comparing two lenders has to check what each elected, or a difference in accounting will look like a difference in skill.",
+          "followups": [
+            "What counts as first recognizing an item?",
+            "Is an investment in a subsidiary eligible?",
+            "Does the option apply to equity method investments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.fair-value-option.card-plain": 1,
+        "far-fair-value-measurement.fair-value-option.card-example": 1,
+        "far-fair-value-measurement.fair-value-option.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.own-credit-risk",
+      "hash": "8a58ecf9b496",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.own-credit-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a company gets weaker, investors pay less for its debt. If that debt is carried at fair value, the liability shrinks, and a smaller liability looks like a gain. Follow that through, and a company in trouble would report a profit **because** it is in trouble.\n\nSo the part of the change that comes from the company's own credit is kept out of net income and goes to OCI. The part that comes from market interest rates would have hit any borrower, so it goes to earnings like other market gains.",
+          "followups": [
+            "What if the issuer's credit improves?",
+            "What is nonperformance risk?",
+            "Does this rule apply to assets as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.own-credit-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. elected the fair value option for a note payable, carried at $300,000. At year-end its fair value is $288,000. Of the $12,000 drop, $9,000 comes from higher market rates and $3,000 from Koala's weaker credit.\n\n```journal\nDr. Notes payable[l] 12,000\nCr. Unrealized gain (fair value option)[g] 9,000\nCr. Unrealized gain, own credit risk[oci] 3,000\n```\n\nNet income gets $9,000, and OCI gets $3,000. If Koala's credit recovered the next year and raised the note's fair value, that loss would go to OCI too.",
+          "followups": [
+            "What if the whole drop came from market rates?",
+            "Where does the $3,000 sit on the balance sheet?",
+            "What if all $12,000 came from credit risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.own-credit-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put the whole $30,000 in net income, and pretax income is $10,000 too high in the very year the company's credit got worse. A lender would see profits rising just when it ought to be worried.\n\nBefore this rule, that happened: some banks reported large gains because markets had begun to doubt that they would pay their debts. In OCI, the $10,000 still appears in comprehensive income, where a careful reader can see it for what it is, a sign of weakness and not of a good year.",
+          "followups": [
+            "How is instrument-specific credit risk defined?",
+            "Is the fair value option available for all liabilities?",
+            "What is the entry when only market rates change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.own-credit-risk.card-plain": 1,
+        "far-fair-value-measurement.own-credit-risk.card-example": 1,
+        "far-fair-value-measurement.own-credit-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.option-election-dates",
+      "hash": "a6d49a42c641",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.option-election-dates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The choice comes up only when something is new: a new item, a new binding commitment, or a new way of accounting for an investment. At those moments, the company does not yet know which choice will flatter it.\n\nIn between, the door is closed. By then the price has moved, and a company would be choosing with the answer in front of it. So an item carried at cost stays at cost, and an item carried at fair value stays at fair value, until one of these events comes along.",
+          "followups": [
+            "What is an eligible firm commitment?",
+            "Can the election be reversed at a later event?",
+            "Which items are never eligible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.option-election-dates.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has owned 10% of Panda Industries for years. In Year 3, it buys another 15% and gains significant influence, so the equity method now applies to the investment. That change is an election date: Bear may choose the fair value option that day. It does not.\n\nIn Year 5, Panda's shares double. Bear **cannot** elect the option for them now, because nothing has happened but a rise in price.\n\nIf Bear buys a bond that same week, it may elect the option for the bond, since it is recognizing the bond for the first time.",
+          "followups": [
+            "What if Bear lost control of a subsidiary instead?",
+            "How would the equity method differ from fair value?",
+            "Must Bear elect the option for all its bonds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-fair-value-measurement.option-election-dates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose that a company could elect whenever it liked. It might hold a loan with a gain that had built up quietly for years, wait for a bad quarter, elect fair value, and drop the whole gain into income. An investor would see a quarter that held up well, when nothing had been earned in it.\n\nSet dates take away the timing. A gain can reach earnings only from a day on which the company did not know that there would be one.",
+          "followups": [
+            "Why is the election irrevocable?",
+            "Where are fair value changes reported?",
+            "Is the option elected for a whole class at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.option-election-dates.card-plain": 1,
+        "far-fair-value-measurement.option-election-dates.card-example": 1,
+        "far-fair-value-measurement.option-election-dates.card-matters": 1
+      }
+    }
+  ]
+}

@@ -6,7 +6,7 @@ chapter: tcp-tax-exempt-organizations
 title: Organizational test for a charity
 section: organizational-and-operational-tests
 
-Under the organizational test of Section 501(c)(3), what must an organization's governing documents do?
+501(c)(3) organizational test: three requirements
 
 ???
 
@@ -18,17 +18,29 @@ Under the organizational test of Section 501(c)(3), what must an organization's 
 title: Operational test for a charity
 section: organizational-and-operational-tests
 
-The operational test of Section 501(c)(3) looks at what an organization actually does. How much nonexempt activity can it have and still pass?
+501(c)(3) operational test: how much nonexempt activity?
 
 ???
 
 No more than an **insubstantial** part of its activities. The rule says it must be operated "exclusively" for exempt purposes, but in practice an insubstantial amount of anything else is allowed.
 
+## exempt-purposes
+title: Purposes that qualify
+section: exempt-purposes
+
+501(c)(3) exempt purposes
+
+???
+
+Religious, charitable, scientific, literary, educational, testing for **public safety**, fostering national or international **amateur sports**, and preventing **cruelty to children or animals**.
+
+"Charitable" is broad: it includes relieving the poor and lessening the burdens of government.
+
 ## retroactive-recognition
 title: Timing of Form 1023
 section: applying-for-recognition
 
-By when must a new charity file Form 1023 for its Section 501(c)(3) status to be recognized back to the date it was formed?
+Form 1023: deadline for status back to formation
 
 ???
 
@@ -38,7 +50,7 @@ Within **27 months** from the end of the month in which it was formed.
 title: Exemption without an application
 section: applying-for-recognition
 
-Which organizations can be exempt under Section 501(c)(3) without applying for recognition?
+501(c)(3) status without applying: which organizations?
 
 ???
 
@@ -49,7 +61,7 @@ Which organizations can be exempt under Section 501(c)(3) without applying for r
 title: Default status of a charity
 section: applying-for-recognition
 
-What is a Section 501(c)(3) organization presumed to be, and how does it escape that status?
+Presumed status of a 501(c)(3) organization
 
 ???
 
@@ -61,7 +73,9 @@ Churches, schools with a regular faculty and student body, and hospitals are pub
 title: Public support test
 section: the-public-support-test
 
-A charity's five-year support is \$1,000,000: \$400,000 from its founder, \$300,000 from many donors under \$20,000 each, an \$80,000 city grant, and \$220,000 of investment income. Does it pass the one-third public support test?
+\$1,000,000 support: founder \$400,000, donors under \$20,000 each \$300,000, city \$80,000, investments \$220,000.
+
+One-third test passed?
 
 ???
 
@@ -69,23 +83,11 @@ A charity's five-year support is \$1,000,000: \$400,000 from its founder, \$300,
 
 The founder's full gift and the investment income still count in total support.
 
-## two-percent-gift-limit
-title: Limit on one donor's gifts
-section: the-public-support-test
-
-In the public support test, which support counts as public only up to 2% of the charity's total support, and which counts in full?
-
-???
-
-**Gifts from any one donor** count only up to 2% of total support.
-
-**Grants from governmental units** and from other publicly supported charities are not limited.
-
 ## private-inurement-vs-private-benefit
 title: Private inurement vs. private benefit
 section: what-can-cost-an-organization-its-exemption
 
-How does private inurement differ from private benefit as a threat to a charity's exemption?
+Private inurement vs. private benefit
 
 ???
 
@@ -93,11 +95,25 @@ How does private inurement differ from private benefit as a threat to a charity'
 
 **Private benefit** is broader: the organization serves private rather than public interests, even those of **outsiders**.
 
+## events-that-cost-exemption
+title: Ways to lose exempt status
+section: what-can-cost-an-organization-its-exemption
+
+What can cost a 501(c)(3) organization its exemption
+
+???
+
+1. **Private inurement** or private benefit
+2. **Substantial lobbying**
+3. **Any** political campaign activity
+4. **Substantial nonexempt activity**, such as an unrelated business that becomes a primary activity
+5. No annual return for **3 consecutive years**
+
 ## lobbying-vs-campaigning
 title: Lobbying vs. campaign activity
 section: what-can-cost-an-organization-its-exemption
 
-How much lobbying on legislation may a Section 501(c)(3) organization do, and how much campaigning for or against a candidate?
+501(c)(3): lobbying vs. campaigning
 
 ???
 
@@ -109,39 +125,17 @@ How much lobbying on legislation may a Section 501(c)(3) organization do, and ho
 title: Failure to file annual returns
 section: what-can-cost-an-organization-its-exemption
 
-What happens when an exempt organization does not file its required annual return for several years in a row, and after how many years?
+Exempt organization stops filing annual returns: result
 
 ???
 
 After **3 consecutive years**, its exemption is **automatically revoked**. It must apply again to be recognized.
 
-## lobbying-election
-title: Tax on excess lobbying
-section: the-501h-lobbying-election
-
-A public charity with a Section 501(h) election has a lobbying nontaxable amount of \$145,000. It spends \$165,000 on lobbying, none of it grassroots. What tax does it owe, and does it lose its exemption?
-
-???
-
-**\$5,000**, or 25% of the \$20,000 excess.
-
-It **keeps its exemption** unless its lobbying normally exceeds **150%** of the limit, tested over the current year and the three before it.
-
-## lobbying-nontaxable-amount
-title: Computing the lobbying limit
-section: the-501h-lobbying-election
-
-Under a Section 501(h) election, the lobbying limit is 20% of the first \$500,000 of exempt purpose expenditures and 15% of the next \$500,000. What is the limit for a charity that spends \$800,000?
-
-???
-
-**\$145,000**: 20% × \$500,000 = \$100,000, plus 15% × \$300,000 = \$45,000.
-
 ## annual-return-forms
 title: Which annual return to file
 section: annual-filing-requirements
 
-An exempt organization that is not a private foundation files Form 990-N, 990-EZ, or 990. What size of organization files each one?
+Form 990-N vs. 990-EZ vs. 990: size
 
 ???
 
@@ -149,21 +143,11 @@ An exempt organization that is not a private foundation files Form 990-N, 990-EZ
 - **990-EZ:** receipts under \$200,000 **and** assets under \$500,000.
 - **990:** receipts of \$200,000 or more **or** assets of \$500,000 or more.
 
-## private-foundation-return
-title: Annual return of a private foundation
-section: annual-filing-requirements
-
-A private foundation has only \$30,000 of gross receipts. Which annual return does it file?
-
-???
-
-**Form 990-PF.** Every private foundation files it, whatever its size. The short Form 990-N is not available to it.
-
 ## form-990-t-threshold
 title: When Form 990-T is due
 section: annual-filing-requirements
 
-When must an exempt organization file Form 990-T in addition to its annual return?
+Form 990-T: filing threshold
 
 ???
 
@@ -173,7 +157,9 @@ When it has **\$1,000 or more of gross unrelated business income**. The test use
 title: Excess benefit transaction taxes
 section: excess-benefit-transactions-4958
 
-A public charity pays its executive director \$350,000 when comparable positions pay \$250,000. Who owes the excess benefit tax, and how much?
+Public charity pays its executive director \$350,000. Comparable pay \$250,000.
+
+Excess benefit tax: who owes it, and how much?
 
 ???
 
@@ -181,63 +167,11 @@ A public charity pays its executive director \$350,000 when comparable positions
 
 A manager who knowingly approved it owes 10% of the excess benefit, up to \$20,000 per transaction.
 
-## excess-compensation-tax
-title: Excess compensation excise tax
-section: other-excise-taxes
-
-For a tax year beginning after 2025, an exempt organization pays an employee \$1,300,000. What excise tax applies, and who pays it?
-
-???
-
-**The organization** pays 21% of the pay over \$1,000,000: 21% × \$300,000 = **\$63,000**.
-
-A covered employee is now **any** current employee, not only one of the five highest-paid.
-
-## college-endowment-tax
-title: Private college endowment tax
-section: other-excise-taxes
-
-Which private colleges owe the excise tax on net investment income for tax years beginning after 2025, and what sets the rate?
-
-???
-
-Those with at least **3,000 tuition-paying students**, more than half of them in the United States, and an endowment of at least **\$500,000 per student**. The rate rises with the endowment per student:
-
-| Per student | Rate |
-|---|---:|
-| \$500,000 to \$750,000 | 1.4% |
-| \$750,000 to \$2,000,000 | 4% |
-| Above \$2,000,000 | 8% |
-
-## foundation-investment-income-tax
-title: Private foundation investment income tax
-section: private-foundation-excise-taxes
-
-A private foundation receives \$400,000 of contributions, \$190,000 of dividends and interest, and a \$30,000 gain on investment stock, and pays \$20,000 of investment fees. What amount is subject to the 1.39% tax?
-
-???
-
-**\$200,000** of net investment income: \$190,000 + \$30,000 - \$20,000. The tax is \$2,780.
-
-Contributions are not investment income. Capital losses would offset capital gains but not other income.
-
-## self-dealing
-title: Sale of land to a private foundation
-section: private-foundation-excise-taxes
-
-A substantial contributor sells land to a private foundation at exactly its fair market value. Is the sale subject to the self-dealing tax?
-
-???
-
-**Yes.** Self-dealing does not depend on the price, unlike an excess benefit transaction with a public charity. The disqualified person owes an initial tax of 10% of the amount involved.
-
-The main exception is reasonable pay for services the foundation needs.
-
 ## unrelated-business-elements
 title: Elements of unrelated business income
 section: what-makes-income-unrelated
 
-What three elements must all be present for an exempt organization's income to be unrelated business income?
+Unrelated business income: three elements
 
 ???
 
@@ -247,11 +181,23 @@ What three elements must all be present for an exempt organization's income to b
 
 Using the profits for exempt purposes does not make an activity related.
 
+## unrelated-business-tax-computation
+title: Tax on an unrelated business
+section: computing-ubti
+
+Exempt corporation's unrelated business: \$80,000 gross income, \$49,000 of directly connected expenses.
+
+Tax?
+
+???
+
+**\$6,300.** Taxable income is \$80,000 - \$49,000 - the **\$1,000 specific deduction** = \$30,000, taxed at the 21% corporate rate.
+
 ## mixed-leases
 title: Leases of real and personal property
 section: types-of-unrelated-business-income
 
-An exempt organization leases a furnished building. How does the share of the rent attributable to the personal property decide what is unrelated business income?
+Furnished building rent: UBI by personal property share
 
 ???
 
@@ -263,23 +209,11 @@ An exempt organization leases a furnished building. How does the share of the re
 
 All of the rent is also taxed if it depends on the tenant's income or profits.
 
-## social-club-income
-title: Taxable income of a social club
-section: social-clubs-and-investment-income
-
-An exempt social club has \$400,000 of member dues, \$50,000 of fees from nonmembers, \$30,000 of direct costs of serving nonmembers, and \$11,000 of interest. What is its unrelated business taxable income?
-
-???
-
-**\$30,000**: \$50,000 - \$30,000 + \$11,000 - the \$1,000 specific deduction.
-
-A social club is taxed on everything except **exempt function income** from members, so its interest is taxed. A Section 501(c)(3) organization would exclude the same interest.
-
 ## passive-income-exclusions
 title: Passive income of a charity
 section: income-excluded-from-ubti
 
-A charity with no debt receives dividends from public companies, rent from an office building, interest from a subsidiary it controls, and a share of income from S corporation stock. Which are unrelated business income?
+Which are UBI: dividends, rent, controlled subsidiary's interest, S corp income?
 
 ???
 
@@ -291,7 +225,7 @@ Dividends and real property rent are normally excluded, unless debt-financed. Di
 title: Activities excluded from unrelated business
 section: income-excluded-from-ubti
 
-Which five kinds of activity are excluded from unrelated business income, even when they are regularly carried on and unrelated to the exempt purpose?
+UBI exclusions: five kinds of activity
 
 ???
 
@@ -305,7 +239,7 @@ Which five kinds of activity are excluded from unrelated business income, even w
 title: Sponsorship vs. advertising
 section: sponsorship-or-advertising
 
-A sponsor pays for a charity's event banner. What wording keeps the payment a qualified sponsorship payment, and what wording makes it advertising?
+Sponsorship wording: acknowledgment vs. advertising
 
 ???
 
@@ -313,21 +247,13 @@ A sponsor pays for a charity's event banner. What wording keeps the payment a qu
 
 **Advertising:** qualitative or comparative claims, prices or discounts, or an endorsement or invitation to buy.
 
-## acknowledgment-in-a-periodical
-title: Acknowledgment in a monthly magazine
-section: sponsorship-or-advertising
-
-A sponsor pays a charity to print only the sponsor's name and logo in the charity's monthly magazine. Is this a qualified sponsorship payment?
-
-???
-
-**No.** A payment for an acknowledgment in a **regularly published periodical** never qualifies, however neutral the wording.
-
 ## debt-financed-income
 title: Rent from debt-financed property
 section: debt-financed-property
 
-A charity rents out an office building for \$60,000 a year. Its average adjusted basis is \$800,000, and average acquisition indebtedness is \$200,000. How much of the rent is gross unrelated business income?
+Charity's building rent \$60,000. Average adjusted basis \$800,000, average acquisition debt \$200,000.
+
+Gross unrelated business income?
 
 ???
 
@@ -339,7 +265,9 @@ The same 25% of the building's deductions is allowed. Without the debt, all of t
 title: Two unrelated businesses
 section: each-business-computed-separately
 
-An exempt corporation's public parking garage earns \$30,000 after direct expenses, and its unrelated newsletter advertising loses \$12,000. What is its unrelated business taxable income?
+Exempt corporation, two unrelated businesses: garage earns \$30,000, advertising loses \$12,000.
+
+Unrelated business taxable income?
 
 ???
 

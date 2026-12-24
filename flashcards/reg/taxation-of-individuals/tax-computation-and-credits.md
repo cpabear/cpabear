@@ -6,7 +6,9 @@ chapter: reg-tax-computation-and-credits
 title: Marginal vs. average rate
 section: ordinary-income-rates
 
-Assume the 10% bracket runs to \$12,000 and the 12% bracket to \$50,000. A taxpayer has \$32,000 of ordinary taxable income. What are the tax, the marginal rate, and the average rate?
+Brackets: 10% to \$12,000, 12% to \$50,000. Ordinary taxable income \$32,000.
+
+Tax, marginal rate, average rate?
 
 ???
 
@@ -18,7 +20,9 @@ Tax is 10% × \$12,000 + 12% × \$20,000 = \$1,200 + \$2,400. The marginal rate 
 title: Stacking qualified dividends
 section: net-capital-gain-and-qualified-dividends
 
-Assume the 0% rate on qualified dividends ends at \$50,000 of taxable income. A taxpayer has \$44,000 of ordinary taxable income and \$16,000 of qualified dividends. What is the tax on the dividends?
+0% dividend rate ends at \$50,000. Ordinary taxable income \$44,000, qualified dividends \$16,000.
+
+Tax on the dividends?
 
 ???
 
@@ -28,7 +32,7 @@ Assume the 0% rate on qualified dividends ends at \$50,000 of taxable income. A 
 title: Order of the AMT computation
 section: alternative-minimum-tax-amt
 
-Starting from regular taxable income, what are the steps to the alternative minimum tax (AMT)?
+AMT: steps from regular taxable income
 
 ???
 
@@ -39,41 +43,23 @@ Starting from regular taxable income, what are the steps to the alternative mini
 
 Net capital gain and qualified dividends keep their lower rates.
 
-## amt-exemption-phase-out
-title: AMT exemption phase-out
-section: alternative-minimum-tax-amt
-
-Assume a single taxpayer's AMT exemption is \$90,000 and starts to phase out at AMTI of \$500,000. AMTI is \$560,000. What exemption is left, under the rate that applies starting in 2026?
-
-???
-
-**\$60,000.** The exemption shrinks by **50 cents** for each dollar of AMTI above the starting point: 50% × \$60,000 = \$30,000. Before 2026, the rate was 25 cents.
-
 ## amt-disallowed-deductions
-title: Deductions under the AMT
+title: Items added back for the AMT
 section: alternative-minimum-tax-amt
 
-Which of these deductions are added back for the AMT: the standard deduction, state income taxes, charitable contributions, interest on a mortgage used to buy a home?
+Added back for AMT: standard deduction, state tax, gifts, private activity bond interest?
 
 ???
 
-**The standard deduction and state income taxes.** Charitable contributions and interest on debt used to buy, build, or improve the home are deductible for the AMT as well.
-
-## amt-tax-exempt-interest
-title: Municipal interest and the AMT
-section: alternative-minimum-tax-amt
-
-A taxpayer holds a city's general obligation bonds and a state's private activity bonds. Which interest is an AMT preference?
-
-???
-
-**Only the private activity bond interest**, which is added back. Interest on a state's or city's general obligation bonds stays tax-exempt for the AMT too.
+**All but the charitable gifts.** Interest on debt used to buy or improve the home also stays deductible, and interest on a city's general obligation bonds stays tax-exempt.
 
 ## iso-bargain-element
 title: Incentive stock options and the AMT
 section: alternative-minimum-tax-amt
 
-In May, an employee exercises an incentive stock option to buy 1,000 shares at \$10 when they are worth \$35, and still holds them at year-end. What is the AMT adjustment?
+ISO exercised in May: 1,000 shares at \$10, worth \$35, still held at year-end.
+
+AMT adjustment?
 
 ???
 
@@ -81,36 +67,33 @@ In May, an employee exercises an incentive stock option to buy 1,000 shares at \
 
 The adjustment applies only if the employee **still holds the shares at the end of the year of exercise**.
 
-## exclusion-vs-deferral-items
-title: AMT exclusion vs. deferral items
-section: the-minimum-tax-credit
+## credit-vs-deduction
+title: Value of a credit vs. a deduction
+section: tax-credits
 
-What is the difference between AMT exclusion items and deferral items, and which kind gives rise to the minimum tax credit?
-
-???
-
-- **Exclusion items** are permanent: the standard deduction, state and local taxes, and private activity bond interest.
-- **Deferral items** are timing differences: the incentive stock option bargain element and depreciation.
-
-Only AMT caused by **deferral items** becomes a minimum tax credit.
-
-## minimum-tax-credit-limit
-title: Using the minimum tax credit
-section: the-minimum-tax-credit
-
-A taxpayer has a \$10,000 minimum tax credit from last year. This year's regular tax is \$40,000, the tentative minimum tax is \$33,000, and there are no other credits. How much of the credit is used?
+\$1,000 credit vs. \$1,000 deduction at a 24% marginal rate: tax saved
 
 ???
 
-**\$7,000**, the amount by which regular tax exceeds the tentative minimum tax. The credit never pushes the tax below the tentative minimum tax.
+- **Credit:** \$1,000, dollar for dollar
+- **Deduction:** \$240, the amount times the marginal rate
 
-The other \$3,000 carries forward with no time limit.
+## refundable-vs-nonrefundable
+title: Two kinds of credit
+section: refundable-and-nonrefundable-credits
+
+Refundable vs. nonrefundable credit
+
+???
+
+- **Refundable:** paid out even when it exceeds the tax, so it can create a refund.
+- **Nonrefundable:** stops at zero tax. The excess is lost unless that credit has its own carryforward.
 
 ## refundable-credits
 title: Refundable vs. nonrefundable credits
 section: refundable-and-nonrefundable-credits
 
-Which of these credits are fully refundable: earned income credit, lifetime learning credit, child and dependent care credit, premium tax credit, credit for other dependents?
+Fully refundable: earned income, lifetime learning, care, premium tax, other dependents?
 
 ???
 
@@ -122,7 +105,9 @@ Three credits are partly refundable: the child tax credit, the American opportun
 title: Order of credits against the tax
 section: refundable-and-nonrefundable-credits
 
-Tax before credits is \$1,500. A taxpayer has \$2,000 of nonrefundable credits with no carryforward, \$800 of refundable credits, and no withholding. What refund results?
+Tax \$1,500, nonrefundable credits \$2,000 (no carryforward), refundable credits \$800, no withholding.
+
+Refund?
 
 ???
 
@@ -132,7 +117,9 @@ Tax before credits is \$1,500. A taxpayer has \$2,000 of nonrefundable credits w
 title: Child tax credit phase-out
 section: child-tax-credit-and-credit-for-other-dependents
 
-Assume a child tax credit of \$2,200 per child. A single parent of one qualifying child, age 9, has MAGI of \$211,300. What credit is allowed?
+Single parent, one child age 9, MAGI \$211,300, child tax credit \$2,200 before phase-out.
+
+Credit allowed?
 
 ???
 
@@ -142,7 +129,7 @@ Assume a child tax credit of \$2,200 per child. A single parent of one qualifyin
 title: A 17-year-old and a dependent parent
 section: child-tax-credit-and-credit-for-other-dependents
 
-A couple claims a 17-year-old child and a dependent parent. What credit do they get for each, before any phase-out, and is it refundable?
+Credit for a 17-year-old child and a dependent parent
 
 ???
 
@@ -150,11 +137,25 @@ A couple claims a 17-year-old child and a dependent parent. What credit do they 
 
 The child tax credit requires a qualifying child **under age 17 at year-end** with a Social Security number valid for employment.
 
+## care-credit-qualifying-individual
+title: Whose care counts
+section: child-and-dependent-care-credit
+
+Child and dependent care credit: whose care, and for what purpose?
+
+???
+
+Care for a **child under 13**, or for a disabled spouse or dependent, so that the taxpayer (and spouse) can **work or look for work**.
+
+The credit is nonrefundable.
+
 ## care-credit-expense-limit
 title: Dependent care credit computation
 section: child-and-dependent-care-credit
 
-A couple files jointly with AGI of \$90,000 and pays \$9,000 for day care for two young children while both work. One spouse earns \$85,000 and the other \$5,000. At a 35% rate, what is their child and dependent care credit?
+Two young children, \$9,000 of day care, spouses earn \$85,000 and \$5,000, 35% rate.
+
+Child and dependent care credit?
 
 ???
 
@@ -162,25 +163,11 @@ A couple files jointly with AGI of \$90,000 and pays \$9,000 for day care for tw
 
 Excluded employer dependent care assistance would reduce the expenses further.
 
-## care-credit-rates
-title: Dependent care credit rates
-section: child-and-dependent-care-credit
-
-What are the highest rate, the middle plateau rate, and the lowest rate of the child and dependent care credit, and up to what AGI do the first two apply?
-
-???
-
-- **50%:** AGI of \$15,000 or less.
-- **35%:** once the rate has stepped down to it, and until AGI reaches \$75,000 (\$150,000 on a joint return).
-- **20%:** the floor, however high AGI goes.
-
-These amounts are fixed by statute.
-
 ## qualifying-care-expenses
 title: Care that qualifies for the credit
 section: which-care-expenses-qualify
 
-A working parent pays for four things: day camp for an 8-year-old, overnight camp for the same child, preschool for a 4-year-old, and private first-grade tuition for a 6-year-old. Which qualify for the child and dependent care credit?
+Care credit: day camp, overnight camp, preschool, first-grade tuition?
 
 ???
 
@@ -192,7 +179,7 @@ An overnight camp never counts. Tuition for kindergarten or a higher grade is sc
 title: Paying a relative for child care
 section: which-care-expenses-qualify
 
-For the child and dependent care credit, payments to which three kinds of family members do not qualify?
+Dependent care credit: three family payees that do not qualify
 
 ???
 
@@ -208,7 +195,7 @@ A grandparent who is not a dependent can be paid, even one who lives in the taxp
 title: Care credit with a student spouse
 section: a-spouse-who-is-a-student-or-disabled
 
-One spouse works. The other is a full-time student for 10 months and has no income. They have two young children in day care. What earned income limit applies to the student spouse for the child and dependent care credit?
+Care credit, two children: student spouse's deemed income for 10 months
 
 ???
 
@@ -220,7 +207,7 @@ A spouse counts as a student only if enrolled full time during at least five mon
 title: Earned income credit eligibility
 section: earned-income-credit-eic
 
-Two low-wage workers would otherwise qualify for the earned income credit. One is 23 with no qualifying child, and the other has investment income above the indexed limit. Who can claim it?
+Earned income credit: childless at 23? Investment income over the limit?
 
 ???
 
@@ -232,7 +219,9 @@ For those who qualify, the credit is fully refundable.
 title: American opportunity credit computation
 section: education-credits
 
-A single parent with MAGI of \$60,000 pays \$3,600 of qualified expenses for a college sophomore enrolled full time. What is the American opportunity credit, and how much is refundable?
+Full-time sophomore, \$3,600 of qualified expenses, single parent's MAGI \$60,000.
+
+AOTC, and refundable part?
 
 ???
 
@@ -244,7 +233,7 @@ A single parent with MAGI of \$60,000 pays \$3,600 of qualified expenses for a c
 title: The two education credits
 section: education-credits
 
-How do the American opportunity credit (AOTC) and the lifetime learning credit (LLC) differ in maximum, years, course load, and refundability?
+AOTC vs. LLC (education credits)
 
 ???
 
@@ -261,7 +250,9 @@ The LLC is 20% of up to \$10,000 of expenses.
 title: Aid that reduces education expenses
 section: scholarships-and-other-tax-free-aid
 
-A student's \$12,000 of tuition is paid with a \$3,000 Pell grant, a \$2,000 gift from a grandparent, a \$5,000 student loan, and \$2,000 of savings. How much counts as qualified expenses for an education credit?
+\$12,000 tuition: \$3,000 Pell grant, \$2,000 gift, \$5,000 student loan, \$2,000 savings.
+
+Qualified education credit expenses?
 
 ???
 
@@ -273,23 +264,10 @@ Expenses paid with a loan count in the year they are paid to the school, not as 
 title: Who claims an education credit
 section: scholarships-and-other-tax-free-aid
 
-A college student pays \$4,000 of tuition from summer earnings and is claimed as a dependent by a parent. Who can take an education credit for the tuition?
+Student pays \$4,000 of tuition, is claimed as a parent's dependent: who takes the education credit?
 
 ???
 
 **Only the parent.** Expenses a student pays are treated as paid by the person who claims the student as a dependent.
 
 A student whom someone else claims cannot take either education credit.
-
-## adoption-expense-timing
-title: When adoption expenses count
-section: when-adoption-expenses-count
-
-A couple pays \$6,000 of adoption expenses in Year 1 and \$4,000 in Year 3, when the adoption becomes final. In which years do the expenses count for the credit if the child is a U.S. child, and if the child is foreign?
-
-???
-
-- **U.S. child:** \$6,000 in **Year 2**, the year after payment, and \$4,000 in **Year 3**.
-- **Foreign child:** all \$10,000 in **Year 3**. Nothing counts until the adoption is final.
-
-A domestic adoption can produce a credit even if it never becomes final.

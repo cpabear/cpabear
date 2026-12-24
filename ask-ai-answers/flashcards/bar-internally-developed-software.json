@@ -1,0 +1,1321 @@
+{
+  "chapter": "bar-internally-developed-software",
+  "cards": [
+    {
+      "question": "bar-internally-developed-software.internal-use-definition",
+      "hash": "cd9c9be89209",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.internal-use-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Is this software a tool or a product? A bakery that builds an oven for its own kitchen has a tool. A company that builds ovens for customers has a product. Software works the same way: a payroll system the company will run for itself is a tool, and a payroll program it means to sell is a product.\n\nThe second condition stops a company from calling a product a tool. If there is a real plan to sell it while it is being built, it is a product, even if the company uses it too.",
+          "followups": [
+            "What counts as a \"substantive\" plan?",
+            "What if we decide to sell it after it is finished?",
+            "Does software bought from a vendor count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. is building a system to schedule its own warehouse shifts. Someone remarks at lunch that other companies might pay for it. That is an idea, not a plan, so the software is still for **internal use**.\n\nNow change the facts. Halfway through the build, Koala hires a sales manager, sets a price list, and approves a marketing budget for licensing the system to other warehouses. A substantive plan now exists during development, so the rules for **software to be sold** apply, even though Koala will also use the system itself.",
+          "followups": [
+            "Which costs would Koala treat differently?",
+            "What if Koala made the plan after launch?",
+            "What if Koala only offers it as an online service?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides how soon spending turns into an asset. Internal-use software can be capitalized once the project is chosen and funded. Software to be sold has to pass a harder test first, so most of its early cost goes straight to expense.\n\nA company that calls a future product \"internal\" can therefore move months of development cost off this year's income statement. Investors see higher profit and a larger asset for something that may never find a buyer. Asking whether there is a plan to sell takes away that choice.",
+          "followups": [
+            "When does capitalization start under each model?",
+            "Why is software to be sold treated more strictly?",
+            "How would an auditor check for a marketing plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.internal-use-definition.card-plain": 1,
+        "bar-internally-developed-software.internal-use-definition.card-example": 1,
+        "bar-internally-developed-software.internal-use-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.hosted-service-developer",
+      "hash": "9dbff0caf019",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.hosted-service-developer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A subscriber to an online program never receives the program. It runs on the company's computers, the way a power plant runs on the utility's land. The customer buys the electricity, not the plant.\n\nSo the software is the company's own equipment for delivering a service, and it follows the rules for software a company uses itself. That changes only if customers could truly take a copy home: they have the right to do so at any time without paying a serious penalty, and they could actually run it without the seller. Then a product is being sold after all.",
+          "followups": [
+            "What if only one of the two conditions is met?",
+            "When does amortization start for this software?",
+            "Which costs could the company capitalize, and when?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.hosted-service-developer.card-example.v1",
+          "preset": "card-example",
+          "text": "Three companies sell software that runs on their own servers.\n\n- **Panda Industries:** customers can only log in. They can never get a copy, so the **internal-use** rules apply.\n- **Cub Co.:** customers may take a copy, but only by paying a penalty equal to two years of fees. That penalty is significant, so the first condition fails: **internal-use** rules again.\n- **Koala Co.:** customers may download the program at any time for free, and it runs on ordinary servers. Both conditions are met, so the rules for **software to be sold** apply.\n\nWhat matters is the customer's right and ability, not how many of them use it.",
+          "followups": [
+            "What if the program needs hardware only Koala owns?",
+            "When would Panda start capitalizing its costs?",
+            "What if Cub drops the penalty later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.hosted-service-developer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many software companies now sell only subscriptions, so this question decides where very large development budgets go. Under the internal-use rules, coding costs can become an asset once the project is chosen and funded. Under the rules for software to be sold, much of the same cost would be research and development expense.\n\nPick the wrong set, and profit can be off by most of a year's programming payroll. An investor comparing two software companies needs to know which rules each follows, because one may look more profitable only because its customers cannot download the product.",
+          "followups": [
+            "How do the two models differ in amortization?",
+            "Where does this amortization appear in the income statement?",
+            "How is hosted software tested for impairment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.hosted-service-developer.card-plain": 1,
+        "bar-internally-developed-software.hosted-service-developer.card-example": 1,
+        "bar-internally-developed-software.hosted-service-developer.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.three-stages",
+      "hash": "0ed60cdc0b38",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.three-stages.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Building software is a lot like building a house. While you look at plots and compare builders, you may still walk away, so that money is simply spent. Once you have chosen a plan and the walls are going up, your money is turning into something you will own. After you move in, you pay for repairs and for learning how the heating works, which keeps the house going but does not add to it.\n\nShopping around, building, living there: expense, asset, expense.",
+          "followups": [
+            "What marks the end of the preliminary stage?",
+            "Are all costs in the middle stage capitalized?",
+            "What about upgrades after launch?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.three-stages.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. builds a booking system for its own ski lodges.\n\n- **Preliminary project:** it compares three technologies and interviews vendors for $18,000. **Expense.**\n- **Application development:** it designs the option it chose, writes the code, and tests it for $210,000. **Capitalize.**\n- **Post-implementation:** after launch, it pays $12,000 for a help desk and small bug fixes. **Expense.**\n\nPolar's asset is $210,000, and $30,000 goes to expense. \"Design\" can be misleading: sketching several possible systems is preliminary, but designing the one that was picked belongs to development.",
+          "followups": [
+            "What if training happened during development?",
+            "What if Polar later adds a new feature?",
+            "When does Polar start amortizing the $210,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.three-stages.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the stages, a company could decide the answer first and find the reason later. In a weak year, it would call vendor research and maintenance part of the asset, and profit would rise by the full amount.\n\nMaintenance is where this does the most harm. Capitalize the yearly cost of keeping a system running, and the asset grows every year while the software gets older. Eventually it has to be written off, and the shareholders who bought in on those profits take the loss. The stages tie each cost to what was being done, which a reviewer can check against time sheets and invoices.",
+          "followups": [
+            "Which stage does testing belong to?",
+            "Do these stages apply to software to be sold?",
+            "Is anyone changing the three-stage model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.three-stages.card-plain": 1,
+        "bar-internally-developed-software.three-stages.card-example": 1,
+        "bar-internally-developed-software.three-stages.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.internal-use-capitalization-start",
+      "hash": "32900fe76c07",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.internal-use-capitalization-start.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A project becomes an asset when it stops being an idea. Two things show that. The company has finished comparing options and knows what it will build. And someone with the power to spend the money has said yes and expects the project to be finished and used.\n\nUntil both have happened, the plan could still be dropped, and there would be nothing to show for the money. It is like the difference between looking at kitchens and signing the contract for one.",
+          "followups": [
+            "Who has the \"relevant authority\"?",
+            "When does capitalization stop?",
+            "What happens if the project is later dropped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-capitalization-start.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. wants a new inventory system. It picks its design on March 31, which ends the preliminary stage. Its programmers are eager and start coding in April, spending $40,000. The board approves the budget on May 15, confident that the system will be finished and used. Another $160,000 of coding follows.\n\nGrizzly capitalizes only the **$160,000**. The April work was real coding, but nobody had committed the money yet, so the second condition was not met. The $40,000 is an expense, and it does not move into the asset once the board says yes.",
+          "followups": [
+            "What if the board had approved the budget in March?",
+            "Would technological feasibility matter here?",
+            "Which of the later costs qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-capitalization-start.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many software projects never get finished. If companies could capitalize from the first meeting, their balance sheets would fill up with systems that were only talked about, and each cancellation would bring a write-off that surprised investors and lenders.\n\nThe funding condition is useful because it leaves evidence: board minutes, a signed budget, a date. A manager under pressure to show profit cannot simply claim that the project was \"basically approved\" in January. Moving that date back by a few months could shift hundreds of thousands of dollars from expense to assets.",
+          "followups": [
+            "What does \"probable\" mean here?",
+            "What if funding is approved in phases?",
+            "How is this different for software to be sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.internal-use-capitalization-start.card-plain": 1,
+        "bar-internally-developed-software.internal-use-capitalization-start.card-example": 1,
+        "bar-internally-developed-software.internal-use-capitalization-start.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.internal-use-qualifying-costs",
+      "hash": "ae689a99b0c4",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.internal-use-qualifying-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what it really took to build the thing. You paid outsiders to work on it and bought what they needed. You paid your own programmers for the hours they put into it. And if you were financing the work, you paid interest while it was under way.\n\nThose costs exist because of the project. The rent on headquarters or the chief executive's salary would have been paid anyway, so they stay out. The same thinking applies to a programmer who splits the week between two jobs: only the project's hours count.",
+          "followups": [
+            "Do employee benefits count as payroll-related costs?",
+            "Does the cost of purchased software qualify?",
+            "When does the interest stop being capitalized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-qualifying-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is in the application development stage of a new order system. This year it pays:\n\n- **Consultants:** $90,000, all for the project. Capitalize $90,000.\n- **A programmer** costing $120,000 in salary and benefits, who spends 60% of the year on it. Capitalize 60% × $120,000 = $72,000.\n- **Interest** incurred on the project: $4,000. Capitalize $4,000.\n- **A share of office rent:** $10,000. This is overhead, so expense it.\n\nThe asset grows by $90,000 + $72,000 + $4,000 = **$166,000**. The other 40% of the programmer's pay is an ordinary operating cost.",
+          "followups": [
+            "What if the programmer also trained the staff?",
+            "What records would support the 60%?",
+            "Would these costs qualify in the preliminary stage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-qualifying-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The payroll rule is where the money tends to go wrong. If a company capitalizes the full salary of anyone who touched the project, it turns ordinary wages into an asset, and profit goes up with no change in what the business did. Without time records, nobody can prove what the right share was.\n\nLeaving out a cost that qualifies distorts things too. Expensing the interest or the consultants' fees makes this year look worse than it was and later years look better, because the system will be used for years without its full cost being charged against them.",
+          "followups": [
+            "How does capitalized interest work?",
+            "Why is overhead left out?",
+            "How would an auditor test capitalized payroll?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.internal-use-qualifying-costs.card-plain": 1,
+        "bar-internally-developed-software.internal-use-qualifying-costs.card-example": 1,
+        "bar-internally-developed-software.internal-use-qualifying-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.internal-use-expensed-costs",
+      "hash": "aae3e0fed5b4",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.internal-use-expensed-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "None of these four makes the software itself any better or more complete. Training improves people. Overhead keeps the company running. Reengineering changes how work is done. Converting data tidies up information. All of them may be necessary for the project to succeed, but when they are done, the program is the same program.\n\nThat is why the timing does not save them. Being spent in the middle of the build makes a cost look like part of the asset, but it has to be part of the software, not merely happen at the same time.",
+          "followups": [
+            "Why is software for data conversion an exception?",
+            "Is testing ever expensed?",
+            "What is reengineering a business process?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-expensed-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. is building a warehouse system and is in the middle of development.\n\nIt pays one consulting firm two fees. The first, $35,000, is for redesigning how goods move through the warehouse, so that picking takes fewer steps. That is **reengineering**, so it is an expense. The second, $90,000, is for coding the system. That is capitalized.\n\nIn the same month, Kodiak spends $8,000 teaching the crew to use the scanners. Development is still under way, but **training** is always an expense.\n\nOne vendor, one month, one project, and the treatments still differ.",
+          "followups": [
+            "What if one invoice covers both kinds of work?",
+            "Would buying the scanners be capitalized?",
+            "Which costs would be capitalized in this project?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-expensed-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A big system project can cost as much in training, data cleanup, and new procedures as it does in code. When managers have to report that a project went over budget, moving those costs into the asset is an easy way to make the overrun disappear for now.\n\nIt comes back as higher amortization for years, on an asset that contains last year's training classes. If the system is ever impaired or replaced, the write-off is larger too. Owners also lose sight of the true cost of the change, which is the figure they need before approving the next one.",
+          "followups": [
+            "How should a company budget for these costs?",
+            "Do the same limits apply to software to be sold?",
+            "Are these costs treated the same after launch?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.internal-use-expensed-costs.card-plain": 1,
+        "bar-internally-developed-software.internal-use-expensed-costs.card-example": 1,
+        "bar-internally-developed-software.internal-use-expensed-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.data-conversion-software",
+      "hash": "32e85f23f294",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.data-conversion-software.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Moving into a new system means bringing the old records along. The $20,000 paid to clerks is like paying movers and sorting boxes: once it is done, the money is gone, and the new system is no different for it.\n\nThe $12,000 bought a program that can read the old files and put them into a form that the new system understands. That is software, a tool that makes the new system work with what the company already has. So it is treated like the rest of the software and capitalized.",
+          "followups": [
+            "Why are the clerks' wages not direct labor?",
+            "What if we write the conversion program ourselves?",
+            "When is the $12,000 amortized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.data-conversion-software.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. is replacing a customer system that holds 20 years of records.\n\nOne of its programmers spends three weeks writing a small program that lets the new system read the old files. The programmer's pay for that time is $7,500. Bear developed software to access old data, so it **capitalizes $7,500**. It does not matter that Bear wrote the program and did not buy it.\n\nThen staff run the program, delete duplicate customers, and compare balances between the two systems, at a cost of $11,000. That is data conversion itself, so Bear **expenses $11,000**.",
+          "followups": [
+            "What if the programmer also helped clean the data?",
+            "What if the old system keeps running for a year?",
+            "Does this rule depend on the project stage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.data-conversion-software.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Cleaning up old data often takes longer than anyone planned, so it is a large and tempting number to bury in the asset. A company that capitalizes all $32,000 here overstates this year's profit by $20,000 and then charges that amount to future years, which got nothing extra from it.\n\nExpensing everything is wrong in the other direction. The conversion program is a real part of the working system. The split has to be made when the work is ordered: if one vendor bills $32,000 for \"data conversion\" on a single line, nobody can tell later which part was software.",
+          "followups": [
+            "What other costs are always expensed?",
+            "How should the vendor's invoice be split?",
+            "Is this treated the same way for cloud software?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.data-conversion-software.card-plain": 1,
+        "bar-internally-developed-software.data-conversion-software.card-example": 1,
+        "bar-internally-developed-software.data-conversion-software.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.internal-use-cost-computation",
+      "hash": "f733976f762b",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.internal-use-cost-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three of these payments built the software: the consultants and the company's own programmers wrote it, and the testers made sure that it works. Together they are what the system cost, $420,000.\n\nThe other two paid for something else. Overhead would have been there without the project, and training made the employees more capable, not the program. Together, $65,000 goes to expense this year, even though it was spent during the build.",
+          "followups": [
+            "Why does testing count but not training?",
+            "What if some programmers worked only part-time on it?",
+            "What if there were interest on the project?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-cost-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Confirm the stage.** The work is development, so capitalization is possible.\n2. **Pick out the costs that qualify.** Outside consultants, $250,000. Payroll for direct work, $120,000. Testing, $50,000.\n3. **Add them.** $250,000 + $120,000 + $50,000 = **$420,000**\n4. **Expense the rest.** $40,000 + $25,000 = $65,000\n5. **Check the total.** $420,000 + $65,000 = $485,000, everything that was spent.\n\nThe slip is to stop after the first step and capitalize the full $485,000 because it was all spent during development. The stage only opens the door. Each cost still has to be of a kind that qualifies.",
+          "followups": [
+            "What is the journal entry for these costs?",
+            "What would yearly amortization be over 5 years?",
+            "What if $30,000 of the consulting was for reengineering?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-cost-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Capitalize the whole $485,000, and this year's profit is $65,000 too high. If the software lasts 5 years, each year then carries $13,000 of extra amortization for overhead and training that ended long ago.\n\nThe people deciding on the project are misled as well. A manager who presents a $485,000 \"software asset\" is claiming that much lasting value, when $65,000 of it was used up before launch. If the company later compares buying a system with building one, the building option will be judged on a number that mixes the two kinds of cost.",
+          "followups": [
+            "Would the answer differ for software to be sold?",
+            "When would amortization of the $420,000 begin?",
+            "What evidence supports the programmers' $120,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.internal-use-cost-computation.card-plain": 1,
+        "bar-internally-developed-software.internal-use-cost-computation.card-steps": 1,
+        "bar-internally-developed-software.internal-use-cost-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.internal-use-software-entry",
+      "hash": "fc0ad1bdb499",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.internal-use-software-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All $290,000 has left the bank, but it did two different jobs. Writing and testing the program created something that the company will use for years, so $240,000 becomes an asset.\n\nThe other $50,000 left nothing behind that belongs to the software. Comparing vendors was homework done before deciding, and training taught people how to use the result. Both help, and both are used up as they happen, so they go to expense. The entry simply sorts one pile of spending into those two.",
+          "followups": [
+            "What if the costs were unpaid at year-end?",
+            "How would amortization be recorded later?",
+            "What if overhead had been included too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-software-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Match each cost to its stage.** Vendor evaluation is preliminary. Coding and testing are application development. Training never qualifies in any stage.\n2. **Total the asset.** $200,000 + $40,000 = **$240,000**\n3. **Total the expense.** $30,000 + $20,000 = **$50,000**\n4. **Credit what was paid.** $240,000 + $50,000 = $290,000, all of it cash.\n\nThe common slip is to put vendor evaluation into the asset, since it feels like the first step of the project. When those costs were incurred, though, no path had been chosen. Choosing one later does not turn them into an asset.",
+          "followups": [
+            "What would this look like for software to be sold?",
+            "When does amortization of the $240,000 begin?",
+            "What if vendor evaluation happened after funding was approved?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-software-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put the vendor evaluation and training into the asset, and this year's income is $50,000 too high. The mistake then spreads: every future year takes a slice of a cost that belonged to this one.\n\nSomeone relying on the statements gets the wrong picture of both. A lender sees more assets than there are, and an owner thinks that the change of systems cost this year less than it did. It is also a hard error to find afterward. Once $290,000 sits in one account, nothing on the balance sheet shows that $50,000 of it was meetings and classes.",
+          "followups": [
+            "Where do these expenses appear in the income statement?",
+            "What if the training took place before launch?",
+            "What documents separate the two kinds of cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.internal-use-software-entry.card-plain": 1,
+        "bar-internally-developed-software.internal-use-software-entry.card-steps": 1,
+        "bar-internally-developed-software.internal-use-software-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.ready-for-intended-use",
+      "hash": "7c4e3519cbed",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.ready-for-intended-use.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Once testing is finished in October, the software can do its job. The company may choose to switch it on in January, but that is a decision about the calendar, not about the software.\n\nSo October settles both questions. There is nothing left to build, so no more cost goes into the asset. And its life has begun, because software ages whether or not anyone logs in: technology moves on, and the years in which it will be useful are already passing. A new car on the driveway loses value before its first trip, too.",
+          "followups": [
+            "What does \"substantial testing\" mean?",
+            "What if the software is released in modules?",
+            "Is this rule the same for software to be sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.ready-for-intended-use.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has capitalized $120,000 for a scheduling system with a 5-year life. Testing is completed on September 1, Year 1. Cub waits until February 1, Year 2, to switch over, after its busy season.\n\n- **Capitalization stops** on September 1. The $3,000 that Cub pays in November for programmers to keep an eye on the idle system is an expense.\n- **Amortization starts** on September 1. Year 1 gets four months: $120,000 ÷ 5 × 4/12 = **$8,000**.\n\nIf Cub had waited for February, it would have reported no amortization at all in Year 1.",
+          "followups": [
+            "What if testing in January found a major problem?",
+            "What if the November work added a new feature?",
+            "What would Year 2 amortization be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.ready-for-intended-use.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the launch date controlled, management could decide when the expense begins simply by deciding when to flip the switch. A company having a bad fourth quarter would \"wait until January\", and the income statement would look better for it.\n\nLeaving capitalization open is the more expensive half of the mistake. As long as the project is said to be unfinished, salaries and consultants' fees keep flowing into the asset. Tying both to the end of testing gives a date that comes from the project's records, so the profit reported to owners does not depend on a scheduling choice.",
+          "followups": [
+            "How does a company document that testing is done?",
+            "What if the software is never put into service?",
+            "Do minor bug fixes reopen capitalization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.ready-for-intended-use.card-plain": 1,
+        "bar-internally-developed-software.ready-for-intended-use.card-example": 1,
+        "bar-internally-developed-software.ready-for-intended-use.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.internal-use-amortization-method",
+      "hash": "c14de086990b",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.internal-use-amortization-method.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company uses its accounting system about as much in the fourth year as in the first, so each year gets the same share of the cost. That is all straight-line means.\n\nNow and then, the use is clearly uneven. If a system will do most of its work in its first year and fade out after that, charging equal amounts would miss what is going on, and a pattern that follows the use is allowed. The company needs a reason based on how it uses the software, not a wish for a smaller expense this year.",
+          "followups": [
+            "When does amortization begin?",
+            "How is the useful life estimated?",
+            "What if the useful life changes later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-amortization-method.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has two systems for its own use.\n\n- **A payroll system** cost $500,000 and has a 5-year life. It runs every week in much the same way, so amortization is $500,000 ÷ 5 = **$100,000 a year**.\n- **A ticketing system** cost $100,000 and was built for a two-year event, with 70% of the tickets sold in the first year. Polar can show that its use follows ticket sales, so amortizing **$70,000** and then **$30,000** is more faithful than $50,000 each year.\n\nNeither system earns revenue from software sales, so the revenue test for software to be sold has no part in this.",
+          "followups": [
+            "Could Polar switch methods halfway through?",
+            "What if the event were canceled?",
+            "How does amortization work for software to be sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-amortization-method.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Software has a short life, so the pattern and the years chosen move profit a lot. A company that stretches a 4-year system over 10 years cuts its yearly expense by more than half, and then has to write off the rest when the system is replaced on schedule.\n\nStraight-line as the starting point keeps the method from becoming a tool. Without it, a manager could claim that a system will be \"used more later\" and push the cost into years when someone else is in charge. Those later managers, and the owners, would inherit expenses for software that had already done its work.",
+          "followups": [
+            "What factors shorten a software system's life?",
+            "How does amortization affect an impairment test?",
+            "Where is this amortization reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.internal-use-amortization-method.card-plain": 1,
+        "bar-internally-developed-software.internal-use-amortization-method.card-example": 1,
+        "bar-internally-developed-software.internal-use-amortization-method.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.dependent-module",
+      "hash": "bf24dd13cf90",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.dependent-module.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A printer with no computer to send it pages is finished, but it is of no use to anyone. This module is in the same position. It was done on April 1, but it cannot do anything until the other module arrives on July 1.\n\nAmortization spreads cost over the time in which something can be used. From April to June there was nothing to use, so there is nothing to charge. The three-year clock starts in July, and half a year has run by December.",
+          "followups": [
+            "What about the module that is ready July 1?",
+            "What if the module could do part of its job alone?",
+            "When does capitalization stop for this module?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.dependent-module.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Ask whether the module works on its own.** It does not, so its amortization waits for the module it depends on.\n2. **Set the start date.** The later of the two dates, July 1.\n3. **Find a full year's amount.** $180,000 ÷ 3 = $60,000\n4. **Take the months that count.** July through December is 6 months: $60,000 × 6/12 = **$30,000**\n\nStarting on April 1 is the slip: 9 months gives $60,000 × 9/12 = $45,000. That would be right for a module that works alone. The other wrong turn is to wait for the whole system to go live, when what matters is only the modules that this one needs.",
+          "followups": [
+            "What if the module worked on its own?",
+            "What is Year 2 amortization?",
+            "What if the second module is delayed to next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.dependent-module.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Start in April and the company reports $15,000 of expense for months when the module could do nothing. That is the smaller risk.\n\nThe larger one lies on the other side. A company with many modules can say that none is really ready until all of them are, and hold back amortization for years while employees use most of the system every day. Profit looks better the longer the project drags on. Judging each module by whether it can work without the rest means that the ones in use are charged now, and only those truly waiting are left alone.",
+          "followups": [
+            "How do auditors test whether a module is dependent?",
+            "Can each module have a different useful life?",
+            "What if the other module is abandoned?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.dependent-module.card-plain": 1,
+        "bar-internally-developed-software.dependent-module.card-steps": 1,
+        "bar-internally-developed-software.dependent-module.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.internal-use-impairment",
+      "hash": "61afeb574a26",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.internal-use-impairment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "First, will the software ever pay back what is on the books? The company expects $260,000 in total from using it, against $300,000 of cost still to recover. It will not, so there is a problem.\n\nThen, how big is the problem? Now the question changes to what the software is worth today, $220,000. The books come down to that figure, for a loss of $80,000.\n\nThe first question is a gate. If the company could expect to get its $300,000 back, even slowly, the software would stay as it is, whatever a buyer would pay for it.",
+          "followups": [
+            "What events trigger this test?",
+            "Why does step 1 ignore the time value of money?",
+            "What is amortization after the loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-impairment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Test recoverability.** Compare the carrying amount of $300,000 with undiscounted cash flows of $260,000. It is higher, so the software fails.\n2. **Measure the loss.** Switch to fair value: $300,000 - $220,000 = **$80,000**.\n3. **Reset the basis.** The software is now carried at $220,000 and amortized over its remaining life.\n\nTwo slips are common. One is to measure the loss with the cash flows, $300,000 - $260,000 = $40,000. They only decide whether there is a loss, never how large it is. The other is to go straight to fair value and skip the first step, which would record a loss even when the cost is recoverable.",
+          "followups": [
+            "What if undiscounted cash flows were exactly $300,000?",
+            "How is the entry recorded?",
+            "How would software to be sold be tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-impairment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Software can lose its purpose overnight, when a company changes strategy or switches vendors, and nothing physical shows it. If nobody tests the system, amortization goes on as planned and the balance sheet keeps claiming $300,000 for something worth $220,000. A lender counts on assets that would not cover the loan.\n\nStopping at $40,000 is the subtler failure. The company admits to a loss but leaves $40,000 of value that does not exist, and future years pay for it through amortization that is too high. Investors think that the bad news is over when half of it is still to come.",
+          "followups": [
+            "Why can't the loss be reversed?",
+            "Who estimates the future cash flows?",
+            "How does this differ from testing goodwill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.internal-use-impairment.card-plain": 1,
+        "bar-internally-developed-software.internal-use-impairment.card-steps": 1,
+        "bar-internally-developed-software.internal-use-impairment.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.abandoned-software",
+      "hash": "140b74eeee23",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.abandoned-software.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Half a bridge does not get you half the way across. Software that was never finished does nothing, and it was built around one company's needs, so nobody else is likely to want the pieces.\n\nThat is why the starting assumption is that it is worth nothing. The $90,000 was an asset only because the company expected to finish the system and use it. Once it gives up, that reason is gone, and the whole amount becomes a loss right away, not gradually.",
+          "followups": [
+            "What if part of the code is reused elsewhere?",
+            "What if the software was finished before being dropped?",
+            "When exactly is a project abandoned?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.abandoned-software.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has capitalized $140,000 on a delivery-routing system for its own trucks. Before testing is complete, it signs a contract with an outside carrier and sells the trucks. The project is canceled.\n\nGrizzly writes off the full $140,000 as a loss in that period. It does not amortize the cost, because the software was never ready for use. And it does not keep the asset in the hope that the code will come in handy someday, because uncompleted software is presumed to have no fair value.\n\nThe planning costs from the preliminary stage are not part of the loss. They were expensed when they were incurred.",
+          "followups": [
+            "What if Grizzly only paused the project?",
+            "Where is this loss reported?",
+            "What if the routing system had been finished first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.abandoned-software.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nobody likes to announce that a project failed. It is easier to call it \"on hold\" and leave $90,000 on the balance sheet, where it looks like progress. Owners may go on believing that a new system is coming, and the managers who ran the project avoid the question of what went wrong.\n\nThe loss does not get smaller by waiting. It turns up in a later year, perhaps under someone else's watch, and it makes that year look bad for a decision made long before. Writing it off when the project ends puts the cost next to its cause.",
+          "followups": [
+            "What are the signs that a project has been abandoned?",
+            "Can a company argue the code has some value?",
+            "Would the same rule apply to software to be sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.abandoned-software.card-plain": 1,
+        "bar-internally-developed-software.abandoned-software.card-example": 1,
+        "bar-internally-developed-software.abandoned-software.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.licensing-internal-software",
+      "hash": "493f5c3e7e8e",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.licensing-internal-software.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company built this system for itself, not as a product. When someone else pays to use it, the accounting treats the money first as getting some of the cost back, like a homeowner who rents out a room and puts the rent toward what the house cost.\n\nIt received $70,000 and paid a $5,000 commission to get it, so $65,000 comes off the $90,000 still on the books. There is no revenue to report until these receipts and amortization have brought the cost on the books down to zero. After that, new license fees are revenue.",
+          "followups": [
+            "What happens with the next license sold?",
+            "Does the company keep amortizing the $25,000?",
+            "What if it had planned to sell from the start?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.licensing-internal-software.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the net proceeds.** License fee minus the direct cost of making the deal: $70,000 - $5,000 = $65,000.\n2. **Apply them to the asset.** $90,000 - $65,000 = **$25,000** still on the books.\n3. **Decide on revenue.** The carrying amount is above zero, so revenue is **$0**.\n\n```journal\nDr. Cash[a] 65,000\nCr. Software (internal use)[a] 65,000\n```\n\nThe slip is to report $70,000 of license revenue and a $5,000 selling expense, as a software company would. Here, revenue starts only when the carrying amount is gone. The remaining $25,000 is amortized over the rest of the system's life.",
+          "followups": [
+            "What if the license had brought in $110,000?",
+            "Which other costs reduce the proceeds?",
+            "What if the software were already fully amortized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.licensing-internal-software.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the company reported $70,000 as revenue. Investors would see a new line of business, though it has sold one license of a system built for its own use, and has not yet got back what the system cost.\n\nThere is an incentive problem behind the rule as well. Costs of internal-use software are capitalized sooner than those of software to be sold. A company could build under the easier rules and then book sales at once as if it had been a product all along. Making it recover the cost first takes away most of that advantage.",
+          "followups": [
+            "When does the software fall under the for-sale rules?",
+            "Does this rule apply to hosted subscriptions?",
+            "How does this affect gross profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.licensing-internal-software.card-plain": 1,
+        "bar-internally-developed-software.licensing-internal-software.card-steps": 1,
+        "bar-internally-developed-software.licensing-internal-software.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.technological-feasibility",
+      "hash": "2d66b92b8eaf",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.technological-feasibility.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At some point, a product goes from \"we think we can build this\" to \"we have shown that we can\". For software, there are two ways to show it.\n\nOne is on paper: a design so complete that writing the code is a matter of following it. The other is on screen: a version that actually runs, has been tested, and does what the product is supposed to do.\n\nAn architect's full drawings and a finished model home prove the same thing. A sketch, a sales demo, or a confident engineer does not.",
+          "followups": [
+            "Why do many companies reach it only near release?",
+            "Does this apply to internal-use software?",
+            "What happens to costs before this point?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.technological-feasibility.card-example.v1",
+          "preset": "card-example",
+          "text": "Two companies each plan to release a product on October 1.\n\n- **Bear Co.** writes a detailed program design and completes it on March 1. Feasibility is established then, so seven months of coding and testing are capitalized.\n- **Koala Co.** has no detailed design. It writes code and adjusts as it goes. A demo wows customers in June, but parts of it are faked, so it proves nothing. A tested working model that matches the product design exists on September 15. Only the last **two weeks** of cost are capitalized.\n\nThey have the same release date but very different assets, because of when each one could prove that its product would work.",
+          "followups": [
+            "What happens to Koala's costs before September 15?",
+            "Could Koala use a design finished later?",
+            "When does amortization begin for each company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.technological-feasibility.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A software company's largest cost is its programmers, so the date chosen for feasibility decides how much payroll becomes an asset. Claim it three months early, and a quarter of a year's development cost disappears from expense. If the product then turns out not to work, investors lose an asset that was never more than a hope.\n\nAsking for a complete design or a tested model replaces opinion with something an outsider can look at. It also explains why two honest companies with similar products can report very different profits. Someone comparing them has to check when each reached this point.",
+          "followups": [
+            "How does an auditor verify a working model?",
+            "What if a design flaw appears after feasibility?",
+            "Is feasibility the same as being ready for release?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.technological-feasibility.card-plain": 1,
+        "bar-internally-developed-software.technological-feasibility.card-example": 1,
+        "bar-internally-developed-software.technological-feasibility.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.internal-use-vs-for-sale",
+      "hash": "2488436555c0",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.internal-use-vs-for-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two situations carry different risks. Software for your own use needs to satisfy one customer, you. Once you have picked a plan and set aside the money, it will very likely be finished and used, so the spending counts as an asset from there.\n\nSoftware to be sold has to work as a product before anyone will pay for it, and many products never get that far. So the bar is higher: prove that it can be built to its design. Until then, the work is an experiment, and experiments are expensed.",
+          "followups": [
+            "What establishes technological feasibility?",
+            "When does capitalization stop under each model?",
+            "Which rules cover an online subscription service?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-vs-for-sale.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. builds a program without a detailed program design. It spends $20,000 on planning. Management then approves the funding, and Polar spends $300,000 on coding until a tested working model exists, and $80,000 more to finish it.\n\n- **If it is for internal use,** capitalization starts at the funding decision. The asset is $300,000 + $80,000 = **$380,000**, and $20,000 is expense.\n- **If it is to be sold,** capitalization starts at the working model. The asset is **$80,000**, and $20,000 + $300,000 = $320,000 is R&D expense.\n\nThe code is the same. The purpose moves $300,000 between the balance sheet and the income statement.",
+          "followups": [
+            "What if Polar had a detailed program design?",
+            "What if Polar both uses and sells it?",
+            "How would amortization differ between the two?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-vs-for-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Apply the internal-use rule to a product, and a software company can show a profit while it burns through cash. Its programmers' pay goes into an asset from the day the project is funded, long before anyone knows whether the product can be built. When it fails, years of cost hit income at once.\n\nThe reverse mistake punishes an ordinary business. A hospital chain that expenses its new patient-records system as R&D reports a terrible year, though it has built something it will use for a decade. Its lenders may react to a loss that is only bad accounting.",
+          "followups": [
+            "How do I tell which rules a project falls under?",
+            "Do both kinds expense training and maintenance?",
+            "Which model leads to higher early profits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.internal-use-vs-for-sale.card-plain": 1,
+        "bar-internally-developed-software.internal-use-vs-for-sale.card-example": 1,
+        "bar-internally-developed-software.internal-use-vs-for-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.for-sale-milestones",
+      "hash": "f824643f6717",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.for-sale-milestones.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two flags mark off a stretch of road. The first goes up when the company proves that the product can be built. The second goes up when customers can buy it. Only spending between the two flags becomes an asset.\n\nBefore the first flag, the company is experimenting, and the product may come to nothing. After the second, the product is finished, so fixes and support only keep it going. At that point it also starts bringing in money, which is why its cost starts moving to expense through amortization on the same day.",
+          "followups": [
+            "What establishes the first milestone?",
+            "What costs count between the two milestones?",
+            "What does \"general release\" mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.for-sale-milestones.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. develops a video game for sale.\n\n- **Before April,** it spends $90,000 on concepts and a detailed program design. All of it is research and development expense.\n- **The design is complete on April 1,** so feasibility is established. Coding and testing through November cost $240,000, which is **capitalized**.\n- **The game goes on sale December 1.** In December, $30,000 of bug fixes and customer support is expensed, and amortization of the $240,000 begins.\n\nIf the design had been skipped and a working model reached only in October, most of the $240,000 would have been expense as well.",
+          "followups": [
+            "What about the cost of making boxed copies?",
+            "How is the first amortization computed?",
+            "What if the release slips to next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.for-sale-milestones.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both ends of the period can be pushed. A company that sets feasibility too early capitalizes experiments. One that is slow to declare the product released keeps adding costs to the asset and puts off amortization, even though customers are already paying. Either way, reported profit is higher than what the business earned.\n\nShareholders usually learn the truth in one bad quarter, when the product disappoints and the inflated asset has to be written down. Fixed milestones mean that the cost of development shows up while there is still time to question the project.",
+          "followups": [
+            "Is a public beta test a general release?",
+            "How does the net realizable value test fit in?",
+            "How do these compare with the internal-use dates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.for-sale-milestones.card-plain": 1,
+        "bar-internally-developed-software.for-sale-milestones.card-example": 1,
+        "bar-internally-developed-software.for-sale-milestones.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.purchased-software-to-sell",
+      "hash": "36b34e0932ea",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.purchased-software-to-sell.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Paying someone else for an unproven program does not make it proven. If the company's own programmers had written the same half-finished code, their pay would have been research expense. Buying it moves the work to another building but leaves the same uncertainty: nobody has shown yet that the product can be built.\n\nThe way out is a second use. If the code would be useful for something else, even with this product canceled, then the company has bought something of value whatever happens. Here there is no other use, so the $60,000 is expense.",
+          "followups": [
+            "What if feasibility is reached a month later?",
+            "What counts as an alternative future use?",
+            "How are the later costs of finishing it treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.purchased-software-to-sell.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. is building a budgeting product to sell and buys three pieces from outside developers.\n\n- **A finished, tested calculation engine, $50,000.** Its feasibility was already established, so the cost is **capitalized**.\n- **A half-written reporting tool, $30,000,** useful only in this product. Feasibility has not been established, so it is **R&D expense**.\n- **An unfinished code library, $20,000,** that Kodiak can also use in its own internal systems. It has an **alternative future use**, so it is **capitalized** and accounted for according to that use.\n\nKodiak paid an outsider for all three. What it got for the money made the difference.",
+          "followups": [
+            "When would Kodiak amortize the $50,000?",
+            "What if Kodiak finishes the reporting tool?",
+            "What if the library is later dropped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.purchased-software-to-sell.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If a purchase were always an asset, a company could dodge the feasibility test by having someone else do its risky early work. It would pay a contractor or a friendly start-up for prototypes and show the payments as assets, while a competitor doing the same work with its own staff reported them as expense.\n\nInvestors would think that the first company was more profitable, and the two would only have chosen different suppliers. The $60,000 on its balance sheet would also be worth nothing if the product never came together, and a lender could not recover a cent of it.",
+          "followups": [
+            "What if the program had been fully tested?",
+            "What proves that feasibility existed at purchase?",
+            "How is purchased software for internal use treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.purchased-software-to-sell.card-plain": 1,
+        "bar-internally-developed-software.purchased-software-to-sell.card-example": 1,
+        "bar-internally-developed-software.purchased-software-to-sell.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.duplication-and-packaging",
+      "hash": "be954c07fc6a",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.duplication-and-packaging.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A publisher spends once to get a book written and edited, and then again for every copy it prints. The finished manuscript is the master. The printed copies are goods in a warehouse.\n\nSoftware sold in boxes works the same way. Creating the finished version, ready to copy, happens once and serves every future sale, so it is a long-lived asset. Making and packing copies happens for each unit, so those costs sit in inventory and turn into cost of sales one box at a time, as the boxes are sold.",
+          "followups": [
+            "What if the software is only downloaded?",
+            "Do manuals count as part of the master?",
+            "Where does the master's amortization go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.duplication-and-packaging.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries finishes a drawing program. After technological feasibility, it spends $200,000 completing the product masters: the program, its manual, and its training videos. It then produces 10,000 boxed copies at $3 each, or $30,000, and sells 6,000 of them this year.\n\n- **Capitalized software:** $200,000, amortized from general release.\n- **Inventory:** $30,000 at first. The 6,000 boxes sold move 6,000 × $3 = $18,000 to **cost of sales**, and $12,000 stays in inventory.\n\nThe number of boxes sold decides the $18,000. It affects the $200,000 only through the share of the product's total revenue earned this year.",
+          "followups": [
+            "How would Panda amortize the $200,000?",
+            "What if the unsold boxes become obsolete?",
+            "What if feasibility had not been reached yet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.duplication-and-packaging.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put the boxes in with the software asset, and their cost is spread over the product's life instead of being matched with the boxes sold. A company that sells most of its copies in the first year would report too much gross profit now and too little later.\n\nThe opposite error, treating the masters as inventory, is worse. The first batch of copies would carry the whole cost of development, and later batches almost none of it. Managers setting a price need the difference too: one more box costs $3, while the masters are paid for already.",
+          "followups": [
+            "Which cost matters when setting a minimum price?",
+            "How is the software asset tested for impairment?",
+            "Is customer support part of either one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.duplication-and-packaging.card-plain": 1,
+        "bar-internally-developed-software.duplication-and-packaging.card-example": 1,
+        "bar-internally-developed-software.duplication-and-packaging.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.for-sale-cost-computation",
+      "hash": "15f743caefdf",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.for-sale-cost-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Everything turns on when the company could prove that the product works. It never wrote a full design, so the first proof was a version that ran and passed its tests.\n\nThe $150,000 was spent getting there. During that time, the product might still have failed, so the money is treated as research. The $110,000 was spent after the proof, turning a working version into something ready for customers, so it becomes an asset. Both paid for coding. The timing is what sets them apart.",
+          "followups": [
+            "What if there had been a detailed program design?",
+            "What about costs after the release?",
+            "When does amortization of the $110,000 begin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.for-sale-cost-computation.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. develops a mapping product for sale and does write a **detailed program design**.\n\n- Planning and the design cost $70,000. This comes before feasibility, so it is **R&D expense**.\n- Coding and testing up to release cost $160,000. The design already established feasibility, so this is **capitalized**.\n- Fixes and support after release cost $25,000. These are **expensed**.\n\nSuppose Grizzly had skipped the design and reached a working model after $130,000 of the coding. Then $70,000 + $130,000 = $200,000 would be R&D, and only $30,000 would be capitalized. The product and the total spent are the same, but the asset is much smaller.",
+          "followups": [
+            "What is the journal entry for these costs?",
+            "Would internal-use software give a different answer?",
+            "What if the working model failed its tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.for-sale-cost-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Capitalizing the full $260,000 would lift this year's profit by $150,000 and tell investors that the company owns a proven product worth that much, when more than half of the money went into finding out whether it could be built at all.\n\nThe date matters just as much to the people running the company. If the working model is reached in the last week of the year and not in the first week of the next, coding in between changes from expense to asset. Someone has to record when the tests were passed, because the income statement hangs on that date.",
+          "followups": [
+            "What documents show when the model was finished?",
+            "Why don't more companies write detailed designs?",
+            "How does the R&D expense appear to investors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.for-sale-cost-computation.card-plain": 1,
+        "bar-internally-developed-software.for-sale-cost-computation.card-example": 1,
+        "bar-internally-developed-software.for-sale-cost-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.greater-of-amortization",
+      "hash": "d9dbd2964ed0",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.greater-of-amortization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A software product often sells best when it is new. If half of all its revenue comes in the first year, half of its cost should be charged then as well. That is the revenue-based amount.\n\nBut sales forecasts can be too rosy. A company that expects huge sales later would charge very little now. So there is a floor: never less than an even share of the remaining life. The company works out both figures and records the larger. Whatever happens, the cost is written off at least as fast as time passes.",
+          "followups": [
+            "Is the comparison redone every year?",
+            "What if revenue estimates change?",
+            "Does internal-use software use this rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.greater-of-amortization.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. starts the year with $400,000 of unamortized cost on a new product with a 4-year life. The straight-line amount is $400,000 ÷ 4 = $100,000.\n\n- **Fast start:** revenue is $500,000 of an expected total of $1,000,000. The ratio is 50%, and $400,000 × 50% = $200,000. That beats $100,000, so amortization is **$200,000**.\n- **Slow start:** revenue is $100,000 of the same $1,000,000. The ratio is 10%, and $400,000 × 10% = $40,000. Straight-line is larger, so amortization is **$100,000**.\n\nIn the second case, Koala cannot use the slow start as a reason to charge less than an even share.",
+          "followups": [
+            "What would Koala compute in Year 2?",
+            "What if the first year is only six months long?",
+            "What if the product's life is shortened?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.greater-of-amortization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both halves of the rule guard against overstated profit. With straight-line alone, a product that earns most of its money in the first year would look wonderful at first and dreadful later, because old costs would still be there when the sales had gone. With the revenue method alone, a manager could keep amortization low just by promising bigger sales in the future.\n\nInvestors in software companies have good reason to care. Products age quickly, and an asset that is written down too slowly ends in a sudden loss. Taking the larger amount brings the cost in while there is still revenue to cover it.",
+          "followups": [
+            "Can amortization still be too slow under this rule?",
+            "How does this interact with the NRV test?",
+            "Why is future revenue included in the ratio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.greater-of-amortization.card-plain": 1,
+        "bar-internally-developed-software.greater-of-amortization.card-example": 1,
+        "bar-internally-developed-software.greater-of-amortization.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.for-sale-amortization-computation",
+      "hash": "c3624a19ae57",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.for-sale-amortization-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A quarter of all the money this product will ever bring in arrived in the first year. So a quarter of its cost, $75,000, is charged to that year.\n\nAn even split over five years would charge only $60,000. Since sales came in faster than time passed, the revenue figure is the larger, and the larger one is always used. The idea is that the cost should leave the books at least as fast as the product earns its money.",
+          "followups": [
+            "What if Year 1 revenue had been $100,000?",
+            "What is the unamortized cost after Year 1?",
+            "When in Year 1 does amortization begin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.for-sale-amortization-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the revenue ratio.** $200,000 ÷ $800,000 = 25%\n2. **Find the revenue-based amount.** $300,000 × 25% = $75,000\n3. **Find the straight-line amount.** $300,000 ÷ 5 = $60,000\n4. **Take the larger.** **$75,000**\n5. **Update the balance.** $300,000 - $75,000 = $225,000 goes into Year 2.\n\nRead the denominator with care. The $800,000 is **total** expected revenue, so Year 1 is already in it. Adding the $200,000 again gives 20% and $60,000, which happens to match straight-line and so looks believable. Do not add the two methods together, either.",
+          "followups": [
+            "What would Year 2's calculation look like?",
+            "What if the life were 3 years?",
+            "What if $800,000 were only the future revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.for-sale-amortization-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using straight-line here would leave $15,000 too much on the balance sheet and in profit. The gap may look modest in one year. For a product whose sales fade quickly, though, it repeats, and the company ends up with a large asset and hardly any sales left to recover it from.\n\nA buyer looking at the product line would see a good margin in Year 1 and expect it to last. The revenue-based amount shows that a quarter of the product's earning power has been used already, which is what a buyer needs to know before setting a price.",
+          "followups": [
+            "Where does this amortization appear in the income statement?",
+            "Who makes the $800,000 estimate?",
+            "What happens if the estimate is too high?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.for-sale-amortization-computation.card-plain": 1,
+        "bar-internally-developed-software.for-sale-amortization-computation.card-steps": 1,
+        "bar-internally-developed-software.for-sale-amortization-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.second-year-software-amortization",
+      "hash": "40a6e845d896",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.second-year-software-amortization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each year begins with a fresh look: here is the cost that is left, and here is the revenue still to come. Of the $1,000,000 that the product should earn from now on, this year brings in $300,000, or 30%. So 30% of the remaining $200,000 is charged, $60,000.\n\nYear 1 is over. Its revenue has already carried its share of the cost, and that share is no longer in the $200,000. Bringing it back into the ratio would be like splitting tonight's bill with people who ate yesterday and already paid.",
+          "followups": [
+            "What will the Year 3 calculation start from?",
+            "What if later revenue is now expected to be higher?",
+            "Why does the remaining life include this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.second-year-software-amortization.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the revenue still in play.** This year plus later years: $300,000 + $700,000 = $1,000,000.\n2. **Find the ratio.** $300,000 ÷ $1,000,000 = 30%\n3. **Apply it to the unamortized cost.** $200,000 × 30% = $60,000\n4. **Find straight-line.** Four years remain, counting this one: $200,000 ÷ 4 = $50,000.\n5. **Take the larger.** **$60,000**, which leaves $200,000 - $60,000 = $140,000 for Year 3.\n\nThe slips here come from Year 1. One is to put its revenue in the denominator, and the other is to go back to the original capitalized cost. Both numbers belong to a year that has already been charged.",
+          "followups": [
+            "What if Year 2 revenue were only $200,000?",
+            "How do the yearly amounts add up to the cost?",
+            "What if the product is withdrawn in Year 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.second-year-software-amortization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Working from what is left guarantees that the yearly charges add up to the cost, no more and no less. Mix in Year 1's revenue and the ratio comes out too small, so amortization falls short in every later year, and the product reaches the end of its life with cost still on the books.\n\nThat leftover becomes a loss in the last year, when sales are at their weakest. Shareholders see a sudden problem in a product that in fact sold just as expected. The mistake was made years earlier, in a denominator nobody checked.",
+          "followups": [
+            "How would I check the amounts across all years?",
+            "What if both methods give the same amount?",
+            "Is the balance also tested for impairment each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.second-year-software-amortization.card-plain": 1,
+        "bar-internally-developed-software.second-year-software-amortization.card-steps": 1,
+        "bar-internally-developed-software.second-year-software-amortization.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.revenue-estimate-change",
+      "hash": "0ffecfcfecd4",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.revenue-estimate-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company now expects less money from this product in the future. That makes this year's $100,000 a bigger piece of what is left: 40% of the total rather than a third. A bigger piece of the revenue has to carry a bigger piece of the cost, so the charge goes up to $48,000.\n\nIt can feel backward that a worse forecast raises the expense while this year's sales are exactly as planned. But if fewer sales are coming, there is less time to recover the cost, and more of it falls on the sales in hand.",
+          "followups": [
+            "What if the estimate had gone up instead?",
+            "Does a lower estimate mean the software is impaired?",
+            "Why isn't Year 1 corrected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.revenue-estimate-change.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Use the newest forecast.** $100,000 + $150,000 = $250,000\n2. **Find the ratio.** $100,000 ÷ $250,000 = 40%\n3. **Find the revenue-based amount.** $120,000 × 40% = $48,000\n4. **Find straight-line.** $120,000 ÷ 3 = $40,000\n5. **Take the larger.** **$48,000**, leaving $120,000 - $48,000 = $72,000.\n\nWith the old forecast, the ratio would be $100,000 ÷ $300,000, or one third, and both methods would give $40,000. So the lower estimate adds $8,000 to this year's expense. The slip is to keep using the old $200,000 because it was the plan, or to go back and change Year 1.",
+          "followups": [
+            "What would Year 3 amortization be?",
+            "What if later revenue were cut to $50,000?",
+            "When in the year is the estimate updated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.revenue-estimate-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Bad news about a product should reach the income statement when management learns it. If the company kept the old $200,000 forecast, it would report $8,000 less expense this year and carry cost that weaker sales may never cover. The loss would come later, larger, and with less warning.\n\nThe people who revise the forecast often have a stake in it. A product manager whose bonus depends on profit has a reason to say that sales will come back. Comparing each year's estimate with what was actually sold shows owners and auditors whether the forecasts can be trusted.",
+          "followups": [
+            "How do auditors challenge revenue forecasts?",
+            "Is the change in estimate disclosed?",
+            "How does the NRV test use the same forecast?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.revenue-estimate-change.card-plain": 1,
+        "bar-internally-developed-software.revenue-estimate-change.card-steps": 1,
+        "bar-internally-developed-software.revenue-estimate-change.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.nrv-test",
+      "hash": "e0da42a5c631",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.nrv-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "How much will this product still put in the company's pocket? It should sell for $210,000 more, but supporting and finishing it will take $95,000, which leaves $115,000.\n\nThe books say that the product still has $140,000 of cost to recover. There is no way to get $140,000 out of $115,000, so the difference of $25,000 is already lost, and the company says so now. It does not have to wait for something dramatic to happen. The question comes up on every balance sheet date.",
+          "followups": [
+            "Which future costs are counted?",
+            "Are the future amounts discounted?",
+            "What if sales recover next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.nrv-test.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find net realizable value.** Future revenue minus the costs still to come: $210,000 - $95,000 = $115,000.\n2. **Compare it with the unamortized cost.** $140,000 is more than $115,000, so a write-down is needed.\n3. **Measure it.** $140,000 - $115,000 = **$25,000**\n4. **Reset the basis.** The software is now carried at $115,000, and amortization goes on from there.\n\nThe slip is to compare $140,000 with the full $210,000 of revenue and find no problem. Revenue that has to be spent on support and maintenance recovers nothing. This test also has only one step. Undiscounted cash flows and fair value belong to internal-use software.",
+          "followups": [
+            "What if future costs fell to $60,000?",
+            "Is amortization recorded before or after this test?",
+            "Where is the loss reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.nrv-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Software products can lose their market in months, when a rival releases something better. If the test ran only after a \"triggering event\", management could debate for a year whether one had happened, while the balance sheet went on showing $140,000 that sales would never cover.\n\nSupport costs are what people forget. A product may still sell well and yet be sinking, because keeping old customers happy eats up the revenue. Subtracting those costs shows investors which products really pay their way, and it shows managers when it is time to stop putting money into one.",
+          "followups": [
+            "Why is this test stricter than the internal-use one?",
+            "Can amortization alone prevent a write-down?",
+            "What happens to amortization after a write-down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.nrv-test.card-plain": 1,
+        "bar-internally-developed-software.nrv-test.card-steps": 1,
+        "bar-internally-developed-software.nrv-test.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.internal-use-vs-for-sale-impairment",
+      "hash": "cac61798da4e",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.internal-use-vs-for-sale-impairment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company looks at its own tools only when something suggests that they are failing. It has no plan to sell its payroll system, so what matters is whether the system is still useful, and a small dip in its market value changes nothing.\n\nA product for sale is different. It earns its keep from customers, and customers can leave at any time. So every balance sheet date brings the same question: will the sales still to come, after the costs of making them, cover what is on the books? If not, the difference is a loss.",
+          "followups": [
+            "What events trigger the internal-use test?",
+            "How is net realizable value computed?",
+            "Why does internal use get a recoverability step first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-vs-for-sale-impairment.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has two software assets, each carried at $200,000.\n\n- **Its own order system.** Bear cuts back the business that uses it, so it runs the test. Undiscounted cash flows are $230,000, more than $200,000, so it passes. Its fair value is only $170,000, but the test never gets that far. **No loss.**\n- **A tax program it sells.** Nothing unusual has happened, but it is December 31. Future revenue is $260,000 and future costs are $90,000, so net realizable value is $170,000. Bear writes off **$30,000**.\n\nBoth are worth $170,000 by their own measures, and only one is written down.",
+          "followups": [
+            "What if the order system's cash flows were $190,000?",
+            "What if Bear also sold its order system?",
+            "Can either asset be written back up later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.internal-use-vs-for-sale-impairment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Swap the tests and the numbers go wrong in both directions. Give a product the internal-use test, and a company can carry unsellable software for years, saying that no event has occurred or that the undiscounted cash flows still cover it. Investors learn the truth when the product is dropped.\n\nGive an internal system the net realizable value test, and it fails at once, because it has no sales of its own to customers. A useful system would be written off, and the company would report a loss when nothing is wrong. The purpose of the software has to be settled before the test is chosen.",
+          "followups": [
+            "What about software behind a subscription service?",
+            "How do the losses affect later amortization?",
+            "How does goodwill's impairment test compare?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.internal-use-vs-for-sale-impairment.card-plain": 1,
+        "bar-internally-developed-software.internal-use-vs-for-sale-impairment.card-example": 1,
+        "bar-internally-developed-software.internal-use-vs-for-sale-impairment.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-internally-developed-software.software-amortization-presentation",
+      "hash": "be9d35a75390",
+      "answers": [
+        {
+          "id": "bar-internally-developed-software.software-amortization-presentation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Put the cost next to what the software helps to do. A system that takes orders for the sales team is a selling cost, just like the sales team's phones. A program that the company sells is what the customer is paying for, so its cost belongs with the cost of what was sold, the way a publisher treats the cost of its books.\n\nThe word \"amortization\" does not decide the line. The job the software does decides it.",
+          "followups": [
+            "Where are software impairment losses reported?",
+            "Where does the software asset appear on the balance sheet?",
+            "What if a system serves two departments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.software-amortization-presentation.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has sales of $1,000,000 and other cost of sales of $500,000. It also has two kinds of software amortization: $80,000 on a program it sells and $50,000 on its own customer-contact system.\n\n- The **$80,000** goes to **cost of sales**. Gross profit is $1,000,000 - $500,000 - $80,000 = $420,000, or 42% of sales.\n- The **$50,000** goes to **selling and administrative expense**, below gross profit, because the system supports the sales staff.\n\nPutting all $130,000 below gross profit would show a gross margin of 50%. Operating income would be the same either way.",
+          "followups": [
+            "What if the internal system runs the factory?",
+            "Where would the boxed copies' cost go?",
+            "Where does each asset appear on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-internally-developed-software.software-amortization-presentation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Net income comes out the same, so this can look like a detail. But investors value software companies largely on gross margin. A company that moves the amortization of its products down to administrative expense appears to make far more on each sale than it does, and its shares may be priced accordingly.\n\nIt also misleads the people inside. A manager who does not see the cost of building the product in cost of sales may set a price that never pays for the next version. And administrative expenses look bloated, which can lead to cuts in the wrong place.",
+          "followups": [
+            "How does this affect comparisons between software companies?",
+            "Is R&D expense included in cost of sales?",
+            "How do hosted service companies present this cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-internally-developed-software.software-amortization-presentation.card-plain": 1,
+        "bar-internally-developed-software.software-amortization-presentation.card-example": 1,
+        "bar-internally-developed-software.software-amortization-presentation.card-matters": 1
+      }
+    }
+  ]
+}

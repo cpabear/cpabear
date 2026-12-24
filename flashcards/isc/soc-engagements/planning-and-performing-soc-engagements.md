@@ -6,7 +6,9 @@ chapter: isc-planning-and-performing-soc-engagements
 title: Service auditor vs. user auditor
 section: the-parties
 
-Firm A examines a payroll processor's system and controls. Firm B audits the financial statements of a small business that uses the processor. Which firm is the service auditor, and which is the user auditor?
+Firm A examines a processor; Firm B audits its client.
+
+Service auditor? User auditor?
 
 ???
 
@@ -18,7 +20,7 @@ The payroll processor is the service organization, and the small business is a u
 title: SOC 1® purpose and users
 section: types-of-soc-reports
 
-Which controls does a SOC 1® report cover, and who may use it?
+SOC 1® report: controls covered, who may use it
 
 ???
 
@@ -26,11 +28,34 @@ Controls at a service organization that are relevant to **user entities' interna
 
 Its use is **restricted** to management of the service organization, user entities, and user auditors.
 
+## soc-2-purpose-and-users
+title: SOC 2® purpose and users
+section: types-of-soc-reports
+
+SOC 2® report: controls covered, who may use it
+
+???
+
+Controls at a service organization relevant to **security, availability, processing integrity, confidentiality, or privacy**.
+
+Its use is **restricted** to management, user entities, and other parties with enough knowledge to understand it, such as business partners, **prospective customers**, and regulators.
+
+## soc-1-vs-soc-2-criteria
+title: SOC 1® vs. SOC 2® criteria
+section: types-of-soc-reports
+
+SOC 1® vs. SOC 2®: controls are measured against what?
+
+???
+
+- **SOC 1®:** **control objectives** that management specifies, relevant to user entities' financial reporting.
+- **SOC 2®:** the AICPA's **Trust Services Criteria**.
+
 ## soc-2-vs-soc-3
 title: SOC 2® vs. SOC 3®
 section: types-of-soc-reports
 
-A SOC 3® report covers the same subject as a SOC 2® report. What does it leave out, and who may use it?
+What a SOC 3® leaves out of a SOC 2®
 
 ???
 
@@ -38,11 +63,22 @@ It leaves out the **detailed system description and the tests**, and it is for *
 
 A SOC 2® report's use is restricted to management, user entities, and other specified parties with enough knowledge to understand it.
 
+## soc-restricted-or-general-use
+title: Restricted use or general use
+section: types-of-soc-reports
+
+Restricted or general use: SOC 1®, SOC 2®, SOC 3®, SOC for Cybersecurity?
+
+???
+
+- **Restricted:** SOC 1® and SOC 2®, Type 1 and Type 2 alike
+- **General use:** SOC 3® and SOC for Cybersecurity
+
 ## type-1-vs-type-2
 title: Type 1 vs. Type 2
 section: types-of-soc-reports
 
-What does a Type 2 SOC report cover that a Type 1 report does not?
+What a Type 2 SOC report adds to a Type 1
 
 ???
 
@@ -54,7 +90,7 @@ A Type 1 report speaks as of a specific date and stops at the description and th
 title: Relying on a provider's controls
 section: types-of-soc-reports
 
-A user auditor plans to rely on a service organization's controls to reduce control risk. Which type of report does the auditor generally need, and which period should it cover?
+User auditor relying on a provider's controls: report needed
 
 ???
 
@@ -64,7 +100,7 @@ A **Type 2** report covering a period that **overlaps the user entity's fiscal y
 title: Reporting on a cybersecurity program
 section: soc-for-cybersecurity-examinations
 
-Panda Industries makes furniture and provides no services to other entities. It wants an independent report on how it manages cybersecurity risk that it can give to lenders and investors. Which SOC examination fits?
+Furniture maker's cybersecurity report for investors: which SOC?
 
 ???
 
@@ -76,7 +112,7 @@ SOC 2® does not fit: it covers a system that a service organization uses to ser
 title: First report on a new system
 section: choosing-type-1-or-type-2
 
-Koala Co. launched its hosting system last month, and its customers want a SOC 2® report soon. Which type can it get now, and why not the other?
+SOC 2® on Koala's month-old system: which type?
 
 ???
 
@@ -88,7 +124,7 @@ Koala moves to Type 2 once its controls have run for a period, usually 6 to 12 m
 title: Trust Services categories
 section: how-the-criteria-are-organized
 
-What five categories do the Trust Services Criteria cover, and which one is in every SOC 2® report?
+Five Trust Services categories
 
 ???
 
@@ -96,11 +132,31 @@ Security, availability, processing integrity, confidentiality, and privacy. **Se
 
 The other four are added when they are relevant to the service organization's commitments.
 
+## matching-trust-services-categories
+title: Matching promises to categories
+section: matching-categories-to-commitments
+
+Trust Services category?
+
+(a) 99.9% uptime
+
+(b) Payments posted accurately
+
+(c) Business plans kept secret
+
+???
+
+(a) **Availability:** the system is up and can be used.
+
+(b) **Processing integrity:** processing is complete, valid, accurate, timely, and authorized.
+
+(c) **Confidentiality:** information designated as confidential is protected. **Privacy** covers only personal information.
+
 ## common-criteria-cc1-cc5
 title: Common criteria CC1 through CC5
 section: how-the-criteria-are-organized
 
-In the Trust Services Criteria, which framework do CC1 through CC5 follow, and what does each number cover?
+CC1 through CC5: framework and topics
 
 ???
 
@@ -116,7 +172,7 @@ The **COSO** *Internal Control - Integrated Framework*. Its 17 principles appear
 title: Supplemental criteria CC6 through CC9
 section: how-the-criteria-are-organized
 
-In the Trust Services Criteria, what does each of the four supplemental common criteria, CC6 through CC9, address?
+CC6 through CC9: what each addresses
 
 ???
 
@@ -125,21 +181,47 @@ In the Trust Services Criteria, what does each of the four supplemental common c
 - **CC8:** change management
 - **CC9:** risk mitigation (business disruption and vendor risk)
 
+## common-vs-additional-criteria
+title: Common vs. additional criteria
+section: how-the-criteria-are-organized
+
+Common criteria vs. additional specific criteria
+
+???
+
+- **Common criteria (CC1 to CC9):** apply in **every SOC 2®** engagement. They are the complete criteria for **security**, which has no others.
+- **Additional specific criteria:** apply only when their category is in scope: availability (A), processing integrity (PI), confidentiality (C), and privacy (P).
+
 ## points-of-focus
 title: Points of focus
 section: how-the-criteria-are-organized
 
-Must management address every point of focus for a Trust Services criterion to be met?
+Trust Services: must every point of focus be addressed?
 
 ???
 
 **No.** Points of focus are characteristics that are often relevant to a criterion, offered as guidance. They are not criteria themselves.
 
+## trust-services-subject-matters
+title: What the criteria can measure
+section: the-trust-services-criteria
+
+Trust Services Criteria: used only for service organizations?
+
+???
+
+**No.** A practitioner can report on controls:
+
+- Within a service organization's system
+- In an entity's **cybersecurity risk management program**
+- Over a system that **produces or distributes products**
+- At **any level of an entity**: the whole, a division, a function, or a type of information
+
 ## availability-vs-processing-integrity
 title: Availability vs. processing integrity
 section: matching-categories-to-commitments
 
-Polar Co.'s platform was up all year, but it posted some customer payments twice. Which Trust Services category does the problem fall under: availability or processing integrity?
+System up, payments posted twice: availability or processing integrity?
 
 ???
 
@@ -147,11 +229,35 @@ Polar Co.'s platform was up all year, but it posted some customer payments twice
 
 Availability asks only whether the system is up and can be used, which it was.
 
+## soc-assertion-matters
+title: What management asserts
+section: managements-assertions
+
+SOC 1® or SOC 2® assertion: Type 1 vs. Type 2
+
+???
+
+**Type 1**, as of a date: the **description** and the **suitability of design** of controls.
+
+**Type 2**, throughout a period: both of those **and the operating effectiveness** of controls.
+
+## soc-3-assertion
+title: SOC 3® assertion
+section: managements-assertions
+
+SOC 3®: what management asserts
+
+???
+
+One thing: the controls were **effective throughout the period** to provide reasonable assurance that the service commitments and system requirements were achieved, based on the applicable Trust Services Criteria.
+
+It asserts nothing about a description, because a SOC 3® has no detailed one.
+
 ## description-wording-soc-1-vs-soc-2
 title: Assertions about the description
 section: managements-assertions
 
-What must the system description do, in the words of management's assertion, in a SOC 1® engagement and in a SOC 2® engagement?
+Assertion on the description: SOC 1® vs. SOC 2® wording
 
 ???
 
@@ -164,7 +270,7 @@ The service auditor's opinion addresses the same matters as the assertion.
 title: Refusal to provide an assertion
 section: managements-assertions
 
-Service organization management refuses to give the service auditor a written assertion. What does the service auditor do?
+Management refuses a SOC assertion: auditor's response
 
 ???
 
@@ -174,7 +280,7 @@ Service organization management refuses to give the service auditor a written as
 title: Request for a narrow scope
 section: accepting-the-engagement
 
-Kodiak Corp. processes insurance claims. It wants a SOC 1® report on the mailing of claim letters only, leaving out claim calculation and payment. Should the service auditor accept?
+Kodiak processes claims; wants a SOC 1® report on letter mailing only. Accept?
 
 ???
 
@@ -184,7 +290,7 @@ Kodiak Corp. processes insurance claims. It wants a SOC 1® report on the mailin
 title: Independence in a SOC engagement
 section: independence
 
-From which of these should a service auditor be independent: the service organization, its user entities, and its subservice organizations?
+Service auditor: independent of whom?
 
 ???
 
@@ -196,7 +302,7 @@ From which of these should a service auditor be independent: the service organiz
 title: Readiness assessment before an examination
 section: readiness-assessments
 
-May one CPA firm perform a SOC 2® readiness assessment for a client and later perform the client's SOC 2® examination?
+Readiness assessment, then SOC 2® examination: same firm allowed?
 
 ???
 
@@ -208,7 +314,7 @@ If the firm set up a control itself, it would later be examining its own work.
 title: Materiality in a SOC engagement
 section: materiality
 
-In a SOC engagement, what does materiality relate to, and what kind of factors carry great weight?
+Materiality in a SOC engagement
 
 ???
 
@@ -216,11 +322,39 @@ It relates to the **subject matter**: the system description and the controls, n
 
 **Qualitative** factors carry great weight, because much of the subject matter cannot be measured in dollars.
 
+## service-organization-risk-assessment
+title: Service organization's risk assessment
+section: risk-assessment
+
+Risk assessment required of service organization management
+
+???
+
+**Identify the risks that threaten its objectives and design controls to address them.**
+
+- **SOC 1®:** risks to achieving the control objectives.
+- **SOC 2®:** risks to the service commitments and system requirements. The process itself is evaluated under **CC3**.
+
+## service-auditor-risk-assessment
+title: Service auditor's risk assessment
+section: risk-assessment
+
+Service auditor's risk assessment: risks of what, and what they drive
+
+???
+
+The risks that:
+
+- The **description** is not presented as required.
+- Controls were **not suitably designed** or did not **operate effectively**.
+
+They drive the **nature, timing, and extent** of testing. The service auditor also considers fraud and recent system changes.
+
 ## subservice-organization-test
 title: Subservice organization test
 section: subservice-organizations
 
-What two conditions must a vendor meet to be a subservice organization?
+Subservice organization: two conditions
 
 ???
 
@@ -231,7 +365,7 @@ What two conditions must a vendor meet to be a subservice organization?
 title: Vendor whose work is checked
 section: subservice-organizations
 
-A vendor keys data into Bear Co.'s payroll system. Bear Co.'s staff check every item the vendor enters, and those checks alone are enough to achieve the control objectives. Is the vendor a subservice organization?
+Bear Co.'s own controls suffice: is its vendor a subservice organization?
 
 ???
 
@@ -241,18 +375,30 @@ A vendor keys data into Bear Co.'s payroll system. Bear Co.'s staff check every 
 title: Inclusive vs. carve-out method
 section: inclusive-and-carve-out-methods
 
-How do the inclusive and carve-out methods differ in what the service auditor tests?
+Inclusive vs. carve-out method
 
 ???
 
 - **Inclusive:** the subservice organization's relevant controls are in scope and **tested**. Its management also gives a written assertion.
 - **Carve-out:** its controls are excluded and **not tested**. The service auditor still tests the service organization's own controls for **monitoring** the subservice organization.
 
+## when-carve-out-fits
+title: Choosing between the methods
+section: inclusive-and-carve-out-methods
+
+Inclusive or carve-out: which is more common, and why?
+
+???
+
+**Carve-out.** The inclusive method needs the subservice organization to **cooperate**: allow testing and give a written assertion. Large cloud hosts rarely agree.
+
+Inclusive is most practical when the two are closely related, such as members of the same corporate group.
+
 ## changing-the-method
 title: Switching methods mid-engagement
 section: choosing-and-changing-the-method
 
-The service auditor finds deviations at a subservice organization presented by the inclusive method. Management asks to switch it to the carve-out method. Should the service auditor agree?
+Subservice deviations found: may management switch to carve-out?
 
 ???
 
@@ -260,33 +406,13 @@ The service auditor finds deviations at a subservice organization presented by t
 
 If management will not let the original engagement continue, the service auditor withdraws where law or regulation permits.
 
-## carved-out-hosting-provider
-title: Hosting provider carved out
-section: inclusive-and-carve-out-methods
-
-Bear Co. carves out Kingfisher Industries, which hosts its servers. Which does Bear Co.'s service auditor test: Kingfisher's data center access controls, or Bear Co.'s monitoring of Kingfisher?
-
-???
-
-**Only Bear Co.'s monitoring of Kingfisher.**
-
-Kingfisher's controls are excluded. Bear Co.'s description identifies Kingfisher, describes its hosting services, and lists the controls it is assumed to perform (**CSOCs**).
-
-## assurance-over-a-carved-out-host
-title: Assurance over a carved-out host
-section: inclusive-and-carve-out-methods
-
-A payroll processor's SOC 2® report carves out the company that hosts its servers. Where can the processor's customers get assurance about physical security at the hosting company?
-
-???
-
-Usually from the hosting company's **own SOC report**. The processor's report gives no assurance over controls it carves out.
-
 ## commitment-vs-requirement
 title: Service commitment vs. system requirement
 section: service-commitments-and-system-requirements
 
-Polar Co. promises customers that support will answer within 4 hours. To meet the promise, its policy requires two agents on every shift. In a SOC 2® engagement, which is the service commitment and which the system requirement?
+SOC 2®: Polar promises 4-hour support; its policy requires two agents per shift.
+
+Commitment? Requirement?
 
 ???
 
@@ -294,24 +420,38 @@ The 4-hour promise is the **service commitment**: a declaration to user entities
 
 Achieving both is the "entity's objectives" that the Trust Services Criteria refer to.
 
+## cuec-definition
+title: Complementary user entity control
+section: complementary-user-entity-controls-cuecs
+
+Complementary user entity control (CUEC)
+
+???
+
+A control that management, in designing its system, **assumed user entities would perform**, and that is **necessary to achieve the objectives**.
+
+It is listed in the system description so users know what is expected of them, such as removing their own departed employees' accounts.
+
 ## cuec-vs-csoc
 title: CUECs vs. CSOCs
 section: complementary-user-entity-controls-cuecs
 
-Who performs complementary user entity controls (CUECs), who performs complementary subservice organization controls (CSOCs), and does the service auditor test either?
+CUECs vs. CSOCs
 
 ???
 
-- **CUECs:** the user entities.
-- **CSOCs:** a carved-out subservice organization.
+Both are controls management assumed **someone else** performs:
 
-Management assumes both in designing the system and lists both in the description. The service auditor tests **neither**, so a user auditor who relies on the report must consider whether the client performs the CUECs.
+- **CUECs:** the **user entities**.
+- **CSOCs:** a **carved-out subservice organization**.
+
+Both are listed in the description, and the service auditor tests **neither**. A user auditor who relies on the report must consider whether the client performs the CUECs.
 
 ## separate-communication-lines
 title: Separate communication lines
 section: separate-communication-lines
 
-In the Trust Services Criteria, what is a separate communication line for, and who should receive its reports?
+Separate communication line
 
 ???
 
@@ -323,7 +463,7 @@ Reports should reach someone **outside the chain of command** they may concern, 
 title: Examining problem reporting channels
 section: reporting-mechanisms-for-failures-incidents-concerns-and-complaints
 
-Customers report outages through a help desk portal, and employees report concerns to a security mailbox. How does a service auditor learn how these channels work?
+Problem reporting channels: service auditor's procedures
 
 ???
 
@@ -331,23 +471,11 @@ Customers report outages through a help desk portal, and employees report concer
 - **Inquire** of staff and **observe** how reports are received, logged, and routed.
 - **Trace** a sample of reports to their resolution.
 
-## criteria-for-reporting-channels
-title: Criteria on reporting problems
-section: reporting-mechanisms-for-failures-incidents-concerns-and-complaints
-
-Which common criteria expect a service organization to tell its personnel and its external users how to report failures, incidents, concerns, and complaints?
-
-???
-
-**CC2.2** for personnel (internal communication) and **CC2.3** for external users.
-
-Incident response (CC7) depends on those reports reaching the right people.
-
 ## inquiry-alone
 title: Relying on inquiry
 section: testing-operating-effectiveness
 
-Can a service auditor conclude from inquiry alone that a control operated effectively?
+Is inquiry alone enough to test a control?
 
 ???
 
@@ -357,29 +485,39 @@ Can a service auditor conclude from inquiry alone that a control operated effect
 title: Control replaced during the period
 section: testing-operating-effectiveness
 
-A Type 2 examination covers a calendar year. On August 1, a new control replaced an old one. Which control does the service auditor test?
+Type 2, calendar year: control replaced August 1. Test which?
 
 ???
 
 **Both**, where the old (superseded) control matters to the objectives. The opinion covers the whole period, and the new control says nothing about January through July.
 
+## written-representations-required
+title: Written representations in SOC engagements
+section: managements-written-representations
+
+SOC written representations: when required, date, and from whom
+
+???
+
+- **Required** in every SOC 1® and SOC 2® engagement.
+- **Dated** as of the date of the service auditor's report.
+- **From** service organization management, and also from subservice organization management under the **inclusive method**.
+
 ## representations-refused
 title: Refusal to provide representations
 section: managements-written-representations
 
-Management refuses to provide written representations the service auditor requested. What kind of problem is this, and what can it lead to?
+SOC: written representations refused. Kind of problem?
 
 ???
 
 A **scope limitation**. It usually rules out an unmodified opinion. Depending on which representations are missing, it can lead to a **qualified opinion, a disclaimer, or withdrawal**.
 
-Representations are required in every SOC 1® and SOC 2® engagement and are dated as of the service auditor's report.
-
 ## subsequent-event-vs-discovered-fact
 title: Subsequent event vs. discovered fact
 section: subsequent-events-and-subsequently-discovered-facts
 
-In a SOC engagement, which date separates a subsequent event from a subsequently discovered fact?
+Subsequent event vs. subsequently discovered fact: dividing date
 
 ???
 
@@ -392,7 +530,7 @@ The **date of the service auditor's report**.
 title: Duty to look for later events
 section: subsequent-events-and-subsequently-discovered-facts
 
-Must a service auditor look for events that occur between the end of the period and its report date? Must it look for facts after the report date?
+Must a service auditor look for events before its report date? After?
 
 ???
 
@@ -404,7 +542,9 @@ Must a service auditor look for events that occur between the end of the period 
 title: Classifying subsequent events
 section: subsequent-events-and-subsequently-discovered-facts
 
-A SOC 2® period ended December 31, Year 1. In January, before the report date, Kodiak (a) learns that a hacker had access to its system in October and (b) replaces its database platform. Which can affect the opinion on Year 1?
+January, before the Year 1 SOC 2® report: (a) October hack found, (b) database platform replaced.
+
+Which can affect the opinion?
 
 ???
 
@@ -412,23 +552,11 @@ A SOC 2® period ended December 31, Year 1. In January, before the report date, 
 
 (b) arose after the period. It does not affect the opinion, but it should be disclosed if users would be misled without knowing it.
 
-## fabricated-evidence-found-later
-title: Fabricated evidence comes to light
-section: subsequent-events-and-subsequently-discovered-facts
-
-A SOC 1® report is dated November 14. On December 5, the service auditor learns that a key control failed for half the period and its evidence was fabricated. Is this a subsequent event or a subsequently discovered fact?
-
-???
-
-**A subsequently discovered fact.** The facts existed at the report date but became known only **after** it.
-
-Had they been known, the opinion would likely have been modified.
-
 ## response-to-discovered-facts
 title: Responding to facts found later
 section: subsequent-events-and-subsequently-discovered-facts
 
-After its report date, a service auditor learns of facts that would have changed the report. What should it do?
+Subsequently discovered facts: service auditor's three steps
 
 ???
 

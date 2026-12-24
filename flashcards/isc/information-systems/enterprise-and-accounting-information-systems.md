@@ -6,7 +6,7 @@ chapter: isc-enterprise-and-accounting-information-systems
 title: ERP integration
 section: enterprise-resource-planning-erp-systems
 
-What makes an ERP system integrated, and what does that mean for a control weakness in one module?
+ERP integration
 
 ???
 
@@ -14,11 +14,36 @@ All of its modules read from and write to **one shared database**, so one entry 
 
 A weakness travels the same way: an unapproved price override in the sales module flows into revenue, receivables, and margin reports.
 
+## erp-vs-ais
+title: ERP system vs. AIS
+section: accounting-information-systems-ais
+
+ERP system vs. accounting information system (AIS)
+
+???
+
+- **ERP system:** an integrated platform that runs the organization's **core processes** (finance, purchasing, sales, HR, production) from one shared database.
+- **AIS:** the part that collects, records, stores, and processes **financial data**.
+
+An AIS may be a set of ERP modules or a standalone application.
+
+## master-data
+title: Master data
+section: master-data-controls
+
+Master data vs. transactions
+
+???
+
+**Master data** is the relatively **permanent** records about customers, vendors, employees, products, prices, and the chart of accounts. **Transactions** come and go, but each one draws on the master records.
+
+One changed master record can therefore affect every later transaction.
+
 ## master-data-segregation
 title: Vendor master data and fraud
 section: master-data-controls
 
-At Grizzly Inc., one payables clerk can both add new vendors and enter vendor invoices. What fraud does this allow, and what is the fix?
+One clerk adds vendors and enters invoices: what fraud?
 
 ???
 
@@ -30,7 +55,7 @@ Someone independent should also review a system-generated report of master data 
 title: Vendor bank account change
 section: master-data-controls
 
-A vendor's email asks Panda Industries to send future payments to a new bank account and gives a phone number to confirm. How should Panda verify the request?
+Vendor emails a new bank account: how to verify?
 
 ???
 
@@ -40,7 +65,7 @@ Call the vendor at the phone number **already on file**, never one given in the 
 title: Documents by business process
 section: accounting-information-systems-ais
 
-Which AIS business process does each record belong to: remittance advice, receiving report, payment voucher, and material requisition?
+AIS process: remittance advice? Receiving report? Payment voucher? Material requisition?
 
 ???
 
@@ -53,7 +78,7 @@ Which AIS business process does each record belong to: remittance advice, receiv
 title: Batch vs. real-time processing
 section: batch-and-real-time-processing
 
-How do batch and online real-time processing differ in when the master files are updated, and what does each suit?
+Batch vs. real-time processing
 
 ???
 
@@ -64,7 +89,7 @@ How do batch and online real-time processing differ in when the master files are
 title: Controls in real-time processing
 section: batch-and-real-time-processing
 
-Real-time processing has no batch to total. What three kinds of control does it rely on instead?
+Real-time processing: three controls in place of batch totals
 
 ???
 
@@ -78,7 +103,7 @@ It also needs a way to rebuild the files after a failure, such as a backup plus 
 title: Elements of an audit trail
 section: the-audit-trail
 
-What four elements make up the electronic audit trail in an AIS?
+Electronic audit trail: four elements
 
 ???
 
@@ -91,7 +116,7 @@ What four elements make up the electronic audit trail in an AIS?
 title: Correcting a posted entry
 section: the-audit-trail
 
-A clerk posts a repair bill to supplies expense by mistake. How should a sound AIS have the clerk correct it?
+Bill posted to the wrong account: how should an AIS correct it?
 
 ???
 
@@ -103,7 +128,7 @@ Letting users edit or delete a posted entry in place is what most often breaks t
 title: Interface controls
 section: systems-that-interact-with-erp-and-ais
 
-A web store sends each day's orders to the ERP system. What four typical controls help show that the data crossed the interface complete, accurate, and only once?
+Web store orders sent to an ERP: four interface controls
 
 ???
 
@@ -116,7 +141,7 @@ A web store sends each day's orders to the ERP system. What four typical control
 title: Electronic data interchange
 section: electronic-data-interchange-edi
 
-What is electronic data interchange (EDI), and why does no one have to re-enter the documents?
+Electronic data interchange (EDI)
 
 ???
 
@@ -126,7 +151,7 @@ The **computer-to-computer exchange of business documents**, such as purchase or
 title: Value-added network
 section: electronic-data-interchange-edi
 
-In electronic data interchange (EDI), what does a value-added network (VAN) do, and is one required?
+Value-added network (VAN) in EDI
 
 ???
 
@@ -136,7 +161,7 @@ It is a **third-party network provider** that receives, stores, and forwards eac
 title: Risks of EDI
 section: electronic-data-interchange-edi
 
-EDI removes the paper trail and most human review. What three risks follow?
+EDI: three risks
 
 ???
 
@@ -150,17 +175,28 @@ Common controls are a trading partner agreement, authentication of each partner,
 title: Changing an old blockchain record
 section: blockchain
 
-Why would changing an old record on a blockchain be obvious to everyone on the network?
+Blockchain: why changing an old record is obvious
 
 ???
 
 Each block carries a **cryptographic hash of the block before it**, so changing an old record breaks the chain. The ledger is also shared across the participants (nodes) rather than held by one party.
 
+## public-vs-permissioned-blockchain
+title: Public vs. permissioned blockchain
+section: blockchain
+
+Public vs. permissioned blockchain
+
+???
+
+- **Public:** **anyone** can participate.
+- **Private or permissioned:** only **approved members** can.
+
 ## consensus-vs-smart-contract
 title: Consensus mechanism vs. smart contract
 section: blockchain
 
-On a blockchain, what is the difference between a consensus mechanism and a smart contract?
+Blockchain: consensus mechanism vs. smart contract
 
 ???
 
@@ -171,56 +207,52 @@ On a blockchain, what is the difference between a consensus mechanism and a smar
 title: Blockchain and the general ledger
 section: blockchain
 
-Kodiak Corp. settles payments with suppliers on a shared blockchain. Does the blockchain replace Kodiak's own accounting records?
+Does a shared blockchain replace Kodiak's own ledger?
 
 ???
 
 **No.** Kodiak still records its transactions in its general ledger. The blockchain is one more system that exchanges data with the ERP system through an interface, so ask whether its data is complete and accurate, whether it reconciles to the ledger, and who controls the private keys.
 
-## suite-vs-best-of-breed
-title: Integrated suite vs. best-of-breed
-section: integrated-suites-and-best-of-breed-systems
-
-A company moves from an integrated ERP suite to best-of-breed systems. What does it gain, and what two control needs does the move create?
-
-???
-
-It gains stronger features in each area. It then needs:
-
-1. **More interface controls**, because every connection between applications is another interface.
-2. A decision on **which system holds the authoritative copy** of each master record, so the copies do not drift apart.
-
-## duplicate-edi-orders
-title: EDI orders processed twice
-section: electronic-data-interchange-edi
-
-Kingfisher Industries receives customer purchase orders by electronic data interchange (EDI), and several were processed twice. What two controls would catch this?
-
-???
-
-1. A **duplicate check** that rejects a second order with the same customer purchase order number.
-2. Comparing the **daily count** of orders received with the count the customer reports sending.
-
 ## processing-integrity-definition
 title: Processing integrity
 section: controls-over-processing-integrity
 
-What five qualities must system processing have to meet the processing integrity category of the trust services criteria?
+Processing integrity: five qualities
 
 ???
 
 Processing is **complete, valid, accurate, timely, and authorized** to meet the entity's objectives.
 
+## input-processing-output-controls
+title: Input, processing, output controls
+section: controls-over-processing-integrity
+
+Input, process, or output?
+
+(a) Run-to-run total
+
+(b) Distribution list
+
+(c) Validity check
+
+???
+
+(a) **Processing:** data is processed correctly and completely.
+
+(b) **Output:** results are complete and accurate and reach only authorized recipients.
+
+(c) **Input:** data entered is complete, accurate, and authorized.
+
 ## which-input-check
 title: Matching input checks to errors
 section: controls-over-processing-integrity
 
-Which input check is built to catch each error?
+Input check for each error?
 
-- An employee number that is not in the employee master file
-- 400 hours entered for one week
-- A blank purchase order number
-- A mistyped bank routing number
+- Employee number not in master file
+- 400 hours in one week
+- Blank PO number
+- Mistyped bank routing number
 
 ???
 
@@ -229,11 +261,27 @@ Which input check is built to catch each error?
 - Blank field: **completeness check**.
 - Mistyped number: **check digit**, which applies a formula to the number.
 
+## batch-control-totals
+title: Three batch control totals
+section: controls-over-processing-integrity
+
+Record count vs. dollar total vs. hash total
+
+???
+
+Batch totals compared before and after processing:
+
+- **Record count:** the number of transactions.
+- **Dollar total:** the sum of the amounts.
+- **Hash total:** the sum of a field with **no meaning as a total**, such as vendor numbers.
+
 ## hash-total
 title: Hash total
 section: controls-over-processing-integrity
 
-A batch has one invoice from each of vendors 110, 225, and 340. What is the hash total of vendor numbers, and what does a total of 450 after processing suggest?
+One invoice each from vendors 110, 225, and 340.
+
+Hash total? What does 450 after processing suggest?
 
 ???
 
@@ -245,7 +293,7 @@ A hash total has no meaning as a figure. It exists only to show that a record wa
 title: Processing integrity criteria in SOC 2®
 section: processing-integrity-in-a-soc-2-engagement
 
-What five areas do the additional processing integrity criteria (PI1.1 to PI1.5) cover, in order?
+Processing integrity criteria PI1.1 to PI1.5: five areas
 
 ???
 
@@ -257,11 +305,29 @@ What five areas do the additional processing integrity criteria (PI1.1 to PI1.5)
 
 They apply on top of the common criteria.
 
+## processing-integrity-findings
+title: Processing integrity findings
+section: processing-integrity-in-a-soc-2-engagement
+
+Deficiency or deviation?
+
+(a) Feed has no reconciliation
+
+(b) Batch skipped its review
+
+???
+
+(a) **Design deficiency:** no control exists over the feed, so the criterion could not be met.
+
+(b) **Operating deviation:** the review is suitably designed but was not performed as designed.
+
 ## run-to-run-total
 title: Mismatch between two payroll runs
 section: run-to-run-totals-and-sequence-checks
 
-The pay calculation run closes with gross pay of \$84,000, but the posting run posts \$81,500. Which control catches this, and why would a batch total miss it?
+Pay calculation run closes at \$84,000, but \$81,500 is posted.
+
+Control that catches this, and why would a batch total miss it?
 
 ???
 
@@ -273,7 +339,7 @@ A batch total compares a control figure with what was keyed and stops at entry, 
 title: Sequence check
 section: run-to-run-totals-and-sequence-checks
 
-A sequence check finds a gap in Polar Inc.'s shipping document numbers. What error might the gap point to, and what makes the check effective?
+Gap in shipping document numbers: likely error
 
 ???
 
@@ -283,37 +349,17 @@ A **shipment that was never billed**. The check works only if someone investigat
 title: Payroll register on a shared printer
 section: output-controls
 
-Koala Co.'s payroll register prints on a shared office printer. Which type of processing integrity control is weak, and what would fix it?
+Payroll register on a shared printer: which control is weak?
 
 ???
 
 An **output control**: output must reach only authorized recipients. Deliver the register through an access-controlled folder or portal, with a distribution list and a log of who received it.
 
-## order-for-a-discontinued-product
-title: Order for a discontinued product
-section: controls-over-processing-integrity
-
-Bear Co.'s ERP system accepted an order for a product that had been removed from the product master file. What input control is missing, and how would it work?
-
-???
-
-A **validity check**. The system would confirm that the product code exists in the current product master file and reject the order if it does not.
-
-## skipped-second-approval
-title: Second approval skipped
-section: reconciling-actual-processes-to-documented-procedures
-
-Policy requires two approvals for payments over \$10,000. A walkthrough shows that the second is routinely skipped for long-standing vendors. Is this a design deficiency or an operating deviation?
-
-???
-
-An **operating deviation**. The documented control is suitably designed, but it is not being performed consistently.
-
 ## rpa-suitable-tasks
 title: Tasks suited to RPA
 section: improving-the-performance-of-an-ais
 
-What kind of task suits robotic process automation (RPA), and what happens if the underlying process is flawed?
+Robotic process automation (RPA): suitable tasks
 
 ???
 
@@ -325,7 +371,7 @@ A bot automates whatever process it is given, **flaws included**, and it can bre
 title: Controls over an RPA bot
 section: improving-the-performance-of-an-ais
 
-What three controls does an RPA bot need of its own?
+RPA bot: three controls of its own
 
 ???
 
@@ -333,24 +379,11 @@ What three controls does an RPA bot need of its own?
 2. **Monitoring** of its output.
 3. **Least-privilege access** for its credentials: a bot that matches invoices should not be able to approve payments.
 
-## rpa-hours-saved
-title: Hours saved by a bot
-section: improving-the-performance-of-an-ais
-
-Clerks match 3,000 invoices a month by hand at 4 minutes each. A bot will match 85% automatically, and clerks will handle the rest at the same pace. How many clerk hours a month does the bot save?
-
-???
-
-**170 hours.**
-
-- Now: 3,000 × 4 = 12,000 minutes, or 200 hours.
-- After: 3,000 × 15% = 450 invoices × 4 = 1,800 minutes, or 30 hours.
-
 ## outsourcing-responsibility
 title: Outsourcing a process
 section: improving-the-performance-of-an-ais
 
-Bear Co. outsources payroll to a service organization. Who is responsible for the process now, and what two things must Bear still do about controls?
+Bear outsources payroll: who is responsible, and two duties?
 
 ???
 
@@ -358,14 +391,3 @@ Bear Co. outsources payroll to a service organization. Who is responsible for th
 
 1. Get the provider's **SOC report** to understand the provider's controls.
 2. Perform the **complementary user entity controls** the report assumes.
-
-## bot-after-a-format-change
-title: Bank reconciliation bot that fails
-section: improving-the-performance-of-an-ais
-
-A bank changes its statement format, and Bear Co.'s reconciliation bot starts to misclassify transactions. Nobody notices until quarter-end. Which two controls over the bot failed?
-
-???
-
-1. **Change management:** a change to a system the bot depends on should trigger review and testing of the bot.
-2. **Monitoring:** someone should check the bot's output, so errors are caught quickly.

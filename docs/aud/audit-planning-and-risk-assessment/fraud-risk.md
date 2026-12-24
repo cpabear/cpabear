@@ -1,5 +1,6 @@
 ---
 uid: aud-fraud-risk
+description: "Fraud risk: the fraud triangle, fraudulent reporting, misappropriation, revenue, and management override. Free AUD chapter with practice questions."
 ---
 
 # Fraud Risk

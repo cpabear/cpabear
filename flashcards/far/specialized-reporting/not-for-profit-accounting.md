@@ -2,21 +2,47 @@
 chapter: far-not-for-profit-accounting
 ---
 
+## three-nfp-statements
+title: The three NFP statements
+section: financial-statements-overview
+
+NFP: three required financial statements
+
+???
+
+1. **Statement of financial position** (balance sheet)
+2. **Statement of activities**, which reports the change in net assets
+3. **Statement of cash flows**
+
+An NFP has no owners, so there is no statement of stockholders' equity. It has no other comprehensive income either.
+
 ## expenses-by-function-and-nature
 title: Required analysis of expenses
 section: financial-statements-overview
 
-In what two ways must every not-for-profit (NFP) analyze its expenses, and where may the analysis appear?
+NFP expense analysis: two required ways
 
 ???
 
 By **function** (program services, management and general, fundraising) and by **nature** (salaries, rent, depreciation, supplies), together in one location: the face of the statement of activities, a separate statement, or the notes.
 
+## purpose-of-nfp-position
+title: Purpose of the NFP balance sheet
+section: statement-of-financial-position
+
+NFP statement of financial position: what does it help readers judge?
+
+???
+
+The NFP's **liquidity**, its **financial flexibility**, and the relationship between its assets and liabilities.
+
+Assets appear in order of liquidity or as current and noncurrent.
+
 ## net-asset-classes
 title: Net asset classes
 section: statement-of-financial-position
 
-What are the two classes of a not-for-profit's net assets, and what puts resources in the second one?
+NFP net assets: two classes
 
 ???
 
@@ -28,7 +54,9 @@ A **donor's** stipulation puts resources in the second class: a purpose restrict
 title: Which column shows expenses
 section: statement-of-activities
 
-A not-for-profit spends \$25,000 of a gift restricted to scholarships on scholarships. In which net asset column is the expense, and what else is reported?
+NFP spends \$25,000 of a gift restricted to scholarships on them.
+
+Expense in which net asset column, and what else is reported?
 
 ???
 
@@ -43,17 +71,29 @@ Cr. Net assets without donor restrictions[e] 25,000
 title: Restriction met in the same period
 section: statement-of-activities
 
-A not-for-profit receives a restricted contribution and satisfies the restriction in the same reporting period. What reporting choice does it have?
+NFP restriction met in the period of the gift: option
 
 ???
 
 It may elect to report the contribution **directly as without donor restrictions**, skipping the release. The election is an accounting policy, applied consistently and disclosed.
 
+## functional-expense-drill
+title: Sorting expenses by function
+section: program-services-vs-supporting-services
+
+NFP clinic expenses by function: nurses' pay, accountant's pay, donor mailing
+
+???
+
+- **Nurses' pay:** program services
+- **Accountant's pay:** supporting services, management and general
+- **Donor mailing:** supporting services, fundraising
+
 ## joint-cost-criteria
 title: Joint cost criteria
 section: joint-cost-allocation
 
-What three criteria must a not-for-profit's joint activity meet before its costs are split between program and fundraising, and what if one fails?
+NFP joint cost allocation: three criteria
 
 ???
 
@@ -61,23 +101,27 @@ What three criteria must a not-for-profit's joint activity meet before its costs
 
 Purpose and content require a call for a specific action that helps accomplish the mission, not just a request for money.
 
-## joint-cost-audience
-title: Mailing to past donors
-section: joint-cost-allocation
+## nfp-cash-flow-sort
+title: Sorting an NFP's cash receipts
+section: statement-of-cash-flows
 
-A not-for-profit spends \$50,000 on a mailing that is 70% fire safety tips and 30% a donation appeal. It mails only to past donors, chosen because they are likely to give. How much is program expense?
+NFP receives: unrestricted gifts \$50,000, service fees \$20,000, endowment gifts \$100,000, investments sold \$30,000.
+
+Each section's total?
 
 ???
 
-**\$0.** The mailing fails the **audience** criterion, so all \$50,000 is fundraising expense.
-
-The audience could pass only if it were also chosen because it needs, or can act on, the program message.
+- **Operating: \$70,000**, the unrestricted gifts and the fees
+- **Investing: \$30,000**, the investments sold
+- **Financing: \$100,000**, the gifts donors restricted to the endowment
 
 ## long-term-gift-cash-flow
 title: Long-term gift cash flow
 section: statement-of-cash-flows
 
-A not-for-profit receives \$300,000 that donors restrict to a new building, and its board sets aside \$100,000 of unrestricted gifts for the same building. How are the receipts classified in the statement of cash flows?
+NFP building gifts: \$300,000 restricted by donors, \$100,000 set aside by the board.
+
+Cash flow classification?
 
 ???
 
@@ -89,7 +133,9 @@ Gifts that **donors** restrict to acquiring long-lived assets or to endowment ar
 title: Indirect method for an NFP
 section: noncash-contributions-and-investment-gains
 
-A not-for-profit's total net assets rose \$500,000, including \$30,000 of unrealized gains and \$200,000 of cash gifts restricted to endowment. Depreciation was \$80,000. What is net cash from operating activities?
+NFP net assets rose \$500,000, incl. \$30,000 unrealized gains and \$200,000 cash endowment gifts. Depreciation \$80,000.
+
+Operating cash flow?
 
 ???
 
@@ -97,11 +143,23 @@ A not-for-profit's total net assets rose \$500,000, including \$30,000 of unreal
 
 The indirect method starts with the change in **total** net assets. The gains brought in no cash, and the endowment gifts belong in financing activities.
 
+## contribution-vs-exchange
+title: Contribution vs. exchange
+section: exchange-transactions
+
+NFP: contribution vs. exchange transaction
+
+???
+
+**Contribution:** the giver gets **no equal value** in return. ASC 958 applies.
+
+**Exchange:** each side gets about **equal value**, as with tuition or patient fees. ASC 606 applies, and the revenue is without donor restrictions.
+
 ## conditional-promise-test
 title: Conditional promise test
 section: contributions-general-rules
 
-What two features must a donor's promise have to be conditional?
+Conditional promise to an NFP: two features
 
 ???
 
@@ -114,17 +172,33 @@ A limit on how the money may be used is a restriction, not a condition.
 title: Cost-reimbursement grant
 section: contributions-general-rules
 
-A government grant pays a not-for-profit only for the allowable costs it incurs. When does the not-for-profit recognize the revenue?
+NFP cost-reimbursement grant: revenue when?
 
 ???
 
 **As it incurs the allowable costs**, with a receivable for any reimbursement not yet received. Most such grants are conditional contributions, and incurring the costs is the barrier.
 
+## promise-revenue-now
+title: Two promises compared
+section: contributions-general-rules
+
+NFP is promised \$50,000 "for scholarships" and \$80,000 "if you raise a matching \$80,000," not yet raised.
+
+Revenue now?
+
+???
+
+**\$50,000**, with donor restrictions. "For scholarships" is only a **restriction**.
+
+The matching requirement is a **condition**, so the \$80,000 is not revenue until the match is raised.
+
 ## pledge-due-next-year
 title: Pledge due next year
 section: unconditional-promises-to-give-pledges
 
-On December 1, Year 1, a donor unconditionally pledges \$40,000 to a not-for-profit, payable in April, Year 2, with no purpose named. The not-for-profit expects 5% to be uncollectible. Record the pledge.
+\$40,000 unconditional pledge to an NFP, December, Year 1, payable April, Year 2; 5% uncollectible.
+
+Entry?
 
 ???
 
@@ -140,7 +214,7 @@ Cash due in a later period carries an **implied time restriction**, so the reven
 title: Bequest recognition
 section: intentions-to-give-and-bequests
 
-A donor tells a not-for-profit that it is named in the donor's will. When does the not-for-profit recognize the gift?
+NFP named in a will: when to recognize the gift?
 
 ???
 
@@ -150,7 +224,9 @@ A donor tells a not-for-profit that it is named in the donor's will. When does t
 title: Matching pledge paid partly up front
 section: conditional-gifts-received-in-advance
 
-A donor promises a not-for-profit \$80,000 if it raises matching funds, and pays \$30,000 up front, refundable if it fails. Record the receipt. What happens to the other \$50,000?
+NFP promised \$80,000 if it raises matching funds; \$30,000 paid now, refundable.
+
+Receipt entry? Treatment of the other \$50,000?
 
 ???
 
@@ -167,7 +243,7 @@ The unpaid \$50,000 is **not recorded**, only disclosed in the notes as a condit
 title: Contributed services criteria
 section: contributed-services
 
-When does a not-for-profit recognize contributed services as revenue?
+NFP: when are contributed services revenue?
 
 ???
 
@@ -182,7 +258,9 @@ Other volunteer time, such as serving meals or sorting donations, is not recorde
 title: Donated construction labor
 section: contributed-services
 
-A licensed electrician donates labor with a fair value of \$6,000 to wire a not-for-profit's new clinic building. Record it.
+Licensed electrician donates labor worth \$6,000 to wire an NFP's new clinic building.
+
+Entry?
 
 ???
 
@@ -193,11 +271,30 @@ Cr. Contribution revenue (donated services)[r] 6,000
 
 The service enhances a nonfinancial asset, so the debit goes to the asset, not to an expense. Donated services that build no asset, such as a CPA's accounting work, are debited to expense.
 
+## donated-time-computation
+title: Revenue from donated time
+section: contributed-services
+
+A CPA donates \$8,000 of accounting work an NFP would have bought. Other volunteers serve meals worth \$5,000.
+
+Revenue?
+
+???
+
+**\$8,000**, with an equal expense:
+
+```journal
+Dr. Accounting expense[x] 8,000
+Cr. Contribution revenue (donated services)[r] 8,000
+```
+
+Serving meals takes no specialized skill and builds no asset, so it is not recorded.
+
 ## collection-items
 title: Collection items
 section: contributed-collection-items
 
-What three conditions let a not-for-profit choose not to capitalize donated works of art and similar collection items?
+NFP collections not capitalized: three conditions
 
 ???
 
@@ -207,11 +304,32 @@ What three conditions let a not-for-profit choose not to capitalize donated work
 
 If it does not capitalize them, it records neither an asset nor revenue.
 
+## donated-supplies-entry
+title: Donated supplies
+section: contributed-materials-and-supplies
+
+Donor gives an NFP medical supplies worth \$15,000 that cost the donor \$9,000. None used yet.
+
+Entry?
+
+???
+
+Recorded at **fair value**, not the donor's cost:
+
+```journal
+Dr. Inventory (donated supplies)[a] 15,000
+Cr. Contribution revenue (donated materials)[r] 15,000
+```
+
+The statement of activities shows gifts in kind on a separate line from cash gifts.
+
 ## free-use-of-facilities
 title: Free use of facilities
 section: contributed-use-of-facilities
 
-Polar Co. lets a not-for-profit use office space rent-free for a year. Similar space rents for \$2,500 a month, and Polar's own costs of the space are \$14,000 a year. What does the not-for-profit record?
+NFP gets free office space for a year. Fair rent \$2,500 a month; donor's costs \$14,000 a year.
+
+NFP's entry?
 
 ???
 
@@ -228,7 +346,7 @@ The donor's costs do not measure the gift.
 title: Restriction vs. condition
 section: timing-of-restricted-contributions
 
-For a contribution to a not-for-profit, which affects the timing of revenue and which affects only its classification: a condition or a restriction?
+NFP gifts: condition vs. restriction
 
 ???
 
@@ -240,7 +358,9 @@ A **restriction** affects only **classification**: the gift is revenue with dono
 title: Releasing a restriction on equipment
 section: gifts-of-long-lived-assets
 
-In Year 1, a donor gives a not-for-profit \$60,000 restricted to buying equipment, and says nothing about its use. In Year 2, it buys equipment for \$75,000 and places it in service. How much is released from restrictions, and when?
+Year 1: NFP given \$60,000 to buy equipment. Year 2: places \$75,000 of equipment in service.
+
+Released: how much, and when?
 
 ???
 
@@ -250,7 +370,9 @@ In Year 1, a donor gives a not-for-profit \$60,000 restricted to buying equipmen
 title: Fundraising event tickets
 section: fundraising-events
 
-A not-for-profit sells 200 gala tickets at \$300. Each dinner has a fair value of \$100 and costs \$70. What does it report?
+NFP sells 200 gala tickets at \$300. Each dinner has a \$100 fair value and costs \$70.
+
+What does it report?
 
 ???
 
@@ -264,7 +386,7 @@ The split uses the dinner's fair value, not its cost, and the dinner's cost is n
 title: Variance power
 section: transfers-through-intermediaries
 
-What is variance power, and how does it change a recipient organization's accounting for a gift meant for a named beneficiary?
+Variance power
 
 ???
 
@@ -274,7 +396,7 @@ The donor has explicitly given the **recipient** the unilateral power to redirec
 title: Financially interrelated
 section: transfers-through-intermediaries
 
-What two conditions make a recipient organization and a specified beneficiary financially interrelated?
+Financially interrelated organizations: two conditions
 
 ???
 
@@ -287,7 +409,9 @@ The recipient then records contribution revenue even without variance power.
 title: Gift for a named hospital
 section: transfers-through-intermediaries
 
-Panda Industries gives a community foundation \$90,000 cash for a named hospital. The foundation has no variance power and is not financially interrelated with the hospital. What does the foundation record?
+Foundation gets \$90,000 cash for a named hospital. No variance power, not financially interrelated.
+
+Foundation's entry?
 
 ???
 
@@ -298,34 +422,11 @@ Dr. Cash[a] 90,000
 Cr. Liability to hospital[l] 90,000
 ```
 
-## beneficiary-reporting
-title: Beneficiary reporting
-section: transfers-through-intermediaries
-
-A foundation without variance power holds a gift for a specified beneficiary. What does the beneficiary report if the two are financially interrelated, and if they are not?
-
-???
-
-- **Interrelated:** an interest in the net assets of the foundation.
-- **Not interrelated:** a receivable (or beneficial interest) and contribution revenue.
-
-## donor-keeps-redirect-right
-title: Donor keeps the right to redirect
-section: other-transfers-that-are-not-contributions
-
-A donor transfers cash to a foundation for a named charity but keeps the unilateral right to redirect it. What does the foundation record?
-
-???
-
-The cash and an **equal liability**. The donor has not yet given anything away, so neither the foundation nor the charity has a contribution, and the donor keeps an asset.
-
-This is the reverse of variance power, which belongs to the **recipient** and makes the gift its contribution.
-
 ## nfp-investment-return
 title: NFP investment return
 section: investments
 
-Where does a not-for-profit report unrealized gains on investments in debt securities, and is investment return shown gross or net of investment expenses?
+NFP: where do unrealized gains on debt securities go?
 
 ???
 
@@ -335,29 +436,21 @@ In the **statement of activities**, because NFPs have no other comprehensive inc
 title: Underwater endowment
 section: underwater-endowments
 
-A donor's \$400,000 permanent endowment gift to a not-for-profit falls to a fair value of \$370,000. In which net asset class is the loss reported?
+NFP's \$400,000 permanent endowment falls to a fair value of \$370,000.
+
+Net asset class for the loss?
 
 ???
 
 **With donor restrictions**, \$30,000. The endowment is **underwater** because its fair value is below the original gift (or the amount the donor or law requires to be maintained), and it stays in that class anyway.
 
-## tuition-and-scholarships
-title: Tuition and scholarships
-section: industry-notes-colleges-and-health-care
-
-A not-for-profit university bills \$6,000,000 of tuition, awards \$1,000,000 of merit scholarships, and pays \$300,000 to teaching assistants. What are its net tuition revenue and its expense for the student payments?
-
-???
-
-**Net tuition revenue \$5,000,000; expense \$300,000.**
-
-Scholarships that require no service reduce tuition revenue (a scholarship allowance). Payments for services the students perform are expenses.
-
 ## patient-service-revenue
 title: Patient-service revenue
 section: industry-notes-colleges-and-health-care
 
-A not-for-profit hospital has gross charges of \$2,000,000 and contractual adjustments of \$500,000. At the time of service, it does not expect to collect another \$100,000. What is patient service revenue?
+NFP hospital: gross charges \$2,000,000, contractual adjustments \$500,000, another \$100,000 never expected.
+
+Patient service revenue?
 
 ???
 
@@ -369,7 +462,7 @@ The \$100,000 is an **implicit price concession**, which reduces revenue. It is 
 title: Reporting charity care
 section: industry-notes-colleges-and-health-care
 
-A not-for-profit hospital gives charity care worth \$150,000 at its standard rates. How does it report the care?
+NFP hospital: reporting charity care worth \$150,000 at standard rates
 
 ???
 
@@ -379,7 +472,9 @@ A not-for-profit hospital gives charity care worth \$150,000 at its standard rat
 title: Change in each net asset class
 section: putting-it-together-statement-of-activities
 
-A not-for-profit has unrestricted contributions of \$500,000, donor-restricted contributions of \$150,000, releases from restrictions of \$90,000, and expenses of \$480,000. What is the change in each class of net assets?
+NFP: unrestricted gifts \$500,000, restricted gifts \$150,000, releases \$90,000, expenses \$480,000.
+
+Change in each net asset class?
 
 ???
 

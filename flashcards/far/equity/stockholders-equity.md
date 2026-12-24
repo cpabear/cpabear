@@ -6,7 +6,7 @@ chapter: far-stockholders-equity
 title: Equity components
 section: components-of-equity
 
-What are the five major components of stockholders' equity, and which one is a deduction?
+Stockholders' equity: five components
 
 ???
 
@@ -22,7 +22,9 @@ The first two are contributed capital. Retained earnings is earned capital.
 title: Common stock issuance
 section: issuing-common-stock
 
-Bear Co. issues 5,000 shares of \$1 par common stock at \$20 per share and pays \$4,000 of underwriting and legal fees. Record the issuance.
+5,000 shares of \$1 par common stock issued at \$20, with \$4,000 of issue costs.
+
+Entry?
 
 ???
 
@@ -40,7 +42,7 @@ Common Stock gets par value only, 5,000 × \$1.
 title: No-par stock
 section: issuing-common-stock
 
-How are the proceeds from issuing no-par common stock recorded, with a stated value and without one?
+No-par stock proceeds: with vs. without a stated value
 
 ???
 
@@ -52,7 +54,9 @@ How are the proceeds from issuing no-par common stock recorded, with a stated va
 title: Lump-sum stock issuance
 section: issuing-common-stock
 
-Preferred stock with a fair value of \$40,000 and common stock with a fair value of \$120,000 are issued together for \$150,000. How much is allocated to the preferred stock?
+Preferred (fair value \$40,000) and common (\$120,000) issued together for \$150,000.
+
+Allocated to preferred?
 
 ???
 
@@ -64,7 +68,9 @@ If only the preferred had a known fair value, the incremental method would give 
 title: Stock issued for property
 section: issuing-stock-for-noncash-consideration
 
-Polar Co. issues 2,000 shares of \$5 par common stock, quoted at \$50 per share, for land appraised at \$95,000. At what amount is the land recorded?
+2,000 shares of \$5 par stock, quoted at \$50, issued for land appraised at \$95,000.
+
+Land recorded at?
 
 ???
 
@@ -72,21 +78,11 @@ Polar Co. issues 2,000 shares of \$5 par common stock, quoted at \$50 per share,
 
 Common Stock is credited for \$10,000 and APIC for \$90,000.
 
-## stock-for-nonemployee-services
-title: Stock issued for nonemployee services
-section: issuing-stock-for-noncash-consideration
-
-A company pays an outside attorney with its own stock. Is the expense measured by the attorney's bill or by the stock?
-
-???
-
-By the **stock**: the grant-date fair value of the shares issued. Stock issued to nonemployees for goods or services is a share-based payment, so the billed amount is not used.
-
 ## stock-rights
 title: Stock rights
 section: stock-rights-and-subscriptions
 
-What does a corporation record when it issues stock rights to existing shareholders, when they are exercised, and when they expire?
+Stock rights: entry when issued, exercised, and expired
 
 ???
 
@@ -98,7 +94,7 @@ What does a corporation record when it issues stock rights to existing sharehold
 title: Subscriptions receivable
 section: stock-rights-and-subscriptions
 
-Where is stock subscriptions receivable generally reported on the balance sheet?
+Stock subscriptions receivable: where reported?
 
 ???
 
@@ -110,7 +106,9 @@ It may be an asset only with substantial evidence that the subscriber will pay w
 title: Shares issued vs. outstanding
 section: authorized-issued-and-outstanding-shares
 
-Grizzly Inc. has issued 80,000 shares and holds 5,000 in treasury. After a 10% stock dividend, how many shares are issued, and how many are outstanding?
+80,000 shares issued, 5,000 in treasury, then a 10% stock dividend.
+
+Issued and outstanding?
 
 ???
 
@@ -122,7 +120,7 @@ Treasury shares are issued but not outstanding.
 title: Mandatorily redeemable preferred stock
 section: preferred-stock
 
-How is mandatorily redeemable preferred stock classified, and how are its dividends reported?
+Mandatorily redeemable preferred stock: classification
 
 ???
 
@@ -134,7 +132,9 @@ Callable and convertible preferred stock stay in equity, because redemption or c
 title: Preferred conversion
 section: converting-preferred-to-common
 
-Preferred stock with a \$100,000 par value, originally issued for \$104,000, is converted into 10,000 shares of \$2 par common stock. Record the conversion.
+Preferred, par \$100,000, issued for \$104,000, converts into 10,000 shares of \$2 par common.
+
+Entry?
 
 ???
 
@@ -151,7 +151,7 @@ Cr. APIC (Common)[e] 84,000
 title: Dividends in arrears
 section: allocating-dividends-between-preferred-and-common
 
-How are dividends in arrears on cumulative preferred stock reported?
+Dividends in arrears: how reported?
 
 ???
 
@@ -163,7 +163,9 @@ Once dividends are declared, the arrears must be paid before common stockholders
 title: Cumulative dividend allocation
 section: allocating-dividends-between-preferred-and-common
 
-Koala Co. has 5,000 shares of \$100 par, 4% cumulative preferred stock, one year in arrears. The board declares total dividends of \$70,000. How much goes to preferred and to common?
+5,000 shares of \$100 par, 4% cumulative preferred, one year in arrears. Dividends declared \$70,000.
+
+Preferred and common?
 
 ???
 
@@ -175,7 +177,9 @@ If the stock were noncumulative, preferred would get only \$20,000.
 title: Fully participating preferred stock
 section: participating-preferred-stock
 
-A company has \$200,000 of 5% fully participating, noncumulative preferred stock at par and \$800,000 of common stock at par. It declares \$90,000 of dividends. How much goes to preferred?
+\$200,000 of 5% fully participating, noncumulative preferred; \$800,000 common, at par. Dividends \$90,000.
+
+Preferred's share?
 
 ???
 
@@ -187,25 +191,11 @@ A company has \$200,000 of 5% fully participating, noncumulative preferred stock
 
 Each class ends up with 9% of its par value.
 
-## puttable-preferred
-title: Puttable preferred stock
-section: preferred-stock-redeemable-at-the-holders-option
-
-Preferred stock is redeemable for cash at the holder's option. How does an SEC registrant classify it, and how does a company that is not one?
-
-???
-
-**SEC registrant:** **temporary equity**, in a separate caption between liabilities and stockholders' equity.
-
-**Not a registrant:** stockholders' equity, with the redemption terms disclosed.
-
-Either way it is not a liability, because redemption is possible but not certain.
-
 ## treasury-stock-nature
 title: What treasury stock is
 section: treasury-stock
 
-How is treasury stock presented on the balance sheet, and where do gains and losses on treasury stock transactions go?
+Treasury stock: presentation, gains and losses
 
 ???
 
@@ -213,11 +203,30 @@ As a **deduction from total stockholders' equity**. It is not an asset, because 
 
 **No gain or loss is ever recognized**, because these are transactions with owners. Differences go to APIC or retained earnings, never to income.
 
+## treasury-stock-purchase
+title: Buying treasury stock
+section: cost-method
+
+Cost method: 1,000 shares of \$5 par stock, issued at \$20, bought back at \$35.
+
+Entry?
+
+???
+
+```journal
+Dr. Treasury Stock[ce] 35,000
+Cr. Cash[a] 35,000
+```
+
+Par value and the original issue price do not matter. Total equity falls by \$35,000. Common Stock, APIC, and the number of shares **issued** stay the same.
+
 ## treasury-reissue-above-cost
 title: Treasury stock reissued above cost
 section: cost-method
 
-Under the cost method, Bear Co. reissues 500 treasury shares that cost \$20 each at \$26 per share. Record the reissuance.
+Cost method: 500 treasury shares that cost \$20 each reissued at \$26.
+
+Entry?
 
 ???
 
@@ -233,7 +242,9 @@ The excess over cost goes to APIC, not to income. Par value plays no part under 
 title: Treasury stock reissued below cost
 section: cost-method
 
-Under the cost method, 1,000 treasury shares that cost \$30 each are reissued at \$25. APIC (Treasury Stock) has a \$3,000 balance. Record the reissuance.
+Cost method: 1,000 treasury shares, cost \$30, reissued at \$25. APIC (Treasury Stock) \$3,000.
+
+Entry?
 
 ???
 
@@ -252,7 +263,9 @@ APIC (Treasury Stock) never goes below zero.
 title: Retiring stock above its issue price
 section: cost-method
 
-Polar Co. retires 1,000 treasury shares carried at their \$22 cost. The shares have a \$1 par value and were originally issued at \$15. Allocating the excess between APIC and retained earnings, record the retirement.
+1,000 treasury shares retired: cost \$22, par \$1, issued at \$15. Excess split between APIC and retained earnings.
+
+Entry?
 
 ???
 
@@ -265,23 +278,13 @@ Dr. Retained Earnings[e] 7,000
 Cr. Treasury Stock[ce] 22,000
 ```
 
-## retirement-below-issue-price
-title: Retiring stock below its issue price
-section: retirement-below-the-original-issue-price
-
-Shares are reacquired for less than their original issue price and then retired. Where does the difference go?
-
-???
-
-To **APIC**, often in an account called APIC (Retirement of Stock). It never goes to retained earnings or to income, because a company cannot profit from dealing in its own shares.
-
-Retirement leaves total stockholders' equity unchanged, since equity fell when the shares were reacquired.
-
 ## par-value-method-purchase
 title: Par value method: buying treasury stock
 section: par-value-method
 
-Under the par value method, Kodiak buys back 1,000 shares of its \$5 par stock at \$24. They were originally issued at \$20. Record the purchase.
+Par value method: 1,000 shares of \$5 par stock, issued at \$20, bought back at \$24.
+
+Entry?
 
 ???
 
@@ -300,7 +303,7 @@ Total equity falls by the \$24,000 paid, the same as under the cost method.
 title: Cash dividend dates
 section: cash-dividends
 
-What are the three dates for a cash dividend, and which of them need a journal entry?
+Cash dividend: three dates
 
 ???
 
@@ -310,11 +313,30 @@ What are the three dates for a cash dividend, and which of them need a journal e
 
 The liability arises at declaration.
 
+## dividend-on-outstanding-shares
+title: Shares that receive dividends
+section: cash-dividends
+
+100,000 shares issued, 8,000 in treasury. Dividend of \$2 a share declared.
+
+Entry?
+
+???
+
+Only the 92,000 shares **outstanding** receive it:
+
+```journal
+Dr. Retained Earnings[e] 184,000
+Cr. Dividends Payable[l] 184,000
+```
+
 ## liquidating-dividend
 title: Which accounts absorb a dividend
 section: liquidating-dividends
 
-A company with \$250,000 of retained earnings and \$600,000 of APIC declares a \$330,000 cash dividend. Which accounts absorb it?
+\$330,000 cash dividend. Retained earnings \$250,000, APIC \$600,000.
+
+Which accounts absorb it?
 
 ???
 
@@ -324,7 +346,9 @@ A company with \$250,000 of retained earnings and \$600,000 of APIC declares a \
 title: Property dividend
 section: property-dividends
 
-Panda Industries declares a dividend of investments with a carrying amount of \$40,000 and a fair value of \$55,000. Record the declaration.
+Dividend of investments declared: carrying amount \$40,000, fair value \$55,000.
+
+Entries?
 
 ???
 
@@ -344,7 +368,9 @@ Cr. Property Dividends Payable[l] 55,000
 title: Declaring a stock dividend
 section: stock-dividends
 
-A company with 200,000 shares of \$1 par common stock outstanding, trading at \$20, declares a 5% stock dividend. Record the declaration.
+5% stock dividend declared on 200,000 shares of \$1 par common, trading at \$20.
+
+Entry?
 
 ???
 
@@ -358,23 +384,30 @@ Cr. APIC (Common)[e] 190,000
 
 Common Stock Dividend Distributable is **equity, not a liability**, because no assets will be paid out.
 
-## large-stock-dividend
-title: Large stock dividend
+## large-stock-dividend-entry
+title: Declaring a 40% stock dividend
 section: stock-dividends
 
-At what amount is a large stock dividend recorded, and what counts as large?
+40% stock dividend declared on 100,000 shares of \$1 par common, trading at \$30.
+
+Entry?
 
 ???
 
-At **par value** only, because it is likely to reduce the market price per share, much like a split. Large means **more than 20% to 25%** of the shares outstanding.
+A dividend above 20% to 25% is large, so it is recorded at **par value only**: 40,000 × \$1.
 
-Retained earnings falls by the par value of the new shares, and total equity does not change.
+```journal
+Dr. Retained Earnings[e] 40,000
+Cr. Common Stock Dividend Distributable[e] 40,000
+```
+
+The \$30 market price is not used, because so many new shares are likely to lower it, much like a split.
 
 ## stock-split
 title: Stock split
 section: stock-splits
 
-What does a 2-for-1 stock split do to shares outstanding, par value per share, retained earnings, and total equity?
+2-for-1 stock split: effect on shares, par, and equity
 
 ???
 
@@ -382,33 +415,25 @@ Shares **double**, and par value per share is **cut in half**. Retained earnings
 
 If the par value is not changed, the split is effected in the form of a dividend, and the par value of the new shares is transferred to Common Stock.
 
-## prior-period-adjustment
-title: Error from an earlier year
-section: prior-period-adjustments
+## distributions-and-total-equity
+title: Distributions and total equity
+section: stock-splits
 
-In Year 3, a company that presents single-year statements finds that it omitted \$40,000 of depreciation in Year 1. Its tax rate is 25%. How is the error corrected?
-
-???
-
-By reducing **beginning retained earnings by \$30,000**, net of tax: \$40,000 × (1 - 25%). None of it goes through Year 3 net income.
-
-When several years are presented, adjust the beginning balance of the earliest one and restate the periods presented.
-
-## retained-earnings-appropriation
-title: Retained earnings appropriation
-section: appropriations
-
-What does an appropriation of retained earnings do to total retained earnings and to cash?
+Cash, property, and stock dividends, and splits: which reduce total equity?
 
 ???
 
-**Nothing to either.** It is a reclassification within equity that tells readers those earnings are not available for dividends. It sets aside no cash or other asset.
+**Cash and property dividends**, at declaration, because assets will leave the company.
+
+**Stock dividends** only move retained earnings into paid-in capital, and **stock splits** move nothing. Neither changes total equity.
 
 ## book-value-per-share
 title: Book value per share
 section: book-value-per-share
 
-Total equity is \$920,000, with 40,000 common shares outstanding. There are 1,000 shares of \$100 par cumulative preferred, callable at \$110, with \$10,000 of dividends in arrears. What is book value per common share?
+Equity \$920,000, 40,000 common shares. 1,000 cumulative preferred, \$100 par, callable at \$110, arrears \$10,000.
+
+Book value per common share?
 
 ???
 

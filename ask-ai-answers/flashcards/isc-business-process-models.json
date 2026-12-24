@@ -1,0 +1,1274 @@
+{
+  "chapter": "isc-business-process-models",
+  "cards": [
+    {
+      "question": "isc-business-process-models.three-process-notations",
+      "hash": "f2e196faae74",
+      "answers": [
+        {
+          "id": "isc-business-process-models.three-process-notations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A business process is too rich for one drawing, so there are three kinds, and each leaves something out on purpose.\n\nA flowchart tells the story in order: first this happens, then that, and here somebody decides. A data flow diagram ignores the order and follows the information: what goes in, what comes out, and which file it rests in. A BPMN diagram tells the story in order too, and it also splits the page into strips, one for each role, so you can see who does what. Before choosing one, ask what you want to know.",
+          "followups": [
+            "Can a flowchart show who does each step?",
+            "What does a BPMN diagram leave out?",
+            "Do reviewers ever use more than one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.three-process-notations.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. looks at how it approves refunds, and three people ask three questions.\n\n- The controller asks, \"Is the refund approved *before* the money goes out?\" That is about order, so the **flowchart** answers it.\n- The privacy officer asks, \"Which files hold customers' card numbers?\" That is about data, so the **data flow diagram** answers it.\n- The internal auditor asks, \"Does one person both approve and pay?\" That is about roles, so the lanes of the **BPMN diagram** answer it.\n\nIt is the same process each time. Handed the data flow diagram, the controller would have seen refund data arriving and leaving, with no hint of which came first.",
+          "followups": [
+            "Could the auditor use a flowchart instead?",
+            "What fills in what no diagram shows?",
+            "Which model would a systems designer start with?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.three-process-notations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each drawing is silent about something, and it doesn't say so. A reviewer who checks a data flow diagram for approvals finds none, and may report a missing control that exists. Or worse, sees \"Approve refund\" in a circle and concludes that approval comes first, when the diagram never claimed any order.\n\nThe company then pays for the mistake in one of two ways: it adds a second approval that it didn't need, or it goes on paying refunds that nobody checks, on the strength of a picture that couldn't have shown the problem.",
+          "followups": [
+            "How do I tell which notation I'm looking at?",
+            "Which questions can't a data flow diagram answer?",
+            "What does a narrative add to the diagrams?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.three-process-notations.card-plain": 1,
+        "isc-business-process-models.three-process-notations.card-example": 1,
+        "isc-business-process-models.three-process-notations.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.document-vs-system-flowchart",
+      "hash": "71ddaa08c443",
+      "answers": [
+        {
+          "id": "isc-business-process-models.document-vs-system-flowchart.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One kind of flowchart follows the paper, and the other follows the computer.\n\nA document flowchart is like tracing a form around an office. Sales fills it in, a copy goes to the warehouse, another to billing, and one ends up in a drawer. Each department gets a column, so you see every hand it passes through. A system flowchart asks what the machine does: what is typed in, what the program does with it, which files it uses, and what comes out. Real processes have both people and programs, so most drawings mix the two.",
+          "followups": [
+            "Which one shows copies of a form?",
+            "What symbols does a system flowchart use?",
+            "Why does each department get its own column?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.document-vs-system-flowchart.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. gets a complaint: the warehouse says that it never receives purchase order copies.\n\nA **document flowchart** settles it. The purchasing column shows a purchase order printed in three copies: one to the vendor, one to accounts payable, and one filed. No line runs to the warehouse column.\n\nA week later, the monthly inventory report comes out wrong. Now a **system flowchart** is the better tool. It shows receipts keyed in, a nightly program that updates the inventory file, and the report printed from that file. The report runs *before* the nightly update, so it always shows yesterday's stock. No drawing of paper copies would have revealed that.",
+          "followups": [
+            "How would a mixed flowchart show both problems?",
+            "What would a data flow diagram show here?",
+            "Where do stored files appear on a flowchart?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.document-vs-system-flowchart.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor who follows only the paper can miss everything that happens inside the software, such as a program that posts entries overnight with nobody reviewing them. One who follows only the software can miss a stack of forms that sits unsigned on a desk for two weeks.\n\nErrors and thefts tend to happen where the two meet: a paper timesheet is keyed in with an extra hour, or a report is printed and altered before it is used. A flowchart that shows both sides puts those handoffs on the page, where someone can ask who checks them.",
+          "followups": [
+            "What is a manual input on a flowchart?",
+            "Why do audit files mix the two types?",
+            "Which controls belong at the handoffs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.document-vs-system-flowchart.card-plain": 1,
+        "isc-business-process-models.document-vs-system-flowchart.card-example": 1,
+        "isc-business-process-models.document-vs-system-flowchart.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.flowchart-work-symbols",
+      "hash": "cdd34698919c",
+      "answers": [
+        {
+          "id": "isc-business-process-models.flowchart-work-symbols.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The shapes let you see, before you read a word, who is doing the work: a machine or a person.\n\nA plain rectangle means that the computer does it. A trapezoid means that somebody does it by hand. A shape with a sloped top, a bit like a keyboard seen from the side, means that somebody types something in. A diamond doesn't do any work: it asks a question, and the path splits by the answer. Glance over a page, and lots of sloped tops and trapezoids tell you that the process leans heavily on people.",
+          "followups": [
+            "How many paths can leave a diamond?",
+            "What shape is a printed report?",
+            "Why does it matter whether a step is manual?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.flowchart-work-symbols.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. handles customer refunds this way, with each step's shape in brackets.\n\n1. A clerk types the refund request into the system (**sloped top**).\n2. The system looks up the original sale (**rectangle**).\n3. Was the item bought within 30 days? (**diamond**)\n4. If not, a supervisor reads the letter and decides what to offer (**trapezoid**).\n\nSteps 1 and 4 both involve a person, yet they get different shapes: in step 1 data is keyed into the system, and in step 4 work is done away from it. A reviewer would look hard at step 1, where a mistyped amount could enter, and at step 4, which depends on one person's judgment.",
+          "followups": [
+            "Which symbol would the customer's letter have?",
+            "What if the system made the decision in step 4?",
+            "What control would help at step 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.flowchart-work-symbols.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The shape of a step tells an auditor what can go wrong there. A person can be tired, rushed, or dishonest, so a manual step may go well on Monday and badly on Friday. A program does the same thing every time, so if it is wrong, it is wrong for every transaction.\n\nThose call for different tests: a sample of cases for the manual step, and a look at the program and its changes for the automated one. Read a trapezoid as a rectangle and you test one case, declare the step sound, and miss the days when nobody did it.",
+          "followups": [
+            "Why are manual steps good candidates for automation?",
+            "What does an arrow back to an earlier step mean?",
+            "How do I spot re-keying on a flowchart?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.flowchart-work-symbols.card-plain": 1,
+        "isc-business-process-models.flowchart-work-symbols.card-example": 1,
+        "isc-business-process-models.flowchart-work-symbols.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.flowchart-other-symbols",
+      "hash": "595425f91fe9",
+      "answers": [
+        {
+          "id": "isc-business-process-models.flowchart-other-symbols.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These shapes show where information *rests*, and where the story starts and stops.\n\nThe wavy bottom looks like a torn sheet of paper: that is a document. The cylinder is a drum of stored data: that is a database. A box with rounded ends says \"start here\" or \"stop here\". An upside-down triangle is paper put away in a drawer, and its letter tells you how to find it again: A for alphabetical, N for numerical, and D for by date. A document and a database carry different risks: one can be lost on a desk, and the other can be changed from a keyboard.",
+          "followups": [
+            "What do the connector circles mean?",
+            "Why would paper be filed by date?",
+            "How is printed data different from stored data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.flowchart-other-symbols.card-example.v1",
+          "preset": "card-example",
+          "text": "At Panda Industries, a delivery arrives and the flowchart begins with a **rounded-end box** marked \"Start\". The driver hands over a packing slip (**wavy bottom**). A clerk enters the quantities, which are saved in the receiving records (**cylinder**). The slip then goes into a cabinet drawn as an **inverted triangle marked D**.\n\nNow a vendor claims that it delivered 60 cases on March 3, and the system shows 50. The D tells the reviewer that slips are filed by date, so the March 3 folder comes out first. Had the triangle said N, finding the slip would take its number, which the vendor may not have.",
+          "followups": [
+            "When would a file marked A be more useful?",
+            "What shape would the clerk's typing have?",
+            "How does a flowchart continue on another page?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.flowchart-other-symbols.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Following a transaction back to its source is much of what auditors do, and these symbols are the map. The inverted triangle says that a signed original exists and how to reach it. If the reviewer takes it for something else, the paper evidence may never be pulled, and a system record that somebody altered goes unchallenged.\n\nThe shapes also show where to protect information. A cylinder needs passwords and backups. A paper file needs a lock and a rule on how long to keep it. Miss the triangle, and a cabinet full of customers' personal details may stay outside everyone's security plan.",
+          "followups": [
+            "Which symbol shows a report nobody uses?",
+            "Where would I look for a missing control?",
+            "Can the same data be on paper and in a database?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.flowchart-other-symbols.card-plain": 1,
+        "isc-business-process-models.flowchart-other-symbols.card-example": 1,
+        "isc-business-process-models.flowchart-other-symbols.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.dfd-elements",
+      "hash": "d05c1c71cf45",
+      "answers": [
+        {
+          "id": "isc-business-process-models.dfd-elements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A data flow diagram is built from only four things. There are **outsiders** who hand in information or receive it, such as a vendor. There is **work** that turns information into something else, such as matching an invoice. There are **resting places** where information waits, such as a file. And there are **arrows** showing information on the move, each labeled with what is moving.\n\nThat is the whole vocabulary. There is no symbol for a decision, a person's approval, or the time of day, and that tells you what the diagram is for: it follows information, and nothing else.",
+          "followups": [
+            "Why is there no symbol for a decision?",
+            "Is another department an external entity?",
+            "How are processes numbered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.dfd-elements.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. draws how a customer order is taken.\n\n- **External entity:** the customer.\n- **Data flow:** \"Order\", moving from the customer to the process.\n- **Process:** \"1 Record order\", which checks the order and turns it into a sales record.\n- **Data store:** \"D1 Open orders\", where the sales record rests until the goods ship.\n\nWhat about the salesperson who types it in? The person does not appear. The diagram shows what happens to the data, and \"Record order\" would look the same if a website did the job. To see the salesperson, Polar needs a BPMN diagram or a flowchart with department columns.",
+          "followups": [
+            "What flow would go back to the customer?",
+            "What would a physical DFD show instead?",
+            "Could the customer connect directly to D1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.dfd-elements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that must protect customer data has to answer a plain question first: where is it? The data stores on the diagram are the answer, and the external entities show everyone outside who sends or receives it.\n\nMix up the elements and that answer goes wrong. Draw a payroll provider as an internal process, and nobody asks what it does with employees' bank details. Leave out a data store, such as a spreadsheet kept \"just in case\", and it gets no access limits and no backup, until it is the file that leaks.",
+          "followups": [
+            "How does a DFD help plan access tests?",
+            "What does the context diagram leave out?",
+            "What rules must the arrows follow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.dfd-elements.card-plain": 1,
+        "isc-business-process-models.dfd-elements.card-example": 1,
+        "isc-business-process-models.dfd-elements.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.dfd-limits",
+      "hash": "21db676df0ef",
+      "answers": [
+        {
+          "id": "isc-business-process-models.dfd-limits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A data flow diagram is like a map of a city's water pipes. It shows which pipe feeds which building, but not when the water flows or who opened the tap.\n\nSo it can show approval data going to a payment process, and still not tell you whether the approval came first, came later, or was ever a condition for paying. \"Before\" is a question about time, and the diagram has no time in it. For that you need a drawing that puts steps in order: a flowchart or a BPMN diagram.",
+          "followups": [
+            "What is a DFD good for, then?",
+            "Do the process numbers show the order?",
+            "Would a walkthrough answer the question?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.dfd-limits.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s diagram has \"3 Pay vendor\" reading from two data stores, \"Approved invoices\" and \"Vendor master\". A manager points to the word *Approved* and says that this proves payments are approved first.\n\nIt doesn't. The name says what the store is supposed to hold. Nothing shows who approved the invoices, or whether a clerk can put an unapproved one there. The auditor asks for the flowchart, which has a diamond, \"Approved by manager?\", placed before the payment step, with a \"No\" path leading back to the clerk. That shows the intended order. Watching real invoices go through shows whether people follow it.",
+          "followups": [
+            "What does the data flow diagram usefully tell the auditor?",
+            "How would a BPMN diagram show the manager's approval?",
+            "What if no flowchart exists?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.dfd-limits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If approval comes after payment, it isn't a control. It is a signature on money already gone. Whether a company is protected from paying false invoices depends on the order, and this diagram cannot show it.\n\nA reviewer who accepts it as proof reports a control that nobody has seen. The auditor may then do less testing of payments because of it, and the owner learns about the weakness when a fake invoice is paid and \"approved\" the following week. The right diagram would have raised the question in minutes.",
+          "followups": [
+            "Which notation shows decisions?",
+            "What evidence proves that the approval happens?",
+            "Which security questions can a DFD answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.dfd-limits.card-plain": 1,
+        "isc-business-process-models.dfd-limits.card-example": 1,
+        "isc-business-process-models.dfd-limits.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.context-diagram",
+      "hash": "157f3c60d9fd",
+      "answers": [
+        {
+          "id": "isc-business-process-models.context-diagram.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a building seen from across the street. You can't see the rooms, but you can see who goes in, who comes out, and what they carry. A context diagram is that view of a process.\n\nEverything inside is squeezed into one box, numbered 0. Around it stand the outsiders, such as vendors, customers, and banks, with arrows for the information they send or receive. Files don't appear, because they are inside the building. The point is to agree on where the process begins and ends before anyone draws the details.",
+          "followups": [
+            "What does the level 0 diagram add?",
+            "Why is the process numbered 0?",
+            "Can another department be an external entity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.context-diagram.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. draws its payroll as one process, \"0 Run payroll\". Three outsiders surround it:\n\n- **Employees** send hours worked and receive pay statements.\n- **The bank** receives a payment file.\n- **The tax authority** receives payroll tax reports.\n\nThat is the complete diagram: one process, three entities, and four labeled flows. A manager asks where the salary rates are kept. The context diagram can't say, since rates sit in a data store inside the process, and those first appear on the level 0 diagram. But it shows at a glance that employee data leaves the company in two directions, to the bank and to the tax authority, and both routes need protecting.",
+          "followups": [
+            "What might this look like at level 0?",
+            "Why leave out the data stores?",
+            "What if HR sent new hires to payroll?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.context-diagram.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many projects go wrong at the edges. A new payables system goes live, and only then does someone remember that it was supposed to send a file to the tax preparer. A context diagram makes everybody agree on what crosses the line before money is spent on what lies inside.\n\nIt matters for security too. Every arrow crossing the boundary is a place where data is handed to an outsider. One that is missing from the diagram is a transfer that nobody has agreed to protect, and the customers whose data is in that file are the ones who pay for it.",
+          "followups": [
+            "How does balancing use the context diagram?",
+            "Which other model shows what crosses the boundary?",
+            "When is a context diagram too coarse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.context-diagram.card-plain": 1,
+        "isc-business-process-models.context-diagram.card-example": 1,
+        "isc-business-process-models.context-diagram.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.dfd-balancing",
+      "hash": "7c4783343420",
+      "answers": [
+        {
+          "id": "isc-business-process-models.dfd-balancing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Zooming in on a map shows you more streets, but it doesn't move the city limits. The same holds here. The context diagram shows the process as one box with a few arrows crossing its edge. The level 0 diagram opens the box, so you see the smaller processes and files within. But the arrows crossing the edge have to be the very same ones.\n\nIf an arrow shows up on one diagram and not on the other, one of them is wrong: either information was forgotten, or it was invented.",
+          "followups": [
+            "Do data stores have to appear on both diagrams?",
+            "What if I open a level 0 process further?",
+            "Do all texts call this level 0?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.dfd-balancing.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s context diagram for order handling shows two flows at the boundary: \"Order\" coming in from the customer, and \"Invoice\" going out to the customer.\n\nIts level 0 diagram has three processes: take the order, ship the goods, and bill. The boundary flows there are \"Order\" in, \"Invoice\" out, and also \"Shipping request\" out to a carrier.\n\nThe two **do not balance**: the carrier appears only at level 0. New *internal* flows and data stores would have been fine, since that is what opening the process is for. A new outside party is not. Cub Co. either adds the carrier to the context diagram or finds out why someone drew it.",
+          "followups": [
+            "Which of the two diagrams is likely wrong?",
+            "What new detail is allowed at level 0?",
+            "Would a missing invoice flow also break balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.dfd-balancing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The people who approve a project usually look at the simple diagram, and the people who build it work from the detailed one. If the two disagree, management approves one process and gets another.\n\nThe arrow most likely to be missing is the dangerous kind: a file sent to an outside party that shows up only in the detail. Privacy and security reviews start from the boundary, so that transfer is never questioned, and customer records leave the company without a contract or encryption to cover them. Comparing the arrows takes a minute and brings it into view.",
+          "followups": [
+            "Who should check that the diagrams balance?",
+            "What does the boundary of a system mean?",
+            "What is a miracle in a data flow diagram?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.dfd-balancing.card-plain": 1,
+        "isc-business-process-models.dfd-balancing.card-example": 1,
+        "isc-business-process-models.dfd-balancing.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.invalid-data-flow",
+      "hash": "f2ec94ddc415",
+      "answers": [
+        {
+          "id": "isc-business-process-models.invalid-data-flow.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Information doesn't file itself. If a customer's order ends up in the order file, somebody or something took the order, read it, and saved it. That \"something\" is a process, and the diagram has to show it.\n\nAn arrow straight from the customer to the file claims that the data got there by magic. The rule is easy to remember: every arrow needs a process at one end at least. Outsiders and files can't pass information to each other on their own, because neither of them does any work.",
+          "followups": [
+            "Can an arrow join two processes?",
+            "Why can't two data stores be connected?",
+            "What should the process between them be called?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.invalid-data-flow.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' diagram has an arrow labeled \"New bank details\" running from the **Vendor** straight to **D1 Vendor master**.\n\nThat is invalid, since neither end is a process. Drawn properly, it reads: the vendor sends new bank details to \"1 Update vendor record\", which then writes to D1.\n\nRedrawing it raises the question the bad arrow was hiding: what happens in process 1? Does anyone call the vendor to confirm the change? If Panda really does let vendors change their own records on a website, the website's program is still a process, and it should be drawn, along with whatever checks it makes.",
+          "followups": [
+            "Is an arrow from D1 to a report valid?",
+            "What if the vendor sends data to another vendor?",
+            "What control belongs in process 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.invalid-data-flow.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The missing process is where the checking happens. Between an outsider and a company's records there should be a step that asks whether the data is real, complete, and allowed. An arrow that jumps over it hides the question.\n\nIf the drawing is simply careless, the designer who builds from it may leave out the validation step, and bad data goes straight in. If the drawing is accurate, it is worse: someone outside can write to the company's files unchecked. Either way, the first person to notice may be the vendor whose payment went to somebody else's account.",
+          "followups": [
+            "How do I correct a direct arrow between two files?",
+            "What other errors can a DFD contain?",
+            "Can a data flow diagram show the check itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.invalid-data-flow.card-plain": 1,
+        "isc-business-process-models.invalid-data-flow.card-example": 1,
+        "isc-business-process-models.invalid-data-flow.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.black-hole-vs-miracle",
+      "hash": "d7991f356015",
+      "answers": [
+        {
+          "id": "isc-business-process-models.black-hole-vs-miracle.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both are processes that don't add up. A **black hole** takes information in, and nothing ever comes out: someone gathers figures, works on them, and then what? A **miracle** is the reverse: a report appears, but nothing went in to make it.\n\nReal work does neither. It takes something in and turns it into something else. So when you see one of these, the diagram may be missing an arrow. Or the diagram may be right, and the step really does produce nothing that anyone uses, in which case the question is why anyone still does it.",
+          "followups": [
+            "How do I tell a drawing error from a pointless step?",
+            "Can a process write only to a data store?",
+            "Which one points to a report nobody reads?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.black-hole-vs-miracle.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s order diagram has two odd processes.\n\n\"5 Log late deliveries\" receives data from the carrier and the order file, and no arrow leaves it: a **black hole**. The clerk explains that the log is filled in every Friday. No one has asked for it in two years. The drawing is right, and the step can go.\n\n\"6 Set credit limit\" sends a limit to the customer file, and no arrow enters it: a **miracle**. Here the drawing is incomplete. The credit manager does use a credit report, but nobody drew it. Adding that input matters, because it shows where the limits come from.",
+          "followups": [
+            "What if the credit manager really used no input?",
+            "What should happen before the log is dropped?",
+            "Would balancing catch either problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.black-hole-vs-miracle.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A miracle can be the more alarming of the two. If a process sends out payments or credit limits with no source behind them, someone may be making the numbers up, and an auditor would find nothing to check them against.\n\nA black hole usually costs time instead: hours of work every week that end in a drawer. But it can hide a broken control as well. If \"Review exceptions\" takes in a list and sends nothing on, the exceptions are being read and forgotten, and customers go on being charged the wrong amount while everybody assumes that someone is dealing with it.",
+          "followups": [
+            "How would I follow up on a miracle?",
+            "What improvement does a step without output suggest?",
+            "Do flowcharts have the same problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.black-hole-vs-miracle.card-plain": 1,
+        "isc-business-process-models.black-hole-vs-miracle.card-example": 1,
+        "isc-business-process-models.black-hole-vs-miracle.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.logical-vs-physical-dfd",
+      "hash": "67e3f96de223",
+      "answers": [
+        {
+          "id": "isc-business-process-models.logical-vs-physical-dfd.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask two questions about getting to work: *what* has to happen, and *how* do you do it today? \"Travel from home to the office\" is the what. \"Take the number 9 bus\" is the how. Next year you may cycle, and the what won't have changed.\n\nA logical diagram is the what: \"Record invoice\". A physical diagram is the how: \"The AP clerk types it in from an emailed PDF\". You can tell them apart by the labels. If you see names of people, departments, programs, or paper forms, you are looking at the physical one.",
+          "followups": [
+            "Can both show the same process?",
+            "Which one changes when software is replaced?",
+            "Do they use the same four elements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.logical-vs-physical-dfd.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. draws the way it handles time records twice.\n\n- **Logical:** \"1 Collect hours\" sends data to \"2 Calculate pay\", which writes to \"D1 Payroll register\".\n- **Physical:** \"Shift supervisor\" emails \"Hours spreadsheet\" to \"Payroll clerk\", who keys it into \"Desktop payroll program\", which saves \"Register file on shared drive\".\n\nThe work is the same, but only the physical version shows that hours travel by email in a spreadsheet and are typed in again, and that the register sits on a shared drive. If Bear Co. buys a time clock that feeds payroll directly, the physical diagram must be redrawn. The logical one stays exactly as it is.",
+          "followups": [
+            "What weaknesses does the physical version reveal?",
+            "Which would I use to plan the time clock?",
+            "Would an auditor ask for both?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.logical-vs-physical-dfd.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Security weaknesses live in the *how*. \"Record invoice\" sounds harmless. \"Bank details typed from an unprotected email\" does not. A review that sees only the logical diagram can approve a process whose data sits on a shared drive that everyone can open.\n\nThe opposite mistake is expensive in another way. Hand the physical diagram to the team building a new system, and they may faithfully rebuild every workaround: the extra spreadsheet, the second typing, and the form that exists only because the old software couldn't print. The company pays for new technology and gets its old process back.",
+          "followups": [
+            "Which diagram shows workarounds?",
+            "How do analysts move from one to the other?",
+            "What does a logical DFD leave out on purpose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.logical-vs-physical-dfd.card-plain": 1,
+        "isc-business-process-models.logical-vs-physical-dfd.card-example": 1,
+        "isc-business-process-models.logical-vs-physical-dfd.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.choosing-logical-or-physical",
+      "hash": "292f67c4a7d7",
+      "answers": [
+        {
+          "id": "isc-business-process-models.choosing-logical-or-physical.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a walkthrough, you are checking what people really do, so you want the diagram that names them, their forms, and their files. You can then stand beside the clerk and compare: does the invoice really arrive by email, and does it go where the drawing says?\n\nIn a redesign, those details get in the way. If you start from \"the clerk types the PDF\", you end up looking for a faster typist. Start from \"the invoice must be recorded\", and you may notice that nobody needs to type at all. So use *how it is* to check, and *what it must do* to rebuild.",
+          "followups": [
+            "In what order do analysts draw them?",
+            "What if the walkthrough finds a difference?",
+            "Does a redesign end with a physical diagram too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.choosing-logical-or-physical.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. reviews how its stores report daily sales.\n\nFor the **walkthrough**, the auditor takes the physical diagram: \"Store manager faxes sales sheet to Region clerk\". On site, it turns out that managers now send a photo by text message. The gap shows only because the diagram named the fax.\n\nFor the **redesign**, the team reduces that to the logical version: \"1 Report sales\" writes to \"D1 Daily sales\". No fax, no photo, and no clerk. Seen that way, the obvious design is for the cash registers to send the totals themselves. The team then draws a new physical diagram, with the registers in it.",
+          "followups": [
+            "What risk does the text message bring?",
+            "Why not start from the logical diagram on site?",
+            "Who should approve the new design?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.choosing-logical-or-physical.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Take the logical diagram to a walkthrough, and almost anything will seem to agree with it. \"Invoice recorded\" is true whether it is keyed into the system or scribbled in a notebook. The auditor checks off the step, and a workaround with no controls stays invisible.\n\nTake the physical diagram to the redesign, and today's habits become tomorrow's requirements. The company spends heavily to automate steps that should have been dropped, and staff wonder why the new system feels just as slow. The two mistakes have one cause: using a picture of one thing to answer a question about another.",
+          "followups": [
+            "What does a walkthrough compare?",
+            "What clues show that a step can be dropped?",
+            "Which other models help in a redesign?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.choosing-logical-or-physical.card-plain": 1,
+        "isc-business-process-models.choosing-logical-or-physical.card-example": 1,
+        "isc-business-process-models.choosing-logical-or-physical.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.pool-vs-lane",
+      "hash": "7c6bae059edd",
+      "answers": [
+        {
+          "id": "isc-business-process-models.pool-vs-lane.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a swimming meet. Each club has its own pool, and within a pool each swimmer keeps to a lane. In a BPMN diagram, a club is a whole organization, such as your company or a vendor. A swimmer is a role inside it, such as the payables clerk, the buyer, or even the computer system.\n\nEvery task is drawn in the lane of whoever does it. So you can run your eye along one strip and read off one role's whole job. If the same strip contains \"approve the payment\" and \"send the payment\", you have found something to ask about.",
+          "followups": [
+            "Can a computer system have a lane?",
+            "How do two pools communicate?",
+            "Does each lane need its own start event?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.pool-vs-lane.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries maps how it buys supplies. There are two pools: **Panda Industries** and **Vendor**. Panda's pool has three lanes: Requester, Buyer, and Receiving clerk.\n\n- \"Ask for supplies\" sits in the Requester lane.\n- \"Choose vendor\", \"Issue purchase order\", and \"Confirm goods received\" sit in the Buyer lane.\n- \"Unload truck\" sits in the Receiving clerk lane.\n\nOne look along the Buyer lane shows the trouble. The person who chooses the vendor also confirms that the goods arrived, so a buyer could order from a friend's company and vouch for deliveries that never came. \"Confirm goods received\" belongs one lane down, with the clerk who sees the truck.",
+          "followups": [
+            "Which duties conflict in the Buyer lane?",
+            "Why isn't the vendor a lane?",
+            "What arrow links the two pools?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.pool-vs-lane.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The boundary between pools tells you how far the company's own rules reach. A company can train, supervise, and discipline the people in its lanes. It can't do that to people in another pool: there it depends on contracts and on checking what arrives.\n\nDraw an outside payroll provider as a lane, and reviewers will assume that it follows the company's access rules, which nobody has confirmed. Employees' bank details are then guarded by an assumption. Draw it as a pool, and the right question comes up by itself: what assurance do we have about *their* controls?",
+          "followups": [
+            "What is a message flow?",
+            "How do lanes show segregation of duties?",
+            "Can a flowchart show roles as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.pool-vs-lane.card-plain": 1,
+        "isc-business-process-models.pool-vs-lane.card-example": 1,
+        "isc-business-process-models.pool-vs-lane.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.bpmn-shapes",
+      "hash": "8cd758af2c51",
+      "answers": [
+        {
+          "id": "isc-business-process-models.bpmn-shapes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three shapes carry most of a BPMN diagram, and each answers a different question.\n\nA circle says *something happened*: an order came in, or the process finished. Nobody does a circle. A box with rounded corners says *somebody is working*: check the order, pack the goods. A diamond says *the road divides here* (or joins again): approved or not, large or small.\n\nIf you are unsure which one fits, try putting a person's name in front. \"Lee packs the goods\" makes sense, so it is a box. \"Lee order received\" does not, so it is a circle.",
+          "followups": [
+            "What do the marks inside a diamond mean?",
+            "How do start and end circles differ?",
+            "Is a diamond the same in a flowchart?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.bpmn-shapes.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. draws how it handles a customer complaint.\n\n1. **Circle:** \"Complaint received\". It happens to Koala. No one there performs it.\n2. **Rounded rectangle:** \"Investigate complaint\". A service agent does this.\n3. **Diamond:** \"Refund due?\" One path leads to \"Issue refund\", the other to \"Send explanation\".\n4. **Circle, thick border:** \"Complaint closed\".\n\nThe diamond itself does no work. The agent decides whether a refund is due *in* the investigation, and the diamond only sends the case down one road or the other. That helps when looking for controls: if you want to know who made the decision, look at the activity just before the diamond.",
+          "followups": [
+            "Which lane would \"Issue refund\" belong in?",
+            "What if both a refund and a letter were needed?",
+            "How would a waiting period be drawn?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.bpmn-shapes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who confuses the shapes misreads who is responsible. \"Payment approved\" in a circle says only that approval took place at some point. \"Approve payment\" in a box, inside the manager's lane, says who has to do it. The first can hide the fact that no one was ever assigned the job.\n\nWhen a company builds software from the diagram, the difference becomes real. A box turns into a task on somebody's screen, and a circle does not. An approval drawn as an event may never appear on anyone's to-do list, and invoices are paid without a person having looked at them.",
+          "followups": [
+            "What is a timer event?",
+            "How do lanes assign responsibility?",
+            "Why does BPMN have three kinds of gateways?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.bpmn-shapes.card-plain": 1,
+        "isc-business-process-models.bpmn-shapes.card-example": 1,
+        "isc-business-process-models.bpmn-shapes.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.sequence-vs-message-flow",
+      "hash": "af6520b7ae61",
+      "answers": [
+        {
+          "id": "isc-business-process-models.sequence-vs-message-flow.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Inside your own company, you decide what happens next: when the clerk finishes, the manager starts. That is a sequence flow, a solid arrow. It says \"then do this\".\n\nYou can't direct another company's work like that. All you can do is send it something, an order or an invoice, and wait for what comes back. That is a message flow, a dashed arrow. It says \"here is something for you\". So the solid arrow may pass from lane to lane within one organization but never leaves its pool, and the dashed arrow is what crosses the gap between pools.",
+          "followups": [
+            "Can a message flow join two lanes?",
+            "What does the small circle on a message flow mean?",
+            "Which data flow diagram shows something similar?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.sequence-vs-message-flow.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. orders parts from a vendor. Its diagram has these arrows:\n\n- \"Request parts\" (Workshop lane) to \"Approve request\" (Manager lane): **solid**. The two lanes are in the same pool, and one step follows the other.\n- \"Send purchase order\" (Cub Co.) to the Vendor pool: **dashed**. It is a message to an outsider.\n- Vendor pool to \"Receive parts\" (Cub Co.), labeled \"Delivery notice\": **dashed** as well.\n\nThe common mistake is in the first arrow: it moves from one *person* to another, so people make it dashed. What counts is whether it leaves the organization, not whether it changes hands.",
+          "followups": [
+            "What happens at Cub Co. while the vendor works?",
+            "How would Cub Co. show a late delivery?",
+            "Would the vendor's own steps appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.sequence-vs-message-flow.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every dashed arrow marks a place where information leaves the company's control or arrives from someone it doesn't supervise. Those are the spots for encryption on the way out and for checks on the way in. A fake invoice, after all, comes in on a message flow.\n\nDraw such an arrow as solid, and the vendor's work looks like one more internal step that somebody has already checked. Reviewers pass over it, the invoice is trusted as if a colleague had prepared it, and the company pays a bill that nobody verified.",
+          "followups": [
+            "What check follows an incoming invoice?",
+            "Why are pools kept separate?",
+            "How do these arrows help find missing controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.sequence-vs-message-flow.card-plain": 1,
+        "isc-business-process-models.sequence-vs-message-flow.card-example": 1,
+        "isc-business-process-models.sequence-vs-message-flow.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.gateway-types",
+      "hash": "c04e08ea212f",
+      "answers": [
+        {
+          "id": "isc-business-process-models.gateway-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A gateway is a fork in the road, and the mark tells you how many roads are taken.\n\n**X** means one road only, as at a railway junction: a train goes left or right. **+** means all the roads at once: while one cook starts the sauce, another starts the pasta. **O** is in between, like a hotel checkout: do you owe for the minibar, for parking, for both? You go through whichever apply, and at least one does.\n\nThe marks matter just as much where roads join again. After a +, everybody waits until the last path has arrived.",
+          "followups": [
+            "What does an unmarked diamond mean?",
+            "What happens when paths merge after an O?",
+            "How long do parallel activities take?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.gateway-types.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. handles new vendors with three gateways.\n\n- **+** after \"Receive application\": \"Check tax ID\" and \"Confirm bank account\" both happen for every vendor.\n- **O** after that: \"Insurance review\" if the vendor works on site, and \"Privacy review\" if it handles customer data. A cleaning firm needs the first, a mailing house the second, and an IT contractor who works on site with customer files needs both. (One condition always holds, since other vendors go to a \"Standard review\".)\n- **X** at the end: approve or reject, never both.\n\nSuppose the first diamond had an X instead. Each vendor would then get a tax check *or* a bank check, and half the protection would be gone.",
+          "followups": [
+            "When can the final decision start?",
+            "Would the IT contractor's two reviews run together?",
+            "How would a reviewer notice the wrong mark?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.gateway-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One small mark decides whether a payment needs two approvals or either of two. With +, the controller *and* the treasurer must sign. With X, one of them is enough, and a dishonest treasurer can act alone.\n\nA reviewer who reads X as + reports a dual-approval control that doesn't exist. The auditor relies on it, the board is told that large payments need two signatures, and the first test of that claim is a loss. The reverse error delays things instead: staff collect approvals that the design never asked for.",
+          "followups": [
+            "Which gateway fits dual approval?",
+            "Can an inclusive gateway take every path?",
+            "How do I confirm the control in practice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.gateway-types.card-plain": 1,
+        "isc-business-process-models.gateway-types.card-example": 1,
+        "isc-business-process-models.gateway-types.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.parallel-path-time",
+      "hash": "d73601a4d37a",
+      "answers": [
+        {
+          "id": "isc-business-process-models.parallel-path-time.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Put a roast in the oven for five hours, and make a salad in two hours while it cooks. Dinner is ready in five hours, not seven, because the salad was finished long before the roast came out.\n\nParallel activities work the same way. Both start together, and the next step waits until both are done, so the slower one sets the clock. The two hours still cost somebody two hours of *effort*. They just don't add to the *wait*.",
+          "followups": [
+            "What if one person had to do both?",
+            "What happens to the faster path while it waits?",
+            "How would an X gateway change the time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.parallel-path-time.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. splits each export order at a parallel gateway: \"Pack goods\" takes 3 hours, and \"Prepare customs papers\" takes 8. The paths merge before \"Ship\".\n\nThe split takes **8 hours**. One after the other, the two would take 3 + 8 = 11.\n\nA manager offers to pay for a packing machine that cuts packing to 1 hour. The split still takes 8 hours, so the customer gains nothing. Cutting the customs papers to 5 hours would bring it down to 5, a real saving of 3 hours. Only work on the longest path shortens the wait.",
+          "followups": [
+            "What if the papers were cut to 2 hours?",
+            "When might the packing machine still be worth it?",
+            "Is the longest path the same as a bottleneck?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.parallel-path-time.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Adding the two times makes the process look slower than it is, and money gets spent on the wrong thing. A manager who thinks that the total is 7 hours may pay to speed up the 2-hour task, see no change, and wonder why.\n\nThe merge also has a message for controls. The next step can't begin until *both* checks are finished, however long the slow one takes. If staff ship as soon as the quick check is done, they aren't being efficient. They are skipping the slow check, and the goods go to a customer who can't pay for them.",
+          "followups": [
+            "How does this affect cycle time?",
+            "What marks a parallel gateway?",
+            "How would a review spot a skipped check?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.parallel-path-time.card-plain": 1,
+        "isc-business-process-models.parallel-path-time.card-example": 1,
+        "isc-business-process-models.parallel-path-time.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.bpmn-event-circles",
+      "hash": "893764e7b5e0",
+      "answers": [
+        {
+          "id": "isc-business-process-models.bpmn-event-circles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A circle always means that something happens, and its outline tells you when.\n\nOne thin line: the process is beginning. Two thin lines: something happens partway through. One thick line: it is over. It may help to think of the outline getting heavier as the process moves toward its end.\n\nThe picture inside says *what kind* of thing. A clock means that time has to pass or a date has to arrive. An envelope means a message is received or sent. So a double circle with a clock, between two tasks, reads as \"now wait\".",
+          "followups": [
+            "Where on the diagram does an intermediate event go?",
+            "Can an event sit on the edge of an activity?",
+            "What do circles show that boxes don't?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.bpmn-event-circles.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. draws how it collects overdue invoices:\n\n1. **Thin circle:** \"Invoice overdue\". The process starts.\n2. \"Send payment reminder\", an activity.\n3. **Double circle with a clock:** \"14 days\". Nothing is done here but wait.\n4. \"Phone customer\", an activity.\n5. **Double circle with an envelope:** wait for the customer's reply.\n6. **Thick circle:** \"Case closed\".\n\nThe two activities might take 20 minutes of work between them, yet the process takes weeks. The double circles show where those weeks go. If Polar wants its cash sooner, the diagram points to the 14-day timer, not to faster phone calls.",
+          "followups": [
+            "What if the customer never replies?",
+            "How would I show a reminder that repeats?",
+            "How does this relate to cycle time efficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.bpmn-event-circles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Waiting is easy to overlook, because no one is doing it. On a diagram that shows only tasks, a process can look quick and still take a month, and managers respond by pressing staff to work faster. The clock symbols show the delays that were *designed in*, which can often be shortened with a single decision.\n\nThey also mark risks. An envelope in the middle of a process means that it stops until someone else answers. If no path covers silence, an order or a complaint can sit there forever, and the customer finds out before the company does.",
+          "followups": [
+            "How does BPMN show an escalation?",
+            "What is a boundary event?",
+            "Which events suggest a possible improvement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.bpmn-event-circles.card-plain": 1,
+        "isc-business-process-models.bpmn-event-circles.card-example": 1,
+        "isc-business-process-models.bpmn-event-circles.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.boundary-timer-events",
+      "hash": "ce47e6db18f2",
+      "answers": [
+        {
+          "id": "isc-business-process-models.boundary-timer-events.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A boundary timer is a deadline stuck to a task. If the task is finished in time, nothing happens. If time runs out first, the timer fires, and the border says what it does to the task.\n\nA **solid** border cuts it off: pencils down, the task ends, and the work goes another way. A **dashed** border only raises a flag: someone is told that the task is late, while the person doing it keeps going and may still finish. In short, solid takes the job away, and dashed calls for help.",
+          "followups": [
+            "What happens if the task finishes before the deadline?",
+            "How does this differ from a timer between two tasks?",
+            "Which border suits a late approval?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.boundary-timer-events.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s help desk has a task called \"Fix payment system fault\", with a one-hour timer on its edge.\n\n- **Dashed border:** after an hour, \"Alert IT director\" starts, and the technician carries on with the repair. The director may send help, and nothing already done is lost.\n- **Solid border:** after an hour, the repair *stops*, and \"Switch to backup system\" begins. That fits if customers can't pay in the meantime, because getting them served matters more than finishing the diagnosis.\n\nNeither is right in general. The question is whether the original work is still worth finishing once the deadline has passed.",
+          "followups": [
+            "Could one task have both kinds of timers?",
+            "What if the fault is fixed in 40 minutes?",
+            "Which approach would an auditor look for in approvals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.boundary-timer-events.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Work that stalls does its harm quietly. An approval request waits in the inbox of a manager on leave, early-payment discounts expire, and the vendor stops shipping. A timer turns the delay into an event that somebody else sees.\n\nPick the wrong kind and it backfires. With an interrupting timer on an approval, the task ends at the deadline, and what follows is whatever the next path says. If that path is \"Pay invoice\", the company has built a rule that anything ignored for three days gets paid without approval, and a patient thief needs only to wait.",
+          "followups": [
+            "What should follow an interrupted approval?",
+            "How do I spot stalled work on a diagram?",
+            "Who should receive an escalation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.boundary-timer-events.card-plain": 1,
+        "isc-business-process-models.boundary-timer-events.card-example": 1,
+        "isc-business-process-models.boundary-timer-events.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.matching-notation-to-question",
+      "hash": "ec39db0d9f7b",
+      "answers": [
+        {
+          "id": "isc-business-process-models.matching-notation-to-question.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start with the question, and look for the diagram whose *building blocks* contain the answer.\n\n\"Which files does this use?\" Files are drawn as data stores, so take a data flow diagram, and one detailed enough to show them. The top-level view, with everything in one box, doesn't. \"Does one person do two jobs that should be separate?\" That needs people on the page, so take one with lanes or columns by role. \"Where does each copy of this form end up?\" That needs the paper itself, so take a document flowchart.",
+          "followups": [
+            "Which notation shows the order of steps?",
+            "Why is the context diagram too coarse for files?",
+            "What if I have only one type of diagram?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.matching-notation-to-question.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. suspects that former staff can still reach customer addresses. The auditor's first question is *where are the addresses kept?*\n\nThe context diagram shows only \"0 Manage customer orders\", so it is no help. The level 0 **data flow diagram** shows three processes that use addresses, reading from two stores: \"Customer master\" and \"Mailing list\". The second is a surprise, and it goes onto the list of access tests.\n\nThe next question is *who could both add a customer and approve credit?* The data flow diagram can't say. The **BPMN diagram** shows both tasks in the sales manager's lane. Two questions, two diagrams, and neither one could have answered for the other.",
+          "followups": [
+            "How are the access tests then carried out?",
+            "When would a document flowchart help here?",
+            "What would a flowchart in columns show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.matching-notation-to-question.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Asking the wrong diagram gives you silence, and silence is easily read as \"no problem\". A data flow diagram won't show that one clerk both adds vendors and pays them, so a reviewer who has only that diagram reports no conflict, and the clerk keeps the means to invent a vendor.\n\nIn the other direction, a neat set of lanes says nothing about the spreadsheet on somebody's laptop that holds 10,000 customer records. The access review never covers it. The gap comes to light when the laptop is stolen, and the customers are the ones who have to change their cards.",
+          "followups": [
+            "Which duties should be kept apart?",
+            "How does a DFD support access testing?",
+            "What does no diagram show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.matching-notation-to-question.card-plain": 1,
+        "isc-business-process-models.matching-notation-to-question.card-example": 1,
+        "isc-business-process-models.matching-notation-to-question.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.problems-on-the-page",
+      "hash": "57d8154fe8c5",
+      "answers": [
+        {
+          "id": "isc-business-process-models.problems-on-the-page.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can often see trouble in a process from its shape, before you know anything about the business.\n\nLines crowding in on one person look like cars at a single toll booth: that is where the queue will be. An arrow going backward means that work is being done again. A report with nothing leaving it is a letter nobody opens. And the same data typed in two places is one job done twice, with two chances to get it wrong. The diagram doesn't prove that there is a problem. It tells you where to go and ask.",
+          "followups": [
+            "How does a missing control show on a diagram?",
+            "What does a single point of failure look like?",
+            "Why fix a loop upstream instead of adding staff?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.problems-on-the-page.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s order diagram shows a line from \"Check credit\" *back* to \"Enter order\". The numbers behind it: of 400 orders a week, 60 go back (60 ÷ 400 = 15%).\n\nThe quick answer is to hire someone to re-enter them. The better one is to ask why they come back. It turns out that salespeople leave out the customer number, so the credit check can't find the customer. Making that field required on the order screen removes most of the 60.\n\nThe same diagram has a \"Weekly order list\" with no line leaving it. The sales manager confirms that nobody has read it since the new system arrived, so printing it stops.",
+          "followups": [
+            "What should be measured after the fix?",
+            "Which problem would \"Enter order\" twice suggest?",
+            "What if the list were needed for an audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.problems-on-the-page.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each of these costs money every single day, which is why they go unnoticed: they are simply how things are done. An invoice that is retyped can end up as two different amounts in two systems, and somebody then spends an afternoon finding out which is right.\n\nFixing the symptom makes it permanent. Give the bottleneck an assistant without asking why everything goes through one desk, or hire staff to handle returned work, and the company has added a salary to keep a fault alive. Its customers go on waiting, because the cause was never touched.",
+          "followups": [
+            "How do I measure a loop?",
+            "What usually replaces duplicate data entry?",
+            "When is a loop back acceptable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.problems-on-the-page.card-plain": 1,
+        "isc-business-process-models.problems-on-the-page.card-example": 1,
+        "isc-business-process-models.problems-on-the-page.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.duties-in-one-lane",
+      "hash": "a75ea31d8177",
+      "answers": [
+        {
+          "id": "isc-business-process-models.duties-in-one-lane.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Stealing and hiding it takes three things: permission for the transaction, a way to write it in the books, and the asset itself in your hands. If one person has all three, nothing stands in the way. Split them, and that person needs an accomplice.\n\nThat is why one lane shouldn't say \"approve the payment\", \"record the payment\", and \"sign the check\". And moving a box to another lane changes only the picture. If the clerk's login can still approve payments, the clerk still can.",
+          "followups": [
+            "What if the company is too small to split them?",
+            "Is having two of the three duties safe?",
+            "How do I check that system access matches?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.duties-in-one-lane.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s diagram shows the storekeeper's lane with \"Hold spare parts\", \"Record parts used\", and \"Approve write-offs\". That is custody, recording, and authorization in one role. The storekeeper could take a $2,000 motor home, approve writing it off as damaged, and record it, and the books would agree perfectly with the shelf.\n\nCub Co. moves \"Approve write-offs\" to the plant manager and redraws the diagram. Three months later, an auditor looks at the system roles and finds that the storekeeper's login still has the approval right. On paper the duties are split. In practice nothing has changed until IT removes that right.",
+          "followups": [
+            "Should \"Record parts used\" move as well?",
+            "Who should count the parts?",
+            "How would the manager judge a write-off?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.duties-in-one-lane.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Most employee theft isn't clever. It is done by a trusted person with access to everything and nobody to notice. The owner of a small company often learns of it years later, when that person finally takes a vacation.\n\nSeparation also protects the honest. If the cash is short and every duty sits with one clerk, that clerk is the only suspect. Another cost falls on the auditor: records kept by someone who could also take the assets can't be trusted to reveal a loss, so far more has to be checked by hand, and the company pays for it.",
+          "followups": [
+            "What do authorization, recording, and custody mean in payroll?",
+            "Which notation makes this conflict easiest to see?",
+            "What review can make up for a combined duty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.duties-in-one-lane.card-plain": 1,
+        "isc-business-process-models.duties-in-one-lane.card-example": 1,
+        "isc-business-process-models.duties-in-one-lane.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.value-added-classes",
+      "hash": "26b517745b0d",
+      "answers": [
+        {
+          "id": "isc-business-process-models.value-added-classes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Look at each step and ask who would miss it if it were gone.\n\nIf the *customer* would miss it, the step adds value. You keep it and try to do it faster. If the customer wouldn't notice, but the *company* would be in trouble without it (a safety check, an approval, a legal record), it stays, though a machine may be able to do it for less. If *nobody* would miss it, such as papers waiting in a tray or walking a form upstairs, it is waste. Waste shouldn't be made faster. It should be removed.",
+          "followups": [
+            "Who is the customer of an internal process?",
+            "Is every approval business value-adding?",
+            "Why not speed up the wasteful steps?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.value-added-classes.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. repairs bicycles and lists its steps.\n\n- **Fix the brakes:** the customer pays for exactly this. *Value-adding.*\n- **Record the serial number, as the insurer requires:** the customer doesn't care, but Koala must do it. *Business value-adding.* A scanner could replace the handwriting.\n- **Wheel the bike to the back room and out again, because the parts are kept there:** nobody benefits. *Non-value-adding.* Move the parts next to the workbench, and the step disappears.\n\nBuying a faster cart for the third step would be the wrong improvement. The trip would still be pointless, only quicker.",
+          "followups": [
+            "What class is the final test ride?",
+            "How would Koala measure the time saved?",
+            "What if the insurer dropped its requirement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.value-added-classes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The middle class is where cost-cutting goes wrong. A manager in search of savings sees that customers don't pay for the invoice match or the bank reconciliation, puts them down as waste, and drops them. A few salaried hours are saved, and months later the company finds that it has been paying for goods it never received.\n\nThe opposite failure is treating every step as necessary because it has always been there. Then staff spend their days re-keying and chasing paper, and customers wait for work that would take minutes.",
+          "followups": [
+            "How do controls differ from waste on a diagram?",
+            "What usually makes a control cheaper?",
+            "Which steps should I question first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.value-added-classes.card-plain": 1,
+        "isc-business-process-models.value-added-classes.card-example": 1,
+        "isc-business-process-models.value-added-classes.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.classify-process-steps",
+      "hash": "fabee528c47b",
+      "answers": [
+        {
+          "id": "isc-business-process-models.classify-process-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Here the \"customer\" of the process is the vendor waiting for money, along with the business that wants its bills handled properly. What they want is payment, in the right amount and on time. So paying is the step with real value.\n\nThe match compares the invoice with what was ordered and what arrived. The vendor doesn't care, but it stops the company from paying for things that it never got, so it stays as a control. Retyping data that already exists, and invoices lying in a tray, help neither side. They only add time.",
+          "followups": [
+            "Would automating the match change its class?",
+            "What class is the manager's approval?",
+            "Isn't recording the invoice necessary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.classify-process-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries sorts the steps for shipping a customer's order:\n\n- **Pack the goods correctly:** value-adding. It is what the customer pays for.\n- **Check the customer's credit:** business value-adding. The customer would happily skip it, but Panda needs it to avoid shipping to people who won't pay.\n- **Print the online order and type it into the warehouse system:** non-value-adding. The data was already electronic.\n- **Hold orders for the 4 p.m. batch:** non-value-adding. It is only waiting.\n\nThe credit check is the one people argue about. It delays the order and adds nothing that the customer wants, yet dropping it would swap a few minutes for bad debts.",
+          "followups": [
+            "How could the credit check be made cheaper?",
+            "What replaces the printing and typing?",
+            "Can a wait ever be business value-adding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.classify-process-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put a step in the wrong class and you do the wrong thing to it. Call the three-way match waste and remove it, and the company starts paying invoices for goods that never came, sometimes from vendors who noticed that the check was gone.\n\nCall the retyping necessary, because \"the invoice has to be recorded\", and you miss that recording and *typing* are different things. The clerk goes on copying figures from one screen to another, errors creep in at every line, and vendors are paid late although nobody was ever idle.",
+          "followups": [
+            "How do I separate a task from the way it's done?",
+            "What does the three-way match compare?",
+            "Which steps does automation usually remove?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.classify-process-steps.card-plain": 1,
+        "isc-business-process-models.classify-process-steps.card-example": 1,
+        "isc-business-process-models.classify-process-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.cycle-time-efficiency",
+      "hash": "ca558655a6df",
+      "answers": [
+        {
+          "id": "isc-business-process-models.cycle-time-efficiency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An invoice spends four days in the office, but someone actually works on it for less than an hour. The rest of the time it sits: in an inbox, in a tray, or on the desk of someone who is out.\n\nCycle time is the whole stay. Touch time is the hour with someone's hands on it. The ratio says how much of the stay was useful, and in office work it is usually tiny. So telling people to hurry barely helps, since you would be shortening the small part. The way to speed things up is to shorten the waiting.",
+          "followups": [
+            "What usually causes the waiting?",
+            "Is a low percentage normal?",
+            "Does overnight time count in the cycle?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.cycle-time-efficiency.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn the cycle time into minutes,** the unit used for the work. 4 days × 8 hours = 32 hours, and 32 × 60 = 1,920 minutes.\n2. **Take the touch time.** It is 48 minutes, the time somebody really works on the item.\n3. **Divide.** 48 ÷ 1,920 = 0.025, or **2.5%**.\n4. **Read the result.** The other 1,920 - 48 = 1,872 minutes are waiting. Working twice as fast would save 24 minutes and leave 1,896. Cutting the waiting in half would save 936.\n\nThe usual slip is mixing units, such as dividing 48 minutes by 32 hours. The other is using 24-hour days when the question gives working days of 8 hours.",
+          "followups": [
+            "What would the efficiency be if waiting were halved?",
+            "How does BPMN show waiting?",
+            "What if two people work on it at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.cycle-time-efficiency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Managers who don't measure this tend to push on the wrong part. They buy faster software or urge clerks to speed up, save a few minutes out of four days, and conclude that the process can't be improved.\n\nMeanwhile the waiting has a price. Discounts for early payment expire, vendors who are paid late tighten their terms, and staff spend time answering \"where is my money?\" A figure of 2.5% changes the conversation: the problem isn't how hard people work but how long things lie still between them, which is often fixed by an approval on a phone or a second approver.",
+          "followups": [
+            "Which improvements reduce waiting?",
+            "How do cycle time and capacity differ?",
+            "Who should measure touch time, and how?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.cycle-time-efficiency.card-plain": 1,
+        "isc-business-process-models.cycle-time-efficiency.card-steps": 1,
+        "isc-business-process-models.cycle-time-efficiency.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.process-bottleneck",
+      "hash": "f681bebe7e1b",
+      "answers": [
+        {
+          "id": "isc-business-process-models.process-bottleneck.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Water runs out of a funnel only as fast as its narrowest point allows. Widening the top does nothing. Here approval is the narrow point: 40 orders an hour get through, however quickly they are entered or checked.\n\nWiden approval to 85, and the flow improves, but not to 85. Now checking, at 70, is the narrowest. There is always *some* narrowest point, so each improvement helps only until the next one takes over. That is why you look at all the steps again after fixing one.",
+          "followups": [
+            "What should be improved after checking?",
+            "What happens to the orders that can't get through?",
+            "How do I spot a bottleneck on a diagram?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.process-bottleneck.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries ships boxes in three steps. Each hour it can pack 50, label 80, and load 30.\n\n**Now:** 30 an hour, set by loading. Packed boxes pile up on the dock.\n\n**Hire another packer** (packing rises to 75): still 30 an hour. The pile grows faster, and Panda pays a wage for nothing.\n\n**Hire another loader instead** (loading rises to 60): now 50 an hour, because packing is the slowest step. That is 20 more boxes an hour, not the 30 that the loader could handle.\n\nSo the new loader is worth 20 boxes an hour, and that is the figure to weigh against the wage.",
+          "followups": [
+            "What would a second packer add after that?",
+            "What if labeling broke down to 25 an hour?",
+            "Should Panda run packing at full speed now?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.process-bottleneck.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies often spend money where people look busiest or complain most, which may not be the bottleneck. A faster order-entry system looks impressive, and customers wait just as long, because their orders are stuck in approval.\n\nOverstating the gain is the second trap. A proposal that promises 85 orders an hour from a new approver is wrong by 15 an hour, and the savings built on it never arrive. The third is human: when a control is the bottleneck, staff under pressure start waving orders through, and the company gets its speed by giving up the check.",
+          "followups": [
+            "How can an approval step be made faster safely?",
+            "How is capacity different from cycle time?",
+            "What does a growing queue tell me?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.process-bottleneck.card-plain": 1,
+        "isc-business-process-models.process-bottleneck.card-example": 1,
+        "isc-business-process-models.process-bottleneck.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-business-process-models.separating-payroll-duties",
+      "hash": "c5b147afadb8",
+      "answers": [
+        {
+          "id": "isc-business-process-models.separating-payroll-duties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A clerk who can add names *and* release the money can invent a colleague. The made-up person gets a bank account, which is really the clerk's, and is paid every month like everyone else. The payroll adds up perfectly, because the books and the bank agree.\n\nThe four fixes each close a door. HR, not payroll, says who works here. A second person looks before the money leaves. The computer refuses to let the clerk do the other jobs, so the split isn't just a promise. And somebody outside payroll reads the list of new names and changed bank accounts.",
+          "followups": [
+            "Which fix would you put in place first?",
+            "Could HR and payroll collude?",
+            "Which data test would find a made-up employee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.separating-payroll-duties.card-example.v1",
+          "preset": "card-example",
+          "text": "At Kodiak Co., one payroll clerk sets up \"J. Rivers\", with the clerk's own bank account, and releases $3,200 a month.\n\nNow see where each fix would stop it:\n\n- **HR adds employees:** HR has no hiring papers for J. Rivers, so the name never goes in.\n- **A second person approves the payroll:** the controller sees 41 names where department heads report 40.\n- **System roles:** the clerk's login can't open the \"add employee\" screen.\n- **Independent review of changes:** the monthly change report shows a new employee whose bank account matches the clerk's.\n\nAny one of them might catch it. Together they also cover the month when one of them is skipped.",
+          "followups": [
+            "What if the clerk changes a real employee's bank account?",
+            "Who is independent enough to do the review?",
+            "How does this look on a BPMN diagram?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-business-process-models.separating-payroll-duties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A made-up employee is paid again every period, so a scheme that takes $3,200 a month takes $38,400 a year and doesn't stop by itself. Nobody complains, because the only one who would miss the money is the company.\n\nIt spreads into other figures as well. Payroll tax is paid for a person who doesn't exist, wage cost is overstated, and prices or budgets built on labor cost are too high. A split that exists only in the procedure manual gives false comfort: if the clerk's login can still do both jobs, the policy is a sentence, not a control.",
+          "followups": [
+            "How do auditors test for made-up employees?",
+            "Why is access review part of the fix?",
+            "Do small companies have another option?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-business-process-models.separating-payroll-duties.card-plain": 1,
+        "isc-business-process-models.separating-payroll-duties.card-example": 1,
+        "isc-business-process-models.separating-payroll-duties.card-matters": 1
+      }
+    }
+  ]
+}

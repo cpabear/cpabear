@@ -1,5 +1,6 @@
 ---
 uid: aud-controls-in-business-processes
+description: "Controls in business processes: automated and manual, the risk and control matrix, and a full case. Free AUD chapter with practice questions."
 ---
 
 # Controls in Business Processes

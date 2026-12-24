@@ -1,5 +1,6 @@
 ---
 uid: tcp-formation-and-liquidation
+description: "Choosing a business entity, and the tax on forming and liquidating it, with planning ideas. Free TCP chapter with practice questions."
 ---
 
 # Formation and Liquidation of Business Entities

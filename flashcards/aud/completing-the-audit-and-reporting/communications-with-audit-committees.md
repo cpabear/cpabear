@@ -6,7 +6,7 @@ chapter: aud-communications-with-audit-committees
 title: Those charged with governance
 section: what-the-auditor-communicates
 
-Who are "those charged with governance"?
+Those charged with governance
 
 ???
 
@@ -15,40 +15,22 @@ The people responsible for overseeing the entity's **strategic direction and its
 In a public company this is usually the audit committee of the board. In a small private company it may be the full board, or even the owner who also runs the business.
 
 ## explaining-the-audits-assurance
-title: Explaining what an audit provides
+title: Explaining the auditor's responsibilities
 section: the-auditors-responsibilities
 
-A board member believes the audit guarantees that the financial statements are accurate. What should the auditor's communication say?
+Nonintegrated audit: what to tell governance about the auditor's responsibilities
 
 ???
 
-That the audit is designed to provide **reasonable, not absolute, assurance**, and that it does not relieve management or those charged with governance of their own responsibilities.
-
-## internal-control-explanation
-title: Why the auditor considers internal control
-section: the-auditors-responsibilities
-
-In a financial statement audit that is not integrated, what does the auditor tell those charged with governance about its work on internal control?
-
-???
-
-That it considers internal control **to design its audit procedures**, not to express an opinion on internal control.
-
-## scope-and-timing-detail
-title: How much of the plan to share
-section: planned-scope-and-timing
-
-Bear Co.'s audit committee asks which four warehouses will get surprise inventory counts. How should the auditor respond?
-
-???
-
-**Decline to name them.** The auditor gives an overview of the planned scope and timing, including how it plans to address significant risks, but keeps it general enough that the audit does not become predictable.
+1. The auditor gives an opinion based on **reasonable, not absolute, assurance**.
+2. The audit **does not relieve** management or governance of their own responsibilities.
+3. The auditor considers internal control to **design its procedures**, not to give an opinion on it.
 
 ## disagreements-with-management
 title: Disagreements with management
 section: significant-findings-from-the-audit
 
-The auditor and management disagreed about an accounting policy, and management then adopted the auditor's view. Must the disagreement be communicated to those charged with governance?
+Resolved disagreement with management: tell governance?
 
 ???
 
@@ -58,7 +40,7 @@ The auditor and management disagreed about an accounting policy, and management 
 title: Significant difficulties encountered
 section: significant-findings-from-the-audit
 
-Give three examples of significant difficulties in an audit that the auditor communicates to those charged with governance.
+Significant audit difficulties: three examples
 
 ???
 
@@ -70,7 +52,7 @@ Give three examples of significant difficulties in an audit that the auditor com
 title: Qualitative aspects of accounting practices
 section: significant-findings-from-the-audit
 
-As part of its significant findings, the auditor discusses the qualitative aspects of the entity's accounting practices. What four matters does that cover?
+Qualitative aspects of accounting practices: four matters
 
 ???
 
@@ -83,7 +65,7 @@ As part of its significant findings, the auditor discusses the qualitative aspec
 title: Items for governance apart from management
 section: significant-findings-from-the-audit
 
-For a nonissuer, which four communications are required only when someone charged with governance does not also manage the entity?
+Nonissuer, governance not management: four added communications
 
 ???
 
@@ -96,7 +78,7 @@ For a nonissuer, which four communications are required only when someone charge
 title: Fraud reported to governance
 section: significant-findings-from-the-audit
 
-Which fraud must the auditor communicate to those charged with governance?
+Which fraud to communicate to governance
 
 ???
 
@@ -107,7 +89,7 @@ Which fraud must the auditor communicate to those charged with governance?
 title: Acceptable but not most appropriate
 section: practices-that-are-acceptable-but-not-most-appropriate
 
-For a nonissuer, the auditor considers a significant accounting practice acceptable under GAAP but not the most appropriate for the entity. What does the auditor do?
+GAAP practice acceptable but not most appropriate: response
 
 ???
 
@@ -117,7 +99,7 @@ For a nonissuer, the auditor considers a significant accounting practice accepta
 title: Extra items for issuers
 section: additional-communications-for-issuers
 
-The PCAOB requires more communications with the audit committee than the AICPA standard does. What are the four main additions for an issuer?
+Audit committee communications: four PCAOB additions
 
 ???
 
@@ -130,7 +112,7 @@ The PCAOB requires more communications with the audit committee than the AICPA s
 title: Alternative accounting treatments
 section: alternative-accounting-treatments
 
-An issuer's auditor and management discussed alternative treatments GAAP permits for a material item. What three things does the auditor tell the audit committee?
+Issuer's alternative treatments: three things to communicate
 
 ???
 
@@ -140,11 +122,23 @@ An issuer's auditor and management discussed alternative treatments GAAP permits
 
 Telling the committee does not mean anything is wrong. The statements can be fairly presented under the method management chose.
 
+## uncorrected-misstatements-to-governance
+title: Telling governance about uncorrected misstatements
+section: uncorrected-misstatements
+
+Uncorrected misstatements: three things to give governance
+
+???
+
+1. Each misstatement and its effect, with **material ones identified individually**
+2. The **aggregate effect**, including misstatements from **prior periods**
+3. A **request to correct** them
+
 ## clearly-trivial-cutoff
 title: Cutoff for communicating misstatements
 section: uncorrected-misstatements
 
-Management declines to correct a misstatement that the auditor considers immaterial. What decides whether the auditor communicates it to those charged with governance?
+Immaterial uncorrected misstatement: test for communicating
 
 ???
 
@@ -154,7 +148,7 @@ Whether it is **clearly trivial**. Every uncorrected misstatement above that cut
 title: Corrected misstatements, issuer vs. nonissuer
 section: uncorrected-misstatements
 
-Management corrected the misstatements the audit found. Which corrected ones does the auditor communicate to governance for a nonissuer, and which for an issuer?
+Corrected misstatements to communicate: nonissuer vs. issuer
 
 ???
 
@@ -162,65 +156,43 @@ Management corrected the misstatements the audit found. Which corrected ones doe
 
 **Issuer:** every one, **material or not**, that might not have been detected except through the audit, other than clearly trivial ones.
 
-## independence-timing-issuers
-title: Timing of independence communications
-section: independence-communications
-
-For an issuer, when must the auditor make the PCAOB's required independence communications to the audit committee?
-
-???
-
-**Before accepting an initial engagement, and at least annually after that.** In the annual communication, the firm also affirms in writing that it is independent under PCAOB rules.
-
-## independence-form-issuers
-title: Form of independence communications
-section: independence-communications
-
-For an issuer, what must the auditor describe to the audit committee in writing about independence, and what two steps go with it?
-
-???
-
-**In writing:** all relationships between the firm (and its affiliates) and the company, or persons in financial reporting oversight roles, that may reasonably be thought to bear on independence.
-
-The auditor then **discusses** their potential effects on independence with the committee and **documents** the discussion.
-
 ## independence-nonissuers
 title: Independence communications for nonissuers
 section: independence-communications
 
-For a nonissuer, does the AICPA standard on communicating with those charged with governance require a written independence communication comparable to the PCAOB's?
+Nonissuer: written independence communication to governance required?
 
 ???
 
-**No.** The auditor may still discuss independence with them, for example when nonattest services raise threats that the auditor has addressed with safeguards.
+**No.** AU-C 260 has no such requirement; the PCAOB's applies to issuers. The auditor may still discuss independence, for example when nonattest services raise threats that safeguards have addressed.
 
 ## inadequate-two-way-communication
 title: Inadequate two-way communication
 section: two-way-communication
 
-The auditor concludes that two-way communication with those charged with governance has not been adequate. What does it consider, and what actions may follow?
+Two-way communication with governance is inadequate: what to consider
 
 ???
 
-It considers the effect on its **risk assessment** and on its ability to obtain **sufficient evidence**.
+The effect on the auditor's **risk assessment** and on its ability to obtain **sufficient evidence**.
 
-It may need to act, which can include modifying the opinion for a **scope limitation** or **withdrawing** from the engagement.
+The auditor may need to act, which can include modifying the opinion for a **scope limitation** or **withdrawing**.
 
 ## communicating-with-a-subgroup
 title: Communicating with a subgroup
 section: who-receives-the-communication
 
-For a nonissuer, the auditor reports a serious fraud by a senior executive to the audit committee. What else must the auditor determine about who receives the communication?
+Executive fraud reported to the audit committee: what else to decide
 
 ???
 
-**Whether it also needs to communicate with the governing body as a whole.** The audit committee is only a subgroup of those charged with governance, and a matter like this should not stop there.
+Whether it also needs to go to the **governing body as a whole**. The audit committee is only a subgroup of those charged with governance, and a matter this serious should not stop there.
 
 ## owner-who-manages
 title: Sole owner who also manages
 section: who-receives-the-communication
 
-A nonissuer's only owner is also its president, and it has no board. The auditor has discussed a significant finding with the owner as president. Must it be communicated again to the owner as the person charged with governance?
+Sole owner-president told of a finding: communicate again?
 
 ???
 
@@ -230,7 +202,7 @@ A nonissuer's only owner is also its president, and it has no board. The auditor
 title: When not to go to management first
 section: who-receives-the-communication
 
-An auditor often discusses a matter with management before taking it to those charged with governance. When should it not?
+When not to go to management before governance
 
 ???
 
@@ -240,7 +212,7 @@ When the matter concerns **management's own competence or integrity**, such as e
 title: Form and deadline for issuers
 section: form-and-timing
 
-Under PCAOB standards, in what form and by when must the auditor make its required communications to the audit committee?
+PCAOB audit committee communications: when and how
 
 ???
 

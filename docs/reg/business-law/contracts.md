@@ -1,5 +1,6 @@
 ---
 uid: reg-contracts
+description: "Contract law: offer, acceptance, consideration, defenses, the Statute of Frauds, breach, and remedies. Free REG chapter with practice questions."
 ---
 
 # Contracts

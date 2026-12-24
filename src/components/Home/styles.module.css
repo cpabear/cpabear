@@ -1154,7 +1154,7 @@
   height: 34px;
   margin-top: 0.25rem;
   border-radius: 9999px;
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-red);
   font-size: 15px;
   font-weight: 600;
   line-height: 1;
@@ -1625,7 +1625,7 @@
   width: 1.125rem;
   height: 1.125rem;
   border-radius: 9999px;
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-red);
 }
 
 .tbsMark[data-state="right"] {
@@ -2041,7 +2041,7 @@
   margin-top: 0.125rem;
   border-radius: 9999px;
   background: var(--cpab-wrong-accent);
-  color: var(--cpab-on-accent);
+  color: var(--cpab-on-red);
 }
 
 .featureMark[data-included="true"] {

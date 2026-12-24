@@ -1,0 +1,2120 @@
+{
+  "chapter": "reg-federal-tax-procedures",
+  "cards": [
+    {
+      "question": "reg-federal-tax-procedures.audit-types",
+      "hash": "cea4c26f8a30",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.audit-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What changes from one to the next is how close the IRS gets. In the first, it writes and says, in effect, \"Show us the paper behind this number.\" In the second, the taxpayer sits down with an examiner and a folder of records. In the third, the agent comes to the business, because the books are too large to mail and the questions are too many for one meeting.\n\nThe size of the audit usually follows the size of the problem. One doubtful item needs only a letter. A whole set of books needs a visit.",
+          "followups": [
+            "How does the IRS choose which returns to audit?",
+            "Who can represent me in an audit?",
+            "What happens if I disagree with the result?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.audit-types.card-example.v1",
+          "preset": "card-example",
+          "text": "- **Mira** deducted $7,000 of charitable gifts. The IRS writes to ask for the charities' acknowledgments, and Mira mails copies. This is a correspondence audit.\n- **Ben**, a freelancer, is asked to bring records for car and home office costs to a local IRS office. This is an office audit.\n- **Grizzly Inc.**, a manufacturer, has an agent at its plant for three weeks, going through inventory, payroll, and sales. This is a field audit.\n\nMira may finish with one envelope. Grizzly will probably need its CPA there.",
+          "followups": [
+            "What if Mira never answers the letter?",
+            "Why might Grizzly have been selected?",
+            "What records must support Mira's gifts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.audit-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing which kind has started tells the taxpayer how much is at risk and how much help to hire. A letter about one deduction can often be closed with the right document, and ignoring it is the costly choice: the IRS disallows the item and moves toward billing the tax.\n\nA field audit is different. The agent may ask about nearly anything in the books, so an owner who treats it as a quick visit, with no representative and no records ready, can lose deductions that better preparation would have saved.",
+          "followups": [
+            "What is a 30-day letter?",
+            "Which records do travel deductions need?",
+            "Can an unenrolled preparer represent an audited client?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.audit-types.card-plain": 1,
+        "reg-federal-tax-procedures.audit-types.card-example": 1,
+        "reg-federal-tax-procedures.audit-types.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.math-error-notice",
+      "hash": "7a59aa57281f",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.math-error-notice.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a return has a plain arithmetic or clerical slip, the IRS does not have to audit it. It fixes the number and sends a bill. The letter looks final, but it is not.\n\nThe taxpayer has 60 days to say, in effect, \"I disagree, undo this.\" The IRS must then cancel the charge and go the ordinary way, with a notice of deficiency and a chance to go to the Tax Court before paying. If the 60 days pass in silence, the bill stands.",
+          "followups": [
+            "What counts as a math or clerical error?",
+            "What are the normal deficiency procedures?",
+            "Is a math error notice an audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.math-error-notice.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose Kai claims a $2,000 credit for a child, and the return leaves out the child's Social Security number. The IRS treats that as a clerical error, removes the credit, and assesses $2,000.\n\nKai has the number and writes on day 40, asking the IRS to abate the assessment. The IRS must reverse it. If it still doubts the credit, it has to send a notice of deficiency, which Kai can take to the Tax Court.\n\nIf Kai writes on day 75, that right is gone. Kai would generally have to pay the $2,000 and claim a refund.",
+          "followups": [
+            "What other missing numbers count as errors?",
+            "How long would Kai have to petition the Tax Court?",
+            "What must the notice itself explain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.math-error-notice.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many people see a corrected figure on government paper and assume that the computer must be right. Some pay tax they do not owe. Others set the letter aside, and lose the chance to argue before paying.\n\nBecause this shortcut skips the usual warning letter, the 60 days are the taxpayer's main protection. A recent law recognizes the problem: notices sent after November 25, 2026, must explain the error in plain language and state the deadline for asking the IRS to undo it.",
+          "followups": [
+            "What happens after the IRS abates the assessment?",
+            "Which deductions can now trigger these notices?",
+            "How do refund claims work after paying?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.math-error-notice.card-plain": 1,
+        "reg-federal-tax-procedures.math-error-notice.card-example": 1,
+        "reg-federal-tax-procedures.math-error-notice.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.disputed-audit-steps",
+      "hash": "8559ec4f8c23",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.disputed-audit-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A tax dispute has two rounds. The first stays inside the IRS: someone who did not do the audit takes a fresh look. The second is in court, in front of a judge.\n\nEach letter opens a door for a limited time. The first offers the internal review, and the second offers the Tax Court. Ignoring the first does not make the dispute go away. It only means that you skip the friendlier round and arrive at the more serious one.",
+          "followups": [
+            "What does Appeals consider in a settlement?",
+            "What if I miss the 90 days?",
+            "Do I have to pay before going to court?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.disputed-audit-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "An examiner proposes $30,000 of extra tax for Panda Industries. Panda gets a 30-day letter and asks for an Appeals conference in time. Appeals offers to settle for $20,000, and Panda refuses.\n\nThe 90-day letter follows. On day 80, Panda petitions the Tax Court without paying anything.\n\nTwo other endings were possible. Accepting $20,000 would have closed the case at Appeals. Doing nothing after the 90-day letter would have let the IRS assess the full $30,000 and begin to collect it.",
+          "followups": [
+            "Could Panda have paid and sued instead?",
+            "Who may represent Panda at Appeals?",
+            "Does interest run during the dispute?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.disputed-audit-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every missed step closes a cheaper door and leaves a more expensive one. A taxpayer who ignores the 30-day letter gives up a chance to settle at an informal meeting. One who then ignores the 90-day letter gives up the only court that hears the case before payment.\n\nBy that point, someone who disputes $30,000 has to find the whole $30,000 first and then sue to get it back. Many people cannot, and the tax stands even if it was wrong.",
+          "followups": [
+            "What are the hazards of litigation?",
+            "Which courts require payment first?",
+            "Can the IRS extend the 90 days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.disputed-audit-steps.card-plain": 1,
+        "reg-federal-tax-procedures.disputed-audit-steps.card-example": 1,
+        "reg-federal-tax-procedures.disputed-audit-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.thirty-day-vs-ninety-day-letter",
+      "hash": "88bd7fff3f04",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.thirty-day-vs-ninety-day-letter.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The first letter is an invitation. The second is a legal notice. If you ignore the invitation, nothing is final: the IRS simply sends the next letter. If you ignore the notice, the IRS may add the tax to your account and start collecting.\n\nThe law insists on the second one because the government may not assess more income tax until the taxpayer has had a chance to put the case before a judge. The first has no such status, so the IRS's own procedures govern it.",
+          "followups": [
+            "What happens at an Appeals conference?",
+            "When does a taxpayer get 150 days?",
+            "Is a notice needed for a math error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.thirty-day-vs-ninety-day-letter.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava gets a 30-day letter in March, disagrees with it, and does nothing. No tax has been assessed. Ava has only given up asking for an Appeals conference at that stage.\n\nOn June 1 the IRS mails Ava a notice of deficiency. Ninety days later is **August 30**, and a Tax Court petition must be filed by then. If the notice had been addressed to Ava in Paris, the period would be 150 days.\n\nIf the IRS had skipped the second letter and just sent a bill, the assessment would not be valid.",
+          "followups": [
+            "What if Ava files on September 5?",
+            "What happens if Ava never files?",
+            "Does Ava need to pay before the petition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.thirty-day-vs-ninety-day-letter.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The expensive mistake is to treat the second letter like the first: calling the examiner, sending more documents, asking for another meeting, all while the 90 days run out. A friendly conversation does not stop the clock, and the IRS has no power to extend it.\n\nOn day 91 the taxpayer has lost the one court that needs no payment first. Someone disputing $25,000 must now pay $25,000 before any judge will listen.",
+          "followups": [
+            "Which courts are left after day 90?",
+            "What if the notice is addressed abroad?",
+            "What is the IRS allowed to do after 90 days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.thirty-day-vs-ninety-day-letter.card-plain": 1,
+        "reg-federal-tax-procedures.thirty-day-vs-ninety-day-letter.card-example": 1,
+        "reg-federal-tax-procedures.thirty-day-vs-ninety-day-letter.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.hazards-of-litigation",
+      "hash": "1933b6acc6b2",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.hazards-of-litigation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An examiner asks what the IRS believes the law requires. Appeals asks a more practical question: if this went to court, would we win?\n\nIf the answer is \"maybe,\" both sides have a reason to meet somewhere in the middle, because a trial costs both of them money and either could lose. The stronger the taxpayer's case, the better the offer should be. The people deciding are separate from the ones who did the audit, so they have no findings of their own to defend.",
+          "followups": [
+            "How do I ask for an Appeals conference?",
+            "Who can represent a taxpayer at Appeals?",
+            "What if Appeals and the taxpayer cannot agree?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.hazards-of-litigation.card-example.v1",
+          "preset": "card-example",
+          "text": "The IRS disallows a deduction that is worth $40,000 of tax to Kodiak Co. Courts have ruled both ways on similar facts, and the Appeals Officer thinks the IRS has about a 60% chance of winning.\n\nA settlement near 60% × $40,000 = **$24,000** would reflect those odds. Kodiak would pay $16,000 less than the examiner proposed and avoid a trial.\n\nIf every court had sided with the IRS, the hazards would be small, and Appeals would have little reason to give anything up.",
+          "followups": [
+            "Must Kodiak accept the offer?",
+            "What evidence would improve Kodiak's odds?",
+            "What letter comes next if they do not settle?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.hazards-of-litigation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taxpayers often believe they have two choices, pay everything or go to court. The Appeals approach creates a third, and for many disputes it is the best one, since a trial can cost more than the tax at stake.\n\nIt also shows what to bring. Saying that the tax is unfair gives an Appeals Officer nothing to weigh. Court decisions on similar facts, and evidence that would hold up at trial, change the estimate of who would win, and so change the number the IRS will accept.",
+          "followups": [
+            "What counts as strong legal authority?",
+            "Which court would hear the case if talks fail?",
+            "Can the burden of proof shift to the IRS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.hazards-of-litigation.card-plain": 1,
+        "reg-federal-tax-procedures.hazards-of-litigation.card-example": 1,
+        "reg-federal-tax-procedures.hazards-of-litigation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.missed-tax-court-deadline",
+      "hash": "5fe1755f23cd",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.missed-tax-court-deadline.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The 90 days are the ticket to the only court that hears a case before the tax is paid. Miss them and that door closes, but the building has other entrances: pay the tax, ask for it back, and sue if the IRS refuses.\n\nThe argument is the same as before. What changed is whose pocket the money sits in while it is decided. An IRS employee cannot reopen the door by agreeing to wait, since the deadline comes from the law and not from the agency.",
+          "followups": [
+            "How long do I have to claim a refund?",
+            "Can I ask for a jury in a refund suit?",
+            "What does the IRS do after the 90 days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.missed-tax-court-deadline.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan receives a notice of deficiency for $18,000 and mails a Tax Court petition on day 95. It is too late, and the IRS assesses the tax.\n\nJordan can still fight. Jordan pays the $18,000, files a refund claim, and, when the IRS denies it, sues in the U.S. district court, where a jury is available. The Court of Federal Claims is the other choice. If Jordan wins, the $18,000 comes back.\n\nIf Jordan cannot raise $18,000, there may be no practical way to get a judge to hear the case.",
+          "followups": [
+            "What if Jordan had lived abroad?",
+            "Which court should Jordan choose?",
+            "When would Jordan's refund claim be due?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.missed-tax-court-deadline.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a company with cash in the bank, a missed deadline is an inconvenience. For a family that owes $18,000 it does not have, it can end the case, whether or not the IRS was right. Meanwhile the IRS may begin collecting.\n\nThe loss is usually avoidable. It tends to come from an unopened letter, or from weeks of calls to an examiner that felt like progress. The safe habit is to file the petition on time even if talks are going well, since a petition does not prevent a settlement.",
+          "followups": [
+            "What is a statutory notice of deficiency?",
+            "Which kinds of cases qualify for small case treatment?",
+            "Can courts excuse a late petition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.missed-tax-court-deadline.card-plain": 1,
+        "reg-federal-tax-procedures.missed-tax-court-deadline.card-example": 1,
+        "reg-federal-tax-procedures.missed-tax-court-deadline.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.choosing-trial-court",
+      "hash": "860675dabd26",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.choosing-trial-court.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two questions usually settle it. Can you afford to pay the tax before arguing about it? And do you want ordinary people, rather than a judge, to decide the facts?\n\nIf you cannot pay, the Tax Court is the answer, and its judges work on nothing but tax. If you want a jury, it has to be the district court. The Court of Federal Claims offers neither advantage. A taxpayer might still choose it because its cases go to a different appeals court, whose past decisions may be more favorable.",
+          "followups": [
+            "Where do appeals from each court go?",
+            "What if the dispute is under $50,000?",
+            "What is the deadline for the Tax Court?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.choosing-trial-court.card-example.v1",
+          "preset": "card-example",
+          "text": "- **Cub Co.** disputes $60,000 and cannot raise it. It petitions the **Tax Court** within 90 days.\n- **Grizzly Inc.** has the cash, and its case turns on whether an owner's salary was reasonable. It thinks local jurors would be sympathetic, so it pays, claims a refund, and sues in **district court**.\n- **Panda Industries** finds that its own circuit has ruled against its position while the Federal Circuit has ruled for it. It pays and sues in the **Court of Federal Claims**.",
+          "followups": [
+            "What if Cub misses the 90 days?",
+            "Could Panda get a jury?",
+            "Must Grizzly claim a refund before suing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.choosing-trial-court.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The same facts can win in one court and lose in another, and the choice is made at the start. A taxpayer who files in the Tax Court out of habit may discover that their circuit's earlier decisions, which the Tax Court follows, go against them, while the Federal Circuit's would have helped.\n\nCash matters as well. Holding on to the money in the Tax Court feels cheaper, but interest keeps building on any tax that turns out to be owed. Paying first stops it.",
+          "followups": [
+            "Whose law does the Tax Court follow?",
+            "When does interest on an underpayment start?",
+            "How does the small tax case procedure work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.choosing-trial-court.card-plain": 1,
+        "reg-federal-tax-procedures.choosing-trial-court.card-example": 1,
+        "reg-federal-tax-procedures.choosing-trial-court.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.small-tax-case",
+      "hash": "685eddd64a59",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.small-tax-case.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This is the Tax Court's version of small claims court. The rules are relaxed and there is less paperwork, so a person can often handle the case without a lawyer.\n\nThe price is that the first answer is the last one. If the judge gets it wrong, no higher court will look at it. And because the decision was reached quickly and never reviewed, other courts do not treat it as a guide for later cases. It settles this dispute, and nothing more.",
+          "followups": [
+            "Do I have to pay the tax first?",
+            "Can a taxpayer decline the small case procedure?",
+            "What other kinds of Tax Court opinions exist?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.small-tax-case.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben disputes $12,000 for Year 1 and $9,000 for Year 2. Each year is under $50,000, so Ben may elect the small case procedure. Ben explains the facts to a judge, without a lawyer, and loses. There is no appeal, even if Ben thinks the judge misread the law.\n\nMira disputes $62,000 for a single year. That is over the limit, so Mira must use the regular procedure, which is more formal but keeps the right to appeal.",
+          "followups": [
+            "When must Ben file the petition?",
+            "Could another taxpayer cite Ben's case?",
+            "Where would Mira appeal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.small-tax-case.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without it, an $8,000 dispute would rarely be worth fighting, because a formal trial could cost more than the tax. The simpler procedure gives people with modest amounts at stake a real chance to be heard.\n\nGiving up the appeal is a small loss when the argument is about facts, such as whether a receipt is genuine. It is a larger one when the question is legal and will return every year. Someone who takes the same $10,000 deduction annually may want a decision that a higher court can correct.",
+          "followups": [
+            "How does a regular opinion differ from a summary one?",
+            "What if the deficiency covers several years?",
+            "Which court hears a regular Tax Court appeal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.small-tax-case.card-plain": 1,
+        "reg-federal-tax-procedures.small-tax-case.card-example": 1,
+        "reg-federal-tax-procedures.small-tax-case.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.appeal-routes",
+      "hash": "7f8d679227ba",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.appeal-routes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture two staircases. The Tax Court and the district courts share one: it leads to the regional appeals court for the place where the taxpayer lives or does business. The Court of Federal Claims has its own, which leads to a single national court, the Federal Circuit.\n\nBoth end at the Supreme Court, but nobody can simply walk in there. It picks the cases it wants to hear, and it picks very few about tax. In practice, the appeals court usually has the last word.",
+          "followups": [
+            "Can a small tax case be appealed?",
+            "What is a writ of certiorari?",
+            "Does the choice of trial court affect precedent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.appeal-routes.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., based in Chicago, loses in the Tax Court. Its appeal goes to the Seventh Circuit, which covers Illinois. The result would be the same had Polar lost in the federal district court there.\n\nHad Polar paid the tax and sued in the Court of Federal Claims instead, the appeal would go to the Federal Circuit, wherever Polar is based.\n\nAnd if Polar had elected the small tax case procedure for a $30,000 dispute, there would be no appeal at all.",
+          "followups": [
+            "What if the two circuits disagree?",
+            "Could Polar then ask the Supreme Court?",
+            "Which trial court gives Polar a jury?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.appeal-routes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A trial court must follow the appeals court above it. So the choice of where to file is also a choice of whose past decisions will control the case. Two companies with identical facts can end with different tax bills because they are in different circuits, or because one of them sued in the Court of Federal Claims.\n\nA taxpayer who checks this only after losing has found out too late. The time to compare the appeals courts' decisions is before the first paper is filed.",
+          "followups": [
+            "Whose law does the Tax Court follow?",
+            "What must be paid before suing for a refund?",
+            "Does a Supreme Court ruling bind every court?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.appeal-routes.card-plain": 1,
+        "reg-federal-tax-procedures.appeal-routes.card-example": 1,
+        "reg-federal-tax-procedures.appeal-routes.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.assessment-periods",
+      "hash": "b68f76fa0e59",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.assessment-periods.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In the normal case, the IRS gets three years to question a return, and then the matter closes. When a return leaves out a large share of income, the problem is harder to spot, so the IRS gets twice as long. If the taxpayer lied or never filed, the period never ends.\n\nThe 10 years answer a different question. The other periods limit how long the IRS has to **decide** that more tax is owed. Once it has done that, the 10 years limit how long it may chase the money.",
+          "followups": [
+            "When does the three-year clock start?",
+            "What counts as gross income for the 25% test?",
+            "Can the taxpayer agree to extend the period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.assessment-periods.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana files a Year 1 return on April 15, Year 2, the due date. It reports $100,000 of gross income.\n\n- **Nothing unusual:** the IRS has until April 15, Year 5.\n- **Dana left out $30,000**, which is 30% of the income reported: until April 15, Year 8.\n- **Dana hid $5,000 on purpose:** no limit. The amount is only 5%, but fraud has no minimum.\n\nIf the IRS assesses $9,000 on March 1, Year 5, it generally has until March 1, Year 15, to collect it.",
+          "followups": [
+            "What if Dana had filed in February?",
+            "What if Dana had disclosed the $30,000?",
+            "Who must prove that Dana committed fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.assessment-periods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A limit lets honest taxpayers stop worrying, and tells them how long to keep their records.\n\nThe people it hurts most are those who never file. Someone who skips a year because they cannot pay leaves the clock unstarted, so the IRS can assess the tax ten or twenty years later, with penalties and interest added. Filing without a payment would have started the three years, and the penalty for paying late is far smaller than the one for not filing.",
+          "followups": [
+            "How large is the failure-to-file penalty?",
+            "How long do I have to claim a refund?",
+            "When does interest start on unpaid tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.assessment-periods.card-plain": 1,
+        "reg-federal-tax-procedures.assessment-periods.card-example": 1,
+        "reg-federal-tax-procedures.assessment-periods.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.early-return-assessment-period",
+      "hash": "343628dd46be",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.early-return-assessment-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Filing early does not start the IRS's clock early. Everyone who files by the due date gets the same starting point, April 15, whether they filed in January or on the last day.\n\nThat saves the IRS from tracking a different deadline for each early filer. It works the other way for late returns: the clock waits for the actual filing date, because the rule takes whichever date is **later**. From the starting point, count three years.",
+          "followups": [
+            "What if the return was filed after an extension?",
+            "What happens if no return is filed?",
+            "When would the period be six years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.early-return-assessment-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Three people file Year 1 returns that are due April 15, Year 2:\n\n- **Mira** files March 1, Year 2. The return is treated as filed on April 15, so the IRS has until **April 15, Year 5**.\n- **Ben** has an extension and files August 20, Year 2. The filing date is later, so the period ends **August 20, Year 5**.\n- **Sam** files with no extension on July 1, Year 2. The period ends **July 1, Year 5**, and Sam may owe a late filing penalty too.",
+          "followups": [
+            "What if Mira omitted 30% of gross income?",
+            "How long would Mira have to claim a refund?",
+            "Can Ben agree to give the IRS more time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.early-return-assessment-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who files on February 10 may throw out the receipts exactly three years later, thinking the return is safe. It is not, for about two more months. If the IRS asks in March, the taxpayer has no proof left, and the deductions can be disallowed.\n\nThe date also protects the taxpayer. If the IRS tries to assess more tax for that year after April 15, Year 5, and no exception applies, it is too late, and a taxpayer who knows the date does not have to pay.",
+          "followups": [
+            "Who has the burden of proving deductions?",
+            "Which exceptions give the IRS more time?",
+            "How long does the IRS have to collect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.early-return-assessment-period.card-plain": 1,
+        "reg-federal-tax-procedures.early-return-assessment-period.card-example": 1,
+        "reg-federal-tax-procedures.early-return-assessment-period.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.refund-claim-period",
+      "hash": "de6ab4ee17e8",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.refund-claim-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can ask for an overpayment back, but not forever. Two clocks run, one from the day you filed and one from the day you paid, and you get whichever ends later.\n\nMost people paid by the time they filed, so the three years decide. The two years help someone who paid **more** later, such as after an audit. There is a catch, though. That clock only reaches money paid in the last two years, so it does not bring back what was paid long before.",
+          "followups": [
+            "Why do worthless securities get seven years?",
+            "What if I filed my return early?",
+            "What can I do if the IRS denies the claim?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.refund-claim-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai files a Year 1 return and pays $10,000 on April 15, Year 2. After an audit, Kai pays $3,000 more on June 1, Year 4. In September of Year 5, Kai finds a missed deduction worth $5,000 of tax.\n\nThree years from filing ended on April 15, Year 5. Two years from the second payment runs to June 1, Year 6, so the claim is still in time. But it can recover only the **$3,000** paid within the last two years. The other $2,000 is lost.",
+          "followups": [
+            "What if Kai had claimed it in March of Year 5?",
+            "Would a claim for too much bring a penalty?",
+            "Can Kai sue if the claim is refused?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.refund-claim-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "After the deadline, the government keeps money that it agrees it was not owed. A family that discovers a missed $4,000 credit four years after filing usually gets nothing, and no good reason for the delay will help.\n\nThe longer period for bad debts and worthless stock exists because it is hard to say in which year a share truly became worthless. An investor may learn only later that they claimed the loss in the wrong year. Seven years gives them a fair chance to go back to the right one.",
+          "followups": [
+            "How does this compare with the IRS's assessment period?",
+            "Does the IRS pay interest on late refunds?",
+            "Which courts hear refund suits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.refund-claim-period.card-plain": 1,
+        "reg-federal-tax-procedures.refund-claim-period.card-example": 1,
+        "reg-federal-tax-procedures.refund-claim-period.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.omitted-income-base",
+      "hash": "30d517cbf5e2",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.omitted-income-base.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The IRS gets three extra years only when a return hides a large share of the income. So the question is, a share of what?\n\nFor a business, the answer is all the money that came in from sales, before taking off what the goods cost. That is a bigger yardstick than profit, and against a bigger yardstick the same omission looks smaller. Here the missing $200,000 is one fifth of the $1,000,000 on the return, short of the one quarter needed. The ordinary three years apply.",
+          "followups": [
+            "What does it take to disclose an item adequately?",
+            "When does the period have no limit?",
+            "Is the omitted amount added to the base?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.omitted-income-base.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Build the base from the return.** Use gross receipts, not gross profit: $900,000 + $100,000 = $1,000,000.\n2. **Find the line.** 25% × $1,000,000 = $250,000. The omission has to be **more** than this.\n3. **Compare.** $200,000 is less than $250,000 (it is 20% of the base), so the **3-year** period applies.\n\nThe usual slip is to subtract cost of goods sold first. That gives $900,000 - $600,000 + $100,000 = $400,000, and 25% of $400,000 is only $100,000. The omission would seem to pass the test, and the answer would wrongly be 6 years.",
+          "followups": [
+            "How much omitted income would trigger six years here?",
+            "What if the return had disclosed the $200,000?",
+            "Does the test use the income stated or the correct income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.omitted-income-base.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Businesses with thin margins depend on this. A grocer with $2,000,000 of sales may have only $200,000 of gross profit. Leaving out $60,000 of sales is 30% of that profit but only 3% of the sales. Measured the wrong way, the grocer would seem to be open to assessment for six years.\n\nThree extra years means three more years of keeping records, and interest building on anything the IRS finds. The disclosure rule helps too: a business unsure whether a receipt is taxable can describe it on the return and keep the shorter period.",
+          "followups": [
+            "When does the assessment period start?",
+            "What if the omission was fraudulent?",
+            "How long should a business keep its records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.omitted-income-base.card-plain": 1,
+        "reg-federal-tax-procedures.omitted-income-base.card-steps": 1,
+        "reg-federal-tax-procedures.omitted-income-base.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.confidence-ladder",
+      "hash": "19345e3d89d3",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.confidence-ladder.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tax law is often unclear, so the useful question is not \"right or wrong?\" but \"how likely is this to hold up?\" The ladder gives names to the answers.\n\nAt the bottom is an argument you can state with a straight face but will probably lose. At the top is one more likely to win than lose. Each step up buys more protection from penalties. The percentages only help people picture the steps. A court weighs the legal sources and does not calculate odds.",
+          "followups": [
+            "Which level does an undisclosed position need?",
+            "What does disclosure change?",
+            "Which sources count as authority?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.confidence-ladder.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s adviser rates four deductions, none of them a tax shelter:\n\n- **A, 60%:** more likely than not. Fine without disclosure.\n- **B, 45%:** substantial authority. Also fine without disclosure.\n- **C, 25%:** reasonable basis. Protected from the substantial understatement penalty only if Cub discloses it.\n- **D, 8%:** not frivolous, and nothing better. Even disclosure does not protect it.\n\nIf C were a tax shelter item, disclosing it would not help either.",
+          "followups": [
+            "What penalty would apply if D is disallowed?",
+            "Could the preparer sign a return with D?",
+            "How would Cub disclose C?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.confidence-ladder.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The step a position reaches decides what losing costs. The tax and interest are owed in any case. The 20% penalty depends on the step: on $30,000 of extra tax, the difference is 20% × $30,000 = $6,000.\n\nIt also decides whether a CPA may sign the return, and whether a disclosure form should go with it. \"It should be fine\" hides all of that from the client. Asking \"which level is it?\" forces an answer that someone can act on before the return is filed.",
+          "followups": [
+            "When is an understatement substantial?",
+            "What can the preparer be penalized for?",
+            "Does reasonable cause work at any level?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.confidence-ladder.card-plain": 1,
+        "reg-federal-tax-procedures.confidence-ladder.card-example": 1,
+        "reg-federal-tax-procedures.confidence-ladder.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.disclosure-forms",
+      "hash": "74fa45bb3a0a",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.disclosure-forms.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The first two are flags a taxpayer raises by choice: \"Look here, you may disagree with this.\" Which one to use depends on what the position runs against. If the law is simply unsettled, use the plain form. If the position says that a Treasury regulation is wrong, use the version with an R, for regulation.\n\nThe third is not a choice. For certain transactions the IRS watches closely, it wants to know that you took part, even if you are sure your tax result is correct.",
+          "followups": [
+            "What is a reportable transaction?",
+            "What does disclosure protect against?",
+            "How strong must a disclosed position be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.disclosure-forms.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s return has three items:\n\n- A deduction on which court decisions conflict: **Form 8275**.\n- A cost treated in a way that a final regulation forbids, because Grizzly believes the regulation misreads the Code: **Form 8275-R**.\n- An investment in a listed transaction, which Grizzly's lawyers are 90% sure works: **Form 8886**.\n\nHigh confidence would excuse Grizzly from flagging the first item. It does not excuse the third, since that form is required because of the kind of transaction, not because of doubt.",
+          "followups": [
+            "What happens if Grizzly skips Form 8886?",
+            "Can a regulation really be overruled by a court?",
+            "When is no disclosure needed at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.disclosure-forms.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A disclosure in the wrong place may not count as one. A taxpayer who quietly takes a position against a regulation, or reports it on the wrong form, may face the 20% penalty that the right form would have prevented.\n\nForm 8886 carries a danger of its own. Leaving it out draws a separate penalty even if the tax on the return is exactly right. Investors in packaged tax deals are often the ones caught, because the promoter told them that nothing needed to be reported.",
+          "followups": [
+            "Does disclosure help a tax shelter item?",
+            "What penalty applies to an undisclosed weak position?",
+            "What must the preparer tell the client about disclosure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.disclosure-forms.card-plain": 1,
+        "reg-federal-tax-procedures.disclosure-forms.card-example": 1,
+        "reg-federal-tax-procedures.disclosure-forms.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.what-disclosure-does",
+      "hash": "9c484602dc98",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.what-disclosure-does.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Disclosure is a trade. You point out a doubtful position to the IRS, and in return you may rely on a weaker argument without risking the penalty for a substantial understatement. You can still lose the point and owe the tax. What you are buying is freedom from the penalty.\n\nThe three exceptions show what openness cannot fix. It does not make a hopeless argument reasonable, it does not help with tax shelters, and it does not replace a missing receipt. Saying \"I have no records\" on a form is still having no records.",
+          "followups": [
+            "Which form is used to disclose a position?",
+            "How strong is a reasonable basis?",
+            "Does disclosure protect the preparer as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.what-disclosure-does.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley takes two doubtful deductions and lists both on Form 8275.\n\nThe first rests on a legal argument with about a 25% chance of success. That is a reasonable basis, so if the IRS wins, Riley pays the tax and interest but not the substantial understatement penalty. Without the form, the 25% argument would have been too weak.\n\nThe second is $6,000 of travel for which Riley kept no records. The form does nothing for it. The deduction fails for lack of proof, and it can still draw the 20% penalty.",
+          "followups": [
+            "What records did the travel deduction need?",
+            "What if Riley's argument had a 45% chance?",
+            "Could Riley claim reasonable cause instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.what-disclosure-does.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On a position that adds $25,000 of tax, the penalty is 20% × $25,000 = **$5,000**. One form filed with the return can prevent it, and people who see disclosure as a confession give up that protection.\n\nOthers trust it too much. They attach a form to a deduction with no receipts, or to a packaged tax shelter, and believe they are safe. When the IRS disallows the item, they owe the penalty anyway. Knowing the three exceptions tells you when to spend the effort on records instead.",
+          "followups": [
+            "When is an understatement substantial?",
+            "What defense is left for a tax shelter item?",
+            "Is any disclosure mandatory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.what-disclosure-does.card-plain": 1,
+        "reg-federal-tax-procedures.what-disclosure-does.card-example": 1,
+        "reg-federal-tax-procedures.what-disclosure-does.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.substantiation-thresholds",
+      "hash": "1fde664597ee",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.substantiation-thresholds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The larger or harder to check the claim, the more independent the proof has to be. For a small cost, your own record may do. From $75, the IRS wants paper from somebody else, such as a receipt. For a gift of $250 or more, the charity itself has to confirm it in writing.\n\nDonated property is hardest, because its value is an opinion. So above $5,000, an expert usually has to put a value on it. Lodging is the exception at the low end: it always needs a receipt.",
+          "followups": [
+            "What does contemporaneous mean for the acknowledgment?",
+            "What must a travel record show?",
+            "Who has to prove a deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.substantiation-thresholds.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava is self-employed and has five items:\n\n- A $60 taxi on a business trip: no receipt needed, but Ava must still record the amount, date, place, and purpose.\n- A $60 motel room on the same trip: receipt needed, because it is lodging.\n- A $90 supply purchase: receipt needed.\n- A $400 check to a food bank: the canceled check is not enough. Ava needs the food bank's written acknowledgment.\n- An $8,000 painting given to a museum: an acknowledgment and, in most cases, a qualified appraisal.",
+          "followups": [
+            "Would a $250 cash gift need the same letter?",
+            "Can Ava get the acknowledgment after an audit starts?",
+            "What penalty follows an inflated appraisal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.substantiation-thresholds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A deduction can be completely real and still be lost over paperwork. Someone who gives $1,000 to a well-known charity and keeps only the canceled check has no deduction. At a 24% rate, that costs $240, though nobody doubts that the gift was made.\n\nIt cannot be repaired later, either. The acknowledgment has to be in hand by the time the return is filed, so asking the charity for a letter after the IRS writes is too late. Checking the file before filing is what saves the money.",
+          "followups": [
+            "Does failing to keep records count as negligence?",
+            "Can a taxpayer estimate a missing amount?",
+            "What does a correspondence audit ask for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.substantiation-thresholds.card-plain": 1,
+        "reg-federal-tax-procedures.substantiation-thresholds.card-example": 1,
+        "reg-federal-tax-procedures.substantiation-thresholds.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.travel-substantiation",
+      "hash": "d10893b4ec96",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.travel-substantiation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A hotel bill proves that you were in Denver. It does not prove that you were there to work. The missing \"why\" is the very thing that separates a business trip from a vacation, so the law demands it for travel.\n\nIt also refuses guesses. For some other costs, a rough but sensible figure might persuade someone. For travel, each piece has to be recorded: how much, when and where, and for what business reason. If one is missing, the whole deduction is at risk.",
+          "followups": [
+            "What other expenses follow the same strict rule?",
+            "When is a receipt required?",
+            "Would testimony about the trip help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.travel-substantiation.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana, who is self-employed, spends $1,800 on a trip to Boston. Compare three files:\n\n1. Receipts for everything, and a calendar entry made that week: \"Met Polar Inc. about renewing its contract.\" The deduction holds up.\n2. The same receipts, but nothing about the purpose. It can be disallowed.\n3. The calendar entry, but lost receipts and a guess of \"about $1,800.\" It fails on the amount, because estimates are not allowed.\n\nDana took the same trip each time. Only the records changed.",
+          "followups": [
+            "Could Dana write the purpose down a year later?",
+            "Would the $75 receipt rule help Dana?",
+            "Does disclosing the item protect Dana?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.travel-substantiation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a corporation loses a $12,000 travel deduction because nobody wrote down who was visited or why. At 21%, the extra tax is $2,520. Failing to keep adequate records also counts as negligence, so a penalty of 20% × $2,520 = $504 may follow, along with interest.\n\nAll of that is the price of a missing line in a calendar. Businesses that ask employees for the purpose on every expense report avoid it. Those that collect only the receipts find out during the audit.",
+          "followups": [
+            "What are the grounds for the accuracy-related penalty?",
+            "How are gifts to clients substantiated?",
+            "Can the burden of proof shift for travel costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.travel-substantiation.card-plain": 1,
+        "reg-federal-tax-procedures.travel-substantiation.card-example": 1,
+        "reg-federal-tax-procedures.travel-substantiation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.burden-of-proof-shift",
+      "hash": "1bc2b0cfd25d",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.burden-of-proof-shift.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally the taxpayer must prove the return is right, and if the judge is left unsure, the taxpayer loses. This rule can turn that around in court, but only on a question of **fact**, such as whether wages were really paid. It does not help with what the law means.\n\nThe taxpayer has to earn it: show believable evidence, keep the required papers, and answer the IRS's reasonable requests along the way. The size limit saves the benefit for smaller organizations, while individuals qualify whatever they own.",
+          "followups": [
+            "Does the shift apply during the audit itself?",
+            "What counts as cooperation with the IRS?",
+            "Who must prove that a penalty applies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.burden-of-proof-shift.card-example.v1",
+          "preset": "card-example",
+          "text": "The IRS says that half of a $50,000 repair deduction was really for an owner's house. **Cub Co.**, a corporation with a net worth of $4 million, kept the invoices, answered every request, and shows the invoices in court. The burden moves to the IRS, which must prove that the work was personal.\n\nIf Cub had refused to let the IRS interview its bookkeeper, it would have failed to cooperate, and the burden would stay with Cub.\n\n**Grizzly Inc.**, with a net worth of $12 million, cannot shift the burden, however good its records are.",
+          "followups": [
+            "What if Cub were a partnership?",
+            "When is net worth ignored?",
+            "What are the substantiation rules for expenses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.burden-of-proof-shift.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The burden decides who loses when the evidence is evenly balanced, and in a dispute over facts it often is. Moving it can be worth the entire tax at stake.\n\nThe cost of misunderstanding it falls early. A taxpayer who holds back documents during the audit, saving them for a surprise in court, has failed to cooperate and gives up the shift. The better plan is the dull one: keep the papers, hand them over when reasonably asked, and arrive in court with a clean record of having done so.",
+          "followups": [
+            "What records must the taxpayer have kept?",
+            "Which court would hear the case?",
+            "What if the IRS reconstructs income from statistics?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.burden-of-proof-shift.card-plain": 1,
+        "reg-federal-tax-procedures.burden-of-proof-shift.card-example": 1,
+        "reg-federal-tax-procedures.burden-of-proof-shift.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.reasonable-cause-defense",
+      "hash": "38c15328833d",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.reasonable-cause-defense.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The penalty is meant for people who were careless or took chances, not for everyone who was wrong. This defense says, \"I honestly tried to get it right,\" and asks the IRS to look at what the taxpayer did rather than only at the result.\n\nDid they look into the question? Was it a hard one? Did they ask a qualified person and tell that person everything? Good answers can remove the penalty. The tax and the interest stay, because those are owed no matter how honest the mistake was.",
+          "followups": [
+            "When is relying on an adviser reasonable?",
+            "Does the defense work against fraud?",
+            "Does reasonable cause remove interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.reasonable-cause-defense.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira sells an inherited business interest, a complicated transaction, and gives a CPA every document. The CPA makes an error, and Mira's tax is $9,000 too low. Mira owes the $9,000 and interest, but has a strong case against the penalty of 20% × $9,000 = $1,800: a hard question, a competent adviser, and full disclosure to that adviser.\n\nSam uses the same CPA but never mentions a $40,000 payment already received. Sam cannot blame the CPA for missing something Sam kept back, so the defense fails.",
+          "followups": [
+            "Could the CPA owe a penalty as well?",
+            "What if Mira had prepared the return alone?",
+            "What does the IRS mean by good faith?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.reasonable-cause-defense.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without it, someone who paid for good advice on a hard question would be punished exactly like someone who guessed. The defense gives people a reason to ask first.\n\nIt is won or lost on what happened **before** the return was filed. A taxpayer who can show the questions they asked, the facts they gave, and the answer they got has something to point to. One who says years later, \"I'm sure I checked with someone,\" usually does not, and pays 20% on top of the tax.",
+          "followups": [
+            "What extra proof does a tax shelter item need?",
+            "What triggers the 20% penalty?",
+            "What if I had substantial authority instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.reasonable-cause-defense.card-plain": 1,
+        "reg-federal-tax-procedures.reasonable-cause-defense.card-example": 1,
+        "reg-federal-tax-procedures.reasonable-cause-defense.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.late-penalty-rates",
+      "hash": "ad022d48be68",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.late-penalty-rates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Not filing costs ten times as much per month as not paying. The message is plain: send the return on time even if you cannot send the money. The IRS can work with someone who admits what they owe. It has much more trouble with someone who says nothing.\n\nPart of a month counts as a whole one, so a return one day late is already a month late. When someone is late on both, the law gives a small credit instead of stacking the rates, and the cost stays at 5% a month.",
+          "followups": [
+            "Does an extension stop both penalties?",
+            "Is there a minimum penalty for very late returns?",
+            "When does the failure-to-pay rate change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.late-penalty-rates.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben owes $10,000 and cannot pay it for three months.\n\n- **Files on time, pays 3 months late:** 0.5% × 3 × $10,000 = **$150**.\n- **Files and pays 3 months late:** failure to pay is still $150. Failure to file is (5% - 0.5%) × 3 × $10,000 = $1,350. Together, **$1,500**.\n\nThe money arrives on the same day in both cases. Filing late is what costs Ben the extra $1,350. Interest is added either way.",
+          "followups": [
+            "What if Ben were three months and one day late?",
+            "What if Ben is due a refund instead?",
+            "Could reasonable cause remove these penalties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.late-penalty-rates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People who cannot pay often hide. They put the return in a drawer until they have the money, and that is the most expensive choice they could make. On $8,000 of tax, five months of not filing or paying costs 5% × 5 × $8,000 = $2,000. Filing on time and paying five months late costs 0.5% × 5 × $8,000 = $200.\n\nThere is a quieter cost too. Until a return is filed, the period in which the IRS may assess the tax never starts, so the year stays open.",
+          "followups": [
+            "How does an extension change the result?",
+            "What happens after five months of not filing?",
+            "Does an installment agreement lower the rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.late-penalty-rates.card-plain": 1,
+        "reg-federal-tax-procedures.late-penalty-rates.card-example": 1,
+        "reg-federal-tax-procedures.late-penalty-rates.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.late-filing-and-payment",
+      "hash": "6cc790ca518c",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.late-filing-and-payment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two things were late here: the form and the money. Each has its own penalty, but the law does not simply add them up. For every month when both are late, the filing penalty shrinks by the size of the payment penalty, so the two together cost 5% a month.\n\nLook at the split. Being late with the money cost only $400. Being late with the form cost $3,600. If the return had gone in on time with no check, most of this bill would never have existed.",
+          "followups": [
+            "What if an extension had been filed?",
+            "Is interest included in the $4,000?",
+            "When does each penalty stop growing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.late-filing-and-payment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Failure to pay.** 0.5% × 4 × $20,000 = $400.\n2. **Reduce the filing rate.** Both penalties apply in all four months, so the filing rate drops to 5% - 0.5% = 4.5% a month.\n3. **Failure to file.** 4.5% × 4 × $20,000 = $3,600.\n4. **Add them.** $400 + $3,600 = **$4,000**.\n\nCheck it with the combined rate: 5% × 4 × $20,000 = $4,000.\n\nThe usual slip is to skip step 2 and charge the full 5% for filing, which gives $4,000 + $400 = $4,400. Interest is a separate charge and is not part of either penalty.",
+          "followups": [
+            "What if the return were seven months late?",
+            "What if half the tax had been paid on time?",
+            "How would four months and two days be counted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.late-filing-and-payment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This taxpayer paid 20% extra on the tax for four months of delay ($4,000 on $20,000), and nine tenths of it came from the form rather than the money. A return filed on time with no payment would have cost $400. An extension, which is only a request, would also have prevented the filing penalty if the return came in by the extended date.\n\nTaxpayers who get a bill like this often assume it is all for paying late. Seeing the split tells them what to do differently next year.",
+          "followups": [
+            "How does an extension affect the payment penalty?",
+            "Can reasonable cause remove either penalty?",
+            "When did interest start on the $20,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.late-filing-and-payment.card-plain": 1,
+        "reg-federal-tax-procedures.late-filing-and-payment.card-steps": 1,
+        "reg-federal-tax-procedures.late-filing-and-payment.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.extension-and-payment",
+      "hash": "d7f38dbf00c9",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.extension-and-payment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An extension gives more time to finish the paperwork, not more time to pay. So the $4,000 was late, and interest runs on it like rent on borrowed money.\n\nThe penalty is different, because the law allows for honest estimates. Nobody can pay the exact amount before the return is finished. If at least 90% was in by the original due date, and the rest came with the return, the law presumes the taxpayer had a good reason. This taxpayer paid 92%, so there is no penalty.",
+          "followups": [
+            "What if the balance came after the return?",
+            "Does a corporation get the same relief?",
+            "How is the interest rate set?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.extension-and-payment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the share paid on time.** $46,000 ÷ $50,000 = 92%, which is at least 90%. (In dollars, the line is 90% × $50,000 = $45,000.)\n2. **Check the balance.** $50,000 - $46,000 = $4,000, paid with the return by the extended due date. Both conditions are met, so no failure-to-pay penalty applies.\n3. **Check the filing penalty.** The return came in by the extended date, so there is none.\n4. **Interest.** It runs on the **$4,000**, from the original due date until it was paid.\n\nThe slip to avoid is starting the interest at the extended date. The extension moved the filing deadline only.",
+          "followups": [
+            "What if only $44,000 had been paid on time?",
+            "What counts as paid by the original due date?",
+            "Would reasonable cause remove the interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.extension-and-payment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Falling just short of 90% changes the bill. Had this taxpayer paid $44,000, or 88%, on time and filed on October 15 with the other $6,000, the presumption would be gone. The penalty would run from April 15: 0.5% × 6 × $6,000 = **$180**, on top of the interest.\n\nMany people file for an extension, send nothing, and believe that they are covered until October. They are covered for the form alone. A careful estimate and a payment sent with the extension request are what prevent the surprise.",
+          "followups": [
+            "What penalty applies if I skip the extension?",
+            "How is estimated tax underpayment penalized?",
+            "Does withholding count toward the 90%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.extension-and-payment.card-plain": 1,
+        "reg-federal-tax-procedures.extension-and-payment.card-steps": 1,
+        "reg-federal-tax-procedures.extension-and-payment.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.accuracy-related-grounds",
+      "hash": "9dd1d1e0d318",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.accuracy-related-grounds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are three ways to be wrong enough to pay extra: being careless, being wrong by a lot, or putting an inflated value on property. Any one is enough. A mistake that fits two of them is still charged 20% once, not twice.\n\nNotice that the second ground asks only about size. A careful person with good records can still owe the penalty if the tax was far too low and nothing excuses it. Doubling the rate for a gross misstatement reflects that a value twice the real one is rarely an accident.",
+          "followups": [
+            "What makes an understatement substantial?",
+            "What defenses can remove the penalty?",
+            "How does this differ from the fraud penalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.accuracy-related-grounds.card-example.v1",
+          "preset": "card-example",
+          "text": "**Sam** keeps no records and guesses at expenses. The tax is $3,000 too low. That is too small to be a substantial understatement, but keeping no records is negligence: 20% × $3,000 = **$600**.\n\n**Dana** keeps perfect records but reports $38,000 of tax when the correct amount is $50,000. The understatement of $12,000 is more than the $5,000 threshold (10% of $50,000). With no substantial authority, disclosure, or reasonable cause, Dana owes 20% × $12,000 = **$2,400**.",
+          "followups": [
+            "What if Dana had disclosed the position?",
+            "What if Sam had hired a CPA?",
+            "Does the QBI deduction change Dana's threshold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.accuracy-related-grounds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The penalty turns a $30,000 mistake into a $36,000 one before interest. People expect it when they cheat. They do not expect it for a shoebox of missing receipts, or for a donated car valued by guesswork.\n\nEach ground has its own cure. Records answer negligence. Good authority or a disclosure form shrinks an understatement. An honest appraisal keeps a value from being misstated. A taxpayer who knows which one is the risk can deal with it before filing, when it costs very little.",
+          "followups": [
+            "What value counts as a gross misstatement?",
+            "Can the penalty apply along with fraud?",
+            "What is reasonable cause?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.accuracy-related-grounds.card-plain": 1,
+        "reg-federal-tax-procedures.accuracy-related-grounds.card-example": 1,
+        "reg-federal-tax-procedures.accuracy-related-grounds.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.substantial-understatement",
+      "hash": "bda6afc68931",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.substantial-understatement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Small mistakes happen, so this penalty waits until the tax is wrong by a lot. For this person, \"a lot\" means more than $8,000, because the correct tax was $80,000. The actual gap was $10,000.\n\nCrossing the line works like a switch, not a dimmer. Once it is crossed, the 20% applies to the entire $10,000. Nothing here turns the switch off, because the taxpayer had no substantial authority and did not disclose the position.",
+          "followups": [
+            "How does the QBI deduction change the threshold?",
+            "What if the taxpayer had reasonable cause?",
+            "What is the threshold for a corporation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.substantial-understatement.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the understatement.** $80,000 - $70,000 = $10,000.\n2. **Find the threshold.** 10% × $80,000 = $8,000, which is more than $5,000, so use $8,000.\n3. **Compare.** $10,000 is more than $8,000, and no authority or disclosure reduces it, so it is substantial.\n4. **Apply the rate to the whole amount.** 20% × $10,000 = **$2,000**.\n\nTwo slips are common. One is to penalize only the part over the threshold: 20% × $2,000 = $400. The other is to take 10% of the tax reported, $70,000, instead of the **correct** tax.",
+          "followups": [
+            "What if the taxpayer had claimed the QBI deduction?",
+            "What if the understatement were exactly $8,000?",
+            "Could negligence apply below the threshold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.substantial-understatement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Because the line is all or nothing, a little support can save the whole penalty. Suppose $3,000 of this $10,000 came from a position with substantial authority. That part is left out, which leaves $7,000, under the $8,000 line. The penalty falls from $2,000 to zero.\n\nSo it is worth checking the support for each position, and disclosing the weak ones, before filing. After the IRS has found the understatement, the return can no longer be made stronger, and the only argument left may be reasonable cause.",
+          "followups": [
+            "How do I disclose a position?",
+            "What counts as substantial authority?",
+            "What if part of the underpayment is fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.substantial-understatement.card-plain": 1,
+        "reg-federal-tax-procedures.substantial-understatement.card-steps": 1,
+        "reg-federal-tax-procedures.substantial-understatement.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.corporate-understatement-threshold",
+      "hash": "1311e3c2a597",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.corporate-understatement-threshold.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start with 10% of the correct tax, then adjust it at both ends. If that comes to less than $10,000, use $10,000, so a small corporation is not penalized for a small error. If it comes to more than $10 million, use $10 million, so a giant one cannot hide an enormous error behind its size.\n\nAn individual's rule has only the lower guard, with a smaller number. The words to watch are \"lesser\" for a corporation and \"greater\" for an individual.",
+          "followups": [
+            "What happens once the threshold is passed?",
+            "Do disclosed items count toward it?",
+            "What is left out of the understatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.corporate-understatement-threshold.card-example.v1",
+          "preset": "card-example",
+          "text": "Three C corporations, by correct tax:\n\n- **Cub Co., $60,000.** 10% is $6,000, so the $10,000 minimum applies. An $8,000 understatement is not substantial.\n- **Grizzly Inc., $300,000.** 10% is $30,000. A $40,000 understatement is substantial, and the penalty is 20% × $40,000 = $8,000.\n- **Polar Inc., $150 million.** 10% is $15 million, so the cap of $10 million applies. A $12 million understatement is substantial, though it is only 8% of the tax.",
+          "followups": [
+            "Could Cub still be penalized for negligence?",
+            "What if Grizzly had disclosed half of it?",
+            "How would an individual with $60,000 of tax compare?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.corporate-understatement-threshold.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using the individual's rule for a corporation gives the wrong answer in both directions. For a corporation with $60,000 of correct tax and an $8,000 understatement, the individual's line would be $6,000. The corporation might accept a penalty of 20% × $8,000 = $1,600 that it does not owe on this ground.\n\nFor a very large company, forgetting the $10 million cap hides a real exposure. A $12 million understatement can bring a $2.4 million penalty, and shareholders bear it, because the company thought it was safe under 10%.",
+          "followups": [
+            "What is the individual threshold with a QBI deduction?",
+            "What other grounds bring the 20% penalty?",
+            "Can a corporation claim reasonable cause?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.corporate-understatement-threshold.card-plain": 1,
+        "reg-federal-tax-procedures.corporate-understatement-threshold.card-example": 1,
+        "reg-federal-tax-procedures.corporate-understatement-threshold.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.valuation-misstatement",
+      "hash": "d923e923ca8f",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.valuation-misstatement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Value is partly opinion, so the law leaves room for honest disagreement. Two appraisers may differ by 20%, and nobody is penalized. Once the claimed figure reaches one and a half times the true one, it no longer looks like a difference of opinion. At twice the true value, the rate doubles.\n\nThe test compares the claimed figure **with the correct one**, as a ratio. Then the rate is applied to the tax that was underpaid because of it, not to the inflated value.",
+          "followups": [
+            "What if the claimed value were 140% of the true one?",
+            "Does the rule cover basis as well as value?",
+            "When is an appraisal required?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.valuation-misstatement.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **First claim.** $320,000 ÷ $200,000 = 160%. That is at least 150% but under 200%, so the misstatement is substantial and the rate is **20%**.\n2. **Second claim.** $420,000 ÷ $200,000 = 210%. That is at least 200%, so it is gross and the rate is **40%**.\n\nIn dollars, the lines for this property are 150% × $200,000 = $300,000 and 200% × $200,000 = $400,000.\n\nThe usual slip is to measure the excess: $120,000 ÷ $200,000 = 60% looks far below 150%. Compare the whole claimed value, not just the overstatement.",
+          "followups": [
+            "What if the claim were exactly $300,000?",
+            "What amount is the 20% or 40% applied to?",
+            "Can reasonable cause remove this penalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.valuation-misstatement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The people caught are often donors. Someone gives away a painting worth $200,000 with a friendly appraisal of $420,000 and deducts the higher figure. If that cuts their tax by $60,000 more than it should have, they repay the $60,000 with interest, plus a penalty of 40% × $60,000 = $24,000.\n\nA more modest inflation, to $320,000, would have carried half the rate. The donor signs the return and pays, not the appraiser who was so generous, so the donor has every reason to question a value that looks too good.",
+          "followups": [
+            "What if the appraiser knew the value was false?",
+            "What documents must support a noncash gift?",
+            "Does disclosure prevent a valuation penalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.valuation-misstatement.card-plain": 1,
+        "reg-federal-tax-procedures.valuation-misstatement.card-steps": 1,
+        "reg-federal-tax-procedures.valuation-misstatement.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.civil-vs-criminal-fraud",
+      "hash": "becf92d506c1",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.civil-vs-criminal-fraud.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The same lie can be answered in two ways. The civil side is about money: the IRS adds a penalty to the tax. The criminal side is about punishment: the government prosecutes, and a person can go to prison.\n\nThe more there is to lose, the stronger the proof must be. Taking someone's freedom requires the highest standard in the law. Taking three quarters of the unpaid tax requires one that is high, but lower. Both need intent, so an honest or careless mistake is not fraud on either side.",
+          "followups": [
+            "Can both apply to the same conduct?",
+            "Is there a time limit when there is fraud?",
+            "What if only part of the underpayment is fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.civil-vs-criminal-fraud.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex runs a restaurant with two sets of books, and hides enough cash sales to underpay tax by $60,000.\n\nOn the civil side, Alex owes the $60,000, interest, and a penalty of 75% × $60,000 = **$45,000**, if the IRS proves fraud by clear and convincing evidence. The government may also prosecute, and a conviction could mean up to 5 years in prison.\n\nIf a jury is not sure beyond a reasonable doubt and acquits Alex, the IRS can still win the civil penalty, because that takes less proof.",
+          "followups": [
+            "Could Alex's bookkeeper be charged too?",
+            "Would the 20% penalty be added as well?",
+            "Can the IRS go back ten years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.civil-vs-criminal-fraud.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone cleared of a crime may think the matter is over and spend the money. The civil case can follow, with a penalty of 75% instead of the usual 20%, and no time limit on assessing the tax.\n\nThe high standard also protects people who are merely disorganized. If the IRS could call every messy set of books fraud, a $10,000 mistake would cost $7,500 in penalties instead of $2,000. It has to show that the taxpayer meant to cheat, by evidence stronger than suspicion.",
+          "followups": [
+            "What is the penalty for negligence?",
+            "How does fraud affect future credits?",
+            "Is reasonable cause a defense to fraud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.civil-vs-criminal-fraud.card-plain": 1,
+        "reg-federal-tax-procedures.civil-vs-criminal-fraud.card-example": 1,
+        "reg-federal-tax-procedures.civil-vs-criminal-fraud.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.partial-fraud",
+      "hash": "18df02246253",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.partial-fraud.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Once the IRS proves that some of the shortfall was a lie, the law stops giving the taxpayer the benefit of the doubt on the rest. All of it is treated as fraud unless the taxpayer proves otherwise.\n\nThat makes sense, because the person who lied is the one who knows which mistakes were honest. Here the taxpayer could prove that for $10,000, so $40,000 carries the 75% penalty. The $10,000 is not free of trouble. It was still underpaid, perhaps carelessly, so the ordinary 20% penalty may reach it.",
+          "followups": [
+            "What standard must the taxpayer meet?",
+            "How does the IRS prove the first part?",
+            "When would the 20% penalty apply here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.partial-fraud.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with all of it.** The IRS proved that part is fraud, so the whole $50,000 is treated as fraud.\n2. **Take out what the taxpayer proves is not.** $50,000 - $10,000 = $40,000.\n3. **Apply the fraud rate.** 75% × $40,000 = **$30,000**.\n4. **Look at the rest separately.** If the other $10,000 came from negligence, say, the accuracy-related penalty would be 20% × $10,000 = $2,000.\n\nThe usual slip is to stop at step 1: 75% × $50,000 = $37,500. Another is to add the 20% to the $40,000 as well. Only one of the two penalties can apply to any dollar.",
+          "followups": [
+            "What if the taxpayer could prove nothing?",
+            "What if the IRS cannot prove any fraud?",
+            "Could the $10,000 escape both penalties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.partial-fraud.card-matters.v1",
+          "preset": "card-matters",
+          "text": "After the first proof of fraud, silence is expensive. Every $1,000 of underpayment that the taxpayer cannot explain adds 75% × $1,000 = $750, against $200 at the ordinary rate.\n\nSo records matter even to someone who has done wrong. A business owner who hid some cash but can show that another error was an honest depreciation mistake keeps that part out of the fraud penalty. One who threw everything away pays the fraud rate on honest mistakes too.",
+          "followups": [
+            "How long does the IRS have in a fraud case?",
+            "What are the criminal consequences?",
+            "What is a preponderance of the evidence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.partial-fraud.card-plain": 1,
+        "reg-federal-tax-procedures.partial-fraud.card-steps": 1,
+        "reg-federal-tax-procedures.partial-fraud.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.refund-and-frivolous-penalties",
+      "hash": "b5636b187cf8",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.refund-and-frivolous-penalties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The first is for asking for too much money back. It grows with the overreach, and an honest mistake with a good reason is forgiven.\n\nThe second is for wasting the system's time with arguments that courts have rejected again and again, such as \"wages are not income\" or \"paying tax is voluntary.\" Its size does not depend on the tax at all. It is a flat charge for filing something that was never a serious return.",
+          "followups": [
+            "What is the difference between frivolous and merely weak?",
+            "Does the refund penalty cover payroll tax claims?",
+            "Can disclosure protect a frivolous position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.refund-and-frivolous-penalties.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries claims a $90,000 refund. The IRS finds that only $40,000 is allowable. The excess is $90,000 - $40,000 = $50,000, so the penalty is 20% × $50,000 = **$10,000**, unless Panda shows reasonable cause.\n\nJordan files a return showing zero tax, with a note saying that the income tax is voluntary. Jordan owes **$5,000** for the frivolous return, on top of the tax that was due all along. The penalty would be the same if that tax were only $300.",
+          "followups": [
+            "What might count as reasonable cause for Panda?",
+            "Is the penalty owed if no refund was paid out?",
+            "Would Jordan also owe a fraud penalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.refund-and-frivolous-penalties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both penalties often land on people who were sold something. Promoters urged many businesses to claim payroll tax credits they did not qualify for, took a share of the refund, and left. The business signed the claim, so it repays the refund and may owe 20% more.\n\nThe frivolous return penalty works the same way for followers of theories found online. The person selling the theory loses nothing, while the one who files it pays $5,000 each time, plus the tax, interest, and any other penalties.",
+          "followups": [
+            "What is the time limit for a refund claim?",
+            "Can a preparer be penalized for such a claim?",
+            "May a promoter's advice support reasonable cause?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.refund-and-frivolous-penalties.card-plain": 1,
+        "reg-federal-tax-procedures.refund-and-frivolous-penalties.card-example": 1,
+        "reg-federal-tax-procedures.refund-and-frivolous-penalties.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.credit-ban",
+      "hash": "a99a4c9a24de",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.credit-ban.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Losing the credit for the year in question is only the start. If the claim was more than an honest mistake, the IRS also locks the door for later years, even years when the family truly qualifies.\n\nThe length depends on how bad the conduct was. Ignoring the rules costs two years, and lying costs ten. Someone who simply misunderstood a rule loses the credit for that year, but may claim it again next year if they qualify.",
+          "followups": [
+            "What is reckless disregard of the rules?",
+            "Which credits can be banned?",
+            "Does the ban also apply to head of household status?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.credit-ban.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai claims the earned income credit in Year 1 for a child who never lived with Kai, after skipping past the instructions that ask about it. The IRS denies the credit for reckless disregard, so Kai is barred for **Years 2 and 3**.\n\nIn Year 2, Kai has a baby and meets every requirement. Kai still cannot claim the credit until Year 4.\n\nHad Kai forged a school record to support the claim, that would be fraud, and the ban would cover **Years 2 through 11**.",
+          "followups": [
+            "What if Kai had made an honest mistake?",
+            "Can Kai claim a different credit in Year 2?",
+            "What must a paid preparer ask Kai?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.credit-ban.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These credits go mostly to families who count on them. Suppose the credit is worth $4,000 a year to a household. A two-year ban costs $8,000, and a ten-year ban costs $40,000, besides repaying the first credit.\n\nThe ban falls on the taxpayer, whoever filled in the form. Someone who let a careless preparer \"add a child to get more back\" can lose years of support. Answering the preparer's questions truthfully, and walking away from one who asks none, protects a good deal of money.",
+          "followups": [
+            "What due diligence do preparers owe on these credits?",
+            "What does the IRS count as fraud?",
+            "Are penalties added on top of the ban?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.credit-ban.card-plain": 1,
+        "reg-federal-tax-procedures.credit-ban.card-example": 1,
+        "reg-federal-tax-procedures.credit-ban.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.interest-on-underpayment",
+      "hash": "ffb5efda58b7",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.interest-on-underpayment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Interest is rent on the government's money. The tax was due on a certain day, the taxpayer kept it for longer, and rent is owed for that time. Nobody is being punished, which is why a good excuse does not help. A hospital stay may remove a penalty, but the taxpayer still had the use of the money.\n\nAn extension does not move the starting date, since it only allows more time to file. If the IRS itself caused an unreasonable delay, though, it may forgive the interest for that stretch.",
+          "followups": [
+            "How is the interest rate set?",
+            "Does interest run during a court case?",
+            "When does the IRS pay interest to me?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.interest-on-underpayment.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan's tax was due on April 15. Morgan got an extension, filed on October 10, and paid a $5,000 balance that day. Because Morgan had been seriously ill, the IRS removed the late payment penalty for reasonable cause.\n\nInterest is still owed on $5,000 from April 15 to October 10. The illness does not matter, and neither does the extension.\n\nSuppose that in a later audit an IRS employee left Morgan's finished file in a drawer for eight months. The IRS may abate the interest for those months.",
+          "followups": [
+            "What if Morgan had paid the $5,000 in April?",
+            "What is a ministerial act?",
+            "Is interest charged at a flat monthly rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.interest-on-underpayment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Disputes can last for years, and interest runs the whole time. At an assumed 7%, owing $50,000 costs about $3,500 in the first year alone, and it compounds daily. A taxpayer who fights for four years and loses may find that the interest hurts more than the penalty did.\n\nUnlike a penalty, it cannot be argued away with a good story. The only sure way to stop it is to pay the tax. People who rely on an extension as if it were a loan without interest learn this from the bill.",
+          "followups": [
+            "Which court lets me argue before paying?",
+            "Is any penalty owed when I file on extension?",
+            "When can the IRS forgive interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.interest-on-underpayment.card-plain": 1,
+        "reg-federal-tax-procedures.interest-on-underpayment.card-example": 1,
+        "reg-federal-tax-procedures.interest-on-underpayment.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.interest-on-refund",
+      "hash": "d914a49a2168",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.interest-on-refund.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The IRS gets a grace period to process a return. If the refund goes out within 45 days, it owes nothing extra, even though it may have held some of the money for more than a year.\n\nThe count starts at whichever date is later, the due date or the day you filed. So filing in February does not start it early, because it waits for April 15. Filing late pushes it back, because the IRS cannot process a return it does not have.",
+          "followups": [
+            "What if the refund takes 60 days?",
+            "Does filing on extension change the start date?",
+            "When does interest start on tax that I owe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.interest-on-refund.card-example.v1",
+          "preset": "card-example",
+          "text": "- **Riley** files on February 10 and gets a refund on April 25. The count began on April 15, so only 10 days passed: no interest.\n- **Sam** files late, on July 1. A refund on August 10 comes 40 days after filing: no interest.\n- **Mira** also files on July 1, but the refund comes on August 31, which is 61 days after filing. The IRS missed the 45 days, so Mira is owed interest.\n\nRiley actually waited 74 days for the money. What counts is the start date the rule sets.",
+          "followups": [
+            "Would Riley earn interest on a June refund?",
+            "What is the deadline to claim a refund?",
+            "What if Sam's refund had come on day 46?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.interest-on-refund.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A large refund feels like a bonus, but it is the taxpayer's own money coming back with nothing added. Someone who overpays by $6,000 through the year lends it to the government for months and earns no interest if the refund arrives on time.\n\nFor a business, the sums are bigger. A company that overpays its estimated tax by $500,000 cannot count on interest to make up for the cash it went without. Paying close to the right amount in the first place is worth more than a quick refund.",
+          "followups": [
+            "What is the penalty for underpaying estimated tax?",
+            "What happens if I claim too large a refund?",
+            "Why is interest different from a penalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.interest-on-refund.card-plain": 1,
+        "reg-federal-tax-procedures.interest-on-refund.card-example": 1,
+        "reg-federal-tax-procedures.interest-on-refund.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.primary-vs-secondary-authority",
+      "hash": "5e49eca37d2b",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.primary-vs-secondary-authority.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Primary authority is the law itself: what Congress passed, what Treasury and the IRS issued, what courts decided. Secondary authority is somebody telling you about the law. It may be clearer and better written, and it may be right, but nobody has to follow it.\n\nThe two work together. Secondary sources are a map, a good place to start when you do not know the area. The primary source is the ground the map describes. A tax position has to stand on the ground.",
+          "followups": [
+            "Which primary source carries the most weight?",
+            "Does a tax service article protect against penalties?",
+            "How are IRS rulings ranked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.primary-vs-secondary-authority.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana is asked whether Cub Co. may deduct a certain cost. A tax service article says yes and cites a Tax Court case. The article is secondary authority. The case is primary.\n\nDana reads the case itself and finds that it turned on a contract term that Cub's agreement does not have. The article never mentioned this. Dana looks further and finds a revenue ruling that fits Cub's facts.\n\nThe file should rest on the ruling and the case, not on the article. The article did its job by showing Dana where to look.",
+          "followups": [
+            "Whom does a revenue ruling bind?",
+            "What weight does a Tax Court case carry?",
+            "Could Cub rely on another company's private letter ruling?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.primary-vs-secondary-authority.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A summary can be out of date, or leave out the one fact that matters. An adviser who stops there passes the error on, and the client pays the tax and interest when the IRS reads the actual law.\n\nIt also affects the penalty. If the position is challenged, an article does not count toward substantial authority, however respected its author is. A client whose $40,000 of extra tax rests on nothing else could owe another 20% × $40,000 = $8,000 for relying on the map without checking the ground.",
+          "followups": [
+            "What counts as substantial authority?",
+            "Can relying on an adviser remove the penalty?",
+            "Do court decisions outrank regulations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.primary-vs-secondary-authority.card-plain": 1,
+        "reg-federal-tax-procedures.primary-vs-secondary-authority.card-example": 1,
+        "reg-federal-tax-procedures.primary-vs-secondary-authority.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.regulation-conflicts-with-code",
+      "hash": "1682b69b56b5",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.regulation-conflicts-with-code.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Congress writes the law, and Treasury explains it. An explanation cannot change what it explains, so if the two truly conflict, the statute wins.\n\nWhat changed in 2024 is who settles an unclear statute. Judges used to accept the agency's reading as long as it was reasonable, even if they would have read it differently. Now they decide for themselves what the words mean. They still take regulations seriously, because Treasury knows the subject well, and they respect them where Congress clearly told Treasury to fill in the details.",
+          "followups": [
+            "How do I disclose a position against a regulation?",
+            "Do temporary regulations carry the same weight?",
+            "What did Chevron deference mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.regulation-conflicts-with-code.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose the Code allows a deduction for a cost \"paid during the year,\" and a final regulation adds that the recipient must also have reported the income. Kodiak Co. paid the cost, but the recipient reported nothing.\n\nKodiak can argue that the regulation adds a condition Congress did not write. A court would read the statute for itself. It would weigh Treasury's view, but it would not have to accept it.\n\nKodiak may still lose, so it should disclose the position on Form 8275-R, the form for positions contrary to a regulation.",
+          "followups": [
+            "What confidence level does Kodiak need?",
+            "What if Congress told Treasury to write the rule?",
+            "Which court could Kodiak choose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.regulation-conflicts-with-code.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A taxpayer who pays more because of a regulation that goes beyond the statute now has a better chance in court than before. Advice that still quotes *Chevron* as the law could lead a client to give up a claim worth making.\n\nThe opposite error is to treat regulations as optional. The IRS will apply them, and courts often agree with them. A client who ignores one without disclosing it risks the 20% penalty on the extra tax, and the preparer who signed the return is exposed too.",
+          "followups": [
+            "Whom does a proposed regulation bind?",
+            "Which penalty applies to disregarding regulations?",
+            "Does a Supreme Court decision bind every court?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.regulation-conflicts-with-code.card-plain": 1,
+        "reg-federal-tax-procedures.regulation-conflicts-with-code.card-example": 1,
+        "reg-federal-tax-procedures.regulation-conflicts-with-code.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.administrative-authority-weight",
+      "hash": "3fc1c0837d31",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.administrative-authority-weight.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask who made a promise to whom. A proposed regulation is a draft, so nobody has promised anything yet. A revenue ruling is a public statement: \"If these are your facts, this is how we will treat you.\" Anyone who fits can hold the IRS to it.\n\nA private letter ruling is an answer to one taxpayer's question. The IRS must honor it for that taxpayer. Everyone else can read it to see how the IRS thinks, but cannot insist on the same treatment.",
+          "followups": [
+            "Does a private letter ruling count as substantial authority?",
+            "Where do temporary regulations rank?",
+            "Do revenue rulings bind courts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.administrative-authority-weight.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. asked the IRS about a relocation payment and received a favorable private letter ruling. Grizzly Inc. has exactly the same facts and treats its payment the same way.\n\nThe IRS must respect the ruling for Polar. It may still challenge Grizzly, which never asked. Grizzly could request a ruling of its own.\n\nHad the IRS published the same answer as a **revenue ruling**, Grizzly could rely on it with no request at all. A proposed regulation saying the same thing would not bind the IRS for either company.",
+          "followups": [
+            "Can Grizzly cite Polar's letter to avoid a penalty?",
+            "What if Grizzly's facts differ slightly?",
+            "How do courts treat final regulations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.administrative-authority-weight.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The mix-up that costs money is finding another company's private letter ruling online, seeing the same facts, and building a transaction on it. If the IRS disagrees, the taxpayer owes the tax and has no promise to point to. On a large deal, asking for a ruling first may be cheap insurance.\n\nTreating a proposed regulation as law can hurt as well. A taxpayer may give up a deduction because of a draft that is later changed or dropped, and so pay tax that no binding rule required.",
+          "followups": [
+            "What makes a source primary authority?",
+            "What if a ruling conflicts with the Code?",
+            "How do final and proposed regulations differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.administrative-authority-weight.card-plain": 1,
+        "reg-federal-tax-procedures.administrative-authority-weight.card-example": 1,
+        "reg-federal-tax-procedures.administrative-authority-weight.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.substantial-authority-sources",
+      "hash": "9c6282bb5a76",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.substantial-authority-sources.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The list depends on who is speaking, not on how smart they are. The IRS wrote the letter ruling, and Congress's committee wrote the report, so both have official standing. A treatise by the country's leading expert is still one person's opinion.\n\nThere is a useful side door. The cases and statutes that a treatise cites can count on their own, so an opinion can lead you to authority even though it is not authority. What must be weighed is the official material, for and against.",
+          "followups": [
+            "How is supporting authority weighed against opposing authority?",
+            "About how likely must the position be to succeed?",
+            "Do proposed regulations count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.substantial-authority-sources.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan is supporting an undisclosed deduction for Panda Industries and has three things in the file:\n\n1. A law firm's 30-page opinion that the deduction is proper\n2. Two district court decisions allowing it on similar facts\n3. A private letter ruling issued to another company\n\nThe second and third count. The opinion does not, though Morgan may use the cases it discusses after reading them. If the opinion were the only item, Panda would have **no** authority on its side, and would need to disclose the position or drop it.",
+          "followups": [
+            "Can Panda rely on the other company's letter ruling?",
+            "How would Panda disclose the deduction?",
+            "What if a court of appeals ruled the other way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.substantial-authority-sources.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Clients sometimes pay a large fee for a legal opinion and believe that they are protected. If the opinion rests on weak sources, the undisclosed position still lacks substantial authority, and a 20% penalty can follow. On $100,000 of tax, that is $20,000.\n\nThe opinion is not worthless. Reasonable reliance on a competent professional may support a reasonable cause defense. But that is an argument to be made after the fact, while real authority keeps the item out of the understatement to begin with.",
+          "followups": [
+            "What does reasonable cause require?",
+            "What standard applies to tax shelters?",
+            "Can the preparer be penalized as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.substantial-authority-sources.card-plain": 1,
+        "reg-federal-tax-procedures.substantial-authority-sources.card-example": 1,
+        "reg-federal-tax-procedures.substantial-authority-sources.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.precedent-in-tax-court",
+      "hash": "c3ad7788a4ad",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.precedent-in-tax-court.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The Tax Court is one national court, but its decisions are reviewed by regional ones. It would make little sense to decide a case one way, knowing that the court above would reverse it. So the Tax Court looks up at whoever will hear the appeal and follows that court's rule.\n\nThe odd result is that one court can give two answers to the same question, depending on where the taxpayer lives. If the taxpayer's circuit has never ruled on the point, the Tax Court uses its own view.",
+          "followups": [
+            "Which court hears appeals from the Court of Federal Claims?",
+            "What if the Supreme Court has ruled?",
+            "Do district courts follow the same circuit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.precedent-in-tax-court.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose the Ninth Circuit allows a certain deduction and the Fifth Circuit does not. Ava lives in California, which is in the Ninth. Ben lives in Texas, which is in the Fifth. Both claimed the deduction on identical facts, and both go to the Tax Court.\n\nThe Tax Court rules **for Ava** and **against Ben**, perhaps in the same month.\n\nIf the Supreme Court later took up the question, its answer would bind every court, and Ava and Ben would be treated alike.",
+          "followups": [
+            "Could Ben sue in a different court?",
+            "What if neither circuit had ruled?",
+            "Does the IRS have to follow Ava's result elsewhere?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.precedent-in-tax-court.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Tax research has to begin with where the client lives. An adviser who finds a favorable appeals court decision and stops there may have found another region's law. The client files, loses in the Tax Court, and owes the tax, interest, and possibly a penalty, on advice that was correct two states away.\n\nThe reverse is a missed chance. A client in the favorable circuit may be told that the law is \"unsettled\" and pay tax that their own appeals court has already said they do not owe.",
+          "followups": [
+            "How do I choose the best trial court?",
+            "Does a nonacquiescence change the outcome?",
+            "How strong is a decision from another circuit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.precedent-in-tax-court.card-plain": 1,
+        "reg-federal-tax-procedures.precedent-in-tax-court.card-example": 1,
+        "reg-federal-tax-procedures.precedent-in-tax-court.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.tax-court-opinions",
+      "hash": "911854f48f4d",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.tax-court-opinions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what each case added to the law. A regular opinion answers a question that needed answering, so later cases build on it. A memorandum opinion takes a rule everyone knows and applies it to one taxpayer's facts, so it helps mostly when your facts look the same.\n\nA summary opinion comes from the quick, informal procedure for small disputes. Nobody could appeal it, and nobody meant it to guide anyone else. It ends one argument between one taxpayer and the IRS.",
+          "followups": [
+            "What qualifies as a small tax case?",
+            "Does the IRS have to follow a regular opinion?",
+            "Who decides which kind of opinion is issued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.tax-court-opinions.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. finds three Tax Court decisions that favor its deduction:\n\n- A **regular opinion** that first set out the test for this kind of cost\n- A **memorandum opinion** applying the test to a company much like Cub\n- A **summary opinion** in which a taxpayer with nearly the same facts won\n\nCub should lead with the first, use the second to show how the test works on facts like its own, and leave out the third. However close its facts are, it is not precedent for Cub's case.",
+          "followups": [
+            "What if the memorandum opinion went against Cub?",
+            "Should Cub check for an IRS nonacquiescence?",
+            "What if Cub's circuit ruled differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.tax-court-opinions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A taxpayer who reads online that \"the Tax Court allowed this\" may stop there, pleased to find facts just like their own. If it was a summary opinion, they have found a story, not a precedent. They may claim the deduction with little behind it, and face the tax and a penalty when the IRS disagrees.\n\nAn adviser can make a quieter mistake: giving a memorandum opinion the weight of a regular one, and telling the client that a point is settled when it depended on somebody else's facts.",
+          "followups": [
+            "What sources count as substantial authority?",
+            "What does the IRS do after losing a case?",
+            "Can a regular opinion be appealed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.tax-court-opinions.card-plain": 1,
+        "reg-federal-tax-procedures.tax-court-opinions.card-example": 1,
+        "reg-federal-tax-procedures.tax-court-opinions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.acquiescence",
+      "hash": "889c1444d2e3",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.acquiescence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When the IRS loses, one taxpayer wins. What about everyone else with the same facts? The IRS sometimes says. \"We accept this and will treat others the same way\" is acquiescence. \"We still think we are right and will fight the next one\" is nonacquiescence.\n\nThis is a statement about the IRS's future behavior. It does not undo the court's decision or shrink it. A taxpayer can still rely on the case. They should just expect to argue about it.",
+          "followups": [
+            "Does the winning taxpayer lose anything?",
+            "How much weight does the decision itself carry?",
+            "Should I check for a nonacquiescence before filing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.acquiescence.card-example.v1",
+          "preset": "card-example",
+          "text": "The Tax Court lets a taxpayer deduct the cost of a training program. Kodiak Co. paid for the same kind of program under the same controlling facts.\n\n- **The IRS acquiesces.** Kodiak can claim the deduction and expect the IRS to allow it.\n- **The IRS announces nonacquiescence.** Kodiak may still claim it, and the decision still counts as authority for the position. But if Kodiak is audited, the IRS will probably disallow the deduction, and Kodiak must decide whether to go to court for it.",
+          "followups": [
+            "Would Kodiak need to disclose the position?",
+            "What if Kodiak's facts are a little different?",
+            "What steps follow a disallowed deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.acquiescence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It tells the client what being right will cost. If the IRS has acquiesced, a deduction that saves $15,000 is worth $15,000. If it has not, claiming the same deduction may mean an audit, an Appeals conference, and a lawsuit that costs more than $15,000 to win.\n\nAn adviser who finds the case but not the IRS's response gives half the picture. The client may be right on the law and still feel misled when the IRS challenges a position they were told a court had settled.",
+          "followups": [
+            "How are hazards of litigation weighed at Appeals?",
+            "What happens in an Appeals conference?",
+            "Which court would the client choose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.acquiescence.card-plain": 1,
+        "reg-federal-tax-procedures.acquiescence.card-example": 1,
+        "reg-federal-tax-procedures.acquiescence.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.fbar-threshold",
+      "hash": "b55f65f3b1d3",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.fbar-threshold.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The government is asking one question: how much money does this person have in accounts abroad, all together? Splitting it among three banks does not change the answer.\n\nNo single account here is close to $10,000. Added up, though, they were over it on the same day, and one day is enough. It does not matter if the balances fell the next morning, or if the accounts earned no income. The report shows where the money is, and it is not a tax bill.",
+          "followups": [
+            "Where and when is the FBAR filed?",
+            "Do accounts owned by my company count?",
+            "What is the penalty for not filing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.fbar-threshold.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check who and what.** A U.S. citizen is a U.S. person, and all three accounts are foreign, so all three count.\n2. **Add the balances.** $4,000 + $4,500 + $3,000 = **$11,500**.\n3. **Compare the total with the threshold.** $11,500 is over $10,000, by $1,500, so an FBAR is required for the year. It reports all three accounts.\n\nThe usual slip is to test each account by itself and conclude that none reaches $10,000. Another is to look only at December 31. The test is whether the total was over the line **at any time** in the year.",
+          "followups": [
+            "What if the third account were in Ohio?",
+            "What if the total were exactly $10,000?",
+            "How long must the account records be kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.fbar-threshold.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The people caught are often ordinary: someone with an old savings account back home, another one inherited from a parent, and a small account from a year of study abroad. Each looks too small to mention, and no tax may be due on any of them.\n\nThe penalty has nothing to do with tax owed. A non-willful failure can cost up to $10,000, adjusted for inflation, for one unfiled report. That may be close to everything in the accounts, for a form that is free to file.",
+          "followups": [
+            "What is the penalty for a willful failure?",
+            "Is Form 8938 the same report?",
+            "Does signature authority count toward the total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.fbar-threshold.card-plain": 1,
+        "reg-federal-tax-procedures.fbar-threshold.card-steps": 1,
+        "reg-federal-tax-procedures.fbar-threshold.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.fbar-filing",
+      "hash": "2c627bdf7f2f",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.fbar-filing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two agencies want two different papers. The tax return goes to the IRS. The FBAR goes to FinCEN, which fights money laundering and other financial crime, and wants to know who holds accounts abroad.\n\nSo finishing the tax return does not finish this job, even if the return reports every dollar of foreign interest. The deadline looks the same, April 15, but the extension is easier: nobody has to ask for it. Missing April 15 simply gives you until October 15.",
+          "followups": [
+            "What makes someone required to file?",
+            "What does Form 8938 report?",
+            "What happens if I miss October 15 too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.fbar-filing.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira, a U.S. citizen, has $30,000 in a savings account in Spain. On March 20, Mira files Form 1040, reports the interest, and thinks that everything is done.\n\nIt is not. Mira must also file the FBAR electronically with FinCEN by April 15, or by October 15 without requesting an extension.\n\nIf Mira's foreign assets were high enough for Form 8938, that form would go with the tax return, and it still would not replace the FBAR. Filing one never covers the other.",
+          "followups": [
+            "What if Mira's account held only $8,000?",
+            "What could Mira owe for not filing?",
+            "What if someone else can sign on Mira's account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.fbar-filing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Careful, honest people miss this one. They report their foreign interest, pay the tax on it, and assume that the government now knows about the account. It does not know in the way the law requires, and the penalty can reach $10,000 for one report even though no tax was unpaid.\n\nIt falls between two chairs as well. A preparer may not ask about foreign accounts, and a client may not think to mention them. A single question, asked every year, closes the gap.",
+          "followups": [
+            "How is a willful failure penalized?",
+            "Which accounts count toward the threshold?",
+            "Who enforces the FBAR rules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.fbar-filing.card-plain": 1,
+        "reg-federal-tax-procedures.fbar-filing.card-example": 1,
+        "reg-federal-tax-procedures.fbar-filing.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.fbar-penalties",
+      "hash": "1b4ca3f39cc1",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.fbar-penalties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two levels separate people who did not know from people who knew and kept quiet. The first can still be costly, but it has a ceiling for each yearly report. The second is meant to hurt: it can take half of the account.\n\n\"Per report\" matters more than it seems. One form covers all of a person's accounts for the year, so forgetting it is one violation, whether there were two accounts or twenty.",
+          "followups": [
+            "What makes a failure willful?",
+            "Does reporting the income help?",
+            "When is the FBAR due?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.fbar-penalties.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan has five foreign accounts with $80,000 in all and never heard of the FBAR. For one missed year, that is one non-willful violation: at most **$10,000**, not 5 × $10,000 = $50,000.\n\nMorgan moves $600,000 to one foreign account and tells a preparer that there are no accounts abroad. That is willful. The penalty can reach the greater of $100,000 or 50% × $600,000 = $300,000, so up to **$300,000**, and Morgan could face criminal charges.\n\n(These use the amounts before the adjustment for inflation.)",
+          "followups": [
+            "What if Morgan's account held only $150,000?",
+            "What if Jordan missed three years?",
+            "On what date is the balance measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.fbar-penalties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The size of the willful penalty has no link to the tax involved. Someone who hid $400,000 to avoid $3,000 of tax on the interest can lose $200,000. Few other reporting mistakes cost so much.\n\nFor honest people, the \"per report\" rule limits the damage. If each account were counted separately, a retiree with eight small accounts back home could have faced up to $80,000 for one forgotten form. The rule keeps that at one penalty for the year, which can still be serious.",
+          "followups": [
+            "Can the same person owe a tax fraud penalty?",
+            "Who has to file an FBAR?",
+            "How long must account records be kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.fbar-penalties.card-plain": 1,
+        "reg-federal-tax-procedures.fbar-penalties.card-example": 1,
+        "reg-federal-tax-procedures.fbar-penalties.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.fbar-signature-authority",
+      "hash": "78497e28ee23",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.fbar-signature-authority.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The FBAR asks two questions, not one: whose money is it, and **who can move it?** The company answers the first, and the controller answers the second.\n\nIt may feel strange to report an account that holds none of your own money. But someone hiding funds could put them in another's name and keep the power to send them anywhere, so the government wants to hear from both. The company's filing does not cover the controller, because each of them has a duty of their own.",
+          "followups": [
+            "What if two signatures are needed?",
+            "Which employees are excepted?",
+            "What is a financial interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.fbar-signature-authority.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc., a private U.S. company, has a $90,000 account in Canada.\n\n- **Grizzly** files because it owns the account.\n- **Dana**, the treasurer, can send wires alone, so Dana files.\n- **Sam** can sign checks only together with Dana. Sam still files, because authority shared with another person counts.\n- **Riley** can view the statements online but cannot move any money, so Riley does not file.\n\nIf Grizzly were publicly traded, an exception might excuse Dana and Sam.",
+          "followups": [
+            "What if the account peaked at $9,000?",
+            "How long must Dana keep the account records?",
+            "What if a Grizzly shareholder owns 60%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.fbar-signature-authority.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The person who pays for this mistake is the employee. A controller who believes \"that's the company's account\" may face a penalty of up to $10,000 of their own, for money that was never theirs.\n\nIt is easy to miss, because the authority often comes with a job change and one signature card. A company that opens an account abroad should tell every person on the card, and someone who leaves the job should remember that the report for that year is still due.",
+          "followups": [
+            "When is the FBAR due?",
+            "Does the penalty apply for each account?",
+            "What records must the controller keep?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.fbar-signature-authority.card-plain": 1,
+        "reg-federal-tax-procedures.fbar-signature-authority.card-example": 1,
+        "reg-federal-tax-procedures.fbar-signature-authority.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-federal-tax-procedures.fbar-owned-entity",
+      "hash": "220d4fe1b07c",
+      "answers": [
+        {
+          "id": "reg-federal-tax-procedures.fbar-owned-entity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone who controls a company controls its bank accounts in practice. If only the company had to report, a person could hide money abroad just by putting a corporation's name on the account. So the law looks through the company to whoever holds more than half of it.\n\n**More than** half is meant literally: exactly 50% is not enough. The owner's report comes in addition to the company's own. And \"indirectly\" closes the obvious gap of owning the company through another company.",
+          "followups": [
+            "Does the company also have to file?",
+            "What about a minority owner who can sign checks?",
+            "Is the test different for a partnership?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.fbar-owned-entity.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co., a U.S. corporation, has a $25,000 account in Mexico. Ben owns 60% of its stock and Ava owns 40%.\n\nKoala files because it owns the account. **Ben files too**, because a 60% stake is a financial interest in the account. Ava does not, unless Ava can sign on the account, which would be a separate reason to file.\n\nIf Ben and Ava each owned 50%, neither would have a financial interest through stock. If Ben held the 60% through a wholly owned holding company, Ben would still file, because indirect ownership counts.",
+          "followups": [
+            "What if Ben has 45% of value, 55% of votes?",
+            "What if Koala's account held $9,000?",
+            "Must Ben file Form 8938 as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-federal-tax-procedures.fbar-owned-entity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Owners of small companies usually assume that the company's accountant has handled it. The company's form may be perfect, and the majority owner may still have a personal report missing every year, each one a separate violation with its own penalty.\n\nThe line can also be crossed without anyone noticing. A sibling who buys out another and goes from 50% to 75% of the family business has just picked up a filing duty, though the company's account abroad has not changed at all.",
+          "followups": [
+            "What are the penalties for not filing?",
+            "What if the owner also has signature authority?",
+            "Where is the FBAR filed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-federal-tax-procedures.fbar-owned-entity.card-plain": 1,
+        "reg-federal-tax-procedures.fbar-owned-entity.card-example": 1,
+        "reg-federal-tax-procedures.fbar-owned-entity.card-matters": 1
+      }
+    }
+  ]
+}

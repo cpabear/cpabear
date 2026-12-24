@@ -1149,30 +1149,6 @@
   font-weight: 600;
 }
 
-.exam[data-exam="far"] {
-  color: var(--sec-far);
-}
-
-.exam[data-exam="aud"] {
-  color: var(--sec-aud);
-}
-
-.exam[data-exam="reg"] {
-  color: var(--sec-reg);
-}
-
-.exam[data-exam="bar"] {
-  color: var(--sec-bar);
-}
-
-.exam[data-exam="isc"] {
-  color: var(--sec-isc);
-}
-
-.exam[data-exam="tcp"] {
-  color: var(--sec-tcp);
-}
-
 /* The remove button shows on hover or focus where there is a mouse, and
    always on touch screens. */
 @media (hover: hover) {

@@ -1,5 +1,6 @@
 ---
 uid: aud-communication-with-management-and-governance
+description: "Communicating the audit's scope, timing, and control deficiencies to those in charge. Free AUD chapter with practice questions."
 ---
 
 # Communication With Management and Those Charged With Governance
@@ -363,7 +364,7 @@ AU-C 265 requires significant deficiencies and material weaknesses identified in
 | **Recipient** | Those charged with governance (board, audit committee, or owner-manager) | The audit committee |
 | **Terms of the engagement** | Agreed with management or those charged with governance | Established with the audit committee; engagement letter provided annually |
 | **Written deficiency communication** | No later than 60 days after the report release date | Before the auditor's report is issued |
-| **Accounting matters** | Qualitative aspects of significant accounting practices | Also critical accounting policies and practices, critical accounting estimates, and significant unusual transactions |
+| **Accounting matters** | Qualitative aspects of significant accounting practices, and significant unusual transactions | Also critical accounting policies and practices and critical accounting estimates |
 | **Critical audit matters** | Not applicable unless the auditor is engaged to report key audit matters | The auditor provides the draft report and discusses critical audit matters with the audit committee |
 | **Integrated audit** | Engagement is optional (AU-C 940) | Required for accelerated and large accelerated filers; material weaknesses appear in the public report on internal control |
 

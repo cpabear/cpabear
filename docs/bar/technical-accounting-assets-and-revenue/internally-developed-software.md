@@ -1,5 +1,6 @@
 ---
 uid: bar-internally-developed-software
+description: "Software costs for internal use (ASC 350-40) and for sale (ASC 985-20): expense or capitalize. Free BAR chapter with practice questions."
 ---
 
 # Internally Developed Software

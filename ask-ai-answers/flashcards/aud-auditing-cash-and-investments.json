@@ -1,0 +1,945 @@
+{
+  "chapter": "aud-auditing-cash-and-investments",
+  "cards": [
+    {
+      "question": "aud-auditing-cash-and-investments.banks-to-confirm",
+      "hash": "a9ccff744dce",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.banks-to-confirm.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Asking only the banks that show a balance on December 31 means asking only about accounts the client already told you about. The interesting answers come from the others.\n\nA bank relationship is more than a checking account. The same bank may have made a loan, or an account \"closed\" in spring may have been quietly reopened. So the auditor writes to every bank the client dealt with at any point in the year, including ones whose balance is now zero, and lets each bank say what it still holds and what it is still owed.",
+          "followups": [
+            "How does the auditor find out which banks were used?",
+            "Are confirmations sent on paper or electronically?",
+            "Must a nonissuer's auditor confirm cash at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.banks-to-confirm.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co., a private company, used three banks this year. Its general ledger shows balances at two of them. The third account, at Harbor Bank, was closed in May.\n\nThe auditor sends requests to all three. Harbor Bank replies that the deposit account is indeed closed, but that Kodiak owes $300,000 on a loan made in September. The ledger shows no such loan.\n\nIf the auditor had skipped the bank with the zero balance, the $300,000 of unrecorded debt would have stayed hidden. Now the auditor obtains the loan agreement and asks management where the cash went.",
+          "followups": [
+            "Which assertion does an unrecorded loan violate?",
+            "What details of the loan does the bank report?",
+            "What if Harbor Bank never replies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.banks-to-confirm.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Missing cash and missing debt both hide well at a bank nobody asked about. An executive can borrow in the company's name, leave the loan off the books, and count on the auditor following the general ledger, which has no trace of it.\n\nIf the auditor does follow the ledger, the balance sheet goes out with liabilities understated. The next lender approves credit based on debt that looks lower than it is, and learns otherwise when the borrower cannot pay. The auditor then has to explain why a bank the client openly used that year was never contacted.",
+          "followups": [
+            "How else can the auditor find unrecorded debt?",
+            "Who should mail the confirmation requests?",
+            "What does the bank confirm about collateral?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.banks-to-confirm.card-plain": 1,
+        "aud-auditing-cash-and-investments.banks-to-confirm.card-example": 1,
+        "aud-auditing-cash-and-investments.banks-to-confirm.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.standard-bank-confirmation",
+      "hash": "f77f56dd90fd",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.standard-bank-confirmation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The standard form asks the bank two simple questions: how much does this client have on deposit, and how much does it owe you on direct loans? The bank employee looks up those accounts and fills in the blanks.\n\nIt does not ask the bank to dig through everything it knows about the client. Promises that are not a deposit or a direct loan, such as an unused credit line, a minimum balance the client agreed to keep, or a guarantee of someone else's debt, can go unmentioned. If the auditor wants to know about those, a separate letter has to ask, usually to the officer who handles the relationship.",
+          "followups": [
+            "What is a compensating balance arrangement?",
+            "Who at the bank should receive the separate letter?",
+            "Can the standard form be sent electronically?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.standard-bank-confirmation.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s bank returns the standard form: a checking balance of $180,000 and a term loan of $500,000 at 7%, due in Year 3 and secured by equipment. Everything agrees with the books.\n\nThe auditor also writes to the loan officer. That reply adds two facts: Bear must keep $100,000 on deposit at all times as a condition of the loan, and it has guaranteed a $400,000 loan to a company its owner controls.\n\nNeither fact was on the form, and the form was not wrong: it never asked. Both now need disclosure in the notes, which management had not drafted.",
+          "followups": [
+            "How would the $100,000 restriction affect cash on the balance sheet?",
+            "Does the guarantee need a liability?",
+            "What if the officer does not respond?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.standard-bank-confirmation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A returned form with matching numbers feels complete, and that is the trap. An auditor who stops there can sign off on statements that leave out a guarantee or a restriction on cash.\n\nThe people hurt are those who read the notes to judge how free the company really is. A supplier sees $180,000 of cash and extends credit, not knowing that more than half must stay in the bank. An investor does not learn that the company will owe someone else's debt if that borrower fails. The information existed at the bank the whole time, one letter away.",
+          "followups": [
+            "Which disclosures depend on the bank's separate letter?",
+            "How do loan agreements help find these arrangements?",
+            "Are guarantees always disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.standard-bank-confirmation.card-plain": 1,
+        "aud-auditing-cash-and-investments.standard-bank-confirmation.card-example": 1,
+        "aud-auditing-cash-and-investments.standard-bank-confirmation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.bank-reconciliation-agreement",
+      "hash": "e34eea16eb18",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.bank-reconciliation-agreement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A reconciliation is a bridge built by the client. One end rests on what the bank says, the other on what the books say, and the middle explains the gap.\n\nThe auditor checks both ends against something outside the reconciliation itself. The bank's end must match what the bank told the auditor directly. The books' end must match the general ledger, since that is the number headed for the balance sheet. Then the auditor redoes the arithmetic, because a bridge can touch both banks on paper and still have a hole in the middle.",
+          "followups": [
+            "What does the auditor do with the reconciling items?",
+            "Why not agree the bank balance to the client's bank statement?",
+            "Who should prepare the reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.bank-reconciliation-agreement.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s December 31 reconciliation starts with $310,000 per bank, less outstanding checks of $60,000, plus a deposit in transit of $25,000. It shows a book balance of $275,000.\n\nThe auditor agrees $310,000 to the bank confirmation and recalculates: $310,000 - $60,000 + $25,000 = $275,000. So far it works.\n\nBut the general ledger shows cash of $290,000. The reconciliation agrees with itself, not with the books. The auditor asks management to explain the $15,000, because the balance sheet will be built from the ledger, not from this schedule.",
+          "followups": [
+            "What could cause a $15,000 difference like this?",
+            "How are outstanding checks tested next?",
+            "Which direction of misstatement does this suggest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.bank-reconciliation-agreement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Employees who steal cash often prepare the reconciliation too, and the easiest cover is a wrong number that nobody traces. Changing the bank balance by a digit, or adding the columns incorrectly on purpose, can bury a shortage in a schedule that looks finished.\n\nEach of the three checks closes one of those doors. Skip the confirmation and a made-up bank balance gets through. Skip the ledger and the audited figure may not be the one that is published. Skip the arithmetic and a forced total stands. In each case the owners read a cash balance that includes money already gone.",
+          "followups": [
+            "Which reconciling items deserve the most scrutiny?",
+            "How does a cutoff bank statement help here?",
+            "What duties should the preparer not have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.bank-reconciliation-agreement.card-plain": 1,
+        "aud-auditing-cash-and-investments.bank-reconciliation-agreement.card-example": 1,
+        "aud-auditing-cash-and-investments.bank-reconciliation-agreement.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.cutoff-bank-statement",
+      "hash": "7e929a79b53e",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.cutoff-bank-statement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On December 31 some checks and deposits are still on their way to the bank, so the client lists them to explain why the bank and the books differ. Are those items real? The best way to find out is to look at what reached the bank in the next week or so.\n\nThat is all a cutoff statement is: an early peek at January. If a listed deposit was real, it shows up in the first days. If a listed check was mailed, it soon clears. The bank sends it straight to the auditor, so nobody at the client can remove a page or change a figure on the way.",
+          "followups": [
+            "What if a listed deposit never appears on it?",
+            "Why is 7 to 10 days usually enough?",
+            "How does it reveal checks left off the list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.cutoff-bank-statement.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. lists a $70,000 deposit in transit at December 31. The auditor receives a cutoff statement from the bank covering January 1 to 10.\n\nThe $70,000 deposit was credited on January 8. Grizzly's bank is across the street, and its other deposits reach the bank the next day. A deposit that takes eight days suggests that the money was not really in hand at year-end.\n\nThe auditor looks at the deposit slip and the customer remittances, and finds that they are dated January 6 and 7. The receipts belong to January, so December 31 cash is overstated by **$70,000** and receivables are understated.",
+          "followups": [
+            "What entry would correct Grizzly's December cash?",
+            "Would total current assets be wrong here?",
+            "What would a held check look like on this statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.cutoff-bank-statement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Outstanding checks and deposits in transit exist only on the client's word at year-end; the bank has not seen them yet. That makes them the natural place to hide a shortage. Someone short by $40,000 can invent a $40,000 deposit in transit and the reconciliation balances.\n\nA statement that passed through the client's office cannot settle the matter, because the person who invented the deposit could alter the page. Having the bank send it to the auditor is what gives it weight. Without it, the auditor may accept invented cash, and the owner goes on employing the person who took it.",
+          "followups": [
+            "Can the auditor get bank data electronically instead?",
+            "What makes external evidence more reliable?",
+            "Which fraud schemes does this statement help reveal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.cutoff-bank-statement.card-plain": 1,
+        "aud-auditing-cash-and-investments.cutoff-bank-statement.card-example": 1,
+        "aud-auditing-cash-and-investments.cutoff-bank-statement.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.omitted-outstanding-checks",
+      "hash": "3c42b35708b1",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.omitted-outstanding-checks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you want to know who is missing from a guest list, checking the names on the list will not help. You have to stand at the door and see who walks in.\n\nHere the door is the bank. Any check written by December 31 that clears in early January was, by definition, outstanding at year-end, so it should be on the client's list. The auditor takes the checks that actually cleared and looks each one up. One that cleared but is not listed was left out, and the reconciled cash balance is too high by its amount.",
+          "followups": [
+            "Which assertion does each direction of this test address?",
+            "Why would an employee leave a check off?",
+            "What if an omitted check clears after the cutoff period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.omitted-outstanding-checks.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries lists outstanding checks of $48,000. The auditor traces every one to the cutoff bank statement, and all of them cleared. The list looks perfect.\n\nThen the auditor works the other way, from the bank statement to the list. Check 2291, dated December 22 for $16,000, cleared on January 4 and is not listed.\n\nTrue outstanding checks were $48,000 + $16,000 = $64,000, so the adjusted bank balance was overstated by **$16,000**. The person who prepared the reconciliation left the check off to cover $16,000 taken from the deposits. The first test could never have shown it.",
+          "followups": [
+            "How does omitting a check cover a theft?",
+            "Who should not prepare the bank reconciliation?",
+            "What does the auditor do after finding this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.omitted-outstanding-checks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An employee who has taken cash faces one problem: the bank has less than the books say. Dropping a few checks from the outstanding list makes the two agree again, at no cost and with no false document.\n\nAn auditor who vouches only the listed checks will report that they all cleared, which is true and beside the point. Cash on the balance sheet includes money that is gone, and the employee has another year to take more. The owner usually pays: by the time the scheme collapses, the thief has spent it. The direction of the test is what makes the difference.",
+          "followups": [
+            "How large a cutoff period does the auditor need?",
+            "What other tests depend on direction like this?",
+            "Would a proof of cash also catch it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.omitted-outstanding-checks.card-plain": 1,
+        "aud-auditing-cash-and-investments.omitted-outstanding-checks.card-example": 1,
+        "aud-auditing-cash-and-investments.omitted-outstanding-checks.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.reconciliation-math",
+      "hash": "73e4454edcef",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.reconciliation-math.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bank and the company keep separate records of the same money, and the bank is usually a few days behind. It has not yet seen checks that are still in the mail, so its balance is too high by those. It has not yet seen the deposit dropped off on the last evening, so its balance is too low by that.\n\nFix both delays and you have the cash the company really has. Checks already written are money that is spoken for, so they come off. Deposits already received are money in hand, so they go on.",
+          "followups": [
+            "Why don't these items need entries in the books?",
+            "Where do bank service charges fit in?",
+            "How does the auditor test the two adjustments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.reconciliation-math.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the balance per bank.** The auditor has agreed it to the confirmation: $260,000.\n2. **Subtract the outstanding checks.** The company has already written and recorded them, but the bank has not paid them yet: $260,000 - $35,000 = $225,000.\n3. **Add the deposits in transit.** The company has received and recorded them, but the bank has not credited them yet: $225,000 + $20,000 = $245,000.\n\nThe general ledger should show **$245,000**. The usual slip is to reverse the signs, which gives $260,000 + $35,000 - $20,000 = $275,000. To check yourself, ask what the bank will do next: it will pay the checks (down) and credit the deposit (up).",
+          "followups": [
+            "What if the ledger shows $250,000 instead?",
+            "How would I go from the book balance to the bank?",
+            "What if $10,000 of checks were left off?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.reconciliation-math.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This one figure is what lands on the balance sheet as cash, so an error in either list goes straight into it. Suppose a $10,000 check is left off the outstanding checks here. The adjusted balance becomes $255,000, and the company reports $10,000 it has already spent.\n\nPeople rely on that number to decide small, urgent things: whether payroll will clear, whether a loan covenant is met, whether a vendor should ship. For the auditor, recomputing it takes a minute and catches a preparer who forced the total to match the ledger.",
+          "followups": [
+            "How is each reconciling item verified?",
+            "Which error makes adjusted cash too low?",
+            "Why is a year-end reconciliation not enough by itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.reconciliation-math.card-plain": 1,
+        "aud-auditing-cash-and-investments.reconciliation-math.card-steps": 1,
+        "aud-auditing-cash-and-investments.reconciliation-math.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.proof-of-cash",
+      "hash": "7fdba41d18a6",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.proof-of-cash.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Weigh yourself on the first and last day of the month, and equal readings tell you nothing about what happened between. An ordinary bank reconciliation has the same limit: it looks at one date.\n\nIf someone deposits $5,000 that the company never recorded and then takes $5,000 back out, the ending balance is untouched, and the reconciliation agrees perfectly. A proof of cash also compares the traffic. It asks whether everything that went into the bank is in the books, and whether everything that went out is too. The $5,000 now shows up twice, once in each column.",
+          "followups": [
+            "What are the four columns, exactly?",
+            "When would an auditor bother with a proof of cash?",
+            "How are disbursements reconciled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.proof-of-cash.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s November 30 and December 31 bank reconciliations both agree with the books. Controls over cash are weak, so the auditor prepares a proof of cash for December.\n\nAfter adjusting for deposits in transit, receipts per bank are $340,000, but the books show $328,000. After adjusting for outstanding checks, disbursements per bank are $315,000, but the books show $303,000.\n\nEach column is off by **$12,000**. A customer payment was deposited and never recorded, and an unrecorded check for the same amount took it out again. The two ending balances never moved, which is why the reconciliations looked clean.",
+          "followups": [
+            "Who could have carried out this scheme?",
+            "What records does the auditor look at next?",
+            "How do deposits in transit affect the receipts column?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.proof-of-cash.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who controls both deposits and checks can run stolen money straight through the company's own account. A customer's check goes in unrecorded, a check to the employee goes out unrecorded, and every month-end reconciliation agrees.\n\nThe company loses the cash, and a customer who has paid may still be shown as owing. An auditor who relies on the year-end reconciliation alone reports that cash is fairly stated, which is even true, while the theft continues. Where controls over cash are weak, comparing the month's flows is one of the few ways to see it.",
+          "followups": [
+            "Which control would prevent this scheme?",
+            "Does a proof of cash detect lapping?",
+            "Is a proof of cash required in every audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.proof-of-cash.card-plain": 1,
+        "aud-auditing-cash-and-investments.proof-of-cash.card-example": 1,
+        "aud-auditing-cash-and-investments.proof-of-cash.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.proof-of-cash-receipts",
+      "hash": "10165d015787",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bank and the books both count December's deposits, but they start and stop at slightly different moments. The books count money the day it arrives; the bank counts it a day or two later.\n\nSo the bank's December total includes a little of November's money, which reached it in early December, and misses a little of December's, which reached it in January. Take out what belongs to November, put back what belongs to December, and the bank's total should match the company's own record of receipts. If it does not, some money took a route the books do not show.",
+          "followups": [
+            "How does this work for disbursements?",
+            "What would a shortfall in the books suggest?",
+            "Where do I find the beginning deposits in transit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with what the bank credited in December:** $400,000.\n2. **Take out the beginning deposits in transit.** That $20,000 was received and booked in November, and only reached the bank in December: $400,000 - $20,000 = $380,000.\n3. **Add the ending deposits in transit.** That $50,000 was received and booked in December, and the bank will credit it in January: $380,000 + $50,000 = $430,000.\n\nReceipts per books should be **$430,000**. The common slip is to flip the two adjustments, which gives $400,000 + $20,000 - $50,000 = $370,000. Ask in which month the company booked each amount: only December's belong in the answer.",
+          "followups": [
+            "What if the books show $415,000 of receipts?",
+            "How do I set up the disbursements column?",
+            "Would the ending balance reveal the difference?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The $430,000 is a prediction. The auditor compares it with the cash receipts journal, and a gap is a lead. If the journal shows only $410,000, then $20,000 went into the company's bank account and nobody recorded it.\n\nGet the timing adjustments wrong and the test fails both ways: the auditor chases a difference that does not exist, or accepts books that are missing receipts. Deposits nobody recorded are a sign of an employee passing money through the account, and the company's owner is the one whose sales or collections have vanished from the records.",
+          "followups": [
+            "What usually matches an unrecorded receipt?",
+            "Which journal is this compared with?",
+            "When is a proof of cash worth the effort?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-plain": 1,
+        "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-steps": 1,
+        "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.lapping",
+      "hash": "b9549f11b890",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.lapping.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It is borrowing from Peter to pay Paul, with customers' accounts. An employee pockets Monday's payment from one customer. That customer will complain if the account still shows a balance due, so the employee uses Tuesday's payment from someone else to cover it. Now the second customer is short, and Wednesday's payment covers that one.\n\nThe hole never closes; it only moves, and the employee has to keep it moving every day. That takes two things in one pair of hands: the money coming in and the customer records. Give those jobs to two people and the trick stops working.",
+          "followups": [
+            "Why does the shortage usually grow?",
+            "What happens when the employee takes a vacation?",
+            "Would a lockbox prevent lapping?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.lapping.card-example.v1",
+          "preset": "card-example",
+          "text": "At Cub Co., one bookkeeper opens the mail and posts to customer accounts. On March 3 the bookkeeper keeps a $2,000 check from Customer X.\n\nOn March 9, Customer Y pays $2,500. The bookkeeper posts $2,000 of it to X and $500 to Y. On March 15, Customer Z pays $3,000: $2,000 goes to finish Y's account and $1,000 to Z.\n\nX and Y both look paid. Z now appears to owe **$2,000** it has already paid, exactly the amount stolen. Had someone else posted the payments from a remittance list, X's missing $2,000 would have shown up on the first day.",
+          "followups": [
+            "How would the auditor spot these postings?",
+            "What would Customer Z say on a confirmation?",
+            "Does lapping change the total of receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.lapping.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Total receivables are overstated by the amount stolen, yet every customer's account looks nearly normal, so nothing on the balance sheet points to the theft. It can run for years, usually in a small company where one trusted person does everything.\n\nThe owner loses the cash, and customers pay in a quieter way, with dunning letters for invoices they settled. For an auditor, seeing one employee with both duties is a reason to change the plan: it says this fraud is possible here, so the receipts and postings deserve a direct look before anyone relies on the receivables ledger.",
+          "followups": [
+            "Which other duties should be kept apart from cash?",
+            "What can a very small company do instead?",
+            "Which procedures detect lapping directly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.lapping.card-plain": 1,
+        "aud-auditing-cash-and-investments.lapping.card-example": 1,
+        "aud-auditing-cash-and-investments.lapping.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.detecting-lapping",
+      "hash": "8448fec667d1",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.detecting-lapping.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The employee can post anything to the customer ledger, but cannot easily change what the bank received. A deposit slip lists each check: who sent it, when, and how much. The ledger lists who got credit.\n\nPut the two side by side and the story comes apart. The bank received Smith's check on the 9th, but the books credited Jones that day, and Smith a week later. Customers can expose it too. They know what they have paid, so when asked to confirm a balance, one whose money was diverted answers, \"We don't owe that much.\"",
+          "followups": [
+            "Why doesn't the total of the deposit slip help?",
+            "Would negative confirmations work as well?",
+            "What does a posting delay look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.detecting-lapping.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s auditor picks the deposit of June 14, which totals $9,000, and looks behind the total. The bank's detailed slip lists $5,000 from Alder Shop and $4,000 from Birch Shop.\n\nThe June 14 postings also total $9,000, so a comparison of totals finds nothing. By customer, though, $5,000 was credited to Cedar Shop and $4,000 to Birch. Alder received its $5,000 credit on June 22, the day another customer's check arrived.\n\nA payment posted to the wrong customer, then corrected eight days later with someone else's money, is the pattern of **lapping**. The auditor extends the test to other deposits.",
+          "followups": [
+            "How would the auditor work out the amount stolen?",
+            "Whom does the auditor tell about this?",
+            "What would Alder's confirmation have shown on June 18?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.detecting-lapping.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many tests that look relevant miss this fraud. The bank reconciliation balances, because every deposit recorded was made. Daily deposit totals match daily posting totals. Aged receivables show only a few slightly late accounts.\n\nAn auditor who stops at totals leaves the theft running and signs an opinion on receivables that customers have already paid. Comparing names and dates on each item is slower, and it is what separates finding the scheme in its second month from learning about it years later, when the employee leaves and the company discovers a loss no customer will cover.",
+          "followups": [
+            "When should the auditor perform this comparison?",
+            "Can the client obtain old deposit slips from the bank?",
+            "Which control prevents lapping in the first place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.detecting-lapping.card-plain": 1,
+        "aud-auditing-cash-and-investments.detecting-lapping.card-example": 1,
+        "aud-auditing-cash-and-investments.detecting-lapping.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.kiting",
+      "hash": "2b621f63533d",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.kiting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Move $100 from your left pocket to your right, and you still have $100. Now suppose you wrote down \"right pocket, up $100\" tonight and waited until tomorrow to write \"left pocket, down $100\". For one night your notes say you have $200.\n\nKiting does that with two bank accounts at year-end. A check takes a few days to clear, so the first bank does not yet show the money leaving. If the books record the arrival in December and the departure in January, the balance sheet counts the same money in both accounts.",
+          "followups": [
+            "What is float?",
+            "How can kiting hide a shortage?",
+            "Which schedule does the auditor use to find it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.kiting.card-example.v1",
+          "preset": "card-example",
+          "text": "On December 31, Grizzly Inc. writes a $250,000 check on its account at First Bank and deposits it at Second Bank. The books add $250,000 to Second Bank that day. The reduction at First Bank is recorded on January 3.\n\nBefore the transfer, Grizzly had $400,000 in all. After it, the company still has $400,000, but the December 31 books show $650,000. Cash is **overstated by $250,000**, and a covenant that requires $500,000 of cash appears to be met.\n\nThe auditor asks for both sides to be recorded in the same year, which brings cash back to $400,000.",
+          "followups": [
+            "What account might be credited when the deposit is booked?",
+            "How do the clearing dates help the auditor?",
+            "What if both sides were recorded in December?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.kiting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Year-end cash is what lenders check first, since cash seems like the one number nobody has to estimate. Kiting makes it wrong for the few days that count. A bank that relies on the inflated balance may renew a loan to a company that has already broken its covenant.\n\nIt also covers theft. An employee who has emptied one account can refill it on paper with a transfer from another just before the auditor looks. Each account, tested alone, agrees with its bank. Only someone who compares the accounts with each other sees that one sum has been counted twice.",
+          "followups": [
+            "Would confirming both banks catch the kiting?",
+            "Which management pressures make kiting more likely?",
+            "How is kiting different from lapping?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.kiting.card-plain": 1,
+        "aud-auditing-cash-and-investments.kiting.card-example": 1,
+        "aud-auditing-cash-and-investments.kiting.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.bank-transfer-schedule",
+      "hash": "7868a75a9725",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.bank-transfer-schedule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every transfer has two halves: money leaves one account and arrives in another. In the books, both halves should fall in the same year. The question for each line is, on December 31, which halves had been written down?\n\n- **Both** (A): the money moved, and the total is right.\n- **Only the arrival** (B): the money is in both accounts, so the total is too high. That is the kiting pattern.\n- **Only the departure** (C): the money is in neither account, so the total is too low. Nobody inflating cash would choose that, so it points to a mistake.",
+          "followups": [
+            "Do the dates checks cleared the bank matter too?",
+            "What entry corrects transfer C?",
+            "What if both halves were booked in January?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.bank-transfer-schedule.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s schedule lists three transfers of $80,000 each:\n\n| Transfer | Paid, per books | Received, per books |\n|---|---|---|\n| 1 | 12/29 | 12/29 |\n| 2 | 1/4 | 12/31 |\n| 3 | 1/2 | 1/2 |\n\nTransfer 1 is complete in December, and transfer 3 is entirely January's, so neither affects year-end cash. In transfer 2, the receipt was booked in December and the payment in January. The same $80,000 sits in both accounts, and December 31 cash is overstated by **$80,000**.\n\nThe auditor traces transfer 2 to both bank statements and asks who recorded it, and why the two halves were four days apart.",
+          "followups": [
+            "How does the auditor know the schedule is complete?",
+            "What would an understatement look like here?",
+            "Which bank dates would the auditor expect to see?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.bank-transfer-schedule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each bank account can reconcile perfectly while the company's total cash is wrong, because the error lies between the accounts. Lining up both sides of every transfer is what brings it into view.\n\nReading the lines correctly matters as much as having them. Treat C as kiting and the auditor accuses someone of fraud over a cutoff slip. Pass over B and a lender sees cash that exists only once but is counted twice, perhaps enough to clear a covenant. The two patterns look alike at a glance, and they push the balance in opposite directions.",
+          "followups": [
+            "How many days around year-end should it cover?",
+            "Where does the auditor get the clearing dates?",
+            "What else would raise suspicion about a transfer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.bank-transfer-schedule.card-plain": 1,
+        "aud-auditing-cash-and-investments.bank-transfer-schedule.card-example": 1,
+        "aud-auditing-cash-and-investments.bank-transfer-schedule.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.held-checks",
+      "hash": "e9d87588723c",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.held-checks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Writing a check and locking it in a drawer pays nobody. The books, though, say the bill is gone and so is the money. Cash and payables both look smaller than they are.\n\nWhy would anyone want less cash on the balance sheet? Because taking the same amount off both sides of a ratio above 1 makes the ratio bigger. Going from 6 over 4 to 5 over 3 lifts it from 1.5 to about 1.67. The company looks better able to pay its bills, simply because it pretended to have paid some.",
+          "followups": [
+            "What happens to the ratio if it starts below 1?",
+            "How does the auditor find held checks?",
+            "What entry reverses the held checks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.held-checks.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. must keep a current ratio of at least 1.5 to 1 under its loan. Its December 31 books show current assets of $640,000 and current liabilities of $400,000, a ratio of 1.6.\n\nThe auditor finds $200,000 of vendor checks dated December 29 that did not clear until late January. The vendors say they arrived around January 15. The checks were held, so the auditor proposes putting them back at year-end:\n\n($640,000 + $200,000) ÷ ($400,000 + $200,000) = 1.4\n\nThe real ratio is **1.4**, and Bear is in violation of its covenant.",
+          "followups": [
+            "What entry restores the balances at December 31?",
+            "Which evidence shows when the checks were released?",
+            "Why ask the vendors when the payments arrived?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.held-checks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Net income is untouched and nothing is stolen, so this can look like harmless housekeeping. A loan covenant is usually the reason it is not. A bank that sees 1.6 when the truth is 1.4 leaves its loan in place, at the old rate, with a borrower it had the right to renegotiate with.\n\nVendors lose as well: the books say they were paid while they wait weeks for the money. An auditor who treats every recorded December check as a real payment certifies a ratio that management made up by not going to the post office.",
+          "followups": [
+            "Why does the cutoff bank statement help here?",
+            "Is holding checks a sign of management override?",
+            "Does this affect working capital too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.held-checks.card-plain": 1,
+        "aud-auditing-cash-and-investments.held-checks.card-example": 1,
+        "aud-auditing-cash-and-investments.held-checks.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.simultaneous-inspection",
+      "hash": "93fbe5f25772",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.simultaneous-inspection.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose a friend owes two people $100 each but has only one $100 bill. If the two ask on different days, the friend can show both the same bill. If they ask at the same moment, the trick fails.\n\nStock certificates in the vault and cash in the safe work the same way. Count the cash on Monday and the securities on Wednesday, and on Tuesday an employee can sell or pledge one to cover a hole in the other. Counting everything at once, or sealing it all until the counting is done, leaves no time to shuffle.",
+          "followups": [
+            "What should the auditor record about each certificate?",
+            "Should a client employee be present for the count?",
+            "How are securities held by a broker tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.simultaneous-inspection.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. keeps $90,000 of negotiable bearer bonds and $30,000 of cash in its vault. The custodian has secretly taken $20,000 of the bonds.\n\nIf the auditor counts cash on January 2, all $30,000 is there. By the bond count on January 4, the custodian could use $20,000 of that cash to replace the missing bonds, and both counts would agree with the books.\n\nInstead the auditor counts both on the morning of January 2. Cash is complete, but only $70,000 of bonds are present. The **$20,000** shortage has nowhere to go.",
+          "followups": [
+            "What if counting both on one day is impossible?",
+            "Why are bearer bonds especially risky?",
+            "What does the auditor do about the shortage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.simultaneous-inspection.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two clean counts, taken days apart, can add up to a false conclusion. Each asset was there when someone looked, yet they were never all there together, and the company reports more than it owns.\n\nThe loss falls on the owners, who believe their vault is intact because the auditor inspected it. It also falls on the auditor: a custodian who knows the schedule can plan around it, and an inspection that left a gap of two days is hard to defend afterward. Doing it all at once costs little more and takes the opportunity away.",
+          "followups": [
+            "Which duties should the vault custodian not have?",
+            "Does a surprise count help?",
+            "Which assertion does inspecting securities support?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.simultaneous-inspection.card-plain": 1,
+        "aud-auditing-cash-and-investments.simultaneous-inspection.card-example": 1,
+        "aud-auditing-cash-and-investments.simultaneous-inspection.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.held-to-maturity-evidence",
+      "hash": "d42b2b00bfa9",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.held-to-maturity-evidence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Calling a bond \"held-to-maturity\" is a promise: we will keep this until it pays off, whatever happens to its price. In return, the company may ignore swings in market value and carry the bond at amortized cost.\n\nAn auditor cannot see a promise, so the question becomes what else would be true if management meant it. The committee that decides on investments would have said so in its minutes. The company would have kept similar bonds in the past rather than selling them when cash ran short. And management should be willing to put it in writing, which supports the other evidence but cannot replace it.",
+          "followups": [
+            "What is the difference between intent and ability?",
+            "What happens if a bond is sold early?",
+            "How would the auditor test ability to hold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.held-to-maturity-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. classifies $600,000 of ten-year bonds as held-to-maturity. Their fair value has dropped to $510,000. Management signs a representation that it intends to hold them.\n\nThe auditor reads the investment committee's December minutes: \"Bonds may be sold in the spring to fund the new warehouse.\" Polar also sold two similar bonds last year, well before they matured.\n\nThe written statement stands alone against two pieces of contrary evidence. The auditor concludes that positive intent is not supported and asks Polar to reclassify the bonds as available-for-sale, which brings them down to fair value of **$510,000** on the balance sheet.",
+          "followups": [
+            "Where does the $90,000 decline go after reclassifying?",
+            "Would a cash forecast help show ability to hold?",
+            "What if management refuses to reclassify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.held-to-maturity-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides whether a loss is visible. When interest rates rise, bonds fall in value, and a company that can call them held-to-maturity shows none of it on the balance sheet. That is a strong temptation just when readers most need to know.\n\nIf the company then has to sell to raise cash, the hidden loss arrives all at once, and depositors, lenders, or shareholders learn that the assets were worth less than reported. An auditor who accepted a signed statement and never opened the minutes has no answer to why the plan to sell was missed.",
+          "followups": [
+            "How are available-for-sale bonds reported instead?",
+            "Do credit losses still apply to held-to-maturity bonds?",
+            "How reliable is a written representation by itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.held-to-maturity-evidence.card-plain": 1,
+        "aud-auditing-cash-and-investments.held-to-maturity-evidence.card-example": 1,
+        "aud-auditing-cash-and-investments.held-to-maturity-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.equity-method-evidence",
+      "hash": "1810a525c341",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.equity-method-evidence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Owning 30% of another company under the equity method means your income includes 30% of theirs. So the number in your books is only as good as the number in their books, and your own records cannot show whether it is right.\n\nThe natural place to look is the other company's financial statements, and whether an auditor has already examined them. If one has, and the report is clean, your auditor can use that work. If nobody has, there is just an unchecked figure from another company's accountant, and somebody has to go and test it.",
+          "followups": [
+            "What if the investee has a different year-end?",
+            "When is the investee's audit report unsatisfactory?",
+            "What if the carrying amount differs from net assets owned?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.equity-method-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. owns 25% of Cub Co. and records $100,000 as its share of Cub's $400,000 net income. Bear's auditor asks for support and receives Cub's financial statements, which have never been audited.\n\nThe arithmetic is right: 25% × $400,000 = $100,000. That says nothing about whether $400,000 is.\n\nBecause the statements are unaudited, Bear's auditor arranges access to Cub's records and tests its revenue and inventory. The work finds $80,000 of sales recorded too early. Bear's share should be 25% × $320,000 = **$80,000**, so its equity method income drops by $20,000 (ignoring taxes).",
+          "followups": [
+            "What if Cub refuses to give the auditor access?",
+            "Could another auditor do the work on Cub?",
+            "What entry does Bear make to correct this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.equity-method-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can report large earnings from an investee that nobody has examined. The investor does not run the investee and may not know that its figures are wrong, or may prefer not to say.\n\nIf the auditor only recomputes the percentage, an error in the investee's income passes straight into the investor's income statement, multiplied by the ownership share and stamped with a clean opinion. Shareholders pay for earnings that another company invented. When the investee will not cooperate, the auditor may be unable to get evidence at all, and has to say so in the report.",
+          "followups": [
+            "How would a scope limitation here affect the opinion?",
+            "What does the group audit standard say about investees?",
+            "How are dividends from the investee audited?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.equity-method-evidence.card-plain": 1,
+        "aud-auditing-cash-and-investments.equity-method-evidence.card-example": 1,
+        "aud-auditing-cash-and-investments.equity-method-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.fair-value-levels",
+      "hash": "e3fbbf41a9c2",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.fair-value-levels.card-plain.v1",
+          "preset": "card-plain",
+          "text": "How hard is it to check what something is worth? For a share of a listed company, look up the closing price. For a bond that rarely trades, someone in the business of pricing bonds gives a figure, so you ask how good that someone is. For a stake in a private company, there is no price anywhere, only a calculation built on guesses about the future.\n\nThe audit work follows that ladder. The further the value is from a real trade between strangers, the more of it came from someone's judgment, and the more the auditor must take that judgment apart.",
+          "followups": [
+            "When does the auditor bring in a valuation specialist?",
+            "What makes a pricing service reliable?",
+            "Do events after year-end help in auditing fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.fair-value-levels.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. reports three investments at December 31:\n\n- **Listed shares, $200,000.** The auditor looks up the exchange's closing price and multiplies it by the number of shares. Done in minutes.\n- **Corporate bonds, $350,000.** A pricing service supplied the value. The auditor reviews how the service prices such bonds and compares a sample with a second source.\n- **Stake in a private company, $900,000.** Management used a cash flow model with a 9% discount rate. Similar companies use 13% to 15%, so the auditor's own estimate comes out far lower.\n\nNearly all the effort, and the only proposed adjustment, is in the third.",
+          "followups": [
+            "Why does a lower discount rate raise the value?",
+            "What disclosures does a Level 3 value need?",
+            "What if the pricing service will not explain its method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.fair-value-levels.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The same words, \"fair value\", sit beside a price anyone can verify and a number management worked out in a spreadsheet. If the auditor treats them alike, time goes to checking stock quotes while a model with a friendly discount rate slides through.\n\nSmall changes in the assumptions of a Level 3 model can move the value by a large share, usually in the direction that helps income. Investors who trust the figure may be paying for an asset that could never be sold near that amount. The level tells the auditor where to spend the hours, and the notes tell readers how much to trust each number.",
+          "followups": [
+            "How does management bias show up in a Level 3 value?",
+            "What must the notes say about Level 3 changes?",
+            "Can an investment move from one level to another?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.fair-value-levels.card-plain": 1,
+        "aud-auditing-cash-and-investments.fair-value-levels.card-example": 1,
+        "aud-auditing-cash-and-investments.fair-value-levels.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.persuasive-broker-quote",
+      "hash": "54fd55727521",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.persuasive-broker-quote.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask a neighbor what your car is worth and you get an opinion. Ask a dealer who says, \"I'll pay you $9,000 for it today,\" and you get evidence, because the dealer has to live with the answer.\n\nA broker's quote is stronger for the same reasons. It should be about the right day, since prices move. The broker should be willing to trade at it, with no small print taking it back. And it should come from someone who deals in that kind of security and owes the client no favors.",
+          "followups": [
+            "What is an indicative quote?",
+            "What if only a nonbinding quote is available?",
+            "How is a pricing service different from a broker?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.persuasive-broker-quote.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. values a thinly traded bond at $480,000 at December 31, based on one broker's email. The auditor reads it closely. It is dated November 12, says \"indicative only, not an offer to trade\", and comes from a firm that also manages Koala's investments.\n\nThe quote is stale, nonbinding, disclaimed, and from a broker with ties to the client. The auditor gives it little weight and asks a dealer that makes a market in such bonds for a price at December 31. That quote, binding on the dealer, is **$430,000**, so the auditor asks Koala to support or lower its value.",
+          "followups": [
+            "Would two weak quotes that agree be enough?",
+            "Could the auditor use later trades as evidence?",
+            "How is the $50,000 difference evaluated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.persuasive-broker-quote.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A broker who does business with the client can supply a helpful number at no risk, as long as the email says the quote is not an offer. The piece of paper looks like outside evidence, and it carries no more weight than management's own opinion.\n\nIf the auditor files it without reading the small print, the investment stays on the balance sheet at a price nobody would pay. A fund's investors may buy or cash out at that inflated value, and those who stay absorb the loss when the security is finally sold. The four features separate a price from a courtesy.",
+          "followups": [
+            "Which of the four features matters most?",
+            "How does the auditor learn of the broker's ties?",
+            "What if management adjusts the quote?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.persuasive-broker-quote.card-plain": 1,
+        "aud-auditing-cash-and-investments.persuasive-broker-quote.card-example": 1,
+        "aud-auditing-cash-and-investments.persuasive-broker-quote.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.adjusted-outside-price",
+      "hash": "ad6d06ef409f",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.adjusted-outside-price.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The value of an outside price is that management did not make it up. Once management changes it, that part is no longer true: the final number is the broker's price plus management's opinion.\n\nThe opinion may be sound. Perhaps the shares cannot be sold for a year, and any buyer would pay less. The test is whether a buyer really would, not whether management thinks so. The auditor also steps back to look at the pattern. Honest adjustments go up sometimes and down sometimes. If every one of them happens to raise income, that is a sign of bias.",
+          "followups": [
+            "What evidence shows that buyers would discount the price?",
+            "What is a discount for lack of marketability?",
+            "What if the adjustments always help management?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.adjusted-outside-price.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries gets a broker quote of $700,000 for a bond at December 31 and records $760,000. Management says that the quote is \"stale\" because it is a week old.\n\nThe auditor asks for support. Similar bonds barely moved that week, and a second dealer offers a price of $705,000. There is no evidence that a market participant would pay $60,000 more.\n\nLast year Panda replaced two other quotes, both upward. The auditor proposes an adjustment to about **$700,000** and records the pattern of one-way changes as a possible indicator of management bias, to be considered with the other estimates.",
+          "followups": [
+            "How does the auditor report possible bias?",
+            "Would a small adjustment also need support?",
+            "When is a quote really stale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.adjusted-outside-price.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The file contains a broker's quote, so the investment looks independently priced. The reported figure is something else, and the gap between the two is where management can put whatever it needs. A few percent on a large bond portfolio can turn a loss into a profit.\n\nAn auditor who agrees the quote and glosses over the adjustment has tested the part that was never in doubt. Shareholders then see gains that came from the finance office, and managers may collect bonuses on them. The bill comes when the securities are sold at the price the broker gave in the first place.",
+          "followups": [
+            "How are Level 3 inputs like this disclosed?",
+            "What procedures detect bias across several estimates?",
+            "Is a valuation specialist needed for a small discount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.adjusted-outside-price.card-plain": 1,
+        "aud-auditing-cash-and-investments.adjusted-outside-price.card-example": 1,
+        "aud-auditing-cash-and-investments.adjusted-outside-price.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-auditing-cash-and-investments.afs-credit-loss",
+      "hash": "1f558916cd3f",
+      "answers": [
+        {
+          "id": "aud-auditing-cash-and-investments.afs-credit-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bond can lose value for two different reasons. One is that the borrower may not pay everything it owes. The other is that the market has changed, for example because interest rates went up, while the borrower is as good as ever.\n\nThe first kind is real money the company will never collect, so it hits earnings now. The second tends to reverse by itself if the company keeps the bond until it is repaid, so it waits in other comprehensive income. That split makes sense only for a company that will not sell. One that plans to sell will take the whole loss, so all of it goes to earnings.",
+          "followups": [
+            "What if the company intends to sell the bond?",
+            "What evidence supports the expected cash flows?",
+            "What is the allowance used for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.afs-credit-loss.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the total decline.** Amortized cost less fair value: $500,000 - $430,000 = $70,000.\n2. **Check intent.** A planned or forced sale would put the whole $70,000 in earnings. Here there is neither, so the decline is split.\n3. **Find the credit loss.** Amortized cost less the present value of the cash flows expected: $500,000 - $480,000 = $20,000. It is below the $70,000 total, so the limit does not apply. It goes to earnings.\n4. **Put the rest in other comprehensive income:** $70,000 - $20,000 = $50,000.\n\nEarnings take **$20,000** and OCI **$50,000**. A common slip is to compare fair value with present value and call that $50,000 the credit loss.",
+          "followups": [
+            "What if the present value were $420,000 instead?",
+            "What journal entry records the credit loss?",
+            "What if the company had to sell next month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-auditing-cash-and-investments.afs-credit-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Management would rather see a decline in other comprehensive income than in earnings, because analysts and bonus plans look at earnings. The line between the two depends on two judgments management controls: what it expects to collect, and whether it plans to sell.\n\nOverstate the expected cash flows, or stay silent about a sale planned for February, and net income is too high by the amount that should have been there. Shareholders learn of the loss only when the borrower defaults or the bond is sold. That is why the auditor tests the forecast against the borrower's condition and reads the committee's minutes.",
+          "followups": [
+            "Where would the auditor look for a plan to sell?",
+            "Can a credit loss be reversed later?",
+            "How are credit ratings used in this test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-auditing-cash-and-investments.afs-credit-loss.card-plain": 1,
+        "aud-auditing-cash-and-investments.afs-credit-loss.card-steps": 1,
+        "aud-auditing-cash-and-investments.afs-credit-loss.card-matters": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,1838 @@
+{
+  "chapter": "far-property-plant-and-equipment",
+  "cards": [
+    {
+      "question": "far-property-plant-and-equipment.ppe-definition",
+      "hash": "603439af898b",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.ppe-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Businesses buy some things to sell, some to use up quickly, and some to hold in the hope that they rise in value. PP&E is what is left: the solid, lasting things a company works with, such as its building, its ovens, and its delivery trucks.\n\nWhat decides it is the job the item does for this company, not what the item is. A truck on a dealer's lot is inventory, because the dealer plans to sell it. The same truck carrying the dealer's parts from store to store is PP&E.",
+          "followups": [
+            "Is land always PP&E?",
+            "Why is land not depreciated?",
+            "How do intangible assets differ from PP&E?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.ppe-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. makes three purchases this month:\n\n- a delivery van for $60,000, which it will drive for six years\n- a patent for $90,000, which protects its packaging process\n- an empty lot for $150,000, which it plans to resell once prices rise\n\nOnly the **$60,000 van** is PP&E. The patent is used in operations and will last, but it has no physical substance, so it is an intangible asset. The lot is physical and lasting, but nobody works there, so it goes with investments. If Kodiak later built a plant on the lot, the land would become PP&E.",
+          "followups": [
+            "Where do investments in land appear on the balance sheet?",
+            "Would a truck held for resale count?",
+            "What costs go into the van's recorded amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.ppe-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides what happens to the cost next. PP&E other than land is depreciated, so its cost reaches the income statement a little each year. A machine in daily use that sits in inventory or investments would skip that charge, and both assets and income would be too high.\n\nThe label also tells readers what the company runs on. An investor who divides sales by PP&E is asking how hard the plant works. Drop a $2 million speculative lot into that total and an efficient factory looks sluggish, while the real estate bet goes unnoticed.",
+          "followups": [
+            "Which PP&E is never depreciated?",
+            "What amount is PP&E carried at?",
+            "When does PP&E move to held for sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.ppe-definition.card-plain": 1,
+        "far-property-plant-and-equipment.ppe-definition.card-example": 1,
+        "far-property-plant-and-equipment.ppe-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.capitalize-at-acquisition",
+      "hash": "c52af775b040",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.capitalize-at-acquisition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The price on the invoice is only the start of what a machine costs. It also has to be shipped, bolted down, wired, and tried out, and until then it is of no use. All of that spending buys one thing, a working machine, so all of it goes into the machine's cost and is spread over the years the machine works.\n\nFixing a mistake is different. After the repair, the machine is no better than it would have been if nobody had dropped it. That money bought nothing for the future, so it is an expense now.",
+          "followups": [
+            "How do trade and cash discounts affect cost?",
+            "Is interest during construction part of the cost?",
+            "Are future removal costs part of the cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.capitalize-at-acquisition.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. buys an industrial freezer for $80,000. It also pays:\n\n- $3,000 for freight\n- $4,000 for wiring\n- $1,000 for a test run\n- $2,500 to fix a door its own crew dented\n- $1,200 for the first year's maintenance contract\n\nThe first three got the freezer running, so its cost is $80,000 + $3,000 + $4,000 + $1,000 = **$88,000**. The dent came from carelessness, and the maintenance serves a freezer that is already in use. Neither was needed to get it ready, so both are expenses.",
+          "followups": [
+            "What if Polar had taken a cash discount?",
+            "Would a legally required removal cost be added?",
+            "How is the $88,000 spread over the freezer's life?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.capitalize-at-acquisition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One judgment here moves a cost between this year's income and the next ten years'. Capitalize a $40,000 repair of installation damage, and this year's expenses are too low, income and equipment are too high, and every later year carries depreciation on a mistake.\n\nThe opposite error hurts too. Expense $40,000 of freight and installation, and the year of a big expansion looks worse than it was, while later years use the equipment too cheaply. An owner deciding whether the expansion paid off, or a lender watching earnings, would be reading the wrong years.",
+          "followups": [
+            "How are costs treated after the asset is in service?",
+            "Which interest costs can be capitalized?",
+            "What happens to site preparation costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.capitalize-at-acquisition.card-plain": 1,
+        "far-property-plant-and-equipment.capitalize-at-acquisition.card-example": 1,
+        "far-property-plant-and-equipment.capitalize-at-acquisition.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.machine-cost",
+      "hash": "8155494c5431",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.machine-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask of each amount: did the company have to spend this to end up with a working machine? The price it really paid, yes. That is $49,000, because it took the discount and never handed over the other $1,000. Shipping it and setting it up, yes.\n\nPaying for a bump during unloading, no: a careful crew would have had the same machine without it. Insurance for the first year, no: that protects a machine already doing its job, so it is a cost of running it, like the electricity it uses.",
+          "followups": [
+            "Would legal fees for the purchase be capitalized?",
+            "Are testing costs added to the machine?",
+            "What if damage repairs also improved the machine?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.machine-cost.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the price actually paid.** The discount is $50,000 × 2% = $1,000, so the price is $50,000 - $1,000 = $49,000.\n2. **Add what it took to get the machine ready.** Freight and installation are both necessary: $49,000 + $1,500 + $2,000 = **$52,500**.\n3. **Leave out the rest.** The $800 of damage was avoidable, and the $600 of insurance covers a machine already in use. Together, $1,400 goes to expense.\n\nAdding those two bills as well gives $53,900, the usual wrong answer. The other slip is to start from the $50,000 invoice and forget the discount.",
+          "followups": [
+            "What is the journal entry for this purchase?",
+            "How would I depreciate this machine?",
+            "What if the company had also paid for testing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.machine-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put all the bills into the machine and its cost is $53,900. Equipment is overstated by $1,400 and this year's expenses are understated by the same amount, so income looks better than it was. Later years then carry depreciation on a repair and an insurance policy that are long gone.\n\nOn one machine that is small. A manager who does it on every purchase builds a steady cushion of hidden costs in PP&E. The damage bill is also useful news: shown as an expense, it tells the owner that careless unloading costs money. Buried in an asset, it tells nobody anything.",
+          "followups": [
+            "How does an overstated cost affect depreciation?",
+            "Does the same test apply to buildings?",
+            "What costs after purchase can be capitalized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.machine-cost.card-plain": 1,
+        "far-property-plant-and-equipment.machine-cost.card-steps": 1,
+        "far-property-plant-and-equipment.machine-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.cost-of-land",
+      "hash": "38b48c7e8481",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.cost-of-land.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A buyer who wants a clear building site is paying for the site, whatever form the bills take. The old building in the way is an obstacle, not an asset, so knocking it down is part of the price of the land. So are the seller's overdue taxes, which the buyer had to settle to get the property. Selling the scrap gives a little of that money back.\n\nThe fence is another matter. It will rust and need replacing one day, while the ground under it will not. Something that wears out needs its own account, so its cost can be depreciated.",
+          "followups": [
+            "Would grading and draining be part of the land?",
+            "Is a parking lot land or a land improvement?",
+            "Why is land never depreciated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.cost-of-land.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the purchase.** Price plus closing costs: $400,000 + $6,000 = $406,000.\n2. **Add the back taxes.** The buyer took on the old owner's debt to get the land: $406,000 + $4,000 = $410,000.\n3. **Add the net cost of clearing it.** Demolition less scrap: $20,000 - $5,000 = $15,000, and $410,000 + $15,000 = **$425,000**.\n4. **Keep the fence out.** Its $15,000 goes to land improvements and is depreciated.\n\nTwo slips are common: charging the demolition to the new building, and recording the $5,000 of scrap as income instead of a reduction of the land's cost.",
+          "followups": [
+            "What entry records the fence?",
+            "Which other land improvements are depreciated?",
+            "Where do title search and recording fees go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.cost-of-land.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Land is never depreciated, so whatever goes into its account stays there until the land is sold. Put the $15,000 fence there and its cost never reaches expense, even after the fence has fallen down. Assets and income are too high year after year.\n\nThe reverse mistake, expensing the $15,000 net cost of clearing the site, makes the year of purchase look $15,000 worse and shows land for less than the company gave for it. A bank lending against the property starts from these accounts, so it needs to see the ground apart from the things that wear out.",
+          "followups": [
+            "What happens to these costs when land is sold?",
+            "What counts as preparing land for use?",
+            "How do I split one price between land and building?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.cost-of-land.card-plain": 1,
+        "far-property-plant-and-equipment.cost-of-land.card-steps": 1,
+        "far-property-plant-and-equipment.cost-of-land.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.basket-purchase",
+      "hash": "70fc2c228203",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.basket-purchase.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A sandwich costs $6 and a drink $2, but the meal deal is $6 for both. What did the drink cost you? The deal does not say, so the fair way is to spread the saving over both items.\n\nThe same thing happened here. Bought separately, the land and building are worth $800,000, but the company paid $600,000 for the pair, or 75 cents for each dollar of value. Each is recorded at 75% of its appraisal, so both share the bargain and the two amounts add up to what was paid.",
+          "followups": [
+            "What if the price were above the appraised total?",
+            "What if equipment came with the building?",
+            "Which of the two is depreciated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.basket-purchase.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the fair values.** $200,000 + $600,000 = $800,000.\n2. **Find each share.** Land: $200,000 ÷ $800,000 = 25%. Building: $600,000 ÷ $800,000 = 75%.\n3. **Apply the shares to the price paid.** Land: 25% × $600,000 = **$150,000**. Building: 75% × $600,000 = **$450,000**.\n4. **Check the total.** $150,000 + $450,000 = $600,000, the price.\n\nThe slip is to record one asset at its full appraisal and give the other what is left, such as land $200,000 and building $400,000. That hands the whole discount to the building.",
+          "followups": [
+            "What is the journal entry for this purchase?",
+            "How would three assets change the steps?",
+            "What if the price equaled the appraised total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.basket-purchase.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The split decides how much of the price will ever become an expense, because a building is depreciated and land is not. Suppose the company put $300,000 on the land and only $300,000 on the building. Over a 30-year life with no salvage value, depreciation would be $10,000 a year instead of $15,000, and income would be $5,000 too high every year for three decades.\n\nManagers who want better earnings have a reason to lean toward land. An independent appraisal takes that choice out of their hands, which is why auditors ask to see it.",
+          "followups": [
+            "Why is land never depreciated?",
+            "Why use fair values instead of the seller's book values?",
+            "How do equipment lives affect the allocation's importance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.basket-purchase.card-plain": 1,
+        "far-property-plant-and-equipment.basket-purchase.card-steps": 1,
+        "far-property-plant-and-equipment.basket-purchase.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.donated-asset",
+      "hash": "2d40a5256c82",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.donated-asset.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company paid nothing, but it is plainly better off: it now owns a building it could use or sell. Recording it at zero would hide that.\n\nSo picture the gift in two steps. The donor hands over $300,000 in cash, and the company uses the cash to buy the building. The first step is income, because the company gained $300,000 it does not have to repay. The second puts the building on the books at $300,000. The single entry shown here is those two steps together.",
+          "followups": [
+            "Does the donor's original cost matter?",
+            "Is the donated building depreciated?",
+            "Which guidance covers gifts to a business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.donated-asset.card-example.v1",
+          "preset": "card-example",
+          "text": "A foundation gives Cub Co. a delivery truck. The foundation once paid $65,000 for it and carries it at $25,000. On the date of the gift, the truck's fair value is $40,000.\n\nCub records the $40,000:\n\n```journal\nDr. Equipment[a] 40,000\nCr. Contribution revenue[r] 40,000\n```\n\nThe donor's cost and carrying amount do not matter, because they describe the donor's history, not what Cub received. From here Cub treats the truck like one it bought for $40,000 and depreciates it over the years it expects to drive it.",
+          "followups": [
+            "Could Cub credit a gain instead of revenue?",
+            "What if fair value drops after the gift?",
+            "What if the truck needed work before use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.donated-asset.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave the building off the books and total assets are $300,000 too low. The mistake then repeats every year: with no cost there is no depreciation, so operating in a donated building looks free and income is overstated for as long as the company uses it.\n\nThe credit side matters as well. A gift is income, but it is not sales. An investor who sees it mixed in with sales would expect it again next year, when it was a one-time event. Shown on its own line as contribution revenue or a gain, it explains why this year stands out.",
+          "followups": [
+            "Do not-for-profits follow the same rule?",
+            "Are government grants treated the same way?",
+            "What date sets the fair value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.donated-asset.card-plain": 1,
+        "far-property-plant-and-equipment.donated-asset.card-example": 1,
+        "far-property-plant-and-equipment.donated-asset.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.interest-qualifying-assets",
+      "hash": "a2aa7e0c7833",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.interest-qualifying-assets.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Putting up a building can tie up borrowed money for a year or more before anyone can use it. The interest paid in the meantime is as much a cost of getting the building as the concrete is, so it joins the building's cost.\n\nA factory turning out thousands of identical chairs ties up money too. Tracing a few cents of interest to each chair would take a lot of work and tell readers almost nothing, so that interest is simply expensed. And an asset already in use has no \"getting ready\" left to pay for.",
+          "followups": [
+            "How much interest can be capitalized?",
+            "When does interest capitalization stop?",
+            "Does land under development qualify?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.interest-qualifying-assets.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc., a boat builder, has borrowed money tied up in four places:\n\n- a new headquarters it is building for itself\n- a ferry it is building for sale as a one-off project\n- the 5,000 kayaks it turns out each year\n- a warehouse it has used since last year\n\nIt capitalizes interest on the **headquarters** and the **ferry**. The kayaks are routine, large-quantity inventory, so their share is expensed. The warehouse loan is still costing interest, but the warehouse is finished and in use, so that interest is an expense too.",
+          "followups": [
+            "How is Grizzly's capitalized amount computed?",
+            "What if Grizzly suspends work on the headquarters?",
+            "What if the headquarters is finished but still empty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.interest-qualifying-assets.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Interest expense is what lenders look at first when they ask whether a company can carry its debt. If a manufacturer added interest to the cost of its everyday inventory, interest expense would shrink, inventory would swell, and the company would seem to cover its interest more easily than it does.\n\nMiss the rule the other way, on a two-year construction project, and the income statement takes all the interest before the building has earned a cent. Those years look too weak. Later years look too strong, because the depreciation they carry leaves out part of what the building cost.",
+          "followups": [
+            "What is avoidable interest?",
+            "How does capitalized interest reach expense later?",
+            "What limits the amount capitalized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.interest-qualifying-assets.card-plain": 1,
+        "far-property-plant-and-equipment.interest-qualifying-assets.card-example": 1,
+        "far-property-plant-and-equipment.interest-qualifying-assets.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.avoidable-interest-steps",
+      "hash": "0d2f9cc85e66",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.avoidable-interest-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One question drives all three steps: how much interest would the company have saved by not building this?\n\nFirst, work out how much money the project tied up, on average, over the year. Next, put a price on that money. The construction loan comes first, since it exists only because of the project. Anything beyond it came from money that could have paid down other debts, so it is priced at their average rate. Last comes a reality check. Nobody can save more interest than they actually paid, so that is the ceiling.",
+          "followups": [
+            "How do I compute the weighted-average expenditures?",
+            "What if there is no specific construction loan?",
+            "What happens to interest that is not capitalized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.avoidable-interest-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. builds a warehouse, mostly with its own cash. Its weighted-average accumulated expenditures are $600,000. It has a $200,000 construction loan at 9% and $100,000 of other debt at 6%, both all year.\n\n- Priced at those rates: ($200,000 × 9%) + ($400,000 × 6%) = $18,000 + $24,000 = $42,000\n- Interest actually incurred: ($200,000 × 9%) + ($100,000 × 6%) = $18,000 + $6,000 = $24,000\n\nBear capitalizes **$24,000**, not $42,000. The cap bites because much of the building was paid for with money that cost no interest at all.",
+          "followups": [
+            "How much interest expense does Bear report?",
+            "What entry records the capitalized interest?",
+            "What if spending had been only $150,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.avoidable-interest-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each step closes off a way to put too much interest into an asset. Skip the weighting, and money spent in December is treated as if it had been tied up since January. Skip the cap, and a company that built mostly with its owners' money would add interest that nobody charged it, which could push interest expense below zero.\n\nEvery extra dollar capitalized raises the building and this year's pretax income by a dollar. An investor would see a stronger year and a costlier building, when the only thing that changed was the arithmetic.",
+          "followups": [
+            "Why use the specific loan's rate first?",
+            "Which debts go into the weighted-average rate?",
+            "Which assets qualify for capitalized interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.avoidable-interest-steps.card-plain": 1,
+        "far-property-plant-and-equipment.avoidable-interest-steps.card-example": 1,
+        "far-property-plant-and-equipment.avoidable-interest-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.avoidable-interest-computation",
+      "hash": "96fcdc0ed647",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.avoidable-interest-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On average, half a million dollars was tied up in this project all year. Of that, $300,000 came from the loan taken out to build it, at 10%. The other $200,000 had to come from somewhere, and without the project the company could have used it to pay down its 8% debts.\n\nSo the project cost $46,000 of interest. The company paid $90,000 altogether, but the other $44,000 comes from debts that support the rest of the business. That interest would have been paid with or without the building, so it is an ordinary expense.",
+          "followups": [
+            "What if average spending were below $300,000?",
+            "What if actual interest were only $40,000?",
+            "Why not use one blended rate for everything?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.avoidable-interest-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Split the spending by source.** The loan covers $300,000 of the $500,000. The excess is $500,000 - $300,000 = $200,000.\n2. **Price the loan's part.** $300,000 × 10% = $30,000.\n3. **Price the excess at the other debt's rate.** $200,000 × 8% = $16,000.\n4. **Add and test the cap.** $30,000 + $16,000 = **$46,000**, which is below the $90,000 incurred, so all of it is capitalized.\n5. **Expense the rest.** $90,000 - $46,000 = $44,000.\n\nThe usual slip is to apply 10% to the whole $500,000, which gives $50,000. The loan's rate reaches only as far as the loan.",
+          "followups": [
+            "What is the journal entry for the $90,000?",
+            "How was the $500,000 figure found?",
+            "Is the capitalized interest depreciated later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.avoidable-interest-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the company added all $90,000 to the building. The building would be overstated by $44,000, and the income statement would show no interest expense at all for a company that is plainly in debt. Pretax income would be $44,000 too high.\n\nA lender checking whether earnings cover interest would find no interest to cover and see no reason to worry. The error does come back, as extra depreciation over the building's life, but by then the loan has been approved. Limiting the building to the interest it caused keeps the rest of the debt's cost in view.",
+          "followups": [
+            "What if the cap were lower than avoidable interest?",
+            "When does capitalizing interest stop?",
+            "What if outside parties delay construction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.avoidable-interest-computation.card-plain": 1,
+        "far-property-plant-and-equipment.avoidable-interest-computation.card-steps": 1,
+        "far-property-plant-and-equipment.avoidable-interest-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.waae-computation",
+      "hash": "ee194b10c1a1",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.waae-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company spent $600,000 in all, but not all of it was tied up for the whole year. The July money was in the project for only six months, so it cost about half the interest that January's money did, dollar for dollar.\n\nWeighting puts both payments on the same footing. $200,000 for half a year uses as much borrowing as $100,000 for a full year. Add January's $400,000, and the project used the equivalent of $500,000 for twelve months. That is the figure an annual interest rate can be applied to.",
+          "followups": [
+            "How would an October 1 payment be weighted?",
+            "What do I do with the $500,000 next?",
+            "Which spending counts as an expenditure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.waae-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Weight January's payment.** It was outstanding all year: $400,000 × 12/12 = $400,000.\n2. **Weight July's payment.** It was outstanding from July 1 to December 31, six months: $200,000 × 6/12 = $100,000.\n3. **Add them.** $400,000 + $100,000 = **$500,000**.\n\nTwo slips to avoid. One is to use the $600,000 total, which treats July's money as if it had been spent in January. The other is to count the months before a payment instead of the months after it. For an October 1 payment, that would mean 9/12 instead of the right 3/12.",
+          "followups": [
+            "What interest rate applies to the $500,000?",
+            "What if there were a third payment on December 1?",
+            "Why weight the payments at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.waae-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This figure is what the interest rate multiplies, so any error in it goes straight into the building. Use the unweighted $600,000 at 10%, and the company could capitalize $60,000 instead of $50,000. The building would be $10,000 too high, interest expense $10,000 too low, and pretax income $10,000 too high.\n\nThe effect is largest where spending bunches up late in the year. A company that pays most of its contractors in December has barely used the money yet. Without weighting, it could turn a last-minute payment into a full year's worth of capitalized interest.",
+          "followups": [
+            "What caps the interest that can be capitalized?",
+            "What if the construction loan exceeds this figure?",
+            "When does the capitalization period begin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.waae-computation.card-plain": 1,
+        "far-property-plant-and-equipment.waae-computation.card-steps": 1,
+        "far-property-plant-and-equipment.waae-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.capitalization-period",
+      "hash": "c2a737465d29",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.capitalization-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Interest is a cost of building only while the company is really building with borrowed money. That takes three things at once: money has gone into the project, someone is moving it forward, and a loan is running up interest. Take one away and there is no interest that construction caused.\n\nThe end works the same way. Once the building could be used, construction is over, even if the desks have not arrived. From then on the interest is the price of owning a finished building, and it is an expense like any other.",
+          "followups": [
+            "What if the company pauses construction on purpose?",
+            "Do brief interruptions stop capitalization?",
+            "How is interest on the land treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.capitalization-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries plans a new plant:\n\n- February 1: it borrows the money, and interest starts.\n- March 1: site work begins.\n- April 1: it pays its first contractor bill.\n- November 30: the plant is ready for use.\n- January 15: production starts.\n\nAll three conditions are first met on **April 1**, when money has gone in, work is under way, and interest is running. Capitalization ends on **November 30**, when the plant is ready, not on January 15. The interest for February, March, and December onward is expensed.",
+          "followups": [
+            "How would the April payment be weighted?",
+            "What if Panda stopped work in July by choice?",
+            "What if a permit dispute held up the work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.capitalization-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The tempting moment is the end. A developer whose finished building stands empty is paying interest with nothing coming in. If it could keep adding that interest to the building, the income statement would stay calm and the asset would grow, just when the project is failing to find tenants.\n\nStopping the clock when the building is ready sends the interest to expense, where an investor or a lender can see the strain. The starting conditions do the same at the front: a company cannot borrow, leave the site untouched, and call the interest a building cost.",
+          "followups": [
+            "What does ready for its intended use mean?",
+            "Which delays do not stop capitalization?",
+            "What is the cap on capitalized interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.capitalization-period.card-plain": 1,
+        "far-property-plant-and-equipment.capitalization-period.card-example": 1,
+        "far-property-plant-and-equipment.capitalization-period.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.unspent-loan-proceeds",
+      "hash": "ff60b384b2f1",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.unspent-loan-proceeds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company borrows the whole construction budget at the start, but pays the builders month by month. Meanwhile, the money it has not spent yet sits in the bank and earns something.\n\nIt is tempting to say the loan \"really\" cost less because of that. U.S. GAAP keeps the two apart. Borrowing to build is one decision, and its cost goes into the building. Parking spare cash is another, and what it earns is income. The building did not become cheaper to put up because the company found a good savings rate.",
+          "followups": [
+            "Where is the investment income reported?",
+            "Does unspent money count in weighted expenditures?",
+            "What is the cap on capitalized interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.unspent-loan-proceeds.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. borrows to build a clinic. For the year it incurs $95,000 of interest, of which $70,000 is avoidable interest on the clinic. It also earns $12,000 on loan money it has not spent yet.\n\n- Added to the clinic: **$70,000**\n- Interest expense: $95,000 - $70,000 = $25,000\n- Investment income: $12,000\n\nSubtracting the earnings would put only $58,000 into the clinic. The $12,000 would then disappear from this year's income and show up instead as slightly lower depreciation, spread over decades.",
+          "followups": [
+            "How was the $70,000 of avoidable interest computed?",
+            "What entry records Koala's interest for the year?",
+            "When would Koala stop capitalizing interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.unspent-loan-proceeds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Subtracting $30,000 of earnings from capitalized interest would understate the building by $30,000 and leave $30,000 of investment income out of this year's results. Later years would then look better than they should, because depreciation on the building would be too low.\n\nKeeping the two apart also lets a reader judge two decisions separately: what it cost to finance the building, and what management earned on idle cash. It matters across borders too. International standards do subtract such earnings on money borrowed for the project, so an investor comparing companies has to adjust for the difference.",
+          "followups": [
+            "Which interest counts as avoidable?",
+            "When does the capitalization period begin?",
+            "Is interest on land treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.unspent-loan-proceeds.card-plain": 1,
+        "far-property-plant-and-equipment.unspent-loan-proceeds.card-example": 1,
+        "far-property-plant-and-equipment.unspent-loan-proceeds.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.noninterest-bearing-purchase",
+      "hash": "0a20afb690ef",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.noninterest-bearing-purchase.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody lends money for free. A seller willing to wait two years for $50,000 would have taken about $41,000 today. The other $9,000 is the charge for waiting, tucked into the price.\n\nSo the company did two things at once: it bought equipment worth $41,000, and it borrowed $41,000 from the seller. The books pull the two apart. The equipment goes in at what it was worth on the day, and the $9,000 is recognized as interest over the two years, even though the note says \"no interest\".",
+          "followups": [
+            "Which interest rate is used for the present value?",
+            "How is the first year's interest computed?",
+            "What if the note charged a very low rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.noninterest-bearing-purchase.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Value the equipment.** With no clearer cash price, use the note's present value: $41,000.\n2. **Record the promise.** Notes payable is credited for the full amount owed: $50,000.\n3. **Find the interest hidden in the price.** $50,000 - $41,000 = $9,000, debited to Discount on Notes Payable, which reduces the liability.\n4. **Check.** Debits are $41,000 + $9,000 = $50,000, equal to the credit. The note's net amount on day one is $50,000 - $9,000 = $41,000.\n\nThe slip is to debit the equipment for **$50,000**, which turns two years of interest into part of the equipment's cost.",
+          "followups": [
+            "What happens to the $9,000 over two years?",
+            "What amount is depreciated?",
+            "What if there were also a down payment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.noninterest-bearing-purchase.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Record the equipment at $50,000, and on day one both the asset and the debt are $9,000 too high. After that, the $9,000 of interest leaks out as depreciation over the equipment's life instead of as interest over the two years of the note. Operating income looks worse than it was, and the cost of borrowing disappears from view.\n\nAn owner might even believe the \"free financing\" was a bargain. Separating the interest shows what the deal really cost, and lets a lender see that the company took on debt, not just a purchase.",
+          "followups": [
+            "When is the cash price used instead?",
+            "How does the effective interest method work here?",
+            "How is the present value of the note found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.noninterest-bearing-purchase.card-plain": 1,
+        "far-property-plant-and-equipment.noninterest-bearing-purchase.card-steps": 1,
+        "far-property-plant-and-equipment.noninterest-bearing-purchase.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.repairs-vs-improvements",
+      "hash": "b9125d731e59",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.repairs-vs-improvements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Compare an oil change with a new engine. The oil change keeps the car running the way it already did, and you will need another in a few months. The new engine gives you years of driving you did not have before.\n\nA company sorts its spending the same way. Money that only holds an asset where it was is a cost of this year. Money that makes the asset last longer, produce more, or run more cheaply helps future years as well, so it joins the asset and is spread over them. The size of the bill is not the test; what it buys is.",
+          "followups": [
+            "What is an extraordinary repair?",
+            "Why do some books debit accumulated depreciation?",
+            "How does an improvement change yearly depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.repairs-vs-improvements.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has a delivery truck with a book value of $9,000, two years of life left, and no salvage value. This year it spends $900 on a tune-up and $7,000 on a rebuilt engine that adds three years to the truck's life.\n\nThe tune-up is an expense. The engine is capitalized, so book value becomes $9,000 + $7,000 = $16,000, spread over 2 + 3 = 5 years:\n\n$16,000 ÷ 5 = **$3,200 a year**\n\nThat is less than the $4,500 a year ($9,000 ÷ 2) Cub charged before, because the truck will now last much longer.",
+          "followups": [
+            "What if the rebuild only added capacity?",
+            "What is the entry for the rebuilt engine?",
+            "Is the new depreciation applied to past years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.repairs-vs-improvements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Calling maintenance an improvement is one of the easiest ways to dress up a year. Take $100,000 of routine repairs, capitalize it, and depreciate it over ten years: this year's expense falls from $100,000 to $10,000, and pretax income rises by $90,000. Nothing about the business changed.\n\nAn investor would see growing profits and a growing plant. In truth the plant is only being kept alive, and the bill has been pushed onto the next nine years. That is why auditors read the invoices behind additions to PP&E, looking for repairs.",
+          "followups": [
+            "What if an improvement is expensed by mistake?",
+            "How would a subledger reconciliation reveal this?",
+            "Which costs before use are capitalized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.repairs-vs-improvements.card-plain": 1,
+        "far-property-plant-and-equipment.repairs-vs-improvements.card-example": 1,
+        "far-property-plant-and-equipment.repairs-vs-improvements.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.syd-depreciation",
+      "hash": "cc14833bb367",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.syd-depreciation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Many machines do their best work when they are new, so this method takes the biggest bite first and a smaller one each year.\n\nPicture the cost cut into slices. For a three-year life, count 3 + 2 + 1 = 6 slices. The first year takes three, the second takes two, and the last takes one. Here $60,000 has to be spread ($66,000 less the $6,000 the asset will still be worth), so each slice is $10,000. Year 2 takes two of them, which is $20,000.",
+          "followups": [
+            "What is depreciation in Years 1 and 3?",
+            "How is the denominator found for ten years?",
+            "How does this compare with double-declining-balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.syd-depreciation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the depreciable base.** Cost less salvage value: $66,000 - $6,000 = $60,000.\n2. **Find the denominator.** Add the digits of the life: 3 + 2 + 1 = 6, or 3 × 4 ÷ 2 = 6.\n3. **Find the numerator.** At the start of Year 2, two years of life remain, so it is 2.\n4. **Multiply.** 2/6 × $60,000 = **$20,000**.\n\nAs a check, the three years are $30,000 + $20,000 + $10,000 = $60,000, the whole base. The slip is to multiply by book value, as in double-declining-balance. The base here stays at $60,000 every year; only the fraction shrinks.",
+          "followups": [
+            "What is book value at the end of Year 2?",
+            "What would straight-line charge in Year 2?",
+            "Why is salvage value subtracted here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.syd-depreciation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Turn the fraction upside down, using the year number instead of the years remaining, and the whole pattern reverses: $10,000 in Year 1 and $30,000 in Year 3. First-year income would be $20,000 too high, and the asset would look nearly new when it had already given its best year.\n\nThe error is easy to miss, because Year 2 comes out at $20,000 either way. An owner who prices products from these costs would charge too little at first, then find in Year 3 that half of the cost is still waiting to be written off.",
+          "followups": [
+            "What makes a depreciation method accelerated?",
+            "Does total depreciation differ from straight-line?",
+            "How does first-year income compare across methods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.syd-depreciation.card-plain": 1,
+        "far-property-plant-and-equipment.syd-depreciation.card-steps": 1,
+        "far-property-plant-and-equipment.syd-depreciation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.ddb-depreciation",
+      "hash": "62ae4f141ae9",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.ddb-depreciation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Straight-line would write off a four-year asset at a rate of a quarter a year. This method doubles that to half, but it takes half of **what is left**, not half of the original cost. So the charges shrink on their own: half of $50,000 is $25,000, then half of the remaining $25,000 is $12,500, and so on.\n\nThe salvage value works like a floor. You ignore it when you work out each year's charge, but once the balance gets down to $5,000, depreciation stops, because that is what the company expects to get back.",
+          "followups": [
+            "What is depreciation in Years 3 and 4?",
+            "What rate would a 150% multiplier give?",
+            "Why is the rate applied to book value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.ddb-depreciation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the rate.** Straight-line is 1/4 a year, so double it: 2 × 25% = 50%.\n2. **Year 1.** Apply it to the full cost: $50,000 × 50% = **$25,000**.\n3. **Update book value.** $50,000 - $25,000 = $25,000.\n4. **Year 2.** Apply the same rate to what is left: $25,000 × 50% = **$12,500**.\n5. **Check the floor.** Book value is now $12,500, still above the $5,000 salvage value, so nothing is cut back.\n\nThe slip is to subtract salvage first. That gives $45,000 × 50% = $22,500 for Year 1, which mixes this method with straight-line's base.",
+          "followups": [
+            "When does the salvage floor start to matter?",
+            "How would a purchase in April change Year 1?",
+            "What would straight-line give for both years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.ddb-depreciation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The floor is where this method goes wrong most quietly. By Year 4 this asset's book value is $6,250. Another 50% would be $3,125 and would leave $3,125 on the books, less than the $5,000 the company expects to sell it for. So Year 4 is limited to $1,250.\n\nMiss that, and the last year's expense is $1,875 too high. When the asset is sold for its $5,000, a \"gain\" of $1,875 appears that is only the extra depreciation coming back. A manager could read it as a well-timed sale.",
+          "followups": [
+            "How do I get the $6,250 for Year 4?",
+            "How does the method affect a gain on sale?",
+            "Does total depreciation differ from other methods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.ddb-depreciation.card-plain": 1,
+        "far-property-plant-and-equipment.ddb-depreciation.card-steps": 1,
+        "far-property-plant-and-equipment.ddb-depreciation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.units-of-production",
+      "hash": "681c7eb59490",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.units-of-production.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some machines wear out by working, not by getting older. A press that stamps 100,000 parts is finished after 100,000 parts, whether that takes three years or ten. So the cost is charged by the part, the way a taxi charges by the mile.\n\nHere $50,000 of cost will be used up over 100,000 units, which is 50 cents each. The company made 12,000 this year, so it used up $6,000 of the machine. A year with no production would carry no depreciation at all.",
+          "followups": [
+            "What if Year 2 output is much higher?",
+            "Why is salvage value subtracted first?",
+            "How is this like depletion of a mine?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.units-of-production.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the cost to be used up.** Cost less salvage value: $55,000 - $5,000 = $50,000.\n2. **Find the charge for each unit.** $50,000 ÷ 100,000 units = $0.50.\n3. **Multiply by the year's output.** 12,000 × $0.50 = **$6,000**.\n\nBook value at year-end is $55,000 - $6,000 = $49,000.\n\nThe common slip is to skip the salvage value. $55,000 ÷ 100,000 is $0.55 a unit, or $6,600 for the year, and over 100,000 units that would write off the $5,000 the company expects to get back. If a problem also gives a life in years, leave it out.",
+          "followups": [
+            "What if Year 2 output is 30,000 units?",
+            "What is book value after 60,000 units?",
+            "How would straight-line treat the same machine?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.units-of-production.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Straight-line over five years would charge this machine $10,000 whether it ran day and night or barely ran. In a slow year of 12,000 units, each unit would carry about 83 cents of depreciation. In a busy year of 30,000, about 33 cents. Slow years look worse than they were, and busy years look better.\n\nThe method has a weak spot, the guess about lifetime output. If the machine will really make only 50,000 units, the right charge is $1.00, not $0.50. Income and the machine's book value stay too high until someone corrects the estimate.",
+          "followups": [
+            "Which assets suit this method best?",
+            "Is depreciation meant to track market value?",
+            "How do the time-based methods compare?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.units-of-production.card-plain": 1,
+        "far-property-plant-and-equipment.units-of-production.card-steps": 1,
+        "far-property-plant-and-equipment.units-of-production.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.ddb-partial-year",
+      "hash": "56c86963331d",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.ddb-partial-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company had the machine for nine months of Year 1, so it takes nine months' worth of the normal first charge.\n\nAfter that, the method looks only at what is left on the books and takes 40% of it. It does not need to remember when the machine was bought. The short first year took a smaller bite, which left a bigger balance, and that bigger balance makes the next charge larger. The method corrects itself, so there is nothing to prorate in Year 2 or in the full years after it.",
+          "followups": [
+            "How does this work under straight-line?",
+            "What is depreciation in Year 3?",
+            "What if the machine is sold mid-year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.ddb-partial-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the rate.** 2 × 1/5 = 40%.\n2. **Work out a full first year.** $80,000 × 40% = $32,000.\n3. **Prorate it.** April 1 to December 31 is nine months: $32,000 × 9/12 = **$24,000**.\n4. **Update book value.** $80,000 - $24,000 = $56,000.\n5. **Year 2 at the full rate.** $56,000 × 40% = **$22,400**.\n\nThe fraction belongs to Year 1 only. Multiplying Year 2 by 9/12 as well gives $16,800, which is wrong. So is applying 40% to the $80,000 cost again: this method always starts from what is left.",
+          "followups": [
+            "What if the machine was bought July 1 instead?",
+            "What if there were a salvage value?",
+            "What is book value at the end of Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.ddb-partial-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A full year's charge in Year 1 would be $32,000, which is $8,000 too much. It would cover three months before the company owned the machine. Income and the machine's book value would both be $8,000 too low.\n\nThen the error turns around. Year 2 would start from $48,000 and charge $19,200 instead of $22,400, so its income would be $3,200 too high. Anyone comparing the two years would see an improvement that comes from the first year's mistake. A company that buys a lot of equipment late in the year would distort its results the most.",
+          "followups": [
+            "Does the total over the machine's life change?",
+            "Why does Year 2 need no proration?",
+            "How do the other methods handle a partial year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.ddb-partial-year.card-plain": 1,
+        "far-property-plant-and-equipment.ddb-partial-year.card-steps": 1,
+        "far-property-plant-and-equipment.ddb-partial-year.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.straight-line-partial-year",
+      "hash": "ccea3e258c68",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.straight-line-partial-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Straight-line charges the same amount for every month the machine is owned, a bit like rent. Over five years the machine will lose $60,000 of its cost, which is $12,000 a year, or $1,000 a month.\n\nThe company bought it on October 1, so in the first year it had the machine for October, November, and December. Three months at $1,000 is $3,000. The nine months missing from the first year are not lost. They fall at the end, so a five-year machine bought in October shows up in six calendar years.",
+          "followups": [
+            "How much is charged in the sixth year?",
+            "What is depreciation in the second year?",
+            "How would double-declining-balance treat this machine?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.straight-line-partial-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the depreciable base.** $66,000 - $6,000 = $60,000.\n2. **Find a full year's charge.** $60,000 ÷ 5 = $12,000.\n3. **Count the months in service.** October, November, and December: 3 of 12.\n4. **Prorate.** $12,000 × 3/12 = **$3,000**.\n\nBook value at year-end is $66,000 - $3,000 = $63,000.\n\nThe slip is to count the months before the purchase. January through September is nine months, and $12,000 × 9/12 = $9,000 is the charge for the time the company did **not** have the machine.",
+          "followups": [
+            "What is book value after the second year?",
+            "What if the machine were sold on July 1?",
+            "What if the salvage value were zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.straight-line-partial-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Charge a full $12,000 in the first year, and expense is $9,000 too high for a machine that worked three months. Income and equipment are both $9,000 too low. An owner looking at the results might think a good purchase was a drag on the business.\n\nThe opposite shortcut, no depreciation until next year, leaves out $3,000 and gives the company three months of free use. Over the machine's whole life the totals agree, but a buyer of the company, or a bank setting a loan limit, looks at one year at a time.",
+          "followups": [
+            "Do all methods prorate the first year?",
+            "Is depreciation prorated in the year of sale?",
+            "What does depreciation try to measure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.straight-line-partial-year.card-plain": 1,
+        "far-property-plant-and-equipment.straight-line-partial-year.card-steps": 1,
+        "far-property-plant-and-equipment.straight-line-partial-year.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.first-year-method-ranking",
+      "hash": "90a65058dccf",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.first-year-method-ranking.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Depreciation is a cost, so the method that charges more this year leaves less profit this year. Straight-line takes the same slice every year. Double-declining-balance takes a big slice at first and smaller ones later. In Year 1, then, straight-line leaves the higher income.\n\nNeither method can charge more than the asset's cost less its salvage value. Whatever double-declining-balance takes early, it cannot take again, so in the later years its charges drop below straight-line's and its income is the higher one. It is the same total cost, felt at different times.",
+          "followups": [
+            "Where does sum-of-the-years'-digits rank?",
+            "When does the ranking reverse?",
+            "Which method gives the higher book value early?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.first-year-method-ranking.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. buys equipment for $40,000, with a four-year life and no salvage value. It earns $50,000 a year before depreciation, so its income after depreciation is:\n\n| Year | Straight-line | Double-declining |\n|---|---:|---:|\n| 1 | $40,000 | $30,000 |\n| 2 | $40,000 | $40,000 |\n| 3 | $40,000 | $45,000 |\n| 4 | $40,000 | $45,000 |\n\nStraight-line charges $10,000 a year. Double-declining-balance charges $20,000, then $10,000, then $5,000, then the last $5,000. Its income starts $10,000 lower and catches up later. Both columns add to **$160,000**.",
+          "followups": [
+            "What are the two book values after Year 1?",
+            "Where would sum-of-the-years'-digits fall in Year 1?",
+            "What would a salvage value change here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.first-year-method-ranking.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two companies can buy the same machine, sell the same goods, and report different profits, only because one chose straight-line. An investor who picks the \"more profitable\" one has compared accounting policies, not businesses. That is why companies disclose the method, and why it is the first thing to check in a company with a lot of equipment.\n\nFor a company that keeps expanding, the gap does not close soon, since there is always new equipment in its heavy early years. A loan agreement with a minimum income or net worth can hang on the choice as well.",
+          "followups": [
+            "Is total depreciation the same under every method?",
+            "Which method ties depreciation to actual use?",
+            "How does the choice affect a later gain on sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.first-year-method-ranking.card-plain": 1,
+        "far-property-plant-and-equipment.first-year-method-ranking.card-example": 1,
+        "far-property-plant-and-equipment.first-year-method-ranking.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.composite-retirement",
+      "hash": "08e759ad0900",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.composite-retirement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company with hundreds of similar items, such as laptops or utility poles, may depreciate them all as one pool at an average rate. An average already expects some items to fail early and others to outlast it.\n\nSo when one item is retired early, nothing has gone wrong, and there is no loss to report. There is also no way to measure one, since the pool never kept a separate book value for that item. The company takes the item's cost out, records any cash it got, and lets accumulated depreciation absorb the difference.",
+          "followups": [
+            "How is the composite rate computed?",
+            "How is composite life computed?",
+            "What is component depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.composite-retirement.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries depreciates 200 laptops as one group. It sells one that cost $2,000 for $300:\n\n```journal\nDr. Cash[a] 300\nDr. Accumulated depreciation[ca] 1,700\nCr. Equipment[a] 2,000\n```\n\nNotice what the entry does not ask: how old the laptop is, or how much of it has been depreciated. The $1,700 is simply the cost less the cash.\n\nIf Panda had depreciated the laptop on its own and charged $1,200 so far, book value would be $800 and the sale would show a $500 loss. In a group, that loss is never reported.",
+          "followups": [
+            "What if the laptop were scrapped for nothing?",
+            "How would Panda find the group's yearly depreciation?",
+            "What if the laptop sold for more than expected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.composite-retirement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reporting a gain or loss on every pole or laptop would make income jump about for no reason: losses on the early failures, gains on the survivors, when the pool as a whole is wearing out just as expected.\n\nThe price of that calm is a blind spot. If the items keep failing sooner than the rate assumed, no loss ever appears. Accumulated depreciation is drained instead, and the group's net book value stays too high for what is left. A reader gets no warning from the income statement, so the company has to compare its rate with how long the items really last.",
+          "followups": [
+            "Which assets are suited to group depreciation?",
+            "Does GAAP require component depreciation?",
+            "How does a normal disposal differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.composite-retirement.card-plain": 1,
+        "far-property-plant-and-equipment.composite-retirement.card-example": 1,
+        "far-property-plant-and-equipment.composite-retirement.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.depletion-per-unit",
+      "hash": "055782367b2c",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.depletion-per-unit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A mine is like a storeroom that can never be restocked. Every ton carried out takes a little of the mine's cost with it, so the question is how much each ton should carry.\n\nAdd up everything the company spends to get the ore: buying the mine, preparing it, and restoring the site afterward, which is part of the price of digging there. Take off what the property will still be worth when the ore is gone. Divide what is left by the tons in the ground. Here that is $3.50 a ton.",
+          "followups": [
+            "How is this like units-of-production depreciation?",
+            "Where does the depletion cost go?",
+            "Why is restoration recorded at present value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.depletion-per-unit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the mine and its development.** $3,000,000 + $400,000 = $3,400,000.\n2. **Add restoration at its present value.** The company takes on the cleanup when it opens the mine: $3,400,000 + $200,000 = $3,600,000.\n3. **Subtract the residual value.** $3,600,000 - $100,000 = $3,500,000.\n4. **Divide by the tons expected.** $3,500,000 ÷ 1,000,000 = **$3.50 a ton**.\n\nThe usual slip is to leave restoration out because it has not been paid yet, which gives $3.30. The other comes a step later. Depletion on ore that has not been sold belongs in inventory, not in expense.",
+          "followups": [
+            "What is depletion if 150,000 tons are mined?",
+            "What entry records the year's depletion?",
+            "What if there were no residual value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.depletion-per-unit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave the restoration cost out, and each ton carries $3.30 instead of $3.50. If the company mines and sells 200,000 tons, cost of goods sold is $40,000 too low and income is $40,000 too high.\n\nThe people hurt are the ones still around at the end. Year after year the mine reports profits, and may pay them out as dividends, while never saying that part of each ton's price is owed to the cleanup. When the ore runs out, the bill arrives and there is no more ore to pay for it.",
+          "followups": [
+            "What is an asset retirement obligation?",
+            "When does depletion become cost of goods sold?",
+            "What if the tonnage estimate was too high?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.depletion-per-unit.card-plain": 1,
+        "far-property-plant-and-equipment.depletion-per-unit.card-steps": 1,
+        "far-property-plant-and-equipment.depletion-per-unit.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.impairment-triggers",
+      "hash": "c351ef8fade2",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.impairment-triggers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You do not take your car to a mechanic every morning. You go when a warning light comes on. Impairment testing of buildings and equipment works the same way.\n\nWorking out an asset's future cash flows takes time and guesswork, and yearly depreciation is already bringing its carrying amount down. So a company looks closely only when something suggests the asset may not earn back what the books say: its market has collapsed, its job has changed, or it keeps losing money. The light does not mean there is a loss, only that it is time to check.",
+          "followups": [
+            "What happens after a triggering event?",
+            "What does recoverable mean in this test?",
+            "Does the asset keep being depreciated meanwhile?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.impairment-triggers.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. owns two factories. The first makes ski lifts. Its largest customer has just cancelled a long contract, and the factory has lost money for two years. Those are **triggering events**, so Polar must test it.\n\nThe second makes snowshoes. Its sales are steady and profitable, and local property prices slipped 2% this year. Nothing there suggests that Polar will fail to recover the factory's carrying amount, so it does no test and goes on depreciating.\n\nThe ski-lift factory may still pass. If its expected undiscounted cash flows are at least its carrying amount, there is no loss.",
+          "followups": [
+            "How are the undiscounted cash flows compared?",
+            "What if the ski-lift factory fails the test?",
+            "Is each factory its own asset group?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.impairment-triggers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With no yearly test to fall back on, everything depends on management noticing the warning signs and admitting to them. A manager who explains away two years of losses at a plant leaves it on the balance sheet at an amount it will never earn back. Assets and income are too high, and the loss lands later, all at once.\n\nThe lender that took the plant as security, and the investor who paid for its supposed value, are the last to know. This is why auditors look for the signs themselves: idle lines, lost customers, falling prices.",
+          "followups": [
+            "Does a trigger always lead to a loss?",
+            "Are held-for-sale assets tested the same way?",
+            "Can an impairment loss be reversed later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.impairment-triggers.card-plain": 1,
+        "far-property-plant-and-equipment.impairment-triggers.card-example": 1,
+        "far-property-plant-and-equipment.impairment-triggers.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.impairment-two-steps",
+      "hash": "d71c8a3d073c",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.impairment-two-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two steps answer two different questions.\n\nFirst: will the asset earn back the amount on the books? Add up all the cash it should bring in, without discounting it. If that covers the carrying amount, leave the asset alone, whatever its market price is. The hurdle is a low one, so an ordinary dip in value does not set off a write-down.\n\nSecond, only if the answer is no: what is it worth today? Bring it down to that fair value. The gap is the loss.",
+          "followups": [
+            "What starts the test in the first place?",
+            "What if an asset has no cash flows alone?",
+            "What becomes the asset's new cost basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.impairment-two-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. owns two bakeries. Each has a carrying amount of $200,000 and a fair value of $170,000, and trouble in the area has triggered a test of both.\n\n- **Bakery A** should bring in $210,000 of undiscounted cash. That is more than $200,000, so it passes. No loss.\n- **Bakery B** should bring in $190,000. That is less than $200,000, so it fails. The loss is $200,000 - $170,000 = **$30,000**.\n\nA $20,000 difference in expected cash decides between no loss and a $30,000 loss. And B is written down to $170,000, not to its $190,000 of cash flows.",
+          "followups": [
+            "Can Bakery B be written back up later?",
+            "How is Bakery B depreciated afterward?",
+            "What entry records Bakery B's loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.impairment-two-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mix up the two measures and the loss is wrong in one of two ways. Compare the carrying amount with fair value straight away, and the company writes down assets that would have paid for themselves. Because a held-for-use loss can never be reversed, that mistake stays.\n\nUse the undiscounted cash flows to measure the loss, and the write-down is usually too small. Cash spread over future years is worth less today than its total, so the asset is left on the books above what anyone would pay for it. A lender counting on it as security would overestimate what a sale could bring.",
+          "followups": [
+            "What events trigger the two-step test?",
+            "How does the test work for a group of assets?",
+            "How does the held-for-sale test differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.impairment-two-steps.card-plain": 1,
+        "far-property-plant-and-equipment.impairment-two-steps.card-example": 1,
+        "far-property-plant-and-equipment.impairment-two-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.impairment-loss-measured",
+      "hash": "3508e6ba29f7",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.impairment-loss-measured.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The books say $800,000, but this asset will bring in only $600,000 of cash over the rest of its life. It can never earn back its carrying amount, so something has to give.\n\nHow far down should it go? To what it is worth today, $500,000. The $600,000 is money that arrives over many years, and money later is worth less than money now, so it overstates today's value. The $20,000 of selling costs does not count, because the company is keeping the asset, not selling it.",
+          "followups": [
+            "What is the entry for the $300,000 loss?",
+            "What if the company decided to sell instead?",
+            "How is depreciation computed after the write-down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.impairment-loss-measured.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Test recoverability.** Compare the undiscounted cash flows with the carrying amount: $600,000 is less than $800,000, so the asset fails and there is a loss.\n2. **Measure the loss.** Carrying amount less fair value: $800,000 - $500,000 = **$300,000**.\n3. **Ignore the $20,000.** Costs to sell count only when an asset is held for sale.\n\nTwo wrong answers are easy to reach. $800,000 - $600,000 = $200,000 measures the loss with Step 1's number. $800,000 - $480,000 = $320,000 deducts selling costs from an asset nobody is selling.",
+          "followups": [
+            "What if undiscounted cash flows were $850,000?",
+            "What is the new carrying amount?",
+            "What if fair value recovers next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.impairment-loss-measured.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Stop at the $600,000 of cash flows, and the loss is $200,000. The asset stays $100,000 above what it is worth, this year's income is $100,000 too high, and the shortfall leaks out as extra depreciation in later years, when nobody connects it with this one.\n\nA bank that lent against the asset has the most to lose. It believes it has $600,000 of security, but a sale would bring about $500,000. The owners are misled too: the full $300,000 tells them how badly the investment turned out, in the year they need to know.",
+          "followups": [
+            "Can this loss be reversed later?",
+            "How would held for sale change the answer?",
+            "What must happen before this test is run?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.impairment-loss-measured.card-plain": 1,
+        "far-property-plant-and-equipment.impairment-loss-measured.card-steps": 1,
+        "far-property-plant-and-equipment.impairment-loss-measured.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.impairment-recoverable-asset",
+      "hash": "7d4655678f61",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.impairment-recoverable-asset.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If the company sold this asset today, it would get about $430,000. But it is not selling. It plans to keep using the asset, and doing so should bring in $520,000, which is more than the $500,000 on the books. The asset will pay its own way.\n\nSo there is no loss to report. U.S. GAAP asks first whether the carrying amount will come back through use. Only when the answer is no does it look at what the market would pay.",
+          "followups": [
+            "What if the cash flows were $490,000?",
+            "Would held for sale change the result?",
+            "Does the asset keep being depreciated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.impairment-recoverable-asset.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compare undiscounted cash flows with the carrying amount.** $520,000 - $500,000 = $20,000, so the cash flows are higher and the asset is recoverable.\n2. **Stop.** The measurement step is reached only by an asset that fails the first, so the impairment loss is **$0**. The asset stays at $500,000 and goes on being depreciated.\n\nThe slip is to go straight to fair value and report $500,000 - $430,000 = $70,000. That figure would be right if the cash flows had come in below $500,000. As it is, fair value never enters the computation.",
+          "followups": [
+            "What if cash flows exactly equal the carrying amount?",
+            "Are the cash flows ever discounted in Step 1?",
+            "What would make the company test again?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.impairment-recoverable-asset.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that books a $70,000 loss here lowers its assets and income for no reason, and it cannot take the loss back later, because held-for-use write-downs are never written back up. Later years then look better than they should, since they carry less depreciation. A new manager who wants to start from a low base would find that handy.\n\nThere is a lesson for readers as well. This asset can stay at $500,000 while the market would pay $430,000. A balance sheet shows what a company expects to recover by using its plant, not what a sale would bring, and a lender should ask for an appraisal.",
+          "followups": [
+            "Which yardstick applies in each step?",
+            "What events would trigger this test?",
+            "What does carrying amount mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.impairment-recoverable-asset.card-plain": 1,
+        "far-property-plant-and-equipment.impairment-recoverable-asset.card-steps": 1,
+        "far-property-plant-and-equipment.impairment-recoverable-asset.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.depreciation-after-impairment",
+      "hash": "3ce68de0173b",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.depreciation-after-impairment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Once the asset is written down, the books start over. It is as if the company had bought the asset today for $500,000 and expects to use it for five more years. Spread evenly, that is $100,000 a year.\n\nThe old $800,000 no longer plays any part. And because $500,000 is now treated as the asset's cost, it cannot be raised if the market improves, just as a company does not raise the cost of a building it bought when prices go up.",
+          "followups": [
+            "What if the remaining life also got shorter?",
+            "Can a held-for-sale asset be written back up?",
+            "What was depreciation before the write-down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.depreciation-after-impairment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the new cost basis.** After the write-down it is fair value, $500,000.\n2. **Subtract salvage value.** It is zero, so the full $500,000 is depreciated.\n3. **Spread it over the years left.** $500,000 ÷ 5 = **$100,000 a year**.\n\nBefore the write-down, the same five years would have cost $800,000 ÷ 5 = $160,000 a year. The slip is to go on charging that $160,000, or to divide by the asset's original life. Only the years that remain count, and only the amount that remains.",
+          "followups": [
+            "What if there were a $50,000 salvage value?",
+            "What is the carrying amount after two years?",
+            "What if the asset became held for sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.depreciation-after-impairment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A write-down makes the following years look better. Depreciation here falls from $160,000 to $100,000, so pretax income is $60,000 higher each year for five years with no change in the business. An investor who misses the earlier loss could credit management with a turnaround.\n\nLeaving depreciation at $160,000 would be wrong the other way: the asset would reach zero after about three years while still in use. And the ban on writing back up keeps companies from taking a large loss in a bad year and releasing it as income in a later one.",
+          "followups": [
+            "How was the write-down itself measured?",
+            "What does the loss entry credit?",
+            "How does held for sale treat a recovery?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.depreciation-after-impairment.card-plain": 1,
+        "far-property-plant-and-equipment.depreciation-after-impairment.card-steps": 1,
+        "far-property-plant-and-equipment.depreciation-after-impairment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.asset-group-level",
+      "hash": "51cb2f92e8c8",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.asset-group-level.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask how much money the oven in a bakery earns, and there is no answer. Customers pay for bread, and bread takes the oven, the mixer, the shop, and the counter together. The impairment test needs cash flows, so it has to be run on something that has them.\n\nThat means going up until you reach the smallest set of assets that earns money more or less on its own, and stopping there. For the bakery it is the whole shop. Going further, to the entire chain, would mix in money that other shops earn.",
+          "followups": [
+            "How is the group's loss split among its assets?",
+            "Does inventory take part of the loss?",
+            "What if one machine's fair value is known?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.asset-group-level.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. runs two car washes. At the first, a newer model has cut the value of its dryer. Nobody pays for drying alone, so Grizzly cannot test the dryer by itself. It tests the whole site:\n\n- carrying amount of the site: $600,000\n- undiscounted cash flows of the site: $720,000\n\nThe site is recoverable, so there is **no impairment**, even though the dryer would sell for less than its book value.\n\nThe second car wash has its own customers and its own cash. It is a separate group, and its profits cannot be counted to help the first.",
+          "followups": [
+            "What if the site's cash flows were $550,000?",
+            "Which assets would share a loss at the site?",
+            "What if Grizzly decided to sell the dryer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.asset-group-level.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Draw the group too wide, and good assets hide bad ones. A chain with nine healthy stores and one failing store passes easily when all ten are tested together. The failing store stays on the balance sheet at an amount it will never earn back, and investors do not learn that it is in trouble.\n\nDraw it too narrow, and the company has to invent cash flows for a single machine, which can produce any answer someone wants. Using the lowest level with its own cash flows leaves the least room for either.",
+          "followups": [
+            "How is a group's impairment loss measured?",
+            "What triggers a test of the group?",
+            "Can receivables be part of an asset group?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.asset-group-level.card-plain": 1,
+        "far-property-plant-and-equipment.asset-group-level.card-example": 1,
+        "far-property-plant-and-equipment.asset-group-level.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.asset-group-loss-allocation",
+      "hash": "340ca3829d70",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.asset-group-loss-allocation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The group lost $90,000 of value as a whole, and nobody can say which machine lost it. So the machines share it by size, like roommates splitting a bill by the size of their rooms. A is twice as big as B, so it takes twice as much.\n\nThere is one limit. We know B is worth $180,000, so it makes no sense to mark it lower than that. It can take only $20,000, and A picks up the rest. The inventory takes nothing, because it has its own rules for losing value.",
+          "followups": [
+            "What if A's fair value were also known?",
+            "What if B's fair value were unknown too?",
+            "How is the group's total loss found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.asset-group-loss-allocation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Decide who shares.** Only the long-lived assets do: $400,000 + $200,000 = $600,000. The inventory is out.\n2. **Split by carrying amount.** A: $90,000 × 400/600 = $60,000. B: $90,000 × 200/600 = $30,000.\n3. **Test B against its fair value.** B can lose at most $200,000 - $180,000 = **$20,000**.\n4. **Move the excess.** $30,000 - $20,000 = $10,000 goes to A: $60,000 + $10,000 = **$70,000**.\n5. **Check.** $70,000 + $20,000 = $90,000.\n\nThe slip is to put the inventory in the total, dividing by $650,000. Another is to cut B's share and forget to give the $10,000 to A.",
+          "followups": [
+            "What are the machines' new carrying amounts?",
+            "What if B's fair value were $165,000?",
+            "What if there were three machines?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.asset-group-loss-allocation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The split decides next year's expenses. Give B $30,000 and it sits at $170,000, below what the company knows it is worth. Its depreciation is then too low, A's is too high, and a sale of B at $180,000 would show a $10,000 gain that is only part of the loss coming back.\n\nCharging some of the loss to inventory does different damage. Those goods would go to cost of goods sold too cheaply, so gross margin would rise on their sale, and a manager might take the higher margin for better pricing. Inventory has already had its own test before this one.",
+          "followups": [
+            "When is an asset tested as part of a group?",
+            "What happens to depreciation after the allocation?",
+            "Can the machines be written back up later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.asset-group-loss-allocation.card-plain": 1,
+        "far-property-plant-and-equipment.asset-group-loss-allocation.card-steps": 1,
+        "far-property-plant-and-equipment.asset-group-loss-allocation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.held-for-sale-criteria",
+      "hash": "ea1d08f27eb1",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.held-for-sale-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Plenty of homeowners would sell \"for the right price\". That is very different from a house that is listed, priced like others on the street, empty, and likely to be sold by summer.\n\nThe six criteria separate the two. They look for a real sale in motion: someone with authority has decided, the asset can be handed over now, buyers are being sought at a sensible price, and a deal within a year is likely. If any piece is missing, the company is still using the asset or only thinking about selling it, so nothing changes in the books.",
+          "followups": [
+            "What if the sale takes more than a year?",
+            "Does depreciation stop when all six are met?",
+            "What if the criteria are no longer met later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.held-for-sale-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "On May 1, Koala Co.'s board approves the sale of its old warehouse. It hires a broker, asks a price in line with recent sales, and expects a buyer within months. But Koala will go on using the warehouse until its new one is finished in October.\n\nFive of the six are met. The second is not: a buyer could not take the warehouse now, **as it is**, because Koala is still waiting for its new space. It stays held for use, with depreciation, until Koala moves out in October. If the other five still hold then, it becomes held for sale.",
+          "followups": [
+            "What happens to depreciation in October?",
+            "At what amount is it measured in October?",
+            "What if the asking price were far too high?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.held-for-sale-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Becoming held for sale stops depreciation, so the label is worth money. If a vague plan were enough, a company having a poor year could \"decide to sell\" a few buildings, drop their depreciation, and report higher income while using them just as before.\n\nReaders also take the label as a promise. A lender who sees $5 million of assets held for sale expects cash within about a year. If the asking price is twice what anyone would pay, that cash is not coming, and the company may be counting on it to repay the loan.",
+          "followups": [
+            "How are held-for-sale assets presented?",
+            "Which delays can extend the one-year limit?",
+            "Can an asset to be scrapped be held for sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.held-for-sale-criteria.card-plain": 1,
+        "far-property-plant-and-equipment.held-for-sale-criteria.card-example": 1,
+        "far-property-plant-and-equipment.held-for-sale-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.held-for-sale-measurement",
+      "hash": "ad71919c5a80",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.held-for-sale-measurement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Once a company is about to sell something, its value to the company is the money it will walk away with. A buyer would pay $290,000, but the broker and closing costs take $15,000, so $275,000 is what is left. The books should not promise more than that.\n\nDepreciation stops because it spreads an asset's cost over the years of use, and those years are over. The asset is no longer something to use up. It is something to turn into cash.",
+          "followups": [
+            "What if fair value less costs were above $300,000?",
+            "What if the value rises next quarter?",
+            "Where is the asset shown on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.held-for-sale-measurement.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what a sale would leave.** $290,000 - $15,000 = $275,000.\n2. **Take the lower amount.** $275,000 is less than the $300,000 carrying amount, so the asset is reported at **$275,000**.\n3. **Record the loss.** $300,000 - $275,000 = **$25,000**.\n4. **Stop depreciation** from the date it is classified as held for sale.\n\nThe slip is to stop at the $290,000 fair value and report a $10,000 loss, which is where the write-down of an asset held for use would end. Selling costs count here because the company really will pay them.",
+          "followups": [
+            "What is the entry for the $25,000 loss?",
+            "What if costs to sell were only $5,000?",
+            "What if the company decides not to sell?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.held-for-sale-measurement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave the asset at its $290,000 fair value, and the $15,000 of selling costs waits until the sale closes. This year's loss is $15,000 too small, and the company seems to have more cash coming than it will receive. An owner planning to pay off a loan with the proceeds would come up short.\n\nGoing on with depreciation is the other error. It keeps charging for the use of an asset the company has finished with, so income is too low now, and a gain that is only that extra depreciation turns up when the asset is sold.",
+          "followups": [
+            "What are the six held-for-sale criteria?",
+            "How far can a write-down be recovered?",
+            "How does held for use differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.held-for-sale-measurement.card-plain": 1,
+        "far-property-plant-and-equipment.held-for-sale-measurement.card-steps": 1,
+        "far-property-plant-and-equipment.held-for-sale-measurement.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.impairment-recoveries",
+      "hash": "bd3f16b74fea",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.impairment-recoveries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An asset the company keeps is written down once and starts over: the lower amount becomes its cost. Rises in its value after that do not count, just as a building's cost does not go up with the property market.\n\nAn asset waiting to be sold is different. It will soon be cash, so the books follow what a sale would bring, down and back up, until the sale happens. The climb has a ceiling, though: the amount on the books on the day it was put up for sale. Anything above that is profit, and profit waits for a buyer.",
+          "followups": [
+            "What about losses taken before the held-for-sale date?",
+            "How is the held-for-sale loss computed?",
+            "What if the company decides not to sell?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.impairment-recoveries.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. classifies a building as held for sale when its carrying amount is $200,000, and writes it down to $170,000, its fair value less costs to sell.\n\n- Next quarter that value is $185,000. Bear reports a **$15,000 gain**.\n- The quarter after, it is $220,000. Bear reports another **$15,000 gain** and stops at $200,000.\n\nThe two gains equal the $30,000 loss, and no more.\n\nIf Bear had written the building down to $170,000 while still using it, both rises would have been ignored, and it would have gone on depreciating from $170,000.",
+          "followups": [
+            "What gain appears if it sells for $220,000 net?",
+            "What if the value had stopped at $195,000?",
+            "Is the building depreciated between the two quarters?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.impairment-recoveries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reversals are tempting because they create income without a sale. If assets in use could be written back up, a company could take a heavy loss in a year that was already bad and feed it back into profits later. Investors would see a recovery made of estimates.\n\nFor an asset held for sale, ignoring a rise would mislead the other way: a building written down to $170,000 would stay there when a sale is likely to bring $185,000. The ceiling allows that correction while making sure that no gain beyond the earlier loss is reported before someone pays for it.",
+          "followups": [
+            "How is a held-for-sale asset first measured?",
+            "Why does depreciation stop when held for sale?",
+            "How is a held-for-use loss measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.impairment-recoveries.card-plain": 1,
+        "far-property-plant-and-equipment.impairment-recoveries.card-example": 1,
+        "far-property-plant-and-equipment.impairment-recoveries.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.held-for-sale-recovery-limit",
+      "hash": "a9e228ad335d",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company reported a $35,000 loss when it expected the sale to go badly. Things have improved, so it may take that loss back. That is all it may do: undo its own earlier bad news.\n\nThe value has gone $10,000 past the starting point, and that part is different. It is a profit on the building, and nobody has bought the building yet. So the books stop at $410,000, where they stood on the day it was put up for sale, and the $10,000 is recorded if and when a buyer pays.",
+          "followups": [
+            "What if the value rose only to $395,000?",
+            "What if the company decides to keep the building?",
+            "Would a held-for-use building get any gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the loss already taken.** $410,000 - $375,000 = $35,000. This is the ceiling on any recovery.\n2. **Find how much value came back.** $420,000 - $375,000 = $45,000.\n3. **Take the smaller.** $35,000 is less than $45,000, so the gain is **$35,000**.\n4. **Update the building.** $375,000 + $35,000 = $410,000.\n\nThe slip is to report the full $45,000. If the building then sells for $420,000 after selling costs, the remaining $420,000 - $410,000 = $10,000 is a gain on the sale.",
+          "followups": [
+            "What if the value rose in two stages?",
+            "Would depreciation have changed the $410,000?",
+            "What was the entry for the $35,000 loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Report the whole $45,000, and income includes $10,000 that depends on a buyer who has not signed anything. The building sits at $420,000, above what it was carried at when the company put it up for sale. If the deal falls through and prices slip, the \"gain\" has to be taken back.\n\nReporting nothing would be just as misleading. The books would stay at $375,000 when a sale is likely to bring more, and the $35,000 loss would stand as if the danger had not passed. Owners weighing an offer of $390,000 need the current figure.",
+          "followups": [
+            "Why are held-for-use recoveries not allowed?",
+            "What happens if the company keeps the building?",
+            "When is the rest of the gain recognized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-plain": 1,
+        "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-steps": 1,
+        "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.returned-to-held-for-use",
+      "hash": "e509b5d6c145",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.returned-to-held-for-use.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company put an asset up for sale, stopped depreciating it, and then changed its mind. The books should now look as if the detour never happened. So go back to the amount before the sale plan and take off the depreciation that was skipped.\n\nThere is one check. If the asset is worth less than that today, use today's value, because the company should not bring an asset back at more than it is worth. Taking the lower of the two covers both cases.",
+          "followups": [
+            "Does depreciation restart after the change?",
+            "Can the asset go up from its held-for-sale amount?",
+            "What if the criteria simply stop being met?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.returned-to-held-for-use.card-example.v1",
+          "preset": "card-example",
+          "text": "On January 1, Kodiak Co. classifies a machine with a carrying amount of $120,000 as held for sale and writes it down to $100,000. On July 1 it decides to keep the machine. Fair value is then $104,000, and depreciation would have been $2,000 a month.\n\n- Carrying amount without the detour: $120,000 - (6 × $2,000) = $108,000\n- Fair value: $104,000\n\nThe lower is **$104,000**. The machine rises from $100,000 to $104,000, and the $4,000 goes to income from continuing operations. Depreciation starts again from $104,000.",
+          "followups": [
+            "What if fair value had been $115,000?",
+            "What if fair value had been $95,000?",
+            "Why are costs to sell ignored now?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.returned-to-held-for-use.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the first amount, there would be a loophole. Depreciation stops while an asset is held for sale, so a company could list its equipment for a year, skip the depreciation, and take the equipment off the market at the old figure. Expenses would be too low and equipment too high, though the machines grew older as usual.\n\nThe fair value limit guards the other side. A plan to sell often collapses because offers were poor. Bringing the asset back above what buyers would pay hides that news from the owners and from any lender relying on it.",
+          "followups": [
+            "What are the criteria for held for sale?",
+            "Which income section takes the adjustment?",
+            "How is it tested for impairment afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.returned-to-held-for-use.card-plain": 1,
+        "far-property-plant-and-equipment.returned-to-held-for-use.card-example": 1,
+        "far-property-plant-and-equipment.returned-to-held-for-use.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.disposal-gain-or-loss",
+      "hash": "ad65f102c075",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.disposal-gain-or-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A gain or loss on a sale compares what you got with what the item still stood at on your books **on the day you sold it**. The books here are six months behind. The company used the equipment from January to June, so it has to record half a year of depreciation, $6,000, before it can compare anything.\n\nWith that done, the equipment stands at $24,000. Someone paid $20,000 for it. The company is $4,000 short, and that is the loss.",
+          "followups": [
+            "What if the equipment were scrapped for nothing?",
+            "What if it had been fully depreciated?",
+            "What if it had sold for $27,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.disposal-gain-or-loss.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Depreciate to the sale date.** January 1 to July 1 is six months: $12,000 × 6/12 = $6,000.\n2. **Update accumulated depreciation.** $50,000 + $6,000 = $56,000.\n3. **Find book value.** $80,000 - $56,000 = $24,000.\n4. **Compare with the proceeds.** $20,000 - $24,000 = -$4,000, a **$4,000 loss**.\n\nThe entry then removes the full $80,000 cost and the full $56,000 of accumulated depreciation. The slip is to use the January 1 balance: book value would be $30,000 and the loss $10,000, because six months of ordinary depreciation got mixed into it.",
+          "followups": [
+            "What entry records the six months of depreciation?",
+            "What if it had been sold on October 1?",
+            "How does this sale appear in a rollforward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.disposal-gain-or-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip the half-year of depreciation, and total income comes out the same: a $10,000 loss instead of $6,000 of depreciation plus a $4,000 loss. The damage is in the labels.\n\nInvestors treat depreciation as a cost of running the business, year in and year out, and a loss on a sale as a one-time event. Moving $6,000 from the first to the second makes operations look $6,000 cheaper than they were. It also makes the sale look like a worse decision than it was, which is unfair to whoever negotiated it.",
+          "followups": [
+            "What if insurance money replaced the sale price?",
+            "What does a loss say about past depreciation?",
+            "What changes if it was held for sale first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.disposal-gain-or-loss.card-plain": 1,
+        "far-property-plant-and-equipment.disposal-gain-or-loss.card-steps": 1,
+        "far-property-plant-and-equipment.disposal-gain-or-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.involuntary-conversion",
+      "hash": "6cc686c82310",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.involuntary-conversion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A fire destroys a warehouse, and the insurer pays more than the warehouse stood at on the books. The company did not choose this, but look at what happened: an asset left and cash came in. In the books, that is a sale.\n\nUsing the cash for a new warehouse does not undo it. That is a second event, an ordinary purchase. So the company reports the gain on the old building now and records the new one at what it costs, just as it would if it had sold the old one to a stranger.",
+          "followups": [
+            "What if insurance paid less than book value?",
+            "Is depreciation recorded up to the fire?",
+            "What is the replacement recorded at?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.involuntary-conversion.card-example.v1",
+          "preset": "card-example",
+          "text": "Fire destroys Cub Co.'s storage building, which cost $100,000 and has $70,000 of accumulated depreciation. The insurer pays $75,000, and Cub spends it, plus $45,000 of its own, on a new building.\n\nBook value was $100,000 - $70,000 = $30,000, so the gain is $75,000 - $30,000 = **$45,000**:\n\n```journal\nDr. Cash (insurance proceeds)[a] 75,000\nDr. Accumulated depreciation[ca] 70,000\nCr. Building[a] 100,000\nCr. Gain on involuntary conversion[g] 45,000\n```\n\nThe new building goes on the books at its full cost of $75,000 + $45,000 = $120,000. The gain does not reduce it.",
+          "followups": [
+            "What if the building had been uninsured?",
+            "What if Cub kept the cash instead?",
+            "What is the entry for the new building?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.involuntary-conversion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company might feel that it gained nothing: it lost a building and bought another. If it took a $45,000 gain off the cost of the replacement instead of reporting it, the new building would be $45,000 too low, this year's income would be too low, and depreciation would be too low for decades.\n\nThe confusion often comes from taxes, where the law can let an owner postpone the gain by reinvesting. The books do not follow that choice. An owner who assumes that they do will be surprised by a profit on the income statement that never appeared on the tax return.",
+          "followups": [
+            "How is the gain on a normal sale computed?",
+            "What other events count as involuntary conversions?",
+            "What if the proceeds only equal book value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.involuntary-conversion.card-plain": 1,
+        "far-property-plant-and-equipment.involuntary-conversion.card-example": 1,
+        "far-property-plant-and-equipment.involuntary-conversion.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.sale-at-a-gain",
+      "hash": "660680546672",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.sale-at-a-gain.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The equipment lives in two accounts. One holds what it cost, $50,000. The other keeps track of how much of that has been used up, $35,000. When the equipment leaves, both have to be emptied, or the books will go on describing something the company no longer owns.\n\nTogether they say the equipment still stood at $15,000. The buyer paid $20,000, so the company came out $5,000 ahead. That is the gain, and it is what makes the two sides of the entry balance.",
+          "followups": [
+            "What if the sale price were $12,000?",
+            "Does a gain mean depreciation was too high?",
+            "What if depreciation were not up to date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.sale-at-a-gain.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find book value.** $50,000 - $35,000 = $15,000.\n2. **Find the gain.** $20,000 - $15,000 = $5,000.\n3. **Debit what comes in and what is cleared out.** Cash $20,000, and Accumulated Depreciation $35,000, since that account has a credit balance.\n4. **Credit the equipment at its full cost, and the gain.** $50,000 and $5,000.\n5. **Check.** Debits are $20,000 + $35,000 = $55,000, and credits are $50,000 + $5,000 = $55,000.\n\nThe slip is to credit Equipment for its $15,000 book value. That leaves $35,000 of cost and $35,000 of accumulated depreciation behind for a machine that is gone.",
+          "followups": [
+            "What if the sale happened mid-year?",
+            "How would the entry look with a loss?",
+            "How does this sale affect the PP&E rollforward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.sale-at-a-gain.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If only the $15,000 book value is taken out, net PP&E is right, and that is why the error can sit unnoticed for years. Gross cost and accumulated depreciation are both $35,000 too high. An investor who compares the two to see how worn the plant is would think it older and larger than it is.\n\nThe gain needs its own line as well. Recording the $20,000 as sales would inflate revenue with the price of a used machine, and customers did not buy anything. The company simply got $5,000 more than its books said the machine was worth.",
+          "followups": [
+            "How do companies find assets that were sold?",
+            "What if the asset were scrapped, not sold?",
+            "What if a fire had destroyed it instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.sale-at-a-gain.card-plain": 1,
+        "far-property-plant-and-equipment.sale-at-a-gain.card-steps": 1,
+        "far-property-plant-and-equipment.sale-at-a-gain.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.asset-to-be-abandoned",
+      "hash": "4c54f1672ed7",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.asset-to-be-abandoned.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Held for sale means a buyer's cash is on the way. A machine headed for the scrap heap has no buyer. The only value left in it is the work it will do before then, so it stays with the assets in use.\n\nWhat does change is how long that work will last. If the machine was expected to run for five more years and will now stop in two, the rest of its cost has to be charged over two years instead of five. Depreciation goes up, and nothing is left over on the last day.",
+          "followups": [
+            "When is an abandoned asset treated as disposed of?",
+            "Is the change in depreciation applied to past years?",
+            "What if the machine is only shut down briefly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.asset-to-be-abandoned.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has a press with a carrying amount of $66,000, a $6,000 scrap value, and six years left. Depreciation is ($66,000 - $6,000) ÷ 6 = $10,000 a year.\n\nOn January 1, Panda commits to scrapping the press in three years. From now on it charges ($66,000 - $6,000) ÷ 3 = **$20,000 a year**, and the press reaches its $6,000 scrap value on its last day. Earlier years are left as they were.\n\nA second press is switched off for a slow season. Panda plans to run it again, so its depreciation does not change.",
+          "followups": [
+            "Should Panda also test the press for impairment?",
+            "What if the scrap value turned out to be zero?",
+            "What if Panda found a buyer for the press?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.asset-to-be-abandoned.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a machine with $90,000 left and five years to go will be scrapped in two. Keep charging $18,000 a year, and on the last day $54,000 is still on the books, to be written off in one blow. The two years that used the machine look $27,000 a year too good, and the year it dies looks terrible.\n\nCalling it held for sale is worse, because depreciation would stop while the machine is still running every day. Investors would see higher profits from a plant that management has already decided to close.",
+          "followups": [
+            "What does applied prospectively mean?",
+            "What makes an asset qualify as held for sale?",
+            "Is there a gain or loss when it is scrapped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.asset-to-be-abandoned.card-plain": 1,
+        "far-property-plant-and-equipment.asset-to-be-abandoned.card-example": 1,
+        "far-property-plant-and-equipment.asset-to-be-abandoned.card-matters": 1
+      }
+    },
+    {
+      "question": "far-property-plant-and-equipment.ppe-rollforward",
+      "hash": "d6e440ebf5a2",
+      "answers": [
+        {
+          "id": "far-property-plant-and-equipment.ppe-rollforward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You know what was in the cupboard at the start of the week, what you bought, and what is there now. Whatever is missing must have been taken out. A rollforward finds disposals the same way.\n\nIt has to be done twice, because PP&E is kept in two accounts. The first shows that equipment costing $50,000 left. The second shows that $35,000 of depreciation left with it. So the equipment that went out still stood at $15,000 on the books. Nobody had to look up the sale: the balances gave it away.",
+          "followups": [
+            "What if I also know the gain on the sale?",
+            "Where do sale proceeds appear?",
+            "Which records should the rollforward agree with?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.ppe-rollforward.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cost removed.** Beginning plus purchases less ending: $500,000 + $120,000 - $570,000 = $50,000.\n2. **Accumulated depreciation removed.** Beginning plus expense less ending: $200,000 + $60,000 - $225,000 = $35,000.\n3. **Book value removed.** $50,000 - $35,000 = **$15,000**.\n\nA check on the net amounts gives the same figure: $300,000 + $120,000 - $60,000 - $345,000 = $15,000.\n\nThe slip is in Step 2. Accumulated depreciation rose by only $25,000 although expense was $60,000. The missing $35,000 is the depreciation of the assets that left, not an error in the expense.",
+          "followups": [
+            "What if the assets were sold for $18,000?",
+            "What would the disposal entry look like?",
+            "What if purchases were the unknown amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-property-plant-and-equipment.ppe-rollforward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The $15,000 feeds the cash flow statement. Cash from selling equipment is book value plus any gain, or less any loss, so an error here misstates cash from investing activities by the same amount.\n\nIt also catches things nobody reported. If the balances say equipment with a $15,000 book value left, and the list of disposals is empty, then something was sold, scrapped, or stolen without paperwork, or someone recorded an entry they should not have. An owner who never does this may go on insuring, and paying property tax on, machines that are no longer there.",
+          "followups": [
+            "Why might the subledger and ledger disagree?",
+            "What does each column of a rollforward follow?",
+            "How would an impairment affect the rollforward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-property-plant-and-equipment.ppe-rollforward.card-plain": 1,
+        "far-property-plant-and-equipment.ppe-rollforward.card-steps": 1,
+        "far-property-plant-and-equipment.ppe-rollforward.card-matters": 1
+      }
+    }
+  ]
+}

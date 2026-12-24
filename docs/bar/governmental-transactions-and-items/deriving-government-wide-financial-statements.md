@@ -1,5 +1,6 @@
 ---
 uid: bar-deriving-government-wide-financial-statements
+description: "Converting fund statements to government-wide, and reconciling fund balance to net position. Free BAR chapter with practice questions."
 ---
 
 # Deriving Government-Wide Financial Statements and Reconciliation

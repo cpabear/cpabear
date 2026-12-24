@@ -6,7 +6,7 @@ chapter: bar-financial-statement-analysis
 title: Horizontal vs. vertical analysis
 section: analytical-methods
 
-What does horizontal analysis compare, and what does vertical analysis compare?
+Horizontal vs. vertical analysis
 
 ???
 
@@ -17,7 +17,9 @@ What does horizontal analysis compare, and what does vertical analysis compare?
 title: Trend index vs. growth rate
 section: trend-indexes-and-a-base-year
 
-Revenue was \$500,000 in Year 1 (the base year), \$600,000 in Year 2, and \$660,000 in Year 3. What is the Year 3 trend index, and by what percentage did revenue grow in Year 3?
+Revenue: Year 1 \$500,000 (base), Year 2 \$600,000, Year 3 \$660,000.
+
+Year 3 trend index and growth rate?
 
 ???
 
@@ -29,27 +31,17 @@ The index rose 12 points, from 120 to 132, but those are points of the base year
 title: Comparing indexes to read margin
 section: trend-indexes-and-a-base-year
 
-With Year 1 as the base, Year 4 indexes are 125 for revenue and 140 for cost of goods sold. What happened to the gross margin percentage?
+Trend indexes: revenue 125, COGS 140; effect on gross margin percentage?
 
 ???
 
 **It fell.** Cost of goods sold grew faster than revenue, so it takes a larger share of each sales dollar.
 
-## base-year-choice
-title: Choosing a base year
-section: trend-indexes-and-a-base-year
-
-What kind of base year amount makes a trend index meaningless?
-
-???
-
-A **zero or negative** amount, such as a net loss. The base year should be a typical one with a positive amount.
-
 ## common-size-bases
 title: Common-size bases
 section: vertical-analysis-common-size-statements
 
-On common-size statements, what is the base on the income statement, and what is it on the balance sheet?
+Common-size base: income statement vs. balance sheet
 
 ???
 
@@ -58,21 +50,143 @@ On common-size statements, what is the base on the income statement, and what is
 
 Percentages of a base let an analyst compare companies of different sizes, or a company with its industry average.
 
+## current-and-quick-ratios
+title: Current ratio and quick ratio
+section: liquidity-ratios
+
+Cash \$50,000, receivables \$100,000, inventory \$150,000, prepaids \$20,000. Current liabilities \$160,000.
+
+Current ratio and quick ratio?
+
+???
+
+**Current 2.0:** \$320,000 ÷ \$160,000.
+
+**Quick 0.94:** \$150,000 ÷ \$160,000. It counts only cash, short-term investments, and receivables, so inventory and prepaids stay out.
+
 ## high-current-low-quick
 title: High current ratio, low quick ratio
 section: liquidity-ratios
 
-Panda Industries has a current ratio of 2.5 and a quick ratio of 0.6. What does the gap say about its liquidity?
+Current ratio 2.5, quick ratio 0.6: what the gap says
 
 ???
 
 Most of its current assets are **inventory and prepaid items**, which the quick ratio leaves out. The current ratio may overstate its ability to pay short-term obligations, especially if the inventory moves slowly.
 
+## roa-vs-roe
+title: ROA vs. ROE
+section: profitability-ratios
+
+Return on assets vs. return on equity
+
+???
+
+Both start with net income. **ROA** divides it by average total assets, and **ROE** by average stockholders' equity.
+
+The gap between them is **leverage**: ROE = ROA × equity multiplier.
+
+## reading-margins-together
+title: Reading two margins together
+section: profitability-ratios
+
+Gross margin steady, operating margin down: cause?
+
+???
+
+**Operating expenses grew faster than sales.** A steady gross margin means cost of goods sold kept pace with sales, so look at selling and administrative costs.
+
+## times-interest-earned
+title: Times interest earned
+section: solvency-ratios
+
+Net income \$150,000, income tax expense \$50,000, interest expense \$50,000.
+
+Times interest earned?
+
+???
+
+**5.0 times:** EBIT of \$250,000 ÷ interest of \$50,000.
+
+Add taxes and interest back to net income first. Net income ÷ interest is the usual mistake.
+
+## debt-to-assets-vs-debt-to-equity
+title: Debt-to-assets vs. debt-to-equity
+section: solvency-ratios
+
+Total assets \$1,000,000, total liabilities \$600,000.
+
+Debt-to-assets, debt-to-equity, and equity multiplier?
+
+???
+
+- **Debt-to-assets 0.60:** \$600,000 ÷ \$1,000,000
+- **Debt-to-equity 1.50:** \$600,000 ÷ \$400,000
+- **Equity multiplier 2.50:** \$1,000,000 ÷ \$400,000, or 1 + debt-to-equity
+
+## receivables-turnover-and-days
+title: Receivables turnover and collection days
+section: activity-and-efficiency-ratios
+
+Net credit sales \$3,650,000. Receivables: beginning \$450,000, ending \$550,000.
+
+Receivables turnover and days sales outstanding?
+
+???
+
+**7.3 times:** \$3,650,000 ÷ average receivables of \$500,000.
+
+**50 days:** 365 ÷ 7.3.
+
+## inventory-turnover-and-days
+title: Inventory turnover and days held
+section: activity-and-efficiency-ratios
+
+Sales \$2,000,000, cost of goods sold \$1,200,000, average inventory \$300,000.
+
+Inventory turnover and days in inventory?
+
+???
+
+**4.0 times:** \$1,200,000 ÷ \$300,000.
+
+**91 days:** 365 ÷ 4.0.
+
+Use cost of goods sold, not sales, because inventory is carried at cost.
+
+## rising-days-sales-outstanding
+title: Rising days sales outstanding
+section: activity-and-efficiency-ratios
+
+Days sales outstanding rises from 35 to 50: likely causes
+
+???
+
+**Looser credit terms, weaker collection, or doubtful accounts.** More cash is tied up in receivables, and the allowance for credit losses may be too low.
+
+Sales bunched near year-end also raise it, with no change in how customers pay.
+
+## lifo-effect-on-ratios
+title: LIFO's effect on ratios
+section: comparing-lifo-and-fifo-companies
+
+Rising prices, LIFO vs. FIFO: gross margin, current ratio, inventory turnover
+
+???
+
+- Gross margin: **lower**
+- Current ratio: **lower**
+- Inventory turnover: **higher**
+
+LIFO charges the newest, highest costs to cost of goods sold and leaves the old, low costs in inventory.
+
 ## restating-lifo-to-fifo
 title: Restating LIFO to FIFO
 section: comparing-lifo-and-fifo-companies
 
-A LIFO company reports ending inventory of \$400,000, cost of goods sold of \$1,500,000, and pretax income of \$300,000. Its LIFO reserve rose from \$50,000 to \$70,000 this year. Restate all three to FIFO.
+LIFO inventory \$400,000, cost of goods sold \$1,500,000, pretax income \$300,000. LIFO reserve up from \$50,000 to \$70,000.
+
+FIFO amounts?
 
 ???
 
@@ -80,11 +194,27 @@ A LIFO company reports ending inventory of \$400,000, cost of goods sold of \$1,
 - **Cost of goods sold:** \$1,500,000 - \$20,000 = **\$1,480,000** (subtract the year's increase)
 - **Pretax income:** \$300,000 + \$20,000 = **\$320,000**
 
+## three-component-dupont
+title: Three-component DuPont model
+section: three-component-dupont-model
+
+DuPont return on equity: three components
+
+???
+
+**Net profit margin × asset turnover × equity multiplier**
+
+- Net income ÷ revenue: profitability
+- Revenue ÷ average total assets: efficiency
+- Average total assets ÷ average equity: leverage
+
 ## equity-multiplier-from-debt-ratio
 title: Return on equity computation
 section: three-component-dupont-model
 
-A company's net profit margin is 6%, asset turnover 1.0, and debt-to-equity ratio 1.5. What is its return on equity?
+Net profit margin 6%, asset turnover 1.0, debt-to-equity 1.5.
+
+Return on equity?
 
 ???
 
@@ -94,7 +224,9 @@ A company's net profit margin is 6%, asset turnover 1.0, and debt-to-equity rati
 title: Finding the source of a change in ROE
 section: three-component-dupont-model
 
-Return on equity rose from 12% (6% margin × 1.0 turnover × 2.0 multiplier) to 15% (6% × 1.0 × 2.5). What caused the increase, and is it an operating improvement?
+ROE rose from 12% (6% margin × 1.0 turnover × 2.0 multiplier) to 15% (6% × 1.0 × 2.5).
+
+Cause? Operating improvement?
 
 ???
 
@@ -104,7 +236,7 @@ Return on equity rose from 12% (6% margin × 1.0 turnover × 2.0 multiplier) to 
 title: Five-component DuPont model
 section: five-component-dupont-model
 
-Into which three components does the five-component DuPont model split the net profit margin?
+Five-component DuPont: three parts of net profit margin
 
 ???
 
@@ -118,7 +250,9 @@ Asset turnover and the equity multiplier stay as they are.
 title: Tax burden and interest burden
 section: five-component-dupont-model
 
-A company has EBIT of \$200,000, interest expense of \$40,000, and income tax expense of \$40,000. What are its interest burden and tax burden in the DuPont model?
+EBIT \$200,000, interest expense \$40,000, income tax expense \$40,000.
+
+DuPont interest burden and tax burden?
 
 ???
 
@@ -131,7 +265,9 @@ A figure closer to 1.0 means less is lost to interest or taxes.
 title: Return on investment
 section: return-on-investment-and-residual-income
 
-Bear Co.'s canoe division earns operating income of \$300,000 on sales of \$3,000,000, with average operating assets of \$1,500,000. What are its margin, turnover, and return on investment (ROI)?
+Operating income \$300,000, sales \$3,000,000, average operating assets \$1,500,000.
+
+Margin, turnover, and ROI?
 
 ???
 
@@ -141,21 +277,13 @@ Bear Co.'s canoe division earns operating income of \$300,000 on sales of \$3,00
 
 A division can raise ROI by earning more on each sales dollar, or by making its sales with fewer assets.
 
-## roi-operating-income
-title: Income and assets used in ROI
-section: return-on-investment-and-residual-income
-
-Why does a division's return on investment use operating income and operating assets, rather than net income and total assets?
-
-???
-
-A division manager controls **operations**, but usually not how the company is **financed or taxed**. Operating income is before interest and taxes.
-
 ## residual-income
 title: Residual income
 section: return-on-investment-and-residual-income
 
-A division earns operating income of \$250,000 on average operating assets of \$1,500,000. The company requires a 10% return. What is its residual income?
+Operating income \$250,000, average operating assets \$1,500,000, required return 10%.
+
+Residual income?
 
 ???
 
@@ -167,7 +295,9 @@ Residual income is operating income minus the minimum required return on average
 title: ROI vs. residual income on a new project
 section: return-on-investment-and-residual-income
 
-A division earns an 18% ROI, and the company's required return is 10%. A new project would earn 14%. What would the project do to the division's ROI and to its residual income?
+Division's ROI 18%, required return 10%, new project earns 14%.
+
+Effect on ROI and residual income?
 
 ???
 
@@ -177,7 +307,7 @@ A division earns an 18% ROI, and the company's required return is 10%. A new pro
 title: Explaining a budget variance
 section: comparing-actual-results-to-budget
 
-What two things does a good variance explanation always give, and which variances deserve one?
+Good variance explanation: two parts
 
 ???
 
@@ -189,7 +319,9 @@ Focus on variances that are material in **both dollar and percentage** terms.
 title: Entry for bonds issued at a discount
 section: impact-of-transactions-on-financial-statements
 
-Grizzly Inc. issues \$200,000 of 10-year bonds at 96. Record the issue.
+\$200,000 of 10-year bonds issued at 96.
+
+Issuer's entry?
 
 ???
 
@@ -205,7 +337,7 @@ The bonds are reported at a carrying amount of \$192,000. Amortizing the discoun
 title: Discount bonds in the cash flow statement
 section: impact-of-transactions-on-financial-statements
 
-A company issues bonds at a discount. On an indirect-method statement of cash flows, where do the proceeds, the interest paid, and the discount amortization go?
+Discount bonds, indirect cash flows: proceeds, interest, amortization
 
 ???
 
@@ -217,7 +349,7 @@ A company issues bonds at a discount. On an indirect-method statement of cash fl
 title: Ratio effects of a bond issue
 section: impact-of-transactions-on-financial-statements
 
-A company issues long-term bonds for cash and keeps the cash. Which way do its debt-to-equity ratio, current ratio, and times interest earned move?
+Bonds issued for cash: debt-to-equity, current ratio, times interest earned
 
 ???
 
@@ -229,7 +361,7 @@ A company issues long-term bonds for cash and keeps the cash. Which way do its d
 title: Reporting a loss contingency
 section: events-reported-only-in-the-notes
 
-How is a loss contingency reported when the loss is probable, when it is reasonably possible, and when it is remote?
+Loss contingency: probable vs. reasonably possible vs. remote
 
 ???
 
@@ -241,7 +373,7 @@ How is a loss contingency reported when the loss is probable, when it is reasona
 title: Subsequent events
 section: events-reported-only-in-the-notes
 
-An event happens after the balance sheet date but before the statements are issued. What decides whether it is recognized in the statements or only disclosed?
+Subsequent event: what decides recognized vs. disclosed?
 
 ???
 
@@ -250,21 +382,35 @@ An event happens after the balance sheet date but before the statements are issu
 - It existed at the balance sheet date: **recognized**.
 - It arose after that date: **not recognized**, but disclosed when needed to keep the statements from being misleading.
 
-## classify-subsequent-events
-title: Classifying subsequent events
-section: events-reported-only-in-the-notes
+## data-structure-format-source
+title: Three attributes of data
+section: data-attributes-and-sources
 
-Before Bear Co. issues its December 31 statements, a fire destroys a plant, it issues new bonds, and a customer that was already failing at year-end goes bankrupt. Which is recognized in the statements?
+Data for an analysis: structure vs. format vs. source
 
 ???
 
-**Only the customer's bankruptcy**, because it gives evidence of a condition that existed at year-end. The fire and the bond issue arose afterward, so neither changes the December 31 amounts.
+- **Structure:** how it is organized (tables, hierarchies, time series)
+- **Format:** data types and encoding (dates, currency, text)
+- **Source:** where it comes from (ERP system, general ledger, external feed)
+
+## spike-in-a-chart
+title: Spike in a revenue chart
+section: analytical-outputs
+
+Chart shows revenue spiking in December: three explanations to test
+
+???
+
+**Normal seasonality, channel stuffing, or a one-time event.** Channel stuffing pushes extra goods to distributors before year-end.
+
+The chart shows the pattern. Finding the cause takes other evidence and judgment.
 
 ## completeness-vs-accuracy
 title: Completeness vs. accuracy of data
 section: checking-data-before-the-analysis
 
-When an analyst checks a data extract, what does completeness mean, and what does accuracy mean?
+Data extract: completeness vs. accuracy
 
 ???
 
@@ -275,10 +421,20 @@ When an analyst checks a data extract, what does completeness mean, and what doe
 title: Finding records missing from an extract
 section: checking-data-before-the-analysis
 
-An analyst agrees a sample of invoices from a sales extract to source documents, and every one matches. Does this show that the extract is complete?
+Extract records match source documents: proof of completeness?
 
 ???
 
 **No.** A test that starts from the records in the extract can show they are right, but it cannot find missing ones.
 
 Test completeness against something **outside** the extract: agree the record count and total to an independent control total, such as the general ledger, and look for gaps in document numbers.
+
+## window-dressing
+title: Paying payables before year-end
+section: common-pitfalls
+
+Current ratio above 1.0, payables paid down just before year-end: why?
+
+???
+
+**Window dressing.** The payment raises the current ratio on the balance sheet date, so liquidity looks better than it usually is. Working capital doesn't change.

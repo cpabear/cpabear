@@ -1,0 +1,663 @@
+{
+  "chapter": "reg-how-to-review-a-depreciation-schedule",
+  "cards": [
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.schedule-roll-forward",
+      "hash": "ee4640079aac",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.schedule-roll-forward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It works like checking a bank statement. You start with last year's closing balance, add what came in, take off what went out, and see whether you land on this year's closing balance. If you do not, something was left out or left in.\n\nThen you compare that ending figure with a list kept by someone else, the company's own record of what it owns. The tax schedule and the books may depreciate an asset differently, but they should agree on which assets exist and what each one cost. A gap in total cost points straight at the missing or extra item.",
+          "followups": [
+            "What do I check after the roll-forward?",
+            "Why might the book register and tax schedule differ?",
+            "What depreciation does a sold asset get?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.schedule-roll-forward.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s final schedule last year showed assets costing $800,000. This year it bought $120,000 of equipment and sold a machine that had cost $70,000.\n\nExpected ending cost: $800,000 + $120,000 - $70,000 = **$850,000**.\n\nThe draft schedule shows $920,000, while the book fixed-asset register shows $850,000. The gap is $920,000 - $850,000 = $70,000, exactly the cost of the machine that was sold. Nobody took it off the tax schedule, so it is still being depreciated for a full year. One subtraction found the asset before anyone opened an invoice.",
+          "followups": [
+            "What if the register were higher than the schedule?",
+            "How much depreciation should the sold machine get?",
+            "What if the gap matched no single asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.schedule-roll-forward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each year's schedule starts from the one before, so an asset that slips through once stays wrong until someone looks. A machine that was sold keeps producing deductions the company is not entitled to, and those come back with interest.\n\nThe missing asset is worse for the taxpayer. The company paid for it and deducts nothing, yet its tax basis falls each year as if it had. When it is sold, the gain is taxed on depreciation nobody ever took. Rolling the cost forward takes a few minutes and catches both, which is why it comes first in the review.",
+          "followups": [
+            "How is an asset left off for years corrected?",
+            "What does allowed or allowable mean?",
+            "Which source documents support an addition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.schedule-roll-forward.card-plain": 1,
+        "reg-how-to-review-a-depreciation-schedule.schedule-roll-forward.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.schedule-roll-forward.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.placed-in-service-date",
+      "hash": "1074b2a8af81",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.placed-in-service-date.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Depreciation starts when an asset can do its job, not when you pay for it or when the truck drops it off. A machine sitting in pieces on the shop floor cannot make anything. Once it is bolted down, wired, and tested, it can.\n\nBeing *able* to work is enough, though. If the machine passes its test on a Friday and the first job runs three weeks later, the date is that Friday. The question is always whether it was ready, not whether anyone had pressed the button.",
+          "followups": [
+            "Which document proves this date?",
+            "When is a building placed in service?",
+            "What date applies to property I used personally first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.placed-in-service-date.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. orders a bakery oven for its new shop:\n\n- September: ordered and paid for\n- November 20: delivered\n- December 18, Year 1: installed, tested, and working\n- January 10, Year 2: first batch of bread\n\nThe oven is placed in service on **December 18, Year 1**, when it was ready for use. The payment in September does not matter, and neither does the first batch in January. If the installer had finished on January 3 instead, the whole first-year deduction would move to Year 2.",
+          "followups": [
+            "What if the oven failed its first test?",
+            "How does a December date affect the convention?",
+            "What if Cub never used the oven at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.placed-in-service-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The date picks the tax year, and with 100% bonus depreciation the tax year can hold the whole cost. Take a $200,000 machine delivered in December and tested in January. A corporation that claims it in Year 1 cuts that year's tax by $42,000 at 21%, a year too early, and owes interest when it is moved.\n\nIt also sets the quarter for the mid-quarter test, so one wrong date can change the depreciation on other assets. Software cannot help: it accepts whatever date is typed in, and the date on the invoice is usually the one people type.",
+          "followups": [
+            "What happens if the date is left blank?",
+            "Does the contract date ever matter?",
+            "How does the 40% test use these dates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.placed-in-service-date.card-plain": 1,
+        "reg-how-to-review-a-depreciation-schedule.placed-in-service-date.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.placed-in-service-date.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.forty-percent-test-basis",
+      "hash": "01ab9bbb8a50",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.forty-percent-test-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The test asks when during the year the business bought its equipment, so it needs a fair number for each purchase. Two things come off first. Whatever was expensed under Section 179 is already gone from the depreciation system. Whatever share is personal was never in it.\n\nBonus depreciation is different. It is a deduction taken *inside* the depreciation system, so the purchase still counts at its full amount, even when bonus will wipe out every dollar. Otherwise, most purchases would count as zero and the test would mean very little.",
+          "followups": [
+            "What happens when the 40% line is crossed?",
+            "Do land improvements count in the test?",
+            "What about an asset bought and sold this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.forty-percent-test-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc., a calendar-year company, makes three purchases and takes 100% bonus depreciation where it can.\n\n- **March, $200,000 press.** Grizzly expenses $50,000 under Section 179, so it counts at **$150,000**.\n- **November, $50,000 van,** used 80% for business. It counts at 80% × $50,000 = **$40,000**.\n- **December, a $900,000 warehouse.** It does not count.\n\nThe fourth quarter has $40,000 ÷ $190,000 = 21% of the total, so the half-year convention stays. The bonus depreciation on the press and the van changes neither number.",
+          "followups": [
+            "What if the press had been bought in October?",
+            "What if the van were used only for business?",
+            "Why is the warehouse left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.forty-percent-test-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Subtracting bonus depreciation is the tempting mistake, and it can flip the answer. Suppose a company buys $100,000 of furniture in March, in a class it elected out of bonus, and $300,000 of 5-year equipment in December at 100% bonus. Count the equipment as zero, and the test seems to pass. Count it properly, and 75% of the basis is in the fourth quarter.\n\nMid-quarter then applies to the furniture, which gets 10.5 months: $25,000 instead of $14,286. The company would have given up $10,714 of deductions this year and used the wrong rates every year after.",
+          "followups": [
+            "Which additions use the mid-quarter rates?",
+            "Does the convention matter if everything gets 100% bonus?",
+            "How is the 40% test done after Section 179?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.forty-percent-test-basis.card-plain": 1,
+        "reg-how-to-review-a-depreciation-schedule.forty-percent-test-basis.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.forty-percent-test-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.form-4562-tie-out",
+      "hash": "fb6e41ab181c",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.form-4562-tie-out.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The same depreciation number passes through several hands: from the schedule, to Form 4562, to the company's return. At each stop it should still be the same number.\n\nThe tricky part is that on the return, it can sit in two places. Depreciation on the office goes on the depreciation line. Depreciation on the factory may be part of what it costs to make the product, so it is inside cost of goods sold. Add the two to get back to Form 4562. Amortization of things like goodwill is not in this total. It has a place of its own.",
+          "followups": [
+            "What if the two totals do not agree?",
+            "Which line of Form 4562 holds the total?",
+            "Where does the Section 179 deduction go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.form-4562-tie-out.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co., a manufacturer, has a schedule with $90,000 of depreciation, $30,000 of Section 179 expense, and $8,000 of amortization.\n\n- **Form 4562 total:** $90,000 + $30,000 = **$120,000**\n- **Form 1120 depreciation line:** $75,000\n- **Depreciation inside cost of goods sold:** $45,000\n- **Check:** $75,000 + $45,000 = $120,000. It ties.\n- **Amortization:** $8,000, in other deductions.\n\nA reviewer who compared Form 4562 with the depreciation line alone would think $45,000 was missing and might add it, which would deduct the factory's depreciation twice.",
+          "followups": [
+            "What if Bear made nothing and only resold goods?",
+            "How do I confirm the $45,000 in cost of goods sold?",
+            "What if amortization were on the depreciation line?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.form-4562-tie-out.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A failed tie-out usually means a deduction was taken twice or not at all. If $45,000 of factory depreciation is in cost of goods sold and the full $120,000 is also on the depreciation line, the company has deducted $45,000 twice. At 21%, that is $9,450 of tax it will have to pay back.\n\nThe check has a limit, too. It shows that a number traveled correctly, not that it was right to begin with. A schedule that depreciates land will tie perfectly from start to finish. So this is the last step of the review, after each asset has been checked against its source.",
+          "followups": [
+            "Which errors will a tie-out never catch?",
+            "Do software validation checks perform this test?",
+            "What should be reviewed before the totals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.form-4562-tie-out.card-plain": 1,
+        "reg-how-to-review-a-depreciation-schedule.form-4562-tie-out.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.form-4562-tie-out.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.validation-check-vs-diagnostic",
+      "hash": "bc9597260f42",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.validation-check-vs-diagnostic.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine two proofreaders. One checks that the total on page 5 matches the total on page 2. That is a validation check: do the parts of the return agree with each other? The other knows a little about the subject and says, \"This looks odd.\" That is a diagnostic: does this entry make sense?\n\nYou need both, because they catch different things. A return can agree with itself perfectly and still rest on a wrong entry. And a reasonable-looking entry can be copied to the wrong place.",
+          "followups": [
+            "What should I do when a message appears?",
+            "Which errors raise no message at all?",
+            "What happens to an asset with no date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.validation-check-vs-diagnostic.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s software shows two messages on its draft return:\n\n1. \"Depreciation schedule total is $84,000; Form 4562 total is $79,000.\" This is a **validation check**. Two figures that should be equal are not, so look for an amount that was typed over or did not carry across.\n2. \"Asset 12 is a vehicle with no business-use percentage; 100% assumed.\" This is a **diagnostic**. Nothing disagrees, but the entry looks doubtful, so look for the mileage log.\n\nThe first sends you into the forms. The second sends you to the client's records.",
+          "followups": [
+            "What if the log shows 60% business use?",
+            "What would a Section 179 validation check compare?",
+            "Can a diagnostic flag something that is correct?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.validation-check-vs-diagnostic.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reviewers who treat every message alike waste time in the wrong place, hunting through invoices for what is really a transfer error, or rechecking totals when the entry itself is wrong.\n\nThe larger danger is trusting silence. No software can read a purchase agreement or a mileage log, so a customer list amortized from the wrong month, or a machine entered at the wrong cost, passes every test. If the reviewer stops when the messages stop, the taxpayer files a return that agrees with itself and is still wrong, and pays the tax, interest, and perhaps a penalty when someone reads the documents.",
+          "followups": [
+            "Which review steps catch what software misses?",
+            "What does a diagnostic about land ask me to confirm?",
+            "Should messages ever be suppressed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.validation-check-vs-diagnostic.card-plain": 1,
+        "reg-how-to-review-a-depreciation-schedule.validation-check-vs-diagnostic.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.validation-check-vs-diagnostic.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.working-a-message",
+      "hash": "4534a060286e",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.working-a-message.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When the bathroom scale shows the wrong weight, you do not write the right number on the display. You fix the scale. Tax software is the same: the deduction it shows is worked out from what someone typed in. If the result is wrong, one of the entries is wrong, so find it, correct it, and let the software work out the answer again.\n\nSometimes the entry turns out to be right and the message is only a question. Then you change nothing and write down why, so the next person does not have to ask again.",
+          "followups": [
+            "Which inputs cause most of the errors?",
+            "Why should Section 179 be fixed last?",
+            "What goes into the workpaper note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.working-a-message.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' software raises two messages.\n\n**\"Asset 7, a van, has no business-use percentage; 100% assumed.\"** The mileage log shows 15,000 business miles out of 20,000. The reviewer enters 75% and reruns the schedule. They do not type a smaller deduction over the computed one.\n\n**\"Asset 9 is classed as land. Confirm.\"** The closing statement shows bare land, with no paving or fencing in the price. The entry is right, so the reviewer leaves it and writes a note that names the closing statement.\n\nBoth messages are now resolved, one by a correction and one by an explanation.",
+          "followups": [
+            "What if the price of the land had included a fence?",
+            "Does the 75% also reduce the vehicle's dollar cap?",
+            "What if there were no mileage log?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.working-a-message.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An override makes this year's number look right and leaves the bad entry in place. Next year the software goes back to it, and the error returns with nobody watching. Basis is wrong as well, so the gain on a later sale will be off.\n\nSuppressing a message does harm of another kind: it hides the problem from the partner who reviews the return and from whoever prepares it next. If the IRS asks about the item, there is no trail to show what was decided and why. A corrected input or a two-line note protects both the client and the preparer.",
+          "followups": [
+            "What is an example of a message that is right as reported?",
+            "How do errors from earlier years get fixed?",
+            "Which documents should I trace a message to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.working-a-message.card-plain": 1,
+        "reg-how-to-review-a-depreciation-schedule.working-a-message.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.working-a-message.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.one-year-vs-two-year-error",
+      "hash": "74ca8bfdf0cb",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.one-year-vs-two-year-error.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One wrong return is a mistake, and you fix a mistake by correcting that return. Do the same wrong thing two years running, and the tax law sees a habit: it has become your way of accounting for that asset, even though it is the wrong way.\n\nYou cannot go back and quietly rewrite a habit. You ask to change it, using Form 3115, and you settle up for all the past years in one adjustment on the current return. The old returns stay as they were filed.",
+          "followups": [
+            "What is a Section 481(a) adjustment?",
+            "Does the IRS have to approve the change?",
+            "What if too much depreciation was claimed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.one-year-vs-two-year-error.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. put a store building on the 27.5-year schedule for rental homes instead of 39 years, and claimed $5,000 too much depreciation each year.\n\n- **If only the Year 1 return is wrong,** Koala amends the Year 1 return.\n- **If the Year 1, 2, and 3 returns are all wrong,** Koala files Form 3115 with its Year 4 return. The total overclaimed is 3 × $5,000 = $15,000. Because the adjustment raises income, it is generally spread over four years, **$3,750** a year.\n\nHad Koala claimed too little instead, it would deduct the whole difference in Year 4.",
+          "followups": [
+            "Why is a favorable adjustment taken all at once?",
+            "Do the two wrong years have to be consecutive?",
+            "How does Koala compute depreciation after the change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.one-year-vs-two-year-error.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing the wrong route can mean the fix does not count. Amended returns for a two-year error are not allowed, so a client who pays for them has spent the money and still has the wrong depreciation.\n\nForm 3115 is often the better deal anyway. It gathers all of the missed depreciation, including amounts from years too old to amend, into one deduction on the current return. An owner who finds that a building was never depreciated may believe the old deductions are lost, and with this form they are not. What they cannot do is ignore it, since basis keeps falling either way.",
+          "followups": [
+            "What if the asset has already been sold?",
+            "Can Form 3115 fix a missed Section 179 election?",
+            "How is an unfavorable adjustment spread?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.one-year-vs-two-year-error.card-plain": 1,
+        "reg-how-to-review-a-depreciation-schedule.one-year-vs-two-year-error.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.one-year-vs-two-year-error.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable",
+      "hash": "82852bed368a",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The tax law assumes you took every deduction you were entitled to. If you forgot some, it does not wait for you. The machine's basis keeps dropping on the proper schedule, whether or not the deductions ever reached a return.\n\nSo when Bear sells, the machine is treated as worth $20,000 on the tax books, though Bear deducted only enough to bring it to $32,000. By Bear's own records, the sale looks like a loss. By the law's, it is a gain.",
+          "followups": [
+            "Can Bear still recover the missed depreciation?",
+            "What if Bear had claimed too much instead?",
+            "Why does the law use the allowable amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Choose the depreciation that reduces basis.** Compare what was claimed, $18,000, with what was allowable, $30,000. The larger amount applies: $30,000.\n2. **Find the adjusted basis:** $50,000 - $30,000 = $20,000.\n3. **Compare the price with it:** $26,000 - $20,000 = **$6,000 gain**.\n\nThe usual slip is to use the depreciation that was claimed. That gives a basis of $50,000 - $18,000 = $32,000 and a $6,000 *loss*. The size is the same and the direction is wrong, so taxable income is off by $12,000, exactly the depreciation Bear forgot to deduct.",
+          "followups": [
+            "What if Bear had claimed $35,000?",
+            "What if the machine had sold for $18,000?",
+            "What if Bear had claimed no depreciation at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Bear pays for the same oversight twice. It missed $12,000 of deductions in earlier years, and now it is taxed as if it had taken them. At a 21% rate, that is $2,520 for nothing in return.\n\nThe loss is avoidable, if it is found in time. Before the sale, or while the years are open, an amended return or a change of accounting method can bring the missed depreciation back. That is why an asset missing from the schedule should be chased down as soon as it is noticed. Leaving it off out of caution saves nothing, because basis falls regardless.",
+          "followups": [
+            "When is Form 3115 used instead of an amended return?",
+            "Does this rule apply to an idle machine?",
+            "How do I find assets missing from the schedule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-plain": 1,
+        "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-steps": 1,
+        "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.missed-section-179",
+      "hash": "779dad431d44",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.missed-section-179.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Section 179 is an offer good for one year only, the year the asset is first ready for use. If you did not take it then, you cannot take it the next year, however much you would like to.\n\nWhat you can do is go back. The law lets you reopen the return for that first year and make the choice there, as long as it is not too old to change. It is not treated as a wrong habit that needs a special form, because choosing regular depreciation was never wrong. You simply want to choose differently.",
+          "followups": [
+            "What if Year 1 is already closed?",
+            "Can I undo a Section 179 election as well?",
+            "Can an election out of bonus be undone this way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.missed-section-179.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. installs a rooftop heating and cooling unit on its store in July, Year 1, for $39,000. The unit is 39-year property and gets no bonus depreciation. Cub claims $39,000 ÷ 39 × 5.5/12 = $458 for Year 1. In Year 2, its accountant points out that Section 179 covers such units.\n\nCub amends its **Year 1** return and expenses the full $39,000, which replaces the $458. It had enough business income that year. After that, there is nothing left to depreciate in Year 2.\n\nIf Cub claimed the $39,000 on its Year 2 return instead, the deduction would be disallowed.",
+          "followups": [
+            "What if Cub's Year 1 business income were only $20,000?",
+            "Could Cub expense only part of the cost?",
+            "Why does the unit get no bonus depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.missed-section-179.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Time is what is at stake. While Year 1 is open, a missed election costs only the effort of an amended return. Once it closes, the owner is held to regular depreciation, and for a $39,000 rooftop unit that means $1,000 a year for decades.\n\nClaiming the deduction in Year 2 can lose both chances. It may be disallowed after Year 1 has closed, leaving tax and interest for Year 2 and no way back. So a reviewer who sees an asset that could have been expensed last year should raise it now, not make a note for next season.",
+          "followups": [
+            "Which assets are worth checking for a missed election?",
+            "Does amending Year 1 need the IRS's consent?",
+            "What is left to depreciate after amending?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.missed-section-179.card-plain": 1,
+        "reg-how-to-review-a-depreciation-schedule.missed-section-179.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.missed-section-179.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility",
+      "hash": "1255b09af9fe",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two doors to a fast write-off, and each checks something different. The bonus depreciation door asks how long the asset's tax life is. A parking lot's is 15 years, under the limit of 20, so it walks through.\n\nThe Section 179 door has a guest list. Equipment is on it, and so are a few building projects, such as roofs. Paving, fences, and sidewalks are not. So for a parking lot, one door is open and the other is shut.",
+          "followups": [
+            "Which assets qualify for both?",
+            "Which assets qualify for Section 179 but not bonus?",
+            "What if I elect out of bonus for this class?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries fits out a new site. Three purchases show three different answers:\n\n| Purchase | Bonus? | Section 179? |\n|---|---|---|\n| Fence, $40,000 | Yes | No |\n| Forklift, $30,000 | Yes | Yes |\n| Rooftop cooling unit on the office building, $50,000 | No | Yes |\n\nThe fence is a land improvement like a parking lot, so Panda deducts it through bonus depreciation. The cooling unit needs a Section 179 election, or it goes on a 39-year schedule. For the forklift, either route works.",
+          "followups": [
+            "What is the depreciation on the fence without bonus?",
+            "Which convention applies to the cooling unit?",
+            "Would sprinklers inside the building qualify for both?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With 100% bonus depreciation, the lot is deducted in full and the shut door goes unnoticed. It matters when bonus is reduced or turned down. Suppose a company elects out for its 15-year property, planning to expense a $300,000 parking lot under Section 179. That plan fails, and the first-year deduction under the half-year convention is 5%, or $15,000.\n\nIt also matters to a reviewer. Software will often accept a Section 179 amount typed next to a paving project. If it goes through, the owner has claimed a deduction from the wrong provision, and it can be disallowed even though bonus would have allowed it.",
+          "followups": [
+            "Can the election out of bonus be revoked?",
+            "How do I tell land from a land improvement?",
+            "What does Section 179 cover on a building?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-plain": 1,
+        "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.qip-definition",
+      "hash": "f9823e623250",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.qip-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It is work done *inside* a commercial building that was already open for use: new walls, lighting, flooring, ceilings. The tax law treats such a project as something separate from the building, with a much shorter life, 15 years instead of 39.\n\nThe three exclusions share a theme. Making the building bigger, putting in an elevator, or changing what holds it up alters the building itself, not just what is inside it. Work on the outside, such as a roof, fails at the start, because it is not interior.",
+          "followups": [
+            "Does the building have to be mine before the work?",
+            "Does remodeling an apartment building count?",
+            "Which depreciation method applies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.qip-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. updates an office building that first opened ten years ago:\n\n- **$70,000 for new interior walls and lighting:** qualified improvement property.\n- **$120,000 for an elevator:** excluded by name.\n- **$200,000 for an extension at the back:** an enlargement, so excluded.\n- **$50,000 for a new roof:** not interior.\n\nAt a 100% bonus rate, Kodiak can deduct the $70,000 at once. The other three are 39-year property, though Kodiak could elect Section 179 for the roof. The whole job came on one contractor's invoice, so someone has to split it.",
+          "followups": [
+            "What if the building had been brand new?",
+            "Would sprinklers inside the building count?",
+            "What if the walls held up the floor above?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.qip-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides between a deduction now and one spread over a working lifetime. On $300,000 of interior work, qualifying means the full $300,000 in the first year at a 100% rate. As 39-year property, it is about $7,692 a year.\n\nThe timing rule is easy to miss. If the interior is finished as part of building a new store, before the store first opens, it is not an improvement to an existing building, and the short life does not apply. An owner who claims it anyway has overstated the deduction by nearly the whole cost. Contracts and opening dates should be read together.",
+          "followups": [
+            "What if I improve a building someone else opened?",
+            "Can Section 179 be used for this property too?",
+            "Does this property count in the 40% test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.qip-definition.card-plain": 1,
+        "reg-how-to-review-a-depreciation-schedule.qip-definition.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.qip-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.section-179-purchase-requirement",
+      "hash": "1d334381e5ca",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.section-179-purchase-requirement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Section 179 rewards someone who goes out and spends money on equipment. In each of these four cases, either no money was really spent or it stayed in the family.\n\nA gift or an inheritance costs nothing. A swap between two companies with the same owner moves a machine from one pocket to another. A sale from a parent to a child may be a sale on paper only. The equipment need not be new. It just has to come from a true purchase, from someone separate enough that the deal is real.",
+          "followups": [
+            "Which relatives are on the list?",
+            "Do these rules apply to bonus depreciation too?",
+            "How is property that fails the test depreciated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.section-179-purchase-requirement.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley, a sole proprietor, adds three pieces of equipment to the business this year:\n\n- **A used press, $12,000 from a dealer.** It was purchased, so it qualifies.\n- **A saw, $5,000 from Riley's sibling.** Brothers and sisters are not on the family list for this rule, so it qualifies.\n- **A lathe worth $8,000, a gift from a grandparent.** The basis carries over from the giver, so it was not purchased and does not qualify.\n\nRiley may expense $12,000 + $5,000 = **$17,000**. The lathe gets regular depreciation only.",
+          "followups": [
+            "What if the grandparent had sold Riley the lathe?",
+            "What if Riley had inherited the saw?",
+            "What basis does the gifted lathe have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.section-179-purchase-requirement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "New corporations run into this in their first year. A founder puts $60,000 of their own equipment into the company in a tax-free exchange for stock, and the company expenses it. The equipment was contributed, not purchased, so the deduction is disallowed, and the founder starts business with a tax bill.\n\nFamily businesses are the other common case. When a parent sells the shop's machines to a child, the child cannot expense them, even at full market price. The depreciation schedule shows only a cost and a date, so a reviewer has to ask where each used asset came from.",
+          "followups": [
+            "What if the corporation bought the equipment from a stranger?",
+            "What counts as a controlled group?",
+            "Can a cousin's equipment be expensed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.section-179-purchase-requirement.card-plain": 1,
+        "reg-how-to-review-a-depreciation-schedule.section-179-purchase-requirement.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.section-179-purchase-requirement.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.off-the-shelf-software",
+      "hash": "0da76f02b4a5",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.off-the-shelf-software.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Software anyone can buy goes out of date quickly, so the tax law gives it a short life of its own: three years, in equal monthly amounts. It starts in the month the software is ready to use.\n\nPeople tend to file it with something else. It runs on a computer, so it seems to belong with computers. You cannot touch it, so it seems to belong with goodwill. It belongs with neither. September through December is four months at $200, so the first deduction is $800.",
+          "followups": [
+            "What makes software off the shelf?",
+            "How is custom software from a business purchase treated?",
+            "Does this software qualify for bonus depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.off-the-shelf-software.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the monthly amount.** The cost is spread evenly over 36 months: $7,200 ÷ 36 = $200.\n2. **Count the months.** Start with the month it was placed in service: September, October, November, December, or 4 months.\n3. **Multiply:** 4 × $200 = **$800**.\n\nTwo slips come from using the wrong category. As 5-year property at the 20% first-year rate, the software would give $1,440. As a 15-year intangible, it would give $7,200 ÷ 180 = $40 a month, or $160. The half-year convention plays no part here: software is counted by the month.",
+          "followups": [
+            "What is the deduction in the second year?",
+            "When is the software fully depreciated?",
+            "What if Section 179 were elected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.off-the-shelf-software.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each wrong category has a cost. Treat the software as computer equipment, and the first-year deduction is $640 too high. Treat it as part of the goodwill in a business purchase, and the buyer waits 15 years for a cost that should come back in three.\n\nBecause it also qualifies for bonus depreciation and Section 179, most businesses can deduct the whole $7,200 in the first year. A preparer who has coded it as a 15-year intangible will not see that choice, since those get neither. On a schedule with dozens of licenses, the wasted deductions add up.",
+          "followups": [
+            "Can I elect out of bonus just for software?",
+            "Which intangibles are amortized over 15 years?",
+            "What if the software was modified for the business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.off-the-shelf-software.card-plain": 1,
+        "reg-how-to-review-a-depreciation-schedule.off-the-shelf-software.card-steps": 1,
+        "reg-how-to-review-a-depreciation-schedule.off-the-shelf-software.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.same-year-purchase-and-sale",
+      "hash": "79d8589e9cb1",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.same-year-purchase-and-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Kodiak owned the equipment for about seven months, start to finish within one tax year. For depreciation purposes, it is as if the equipment was never there. No yearly deduction applies, and no bonus.\n\nWhat did happen is that Kodiak paid $45,000 and got back $41,000. That $4,000 is a real cost, and it shows up as a loss on the sale. The sale tells the whole story by itself, so depreciation has nothing to add.",
+          "followups": [
+            "What if Kodiak had sold it the next January?",
+            "Which form reports this loss?",
+            "What if the price had been $47,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.same-year-purchase-and-sale.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Set depreciation at zero.** The equipment was placed in service and sold in the same tax year, so neither MACRS nor bonus depreciation is allowed.\n2. **Find the basis.** With no depreciation, it is the full cost: $45,000.\n3. **Compute the result:** $41,000 - $45,000 = -$4,000, a **$4,000 loss**.\n4. **Take the equipment out of the 40% test,** along with its March purchase date.\n\nThe usual slip is to apply the half-year convention, because the asset was in use for part of the year. That convention covers the year of sale only for assets placed in service in an earlier year.",
+          "followups": [
+            "What depreciation applies when an older asset is sold?",
+            "How could leaving it out change the convention?",
+            "What if Kodiak had elected Section 179 on it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.same-year-purchase-and-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taking depreciation here moves dollars from the loss to the depreciation line, and the total often comes out the same. The bigger harm is to the *other* assets, through the 40% test.\n\nSuppose Kodiak also bought $50,000 of equipment in May and $40,000 in November. With the sold equipment counted, the fourth quarter has $40,000 ÷ $135,000, or about 30%, and the half-year convention seems to apply. Without it, the share is $40,000 ÷ $90,000, about 44%, and mid-quarter applies to everything that is left. One asset that should not have been counted puts the wrong rates on all the rest, this year and later.",
+          "followups": [
+            "What does the 40% test leave out?",
+            "What rates apply under mid-quarter?",
+            "How is an abandoned asset treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.same-year-purchase-and-sale.card-plain": 1,
+        "reg-how-to-review-a-depreciation-schedule.same-year-purchase-and-sale.card-steps": 1,
+        "reg-how-to-review-a-depreciation-schedule.same-year-purchase-and-sale.card-matters": 1
+      }
+    }
+  ]
+}

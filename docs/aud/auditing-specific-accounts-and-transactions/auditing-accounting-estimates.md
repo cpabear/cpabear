@@ -1,5 +1,6 @@
 ---
 uid: aud-auditing-accounting-estimates
+description: "Auditing estimates: three ways to respond to the risk, specialists, and signs of management bias. Free AUD chapter with practice questions."
 ---
 
 # Auditing Accounting Estimates

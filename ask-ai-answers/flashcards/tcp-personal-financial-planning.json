@@ -1,0 +1,2308 @@
+{
+  "chapter": "tcp-personal-financial-planning",
+  "cards": [
+    {
+      "question": "tcp-personal-financial-planning.traditional-vs-roth-ira",
+      "hash": "9d86cf7875f9",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.traditional-vs-roth-ira.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both accounts let savings grow without a tax bill each year. They differ in when the government takes its share. With a **traditional** IRA, you may skip tax on the money going in, and you pay on everything coming out. With a **Roth**, you pay first, and then the money and its growth can come out free.\n\nThat explains the other rows. The government is still waiting for its tax on a traditional IRA, so at a certain age it makes the owner start withdrawing. On a Roth it has already been paid, so the owner may leave the account alone for life. And because tax-free growth is generous, people with high incomes cannot put money straight into a Roth.",
+          "followups": [
+            "Can I contribute to both in the same year?",
+            "When do traditional IRA withdrawals have to start?",
+            "How do high earners get money into a Roth?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.traditional-vs-roth-ira.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose the combined limit is $7,000 this year. Ava, who is single, has no plan at work, and is in the 22% bracket, puts $4,000 in a traditional IRA. Only $3,000 of room is left for a Roth, because $7,000 - $4,000 = $3,000.\n\n- **Traditional:** the $4,000 is deductible and saves 22% × $4,000 = $880 now. That money and all its growth will be ordinary income when Ava withdraws it.\n- **Roth:** the $3,000 saves nothing now. If Ava waits for a qualified withdrawal, it and its growth come out tax-free.\n\nAva's income has to be under the Roth limit for the second contribution. The traditional IRA has no such test.",
+          "followups": [
+            "What if Ava had a 401(k) at work?",
+            "Which account should Ava favor in a low bracket?",
+            "What counts as a qualified Roth withdrawal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.traditional-vs-roth-ira.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice locks in a tax rate. Someone who deducts at 12% while young and withdraws at 24% later has traded a small saving for a bill twice the size. Someone who does the reverse with a Roth pays 24% on money that would have been taxed at 12%.\n\nThe limits cause trouble too. A saver who treats the two accounts as having separate limits, or who puts money in a Roth in a year when income is too high, has made an excess contribution that must be fixed. And an heir may care most of all: a Roth never forced its owner to draw it down, so more may be left.",
+          "followups": [
+            "How do I compare the two in dollars?",
+            "Do heirs pay tax on an inherited Roth?",
+            "What if my future tax rate is uncertain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.traditional-vs-roth-ira.card-plain": 1,
+        "tcp-personal-financial-planning.traditional-vs-roth-ira.card-example": 1,
+        "tcp-personal-financial-planning.traditional-vs-roth-ira.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.ira-deduction-phase-out",
+      "hash": "dbe7f996138a",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.ira-deduction-phase-out.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The IRA deduction is aimed at people who do not already have a tax break for retirement at work. If you, or your spouse, are covered by an employer's plan, the deduction shrinks as income rises and then disappears.\n\nYou may still put the money in. You just get no deduction, so it goes in after tax. The law then keeps you from being taxed on it twice: the amount is recorded as your **basis**, and that much comes back to you tax-free. The growth on it is still taxed when it comes out.",
+          "followups": [
+            "What if only my spouse has a plan at work?",
+            "Would a Roth IRA be better than nondeductible money?",
+            "How is basis spread over several withdrawals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.ira-deduction-phase-out.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben and Mira are both single, with the same high income, and each puts $6,000 in a traditional IRA.\n\n- **Mira** has no plan at work. The full $6,000 is deductible, however high Mira's income is.\n- **Ben** is covered by Kodiak Co.'s 401(k), and Ben's MAGI is above the phase-out range. Ben deducts nothing and has $6,000 of basis.\n\nYears later Ben's only IRA, holding just that contribution and its growth, is worth $24,000, and Ben withdraws all of it. The $6,000 of basis is tax-free, and $24,000 - $6,000 = **$18,000** is ordinary income. Mira, with the same balance, would be taxed on all $24,000.",
+          "followups": [
+            "What if Ben withdrew only half the account?",
+            "What if Ben's income fell inside the range?",
+            "Could Ben convert the $6,000 to a Roth?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.ira-deduction-phase-out.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two mistakes are common, and they cost money in opposite directions. A preparer who deducts a contribution that has phased out understates the client's tax, and the client later pays it back with interest.\n\nThe other mistake hurts the client quietly, decades later. If nobody recorded $6,000 of nondeductible contributions, the whole withdrawal looks taxable. At 24%, that is $1,440 of tax on money that was already taxed once. The basis has to be tracked from the year of the contribution, because few people can rebuild it at retirement.",
+          "followups": [
+            "Does basis in one IRA cover all my IRAs?",
+            "Is a nondeductible contribution ever worth making?",
+            "Which income figure does the phase-out use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.ira-deduction-phase-out.card-plain": 1,
+        "tcp-personal-financial-planning.ira-deduction-phase-out.card-example": 1,
+        "tcp-personal-financial-planning.ira-deduction-phase-out.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.early-ira-withdrawal-exceptions",
+      "hash": "f4b25573357e",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.early-ira-withdrawal-exceptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Taking IRA money early normally costs two things: the income tax that was always coming, and a 10% charge for not waiting until 59½. For a few purposes that lawmakers sympathize with, such as disability, college, or a first home, they drop the 10% charge.\n\nThey do not drop the income tax. A pretax IRA holds money that has never been taxed, so it is taxed whenever it comes out, whatever it pays for. The exception excuses the early timing and nothing more.",
+          "followups": [
+            "Do these exceptions apply to a 401(k) too?",
+            "Whose college costs count for the exception?",
+            "Does a Roth IRA have the same exceptions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.early-ira-withdrawal-exceptions.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana, age 40, withdraws $17,000 from a pretax traditional IRA. Of that, $12,000 goes toward Dana's first home and $5,000 toward a car.\n\n- **First home:** the exception stops at $10,000, so $2,000 of the down payment is not covered.\n- **Car:** no exception applies to the $5,000.\n\nThe additional tax is 10% × ($2,000 + $5,000) = **$700**. All $17,000 is ordinary income, including the $10,000 that met the exception.",
+          "followups": [
+            "What if Dana were 60 instead?",
+            "Could Dana use the $10,000 exception again later?",
+            "What if Dana had basis in the IRA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.early-ira-withdrawal-exceptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People hear \"exception\" and plan as if the withdrawal were free. A first-time buyer in the 22% bracket who takes $10,000 for a down payment avoids the $1,000 additional tax but still owes $2,200 of income tax. If all $10,000 went into the house, that bill arrives in April with nothing set aside.\n\nThe opposite error costs money too. A preparer who sees an early withdrawal and never asks what it paid for may let the client pay a 10% tax that was not owed.",
+          "followups": [
+            "Would a Roth IRA work better for a down payment?",
+            "How is the exception claimed for part of a withdrawal?",
+            "Is a 529 plan better for college costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.early-ira-withdrawal-exceptions.card-plain": 1,
+        "tcp-personal-financial-planning.early-ira-withdrawal-exceptions.card-example": 1,
+        "tcp-personal-financial-planning.early-ira-withdrawal-exceptions.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.early-ira-withdrawal-exception",
+      "hash": "4249311ff137",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.early-ira-withdrawal-exception.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two separate questions are hiding here. First, is this money income? Yes, all of it: it went into the IRA before tax, so it is taxed on the way out no matter what it buys.\n\nSecond, is there a charge for taking it early? That depends on how each dollar was used. The $12,000 that paid for college is excused. The other $8,000 went elsewhere, so it bears the 10%. The exception works like a coupon with a maximum: it covers what qualifies and ignores the rest.",
+          "followups": [
+            "What if the college costs had been $25,000?",
+            "Does it matter which child the costs were for?",
+            "Would the result change at age 60?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.early-ira-withdrawal-exception.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Income tax first.** The IRA is all pretax, so the whole $20,000 is ordinary income. The exception does not touch this step.\n2. **Find what the exception covers.** It reaches only the qualified college costs paid this year: $12,000.\n3. **Find what is left exposed.** $20,000 - $12,000 = $8,000.\n4. **Apply the additional tax.** 10% × $8,000 = **$800**.\n\nOne slip is to leave the $12,000 out of income because it paid for college. Another is to let the exception wipe out the whole additional tax, or to ignore it and charge 10% × $20,000 = $2,000.",
+          "followups": [
+            "What if the IRA included nondeductible contributions?",
+            "Does a scholarship reduce the qualified costs?",
+            "What if this were a Roth IRA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.early-ira-withdrawal-exception.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A parent in the 24% bracket pays 24% × $20,000 = $4,800 of income tax here, plus the $800, so $5,600 of the $20,000 never reaches the family. Withdrawing only the $12,000 needed for college would have avoided the $800 altogether.\n\nIt also shows why an IRA is a costly way to pay tuition. The same $12,000 from a 529 plan would bear no tax at all. A family that learns this after the withdrawal has lost both the tax and the years of growth that money would have had in the IRA.",
+          "followups": [
+            "Can the parent put the extra $8,000 back?",
+            "Does the withdrawal affect education credits?",
+            "Could a 401(k) loan pay for college instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.early-ira-withdrawal-exception.card-plain": 1,
+        "tcp-personal-financial-planning.early-ira-withdrawal-exception.card-steps": 1,
+        "tcp-personal-financial-planning.early-ira-withdrawal-exception.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.roth-qualified-distribution",
+      "hash": "ae8b278ef145",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.roth-qualified-distribution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A Roth IRA's earnings come out tax-free only if two locks are both open. One is a clock: at least five years since your **first** Roth IRA was opened. The other is a reason: you have reached 59½, become disabled, or died, or you are buying a first home with up to $10,000.\n\nBeing old enough is not sufficient if the account is too new, and an old account is not sufficient if you have no reason. The law wants the tax-free growth to reward long-term saving, not a quick stop on the way to spending. The two tests matter only for earnings, since your own contributions always come out free.",
+          "followups": [
+            "Does a second Roth IRA restart the five years?",
+            "What happens if only one condition is met?",
+            "Do conversions follow the same five-year clock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.roth-qualified-distribution.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai opens a first Roth IRA at 58, contributes $18,000 in all, and closes it at 61, when it is worth $25,000. Kai is past 59½, but the account is only about 3 years old, so the distribution is **not qualified**.\n\n- The $18,000 of contributions comes out first, tax-free.\n- The $25,000 - $18,000 = $7,000 of earnings is ordinary income. It bears no 10% additional tax, because Kai is over 59½.\n\nMira, also 61, opened a first Roth IRA at 50 and a second one last year. Withdrawals from **both** accounts are qualified, since the clock runs from Mira's first Roth.",
+          "followups": [
+            "What if Kai had waited until age 64?",
+            "What if Kai withdrew only $18,000?",
+            "What if Kai were 45 and disabled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.roth-qualified-distribution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who waits until 60 to open a first Roth cannot take tax-free earnings until about 65. Putting even a small amount in a Roth years earlier would have started the clock, which costs almost nothing.\n\nThe price of missing it is plain. A client in the 24% bracket who pulls out $20,000 of earnings a few months too early pays $4,800 that patience would have saved. An adviser should ask when the client's first Roth was opened, not just how old the client is, before any large withdrawal.",
+          "followups": [
+            "Which money can come out before five years?",
+            "How do heirs meet the five-year rule?",
+            "Does a Roth 401(k) follow the same rules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.roth-qualified-distribution.card-plain": 1,
+        "tcp-personal-financial-planning.roth-qualified-distribution.card-example": 1,
+        "tcp-personal-financial-planning.roth-qualified-distribution.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.roth-withdrawal-order",
+      "hash": "bdcefca0b1af",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.roth-withdrawal-order.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture the Roth as a stack of money in three layers. On top is what the owner put in, already taxed before it went in. Under it is anything converted from a traditional IRA, and at the bottom are the earnings, the only layer that has never been taxed.\n\nWithdrawals peel from the top. The first $30,000 is simply the owner's own money coming back, so nothing happens. Only the last $5,000 reaches the earnings, and since the owner is 45 and has no exception, that part is taxed and charged the extra 10%.",
+          "followups": [
+            "What if there had been converted money in the account?",
+            "What if the owner withdrew only $30,000?",
+            "Are my separate Roth IRAs treated as one stack?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.roth-withdrawal-order.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Contributions come out first.** The first $30,000 is tax-free and penalty-free, which leaves $35,000 - $30,000 = $5,000 to place.\n2. **Conversions come next.** There are none, so move on.\n3. **Earnings are last.** The remaining $5,000 comes out of the $12,000 of earnings. The withdrawal is not qualified at 45, so it is **$5,000 of ordinary income**.\n4. **Add the additional tax.** 10% × $5,000 = **$500**.\n\nThe slip is to split the withdrawal in proportion to the account. That would tax $35,000 × $12,000 ÷ $42,000 = $10,000, twice the right amount.",
+          "followups": [
+            "How much is left in contributions and earnings now?",
+            "What if the owner were 62?",
+            "Why is a traditional IRA with basis pro rata?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.roth-withdrawal-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This ordering turns a Roth into a reserve the owner can reach. Here $30,000 was available at any age, for any reason, at no tax cost. The next $5,000 was a different story: in the 24% bracket it costs $1,200 of income tax plus the $500, or $1,700.\n\nSo the total of past contributions is a number worth knowing before withdrawing. An owner who has lost track may stop short out of fear, or go $5,000 too far. And a preparer who applies the pro rata rule from traditional IRAs would report $10,000 of income instead of $5,000.",
+          "followups": [
+            "How do I find my total Roth contributions?",
+            "Should a Roth serve as an emergency fund?",
+            "Does withdrawing contributions lower my future limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.roth-withdrawal-order.card-plain": 1,
+        "tcp-personal-financial-planning.roth-withdrawal-order.card-steps": 1,
+        "tcp-personal-financial-planning.roth-withdrawal-order.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.roth-conversion-five-year",
+      "hash": "697e475492f9",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.roth-conversion-five-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Converting means paying the income tax on traditional IRA money now, so it can sit in a Roth. Moving it is not spending it, so there is no early withdrawal charge at that point.\n\nTaking it out again soon is another matter. The income tax was already paid, so it is not charged twice. But the 10% charge for using retirement money early was only put off, and it comes back if the owner is under 59½ and takes the money within five years. Otherwise anyone could route an early withdrawal through a Roth and dodge the charge.",
+          "followups": [
+            "What if I convert again next year?",
+            "Is the 10% charged on converted basis too?",
+            "Does turning 59½ end the waiting period?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.roth-conversion-five-year.card-example.v1",
+          "preset": "card-example",
+          "text": "In March of Year 1, Riley, age 45, converts $40,000 of pretax money to a first Roth IRA. Riley makes no other contributions.\n\n- **Year 1:** $40,000 of ordinary income, and no 10% tax.\n- **Year 3:** Riley withdraws $10,000 of the converted money. No income tax is due again, but the additional tax is 10% × $10,000 = **$1,000**.\n\nThe five-year period began January 1 of Year 1, so it ends December 31 of Year 5. If Riley waits until January of Year 6, the same $10,000 comes out with no tax of either kind, even though Riley is still only 50.",
+          "followups": [
+            "What if Riley had also made regular Roth contributions?",
+            "What if Riley withdrew the earnings in Year 6?",
+            "What if $4,000 of the conversion had been basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.roth-conversion-five-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Plenty of people who plan to stop working early count on converted money to live on. If they convert at 50 and spend it at 52, a $40,000 withdrawal costs $4,000 they did not expect. Because each conversion has its own clock, a yearly habit of converting builds a row of dates to respect, not one.\n\nThe preparer has a trap as well. A withdrawal of converted money shows no taxable income, so it is easy to report no tax at all and miss the 10%. The client then hears about it from the IRS, with interest.",
+          "followups": [
+            "How is a five-year clock kept for each conversion?",
+            "Which conversion comes out first?",
+            "Do the usual early withdrawal exceptions apply here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.roth-conversion-five-year.card-plain": 1,
+        "tcp-personal-financial-planning.roth-conversion-five-year.card-example": 1,
+        "tcp-personal-financial-planning.roth-conversion-five-year.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.lifetime-rmds",
+      "hash": "0c838031a9a7",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.lifetime-rmds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Required withdrawals exist because the government has been waiting for its tax. Money in a traditional account has never been taxed, so at a certain age the owner must start taking it out and paying. Roth money was taxed on the way in, so there is nothing to wait for, and the owner can leave it untouched for life.\n\nPeople still on the job get a small break: the plan of the company they work for now can usually wait until they retire. It covers that one plan. An IRA, or a 401(k) left at an old job, has no link to the current paycheck, so its withdrawals must begin on schedule.",
+          "followups": [
+            "At what age do required withdrawals begin?",
+            "Why are 5% owners left out?",
+            "Do heirs of a Roth have to take withdrawals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.lifetime-rmds.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam, age 76, still works at Panda Industries and owns none of its stock. Sam has four accounts:\n\n| Account | RMD this year? |\n|---|---|\n| Traditional 401(k) at Panda | No, not until Sam retires |\n| Traditional 401(k) at a former employer | Yes |\n| Traditional IRA | Yes |\n| Roth IRA | No |\n\nIf Sam owned 10% of Panda, the first row would change to yes. The delay is only for employees who are not 5% owners, and Sam would have to draw from that plan while still working.",
+          "followups": [
+            "What if the Panda account were a Roth 401(k)?",
+            "What happens once Sam retires?",
+            "Could Sam move the old 401(k) into Panda's plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.lifetime-rmds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Missing a required withdrawal is expensive. The penalty is 25% of the amount that should have come out, so a retiree who skips a $20,000 withdrawal can owe $5,000 on top of the income tax. The person most likely to skip it is the one still working at 75 who believes the job delays every account.\n\nIt also shapes planning long before that age. Money moved from traditional to Roth accounts never forces income on a retiree who does not need it, and can pass to heirs untouched. The cost is paying the tax earlier, at conversion.",
+          "followups": [
+            "When is the first required withdrawal due?",
+            "Do required withdrawals raise my tax bracket?",
+            "Does a surviving spouse get the same delay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.lifetime-rmds.card-plain": 1,
+        "tcp-personal-financial-planning.lifetime-rmds.card-example": 1,
+        "tcp-personal-financial-planning.lifetime-rmds.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.plan-loan-limit",
+      "hash": "2068ab8d372d",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.plan-loan-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A 401(k) loan is borrowing from yourself. The plan hands you part of your own savings, and you pay it back with interest to your own account. Because the money is supposed to return, it is not taxed.\n\nThe limit makes sure something stays behind. Half of what you own in the plan is the ceiling, with an overall cap of $50,000 for larger balances. With $70,000 vested, half is $35,000, so the cap never comes into play. An IRA has no loan feature at all: money that leaves it is a withdrawal or a rollover, never a loan.",
+          "followups": [
+            "What does vested mean here?",
+            "Does every 401(k) have to offer loans?",
+            "What happens if I do not repay the loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.plan-loan-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take half the vested balance.** $70,000 ÷ 2 = $35,000.\n2. **Check it against the $10,000 floor.** The rule uses the greater of the two, and $35,000 is more, so the floor does nothing here. It helps only when the balance is under $20,000.\n3. **Check it against the $50,000 cap.** The rule uses the lesser of the two, so the largest loan is **$35,000**.\n4. **Try the IRA.** An IRA cannot lend, so the answer there is **$0**.\n\nThe usual slip is to quote $50,000 as if everyone could borrow it. That takes a vested balance of at least $100,000.",
+          "followups": [
+            "What is the limit for a $15,000 vested balance?",
+            "What is the limit for a $140,000 balance?",
+            "How do other plan loans change the limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.plan-loan-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A loan within the limit costs no tax. Go over it, and the excess is treated as a distribution: on a $45,000 loan here, $10,000 would be ordinary income and, before 59½, would bear another $1,000. The plan's administrator should catch it, but the employee pays.\n\nThe IRA half of the answer matters when people change jobs. Rolling a 401(k) into an IRA ends any chance to borrow from that money. Someone who expects to need cash for a short time may want to keep the balance in a plan that lends.",
+          "followups": [
+            "Is a plan loan better than an early withdrawal?",
+            "Can I move an IRA into a 401(k)?",
+            "What happens to the loan if I leave the job?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.plan-loan-limit.card-plain": 1,
+        "tcp-personal-financial-planning.plan-loan-limit.card-steps": 1,
+        "tcp-personal-financial-planning.plan-loan-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.indirect-rollover-withholding",
+      "hash": "2529a64b7bb6",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.indirect-rollover-withholding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a plan writes the check to you, it must treat it a bit like a paycheck and send 20% to the IRS. You receive $64,000, but in the tax law's eyes you received $80,000, because the $16,000 was paid on your behalf.\n\nA rollover works only for what actually reaches the new account. You put in $64,000, so the missing $16,000 counts as money you took and kept, even though you never held it. It is taxed, with the extra 10% because you are 45. The $16,000 is not lost: it is a payment toward your tax for the year.",
+          "followups": [
+            "Where would the replacement $16,000 come from?",
+            "What if I miss the 60-day deadline?",
+            "Is there withholding on a direct rollover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.indirect-rollover-withholding.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Withholding.** 20% × $80,000 = $16,000, so the check is $80,000 - $16,000 = $64,000.\n2. **Amount rolled over.** All of the check, $64,000, goes into the IRA in time.\n3. **Taxable part.** The distribution was the full $80,000, so $80,000 - $64,000 = **$16,000** is ordinary income.\n4. **Additional tax.** At 45, with no exception, 10% × $16,000 = **$1,600**.\n5. **Credit.** The $16,000 withheld counts as a payment against the year's total tax.\n\nThe slip is to say nothing is taxable because the whole check was deposited. The test is what the plan distributed, not what the employee received.",
+          "followups": [
+            "What if $16,000 of savings had been added?",
+            "How does the credit affect the refund?",
+            "What if the employee were 60?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.indirect-rollover-withholding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One box on a form decides this. With a direct rollover, all $80,000 stays invested and no tax is due. With the check, an employee in the 22% bracket owes 22% × $16,000 = $3,520 plus $1,600, or $5,120, and has $16,000 less in the retirement account for good.\n\nAvoiding that means finding $16,000 from other savings within 60 days and waiting for the tax return to get the withholding back. Many people between jobs do not have it. The time to advise the client is before the plan pays, because the choice cannot be undone afterward.",
+          "followups": [
+            "How do I ask for a direct rollover?",
+            "Can I roll over only part of the balance?",
+            "What if I use a new employer's plan instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.indirect-rollover-withholding.card-plain": 1,
+        "tcp-personal-financial-planning.indirect-rollover-withholding.card-steps": 1,
+        "tcp-personal-financial-planning.indirect-rollover-withholding.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.age-55-separation",
+      "hash": "2312ef27cb18",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.age-55-separation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Normally, touching retirement money before 59½ costs an extra 10%. Workplace plans have a side door for people who stop working a little early: leave the job in the year you turn 55 or later, and that employer's plan can pay you without the extra charge.\n\nThe side door belongs to the plan, not to the money. Move the balance to an IRA, and you are under IRA rules, which have no such door, so you wait until 59½ like everyone else. Either way, the withdrawals are still ordinary income. Only the 10% is at stake.",
+          "followups": [
+            "What if I left the job at 53?",
+            "Does it cover 401(k)s from earlier jobs?",
+            "Can I roll over part and leave part?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.age-55-separation.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan retires from Kodiak Co. at 56 with $300,000 in its traditional 401(k) and needs $30,000 a year to live on.\n\n- **Leaves it in the plan:** each $30,000 is ordinary income, with no additional tax.\n- **Rolls it to an IRA first:** each $30,000 is the same ordinary income, plus 10% × $30,000 = **$3,000** a year until 59½.\n\nMorgan also has a 401(k) from Polar Inc., a job Morgan left at 48. The exception does not reach that account, even though Morgan is now 56, because the separation from Polar came before the year Morgan turned 55.",
+          "followups": [
+            "Could Morgan roll over the Polar account safely?",
+            "What should Morgan do after 59½?",
+            "What if Morgan keeps enough for only three years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.age-55-separation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Rolling an old 401(k) into an IRA is such common advice that people do it by reflex. For a 56-year-old who will live on the money, it can add $3,000 of tax to every $30,000 withdrawn, for more than three years, and buy nothing that could not have waited.\n\nThe advice turns around for someone who will not need the money before 59½. Then an IRA's wider choice of investments may be worth having, and the exception has no value. So the question to ask first is when the client will start spending.",
+          "followups": [
+            "Are there other ways around the 10% tax?",
+            "What are the drawbacks of staying in the plan?",
+            "Does the exception apply if I was laid off?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.age-55-separation.card-plain": 1,
+        "tcp-personal-financial-planning.age-55-separation.card-example": 1,
+        "tcp-personal-financial-planning.age-55-separation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.annuity-exclusion-ratio",
+      "hash": "e757d02225f5",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.annuity-exclusion-ratio.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every monthly check from this annuity is a blend. Part of it is the buyer's own $120,000 coming home, which was taxed long ago. The rest is what the money earned, which has never been taxed.\n\nNobody can say which dollar is which, so the tax law uses a fixed share. The buyer paid $120,000 and can expect $200,000 back, so 60 cents of every dollar is a return of the purchase price and 40 cents is earnings. If the buyer lives long enough to get the whole $120,000 back, there is no more to return, and each check is all earnings.",
+          "followups": [
+            "Where does the expected return come from?",
+            "What if I withdraw money before the payments start?",
+            "What if I bought the annuity inside an IRA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.annuity-exclusion-ratio.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the exclusion ratio.** This is the share of each payment that returns the buyer's own money: $120,000 ÷ $200,000 = 60%.\n2. **Apply it to a payment.** 60% × $1,000 = $600 is tax-free.\n3. **Tax the rest.** $1,000 - $600 = **$400** is ordinary income.\n4. **See when it stops.** $120,000 ÷ $600 = 200 payments. After those, all $1,000 of each payment is taxable.\n\nTwo slips are common: treating the first $120,000 received as tax-free, as if the purchase price came back first, and going on excluding $600 after the 200th payment.",
+          "followups": [
+            "What if the annuitant dies before 200 payments?",
+            "How much is taxable over a full year?",
+            "What is the ratio if the cost were $150,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.annuity-exclusion-ratio.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Ignore the ratio, and a retiree pays tax twice on their own savings. Reporting all $12,000 a year instead of $4,800 adds $7,200 of income, which costs $1,584 a year in the 22% bracket.\n\nThe error can run the other way too. This annuity recovers its cost after 200 payments, a little under 17 years. A preparer who copies last year's $600 exclusion in year 18 understates income. And a client who budgets on the early, lighter tax should know that the same check is worth less after tax later, just when they are oldest.",
+          "followups": [
+            "Why are withdrawals taxed differently from annuity payments?",
+            "Does the 10% additional tax apply to these payments?",
+            "Is an annuity better than a mutual fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.annuity-exclusion-ratio.card-plain": 1,
+        "tcp-personal-financial-planning.annuity-exclusion-ratio.card-steps": 1,
+        "tcp-personal-financial-planning.annuity-exclusion-ratio.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.dc-vs-db-plans",
+      "hash": "621b4ea81177",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.dc-vs-db-plans.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what is being promised. In a **defined contribution** plan such as a 401(k), the employer promises a deposit. What it grows into is the employee's good or bad luck. In a **defined benefit** plan, the old-style pension, the employer promises a monthly check in retirement, and it has to come up with the money however the markets behave.\n\nThe rest follows. A deposit is yours once vested, so you can take it to the next job. A promise worked out from years of service and pay stays with the employer who made it. And a deposit costs the employer a known amount, while a promise may cost far more than anyone guessed.",
+          "followups": [
+            "Is a SIMPLE IRA defined contribution or defined benefit?",
+            "What does it mean for benefits to vest?",
+            "Why do employers prefer defined contribution plans?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.dc-vs-db-plans.card-example.v1",
+          "preset": "card-example",
+          "text": "The market falls 30% the year before two people retire.\n\n- **Ben, at Grizzly Inc.,** has a 401(k). The account falls from $400,000 to $280,000, and Ben has $120,000 less to live on. Grizzly owes nothing more.\n- **Mira, at Polar Inc.,** has a pension: 1.5% of final pay for each year of service. After 30 years at $80,000, that is 30 × 1.5% × $80,000 = **$36,000 a year**, the same as before the fall. Polar has to put more money into the plan to cover it.\n\nThe same loss landed on the employee in one plan and on the employer in the other.",
+          "followups": [
+            "What if the market had risen 30%?",
+            "What happens to Mira's pension if Mira leaves early?",
+            "Can Ben still recover before drawing the money?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.dc-vs-db-plans.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The plan type decides who has to worry. An employee with only a 401(k) must choose the investments, save enough, and make the money last, and a bad market just before retirement can mean working longer. An employee with a pension has none of that, but gives something up by changing jobs: a formula built on years of service rewards those who stay.\n\nFor an owner choosing a plan, the risk points the other way. A small company that promises a pension may face its largest required payments in the very years when its investments, and often its sales, are down.",
+          "followups": [
+            "Can one employer offer both kinds of plan?",
+            "What small-business plans avoid pension risk?",
+            "Is a defined contribution account always portable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.dc-vs-db-plans.card-plain": 1,
+        "tcp-personal-financial-planning.dc-vs-db-plans.card-example": 1,
+        "tcp-personal-financial-planning.dc-vs-db-plans.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.sep-vs-simple",
+      "hash": "b8f0c86d3a09",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.sep-vs-simple.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A SEP is the simplest way for a small business to put money away for its people. The company does all the contributing; workers do not have anything taken from their pay for it. The company also decides each year whether to contribute at all, so a bad year can be a zero year.\n\nThe catch is fairness. The owner cannot put in a big share for themselves and a token for everyone else. Whatever percentage of pay the owner gets, every eligible employee gets too. The dollars differ because pay differs, but the percentage does not.",
+          "followups": [
+            "How much can the employer contribute at most?",
+            "When do SEP contributions vest?",
+            "How is a SIMPLE IRA different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.sep-vs-simple.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has a SEP. Ava, the owner, is an employee of the corporation with pay of $150,000. Ben, the only other eligible employee, earns $50,000.\n\n- **Good year:** Cub contributes 10% of pay, which is $15,000 for Ava and $5,000 for Ben.\n- **Lean year:** Cub contributes nothing for either, which is allowed.\n- **Not allowed:** 10% for Ava and 4%, or $2,000, for Ben. The rate has to match.\n\nNeither Ava nor Ben can add to the SEP from their own pay. The whole $20,000 in the good year is Cub's money.",
+          "followups": [
+            "Could Ben also contribute to an IRA?",
+            "What is the most Cub could contribute for Ava?",
+            "What if Ava were a sole proprietor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.sep-vs-simple.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The equal percentage rule sets the real price of the plan. An owner with no employees pays only for themselves. An owner whose staff earn $200,000 in total, and who wants 25% of pay for themselves, must put in 25% × $200,000 = $50,000 for the staff as well. A client who hears only about the high limit may find that out after opening the plan.\n\nOn the other side, the freedom to skip a year protects a business with uneven profits. A SIMPLE IRA takes that away, because its employer contribution is due every year.",
+          "followups": [
+            "When would a SIMPLE IRA cost the employer less?",
+            "Can employees defer their own pay into a SEP?",
+            "Who bears the investment risk in a SEP?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.sep-vs-simple.card-plain": 1,
+        "tcp-personal-financial-planning.sep-vs-simple.card-example": 1,
+        "tcp-personal-financial-planning.sep-vs-simple.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.self-employed-sep-limit",
+      "hash": "bfa5c2146512",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.self-employed-sep-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For an employee, the 25% limit is easy: take pay, multiply by 25%. A sole proprietor has no paycheck. Their pay is what is left of the business's earnings, and the contribution itself comes out of those earnings. Put more in, and the pay it is measured against gets smaller.\n\nSo the rule has to find the point where the contribution is 25% of what remains after it. That point is always 20% of the earnings before it. It is like a 25% markup on cost, which is 20% of the selling price: the same dollars, measured against a bigger number.",
+          "followups": [
+            "Why is half of self-employment tax deducted first?",
+            "Does the 20% apply to my employees too?",
+            "Is there also a dollar limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.self-employed-sep-limit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn 25% into a rate on earnings before the contribution.** The contribution is 25% of what is left, so earnings equal 100% + 25% = 125% of what is left. The rate is 25 ÷ 125 = 20%.\n2. **Apply it.** 20% × $100,000 = **$20,000**.\n3. **Prove it.** What is left is $100,000 - $20,000 = $80,000, and 25% × $80,000 = $20,000. Both ways agree.\n\nThe slip is 25% × $100,000 = $25,000. That leaves $75,000 of compensation, and $25,000 is a third of it, well over the limit. The other slip is to start from earnings before the deduction for half of self-employment tax.",
+          "followups": [
+            "What if net earnings were $60,000?",
+            "How would this work with one employee?",
+            "Where does the owner deduct the contribution?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.self-employed-sep-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Applying 25% here overfunds the plan by $5,000. The owner cannot deduct the extra, so a return that claims it understates tax by $1,200 in the 24% bracket, and the money has to be taken back out of the plan or it can bear a further tax.\n\nGetting it right also helps a client compare plans. An owner told \"25%\" may expect to shelter $25,000 and turn down another plan that would have allowed more. The honest figure is $20,000, and only if the business really has the cash to set aside.",
+          "followups": [
+            "When is a 401(k) better than a SEP?",
+            "Can the owner contribute less in a weak year?",
+            "Does the contribution reduce self-employment tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.self-employed-sep-limit.card-plain": 1,
+        "tcp-personal-financial-planning.self-employed-sep-limit.card-steps": 1,
+        "tcp-personal-financial-planning.self-employed-sep-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.simple-ira-contributions",
+      "hash": "a7e5c30ce491",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.simple-ira-contributions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A SIMPLE IRA is a light version of a 401(k) for small employers. Workers choose to have part of their pay put away, and the company has to add something every year. It gets to choose how:\n\n- reward the savers, by matching what they put in, dollar for dollar, up to 3% of their pay, or\n- give everyone who is eligible 2% of pay, including those who save nothing.\n\nThe first costs nothing for an employee who does not take part. The second is a cost the company can predict, whatever the employees decide. Skipping the year is not a choice.",
+          "followups": [
+            "Which option costs the employer less?",
+            "When does the employer contribution vest?",
+            "What if the company grows past 100 employees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.simple-ira-contributions.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has 40 employees and a SIMPLE IRA. Ben earns $60,000 and defers $2,400. Dana earns $40,000 and defers nothing.\n\n| Koala's contribution | Ben | Dana |\n|---|---|---|\n| 3% match | $1,800 | $0 |\n| 2% for everyone | $1,200 | $800 |\n\nBen put in 4% of pay, but the match stops at 3% × $60,000 = $1,800. Had Ben deferred only $1,000, the match would be $1,000. Under the 2% choice, what Ben and Dana defer makes no difference.",
+          "followups": [
+            "Which option should Koala choose here?",
+            "What if Ben withdrew the money next year?",
+            "Could Koala use a SEP instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.simple-ira-contributions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For the owner, the contribution is a fixed commitment. A business with $1,000,000 of eligible payroll must find $20,000 under the 2% choice, or up to $30,000 under the match, even in a year it loses money. An owner with uneven profits might be better off with a SEP.\n\nFor the employee, the match is part of their pay that they can miss. Someone earning $60,000 who defers nothing gives up $1,800 a year. And someone who pulls money out during the first two years of taking part faces a 25% additional tax before 59½, not the usual 10%.",
+          "followups": [
+            "Is the SIMPLE deferral limit the same as a 401(k)'s?",
+            "Can the employer switch options from year to year?",
+            "Do SIMPLE IRAs allow loans?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.simple-ira-contributions.card-plain": 1,
+        "tcp-personal-financial-planning.simple-ira-contributions.card-example": 1,
+        "tcp-personal-financial-planning.simple-ira-contributions.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.pretax-vs-roth-comparison",
+      "hash": "fb69e2f5482d",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.pretax-vs-roth-comparison.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both accounts take the same salary and earn the same return. The only thing that differs is which year's tax rate gets used. The traditional account is taxed at the rate when the money comes out, the Roth at the rate when it goes in.\n\nGrowth does not favor either one. Doubling $10,000 and then losing 32% keeps 68 cents of each dollar. Losing 22% first and then doubling keeps 78 cents. The better account is simply the one that is taxed in the cheaper year, and here the cheaper year is now.",
+          "followups": [
+            "Why doesn't the growth rate change the winner?",
+            "What if I expect the same rate later?",
+            "Is an employer match part of the comparison?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.pretax-vs-roth-comparison.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Traditional, going in.** No tax now, so all $10,000 is invested.\n2. **Traditional, coming out.** It doubles to $20,000. Tax is 32% × $20,000 = $6,400, which leaves $20,000 - $6,400 = **$13,600**.\n3. **Roth, going in.** The salary is taxed first: 22% × $10,000 = $2,200, so $7,800 is invested.\n4. **Roth, coming out.** It doubles to $15,600, and a qualified withdrawal bears no tax: **$15,600**.\n5. **Compare.** The Roth is ahead by $15,600 - $13,600 = $2,000.\n\nThe slip is to invest $10,000 in both columns. The Roth's tax has to come from somewhere, and the comparison is fair only if both start with the same $10,000 of salary.",
+          "followups": [
+            "What if both rates were 22%?",
+            "What if the investment tripled instead?",
+            "What if I contribute the maximum to each?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.pretax-vs-roth-comparison.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On one year's $10,000, the wrong pick costs $2,000. Someone who makes it every year for decades loses many times that. The people most exposed are those whose income is about to change: a new graduate in a low bracket who takes the deduction anyway, or a client at peak earnings who picks the Roth just before retiring to a lower bracket.\n\nThe weak point is the second rate, which is a guess. That is why an adviser may suggest splitting the money between the two, so a client can draw from either one once the real rates are known.",
+          "followups": [
+            "What non-tax factors should the comparison include?",
+            "Do RMDs change which account is better?",
+            "When does the pretax account win?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.pretax-vs-roth-comparison.card-plain": 1,
+        "tcp-personal-financial-planning.pretax-vs-roth-comparison.card-steps": 1,
+        "tcp-personal-financial-planning.pretax-vs-roth-comparison.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.bond-rate-risks",
+      "hash": "da05d432f950",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.bond-rate-risks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A bond pays a fixed amount of interest, while the world's interest rates keep moving. That can hurt you from either side.\n\nIf rates **rise**, your bond is stuck paying the old, lower rate. Nobody will pay full price for it when new bonds pay more, so its value drops. If rates **fall**, your bond is worth more, but each payment you receive, and the principal when it matures, has to go into something that pays less. One risk hurts the person who must sell early, and the other the person who must keep reinvesting.",
+          "followups": [
+            "Which bonds lose the most value when rates rise?",
+            "Does interest rate risk matter if I hold to maturity?",
+            "Can one bond carry both risks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.bond-rate-risks.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira pays $10,000 for a ten-year Kodiak Co. bond with 4% interest, or $400 a year.\n\n- **Rates rise to 6%.** A new $10,000 bond pays $600 a year. A buyer will take Mira's bond only at a price below $10,000, so Mira loses if the money is needed now. That is interest rate risk.\n- **Rates fall to 2%.** Mira's bond is worth more than $10,000. But each $400 now goes into investments that pay only 2%, and so will the $10,000 at maturity, for $200 a year. That is reinvestment risk.\n\nKodiak pays every dollar on time in both cases. The risk comes from rates, not from the borrower.",
+          "followups": [
+            "What if Mira never sells the bond?",
+            "Would a one-year bond have been safer?",
+            "Which risk does a bond fund have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.bond-rate-risks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing a bond's length is choosing which risk to live with. A retiree who keeps money in one-year certificates avoids price drops, but if rates fall from 5% to 2%, income on $200,000 falls from $10,000 to $4,000. One who buys 20-year bonds locks in the income, but may have to sell at a loss if a medical bill comes while rates are high.\n\nA client who hears only that bonds are \"safe\" has not been told any of this. The usual cure is to match maturities to the dates when the money will be needed.",
+          "followups": [
+            "Do Treasury securities have interest rate risk?",
+            "How does credit risk differ from these two?",
+            "Do rising rates help anyone who owns bonds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.bond-rate-risks.card-plain": 1,
+        "tcp-personal-financial-planning.bond-rate-risks.card-example": 1,
+        "tcp-personal-financial-planning.bond-rate-risks.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.four-investment-risks",
+      "hash": "3ff2420a708c",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.four-investment-risks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There is more than one way to lose money, and each needs its own defense.\n\nEverything can sink together (**market**). The one company or city you lent to can fail to pay (**credit**). You can get back every dollar and find that it buys less (**inflation**). Or you can own something valuable that nobody will buy this month at a fair price (**liquidity**).\n\nSpreading money over many issuers helps a great deal with credit risk, but not with a fall that takes everything down at once. Holding cash avoids that fall and walks straight into inflation.",
+          "followups": [
+            "Which of these can diversification reduce?",
+            "How is interest rate risk different from market risk?",
+            "Which risks do Treasury securities have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.four-investment-risks.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam has four holdings, and each has a bad year for its own reason.\n\n- **Stock fund:** the whole market drops 20%, and $100,000 becomes $80,000. Market risk.\n- **Grizzly Inc. bonds:** Grizzly runs out of cash and misses its interest payment. Credit risk.\n- **Savings account:** it pays 1% while prices rise 4%, so the balance is higher but buys less. Inflation risk.\n- **Share of a private building:** it has kept its value, but Sam needs cash now, and the only quick offer is far below what it is worth. Liquidity risk.\n\nOnly the stock fund fell because everything fell.",
+          "followups": [
+            "Could one investment have all four risks?",
+            "What if Grizzly's bonds fell because rates rose?",
+            "Which holding suits an emergency fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.four-investment-risks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Avoiding one risk often means taking another without noticing. A nervous client moves $100,000 to a savings account at 1% to get away from the market. If prices rise 4%, the $101,000 at year-end buys less than $100,000 did, because it would take $104,000 to keep up. The loss never shows on a statement.\n\nLiquidity is the one that hurts in a crisis. A family with most of its wealth in a private business or land may look rich and still have to sell at a poor price to pay a tax bill or a hospital.",
+          "followups": [
+            "How does inflation affect fixed bond interest?",
+            "Which risk matters most for a retiree?",
+            "Do municipal bonds have credit risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.four-investment-risks.card-plain": 1,
+        "tcp-personal-financial-planning.four-investment-risks.card-example": 1,
+        "tcp-personal-financial-planning.four-investment-risks.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.stocks-vs-corporate-bonds",
+      "hash": "4563903ba795",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.stocks-vs-corporate-bonds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Buying a share makes you a part owner. Lending to the company by buying its bond makes you a creditor. The owner may gain a lot or lose a lot as the market moves. The lender gets a fixed payment, and mainly worries that rates will rise or that the company will not pay.\n\nThe tax law treats them differently as well. A lender's interest is taxed every year at the same rates as wages. An owner's qualified dividends and long-term gains get lower rates, and a rise in the share price is not taxed at all until the owner sells.",
+          "followups": [
+            "What makes a dividend qualified?",
+            "What happens to the gain if I die holding stock?",
+            "Why do stocks have higher expected returns?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.stocks-vs-corporate-bonds.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava, whose ordinary rate is 24% and whose rate on qualified dividends is 15%, puts $50,000 in Polar Inc. stock and $50,000 in Polar's bonds.\n\n- **Stock:** it pays $1,000 of qualified dividends and rises $2,000 in value. Tax this year is 15% × $1,000 = **$150**. The $2,000 is not taxed until Ava sells.\n- **Bonds:** they pay 5%, or $2,500. Tax is 24% × $2,500 = **$600**.\n\nThe stock also could have fallen $10,000 in a weak market, while the bonds would have kept paying as long as Polar could. Ava pays less tax on the stock and takes more risk.",
+          "followups": [
+            "What if Ava sold the stock after six months?",
+            "What if both were held in a traditional IRA?",
+            "How would a municipal bond compare?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.stocks-vs-corporate-bonds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two investments with the same return before tax can leave quite different amounts. In the 35% bracket, $10,000 of bond interest keeps $6,500. The same $10,000 as qualified dividends taxed at 15% keeps $8,500.\n\nThat affects where to hold each. Put stock in a traditional IRA, and its gains come out as ordinary income, which throws the low rates away. Corporate bonds lose nothing there, since their interest would have been ordinary income anyway. The tax edge is no reason to ignore risk, though: a client who needs the money next year should not own stocks to save 20 cents on the dollar.",
+          "followups": [
+            "When does the 3.8% tax apply to these returns?",
+            "Why does deferring the tax on gains help?",
+            "Are nonqualified dividends taxed like interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.stocks-vs-corporate-bonds.card-plain": 1,
+        "tcp-personal-financial-planning.stocks-vs-corporate-bonds.card-example": 1,
+        "tcp-personal-financial-planning.stocks-vs-corporate-bonds.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.state-tax-on-bonds",
+      "hash": "579e85bb4db1",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.state-tax-on-bonds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Governments mostly leave each other's borrowing alone. The federal government generally does not tax interest on state and city bonds, and it does not allow states to tax interest on its own Treasuries.\n\nStates look after themselves. Most exempt their own bonds, to help their own cities borrow, but tax the bonds of other states. A company gets no such favors, so its interest is taxed by everyone. That gives four different results for what may look like the same bond paying the same interest.",
+          "followups": [
+            "Are Treasury bonds exempt from local tax too?",
+            "What is a private activity bond?",
+            "What if my state has no income tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.state-tax-on-bonds.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben pays 24% federal and 6% state income tax, and owns four bonds that each pay $1,000 of interest. Ignoring any federal deduction for state tax:\n\n| Bond | Tax | Kept |\n|---|---:|---:|\n| U.S. Treasury | $240 | $760 |\n| In-state municipal | $0 | $1,000 |\n| Out-of-state municipal | $60 | $940 |\n| Corporate | $300 | $700 |\n\nThe corporate bond bears both taxes, $240 + $60. If the in-state bond were a private activity bond, its $1,000 would also be a preference item if Ben were subject to the AMT.",
+          "followups": [
+            "What if Ben moved to another state?",
+            "How much must the corporate bond yield to win?",
+            "Would the 3.8% tax change the table?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.state-tax-on-bonds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The highest yield on the list can be the worst buy. With 24% federal and 6% state tax, a corporate bond at 4.7% keeps 4.7% × 0.70 = 3.29%, while a Treasury at 4.5% keeps 4.5% × 0.76 = 3.42%, and the Treasury has almost no credit risk.\n\nReturn preparers can go wrong in both directions. Leaving Treasury interest in state income makes the client overpay the state. Leaving out interest on another state's municipal bonds, because it was exempt on the federal return, makes the client underpay and hear from the state later.",
+          "followups": [
+            "How do I include state tax in a yield comparison?",
+            "Do municipal bond funds pass through the exemption?",
+            "Why would anyone buy out-of-state municipal bonds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.state-tax-on-bonds.card-plain": 1,
+        "tcp-personal-financial-planning.state-tax-on-bonds.card-example": 1,
+        "tcp-personal-financial-planning.state-tax-on-bonds.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.tax-equivalent-yield",
+      "hash": "b92a6494967a",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.tax-equivalent-yield.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two yields cannot be compared when one is before tax and the other has no tax. It is like comparing a salary with take-home pay. The tax-equivalent yield fixes that by asking: what would a taxable bond have to pay to leave me with this much?\n\nIn the 24% bracket you keep 76 cents of each dollar of interest. To keep 3.8%, a taxable bond would have to pay 5.0%. The corporate bond pays only 4.5%, so it falls short, even though 4.5% looks better than 3.8% at first sight.",
+          "followups": [
+            "What if I were in the 12% bracket?",
+            "How do I add state income tax?",
+            "At what bracket do the two bonds tie?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.tax-equivalent-yield.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the share of taxable interest kept.** 1 - 0.24 = 0.76.\n2. **Convert the municipal yield.** Divide, because you are working back from an after-tax amount to a pretax one: 3.8% ÷ 0.76 = **5.0%**.\n3. **Compare like with like.** 5.0% beats 4.5%, so the **municipal bond** wins.\n4. **Check it after tax.** The corporate bond keeps 4.5% × 0.76 = 3.42%, less than 3.8%. Both routes agree.\n\nThe slip is to multiply the municipal yield by 0.76. That charges tax on interest that is exempt, gives 2.888%, and makes the corporate bond look better.",
+          "followups": [
+            "What if the corporate bond paid 5.2%?",
+            "How does the 3.8% tax change step 1?",
+            "Does the tax-equivalent yield work for Treasuries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.tax-equivalent-yield.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On $100,000, the municipal bond pays $3,800 and the corporate bond keeps $3,420, so picking the bigger stated yield costs this investor $380 every year they hold it.\n\nThe answer depends on whose money it is. Someone in the 12% bracket keeps 4.5% × 0.88 = 3.96% on the corporate bond, more than 3.8%, and should buy it instead. Municipal bonds sold to low-bracket clients, or held in an IRA where interest is not taxed yearly anyway, give up yield for an exemption that does the owner little or no good.",
+          "followups": [
+            "Which clients benefit most from municipal bonds?",
+            "What about credit risk between the two bonds?",
+            "Is all municipal bond interest free of the AMT?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.tax-equivalent-yield.card-plain": 1,
+        "tcp-personal-financial-planning.tax-equivalent-yield.card-steps": 1,
+        "tcp-personal-financial-planning.tax-equivalent-yield.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.after-tax-return-with-niit",
+      "hash": "3ddd8898c2db",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.after-tax-return-with-niit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "High earners can owe a second federal tax on investment income: 3.8%, on top of the regular income tax. Both are charged on the same dollar of interest, so they simply add up, 35% plus 3.8%.\n\nThat takes nearly 39 cents of every dollar this bond pays and leaves about 61. A bond that advertises 5% really delivers 3.06% to this investor. A municipal bond escapes both taxes, so what it advertises is what it delivers. That is why 3.06% is the number to beat, not 5%.",
+          "followups": [
+            "Who owes the 3.8% tax?",
+            "What municipal yield equals this corporate bond?",
+            "How would state income tax change the result?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.after-tax-return-with-niit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the two rates.** Each applies to the full interest, so 35% + 3.8% = 38.8%.\n2. **Find the share kept.** 1 - 0.388 = 0.612.\n3. **Apply it to the yield.** 5% × 0.612 = **3.06%**.\n\nIn dollars, a $10,000 bond pays $500. Tax is 38.8% × $500 = $194, which leaves $306.\n\nOne slip is to stop at the 35% bracket, which gives 3.25%. Another is to take the 3.8% from what is left after income tax, as if one tax reduced the other. Neither tax is deductible against the other here.",
+          "followups": [
+            "What if only part of the interest bore the 3.8%?",
+            "What is the tax-equivalent yield of a 3.2% municipal bond?",
+            "What would the return be at 24% without the tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.after-tax-return-with-niit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave out the 3.8%, and the advice can come out backward. Suppose the alternative is a municipal bond at 3.15%. Against a corporate return worked out as 5% × 0.65 = 3.25%, it looks worse. Against the true 3.06%, it is better, and on $1,000,000 the difference is $900 a year.\n\nThe tax has no withholding on bond interest and does not show up in the bracket tables people look at, so clients over the $200,000 or $250,000 line are often surprised by it. The person who quoted them the after-tax return should not be.",
+          "followups": [
+            "Is the $200,000 threshold indexed for inflation?",
+            "Do capital gains bear the 3.8% tax too?",
+            "Does an IRA withdrawal bear the 3.8% tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.after-tax-return-with-niit.card-plain": 1,
+        "tcp-personal-financial-planning.after-tax-return-with-niit.card-steps": 1,
+        "tcp-personal-financial-planning.after-tax-return-with-niit.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.529-qualified-expenses",
+      "hash": "0a5e1cd48a19",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.529-qualified-expenses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A 529 plan is a savings account with a purpose. You put in money that has already been taxed, it grows with no yearly tax, and if it pays for school, the growth is never taxed.\n\nWhat counts is roughly what a student needs in order to study: tuition, fees, books, a computer, and, for someone enrolled at least half-time, a place to live and food. The things around college, such as flights home or a car, do not. Money for grades K-12 counts too, but only up to $20,000 a year. There is no deduction when you contribute, at least not on the federal return.",
+          "followups": [
+            "What happens if I spend it on something else?",
+            "Do trade and credential programs count?",
+            "Can my state give a deduction for contributions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.529-qualified-expenses.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava's child is a full-time college student, and the year's costs are:\n\n- tuition and fees, $9,000\n- books, $1,000\n- a computer for school, $1,200\n- room and board, $10,000\n- flights home, $600\n\nThe first four are qualified: $9,000 + $1,000 + $1,200 + $10,000 = **$21,200** can come from the 529 plan tax-free. The flights are not, so Ava should pay the $600 from other money.\n\nIf the student had taken a single course, less than half-time, the room and board would drop out, leaving $11,200.",
+          "followups": [
+            "What if the student also had a scholarship?",
+            "What if Ava claims an education credit?",
+            "What tax would the $600 have cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.529-qualified-expenses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One change in a student's schedule can turn a tax-free withdrawal into a taxable one. Say $10,000 of 529 money pays for room and board, the account is 40% earnings, and the student has dropped below half-time. Then $4,000 is ordinary income, with a $400 additional tax.\n\nThe K-12 limit catches families in the same way: a parent who pays $30,000 of private school tuition from the plan has gone $10,000 over. Nobody at the plan stops these payments. The owner has to know the rules and keep the receipts.",
+          "followups": [
+            "What K-12 costs count besides tuition?",
+            "How is the earnings share of a withdrawal figured?",
+            "Is a 529 contribution a taxable gift?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.529-qualified-expenses.card-plain": 1,
+        "tcp-personal-financial-planning.529-qualified-expenses.card-example": 1,
+        "tcp-personal-financial-planning.529-qualified-expenses.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.nonqualified-529-distribution",
+      "hash": "cf214a9aeb1d",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.nonqualified-529-distribution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You cannot choose to take out only your own money. Every withdrawal from a 529 plan is a scoop of the whole mixture, and this mixture is one quarter earnings. So one quarter of the $8,000, or $2,000, is earnings.\n\nYour contributions were taxed before they went in, so getting them back costs nothing. The earnings had been left untaxed on the condition that they pay for school. They did not, so the $2,000 is taxed now, and a 10% charge is added to it. The charge falls on the $2,000, not on the whole withdrawal.",
+          "followups": [
+            "How does this differ from a Roth IRA withdrawal?",
+            "Who is taxed, the owner or the student?",
+            "What if the student won a scholarship?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.nonqualified-529-distribution.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the earnings share of the account.** $10,000 ÷ $40,000 = 25%.\n2. **Apply it to the withdrawal.** 25% × $8,000 = **$2,000** of ordinary income.\n3. **Set aside the rest.** $8,000 - $2,000 = $6,000 is a tax-free return of contributions.\n4. **Add the additional tax.** 10% × $2,000 = **$200**.\n\nThe common slip is to charge 10% on the whole $8,000, which gives $800. Another is to borrow the Roth IRA's rule and say contributions come out first, which would make the withdrawal tax-free. A 529 plan is always pro rata.",
+          "followups": [
+            "How much of the account is earnings afterward?",
+            "What if half the $8,000 paid tuition?",
+            "What if the beneficiary had died?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.nonqualified-529-distribution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Parents often save less than they could because they fear losing the money if a child skips college. The numbers are milder than the fear. In the 24% bracket, this withdrawal costs 24% × $2,000 = $480 plus $200, or $680 on $8,000. Most of that is income tax the earnings would have borne in an ordinary account anyway.\n\nIt does pay to look for a waiver before paying the $200. If the child received a tax-free scholarship of $8,000 or more, the additional tax disappears and only the income tax is left. A preparer who does not ask will miss it.",
+          "followups": [
+            "What else can I do with leftover money?",
+            "Does a state deduction have to be paid back?",
+            "What if the scholarship covered only part of it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.nonqualified-529-distribution.card-plain": 1,
+        "tcp-personal-financial-planning.nonqualified-529-distribution.card-steps": 1,
+        "tcp-personal-financial-planning.nonqualified-529-distribution.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.leftover-529-money",
+      "hash": "175ab74962b0",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.leftover-529-money.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Money left in a 529 plan is not trapped. The tax charge comes only if you spend it on something that does not qualify, so the idea is to hand it to another good use.\n\nA brother, sister, or cousin can become the student. If the beneficiary has a disability, the money can move to an ABLE account, which pays for living with one. Or some of it can become the student's own retirement money, in a Roth IRA. That last path has limits, so that nobody uses a 529 plan as a back way into a Roth: an old account, a lifetime cap, and only as much each year as a Roth allows.",
+          "followups": [
+            "Who counts as a family member?",
+            "Can the parent become the new beneficiary?",
+            "Why must the account be 15 years old?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.leftover-529-money.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley finishes college with $50,000 left in a 529 plan that Ben, Riley's parent, opened 18 years ago.\n\n- **Roth IRA:** the account is past 15 years, so up to $35,000 can go to Riley's Roth. Suppose the annual limit is $7,000, and Riley earns more than that and makes no other IRA contributions. The move then takes $35,000 ÷ $7,000 = 5 years.\n- **New beneficiary:** Ben names Riley's younger sibling for the other $15,000, which can pay for that child's college.\n\nNo part of the $50,000 is taxed. The Roth money must go to Riley, the beneficiary, and not to Ben.",
+          "followups": [
+            "What if the account were only 10 years old?",
+            "What if Riley put $3,000 in an IRA too?",
+            "What if Ben just withdrew the $50,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.leftover-529-money.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Cashing out is the expensive choice. If $20,000 of a $50,000 balance is earnings, an owner in the 22% bracket pays 22% × $20,000 = $4,400, plus the $2,000 additional tax, or $6,400 in all. Any of the three uses brings that to zero.\n\nIt changes the decision at the start as well. Parents who know that extra money can go to another child, or start the first one's retirement, have less reason to save too little. And since the Roth path needs a 15-year-old account, opening one early has value even with a small deposit.",
+          "followups": [
+            "How much can move to the Roth each year?",
+            "Do scholarships give another way out?",
+            "Does changing the beneficiary count as a gift?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.leftover-529-money.card-plain": 1,
+        "tcp-personal-financial-planning.leftover-529-money.card-example": 1,
+        "tcp-personal-financial-planning.leftover-529-money.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.trump-account-vs-529",
+      "hash": "1083e5819251",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.trump-account-vs-529.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two accounts are built for different jobs. A 529 plan is built for school: use it for school, and the growth is never taxed. A Trump account is really a retirement account opened for a child. Its growth is taxed when it comes out, whatever it pays for, and nothing can come out before the year the child turns 18.\n\nWhat a parent put in was already taxed, so it comes back free. That is the basis. Money from the government, or from an employer's tax-free contribution, was never taxed to anyone, so it is taxed on the way out along with the growth.",
+          "followups": [
+            "Can a child have both accounts?",
+            "Who gets the $1,000 deposit from Treasury?",
+            "What can a Trump account invest in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.trump-account-vs-529.card-example.v1",
+          "preset": "card-example",
+          "text": "Two families each put in $20,000 of after-tax money, $5,000 a year for 4 years. Each account grows to $50,000, and all of it pays for qualified college costs.\n\n- **529 plan:** all $50,000 comes out tax-free.\n- **Trump account:** the $20,000 of basis is tax-free, and the $30,000 of growth is ordinary income. At a 12% rate, that is $3,600 of tax.\n\nIf $1,000 of the money in the Trump account had been the Treasury's pilot deposit, that $1,000 would not be basis, and it would be taxed along with the growth.",
+          "followups": [
+            "Does the 10% additional tax apply here too?",
+            "What if the money were kept for retirement?",
+            "What if an employer had contributed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.trump-account-vs-529.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A family that puts its college savings in the wrong account hands over part of the growth. On $30,000 of growth, that is $3,600 at a 12% rate and $6,600 at 22%, for exactly the same investments and the same tuition bills. The money is also out of reach before the year the child turns 18, so it cannot pay for private school along the way.\n\nThat does not make the Trump account useless. A child who qualifies for the Treasury's $1,000 deposit gets money the family did not have to save. A sensible order is to take the deposit, save for college in a 529 plan, and leave the Trump account for the long run.",
+          "followups": [
+            "Which children qualify for the pilot deposit?",
+            "What is the yearly contribution limit?",
+            "How is a Trump account taxed after age 18?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.trump-account-vs-529.card-plain": 1,
+        "tcp-personal-financial-planning.trump-account-vs-529.card-example": 1,
+        "tcp-personal-financial-planning.trump-account-vs-529.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.coordinate-529-aotc",
+      "hash": "e9efc389f34c",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.coordinate-529-aotc.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each dollar of college cost can earn one tax break, not two. So line up the year's costs and hand each dollar to one helper.\n\nThe scholarship already paid $3,000 tax-free, so those costs are taken. Another $4,000 of tuition is used for the credit. Everything still unclaimed, including the dorm and the meals, can be paid from the 529 plan with no tax: $12,000. Room and board is a natural job for the 529 plan, because the credit does not count it at all.",
+          "followups": [
+            "Why use exactly $4,000 for the credit?",
+            "Which costs count for the credit?",
+            "What if the student is less than half-time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.coordinate-529-aotc.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up the qualified expenses.** Room and board counts for a student enrolled at least half-time: $10,000 + $9,000 = $19,000.\n2. **Take off the tax-free scholarship.** $19,000 - $3,000 = $16,000.\n3. **Take off what supports the credit.** $16,000 - $4,000 = **$12,000**.\n4. **Check it by type of cost.** Tuition left is $10,000 - $3,000 - $4,000 = $3,000, and with $9,000 of room and board that is $12,000.\n\nThe usual slips are to skip step 3 and use $16,000, or to leave out room and board, because the credit ignores it, and stop at $3,000.",
+          "followups": [
+            "How much is the credit on the $4,000?",
+            "What if the family withdrew $15,000 instead?",
+            "What if there were no scholarship?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.coordinate-529-aotc.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Splitting the costs this way is worth $2,500, the full credit on $4,000 of tuition. A family that proudly pays everything from the 529 plan has used up every dollar of expense and has nothing left to claim it on.\n\nThe mistake in the other direction is to claim both. If $16,000 comes out of the plan and the credit is claimed as well, $4,000 of the withdrawal has no expense behind it, and the earnings in it become income. The time to plan is before paying the tuition bill, by paying $4,000 from a checking account.",
+          "followups": [
+            "What if our income is too high for the credit?",
+            "Can a student loan pay the $4,000 instead?",
+            "Does the lifetime learning credit work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.coordinate-529-aotc.card-plain": 1,
+        "tcp-personal-financial-planning.coordinate-529-aotc.card-steps": 1,
+        "tcp-personal-financial-planning.coordinate-529-aotc.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.aotc-vs-llc",
+      "hash": "80efe6a01ac7",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.aotc-vs-llc.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One credit is built for the traditional college student, the other for everyone else who studies.\n\nThe **American opportunity credit** is bigger and helps with the first four years of college, for a student who is enrolled at least half-time. Each student in the family can earn one, and part of it is paid even to a family that owes no tax. The **lifetime learning credit** is smaller but has few conditions: a fifth year, graduate school, or one evening course to improve job skills. It is capped for the whole return, however many people are studying.",
+          "followups": [
+            "How is the $2,500 figured?",
+            "Can one student use both credits in a year?",
+            "What happens above the income range?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.aotc-vs-llc.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan and Alex file jointly, and their MAGI is below the phase-out range. Their child is a full-time freshman with $6,000 of tuition. Alex takes one evening course to improve job skills, for $3,000.\n\n- **Child, AOTC:** 100% × $2,000 + 25% × $2,000 = **$2,500**. Tuition above $4,000 adds nothing.\n- **Alex, LLC:** 20% × $3,000 = **$600**. One course is enough, but it would never earn the AOTC, which requires at least half-time enrollment.\n\nBoth credits go on the same return, $3,100 in all, because they are for different students.",
+          "followups": [
+            "What if a second child started college too?",
+            "What if the couple owed no tax?",
+            "What happens in the child's fifth year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.aotc-vs-llc.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Claiming the wrong one leaves money behind. On $4,000 of tuition, the American opportunity credit is $2,500 and the lifetime learning credit is 20% × $4,000 = $800, a $1,700 difference for one student in one year.\n\nThe refundable part matters most to families with little income. A credit that only reduces tax is worth nothing to someone who owes none, but the American opportunity credit can still pay them up to $1,000. Two children in college at once widen the gap further: up to $5,000 with one credit, but never more than $2,000 for the whole return with the other.",
+          "followups": [
+            "Who claims the credit, the parent or the student?",
+            "What identification does the credit require?",
+            "Can a 529 plan pay the same tuition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.aotc-vs-llc.card-plain": 1,
+        "tcp-personal-financial-planning.aotc-vs-llc.card-example": 1,
+        "tcp-personal-financial-planning.aotc-vs-llc.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.student-loan-interest",
+      "hash": "ff7513ece903",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.student-loan-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most interest that people pay on their own borrowing, such as a credit card, gets no tax help. Interest on a student loan is an exception, up to $2,500 a year. And it is an easy one to use: \"above the line\" means you subtract it whether or not you itemize.\n\nThe benefit is meant for people of modest income who are paying their own way. So it fades as income rises. It is closed to a student whom a parent can claim, since that person is still being supported, and to married couples who file apart, which keeps them from splitting income to get under the limit.",
+          "followups": [
+            "What if a parent pays the loan for me?",
+            "Does paying principal count too?",
+            "Which income figure does the phase-out use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.student-loan-interest.card-example.v1",
+          "preset": "card-example",
+          "text": "Three people paid interest on qualified student loans this year.\n\n- **Morgan** is single, with MAGI below the phase-out range, and paid $3,200. Morgan deducts $2,500, and the other $700 is lost. In the 22% bracket that saves 22% × $2,500 = **$550**, even with the standard deduction.\n- **Alex** paid $2,000 but is married and files separately: no deduction.\n- **Riley** paid $900 while still in school and can be claimed as a dependent by a parent: no deduction either.\n\nOnly Morgan benefits, and not because Morgan paid the most. The other two are shut out by status, whatever they paid.",
+          "followups": [
+            "What if Alex and Alex's spouse filed jointly?",
+            "Can Riley's parent deduct the $900?",
+            "Can Morgan carry the $700 forward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.student-loan-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "At 22%, the full deduction is worth $550 a year, and it is easily lost. Couples sometimes file separately for a reason that has nothing to do with school loans, and the deduction disappears without anyone mentioning it. A careful preparer counts it, for both spouses' loans, as part of the cost of filing apart.\n\nIt also keeps the size of the benefit honest. A family that plans to borrow for college \"because the interest is deductible\" is counting on at most a few hundred dollars a year, against interest that may run into the thousands. Saving early in a 529 plan usually does more.",
+          "followups": [
+            "What other benefits are lost when filing separately?",
+            "Is the $2,500 limit per person or per return?",
+            "Why does an above-the-line deduction help more?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.student-loan-interest.card-plain": 1,
+        "tcp-personal-financial-planning.student-loan-interest.card-example": 1,
+        "tcp-personal-financial-planning.student-loan-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.student-loan-help",
+      "hash": "598bd5e7110d",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.student-loan-help.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When someone else wipes out your debt, you are richer by that amount, and the tax law usually calls that income. That is why a forgiven loan is generally taxable, even though no cash reached you.\n\nCongress makes exceptions. It wants employers to help with education, so a payment under a proper program is tax-free up to a yearly limit. It also spares people in situations where a tax bill would be cruel or would defeat the purpose: death, a total and permanent disability, debts larger than everything they own, or years of public service that earned the forgiveness.",
+          "followups": [
+            "How much can an employer pay tax-free each year?",
+            "Does the employer's payment cover interest as well?",
+            "What does insolvency mean here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.student-loan-help.card-example.v1",
+          "preset": "card-example",
+          "text": "In the same year, two borrowers each get help.\n\n- **Dana** works for Kodiak Co., which has an educational assistance program and pays $4,000 of Dana's student loan. The amount is under the yearly limit, so Dana has **no income** from it.\n- **Sam** settles a private student loan, and the lender forgives the last $10,000. Sam is healthy, solvent, and not in public service, so no exception fits. The $10,000 is **ordinary income**, and at 22% it costs Sam $2,200.\n\nIf Kodiak had simply handed Dana a $4,000 bonus to use on the loan, with no program, it would have been taxable wages.",
+          "followups": [
+            "What if Sam's debts exceeded Sam's assets?",
+            "What if Kodiak had paid $10,000?",
+            "Can Dana deduct interest that Kodiak paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.student-loan-help.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forgiveness can bring a tax bill with no money to pay it. A borrower in the 22% bracket who has $30,000 forgiven owes $6,600, and the lender's cancellation did not put a cent in the bank. Some people are caught by old advice that was true only for discharges in 2021 through 2025, when a broader exclusion applied.\n\nFor employees, the comparison is with a raise. A $5,000 raise in the same bracket loses $1,100 to income tax before it reaches the loan, while the same $5,000 paid through the employer's program arrives whole.",
+          "followups": [
+            "Which forgiveness programs are still tax-free?",
+            "Can a parent's loan qualify under an employer program?",
+            "Is there a limit on the disability exclusion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.student-loan-help.card-plain": 1,
+        "tcp-personal-financial-planning.student-loan-help.card-example": 1,
+        "tcp-personal-financial-planning.student-loan-help.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.scholarship-taxable-part",
+      "hash": "72a3bf304d11",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.scholarship-taxable-part.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The tax law helps with learning, not with living. Scholarship money that pays for classes and what classes require is free of tax. Money that pays for a bed and meals is income, even though the same school sends it in the same check, because everyone has to eat and sleep, student or not.\n\nThe $5,000 is different again. The student has to teach to receive it, so it is a paycheck, whatever the school calls it. Add the $8,000 for room and board to the $5,000 for teaching, and $13,000 is taxable.",
+          "followups": [
+            "What if I am not seeking a degree?",
+            "Does it matter what I actually spend the money on?",
+            "Can a 529 plan pay the room and board?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.scholarship-taxable-part.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the tax-free part.** Tuition and books count, so $22,000 of the grant is excluded.\n2. **Find the taxable part of the grant.** $30,000 - $22,000 = $8,000, for room and board.\n3. **Add pay for required work.** The $5,000 is for teaching, so all of it is income.\n4. **Total.** $8,000 + $5,000 = **$13,000**.\n\nAs a check, the student received $35,000 in all, and $35,000 - $22,000 = $13,000.\n\nThe usual slip is to stop at $8,000 and treat the teaching money as part of the scholarship. Using the pay for tuition would not help, since it is payment for services.",
+          "followups": [
+            "What if tuition and books cost only $18,000?",
+            "What if the teaching were optional?",
+            "Does the $22,000 reduce education credits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.scholarship-taxable-part.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Students rarely expect a grant to be taxed, and usually nothing is withheld from the room and board part. Someone who spends the whole award during the year can face a tax bill on $13,000 of income with an empty account. Knowing in the fall leaves time to set money aside.\n\nIt also affects the parents. The $22,000 that was tax-free cannot be used again for an education credit or a tax-free 529 withdrawal. The family can still pay the room and board from the 529 plan, if the student is enrolled at least half-time.",
+          "followups": [
+            "How do scholarships and 529 plans work together?",
+            "Are travel grants taxable?",
+            "Why is pay for required teaching treated differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.scholarship-taxable-part.card-plain": 1,
+        "tcp-personal-financial-planning.scholarship-taxable-part.card-steps": 1,
+        "tcp-personal-financial-planning.scholarship-taxable-part.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.term-vs-whole-life",
+      "hash": "05ff91be95ed",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.term-vs-whole-life.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Term insurance is like renting protection. You pay a little, you are covered for 10 or 20 years, and when the lease ends you walk away with nothing. For most people that is fine: they hoped not to need it.\n\nWhole life is closer to buying. The premium is much higher, but the coverage never runs out while you keep paying, and part of what you pay builds up as savings inside the policy, with no tax on the growth each year. You can draw on that value while alive. The question is whether you need lifelong coverage enough to pay for it.",
+          "followups": [
+            "How is the cash value taxed if I withdraw it?",
+            "What happens when a term policy ends?",
+            "Is the death benefit taxed differently for each?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.term-vs-whole-life.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan, age 35, has two small children, a 20-year mortgage, and $600 a year to spend on life insurance. Suppose the insurer's prices are these:\n\n- **20-year term:** $600 a year buys $750,000 of coverage.\n- **Whole life:** $600 a year buys $60,000.\n\nJordan's need is large and temporary. If Jordan dies while the children are young, $60,000 would not pay off the mortgage, let alone replace a salary. In 20 years, the children will be grown and the house paid for. Term fits, even though Jordan ends with no cash value.\n\nA client who must leave money whenever death comes, such as the parent of a child who will always need care, may need whole life.",
+          "followups": [
+            "What if Jordan could afford both?",
+            "Could Jordan borrow against a term policy?",
+            "How much coverage does a family need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.term-vs-whole-life.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Buying the wrong kind usually shows up as too little coverage. A family that is sold a policy with cash value it cannot really afford may end up with a small death benefit, or drop the policy after a few years, just when the survivors would have needed it.\n\nThe opposite gap opens late. Someone who relied on a term policy that ended at 65, but still supports a disabled child or a younger spouse, may find that new coverage at that age is unaffordable or refused. How long the need will last should be settled before the price is discussed.",
+          "followups": [
+            "What makes a policy a modified endowment contract?",
+            "Are life insurance premiums deductible?",
+            "Is cash value a good way to save?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.term-vs-whole-life.card-plain": 1,
+        "tcp-personal-financial-planning.term-vs-whole-life.card-example": 1,
+        "tcp-personal-financial-planning.term-vs-whole-life.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.life-insurance-income-tax",
+      "hash": "52f6da09f920",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.life-insurance-income-tax.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Life insurance gets gentle tax treatment at every stage. When the insured dies, the family generally receives the whole amount with no income tax.\n\nWhile the insured is alive, money taken out is treated first as your own premiums coming back, which is not income. Only what goes past the total premiums is taxed. A loan against the policy is not income either, for the same reason a car loan is not: you owe it back. That lasts only while the policy does. If it ends with the loan unpaid, you are taxed as though you had taken the money out.",
+          "followups": [
+            "Is the death benefit free of estate tax too?",
+            "What changes if the policy is a MEC?",
+            "Are withdrawals taxed as capital gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.life-insurance-income-tax.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai owns a whole life policy that is not a MEC. Kai has paid $30,000 of premiums, and the cash value is $45,000. Kai needs $35,000.\n\n- **Withdrawal:** the first $30,000 is a return of premiums, and $35,000 - $30,000 = **$5,000** is ordinary income.\n- **Loan:** borrowing $35,000 is not taxed at all, as long as Kai keeps the policy in force.\n\nIf Kai does neither and dies, Mira, the beneficiary, receives the policy's $200,000 death benefit with no income tax, even though Kai paid in only $30,000.",
+          "followups": [
+            "What if the loan is unpaid when Kai dies?",
+            "What if Kai withdrew only $20,000?",
+            "What would the tax be in a MEC?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.life-insurance-income-tax.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The loan is where people get hurt. An owner who has paid $25,000 of premiums borrows $40,000, stops paying, and lets the policy lapse. The insurer keeps the cash value to settle the loan, and the owner has $40,000 - $25,000 = $15,000 of ordinary income in a year when no money came in. The insurance is gone too.\n\nOn the good side, a family that knows the death benefit is generally free of income tax can plan on the full amount. A $500,000 policy pays $500,000, while a $500,000 traditional IRA pays that much less the heirs' tax.",
+          "followups": [
+            "How can an owner keep a policy from lapsing?",
+            "When is a death benefit taxable?",
+            "What happens if I surrender the policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.life-insurance-income-tax.card-plain": 1,
+        "tcp-personal-financial-planning.life-insurance-income-tax.card-example": 1,
+        "tcp-personal-financial-planning.life-insurance-income-tax.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.life-insurance-in-estate",
+      "hash": "efe74d524c31",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.life-insurance-in-estate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Life insurance pays out only after death, yet the estate tax may still count it as something the insured owned. The test is control. If you could change who gets the money, borrow against the policy, or cancel it, it was yours, and its full payout is in your estate. It is also counted when the money is payable to your estate.\n\nTo keep it out, you have to give the control away for good, usually to a trust. And you cannot wait until the last minute: if you die within three years of the transfer, the law acts as though you never made it.",
+          "followups": [
+            "What is an irrevocable life insurance trust?",
+            "Is the payout still free of income tax?",
+            "Does it matter who pays the premiums?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.life-insurance-in-estate.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava owns a $2,000,000 policy on Ava's own life. In June of Year 1, Ava transfers it to an irrevocable trust for the children and keeps no rights over it.\n\n- **Ava dies in March of Year 3.** Less than three years have passed, so the full $2,000,000 is in the gross estate.\n- **Ava dies in Year 5.** The three years are over, and none of it is included.\n\nNow suppose Ava had kept the right to change the beneficiary. That is an incident of ownership, so the $2,000,000 would be included even in Year 5. The children owe no income tax on the money in any of these cases.",
+          "followups": [
+            "What if the trust had bought a new policy?",
+            "What if the estate were the beneficiary?",
+            "Does the transfer use the gift tax exclusion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.life-insurance-in-estate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Tax-free\" on an insurance brochure means income tax. For a client whose estate is already above the exclusion ($15,000,000 for 2026), a $2,000,000 policy the client owns adds $800,000 of estate tax at the 40% rate, so the children collect far less than the policy promised.\n\nMost clients are well under that amount and lose nothing. For those who are not, delay is the danger, since a transfer made after a bad diagnosis often fails the three-year test. Having the trust buy the policy at the start avoids the wait, because the insured never owned it.",
+          "followups": [
+            "How does Connelly affect company-owned life insurance?",
+            "What does the insured give up by using a trust?",
+            "Can a spouse's unused exclusion cover the policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.life-insurance-in-estate.card-plain": 1,
+        "tcp-personal-financial-planning.life-insurance-in-estate.card-example": 1,
+        "tcp-personal-financial-planning.life-insurance-in-estate.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.cash-withdrawal-ordering",
+      "hash": "1e93a1ab0043",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.cash-withdrawal-ordering.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All three contracts hold two kinds of money: what you paid in, already taxed, and what it earned, not yet taxed. The tax on a withdrawal depends on which kind is treated as leaving first.\n\nOrdinary whole life is protection for a family, so the law is kind and lets your own premiums out first. An annuity is mainly an investment, so the untaxed earnings come out first. A **MEC** is a life policy that was filled with money so fast that it looks like an investment in disguise. It loses the kind treatment for withdrawals but is still insurance when the insured dies.",
+          "followups": [
+            "What makes a policy a MEC?",
+            "Are loans from a MEC taxed too?",
+            "How are regular annuity payments taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.cash-withdrawal-ordering.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana, age 52, has paid $50,000 into a contract now worth $70,000 and takes out $25,000.\n\n- **Whole life policy:** the $25,000 is less than the $50,000 of premiums, so **nothing** is taxable.\n- **MEC or nonqualified annuity:** the $20,000 of earnings comes out first. It is ordinary income and bears 10% × $20,000 = **$2,000** of additional tax. The last $5,000 is a return of what Dana paid.\n\nAt 62, Dana would still have the $20,000 of income from the MEC or annuity, but not the $2,000. For the whole life policy, age makes no difference.",
+          "followups": [
+            "What if Dana took out $60,000 from the policy?",
+            "What if Dana borrowed the $25,000 instead?",
+            "What would the next withdrawal look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.cash-withdrawal-ordering.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One oversized payment can spoil a good policy. An owner who inherits money and pours it into a whole life policy, hoping for tax-free growth, may turn it into a MEC. After that, a $20,000 withdrawal or loan that would have been tax-free can be all ordinary income, with a $2,000 additional tax before 59½. The change is permanent.\n\nSo the time to ask the insurer how much the policy can accept is before sending the check. The heirs are not affected, since a MEC's death benefit is still free of income tax. The owner who planned to use the cash value is the one who pays.",
+          "followups": [
+            "What is the seven-pay test?",
+            "When might a MEC still make sense?",
+            "Can I leave an annuity to my heirs tax-free?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.cash-withdrawal-ordering.card-plain": 1,
+        "tcp-personal-financial-planning.cash-withdrawal-ordering.card-example": 1,
+        "tcp-personal-financial-planning.cash-withdrawal-ordering.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.transfer-for-value",
+      "hash": "67fb00803ada",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.transfer-for-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A death benefit is normally free of income tax because it helps a family that has lost someone. An investor who buys a stranger's policy has lost no one. The payout is simply the return on a purchase.\n\nSo the law taxes the buyer like any investor: you get back what you put in, and the profit is income. This buyer put in $60,000, the price plus the later premiums, and collected $500,000. The $440,000 of profit is ordinary income. It is not capital gain, however long the buyer held the policy.",
+          "followups": [
+            "Which buyers are exempt from this rule?",
+            "What if the policy had been a gift?",
+            "What if the insured bought the policy back first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.transfer-for-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check that the rule applies.** The policy was sold, and the buyer is unrelated to the insured, so no exception fits.\n2. **Add up what the buyer may exclude.** The price plus the premiums paid afterward: $40,000 + $20,000 = $60,000.\n3. **Tax the rest.** $500,000 - $60,000 = **$440,000** of ordinary income.\n\nOne slip is to exclude only the $40,000 price and forget the premiums, which gives $460,000. Premiums the seller paid before the sale do not count for the buyer. The bigger slip is to exclude the whole $500,000 because \"death benefits are tax-free.\"",
+          "followups": [
+            "What if the insured lived 20 more years?",
+            "What if the buyer were the insured's business partner?",
+            "What is the seller taxed on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.transfer-for-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "At a 35% rate, the tax on $440,000 is $154,000. An investor can build that into the price. The people who are caught off guard are business owners who never thought of themselves as investors.\n\nWhen two shareholders buy from their company the policies on each other's lives, to fund a buyout, each one has bought a policy for value. When the first dies, the survivor expects $500,000 to pay the family for the shares and finds that a large part goes to the IRS. New policies, bought directly from the insurer, would have kept the whole amount tax-free.",
+          "followups": [
+            "How could the shareholders have avoided the rule?",
+            "Is a co-shareholder ever an exempt buyer?",
+            "Does the buyer's estate or the buyer pay the tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.transfer-for-value.card-plain": 1,
+        "tcp-personal-financial-planning.transfer-for-value.card-steps": 1,
+        "tcp-personal-financial-planning.transfer-for-value.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.transfer-for-value-exceptions",
+      "hash": "bdefff2daca4",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.transfer-for-value-exceptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The rule taxes people who buy a policy as a bet on someone else's life. It leaves alone buyers with a real reason to own it.\n\nThe insured is the clearest case, since taking back your own policy is no bet. The other three are business ties: a partner, the partnership, or a company in which the insured is a shareholder or officer. They may need the money to buy out the insured's share or to replace that person.\n\nOne tie that seems to belong is missing. A **fellow shareholder** is not on the list, although a partner is.",
+          "followups": [
+            "Does a gift of a policy trigger the rule?",
+            "What about a sale to the insured's spouse?",
+            "Why are partners treated better than shareholders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.transfer-for-value-exceptions.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. owns a $300,000 policy on Dana, one of its two shareholders, and sells it for its $30,000 cash value.\n\n- **To Dana:** exempt. The $300,000 will be tax-free to Dana's beneficiary.\n- **To Ben, the other shareholder:** not exempt. If Ben pays $10,000 of premiums before Dana dies, Ben excludes $40,000, and $300,000 - $40,000 = **$260,000** is ordinary income.\n- **To Ben, who is also Dana's partner in a real estate partnership:** exempt, because Ben is now \"a partner of the insured.\"\n\nThe policy, the price, and the people are the same. Only the legal tie between Ben and Dana changed.",
+          "followups": [
+            "What if the partnership bought the policy itself?",
+            "What if Dana were an officer of the buyer?",
+            "What if Ben bought a new policy on Dana?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.transfer-for-value-exceptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Owners of small corporations run into this when they change their buyout plan. Suppose the company has owned the policies and the owners decide to hold them personally. Selling each policy to the co-owner looks like paperwork, but it makes most of a later death benefit taxable, and the surviving owner may not have enough left to pay the family for the shares.\n\nThe list shows the ways around it: sell each policy to the person it insures, or hold the policies in a partnership of the shareholders. An adviser who misses this leaves a mistake that surfaces only after someone has died.",
+          "followups": [
+            "What is a cross-purchase agreement?",
+            "How does Connelly affect the choice of agreement?",
+            "How much of the death benefit is taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.transfer-for-value-exceptions.card-plain": 1,
+        "tcp-personal-financial-planning.transfer-for-value-exceptions.card-example": 1,
+        "tcp-personal-financial-planning.transfer-for-value-exceptions.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.umbrella-vs-long-term-care",
+      "hash": "e5b220f4ace6",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.umbrella-vs-long-term-care.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These two policies guard savings against two very different disasters. An **umbrella** policy is for the day you hurt someone else. If a court says you owe more than your car or home insurance will pay, it covers the amount above.\n\n**Long-term care** insurance is for the years when you cannot look after yourself. Help with bathing, dressing, and eating, at home or in a nursing home, is mostly not medical treatment, so health insurance and Medicare do not pay for it. One protects you from other people's claims, the other from your own old age.",
+          "followups": [
+            "Can I buy an umbrella policy without auto insurance?",
+            "Are long-term care benefits taxable?",
+            "Is either premium deductible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.umbrella-vs-long-term-care.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben causes a car accident, and a court awards the injured driver $900,000. Ben's auto policy pays at most $300,000 for liability, and Ben has a $1,000,000 umbrella policy.\n\n- Auto policy pays $300,000.\n- Umbrella pays the rest: $900,000 - $300,000 = **$600,000**.\n\nWithout the umbrella, Ben would owe the $600,000 personally.\n\nYears later, Ben needs help every day and moves to a nursing home at $9,000 a month. The umbrella policy pays nothing, because nobody has sued Ben. A long-term care policy would cover this cost, up to its limits.",
+          "followups": [
+            "What if the award had been $1,500,000?",
+            "Would Medicare pay for part of the nursing home?",
+            "What if Ben had no auto policy at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.umbrella-vs-long-term-care.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client can save well for 40 years and lose it to one of these. Three years in a nursing home at $9,000 a month costs $324,000, and many families believe until the first bill that Medicare will pay it. The healthy spouse is often the one left with too little.\n\nThe lawsuit is less likely but has no ceiling. A client with a $300,000 auto limit and $1,000,000 of savings is exposed for everything a court awards above the limit. Neither gap shows on a tax return, so an adviser has to ask about them.",
+          "followups": [
+            "When should someone buy long-term care insurance?",
+            "Who most needs an umbrella policy?",
+            "How do long-term care premiums affect my taxes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.umbrella-vs-long-term-care.card-plain": 1,
+        "tcp-personal-financial-planning.umbrella-vs-long-term-care.card-example": 1,
+        "tcp-personal-financial-planning.umbrella-vs-long-term-care.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.deductible-insurance-premiums",
+      "hash": "fab191e95448",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.deductible-insurance-premiums.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what each policy would pay for. Long-term care insurance pays for care, so the tax law treats its premium like other medical spending. Disability insurance pays you when you cannot work, which replaces a paycheck, not a doctor's bill. An umbrella policy pays people who sue you, which has nothing to do with your health.\n\nEven the one that counts may not save tax. Medical costs help only an itemizer whose total goes past 7.5% of AGI, and older people may count more of the premium than younger ones. Someone who is self-employed has an easier path, a deduction with neither hurdle.",
+          "followups": [
+            "What are the age-based limits?",
+            "Are disability benefits taxable, then?",
+            "Do health insurance premiums count as medical expenses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.deductible-insurance-premiums.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira, an employee who itemizes, has AGI of $80,000. This year Mira paid:\n\n- $7,000 of unreimbursed doctor and hospital bills\n- $2,000 of long-term care premiums, within the limit for Mira's age\n- $1,200 of disability premiums and $400 for an umbrella policy\n\nMedical expenses are $7,000 + $2,000 = $9,000. The floor is 7.5% × $80,000 = $6,000, so Mira deducts $9,000 - $6,000 = **$3,000**.\n\nThe other two premiums add nothing. Counting them would have claimed $4,600, which is $1,600 too much.",
+          "followups": [
+            "What if Mira were self-employed?",
+            "What if Mira took the standard deduction?",
+            "What if the medical bills were only $3,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.deductible-insurance-premiums.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Overclaiming here is easy, because all three arrive as \"insurance\" on a client's list. Adding $1,600 of disability and umbrella premiums costs $384 of tax at 24% when the IRS removes it, plus interest.\n\nThe disability rule is not bad news, though. Since a premium paid personally gets no deduction, the benefits come tax-free if the person is ever disabled, which is worth far more than the deduction would have been. The mistake that costs the most may be on the other side: a self-employed client whose long-term care premiums were never deducted at all.",
+          "followups": [
+            "Why are self-employed people treated differently?",
+            "Can I deduct premiums paid for a parent?",
+            "What if my employer pays the disability premium?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.deductible-insurance-premiums.card-plain": 1,
+        "tcp-personal-financial-planning.deductible-insurance-premiums.card-example": 1,
+        "tcp-personal-financial-planning.deductible-insurance-premiums.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.own-vs-any-occupation",
+      "hash": "b0be1ed7961a",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.own-vs-any-occupation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both policies say they pay if you are disabled. They disagree about what that word means.\n\nUnder **own-occupation**, the question is whether you can still do the work you do now. Under **any-occupation**, the question is whether you can do any work that fits your schooling and experience. A person can easily fail the first test and pass the second: unable to do their old job, but able to do another. That person collects from one policy and not from the other. Since it pays in more situations, own-occupation coverage costs more.",
+          "followups": [
+            "Can I collect and still work at another job?",
+            "Does the definition change how benefits are taxed?",
+            "Which definition do employer plans use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.own-vs-any-occupation.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan is a surgeon earning $400,000. A hand injury ends Morgan's operating days, but Morgan could teach at a medical school for $120,000.\n\n- **Own-occupation policy:** it pays. Morgan cannot perform surgery, and that is Morgan's job.\n- **Any-occupation policy:** it pays nothing. Teaching medicine suits Morgan's education and experience, and Morgan can do it.\n\nUnder the second policy, Morgan's income falls by $280,000, and the insurer owes nothing. If the injury were so severe that Morgan could not work at anything suitable, both policies would pay.",
+          "followups": [
+            "What if Morgan chose not to teach?",
+            "What if Morgan were an office worker instead?",
+            "How much of a salary do policies usually replace?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.own-vs-any-occupation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The difference shows up only at the claim, when it is too late to buy the other policy. Someone who paid premiums for 20 years on an any-occupation policy may be told that, because they could take a lesser job, they will be paid nothing.\n\nIt matters most to people whose earnings rest on one narrow skill: a surgeon, a pilot, a dentist. For them the higher premium buys real protection. Someone with a general office job, who could move to a similar one, may reasonably choose the cheaper policy. Either way, the client should read the definition before comparing prices.",
+          "followups": [
+            "Are premiums for a personal policy deductible?",
+            "What is a waiting period?",
+            "Is disability more likely than an early death?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.own-vs-any-occupation.card-plain": 1,
+        "tcp-personal-financial-planning.own-vs-any-occupation.card-example": 1,
+        "tcp-personal-financial-planning.own-vs-any-occupation.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.disability-benefits-taxed",
+      "hash": "71dc3daadf20",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.disability-benefits-taxed.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The tax is collected once, either on the premium or on the benefit. When the employer pays the premium and the employee is never taxed on it, the tax waits for the benefit. When the employee pays with money from a taxed paycheck, the tax is already done, and the benefit is free.\n\nHere both paid, so the benefit is divided the way the premiums were: 70% taxed, 30% free. The cafeteria plan point follows the same logic. Money taken from your pay **before** tax has not been taxed, so it does not count as yours, even though it came out of your salary.",
+          "followups": [
+            "What if the employer's premiums were taxable wages?",
+            "Can I deduct premiums I pay myself?",
+            "Do long-term care benefits follow the same rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.disability-benefits-taxed.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Sort the premiums.** The employer's 70% was excluded from income. The employee's 30% came from after-tax pay.\n2. **Apply the taxable share to the benefits.** 70% × $50,000 = **$35,000** of income.\n3. **Apply the other share.** 30% × $50,000 = $15,000, tax-free. The two add back to $50,000.\n\nThe slip is to reverse the shares, or to look only at who wrote the check. If the employee's 30% had been paid with pretax salary through a cafeteria plan, it would count as the employer's, and all $50,000 would be taxable.",
+          "followups": [
+            "What if the employee paid the whole premium?",
+            "What if the split were 40% employer, 60% employee?",
+            "Are the benefits subject to withholding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.disability-benefits-taxed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Disability coverage often replaces only 50% to 70% of pay, so tax on the benefit comes out of an income that has already shrunk. If the employer pays the whole premium and excludes it, a worker in the 22% bracket keeps $39,000 of a $50,000 benefit. If the premiums were paid with after-tax dollars, the worker keeps it all.\n\nThe price of that is small: tax on a premium of perhaps a few hundred dollars a year. Employees who tick the \"pretax\" box at enrollment to save that small amount are giving up $11,000 a year at the worst possible moment.",
+          "followups": [
+            "Can an employer let each employee choose?",
+            "What if I switch to after-tax premiums later?",
+            "Why does the pretax box look attractive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.disability-benefits-taxed.card-plain": 1,
+        "tcp-personal-financial-planning.disability-benefits-taxed.card-steps": 1,
+        "tcp-personal-financial-planning.disability-benefits-taxed.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.survivorship-vs-common",
+      "hash": "bddb42568e3f",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.survivorship-vs-common.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two people can own a house together in two quite different ways, and the difference shows when one dies.\n\nWith a **right of survivorship**, the survivor simply becomes the full owner. The house never passes through the will or a court. In a **tenancy in common**, each person owns a separate share, as if holding their own piece of a pie. When an owner dies, that piece goes to whoever their will names, or to relatives under state law if there is no will, after probate. The other owner has no claim to it.",
+          "followups": [
+            "What is probate, and why avoid it?",
+            "What does tenancy by the entirety add?",
+            "How much is in the gross estate each way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.survivorship-vs-common.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex and Sam, who are siblings, each paid half for a cabin now worth $600,000. Alex's will leaves everything to Alex's child, Riley. Alex dies.\n\n- **Joint tenancy with survivorship:** Sam owns the whole cabin at once. Riley receives **nothing** from it, whatever the will says.\n- **Tenancy in common:** Alex's half, worth $300,000, goes through probate and passes to **Riley** under the will. Riley and Sam then own the cabin together.\n\nAlex's gross estate includes $300,000 in both cases. The title decides who gets the property, not how much of it is counted.",
+          "followups": [
+            "What if Alex had no will?",
+            "What if Alex had paid the whole price?",
+            "What basis does Riley or Sam take?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.survivorship-vs-common.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A few words on a deed can disinherit someone. A parent who remarries and puts the house in joint names with survivorship may believe the will still protects the children. When the parent dies, the new spouse owns the house, and the children have no share of it, however the will reads.\n\nThe other title has its own cost. A couple who hold their home as tenants in common, meaning only to leave it to each other, put the survivor through probate, and perhaps into co-ownership with relatives if there was no will. The deed is worth reading while both owners can still change it.",
+          "followups": [
+            "Can joint tenants change the title later?",
+            "Which title protects against one spouse's creditors?",
+            "Does a beneficiary form work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.survivorship-vs-common.card-plain": 1,
+        "tcp-personal-financial-planning.survivorship-vs-common.card-example": 1,
+        "tcp-personal-financial-planning.survivorship-vs-common.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.joint-tenancy-estate-inclusion",
+      "hash": "c94f9e07ee06",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.joint-tenancy-estate-inclusion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The estate tax asks how much of a shared property really belonged to the person who died. For a married couple it does not investigate. It assumes half and half, whoever paid.\n\nFor anyone else, it follows the money. If you paid three quarters of the price, three quarters of today's value counts as yours, even if the deed says you and your friend are equal owners. Otherwise a wealthy person could put a building in joint names with a relative who paid nothing and cut the estate in half with a signature.",
+          "followups": [
+            "What if the survivor received the share as a gift?",
+            "What basis does the surviving owner take?",
+            "How is a tenancy in common counted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.joint-tenancy-estate-inclusion.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava and Ben buy land for $500,000 as joint tenants with right of survivorship. Ava pays $100,000 and Ben $400,000. It is worth $800,000 when one of them dies.\n\n**If they are siblings:**\n- Ava dies first: $100,000 ÷ $500,000 = 20%, so 20% × $800,000 = **$160,000** is included.\n- Ben dies first: 80% × $800,000 = **$640,000** is included.\n\n**If they are married:** 50% × $800,000 = **$400,000** is included, whichever dies first and whoever paid.\n\nIn every case the survivor owns all of the land at once, without probate.",
+          "followups": [
+            "What is the survivor's new basis in each case?",
+            "What if they had owned it as tenants in common?",
+            "What if Ben had paid the whole price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.joint-tenancy-estate-inclusion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For most families the prize is not estate tax but basis. Whatever is included in the estate gets a new basis equal to its value at death. A parent who paid the whole price and later added a child's name to the deed has 100% included, so the child's basis is the full value and a sale soon afterward has little gain.\n\nThat depends on proof. The survivor needs records of who paid what, perhaps 30 years ago, both to support a smaller amount in a taxable estate and to support the basis used on a sale. Between spouses, only half steps up.",
+          "followups": [
+            "How does community property change the basis?",
+            "Does adding a child to a deed create a gift?",
+            "Why do spouses get a flat 50%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.joint-tenancy-estate-inclusion.card-plain": 1,
+        "tcp-personal-financial-planning.joint-tenancy-estate-inclusion.card-example": 1,
+        "tcp-personal-financial-planning.joint-tenancy-estate-inclusion.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.community-property-step-up",
+      "hash": "db9f6ffeb324",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.community-property-step-up.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When someone dies, the property they owned is given a fresh starting value for tax, equal to what it is worth that day. All the growth before then is forgotten.\n\nHold land as joint tenants, and only the half that belonged to the spouse who died is refreshed. The survivor's half keeps its old cost. Hold it as community property, and the law refreshes **both** halves, though only one owner died. The survivor could sell the next day for $1,000,000 and have no gain. It is a special favor for couples in community property states.",
+          "followups": [
+            "What if the land had lost value?",
+            "Which property counts as community property?",
+            "What if the land had been in one spouse's name?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.community-property-step-up.card-steps.v1",
+          "preset": "card-steps",
+          "text": "**Joint tenancy**\n\n1. The survivor's own half keeps its cost: $200,000 ÷ 2 = $100,000.\n2. The decedent's half takes its value at death: $1,000,000 ÷ 2 = $500,000.\n3. Together: $100,000 + $500,000 = **$600,000**.\n\n**Community property**\n\n4. Both halves take their value at death: $500,000 + $500,000 = **$1,000,000**.\n\nIf the survivor sells for $1,000,000, the gain is $1,000,000 - $600,000 = $400,000 in the first case and $0 in the second.\n\nThe slip is to reason that only half of community property is in the estate, so only half can step up. The basis rule and the estate rule do not match here.",
+          "followups": [
+            "What if the survivor sells for $1,100,000?",
+            "What happens when the second spouse dies?",
+            "What if the property had been depreciated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.community-property-step-up.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The title is worth $60,000 to this survivor: at a 15% rate, that is the tax on the $400,000 of gain that joint tenancy leaves behind. It may be more, since a gain that size can bring the 3.8% net investment income tax too.\n\nA widow or widower may need to sell a home or farm soon after the death, when nothing can be done about how it was titled. Couples who hold land that has grown a great deal should ask while both are living. The favor can turn around, because property that has fallen below its cost steps down in both halves.",
+          "followups": [
+            "What if we move to a non-community-property state?",
+            "Does an IRA get a step-up in basis?",
+            "Should we sell appreciated land before death?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.community-property-step-up.card-plain": 1,
+        "tcp-personal-financial-planning.community-property-step-up.card-steps": 1,
+        "tcp-personal-financial-planning.community-property-step-up.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.beneficiary-form-vs-will",
+      "hash": "bd798f2440df",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.beneficiary-form-vs-will.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A will controls only what is left in your own name with no other instructions attached. A retirement account already has instructions: the form you filled in, perhaps on your first day at work, that says who gets it. The plan pays the person on that form. It does not read the will.\n\nSo an old form beats a new will. The same goes for life insurance, and for bank and brokerage accounts that name someone to be paid at death. These assets skip the probate court, but the estate tax still counts them, because they were yours until you died.",
+          "followups": [
+            "What if the form names nobody?",
+            "Does divorce cancel the old form automatically?",
+            "Does a joint account work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.beneficiary-form-vs-will.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai's will leaves everything to Mira. Kai also has an $80,000 bank account marked payable on death to Kai's brother, set up years ago and forgotten.\n\nWhen Kai dies:\n\n- The **brother** gets the $80,000, straight from the bank and without probate.\n- **Mira** gets only what passes under the will, such as Kai's car, furniture, and any account with no named beneficiary.\n- **Kai's gross estate** includes the $80,000 all the same.\n\nHad Kai changed the bank's form to name Mira, one short visit would have carried out the wish that the will could not.",
+          "followups": [
+            "What if the brother had died before Kai?",
+            "What if the account were jointly owned?",
+            "Which other assets skip the will?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.beneficiary-form-vs-will.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For many people the 401(k) is the largest thing they own, and it passes by a form they have not seen in 20 years. If that form still names a former spouse, the children can lose the entire balance, and a well-drafted will does not help them. Federal law makes an employer plan follow its form.\n\nFew mistakes this large are this easy to prevent. Changing the form usually takes minutes and costs nothing. An adviser should ask to see each form after a marriage, a divorce, or a birth, not just ask whether the client has a will.",
+          "followups": [
+            "Do the same rules apply to IRAs?",
+            "How often should beneficiary forms be reviewed?",
+            "How will the children be taxed on the account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.beneficiary-form-vs-will.card-plain": 1,
+        "tcp-personal-financial-planning.beneficiary-form-vs-will.card-example": 1,
+        "tcp-personal-financial-planning.beneficiary-form-vs-will.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.inherited-ira-ten-year",
+      "hash": "2cbcd650bd67",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.inherited-ira-ten-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An IRA is meant to pay for its owner's retirement, not to shelter money for the next generation as well. So when it passes to someone else, the clock starts: the account must be empty within ten years after the year of death.\n\nWhether anything is due along the way depends on the owner. If the owner died before required withdrawals were to begin, the heir can wait and choose the timing. If they had already begun, the heir has to keep them going each year, then empty what is left by the end of year ten. Nothing extra is charged for the heir's age.",
+          "followups": [
+            "Who can take longer than ten years?",
+            "Does the rule apply to an inherited Roth IRA?",
+            "What if there is no named beneficiary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.inherited-ira-ten-year.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai, age 45, inherits a $300,000 traditional IRA from a parent who dies in Year 1 at age 78. Kai is healthy, so the ten-year rule applies.\n\n- **Deadline:** December 31 of Year 11, the tenth year after the year of death.\n- **Along the way:** the parent was past the required beginning date, so Kai must also take a distribution every year, starting in Year 2.\n\nIf the parent had died at 68 instead, Kai could take nothing in Years 2 through 10 and still be on time. But then the whole account would be ordinary income in Year 11.",
+          "followups": [
+            "Does Kai owe the 10% additional tax?",
+            "How should Kai spread the withdrawals?",
+            "What if Kai were the owner's spouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.inherited-ira-ten-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The deadline is easy to keep in mind and still handle badly. An heir who waits and takes a $300,000 traditional IRA in the last year piles it on top of a salary, and much of it is taxed at rates well above what they usually pay. Roughly $30,000 a year might never have left their normal bracket.\n\nMissing the rule costs more. The penalty for a required amount not taken is 25% of the shortfall, though a prompt correction can lower it. That can reach heirs who heard \"ten years\" and never learned that annual withdrawals were due too, because the owner had already reached the required beginning date.",
+          "followups": [
+            "When is the owner's required beginning date?",
+            "Is waiting better for an inherited Roth IRA?",
+            "Should heirs with low income withdraw sooner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.inherited-ira-ten-year.card-plain": 1,
+        "tcp-personal-financial-planning.inherited-ira-ten-year.card-example": 1,
+        "tcp-personal-financial-planning.inherited-ira-ten-year.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.eligible-designated-beneficiaries",
+      "hash": "48cd6327fecb",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most heirs get ten years. A few get to spread the withdrawals over their own lifetime instead, for a reason that is easy to see in each case. A husband or wife shared the retirement the money was saved for. Someone disabled or seriously ill may need it to last. A brother, sister, or partner of about the same age will not stretch it for long anyway.\n\nA young child of the owner gets a pause rather than a lifetime. The ten years begin at 21, so the money does not have to come out while the child is growing up. It must be the owner's **own** child: a grandchild gets no pause.",
+          "followups": [
+            "What if the beneficiary is a trust?",
+            "Does an older beneficiary count too?",
+            "Must they use the life expectancy method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana dies at 50 and leaves a traditional IRA in equal shares to three people.\n\n- **Riley, Dana's child, age 15:** exempt for now. Riley takes yearly amounts based on life expectancy until 21, and then has ten years, so the share must be empty by the end of the year Riley turns 31.\n- **Jordan, Dana's sibling, age 44:** exempt, because Jordan is only 6 years younger. Life expectancy payments can go on.\n- **Dana's niece, age 15:** not exempt. She is as young as Riley but is not Dana's child, so her share must be out by the end of the tenth year after Dana's death.",
+          "followups": [
+            "What if Jordan were 39 instead?",
+            "What if the niece were disabled?",
+            "Do any of them owe the 10% additional tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label is worth years of tax deferral. A disabled heir who can spread a $400,000 traditional IRA over 30 years may pay tax at the lowest rates all along. Pushed into ten years, the same person would report at least $40,000 a year, taxed higher and gone sooner.\n\nFamilies get the grandchild wrong most often. A grandparent names an 8-year-old and assumes the \"minor child\" exception gives time until adulthood. It does not, and the account has to be empty when the grandchild is about 18, with a penalty for amounts taken late.",
+          "followups": [
+            "How are life expectancy payments figured?",
+            "What happens when an eligible beneficiary dies?",
+            "Would leaving a Roth IRA to a grandchild help?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-plain": 1,
+        "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-example": 1,
+        "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-personal-financial-planning.spouse-inherited-ira-choice",
+      "hash": "48bed2e737c7",
+      "answers": [
+        {
+          "id": "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A surviving spouse can hold the account in one of two ways. As an **inherited** IRA, it is still the late owner's money being paid out because of a death, and death is an accepted reason for an early withdrawal. The spouse can take what is needed at any age with no 10% charge.\n\nRoll it into the spouse's own IRA, and that history is erased. It is now simply a younger person's retirement account, with the usual charge before 59½. So a spouse who will need the money soon has a reason to leave it where it is. Income tax on a traditional IRA is due either way.",
+          "followups": [
+            "Can the spouse roll over only part of it?",
+            "What required distributions apply while it stays inherited?",
+            "Do other beneficiaries have the rollover choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben dies at 62 and leaves a $400,000 traditional IRA to Ava, the surviving spouse, who is 50 and needs $30,000 a year to pay the bills.\n\n- **Keeps it as an inherited IRA:** each $30,000 is ordinary income, with no additional tax.\n- **Rolls it into Ava's own IRA:** each $30,000 is the same ordinary income, plus 10% × $30,000 = **$3,000** a year until 59½.\n\nIf Ava had a good salary and no need for the money, the rollover would look better. Ava could then leave the whole account to grow until Ava's own required distributions begin.",
+          "followups": [
+            "What if Ava were already 60?",
+            "What if Ben's account were a Roth IRA?",
+            "Could Ava split the account between the two?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A rollover is the usual suggestion, and for an older spouse it is often right. For a 50-year-old who will live on the account, it can cost $3,000 on every $30,000 withdrawn for more than nine years, in the hardest years of their life, and it cannot simply be reversed.\n\nThe choice depends on two facts: the survivor's age, and when the money will be needed. Someone past 59½ gives up nothing by rolling over and gains more years before required distributions. An adviser who asks both questions before the paperwork is signed has done the client a real service.",
+          "followups": [
+            "At what age do the spouse's required distributions start?",
+            "Does the spouse count as an eligible designated beneficiary?",
+            "Is income tax due when the rollover is made?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-plain": 1,
+        "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-example": 1,
+        "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-matters": 1
+      }
+    }
+  ]
+}

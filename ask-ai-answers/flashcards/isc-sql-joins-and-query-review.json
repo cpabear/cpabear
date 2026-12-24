@@ -1,0 +1,1415 @@
+{
+  "chapter": "isc-sql-joins-and-query-review",
+  "cards": [
+    {
+      "question": "isc-sql-joins-and-query-review.inner-join",
+      "hash": "955984854bf3",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.inner-join.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An inner join lays two lists side by side and hands back only the pairs. Join invoices to customers, and every invoice that finds its customer comes back with the customer's name beside it. An invoice whose customer number belongs to nobody has no partner, so it is left out.\n\nThe computer has not made a mistake: you asked for pairs, and it gave you pairs. The trouble is that the result looks finished. There is no error, no blank line, and no note saying that something was left behind. You find out only by comparing the result with the original list.",
+          "followups": [
+            "Which join would keep the unmatched rows?",
+            "Can an inner join return more rows than the original table?",
+            "How do I check whether rows were dropped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.inner-join.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has three payments and three vendors.\n\n| PaymentID | VendorID | Amount |\n|---:|---:|---:|\n| 1 | 10 | 500 |\n| 2 | 11 | 800 |\n| 3 | 99 | 2000 |\n\nThe vendor list holds vendors 10, 11, and 12.\n\n```sql\nSELECT p.PaymentID, p.Amount\nFROM Payments AS p\nINNER JOIN Vendors AS v\n  ON p.VendorID = v.VendorID;\n```\n\nPayments 1 and 2 come back, for a total of $1,300. Payment 3 is gone, because no vendor 99 exists. Vendor 12 is gone too, because nobody has paid it. The $2,000 sent to an unknown vendor is the payment an auditor most wants to see, and it is the one the query hides.",
+          "followups": [
+            "How would I rewrite this to list payment 3?",
+            "What would a left join from Payments return here?",
+            "Could a foreign key have stopped payment 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.inner-join.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The records an inner join throws away are rarely random. An invoice with no customer, or a payment with no vendor, has no partner precisely because something went wrong: a typing error, a deleted master record, or a fraud.\n\nSo an auditor who tests the joined result tests only the well-behaved records and reports that all of them had a valid customer. Of course they did: the query removed every one that did not. The fake receivable stays on the books, and the client hears that the test found nothing.",
+          "followups": [
+            "What does an unmatched invoice usually point to?",
+            "Which totals should I compare after a join?",
+            "When is an inner join the right choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.inner-join.card-plain": 1,
+        "isc-sql-joins-and-query-review.inner-join.card-example": 1,
+        "isc-sql-joins-and-query-review.inner-join.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.reconciling-a-joined-result",
+      "hash": "368eb2e200ed",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you pour a jar of coins through a sorting machine, and what comes out is worth less than what went in. You would look for coins that fell through, not for a flaw in arithmetic.\n\nThe join is that machine. The invoice table says customers owe $96,000, but after matching invoices to customers only $91,500 is left. Nobody paid anything in between. The likeliest explanation is that some invoices carry a customer number that is not in the customer table, so they had nothing to match and fell out on the way.",
+          "followups": [
+            "What if the joined total were higher instead?",
+            "How do I list the invoices that dropped out?",
+            "Would the record count show the same gap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the total from the source.** Invoices alone shows $96,000 open. That table is the full population, so this is the number to trust.\n2. **Take the total from the joined result.** It shows $91,500.\n3. **Find the gap.** $96,000 - $91,500 = $4,500.\n4. **Read its direction.** The joined total is lower, so rows were lost, not repeated. An inner join loses an invoice when its customer number has no match, which leaves **$4,500 of open invoices with no matching customer**.\n\nNext, find them: a left join from Invoices, keeping the rows where the customer is NULL, lists them one by one. The slip to avoid is accepting $91,500 because the query ran without an error.",
+          "followups": [
+            "What does that left join look like in SQL?",
+            "What would a joined total above $96,000 mean?",
+            "Can dropped and repeated rows hide each other?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A receivables listing that is $4,500 short looks like any other listing. If the credit manager works from it, nobody chases those invoices. If the auditor picks confirmations from it, those invoices can never be selected, and they are the suspicious ones: money owed by a customer the system has never heard of.\n\nComparing two totals takes a minute and exposes the gap. Skipping it means signing off on a population that was never whole, and the company may find out only when it tries to collect.",
+          "followups": [
+            "What is a control total?",
+            "Why compare the record count as well as the amount?",
+            "Which source should the total be compared to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-plain": 1,
+        "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-steps": 1,
+        "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.join-that-repeats-rows",
+      "hash": "aaedf624cf8f",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.join-that-repeats-rows.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A join makes one row for every pairing it can find. If a customer has two contact people, each of that customer's invoices pairs with the first contact and again with the second. Nobody was billed twice, but each invoice is now printed twice.\n\nAdd up the amounts and every invoice counts double, once for each contact. The contacts table did nothing wrong: a customer is allowed to have two contacts. The mistake is adding up money after joining to a table where one customer can fill several rows.",
+          "followups": [
+            "How do I check that a column is unique?",
+            "Would a left join avoid the repeats?",
+            "How could I get contacts without doubling the total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.join-that-repeats-rows.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count the pairs.** Each of the 3 invoices matches both contact rows, because all of them share the same customer number: 3 × 2 = 6 rows.\n2. **See what that does to each amount.** Every invoice now appears twice, so its amount is counted twice.\n3. **Total the result.** $25,000 × 2 = **$50,000**.\n4. **Compare with the source.** The invoice table says 3 rows and $25,000. The joined result is $50,000 - $25,000 = $25,000 too high, and both the count and the total show it.\n\nThe usual slip is to expect 5 rows (3 + 2). A join multiplies the matching rows. It does not add them.",
+          "followups": [
+            "What if the customer had three contacts?",
+            "What happens to customers with only one contact?",
+            "Which key should the second table be joined on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.join-that-repeats-rows.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Here the error runs toward too much. A sales report built on this join shows a customer owing $50,000 who owes $25,000, and a manager could halt shipments to a good customer over a balance that does not exist.\n\nIt is also uneven, which makes it hard to notice. Customers with one contact show the right amount, and only those with two or more are inflated, so the grand total is wrong by an odd figure that points to nothing in particular. A quick comparison with the invoice table's own total catches it before anyone acts on it.",
+          "followups": [
+            "Why doesn't the database warn about repeated rows?",
+            "Which columns are safe to join on?",
+            "Would DISTINCT fix the doubled total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.join-that-repeats-rows.card-plain": 1,
+        "isc-sql-joins-and-query-review.join-that-repeats-rows.card-steps": 1,
+        "isc-sql-joins-and-query-review.join-that-repeats-rows.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.cartesian-product",
+      "hash": "d99007ff20de",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.cartesian-product.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The query named two tables but never said how they relate, so the database did the only thing it could: it paired everything with everything. Invoice 1 is matched with all four customers, then invoice 2 with all four, and so on.\n\nIt is like stapling every invoice in the drawer to every customer's file. Only one of those four pairings is real for any invoice. The other three are nonsense, but they still carry the invoice's amount, so adding up the column counts each invoice four times.",
+          "followups": [
+            "Where does the missing condition belong?",
+            "Is there ever a reason to want this result?",
+            "Would another WHERE condition fix it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.cartesian-product.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count the rows.** Every invoice is paired with every customer: 10 × 4 = **40 rows**.\n2. **See how often each invoice appears.** Once for each customer, so 4 times.\n3. **Total the amounts.** Each invoice's amount is counted 4 times: $80,000 × 4 = **$320,000**.\n4. **Name it.** All possible pairings of two tables make a **Cartesian product**.\n\nA quick test on a strange total is to divide it by the true one: $320,000 ÷ $80,000 = 4, which is exactly the number of customers. A clean multiple like that points to a missing join condition. The common slip is multiplying the total by 10, the number of invoices, instead of by the rows in the *other* table.",
+          "followups": [
+            "What happens with three tables and one missing condition?",
+            "How do I write the missing condition?",
+            "What would the correct query return here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.cartesian-product.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A total four times too large sounds impossible to miss, and with 10 invoices it is. In a query over dozens of accounts, with a status filter and a grouping on top, the inflated figure can look like a good quarter.\n\nSomeone then acts on it: a forecast is raised, a bonus is computed, or a lender is told that receivables are $320,000 when customers owe $80,000. With large tables the row count grows so fast that the query can also slow the system for everybody else. One line that ties the tables together prevents all of it.",
+          "followups": [
+            "How does comparing row counts expose this?",
+            "What is CROSS JOIN?",
+            "Do other filters undo the multiplication?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.cartesian-product.card-plain": 1,
+        "isc-sql-joins-and-query-review.cartesian-product.card-steps": 1,
+        "isc-sql-joins-and-query-review.cartesian-product.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.left-join",
+      "hash": "9d932331e7d8",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.left-join.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Here one list is in charge. Every line on it is kept, and the second list only fills in extra details where it can. Where it has nothing to offer, the space is left blank, and in a database that blank is called NULL.\n\nA teacher's attendance sheet works this way: all the enrolled students are printed, and a mark appears only beside those who came. No student disappears for being absent. So the choice that matters is which list goes first. Put the one you cannot afford to lose rows from on the left.",
+          "followups": [
+            "Can a left join still repeat rows?",
+            "What is a right join, then?",
+            "What makes a left join lose rows after all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.left-join.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. wants every product with any order placed for it.\n\n| ProductID | Name |\n|---:|---|\n| 1 | Tent |\n| 2 | Lantern |\n| 3 | Canoe |\n\nThe Orders table holds order 70 for product 1 and order 71 for product 3.\n\n```sql\nSELECT p.Name, o.OrderID\nFROM Products AS p\nLEFT JOIN Orders AS o\n  ON p.ProductID = o.ProductID;\n```\n\n| Name | OrderID |\n|---|---:|\n| Tent | 70 |\n| Lantern | NULL |\n| Canoe | 71 |\n\nThe lantern stays on the list with a NULL order, so Cub Co. can see that nobody is buying it. An inner join would have returned two rows, and the slow seller would have been invisible.",
+          "followups": [
+            "How do I list only the products without orders?",
+            "What if one product had two orders?",
+            "What if Orders were on the left instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.left-join.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many questions a business asks are about what did *not* happen: customers who bought nothing, controls nobody performed, orders that never shipped. A query that keeps only matches cannot answer them, because the absence is exactly what it removes.\n\nThe order of the tables decides the answer too. Start from customers and you see every customer but not an invoice billed to a customer who does not exist. Start from invoices and the reverse holds. A manager handed the wrong one believes the list is complete, and the gap surfaces later as a bill nobody sent or a debt nobody can trace.",
+          "followups": [
+            "How do I decide which table goes on the left?",
+            "Does NULL here mean zero?",
+            "How do I total sales for every customer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.left-join.card-plain": 1,
+        "isc-sql-joins-and-query-review.left-join.card-example": 1,
+        "isc-sql-joins-and-query-review.left-join.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.finding-unmatched-records",
+      "hash": "8e25c95fab72",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.finding-unmatched-records.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The query works in two moves. First, it lists every shipment and writes the invoice beside it where there is one. Second, it throws away every line that has an invoice. What is left is the shipments with an empty space where an invoice should be: goods that went out the door without a bill.\n\nThat empty space is called NULL, and it was created by the join itself. So `WHERE i.InvoiceID IS NULL` is not looking for bad data in the invoice table. It is looking for shipments that found no partner there.",
+          "followups": [
+            "Why IS NULL rather than = NULL?",
+            "How do I find invoices without a shipment?",
+            "Would an inner join work here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.finding-unmatched-records.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries wants to know which customer orders never shipped.\n\n| OrderID | Customer |\n|---:|---|\n| 501 | Polar Inc. |\n| 502 | Koala Co. |\n| 503 | Cub Co. |\n\nThe Shipments table has shipments S1 for order 501 and S2 for order 503.\n\n```sql\nSELECT o.OrderID, o.Customer\nFROM Orders AS o\nLEFT JOIN Shipments AS s\n  ON o.OrderID = s.OrderID\nWHERE s.ShipmentID IS NULL;\n```\n\nThe join gives three rows: 501 with S1, 502 with NULL, and 503 with S2. The NULL test keeps one, **order 502, Koala Co.** Somebody is still waiting for a delivery that the warehouse never made.",
+          "followups": [
+            "What if the tables were swapped?",
+            "Can NOT EXISTS do the same job?",
+            "Which column should the NULL test use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.finding-unmatched-records.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Goods shipped without an invoice are given away. The inventory has left, the customer is unlikely to ring up and ask for a bill, and nothing in the sales records looks wrong, because the sale was never recorded at all.\n\nYou cannot find that by reading the invoices, however carefully, since the problem is an invoice that is not there. Only comparing the two lists shows it. The same query pointed at payments finds money sent to vendors nobody approved, before the next payment run sends more.",
+          "followups": [
+            "Which other tests use this same pattern?",
+            "Which direction tests for unrecorded sales?",
+            "How do I check both directions at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.finding-unmatched-records.card-plain": 1,
+        "isc-sql-joins-and-query-review.finding-unmatched-records.card-example": 1,
+        "isc-sql-joins-and-query-review.finding-unmatched-records.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.counting-in-a-left-join",
+      "hash": "ccd695876c32",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.counting-in-a-left-join.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two ways to count here, and they answer different questions. `COUNT(*)` asks \"how many lines are there?\" `COUNT(p.PaymentID)` asks \"how many lines have a payment number on them?\"\n\nA left join gives a vendor with no payments one line anyway, so that the vendor stays on the report, with the payment part left blank. Count lines and you get 1. Count payment numbers and you get 0, which is the truth: the vendor was never paid. The vendor's place on the page is not a payment.",
+          "followups": [
+            "Do the two counts agree for vendors with payments?",
+            "What does SUM show for a vendor with no payments?",
+            "Does COUNT always skip NULLs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.counting-in-a-left-join.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. counts orders by customer. Customer A placed two orders, 81 and 82. Customer B placed none.\n\n```sql\nSELECT c.Name,\n  COUNT(*) AS AllRows,\n  COUNT(o.OrderID) AS Orders\nFROM Customers AS c\nLEFT JOIN Orders AS o\n  ON c.CustomerID = o.CustomerID\nGROUP BY c.Name;\n```\n\n| Name | AllRows | Orders |\n|---|---:|---:|\n| A | 2 | 2 |\n| B | 1 | 0 |\n\nFor customer A the two counts agree, which is why the error is easy to miss when you spot-check a busy customer. Customer B shows it: one row was kept to hold B's name, and that row is not an order.",
+          "followups": [
+            "Which count should an activity report use?",
+            "What would an inner join show for customer B?",
+            "What would SUM of the order amounts show for B?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.counting-in-a-left-join.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The people who read this report are usually hunting for zeros. A payables manager wants to close vendor accounts that nobody uses, because a dormant vendor is a handy place to hide a false payment. If every idle vendor shows 1 instead of 0, none of them looks idle, and the clean-up never happens.\n\nTotals suffer as well: add up the column, and payments are overstated by one for each vendor with no activity. The numbers look plausible, so nobody questions them.",
+          "followups": [
+            "How do I list only vendors with a count of zero?",
+            "Why are inactive vendors a risk?",
+            "Can I filter on a count with WHERE?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.counting-in-a-left-join.card-plain": 1,
+        "isc-sql-joins-and-query-review.counting-in-a-left-join.card-example": 1,
+        "isc-sql-joins-and-query-review.counting-in-a-left-join.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.on-vs-where",
+      "hash": "0654ded29342",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.on-vs-where.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The left join kept every customer, as promised, and left the invoice columns blank for those with nothing to match. Then `WHERE` read each finished line and asked, \"Is the status Open?\" A blank is not Open, so those customers were struck off at the last moment.\n\nThe timing explains it. A condition after `ON` is used while the lists are being matched, so it only limits which invoices get attached. A condition in `WHERE` is used afterward, on whole lines, and a line that fails is gone, customer and all.",
+          "followups": [
+            "What does the corrected query return for such customers?",
+            "Is a WHERE test on the left table safe?",
+            "Why does WHERE ... IS NULL still work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.on-vs-where.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. wants every employee, with any Year 2 security training beside the name. Lee trained in Year 2, Kim only in Year 1, and Diaz never.\n\n```sql\nSELECT e.Name, t.TrainYear\nFROM Employees AS e\nLEFT JOIN Training AS t\n  ON e.EmpID = t.EmpID\nWHERE t.TrainYear = 2;\n```\n\nThis returns **Lee alone**. Kim's row says Year 1 and Diaz's is NULL, so `WHERE` drops both. Change `WHERE` to `AND`, which moves the test into the join:\n\n| Name | TrainYear |\n|---|---:|\n| Lee | 2 |\n| Kim | NULL |\n| Diaz | NULL |\n\nNow the two people who still need training are on the list, which was the reason for running it.",
+          "followups": [
+            "How do I list only those who missed training?",
+            "Which join does the first version behave like?",
+            "Can one query use both ON and WHERE conditions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.on-vs-where.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The query says `LEFT JOIN`, so a reviewer who skims it assumes that everyone is included. That is what makes this error last: the code advertises completeness and does not deliver it.\n\nA credit manager who asked for all customers and their open balances gets only those who owe money, and concludes that the company has 300 customers rather than 450. An auditor using the list to test every customer's file never sees the rest. One word in the wrong place removed a third of the population, and the query still ran cleanly.",
+          "followups": [
+            "What should I look for when reviewing a left join?",
+            "How would a record count reveal the missing customers?",
+            "Does the same trap exist in a right join?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.on-vs-where.card-plain": 1,
+        "isc-sql-joins-and-query-review.on-vs-where.card-example": 1,
+        "isc-sql-joins-and-query-review.on-vs-where.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.full-outer-join",
+      "hash": "630b832c5700",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.full-outer-join.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When you compare two records of the same thing, either one can be missing something. Your books may show a deposit that the bank never received, and the bank may show a fee that you never booked.\n\nA full outer join protects both sides. Everything in your list stays, everything in the bank's list stays, and items found in both sit on one line together. A blank on the right means \"only in our books\". A blank on the left means \"only at the bank\". One pass gives you both kinds of difference.",
+          "followups": [
+            "How do I keep only the unmatched items?",
+            "What would a left join miss here?",
+            "Do matched items with different amounts show up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.full-outer-join.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. compares its stock records with a warehouse count. The records list items A, B, and C. The count sheet lists A, B, and D.\n\n```sql\nSELECT r.Item AS OnBooks,\n       c.Item AS Counted\nFROM StockRecords AS r\nFULL OUTER JOIN CountSheet AS c\n  ON r.Item = c.Item;\n```\n\n| OnBooks | Counted |\n|---|---|\n| A | A |\n| B | B |\n| C | NULL |\n| NULL | D |\n\nItem C is on the books, but nobody found it: perhaps lost, sold, or stolen. Item D is on the shelf, but nobody recorded it: perhaps a delivery that was never entered. A left join from the records would have caught C and missed D.",
+          "followups": [
+            "How do I filter out the matched rows?",
+            "What would an inner join show here?",
+            "Could two left joins give the same answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.full-outer-join.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Differences in a reconciliation run both ways, and each way hurts differently. Cash on the books that the bank does not have may mean a stolen deposit. A withdrawal at the bank that the books do not show may mean a payment nobody authorized.\n\nCheck in one direction only and you find half the problems while reporting that the account was reconciled. The missing half is not random either. Someone hiding a theft has every reason to leave it out of whichever list they know nobody starts from.",
+          "followups": [
+            "Which reconciliations need both directions?",
+            "When is a one-way comparison enough?",
+            "What do the NULLs on each side tell me?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.full-outer-join.card-plain": 1,
+        "isc-sql-joins-and-query-review.full-outer-join.card-example": 1,
+        "isc-sql-joins-and-query-review.full-outer-join.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.join-row-counts",
+      "hash": "7fe2d5de206b",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.join-row-counts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sort the vendors into three groups: those in both lists (V1 and V2), those only in Payments (V9), and those only in Vendors (V3). Each join is just a choice of which groups to keep.\n\nThe inner join keeps the shared group. The left join from Payments adds what only Payments has. The full outer join keeps all three groups. So you never have to picture the database at work: find the groups, count them, and add up the ones that the join keeps.",
+          "followups": [
+            "What would a left join from Vendors return?",
+            "What changes if V1 has two payments?",
+            "Where do the NULLs appear in each result?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.join-row-counts.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has three orders: two from customer C1 and one from C5. Its customer list holds C1, C2, C3, and C4.\n\n- **Inner join: 2 rows.** Both C1 orders find their customer. C5 is not on the list.\n- **Left join from Orders: 3 rows.** The two C1 orders, plus the C5 order with a NULL customer.\n- **Full outer join: 6 rows.** The 2 matches, the 1 order with no customer, and the 3 customers with no order (C2, C3, C4): 2 + 1 + 3 = 6.\n\nC1 counts twice because it has two orders. The rows that come back are pairs, not customers.",
+          "followups": [
+            "What would a left join from Customers return?",
+            "Which of these shows the C5 problem?",
+            "What would the total rows be with no join condition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.join-row-counts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing how many rows to expect gives you a check before you read a single result. If Payments holds 3 rows and your query, meant to cover every payment, returns 2, something was dropped. If it returns 4, something was repeated or added.\n\nPeople who cannot predict the count have nothing to compare it with, so they accept whatever comes back. That is how a payment to V9, a vendor who is not on file, leaves the data set without anyone asking why the number of payments went down.",
+          "followups": [
+            "What does a higher count than expected mean?",
+            "Which join guarantees that every payment appears?",
+            "How do I confirm the count against the source?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.join-row-counts.card-plain": 1,
+        "isc-sql-joins-and-query-review.join-row-counts.card-example": 1,
+        "isc-sql-joins-and-query-review.join-row-counts.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.not-in-with-null",
+      "hash": "c0448f9141e9",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.not-in-with-null.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To say that someone is *not* on a list, you must be sure about every name on it. Now suppose one line of the list is smudged and unreadable. Is this person on the list? You can't rule it out, because the smudge might be their name.\n\nSQL reasons the same way. NULL means \"unknown\", so for every user who isn't found among the readable names, the answer is \"can't tell\" rather than \"not on the list\". The query keeps only rows with a definite yes, and one smudge means that there is never a definite yes. Nothing comes back.",
+          "followups": [
+            "Does IN have the same problem with NULLs?",
+            "Why is NOT EXISTS safe here?",
+            "What happens to users who are on the list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.not-in-with-null.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. looks for payments to unapproved vendors. Payment P1 went to vendor 10 and P2 to vendor 77. The Approved table holds 10, 11, and one NULL.\n\n`WHERE VendorID NOT IN (SELECT VendorID FROM Approved)` returns **nothing**. Vendor 10 is on the list, and vendor 77 might equal the NULL, so SQL calls it unknown.\n\n```sql\nSELECT p.PaymentID\nFROM Payments AS p\nWHERE NOT EXISTS\n  (SELECT 1 FROM Approved AS a\n   WHERE a.VendorID = p.VendorID);\n```\n\nThis returns **P2**. `NOT EXISTS` asks only whether a matching row was found. None was, so P2 is reported, NULL or no NULL.",
+          "followups": [
+            "How would the left join version look?",
+            "What if P2 had no vendor recorded?",
+            "How did a NULL get into the approved list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.not-in-with-null.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An empty result is what everyone hopes for from a test for unauthorized entries. It goes into the file as \"no exceptions noted\", and nobody investigates good news.\n\nBut one blank line in the user table switched the test off. A hundred entries posted by a former employee would have given the same empty page. Management believes that access is under control, the auditor relies on it, and whoever posted those entries carries on. When a test for bad items finds none at all, check that it could have found one: plant a known exception, or count the NULLs first.",
+          "followups": [
+            "How do I check a column for NULLs?",
+            "Which other SQL tests go wrong on NULL?",
+            "What constraint would keep NULL out of UserID?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.not-in-with-null.card-plain": 1,
+        "isc-sql-joins-and-query-review.not-in-with-null.card-example": 1,
+        "isc-sql-joins-and-query-review.not-in-with-null.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.subquery-benchmark",
+      "hash": "8de688f2e5de",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.subquery-benchmark.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The query has two parts that don't talk to each other as much as you would expect. The inner part works out an average, and the outer part compares invoices with it. The word \"Open\" appears only in the outer part, so the average quietly includes the paid invoice too.\n\nThat one large paid invoice pulls the average up to 6000. Measured against it, neither open invoice looks large. It is like asking which children in a class are tall, and comparing them with an average that includes the parents.",
+          "followups": [
+            "How do I write the filter inside the subquery?",
+            "What is the average of the open invoices alone?",
+            "What if the subquery returned several values?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.subquery-benchmark.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. wants travel claims that are above the average *travel* claim.\n\n| ID | Type | Amount |\n|---:|---|---:|\n| 1 | Travel | 400 |\n| 2 | Travel | 600 |\n| 3 | Travel | 500 |\n| 4 | Meals | 60 |\n| 5 | Meals | 40 |\n\n```sql\nSELECT ID FROM Claims\nWHERE Type = 'Travel'\n  AND Amount >\n  (SELECT AVG(Amount) FROM Claims);\n```\n\nThe benchmark covers all five claims: 1,600 ÷ 5 = 320. Every travel claim beats it, so claims 1, 2, and 3 all come back. With `WHERE Type = 'Travel'` inside the subquery too, the benchmark is 1,500 ÷ 3 = 500, and only **claim 2** qualifies. Cheap meals had dragged the bar down.",
+          "followups": [
+            "Why is claim 3 left out of the corrected result?",
+            "Can the subquery use a different table?",
+            "Why can't AVG go straight into WHERE?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.subquery-benchmark.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The outer query reads well, and the filter for open invoices is right there on the screen. A reviewer sees it and moves on. The error sits in the line that nobody thinks of as having a population of its own.\n\nThe result can miss in either direction. Too high a benchmark hides the balances a collector should call about first. Too low a one buries the team in ordinary items. Either way the list answers a question nobody asked, \"large compared with everything we ever billed\", and the credit manager acts on it as if it were the right one.",
+          "followups": [
+            "What should I check first in a subquery?",
+            "When is an average over all invoices the right benchmark?",
+            "How would a paid invoice belong in this comparison?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.subquery-benchmark.card-plain": 1,
+        "isc-sql-joins-and-query-review.subquery-benchmark.card-example": 1,
+        "isc-sql-joins-and-query-review.subquery-benchmark.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.exists-vs-join",
+      "hash": "7f4cd55883c1",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.exists-vs-join.card-plain.v1",
+          "preset": "card-plain",
+          "text": "`EXISTS` is a yes-or-no question asked once about each vendor: \"Have we ever paid you?\" The answer is yes whether there was one payment or fifty, so the vendor's name is written down once.\n\nA join asks something else: \"Show me each payment next to its vendor.\" Five payments make five lines, and the vendor's name is on every one of them. Neither is wrong. Use `EXISTS` when you want a list of vendors, and a join when you want details from the payments themselves.",
+          "followups": [
+            "What does SELECT 1 mean inside EXISTS?",
+            "Would DISTINCT make the join behave the same?",
+            "What does NOT EXISTS find?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.exists-vs-join.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. wants the customers who have at least one disputed invoice. Polar Inc. has three disputed invoices and a credit limit of $40,000. Cub Co. has none.\n\n```sql\nSELECT c.Name, c.CreditLimit\nFROM Customers AS c\nWHERE EXISTS\n  (SELECT 1 FROM Invoices AS i\n   WHERE i.CustomerID = c.CustomerID\n     AND i.Status = 'Disputed');\n```\n\nOne row comes back: Polar Inc., $40,000. An inner join with the same conditions returns Polar Inc. three times. Add up the credit limits from that version and you get 3 × $40,000 = $120,000 of credit that nobody ever granted.",
+          "followups": [
+            "When would the join be the better choice?",
+            "How do I list customers with no disputes?",
+            "Can EXISTS show the invoice amounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.exists-vs-join.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counts and totals are where this bites. A manager asks, \"How many vendors did we pay this year?\" and gets an answer from a join: 2,300. The real answer is 600 vendors who received 2,300 payments.\n\nDecisions follow from the wrong figure. A bank-detail check gets staffed for nearly four times the work, or a vendor total repeats a balance once per payment. With `EXISTS` each vendor can appear only once, so the count means what its label says.",
+          "followups": [
+            "How do I count vendors correctly?",
+            "Which totals does a repeating join inflate?",
+            "Is NOT EXISTS safer than NOT IN?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.exists-vs-join.card-plain": 1,
+        "isc-sql-joins-and-query-review.exists-vs-join.card-example": 1,
+        "isc-sql-joins-and-query-review.exists-vs-join.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.union-vs-union-all",
+      "hash": "85ecdc156224",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.union-vs-union-all.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both commands stack one list on top of another. The difference is what they do with lines that look the same. `UNION` assumes that a repeated line is a copy and keeps one. `UNION ALL` assumes nothing and keeps them all.\n\nTwo offices each paid the same vendor $6,000. Those are two real payments and $12,000 of real money, but the lines show only a vendor and an amount, so to the computer they look like one line written twice. `UNION` tidies one away, and with it $6,000 that truly left the bank.",
+          "followups": [
+            "Would adding a payment number solve the problem?",
+            "When is plain UNION harmless?",
+            "How do I check the stacked result?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.union-vs-union-all.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. combines one day's sales from two stores, selecting only item and price.\n\n| Store | Item | Price |\n|---|---:|---:|\n| East | 7 | 25 |\n| East | 8 | 40 |\n| West | 7 | 25 |\n| West | 9 | 60 |\n\n```sql\nSELECT Item, Price FROM EastSales\nUNION ALL\nSELECT Item, Price FROM WestSales;\n```\n\nThis returns 4 rows totaling $150, which agrees with 2 rows from each store. Plain `UNION` returns 3 rows totaling $125. Both stores sold item 7 for $25, and one of those sales was treated as a copy. The missing $25 is revenue that Grizzly earned.",
+          "followups": [
+            "What if the store name were selected too?",
+            "Does UNION remove repeats within one store's sales?",
+            "Which counts should I reconcile here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.union-vs-union-all.card-matters.v1",
+          "preset": "card-matters",
+          "text": "What disappears is not random clutter but repeated amounts: the monthly rent, the standard service fee, the same invoice paid by two divisions. Payments are understated, and the auditor's population is short by exactly those items.\n\nIt is worst in a search for duplicate payments. The two matching payments are what you came to find, and `UNION` deletes the evidence before the test begins. The test then reports that no duplicates exist, and the vendor keeps the extra money.",
+          "followups": [
+            "How does UNION decide that two rows are duplicates?",
+            "Is UNION like SELECT DISTINCT?",
+            "What source gives an independent record count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.union-vs-union-all.card-plain": 1,
+        "isc-sql-joins-and-query-review.union-vs-union-all.card-example": 1,
+        "isc-sql-joins-and-query-review.union-vs-union-all.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.union-column-matching",
+      "hash": "8f5415f4fc20",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.union-column-matching.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When it stacks two lists, the database does not read the column headings. It puts the first column of the second list under the first column of the first list, the second under the second, and so on, as if you had cut out the numbers and glued them below.\n\nIf the two lists have their columns in a different order, the numbers land under the wrong headings. The database complains only when the *types* clash, such as text under numbers. A customer number under \"invoice number\" is still a number, so nothing looks wrong to it.",
+          "followups": [
+            "Must both queries have the same number of columns?",
+            "Which query's headings appear in the result?",
+            "How do I prevent columns from being swapped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.union-column-matching.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. stacks payroll data from two plants. The second query lists its columns in the other order.\n\n```sql\nSELECT EmpID, DeptID FROM PlantA\nUNION ALL\nSELECT DeptID, EmpID FROM PlantB;\n```\n\nPlant A has employee 204 in department 5. Plant B has employee 311 in department 5.\n\n| EmpID | DeptID |\n|---:|---:|\n| 204 | 5 |\n| 5 | 311 |\n\nThe second row says that employee 5 works in department 311. Neither exists. The row count is right (2 = 1 + 1), so a count alone will not catch it. Reading a few rows from each source will.",
+          "followups": [
+            "What is the corrected second query?",
+            "What if the columns held text and numbers?",
+            "Would a control total catch the swap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.union-column-matching.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A swap like this survives the usual check. The number of rows agrees with the two sources, so the combined file is declared complete and handed on.\n\nEvery later step then goes wrong in a confusing way. Invoices are matched to customers who never bought anything, and real invoices show up as missing. A team can spend days chasing hundreds of false exceptions, or worse, explain them away as \"a system issue\" along with the few that were real. Listing the columns in the same order in both queries costs nothing.",
+          "followups": [
+            "How do I spot a column swap in the output?",
+            "Does UNION match by position too?",
+            "Which totals should I compare besides the row count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.union-column-matching.card-plain": 1,
+        "isc-sql-joins-and-query-review.union-column-matching.card-example": 1,
+        "isc-sql-joins-and-query-review.union-column-matching.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.ghost-employee-query",
+      "hash": "800b421b2f47",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.ghost-employee-query.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A ghost employee is a name on the payroll with no real person behind it. The paychecks go to whoever invented the name.\n\nAn inner join asks, \"Which paychecks belong to someone in the employee file?\" The ghost is not in that file, so its paychecks are quietly left out. You went looking for the ghost with a tool that shows only the living. Starting from the paychecks and keeping the ones with no employee beside them turns the question around: \"Who are we paying that we don't employ?\"",
+          "followups": [
+            "What if the ghost was added to the employee file?",
+            "Why start from Payroll and not from Employees?",
+            "Would someone deleted from the file show up too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.ghost-employee-query.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. issued three paychecks. Its employee file holds employees 1, 2, and 3.\n\n| CheckNo | EmployeeID | Amount |\n|---:|---:|---:|\n| 71 | 1 | 900 |\n| 72 | 2 | 1100 |\n| 73 | 88 | 1500 |\n\n```sql\nSELECT p.CheckNo, p.Amount\nFROM Payroll AS p\nLEFT JOIN Employees AS e\n  ON p.EmployeeID = e.EmployeeID\nWHERE e.EmployeeID IS NULL;\n```\n\nThis returns **check 73 for $1,500**. An inner join would have shown checks 71 and 72, for $2,000, while the payroll register says $3,500. The $1,500 difference is the clue. Employee 3 had no paycheck, and neither query mentions that, since both start from Payroll.",
+          "followups": [
+            "How do I find employees who were not paid?",
+            "What should I do with check 73 next?",
+            "Would NOT EXISTS find the same check?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.ghost-employee-query.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Payroll fraud repeats. A fake name added in January collects a paycheck every pay period until someone notices, so a test that cannot see it costs the company again each time.\n\nA clean result also protects the wrong person. The one able to add names to the payroll is often the one explaining the numbers, and \"the auditors matched every paycheck to an employee\" is a perfect cover story. It would even be true, of the paychecks that the query returned. The control total is what gives it away.",
+          "followups": [
+            "Which duties should be separated in payroll?",
+            "How do I reconcile the joined result to payroll?",
+            "What else can an inner join on payroll hide?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.ghost-employee-query.card-plain": 1,
+        "isc-sql-joins-and-query-review.ghost-employee-query.card-example": 1,
+        "isc-sql-joins-and-query-review.ghost-employee-query.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.cleaning-text-before-matching",
+      "hash": "4751797f8d23",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.cleaning-text-before-matching.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You read \"12 OAK ST\" and \"12 Oak St\" as one address. A database compares them character by character, and a capital K is a different character from a small k. Even a space at the end, which you can't see, makes two entries different.\n\nSo before comparing, put both sides in the same form. `TRIM` cuts spaces off the ends, and `UPPER` turns every letter into a capital. It must be done to *both* sides: cleaning only one leaves you comparing tidy text with messy text. Abbreviations remain a problem, because no trimming turns \"St\" into \"Street\".",
+          "followups": [
+            "What does fuzzy matching do?",
+            "How do I remove hyphens as well?",
+            "Do all databases treat capitals as different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.cleaning-text-before-matching.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries checks new vendors against its list of blocked ones.\n\n| New vendor | Blocked vendor |\n|---|---|\n| `Den Builders ` | `DEN BUILDERS` |\n| `Oak Tools Inc` | `Oak Tools Incorporated` |\n\n```sql\nSELECT n.Name\nFROM NewVendors AS n\nINNER JOIN Blocked AS b\n  ON UPPER(TRIM(n.Name))\n   = UPPER(TRIM(b.Name));\n```\n\nComparing the raw names finds nothing: the first pair differs in capitals and by a space at the end. The cleaned version finds **Den Builders**. It still misses Oak Tools, because \"Inc\" and \"Incorporated\" are different words however you trim them. A second pass that standardizes such endings, or a match on tax ID, is needed for that one.",
+          "followups": [
+            "How would I standardize \"Inc\" and \"Incorporated\"?",
+            "Why use an inner join here?",
+            "Which other fields make better matches than names?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.cleaning-text-before-matching.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One fraud this test hunts for is an employee who sets up a fake vendor at a home address and bills the company. The match between the two addresses is what gives it away.\n\nIf the comparison fails because someone typed a capital letter, the report says \"no vendors share an address with an employee\", and payments keep flowing to the kitchen table. The person who typed the address may have varied it on purpose. An empty result here should prompt one question before any relief: how alike did two addresses have to be to count as a match?",
+          "followups": [
+            "What should I do once an address matches?",
+            "Can an address match be innocent?",
+            "Which other tests depend on text matching?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.cleaning-text-before-matching.card-plain": 1,
+        "isc-sql-joins-and-query-review.cleaning-text-before-matching.card-example": 1,
+        "isc-sql-joins-and-query-review.cleaning-text-before-matching.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.string-function-results",
+      "hash": "4cb6553a5d86",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.string-function-results.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These three are the scissors and eraser of a database. They take a piece of text and hand back a changed copy, leaving the stored value alone.\n\n`REPLACE` hunts for some characters and swaps them. Swapping a hyphen for nothing (`''`) deletes it. `LEFT` snips characters from the front: how many is the number you give. `SUBSTRING` snips from anywhere: the first number says where to start, and the second says **how many characters to take**, not where to stop. Counting starts at 1, so position 1 is the first letter.",
+          "followups": [
+            "What would SUBSTRING('Kodiak Corp.', 8, 4) return?",
+            "Does REPLACE change the data in the table?",
+            "Which function counts characters?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.string-function-results.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. numbers its invoices by warehouse, such as `INV-2093-WH`. An analyst needs the parts.\n\n- `LEFT('INV-2093-WH', 3)` returns **INV**, the document type.\n- `SUBSTRING('INV-2093-WH', 5, 4)` returns **2093**: start at the fifth character, which is the 2, and take four.\n- `REPLACE('INV-2093-WH', '-', '')` returns **INV2093WH**, which can now be matched to a file that stores the number without hyphens.\n\nReading the last number of `SUBSTRING` as an end position would be a mistake. Characters 5 through 4 make no sense, and here you want characters 5 through 8, which is four of them.",
+          "followups": [
+            "How would I pull out only \"WH\"?",
+            "Why would an auditor need to split up codes?",
+            "What does TRIM do that REPLACE doesn't?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.string-function-results.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These functions decide which records are treated as the same or as belonging together. If one system stores a tax ID as 98-1112223 and another as 981112223, removing the hyphens is all that stands between \"same vendor\" and \"no match\".\n\nA small slip in a position has a large effect. Take one character too few from an account code, and expense accounts may be pulled in with revenue. The query runs, the total looks reasonable, and the auditor tests a population mixed from two kinds of accounts. Trying the function on one known value first shows what it really returns.",
+          "followups": [
+            "How do I test tax IDs for the right length?",
+            "Where do string functions usually appear in a query?",
+            "What happens when the text is NULL?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.string-function-results.card-plain": 1,
+        "isc-sql-joins-and-query-review.string-function-results.card-example": 1,
+        "isc-sql-joins-and-query-review.string-function-results.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.keyword-search-pattern",
+      "hash": "08535669ad3d",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.keyword-search-pattern.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The `%` sign means \"anything can go here, or nothing at all\". In `'REVERS%'` it comes only after the word, so extra text is allowed after REVERS but not before it. \"Reversal of accrual\" starts with those letters and passes. \"Accrual reversal\" starts with something else and fails, although the word is right there.\n\nPut a `%` on both sides, and the word may sit anywhere. Making everything capitals first means that it doesn't matter how the person typed it. What no pattern can find is a word that nobody wrote: an entry with an empty description has nothing to search.",
+          "followups": [
+            "Why search for REVERS and not REVERSAL?",
+            "What happens if I leave out UPPER?",
+            "Can a search word be too short?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.keyword-search-pattern.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s auditor searches journal entries for \"plug\", a word people use for a number that forces a balance.\n\n| EntryID | Description |\n|---:|---|\n| 1 | Plug to balance |\n| 2 | Year-end plug |\n| 3 | Per CFO |\n| 4 | NULL |\n\n- `UPPER(Description) LIKE 'PLUG%'` finds entry 1 only.\n- `UPPER(Description) LIKE '%PLUG%'` finds entries 1 and 2.\n\nNeither finds entry 3 or 4, and those two are arguably the more worrying ones: one explains nothing, and the other is blank. A separate test, such as `Description IS NULL` or entries posted by senior management, is what reaches them.",
+          "followups": [
+            "Which other words are worth searching for?",
+            "What would LIKE 'plug%' find without UPPER?",
+            "Which tests go along with a keyword search?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.keyword-search-pattern.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Auditors search descriptions because managers who override controls sometimes leave a trail in words: \"reverse\", \"adjust\", \"per CFO\". A missing `%` cuts out every entry where the word comes later in the line, and nothing warns the auditor that the list is short.\n\nThe deeper risk is relying on words at all. Anyone who wants an entry to stay hidden will write something bland or nothing. If the search is the only test, the honest bookkeeper's clearly labeled reversal gets examined, and the entry that inflated revenue goes by unread.",
+          "followups": [
+            "What makes a journal entry worth testing?",
+            "How do I list entries with a blank description?",
+            "Does a wider pattern have a cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.keyword-search-pattern.card-plain": 1,
+        "isc-sql-joins-and-query-review.keyword-search-pattern.card-example": 1,
+        "isc-sql-joins-and-query-review.keyword-search-pattern.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.sql-command-categories",
+      "hash": "f2369986b9c9",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.sql-command-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Compare a database with a filing room. Some people change what is written *on the papers* in the drawers. That is DML: it adds, edits, or removes records. Others change *the cabinets*: a new drawer, a different label, a cabinet taken away. That is DDL. And someone hands out and collects *the keys*. That is DCL.\n\n`DELETE` and `DROP` are the pair to keep apart. `DELETE` empties papers out of a drawer and leaves the drawer standing. `DROP` removes the drawer itself, with everything in it.",
+          "followups": [
+            "Which category does SELECT belong to?",
+            "What do the letters DML, DDL, and DCL stand for?",
+            "Who should be allowed to run DDL?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.sql-command-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s database log for one Monday shows three commands:\n\n- `UPDATE Customers SET CreditLimit = 90000 WHERE CustomerID = 14;` changed a record, so it is **DML**. The reviewer asks who approved the new limit.\n- `ALTER TABLE Vendors ADD BankCountry VARCHAR(2);` added a column, so it is **DDL**. The reviewer asks for the change ticket and the test results.\n- `GRANT UPDATE ON Vendors TO ap_clerk;` handed out a right, so it is **DCL**. The reviewer asks whether a payables clerk should be able to edit vendor records at all.\n\nEach kind of command raises a different question, which is why the categories are worth knowing.",
+          "followups": [
+            "Which of the three is the most worrying?",
+            "How would that access be taken back?",
+            "Which control covers changes in structure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.sql-command-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each category can do its own kind of harm, and a company needs a different control against each. Careless DML changes balances without a trail through the application. An untested DDL change can break every report that reads the table. A quiet DCL command can give one clerk both halves of a payment process.\n\nLump them together as \"database access\" and the usual outcome is one powerful role that does everything. Then the person who can add a fake vendor can also grant the rights and remove the constraint that would have stopped it, and an auditor cannot rely on what the database holds.",
+          "followups": [
+            "Which logs should record these commands?",
+            "How does DCL support segregation of duties?",
+            "What can go wrong with a DROP?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.sql-command-categories.card-plain": 1,
+        "isc-sql-joins-and-query-review.sql-command-categories.card-example": 1,
+        "isc-sql-joins-and-query-review.sql-command-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.dml-in-production",
+      "hash": "f921ee3a49fc",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.dml-in-production.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a clerk changes a customer's credit limit on the usual screen, the software checks the amount, asks for approval, and records who did it. A command typed straight into the live database goes in through the back door. None of that happens.\n\nIt is also far less forgiving. A screen shows one customer at a time. A command changes every row that its `WHERE` clause picks out, and if there is no `WHERE`, it picks out all of them. One forgotten line can rewrite a whole table in a second.",
+          "followups": [
+            "Who should be allowed to run these commands?",
+            "What makes a direct change acceptable in an emergency?",
+            "Can a mistaken UPDATE be undone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.dml-in-production.card-example.v1",
+          "preset": "card-example",
+          "text": "A support analyst at Grizzly Inc. means to give one vendor 60-day payment terms:\n\n```sql\nUPDATE Vendors\nSET PayDays = 60\nWHERE VendorID = 12;\n```\n\nIn a hurry, the analyst runs only the first two lines. All 800 vendors now have 60-day terms. The payables system pays on schedule, so suppliers who are due in 15 or 30 days start calling, and early-payment discounts are lost.\n\nOn the application's screen this could not have happened: it opens one vendor at a time, and new terms need a manager's approval. In the database, the only safeguard was a line that somebody had to remember to type.",
+          "followups": [
+            "How could a transaction have limited the damage?",
+            "How would Grizzly get the old terms back?",
+            "What should the database log show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.dml-in-production.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Everything the company tells its auditor about controls assumes that data gets in through the application: limits are checked, payments are approved, and users are logged. A person who can write directly to the tables makes all of that optional.\n\nThat person could change a vendor's bank account for one payment run and change it back, or delete an unwelcome invoice, and the application would show nothing. So the harm goes beyond one bad change. The auditor can no longer rely on the application's controls over *any* of the data, and has to test much more of it directly.",
+          "followups": [
+            "What controls apply when direct changes are necessary?",
+            "Should developers have access to production data?",
+            "How do database logs help here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.dml-in-production.card-plain": 1,
+        "isc-sql-joins-and-query-review.dml-in-production.card-example": 1,
+        "isc-sql-joins-and-query-review.dml-in-production.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.commit-vs-rollback",
+      "hash": "4713b576d81c",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.commit-vs-rollback.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some events take more than one step in the database. Moving money means taking it out of one account and putting it into another, and doing only half would be worse than doing nothing. So the steps are bundled together, and the bundle is treated as one act: all of it happens, or none of it does. That is atomicity.\n\nUntil you say `COMMIT`, everything is in pencil. `ROLLBACK` erases the pencil and returns you to where you started. `COMMIT` goes over it in ink, and from then on there is nothing for `ROLLBACK` to erase.",
+          "followups": [
+            "What happens if the system crashes before COMMIT?",
+            "How can a committed mistake be fixed?",
+            "What is autocommit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.commit-vs-rollback.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. moves 40 tents from warehouse A (100 on hand) to warehouse B (20 on hand).\n\n```sql\nBEGIN TRANSACTION;\nUPDATE Stock SET Qty = Qty - 40\nWHERE Warehouse = 'A';\nUPDATE Stock SET Qty = Qty + 40\nWHERE Warehouse = 'B';\nCOMMIT;\n```\n\nThe power fails right after the first `UPDATE`. Without a transaction, A would show 60 and B still 20, so 40 tents would have vanished from the records: 100 + 20 = 120 before, and 60 + 20 = 80 after.\n\nWith one, `COMMIT` was never reached. The database rolls back by itself when it restarts, and the records show 100 and 20 again. Someone can then simply run the transfer a second time.",
+          "followups": [
+            "What if the power failed right after COMMIT?",
+            "Can other users see the 60 before the commit?",
+            "When would someone type ROLLBACK by hand?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.commit-vs-rollback.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A sale touches inventory, receivables, and revenue. If a crash lets only some of those changes through, the books disagree with themselves, and nobody knows which side is right. Atomicity keeps half-finished events out of the records altogether.\n\nThe commit point also marks how long you have to change your mind. An administrator who spots a bad `UPDATE` before committing fixes it with one word. Afterward, the fix may mean restoring a backup and replaying the log, with the system down while that is done. Many tools commit each statement on their own, so that chance may already be gone.",
+          "followups": [
+            "What should I check before committing a change?",
+            "How do I turn a direct change into a transaction?",
+            "What does the database log do in recovery?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.commit-vs-rollback.card-plain": 1,
+        "isc-sql-joins-and-query-review.commit-vs-rollback.card-example": 1,
+        "isc-sql-joins-and-query-review.commit-vs-rollback.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.relevant-vs-complete",
+      "hash": "757dd3f544a4",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.relevant-vs-complete.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Say you ask an assistant for every receipt from this year's trips. If the pile contains lunch receipts from last year, it isn't *relevant*: things are in it that you didn't ask for. If three hotel bills are still in a coat pocket, it isn't *complete*: things you asked for are missing.\n\nThe two are separate tests, and a pile can fail one and pass the other. The missing hotel bills are the harder problem, because the extra lunches are there to be seen and the hotel bills are not.",
+          "followups": [
+            "Can a data set fail both tests?",
+            "Which SQL clauses usually cause missing rows?",
+            "How do I test for completeness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.relevant-vs-complete.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor wants every Year 2 purchase order over $5,000, for all three plants. Two queries are offered.\n\n- **Query 1** returns Year 2 orders over $5,000 for the main plant. Everything in it belongs, so it is relevant. The other two plants are missing, so it is **not complete**.\n- **Query 2** returns every order for all three plants, for both Year 1 and Year 2. Nothing is missing, but it is **not relevant** as it stands: the Year 1 orders don't belong in the test.\n\nQuery 2 can be repaired from its own output, by filtering out Year 1. Query 1 cannot, because no filter brings back rows that were never pulled.",
+          "followups": [
+            "What condition would fix query 2?",
+            "What might have limited query 1 to one plant?",
+            "What would the ideal query return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.relevant-vs-complete.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An auditor's conclusion is only as good as the pile it was drawn from. Test 40 perfect invoices from a population that omits the disputed ones, and you have learned nothing about disputed invoices, yet the report speaks for all of them.\n\nAn irrelevant population does different damage. The work is done, the client's staff spend days pulling documents, and the results answer another question. If the error comes to light after the report is issued, the procedure has to be done again, and an investor may already have relied on it.",
+          "followups": [
+            "Who is responsible for checking the data set?",
+            "What if the client's IT staff wrote the query?",
+            "How does a control total show completeness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.relevant-vs-complete.card-plain": 1,
+        "isc-sql-joins-and-query-review.relevant-vs-complete.card-example": 1,
+        "isc-sql-joins-and-query-review.relevant-vs-complete.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.query-review-first-and-last-steps",
+      "hash": "194c50b1ea94",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.query-review-first-and-last-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before you read any code, say in your own words what should come out. If you read the query first, you tend to nod along: each line makes sense, and you forget to ask what is missing. A sentence such as \"every Year 2 sales invoice, of any status\" gives you something to hold the query against.\n\nAt the end, stop looking at the query and look at the world. Does the number of invoices, and their total, agree with a figure that came from somewhere else? Reading can miss a trap, but a total that doesn't agree cannot be argued with.",
+          "followups": [
+            "What are the steps in between?",
+            "What counts as an independent source?",
+            "Why check both the count and the total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.query-review-first-and-last-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s auditor writes the objective first: \"every Year 2 credit memo, of any status.\" Then comes the query, which includes `Status = 'Approved'`. Held against that sentence, the condition stands out at once, because \"of any status\" doesn't allow it.\n\nSuppose the reviewer had missed it. The output has 410 credit memos totaling $62,000. The system's own Year 2 report shows 425 totaling $68,500. The gap is 425 - 410 = 15 memos and $68,500 - $62,000 = **$6,500**, so something was left out, and the review goes back to the conditions. The unapproved memos are the ones the auditor most needed.",
+          "followups": [
+            "What if the count agreed but the total didn't?",
+            "Where would the independent report come from?",
+            "What should the objective always spell out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.query-review-first-and-last-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip the first step and the query defines the test. Whatever the programmer happened to pull becomes \"the population\", and the auditor ends up testing what was convenient instead of what was needed.\n\nSkip the last and you rely entirely on having read the code perfectly. Few people do, especially with someone else's query. The reconciliation is the only step that does not depend on spotting the error. It tells you that $6,500 is missing before you know why, which is early enough to fix the data rather than withdraw a conclusion.",
+          "followups": [
+            "What should I do when the totals don't agree?",
+            "Can the reconciliation itself be fooled?",
+            "How much of this belongs in the workpapers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.query-review-first-and-last-steps.card-plain": 1,
+        "isc-sql-joins-and-query-review.query-review-first-and-last-steps.card-example": 1,
+        "isc-sql-joins-and-query-review.query-review-first-and-last-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.sign-convention-trap",
+      "hash": "183cde8c26ee",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.sign-convention-trap.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Many accounting systems store both sides of an entry in one column, with a sign to tell them apart: debits as plus, credits as minus. It has nothing to do with good or bad, only with left and right.\n\nSales are recorded as credits, so in this system every sale is a *negative* number. A query that asks for amounts above zero sounds as if it were asking for \"real\" revenue, but it throws out every sale. What remains is the opposite: the returns and reversals that took revenue away.",
+          "followups": [
+            "How do I learn which sign a system uses?",
+            "What would Amount < 0 return?",
+            "Which accounts are normally positive in such a system?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.sign-convention-trap.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. stores credits as negatives. Its revenue account has three lines:\n\n| EntryID | Description | Amount |\n|---:|---|---:|\n| 1 | Sale | -9000 |\n| 2 | Sale | -4000 |\n| 3 | Return | 500 |\n\nWith `WHERE Amount > 0`, only **entry 3** comes back: a $500 return, and no sales at all. Without the condition, all three lines return, and their sum is -9,000 - 4,000 + 500 = -12,500. That is net revenue of **$12,500**, shown as a credit, which should agree with the revenue account in the general ledger. The filtered version, at $500, plainly would not.",
+          "followups": [
+            "Why does revenue come out negative?",
+            "Would ABS or a sign flip help here?",
+            "What else can go wrong in a revenue query?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.sign-convention-trap.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The condition usually starts as good housekeeping: someone wanted to leave out zeros and \"negative junk\". In this system the junk was the company's sales.\n\nAn auditor testing whether revenue is overstated would then examine only the entries that *reduce* it. Fictitious sales, the ones that mislead lenders and investors, all sit on the side that was filtered out. The query still returns a fair number of rows, so it doesn't look broken. Ask how the system stores debits and credits before you trust any condition on an amount.",
+          "followups": [
+            "Where is the sign convention documented?",
+            "How do I agree the result to the general ledger?",
+            "Does the same trap affect expense queries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.sign-convention-trap.card-plain": 1,
+        "isc-sql-joins-and-query-review.sign-convention-trap.card-example": 1,
+        "isc-sql-joins-and-query-review.sign-convention-trap.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.duplicate-payments-query",
+      "hash": "026e5c952e5a",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.duplicate-payments-query.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The query sorts payments into piles, one pile for each combination of vendor, invoice number, and amount, and reports any pile with more than one payment in it.\n\nIt is strict about what belongs together. To a person, \"K-9\" and \"k-9\" are one invoice. To an exact comparison they are two, so vendor 50's payments go into two piles of one and are never reported. Turning everything into capitals and trimming spaces before sorting puts them in one pile. \"K9\" with no hyphen would still get a pile of its own.",
+          "followups": [
+            "Why HAVING and not WHERE?",
+            "How could I also catch \"K9\"?",
+            "How do near duplicates get into the system?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.duplicate-payments-query.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has four payments:\n\n| Vendor | InvoiceNo | Amount |\n|---:|---|---:|\n| 20 | A-15 | 900 |\n| 20 | `a-15 ` | 900 |\n| 20 | A15 | 900 |\n| 35 | 118 | 250 |\n\n```sql\nSELECT Vendor, Amount, COUNT(*)\nFROM Payments\nGROUP BY Vendor,\n  UPPER(TRIM(InvoiceNo)), Amount\nHAVING COUNT(*) > 1;\n```\n\nThe first two rows become A-15 and form a group of 2, so vendor 20 is reported with a count of **2**. The third row stays apart as A15, although it is almost certainly the same invoice paid a third time. Removing the hyphen as well, with `REPLACE`, would raise the count to 3.",
+          "followups": [
+            "What would the query return without UPPER and TRIM?",
+            "How do I write the version with REPLACE?",
+            "Could these three be genuine separate invoices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.duplicate-payments-query.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Vendors rarely phone to say they were paid twice, so a duplicate the company doesn't find is usually money gone. And the duplicates that slip past the payables system are the ones keyed a little differently, because that system already blocks exact repeats.\n\nAn exact-match query therefore repeats the check that has already failed. It finds the few leftovers and misses the typical case: a clerk who retyped an invoice in small letters or left off a hyphen. Management reads \"one duplicate found, $400 recovered\" and believes that the rest is clean.",
+          "followups": [
+            "What are the limits of the improved query?",
+            "How would a self-join find more?",
+            "Could a duplicate be paid to two vendor records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.duplicate-payments-query.card-plain": 1,
+        "isc-sql-joins-and-query-review.duplicate-payments-query.card-example": 1,
+        "isc-sql-joins-and-query-review.duplicate-payments-query.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.self-join-condition",
+      "hash": "c331070b6287",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.self-join-condition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To find payments that look alike, you compare the payment list with a second copy of itself. Two silly things happen unless you prevent them. Every payment is compared with itself and, naturally, looks identical. And every real pair turns up twice, first as \"A and B\" and again as \"B and A\".\n\nAsking that the first number be smaller than the second solves both. No number is smaller than itself, so self-matches vanish. And of the two orders, only one puts the smaller number first, so each pair is listed once.",
+          "followups": [
+            "Why does the table need two aliases?",
+            "How many pairs do three alike payments make?",
+            "What else should the join condition include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.self-join-condition.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has payments 21 and 24, both to vendor 8 for $750, and payment 30 to vendor 9 for $90.\n\n```sql\nSELECT p1.PaymentID, p2.PaymentID\nFROM Payments AS p1\nINNER JOIN Payments AS p2\n  ON p1.VendorID = p2.VendorID\n  AND p1.Amount = p2.Amount\n  AND p1.PaymentID < p2.PaymentID;\n```\n\n- **With `<`:** one row, (21, 24).\n- **With `<>`:** two rows, (21, 24) and (24, 21).\n- **With neither:** five rows. Those two, plus (21, 21), (24, 24), and (30, 30).\n\nIn the last version even payment 30, which resembles nothing, is reported as a match with itself.",
+          "followups": [
+            "What if there were a third $750 payment to vendor 8?",
+            "Would > work as well as <?",
+            "How do I limit pairs to nearby dates?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.self-join-condition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This query produces a work list. Somebody opens each pair, pulls two invoices, and perhaps calls the vendor. With `<>`, every pair is investigated twice, or the report claims $30,000 of possible duplicates when there is $15,000.\n\nLeave the condition out altogether and every payment the company ever made is flagged, because each matches itself. Faced with thousands of false hits, people stop reading, and the one pair that was really paid twice is lost among them. A test that raises too many alarms fails just as surely as one that raises none.",
+          "followups": [
+            "How does a self-join differ from grouping?",
+            "What false matches will still remain?",
+            "How do auditors reduce the noise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.self-join-condition.card-plain": 1,
+        "isc-sql-joins-and-query-review.self-join-condition.card-example": 1,
+        "isc-sql-joins-and-query-review.self-join-condition.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.credit-limit-report-gaps",
+      "hash": "8ec233765c5c",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.credit-limit-report-gaps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The report is meant to catch customers who owe more than they are allowed to. It works by finding the customer, finding the limit, and comparing. Two kinds of debt never reach the comparison.\n\nOne is owed by a customer who isn't in the customer file, so there is nobody to look up. The other is owed by a customer whose limit was never filled in. Is $50,000 more than \"unknown\"? The database can't say yes, so it leaves that customer off. A person would worry about both. The query simply skips them.",
+          "followups": [
+            "How do I list customers with no limit on file?",
+            "Why isn't a NULL limit treated as zero?",
+            "How do I add the invoices with no customer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.credit-limit-report-gaps.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. runs the report on these open balances:\n\n| Customer | CreditLimit | Balance |\n|---|---:|---:|\n| Polar Inc. | 50000 | 65000 |\n| Cub Co. | 30000 | 12000 |\n| Koala Co. | NULL | 80000 |\n| ID 412, not on file | none | 9000 |\n\nOnly **Polar Inc.** is reported, for being $15,000 over. Cub Co. is rightly left off. Koala Co. owes more than anyone and is left off because its limit is NULL. Customer 412 never makes it through the inner join.\n\nSo the report shows one problem customer out of three. The two it omits, together owing $89,000, are the ones to whom nobody ever decided to give credit.",
+          "followups": [
+            "What would a complete exception report add?",
+            "How did customer 412 get an invoice?",
+            "Would a left join alone fix both gaps?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.credit-limit-report-gaps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A credit limit exists to stop the company from lending more than it can afford to lose. The two groups that slip through have no approved limit at all, so they are where the control has already failed once.\n\nThe credit manager reads a short list and believes that every other customer is within bounds. Shipments go on to a customer who owes $80,000 against no limit, and the first sign of trouble is the write-off. A control report has to say what it could not check, or its silence will be taken as approval.",
+          "followups": [
+            "Which constraint would prevent a NULL credit limit?",
+            "How should disputed invoices be treated in this report?",
+            "Who should review the exceptions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.credit-limit-report-gaps.card-plain": 1,
+        "isc-sql-joins-and-query-review.credit-limit-report-gaps.card-example": 1,
+        "isc-sql-joins-and-query-review.credit-limit-report-gaps.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.unrecorded-termination",
+      "hash": "74f713ee4c69",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.unrecorded-termination.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The query looks for people who were paid after they left, by comparing two dates. That works only if somebody wrote down the date they left. If HR never did, the space is empty, and the query can't tell \"still working here\" from \"left, but nobody recorded it\". Both look the same: blank.\n\nA comparison with a blank is never true, so both are passed over. For current employees that is right. For the person who left in June and still gets paid, it hides exactly what you were looking for.",
+          "followups": [
+            "How could I find such people another way?",
+            "Does the ghost employee test catch them?",
+            "What does a NULL date mean here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.unrecorded-termination.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. compares termination dates with paychecks dated November 15.\n\n| Employee | TerminationDate | Actually left |\n|---|---|---|\n| Lee | June 30 | June 30 |\n| Kim | NULL | Still employed |\n| Diaz | NULL | August 31 |\n\nAll three were paid on November 15. `TerminationDate < PayDate` returns **Lee only**. Kim's blank is correct. Diaz's is not: a manager never told HR, and the paychecks have gone on for more than two months.\n\nIn the database Kim and Diaz look the same. To tell them apart you need evidence from outside it, such as badge records, timesheets, or a list of staff confirmed by each manager.",
+          "followups": [
+            "How would I spot Diaz with a second query?",
+            "Which control should have caught this?",
+            "Is Lee's paycheck certainly improper?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.unrecorded-termination.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The test depends on the very record that failed. If HR is told promptly, payroll stops and there is little to find. If HR is not told, wages keep going out and the date the test relies on stays empty. So it catches the harmless cases best and the costly ones not at all.\n\nThe unrecorded leaver probably still has a working login too, since access is usually removed when HR reports the departure. A report of \"no terminated employees paid\" can therefore sit alongside a former employee who is drawing pay and can still get into the systems.",
+          "followups": [
+            "How is system access tied to HR records?",
+            "What evidence shows that someone is still working?",
+            "Should TerminationDate ever be mandatory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.unrecorded-termination.card-plain": 1,
+        "isc-sql-joins-and-query-review.unrecorded-termination.card-example": 1,
+        "isc-sql-joins-and-query-review.unrecorded-termination.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-sql-joins-and-query-review.limit-without-order-by",
+      "hash": "ddccf54e9514",
+      "answers": [
+        {
+          "id": "isc-sql-joins-and-query-review.limit-without-order-by.card-plain.v1",
+          "preset": "card-plain",
+          "text": "`LIMIT 10` means \"stop after ten\". It doesn't mean \"the top ten\", because nobody has said top by what. The database hands over the first ten rows it comes across, much as you would grab ten letters off a pile.\n\nTo get the ten largest, the pile must be sorted first, biggest on top, and then cut. `ORDER BY Amount DESC` does the sorting (`DESC` means from high to low). Sorting usually changes only how a result looks. Here it changes which rows you get, since the cut comes after the sort.",
+          "followups": [
+            "What does TOP 10 do in SQL Server?",
+            "What if two payments tie for tenth place?",
+            "What does ORDER BY do without DESC?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.limit-without-order-by.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries wants its two largest payments.\n\n| PaymentID | Amount |\n|---:|---:|\n| 1 | 300 |\n| 2 | 50 |\n| 3 | 9000 |\n| 4 | 4000 |\n\n```sql\nSELECT PaymentID, Amount\nFROM Payments\nORDER BY Amount DESC\nLIMIT 2;\n```\n\nThis returns payments **3 and 4**, for $13,000. Leave out the `ORDER BY` line, and the database may well return payments 1 and 2, for $350, simply because they come first in storage. It may also return a different pair next month. Both versions run, and both return two rows, so nothing about the output tells you that one of them is wrong.",
+          "followups": [
+            "How would I get the two smallest payments?",
+            "How is this written in SQL Server?",
+            "Does ORDER BY matter without LIMIT?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-sql-joins-and-query-review.limit-without-order-by.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We tested the ten largest payments\" is a strong statement: it says that most of the money was looked at. If the query had no sort, the truth is that ten arbitrary payments were tested, perhaps office supplies, while the $2 million one was never opened.\n\nThe output gives no hint, since ten rows were asked for and ten rows came back. It is not a random sample either, so the results can't be extended to the rest. The person who relies on the report believes that the big items are covered, and they aren't.",
+          "followups": [
+            "How do I confirm that the largest items were selected?",
+            "Why isn't this a random sample?",
+            "Which other clause can change what I get back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-sql-joins-and-query-review.limit-without-order-by.card-plain": 1,
+        "isc-sql-joins-and-query-review.limit-without-order-by.card-example": 1,
+        "isc-sql-joins-and-query-review.limit-without-order-by.card-matters": 1
+      }
+    }
+  ]
+}

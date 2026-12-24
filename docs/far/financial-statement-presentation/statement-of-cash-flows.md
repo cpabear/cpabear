@@ -1,5 +1,6 @@
 ---
 uid: far-statement-of-cash-flows
+description: "The statement of cash flows: operating, investing, and financing, by the indirect and direct methods. Free FAR chapter with practice questions."
 ---
 
 # Statement of Cash Flows

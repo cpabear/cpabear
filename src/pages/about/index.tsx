@@ -38,7 +38,7 @@ export default function About(): React.JSX.Element {
   return (
     <Layout
       title="About"
-      description="CPA Bear is a free, open-source textbook and practice environment for all six sections of the CPA exam."
+      description="CPA Bear is a 100% free, open-source textbook for the CPA exam, with practice questions, simulations, and flashcards for all six sections and no paywall."
     >
       <main className={styles.page}>
         <header className={styles.header}>
@@ -96,8 +96,8 @@ export default function About(): React.JSX.Element {
 
         <Section title="Free and open source">
           <p>
-            Everything on CPA Bear is free today, though we may add paid features later. You can
-            read every chapter and answer every question without an account. A free account
+            Every chapter, practice question, simulation, and flashcard is 100% free, with no
+            paywall and no account needed. We may add paid features later. A free account
             lets you ask Ask AI your own questions and keeps a history of what you read and how your
             practice went. We use that data, and data about how people use the site with or without
             an account, to run and improve CPA Bear and for research; the{" "}

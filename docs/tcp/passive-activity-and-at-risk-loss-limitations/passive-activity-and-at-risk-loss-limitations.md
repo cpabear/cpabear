@@ -1,5 +1,6 @@
 ---
 uid: tcp-passive-activity-and-at-risk-loss-limitations
+description: "Basis, at-risk, passive activity, and excess business loss limits, in order, with examples. Free TCP chapter with practice questions."
 ---
 
 # Passive Activity and At-Risk Loss Limitations

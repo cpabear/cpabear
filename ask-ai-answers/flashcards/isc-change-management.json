@@ -1,0 +1,1603 @@
+{
+  "chapter": "isc-change-management",
+  "cards": [
+    {
+      "question": "isc-change-management.change-management-goals",
+      "hash": "55492d468faa",
+      "answers": [
+        {
+          "id": "isc-change-management.change-management-goals.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Changing a system that people are using is risky, so five simple questions are asked of every change. Did someone with the right to say yes say yes? Did we try it first? Did we write down what we did? Did a second person look at it? And if it goes wrong, can we put things back?\n\nNone of these is technical. They are what a careful person would ask before altering anything that others depend on. In a computer system they matter more, because one small change is applied to every transaction that follows, thousands of times, before anyone may notice.",
+          "followups": [
+            "Do these rules apply to hardware as well?",
+            "What tools help prove each of the five?",
+            "Which SOC 2 criterion covers change management?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.change-management-goals.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. changes how its web store calculates shipping. The sales director approved the change, a tester checked it, the ticket describes it, and someone other than the developer put it live. Four of the five are in place.\n\nAt 9 a.m. on Monday, checkout stops working for customers in Canada. The team wants to go back to the old version, but nobody kept a way to do that. It takes seven hours to rebuild what had been running on Friday.\n\nThe change was authorized, tested, documented, and segregated. It was not **reversible**, and that turned a five-minute problem into a lost day.",
+          "followups": [
+            "What are rollback procedures?",
+            "What testing might have caught the problem?",
+            "Which tool keeps earlier versions of the code?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.change-management-goals.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every figure in the ledger is produced by a program. If someone can change the program without approval or a trace, no figure after that date can be fully trusted, and nobody may know which date it was.\n\nEach missing piece costs someone in particular. An untested change overcharges customers. An undocumented one leaves the next technician guessing at midnight. One that a single person controls can send money where it should not go. And the auditor, who hoped to rely on the system's automatic checks, has to test far more transactions by hand, at the company's expense.",
+          "followups": [
+            "What happens when one person handles a whole change?",
+            "How does an auditor find unapproved changes?",
+            "Can an urgent change skip these requirements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.change-management-goals.card-plain": 1,
+        "isc-change-management.change-management-goals.card-example": 1,
+        "isc-change-management.change-management-goals.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.sdlc-phases",
+      "hash": "3cb000f99c96",
+      "answers": [
+        {
+          "id": "isc-change-management.sdlc-phases.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Building a system goes in the same order as building a house. You decide whether you need one and can pay for it. You work out how many bedrooms the family needs. An architect draws it. Builders build it, or you buy one that is already built. An inspector checks it, you move in, and from then on you look after it.\n\nEach stage depends on the one before. No one can draw a house without knowing who will live in it. And every later repair or extension goes through the same stages on a small scale, which is what **change management** looks after.",
+          "followups": [
+            "What happens in the analysis phase?",
+            "Which phase includes user acceptance testing?",
+            "How does buying software change the phases?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.sdlc-phases.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. needs a system for travel expenses. A salesperson gives an impressive demonstration, and Koala signs the next day. It has gone from planning straight to acquiring and skipped **analysis**: nobody listed what the system had to do.\n\nIn the testing phase, the finance team enters a trip to Mexico and learns that the product handles only U.S. dollars. A quarter of Koala's trips are abroad. The company must now pay for a costly add-on or start again.\n\nAn afternoon spent asking the travelers and the finance team what they needed would have put \"foreign currencies\" at the top of the list.",
+          "followups": [
+            "What should a list of requirements include?",
+            "Who decides whether the system is ready to go live?",
+            "What comes after implementation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.sdlc-phases.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A mistake gets more expensive the later it is found. A missing requirement costs an afternoon while it is still on paper. It costs weeks once the program is written, and once the system is live it costs all of that plus the wrong invoices or paychecks already sent.\n\nControls follow the same pattern. If nobody asks during design who should approve a payment, the system is built without that step, and adding it later means changing a system people already depend on. Companies that rush the early phases to save time usually spend it, several times over, at the end.",
+          "followups": [
+            "How does change management extend this life cycle?",
+            "What does a post-implementation review ask?",
+            "Which conversion approaches belong to the implementation phase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.sdlc-phases.card-plain": 1,
+        "isc-change-management.sdlc-phases.card-example": 1,
+        "isc-change-management.sdlc-phases.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.risks-of-poor-change-control",
+      "hash": "eba1bd03e21f",
+      "answers": [
+        {
+          "id": "isc-change-management.risks-of-poor-change-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each word names a different safeguard that was missing, and each leads to its own kind of trouble.\n\nIf nobody **authorized** a change, you do not know why it was made, and the reason may be a bad one. If nobody **tested** it, you do not know what it will do, and the first to find out will be your customers. If nobody **documented** it, you do not know that it happened at all, so when something breaks you have no idea where to look.\n\nOne change can have all three problems, but each needs its own remedy: a second person, a trial run, and a written record.",
+          "followups": [
+            "What control prevents unauthorized changes?",
+            "Which kinds of tests come before release?",
+            "How do hardware changes cause the same problems?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.risks-of-poor-change-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Three changes were made at Panda Industries in one month:\n\n- A programmer added a line that sends a small part of each refund to their own account. Nobody had approved any change that day.\n- A new discount rule went live without a trial. It applied the discount twice, and 3,000 invoices went out too low.\n- Someone replaced a firewall and told no one. When the warehouse scanners stopped connecting, it took nine days to work out why.\n\nThe second and third people meant well. The third change was not even software, and it was a single sentence in a log away from being solved in an hour.",
+          "followups": [
+            "How would Panda find the programmer's change?",
+            "What testing would have caught the double discount?",
+            "What should the record of the firewall change have said?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.risks-of-poor-change-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The damage spreads backward as well as forward. When a company finds one unrecorded change to its billing program, it has to ask what else was changed, and when. If there is no record, it cannot say whether the program that made March's invoices was the same one that made November's.\n\nThat leaves customers wondering whether they were charged correctly, and an auditor unable to rely on the program for any part of the year. The original error may have been worth a few hundred dollars. Proving that it was the only one costs far more, and sometimes it cannot be done.",
+          "followups": [
+            "What evidence shows that a change was approved?",
+            "Where does an auditor look for unrecorded changes?",
+            "What makes a change reversible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.risks-of-poor-change-control.card-plain": 1,
+        "isc-change-management.risks-of-poor-change-control.card-example": 1,
+        "isc-change-management.risks-of-poor-change-control.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.one-person-change",
+      "hash": "fc745f212ad3",
+      "answers": [
+        {
+          "id": "isc-change-management.one-person-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It is like a student who writes the exam, takes it, and grades it. The grade may be deserved, but it tells you nothing.\n\nWhen different people write, approve, and release a change, each one is a check on the others. A second person might notice an honest mistake, and a dishonest person would need a partner. When one person does all three, both protections are gone at once. The company is relying entirely on that person being careful and honest every single time, with no way of knowing on which day they were not.",
+          "followups": [
+            "Does code review solve this problem?",
+            "What can a very small IT department do?",
+            "Is this a design deficiency or an operating deviation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.one-person-change.card-example.v1",
+          "preset": "card-example",
+          "text": "A developer at Grizzly Inc. updates the program that calculates sales commissions. They write it, mark it approved, and put it live the same evening. They had tried it only on the region they knew best. In two other regions the rates work differently, and 40 salespeople are underpaid that month.\n\nThere was no bad intent. A colleague approving the change would probably have asked about the other regions.\n\nThe same evening, with the same access, the developer could just as easily have raised one friend's commission. Grizzly would have had no better chance of noticing that.",
+          "followups": [
+            "Who should have accepted this change for the business?",
+            "What would the version history show here?",
+            "How could Grizzly find other changes like this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.one-person-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A person who can change a program alone can decide what it does to every transaction, and no one sees the decision. Money can be moved a few cents at a time, or an approval step switched off on Friday and on again on Monday.\n\nIt also weakens everything built on top. An auditor may find that the system correctly blocks duplicate payments today, but if one person could have changed that at any time during the year, today's result says little about the year. Splitting the work protects the developer too: when something goes wrong, there is a record that others saw the change and agreed.",
+          "followups": [
+            "Why should developers not have production access?",
+            "How are emergency fixes handled without breaking this rule?",
+            "How is this principle kept in continuous deployment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.one-person-change.card-plain": 1,
+        "isc-change-management.one-person-change.card-example": 1,
+        "isc-change-management.one-person-change.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.change-tools",
+      "hash": "7d146b39a321",
+      "answers": [
+        {
+          "id": "isc-change-management.change-tools.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each tool keeps a different kind of memory, or does a different kind of work.\n\nThe **ticketing system** remembers the conversation: who asked for what, who said yes, and where things stand. The **version control system** remembers the code: every version there has ever been, who wrote it, and how to get back to it, like an undo button that never runs out. The **build automation tool** does the packing and delivery: it takes the finished code and installs it the same way each time, so nobody copies files by hand and forgets one.\n\nFor a scenario, ask what is needed: a decision, an old version, or a delivery.",
+          "followups": [
+            "What do test libraries hold?",
+            "Which tool gives evidence of changes actually made?",
+            "What do monitoring tools watch for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.change-tools.card-example.v1",
+          "preset": "card-example",
+          "text": "On Monday a manager at Kodiak Co. asks for new shipping rates. The request goes into a **ticket**, where the director approves it. A developer writes the change, and **version control** stores the new code beside the old. After testing, the **build tool** packages the program and installs it on Tuesday night.\n\nOn Wednesday morning, the monitoring tool shows that failed orders have tripled. The team brings back Monday's code from version control, and the store works again within minutes. The ticket now records the whole story, including the retreat, so the next attempt starts with what was learned.",
+          "followups": [
+            "What if there had been no version control?",
+            "Who should be able to run the build tool?",
+            "What should happen before the second attempt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.change-tools.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The tools answer different questions, and using the wrong one gives false comfort. Tickets show what people **asked for**. Version history shows what was **actually done**. Someone who checks only the tickets may find everything in order and never see the change that had no ticket.\n\nWithout version control, a bad release cannot simply be undone, and customers wait while someone tries to remember what the code used to say. Without automated builds, releases depend on a tired person copying the right files at night, and one forgotten file can leave half of a change in place and half missing.",
+          "followups": [
+            "In which direction should an auditor trace changes?",
+            "What is a build automation pipeline?",
+            "How do these tools support rollback?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.change-tools.card-plain": 1,
+        "isc-change-management.change-tools.card-example": 1,
+        "isc-change-management.change-tools.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.change-documents",
+      "hash": "09399f3add02",
+      "answers": [
+        {
+          "id": "isc-change-management.change-documents.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The three answer three questions, in order. What do we have? What do we want to do to it? How do we undo it?\n\nThe **inventory** is a list of everything: each server, program, and device. The **change request** is a proposal that someone can read, question, and approve or refuse. The **rollback procedure** is the way back, written while everyone is calm, so that nobody has to invent it while the system is down. All three are written before anything has gone wrong, which is when they are easiest to write and least likely to seem necessary.",
+          "followups": [
+            "What is a baseline configuration?",
+            "What should a change request say about risk?",
+            "How are ticketing records different from change requests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.change-documents.card-example.v1",
+          "preset": "card-example",
+          "text": "A serious flaw is announced in a database product. Polar Inc. checks its **inventory** and finds the product on 7 servers. IT files a **change request** to update them, explaining the reason and the risk, and it is approved that afternoon.\n\nOn 6 servers the update goes well. On the seventh, the billing reports stop working, so IT follows the **rollback procedure** and has the old version running again in 20 minutes while it looks for the cause.\n\nTwo months later an eighth server is found, set up long ago and never added to the inventory. It still has the flaw. A list protects only what is on it.",
+          "followups": [
+            "How can a company keep its inventory complete?",
+            "What should happen to the seventh server meanwhile?",
+            "Who approves a change request?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.change-documents.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each document prevents its own bad day. Without an inventory, a company hears about a dangerous flaw and cannot say whether it is affected, so a forgotten server stays open to attack. Without a change request, nobody weighs the risk before the change, and nobody can explain it afterward. Without a rollback procedure, a failed change at midnight leads to improvising, and the improvising often causes a second failure.\n\nFor an auditor, these are also the evidence. \"We always think about the risk first\" is only a statement until there is a request, with a date and a name, that shows someone did.",
+          "followups": [
+            "How does the inventory help with patching?",
+            "What other records do auditors use?",
+            "How does version control support a rollback?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.change-documents.card-plain": 1,
+        "isc-change-management.change-documents.card-example": 1,
+        "isc-change-management.change-documents.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.baseline-configuration",
+      "hash": "0056f6f740d7",
+      "answers": [
+        {
+          "id": "isc-change-management.baseline-configuration.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When you rent an apartment, you photograph every room on the day you move in. Two years later, the photos settle what was already there and what has changed.\n\nA baseline configuration is that set of photos for a system: these are the settings we agreed on, on this date. Without it, you can look at a system today and see how it is set, but not whether that is how it **should** be set. With it, the comparison is simple. Every difference is either a change someone approved, in which case the baseline is updated, or a change that needs an explanation.",
+          "followups": [
+            "What kinds of settings belong in a baseline?",
+            "How often should live settings be compared with it?",
+            "When should a baseline be updated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.baseline-configuration.card-example.v1",
+          "preset": "card-example",
+          "text": "In June, Cub Co. compares its accounting system with the baseline approved in January:\n\n| Setting | Baseline | Live in June |\n|---|---|---|\n| Minimum password length | 12 | 12 |\n| Second approval needed above | $25,000 | $250,000 |\n| Audit logging | On | On |\n\nOne line differs, and there is no change ticket for it. Someone added a zero, by accident or not. Cub puts the limit back, finds out who made the change, and reviews every payment between $25,000 and $250,000 made since January, because none of them needed a second approval.",
+          "followups": [
+            "What if there had been an approved ticket?",
+            "Could an automated tool have caught this sooner?",
+            "Who should have been able to change that setting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.baseline-configuration.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Settings drift. Someone loosens a rule for one busy weekend and forgets to tighten it, or an upgrade quietly switches something back. No alarm goes off, because the system still works. It just checks less than management thinks it does.\n\nWithout a baseline, even a careful reviewer is stuck: is a $250,000 limit what we wanted? Someone remembers a different figure, someone else is not sure, and the setting stays. Meanwhile, payments go out under a weaker rule than the owners believe they have. A written, approved starting point turns that debate into a comparison that takes minutes.",
+          "followups": [
+            "Which controls protect configuration settings?",
+            "What happens to settings after a vendor upgrade?",
+            "Who decides what the approved settings are?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.baseline-configuration.card-plain": 1,
+        "isc-change-management.baseline-configuration.card-example": 1,
+        "isc-change-management.baseline-configuration.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.direction-of-change-tests",
+      "hash": "31785fae5099",
+      "answers": [
+        {
+          "id": "isc-change-management.direction-of-change-tests.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you want to catch people who sneaked into a theater without paying. You would not start with the list of tickets sold and check that each buyer is in a seat. Everyone on that list paid. You would start with the **people in the seats** and ask each one for a ticket.\n\nChanges work the same way. The ticket list holds only changes that somebody asked for. The production system's log holds every change that really happened. Start with what happened, and ask each change to show its approval. The ones that cannot are the ones you are looking for.",
+          "followups": [
+            "When is tracing from tickets to production useful?",
+            "Where does the system's record of changes come from?",
+            "What does an auditor do with an unmatched change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.direction-of-change-tests.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has 80 change tickets for the year. An auditor picks 25 of them, finds each in production, and sees that all were approved and tested. A perfect result.\n\nThen the auditor takes the change log from the production system itself. It shows 86 changes. Eighty match a ticket, and **6 do not**. One of the six altered the program that calculates customer refunds.\n\nNo sample from the ticket list, not even all 80, could have turned up those six. They were missing from the very list the sample came from.",
+          "followups": [
+            "Could the log itself be incomplete?",
+            "What should the auditor ask about the six changes?",
+            "What did the first test still prove?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.direction-of-change-tests.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Testing in the wrong direction does not just miss the problem. It produces a clean result, and the clean result is what people believe. The auditor reports that changes are approved, management relaxes, and the programmer who has been skipping the process carries on.\n\nThe changes most worth finding are exactly the ones least likely to have a ticket: the hurried fix that broke something, or the line of code that moves money. Starting from the list that IT prepares has the same weakness, since it holds only what IT chose to write down. The source of the list decides what the test is able to find.",
+          "followups": [
+            "How does this apply to a small IT department?",
+            "What does a walkthrough miss for the same reason?",
+            "Can version control history serve as the population?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.direction-of-change-tests.card-plain": 1,
+        "isc-change-management.direction-of-change-tests.card-example": 1,
+        "isc-change-management.direction-of-change-tests.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.three-environments",
+      "hash": "d3bfe8f8c343",
+      "answers": [
+        {
+          "id": "isc-change-management.three-environments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A carmaker builds a new model in a workshop, drives it on a test track, and only then lets it onto public roads. In the workshop, parts may lie around and nothing needs to work yet. The track is as much like a real road as they can make it, but no one else is on it. The public road has real people on it.\n\nSoftware moves the same way: **development**, **staging**, **production**. The gate between the track and the road is the one that matters most, and the engineer who built the car does not hold the key to it.",
+          "followups": [
+            "Why must staging mirror production?",
+            "Who has access to each environment?",
+            "Who performs the promotion to production?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.three-environments.card-example.v1",
+          "preset": "card-example",
+          "text": "A developer at Koala Co. writes a new month-end statement for customers. In **development**, with five made-up customers, it runs in a second.\n\nIn **staging**, which holds as many records as the real system, it takes eleven hours. The testers send it back, and the developer finds a faster method.\n\nThe second version passes, and the change is approved. The release manager, not the developer, moves it to **production**. Had the first version gone straight there, Koala's system would have been tied up through the first working day of the month, with customers and staff locked out.",
+          "followups": [
+            "Where should the staging data come from?",
+            "What if staging had held only five customers too?",
+            "What other tests would run in staging?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.three-environments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If developers work directly on the live system, customers meet half-finished work. An invoice goes out with a test message on it, or an experiment changes a real balance. And a developer who can reach live data can change it for reasons that have nothing to do with the program, with no one in between.\n\nA poor copy in the middle is nearly as harmful. If staging lacks the settings or the volume of the real system, a change passes there and fails where it counts. Everybody says that it was tested, which is true, and the customers are still the ones who find the fault.",
+          "followups": [
+            "What deficiency is direct developer access to production?",
+            "How are urgent fixes made without standing access?",
+            "Can real customer data be used in staging?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.three-environments.card-plain": 1,
+        "isc-change-management.three-environments.card-example": 1,
+        "isc-change-management.three-environments.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.production-data-in-testing",
+      "hash": "ac9df41fce60",
+      "answers": [
+        {
+          "id": "isc-change-management.production-data-in-testing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Testers want realistic data, and nothing is more realistic than the real thing. The trouble is where it ends up. A test system is a workshop: more people come and go, outside contractors help, and the locks are lighter, because nothing in there is supposed to be valuable.\n\n**Masking** solves it by swapping the sensitive parts for believable fakes. A real name becomes an invented one, and a real account number becomes a made-up one with the same number of digits. The program being tested cannot tell the difference, and a person who steals the file gets nothing.",
+          "followups": [
+            "Who has access to test environments?",
+            "Why not lock the test environment as tightly as production?",
+            "Which fields should be masked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.production-data-in-testing.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. is testing a new billing program and copies 30,000 real customer records to the test system. Three outside contractors can open it, and one keeps a copy on their own laptop. When the laptop is stolen, 30,000 people's names and bank details go with it. Cub's live system was never touched.\n\nWith masking, the first record would have read \"Customer 00417,\" with an invented account number of the right length. The billing program would have run just as well, because it needs a number that looks right, not one that belongs to someone. The theft would have cost Cub a laptop report.",
+          "followups": [
+            "When should the masking be done?",
+            "Could made-up data have been used instead?",
+            "Who should approve copying production data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.production-data-in-testing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The customers never agreed to have their details used for practice, and they are the ones harmed if the details leak. To them it makes no difference whether the thief came through the front door or the workshop. The company must tell them, investigate, and explain why their data was there at all.\n\nIt also undoes money already spent. A company may restrict, log, and encrypt its live system with great care, and then place an exact copy next door with none of those protections. Its data is only as safe as the weakest place it is kept.",
+          "followups": [
+            "What controls protect the production environment?",
+            "What does \"mirror production\" mean for staging?",
+            "How would an auditor check for real data in testing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.production-data-in-testing.card-plain": 1,
+        "isc-change-management.production-data-in-testing.card-example": 1,
+        "isc-change-management.production-data-in-testing.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.four-levels-of-testing",
+      "hash": "a2d98cb0610d",
+      "answers": [
+        {
+          "id": "isc-change-management.four-levels-of-testing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture building a bicycle. You check that the brake pad grips: a **unit** test. You connect the pad, the cable, and the lever, and check that squeezing one moves the other: **integration**. You take the whole bicycle for a ride and compare it with the design: **system**. Then the person who ordered it rides it and says whether it is what they wanted: **acceptance**.\n\nThe view widens each time. A part can be perfect and still not fit its neighbor, and a bicycle can match the design and still be the wrong size for its owner.",
+          "followups": [
+            "Who performs each level of testing?",
+            "Where does regression testing fit in?",
+            "Which level compares the system with its specifications?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.four-levels-of-testing.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. adds sales tax to its invoices. The part that looks up the tax rate works, and so does the part that prints the invoice. Both pass their **unit** tests.\n\nPut together, they fail. The first part sends a 7% rate as 7, and the second expects 0.07. On a $100 sale, the invoice shows $700 of tax. Only the **integration** test could show that, because each part was right by its own understanding.\n\nOnce fixed, the whole system meets its specifications. Then the billing staff try it and point out that exempt customers need their certificate number printed. That is **acceptance** testing at work.",
+          "followups": [
+            "Why did system testing miss the certificate number?",
+            "What tests should be rerun after the fix?",
+            "Who signs off when the billing staff are satisfied?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.four-levels-of-testing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each level finds a kind of error that the others cannot, so skipping one leaves a hole of a particular shape. Skip integration, and parts that work alone produce nonsense together, on every invoice. Skip acceptance, and the company pays for a system that does exactly what was written down and not what people need, and the staff go back to their spreadsheets.\n\n\"It was tested\" is therefore a weak answer. A manager deciding whether to release a change should ask which levels were done, and by whom. A change that passed only unit tests has shown that its pieces work and nothing about the whole.",
+          "followups": [
+            "What are acceptance criteria?",
+            "Can automated tests replace acceptance testing?",
+            "What happens when a change fails system testing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.four-levels-of-testing.card-plain": 1,
+        "isc-change-management.four-levels-of-testing.card-example": 1,
+        "isc-change-management.four-levels-of-testing.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.regression-testing",
+      "hash": "396e8da2e3cb",
+      "answers": [
+        {
+          "id": "isc-change-management.regression-testing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You fix the kitchen sink, and the shower upstairs stops working. The pipes were connected in a way nobody was thinking about.\n\nSoftware is full of hidden pipes. A change in one place can upset something far away that has worked for years. So after every change you do not only test the new thing. You go back and check the old things too: does the shower still run? Does the toilet still flush? \"Regression\" just means going backward, and the test makes sure that the system has not. It is the same set of tests as before, run again on purpose.",
+          "followups": [
+            "Where are the earlier tests kept?",
+            "Who runs regression tests?",
+            "Does a small change need regression testing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.regression-testing.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. adds a 2% discount for customers who pay early. The developer tests it, and it works: early payers get the discount and late payers do not.\n\nThen the testing team reruns the 300 tests it has saved from earlier releases. Of these, 298 pass and 2 fail. Both failures involve refunds. The new rule has been treating a refund as an early payment and taking 2% off it.\n\nNo one had meant to touch refunds, so no one had thought to test them. The old tests noticed, because they check refunds every time, whether anyone is thinking about them or not.",
+          "followups": [
+            "What should happen once the refund error is fixed?",
+            "Should a new test be added for the discount?",
+            "Which level of testing covers the new discount itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.regression-testing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People test what they changed, because that is what is on their minds. The break usually turns up somewhere else, and it lands on people who have no idea that anything was changed. The refunds clerk starts getting complaints, looks for a mistake in their own work, and loses days before anyone connects it to a new discount.\n\nKeeping the old tests and running them again costs very little, especially when a computer does it. A company that skips them saves an hour per release. Now and then it pays with a week of wrong refunds and a round of apologies.",
+          "followups": [
+            "How do test libraries support this?",
+            "How does continuous integration automate regression tests?",
+            "Can regression testing find an unauthorized change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.regression-testing.card-plain": 1,
+        "isc-change-management.regression-testing.card-example": 1,
+        "isc-change-management.regression-testing.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.uat-sign-off",
+      "hash": "1f775e1b8cf2",
+      "answers": [
+        {
+          "id": "isc-change-management.uat-sign-off.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An optician can confirm that your new glasses match the prescription exactly. Only you can say whether you can see through them.\n\nDevelopers and testers can confirm that a system matches its written requirements. Whether it actually helps someone do the job is a question for the person who does the job. They may find that a report has every number and still cannot be used, because the numbers are in the wrong order for the way they work. That is why the last yes comes from the **business side**, and why IT's yes, however sincere, cannot stand in for it.",
+          "followups": [
+            "What are acceptance criteria?",
+            "Who runs unit and integration tests?",
+            "What evidence of the sign-off should be kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.uat-sign-off.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s payroll manager asked for a report of overtime by employee. IT builds it, and the testers confirm that it matches the request: every employee, every overtime hour, all correct.\n\nThe payroll manager tries it with last month's data and does not sign. The report adds up the whole month, but Kodiak pays every two weeks, so the figures cannot be checked against any paycheck.\n\nAn IT manager would have signed, because the report did what the ticket said. The payroll manager saw in five minutes that it could not be used. IT adds the pay period, and the manager signs off the next day.",
+          "followups": [
+            "How could the ticket have prevented this?",
+            "Which level of testing would this be?",
+            "Could someone else in payroll have signed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.uat-sign-off.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When IT accepts its own work, the company can end up with a system that is finished and unused. Staff who cannot do their job in it build spreadsheets on the side, and the figures move to a place with no approvals, no log, and no backup. The money for the project was spent, and the controls it was meant to bring never took effect.\n\nA sign-off by the business also settles who is answerable. When a problem appears later, there is a record that the people who know the work looked at the result and accepted it, against conditions they had agreed to in advance.",
+          "followups": [
+            "When should acceptance criteria be written?",
+            "Does acceptance testing happen in production?",
+            "What should the auditor inspect to test this policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.uat-sign-off.card-plain": 1,
+        "isc-change-management.uat-sign-off.card-example": 1,
+        "isc-change-management.uat-sign-off.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.acceptance-criteria-timing",
+      "hash": "74528cab17f4",
+      "answers": [
+        {
+          "id": "isc-change-management.acceptance-criteria-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Anyone can hit the bull's-eye by shooting the arrow first and painting the target around it.\n\nAcceptance criteria are the target: the conditions a change must meet to count as done. Written before the work begins, they tell the developer what to aim for and tell the tester what to check. Written afterward, they tend to describe whatever happens to be there, so the change always passes. Nobody has to be dishonest for this to happen. Once something exists, it is natural to describe it as what was wanted. Agreeing early is what gives the test the power to say no.",
+          "followups": [
+            "Who agrees to the acceptance criteria?",
+            "Where are the criteria recorded?",
+            "What if the needs change halfway through?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.acceptance-criteria-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries wants its system to stop orders that go over a customer's credit limit. Before any work starts, the credit manager writes three conditions in the ticket: an order that brings a customer exactly to the limit goes through, one that brings them $1 over is held, and only the credit manager can release it.\n\nThe developer's first version holds orders only when they are 10% over. It **fails** the second condition, and the developer fixes it.\n\nHad the conditions been written after that version was built, someone would have written \"holds orders well over the limit,\" and it would have passed.",
+          "followups": [
+            "What makes a good acceptance criterion?",
+            "Who runs these three tests?",
+            "What should be kept with the ticket afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.acceptance-criteria-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a target set in advance, \"finished\" means whatever the developer had time to build. The business discovers the gap after release, asks for a correction, and pays for the same work twice. Meanwhile customers slip past a credit check that everyone believes is in place.\n\nWriting the conditions first also brings out misunderstandings while they are cheap. The credit manager and the developer may have used the same words and meant different things, and three short sentences show it in a minute. And an auditor can compare the test results with something that could not have been bent to fit them.",
+          "followups": [
+            "How does an auditor test the acceptance criteria policy?",
+            "What is user acceptance testing?",
+            "Can automated tests be based on these criteria?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.acceptance-criteria-timing.card-plain": 1,
+        "isc-change-management.acceptance-criteria-timing.card-example": 1,
+        "isc-change-management.acceptance-criteria-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.direct-vs-parallel-conversion",
+      "hash": "d39ff865eff9",
+      "answers": [
+        {
+          "id": "isc-change-management.direct-vs-parallel-conversion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A town replaces its old bridge. It can close the old one the night before the new one opens. That is quick and cheap, and if the new bridge has a fault, nobody can cross the river. Or it can keep both open for a few months, which costs more, because two bridges must be maintained, but there is always a way across.\n\n**Direct** conversion is the first and **parallel** the second. The extra money in a parallel conversion buys two things: a way back, and a second set of answers to compare with the new system's.",
+          "followups": [
+            "What are the approaches between these two?",
+            "How long should a parallel run last?",
+            "When is a direct conversion reasonable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.direct-vs-parallel-conversion.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. replaces its payroll system and runs both in **parallel** for two pay periods. The old one says that wages are $412,000, and the new one says $407,700. The $4,300 difference leads to an overtime rule that was set up wrongly. Employees are paid from the old system, so none of them ever knows. Payroll staff enter every timesheet twice for a month and complain about it, fairly.\n\nWith a **direct** conversion there would have been one figure, $407,700, and no reason to doubt it. Koala would have learned of the error from the employees who were short, with the old system already gone.",
+          "followups": [
+            "What should happen before the old system is retired?",
+            "Which controls protect the data being moved?",
+            "Would a pilot have found the overtime error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.direct-vs-parallel-conversion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The savings from a direct conversion are certain and visible, and the risk is neither. So it is easy to choose the cheap way for a system that cannot be allowed to fail. If the new ledger or payroll does not work on the first day, employees go unpaid or the books cannot be closed, and there is nothing to go back to.\n\nIt can be a mistake in the other direction too. Running two systems side by side for a tool that schedules meeting rooms wears people out for no benefit. The useful question is what one bad week would cost, and who would bear it.",
+          "followups": [
+            "How do pilot and phased conversions limit risk?",
+            "What is compared during a parallel run?",
+            "What is reviewed after the new system settles in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.direct-vs-parallel-conversion.card-plain": 1,
+        "isc-change-management.direct-vs-parallel-conversion.card-example": 1,
+        "isc-change-management.direct-vs-parallel-conversion.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.pilot-vs-phased-conversion",
+      "hash": "828dd547b2ec",
+      "answers": [
+        {
+          "id": "isc-change-management.pilot-vs-phased-conversion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what is being divided: the people or the system.\n\nSuppose a chain of cafes has a new menu. It can put the **whole menu in one cafe** first and see how it goes. That is a pilot. Or it can put the **new desserts in every cafe**, then the new sandwiches, then the drinks. That is phased.\n\nIn a pilot, a few people get everything. In a phased approach, everyone gets a little at a time. Both keep a failure small, but the shape is different: one cafe has a bad week, or every cafe has a bad dessert.",
+          "followups": [
+            "Which approach is riskier than either of these?",
+            "Can the two be combined?",
+            "What problems might a pilot miss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.pilot-vs-phased-conversion.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has 12 stores and a new system with three parts: cash registers, inventory, and customer rewards.\n\n- **Pilot:** the Austin store uses all three parts for a month. The registers turn out to be slow, and one store has long lines while the other 11 carry on as before.\n- **Phased:** all 12 stores switch registers in March, inventory in May, and rewards in July. The registers turn out to be slow, and all 12 stores have long lines, but inventory still runs on the old system.\n\nThe fault is the same, and so is the total work. What differs is who feels it first.",
+          "followups": [
+            "Which would suit Cub better, and why?",
+            "How would the parallel approach work here?",
+            "What data has to move at each stage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.pilot-vs-phased-conversion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each approach hides something, and a company that knows what can watch for it. A pilot in one small office may go perfectly and still fail when 40 offices use the system at once, so a good pilot is not proof of a good rollout. In a phased approach, the old and new parts must exchange data for months, and records can be lost between them during that time.\n\nMixing up the two leads to the wrong preparations. The company trains one office when every office is about to change, or warns everyone when only Denver will notice.",
+          "followups": [
+            "How are records protected while two systems exchange data?",
+            "Which approach has the lowest cost?",
+            "When does the post-implementation review take place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.pilot-vs-phased-conversion.card-plain": 1,
+        "isc-change-management.pilot-vs-phased-conversion.card-example": 1,
+        "isc-change-management.pilot-vs-phased-conversion.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.conversion-control-totals",
+      "hash": "9eb5c66e7238",
+      "answers": [
+        {
+          "id": "isc-change-management.conversion-control-totals.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine copying an old address book into a new one by hand. You would check three things. Did I copy every person? Are the figures right? And is each figure beside the right name?\n\nA **record count** answers the first. A **dollar total** answers the second. The third is harder to see, because everything can add up and still be attached to the wrong person. The **hash total** adds up the vendor numbers themselves, a sum with no use at all except that it changes when any of those numbers changes. Checked in that order, the three totals tell you not only that something is wrong but what kind of thing it is.",
+          "followups": [
+            "What should be done to the old data first?",
+            "Who signs off on the converted data?",
+            "Can all three totals agree and data still be wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.conversion-control-totals.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. moves 1,200 vendor balances into a new system:\n\n| Total | Old system | New system |\n|---|---:|---:|\n| Record count | 1,200 | 1,200 |\n| Dollar total | $640,000 | $640,000 |\n| Hash total of vendor numbers | 5,412,300 | 5,412,390 |\n\nNothing was lost, and no amount changed. But the vendor numbers add up to 90 more than before. The team finds that vendor 415 was loaded as 505, which explains exactly 90. The $8,000 Grizzly owes to one vendor was about to be paid to another, or rejected if no vendor 505 exists.",
+          "followups": [
+            "What if the record count had been 1,199?",
+            "What if two errors cancelled each other out?",
+            "Which other balances should be reconciled before go-live?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.conversion-control-totals.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A new system starts its life with whatever is poured into it. If balances are wrong on the first day, every statement and payment built on them is wrong too, and the staff trust the figures because the system is new. The first sign is usually a phone call: a vendor who was not paid, or a customer billed for someone else's order.\n\nTiming is what makes the totals so valuable. Before go-live, a difference means an evening of checking. Six months later, with thousands of new transactions on top and the old system switched off, the same error may take weeks to untangle.",
+          "followups": [
+            "Why is the old data kept read-only?",
+            "What does cleaning the data involve?",
+            "How do these totals work in everyday batch processing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.conversion-control-totals.card-plain": 1,
+        "isc-change-management.conversion-control-totals.card-example": 1,
+        "isc-change-management.conversion-control-totals.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.post-implementation-review",
+      "hash": "576f4c059496",
+      "answers": [
+        {
+          "id": "isc-change-management.post-implementation-review.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A few months after moving into a new house, you know things you could not have known on the first day: whether the roof leaks, whether the kitchen works for you, and whether it was worth the price. Ask in the first week, and you are still unpacking. Wait two years, and you have forgotten what you hoped for.\n\nThe review does the same for a new system. It goes back to the reasons the company gave for buying it and asks: did we get that? Are the safeguards really switched on? And what would we do differently next time?",
+          "followups": [
+            "What is a business case?",
+            "Who should carry out the review?",
+            "What happens before go-live to check readiness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.post-implementation-review.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. bought a purchasing system to cut the time needed to approve an invoice from 10 days to 3. Four months after go-live, a review finds that it takes 6. The system had been set up to need three approvals on every invoice, even for $50.\n\nThe review also finds that the check for duplicate invoices was never switched on.\n\nPolar limits the third approval to large invoices, turns on the duplicate check, and writes one lesson for the next project: bring in the payables staff before the settings are chosen. Without the review, everyone would have gone on saying that the project was finished.",
+          "followups": [
+            "What should Polar do about invoices already paid?",
+            "Who should have decided the approval settings?",
+            "When should Polar measure the approval time again?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.post-implementation-review.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Projects end with relief. The team moves on, the budget is closed, and nobody is asked whether the promised savings arrived. The company may have spent a great deal for a result half as good as planned, and it will use the same optimistic estimate next time.\n\nControls are the quieter loss. During a hurried launch, someone turns off a check \"just until things settle down.\" A review is often the only moment when anyone looks to see whether it was turned back on. If nobody does, the company carries on for years with a safeguard that exists only in the design document.",
+          "followups": [
+            "How do default settings weaken a new system?",
+            "What is compared with the baseline after go-live?",
+            "Which SDLC phase does this review belong to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.post-implementation-review.card-plain": 1,
+        "isc-change-management.post-implementation-review.card-example": 1,
+        "isc-change-management.post-implementation-review.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.patch-steps",
+      "hash": "e8a9d08bd8c3",
+      "answers": [
+        {
+          "id": "isc-change-management.patch-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A patch is a small repair sent by the maker of a program. Installing it changes a live system, so a company treats it the way a city treats potholes. Fix the worst ones on the busiest roads first. Make sure that the repair holds. And do the work at night, not at rush hour.\n\nThe three steps ask **how urgent** it is, **whether it breaks anything** here, and **when** it will bother people least. The maker has tested the patch in general, but it has never seen this company's own mix of programs, and that is where surprises come from.",
+          "followups": [
+            "How does a company learn that a patch exists?",
+            "What is checked after the patch is installed?",
+            "When may testing be shortened?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.patch-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Two patches reach Kodiak Co. on the same day. One closes a serious hole in its web store, which anyone on the internet can reach. The other fixes a minor fault in a program that prints name badges. The store goes first.\n\nIT installs the store's patch in the test environment and finds that the daily sales report stops working. The vendor supplies a fix the next day. Kodiak schedules both for Sunday at 2 a.m., when few people are shopping, and checks afterward that orders and reports work.\n\nHad it installed the patch at once, Monday would have begun with no sales figures.",
+          "followups": [
+            "What if attackers were already using the hole?",
+            "When should the badge program be patched?",
+            "What should Kodiak record about these patches?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.patch-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can be hurt by going too slowly or too quickly. Attackers read the same announcements as everyone else, so a serious hole left open for months is an invitation, and customers' data may be the price. But a patch rushed in untested can stop billing on the last day of the month, and then the company has injured itself.\n\nWithout ranking, the effort also goes to the wrong place. IT may proudly report 95 patches out of 100 installed, while the five left over include the server that holds the payment data. What matters is which ones are missing, not how many are done.",
+          "followups": [
+            "What if a patch cannot be installed at all?",
+            "How does the component inventory help here?",
+            "Who should decide the patching window?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.patch-steps.card-plain": 1,
+        "isc-change-management.patch-steps.card-example": 1,
+        "isc-change-management.patch-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.patch-exception",
+      "hash": "10692cf52419",
+      "answers": [
+        {
+          "id": "isc-change-management.patch-exception.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One door in your building has a broken lock, and the locksmith says that fixing it would jam the door for good. You cannot leave it and hope. You write the problem down, ask the owner whether they can live with it for a while, and meanwhile lock the hallway that leads to it.\n\nThat is all an exception is: an honest record, a decision by the **person who carries the risk**, and something else to stand in for the missing fix. It should also have an end date, because a temporary arrangement without one tends to become permanent.",
+          "followups": [
+            "What is network segmentation?",
+            "What other compensating controls could be used?",
+            "How long should an exception last?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.patch-exception.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s label printers depend on an old program that stops working when a critical patch is installed. Without labels, nothing ships.\n\nIT writes down the flaw and the reason it cannot be fixed. The warehouse director approves an exception for 90 days. During that time the printers sit on a separate network that can reach only the shipping server, so an intruder who gets into one cannot go any further. New printers are ordered.\n\nOn day 90 the exception expires, and someone has to look at it again. The alternative, IT quietly skipping the patch, would have looked the same from outside and protected no one.",
+          "followups": [
+            "What if the new printers arrive late?",
+            "Why shouldn't IT approve the exception itself?",
+            "How would an auditor test this exception?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.patch-exception.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An unpatched system that nobody talks about is the worst case. The technician knows and assumes that it is accepted. Management does not know and assumes that everything is patched. If an attacker comes in that way, the company finds that a risk to its whole business was taken on by someone who had no authority to take it.\n\nThe written exception moves the decision to a person who can weigh lost shipments against a possible break-in. The compensating controls matter just as much, because a signature does not stop an intruder. It only means that someone knew about the open door.",
+          "followups": [
+            "What makes a vulnerability critical?",
+            "What happens when a vendor stops supporting software?",
+            "How does this differ from an emergency change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.patch-exception.card-plain": 1,
+        "isc-change-management.patch-exception.card-example": 1,
+        "isc-change-management.patch-exception.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.emergency-change-requirements",
+      "hash": "0c79f89ea483",
+      "answers": [
+        {
+          "id": "isc-change-management.emergency-change-requirements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An ambulance may drive through a red light. Afterward there is still a report of where it went and why. The rules were not canceled. They were put off, because someone needed help at once.\n\nAn emergency change is allowed to go first and answer questions later. But the questions are the same as always: what was changed, does it work, and who agrees that it should stay? And there is one more: was it really an emergency? If people learn that the word lets them skip the line, there will soon be a great many ambulances and very few patients.",
+          "followups": [
+            "Who may authorize an emergency change?",
+            "What counts as a genuine emergency?",
+            "How does a developer get access in an emergency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.emergency-change-requirements.card-example.v1",
+          "preset": "card-example",
+          "text": "At 11 p.m. on the last day of the month, billing stops at Grizzly Inc. The operations manager approves a fix by phone, and by midnight a developer has billing running again.\n\nThe next day, the ticket is written, the tests are run, and the change is formally approved. The tests find that the midnight fix leaves sales tax off invoices to one state, and it is corrected before those invoices are sent.\n\nThe same week's list shows another \"emergency\": a director wanted a new logo on a report. The review marks it as **not genuine**, and the director is asked to use the normal process.",
+          "followups": [
+            "What if the next-day tests had been skipped?",
+            "What would an auditor inspect for this change?",
+            "Should the change be rolled back if approval is refused?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.emergency-change-requirements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A fix made at midnight by a tired person under pressure is the kind most likely to contain a mistake, and it goes live with the least checking. The follow-up is the first proper look anyone takes. Without it, a hasty patch becomes a permanent part of the system, and its side effects fall on customers who never knew that there was a crisis.\n\nIf a quarter of all changes are called emergencies, something else is going on. People have found a way around the approvals, and the company's careful process now applies only to those who choose to use it.",
+          "followups": [
+            "How does a policy keep emergencies from being abused?",
+            "Is a missing follow-up a design or operating problem?",
+            "What are standard and normal changes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.emergency-change-requirements.card-plain": 1,
+        "isc-change-management.emergency-change-requirements.card-example": 1,
+        "isc-change-management.emergency-change-requirements.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.emergency-access",
+      "hash": "ca9fbe9cd5e5",
+      "answers": [
+        {
+          "id": "isc-change-management.emergency-access.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Many buildings keep an ax or an alarm behind a pane of glass. Anyone can get at it in a fire, but not quietly: the glass breaks, and everyone can see that it was used.\n\nA **break-glass account** gives a developer the power to fix the live system when it is needed, for a short time, with everything they do written down. When the emergency ends, so does the access. Giving the developer a permanent key would be easier, and then nobody would know when it was used or what for. The aim is not to make access hard. It is to make it visible.",
+          "followups": [
+            "Who should approve use of the account?",
+            "Why shouldn't developers have standing access?",
+            "Who should review the activity log?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.emergency-access.card-example.v1",
+          "preset": "card-example",
+          "text": "At 2 a.m., Panda Industries' order system fails. A manager approves emergency access, and a developer uses the special account until 5 a.m., when it expires. The log records everything they do.\n\nThe next day someone compares the log with the ticket. The ticket describes a repair to the order file, and the log shows that repair. It also shows that the developer opened the table of executive salaries, which the ticket does not mention.\n\nThere may be a good explanation, and the developer is asked for it. With a permanent account and no log, no one would have known that there was a question to ask.",
+          "followups": [
+            "What if the emergency account were used with no ticket?",
+            "Who should be able to see or edit the log?",
+            "What still has to happen to the repair itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.emergency-access.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Permanent access is granted for emergencies and used on ordinary days. A developer who can always reach the live system can change a program or a balance at any time, and the split between writing changes and releasing them exists only on paper. If that developer's password is stolen, the thief can do the same.\n\nWith a temporary account the risk lasts three hours instead of all year, and every use leaves a record. An auditor can match the record to the tickets and see whether the account was opened for real emergencies. Without it, all anyone can offer is a promise that nobody misused their access.",
+          "followups": [
+            "How are emergency changes tested by an auditor?",
+            "What does a high number of emergency logins suggest?",
+            "What does segregation of duties require in production?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.emergency-access.card-plain": 1,
+        "isc-change-management.emergency-access.card-example": 1,
+        "isc-change-management.emergency-access.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.standard-normal-emergency",
+      "hash": "600f63590644",
+      "answers": [
+        {
+          "id": "isc-change-management.standard-normal-emergency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think of how a company approves travel costs. Taxi rides to the airport are approved once, in the policy, and nobody asks about each one. That is **standard**. A trip to a conference needs its own approval before you book. That is **normal**. A hotel room when your flight is canceled at midnight gets a quick yes by phone, and the forms are filled in the next day. That is **emergency**.\n\nThe approval is never missing. It just comes at a different moment: long before, just before, or right after. And in all three cases, there is a record.",
+          "followups": [
+            "What qualifies a change as standard?",
+            "Who reviews higher-risk normal changes?",
+            "Does an emergency change still need testing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.standard-normal-emergency.card-example.v1",
+          "preset": "card-example",
+          "text": "One week at Koala Co.:\n\n- On Monday, routine anti-malware updates are installed, as they are every week. **Standard:** the type was approved long ago, so a ticket is enough.\n- On Wednesday, a new commission formula goes live after its own approval and tests. **Normal.**\n- On Friday, the order system crashes, and a manager approves a repair by phone. **Emergency:** testing and formal approval follow on Monday.\n\nThen an administrator logs a fourth change as \"standard\": letting invoices differ from purchase orders by 15% instead of 2%. That type is not in the approved catalog, and the change needed a real review. The label does not make it so.",
+          "followups": [
+            "What should happen to the mislabeled change?",
+            "Who approves the catalog of standard changes?",
+            "Would the CAB review the commission formula?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.standard-normal-emergency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If every change went through the full process, managers would be asked to approve hundreds of trivial ones, and people who approve hundreds of anything stop reading. The change that needed attention would get the same quick click as the rest. Sorting saves the attention for where it counts.\n\nThe labels can also be misused, because two of the three avoid an approval beforehand. An auditor therefore cannot stop at \"there is no approval on this ticket,\" since that may be fine, or at \"it is marked standard,\" since that may be false. The question is whether the label was earned.",
+          "followups": [
+            "What does an auditor check for a standard change?",
+            "What is a warning sign in emergency changes?",
+            "How is a change's risk assessed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.standard-normal-emergency.card-plain": 1,
+        "isc-change-management.standard-normal-emergency.card-example": 1,
+        "isc-change-management.standard-normal-emergency.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.what-makes-a-change-standard",
+      "hash": "7a83d4985dd7",
+      "answers": [
+        {
+          "id": "isc-change-management.what-makes-a-change-standard.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A standard change is one so familiar that nobody would be surprised by the result. It has been done many times, there are written steps, and if it goes wrong the harm is small. Management looks at that **type** of change once, says yes to all future ones done the same way, and puts it on a list.\n\nThe ticket stays because permission and record are two different things. Permission was given in advance. The record still has to show that this one happened, when, and by whom, or the company loses track of its own systems.",
+          "followups": [
+            "What are typical standard changes?",
+            "Who approves the list of standard changes?",
+            "What if the documented procedure was not followed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.what-makes-a-change-standard.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s list of standard changes includes adding storage to a virtual server. IT has done it 40 times with the same written steps and never had a problem. Each time, someone opens a ticket, follows the steps, and closes it.\n\nOne day an administrator raises the number of wrong passwords allowed before an account locks, from 5 to 50, and logs that as standard as well. \"It takes ten seconds,\" they explain.\n\nIt does, but **quick is not the same as low-risk**. The change gives someone guessing passwords ten times as many tries, it is not on the list, and it should have gone through a full review.",
+          "followups": [
+            "How should the lockout change have been handled?",
+            "Should the list of standard changes be reviewed?",
+            "What if a storage change fails one day?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.what-makes-a-change-standard.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The list saves time only while it is honest. If risky changes find their way onto it, or are logged as if they were on it, the company has built a door around its own approvals, and each use of it looks routine.\n\nThe tickets keep that in check. When every standard change has one, a reviewer can compare the tickets with the list and with the system's own log. When the small ones go unrecorded because \"everyone knows about those,\" the log fills up with changes that have no explanation, and a harmful one can sit among them without attracting a second look.",
+          "followups": [
+            "How does an auditor sample standard changes?",
+            "What are the other two categories of change?",
+            "When should a type be removed from the list?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.what-makes-a-change-standard.card-plain": 1,
+        "isc-change-management.what-makes-a-change-standard.card-example": 1,
+        "isc-change-management.what-makes-a-change-standard.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.change-advisory-board",
+      "hash": "a0f1b6ad6ec7",
+      "answers": [
+        {
+          "id": "isc-change-management.change-advisory-board.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before a city closes a main road, it asks the bus company, the fire department, and the shops on the street. Each knows something that the engineers do not.\n\nA change advisory board does this for systems. The people who want the change explain it, and people from the areas it touches say what it would mean for them. They look at how risky it is, whether the date is sensible, and what else depends on the same system. Small and routine changes do not need the meeting. It is meant for the ones that could hurt people outside the room where they were planned.",
+          "followups": [
+            "Who usually sits on the board?",
+            "Which changes do not go to the board?",
+            "How do emergency changes get approved instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.change-advisory-board.card-example.v1",
+          "preset": "card-example",
+          "text": "IT at Kodiak Co. proposes a database upgrade for Friday the 30th. Technically it is ready.\n\nAt the board meeting, the controller points out that Friday is month-end, when the accounting staff will be in the system until midnight. The warehouse manager asks whether the hand scanners use the same database. They do, and nobody had tested them.\n\nThe upgrade moves to the 12th of the next month, after a test with two scanners. Nothing in IT's plan was wrong. It was missing two facts that other people carried around in their heads, and one meeting brought them out.",
+          "followups": [
+            "What would the board want to know about rollback?",
+            "Could the board have rejected the upgrade?",
+            "What record should the meeting leave?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.change-advisory-board.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every team knows its own system well and the others' poorly. Without a place to compare notes, two sensible changes can land on the same night, and when something breaks no one can tell which of them did it. Or an upgrade shuts down the ledger in the middle of the close, and the financial statements go out late.\n\nThe cost falls on people who were never asked: the accountants who lose a night, or the customers whose orders are stuck. A board can be overused as well. If it has to discuss every small change, everything slows down, and teams begin to look for ways around it.",
+          "followups": [
+            "How are changes sorted by risk?",
+            "What is a normal change?",
+            "What happens after the board authorizes a change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.change-advisory-board.card-plain": 1,
+        "isc-change-management.change-advisory-board.card-example": 1,
+        "isc-change-management.change-advisory-board.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.configuration-parameter-controls",
+      "hash": "f059b4157c72",
+      "answers": [
+        {
+          "id": "isc-change-management.configuration-parameter-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a building's electrical room, full of switches. A careful owner puts a label beside each one saying how it should be set. The room is locked, and few people have a key. Anyone who flips a switch signs the book. And once a month somebody walks through and compares the switches with the labels.\n\nThose are the four controls. An ERP system has hundreds of such switches: how much needs a second approval, whether duplicate invoices are blocked, how long a password must be. Flipping one needs no programming skill, and nothing on the outside shows that it was done.",
+          "followups": [
+            "What are examples of configuration parameters?",
+            "Who decides how each one should be set?",
+            "How can the comparison be automated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.configuration-parameter-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. requires a second approval for payments above $10,000. During a hectic week, an accounts payable supervisor raises the setting to $1,000,000 to stop the constant requests, and forgets about it.\n\nWhich controls failed? Not the baseline, which clearly says $10,000. **Restricted access** failed, because the supervisor should never have been able to change it. **Change management** was skipped, because there was no request.\n\nThe monthly **comparison** worked. It showed the difference three weeks later, and Cub went back over the 14 large payments that had gone out in between with only one approval.",
+          "followups": [
+            "What would have happened without the monthly comparison?",
+            "Who should hold the right to change this setting?",
+            "Would a weekly comparison be worth it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.configuration-parameter-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A change to a program usually gets attention: developers, testers, a release date. A change to a setting is one click, and it can do just as much. When a limit is raised or a check is switched off, the screens look the same, the staff follow the same steps, and every payment from that moment on goes through a weaker control than the owners think they have.\n\nIt affects the auditor as well. Seeing the control work in March says something about the whole year only if the setting was not touched before or after. Without these controls, nobody can say so.",
+          "followups": [
+            "How would an auditor test these controls?",
+            "What is a baseline configuration?",
+            "Why are vendor default settings risky?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.configuration-parameter-controls.card-plain": 1,
+        "isc-change-management.configuration-parameter-controls.card-example": 1,
+        "isc-change-management.configuration-parameter-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.vendor-default-settings",
+      "hash": "02032e2953a5",
+      "answers": [
+        {
+          "id": "isc-change-management.vendor-default-settings.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A new safe arrives with its combination set to 0-0-0-0, and the manual says so. The maker did that so every buyer could open it on the first day. It is not advice about how to keep your money.\n\nSoftware arrives the same way. The vendor wants installation to go smoothly for thousands of different customers, so anything that might get in the way is often switched off. The controls are in the product, and you paid for them. But they protect nothing until someone goes through the settings and decides, one by one, which should be on.",
+          "followups": [
+            "Which default settings most often need changing?",
+            "Who should decide on the settings?",
+            "What is recorded once they are chosen?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.vendor-default-settings.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. installs a well-known accounting package and starts using it the same week. Nobody looks at the settings. One of them lets any user post a journal entry of any size without a second person's approval.\n\nIn April, a clerk posts a $60,000 entry to the wrong account. The system accepts it, as it was set to do. It comes to light in September, after the second-quarter report has gone to the bank.\n\nThe software could have held that entry for approval from the first day. No one at Koala decided against it. No one at Koala knew that there was a decision to make.",
+          "followups": [
+            "What should Koala do about the other settings now?",
+            "How could testing before go-live have helped?",
+            "What if audit logging had been off as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.vendor-default-settings.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Buyers of an expensive system tend to believe that good controls come with it. Managers say \"the system would stop that,\" and it would not. The gap shows up as a duplicate payment, an entry nobody reviewed, or an administrator account that still has the password printed in the manual.\n\nThe vendor will rightly say that the product worked as delivered. The loss belongs to the company, and so does the cleanup: every transaction processed since the start has to be looked at again. Going through the settings before launch takes a few days and costs very little by comparison.",
+          "followups": [
+            "How are chosen settings kept from drifting?",
+            "What happens to settings during an upgrade?",
+            "Do cloud applications have default settings too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.vendor-default-settings.card-plain": 1,
+        "isc-change-management.vendor-default-settings.card-example": 1,
+        "isc-change-management.vendor-default-settings.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.deciding-control-settings",
+      "hash": "4bbe8174570b",
+      "answers": [
+        {
+          "id": "isc-change-management.deciding-control-settings.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An electrician can put a light switch anywhere on the wall. The family has to say where, because they know which way they walk in at night.\n\nIT knows **how** to change a setting. The manager who runs that part of the business knows what it **should be**, because they know how much a supplier's invoices normally vary, or how large a payment has to be before it deserves a second look. If IT guesses, the choice will usually favor whatever causes the fewest support calls. That is reasonable from where IT sits, and it is not a basis for a control.",
+          "followups": [
+            "Who would decide on journal entry approval rules?",
+            "Who approves the owner's choices?",
+            "How are the chosen settings tested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.deciding-control-settings.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is setting how far an invoice may differ from its purchase order before payment is blocked. IT suggests 10%, because few invoices would be stopped. On $2,000,000 of purchases a month, that would let as much as $200,000 of overcharges through without a question.\n\nThe payables manager knows that honest differences, mostly freight, rarely pass 1%. They choose 1%, the controller approves it, and it goes into the baseline. Before launch, the team enters a test invoice that is 1.5% too high, and the system blocks it.\n\nThe difference between the two settings took knowledge that only the payables manager had.",
+          "followups": [
+            "What if 1% blocked too many honest invoices?",
+            "What does the test before launch prove?",
+            "How should a later change to 1% be handled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.deciding-control-settings.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A wrong setting hurts in either direction. Too loose, and overcharges are paid every week without anyone seeing them. Too tight, and the system stops hundreds of honest invoices, suppliers are paid late, and the staff learn to override the block without looking. After that, the control is worse than none.\n\nIt also matters later. When an auditor asks why the limit is 1%, a named manager can explain it, and there is an approval on file. If the answer is \"that's how IT set it up,\" nobody can say whether it is right, or who should have noticed that it was not.",
+          "followups": [
+            "What is a baseline configuration used for?",
+            "What risk comes from leaving the vendor's defaults?",
+            "Who may change the setting after go-live?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.deciding-control-settings.card-plain": 1,
+        "isc-change-management.deciding-control-settings.card-example": 1,
+        "isc-change-management.deciding-control-settings.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.settings-after-an-upgrade",
+      "hash": "5cba5ca74901",
+      "answers": [
+        {
+          "id": "isc-change-management.settings-after-an-upgrade.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You take your car in for service and get it back in fine condition, except that the seat has moved, the mirrors point somewhere else, and there is a new button on the dashboard. Nobody did anything wrong, but you would be wise to look before pulling out into traffic.\n\nAn upgrade works on the program and may move the switches while it is there. Some go back to the vendor's original position. Others are brand new, and the vendor has picked their position for you. Comparing everything with your own approved list shows which ones to put back and which ones to decide on.",
+          "followups": [
+            "What should be done about brand-new settings?",
+            "When should the comparison be made?",
+            "Can a tool compare the settings automatically?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.settings-after-an-upgrade.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries upgrades its accounting system on a Saturday. The upgrade was approved and tested, and everything works. On Monday, someone compares the live system with the baseline of 120 settings.\n\nOf these, 119 match. One does not: the second approval for large payments has been **reset to off**. There is also a setting that did not exist before, \"allow users to approve their own entries,\" and it is **on**, because that is the vendor's default.\n\nPanda turns the first back on. The controller decides that the second should be off, and it joins the baseline as number 121.",
+          "followups": [
+            "Why didn't normal testing reveal this?",
+            "Who should approve the updated baseline?",
+            "What if payments had already gone out on Monday?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.settings-after-an-upgrade.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This is an unusual way to lose a control, because every step was done properly. The upgrade had a ticket, an approval, and a test. Nobody would think to look for a problem, and no one did anything suspicious. The approval step is simply gone.\n\nIf the comparison is skipped, large payments go out on one signature until someone happens to notice, which may be the auditor at year-end. The company then has to go back through months of payments and has to tell its auditor that a key control was off for part of the year, on a date that it may not be able to name.",
+          "followups": [
+            "Do cloud vendors' upgrades raise the same issue?",
+            "What does a baseline contain?",
+            "What is regression testing after an upgrade?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.settings-after-an-upgrade.card-plain": 1,
+        "isc-change-management.settings-after-an-upgrade.card-example": 1,
+        "isc-change-management.settings-after-an-upgrade.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.testing-change-policies",
+      "hash": "95df3a619cb2",
+      "answers": [
+        {
+          "id": "isc-change-management.testing-change-policies.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All three questions are really one: **could a single person get a change into the live system alone?**\n\nCode review asks whether a second pair of eyes sees the work. Segregation of duties asks whether a second pair of hands releases it. Access asks whether the system itself enforces the first two, or whether they depend on people doing as they were told. The third is the most telling. A rule that says \"developers do not release their own changes\" means little if every developer has the password that would let them.",
+          "followups": [
+            "What evidence shows that a code review took place?",
+            "How is the authorization policy tested?",
+            "What does testing design mean, compared with operation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.testing-change-policies.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s written policy is excellent: every change is reviewed by a colleague and released by an operations team.\n\nAn auditor looks further. In the records for 25 changes, 3 show the author's own name as the reviewer. Then the auditor lists who has the right to change the live system and finds the operations team, as expected, and also six developers.\n\nSo the policy is well written, the reviews are not always done as it says, and the system would let any of those six skip it altogether. Reading the policy alone would have produced a very different conclusion.",
+          "followups": [
+            "What kind of finding are the three self-reviews?",
+            "How should the developers' access be fixed?",
+            "How could the auditor tell whether they used it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.testing-change-policies.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company with a good policy and loose access is relying on good manners. Management tells the board that changes are controlled, and points to the document. A developer in a hurry, or with a grudge, can walk past it without breaking a single technical barrier.\n\nA great deal rests on the answers. The system's automatic checks, such as matching invoices or blocking duplicates, can be trusted only if nobody could have altered them unseen. If one of these three questions gets a \"no,\" an auditor may have to stop relying on those checks and test the payments themselves, and owners may find out how long the gap has existed.",
+          "followups": [
+            "What should be logged and monitored after deployment?",
+            "How does a walkthrough test these policies?",
+            "What if the company has only one IT employee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.testing-change-policies.card-plain": 1,
+        "isc-change-management.testing-change-policies.card-example": 1,
+        "isc-change-management.testing-change-policies.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.ci-vs-cd",
+      "hash": "3f971f41d767",
+      "answers": [
+        {
+          "id": "isc-change-management.ci-vs-cd.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose eight people are writing one report. They could each work alone for a month and then try to fit eight versions together. Or they could all add to one shared document every day, with a spelling and fact check that runs each time. The second is **continuous integration**: small pieces, often, checked at once.\n\n**Continuous deployment** goes one step further. As soon as the checks come back clean, the report is published, and nobody presses a button. A company can do the first without the second: keep the daily checks, and still have a person decide when to publish.",
+          "followups": [
+            "What is a pipeline?",
+            "What does an automated test check?",
+            "When does approval happen without a release step?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.ci-vs-cd.card-example.v1",
+          "preset": "card-example",
+          "text": "Eight developers at Grizzly Inc. used to combine their work once a month and spend two days sorting out the conflicts. Now each merges their code daily, and 400 automated tests run in ten minutes. At 11 a.m. a test fails, and the author, who wrote the code that morning, fixes it by noon. That is **CI**.\n\nGrizzly still has a release manager who puts the tested code live on Thursdays.\n\nIf it adopted **CD**, the code that passed at noon would reach customers a few minutes later, and Thursday releases would disappear. The tests would then be the last thing standing between a mistake and the public.",
+          "followups": [
+            "What would Grizzly need before adopting CD?",
+            "Who should be allowed to change the tests?",
+            "How would a bad release be reversed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.ci-vs-cd.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The difference tells you whether a person stands between the finished code and the customers. With CI alone, there is still a release step, and an approval can happen there. With CD, there is not, so any approval has to come earlier, and anything that the automated tests do not check goes live within minutes.\n\nA company that adopts CD and keeps its old policy, which says \"the release manager approves each release,\" has a control for a step that no longer exists. Nobody approves anything, the document says otherwise, and customers are the first to try each change.",
+          "followups": [
+            "Can continuous deployment have good controls?",
+            "What are automated test gates?",
+            "Why must the pipeline itself be protected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.ci-vs-cd.card-plain": 1,
+        "isc-change-management.ci-vs-cd.card-example": 1,
+        "isc-change-management.ci-vs-cd.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.cicd-authorization",
+      "hash": "cbcf2b1ba723",
+      "answers": [
+        {
+          "id": "isc-change-management.cicd-authorization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At a newspaper where the presses start by themselves the moment an article enters the queue, the editor has to read it **before** it goes in. Afterward, the only thing left to do is print a correction.\n\nMerging is the queue. Once code is merged and passes its tests, it goes live with no one watching, so the merge is the last point at which a person can say no. The tests cannot do that job. They can tell whether the code runs and gives the expected numbers. They cannot tell whether anyone wanted this change, or why it was made.",
+          "followups": [
+            "What does it mean to merge code?",
+            "How can the repository enforce the review?",
+            "What if an automated test fails?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.cicd-authorization.card-example.v1",
+          "preset": "card-example",
+          "text": "A developer at Cub Co. rewrites part of the refund program, and all 200 automated tests pass.\n\nThe repository will not accept the change until a colleague approves it. Reading it through, the colleague notices that refunds above $500 no longer wait for a manager. The developer had removed that step while tidying up. None of the 200 tests covers it, because no one had thought that it could go missing. The step is put back, and a test for it is added.\n\nWithout that rule, the change would have been live within ten minutes, with 200 green results to show that it was fine.",
+          "followups": [
+            "Who should be allowed to act as reviewer?",
+            "Can an administrator switch the rule off?",
+            "What record does the pipeline keep of this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.cicd-authorization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Automation can make a weak process look strong. The dashboard shows hundreds of tests, all passing, many times a day. If developers can merge their own work, though, no one but the author has ever agreed to any of it, and a change that quietly redirects money will pass every test, because no test asks whether it is honest.\n\nThe company bears the loss, and it has little to show an auditor, who wants to know which independent person authorized each change. A setting that blocks unreviewed merges answers for all of them at once, provided that developers cannot turn it off.",
+          "followups": [
+            "How is the pipeline's own configuration protected?",
+            "What does an auditor test in a CI/CD pipeline?",
+            "How does this satisfy segregation of duties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.cicd-authorization.card-plain": 1,
+        "isc-change-management.cicd-authorization.card-example": 1,
+        "isc-change-management.cicd-authorization.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.walkthrough-limits",
+      "hash": "8ddaf074fe33",
+      "answers": [
+        {
+          "id": "isc-change-management.walkthrough-limits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You watch one car come to a stop sign and stop. Now you know that the sign exists and that a driver can follow it. You do not know whether every car stopped all year, since you were there for a minute. And you know nothing about cars that took the back road, where there is no sign.\n\nA walkthrough follows **one** change. It is a good way to understand the process and see that it is real. For \"did it work all year?\" you need many changes from different months. For \"did anyone go around it?\" you need the system's own list of everything that changed.",
+          "followups": [
+            "What are the steps in a walkthrough?",
+            "How should the sample be spread over the year?",
+            "Why must the list come from the production system?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.walkthrough-limits.card-example.v1",
+          "preset": "card-example",
+          "text": "An auditor at Koala Co. follows change number 214 from request to release. Approval, tests, separate environments, a different person releasing it: all there.\n\nNext, the auditor takes 25 changes spread over the year. Two from August have no test results, because the lead tester was on leave.\n\nFinally, the auditor takes the change log from the live system and compares it with the tickets. Four changes have no ticket at all.\n\nEach step found something that the one before could not. Had the auditor stopped after change 214, Koala would have been told that everything was in order.",
+          "followups": [
+            "What kind of finding are the August changes?",
+            "What if change 214 had been chosen by IT?",
+            "What should Koala do about the four changes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.walkthrough-limits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A clean walkthrough is persuasive. Everyone has seen the process work with their own eyes, and it is tempting to write that changes were controlled all year. That conclusion rests on a single change, perhaps one that was picked because it was easy to find and well documented.\n\nThe people who rely on the conclusion do not know that. A customer or an owner reads that changes are approved and tested, while the hurried ones in August and the ones with no ticket stay out of sight. If one of those caused wrong invoices, they were told that it could not have happened.",
+          "followups": [
+            "What does \"implemented\" mean for a control?",
+            "In which direction should changes be traced?",
+            "When is a walkthrough enough by itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.walkthrough-limits.card-plain": 1,
+        "isc-change-management.walkthrough-limits.card-example": 1,
+        "isc-change-management.walkthrough-limits.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-change-management.small-it-compensating-control",
+      "hash": "15d1f7d71516",
+      "answers": [
+        {
+          "id": "isc-change-management.small-it-compensating-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask a child to write down every cookie they take, and you will get a list of the cookies they do not mind telling you about.\n\nA small company often has one person who makes every change, and that cannot be helped. What can be helped is the list. If the person writes it, it shows only what they decided to show, and reviewing it carefully adds nothing. If the **system** writes it, every change is there, like it or not. Then someone outside IT, who has no reason to look away, can ask about anything that nobody approved.",
+          "followups": [
+            "What is a compensating control?",
+            "Which kinds of changes should the log include?",
+            "Who is the right person to do the review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.small-it-compensating-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s only IT employee gives the controller a list each month. June's shows 9 changes, all approved, and the controller signs it.\n\nFor July, the system is set to email its own log straight to the controller. The employee's list again shows 9 changes. The log shows **11**. The other two are a new user account with the right to make payments and a higher limit for payments that need only one approval.\n\nThere may be an innocent reason, and the controller asks for it. In June there may have been two more like these. The signed list gives no way of knowing.",
+          "followups": [
+            "What should the controller keep as evidence?",
+            "How could Cub check the earlier months?",
+            "What if the employee can switch the log off?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-change-management.small-it-compensating-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The weak version is dangerous because it feels like a control. There is a list, a meeting, and a signature every month, and the owner sleeps well. Yet the one change that the review exists to catch is the one that would never be on the list.\n\nSmall companies have the most to lose here. One person holds the keys to the ledger, the payments, and the user accounts, and there may be no one else who would understand what they saw. Having the system send its own log to someone outside IT costs about an hour a month and does not require hiring anyone.",
+          "followups": [
+            "Why can't duties simply be separated here?",
+            "Is this control preventive or detective?",
+            "What makes the system's log trustworthy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-change-management.small-it-compensating-control.card-plain": 1,
+        "isc-change-management.small-it-compensating-control.card-example": 1,
+        "isc-change-management.small-it-compensating-control.card-matters": 1
+      }
+    }
+  ]
+}

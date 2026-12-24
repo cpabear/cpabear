@@ -3,6 +3,7 @@ uid: reg
 id: index
 slug: /reg
 title: Regulation (REG)
+description: "Study for the REG CPA exam: a free textbook on every topic of the 2027 blueprint, with practice questions, simulations, and flashcards. No paywall."
 ---
 
 # Regulation (REG)

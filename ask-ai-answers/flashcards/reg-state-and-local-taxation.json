@@ -1,0 +1,945 @@
+{
+  "chapter": "reg-state-and-local-taxation",
+  "cards": [
+    {
+      "question": "reg-state-and-local-taxation.nexus-definition",
+      "hash": "5381d533beb4",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.nexus-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A state cannot send a tax bill to every business in the country. There has to be a real tie between the two, such as a store, an employee, or a large amount of sales to people who live there. Nexus is the word for \"enough of a tie\".\n\nIt is a yes-or-no question, and it comes first. If the answer is no, the state gets nothing, and the business need not file there. If the answer is yes, a second question follows: how much of the income belongs to that state?",
+          "followups": [
+            "Which activities usually create nexus?",
+            "Can sales alone create it?",
+            "How is the state's share of income computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.nexus-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. makes ovens in Ohio.\n\n**State X:** Bear leases a warehouse there and pays two people to run it. It uses the state's roads, fire service, and workforce, so it has nexus. State X can require a return and tax a share of Bear's income.\n\n**State Y:** Bear has no property or people there and has made one $900 sale to a customer who found it online. That is no real connection, so State Y cannot tax Bear's income.\n\nNexus in State X does not mean that State X may tax all of Bear's income. The share is worked out separately.",
+          "followups": [
+            "What if Bear sent sales representatives to State Y?",
+            "What level of online sales would create nexus?",
+            "Does Bear owe Ohio tax on its State X profits?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.nexus-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A mistake in either direction costs the business. If it has nexus and does not file, there is usually no time limit on how far back the state can go, because the clock on an assessment starts only when a return is filed. A company can discover ten years of back tax, interest, and penalties at once, often when a buyer's accountants look through its records.\n\nIf it files where it has no nexus, it pays tax it never owed. That is why the first page of a multistate client's file should list where it has people, property, and sales.",
+          "followups": [
+            "How does Public Law 86-272 limit the states?",
+            "Is nexus for sales tax the same thing?",
+            "What happens to sales into a state without nexus?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.nexus-definition.card-plain": 1,
+        "reg-state-and-local-taxation.nexus-definition.card-example": 1,
+        "reg-state-and-local-taxation.nexus-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.economic-nexus-income-tax",
+      "hash": "dd76bdff3f85",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.economic-nexus-income-tax.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two doors into a state's tax system. One is physical: the company has a person or property there. An employee at a kitchen table in State X is the company doing business in State X, even if it has no sign on the door and no customers.\n\nThe other is money. A company that sells a great deal to people in State Y is making use of that state's market, even if nobody from the company ever goes there. Once its sales pass the level the state has set, the state may tax it.",
+          "followups": [
+            "What other activities create nexus?",
+            "What thresholds do states use?",
+            "Does Public Law 86-272 override economic nexus?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.economic-nexus-income-tax.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells software subscriptions from its office in Ohio.\n\n- **State X:** Ben, an engineer, moves there and works for Koala from home. Koala has no customers in State X, but it has an employee there, so it has nexus.\n- **State Y:** nobody from Koala has set foot there, but customers bought $800,000 of subscriptions. State Y's threshold is $500,000, so Koala has nexus.\n- **State Z:** $30,000 of sales, the same $500,000 threshold, and nothing else. No nexus.\n\nPublic Law 86-272 does not help in State Y, because subscriptions are not tangible goods.",
+          "followups": [
+            "What if Koala sold physical products instead?",
+            "What income would State X tax with no sales there?",
+            "How would State Y compute its share of income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.economic-nexus-income-tax.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Decisions made far from the tax department create these filings. A manager lets a good employee move to another state, and the company now owes a return there, plus payroll registrations, although it has never sold anything in that state. An online business has one strong season and passes a threshold in a state it has never thought about.\n\nIf nobody tells the accountant, the company simply does not file, and the unpaid tax grows with interest. Asking each year where every employee works, and how much was sold into each state, is a cheap way to avoid the surprise.",
+          "followups": [
+            "How does a remote employee affect the payroll factor?",
+            "Can leased property create nexus?",
+            "Is the sales tax threshold different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.economic-nexus-income-tax.card-plain": 1,
+        "reg-state-and-local-taxation.economic-nexus-income-tax.card-example": 1,
+        "reg-state-and-local-taxation.economic-nexus-income-tax.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.pl-86-272-protection",
+      "hash": "4647ba6f786d",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.pl-86-272-protection.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Congress gave sellers of physical goods a safe zone. A company may send people into a state to ask for orders, and as long as asking is all they do there, that state cannot charge it income tax.\n\nThe two conditions about approval and shipping keep it to asking. The order goes home, someone outside the state says yes, and the goods come from outside. If the company did those things inside the state, it would be running a business there, not just knocking on doors.",
+          "followups": [
+            "What activities go beyond soliciting?",
+            "Does the protection cover services?",
+            "What happens to income from protected sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.pl-86-272-protection.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. makes snowblowers in State A. Its representative drives around State B, shows samples to hardware stores, and takes orders. Each order is approved in State A and shipped from there. Sales to State B customers come to $700,000 in Year 1.\n\nState B cannot impose its net income tax on Polar, even if $700,000 is above the state's economic nexus threshold, because the federal law overrides it.\n\nIn Year 2, the representative also starts repairing snowblowers at the stores. Repair is not asking for orders, so the protection is lost, and State B can tax Polar's income.",
+          "followups": [
+            "Would a small warehouse in State B matter?",
+            "Does Polar have to collect State B's sales tax?",
+            "Could State A tax the State B sales instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.pl-86-272-protection.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A seller who does not know the rule may file returns and pay income tax in a dozen states that had no right to it. A seller who relies on it carelessly has the opposite problem. One helpful act by a sales representative, such as fixing a machine or collecting an overdue bill, can take the company outside the protection and open its income from that state to tax.\n\nSo the rule belongs in sales training, not only in the tax files. The people whose actions decide the matter are on the road, and they have usually never heard of it.",
+          "followups": [
+            "Which taxes does the law not cover?",
+            "What is the throwback rule?",
+            "What if orders were filled from a local warehouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.pl-86-272-protection.card-plain": 1,
+        "reg-state-and-local-taxation.pl-86-272-protection.card-example": 1,
+        "reg-state-and-local-taxation.pl-86-272-protection.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.pl-86-272-limits",
+      "hash": "11727b25dc7f",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.pl-86-272-limits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This shield is narrow. It covers one kind of tax, a tax on net income, and one kind of seller, a company that sells physical goods and does nothing in the state but ask for orders.\n\nA software company or a consulting firm cannot use it at all, because it does not sell goods. A seller of goods cannot use it against a sales tax or a tax on total receipts, because those are not taxes on net income. And a seller who starts doing other work in the state steps out from behind it.",
+          "followups": [
+            "What may a protected seller do in the state?",
+            "What is a gross receipts tax?",
+            "Can one activity in the state lose the protection?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.pl-86-272-limits.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. sells laboratory scales to customers in State B. Its representatives only solicit orders, which are approved and shipped from State A, so State B cannot tax Grizzly's net income.\n\nState B also has a tax on gross receipts and a sales tax. The shield does not reach either one: if Grizzly's sales pass State B's thresholds, it owes the first and must collect the second.\n\nThen Grizzly begins to charge for calibrating scales at customers' labs in State B. That is a service performed in the state, so State B can now impose its net income tax too.",
+          "followups": [
+            "Could State A tax the protected sales?",
+            "What if Grizzly licensed software with the scales?",
+            "How would State B compute Grizzly's income tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.pl-86-272-limits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies often hear \"we are protected in that state\" and stop thinking. The usual casualty is sales tax. A seller that makes $400,000 of taxable sales into a state with a 6% rate, and does not collect because it believes the law protects it, has failed to collect $24,000. The customers are long gone, so the seller pays the state out of its own pocket.\n\nService businesses make the more basic mistake of relying on a law that never applied to them. For them, crossing an economic threshold means filing an income tax return, with no shield at all.",
+          "followups": [
+            "When must a remote seller collect sales tax?",
+            "What counts as economic nexus for a service firm?",
+            "What is the difference between nexus and this protection?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.pl-86-272-limits.card-plain": 1,
+        "reg-state-and-local-taxation.pl-86-272-limits.card-example": 1,
+        "reg-state-and-local-taxation.pl-86-272-limits.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.remote-seller-sales-tax",
+      "hash": "47dd40be5d58",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.remote-seller-sales-tax.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The customer pays sales tax, but the store collects it and hands it to the state. For decades, a state could not make a store collect unless the store had a place or people there. So buying from a distant website often seemed to save the tax.\n\nIn 2018, the Supreme Court dropped that limit. If a company sells enough into a state, that alone is a good enough connection, and it must charge the tax as a local shop does. The threshold keeps very small sellers out of it.",
+          "followups": [
+            "What does the customer owe if no tax is collected?",
+            "Do sales for resale count?",
+            "Does this decision affect income tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.remote-seller-sales-tax.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells toys online from State A. It has no property or employees anywhere else. In Year 1 it sells $140,000 of toys to customers in State B and $35,000 to customers in State C. Both states use a threshold of $100,000 a year.\n\nCub must register in **State B** and collect its sales tax, even though nobody from Cub has ever been there. In **State C** it has no duty to collect. Customers there who buy untaxed toys owe State C's use tax themselves.",
+          "followups": [
+            "When does the duty to collect begin?",
+            "Would State B also tax Cub's income?",
+            "What if Cub opened a store in State C?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.remote-seller-sales-tax.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Tax that is not collected at the sale is hard to collect later. If Cub Co. should have charged 7% on $140,000 of sales and did not, the state looks to Cub for $9,800, not to hundreds of customers. For a seller with thin margins, that can be the year's profit.\n\nThe rule before 2018 hurt someone else. Local shops had to add tax to every price while remote sellers did not, so customers would look at a product in the store and buy it online for less. States lost the revenue as well.",
+          "followups": [
+            "How does use tax fill the gap?",
+            "What records should a remote seller keep by state?",
+            "How is income tax nexus different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.remote-seller-sales-tax.card-plain": 1,
+        "reg-state-and-local-taxation.remote-seller-sales-tax.card-example": 1,
+        "reg-state-and-local-taxation.remote-seller-sales-tax.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.use-tax-computation",
+      "hash": "403cd5bbd788",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.use-tax-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Use tax is the twin of sales tax. If a buyer could escape the tax by ordering from another state, everyone would. So when the seller did not charge it, the buyer owes the same amount directly to its own state.\n\nIt falls only on things the buyer will use itself, like the desks. The goods for resale are just passing through. Their final customers will pay tax when they buy, and taxing them here as well would tax the same goods twice.",
+          "followups": [
+            "Is the use tax rate the same as sales tax?",
+            "How does the buyer report use tax?",
+            "What if the buyer keeps some resale goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.use-tax-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take out the goods for resale.** The $50,000 is exempt, because tax will be collected when those goods are sold at retail.\n2. **Find what the buyer uses itself.** The $10,000 of desks goes into its own office, and no tax was charged on them.\n3. **Apply the rate.** 7% × $10,000 = **$700**.\n\nThere are two usual slips. One is to tax everything: 7% × $60,000 = $4,200. The other is to answer zero, because the out-of-state seller charged nothing. That is exactly the case in which use tax applies.",
+          "followups": [
+            "What if the seller had charged 7% on the desks?",
+            "What if a $2,000 item for resale is used in the office?",
+            "Who owes the tax, the seller or the buyer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.use-tax-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "No invoice ever says \"use tax due\", so businesses miss it for years. A state auditor finds it easily: pull the purchase invoices for equipment and furniture, and look for the ones with no sales tax on them. The business then owes the tax on every such purchase in the audit period, plus interest and penalties.\n\nOverpaying happens as well. A bookkeeper who applies the 7% to inventory pays $3,500 on the $50,000 that the business never owed, and its customers are taxed again at the register.",
+          "followups": [
+            "Which other purchases could owe use tax?",
+            "Why do states need a use tax?",
+            "Why did *Wayfair* reduce the need for use tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.use-tax-computation.card-plain": 1,
+        "reg-state-and-local-taxation.use-tax-computation.card-steps": 1,
+        "reg-state-and-local-taxation.use-tax-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.allocation-vs-apportionment",
+      "hash": "5794a9dc1f62",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.allocation-vs-apportionment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some income has an address, and some does not. If a company makes a product in one state and sells it in five, no single state earned the profit. It has to be shared out, and a formula does the sharing. That is apportionment.\n\nRent from a building that has nothing to do with the company's business is different. It comes from one spot on the map, so cutting it into pieces would make no sense, and one state takes all of it. That is allocation.",
+          "followups": [
+            "How do I tell business from nonbusiness income?",
+            "Which state gets nonbusiness interest?",
+            "What goes into the apportionment formula?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.allocation-vs-apportionment.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. makes boats and files in States A and B. It has $1,000,000 of business income, and State B's apportionment percentage is 30%. It also owns a vacation cabin in State B that has nothing to do with boats and brings in $20,000 of net rent.\n\nState B taxes:\n\n- 30% × $1,000,000 = $300,000 of business income, by **apportionment**\n- all $20,000 of the rent, by **allocation**\n\nThat is $320,000 in total. State A taxes its own share of the $1,000,000 and none of the rent.",
+          "followups": [
+            "What if employees used the cabin for company business?",
+            "Where would the gain on selling the cabin go?",
+            "Can two states' percentages add to more than 100%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.allocation-vs-apportionment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Putting income in the wrong group sends it to the wrong states. If $20,000 of rent is apportioned at 30% instead of allocated, the state where the building stands taxes $6,000 of it and loses $14,000, and other states tax income they had no claim to.\n\nThe company feels it when two states disagree. One may tax all of an item because it considers the item nonbusiness income, while another taxes a slice of the same item as business income. The company then pays twice on that slice and has to argue with one of them to get its money back.",
+          "followups": [
+            "What are the two tests for business income?",
+            "How is a gain on a factory treated?",
+            "What does UDITPA do?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.allocation-vs-apportionment.card-plain": 1,
+        "reg-state-and-local-taxation.allocation-vs-apportionment.card-example": 1,
+        "reg-state-and-local-taxation.allocation-vs-apportionment.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.nonbusiness-income-states",
+      "hash": "c43da9d4ee1c",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.nonbusiness-income-states.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A building cannot move, so its rent belongs to the state it stands in. Interest and dividends come from paper, which has no location of its own. The law had to pick a place for them, and it picked the company's home.\n\n\"Home\" here means where the company is really run, usually its headquarters. It is not the state where the company was incorporated, which may be a place where nobody from the company has ever worked.",
+          "followups": [
+            "What if the rent were business income?",
+            "Where does a gain on the Florida building go?",
+            "How is business interest treated instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.nonbusiness-income-states.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is incorporated in Delaware and run from its headquarters in Ohio. It makes furniture in several states. Two items have nothing to do with that business: $60,000 of net rent from an apartment building in Georgia, and $15,000 of dividends on stock it holds as an investment.\n\n- The $60,000 goes to **Georgia**, where the building is.\n- The $15,000 goes to **Ohio**, its commercial domicile.\n\nDelaware gets neither, because incorporation alone does not make a state the commercial domicile. No state applies an apportionment formula to these two amounts.",
+          "followups": [
+            "What if headquarters moved to Texas next year?",
+            "What if the stock were in a key supplier?",
+            "How is Panda's furniture income divided?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.nonbusiness-income-states.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that assumes \"home\" means its state of incorporation reports the interest and dividends to the wrong state. It pays tax where none was due and leaves a gap where it was, and the second state will want interest and penalties too.\n\nThe location rule also draws attention from auditors. A company run from a state with no income tax may pay no state tax at all on nonbusiness interest. Other states where it operates have a reason to ask whether that money was really working capital of the business, which would make the interest business income that they can share in.",
+          "followups": [
+            "When is interest business income?",
+            "What if the building were used in the business?",
+            "Are royalties on real property treated like rent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.nonbusiness-income-states.card-plain": 1,
+        "reg-state-and-local-taxation.nonbusiness-income-states.card-example": 1,
+        "reg-state-and-local-taxation.nonbusiness-income-states.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.gain-on-factory-sale",
+      "hash": "681b2608fc50",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.gain-on-factory-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what the property did for the business. The factory made the goods that were sold in every state, so every state that shares the profit from those goods also shares the gain when the factory is sold. It does not matter that the company sells a factory only once in its life, or where the factory stands.\n\nThe land did nothing for the business. The company just held it and hoped that the price would rise. That income has one address, so State D gets it all.",
+          "followups": [
+            "What is the difference between the two business income tests?",
+            "What if the land had once been used for storage?",
+            "What if the factory were only a rental investment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.gain-on-factory-sale.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. files in several states and sells two properties in Year 1:\n\n- A distribution center in State C that it used for 12 years, at a $400,000 gain. State C's apportionment percentage is 20%.\n- A vacant lot in State E that it held only as an investment, at a $90,000 gain.\n\nThe first gain is business income. State C taxes 20% × $400,000 = $80,000 of it, and the other states share in the rest. The second is nonbusiness income, so State E taxes the full $90,000, although Polar does nothing else there.",
+          "followups": [
+            "What if Polar had planned to build on the lot?",
+            "Is a loss on the center apportioned too?",
+            "Would Polar have to file in State E?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.gain-on-factory-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The natural mistake is to give the whole gain to the state where the property stands. On a $400,000 gain with a 20% apportionment percentage, that state would tax $320,000 too much, and every other state would be short.\n\nThe other states can still assess their shares, while the time to claim a refund from the first state may have run out. The company then pays twice on part of the gain. A sale of this size happens once in many years, so there is seldom an earlier return to copy, and the question has to be asked while the deal is being planned.",
+          "followups": [
+            "How do states share an apportioned gain?",
+            "What evidence shows how a property was used?",
+            "Which test makes a factory gain business income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.gain-on-factory-sale.card-plain": 1,
+        "reg-state-and-local-taxation.gain-on-factory-sale.card-example": 1,
+        "reg-state-and-local-taxation.gain-on-factory-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.property-factor-values",
+      "hash": "43dbc02a9934",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.property-factor-values.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The property factor asks how much property a company uses in a state. For things it owns, the answer is easy: what they cost. Depreciation is ignored, since an old machine that still runs is still being used there.\n\nA rented warehouse has no cost to the tenant, but it is just as useful as one it owns. So the rule makes up a price: eight times a year's rent. That way, a company that rents and a company that buys look about the same in the formula.",
+          "followups": [
+            "How is the denominator measured?",
+            "What counts besides real estate?",
+            "Does the land under a building count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.property-factor-values.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Value the owned equipment.** Use original cost, with no depreciation taken off: $600,000.\n2. **Value the rented warehouse.** Multiply the annual rent by 8: 8 × $50,000 = $400,000.\n3. **Add them.** $600,000 + $400,000 = **$1,000,000**.\n\nThis is only the numerator. The same rules apply to property everywhere to get the denominator.\n\nThe usual slip is to count the rent once, for $650,000, or to leave the warehouse out because the company does not own it. Using the equipment's book value after depreciation is another.",
+          "followups": [
+            "What if the property changed during the year?",
+            "What if the company also owned the land?",
+            "How does this factor enter the final percentage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.property-factor-values.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that rents everything would show no property at all if rent were ignored, and its income would drift away from the states where it really operates. Suppose this company's property everywhere, counted the same way, is $5,000,000, so its factor is 20%. Leave the leased warehouse out altogether, and it becomes $600,000 ÷ $4,600,000, or about 13%. The state is short, and an auditor with a copy of the lease will correct it.\n\nUsing depreciated values distorts it too, because states with older plants would seem to have less property than they do.",
+          "followups": [
+            "What if the state uses only a sales factor?",
+            "Are intangible assets in the property factor?",
+            "How is rented property in other states valued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.property-factor-values.card-plain": 1,
+        "reg-state-and-local-taxation.property-factor-values.card-steps": 1,
+        "reg-state-and-local-taxation.property-factor-values.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.three-factor-computation",
+      "hash": "40525184acc8",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.three-factor-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody can say exactly where a multistate company earned its profit, so the formula looks at three clues: where its property is, where its people work, and where its customers are. This state has a fifth of the property, just under a third of the payroll, and two-fifths of the sales.\n\nAveraging the clues gives a fair guess of 30%. The state then taxes 30% of the company's whole business profit, wherever the profit was made.",
+          "followups": [
+            "What counts in the payroll factor?",
+            "Where does the nonbusiness income go?",
+            "Do all states use three equal factors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.three-factor-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the three ratios.** 20% + 30% + 40% = 90%.\n2. **Average them.** All three count equally, so divide by three: 90% ÷ 3 = 30%.\n3. **Apply the average to business income.** 30% × $1,000,000 = **$300,000**.\n\nThe usual slip is to stop at the sales ratio and tax $400,000, which is what a state with a single sales factor would do. The word \"equal\" tells you which formula to use. Nonbusiness income, if there were any, would be kept out of the $1,000,000 and handled separately.",
+          "followups": [
+            "What would double-weighted sales give here?",
+            "How is each ratio computed?",
+            "What if the state had a throwback rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.three-factor-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every point of the percentage moves $10,000 of this company's income into or out of the state. A sale counted in the wrong state, or an employee's pay placed at headquarters instead of where the person works, changes the tax in two states at once.\n\nThe formula itself matters as much as the facts. The same company would have $300,000 taxed here under three equal factors and $400,000 under a single sales factor. And since states choose their own formulas, the shares may add up to more than all of its income, or to less, and the company pays for the overlap.",
+          "followups": [
+            "Which companies gain from a single sales factor?",
+            "Who decides which formula a state uses?",
+            "How are rented buildings counted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.three-factor-computation.card-plain": 1,
+        "reg-state-and-local-taxation.three-factor-computation.card-steps": 1,
+        "reg-state-and-local-taxation.three-factor-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.throwback-rule",
+      "hash": "91a25789136a",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.throwback-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A sale of goods normally counts in the state where the goods arrive. But if that state is not able to tax the seller, the income from the sale would slip through a crack and be taxed by nobody.\n\nThe state that shipped the goods has an answer: \"if they cannot count it, I will\". It throws the sale back into its own total. Sales to the U.S. government come back as well, wherever the goods are sent. States that prefer to attract warehouses and factories may choose not to have the rule.",
+          "followups": [
+            "What makes a seller not taxable in a state?",
+            "Does the denominator change?",
+            "How does the rule change the sales factor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.throwback-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. ships everything from State A, which has a throwback rule. Three of its sales go to buyers outside the state:\n\n- $300,000 to customers in State B, where Grizzly has a store and files returns. **Not thrown back**, because State B can tax Grizzly.\n- $200,000 to customers in State C, where Grizzly only solicits orders and is protected by Public Law 86-272. **Thrown back.**\n- $100,000 to a U.S. Army base in State B. **Thrown back**, because the buyer is the federal government.\n\nState A adds $300,000 to its sales numerator.",
+          "followups": [
+            "What if Grizzly opened an office in State C?",
+            "What if State A had no throwback rule?",
+            "How does this change State A's sales factor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.throwback-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company may be pleased to learn that Public Law 86-272 keeps it out of another state's tax. In a throwback state, the pleasure is short: the same sales come home and are taxed there, sometimes at a higher rate.\n\nIt changes business decisions. Where a warehouse stands decides which state can claim the thrown-back sales, so shipping from a state without the rule can leave them untaxed anywhere. And opening an office in the customer's state is not all cost, since the company becomes taxable there and those sales stop coming back.",
+          "followups": [
+            "How does Public Law 86-272 lead to throwback?",
+            "Do sales of services get thrown back?",
+            "Does nexus in the customer's state end throwback?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.throwback-rule.card-plain": 1,
+        "reg-state-and-local-taxation.throwback-rule.card-example": 1,
+        "reg-state-and-local-taxation.throwback-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.throwback-computation",
+      "hash": "d8ccfed2bd9b",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.throwback-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "State A wants to know what part of the company's sales it may count. Its own customers' $2,000,000 is clear. The $5,000,000 to State B belongs to State B, which can tax the company.\n\nThe $1,000,000 to State C is homeless, because State C cannot tax the company. State A shipped those goods, so State A takes them. The company's total sales are the same $8,000,000 as before. Only the slice that State A counts has grown.",
+          "followups": [
+            "Why is State C unable to tax the company?",
+            "What if State C could tax it?",
+            "Where does State B count its sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.throwback-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find total sales.** $2,000,000 + $5,000,000 + $1,000,000 = $8,000,000. This is the denominator.\n2. **Start the numerator with sales delivered in State A:** $2,000,000.\n3. **Test the other states.** The company is taxable in B, so those sales stay out. It is not taxable in C, so those are thrown back: $2,000,000 + $1,000,000 = $3,000,000.\n4. **Divide.** $3,000,000 ÷ $8,000,000 = **37.5%**.\n\nTwo slips are common: leaving out the throwback, which gives 25%, and adding the $1,000,000 to the denominator again, which gives $3,000,000 ÷ $9,000,000, or 33.3%.",
+          "followups": [
+            "What if $500,000 went to the federal government?",
+            "What if State A had no throwback rule?",
+            "How does this enter a three-factor formula?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.throwback-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the company has $4,000,000 of business income and State A uses a single sales factor. With the throwback, State A taxes 37.5%, or $1,500,000. Without it, the figure would be 25%, or $1,000,000. Forgetting the rule leaves $500,000 of income off the State A return, and State A's auditors look for exactly this.\n\nIt also shows where nexus is worth having. If the company became taxable in State C, its State A income would drop by that $500,000. If State C's rate were lower, the company would come out ahead.",
+          "followups": [
+            "Would sales to the U.S. government be thrown back?",
+            "How does Public Law 86-272 cause throwback?",
+            "What creates nexus in State C?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.throwback-computation.card-plain": 1,
+        "reg-state-and-local-taxation.throwback-computation.card-steps": 1,
+        "reg-state-and-local-taxation.throwback-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.sourcing-services",
+      "hash": "98877de3253c",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.sourcing-services.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Goods have a delivery address, but a service does not. So states had to choose: does the income belong where the work was done, or where the customer is?\n\nThe older rule looks at the work. It finds the state with the largest share of the cost and gives it everything, even if its lead is small. The newer rule, which most states now use, looks at the customer and gives everything to the state where the benefit is felt. Here the two rules send the same $500,000 to different states.",
+          "followups": [
+            "What if the customers were in several states?",
+            "Why did states move to market-based sourcing?",
+            "Does the throwback rule apply to services?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.sourcing-services.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. processes payroll for customers who are all in State C and earns $300,000 in Year 1. The work costs it $90,000 at its State A office and $110,000 at its State B office, so 55% of the cost is in State B.\n\n**Cost of performance:** all $300,000 goes to **State B**, the state with the largest share of the cost. State A gets nothing, although 45% of the work is done there.\n\n**Market-based sourcing:** all $300,000 goes to **State C**, where the customers receive the benefit.",
+          "followups": [
+            "What if State A had 60% of the costs?",
+            "Would Koala have nexus in State C?",
+            "How is the $300,000 used in the sales factor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.sourcing-services.card-matters.v1",
+          "preset": "card-matters",
+          "text": "States do not all use the same rule, and service firms are caught in between. Take the $500,000 here. If State A uses cost of performance and State B uses market-based sourcing, each counts the whole amount, and the firm is taxed on it twice. If they are the other way around, neither counts it.\n\nThe all-or-nothing rule is touchy, too. Moving a few people from one office to another can tip the largest share of the cost, and with it all of the receipts, into a different state. An engineering firm or an ad agency should know that before it moves a team.",
+          "followups": [
+            "Which rule do most states use now?",
+            "How is the sale of goods assigned instead?",
+            "How does this resemble a single sales factor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.sourcing-services.card-plain": 1,
+        "reg-state-and-local-taxation.sourcing-services.card-example": 1,
+        "reg-state-and-local-taxation.sourcing-services.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.double-weighted-sales",
+      "hash": "fc28c09449f3",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.double-weighted-sales.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think of an average in which one test counts twice, like a final exam. Property and payroll count once, sales count twice, so there are four scores to average, not three.\n\nThis company sells a lot in the state (60%) but keeps little property and few people there (20% each). Giving sales extra weight pulls its percentage up toward 60%. A company with a big factory in the state and few customers there would see its percentage go down.",
+          "followups": [
+            "Why do states count sales twice?",
+            "What would a single sales factor give?",
+            "What would three equal factors give?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.double-weighted-sales.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **List the factors, with sales twice.** 20%, 20%, 60%, 60%.\n2. **Add them.** 20% + 20% + 60% + 60% = 160%.\n3. **Divide by four,** because there are now four weights: 160% ÷ 4 = **40%**.\n\nThe usual slip is to count sales twice but still divide by three, which gives 53.3%, higher than two of the three factors can support. Another is to forget the extra weight altogether: 100% ÷ 3 = 33.3% is the answer for three equal factors.",
+          "followups": [
+            "What if property were 40% instead?",
+            "How is the percentage applied to income?",
+            "What if sales were 10% and property 60%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.double-weighted-sales.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On $1,000,000 of business income, this state taxes $400,000. Under three equal factors it would tax $333,333. The extra $66,667 falls on a company that sells into the state without investing much there, which is what the state intends: it wants to go easier on businesses that bring factories and jobs.\n\nFor the preparer, the danger is habit. Someone who computes last year's formula, or a neighboring state's, gets a believable number that is wrong. States have changed their weights often, so the formula has to be checked for each state and each year.",
+          "followups": [
+            "Which businesses pay less under this formula?",
+            "Do any states use only the sales factor?",
+            "How does throwback affect a double-weighted formula?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.double-weighted-sales.card-plain": 1,
+        "reg-state-and-local-taxation.double-weighted-sales.card-steps": 1,
+        "reg-state-and-local-taxation.double-weighted-sales.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.single-sales-factor-effect",
+      "hash": "2a5d01fffe1d",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.single-sales-factor-effect.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Under this formula, the state asks only one thing: what share of your customers' purchases happened here? It does not ask where your buildings are or where your people work.\n\nSo a company can build a plant and hire a thousand people in the state without raising its percentage at all. If it ships almost everything to buyers in other states, it owes little there. A company on the other side of the border that sells heavily into the state pays more, even though it employs nobody there.",
+          "followups": [
+            "How does this differ from double-weighted sales?",
+            "What if all states used this formula?",
+            "How does throwback change the result?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.single-sales-factor-effect.card-example.v1",
+          "preset": "card-example",
+          "text": "Two companies each have $1,000,000 of business income.\n\n**Panda Industries** has 80% of its property, 80% of its payroll, and 10% of its sales in State A. Three equal factors give (80% + 80% + 10%) ÷ 3 = 56.7%, or $566,667 taxed. A single sales factor gives 10%, or **$100,000**.\n\n**Grizzly Inc.** has no property or payroll in State A but makes 40% of its sales there. Three equal factors give 40% ÷ 3 = 13.3%, or $133,333. A single sales factor gives 40%, or **$400,000**.\n\nPanda gains, and Grizzly pays more.",
+          "followups": [
+            "Would Grizzly have nexus in State A?",
+            "What if State A also had a throwback rule?",
+            "Who gains if a company sells only within one state?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.single-sales-factor-effect.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The formula is an economic policy as much as a tax rule. Under equal weights, a company that adds a plant and 500 jobs to a state raises its own tax there. A single sales factor removes that penalty, and states adopt it to win the plant from a neighbor.\n\nSomebody makes up the difference. Out-of-state sellers owe more, and so do local businesses if the state raises its rate to cover the loss. A company choosing between two sites should run both formulas before it signs, because its tax may depend more on its customers than on the building.",
+          "followups": [
+            "Why did states move away from equal weighting?",
+            "How are sales of services assigned?",
+            "Does this formula change nonbusiness income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.single-sales-factor-effect.card-plain": 1,
+        "reg-state-and-local-taxation.single-sales-factor-effect.card-example": 1,
+        "reg-state-and-local-taxation.single-sales-factor-effect.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.state-modifications",
+      "hash": "0b4d0c1a5604",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.state-modifications.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A state saves work by starting with the federal figure, and then it fixes the places where its own rules differ.\n\nIt adds back its income tax, because it does not want the tax to shrink its own base. It adds back interest on other states' bonds: the federal return leaves that interest out, but a state usually gives the break only to its own bonds. And it takes out interest on U.S. debt, because federal law does not let states tax that.",
+          "followups": [
+            "What about interest on the state's own bonds?",
+            "When in the computation do modifications come?",
+            "What are the steps after the modifications?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.state-modifications.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co., a C corporation, has federal taxable income of $500,000. It deducted $30,000 of state income tax to get there. It also earned $8,000 of interest on another state's bonds, which is not in federal income, and $5,000 of interest on U.S. Treasury notes, which is.\n\nState A starts with $500,000 and makes three changes:\n\n$500,000 + $30,000 + $8,000 - $5,000 = **$533,000**\n\nThat is Cub's income after modifications. If Cub also does business in other states, State A then removes any nonbusiness income and apportions the rest.",
+          "followups": [
+            "What if the $8,000 came from State A's bonds?",
+            "Is the Treasury interest business or nonbusiness income?",
+            "What if Cub also earned nonbusiness rent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.state-modifications.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each one is easy to get backward, and each has a price. Suppose the state's rate is 6%. A company that forgets to add back $30,000 of state income tax underpays by $1,800. A company that forgets to subtract $5,000 of Treasury interest pays $300 that the state had no right to collect.\n\nInvestors meet the second add-back when they buy another state's bonds because they are \"tax-free\". They are free of federal tax. The buyer's own state will generally tax the interest, and a slightly lower yield on a home-state bond may have left them better off.",
+          "followups": [
+            "Why can't states tax interest on U.S. obligations?",
+            "Is interest on U.S. debt taxed federally?",
+            "Where does the computation start?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.state-modifications.card-plain": 1,
+        "reg-state-and-local-taxation.state-modifications.card-example": 1,
+        "reg-state-and-local-taxation.state-modifications.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.state-taxable-income-computation",
+      "hash": "3f66c6b75cc3",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.state-taxable-income-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "State A has two different claims on this company. First, it is one of several states where the company does business, so it gets a slice, 25%, of the business profit. Second, it is the company's home, and investment interest that has nothing to do with the business belongs to the home state alone, so it gets all of that.\n\nThe two kinds of income have to be separated before any percentage is applied. Then the pieces that belong to State A are added together.",
+          "followups": [
+            "What if State A were not the domicile?",
+            "How is the 25% found?",
+            "Which states tax the rest of the income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.state-taxable-income-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Remove the nonbusiness income.** The formula applies only to business income: $900,000 - $100,000 = $800,000.\n2. **Apportion what is left.** $800,000 × 25% = $200,000.\n3. **Add the nonbusiness income allocated to State A.** The interest goes to the commercial domicile, which is State A: $200,000 + $100,000 = **$300,000**.\n\nThere are two usual slips. One is to apportion everything, $900,000 × 25% = $225,000. The other is to take the interest out in step 1 and never bring it back, which leaves $200,000.",
+          "followups": [
+            "What if the $100,000 were rent from State B?",
+            "Where would state modifications fit in?",
+            "What would State B's return look like at 10%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.state-taxable-income-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Run the whole $900,000 through the formula, and State A's income comes out at $225,000 instead of $300,000. At an 8% rate, the company underpays State A by $6,000. At the same time, it has handed three-fourths of its interest to other states that had no claim to it, so some of that income may be taxed twice once State A corrects the return.\n\nThe order of the steps prevents this. Separating the two kinds of income first is what lets each state tax its own part and no more.",
+          "followups": [
+            "What makes interest nonbusiness income?",
+            "What is a company's commercial domicile?",
+            "How would a single sales factor change the result?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.state-taxable-income-computation.card-plain": 1,
+        "reg-state-and-local-taxation.state-taxable-income-computation.card-steps": 1,
+        "reg-state-and-local-taxation.state-taxable-income-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.combined-vs-separate-reporting",
+      "hash": "62259fc53483",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.combined-vs-separate-reporting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine one business split into two companies on paper: one makes the goods, and the other sells them. The owners decide the price at which the first sells to the second. Set that price low, and nearly all the profit shows up in the second company, which happens to be in a state with no income tax.\n\nCombined reporting looks through the paper. It treats companies that really work as one business as one, ignores what they charge each other, and shares out the total profit by the group's real activity in each state.",
+          "followups": [
+            "What makes a group unitary?",
+            "Which members have to file?",
+            "What is separate entity reporting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.combined-vs-separate-reporting.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Factory, in State A, sells everything it makes to its sister company, Koala Distribution, in a state with no corporate income tax. Koala Distribution sells to the public. The price between them leaves $100,000 of profit in the factory and $900,000 in the distributor.\n\n**Separate reporting:** State A sees only the factory's $100,000.\n\n**Combined reporting:** the sale between the two is eliminated, and State A starts from the group's $1,000,000. If the group's factors give State A 40%, it taxes **$400,000**. Changing the price between the sisters no longer changes the tax.",
+          "followups": [
+            "Whose sales count in the group's factors?",
+            "What if the distributor ran an unrelated business?",
+            "Would the result change if a member had a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.combined-vs-separate-reporting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without it, the size of a group's tax bill depends on how cleverly it draws its own organization chart. A single-state competitor making the same product cannot do that, so it pays more on the same profit, and the state has to raise the missing money from others.\n\nFor the group's advisers, the choice of method can matter more than the rate. Buying a company that belongs to the unitary business can change the group's tax in every combined reporting state. It is not always bad news, because combining a loss-making member can lower the group's total.",
+          "followups": [
+            "What makes operations interdependent?",
+            "How are intercompany transactions eliminated?",
+            "Does the group file one return or several?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.combined-vs-separate-reporting.card-plain": 1,
+        "reg-state-and-local-taxation.combined-vs-separate-reporting.card-example": 1,
+        "reg-state-and-local-taxation.combined-vs-separate-reporting.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-state-and-local-taxation.pass-through-entity-tax",
+      "hash": "31e5c9f9f56b",
+      "answers": [
+        {
+          "id": "reg-state-and-local-taxation.pass-through-entity-tax.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Individuals can deduct only so much state tax on their federal returns. A business has no such cap on its own state taxes. So many states offer a swap: the partnership pays the state income tax for its partners and deducts it as a business expense.\n\nThe state collects about the same money. The partners report less federal income, because the tax came out before the profit reached them. To keep the state from taxing the same profit twice, it usually gives each partner a credit for what the partnership paid, or leaves the income out.",
+          "followups": [
+            "Can an S corporation make this election?",
+            "What is the cap on individuals' deductions?",
+            "Does the election bind every partner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.pass-through-entity-tax.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Deduct the tax at the partnership.** $800,000 - $40,000 = $760,000 of ordinary business income.\n2. **Divide it among the partners.** $760,000 ÷ 4 = **$190,000** each.\n3. **Compare with no election.** Each partner would report $800,000 ÷ 4 = $200,000 and pay the state tax personally, as an itemized deduction subject to the cap.\n\nSo the election moves $10,000 a partner from a capped deduction to an uncapped one. The usual slip is to leave the K-1 at $200,000 and show the tax separately, which would put it back under each partner's own limit.",
+          "followups": [
+            "What does a partner get on the state return?",
+            "What if a partner takes the standard deduction?",
+            "What if there were only two partners?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-state-and-local-taxation.pass-through-entity-tax.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a partner in the 37% bracket who is already over the cap, $10,000 of state tax paid personally saves nothing on the federal return. Paid by the partnership, it can save up to $3,700. With four such partners, that is as much as $14,800 a year, at no cost to the state.\n\nIt does not happen by itself. The partnership has to make the election, usually by a set date, and one missed form costs every partner the benefit for the year. The adviser who never mentions it to a profitable partnership is the one the partners will call when they hear about it from someone else.",
+          "followups": [
+            "Did the 2025 tax act limit this deduction?",
+            "Is the election worthwhile for low-income partners?",
+            "Which IRS guidance allows the deduction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-state-and-local-taxation.pass-through-entity-tax.card-plain": 1,
+        "reg-state-and-local-taxation.pass-through-entity-tax.card-steps": 1,
+        "reg-state-and-local-taxation.pass-through-entity-tax.card-matters": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "chapter": "bar-budgetary-comparison-reporting",
+  "cards": [
+    {
+      "question": "bar-budgetary-comparison-reporting.funds-requiring-comparison",
+      "hash": "be085e02aa97",
+      "answers": [
+        {
+          "id": "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a city council votes on a budget, the vote is a legal limit and not only a plan. So the report should show whether the city kept to it.\n\nBut there is something to check only where such a limit exists. The general fund always has one, and it pays for everyday services, so it is always shown.\n\nA large fund for one purpose, such as a gasoline tax for roads, is shown too if the council adopts a budget for it every year. If its money is spent under multi-year grant terms with no yearly budget vote, there is no yearly limit to compare with.",
+          "followups": [
+            "Why is a capital projects fund left out?",
+            "What makes a budget legally adopted?",
+            "Can a nonmajor fund's comparison be shown voluntarily?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala City looks at five governmental funds for Year 2:\n\n- **General Fund:** needs a comparison.\n- **Street tax fund**, a major special revenue fund whose budget the council adopts each year: needs one.\n- **Housing grant fund**, a major special revenue fund that runs on a three-year grant and has no annual budget: none needed.\n- **Museum fund**, a nonmajor special revenue fund with an annual budget: none needed.\n- **City Hall construction fund**, a major capital projects fund: none needed.\n\nSo the city presents two schedules. The third and fourth funds each meet half of the test, one by being major and the other by having an annual budget, and half is not enough.",
+          "followups": [
+            "What if the museum fund became major next year?",
+            "Would a debt service fund with a budget need one?",
+            "Which columns would the two schedules have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A council's power over spending is worth little if nobody can see whether it was obeyed. When a department spends more than the council allowed, it may have broken the law, and the comparison is where residents find out.\n\nThe limits on the requirement matter as well. If every fund needed a schedule, the few that count would be lost in a stack of paper. And a comparison for a fund with no adopted budget would have to use figures that some manager had made up. Readers would think that they were seeing whether the law was followed, when there was no law to follow.",
+          "followups": [
+            "What is the legal level of budgetary control?",
+            "Where is overspending disclosed?",
+            "What if the budget does not follow the fund structure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-plain": 1,
+        "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-example": 1,
+        "bar-budgetary-comparison-reporting.funds-requiring-comparison.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgetary-comparison-reporting.comparison-location",
+      "hash": "eaaa0ba56655",
+      "answers": [
+        {
+          "id": "bar-budgetary-comparison-reporting.comparison-location.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Look for it behind the notes, with the other required extras, not among the audited statements.\n\nGovernments used to have a choice. Some put the comparison among the basic statements, where the auditor's opinion covered it, and others put it in the back. Two neighboring cities could show the same schedule with quite different backing.\n\nNow everyone puts it in the same place. The auditor still reads it, asks about it, and checks that it fits with the rest, but does not give an opinion on it.",
+          "followups": [
+            "What limited procedures does the auditor apply?",
+            "Which other schedules sit after the notes?",
+            "Where are the variances explained?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgetary-comparison-reporting.comparison-location.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar County used to print its budgetary comparison between the General Fund's operating statement and the proprietary fund statements, as a basic statement. In its first year under GASB 103, it has to change its report:\n\n- The schedule moves to RSI, after the notes and next to the pension schedules.\n- The notes to RSI explain the significant variances.\n- The auditor's opinion no longer covers it. The report mentions it in the separate RSI section.\n\nSuppose that the county forgets to include it at all. The auditor points that out in the RSI section, but the opinion on the basic statements does not change.",
+          "followups": [
+            "Could the county keep a second copy as a basic statement?",
+            "Did GASB 103 change the columns too?",
+            "Is MD&A also RSI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgetary-comparison-reporting.comparison-location.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who assumes that every page of an audited report has been audited may be wrong about this one. A council member who relies on the \"under budget\" figure to praise a department should know that the auditor has only asked questions and compared, and has not tested it as part of the opinion.\n\nIt also makes governments comparable. When cities could choose, a bond analyst had to look in two places, and the same schedule had more backing in one city than in another. A single location ends that, and makes it plain when a schedule is missing.",
+          "followups": [
+            "Why did the older rule allow a choice?",
+            "What does the auditor do if the schedule has errors?",
+            "Are the actual amounts taken from audited records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgetary-comparison-reporting.comparison-location.card-plain": 1,
+        "bar-budgetary-comparison-reporting.comparison-location.card-example": 1,
+        "bar-budgetary-comparison-reporting.comparison-location.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgetary-comparison-reporting.comparison-columns",
+      "hash": "e0779df3f2d0",
+      "answers": [
+        {
+          "id": "bar-budgetary-comparison-reporting.comparison-columns.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The schedule tells a story in three steps: what the council first planned, what it changed its mind to, and what really happened. The two variance columns do the subtraction for you between each step and the next.\n\nThe first gap shows how much the plan moved during the year. The second shows how well the city kept to the plan it ended up with.\n\n\"Budgetary basis\" means that actual results are counted the way the budget counts them. If the budget treats an order as spending, so does this column. Otherwise you would be comparing apples with oranges.",
+          "followups": [
+            "What goes in the original budget column?",
+            "When is a reconciliation to GAAP needed?",
+            "Is a positive variance always favorable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgetary-comparison-reporting.comparison-columns.card-example.v1",
+          "preset": "card-example",
+          "text": "Here is Grizzly City's public safety line for Year 2:\n\n- Original budget: $3,000,000\n- Final budget: $3,400,000\n- Actual, budgetary basis: $3,350,000\n- Original to final: $3,400,000 - $3,000,000 = **$400,000 increase**\n- Final to actual: $3,400,000 - $3,350,000 = **$50,000 favorable**\n\nA schedule that showed only the last column would make the department look careful, $50,000 under budget. With the other one, a reader sees that it finished under budget only after the council had given it $400,000 more. The notes to RSI must explain a change of that size.",
+          "followups": [
+            "What might explain the $400,000 increase?",
+            "How would GASB's own labels show these variances?",
+            "What if actual had been $3,500,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgetary-comparison-reporting.comparison-columns.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A budget that can be amended all year is easy to meet. If overtime runs $2 million over, the council can raise the limit in the last month, and the department ends the year \"on budget.\" When the variance columns were optional, a city could leave readers to find that out for themselves.\n\nBoth columns are required now, so taxpayers see the late change and the final result side by side. It works in both directions: a city that cut its budget halfway through the year because revenue collapsed can show that it acted, and did not simply underspend.",
+          "followups": [
+            "Where must significant variances be explained?",
+            "What happens if spending exceeds the final budget?",
+            "Does an amendment after year-end count in the final budget?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgetary-comparison-reporting.comparison-columns.card-plain": 1,
+        "bar-budgetary-comparison-reporting.comparison-columns.card-example": 1,
+        "bar-budgetary-comparison-reporting.comparison-columns.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgetary-comparison-reporting.original-and-final-computation",
+      "hash": "ffff8f4d5091",
+      "answers": [
+        {
+          "id": "bar-budgetary-comparison-reporting.original-and-final-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question for each amount is when it became part of the plan.\n\nBy the time the year started, the government had $5,000,000 adopted, $150,000 added early, and $50,000 brought forward by law to pay for things ordered last year. All of that was in place on day one, so it is the original budget.\n\nThe $200,000 came later, as a change of mind. It goes only in the final budget.\n\n\"Original\" does not mean the first number the council voted on. It means the complete plan as the year begins.",
+          "followups": [
+            "Why are carried-over encumbrances in the original budget?",
+            "What if the council cut the budget during the year?",
+            "Which variance column shows the $200,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgetary-comparison-reporting.original-and-final-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the adopted budget:** $5,000,000.\n2. **Add changes authorized before the year began:** $5,000,000 + $150,000 = $5,150,000.\n3. **Add what the law carries forward automatically** for last year's encumbrances: $5,150,000 + $50,000 = **$5,200,000**, the original budget.\n4. **Add changes for the year authorized after it began:** $5,200,000 + $200,000 = **$5,400,000**, the final budget.\n\nThe original-to-final variance is $200,000.\n\nThe usual slip is to report $5,000,000 as the original budget, because it is the figure that was adopted. That would push the $150,000 and the $50,000 into the variance and make it look as if the plan had changed by $400,000 during the year.",
+          "followups": [
+            "What if another $30,000 were approved after year-end?",
+            "What if the $50,000 needed a new council vote?",
+            "How do I judge whether the government overspent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgetary-comparison-reporting.original-and-final-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The gap between the two budgets is a measure of how much the council changed course. Put an amount in the wrong column, and the measure is off. Here, starting from $5,000,000 would double the reported change, from $200,000 to $400,000, and residents might ask why the plan had fallen apart when it had not.\n\nThe opposite error is more useful to someone with something to hide. If midyear increases were slipped into the original budget, the variance would shrink to nothing. A department that had gone back to the council for more money would look as if it had planned well from the start.",
+          "followups": [
+            "What are legally authorized changes?",
+            "Which column is spending legally measured against?",
+            "Must the $200,000 change be explained?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgetary-comparison-reporting.original-and-final-computation.card-plain": 1,
+        "bar-budgetary-comparison-reporting.original-and-final-computation.card-steps": 1,
+        "bar-budgetary-comparison-reporting.original-and-final-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgetary-comparison-reporting.reconciliation-computation",
+      "hash": "7497055528de",
+      "answers": [
+        {
+          "id": "bar-budgetary-comparison-reporting.reconciliation-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine that your household budget counts something as spent the moment you order it, while your bank statement counts it when it arrives and you owe for it. The two agree over time, but in any one year they differ by what is on order.\n\nThis year's budget was charged for $60,000 of goods that have not arrived. In GAAP terms that money is not spent yet, so add it back. But $45,000 of goods ordered last year did arrive this year. The budget charged them last year, and GAAP charges them now, so take that off.",
+          "followups": [
+            "What is an encumbrance?",
+            "What if nothing was on order at year-end?",
+            "Does the reconciliation need journal entries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgetary-comparison-reporting.reconciliation-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start from the budgetary change:** a $400,000 increase.\n2. **Add ending encumbrances.** The budget counted these orders as spending, but the goods have not come, so GAAP has no expenditure: $400,000 + $60,000 = $460,000.\n3. **Subtract beginning encumbrances.** Those goods arrived this year, so GAAP counts them as expenditures now, though the budget charged them last year: $460,000 - $45,000 = **$415,000**.\n\nA quick check: only the change in encumbrances matters, $60,000 - $45,000 = $15,000, and orders grew. The budget therefore charged $15,000 more than GAAP, and the GAAP result is $15,000 better.\n\nThe common slip is to swap the signs, which gives $385,000.",
+          "followups": [
+            "What if encumbrances had fallen during the year?",
+            "How would budgeting on the cash basis change this?",
+            "Where is this reconciliation presented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgetary-comparison-reporting.reconciliation-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two pages of one report show the same fund with two different results, $400,000 and $415,000. Without a reconciliation, a resident would suspect a mistake or something worse, and a council member could quote whichever number helped their case.\n\nThe reconciliation also brings to light how much the government has on order. If encumbrances jumped from $45,000 to $600,000, the GAAP result would look far better than the budgetary one, because a large part of the year's appropriations was promised but not yet spent. Next year's bills are already on their way, and a reader of the GAAP figure alone would miss it.",
+          "followups": [
+            "When is no reconciliation needed?",
+            "How are encumbrances reported in fund balance?",
+            "Which figure appears on the budgetary comparison schedule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgetary-comparison-reporting.reconciliation-computation.card-plain": 1,
+        "bar-budgetary-comparison-reporting.reconciliation-computation.card-steps": 1,
+        "bar-budgetary-comparison-reporting.reconciliation-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-budgetary-comparison-reporting.four-budget-to-gaap-differences",
+      "hash": "787ff1b08e8f",
+      "answers": [
+        {
+          "id": "bar-budgetary-comparison-reporting.four-budget-to-gaap-differences.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A budget and a set of financial statements can disagree without either being wrong. They may differ in four ways, and each answers a question.\n\nHow do they count: when cash is paid, or when the bill comes in? That is basis. Over what period: one year, or two? That is timing. How are things grouped: by program, or by fund? That is perspective. Who is included: only the city, or also the library board? That is entity.\n\nKnowing which question causes the gap tells you how to close it.",
+          "followups": [
+            "Which kind does an encumbrance cause?",
+            "What if the budget's structure does not match the funds at all?",
+            "Is a project-length budget a timing difference?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgetary-comparison-reporting.four-budget-to-gaap-differences.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City's budget and its GAAP statements differ in four places:\n\n- The budget counts taxes only when cash arrives, and GAAP includes those collected within 60 days after year-end: **basis**\n- The street program's appropriation covers Years 1 and 2 together: **timing**\n- The council adopts a \"Safe Neighborhoods\" budget that takes in police, parks, and lighting from three funds: **perspective**\n- The budget leaves out the building authority, a blended component unit that GAAP includes: **entity**\n\nThe first two are the ones most often confused. Basis is about which event counts as revenue or spending. Timing is about how long the appropriation lasts.",
+          "followups": [
+            "How would the city adjust for each kind?",
+            "Where would the building authority appear under GAAP?",
+            "What if the only difference were encumbrances?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-budgetary-comparison-reporting.four-budget-to-gaap-differences.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reader who sees the budget show $20 million of spending and the statements $23 million needs to know why. If $3 million belongs to a building authority that the budget leaves out, nobody overspent. If it is because bills were left unpaid until next year on a cash-basis budget, the city has covered up a shortfall.\n\nThose are very different facts for a council or a lender, yet the gap is the same size. Sorting it by kind tells them apart. It also keeps the preparer honest: a difference that fits none of the four is probably an error.",
+          "followups": [
+            "Why do many governments budget on a cash basis?",
+            "Which basis does the actual column use?",
+            "When must the differences be reconciled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-budgetary-comparison-reporting.four-budget-to-gaap-differences.card-plain": 1,
+        "bar-budgetary-comparison-reporting.four-budget-to-gaap-differences.card-example": 1,
+        "bar-budgetary-comparison-reporting.four-budget-to-gaap-differences.card-matters": 1
+      }
+    }
+  ]
+}

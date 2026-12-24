@@ -1,5 +1,6 @@
 ---
 uid: bar-leases
+description: "Lessor accounting for sales-type, direct financing, and operating leases, and sale-leasebacks. Free BAR chapter with practice questions."
 ---
 
 # Leases

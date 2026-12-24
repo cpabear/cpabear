@@ -1,0 +1,1274 @@
+{
+  "chapter": "bar-foreign-currency-translation",
+  "cards": [
+    {
+      "question": "bar-foreign-currency-translation.functional-currency-definition",
+      "hash": "f06418a0e23e",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.functional-currency-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The local currency is what the bookkeeper writes in. The functional currency is the money the business really lives on: what customers pay with and what the bills come in.\n\nFor most foreign subsidiaries, those are the same. A chain of shops in Canada sells to Canadians, pays Canadians, and keeps its books in Canadian dollars. But a subsidiary may keep local books only because the country's law asks it to, while every sale and every loan is in U.S. dollars. Its paperwork is local, and its business is not.",
+          "followups": [
+            "How do I tell which currency is functional?",
+            "What is the reporting currency, then?",
+            "Can the functional currency be a third currency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.functional-currency-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. owns two subsidiaries in Singapore, and both keep their books in Singapore dollars.\n\n- **An aircraft parts dealer** sells to airlines in U.S. dollars, buys parts in U.S. dollars, and borrows U.S. dollars from Koala. Its functional currency is the **U.S. dollar**.\n- **A chain of cafes** serves local customers, pays local staff, and borrows from a local bank. Its functional currency is the **Singapore dollar**.\n\nThe local currency is the same for both. What differs is the money that each one earns and spends.",
+          "followups": [
+            "How is each subsidiary converted to U.S. dollars?",
+            "What if the dealer started selling to local airlines?",
+            "Which indicators point to the dealer's currency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.functional-currency-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Everything else follows from this choice. If the functional currency is local, exchange rate effects go to other comprehensive income. If it is the parent's, they go straight to net income.\n\nSo a $300,000 loss from a falling currency either lands in this year's earnings or bypasses them, depending on one judgment. A company that assumes the books' currency is the functional one can keep real losses out of net income, or put paper losses into it. Shareholders would then misread how the foreign business did.",
+          "followups": [
+            "Which method goes with each functional currency?",
+            "Can a company change its functional currency?",
+            "What happens in a highly inflationary economy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.functional-currency-definition.card-plain": 1,
+        "bar-foreign-currency-translation.functional-currency-definition.card-example": 1,
+        "bar-foreign-currency-translation.functional-currency-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.functional-currency-indicators",
+      "hash": "c10c403442d5",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.functional-currency-indicators.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These are six ordinary questions about how a business lives. Where does its cash go? Who sets its prices? Who buys from it? Where do its costs come from? Who lends it money? How tied up is it with its parent?\n\nAnswer them and you can usually tell whether the subsidiary stands on its own feet abroad or is an arm of the parent that happens to sit in another country. It is not a vote in which four beats two. Some answers say more about how the business makes its money, and those deserve more weight.",
+          "followups": [
+            "Which answers point to the parent's currency?",
+            "What if management's judgment turns out to be wrong?",
+            "Does inflation override the indicators?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.functional-currency-indicators.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. owns a Canadian company that sells skis to Canadian shops. Prices are set by local competition, the staff is local, a Canadian bank provides the loans, and the profits stay in Canada to open new stores. But it buys a third of its skis from Polar.\n\nThe cash flows, prices, market, and financing point to the Canadian dollar. The purchases from Polar pull the expenses and the intercompany indicator the other way. Weighing them all, management picks the **Canadian dollar**, since local customers and local money drive the results.",
+          "followups": [
+            "What if all of the skis came from Polar?",
+            "How would its statements be converted?",
+            "What if Polar provided all of the financing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.functional-currency-indicators.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Because no formula gives the answer, management has some room, and room can be misused. If a currency is falling, calling it the functional currency sends the loss to other comprehensive income, where fewer people look, instead of net income.\n\nThat is why the reasons should be written down, indicator by indicator, and why the choice is kept unless the facts change significantly. A company that could switch whenever rates turned against it would report gains in earnings and losses somewhere else, and investors would never see the full cost of its foreign business.",
+          "followups": [
+            "What kind of change justifies a new functional currency?",
+            "How do sales prices reveal the functional currency?",
+            "What happens to earlier statements after a change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.functional-currency-indicators.card-plain": 1,
+        "bar-foreign-currency-translation.functional-currency-indicators.card-example": 1,
+        "bar-foreign-currency-translation.functional-currency-indicators.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.signs-of-parent-currency",
+      "hash": "dee8a6479b9a",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.signs-of-parent-currency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some foreign subsidiaries are really a department of the parent with a foreign address. The parent sends the parts, lends the money, takes the products, and collects the cash. What the local currency does hardly matters to the customers or the prices.\n\nEach sign on this list says the same thing in a different way: this business runs on the parent's money. So it makes sense to account for it as if it had kept its books in the parent's currency from the start.",
+          "followups": [
+            "What are the matching signs for the local currency?",
+            "Do all six signs have to be present?",
+            "Which conversion method follows from these signs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.signs-of-parent-currency.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. owns a sewing plant in Vietnam. Grizzly ships in the fabric, sends the money for expansion, and takes every finished jacket to sell in the United States. Spare cash comes home each month.\n\nOnly the wages are paid in Vietnamese dong. Cash flows, market, financing, most costs, and intercompany dealings all point to Grizzly's currency, so the plant's functional currency is the **U.S. dollar**.\n\nIf the plant began to sell its own brand to Vietnamese shops and to borrow locally, the signs would start to point the other way.",
+          "followups": [
+            "Would local wages alone make the dong functional?",
+            "How would the plant's equipment be converted?",
+            "What happens if the functional currency changes later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.signs-of-parent-currency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When a subsidiary is an arm of the parent, a change in the exchange rate soon reaches the parent's own cash. That is a real cost of doing business, so it belongs in net income.\n\nOverlook the signs and treat the plant as an independent local business, and those losses go to other comprehensive income instead. Earnings look steadier than they are. An investor may not find out how exposed the company is to that currency until the operation is sold, when years of losses come out at once.",
+          "followups": [
+            "Why do independent businesses get different treatment?",
+            "What is a remeasurement gain or loss?",
+            "When are accumulated translation losses released?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.signs-of-parent-currency.card-plain": 1,
+        "bar-foreign-currency-translation.signs-of-parent-currency.card-example": 1,
+        "bar-foreign-currency-translation.signs-of-parent-currency.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.functional-currency-scenario",
+      "hash": "2b39a5076eb0",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.functional-currency-scenario.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The building stands in Japan, but the money never really becomes Japanese. The subsidiary buys in the United States, sells there, and borrows there. A swing in the yen changes little about its business.\n\nIts yen books are only a way of keeping records. The dollar is the currency it earns and spends, so its accounts are redone as if they had been kept in dollars all along. Location is not one of the indicators; what counts is where the cash comes from and where it goes.",
+          "followups": [
+            "What if it also sold to customers in Japan?",
+            "Which method converts its yen books to dollars?",
+            "Where do its exchange gains and losses go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.functional-currency-scenario.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. owns two companies in Poland.\n\n- **A bakery chain:** Polish customers, Polish flour and staff, and a loan from a bank in Warsaw. Its functional currency is the **zloty**.\n- **A workshop** that assembles skis from parts made in the United States, sells them to American stores in dollars, and is funded by Polar. Its functional currency is the **U.S. dollar**.\n\nBoth sit in the same country and keep their books in zlotys. If the zloty drops, the bakery's effect goes to other comprehensive income and the workshop's to net income.",
+          "followups": [
+            "What if the workshop bought its parts in Poland?",
+            "What is the bakery's conversion method called?",
+            "Could one parent have several functional currencies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.functional-currency-scenario.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the parent treated this subsidiary as a yen business. Its equipment, paid for with dollars, would be restated each year at the latest exchange rate. The dollar amount would rise and fall with the yen, although the cost in dollars never changed.\n\nThe exchange effects would also go to other comprehensive income instead of net income. Reported earnings would leave out a cost that the parent bears directly, and a lender comparing this year's profit with last year's would be looking at the wrong number.",
+          "followups": [
+            "Which rate is used for equipment under remeasurement?",
+            "What signs show a local functional currency?",
+            "Who decides when the indicators conflict?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.functional-currency-scenario.card-plain": 1,
+        "bar-foreign-currency-translation.functional-currency-scenario.card-example": 1,
+        "bar-foreign-currency-translation.functional-currency-scenario.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.method-by-functional-currency",
+      "hash": "886786530af2",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.method-by-functional-currency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A foreign business that lives its own life is like a house you own abroad. When the exchange rate moves, its value in dollars moves, but you are not selling, so no cash changes hands. The effect is kept apart, in OCI.\n\nA subsidiary that is an arm of the parent is different. Its cash is, in effect, the parent's cash held in foreign money, and a rate change costs or earns the parent something soon. So the effect goes to net income, just as it does for a foreign receivable of the parent's own.",
+          "followups": [
+            "What do the two methods do with fixed assets?",
+            "How does the two-step case work?",
+            "Which method applies with very high inflation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.method-by-functional-currency.card-example.v1",
+          "preset": "card-example",
+          "text": "A euro subsidiary holds land of €100,000 and cash of €50,000, both acquired when the euro was worth $1.20, for $180,000 in all. The euro falls to $1.10, and nothing else happens.\n\n| | Euro is functional | Dollar is functional |\n| --- | ---: | ---: |\n| Land | $110,000 | $120,000 |\n| Cash | $55,000 | $55,000 |\n| Loss | $15,000 in OCI | $5,000 in net income |\n\nTranslation moves everything to the current rate. Remeasurement leaves the land at its original dollar cost, so only the cash produces a loss.",
+          "followups": [
+            "Why does the land stay at $120,000?",
+            "What if the subsidiary also had a euro loan?",
+            "What if the euro had gone up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.method-by-functional-currency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The place where the effect lands changes how a company is judged. A healthy foreign business that nobody plans to sell might bring a $2,000,000 translation adjustment in a bad year for its currency. Put it in net income and a good year looks like a disaster, and bonuses, loan covenants, and the share price may all follow.\n\nThe reverse is just as harmful. When the subsidiary is an arm of the parent, keeping its exchange losses out of net income hides a cost that the parent is already paying.",
+          "followups": [
+            "When does the OCI amount ever reach net income?",
+            "How do I decide the functional currency?",
+            "What are the three kinds of exchange effects?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.method-by-functional-currency.card-plain": 1,
+        "bar-foreign-currency-translation.method-by-functional-currency.card-example": 1,
+        "bar-foreign-currency-translation.method-by-functional-currency.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.functional-currency-change",
+      "hash": "85ac99c24a9b",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.functional-currency-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The subsidiary used to be an arm of the parent, so its land and buildings were kept at their old dollar cost. Now it has grown into a local business with its own money, and from today it is measured in its own currency and converted at today's rate.\n\nMoving from the old dollar figure to the new one creates a difference. It is not a profit or a loss from anything the business did. It is the starting point of a new way of measuring, so it goes to OCI, and the past is left alone.",
+          "followups": [
+            "What if the change goes the other way?",
+            "What happens to monetary items on that date?",
+            "What facts would justify the change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.functional-currency-change.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s Canadian subsidiary was run and funded by Kodiak through Year 3. At the start of Year 4 it has its own customers and its own bank loans, and its functional currency becomes the Canadian dollar.\n\nIts land cost 500,000 Canadian dollars when the rate was $0.80, so it has been carried at $400,000. On the date of the change, the rate is $0.72, and the land is now translated at 500,000 × $0.72 = **$360,000**.\n\nThe $40,000 decrease goes to **OCI** and is the first amount in the subsidiary's CTA. Years 1 through 3 are not restated.",
+          "followups": [
+            "Why doesn't the subsidiary's cash need an adjustment?",
+            "What rate applies to the land in Year 5?",
+            "When would the $40,000 reach net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.functional-currency-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sending the difference to net income would have the parent report a large loss, or a gain, for changing how it measures a business that did nothing unusual that day. Managers could then time the change to rescue a poor quarter.\n\nTwo limits keep that from happening: the difference stays out of net income, and the change is allowed only when the facts have clearly and significantly changed. Investors can compare earlier years with confidence, because those statements stay as they were issued.",
+          "followups": [
+            "What happens to the CTA in the opposite change?",
+            "How does this resemble an economy becoming highly inflationary?",
+            "Who judges whether the facts have changed enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.functional-currency-change.card-plain": 1,
+        "bar-foreign-currency-translation.functional-currency-change.card-example": 1,
+        "bar-foreign-currency-translation.functional-currency-change.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.current-rate-method-rates",
+      "hash": "65de77de9a4b",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.current-rate-method-rates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Match each item to its moment. The balance sheet is a photo taken on the last day, so assets and liabilities take that day's rate. Sales and costs happen all year, so they take the year's average. A dividend is declared on one day and takes that day's rate. The shares were issued once, perhaps long ago, and that rate stays with them for good.\n\nBecause equity uses old rates and net assets use the latest one, the two sides will not agree. The gap is the translation adjustment.",
+          "followups": [
+            "Which rate do retained earnings take?",
+            "When is an average rate not good enough?",
+            "What if equity used the current rate too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.current-rate-method-rates.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. translates a subsidiary that keeps its books in euros, its functional currency:\n\n| Item | Euros | Rate | Dollars |\n| --- | ---: | --- | ---: |\n| Total assets | €500,000 | $1.10, year-end | $550,000 |\n| Common stock | €100,000 | $1.30, when issued | $130,000 |\n| Revenues | €300,000 | $1.15, average | $345,000 |\n| Dividends | €10,000 | $1.12, when declared | $11,200 |\n\nNext year the assets will take a new year-end rate, and revenues a new average. The stock will still be $130,000.",
+          "followups": [
+            "Which rate would apply to the subsidiary's bonds?",
+            "How would a one-time gain be translated?",
+            "How is the translation adjustment found from here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.current-rate-method-rates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One rate for every asset and liability keeps the business recognizable. If current assets are twice current liabilities in euros, they are still twice as large in dollars, so a lender's ratios survive the conversion.\n\nThe common error is to run equity through the current rate as well. Everything then balances neatly, and the translation adjustment vanishes. That tidy result hides the effect of the exchange rate altogether: shareholders would not see that their foreign investment had lost, or gained, value in dollars during the year.",
+          "followups": [
+            "Do any ratios change under this method?",
+            "Where does the translation adjustment go?",
+            "How do these rates differ from remeasurement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.current-rate-method-rates.card-plain": 1,
+        "bar-foreign-currency-translation.current-rate-method-rates.card-example": 1,
+        "bar-foreign-currency-translation.current-rate-method-rates.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.translated-retained-earnings",
+      "hash": "5364ce885a9c",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.translated-retained-earnings.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Retained earnings build up like layers of paint. Each year's profit went on at that year's exchange rate, and each dividend came off at the rate of its own day. No single rate fits the whole pile.\n\nSo you do not translate the total. You take the dollar figure you ended with last year, add this year's profit in dollars, and subtract this year's dividends in dollars. The foreign currency balance is never multiplied by anything.",
+          "followups": [
+            "Where do I find last year's dollar balance?",
+            "Which rate applies to this year's income?",
+            "What about the subsidiary's very first year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.translated-retained-earnings.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries translates its U.K. subsidiary. Beginning retained earnings of £100,000 were $135,000 in last year's translation. This year the subsidiary earns £40,000 (average rate $1.25) and declares dividends of £10,000 (rate on that date $1.20).\n\n$135,000 + (£40,000 × $1.25) - (£10,000 × $1.20)\n= $135,000 + $50,000 - $12,000 = **$173,000**\n\nMultiplying the ending £130,000 by a year-end rate of $1.22 would give $158,600. The $14,400 difference is really part of the translation adjustment, and that shortcut would bury it.",
+          "followups": [
+            "Which rate does common stock take?",
+            "How does this feed into the CTA?",
+            "What if no dividends had been declared?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.translated-retained-earnings.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The translation adjustment is found by subtraction: net assets less stock and retained earnings. Any mistake in retained earnings therefore drops into the adjustment, where it looks like the work of the exchange rate.\n\nAnd it does not go away. This year's ending balance is next year's beginning balance, so a wrong figure is carried forward until somebody rebuilds the history. If the subsidiary is sold in the meantime, the wrong amount leaves AOCI, and the gain or loss on the sale is wrong as well.",
+          "followups": [
+            "How can I check the adjustment directly?",
+            "What happens to AOCI when the subsidiary is sold?",
+            "Why isn't the average rate used for dividends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.translated-retained-earnings.card-plain": 1,
+        "bar-foreign-currency-translation.translated-retained-earnings.card-example": 1,
+        "bar-foreign-currency-translation.translated-retained-earnings.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.translation-adjustment-direction",
+      "hash": "fd412082e0b3",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.translation-adjustment-direction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you own a house in Spain worth €200,000. The euro drops. The house has not changed, but if you count your wealth in dollars, you have less.\n\nA subsidiary's net assets work the same way. The business may be doing well in its own currency, and yet its parent's investment is worth fewer dollars. Nothing has been sold, so the loss exists only on paper. It is reported in OCI and collected in AOCI until the day the parent lets the business go.",
+          "followups": [
+            "What if the subsidiary owes more than it owns?",
+            "When does the paper loss become real?",
+            "Can the parent protect itself against this loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.translation-adjustment-direction.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s Mexican subsidiary has net assets of MXN 10,000,000 at the start and at the end of the year, with no income or dividends.\n\n- **The peso weakens** from $0.060 to $0.055. Net assets go from $600,000 to $550,000, a **$50,000 loss** in OCI, which is a debit.\n- **The peso strengthens** from $0.060 to $0.063 instead. Net assets go to $630,000, a **$30,000 gain** in OCI, which is a credit.\n\nThe subsidiary is the same in both cases. Only the value of its currency has moved.",
+          "followups": [
+            "How would income during the year change this?",
+            "What rate change would leave no adjustment?",
+            "Where does the $50,000 appear on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.translation-adjustment-direction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A foreign business can have its best year ever while its parent's equity falls because of it. A reader who sees a large debit in AOCI should look for a weak currency before blaming the managers.\n\nGetting the sign wrong doubles the damage. Report a $50,000 loss as a gain, and comprehensive income and equity are both overstated by $100,000. A lender who tests equity against a covenant would be relying on value that the exchange rate had already taken away.",
+          "followups": [
+            "How do I check the direction quickly?",
+            "Why doesn't the loss go to net income?",
+            "How does an indirect quote confuse the direction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.translation-adjustment-direction.card-plain": 1,
+        "bar-foreign-currency-translation.translation-adjustment-direction.card-example": 1,
+        "bar-foreign-currency-translation.translation-adjustment-direction.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.translated-retained-earnings-computation",
+      "hash": "83d4fc4bf61e",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.translated-retained-earnings-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start with the dollars you had, and add and subtract dollars. The $300,000 is last year's finished answer, so it needs no exchange rate.\n\nThis year's profit was earned a little at a time, so the average rate of $1.10 suits it. The dividend was declared on a single day, when the euro stood at $1.20, so it takes that rate. The euros still in the business are never converted as a lump, because they were earned at many different rates.",
+          "followups": [
+            "What if I used the year-end rate for everything?",
+            "What is the ending balance in euros?",
+            "How does this lead to the translation adjustment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.translated-retained-earnings-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the opening balance in dollars.** $300,000, from last year's translated statements.\n2. **Translate income at the average rate.** €100,000 × $1.10 = $110,000.\n3. **Translate dividends at the declaration-date rate.** €30,000 × $1.20 = $36,000.\n4. **Roll it forward.** $300,000 + $110,000 - $36,000 = **$374,000**.\n\nThe usual slip is to use the average rate for the dividend too: €30,000 × $1.10 = $33,000, which gives $377,000. Dividends happen on one date, and that date has its own rate.",
+          "followups": [
+            "What if dividends were declared twice in the year?",
+            "Which rate applies if the dividend is paid later?",
+            "What comes next in translating the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.translated-retained-earnings-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Use the average rate for the dividend, and the $3,000 error does not stay in retained earnings. The translation adjustment is whatever makes the balance sheet balance, so it soaks up the error, and other comprehensive income is misstated by $3,000 as well, with nothing to show that anything is wrong.\n\nIt lasts, too, because $374,000 is where next year starts. A reviewer who ties the opening balance to last year's statements, and each rate to its date, catches in minutes what might otherwise take a rebuild of several years.",
+          "followups": [
+            "How can I confirm the adjustment another way?",
+            "Why is the CTA called a plug?",
+            "What if last year's opening balance is missing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.translated-retained-earnings-computation.card-plain": 1,
+        "bar-foreign-currency-translation.translated-retained-earnings-computation.card-steps": 1,
+        "bar-foreign-currency-translation.translated-retained-earnings-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.translation-adjustment-plug",
+      "hash": "550d1b5586b5",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.translation-adjustment-plug.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two ways of measuring the same business give different totals. Its net assets, at today's rate, come to $550,000. Its stock and retained earnings, at the rates of the days they arose, come to $580,000.\n\nThe $30,000 gap is everything that exchange rates have taken away since the parent first owned it. Of that, $12,000 had already gone before this year began. So this year's share is the other $18,000, and only that belongs in this year's OCI.",
+          "followups": [
+            "Why is a shortfall a debit?",
+            "What if the opening CTA had been a credit?",
+            "How do I check the $18,000 directly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.translation-adjustment-plug.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the equity accounts.** $300,000 + $280,000 = $580,000.\n2. **Compare them with net assets.** $580,000 - $550,000 = $30,000. Equity has to come down to match, so the ending CTA is a **$30,000 debit**.\n3. **Find this year's part.** The CTA was already a $12,000 debit: $30,000 - $12,000 = **$18,000 loss** in OCI.\n\nTwo slips are common. One is to report the full $30,000 in this year's OCI, which counts earlier losses again. The other is to add the opening balance and get $42,000. That would be right only if the CTA had started as a $12,000 credit.",
+          "followups": [
+            "What if net assets had been $600,000?",
+            "Where do the $30,000 and $18,000 each appear?",
+            "How are the $280,000 of retained earnings found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.translation-adjustment-plug.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The ending balance and the year's change go to different statements. The $30,000 sits in equity; the $18,000 is part of this year's comprehensive income. Report $30,000 in OCI and shareholders are told about $12,000 of old losses twice.\n\nThere is a danger in any plug: it always balances, right or wrong. Use the wrong rate on inventory or dividends and the mistake disappears into the CTA. That is why careful accountants also work out the $18,000 directly, from the opening net assets and the year's changes.",
+          "followups": [
+            "What does the direct calculation look like?",
+            "Which errors commonly hide in the CTA?",
+            "What happens to the CTA if the subsidiary is sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.translation-adjustment-plug.card-plain": 1,
+        "bar-foreign-currency-translation.translation-adjustment-plug.card-steps": 1,
+        "bar-foreign-currency-translation.translation-adjustment-plug.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.translation-adjustment-direct",
+      "hash": "6deae3a75270",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.translation-adjustment-direct.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every euro in the business gains from the day it arrives until year-end. The €300,000 that was there from the start watched the euro climb from $1.10 to $1.15, so each one gained 5 cents.\n\nThe €40,000 of profit came in during the year, when the euro was worth $1.13 on average. Those euros caught only the last 2 cents of the rise. Add the two gains together and you have the year's adjustment.",
+          "followups": [
+            "How would a dividend change the calculation?",
+            "What if the euro had fallen instead?",
+            "Why use the average rate for income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.translation-adjustment-direct.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Opening net assets.** They were held for the whole rise: €300,000 × ($1.15 - $1.10) = $15,000.\n2. **Net income.** It was recorded at the average rate, so it caught only part of the rise: €40,000 × ($1.15 - $1.13) = $800.\n3. **Add them.** $15,000 + $800 = **$15,800**, a gain, because the euro strengthened.\n4. **Check with the plug.** Ending net assets are €340,000 × $1.15 = $391,000. Take away the opening €300,000 × $1.10 = $330,000 and income of €40,000 × $1.13 = $45,200, and $15,800 is left.\n\nThe usual slip is to give all €340,000 the full 5 cents, which makes $17,000.",
+          "followups": [
+            "What if €10,000 of dividends had been declared?",
+            "What is the entry for this gain?",
+            "Does the CTA's opening balance matter here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.translation-adjustment-direct.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Found as a plug, the adjustment is only a number. Found this way, it explains itself: $15,000 came from what the parent already had at stake, and $800 from this year's profits. A finance chief who has to tell the board why equity moved needs that.\n\nIt is also the best guard against hidden mistakes. If the two methods disagree, a rate was misapplied somewhere. Without the second calculation, a wrong rate on one asset would pass for a currency effect and sit in equity until the business is sold.",
+          "followups": [
+            "How can the parent hedge this exposure?",
+            "Which rates cause the most mistakes?",
+            "How is the gain shown in the statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.translation-adjustment-direct.card-plain": 1,
+        "bar-foreign-currency-translation.translation-adjustment-direct.card-steps": 1,
+        "bar-foreign-currency-translation.translation-adjustment-direct.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.single-date-gain-rate",
+      "hash": "1b79cf437f7c",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.single-date-gain-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The land was sold on one day, and on that day a euro was worth $1.15. That is the rate that belongs to the gain.\n\nAverages are used for sales and wages only because nobody wants to look up a rate for each of a thousand small items. They are a shortcut for things that happen evenly through the year. One large item with a known date does not need a shortcut.",
+          "followups": [
+            "What about sales bunched into one season?",
+            "Which rate applies to a loss on one date?",
+            "Does this rule apply under remeasurement too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.single-date-gain-rate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Ask when the item was recognized.** The gain arose on the day the land was sold, when the rate was $1.15.\n2. **Multiply.** €20,000 × $1.15 = **$23,000**.\n3. **See what the other rates would do.** The average gives €20,000 × $1.10 = $22,000. The year-end rate gives €20,000 × $1.08 = $21,600.\n\nThe slip is to think that every line of the income statement takes the average. The rule is the rate on the date each item is recognized, and the average only stands in for many items spread over the period.",
+          "followups": [
+            "What happens to the $1,000 difference?",
+            "Which rate does the cash received take at year-end?",
+            "How would a €20,000 write-down be translated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.single-date-gain-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On €20,000, the wrong rate costs only $1,000. But one-time items are often the largest in the year. On a €20,000,000 gain, using the average instead of the sale-date rate would understate net income by €20,000,000 × $0.05 = $1,000,000.\n\nThe missing million would not vanish. It would turn up in the translation adjustment, where it looks like a currency effect. Shareholders would see too small a profit on the sale and a better result from exchange rates than there really was.",
+          "followups": [
+            "Why would the translation adjustment pick up the error?",
+            "When is a weighted average acceptable?",
+            "What rate applies to depreciation in translation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.single-date-gain-rate.card-plain": 1,
+        "bar-foreign-currency-translation.single-date-gain-rate.card-steps": 1,
+        "bar-foreign-currency-translation.single-date-gain-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.indirect-exchange-quote",
+      "hash": "22c5da1476ec",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.indirect-exchange-quote.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The quote tells you what one dollar costs: 80 pence. To find how many dollars you can get for £1,000, ask how many 80-pence lots fit into it. That is a division, and the answer is 1,250.\n\nA quick test helps. A dollar costs less than a pound here, so £1,000 must be worth more than 1,000 dollars. If your answer is smaller, you multiplied when you should have divided.",
+          "followups": [
+            "What is the direct quote for this rate?",
+            "What if the quote were £1.25 per dollar?",
+            "What does a falling indirect quote mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.indirect-exchange-quote.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Read the quote.** £0.80 per dollar is foreign currency per dollar, so it is indirect.\n2. **Divide.** £1,000 ÷ 0.80 = **$1,250**.\n3. **Check with the direct rate.** 1 ÷ 0.80 = 1.25, so one pound is worth $1.25, and £1,000 × $1.25 = $1,250.\n\nThe slip is to multiply, which gives $800, less than the number of pounds, though each pound is worth more than a dollar. When a problem gives indirect quotes, turn them all into direct ones before you start. Then every step is a multiplication, and a rising rate always means a stronger foreign currency.",
+          "followups": [
+            "What is £1,000 worth at £0.75 per dollar?",
+            "Which way does a translation adjustment go then?",
+            "How do I average several indirect quotes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.indirect-exchange-quote.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Take a subsidiary with net assets of £1,000,000. Dividing gives $1,250,000. Multiplying gives $800,000, which cuts more than a third off a sound investment.\n\nThe direction is the quieter trap. If the quote rises from £0.80 to £0.90 per dollar, the pound looks stronger, but it has weakened, and the net assets fall to about $1,111,000. Someone who reads it the wrong way reports a translation gain when the parent has lost roughly $139,000, and shareholders are told the opposite of what happened.",
+          "followups": [
+            "How do I tell a direct quote from an indirect one?",
+            "Where would that $139,000 loss be reported?",
+            "How would a weaker pound look in a direct quote?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.indirect-exchange-quote.card-plain": 1,
+        "bar-foreign-currency-translation.indirect-exchange-quote.card-steps": 1,
+        "bar-foreign-currency-translation.indirect-exchange-quote.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.translation-adjustment-presentation",
+      "hash": "529d1fe8afa6",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.translation-adjustment-presentation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The rule is about being seen. The year's currency effect changed what the owners' investment is worth, so it has to appear where people look at the year's results, not only in a table of equity balances.\n\nA company may use one long statement that runs from sales down through net income to comprehensive income. Or it may use two, back to back. The tax effect can be taken out already or shown on its own line. The form is flexible, but the place is not.",
+          "followups": [
+            "Why is there often no tax effect?",
+            "Where does the accumulated balance appear?",
+            "How is the noncontrolling interest's share shown?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.translation-adjustment-presentation.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. earns net income of $800,000. Its foreign subsidiaries bring a translation loss of $50,000, with a $10,000 tax benefit. The bottom of its statement could read:\n\n- Net income: $800,000\n- Other comprehensive loss: foreign currency translation adjustment, net of $10,000 tax: ($40,000)\n- **Comprehensive income: $760,000**\n\nIt could also list the $50,000 loss and the $10,000 tax effect on separate lines. What it may not do is stop at net income and show the $40,000 only as a change in AOCI, in the statement of changes in equity.",
+          "followups": [
+            "What do the notes show about the CTA?",
+            "What if Bear Co. used two statements?",
+            "How would a hedge of the investment appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.translation-adjustment-presentation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies were once allowed to show these amounts only in the statement of changes in equity, a page that many readers skip. A currency loss of millions could pass without comment, as long as net income looked good.\n\nPutting it right after net income means that nobody can report a strong profit without also showing what exchange rates did to the investment. For the shareholders of a company with large foreign businesses, that line may be the first sign that much of the year's gain has been lost again in currency.",
+          "followups": [
+            "What other items belong in OCI?",
+            "How does a sale of the subsidiary change this line?",
+            "Can net income be the last line shown?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.translation-adjustment-presentation.card-plain": 1,
+        "bar-foreign-currency-translation.translation-adjustment-presentation.card-example": 1,
+        "bar-foreign-currency-translation.translation-adjustment-presentation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.nci-share-of-translation",
+      "hash": "451184fe5c8d",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.nci-share-of-translation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The outside owners hold a quarter of the subsidiary, so they get a quarter of everything that happens to it, good and bad. Their part of the profit is $25,000. Their part of the currency loss is $5,000. That leaves them with $20,000.\n\nThe group's statement does not start with the split. It first shows the whole $20,000 currency loss, because the whole subsidiary is in the group. Only at the bottom does it say how much belongs to whom.",
+          "followups": [
+            "What is the parent's share of comprehensive income?",
+            "Where does the outsiders' share of the loss build up?",
+            "What if there had been a translation gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.nci-share-of-translation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **The outsiders' share.** The parent owns 75%, so they own 25%.\n2. **Their share of income.** 25% × $100,000 = $25,000.\n3. **Their share of the translation loss.** 25% × $20,000 = $5,000.\n4. **Their comprehensive income.** $25,000 - $5,000 = **$20,000**. As a check, the subsidiary's own is $100,000 - $20,000 = $80,000, and 25% of that is $20,000.\n5. **Consolidated OCI.** It shows the **full $20,000** loss.\n\nThe two $20,000 figures match only by chance. The usual slip is to put $15,000, the parent's share, in consolidated OCI.",
+          "followups": [
+            "How does the attribution look on the statement?",
+            "What goes into the parent's AOCI?",
+            "What if the subsidiary paid a dividend?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.nci-share-of-translation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave the whole loss with the parent and its shareholders bear $5,000 that belongs to someone else. The parent's equity is too low, and the outsiders' stake too high.\n\nThe error can cost more later. If the parent sells its shares, the currency loss attached to them is moved into net income as part of the result. With $5,000 too much in the parent's account, the loss on the sale would be overstated. And outsiders who are bargaining over the price of their 25% would be pointing to a balance that is too generous.",
+          "followups": [
+            "Where is the outsiders' share of the CTA kept?",
+            "When is the CTA released into net income?",
+            "Does net income get split the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.nci-share-of-translation.card-plain": 1,
+        "bar-foreign-currency-translation.nci-share-of-translation.card-steps": 1,
+        "bar-foreign-currency-translation.nci-share-of-translation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.nci-share-of-cta-balance",
+      "hash": "f6b604dfb4c7",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.nci-share-of-cta-balance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The AOCI line on the balance sheet belongs to the parent's own shareholders. The outside owners of a subsidiary have a line of their own, and everything that is theirs goes into it: their part of the net assets, the profits, and the currency effects.\n\nSo if you look for the full translation balance in the parent's AOCI, you will not find it. The rest is inside the noncontrolling interest, mixed in with the other parts of the outsiders' stake.",
+          "followups": [
+            "Is the full adjustment shown anywhere?",
+            "How does this balance change each year?",
+            "What if the parent sells more shares to outsiders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.nci-share-of-cta-balance.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. owns 70% of a Canadian subsidiary. Since Polar set it up, the Canadian dollar has risen, and the subsidiary's cumulative translation adjustment is a $90,000 credit.\n\n- Polar's **AOCI** line includes 70% × $90,000 = **$63,000**.\n- The other 30% × $90,000 = **$27,000** is part of the **noncontrolling interest**.\n\nTotal equity contains the whole $90,000. But someone who compares the AOCI line with the subsidiary's translation worksheet will be $27,000 short until they remember the outside owners.",
+          "followups": [
+            "How much would be released if Polar sold everything?",
+            "What if Polar sold 10% and kept control?",
+            "How is this year's adjustment split?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.nci-share-of-cta-balance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Say a 70% parent puts all of a $90,000 credit CTA in its own AOCI. Total equity is still right, so the balance sheet balances and nothing looks wrong. But the parent's shareholders seem to own $27,000 that belongs to the outsiders, and book value per share is too high.\n\nAn error that balances is easy to miss. It tends to come out when shares change hands: when the parent sells the subsidiary and removes too much from AOCI, or when the outsiders ask what their stake is worth and get too low a figure.",
+          "followups": [
+            "What does losing control do to this balance?",
+            "How is the noncontrolling interest presented?",
+            "Do hedge gains enter the CTA too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.nci-share-of-cta-balance.card-plain": 1,
+        "bar-foreign-currency-translation.nci-share-of-cta-balance.card-example": 1,
+        "bar-foreign-currency-translation.nci-share-of-cta-balance.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.parent-share-of-comprehensive-income",
+      "hash": "b10187cdf53a",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Bear Co. keeps all of what it earns itself. From the foreign subsidiary, it gets three quarters of the profit and bears three quarters of the currency loss, because outsiders own the last quarter.\n\nSo count its own $600,000, add $150,000 of the subsidiary's profit, and take away $30,000 of the exchange loss. What remains, $720,000, is how much better off Bear Co.'s own shareholders are this year.",
+          "followups": [
+            "What is the outsiders' share here?",
+            "What total does the group report?",
+            "Which of these amounts are in net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **The share of the subsidiary's income.** 75% × $200,000 = $150,000.\n2. **Net income attributable to Bear Co.** $600,000 + $150,000 = $750,000.\n3. **The share of the translation loss.** 75% × $40,000 = $30,000.\n4. **Comprehensive income attributable to Bear Co.** $750,000 - $30,000 = **$720,000**.\n5. **Check from the top.** The whole group: $600,000 + $200,000 - $40,000 = $760,000. The outsiders: 25% × ($200,000 - $40,000) = $40,000. And $760,000 - $40,000 = $720,000.\n\nThe usual slip is to split the income but take off the full $40,000 loss, which gives $710,000.",
+          "followups": [
+            "How would a $40,000 translation gain change this?",
+            "Where do these figures appear on the statement?",
+            "What if Bear Co. had hedged its investment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Three totals compete here: $760,000 for the group, $750,000 of net income for Bear Co., and $720,000 of comprehensive income for Bear Co. An investor who picks the wrong one misjudges the return on the shares.\n\nOnly $720,000 counts what belongs to Bear Co.'s shareholders and also what the falling currency took from them. Someone who stops at $750,000 will miss that this business earns in a currency that is losing value, and may pay too much for the next dollar of its foreign profit.",
+          "followups": [
+            "Why is the currency loss left out of net income?",
+            "When would that $30,000 reach net income?",
+            "What does the noncontrolling interest line include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-plain": 1,
+        "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-steps": 1,
+        "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.net-investment-hedge-instruments",
+      "hash": "459906561cac",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.net-investment-hedge-instruments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you own something priced in euros, owe something in euros. When the euro falls, what you own is worth less, but your debt costs less to repay. The two moves cancel.\n\nAn ordinary loan does this job, so no complicated contract is needed. The paperwork has to be done at the start, though. Otherwise a company could wait to see how rates moved and then decide which result it liked. And the interest is still simply the cost of borrowing, so it stays an expense.",
+          "followups": [
+            "What if the loan is larger than the investment?",
+            "What happens to hedge gains when the subsidiary is sold?",
+            "Which derivatives are used for this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.net-investment-hedge-instruments.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. owns an Italian subsidiary with net assets of €1,000,000. On January 1, it borrows €600,000 and formally designates the loan as a hedge of that investment. During the year, the euro falls from $1.20 to $1.10.\n\n- Subsidiary: €1,000,000 × $0.10 = $100,000 translation **loss** in OCI\n- Loan: €600,000 × $0.10 = $60,000 **gain** in OCI\n\nOCI shows a net loss of $40,000 on the €400,000 left unprotected. The interest on the loan is still an expense in net income.",
+          "followups": [
+            "What if Kodiak had borrowed €1,000,000?",
+            "What if the loan had never been designated?",
+            "What is the entry for the loan's gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.net-investment-hedge-instruments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that borrows euros without the designation has protected its money but not its statements. The subsidiary's effect goes to OCI and the loan's to net income. If the euro rises, net income takes a loss on the loan, while the matching gain sits where few people look.\n\nInvestors would see earnings swing at a company that has, in fact, removed most of its risk. Managers might even drop a sensible hedge to stop the swings. A document signed on the first day keeps both halves in the same place.",
+          "followups": [
+            "What must the documentation be in place for?",
+            "Why does the interest stay in net income?",
+            "Are other hedges reported in OCI too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.net-investment-hedge-instruments.card-plain": 1,
+        "bar-foreign-currency-translation.net-investment-hedge-instruments.card-example": 1,
+        "bar-foreign-currency-translation.net-investment-hedge-instruments.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.net-investment-hedge-entry",
+      "hash": "387ca6349cc7",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.net-investment-hedge-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company owes €200,000 whatever happens. At the start of the year it would have taken $240,000 to pay that off; now $230,000 will do. Owing $10,000 less is a gain.\n\nNormally that gain would go to net income. But the company took the loan to balance its euro business, which lost dollar value for the same reason. That loss is in OCI, so the gain joins it there, and a reader sees the two together.",
+          "followups": [
+            "What if the euro had gone up?",
+            "How is the interest on the loan recorded?",
+            "When does the $10,000 reach net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.net-investment-hedge-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Value the loan at the start.** €200,000 × $1.20 = $240,000.\n2. **Value it at year-end.** €200,000 × $1.15 = $230,000.\n3. **Find the change.** $240,000 - $230,000 = $10,000. The company owes less, so it is a gain.\n4. **Record it.** Debit the loan for $10,000 to bring it down. Credit **OCI**, because the loan is designated as a hedge of the net investment.\n\nThe usual slip is to credit a transaction gain in net income. That is the right entry for an ordinary euro loan, but not for one designated and documented as this hedge from the start.",
+          "followups": [
+            "What is the offsetting translation loss?",
+            "What if only half the loan were designated?",
+            "How would the entry look for a rising euro?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.net-investment-hedge-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With the gain in net income, the company would report $10,000 of extra profit in a year when its euro business lost value. The loss would be there too, but in OCI, so a quick reader would see only the good half.\n\nNext year the euro might recover, and net income would take a loss from a position that is really balanced. Shareholders and lenders judge a company by how steady its earnings are. Keeping both halves in OCI shows them what is true: the hedge did its work.",
+          "followups": [
+            "How does the hedge gain affect the CTA?",
+            "Could a forward contract do the same job?",
+            "What if the hedge were documented late?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.net-investment-hedge-entry.card-plain": 1,
+        "bar-foreign-currency-translation.net-investment-hedge-entry.card-steps": 1,
+        "bar-foreign-currency-translation.net-investment-hedge-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.foreign-equity-method-investee",
+      "hash": "a8f2599f3661",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.foreign-equity-method-investee.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two jobs, in this order. First put the foreign company's statements into dollars. Then take your quarter.\n\nA quarter of its profit is income to you: $30,000. A quarter of its currency gain is yours as well, $10,000, but it is a paper gain on an investment you are keeping, so it goes to OCI, just as it would for a subsidiary. Both make your stake worth more, so the investment goes up by the full $40,000.",
+          "followups": [
+            "What happens when the investee pays a dividend?",
+            "What if the investee had a translation loss?",
+            "When does the $10,000 reach net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.foreign-equity-method-investee.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with dollars.** The investee's statements are already translated: income of $120,000 and a translation gain of $40,000.\n2. **Take the share of income.** 25% × $120,000 = $30,000, credited to equity in earnings.\n3. **Take the share of the adjustment.** 25% × $40,000 = $10,000, credited to OCI.\n4. **Increase the investment.** $30,000 + $10,000 = **$40,000**, the debit that balances the entry.\n\nOne slip is to credit all $40,000 to earnings. Another is to ignore the translation gain because the investee is not consolidated. The equity method picks up the investor's share of both.",
+          "followups": [
+            "What if the $40,000 had been a loss?",
+            "How is a €20,000 dividend from it recorded?",
+            "Which currency's rules decide the investee's translation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.foreign-equity-method-investee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Running the $10,000 through earnings would raise the investor's profit from this stake by a third, from $30,000 to $40,000. Shareholders would think that the foreign partner had done better, when in fact its currency had. Next year the currency could fall and take it all back.\n\nLeaving the $10,000 out altogether is wrong in the other direction. The investment would be carried too low, and a later sale would show a gain that had really built up over the years.",
+          "followups": [
+            "What happens to the CTA on a partial sale?",
+            "When does a stake use the equity method?",
+            "Is an equity method investee ever consolidated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.foreign-equity-method-investee.card-plain": 1,
+        "bar-foreign-currency-translation.foreign-equity-method-investee.card-steps": 1,
+        "bar-foreign-currency-translation.foreign-equity-method-investee.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.translated-cash-flows",
+      "hash": "762b294fc41c",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.translated-cash-flows.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When money moves, it moves on a particular day, and that day's rate says how many dollars moved. For everyday receipts and payments, an average is close enough.\n\nBut some of the change in cash is not movement at all. Euros sitting untouched in a bank account are worth fewer dollars after the euro falls. Nobody paid anyone. So that change gets a line of its own at the bottom, away from the receipts and payments of running, investing in, or financing the business.",
+          "followups": [
+            "How do I calculate the exchange rate effect?",
+            "Why can't I use the balance sheet changes?",
+            "Which rate applies to dividends paid to the parent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.translated-cash-flows.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s French subsidiary starts the year with €50,000 in cash. Customers and suppliers leave it €300,000 ahead, evenly over the year, and on May 1 it pays €100,000 for equipment. The euro is $1.20 at the start, $1.15 on average, $1.18 on May 1, and $1.10 at year-end.\n\n- **Operating:** €300,000 × $1.15 = $345,000\n- **Investing:** €100,000 × $1.18 = $118,000 paid\n\nThat is a net inflow of $227,000. But cash went from $60,000 to €250,000 × $1.10 = $275,000, up only $215,000. The missing **$12,000** is the exchange rate effect, on its own line.",
+          "followups": [
+            "How can I check the $12,000 directly?",
+            "What if the euro had risen all year?",
+            "Where does the subsidiary's borrowing go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.translated-cash-flows.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Analysts value companies on operating cash flow because it is hard to dress up. If the fall in the dollar value of a foreign bank balance were mixed into it, a business that collected every bill would seem to be struggling. In a year when the currency rose, a weak one would seem to be thriving.\n\nA line of its own keeps the two apart. It also tells the reader how much of the group's cash is held in foreign money, and how much a swing in rates could take from it before the cash is brought home.",
+          "followups": [
+            "Is the exchange effect ever part of financing?",
+            "Where do changes in cash get reconciled?",
+            "Is this effect part of net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.translated-cash-flows.card-plain": 1,
+        "bar-foreign-currency-translation.translated-cash-flows.card-example": 1,
+        "bar-foreign-currency-translation.translated-cash-flows.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.exchange-effect-on-cash",
+      "hash": "a2abc89e639f",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.exchange-effect-on-cash.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In euros, the story is simple: €20,000 came in. In dollars, cash rose by only $17,000, though the €20,000 was worth $23,000 when it arrived. Where did the other $6,000 go?\n\nNobody spent it. The euro fell all year, so the €50,000 already in the bank lost value, and so did the new euros after they came in. That shrinkage is the exchange rate effect. It gets its own line because it is not a payment to anyone.",
+          "followups": [
+            "What if the euro had gone up instead?",
+            "Where does this line go on the statement?",
+            "What if some cash had paid for equipment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.exchange-effect-on-cash.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Opening cash.** €50,000 × $1.20 = $60,000.\n2. **Closing cash.** €70,000 × $1.10 = $77,000.\n3. **Change in dollars.** $77,000 - $60,000 = $17,000.\n4. **Cash that really came in.** €20,000 × $1.15 = $23,000, at the average rate.\n5. **The difference.** $17,000 - $23,000 = -$6,000, a **$6,000 decrease**.\n6. **Check it directly.** Opening cash lost €50,000 × $0.10 = $5,000, and the new cash lost €20,000 × $0.05 = $1,000. Together, $6,000.\n\nThe slip is to report the $17,000 change as operating cash flow, which blames the business for what the currency did.",
+          "followups": [
+            "Why did the new cash lose only $0.05 per euro?",
+            "What if operations had used up €20,000?",
+            "Is the $6,000 included in OCI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.exchange-effect-on-cash.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Report operating cash flow as $17,000 and the business looks about a quarter weaker than it was, since it really brought in $23,000. A lender who sets a credit limit on operating cash would lend too little, or call in a loan that was never in danger.\n\nIn a year when the euro climbs, the mistake flatters the business instead, and a failing operation can seem to be producing cash. With the $6,000 on its own line, the reader sees both facts: the business earned money, and holding euros cost some of it.",
+          "followups": [
+            "Where does the $6,000 appear on the statement?",
+            "Why can't the change in the balance sheet be used?",
+            "Which rate applies to a purchase on one date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.exchange-effect-on-cash.card-plain": 1,
+        "bar-foreign-currency-translation.exchange-effect-on-cash.card-steps": 1,
+        "bar-foreign-currency-translation.exchange-effect-on-cash.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.cta-release-events",
+      "hash": "71a19f6e345e",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.cta-release-events.card-plain.v1",
+          "preset": "card-plain",
+          "text": "While you own a business abroad, currency gains and losses on it exist only on paper. They become real when you leave: you sell it, you wind it up, or you lose control of it.\n\nUntil then, nothing is released. Taking a dividend is collecting income, not leaving. Selling one of its factories is running the business, not leaving either. But once you go, everything that has built up over the years is counted at once, even if you hold on to a few shares.",
+          "followups": [
+            "What about selling a part while keeping control?",
+            "Is a closed factory a substantial liquidation?",
+            "How does the release appear in OCI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.cta-release-events.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. owns 100% of a Danish subsidiary with a CTA that is a $60,000 debit.\n\n- **Year 5:** the subsidiary sells one of its two factories and pays Bear Co. a large dividend. Bear Co. still owns an operating business in Denmark, so **none** of the $60,000 is released.\n- **Year 6:** Bear Co. sells 70% of its shares and keeps 30%. It has lost control, so **all $60,000** goes into net income as part of the result, not just 70% of it.\n\nThe old losses had been in OCI all along. Year 6 is when they reach earnings.",
+          "followups": [
+            "What if Bear Co. had sold only 20%?",
+            "How is the remaining 30% carried?",
+            "What if the CTA had been a credit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.cta-release-events.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If a dividend could release the CTA, a parent could bring stored-up currency gains into net income whenever it needed a better quarter. Tying the release to a real exit takes that choice away.\n\nIt also means that leaving a country can bring an unpleasant surprise. A company with years of accumulated losses in AOCI may sell the business for a fair price and still report a large loss. Shareholders who watched only net income will be startled, but the debit had been sitting in equity for anyone who looked.",
+          "followups": [
+            "How do I record a sale with a CTA?",
+            "Do hedge gains get released at the same time?",
+            "What does the opposite effect in OCI do?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.cta-release-events.card-plain": 1,
+        "bar-foreign-currency-translation.cta-release-events.card-example": 1,
+        "bar-foreign-currency-translation.cta-release-events.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.cta-partial-sales",
+      "hash": "ad11d1d28685",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.cta-partial-sales.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask whether the parent has left any part of the business.\n\nIf it sells some shares of a subsidiary and still runs it, it has not left. It has let other owners in. The stored-up currency effect stays in equity, but part of it now belongs to the newcomers, so it moves to their line. An equity method stake is different. You never ran that company; you only held a piece. Sell a quarter of the piece, and you have really left that quarter behind, so a quarter of the currency effect becomes real.",
+          "followups": [
+            "What if the sale costs the parent its control?",
+            "Where is the difference in price recorded?",
+            "What if the whole equity stake is sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.cta-partial-sales.card-example.v1",
+          "preset": "card-example",
+          "text": "In both cases, the CTA tied to Polar Inc.'s stake is a $40,000 credit.\n\n- **A subsidiary.** Polar owns 100% and sells 10%, keeping control. Nothing goes to net income. Instead, 10% × $40,000 = **$4,000** moves from Polar's AOCI to the noncontrolling interest.\n- **An equity method investee.** Polar owns 40% and sells a quarter of that stake, keeping 30%. It releases 25% × $40,000 = **$10,000** into net income, as part of the gain or loss on the sale.\n\nBoth sales gave up 10% of a foreign company. Only the second reaches earnings.",
+          "followups": [
+            "How much would selling 60% of the subsidiary release?",
+            "What stays in AOCI after the second sale?",
+            "What if the CTA were a debit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.cta-partial-sales.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose selling a slice of a controlled subsidiary released part of the CTA. A parent with stored-up currency gains could sell 5% to a friendly buyer each year and add to its earnings, all while running the business exactly as before.\n\nThe equity method rule stops the opposite problem. If a partial sale released nothing, part of a loss that is truly over could sit in AOCI for years, and net income would make the sale look better than it was. In each case, the test is whether the investor has really given something up.",
+          "followups": [
+            "Why does a loss of control release all of it?",
+            "How is a sale with control kept recorded?",
+            "Which events release none of the CTA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.cta-partial-sales.card-plain": 1,
+        "bar-foreign-currency-translation.cta-partial-sales.card-example": 1,
+        "bar-foreign-currency-translation.cta-partial-sales.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.selling-foreign-subsidiary-entry",
+      "hash": "814e6f72f3db",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.selling-foreign-subsidiary-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Polar got $900,000 for something on its books at $850,000. So far, that is $50,000 ahead.\n\nBut over the years, the foreign currency had been falling, and Polar had set aside $70,000 of those losses in equity without passing them through net income. Now that the business is gone, the losses are final and have to be counted. Ahead by $50,000 on the price, behind by $70,000 on the currency: a loss of $20,000.",
+          "followups": [
+            "What if the CTA had been a $70,000 credit?",
+            "What happens in OCI on the sale?",
+            "What if Polar had sold only part of it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.selling-foreign-subsidiary-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compare the price with the carrying amount.** $900,000 - $850,000 = $50,000 ahead.\n2. **Release the CTA.** A debit balance means accumulated losses. Crediting AOCI for $70,000 clears it and moves the loss to net income.\n3. **Combine them.** $50,000 - $70,000 = -$20,000, a **$20,000 loss**.\n4. **Check the entry.** The debits are $900,000 + $20,000 = $920,000. The credits are $850,000 + $70,000 = $920,000.\n\nOne slip is to report a $50,000 gain and leave the $70,000 stranded in AOCI. The other is to read a debit CTA as a gain and report $120,000.",
+          "followups": [
+            "How much does comprehensive income change this year?",
+            "What if the subsidiary were only 80% owned?",
+            "Is the $850,000 already in dollars?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.selling-foreign-subsidiary-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Management may announce that it sold the business for $50,000 more than its carrying amount, and the income statement will show a $20,000 loss. Both are true, and a shareholder needs the CTA to make sense of them.\n\nThe $70,000 is not new damage. It had already reduced equity in earlier years, so equity rises by $50,000 on the sale. What is new is that net income finally bears it. A company that left the balance behind would never charge those losses to earnings at all, and would have equity tied to a business it no longer owns.",
+          "followups": [
+            "How does the reclassification adjustment work?",
+            "Would a liquidation be recorded the same way?",
+            "Why weren't these losses in earlier net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.selling-foreign-subsidiary-entry.card-plain": 1,
+        "bar-foreign-currency-translation.selling-foreign-subsidiary-entry.card-steps": 1,
+        "bar-foreign-currency-translation.selling-foreign-subsidiary-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-foreign-currency-translation.cta-reclassification-adjustment",
+      "hash": "2bf8c7a786b9",
+      "answers": [
+        {
+          "id": "bar-foreign-currency-translation.cta-reclassification-adjustment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The $25,000 gain was reported once already, in OCI, over the years when the currency rose. Now the subsidiary is sold, the gain is real, and it is reported in net income.\n\nIf nothing else were done, the same $25,000 would have been counted twice. So it is taken out of OCI as it goes into net income, much as moving money from savings to checking lowers one account and raises the other. You have no more than before; it is in a different place.",
+          "followups": [
+            "What if the CTA had been a debit?",
+            "Does AOCI go to zero after this?",
+            "Is the adjustment net of tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.cta-reclassification-adjustment.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. sells its Swiss subsidiary for $430,000. The subsidiary's net assets are carried at $400,000, and its CTA is an $18,000 credit.\n\n- **Net income:** $30,000 above the carrying amount, plus the $18,000 released, is a **$48,000 gain**.\n- **OCI:** a reclassification adjustment of **-$18,000**.\n- **Comprehensive income:** $48,000 - $18,000 = **$30,000**.\n\nThe $30,000 is what the sale added this year. The $18,000 had already been counted in comprehensive income in the years when the franc rose.",
+          "followups": [
+            "What is the journal entry for this sale?",
+            "What if the CTA were an $18,000 debit?",
+            "What happens if Grizzly keeps a 20% stake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-foreign-currency-translation.cta-reclassification-adjustment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A drop in OCI in the year of a sale can look like bad news about currencies. It is not. Someone who reads the $25,000 reduction as a new exchange loss will worry about a risk the company has just got rid of.\n\nLeaving the adjustment out would be worse: comprehensive income would be $25,000 too high, and AOCI would still hold a gain from a business that is gone. The label \"reclassification\" tells an analyst to look for the other half in net income, and not to expect that gain again next year.",
+          "followups": [
+            "Where must companies disclose reclassified amounts?",
+            "Which other OCI items are reclassified this way?",
+            "Does a loss of control trigger the same adjustment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-foreign-currency-translation.cta-reclassification-adjustment.card-plain": 1,
+        "bar-foreign-currency-translation.cta-reclassification-adjustment.card-example": 1,
+        "bar-foreign-currency-translation.cta-reclassification-adjustment.card-matters": 1
+      }
+    }
+  ]
+}

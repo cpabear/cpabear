@@ -1,5 +1,6 @@
 ---
 uid: tcp-trusts
+description: "Simple, complex, and grantor trusts, distributable net income, and filing Form 1041. Free TCP chapter with practice questions."
 ---
 
 # Trusts
@@ -53,24 +54,24 @@ The first condition looks at what the trust instrument requires, not at what the
 | **Income** | Must distribute all accounting income currently | May accumulate income |
 | **Charitable contributions** | None | Allowed |
 | **Corpus distributions** | None that year | Allowed |
-| **Exemption** | **\$300** | **\$100** |
+| **Exemption** | **\$300** | **\$100**, or **\$300** if the instrument requires all income to be distributed currently |
 
-The exemptions are fixed in the Code and are not indexed. (A decedent's estate, which is taxed under the same rules, gets \$600.)
+The exemption follows the instrument rather than the label. Under §642(b), a trust that must distribute all of its income currently deducts \$300, even in a year when a corpus distribution or a gift to charity makes it complex. Every other trust deducts \$100. The exemptions are fixed in the Code and are not indexed. (A decedent's estate, which is taxed under the same rules, gets \$600.)
 
-<MultipleChoice id="MCQ-TCP-00442">
+<MultipleChoice id="MCQ-TCP-01225">
 
 The Sloth Family Trust's instrument requires it to distribute all of its accounting income currently to Dana, allocates capital gains to corpus, and lets the trustee pay corpus to Dana for her medical needs. In 2025 the trust distributed only its income. For 2026 it has \$24,000 of taxable interest, a \$10,000 long-term capital gain, and no expenses. The trustee pays Dana the \$24,000 of income and, in addition, \$6,000 of corpus for her medical bills; the capital gain stays in corpus. What is the trust's taxable income for 2026?
 
-- \$3,900
+- \$3,700
   > This deducts the whole \$30,000 distributed. The distribution deduction is limited to DNI of \$24,000, because the capital gain stays in corpus and is taxed to the trust.
 - \$9,400
-  > This uses the \$600 exemption of a decedent's estate. A trust's exemption is \$300 or \$100, depending on whether it is simple or complex for the year.
-- \$9,700
-  > This uses the \$300 exemption of a simple trust. A trust that distributes corpus is complex for that year, even though its instrument requires all income to be distributed.
-- [o] \$9,900
-  > The corpus distribution makes the trust complex for 2026, so its exemption is \$100, and it is taxed on the \$10,000 gain it keeps, less that \$100.
+  > This uses the \$600 exemption of a decedent's estate. A trust's exemption is \$300 or \$100, depending on what its instrument requires.
+- [o] \$9,700
+  > The instrument requires all income to be distributed currently, so the exemption is \$300, even though the corpus distribution makes the trust complex for 2026. The trust is taxed on the \$10,000 gain it keeps, less that \$300.
+- \$9,900
+  > This uses the \$100 exemption because the trust is complex for 2026. The exemption depends on what the instrument requires, not on the label, and this trust must distribute all of its income.
 
-A trust is simple for a year only if it must distribute all of its accounting income currently, makes no charitable contributions, and distributes no corpus that year. The \$6,000 paid from corpus makes the trust complex for 2026, whatever its instrument requires and whatever it did in 2025, so its exemption is \$100. Taxable income before the distribution deduction is \$24,000 + \$10,000 - \$100 = \$33,900, and DNI is \$33,900 + \$100 - \$10,000 = \$24,000. The deduction is the lesser of the \$30,000 distributed or DNI, so it is \$24,000, and taxable income is \$34,000 - \$24,000 - \$100 = \$9,900. In a later year when the trust distributes only its income, it is simple again.
+A trust is simple for a year only if it must distribute all of its accounting income currently, makes no charitable contributions, and distributes no corpus that year. The \$6,000 paid from corpus makes the trust complex for 2026, whatever it did in 2025. The exemption has a test of its own: a trust whose instrument requires it to distribute all of its income currently deducts \$300, even in a year when it also distributes corpus. Taxable income before the distribution deduction is \$24,000 + \$10,000 - \$300 = \$33,700, and DNI is \$33,700 + \$300 - \$10,000 = \$24,000. The deduction is the lesser of the \$30,000 distributed or DNI, so it is \$24,000, and taxable income is \$33,700 - \$24,000 = \$9,700.
 
 </MultipleChoice>
 
@@ -411,6 +412,8 @@ A trustee can make a distribution in property instead of cash, such as shares of
 
 The trustee can instead elect under §643(e)(3) to treat the property as sold to the beneficiary at fair market value. The trust then recognizes the gain, the distribution counts at fair market value, and the beneficiary's basis is fair market value. The election is made on the trust's return and covers every in-kind distribution the trust makes that year. Neither rule applies to a gift of specific property that the trust instrument directs, which carries out no DNI at all.
 
+Both rules assume that the trustee chose to make the distribution. When property satisfies a beneficiary's right to a fixed dollar amount, or to income that must be distributed currently, the trust is treated as having sold it at fair market value, with or without the election, and recognizes the gain.
+
 > **Example:** The Panda Family Trust, a complex trust with \$50,000 of DNI, all taxable interest, distributes to Sam stock with a basis of \$20,000 and a fair market value of \$35,000. Without the election, the distribution counts as \$20,000: the trust deducts \$20,000, Sam reports \$20,000 of interest, and his basis in the stock is \$20,000. With the election, the trust recognizes a \$15,000 gain, the distribution counts as \$35,000, Sam reports \$35,000 of interest, and his basis in the stock is \$35,000.
 
 <MultipleChoice id="MCQ-TCP-00453">
@@ -610,7 +613,7 @@ When a trust terminates, an unused capital loss carryover and the excess of its 
 | Topic | Key rule |
 |---|---|
 | Simple trust | Distributes all income; no charitable gifts; no corpus distributions that year; \$300 exemption |
-| Complex trust | Any other trust; may accumulate, give to charity, or distribute corpus; \$100 exemption |
+| Complex trust | Any other trust; may accumulate, give to charity, or distribute corpus; \$100 exemption, or \$300 if it must distribute all income currently |
 | Grantor trust | Grantor keeps powers or benefits (§§673-677); all income taxed to the grantor |
 | Revocable trust | Grantor trust during life; irrevocable at death; avoids probate but stays in the gross estate |
 | Accounting income | Set by the instrument, then state law; capital gains usually go to corpus |

@@ -1,5 +1,6 @@
 ---
 uid: aud-reliability-of-data-and-information
+description: "How an auditor judges whether data is reliable: its source, completeness, accuracy, IT controls, and AI. Free AUD chapter with practice questions."
 ---
 
 # Reliability of Data and Information
@@ -176,7 +177,7 @@ When data come from a query or report, the auditor validates the criteria that p
 
 ### Reconciling to Control Totals {/* #reconciling-to-control-totals */}
 
-Reconciling an extract to **control totals** in the source system shows that the extraction did not drop or add records. The auditor compares the extract's **dollar total** to the general ledger or trial balance and its **record count** to the source system's count, and investigates any difference, however small.
+Reconciling an extract to **control totals** in the source system gives evidence that the extraction did not drop or add records. The auditor compares the extract's **dollar total** to the general ledger or trial balance and its **record count** to the source system's count, and investigates any difference, however small.
 
 **Example:** The auditor extracts Polar Inc.'s 14,800 payroll transactions for the year. Gross pay in the extract totals \$28.4 million, which agrees to payroll expense in the general ledger, and the record count agrees to the payroll system's report. That is evidence the extract is complete and accurate in total, though not yet at the level of individual records.
 
@@ -199,7 +200,7 @@ Reconciling an extract to control totals in the source system shows whether the 
 
 #### Hash Totals {/* #hash-totals */}
 
-Dollar totals and record counts can both agree while individual records have been changed. If someone alters the vendor number on a payment, redirecting it to a different vendor, the extract still has the same number of records and the same dollar total. A **hash total** catches changes like this. It is the sum of a field that has no meaning as a total, such as vendor numbers, customer numbers, or invoice numbers, computed both on the source data and on the extract. The sum itself means nothing, but if any value in the field changes, is dropped, or is added, the two hash totals no longer agree.
+Dollar totals and record counts can both agree while individual records have been changed. If someone alters the vendor number on a payment, redirecting it to a different vendor, the extract still has the same number of records and the same dollar total. A **hash total** catches changes like this. It is the sum of a field that has no meaning as a total, such as vendor numbers, customer numbers, or invoice numbers, computed both on the source data and on the extract. The sum itself means nothing, but if any value in the field changes, is dropped, or is added, the two hash totals no longer agree, unless several changes happen to offset each other exactly.
 
 Auditors use hash totals the same way the entity's own batch controls use them: as a quick check that a file arrived intact. A difference tells the auditor that the data changed somewhere between the system and the extract, and the auditor finds out why before relying on it.
 

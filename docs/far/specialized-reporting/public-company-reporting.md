@@ -1,5 +1,6 @@
 ---
 uid: far-public-company-reporting
+description: "SEC reporting on Forms 10-K, 10-Q, and 8-K, filer deadlines, and basic and diluted earnings per share. Free FAR chapter with practice questions."
 ---
 
 # Public Company Reporting (SEC, EPS)

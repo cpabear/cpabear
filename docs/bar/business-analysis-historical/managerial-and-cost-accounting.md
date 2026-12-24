@@ -1,5 +1,6 @@
 ---
 uid: bar-managerial-and-cost-accounting
+description: "Cost behavior, the high-low method, breakeven and CVP analysis, and an introduction to costing. Free BAR chapter with practice questions."
 ---
 
 # Managerial and Cost Accounting

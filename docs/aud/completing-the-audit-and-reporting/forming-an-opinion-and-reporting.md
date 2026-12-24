@@ -1,5 +1,6 @@
 ---
 uid: aud-forming-an-opinion-and-reporting
+description: "How an auditor forms an opinion, the purpose and limits of an audit, and reporting in group audits. Free AUD chapter with practice questions."
 ---
 
 # Forming an Opinion and Reporting

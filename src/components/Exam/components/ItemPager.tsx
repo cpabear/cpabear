@@ -14,9 +14,10 @@ interface ItemPagerProps {
 /** As many numbers as fit in one row. The exam's testlets have no more; a long
  *  practice set has, and its numbers are set in even rows. */
 const ONE_ROW = 24;
-/** As many as fit in rows without crowding out the question. More are set in
- *  one row that scrolls sideways, as on a phone. */
-const IN_ROWS = 120;
+/** As many as fit in rows without crowding out the question, or a flag beside a
+ *  number of three digits. More are set in one row that scrolls sideways, as on
+ *  a phone. */
+const IN_ROWS = 99;
 
 /** The question numbers above the item. On a phone, one row that scrolls sideways. */
 export function ItemPager({ items, itemIndex, isAttempted, hasReminder, onGoTo }: ItemPagerProps) {

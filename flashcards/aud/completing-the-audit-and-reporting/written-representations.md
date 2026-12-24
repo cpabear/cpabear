@@ -6,7 +6,7 @@ chapter: aud-written-representations
 title: Two purposes of representations
 section: what-written-representations-are-for
 
-What two things do management's written representations do for the auditor?
+Two purposes of written representations
 
 ???
 
@@ -17,27 +17,17 @@ What two things do management's written representations do for the auditor?
 title: Value as audit evidence
 section: what-written-representations-are-for
 
-Management represents in writing that there are no side agreements with customers. May the auditor skip its revenue procedures on side agreements?
+Can written representations replace audit procedures?
 
 ???
 
 **No.** Written representations are **necessary but not sufficient** evidence. They never replace procedures the auditor would otherwise perform.
 
-## management-intent
-title: Evidence of management's intent
-section: what-written-representations-are-for
-
-A debt security is classified as held to maturity because management plans to hold it. Besides a written representation, what does the auditor consider?
-
-???
-
-Whether management's **past actions are consistent with its stated intent**.
-
 ## who-provides-representations
 title: Who provides the representations
 section: who-provides-the-representations
 
-From whom does the auditor request written representations?
+Written representations: requested from whom?
 
 ???
 
@@ -45,33 +35,11 @@ Members of management with **appropriate responsibilities for the financial stat
 
 When appropriate, the auditor may also ask those charged with governance.
 
-## knowledge-and-belief
-title: Best of our knowledge and belief
-section: qualifying-language-in-the-letter
-
-Management's letter says its representations are made "to the best of our knowledge and belief." May the auditor accept that wording?
-
-???
-
-**Yes**, if satisfied that the signers have appropriate responsibilities for the financial statements and knowledge of the matters.
-
-The wording does not let management leave out any required representation.
-
-## consulting-others-before-signing
-title: Relying on division controllers
-section: qualifying-language-in-the-letter
-
-Panda Industries' CFO lacks firsthand knowledge of some accounts, so the division controllers offer to sign the representation letter instead. Is that acceptable?
-
-???
-
-**No.** The CFO may ask the controllers before signing, but the CEO and CFO still sign the letter themselves. What others say supports management's representations and does not replace them.
-
 ## responsibility-representations
 title: Management's responsibilities
 section: representations-the-auditor-must-request
 
-On every audit, what four representations does management make about its own responsibilities?
+Management's responsibilities: four representations
 
 ???
 
@@ -84,7 +52,7 @@ On every audit, what four representations does management make about its own res
 title: Representations about fraud
 section: representations-the-auditor-must-request
 
-What four representations about fraud does management make?
+Four management representations about fraud
 
 ???
 
@@ -93,23 +61,11 @@ What four representations about fraud does management make?
 3. It has disclosed certain **known or suspected fraud**.
 4. It has disclosed any **allegations** of fraud.
 
-## whose-fraud-is-disclosed
-title: Whose fraud management must disclose
-section: representations-the-auditor-must-request
-
-Management represents that it has disclosed its knowledge of fraud or suspected fraud involving which three groups?
-
-???
-
-1. **Management**
-2. **Employees with significant roles** in internal control
-3. **Others**, when the fraud could have a material effect
-
 ## specific-matters
 title: Specific financial statement matters
 section: representations-the-auditor-must-request
 
-Besides its responsibilities, fraud, and noncompliance, on what five specific matters in the financial statements does management make representations?
+Representation letter: five financial statement matters
 
 ???
 
@@ -125,7 +81,7 @@ A summary of the uncorrected misstatements is attached to the letter.
 title: Limiting representations by materiality
 section: representations-the-auditor-must-request
 
-Many representations may be limited to material matters. Which two kinds may not?
+Two kinds of representations not limited by materiality
 
 ???
 
@@ -136,7 +92,7 @@ Many representations may be limited to material matters. Which two kinds may not
 title: Misstatement management disputes
 section: uncorrected-misstatements-management-disputes
 
-Management says an item on the auditor's summary of uncorrected misstatements is not a misstatement at all. The auditor considers its reasons and is not persuaded. What happens to the item?
+Disputed uncorrected misstatement, auditor unpersuaded: result?
 
 ???
 
@@ -148,28 +104,18 @@ Whether an item is a misstatement is the auditor's judgment, not management's.
 title: Management's assessment of controls
 section: representations-in-an-integrated-audit
 
-In an issuer's integrated audit, what does management represent about its assessment of internal control over financial reporting?
+Management's representations on its ICFR assessment
 
 ???
 
 - It **evaluated** internal control against stated criteria, such as the COSO framework, and reached a **stated conclusion** as of year-end.
 - It did **not use the auditor's procedures** as part of the basis for its assessment.
 
-## icfr-deficiency-representations
-title: Control deficiencies management found
-section: representations-in-an-integrated-audit
-
-In an issuer's integrated audit, which control deficiencies does management represent that it has disclosed to the auditor?
-
-???
-
-**All** deficiencies in design or operation that it identified, not only the serious ones. It separately identifies those it believes are **significant deficiencies or material weaknesses**.
-
 ## icfr-refusal
 title: Refusal in an integrated audit
 section: representations-in-an-integrated-audit
 
-An issuer's management refuses to give the representations about internal control over financial reporting. What are the auditor's two choices in the audit of internal control?
+Issuer refuses ICFR representations: auditor's two choices
 
 ???
 
@@ -181,7 +127,7 @@ The refusal is a scope limitation, and there is no qualified opinion on internal
 title: Date of the representation letter
 section: date-and-periods-covered
 
-As of what date is management's representation letter dated, and why?
+Date of the representation letter
 
 ???
 
@@ -191,7 +137,9 @@ The **date of the auditor's report**, not the balance sheet date. The auditor pe
 title: Periods the letter covers
 section: date-and-periods-covered
 
-The auditor's report covers Years 1 and 2, but the CEO and CFO were both hired in Year 2. Which years must their representation letter cover?
+Report on Years 1 and 2; management hired in Year 2.
+
+Years the representation letter covers?
 
 ???
 
@@ -201,11 +149,11 @@ The auditor's report covers Years 1 and 2, but the CEO and CFO were both hired i
 title: Conflict with other evidence
 section: doubts-about-reliability
 
-A written representation is inconsistent with other audit evidence. What does the auditor do, and what if the matter remains unresolved?
+Representation conflicts with other evidence: response?
 
 ???
 
-It **performs procedures to resolve the matter**.
+**Perform procedures to resolve the matter.**
 
 If it stays unresolved, the auditor reconsiders **management's integrity** and the reliability of all representations and other evidence, and determines the possible effect on the opinion.
 
@@ -213,7 +161,7 @@ If it stays unresolved, the auditor reconsiders **management's integrity** and t
 title: Refusal to confirm records and access
 section: refusal-to-provide-representations
 
-For a nonissuer, management refuses to represent in writing that it has recorded all transactions and given the auditor full access. What is the effect on the audit?
+Nonissuer won't represent all transactions are recorded: effect?
 
 ???
 
@@ -225,7 +173,7 @@ The result is the same if serious doubts about management's integrity make them 
 title: Refusal of another representation
 section: refusal-to-provide-representations
 
-For a nonissuer, management gives the representations about its responsibilities but refuses one about a particular related party transaction. What opinion may result?
+Nonissuer refuses one related party representation: opinion?
 
 ???
 
@@ -237,7 +185,7 @@ The auditor first discusses the refusal with management and reevaluates manageme
 title: Refusal in an issuer's audit
 section: refusal-to-provide-representations
 
-In an audit of an issuer's financial statements, how does management's refusal to provide written representations affect the opinion under PCAOB standards?
+PCAOB: opinion if management refuses representations
 
 ???
 
@@ -249,7 +197,7 @@ Depending on the representation and the circumstances, the auditor may conclude 
 title: Engagements that need no letter
 section: other-engagements
 
-Which two kinds of engagements do not require a representation letter: audits, reviews, compilations, attestation examinations, or preparation engagements?
+Two engagements needing no representation letter
 
 ???
 

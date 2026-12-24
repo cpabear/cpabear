@@ -1,0 +1,945 @@
+{
+  "chapter": "aud-audit-sampling-concepts",
+  "cards": [
+    {
+      "question": "aud-audit-sampling-concepts.what-is-audit-sampling",
+      "hash": "1c976a61e393",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.what-is-audit-sampling.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A cook tastes one spoonful of soup and decides whether the whole pot needs salt. That is sampling: a small part, stirred well enough to be like the rest, stands in for all of it.\n\nAudit sampling has the same two ingredients. The items picked are meant to look like the whole population, and the conclusion is about the whole population, including everything the auditor never touched. Take away either one and it is something else. Fishing out only the biggest potatoes tells you about those potatoes and leaves the soup a mystery.",
+          "followups": [
+            "What is it called when only large items are tested?",
+            "Does a sample have to be random to be representative?",
+            "Is testing 100% of the items ever sampling?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.what-is-audit-sampling.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. issued 9,000 sales invoices in Year 1. The auditor does two things.\n\nFirst, the auditor picks 100 invoices spread across the year with a random number generator and finds one priced wrong. The auditor uses that result to judge the pricing of all 9,000. This is **audit sampling**.\n\nSecond, the auditor pulls the 12 invoices issued to companies owned by Bear's directors and checks every one. Those 12 were chosen for what is unusual about them, so they represent nobody else. This is **selecting specific items**, and the results stay with the 12.",
+          "followups": [
+            "How would the auditor project the pricing error?",
+            "Can both approaches be used on one population?",
+            "Is running software over all 9,000 invoices sampling?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.what-is-audit-sampling.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label decides how far a result may travel. If 100 representative invoices show errors of 1%, the auditor has to assume that the other 8,900 have a similar problem and work out what it adds up to. An auditor who thinks of the 100 as \"just some tests\" may correct the one error and forget the rest, and revenue stays misstated by far more than anyone recorded.\n\nIt also cuts the other way. Clean results from hand-picked items must not be stretched over a population they never represented, or the report ends up resting on items that nobody tested.",
+          "followups": [
+            "What does it mean to project a misstatement?",
+            "How does the auditor choose the right population?",
+            "What risk comes with relying on a sample?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.what-is-audit-sampling.card-plain": 1,
+        "aud-audit-sampling-concepts.what-is-audit-sampling.card-example": 1,
+        "aud-audit-sampling-concepts.what-is-audit-sampling.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.selecting-specific-items",
+      "hash": "b5c6f770e4b4",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.selecting-specific-items.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Checking the ten tallest students in a school tells you about those ten. It says nothing about how tall everyone else is, because you picked them for being different.\n\nTesting only the balances over $25,000 is the same. They were chosen for their size, so they do not stand in for the smaller ones. The clean result is real and useful, and it stops at the last item tested. What the auditor asks next is whether the untested pile is big enough to hide a problem that matters. If it is, that pile needs work of its own.",
+          "followups": [
+            "When could the auditor leave the rest untested?",
+            "How would the auditor sample the smaller balances?",
+            "Why test the large items first at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.selecting-specific-items.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has receivables of $4,000,000. Thirty balances over $50,000 total $2,900,000, and the auditor confirms all thirty with no exceptions. Tolerable misstatement is $200,000.\n\nThe other balances add up to $4,000,000 - $2,900,000 = $1,100,000. That is far more than $200,000, so a material misstatement could be sitting there. The auditor draws a separate sample from the smaller balances and projects its results to the $1,100,000 only.\n\nIf the leftover had been just $60,000, even a total loss would stay below tolerable misstatement, and the auditor might have stopped or done a brief analytical procedure.",
+          "followups": [
+            "Would a sample of the small balances need to be large?",
+            "Why not project the clean result to everything?",
+            "What is tolerable misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.selecting-specific-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We tested 72% of the dollars and found nothing\" sounds like a finished job. The remaining 28% may be where the trouble is, and someone inflating receivables has every reason to do it in many small amounts, below the size that auditors usually look at.\n\nIf the auditor lets the clean large items speak for the small ones, hundreds of modest fake balances can pass without one being touched, and a lender advances cash against them. Seeing that the result says nothing about the rest is what prompts the auditor to look there.",
+          "followups": [
+            "How might management exploit a known testing cutoff?",
+            "What other procedures could cover the small balances?",
+            "Is testing all large items ever part of sampling?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.selecting-specific-items.card-plain": 1,
+        "aud-audit-sampling-concepts.selecting-specific-items.card-example": 1,
+        "aud-audit-sampling-concepts.selecting-specific-items.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.attribute-vs-variables",
+      "hash": "738000bad059",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.attribute-vs-variables.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One method counts and the other measures. \"How many of these forms are missing a signature?\" is a yes-or-no question asked over and over, and the answer is a percentage. \"By how much is this account wrong?\" is a question about dollars.\n\nA control either worked on an item or it did not, so testing controls means counting failures: attribute sampling. A balance can be off by $5 or by $50,000, and the size of the error matters, so testing balances means measuring amounts: variables sampling.",
+          "followups": [
+            "Can one sample do both jobs?",
+            "Is probability-proportional-to-size sampling a variables method?",
+            "Which one uses a tolerable deviation rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.attribute-vs-variables.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor pulls 60 purchase invoices and asks two questions about each.\n\n**Was it approved?** Three were not. The deviation rate in the sample is 3 ÷ 60 = 5%. That is attribute sampling, and it feeds the decision about how far to rely on the approval control.\n\n**Is the amount right?** One of the three unapproved invoices was recorded for $1,900 too much. All the others are correct. That is variables sampling, and the $1,900 gets projected to the balance.\n\nThe two results are evaluated separately. Three deviations, but only one dollar error.",
+          "followups": [
+            "What is a dual-purpose test?",
+            "Why can a deviation occur without a misstatement?",
+            "How is the 5% compared with the tolerable rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.attribute-vs-variables.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choose the wrong yardstick and the answer does not fit the question. Learning that 5% of invoices lack approval does not reveal whether payables are off by $1,000 or $1,000,000. An auditor who treats a low deviation rate as proof that the balance is right may miss one enormous error.\n\nThe reverse happens too. A sample with no dollar errors can make a broken approval control look healthy, simply because nobody took advantage of it yet. The auditor who cuts back other work on that basis leaves the company's owners exposed to the first person who does.",
+          "followups": [
+            "When does a deviation rate lead to more testing?",
+            "What does each method compare its result with?",
+            "Can either method be nonstatistical?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.attribute-vs-variables.card-plain": 1,
+        "aud-audit-sampling-concepts.attribute-vs-variables.card-example": 1,
+        "aud-audit-sampling-concepts.attribute-vs-variables.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.population-for-completeness",
+      "hash": "9f61cd5ea801",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.population-for-completeness.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you want to know who was left off the guest list, reading the guest list will not help. Everyone on it is, by definition, on it. You have to stand at the door, see who shows up, and check them against the list.\n\nUnrecorded bills are the missing guests. The auditor starts from somewhere the bill would have left a trace: goods that arrived at the dock, or a payment that went out in January for something bought in December. From there, the auditor walks back to the records to see whether the debt was there at year-end.",
+          "followups": [
+            "What is the population when testing existence instead?",
+            "Why do January payments reveal December debts?",
+            "Could the auditor also ask vendors directly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.population-for-completeness.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s auditor tests whether December purchases were left out of payables. The auditor samples 40 receiving reports from the last two weeks of the year and looks for each in the December payables records.\n\nThirty-nine are there. One, for steel worth $85,000 received on December 28, is not. The vendor's invoice came on January 9, and Kodiak recorded it then. Payables are understated by $85,000 at year-end.\n\nHad the auditor sampled 40 items from the payables listing itself, all 40 could have been perfect. The steel would never have come up, because it was not there to be picked.",
+          "followups": [
+            "What entry corrects the missing steel purchase?",
+            "What if a receiving report itself was never made?",
+            "How would the auditor use January cash payments here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.population-for-completeness.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that wants to look healthier does not usually invent bills. It forgets to record them. That error is invisible to an auditor who works from the recorded list, no matter how many items are tested, and a sample of 500 would be as blind as a sample of 5.\n\nThe price falls on those who lend or sell on credit. They see a company with $2,000,000 of payables when it owes $3,000,000, and learn the truth when a check bounces. Drawing the sample from the right place is worth more here than drawing a bigger one.",
+          "followups": [
+            "Why is understatement the main risk for payables?",
+            "Is this a sampling or a nonsampling risk?",
+            "Which accounts are tested mainly for existence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.population-for-completeness.card-plain": 1,
+        "aud-audit-sampling-concepts.population-for-completeness.card-example": 1,
+        "aud-audit-sampling-concepts.population-for-completeness.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.complete-listing",
+      "hash": "1ca1f7d135ff",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.complete-listing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before drawing names from a hat, make sure that every name went into the hat. If someone kept a few back, no amount of careful drawing will pick them, and nobody watching the draw would notice.\n\nThe client's listing is the hat. The auditor adds it up and checks that the total equals the balance in the general ledger. If the list adds up to less, something is missing, and it could be the very items the client would rather not discuss. Only then does picking a sample make sense.",
+          "followups": [
+            "What does footing a listing mean?",
+            "What if the totals agree but items are still missing?",
+            "Is this check needed for control samples too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.complete-listing.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. gives its auditor an aged receivables listing of 1,150 customers. The auditor adds it up and gets $6,340,000. The general ledger shows $6,900,000.\n\nThe $560,000 gap turns out to be a branch office whose accounts were left out of the report. If the auditor had sampled right away, each of the 1,150 customers could have confirmed, and the conclusion would still have said nothing about that branch.\n\nThe auditor gets a new listing that includes the branch, foots it to $6,900,000, and only then selects the sample.",
+          "followups": [
+            "Could the missing branch be a sign of fraud?",
+            "Who prepares the listing, and does that matter?",
+            "How would the auditor check a list of invoices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.complete-listing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sampling math assumes that every item had a chance to be picked. A listing with holes breaks that promise silently: the sample looks sound, the calculation runs, and the conclusion covers less than everyone believes.\n\nIt is also the simplest way to steer an auditor. A manager who knows which balances are bad can run the report without them and hand over a clean list. Two minutes of adding up a column would catch it. Without that step, the auditor's opinion covers the full $6,900,000 on the ledger while the testing covered only what the client chose to show, and lenders bear the difference.",
+          "followups": [
+            "What if the listing totals more than the ledger?",
+            "Do standards require this check?",
+            "How can data analytics help test completeness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.complete-listing.card-plain": 1,
+        "aud-audit-sampling-concepts.complete-listing.card-example": 1,
+        "aud-audit-sampling-concepts.complete-listing.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.misstatement-depends-on-objective",
+      "hash": "bde9ccda30d0",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Whether something counts as a mistake depends on what you are checking. Suppose you count the money in a family's two jars to see how much there is in all. If someone put a dollar in the wrong jar, your total is still right.\n\nHere the auditor is checking that the receivables are real and that the total holds. A payment credited to the wrong customer makes one account too high and the other too low by the same amount. The total does not move, so for this check nothing is misstated. For a different question, such as which customers are behind on their bills, it could matter a lot.",
+          "followups": [
+            "What would count as a misstatement in this test?",
+            "How could a misposting hide theft?",
+            "Why decide the definition before testing begins?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries receives $7,000 from Customer A and credits Customer B by mistake. The auditor, confirming receivables to test existence, gets a reply from A saying it owes $7,000 less than Panda shows.\n\nA's account is $7,000 too high, B's is $7,000 too low, and total receivables are correct. The auditor does not project a $7,000 misstatement.\n\nThe auditor does note two things. A may appear overdue on the aging and B may appear current, so the **allowance** estimate could be off. And the auditor asks how the payment was misposted, since moving payments between customers is one way to cover a theft.",
+          "followups": [
+            "What is the aging of receivables used for?",
+            "What if several payments were misposted?",
+            "Would this be a deviation in a control test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counting the wrong things as errors distorts the projection. If a harmless $7,000 swap in a sample is blown up across thousands of accounts, the auditor may tell the client that receivables are overstated by $300,000 when they are not, and everyone spends a week chasing it.\n\nSetting the definition in advance guards against the opposite temptation too: finding a real error and then deciding that it does not count. And \"not a misstatement here\" is not \"forget it\". A misposting that covers stolen cash will cost the owners money, even though the total still looks fine today.",
+          "followups": [
+            "How are misstatements in a sample projected?",
+            "Which other tests would the misposting affect?",
+            "Is a payment in transit treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-plain": 1,
+        "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-example": 1,
+        "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.voided-vs-missing-item",
+      "hash": "409498494293",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.voided-vs-missing-item.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question behind both cases is why the item cannot be tested.\n\nA properly voided check was never paid, so nobody was supposed to approve a payment. The rule simply does not apply, and the auditor picks another check instead. It is like drawing a blank card and drawing again.\n\nLost documents are another matter. The payment happened and should have been approved, but there is nothing to show for it. The auditor cannot give the company the benefit of the doubt, because the control may have failed and the paper may be missing for that very reason. With nothing to show that the control was performed, the item counts as a failure.",
+          "followups": [
+            "How does the auditor know a check was properly voided?",
+            "What if a lost document turns up later?",
+            "Why not just replace the missing item as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.voided-vs-missing-item.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s auditor selects 60 checks to test whether each payment was approved.\n\n- **Check 2041** is marked void, and the voided check itself is on file. The auditor replaces it with another check, which was approved.\n- **Check 2388** paid $6,200 to a supplier. The approval form cannot be found, and nothing else shows who approved it. The auditor counts a **deviation**.\n\nThe sample still has 60 items, with one deviation: 1 ÷ 60 = about 1.7%. If the auditor had replaced check 2388 as well, the rate would have come out at zero, and the one real warning in the sample would be gone.",
+          "followups": [
+            "How would the missing form count in a test of details?",
+            "What if ten approval forms were missing?",
+            "Does the 1.7% rate support relying on the control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.voided-vs-missing-item.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Swapping out the awkward items is the easiest way to get a perfect sample. If each lost document is quietly replaced with a tidy one, the control looks as though it always works, and the auditor cuts back other testing on the strength of it.\n\nDocuments behind improper payments are the ones most likely to disappear. An employee who pays a friend's fake company will not file the approval form. Counting the gap as a failure keeps that payment in view, and it makes the auditor ask why the paper is missing before the owners lose more.",
+          "followups": [
+            "Could missing documents point to fraud?",
+            "What suitable alternatives might the auditor try first?",
+            "Is an unanswered confirmation treated like a lost document?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.voided-vs-missing-item.card-plain": 1,
+        "aud-audit-sampling-concepts.voided-vs-missing-item.card-example": 1,
+        "aud-audit-sampling-concepts.voided-vs-missing-item.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.statistical-vs-nonstatistical-evidence",
+      "hash": "9e02152b160f",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.statistical-vs-nonstatistical-evidence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Weigh a bag of apples on a scale or judge it by hand: they are the same apples. The scale gives you a number with a known margin of error. The hand gives you an experienced opinion.\n\nStatistical sampling is the scale. It can say, \"There is a 5% risk that this sample is fooling me.\" Nonstatistical sampling faces the same risk and thinks about it, but cannot put a figure on it. The evidence comes from the invoices examined, which are just as good either way. That is also why skipping the math is no excuse for testing fewer items.",
+          "followups": [
+            "When would an auditor prefer nonstatistical sampling?",
+            "What two features make a sample statistical?",
+            "Does statistical sampling remove the need for judgment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.statistical-vs-nonstatistical-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "Two auditors test the same 5,000 receivables of Bear Co.\n\nAna uses a statistical method, selects 90 at random, and reports that misstatement does not exceed $140,000, with a 5% risk of being wrong. Tolerable misstatement is $200,000, so she accepts the balance.\n\nBen also examines 90, chosen with care to avoid bias. He projects the errors he found to $60,000, sees that this is well under $200,000, and judges that the remaining cushion is enough. He accepts too.\n\nBoth have sufficient evidence. Only Ana can state her risk as a number. If Ben had tested 20 because \"it's only judgmental\", his sample would be too small.",
+          "followups": [
+            "What if Ben's projection had been $180,000?",
+            "How does Ana calculate her $140,000 limit?",
+            "What does statistical sampling cost in practice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.statistical-vs-nonstatistical-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two bad habits grow from thinking that one method is better. Some auditors trust a computed 95% too much, though the figure means nothing if the wrong population was sampled or an error was overlooked. Others use \"nonstatistical\" as permission to look at a dozen items and move on.\n\nThe second habit is the costlier. A tiny sample of a large balance can easily miss a material misstatement, and the lender reading the report has no way to know that the conclusion rests on twelve invoices. The standards leave the method to the auditor and hold both to the same amount of evidence.",
+          "followups": [
+            "How do sample sizes compare between the two?",
+            "How is sampling risk considered without measuring it?",
+            "Which parts of both methods depend on judgment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.statistical-vs-nonstatistical-evidence.card-plain": 1,
+        "aud-audit-sampling-concepts.statistical-vs-nonstatistical-evidence.card-example": 1,
+        "aud-audit-sampling-concepts.statistical-vs-nonstatistical-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.nonstatistical-selection-methods",
+      "hash": "53f359512df7",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.nonstatistical-selection-methods.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To calculate odds, you must know each item's chance of being drawn. A shuffled deck gives you that. A person flipping through a filing cabinet and pulling folders \"at random\" does not: hands drift toward the middle of a drawer and away from thick files, and no one can say by how much. That is haphazard selection.\n\nBlock selection grabs a chunk in a row, such as every payment in December. It is like judging a year's weather by one week in July. Neither lets the auditor compute sampling risk, so neither can support a statistical conclusion.",
+          "followups": [
+            "When is haphazard selection acceptable?",
+            "Which methods do work for statistical sampling?",
+            "When might testing one block still be useful?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.nonstatistical-selection-methods.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. made 2,400 cash payments in Year 1. The auditor wants to test approvals.\n\n- Taking all 210 payments from December is **block** selection. The controller who approves payments was new in December, so the month says little about January through November.\n- Scrolling the list and clicking on 60 payments without a pattern is **haphazard**. That can work for a nonstatistical sample, as long as the auditor avoids favoring easy or familiar items.\n- Letting software draw 60 random numbers between 1 and 2,400 is **random** selection, the only one of the three that could support a statistical conclusion.",
+          "followups": [
+            "What else does the random sample need to be statistical?",
+            "How can haphazard selection become biased?",
+            "Would every 40th payment be a valid method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.nonstatistical-selection-methods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A percentage has authority. If an auditor reports \"95% confident\" on a sample picked by scrolling, the figure is decoration, because nothing about the selection supports it. A partner who relies on it may cut other tests that were needed.\n\nBlocks bring a more practical danger. Clients learn which month the auditor likes. If December's payments are always spotless because everyone knows they will be examined, the unapproved payments can go out in June, and the owners who lose the money will wonder how an audit missed them. Spreading the selection over the year removes that hiding place.",
+          "followups": [
+            "What is conscious bias in selecting items?",
+            "How many blocks would make block selection fairer?",
+            "Does haphazard selection mean careless selection?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.nonstatistical-selection-methods.card-plain": 1,
+        "aud-audit-sampling-concepts.nonstatistical-selection-methods.card-example": 1,
+        "aud-audit-sampling-concepts.nonstatistical-selection-methods.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.systematic-selection",
+      "hash": "dca52ad04ace",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.systematic-selection.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Systematic selection means taking every 50th item. It is quick, but picking item 1, 51, 101, and so on lets everyone know in advance which items will come up. Starting instead at a randomly drawn number, such as 37, gives every item the same chance.\n\nThe second worry is rhythm. If you check a restaurant every seventh day and start on a Tuesday, you will only ever see Tuesdays, no matter how many visits you make. When the list repeats itself in step with your interval, the sample sees one kind of item and misses all the others.",
+          "followups": [
+            "How is the sampling interval calculated?",
+            "What can the auditor do if there is a pattern?",
+            "Is systematic selection the same as random selection?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.systematic-selection.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s payroll register lists 1,000 paychecks, in teams of 10, with each team's supervisor listed first. The auditor needs 50 items, so the interval is 1,000 ÷ 50 = 20.\n\nThe random start is 11. The auditor takes 11, 31, 51, 71, and so on. Each of those is the first name in a team, so all 50 items are supervisors. The start was random, but the list has a pattern that lines up with 20.\n\nSorting the register by employee number first, or using random numbers for all 50, would mix supervisors and workers.",
+          "followups": [
+            "Would two random starts help here?",
+            "What other lists have hidden patterns?",
+            "Why are 50 supervisors not a representative sample?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.systematic-selection.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A sample of 50 looks solid in the file whether or not it was drawn well. If every selected paycheck belongs to a supervisor, the auditor concludes that payroll is well controlled, while fake workers further down each team go unseen and the company keeps paying them.\n\nThe random start protects against something else: a client who knows the interval. If the auditor always begins with item 1, the payroll clerk can keep the trouble away from items 21 and 41. Both checks take a few minutes, and without them the calculated risk describes a sample that the auditor did not really have.",
+          "followups": [
+            "What is a fictitious employee?",
+            "How does monetary unit selection use an interval?",
+            "Is a random start enough for a statistical sample?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.systematic-selection.card-plain": 1,
+        "aud-audit-sampling-concepts.systematic-selection.card-example": 1,
+        "aud-audit-sampling-concepts.systematic-selection.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.statistical-features",
+      "hash": "5c2fe328e486",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.statistical-features.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To give honest odds, you need a fair draw and you need to do the math. A fair draw with no math gives you a good set of items and an opinion about them. Math applied to items someone handpicked gives a precise-looking number that means nothing.\n\nSo \"statistical\" describes the whole process, from picking to concluding. Using a random number generator covers only the first half. The second half is working out, with probability, how far the sample's answer could be from the truth.",
+          "followups": [
+            "Is a nonstatistical sample a failure?",
+            "Which techniques measure sampling risk?",
+            "Does sample size decide whether a sample is statistical?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.statistical-features.card-example.v1",
+          "preset": "card-example",
+          "text": "Three auditors at Koala Co. each test 70 invoices.\n\n- **First:** random numbers pick the 70, and software computes an upper limit on error at a 5% risk. Both features are there, so the sample is **statistical**.\n- **Second:** random numbers pick the 70, and the auditor looks at the errors and judges them minor. The math is missing, so it is **nonstatistical**.\n- **Third:** the auditor picks 70 by eye and then runs them through the same software. The draw was not random, so it is **nonstatistical**, and the software's output has no meaning.\n\nThe second sample may still be perfectly good evidence. The third auditor should not quote the computed risk.",
+          "followups": [
+            "Could the second auditor still make the sample statistical?",
+            "Does systematic selection count as random?",
+            "What should the third auditor do now?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.statistical-features.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Auditors sometimes have to defend a conclusion to a reviewer, a regulator, or a court. \"We had 95% confidence\" is a strong claim, and it holds up only if the draw was random and the result was computed. An auditor who has one half and claims the whole has put a false statement in the audit file.\n\nCalling a sample nonstatistical is no confession of poor work. It tells the reviewer that judgment, not a formula, decided whether the errors were tolerable, so that judgment has to be explained. Mislabel it and nobody asks for the explanation, and a thin margin goes unnoticed.",
+          "followups": [
+            "How does an auditor document a judgmental evaluation?",
+            "Why might a firm choose nonstatistical sampling?",
+            "What is an allowance for sampling risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.statistical-features.card-plain": 1,
+        "aud-audit-sampling-concepts.statistical-features.card-example": 1,
+        "aud-audit-sampling-concepts.statistical-features.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.sampling-vs-nonsampling-risk",
+      "hash": "9a78f4ec89f9",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.sampling-vs-nonsampling-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two ways to be wrong after testing a sample. One is bad luck: you did everything right, but the 60 items you drew happened to look better or worse than the rest. That is sampling risk. Check every item, and it disappears.\n\nThe other is human error: you asked the wrong question, or the problem was right in front of you and you did not see it. That is nonsampling risk. Checking every item would not help, since you could make the same mistake 10,000 times.",
+          "followups": [
+            "Can sampling risk ever be zero?",
+            "Which of the two can be measured?",
+            "What are the four types of sampling risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.sampling-vs-nonsampling-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "In a population of 5,000 shipping documents at Panda Industries, 400 (8%) lack a required signature. The auditor does not know that. Here are two ways the test could go wrong.\n\n**Sampling risk:** the auditor draws 60 at random, and by chance only one of them lacks a signature. The control looks fine. Testing all 5,000 would have shown otherwise.\n\n**Nonsampling risk:** six of the 60 lack a signature, but a rushed staff member checks only that the form is there, not that it is signed, and records no deviations. A sample of 5,000 done the same way would also have found none.",
+          "followups": [
+            "How likely is an unlucky sample like the first?",
+            "How could a reviewer have caught the second?",
+            "What would the auditor do after either mistake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.sampling-vs-nonsampling-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two failures look identical from outside: a clean result and a wrong opinion. If the auditor blames luck when the staff misread the forms, the response will be a bigger sample, and the same people will misread more forms. Money is spent and the unsigned shipments continue.\n\nFor the company's owners, the difference is whether the problem ever gets found. For the audit firm, it is about where to put effort. Sample size handles chance. Training, clear instructions, and careful review handle people. A firm that invests in only one of them leaves the other door open.",
+          "followups": [
+            "What reduces nonsampling risk?",
+            "Does statistical sampling measure nonsampling risk?",
+            "Is choosing the wrong population a sampling risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.sampling-vs-nonsampling-risk.card-plain": 1,
+        "aud-audit-sampling-concepts.sampling-vs-nonsampling-risk.card-example": 1,
+        "aud-audit-sampling-concepts.sampling-vs-nonsampling-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.reducing-each-risk",
+      "hash": "82f3e506ad34",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.reducing-each-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each problem has its own cure. If the trouble is that a small sample might be unlucky, look at more items: the more you look at, the closer the sample tends to come to the truth.\n\nIf the trouble is that the person looking does not know what a problem looks like, more items only means more missed problems. The cure is better instructions, someone experienced checking the work, and a firm that trains and reviews its people. Glasses, not a longer walk, help someone who cannot read the signs.",
+          "followups": [
+            "How much does doubling a sample reduce the risk?",
+            "Who is responsible for supervising the testing?",
+            "Can both risks be present in one test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.reducing-each-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s auditor tests 50 invoices for a price check and worries about being wrong.\n\nRaising the sample from 50 to 120 lowers the chance that the draw was unrepresentative. That addresses **sampling risk**.\n\nThen the senior notices that the staff member compared each invoice with this year's price list, although a third of the sales were made under last year's prices. The procedure was wrong, so all 120 results are doubtful. The fix is to explain the right procedure, redo the work, and review it, which addresses **nonsampling risk**. Going to 300 invoices would only have produced more doubtful results.",
+          "followups": [
+            "What planning step would have prevented the mix-up?",
+            "Is a larger sample ever a waste of money?",
+            "How does quality management reduce nonsampling risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.reducing-each-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When a test feels uncertain, \"add 50 more\" is the natural reflex, and it is often money spent on the wrong problem. The client pays for the extra hours, the file grows thicker, and a procedure that could never find the error still does not find it.\n\nMeanwhile the real error goes out in the statements. Suppose the auditor vouches recorded payables to look for missing ones. Tripling the sample changes nothing, and lenders still see too little debt. Asking first which risk is worrying you points to the remedy that works, sometimes at no extra cost.",
+          "followups": [
+            "What would the right procedure for missing payables be?",
+            "Does a larger sample reduce all four sampling risks?",
+            "What does supervision look like day to day?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.reducing-each-risk.card-plain": 1,
+        "aud-audit-sampling-concepts.reducing-each-risk.card-example": 1,
+        "aud-audit-sampling-concepts.reducing-each-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.classify-nonsampling-risk",
+      "hash": "0c2bd61878e5",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.classify-nonsampling-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Luck had nothing to do with this one. The draw did its job and put the problem invoice on the auditor's desk. The auditor looked at it and did not see it.\n\nAsk one question to sort these cases: \"Would testing every single item have saved us?\" If yes, the sample was the problem, and that is sampling risk. Here the answer is no. An auditor who misses a blank approval line on one invoice would miss it on the whole pile. The failure was in the looking, so it is nonsampling risk.",
+          "followups": [
+            "What if the missing approval was not in the sample?",
+            "Who is supposed to catch an overlooked deviation?",
+            "Is fatigue a source of nonsampling risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.classify-nonsampling-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "A staff auditor at Kodiak Co. examines 45 expense reports for a manager's approval. Number 31 is signed by the employee who submitted it, in the box meant for the manager. The staff auditor sees a signature and moves on, reporting zero deviations.\n\nThe deviation was selected, examined, and missed: **nonsampling risk**.\n\nChange one fact. The self-signed report exists in the population but was not among the 45, and the sample came out clean by chance. Now the staff auditor did nothing wrong, and the misleading result comes from **sampling risk**.",
+          "followups": [
+            "How should the test instructions have been written?",
+            "What would the deviation rate have been with number 31?",
+            "Could software have caught the self-approval?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.classify-nonsampling-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Filing this under sampling risk leads to the wrong repair: more items for the same tired eyes. It also gives false comfort, since a statistical result of \"5% risk\" covers bad luck only. It never included the chance that somebody misread a form.\n\nAt a real company, the missed item could be the one expense report that an employee approved for himself or herself. The control is recorded as working, other testing is cut back, and the padding goes on. A second look at the workpapers by a supervisor is what stands between that miss and the opinion.",
+          "followups": [
+            "What are other examples of nonsampling risk?",
+            "Does confidence level include nonsampling risk?",
+            "How closely should a reviewer check the staff's work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.classify-nonsampling-risk.card-plain": 1,
+        "aud-audit-sampling-concepts.classify-nonsampling-risk.card-example": 1,
+        "aud-audit-sampling-concepts.classify-nonsampling-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.effectiveness-risks",
+      "hash": "2fefdbea6e56",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.effectiveness-risks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A smoke detector can fail in two ways, and one of them is far worse: staying silent during a fire. These two risks are the silent detector.\n\nIn one, a sample makes a weak control look strong, so the auditor leans on it. In the other, a sample makes a wrong balance look right, so the auditor accepts it. Either way the auditor feels reassured, stops looking, and signs. There is no alarm to prompt a second check, which is why auditors decide in advance how small they want these risks to be and size the sample to match.",
+          "followups": [
+            "Which risks correspond to a false alarm?",
+            "How does the auditor choose an acceptable level?",
+            "How do these risks relate to confidence level?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.effectiveness-risks.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co.'s credit checks are skipped on 12% of sales, more than the 10% its auditor could tolerate. In a sample of 50, only one skipped check turns up. The auditor concludes that the control works and assesses **control risk too low**.\n\nOn the strength of that, the auditor tests fewer receivables. Total receivables are overstated by a material $500,000, but the few accounts selected are all fine. The auditor accepts the balance: **incorrect acceptance**.\n\nBoth samples told a comforting story, the second mistake was made easier by the first, and the auditor issues a clean opinion on misstated statements.",
+          "followups": [
+            "What would a larger sample have changed?",
+            "How does relying on controls reduce substantive testing?",
+            "Could another procedure have caught the overstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.effectiveness-risks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These mistakes do not correct themselves. An auditor who believes that everything is fine has no reason to go back, so the first person to discover the problem is often an investor whose shares have fallen or a bank whose borrower cannot pay.\n\nThe damage then comes back to the auditor as a claim that the opinion was wrong. Compared with that, the cost of a larger sample is small. It explains why planning tables are built around these risks, and why an auditor who trims the sample to save a few hours is saving them in the most expensive place.",
+          "followups": [
+            "Which factors increase the sample size?",
+            "Why are the other two sampling risks less serious?",
+            "Do both apply under PCAOB standards as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.effectiveness-risks.card-plain": 1,
+        "aud-audit-sampling-concepts.effectiveness-risks.card-example": 1,
+        "aud-audit-sampling-concepts.effectiveness-risks.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.efficiency-risks",
+      "hash": "0933a0679b1b",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.efficiency-risks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Burnt toast sets off the smoke alarm. You run downstairs, check every room, and find nothing wrong. It cost you some sleep and no harm was done.\n\nThese two risks are false alarms. The sample happens to make a good control look broken, or a correct balance look wrong. The auditor responds by testing more, and the extra testing shows that things were fine all along. The opinion comes out right in the end. Only time and money were lost, and that is why they are called efficiency risks.",
+          "followups": [
+            "Why is the extra work likely to reveal the truth?",
+            "Do auditors ever plan for these risks?",
+            "Can a false alarm still lead to a wrong opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.efficiency-risks.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s approval control fails about 1% of the time, well within what the auditor would tolerate. By bad luck, three failures land in a sample of 60. The auditor decides not to rely on the control, assessing **control risk too high**, and doubles the confirmations sent to customers.\n\nThen the first confirmations come back with an unusual cluster of errors, and the projected misstatement exceeds the tolerable amount, although the balance is really fair. Before any **incorrect rejection** becomes final, the auditor tests 80 more accounts. They are clean, and the balance is accepted.\n\nPolar's audit fee went up. The opinion was never in danger.",
+          "followups": [
+            "Should the auditor still discuss the control failures?",
+            "What if Polar refused the extra testing?",
+            "Could a larger first sample have prevented this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.efficiency-risks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Somebody pays for false alarms: usually the client, in fees, delays, and staff pulled away to find documents. A small company whose auditor keeps chasing problems that are not there may miss a loan covenant's reporting deadline.\n\nThere is a sharper edge too. If the auditor takes the alarm at face value and pushes for an adjustment without more testing, a correct balance could be changed into a wrong one. Knowing that a sample can mislead in this direction reminds the auditor to look further before asking anyone to correct the books.",
+          "followups": [
+            "How does the auditor investigate a surprising result?",
+            "Which risks can lead to a wrong opinion?",
+            "Which risks does sample size planning focus on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.efficiency-risks.card-plain": 1,
+        "aud-audit-sampling-concepts.efficiency-risks.card-example": 1,
+        "aud-audit-sampling-concepts.efficiency-risks.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.name-the-control-sampling-risk",
+      "hash": "00b2dfcb53d5",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.name-the-control-sampling-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start with what the auditor now believes and compare it with the truth. The auditor believes that the control works. In truth, it fails too often. So the auditor thinks there is less risk than there is: control risk is assessed **too low**.\n\nThe other name, overreliance, says the same thing from the other side. The auditor is putting more weight on the control than it can carry, as you would by crossing a bridge because the three planks you tested were sound.",
+          "followups": [
+            "What is it called when the opposite happens?",
+            "What does the auditor do after relying on the control?",
+            "How is this risk kept small?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.name-the-control-sampling-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. requires a second signature on wire transfers. The auditor can tolerate an 8% failure rate. The true rate is 10%, though nobody knows it.\n\nA sample of 60 transfers contains just one without the signature, and the computed upper limit is 7.7%, just under 8%. The auditor relies on the control and tests fewer transfers in detail.\n\nThe method was sound and the reading of the evidence was right. The sample was simply kinder than the population. That is **assessing control risk too low**, and a $300,000 transfer to a fake supplier could now go unexamined.",
+          "followups": [
+            "What if the sample had shown five failures?",
+            "Why isn't this called nonsampling risk?",
+            "How does the acceptable risk level affect sample size?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.name-the-control-sampling-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Relying on a control has a consequence: other work gets smaller. When the control is actually weak, the audit loses twice. The control does not stop the error, and the testing that would have caught it was cut because of the control.\n\nA fraudulent wire or an unapproved credit sale can pass through both gaps, end up in the statements, and be covered by a clean opinion. The company's owners bear the loss, and the auditor has to explain a file that shows a passing test. Naming the risk correctly also tells you its seriousness, since only the \"too low\" direction endangers the opinion.",
+          "followups": [
+            "How does control risk affect detection risk?",
+            "Which risk is the equivalent in a test of details?",
+            "Can other evidence reduce this risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.name-the-control-sampling-risk.card-plain": 1,
+        "aud-audit-sampling-concepts.name-the-control-sampling-risk.card-example": 1,
+        "aud-audit-sampling-concepts.name-the-control-sampling-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.name-the-sampling-risk",
+      "hash": "ba56280db44c",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.name-the-sampling-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two words answer two questions. What did the auditor do with the balance? Rejected it, because the sample made it look wrong. Was that right? No, the balance was fine. So: **incorrect rejection**.\n\n\"Misstatement\" tells you that the test was about dollars in an account, not about whether a control worked, so the two control risks are out. The sample had simply caught more than its share of the few errors that exist. When the auditor digs further, the larger picture looks better, and the balance is accepted after all.",
+          "followups": [
+            "What is the opposite risk in a test of details?",
+            "What would the auditor do right after rejecting?",
+            "Why does this risk not threaten the opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.name-the-sampling-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s inventory is overstated by just $15,000 in total. Tolerable misstatement is $100,000, so the balance is fairly stated.\n\nThe auditor's sample of 40 items happens to include two of the three items that were miscounted. Projected to the whole inventory, the errors suggest an overstatement of $130,000, more than the tolerable amount.\n\nThe auditor recounts 60 more items and finds nothing else wrong. With 100 items tested, the projection falls well below $100,000, and the balance is accepted. The first sample nearly caused an **incorrect rejection**, and the price was one more day in the warehouse.",
+          "followups": [
+            "Should Koala still correct the errors found?",
+            "What if the second sample had also shown errors?",
+            "How is a sample error projected to the population?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.name-the-sampling-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The practical point is what to do next. An auditor who recognizes that a sample can overstate the trouble will test further before telling the client to write inventory down by $130,000. An auditor who does not may push through a wrong adjustment, and a balance that was right is now wrong, with profit understated for anyone valuing the company.\n\nMostly, though, it is a matter of cost: extra days, a higher fee, a report that comes late. The bank waiting for the statements feels the delay, but it does not end up with misleading numbers.",
+          "followups": [
+            "When would the auditor ask management to investigate?",
+            "How does a larger sample affect this risk?",
+            "Is incorrect rejection ever harmful to investors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.name-the-sampling-risk.card-plain": 1,
+        "aud-audit-sampling-concepts.name-the-sampling-risk.card-example": 1,
+        "aud-audit-sampling-concepts.name-the-sampling-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.confidence-level",
+      "hash": "2fb91f458909",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.confidence-level.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A weather forecast with a 10% chance of rain has a 90% chance of staying dry. It is one fact stated two ways. Confidence and risk work alike: accept a 10% chance of being fooled into approving a bad balance, and you have 90% confidence that you will not be.\n\nTo become more certain, you have to look at more. Someone who wants to be 95% sure rather than 90% sure needs more evidence, and in a sample that means more items. Certainty is something the auditor buys, one tested item at a time.",
+          "followups": [
+            "Which sampling risk does confidence refer to in control tests?",
+            "Why not always use 99% confidence?",
+            "Does confidence cover nonsampling risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.confidence-level.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn the risk into confidence.** The two always add up to 100%, so 100% - 10% = **90%**.\n2. **Do the same for the lower risk.** 100% - 5% = **95%**.\n3. **Work out what that does to the sample.** The auditor now accepts half the chance of approving a materially misstated balance: 10% ÷ 2 = 5%. Being surer takes more evidence, so the sample gets **larger**.\n\nThe common slip is to see a number fall, from 10% to 5%, and assume that the sample falls with it. The risk and the sample size move in opposite directions. Confidence and sample size move together.",
+          "followups": [
+            "Does cutting the risk in half double the sample?",
+            "What else makes the sample larger?",
+            "When would a 10% risk be acceptable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.confidence-level.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The confidence level is where an auditor decides how much doubt the readers will be left with, usually without their knowing. At a 10% risk, a balance that is materially wrong would still slip through one time in ten on this test alone.\n\nThat may be fine when other procedures cover the same ground. If the sample is the only real evidence about whether a company's receivables exist, a lender would hardly be comfortable with it. Mixing up the direction has the worst effect: an auditor who thinks that less risk needs fewer items would test least where the most assurance is wanted.",
+          "followups": [
+            "How does the auditor justify the chosen risk?",
+            "What other procedures can share the work?",
+            "How is confidence shown in a sample size table?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.confidence-level.card-plain": 1,
+        "aud-audit-sampling-concepts.confidence-level.card-steps": 1,
+        "aud-audit-sampling-concepts.confidence-level.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-audit-sampling-concepts.acceptable-risk-of-incorrect-acceptance",
+      "hash": "486169a88cd8",
+      "answers": [
+        {
+          "id": "aud-audit-sampling-concepts.acceptable-risk-of-incorrect-acceptance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "How sure one test has to be depends on what else you know. If a friend has already driven the road and says it is clear, a quick look at the map will do. If nobody has been there and storms are common, you check carefully.\n\nAn auditor can let a sample be less certain for two reasons: trouble was unlikely to begin with, or another test has already looked at the **same question**. The second only works if it truly is the same question. A test showing that receivables will be collected tells you nothing about whether the customers exist.",
+          "followups": [
+            "How does a higher acceptable risk affect sample size?",
+            "What are examples of the same assertion being tested twice?",
+            "Does relying on controls count as a justification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.acceptable-risk-of-incorrect-acceptance.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s auditor plans a confirmation sample to test whether receivables **exist**. Risk is assessed as low, and the auditor is also tracing January cash receipts to year-end balances, which speaks to existence as well. Accepting a 15% risk of incorrect acceptance could be reasonable, and the sample is smaller.\n\nA staff member suggests going higher still, because the team is also testing the allowance for credit losses in depth. The senior says no. The allowance work is about **valuation**: whether real customers will pay. It would not reveal a customer who was made up, so it cannot excuse a thinner test of existence.",
+          "followups": [
+            "What if the assessed risk were high?",
+            "How much smaller does the sample become?",
+            "What would the auditor document about the 15%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-audit-sampling-concepts.acceptable-risk-of-incorrect-acceptance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Audit time is limited, and this is the lever that moves it. Used well, it takes effort away from questions that already have answers and gives it to those that do not. Used carelessly, it leaves a gap that looks covered.\n\nAn auditor who counts valuation work as support for existence may test 25 customers instead of 80, miss a set of invented ones, and still have a thick receivables file. The bank that lent against those balances learns that all the effort went into asking whether nonexistent customers would pay.",
+          "followups": [
+            "Which procedures test the existence of receivables?",
+            "Who decides the acceptable level of risk?",
+            "How is the acceptable risk set for control tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-audit-sampling-concepts.acceptable-risk-of-incorrect-acceptance.card-plain": 1,
+        "aud-audit-sampling-concepts.acceptable-risk-of-incorrect-acceptance.card-example": 1,
+        "aud-audit-sampling-concepts.acceptable-risk-of-incorrect-acceptance.card-matters": 1
+      }
+    }
+  ]
+}

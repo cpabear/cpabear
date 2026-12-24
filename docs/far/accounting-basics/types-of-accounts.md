@@ -1,5 +1,6 @@
 ---
 uid: far-types-of-accounts
+description: "The ten types of accounts, from assets to contra-equity, with their normal balances and the statement each is on. Free FAR chapter with practice questions."
 ---
 
 # Types of Accounts

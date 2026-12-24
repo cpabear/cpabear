@@ -1,0 +1,1744 @@
+{
+  "chapter": "bar-investment-alternatives",
+  "cards": [
+    {
+      "question": "bar-investment-alternatives.present-value-of-lump-sum",
+      "hash": "923ca9ee7bcd",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.present-value-of-lump-sum.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone promises you $100,000, but you have to wait five years for it. What would you pay for that promise today? Less than $100,000, because money in hand could be earning 8% while you wait.\n\nThe present value is the amount that, invested now at 8%, would grow to exactly $100,000 in five years. That is about $68,000. The factor 0.680583 says the same thing for a single dollar: a dollar due in five years is worth about 68 cents now.\n\nThere is only one payment here, so the factor for one payment is the one to use.",
+          "followups": [
+            "How is the 0.680583 factor calculated?",
+            "What happens to the value if the rate rises?",
+            "How would I go from present value to future value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.present-value-of-lump-sum.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **See what kind of cash flow it is.** One payment, at the end of Year 5, so use the factor for $1 rather than the annuity factor.\n2. **Multiply.** $100,000 × 0.680583 = **$68,058**.\n3. **Check the size.** The answer has to be less than $100,000, because the money comes later and the rate is above zero.\n\nThe usual slip is to pick up the annuity factor: $100,000 × 3.992710 = $399,271. That is the value of $100,000 a year for five years. A quick look catches it, since a single promise of $100,000 cannot be worth four times as much today.",
+          "followups": [
+            "When would the annuity factor be the right one?",
+            "What if the payment came in ten years instead?",
+            "What if interest compounded twice a year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.present-value-of-lump-sum.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sellers like to quote prices in future dollars. A buyer who offers $100,000 in five years for a piece of land is really offering about $68,000, and an owner who books it as a $100,000 deal gives away the difference.\n\nThe error runs the other way for a buyer of the promise. A company that pays $80,000 today for that same payment earns less than the 8% it needs, though it does get back more dollars than it put in. Bringing every amount to the same date is the only way to see which offer is really larger.",
+          "followups": [
+            "How do I compare two offers with different payment dates?",
+            "Who decides which discount rate to use?",
+            "Which capital budgeting methods ignore the time value of money?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.present-value-of-lump-sum.card-plain": 1,
+        "bar-investment-alternatives.present-value-of-lump-sum.card-steps": 1,
+        "bar-investment-alternatives.present-value-of-lump-sum.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.annuity-due",
+      "hash": "368b04d21a5b",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.annuity-due.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Rent is usually paid on the first of the month; a paycheck comes at the end of the period worked. Same amounts, different timing. When each payment comes at the **start** of the period, every one of them arrives a year sooner than in the end-of-year version, so each has a year less of discounting taken off.\n\nThat makes the whole stream worth one year's interest more. Multiplying by 1.10 gives that year back to all four payments at once. In an annuity due, the first payment is not discounted at all, because it is paid today.",
+          "followups": [
+            "Which real contracts have payments at the beginning?",
+            "How do I tell the two apart in a question?",
+            "Is an annuity due always worth more?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.annuity-due.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Value the payments as if they came at year-end.** That is what the given factor does: $1,000 × 3.169865 = $3,170 (rounded).\n2. **Move every payment one year earlier.** The first payment is today, so each is discounted one year less. Multiply by 1 + 10%: $1,000 × 3.169865 × 1.10 = **$3,487**.\n3. **Check the direction.** Money that comes sooner is worth more, so the answer must be above $3,170.\n\nWatch for the words \"first payment today\" or \"at the beginning of each year\". Miss them and you stop at step 1, which is $317 too low. Dividing by 1.10 moves the payments the wrong way.",
+          "followups": [
+            "Can I value the first payment separately instead?",
+            "What would the factor for the annuity due be?",
+            "What if the first payment were a year away?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.annuity-due.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leases and insurance are often paid in advance. A company comparing a lease paid at the start of each year with a loan paid at the end will understate the lease's cost if it uses the ordinary factor for both. At 10%, the understatement is a full year's interest on the whole stream, enough to tip a close decision toward the wrong contract.\n\nA seller can use the same gap. Asking for payments \"in advance\" sounds like a detail of paperwork, but it raises the real price without changing a single dollar amount in the contract.",
+          "followups": [
+            "How does payment timing affect a lease-or-buy decision?",
+            "Does the gap grow with a higher rate?",
+            "How would I discount monthly payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.annuity-due.card-plain": 1,
+        "bar-investment-alternatives.annuity-due.card-steps": 1,
+        "bar-investment-alternatives.annuity-due.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.perpetuity-value",
+      "hash": "019a43ceed4c",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.perpetuity-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Turn the question around: how much would you need in an account paying 8% to draw $6,000 every year and never touch the balance? The answer is $75,000, because 8% of $75,000 is $6,000. The balance never shrinks, so the payments never stop. A stream that pays the same $6,000 forever is worth that same amount.\n\nIt feels odd that endless payments have a limited value, but distant ones barely count. At 8%, the $6,000 due 50 years from now is worth only about $128 today, and later ones are worth less still.",
+          "followups": [
+            "What if the payments grow every year?",
+            "What else besides preferred stock is a perpetuity?",
+            "How does a long annuity compare with a perpetuity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.perpetuity-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Confirm the pattern.** The same $6,000, at the end of every year, with no end date: a perpetuity. No table factor is needed.\n2. **Divide the payment by the rate.** $6,000 ÷ 0.08 = **$75,000**.\n3. **Check it.** A $75,000 investment at 8% earns $75,000 × 0.08 = $6,000 a year, so it can make the payment forever.\n\nTwo slips are common: multiplying by the rate instead of dividing, which gives $480, and dividing by 8 rather than 0.08, which gives $750. Both are less than a single year's payment, so they cannot be right.",
+          "followups": [
+            "What would the value be at 6%?",
+            "What if the first payment came today?",
+            "What if the payments stopped after 20 years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.perpetuity-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A fixed preferred dividend is priced this way, and the formula shows how exposed the holder is. At 8%, a $6,000 dividend stream is worth $75,000. If investors start asking for 10%, it is worth $60,000. The company has not missed a payment, and the holder is down $15,000.\n\nAn investor who buys such a stock because \"the dividend is safe\" and overlooks the rate has missed the main risk. An owner selling land under an endless ground lease can lose in the other direction, by accepting ten years of rent, say, when the stream is worth more.",
+          "followups": [
+            "Why does the value fall when rates rise?",
+            "How is a perpetuity used to value a business?",
+            "Why is a perpetuity more sensitive than a short annuity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.perpetuity-value.card-plain": 1,
+        "bar-investment-alternatives.perpetuity-value.card-steps": 1,
+        "bar-investment-alternatives.perpetuity-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.growing-perpetuity",
+      "hash": "24bc0e05b742",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.growing-perpetuity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody can forecast a business one year at a time forever. So analysts forecast a few years in detail, then use one number to stand for everything after that: the **terminal value**.\n\nThe formula is the endless-payment idea with growth built in. Growth works in the owner's favor and discounting works against, so the two are netted: 12% less 2% leaves 10%. Dividing by a smaller rate gives a bigger value.\n\nThe formula always looks one year ahead. Start from Year 5's cash, and the answer is what a buyer would pay at the end of Year 4, not today.",
+          "followups": [
+            "What happens if growth is higher than the discount rate?",
+            "How do I bring the Year 4 value to today?",
+            "What if the cash flow did not grow at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.growing-perpetuity.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Grow the cash flow one year.** The formula needs the next payment, Year 5's: $200,000 × 1.02 = $204,000.\n2. **Net the rates.** 12% - 2% = 10%.\n3. **Divide.** $204,000 ÷ 0.10 = **$2,040,000**.\n4. **Date the answer.** The value sits one year before the first payment in it, so this is an amount at the **end of Year 4**. Discounting it four years at 12% gives about $1,296,000 today.\n\nTwo slips: using $200,000, the payment just received, which gives $2,000,000; and adding the $2,040,000 to a present value without discounting it first.",
+          "followups": [
+            "Which factor discounts the terminal value to today?",
+            "What is the terminal value with 4% growth?",
+            "Why is Year 4's own cash flow left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.growing-perpetuity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In many business valuations, the terminal value is the largest single number, and it rests on two guesses. Here, raising growth from 2% to 4% lifts it from $2,040,000 to $2,600,000, though nothing about the business has changed.\n\nA seller can therefore talk the price up with a small, reasonable-sounding tweak, and a buyer who does not test it overpays. Forgetting to discount the Year 4 value is worse: at 12%, it overstates today's worth by more than half. Anyone who lends or invests on such a valuation should ask first about the growth rate and the date.",
+          "followups": [
+            "How far does the value drop at a 14% rate?",
+            "Why must the discount rate exceed the growth rate?",
+            "How sensitive is the value to the discount rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.growing-perpetuity.card-plain": 1,
+        "bar-investment-alternatives.growing-perpetuity.card-steps": 1,
+        "bar-investment-alternatives.growing-perpetuity.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.npv-computation",
+      "hash": "13c90b25e21c",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.npv-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The machine asks for $35,000 now and gives back $10,000 a year for five years. That is $50,000 in total, but later dollars count for less, and the company needs 10% a year on its money.\n\nSo first restate all the future cash in today's dollars: about $37,900. Then compare it with the price. Paying $35,000 for something worth $37,900 leaves the company about $2,900 better off.\n\nThat gain comes **after** the 10% has been covered. NPV is what the project adds beyond the return that investors already demand.",
+          "followups": [
+            "Where does the 10% required return come from?",
+            "What if the yearly cash flows were uneven?",
+            "What would the NPV be at a higher rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.npv-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Bring the inflows to today.** They are equal and come every year, so one annuity factor covers all five: $10,000 × 3.790787 = $37,908 (rounded).\n2. **Subtract the cost.** It is paid now, so it needs no discounting: $37,908 - $35,000 = **$2,908**.\n3. **Decide.** NPV is positive, so the machine earns more than the required 10%: **buy**.\n\nSkipping the discounting is the mistake to avoid: 5 × $10,000 - $35,000 = $15,000. That treats a dollar in Year 5 as equal to a dollar today, and it would approve projects that earn far less than 10%.",
+          "followups": [
+            "What is the profitability index of this machine?",
+            "What is its simple payback period?",
+            "How low could the yearly inflow go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.npv-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Total cash in minus total cash out says this machine makes $15,000. Its true advantage is under $3,000. A manager who quotes the first number will think there is a wide margin for error, when a small shortfall in the yearly inflows would wipe the gain out.\n\nOwners bear the cost of getting this wrong. Money tied up in a project that returns less than they require could have gone to a better project or back to them. A negative NPV puts a dollar figure on what they would lose, even for a project that shows a profit every year.",
+          "followups": [
+            "Can a profitable project have a negative NPV?",
+            "Why use cash flows instead of accounting income?",
+            "How do taxes enter the cash flows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.npv-computation.card-plain": 1,
+        "bar-investment-alternatives.npv-computation.card-steps": 1,
+        "bar-investment-alternatives.npv-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.npv-of-zero",
+      "hash": "ccc17ef6e8ba",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.npv-of-zero.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Zero sounds like failure, as if the project earned nothing. It earned exactly enough. The return that investors require was already charged against the project when its cash flows were discounted, and what came in covered the cost, that return, and not a dollar more.\n\nIt is like a job that pays precisely the lowest wage you would accept: you are paid in full, but you are no better off for having taken it over the next best offer.\n\nThe other two measures say the same in their own units. The rate earned equals the rate required, and each dollar invested returns exactly one dollar of present value.",
+          "followups": [
+            "Should a company accept a project with zero NPV?",
+            "What does an index below 1.0 say about NPV?",
+            "Is accounting profit also zero when NPV is zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.npv-of-zero.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. requires 10%. A project costs $50,000 today and pays back $55,000 in one year.\n\n- **NPV:** $55,000 ÷ 1.10 = $50,000, and $50,000 - $50,000 = $0\n- **IRR:** the $5,000 gain on $50,000 is 10%, exactly the required return\n- **Profitability index:** $50,000 ÷ $50,000 = 1.0\n\nKodiak ends the year with $5,000 more than it put in, so the project is not a waste. But its investors wanted 10% and got 10%, so the company is worth the same with the project as without it.",
+          "followups": [
+            "What if the project paid $56,000 instead?",
+            "What if Kodiak's required return were 12%?",
+            "Would a longer project change these relationships?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.npv-of-zero.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Zero is the line between projects that make owners richer and ones that make them poorer, so knowing what sits on it keeps two mistakes away. One is to throw out a project as worthless though it pays lenders and shareholders everything they ask. The other is to celebrate it as a profit, when it leaves no cushion at all: any slip in sales or cost pushes it below what investors require.\n\nIt also makes a good cross-check. If an analyst reports a zero NPV and an IRR above the required return for the same ordinary project, one of the numbers is wrong, and the decision should wait.",
+          "followups": [
+            "How much can inflows fall before NPV turns negative?",
+            "Why do NPV and IRR agree on a single project?",
+            "When can NPV and IRR rank projects differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.npv-of-zero.card-plain": 1,
+        "bar-investment-alternatives.npv-of-zero.card-example": 1,
+        "bar-investment-alternatives.npv-of-zero.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.npv-assumption-changes",
+      "hash": "8758cf452374",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.npv-assumption-changes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "NPV is today's worth of the cash coming in, less the price paid now. Anything that shrinks the cash, or shrinks what future cash is worth today, pulls it down.\n\nA higher discount rate means investors want more for waiting, so every future dollar counts for less. A lower salvage value simply takes away some of the money expected at the end. A longer life, with the same cash each year, tacks on extra years of inflows for the same price.\n\nYou can settle each one without a formula by asking: more cash or less, and sooner or later?",
+          "followups": [
+            "What does higher tax depreciation do to NPV?",
+            "Which projects are most sensitive to the discount rate?",
+            "How does a larger working capital need affect NPV?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.npv-assumption-changes.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. can buy a sorter for $30,000 that brings in $10,000 a year for 4 years, with no salvage value. At 10%, its NPV is about $1,700. Change one thing at a time:\n\n- **Rate rises to 14%:** the inflows are worth about $29,100, so NPV falls to about -$900.\n- **It lasts a fifth year:** the inflows are worth about $37,900, so NPV rises to about $7,900.\n\nSuppose the first estimate had also counted $2,000 of salvage in Year 4. Finding out that the sorter will be worthless takes away that $2,000, worth about $1,400 today, and NPV drops by the same amount.",
+          "followups": [
+            "At what rate would this NPV be zero?",
+            "Why does the fifth year add less than $10,000?",
+            "What if the purchase price rose too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.npv-assumption-changes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every NPV is a stack of guesses, and people who want a project approved can choose friendly ones. Stretching the life from four years to five, or trimming the rate by a point or two, can turn a losing project into a winner on paper.\n\nA reviewer who knows which way each input pushes can spot it: all the optimistic choices will lean in the same direction. The company that does not check commits real cash and learns the truth years later, when the machine wears out early and nobody wants to buy it. Then the shareholders absorb the loss.",
+          "followups": [
+            "Which assumption should a reviewer test first?",
+            "Why does a higher rate hurt later cash flows more?",
+            "How does risk affect the discount rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.npv-assumption-changes.card-plain": 1,
+        "bar-investment-alternatives.npv-assumption-changes.card-example": 1,
+        "bar-investment-alternatives.npv-assumption-changes.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.relevant-npv-items",
+      "hash": "9342841002f1",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.relevant-npv-items.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One question sorts them all: **will cash change because we say yes to this project?**\n\nThe study is already paid for. Say yes or no, that money is gone. Depreciation is only a bookkeeping charge, with no check written, but it lowers taxable income, and the smaller tax bill is real cash.\n\nWorking capital is money the project locks up in inventory and receivables. It goes out at the start and comes back when the project winds down. Selling the machine at the end brings in cash too, less whatever tax the sale costs.",
+          "followups": [
+            "Why is recovered working capital not taxed?",
+            "Is allocated head-office overhead relevant?",
+            "Does interest on the project's loan belong in NPV?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.relevant-npv-items.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries paid $15,000 for a market study. Now it is weighing a $200,000 machine, depreciated $40,000 a year over five years to zero. The project needs $10,000 of extra inventory, and the machine should sell for $20,000 at the end. The tax rate is 25%.\n\n- **Study:** leave out the $15,000.\n- **Today:** pay out $200,000 + $10,000 = $210,000.\n- **Each year:** add tax savings of $40,000 × 25% = $10,000 to the after-tax operating cash.\n- **Year 5:** add the salvage of $20,000 × 75% = $15,000 and the $10,000 of inventory recovered, for $25,000.",
+          "followups": [
+            "Why is the whole $20,000 sale taxed here?",
+            "How would I discount the Year 5 amounts?",
+            "What if the study had not been paid for yet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.relevant-npv-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The study is where people go wrong most often, and in both directions. Charge it to the project and a good investment may look bad, so the company walks away from money it could have made. Or managers feel they must go ahead \"after all we spent on research\", and pour new cash after old.\n\nLeaving out working capital flatters a project instead. A growing product line can tie up a great deal of cash in inventory and receivables, and a company that did not plan for it finds itself short in the first year, borrowing in a hurry for a project that looked fully funded.",
+          "followups": [
+            "What other costs are sunk in a replacement decision?",
+            "How is a change in working capital treated mid-project?",
+            "Does book depreciation or tax depreciation count here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.relevant-npv-items.card-plain": 1,
+        "bar-investment-alternatives.relevant-npv-items.card-example": 1,
+        "bar-investment-alternatives.relevant-npv-items.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.annual-after-tax-cash-flow",
+      "hash": "c08a1548fb60",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.annual-after-tax-cash-flow.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each year, the project brings in cash, pays its bills, and sends a share to the government. What the company keeps is the number to discount.\n\nWithout depreciation, that share would be a quarter of the $80,000 earned. But tax law lets the company deduct $40,000 for the machine's wear, so $40,000 of that cash goes untaxed, and the tax bill drops by $10,000. The deduction costs nothing this year; the machine was paid for at the start.\n\nSo the company keeps $60,000 from operations, plus the $10,000 it did not have to pay in tax.",
+          "followups": [
+            "Why is depreciation multiplied by the tax rate?",
+            "What if the company had no taxable income?",
+            "Is interest expense included in this cash flow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.annual-after-tax-cash-flow.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the cash the operations earn.** $150,000 - $70,000 = $80,000.\n2. **Take tax off it.** $80,000 × 75% = $60,000.\n3. **Add the tax that depreciation saves.** $40,000 × 25% = $10,000.\n4. **Total.** $60,000 + $10,000 = **$70,000**.\n\nTo check, go through net income: ($80,000 - $40,000) × 75% = $30,000, and adding back the $40,000 of depreciation, which used no cash, gives $70,000 again.\n\nTwo slips to avoid: stopping at net income of $30,000, which counts depreciation as money paid out, and adding the full $40,000 to the $60,000, which counts it twice.",
+          "followups": [
+            "Why do both methods give the same answer?",
+            "What would a 40% tax rate do here?",
+            "How does working capital change the first year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.annual-after-tax-cash-flow.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Judge this project on its $30,000 of net income and it looks less than half as good as it is. Over the machine's life, that error can bury a sound investment, and the company keeps running old equipment that costs more.\n\nThe opposite mistake, ignoring taxes, puts the yearly cash at $80,000. A company that borrows on that basis has promised a lender money that will go to the government. What pays the loan, the supplier, and the shareholders is after-tax cash, so that is what the estimate has to be.",
+          "followups": [
+            "Why does accounting income mislead in capital budgeting?",
+            "Which years get the largest depreciation tax savings?",
+            "What goes into the first and last years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.annual-after-tax-cash-flow.card-plain": 1,
+        "bar-investment-alternatives.annual-after-tax-cash-flow.card-steps": 1,
+        "bar-investment-alternatives.annual-after-tax-cash-flow.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.replacement-initial-outlay",
+      "hash": "2a9df47fa45b",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.replacement-initial-outlay.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It is like trading in a car. What the new one really costs you is its price, plus the fees to get it running, less what you pocket for the old one.\n\n\"Pocket\" is the word to watch. The old machine sells for $20,000, but for tax purposes the company had written it down to $12,000, so the government sees an $8,000 gain and takes 25% of it. That leaves $18,000 in hand.\n\nInstallation counts because the machine is useless without it. The true check to write is $105,000, softened by that $18,000.",
+          "followups": [
+            "What if the old machine sold at a loss?",
+            "Would extra inventory raise the initial outlay?",
+            "Why is tax charged on the gain only?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.replacement-initial-outlay.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cost of getting the new machine ready.** $100,000 + $5,000 = $105,000.\n2. **Gain on the old one.** $20,000 - $12,000 = $8,000.\n3. **Tax on that gain.** $8,000 × 25% = $2,000.\n4. **Cash kept from the sale.** $20,000 - $2,000 = $18,000.\n5. **Net outlay.** $105,000 - $18,000 = **$87,000**.\n\nThe common slips are subtracting the whole $20,000, which gives $85,000, and taxing all the proceeds instead of the gain, which gives $105,000 - $15,000 = $90,000. The $12,000 tax basis matters only for measuring the gain; it is not a cash flow itself.",
+          "followups": [
+            "What if the tax basis were $30,000?",
+            "Is the installation cost depreciated too?",
+            "What yearly cash flows come after this outlay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.replacement-initial-outlay.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every dollar of error here goes straight into NPV, because the outlay happens today and is not discounted. Overlook the tax on the sale and the project looks $2,000 cheaper; leave out installation and it looks $5,000 cheaper. On a close call, either is enough to approve a machine that should have been turned down.\n\nThere is also a cash problem. A treasurer who lines up $85,000 of financing because the old machine \"brings in $20,000\" will come up short when the tax is due. And when an old asset sells below its tax basis, forgetting the tax saved makes replacement look worse than it is.",
+          "followups": [
+            "How does a loss on the old asset help?",
+            "Why does the old asset's book value not matter?",
+            "How is the new machine's depreciation treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.replacement-initial-outlay.card-plain": 1,
+        "bar-investment-alternatives.replacement-initial-outlay.card-steps": 1,
+        "bar-investment-alternatives.replacement-initial-outlay.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.terminal-cash-flow",
+      "hash": "2684c10af674",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.terminal-cash-flow.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a project ends, two kinds of money come back, and the tax system treats them differently.\n\nSelling the machine is a gain. Its whole cost has already been deducted through depreciation, so its tax basis is zero and every dollar of the price is profit to be taxed. The company keeps 75 cents of each.\n\nThe working capital is the company's own money coming home. It was put into inventory and receivables at the start, and it was never deducted. As stock is sold off and customers pay, it turns back into cash. Getting your own money back is not income, so all of it is kept.",
+          "followups": [
+            "What if some receivables were never collected?",
+            "What if the machine still had some tax basis?",
+            "How is this amount discounted to today?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.terminal-cash-flow.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Taxable gain on the machine.** $20,000 - $0 = $20,000.\n2. **Keep it after tax.** $20,000 × 75% = $15,000.\n3. **Add the working capital, untaxed.** $15,000 of sale proceeds + $15,000 recovered = **$30,000**.\n\nThe two amounts happen to match here, but they come from different places: the first is $20,000 less $5,000 of tax, and the second is simply the $15,000 returned.\n\nOne slip is to tax everything: ($20,000 + $15,000) × 75% = $26,250. The other is to leave the working capital out, as if it had been spent.",
+          "followups": [
+            "What if the machine's tax basis were $8,000?",
+            "Does the last year's operating cash flow go here too?",
+            "When was the $15,000 of working capital paid out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.terminal-cash-flow.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Ending cash is easy to forget because it is years away. But the working capital was charged against the project on day one. Leave out its return and the project carries a cost it never really had, so its NPV is too low and a worthwhile line of business may be turned down.\n\nTaxes push the other way. An owner who counts on the full $20,000 for the old machine will have $5,000 less than planned, just when the next machine has to be bought. A lender relying on that sale to clear the last of a loan would be short as well.",
+          "followups": [
+            "How much does a distant salvage value affect NPV?",
+            "How does replacing an old asset change the terminal cash flow?",
+            "Why is working capital an outflow at the start?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.terminal-cash-flow.card-plain": 1,
+        "bar-investment-alternatives.terminal-cash-flow.card-steps": 1,
+        "bar-investment-alternatives.terminal-cash-flow.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.accelerated-tax-depreciation",
+      "hash": "ba0c82f43b80",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.accelerated-tax-depreciation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You get the same discount either way. The question is only when it is handed to you.\n\nBuying a machine lets a company deduct its cost over some years, and each deduction trims that year's tax bill. Straight-line hands out the savings evenly. An accelerated method gives big ones first and small ones later. The total never changes, because no more than the machine's cost can be deducted.\n\nBut a tax dollar saved this year can be put to work this year. So the front-loaded version is worth more today, and NPV goes up with no change at all in how the machine performs.",
+          "followups": [
+            "Can books and tax use different methods?",
+            "Does a higher tax rate make this effect bigger?",
+            "What happens in the later years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.accelerated-tax-depreciation.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. buys a $90,000 machine with a two-year tax life. Its tax rate is 25%, and it requires 10%.\n\n| | Year 1 tax saved | Year 2 tax saved | Total | Value today |\n|---|---:|---:|---:|---:|\n| Straight-line ($45,000, $45,000) | $11,250 | $11,250 | $22,500 | $19,525 |\n| Accelerated ($60,000, $30,000) | $15,000 | $7,500 | $22,500 | $19,835 |\n\nBoth save $22,500. Getting $3,750 of it a year sooner makes the machine worth **$310** more to Grizzly today. Its reported book depreciation could follow either pattern without changing these numbers.",
+          "followups": [
+            "How was the $19,835 worked out?",
+            "Would the gap grow with a longer life?",
+            "What if tax rates rose in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.accelerated-tax-depreciation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Governments use this on purpose. Allowing faster deductions is a way to encourage companies to buy equipment without lowering the tax they pay in total: the reward is time.\n\nAn analyst who takes depreciation from the financial statements will miss it. The books may show even, straight-line amounts while the tax return shows large early ones, so the project's early cash comes out too low and a machine worth buying may be rejected. Forgetting that the savings shrink later causes trouble as well: a company that budgets the first year's tax bill for every year will be short of cash when the deductions run down.",
+          "followups": [
+            "What is MACRS?",
+            "Does book depreciation ever affect cash?",
+            "How is the depreciation tax savings computed each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.accelerated-tax-depreciation.card-plain": 1,
+        "bar-investment-alternatives.accelerated-tax-depreciation.card-example": 1,
+        "bar-investment-alternatives.accelerated-tax-depreciation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.irr-definition",
+      "hash": "b8452289bad0",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.irr-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "IRR is the interest rate your money really earns inside a project. If you treated the project like a savings account, putting the cost in and drawing the cash flows out until the balance hit zero, the IRR is the rate that account would have to pay.\n\nWhy define it by a zero NPV? Because that is the break-even rate. If investors want less than the project earns, it leaves something over for them. If they want more, it falls short. The highest return the project could satisfy is the one that leaves exactly nothing over, and that is the return it earns.",
+          "followups": [
+            "How do I find the IRR without a spreadsheet?",
+            "What is the required rate of return based on?",
+            "Does a higher IRR always mean a better project?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.irr-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. can put $20,000 into a project that pays $23,000 in one year. The gain is $3,000 on $20,000, so the project earns 15%. Test it: $23,000 ÷ 1.15 = $20,000, which exactly equals the cost, so NPV at 15% is zero. **The IRR is 15%.**\n\nIf Cub requires 12%, it accepts, because 15% beats 12%. NPV agrees: at 12%, the $23,000 is worth about $20,536, for an NPV of $536.\n\nIf Cub required 18%, it would reject the same project. The IRR has not changed, only the bar.",
+          "followups": [
+            "What if the cash came over several years?",
+            "What would the NPV be at exactly 15%?",
+            "What if two projects both beat 12%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.irr-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"This earns 15%\" is something a board, a lender, and a plant manager all understand at once, which is why companies talk in IRR. It can be set beside the cost of a loan without any table.\n\nThe number means nothing until it is held against the required return, though. A project that earns 9% sounds fine, but if the company's money costs 11%, it makes the owners poorer each year it runs. Managers who report the IRR and leave out the hurdle can win approval for exactly that sort of project, and the shareholders supply the missing two points.",
+          "followups": [
+            "How does IRR relate to the company's WACC?",
+            "What are IRR's main weaknesses?",
+            "When do IRR and NPV give the same decision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.irr-definition.card-plain": 1,
+        "bar-investment-alternatives.irr-definition.card-example": 1,
+        "bar-investment-alternatives.irr-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.irr-from-annuity-factor",
+      "hash": "04b6c80dbade",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.irr-from-annuity-factor.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Usually you know the rate and look up the factor. Here you go backward: work out the factor, then see which rate it belongs to.\n\nAn annuity factor tells you how many years' worth of payments a stream is worth today. This project costs $37,908 and pays $10,000 a year, so its price is about 3.79 payments. At which rate are five yearly payments worth exactly 3.79 of them? The table says 10%.\n\nAt that rate, the inflows are worth just what the project costs. Nothing is left over, and that is what makes a rate the IRR.",
+          "followups": [
+            "What if the factor falls between two rates?",
+            "Why does the factor shrink as the rate rises?",
+            "Does this work with uneven cash flows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.irr-from-annuity-factor.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Divide the cost by one year's inflow.** $37,908 ÷ $10,000 = 3.7908. This is the factor that makes the inflows worth exactly what the project costs.\n2. **Match it to the five-year factors.** 3.7908 is the 10% factor, so the **IRR is 10%**.\n3. **Check it.** At 10%, NPV is $10,000 × 3.7908 - $37,908 = $0.\n\nThe 12% factor, 3.6048, is there to tempt you. A higher rate means a smaller factor, so if the project cost less, say $36,048, its IRR would be higher, at 12%. The shortcut works only because the inflows are the same every year.",
+          "followups": [
+            "What if the cost were $37,000?",
+            "How do I estimate a rate between 10% and 12%?",
+            "Should the company accept if it requires 9%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.irr-from-annuity-factor.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This one division lets a manager test a supplier's claim on the spot. If a salesperson says that a $37,908 machine saving $10,000 a year for five years \"earns 26% a year\", because $10,000 is about 26% of the price, the factor shows the truth: 10%. The other sixteen points are the company's own money coming back.\n\nA company that believes the 26% would borrow at 14% to buy the machine and lose on every year it runs. Reading the table the wrong way round does similar damage, because a larger factor means a lower return.",
+          "followups": [
+            "Why is yearly inflow divided by cost not the return?",
+            "How does payback relate to the annuity factor?",
+            "How is IRR found when cash flows are uneven?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.irr-from-annuity-factor.card-plain": 1,
+        "bar-investment-alternatives.irr-from-annuity-factor.card-steps": 1,
+        "bar-investment-alternatives.irr-from-annuity-factor.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.irr-weaknesses",
+      "hash": "8d3ee3408627",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.irr-weaknesses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A percentage leaves things out. Earning 50% on $10 is a great rate and a poor day's work, so IRR on its own cannot tell you how much richer a project makes you.\n\nIt also makes a hopeful assumption. If a project earns 40% and sends cash back in Year 1, IRR treats that cash as if it could go straight into something else at 40%. Such chances are rare.\n\nLast, the math can break. With an ordinary project, money goes out once and then comes in. If a project also needs a big payment later, such as cleaning up a site, two different rates can both give a zero NPV, and neither one is \"the\" return.",
+          "followups": [
+            "What reinvestment rate does NPV assume?",
+            "Which projects have cash flows that change sign twice?",
+            "Should companies stop using IRR?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.irr-weaknesses.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has room for only one of these one-year projects, and it requires 10%.\n\n| | Cost today | Cash in one year | IRR | NPV at 10% |\n|---|---:|---:|---:|---:|\n| Snack kiosk | $1,000 | $1,500 | 50% | $364 |\n| Freezer line | $100,000 | $130,000 | 30% | $18,182 |\n\nIRR prefers the kiosk by a wide margin. Yet the freezer line adds almost fifty times as much value. The percentage says nothing about the $99,000 that the kiosk leaves idle or invested elsewhere, and unless that money can also earn far more than 10%, the kiosk is the poorer choice.",
+          "followups": [
+            "What if Panda could do both projects?",
+            "Would the profitability index also prefer the kiosk?",
+            "How do these weaknesses show up in longer projects?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.irr-weaknesses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Bonus plans are where this bites. A manager judged on the average IRR of approved projects will keep the small, dazzling ones and quietly drop the large project at 18% that would have added the most value. The report looks excellent, and the company grows more slowly than it could.\n\nThe reinvestment assumption misleads as well. A project advertised at 40% delivers that growth on all the money only if each year's cash finds another 40% home. Investors who expect their whole stake to compound at that rate will be let down, though every forecast cash flow arrived on time.",
+          "followups": [
+            "Which method avoids all three weaknesses?",
+            "How is ROI's problem similar to IRR's?",
+            "What does a company do with two IRRs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.irr-weaknesses.card-plain": 1,
+        "bar-investment-alternatives.irr-weaknesses.card-example": 1,
+        "bar-investment-alternatives.irr-weaknesses.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.npv-irr-conflict",
+      "hash": "7a8c5ba1a224",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.npv-irr-conflict.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can pick only one project. One has the better percentage; the other makes you more money. You spend dollars, not percentages, so take the one that adds more dollars.\n\nNPV already includes the cost of the money. If the project with the lower IRR has the higher NPV, its extra dollars were earned after investors had their required return.\n\nIRR gets carried away in one more way: it assumes the cash a project throws off early will go on earning the project's own high rate. NPV assumes that cash earns the ordinary required return, which a company can more reasonably expect.",
+          "followups": [
+            "Can NPV and IRR conflict for a single project?",
+            "What if the projects have different lives?",
+            "What if the projects are not mutually exclusive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.npv-irr-conflict.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. can use a building for one of two projects, each costing $10,000. It requires 8%.\n\n- **Project Early** pays $11,500 in one year. IRR: 15%. NPV: $11,500 ÷ 1.08 - $10,000 = $648.\n- **Project Late** pays $14,000 in three years. IRR: about 11.9%. NPV: $14,000 × 0.793832 - $10,000 = $1,114.\n\nThe sizes are equal, so timing alone causes the split. Early's 15% would last three years only if its $11,500 went on earning 15% after Year 1. At the 8% Bear can realistically count on, Late leaves it better off, so Bear chooses **Project Late**.",
+          "followups": [
+            "What if Bear required 12%?",
+            "How is the 11.9% found?",
+            "How would payback rank these two?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.npv-irr-conflict.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mutually exclusive choices are often the big ones: which plant to build on the site, which system to install for a decade. The losing option is gone for good, so a wrong pick cannot be fixed by doing the other one next year.\n\nA team that follows IRR leans toward small, quick projects and leaves value behind, sometimes a great deal of it. The owners never see a loss reported, because the chosen project does earn money. What they lost is the difference between the two NPVs, and unless someone shows them both figures, they will not know it was there.",
+          "followups": [
+            "How should I present both measures to a board?",
+            "At what discount rate would the ranking switch?",
+            "When is IRR safe to rely on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.npv-irr-conflict.card-plain": 1,
+        "bar-investment-alternatives.npv-irr-conflict.card-example": 1,
+        "bar-investment-alternatives.npv-irr-conflict.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.equivalent-annual-annuity",
+      "hash": "718622fa3184",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.equivalent-annual-annuity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose one job pays $25,000 for three years' work and another pays $35,000 for six. The second is the bigger check, but you would not call it better pay. You would work out what each gives per year.\n\nThat is what happens here, with the time value of money built in. Because the company will need a machine doing this job for years to come, Machine A can be bought again after Year 3 and earn its value a second time. Machine B is still finishing its first round. Per year, A adds more.",
+          "followups": [
+            "What if the job lasts only three years?",
+            "How do I compare machines that differ only in cost?",
+            "Why not just divide NPV by the number of years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.equivalent-annual-annuity.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Notice the lives differ.** Three years against six, for an ongoing job, so the raw NPVs are not comparable.\n2. **Machine A per year.** $25,000 ÷ 2.486852 = about $10,053.\n3. **Machine B per year.** $35,000 ÷ 4.355261 = about $8,036.\n4. **Choose the higher:** **Machine A**.\n\nYou can check it by putting both on six years. Buying A twice gives $25,000 now plus $25,000 × 0.751315 = $18,783 for the second round, about $43,783 in all, against B's $35,000.\n\nThe usual slip is to pick B because $35,000 is larger. Another is to divide both by the same factor; each NPV needs the factor for its own life.",
+          "followups": [
+            "Where does the 0.751315 come from?",
+            "What NPV would make Machine B the winner?",
+            "What if A cannot be replaced after three years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.equivalent-annual-annuity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Long-lived equipment nearly always shows the larger total NPV, simply because it has more years to pile it up. A company that compares totals will keep buying the longest-lasting machine, even when a shorter-lived one would earn more each year and let it update its equipment sooner.\n\nIt matters just as much for costs. A fleet manager comparing a cheap truck that lasts four years with a dear one that lasts nine cannot read the answer off the price tags. Without a cost per year, the choice falls to whichever number looks smaller, and the company pays the difference every year.",
+          "followups": [
+            "What is the equivalent annual cost?",
+            "When is this adjustment unnecessary?",
+            "Does this method assume the machine is replaced?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.equivalent-annual-annuity.card-plain": 1,
+        "bar-investment-alternatives.equivalent-annual-annuity.card-steps": 1,
+        "bar-investment-alternatives.equivalent-annual-annuity.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.payback-period-computation",
+      "hash": "0344497a5874",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.payback-period-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Payback asks a simple question: how long until I have my money back? You put in $50,000. By the end of Year 2, $40,000 has come home. The last $10,000 arrives a quarter of the way through Year 3, because that year brings in $40,000.\n\nIt then stops looking. The other $30,000 of Year 3 counts for nothing, and so would ten more years of profit. It also treats a dollar received in Year 3 as if it were as good as one received today. So it measures speed, and says nothing about how much is gained.",
+          "followups": [
+            "How does discounted payback work?",
+            "When is a fast payback most useful?",
+            "What does the fraction of a year assume?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.payback-period-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up the returns year by year.** Year 1: $20,000. Year 2: $40,000. Year 3: $80,000. The $50,000 cost is recovered during Year 3.\n2. **Count the full years before that:** 2.\n3. **Find what is still missing.** $50,000 - $40,000 = $10,000.\n4. **Turn it into part of Year 3.** $10,000 ÷ $40,000 = 0.25.\n5. **Add.** 2 + 0.25 = **2.25 years**.\n\nThe usual slip is to average the returns: $80,000 ÷ 3 = $26,667 a year, which gives about 1.9 years. That shortcut works only when every year brings in the same amount. The other is to divide by the $50,000 cost instead of Year 3's cash.",
+          "followups": [
+            "What if Year 3 returned only $10,000?",
+            "Would discounted payback be longer or shorter?",
+            "How is payback found with equal yearly returns?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.payback-period-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company short of cash has good reason to care how fast its money returns. If a loan falls due in three years, a project that pays back in 2.25 can help repay it, and one that takes six cannot, however profitable it is.\n\nUsed as the only test, though, payback favors the quick and small. A two-year cutoff would turn this project down without anyone asking what it earns from Year 3 on. A company that chooses this way for long enough ends up with nothing new to sell, having rejected each product that needed time to grow.",
+          "followups": [
+            "Can a fast payback go with a negative NPV?",
+            "Why is payback seen as a risk screen?",
+            "Which should decide, payback or NPV?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.payback-period-computation.card-plain": 1,
+        "bar-investment-alternatives.payback-period-computation.card-steps": 1,
+        "bar-investment-alternatives.payback-period-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.accounting-rate-of-return",
+      "hash": "74c9cf47bd25",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.accounting-rate-of-return.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This is the return as an accountant would report it: yearly profit over the money tied up in the equipment.\n\nHow much is tied up? It starts at $90,000 and is written down over the years until $10,000 is left, which is what the company will sell it for. Halfway between the two is $50,000, the typical amount on the books. Earning $6,000 a year on that is 12%.\n\nThe salvage value is added because it never leaves the books: the higher the ending value, the more is invested on average. Think of the midpoint between a starting number and an ending one.",
+          "followups": [
+            "What if there were no salvage value?",
+            "Does net income here include depreciation?",
+            "Which method uses cash instead of income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.accounting-rate-of-return.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the average investment.** It is the midpoint between the starting and ending book values: ($90,000 + $10,000) ÷ 2 = $50,000.\n2. **Divide average net income by it.** $6,000 ÷ $50,000 = **12%**.\n\nMany people subtract the salvage value instead: ($90,000 - $10,000) ÷ 2 = $40,000, which gives 15%. That is a habit from computing depreciation, where salvage does come off. Here the question is how much is invested on average, and the salvage value stays invested to the very end. Dividing by the full $90,000 cost gives 6.7%, the return on the initial investment, a different measure.",
+          "followups": [
+            "What if net income differs from year to year?",
+            "How would I get net income from cash flows?",
+            "What would a $20,000 salvage value do?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.accounting-rate-of-return.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Managers like this rate because it matches the reports they are graded on. That comfort hides two problems. Profit that arrives in Year 8 counts the same as profit in Year 1, so a slow project can show a fine 12% and still earn less than its money costs once time is considered.\n\nIt also moves with accounting choices. A different depreciation method or salvage estimate changes yearly income or average book value, and the rate with it, while the cash stays the same. A company that ranks machines this way may buy the one whose bookkeeping looks best rather than the one that returns the most cash.",
+          "followups": [
+            "Can a high accounting return hide a negative NPV?",
+            "How does this rate differ from IRR?",
+            "When is this method still useful?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.accounting-rate-of-return.card-plain": 1,
+        "bar-investment-alternatives.accounting-rate-of-return.card-steps": 1,
+        "bar-investment-alternatives.accounting-rate-of-return.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.profitability-index-from-npv",
+      "hash": "8c9c9ff6831e",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.profitability-index-from-npv.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The index answers \"what do I get back, in today's money, for each dollar I put in?\" Here it is $1.20: the dollar itself plus 20 cents of value.\n\nNPV alone is only the 20 cents. It is what remains after the cost has been taken out, so to get the full amount coming back, you have to put the cost back in. That gives $180,000 of value for $150,000 spent.\n\nThe dividing line is 1.0. At that point you get back exactly a dollar for each dollar, once investors have had their required return.",
+          "followups": [
+            "What would an index of 0.9 mean?",
+            "When should projects be ranked by this index?",
+            "Can a smaller project have a higher index?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.profitability-index-from-npv.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Rebuild the present value of the inflows.** NPV is that value less the cost, so add the cost back: $30,000 + $150,000 = $180,000.\n2. **Divide by the cost.** $180,000 ÷ $150,000 = **1.2**.\n3. **Check it against the NPV.** A positive NPV must go with an index above 1.0, and it does.\n\nDividing the NPV itself is the easy mistake: $30,000 ÷ $150,000 = 0.2. Read against the 1.0 cutoff, that would reject a project worth $30,000. If you do get 0.2, adding 1 repairs it, because the missing piece is the cost divided by itself.",
+          "followups": [
+            "What would the index be with a zero NPV?",
+            "How do I get NPV back from the index?",
+            "What if the project's cost is spread over two years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.profitability-index-from-npv.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When money is short, dollars of NPV can mislead. A $1,000,000 project with an NPV of $50,000 looks better than this one at $30,000, yet it uses almost seven times the cash. The index puts them on the same footing: 1.05 against 1.2. For a company with $1,000,000 and several projects like this one to choose from, the smaller ones add far more in total.\n\nGetting the numerator wrong makes the measure useless. Someone who divides NPV by cost and still compares it with 1.0 will reject nearly every good project on the list.",
+          "followups": [
+            "What if I have enough money for every project?",
+            "Does the index ever disagree with NPV?",
+            "What happens when projects cannot be split?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.profitability-index-from-npv.card-plain": 1,
+        "bar-investment-alternatives.profitability-index-from-npv.card-steps": 1,
+        "bar-investment-alternatives.profitability-index-from-npv.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.capital-rationing",
+      "hash": "91b0fa109129",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.capital-rationing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Packing a suitcase, you do not start with the best single item if it leaves no room for two others that are worth more together. Project A is that item. It gives the most value per dollar, but it takes $300,000, and neither B nor C fits in what is left. The remaining $200,000 sits idle.\n\nB and C are each a little less efficient. Together, though, they use the entire $500,000, and every dollar of it is earning something. The company takes home the total, so the total decides.",
+          "followups": [
+            "When does ranking by the index give the right answer?",
+            "What if projects could be partly funded?",
+            "What if the budget were $550,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.capital-rationing.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **See what fits.** A and B cost $550,000, and so do A and C: over budget. B and C cost $250,000 + $250,000 = $500,000: a fit.\n2. **Total the NPV of each choice that fits.**\n   - A alone: $90,000\n   - B and C: $60,000 + $55,000 = $115,000\n3. **Choose the largest total:** **B and C**.\n\nThe slip is to stop at the profitability index. A's is ($300,000 + $90,000) ÷ $300,000 = 1.30, against 1.24 for B and 1.22 for C. Funding in that order takes A first, strands $200,000, and gives up $25,000 of value.",
+          "followups": [
+            "How was B's index of 1.24 computed?",
+            "What if A cost only $250,000?",
+            "What could the company do with leftover money?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.capital-rationing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing A costs this company $25,000 of value, and nobody would notice. A is a good project with the best ratio on the list, the choice is easy to defend, and the unused $200,000 just sits in the bank.\n\nThe same mistake is made wherever a fixed budget meets projects of different sizes: a hospital buying equipment, a chain picking sites. The ratio is a fine place to start, because it points to efficient uses of scarce money. But someone still has to try the combinations. Otherwise the owners pay for a budget that was only partly put to work.",
+          "followups": [
+            "Why would a company limit its capital at all?",
+            "Is IRR a good way to ration capital?",
+            "What if a smaller project fits the leftover budget?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.capital-rationing.card-plain": 1,
+        "bar-investment-alternatives.capital-rationing.card-steps": 1,
+        "bar-investment-alternatives.capital-rationing.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.economic-value-added-computation",
+      "hash": "4497a272a1fd",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.economic-value-added-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine the company rents all its money: $4,000,000 at 10% a year. The rent is $400,000. After taxes, running the business brought in $600,000. What remains after paying for the money, $200,000, is value the business really added.\n\nThe lenders' interest is part of that rent. The 10% is an average of what lenders and shareholders both require, so taking out interest as well would charge for the lenders' money twice. That is why the profit figure starts from operating income, before anyone who supplied money has been paid.",
+          "followups": [
+            "What counts as invested capital?",
+            "How is EVA different from net income?",
+            "What does a negative result mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.economic-value-added-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Tax the operating income.** $800,000 × 75% = $600,000 of net operating profit after taxes.\n2. **Find the capital charge.** 10% × $4,000,000 = $400,000.\n3. **Subtract.** $600,000 - $400,000 = **$200,000**.\n\nThe $100,000 of interest is there as bait. Deduct it first and you get ($800,000 - $100,000) × 75% = $525,000, then an answer of $125,000, which is too low: lenders have been paid once through the interest and again inside the 10%. The other slip is to forget the tax and use the full $800,000, which gives $400,000.",
+          "followups": [
+            "What is this company's return on invested capital?",
+            "What if WACC rose to 15%?",
+            "Where does the 10% WACC come from?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.economic-value-added-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An income statement never sends the shareholders a bill, so a division can report $600,000 of after-tax profit and look like a success no matter how much money it used to earn it. This measure presents the bill. The same $600,000 made with $7,000,000 of capital would be a loss of value: the charge would be $700,000.\n\nIt changes what managers do. Once extra inventory or an idle building costs them 10% a year on their own scorecard, they have a reason to run leaner. Leave the charge out, and capital seems free, so they ask for more of it than the business can repay.",
+          "followups": [
+            "How does EVA compare with return on investment?",
+            "How can a manager raise EVA?",
+            "When should NPV be used instead of EVA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.economic-value-added-computation.card-plain": 1,
+        "bar-investment-alternatives.economic-value-added-computation.card-steps": 1,
+        "bar-investment-alternatives.economic-value-added-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.negative-economic-value-added",
+      "hash": "1cf9b8750761",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.negative-economic-value-added.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Say you quit a $70,000 job to open a shop, and the shop makes $50,000. The books show a profit, yet you are $20,000 worse off than before. The missing cost is what you gave up.\n\nShareholders are in the same spot. Their money could earn a return somewhere else at similar risk. The income statement subtracts what lenders charge, because interest is a bill that gets paid. Nobody sends a bill for the shareholders' money, so their cost never shows. A company can report profit year after year and still give them less than they could have had.",
+          "followups": [
+            "What is the capital charge based on?",
+            "Can a growing company have negative EVA for a while?",
+            "How can management turn negative EVA around?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.negative-economic-value-added.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. uses $2,000,000 of capital, part debt and part equity, with a WACC of 11%. It earns $180,000 after taxes, before interest. Interest costs it $30,000 after tax, so its net income is $150,000.\n\nThe newspaper reports a profit. But the capital charge is 11% × $2,000,000 = $220,000, so economic value added is $180,000 - $220,000 = **-$40,000**.\n\nKoala earned 9% on its capital, while the people who supplied it required 11%. The $40,000 shortfall falls on the shareholders, since the lenders were paid in full.",
+          "followups": [
+            "How much must Koala earn to break even?",
+            "What if Koala returned some capital to investors?",
+            "How would lower interest rates change this result?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.negative-economic-value-added.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A profitable company that destroys value is easy to mistake for a healthy one. Net income may even grow each year, because a business can always earn a bit more by pouring in more capital. Managers with bonuses tied to profit have every reason to keep pouring.\n\nThe shareholders pay for it slowly, through a share price that lags while the reported numbers look fine. Spotting the negative figure early points to the real choices: earn more from the assets already there, sell the ones that do not cover their cost, or return the money to investors who can use it better.",
+          "followups": [
+            "How does accounting profit hide the cost of equity?",
+            "What should a company do with a value-destroying division?",
+            "Is EVA the same as residual income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.negative-economic-value-added.card-plain": 1,
+        "bar-investment-alternatives.negative-economic-value-added.card-example": 1,
+        "bar-investment-alternatives.negative-economic-value-added.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.eva-vs-roi",
+      "hash": "4a0b6f6e436c",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.eva-vs-roi.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A student with a 95 average is offered an extra test they would score 85 on. If only the average counts, they skip it, even though 85 is a good grade. A manager judged on return on investment thinks the same way: 14% is less than 20%, so the project spoils the average.\n\nJudge the same manager on dollars left after paying for capital, and the thinking changes. The money costs 10% and earns 14%, so each dollar invested adds four cents. Now saying yes helps the manager and the company alike. **Goal congruence** just means that those two interests match.",
+          "followups": [
+            "What if the division's ROI were only 8%?",
+            "Why do companies still use ROI?",
+            "What if the project earned 9%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.eva-vs-roi.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s northern division earns $500,000 after taxes on $2,000,000 of capital. Capital costs 10%. A $500,000 project would earn $75,000 a year, or 15%.\n\n| | Without it | With it |\n|---|---:|---:|\n| ROI | 25% | 23% |\n| Capital charge at 10% | $200,000 | $250,000 |\n| EVA | $300,000 | $325,000 |\n\nOn ROI, the manager sees 25% slip to 23% and turns the project down. On EVA, the manager sees a gain of **$25,000**, which is the $75,000 earned less the $50,000 the money costs, and says yes. Only the second choice helps Kodiak.",
+          "followups": [
+            "How was the 23% computed?",
+            "What if the project returned exactly 10%?",
+            "What should headquarters do about the ROI bonus?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.eva-vs-roi.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People manage what they are paid on. With a bonus tied to return on investment, a company's best division becomes the one that invests least, because almost anything new would drag its high average down. Good projects die on a manager's desk, and headquarters never hears about them.\n\nA struggling division has the opposite problem. If it earns 6% and money costs 10%, an 8% project lifts its average, so the manager says yes to something that loses value. In both cases the manager did what the scorecard asked, and the shareholders paid for the scorecard.",
+          "followups": [
+            "What is goal congruence?",
+            "Can a manager raise ROI by selling assets?",
+            "How is EVA related to residual income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.eva-vs-roi.card-plain": 1,
+        "bar-investment-alternatives.eva-vs-roi.card-example": 1,
+        "bar-investment-alternatives.eva-vs-roi.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.which-capital-budgeting-method",
+      "hash": "01c7f83e05fb",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.which-capital-budgeting-method.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each tool answers a different question, so start with what you are really asking.\n\n- \"Which one makes us richer?\" **NPV**, because it counts dollars of value.\n- \"We cannot afford them all; which uses scarce money best?\" The **profitability index**, because it counts value per dollar spent.\n- \"How soon do we get our cash back?\" **Payback**, because it counts time.\n- \"Is the business we already run earning its keep?\" **Economic value added**, because it looks at one year's results and charges for the capital in use.\n\nOnly the last looks at results already earned. The others look ahead to a project not yet begun.",
+          "followups": [
+            "Where does IRR fit in?",
+            "Which methods ignore the time value of money?",
+            "Can a company use several methods together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.which-capital-budgeting-method.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. faces four questions in one month:\n\n1. A site can hold a warehouse or a cold store, but not both. It compares their **NPVs** and builds the one that adds more value.\n2. It has $2,000,000 and six worthwhile projects that cost $5,000,000 together. It ranks them by **profitability index**, then checks which combination adds the most.\n3. A loan is due in three years, so it wants the cash from a new venture back before then. It looks at **payback**.\n4. The board asks whether the ice-cream division earned more than its capital cost last year. It computes **economic value added**.",
+          "followups": [
+            "Why not use IRR for the warehouse choice?",
+            "What if payback and NPV disagree?",
+            "Why is NPV not used for the ice-cream division?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.which-capital-budgeting-method.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using the wrong tool gives a confident answer to a question nobody asked. A company that picks between two plants by payback gets the one that returns cash fastest, and may give up millions of value. One that rations a tight budget by NPV alone may spend it all on a single large project when three smaller ones would have added more.\n\nA cash-poor company that looks only at NPV can fail the other way: it takes on a project with a splendid value whose cash arrives after the bank has lost patience. The project was right, and the company did not live to see it.",
+          "followups": [
+            "Which method is best overall?",
+            "What does the accounting rate of return measure?",
+            "How does discounted payback improve on simple payback?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.which-capital-budgeting-method.card-plain": 1,
+        "bar-investment-alternatives.which-capital-budgeting-method.card-example": 1,
+        "bar-investment-alternatives.which-capital-budgeting-method.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.make-or-buy-relevant-cost",
+      "hash": "5870ae672d6b",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.make-or-buy-relevant-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Buying the part does not make the factory's rent go away. That is the catch in the $26 figure: $6 of it will be paid whether or not a single part is made here, so stopping production saves nothing there.\n\nWhat does the company really save by not making the part? The material, the labor, the variable overhead, and the $2 of fixed cost that would stop. That is $20. Paying a supplier $21 to save $20 loses a dollar on every part. If it buys, the $6 is still there, waiting for some other product to carry it.",
+          "followups": [
+            "How do I tell avoidable fixed cost from unavoidable?",
+            "What if the freed space could be rented out?",
+            "What besides cost should the company consider?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.make-or-buy-relevant-cost.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the costs that vary with production.** $6 + $9 + $3 = $18.\n2. **Add the fixed cost that would stop.** $18 + $2 = $20. This is the relevant cost to make.\n3. **Leave out the rest.** $8 - $2 = $6 of fixed overhead goes on either way.\n4. **Compare with the price.** $20 to make against $21 to buy: **make it**, and save $1 a unit.\n\nThe trap is to compare $21 with the full $26 and buy to \"save $5\". The company would then pay $21 plus the $6 that never went away, or $27, for a part it had for $26.",
+          "followups": [
+            "What if the supplier offered $19?",
+            "What if all the fixed overhead were avoidable?",
+            "Does past spending on the factory line matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.make-or-buy-relevant-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A full-cost report shows $26, a supplier quotes $21, and outsourcing looks like an easy win. The company signs, lays off the line, and finds its total costs have gone up. The $6 per unit of overhead has moved to the remaining products, which now look expensive too, and may be the next to go.\n\nThis is how a firm can shrink itself step by step while each decision seems to save money. The workers lose first, then the owners. Asking which costs actually disappear stops it at the first step.",
+          "followups": [
+            "What quality risks come with outsourcing?",
+            "How does the same thinking apply to dropping a product?",
+            "What is an opportunity cost in this decision?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.make-or-buy-relevant-cost.card-plain": 1,
+        "bar-investment-alternatives.make-or-buy-relevant-cost.card-steps": 1,
+        "bar-investment-alternatives.make-or-buy-relevant-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.make-or-buy-highest-price",
+      "hash": "60dffda6e9c9",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.make-or-buy-highest-price.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Making the part uses space that someone would pay $30,000 a year to rent. No invoice ever shows that amount, but it is money the company turns away in order to make the part, so it is a real cost of doing so.\n\nSpread over 10,000 units, it is $3 each. So each part truly costs $20 of spending plus $3 of rent not collected.\n\nAt a supplier's price of $23, the two choices come out even. Below it, buying wins; above it, making wins. That even point is the most the company should agree to pay.",
+          "followups": [
+            "What if nobody wants to rent the space?",
+            "Is rent forgone a relevant cost even without a bill?",
+            "What if the company could use the space itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.make-or-buy-highest-price.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn the rent into a cost per unit.** $30,000 ÷ 10,000 = $3.\n2. **Add it to the relevant cost to make.** $20 + $3 = **$23**.\n3. **Check with yearly totals.** Making costs 10,000 × $20 = $200,000 and brings no rent. Buying at $23 costs $230,000 but brings in $30,000 of rent, so it comes to $200,000 as well. The two are equal.\n\nThe slip is to subtract the rent and get $17. Rent makes **buying** more attractive, so it raises the price the company can afford to pay. It does not lower it.",
+          "followups": [
+            "What would the company gain at a $21 price?",
+            "What if the yearly volume were 15,000 units?",
+            "Which costs make up the $20?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.make-or-buy-highest-price.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer goes into a negotiation needing one number: the price at which to walk away. If the rent is overlooked, that number is $20, and the company turns down a $22 offer that would have left it $10,000 a year better off.\n\nThe cost stays hidden because no one ever sees it. The accounts show what was spent on the part and say nothing about the tenant who was never found. So the space goes on being treated as free, sometimes for years, and the owners give up $30,000 a year for a part that a supplier would gladly provide.",
+          "followups": [
+            "How does an opportunity cost differ from a sunk cost?",
+            "What if the supplier raises its price later?",
+            "Should the company outsource a part with secret technology?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.make-or-buy-highest-price.card-plain": 1,
+        "bar-investment-alternatives.make-or-buy-highest-price.card-steps": 1,
+        "bar-investment-alternatives.make-or-buy-highest-price.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.old-asset-book-value",
+      "hash": "8081e0353453",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.old-asset-book-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Book value is what is left of an old price. It tells you what was paid years ago, less the wear recorded so far. That money is spent whether you keep the machine or replace it, so it cannot help you choose.\n\nTwo things about the old machine do count: what someone will pay for it now, and the tax bill or tax saving that the sale sets off. The tax depends on how the price compares with the remaining tax basis, and that is the only door through which the old number gets back into the decision.",
+          "followups": [
+            "Is book value the same as tax basis?",
+            "What if the old asset is fully depreciated?",
+            "Which other costs of the old asset are sunk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.old-asset-book-value.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has an old press with a book value, and tax basis, of $40,000. It can sell the press for $25,000. Its tax rate is 25%.\n\nA manager objects: \"We cannot replace it. We would lose $15,000.\" But that loss has already happened; the press is worth $25,000 whether or not Bear admits it.\n\nWhat the sale does is bring in $25,000 of cash plus a tax saving on the loss, $15,000 × 25% = $3,750. So the relevant amount is **$28,750** coming in, which makes replacement more attractive, not less.",
+          "followups": [
+            "What if the press sold for $50,000?",
+            "Where does the $28,750 go in the NPV?",
+            "Does the loss still appear on the income statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.old-asset-book-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nobody likes to report a loss, and selling an old machine for less than its book value puts one on the income statement. So managers keep worn-out equipment \"until it is written off\", paying for repairs, wasted power, and slow output in the meantime. The company loses real cash each year to avoid an accounting entry about cash spent long ago.\n\nIgnoring the tax effect is the quieter mistake. A sale at a loss brings a tax saving that helps pay for the new machine, and a sale at a gain brings a bill. Either can tip a close decision.",
+          "followups": [
+            "How does tax on a gain change the outlay?",
+            "How do sunk costs affect other decisions?",
+            "What happens to the old asset's remaining depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.old-asset-book-value.card-plain": 1,
+        "bar-investment-alternatives.old-asset-book-value.card-example": 1,
+        "bar-investment-alternatives.old-asset-book-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.replacement-annual-cash-flow",
+      "hash": "d88cb337dff0",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.replacement-annual-cash-flow.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Compare two worlds: one where the company keeps the old machine, and one where it buys the new one. Only the differences between them count.\n\nIn the new world, the company spends $60,000 less a year. Lower costs mean higher taxable income, so it keeps three quarters of that. It also deducts $50,000 of depreciation, which saves tax. But the old machine would have given a $10,000 deduction anyway, and that one is gone once the machine is sold. So the extra deduction is $40,000, not $50,000.",
+          "followups": [
+            "What if the old machine were fully depreciated?",
+            "Why are cost savings taxed?",
+            "What happens at the end of the project?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.replacement-annual-cash-flow.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Keep the savings after tax.** $60,000 × 75% = $45,000.\n2. **Find the extra depreciation.** $50,000 - $10,000 = $40,000.\n3. **Turn it into tax saved.** $40,000 × 25% = $10,000.\n4. **Add.** $45,000 + $10,000 = **$55,000**.\n\nThe usual slip is to use the new machine's whole depreciation: $50,000 × 25% = $12,500, for a total of $57,500. That forgets the $2,500 of tax a year that the old machine's deduction would have saved. Adding all $40,000 of extra depreciation, rather than the tax on it, is a worse one.",
+          "followups": [
+            "How do I check this through net income?",
+            "What if the old machine has fewer years left?",
+            "What goes into the initial outlay here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.replacement-annual-cash-flow.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The error is small in one year and large over the life of the machine, because it repeats. Overstating the cash by $2,500 a year for ten years puts $25,000 of money that will never arrive into the case for replacing.\n\nIt always leans the same way, too. Forgetting what the old asset still provides makes the new one look better than it is, so the company scraps equipment that had useful years left. The equipment seller's proposal is unlikely to point this out; the person checking the numbers has to ask what is being given up.",
+          "followups": [
+            "What else does the company give up by selling?",
+            "How does the old asset's future salvage value count?",
+            "Is the old asset's book value part of this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.replacement-annual-cash-flow.card-plain": 1,
+        "bar-investment-alternatives.replacement-annual-cash-flow.card-steps": 1,
+        "bar-investment-alternatives.replacement-annual-cash-flow.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.lease-or-buy-rate",
+      "hash": "b6a16a4275b9",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.lease-or-buy-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Signing a lease is a lot like taking a loan: you get the equipment now and owe fixed payments for years. So the fair question is whether the lease is cheaper than a loan would be, and that makes the loan's rate the yardstick.\n\nThe loan costs 8% on paper, but interest is deductible. At a 25% tax rate, the government in effect covers a quarter of it, so borrowing really costs 6%.\n\nBoth choices are costs here, since the equipment does the same work either way. That is why the **lower** number wins, the reverse of picking the project with the higher NPV.",
+          "followups": [
+            "Why not use the company's WACC?",
+            "What tax savings come with buying?",
+            "Who gets the equipment at the end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.lease-or-buy-rate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Pick the rate that fits.** Leasing takes the place of borrowing, so start with the loan's 8%.\n2. **Take off the tax saved on interest.** 8% × (1 - 25%) = 8% × 75% = **6%**.\n3. **Use 6% on both choices.** For the lease, discount the payments after tax. For buying, take the equipment's cost less the present value of the tax that depreciation saves.\n4. **Choose the lower present value of cost.**\n\nThe usual slip is to discount after-tax payments at the pretax 8%. The cash flows and the rate must match: after-tax flows go with an after-tax rate.",
+          "followups": [
+            "Why does buying start from the full cost?",
+            "What if the tax rate were 40%?",
+            "How does a residual value change the comparison?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.lease-or-buy-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rate decides close calls. A lease spreads its cost over years, so discounting at too high a rate shrinks those payments and makes leasing look cheap. A company that uses its overall 12% cost of capital here will sign leases that cost more than a bank loan would have, and pay the leasing company the difference for years.\n\nLenders notice too. A lease uses up borrowing capacity much as a loan does. A company that treats it as something lighter than debt can commit to more fixed payments than its income will cover.",
+          "followups": [
+            "Which nonfinancial factors favor leasing?",
+            "What does a lease payment's tax deduction depend on?",
+            "Who bears the risk of obsolescence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.lease-or-buy-rate.card-plain": 1,
+        "bar-investment-alternatives.lease-or-buy-rate.card-steps": 1,
+        "bar-investment-alternatives.lease-or-buy-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.lease-present-value",
+      "hash": "472a1787748c",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.lease-present-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lease says $20,000 a year, but it does not cost the company that much. The payment is deductible, so each one trims $5,000 off the tax bill, and the true yearly cost is $15,000.\n\nFive of those add up to $75,000. Since most of them are paid later, the company could cover them all by setting aside less than that today. At 6%, the amount is about $63,185.\n\nThat is the lease's cost in today's money. It means little alone. Put it beside the same figure for buying, and the smaller one wins.",
+          "followups": [
+            "How do I find the cost of buying?",
+            "What if payments were due at the start of each year?",
+            "When are lease payments deductible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.lease-present-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the tax saving off each payment.** $20,000 × 75% = $15,000.\n2. **Discount the five equal payments.** $15,000 × 4.212364 = **$63,185**.\n3. **Compare.** Set it against the present value of the cost of buying, and choose the lower.\n\nTwo slips: discounting the full $20,000, which gives $84,247 and makes leasing look a third more expensive than it is; and using a factor for the pretax borrowing rate. The payments are after tax, so the rate has to be after tax too, and the 6% already is.",
+          "followups": [
+            "How does depreciation enter the cost of buying?",
+            "What would an annuity due factor do here?",
+            "What if buying costs $65,000 in present value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.lease-present-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leasing companies quote a payment, not a cost. \"$20,000 a year\" sounds easier than a large purchase price, and a manager with a yearly budget may sign without ever finding the total. Restating the lease as $63,185 today puts it in the same units as buying, and only then can the two be weighed.\n\nLeaving out the tax effect tilts the choice against leasing by about $21,000 here. The company would buy equipment it could have leased for less, tie up its cash or its credit line, and keep the risk that the equipment is out of date in three years.",
+          "followups": [
+            "What does ownership give that leasing does not?",
+            "Who usually pays for maintenance under a lease?",
+            "How does the borrowing rate affect this answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.lease-present-value.card-plain": 1,
+        "bar-investment-alternatives.lease-present-value.card-steps": 1,
+        "bar-investment-alternatives.lease-present-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.black-scholes-assumptions",
+      "hash": "c7e5db3a600a",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.black-scholes-assumptions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To price an option with a formula, you have to picture a simplified market. Four simplifications do the work here.\n\nPrices wander at random, can never drop below zero, and have no ceiling: that is roughly what **lognormal** describes. The option is used on its last day or not at all. The stock is just as jumpy next month as this month, and interest rates hold still. And trading is free and instant, with no fees, taxes, or limits on borrowing.\n\nNo real market is like this. The model is useful anyway, as long as you know where it bends.",
+          "followups": [
+            "What are the model's inputs?",
+            "What happens if volatility is not constant?",
+            "Can Black-Scholes be used for employee stock options?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.black-scholes-assumptions.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. gives its managers options that run for ten years. An analyst values them with Black-Scholes and ten years to expiration.\n\nTwo assumptions do not fit. The model says that exercise happens **only at expiration**, but managers often cash in early, after four or five years, to pay for a house or because they change jobs. And it takes volatility as **constant**, though Grizzly's stock has calmed as the company has grown.\n\nAssuming the full ten years gives the options more time than they will really have, and more time means more value, so the estimate comes out too high.",
+          "followups": [
+            "How does time to expiration affect a call's value?",
+            "Would overstated volatility push the value up too?",
+            "What is a European-style option?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.black-scholes-assumptions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A formula that gives an answer to the cent invites more trust than it has earned. Markets do jump, and volatility tends to rise just when prices fall. A trader who sells options priced on calm times collects a small premium for a risk that the model called remote, and can lose many times that amount in a single bad week.\n\nCompanies rely on the same math to measure what employee options cost. If the inputs ignore early exercise or changing volatility, the expense they report is off, and shareholders misjudge how much they are giving to employees.",
+          "followups": [
+            "Which input is hardest to estimate?",
+            "How do dividends affect the model?",
+            "What does frictionless markets mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.black-scholes-assumptions.card-plain": 1,
+        "bar-investment-alternatives.black-scholes-assumptions.card-example": 1,
+        "bar-investment-alternatives.black-scholes-assumptions.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.black-scholes-call-inputs",
+      "hash": "ac9eba6206a7",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.black-scholes-call-inputs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A call is the right to buy at a fixed price. Ask of each input: does it make that right more useful?\n\nA higher stock price does, and so does a lower fixed price to pay. More time gives the stock more chances to climb. A jumpier stock helps because you gain from the rises and can lose only what you paid for the option. A higher interest rate helps because you pay the exercise price later, and money paid later costs less.\n\nDividends hurt. Paying them lowers the stock price, and the cash goes to shareholders, not to you.",
+          "followups": [
+            "How do these inputs affect a put?",
+            "Which inputs affect only time value?",
+            "Why does more time raise a call's value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.black-scholes-call-inputs.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s stock trades at $50. A call lets its holder buy at $50 at the end of one year. Change one thing at a time:\n\n- The stock jumps to $58: the call is worth **more**, since buying at $50 is now a bargain.\n- The exercise price is $60 instead: worth **less**, since the stock must climb further to pay off.\n- The call runs two years instead of one: worth **more**.\n- Koala announces a large dividend: worth **less**. The stock drops when it is paid, and the call's holder gets none of it.",
+          "followups": [
+            "What if Koala's stock becomes more volatile?",
+            "What is the call worth if the stock ends at $45?",
+            "How much of the call's price is intrinsic value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.black-scholes-call-inputs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The most common misjudgment is about volatility. People think risk makes a thing worth less, so they expect a wild stock to have cheap options. It is the reverse, and someone who sells calls on a jumpy stock at a calm stock's price is underpaid for the danger.\n\nCompanies meet the same inputs when they value options granted to employees. Choosing a low volatility or a short life brings the reported expense down and lifts profit. A reader who knows which way each input pushes can look at the assumptions a company discloses and tell whether they all happen to flatter it.",
+          "followups": [
+            "Why is the loss on a call limited?",
+            "Why does a higher rate raise a call's value?",
+            "Do the same inputs apply to employee stock options?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.black-scholes-call-inputs.card-plain": 1,
+        "bar-investment-alternatives.black-scholes-call-inputs.card-example": 1,
+        "bar-investment-alternatives.black-scholes-call-inputs.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.calls-vs-puts",
+      "hash": "1c946337bc7a",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.calls-vs-puts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A call bets on a rise; a put protects against a fall. Volatility means bigger moves in both directions, and each option profits from the moves that suit it while ignoring the others. So both gain.\n\nInterest is about when the exercise price changes hands. The call's holder will **pay** it later, and a higher rate makes a later payment lighter, which helps. The put's holder will **receive** it later, and a higher rate makes a later receipt worth less, which hurts. Same amount, same date, opposite sides of the cash.",
+          "followups": [
+            "How do dividends affect a put?",
+            "Does more time always help both?",
+            "What happens to a put when the stock price rises?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.calls-vs-puts.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s stock is at $40. Investor A holds a call and Investor B holds a put, both with a $40 exercise price and one year to run.\n\n**The stock gets jumpier.** It might now end the year at $60 or $20 instead of $45 or $35. A's best case grows from $5 to $20, and so does B's. Neither can lose more than the premium, so both options gain value.\n\n**Interest rates rise.** A will pay $40 in a year, and B will receive $40. Money a year away is now worth less today, so A's call gains and B's put loses.",
+          "followups": [
+            "What is each option worth if the stock stays at $40?",
+            "What if the time to expiration were shorter?",
+            "Why does the option holder's loss stop at the premium?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.calls-vs-puts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A treasurer who buys puts to protect a stock holding needs to know what moves the price of that protection. It gets dear when markets turn rough, which is just when everyone wants it. Waiting for trouble before buying means paying the highest price.\n\nRates catch people out as well. A fund that holds puts can watch them lose value because interest rates went up, with the stock price unchanged, and someone who assumes that calls and puts always move together will hedge the wrong way round. The hedge then adds to the loss it was meant to cover.",
+          "followups": [
+            "How does Black-Scholes treat a change in rates?",
+            "Which inputs move calls and puts in opposite directions?",
+            "What does a put cost compared with its intrinsic value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.calls-vs-puts.card-plain": 1,
+        "bar-investment-alternatives.calls-vs-puts.card-example": 1,
+        "bar-investment-alternatives.calls-vs-puts.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.intrinsic-and-time-value",
+      "hash": "8ae5a995652e",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.intrinsic-and-time-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose the call had to be used this minute. You would buy a $35 share for $30, a $5 gain. That is **intrinsic value**, the part you could touch now.\n\nYet people pay $7. The extra $2 buys the chance that the stock climbs further before the deadline, with no obligation if it does not. That is **time value**, a price put on hope.\n\nOn the last day, there is no more time to hope for anything, so that part is gone. What is left is the plain $5 gain, or nothing if the stock had fallen to $30 or below.",
+          "followups": [
+            "Which inputs affect time value?",
+            "What does \"at the money\" mean?",
+            "Does time value fade evenly as expiration nears?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.intrinsic-and-time-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Intrinsic value now.** For a call, stock price less exercise price: $35 - $30 = **$5**.\n2. **Time value now.** Whatever is left of the option's price: $7 - $5 = **$2**.\n3. **At expiration.** With the stock still at $35, intrinsic value is again $35 - $30 = **$5**. No time is left, so time value is **$0** and the option is worth $5.\n\nSo a holder who paid $7 and saw the stock go nowhere loses $2. The usual slip is to subtract the option's price from the stock's, $35 - $7 = $28, or to let intrinsic value go below zero when the stock is under the exercise price.",
+          "followups": [
+            "What if the stock ends at $28?",
+            "How high must the stock go to break even?",
+            "How is this done for a put?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.intrinsic-and-time-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Buyers of options often lose money while being right. Someone who pays $7 for this call because the stock is strong needs it to pass $37 by expiration just to get back the price. If it holds steady at $35, the $2 of time value drains away and they are out that much.\n\nSellers of options are on the other side of the same fact: they collect the time value for bearing the risk of a big move. Knowing how a price splits tells a buyer how much of it is solid and how much will vanish on a known date.",
+          "followups": [
+            "Why is an out-of-the-money option worth anything?",
+            "Does higher volatility raise intrinsic value or time value?",
+            "What is the most a call buyer can lose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.intrinsic-and-time-value.card-plain": 1,
+        "bar-investment-alternatives.intrinsic-and-time-value.card-steps": 1,
+        "bar-investment-alternatives.intrinsic-and-time-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.put-intrinsic-value",
+      "hash": "dbeb160cf49e",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.put-intrinsic-value.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A put works like a guaranteed buyer: whatever happens to the share, someone must pay you $50 for it. With shares selling at $44, that promise is worth $6 right now. You could buy one for $44 and hand it over for $50.\n\nThe market charges $8 because the share might fall further before the promise runs out, and each dollar it falls adds a dollar to the gain. The additional $2 pays for that chance.\n\nWith a call, you want the stock above the exercise price. With a put, you want it **below**, so the subtraction runs the other way.",
+          "followups": [
+            "What if the stock rises to $55?",
+            "Who would want to buy a put?",
+            "How does higher volatility change the $2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.put-intrinsic-value.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Is it in the money?** A put pays when the stock is below the exercise price. $44 is below $50, so **yes**.\n2. **Intrinsic value.** For a put, exercise price less stock price: $50 - $44 = **$6**.\n3. **Time value.** The rest of the option's price: $8 - $6 = **$2**.\n\nThe usual slip is to use the call's formula, $44 - $50, get a negative number, and conclude that the put is out of the money with $8 of time value. A quick test avoids it: would you be glad to sell at $50 what the market prices at $44? If so, the put has intrinsic value.",
+          "followups": [
+            "What would a call at $50 be worth here?",
+            "What if the stock were at exactly $50?",
+            "What is the put worth at expiration at $44?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.put-intrinsic-value.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors buy puts as insurance on shares they own. The split shows what the insurance really costs. Of the $8 paid here, $6 would come back today if the put were used; only the $2 is the fee for waiting with protection in place. An investor who sees the whole $8 as the cost may go without cover they could easily afford.\n\nMixing up the direction is worse. Someone who treats this put as worthless because the stock is \"below the strike\" may let it expire unused and throw away $6 a share, exactly when the protection was meant to pay.",
+          "followups": [
+            "How does a put protect a stock holding?",
+            "What happens to time value close to expiration?",
+            "How do interest rates affect a put?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.put-intrinsic-value.card-plain": 1,
+        "bar-investment-alternatives.put-intrinsic-value.card-steps": 1,
+        "bar-investment-alternatives.put-intrinsic-value.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-investment-alternatives.discount-rate-sensitivity",
+      "hash": "d65aab7daa93",
+      "answers": [
+        {
+          "id": "bar-investment-alternatives.discount-rate-sensitivity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Discounting is interest running backward, and it compounds. Cash due next year is discounted once. Cash due in ten years is discounted ten times over, so a small rise in the rate is applied ten times as well.\n\nIt is like a slight error in the angle of a throw. Over a few feet, you hardly notice; over a hundred yards, you miss by a mile.\n\nSo a project that pays back quickly shrugs off a higher rate, while one that pays most of its cash at the end can swing from a good investment to a bad one.",
+          "followups": [
+            "What happens to both projects if the rate falls?",
+            "Does this affect a perpetuity too?",
+            "How does payback pick up this risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.discount-rate-sensitivity.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. expects $10,000 from each of two customers: one will pay in Year 1, the other in Year 10. The discount rate goes from 8% to 10%.\n\n| | At 8% | At 10% | Change |\n|---|---:|---:|---:|\n| Paid in Year 1 | $9,259 | $9,091 | down 1.8% |\n| Paid in Year 10 | $4,632 | $3,855 | down 16.8% |\n\nThe payment is the same size, and so is the change in the rate. The distant one loses about nine times as large a share of its value, only because it is further away.",
+          "followups": [
+            "What would the change be at Year 5?",
+            "How would this affect two projects' NPVs?",
+            "What if the rate fell to 6% instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-investment-alternatives.discount-rate-sensitivity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two projects can look equally good at today's rate and be nothing alike. If borrowing costs climb after the decision, the one with late cash can lose its whole advantage, and a company that has already built the plant cannot take it back.\n\nThe same thing explains why shares of young companies, whose profits are mostly years off, drop hard when interest rates rise, while a steady business with cash coming in now barely moves. An investor or a board that never asked \"what if the rate were two points higher?\" finds out how much they were betting on it.",
+          "followups": [
+            "How do I test a project at different rates?",
+            "How does a higher rate change the ranking of projects?",
+            "Why might a company's required return rise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-investment-alternatives.discount-rate-sensitivity.card-plain": 1,
+        "bar-investment-alternatives.discount-rate-sensitivity.card-example": 1,
+        "bar-investment-alternatives.discount-rate-sensitivity.card-matters": 1
+      }
+    }
+  ]
+}

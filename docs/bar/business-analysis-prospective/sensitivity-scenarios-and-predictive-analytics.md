@@ -1,5 +1,6 @@
 ---
 uid: bar-sensitivity-scenarios-and-predictive-analytics
+description: "Sensitivity analysis, what-if scenarios, and predictive analytics such as regression. Free BAR chapter with practice questions."
 ---
 
 # Sensitivity, Scenarios, and Predictive Analytics
@@ -573,7 +574,7 @@ A regression with an intercept reproduces the total of the data it was fitted on
 
 **Correlation is not causation.** The advertising coefficient says territories with bigger budgets sold more, not that the budgets caused the sales. If Bear Co. sets each territory's budget from its past sales, strong territories get more advertising because they are strong, and the coefficient overstates what an extra \$24,000 will buy. A controlled test, raising advertising in some comparable territories and not in others, is the way to find out.
 
-**Overfitting.** Adding a variable always raises R Square, even when the variable is noise, because the model bends to fit the quirks of the sample. A model with many variables and few observations can match the past closely and predict the future badly. The defenses are to prefer the simpler model when adjusted R Square supports it, drop variables that are not significant, and test the model on data it was not fitted on (a holdout sample) before relying on it.
+**Overfitting.** Adding a variable never lowers R Square and almost always raises it, even when the variable is noise, because the model bends to fit the quirks of the sample. A model with many variables and few observations can match the past closely and predict the future badly. The defenses are to prefer the simpler model when adjusted R Square supports it, drop variables that are not significant, and test the model on data it was not fitted on (a holdout sample) before relying on it.
 
 <MultipleChoice id="MCQ-BAR-00254">
 
@@ -799,7 +800,7 @@ Pricing the contract per unit turns a fixed cost into a variable one. Fixed cost
 
 - **Confusing sensitivity and scenario analysis.** Sensitivity analysis moves one assumption at a time; scenario analysis moves several together.
 - **Reading a regression coefficient as cause and effect,** or using a model outside the range of its data.
-- **Keeping a variable because R Square went up.** R Square always rises when a variable is added. Look at adjusted R Square and the p-values.
+- **Keeping a variable because R Square went up.** R Square almost always rises when a variable is added, whether or not the variable matters. Look at adjusted R Square and the p-values.
 - **Judging a classification model by accuracy alone** when the event it predicts is rare.
 
 :::

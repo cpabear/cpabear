@@ -1,5 +1,6 @@
 ---
 uid: tcp-how-to-review-asset-disposition-schedules
+description: "How to review a schedule of asset sales step by step, and where each disposition goes. Free TCP chapter with practice questions."
 ---
 
 # How to Review Asset Disposition Schedules

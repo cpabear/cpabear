@@ -1,0 +1,1086 @@
+{
+  "chapter": "reg-government-regulation-of-business",
+  "cards": [
+    {
+      "question": "reg-government-regulation-of-business.fica-rates",
+      "hash": "4b6364e4e114",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.fica-rates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every paycheck pays into two separate programs. Social Security works a bit like a pension: the benefit is tied to earnings only up to a ceiling, so the tax stops at that ceiling too. Medicare is health coverage for older people, and Congress chose to fund it from every dollar of pay, however high.\n\nThe worker and the employer each put in the same percentage. The worker sees one half come out of the paycheck. The other half never appears there: it is an extra cost to the business on top of the salary.",
+          "followups": [
+            "What is the Social Security wage base for 2026?",
+            "Does an employee ever pay more than 7.65%?",
+            "Do self-employed people pay both halves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.fica-rates.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries pays Ava a $190,000 salary. Suppose the wage base is $180,000.\n\n- Social Security: 6.2% × $180,000 = $11,160\n- Medicare: 1.45% × $190,000 = $2,755\n\nPanda withholds $11,160 + $2,755 = **$13,915** from Ava's pay and adds a matching $13,915 of its own. The last $10,000 of salary bears only the Medicare rate, because Ava has already passed the Social Security ceiling. No additional Medicare tax applies, since the wages are under $200,000.",
+          "followups": [
+            "What changes if Ava earns $250,000?",
+            "How does Panda report and deposit these taxes?",
+            "Can Panda deduct its matching share?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.fica-rates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A payroll system that misses the cap keeps taking 6.2% after an employee has reached the wage base, and the employer overpays its own 6.2% as well. One that wrongly caps Medicare does the opposite: too little is withheld, and the employer has to answer to the IRS for the shortfall.\n\nThe cap also changes what a raise costs. Below the wage base, an extra $10,000 of pay costs the business another $765 in FICA. Above it, the cost is only $145. An owner who budgets a flat 7.65% on every salary overstates the cost of the highest-paid people.",
+          "followups": [
+            "When must an employer deposit these taxes?",
+            "What if the employer never pays over withheld FICA?",
+            "Do bonuses and tips count as FICA wages?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.fica-rates.card-plain": 1,
+        "reg-government-regulation-of-business.fica-rates.card-example": 1,
+        "reg-government-regulation-of-business.fica-rates.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.additional-medicare-tax",
+      "hash": "54af070244e0",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.additional-medicare-tax.card-plain.v1",
+          "preset": "card-plain",
+          "text": "High earners pay a little extra toward Medicare. Congress put the extra on the worker alone, so this is the one piece of FICA with no matching half from the business.\n\nThe odd part is that two different lines are in play. What a person finally owes depends on filing status, which the employer ignores for this tax. So the employer follows one simple rule for everyone: start withholding once it has paid that person more than $200,000 this year. The tax return later compares what was withheld with what is truly owed.",
+          "followups": [
+            "What if both spouses work and neither passes $200,000?",
+            "Does the 0.9% come on top of the 1.45%?",
+            "Does the employer ever pay any of the 0.9%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.additional-medicare-tax.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley is single and has two jobs in the same year, earning $120,000 at Bear Co. and $110,000 at Polar Inc.\n\nNeither employer withholds the extra tax, because neither paid Riley more than $200,000. But Riley's combined wages are $230,000, so the tax is owed anyway:\n\n0.9% × ($230,000 - $200,000) = **$270**\n\nRiley computes it and pays it with the income tax return. Bear and Polar owe nothing extra, and neither did anything wrong.",
+          "followups": [
+            "What would a single employer have withheld on $230,000?",
+            "How would this change on a joint return?",
+            "Could Riley also have excess Social Security tax withheld?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.additional-medicare-tax.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The amount withheld and the amount owed often differ, and the surprise lands on the taxpayer. Suppose two spouses each earn $180,000. No employer withholds a cent of this tax, yet on their joint return they owe 0.9% × ($360,000 - $250,000) = $990.\n\nIt can go the other way. If one spouse earns $240,000 and the other earns nothing, the employer withholds 0.9% × $40,000 = $360, although the couple owes none of it. They get the money back only by claiming it on their return, so a preparer who overlooks it costs them $360.",
+          "followups": [
+            "Why does the employer ignore filing status?",
+            "Who is liable if the employer fails to withhold?",
+            "Does the 0.9% apply to all wages or the excess?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.additional-medicare-tax.card-plain": 1,
+        "reg-government-regulation-of-business.additional-medicare-tax.card-example": 1,
+        "reg-government-regulation-of-business.additional-medicare-tax.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.fica-high-earner",
+      "hash": "0601afcb0045",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.fica-high-earner.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three taxes sit on this salary, and each one follows its own line. Social Security quits partway, at the wage base. Medicare runs all the way to the top. The extra Medicare tax only starts near the top, and it falls on the employee alone.\n\nFor the first two, worker and employer pay the same amount. The third has no match, so the employee ends up paying more than the employer. That last piece is the whole difference between the two totals.",
+          "followups": [
+            "When during the year does Social Security withholding stop?",
+            "What if the salary were exactly $200,000?",
+            "What is the real wage base for 2026?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.fica-high-earner.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Social Security, capped at the wage base.** Only the first $200,000 counts: 6.2% × $200,000 = $12,400 for each side.\n2. **Medicare, on everything.** 1.45% × $300,000 = $4,350 for each side.\n3. **Employer's total.** Its cost stops with these two: $12,400 + $4,350 = **$16,750**.\n4. **Additional Medicare tax, employee only.** It applies to wages above $200,000: 0.9% × ($300,000 - $200,000) = $900.\n5. **Total withheld.** $16,750 + $900 = **$17,650**.\n\nTwo slips are common: having the employer match the $900, and charging 6.2% on the full $300,000, which would add another $6,200 to each side. The two $200,000 figures here also mean different things. One is an assumed wage base, and the other is the fixed point where the extra withholding begins.",
+          "followups": [
+            "How would a $250,000 salary change these totals?",
+            "What would the employee owe on a joint return?",
+            "Does the employer owe FUTA on this salary too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.fica-high-earner.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The employer is responsible for getting both numbers right. If it forgets the 0.9%, the employee takes home $900 too much during the year and meets the bill at filing. If it matches the $900 by mistake, it hands the government money it never owed.\n\nThe figures also feed the cost of a hire. This employee costs the business $316,750 before any benefits or FUTA, not $300,000. A budget that applies 7.65% to the whole salary would show $22,950 of payroll tax and overstate the cost by $6,200.",
+          "followups": [
+            "Is the employer's share of FICA deductible?",
+            "How often are these amounts reported to the IRS?",
+            "What if this employee also had a second job?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.fica-high-earner.card-plain": 1,
+        "reg-government-regulation-of-business.fica-high-earner.card-steps": 1,
+        "reg-government-regulation-of-business.fica-high-earner.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.excess-social-security-two-jobs",
+      "hash": "4211e21daec4",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.excess-social-security-two-jobs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each employer sees only its own payroll. If you work two jobs, each one withholds Social Security as though it were your only job, starting from zero. Together they can take tax on more wages than the annual ceiling allows.\n\nYou are the only one who can see both paychecks, so you fix it: your tax return gives the extra back to you. The employers get nothing back, because each paid the correct tax on the wages it paid. The ceiling belongs to each employer separately when it figures its matching share.",
+          "followups": [
+            "Can Medicare tax be over-withheld the same way?",
+            "What if I worked for only one employer?",
+            "Does the excess reduce my income tax or get refunded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.excess-social-security-two-jobs.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose the wage base is $180,000. Kai earns $120,000 at Bear Co. and $70,000 at Polar Inc. in the same year.\n\n- Bear withholds 6.2% × $120,000 = $7,440\n- Polar withholds 6.2% × $70,000 = $4,340\n- Total withheld: $11,780\n\nThe most Kai should pay is 6.2% × $180,000 = $11,160. The extra $11,780 - $11,160 = **$620** is a credit on Kai's income tax return. Bear and Polar each paid a matching share on their own wages, and neither gets any of it back.",
+          "followups": [
+            "What if Kai's total wages were under the wage base?",
+            "Does Kai owe additional Medicare tax on these wages?",
+            "Would three jobs change the computation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.excess-social-security-two-jobs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nobody sends this money back automatically. An employee who changes jobs midyear or holds two well-paid positions can lose hundreds or thousands of dollars simply by not claiming the credit. A preparer who has two W-2s on the desk should add up the Social Security withheld every time.\n\nFor employers the lesson is about cost. A business that hires someone late in the year cannot skip its 6.2% because the person already reached the wage base elsewhere. It starts from the first dollar it pays, and it should budget for that.",
+          "followups": [
+            "How do I work out the excess from two W-2s?",
+            "Why can't the new employer count earlier wages?",
+            "Does FUTA also start over with each employer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.excess-social-security-two-jobs.card-plain": 1,
+        "reg-government-regulation-of-business.excess-social-security-two-jobs.card-example": 1,
+        "reg-government-regulation-of-business.excess-social-security-two-jobs.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.fica-wages-deferral",
+      "hash": "b34077f13770",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.fica-wages-deferral.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Money can leave a paycheck before tax in two ways, and they are not treated alike. Health premiums paid through a cafeteria plan are simply not counted as wages, for either tax.\n\nA 401(k) deferral is different. It is still pay you earned this year; you only chose to receive it in retirement. Income tax is willing to wait for that day. Social Security and Medicare are not: they collect now. In return, those dollars count in your earnings record for future Social Security benefits.",
+          "followups": [
+            "Is the employer's 401(k) match subject to FICA?",
+            "Is FICA charged again when I withdraw the money?",
+            "What about health premiums the employer pays itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.fica-wages-deferral.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take out what neither tax counts.** Premiums paid through the cafeteria plan are not wages for FICA or income tax: $80,000 - $4,000 = **$76,000**. This is the FICA figure.\n2. **Take out what only income tax excuses.** The 401(k) deferral escapes income tax for now: $76,000 - $8,000 = **$68,000**. This is the amount subject to income tax withholding.\n\nThe gap between the two answers is exactly the $8,000 deferral. The usual slip is to subtract the deferral from both, which gives FICA wages of $68,000. A quick check: when an employee defers pay into a 401(k), FICA wages should come out higher than income tax wages.",
+          "followups": [
+            "How much FICA would be withheld on $76,000?",
+            "What if the wages passed the Social Security wage base?",
+            "Would an employer match change either figure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.fica-wages-deferral.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An employer that takes the deferral out of FICA wages underpays on $8,000. That is $612 of the employee's tax not withheld and $612 of its own not paid, for one person. Across a payroll of hundreds, it becomes a large bill with penalties. The employee is hurt as well, because lower reported earnings can mean lower Social Security benefits later.\n\nThe opposite mistake, charging FICA on the cafeteria plan premiums, takes $306 too much from the employee and costs the employer the same.\n\nIt also explains a W-2 that looks wrong to many people: two different wage figures for one salary.",
+          "followups": [
+            "Which wage items are exempt from both taxes?",
+            "Are bonuses and commissions subject to FICA?",
+            "Why do employees save FICA by using a cafeteria plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.fica-wages-deferral.card-plain": 1,
+        "reg-government-regulation-of-business.fica-wages-deferral.card-steps": 1,
+        "reg-government-regulation-of-business.fica-wages-deferral.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.futa-computation",
+      "hash": "24c5bd6432aa",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.futa-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "FUTA is a small federal charge that helps pay for unemployment benefits. It looks only at the first $7,000 each worker earns in the year, so a manager and a warehouse worker usually cost the same.\n\nThe headline rate is 6.0%, but businesses that pay their state unemployment tax get most of that forgiven, which leaves 0.6%. The business pays it as a cost of having employees. It is the one payroll tax that never touches a worker's paycheck.",
+          "followups": [
+            "Which employers have to pay FUTA at all?",
+            "Where is FUTA reported, and how often?",
+            "When does FUTA have to be deposited?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.futa-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cap each employee's wages at $7,000.** Eight people earned more than that, so count 8 × $7,000 = $56,000.\n2. **Add those below the cap at what they earned.** 2 × $5,000 = $10,000. Taxable wages are $56,000 + $10,000 = $66,000.\n3. **Find the net rate.** The full state credit leaves 6.0% - 5.4% = 0.6%.\n4. **Compute the tax.** $66,000 × 0.6% = **$396**, all of it Koala's own expense.\n\nThe common slip is to count all ten employees at $7,000, which gives $70,000 × 0.6% = $420. The cap is a ceiling, not a flat charge, so the two who earned $5,000 count at $5,000.",
+          "followups": [
+            "What if Koala received no state credit?",
+            "What is the most FUTA owed per employee?",
+            "Would Koala have to deposit this during the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.futa-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The state credit does most of the work here. If Koala lost it by not paying its state unemployment tax, the rate would be the full 6.0%, and the bill would be $66,000 × 6.0% = $3,960 instead of $396.\n\nTurnover matters too. The $7,000 applies to each employee, so a restaurant that fills one job with four people during the year can owe FUTA four times on it.\n\nAnd the cost has to stay with the employer. A business that deducts FUTA from paychecks is taking money from its workers for a tax the law puts on the business alone.",
+          "followups": [
+            "Which payroll taxes come out of the employee's pay?",
+            "Is FUTA owed on payments to independent contractors?",
+            "Is unpaid FUTA covered by the trust fund penalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.futa-computation.card-plain": 1,
+        "reg-government-regulation-of-business.futa-computation.card-steps": 1,
+        "reg-government-regulation-of-business.futa-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.trust-fund-recovery-penalty",
+      "hash": "449198b64df0",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.trust-fund-recovery-penalty.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Money withheld from a paycheck was never the company's. It belongs to the employees, and the employer is only holding it for the government for a short time, much as a friend holds cash you asked them to deliver.\n\nSpending that money is treated far more seriously than falling behind on the company's own bills. So the penalty covers only the amounts taken from workers' pay, and it equals the whole of what is missing. The employer's own FICA share and FUTA are still owed, but as ordinary debts of the business.",
+          "followups": [
+            "Who can be made to pay this penalty?",
+            "What does willful mean here?",
+            "Does the business still owe the other taxes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.trust-fund-recovery-penalty.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Sort the unpaid taxes by whose money they were.** The income tax ($30,000) and the employee FICA ($12,000) came out of workers' pay, so the employer held them in trust. The employer FICA ($12,000) and the FUTA ($500) are the company's own taxes.\n2. **Add only the trust fund taxes.** $30,000 + $12,000 = $42,000.\n3. **Apply the rate.** 100% × $42,000 = **$42,000**.\n\nThe company as a whole is behind by $54,500, and the slip is to use that total. The other $12,500 is still owed by the business, but it cannot be collected from a responsible person through this penalty.",
+          "followups": [
+            "Can the IRS collect this if the company fails?",
+            "What if only the employer's share were unpaid?",
+            "Which employees count as responsible persons?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.trust-fund-recovery-penalty.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A struggling business is tempted to use withheld tax to make rent or pay suppliers for one more month. The workers have already done their part: their pay was cut by the tax. If the money never arrives, the Treasury bears the loss, and so Congress let the IRS reach past the company to the people who made that choice.\n\nFor an owner of a corporation or an LLC, this is one of the debts that limited liability does not stop. In this case $42,000 can follow the person home after the business has closed, while the other $12,500 generally cannot.",
+          "followups": [
+            "How quickly must withheld taxes be deposited?",
+            "Can a bookkeeper really be personally liable?",
+            "What counts as willfully failing to pay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.trust-fund-recovery-penalty.card-plain": 1,
+        "reg-government-regulation-of-business.trust-fund-recovery-penalty.card-steps": 1,
+        "reg-government-regulation-of-business.trust-fund-recovery-penalty.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.responsible-person",
+      "hash": "7a172dbe61c1",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.responsible-person.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The IRS looks for the people who could have sent the money in and chose not to. Two things have to be true. First, the person had real say over which bills got paid. Second, they knew that the taxes were unpaid and let the money go elsewhere.\n\nA job title does not settle it. An owner who truly controls the checkbook qualifies, and so can a bookkeeper who decides which checks go out. Someone who only types in the numbers usually does not.",
+          "followups": [
+            "Can more than one person be liable?",
+            "Is paying suppliers first considered willful?",
+            "Which taxes does the penalty cover?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.responsible-person.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. is running out of cash. It has withheld $25,000 of income tax and FICA from its employees. Dana, the finance chief, decides which bills are paid. Dana knows the $25,000 is due but uses it to pay a key supplier. Sam, a payroll clerk, prepares the reports but has no authority over payments. Grizzly then closes.\n\nDana is a responsible person who acted willfully, so the IRS can assess the full **$25,000** against Dana personally. Sam knew about the shortfall too, but had no power to pay it, so Sam is not liable.",
+          "followups": [
+            "What if Dana did not know the taxes were unpaid?",
+            "Would Grizzly's unpaid matching share be added?",
+            "Does Grizzly's closing end Dana's liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.responsible-person.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People who would never think of themselves as taxpayers here can end up owing a company's debt. An office manager with check-signing authority who follows the boss's order to pay the landlord first may face a bill for the entire amount withheld, with no company left to reimburse them.\n\nSo the practical advice is blunt: when cash is short, the withheld taxes go first. A CPA who sees a client using them as a loan should say so early, because each payday adds to the amount that can be collected from the client's own savings and home.",
+          "followups": [
+            "Why is the employer's FICA share left out?",
+            "Does forming an LLC protect an owner from this?",
+            "When are withheld taxes due to the IRS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.responsible-person.card-plain": 1,
+        "reg-government-regulation-of-business.responsible-person.card-example": 1,
+        "reg-government-regulation-of-business.responsible-person.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.employee-vs-contractor-taxes",
+      "hash": "ab267d89e3a6",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.employee-vs-contractor-taxes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When you hire an employee, the government makes you its collector. You hold back their taxes, add your own share, and send it all in. When you hire a contractor, you are one business buying from another. You pay the bill, tell the IRS how much you paid, and the contractor handles the rest.\n\nThe total tax does not vanish with a contractor. It moves: they pay both halves of Social Security and Medicare themselves, as self-employment tax.",
+          "followups": [
+            "When do payments have to be reported on Form 1099-NEC?",
+            "How does the IRS decide which kind a worker is?",
+            "What does the contractor pay in self-employment tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.employee-vs-contractor-taxes.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. pays Jordan $60,000 for the year.\n\n**As an employee:** Cub withholds income tax and 7.65% × $60,000 = $4,590 of FICA. It pays a matching $4,590 and, with the full state credit, $42 of FUTA, then issues a Form W-2. Jordan costs Cub $64,632.\n\n**As a contractor:** Cub pays $60,000, withholds nothing, and reports the amount on Form 1099-NEC. Jordan deducts any business expenses and pays self-employment tax on the net earnings.\n\nCub saves $4,632 the second way, but only if Jordan truly is a contractor.",
+          "followups": [
+            "Which facts would make Jordan an employee?",
+            "What does Cub owe if it classified Jordan wrongly?",
+            "Is a signed contractor agreement enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.employee-vs-contractor-taxes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Calling someone a contractor saves the business its payroll taxes and a good deal of paperwork, which is why it is tempting and why the IRS checks. If the label is wrong, the employer can owe tax it should have withheld as well as its own share, plus penalties and interest, often for several years and for every worker treated the same way.\n\nThe worker loses too. They pay both halves of Social Security and Medicare on their earnings, no unemployment tax is paid on their wages, and they may find out only at filing time that nothing was withheld.",
+          "followups": [
+            "Can a worker ask the IRS to decide their status?",
+            "Are any workers contractors by statute?",
+            "Does worker status affect liability for accidents?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.employee-vs-contractor-taxes.card-plain": 1,
+        "reg-government-regulation-of-business.employee-vs-contractor-taxes.card-example": 1,
+        "reg-government-regulation-of-business.employee-vs-contractor-taxes.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.control-test-categories",
+      "hash": "961f7ef7b186",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.control-test-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Hire a plumber and you say what you want fixed, not which wrench to use. Hire a kitchen assistant and you tell them when to arrive, how to chop, and what to do next. That difference is what the test is after: do you buy a result, or do you direct the work?\n\nThe three groups are places to look for the answer: who gives the instructions, who carries the money risk, and what the relationship looks like. The IRS weighs everything together, and it looks at what really happens, not at what the contract calls it.",
+          "followups": [
+            "What if the business never uses its right to control?",
+            "What is Form SS-8 used for?",
+            "Does wage and hour law use the same test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.control-test-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. signs Morgan, a photographer, to an \"independent contractor agreement\". Polar has Morgan work 9 to 5 in its studio, trains Morgan in how each product must be shot, provides the camera, and pays an hourly wage with no end date.\n\n- **Behavioral:** set hours, training, and detailed instructions\n- **Financial:** Polar's equipment, no chance of loss\n- **Relationship:** open-ended\n\nAll three point to an **employee**, whatever the agreement says. If Morgan instead shot one catalog for a flat fee, with their own equipment and methods, while serving other clients, Morgan would likely be a contractor.",
+          "followups": [
+            "What taxes would Polar owe if it got this wrong?",
+            "What if the factors point in different directions?",
+            "Could Polar ask the IRS to decide?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.control-test-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Whole payrolls turn on this judgment. Because no single fact is decisive, a business can talk itself into the cheaper answer, and a contract with the right words feels like protection. It is not. If the facts show control, the business may owe the withholding, its FICA share, FUTA, penalties, and interest.\n\nThe test also protects honest competitors. A builder who treats its crew as contractors underbids one who pays employment taxes on the same work. Looking at who really directs the job keeps a label from becoming a discount.",
+          "followups": [
+            "Which workers does the statute classify without this test?",
+            "Is a part-time worker always a contractor?",
+            "What do employees receive that contractors do not?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.control-test-categories.card-plain": 1,
+        "reg-government-regulation-of-business.control-test-categories.card-example": 1,
+        "reg-government-regulation-of-business.control-test-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.statutory-employee-taxes",
+      "hash": "751011de8e3b",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.statutory-employee-taxes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A few kinds of workers look like independent business people but depend on one company, such as full-time life insurance agents and some delivery drivers. Congress decided that they should have Social Security and Medicare handled the way employees do, with the company paying half.\n\nFor income tax, though, they are left to manage like any self-employed person: nothing is held back, and they deduct their own business costs. So this worker is a hybrid, an employee for one tax and self-employed for the other.",
+          "followups": [
+            "Which workers are statutory employees?",
+            "Why is there no self-employment tax on this pay?",
+            "What conditions must a statutory employee meet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.statutory-employee-taxes.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex sells life insurance full time for Kodiak Co., an insurer, and meets the statutory employee conditions. Alex earns $50,000 of commissions and spends $6,000 on business costs.\n\n- Kodiak withholds 7.65% × $50,000 = $3,825 of FICA and pays a matching $3,825.\n- It withholds **no income tax** and gives Alex a Form W-2 with the statutory employee box checked.\n- On Schedule C, Alex reports $50,000 - $6,000 = $44,000 of profit, which is subject to income tax but not to self-employment tax.\n\nAlex should set money aside, because nothing has been withheld toward the income tax.",
+          "followups": [
+            "What would change if Alex were a regular employee?",
+            "What if Alex were an independent contractor instead?",
+            "Are part-time insurance agents covered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.statutory-employee-taxes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Preparers who miss the checked box on the W-2 make one of two costly mistakes. Some report the pay as ordinary wages, and the worker loses the deduction for business expenses on Schedule C. Others put it on Schedule C and then charge self-employment tax, so Social Security and Medicare are paid twice on the same dollars.\n\nThe worker can also be caught short. A W-2 looks like proof that tax was handled, but no income tax was withheld, so the full amount is due from them.",
+          "followups": [
+            "How does this differ from a statutory nonemployee?",
+            "What do home workers need to qualify?",
+            "Does the company deduct its share of FICA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.statutory-employee-taxes.card-plain": 1,
+        "reg-government-regulation-of-business.statutory-employee-taxes.card-example": 1,
+        "reg-government-regulation-of-business.statutory-employee-taxes.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.statutory-nonemployees",
+      "hash": "f6a10bf5f8f7",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.statutory-nonemployees.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For two jobs, Congress did not want anyone arguing over who controls whom. Real estate agents and people who sell products door to door usually work under a company's name and rules, yet they live on commissions and run their own day.\n\nThe law simply calls them self-employed, as long as their pay follows sales rather than hours and a written contract says they are not employees for federal tax. With those pieces in place, how closely the company supervises them makes no difference to the tax result.",
+          "followups": [
+            "How do these differ from statutory employees?",
+            "What if there is no written contract?",
+            "Does the company still report the payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.statutory-nonemployees.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley is a licensed real estate agent with Bear Co., a brokerage. Riley is paid only commissions, $70,000 this year, and signed a contract saying Riley will not be treated as an employee for federal tax purposes. Bear requires training sessions and weekly meetings.\n\nThat supervision might point to an employee under the control test, but the test is not used. Bear withholds nothing and owes no FICA or FUTA. Riley pays self-employment tax on the net earnings.\n\nBear's receptionist, who is paid by the hour, gets no such treatment. The control test applies, and the receptionist is almost surely an employee.",
+          "followups": [
+            "What if Riley were paid a salary instead?",
+            "Which form reports Riley's commissions?",
+            "How is Riley's self-employment tax computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.statutory-nonemployees.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Certainty is the benefit. A brokerage with two hundred agents can set rules, run training, and supervise closely, as brokerages often must, without risking years of back employment taxes.\n\nBut the protection rests on a few details. If a firm starts paying agents by the hour, or never gets the written contract signed, it falls back on the control test, where its supervision counts against it.\n\nThe agent carries the other side of the bargain: both halves of Social Security and Medicare, and no withholding along the way. A new agent who spends every commission check faces a large bill in April.",
+          "followups": [
+            "What does the control test look at?",
+            "Can agents deduct part of their self-employment tax?",
+            "Who qualifies as a direct seller?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.statutory-nonemployees.card-plain": 1,
+        "reg-government-regulation-of-business.statutory-nonemployees.card-example": 1,
+        "reg-government-regulation-of-business.statutory-nonemployees.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.employer-mandate-trigger",
+      "hash": "80edd4397f7c",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.employer-mandate-trigger.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A large employer is not fined simply for skipping health coverage. The government steps in only when it starts paying for that employer's workers. A premium tax credit is federal money that helps someone buy their own insurance, so once a full-time employee receives one, the government sends the employer a bill.\n\nIf every full-time employee is covered some other way, such as through a spouse's plan, and none gets the credit, nothing is triggered. Small employers, below 50 full-time employees and equivalents, are outside the rule altogether.",
+          "followups": [
+            "How are part-time workers counted toward the 50?",
+            "How large is the payment once it is triggered?",
+            "Does a part-time employee's credit trigger a payment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.employer-mandate-trigger.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. averaged 80 full-time employees last year, so it is a large employer. It offers no health coverage.\n\n- If all 80 are covered through a spouse or a parent and nobody receives a premium tax credit, Grizzly owes **nothing**.\n- If Ben, one full-time employee, buys coverage on an exchange and receives the credit, the payment is **triggered**. Because Grizzly offered no coverage, it is figured on all 80 employees minus the first 30, not on Ben alone.\n\nIf only a part-time employee received a credit, that would not trigger a payment.",
+          "followups": [
+            "What if Grizzly had offered unaffordable coverage?",
+            "How would Grizzly find out that it owes?",
+            "What if Grizzly had only 45 full-time employees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.employer-mandate-trigger.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One employee's choice can cost the employer a payment based on nearly its whole workforce. A company that offers nothing may go years without a bill and conclude that it is safe, then owe a large sum the first time a full-time worker receives a credit.\n\nThe employer may not see it coming, since the credit is claimed on the employee's own tax return. The IRS proposes the payment by letter, and it has six years to assess it. A growing business that crosses 50 without noticing is the one most often caught: nobody has priced a health plan or the payment.",
+          "followups": [
+            "How long does the IRS have to assess the payment?",
+            "Which forms must a large employer file?",
+            "Do individuals still pay a penalty for no coverage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.employer-mandate-trigger.card-plain": 1,
+        "reg-government-regulation-of-business.employer-mandate-trigger.card-example": 1,
+        "reg-government-regulation-of-business.employer-mandate-trigger.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.employer-mandate-two-payments",
+      "hash": "5de4192c8fec",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.employer-mandate-two-payments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two ways to fall short, and each has its own price. An employer that offers no coverage has failed everyone, so it pays for nearly everyone. One that offers a plan that costs too much or covers too little has failed only the workers who had to go elsewhere, so it pays for those workers alone, at a higher price for each.\n\nThe cap keeps this fair: an employer that tried and fell short never pays more than one that did not try at all.",
+          "followups": [
+            "What makes coverage affordable?",
+            "Why are the first 30 employees left out?",
+            "What if the employer covers only 90% of full-time staff?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.employer-mandate-two-payments.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose the yearly amounts are $3,000 (no offer) and $4,500 (inadequate offer). Panda Industries has 100 full-time employees.\n\n- **No offer, and one employee receives a credit:** (100 - 30) × $3,000 = $210,000.\n- **Unaffordable offer, and 12 employees receive credits:** 12 × $4,500 = $54,000.\n- **Unaffordable offer, and 60 receive credits:** 60 × $4,500 = $270,000, but the cap holds it to **$210,000**.\n\nPanda pays one amount or the other for the same period, never both.",
+          "followups": [
+            "What if no employee received a credit?",
+            "Do part-time employees count in the 100?",
+            "Which category applies at a 95% offer rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.employer-mandate-two-payments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The 95% line is where the money is. An employer that offers coverage to 96% of its full-time staff pays only for the few who receive credits. If it slips to 94%, perhaps because it treated some full-time workers as contractors or temps, a single credit makes it owe for every full-time employee past the first 30, including those it covered.\n\nSo good records of who averages 30 hours are worth real money. The same numbers guide a decision many owners face, whether to offer a plan at all, and comparing plan costs with the wrong payment leads them to the wrong choice.",
+          "followups": [
+            "How is a full-time employee defined for this rule?",
+            "Is there a cap on the second payment?",
+            "How does the IRS learn who was offered coverage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.employer-mandate-two-payments.card-plain": 1,
+        "reg-government-regulation-of-business.employer-mandate-two-payments.card-example": 1,
+        "reg-government-regulation-of-business.employer-mandate-two-payments.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.ale-status-computation",
+      "hash": "96876176aa03",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.ale-status-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Counting only full-time staff would let a business stay \"small\" by splitting jobs into part-time ones. So the rule converts part-time hours into the number of full-time people they would add up to. Here, thirty part-timers do the work of fifteen.\n\nThat conversion is only for measuring size. Once a business counts as large, its duty to offer health coverage runs to the full-time staff alone. The part-timers helped push it over the line but do not have to be offered a plan.",
+          "followups": [
+            "Why divide by 120 rather than 130?",
+            "Which year's workforce is counted?",
+            "What if a part-timer works more than 120 hours?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.ale-status-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Count the full-time employees.** 38 each month.\n2. **Total the part-time hours.** 30 × 60 = 1,800 a month. Each person is under the 120-hour limit, so all the hours count.\n3. **Convert to full-time equivalents.** 1,800 ÷ 120 = 15.\n4. **Add and compare with 50.** 38 + 15 = **53**. Every month was the same, so the yearly average is 53, and the employer is an applicable large employer this year.\n\nThere are two slips to avoid: stopping at 38 because only full-time people seem to count, and adding heads, 38 + 30 = 68. The test measures hours, not people.",
+          "followups": [
+            "How many part-time hours would keep it under 50?",
+            "What if the monthly totals varied during the year?",
+            "Does it have to cover the 30 part-timers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.ale-status-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner who looks around and sees 38 full-time employees will feel safely small. If they offer no coverage and one full-time worker receives a premium tax credit, the business owes for 38 - 30 = 8 employees. If the yearly amount were $3,000, that would be $24,000. A large employer also has to file Forms 1094-C and 1095-C, a duty that comes with status alone.\n\nBecause last year's workforce decides this year's status, the time to run the count is before the year begins, while there is still a chance to arrange coverage.",
+          "followups": [
+            "How long does the IRS have to assess a payment?",
+            "What triggers the payment for a large employer?",
+            "Is there a credit for very small employers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.ale-status-computation.card-plain": 1,
+        "reg-government-regulation-of-business.ale-status-computation.card-steps": 1,
+        "reg-government-regulation-of-business.ale-status-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.premium-tax-credit",
+      "hash": "67b1a39cf649",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.premium-tax-credit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The government helps people with modest incomes pay for insurance they buy themselves on an exchange. Refundable means the help is not limited to the tax you owe. If the credit is larger than your tax, you still get the rest.\n\nIt is meant for people without a good option at work. If your employer offers a plan that is affordable and decent, you can turn it down, but the government will not pay toward a different one. Most people have the credit sent straight to the insurer each month, then square up on the tax return.",
+          "followups": [
+            "What are the income limits for 2026?",
+            "What happens if I received too much in advance?",
+            "What if my employer's plan is unaffordable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.premium-tax-credit.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira buys coverage on an exchange and qualifies for a $4,000 premium tax credit. Mira paid the premiums in full and took no advance payments. The income tax on Mira's return is $1,500 before the credit.\n\nThe credit wipes out the $1,500, and the other $4,000 - $1,500 = **$2,500** comes back as a refund. A nonrefundable credit would have stopped at $1,500.\n\nIf Mira's employer had offered affordable coverage that provides minimum value, the credit would be **zero**, even though Mira declined the plan.",
+          "followups": [
+            "How would advance payments change Mira's refund?",
+            "Which form does Mira use to claim it?",
+            "Does Mira's credit affect the employer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.premium-tax-credit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For many households the credit decides whether insurance is within reach, and the rule about employer plans is the one that trips them. Someone who turns down an affordable plan at work and enrolls on an exchange with advance payments is not eligible at all. At filing, the whole amount paid to the insurer generally has to be paid back.\n\nRefundability matters most to those with the least income. Without it, a worker who owes $300 of tax would get only $300 of help, however large the premium.",
+          "followups": [
+            "Why must advance payments be reconciled?",
+            "Is the 400% of poverty ceiling back?",
+            "Can a credit trigger a payment by the employer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.premium-tax-credit.card-plain": 1,
+        "reg-government-regulation-of-business.premium-tax-credit.card-example": 1,
+        "reg-government-regulation-of-business.premium-tax-credit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.excess-advance-premium-credit",
+      "hash": "9ed1ee63c2f7",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.excess-advance-premium-credit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The advance payments rest on a guess: you tell the exchange what you expect to earn, and the government pays your insurer based on that. At tax time the guess meets your real income. If you earned more than you said, you were entitled to less help, so part of what was paid was too much.\n\nLower-income households used to have a limit on how much they had to give back. Starting in 2026 there is none, so every excess dollar is repaid, whatever the household's income.",
+          "followups": [
+            "What if my income was lower than estimated?",
+            "Which form compares the advance with the real credit?",
+            "What happens if my income passes 400% of poverty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.excess-advance-premium-credit.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan expects a slow year and has $6,000 of the credit paid in advance to the insurer during 2026. Business picks up, and at Jordan's actual income the credit is only $2,000.\n\nForm 8962 compares the two: $6,000 - $2,000 = $4,000. Jordan's tax return adds the full **$4,000** to the tax due.\n\nIf Jordan's income had ended above 400% of the poverty line, the credit would generally be zero, and all $6,000 would have to be repaid.",
+          "followups": [
+            "What if Jordan's actual credit were $7,000?",
+            "Would the result differ for a year before 2026?",
+            "Does Jordan have to file a return for this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.excess-advance-premium-credit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A good year can now bring a painful tax bill. Freelancers and people who change jobs are the most exposed, because their income is hard to predict, and the money went to an insurer, so they never had it in hand to save.\n\nThe ceiling at 400% of the poverty line makes it worse. A household just under it may owe back a little, while one slightly over it may owe back the entire year's advance payments. Telling the exchange about higher income as soon as it is known shrinks the later advance payments, and the bill with them.",
+          "followups": [
+            "Who had to repay less before 2026?",
+            "Which other credit rules changed in 2026?",
+            "What if I am offered coverage at work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.excess-advance-premium-credit.card-plain": 1,
+        "reg-government-regulation-of-business.excess-advance-premium-credit.card-example": 1,
+        "reg-government-regulation-of-business.excess-advance-premium-credit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.fcpa-anti-bribery",
+      "hash": "8a08773774d9",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.fcpa-anti-bribery.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An American business may not buy a foreign government's decisions. If a company gives a foreign official something they want so that they will use their position in the company's favor, that is a crime at home, even though it happened abroad.\n\n\"Corruptly\" means with the purpose of buying influence. \"Anything of value\" is wide on purpose, so trips, gifts, and entertainment count just as cash does. The rule covers public officials, parties, and candidates. Private customers are dealt with by other laws.",
+          "followups": [
+            "Does a small payment count as a bribe?",
+            "Which companies and people are covered?",
+            "Are any payments to officials allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.fcpa-anti-bribery.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s contract with a foreign transport ministry is about to expire. A Grizzly manager pays $15,000 for the deputy minister's family vacation, hoping that the ministry will renew.\n\nThis violates the anti-bribery rule. The vacation is something **of value**, the deputy minister is a **foreign official**, and the purpose is to **keep business**. It makes no difference that no cash changed hands, that Grizzly already had the contract, or that it had done good work.",
+          "followups": [
+            "What if the trip had been a plant tour?",
+            "What if the deputy minister had refused the vacation?",
+            "Would recording it as travel expense break another rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.fcpa-anti-bribery.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When contracts go to whoever pays the official, the people of that country end up with worse roads and higher prices, and the honest bidder loses a sale it should have won. The law was written so that American companies could not claim they had to play along.\n\nThe cost of a violation falls on people as well as companies. A company can face criminal fines and civil penalties, and a manager who approved the payment can go to prison. A deal worth a few million can end up costing far more than it earned, with shareholders paying the bill.",
+          "followups": [
+            "What are the defenses to a bribery charge?",
+            "Are payments through agents covered?",
+            "What else does the FCPA require of public companies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.fcpa-anti-bribery.card-plain": 1,
+        "reg-government-regulation-of-business.fcpa-anti-bribery.card-example": 1,
+        "reg-government-regulation-of-business.fcpa-anti-bribery.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.fcpa-intermediary",
+      "hash": "c6ca55c99a8e",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.fcpa-intermediary.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two excuses do not work under this law. The first is \"they said no\". The wrong is in trying to buy the official, so the offer alone breaks the rule, whatever the answer.\n\nThe second is \"we never paid an official, we paid a consultant\". Handing the money to a middleman changes nothing if you know that part of it will reach the official. What counts is what you knew. A company that honestly hires a consultant for real work at a fair fee has not broken the rule just by using one.",
+          "followups": [
+            "What makes someone a foreign official?",
+            "What if the company truly did not know?",
+            "Can the consultant be liable too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.fcpa-intermediary.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. wants to sell equipment to a foreign ministry. It hires a local consultant for $200,000, although others charge about $40,000 for the same help. The consultant explains that the rest is \"for the procurement chief\". Polar signs.\n\nPolar has violated the anti-bribery rule without ever meeting the official, because it **knew** where the money was going.\n\nSuppose instead that Polar's sales manager had offered the procurement chief $20,000 directly and been turned down. That is a violation too: the **offer** is enough.",
+          "followups": [
+            "What if Polar had lost the contract anyway?",
+            "How would Polar's books record this fee?",
+            "Would a normal $40,000 fee have been safe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.fcpa-intermediary.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Few companies hand an envelope to a minister. The money usually moves through an agent, a distributor, or a \"marketing fee\", and if that were a way out, the ban would mean very little.\n\nSo hiring someone abroad is a point of real exposure. A fee far above the going rate, a request to be paid in another country, or a vague invoice should stop the payment until someone explains it. A manager who waves it through can be personally liable, and a deal that fell apart, or an offer that was refused, is no protection.",
+          "followups": [
+            "Which internal controls would catch such a payment?",
+            "Do the same rules apply to private companies?",
+            "Is an expensive gift treated like cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.fcpa-intermediary.card-plain": 1,
+        "reg-government-regulation-of-business.fcpa-intermediary.card-example": 1,
+        "reg-government-regulation-of-business.fcpa-intermediary.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.facilitating-payment",
+      "hash": "43f6c7cc8709",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.facilitating-payment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some officials have a job they must do for anyone who qualifies, such as stamping a visa or switching on the power. Paying a little to move up the line does not change what they decide, only how soon it happens. The FCPA lets that go.\n\nChoosing who gets a contract is different, because the official has a real choice to make. Paying there buys the choice itself. So the question is never how much was paid, but what it was paid for.",
+          "followups": [
+            "What counts as a routine governmental action?",
+            "Is there a dollar limit on facilitating payments?",
+            "Is this an exception or a defense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.facilitating-payment.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. is opening a plant abroad.\n\n- It pays a utility clerk $40 to connect the electricity this week rather than next month. The plant was entitled to power either way, so this only speeds up a **routine action** and is allowed.\n- It pays a safety inspector $40 to approve equipment that failed the inspection. This buys a **favorable decision**, so it is a bribe.\n\nThe amounts are the same. The first payment changed the timing, and the second changed the outcome.",
+          "followups": [
+            "What if the clerk had asked for $5,000?",
+            "How should Bear record the $40 payment?",
+            "Does it matter that the clerk is a junior employee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.facilitating-payment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Congress did not want to make criminals of travelers and small exporters who meet a slow clerk at a customs desk. But the exception is narrow, and people stretch it. An employee who thinks \"it was only $50\" can expose the company to a federal bribery case, because a small sum paid for a decision is still a bribe.\n\nAn allowed payment also has to be recorded honestly. If an issuer books it as \"supplies\", it breaks the books and records rule over a payment that was legal. And the exception covers the FCPA only; the payment may still be illegal in the country where it was made.",
+          "followups": [
+            "What are the two defenses to a bribery charge?",
+            "Which companies must follow the books and records rule?",
+            "Could a customs payment ever be a bribe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.facilitating-payment.card-plain": 1,
+        "reg-government-regulation-of-business.facilitating-payment.card-example": 1,
+        "reg-government-regulation-of-business.facilitating-payment.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.fcpa-defenses",
+      "hash": "4a174f4b9c57",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.fcpa-defenses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company accused of bribery has two ways to answer. One is that the country's own written law allowed the payment. \"Everyone does it here\" is not enough, because custom is not a statute.\n\nThe other is that it was an ordinary cost of doing business. To sell a machine you may need to fly the buyer's engineers in to see it, and paying for their flights and hotel is fair. What makes it ordinary is that the cost is sensible and tied directly to showing the product or carrying out the contract.",
+          "followups": [
+            "How is a defense different from the facilitating exception?",
+            "Can entertainment ever be a bona fide expense?",
+            "Who has to show that the defense applies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.fcpa-defenses.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. is bidding to supply turbines to a foreign energy ministry. It pays $6,000 to bring two ministry engineers to its plant for a two-day demonstration, covering flights, a standard hotel, and meals. That is a **reasonable and bona fide expenditure** directly related to promoting its product.\n\nKodiak then adds a week at a beach resort for the engineers and their families. Nothing about that week promotes turbines, so the defense **fails** for the resort. Unless the country's written laws allow such a gift, which would be rare, Kodiak has a bribery problem.",
+          "followups": [
+            "What if the ministry's officials expected such gifts?",
+            "How should Kodiak record the $6,000?",
+            "Would a private customer's engineers be treated the same?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.fcpa-defenses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without these defenses, a company could hardly demonstrate a product to a foreign government or train its staff under a contract. Honest sellers would lose work simply by paying for a plane ticket.\n\nThey help only the company that can prove them, though. It has to point to an actual written law, or show an itinerary, receipts, and a business reason for each cost. A sales team that relies on local custom, or that tacks sightseeing onto a site visit, may find that the defense is gone when it is needed, with fines for the company and possible prison for the people who approved it.",
+          "followups": [
+            "Does the size of the expense matter?",
+            "What records should a company keep of such trips?",
+            "Are payments to win a contract ever allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.fcpa-defenses.card-plain": 1,
+        "reg-government-regulation-of-business.fcpa-defenses.card-example": 1,
+        "reg-government-regulation-of-business.fcpa-defenses.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.foreign-official-definition",
+      "hash": "90ffddbc1452",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.foreign-official-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In many countries the government runs the power company, the oil company, or the hospitals. The people who work there may have business cards and sales targets like anyone else, but their employer is the state, so the law treats them as government officials.\n\nWhat matters is who owns or controls the organization and what it does, not how important the person is. A purchasing clerk at the state utility counts. A senior executive at a private company does not, though paying that executive a kickback may break other laws.",
+          "followups": [
+            "What does instrumentality mean?",
+            "Do World Bank employees count?",
+            "What if the government owns only part of a company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.foreign-official-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells scanners abroad and makes two $2,000 payments to win orders.\n\n- The first goes to a purchasing clerk at a **public hospital** run by the foreign government. The hospital is an instrumentality, so the clerk is a foreign official, and the payment violates the anti-bribery rule.\n- The second goes to a purchasing clerk at a **privately owned clinic**. That clerk is not a foreign official, so the anti-bribery rule does not apply. The kickback may still violate other laws.\n\nThe two clerks do the same job. Their employers make the difference.",
+          "followups": [
+            "What if Cub were a public company?",
+            "Would a gift instead of cash change the result?",
+            "Does the clerk's low rank help Cub?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.foreign-official-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Salespeople trained to be careful around ministers often relax with someone who looks like an ordinary customer. A lavish trip for the buyer at a national oil company can then become a federal bribery case, against the company and against the person who approved it.\n\nThe fix is to ask who owns a customer before spending anything on its staff. The private side is not a safe harbor either. An issuer that pays a private buyer's kickback and books it as \"commissions\" has violated the accounting provisions, even though no foreign official was involved.",
+          "followups": [
+            "Are candidates for office covered too?",
+            "Do gifts and travel count as payments?",
+            "What do the accounting provisions require?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.foreign-official-definition.card-plain": 1,
+        "reg-government-regulation-of-business.foreign-official-definition.card-example": 1,
+        "reg-government-regulation-of-business.foreign-official-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-government-regulation-of-business.fcpa-accounting-provisions",
+      "hash": "9f3a14b2167e",
+      "answers": [
+        {
+          "id": "reg-government-regulation-of-business.fcpa-accounting-provisions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Bribes are hard to hide in honest books. So besides banning bribery, Congress told public companies to record what they really do with their money and to keep controls that stop people from spending it without approval.\n\nThe surprise is how far this reaches. It has nothing to do with working overseas. A public company that has never sold anything outside its home state still has to follow it. A private company, even one with operations in twenty countries, is subject only to the ban on bribes.",
+          "followups": [
+            "Does a small recording error violate the rule?",
+            "What does reasonable assurance mean here?",
+            "Can one payment violate both parts of the FCPA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.fcpa-accounting-provisions.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is listed on a U.S. exchange and sells only within the country. A division manager spends $80,000 of company money on a personal boat and has it booked as \"equipment repairs\". Nobody reviews the invoice.\n\nNo foreign official is involved, yet Panda has a problem under the FCPA. Its **books and records** do not fairly reflect the transaction, and controls that let it through were likely too weak.\n\nIf Cub Co., a private company, had the same thing happen, the accounting provisions would not apply. Cub would still have been stolen from, but that is a matter for other laws.",
+          "followups": [
+            "What if Panda had paid a foreign official instead?",
+            "What penalties can follow a violation?",
+            "Which controls would have caught this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-government-regulation-of-business.fcpa-accounting-provisions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Proving a bribe can mean finding out what was said in a private meeting abroad. Proving that a payment was booked as a \"consulting fee\" when it was nothing of the kind takes only the ledger. So a company that hides a bribe usually breaks this rule too, and that part can be the easier one to show.\n\nInvestors gain the most. They cannot see where the cash goes, so they rely on records that describe it truthfully and on controls that keep one manager from moving it alone. The accountant who enters a false description may share the blame.",
+          "followups": [
+            "Do private companies face any FCPA rules?",
+            "Can individuals go to prison under the FCPA?",
+            "How must a facilitating payment be recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-government-regulation-of-business.fcpa-accounting-provisions.card-plain": 1,
+        "reg-government-regulation-of-business.fcpa-accounting-provisions.card-example": 1,
+        "reg-government-regulation-of-business.fcpa-accounting-provisions.card-matters": 1
+      }
+    }
+  ]
+}

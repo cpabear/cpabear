@@ -63,9 +63,6 @@ export function usePalette() {
     link: dark ? "#30c162" : "#00ab4f",
     right: dark ? "#30c162" : "#00ab4f",
     line: dark ? "#3a3c40" : "#dadde1",
-    sections: dark
-      ? { far: "#28bc5e", aud: "#2ea9ff", reg: "#ff786d", bar: "#d67ff0", isc: "#00beaf", tcp: "#fd8a00" }
-      : { far: "#007533", aud: "#0068a5", reg: "#cb0015", bar: "#a127c0", isc: "#007268", tcp: "#9a5200" },
   };
 }
 

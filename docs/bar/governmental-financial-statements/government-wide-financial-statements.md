@@ -1,5 +1,6 @@
 ---
 uid: bar-government-wide-financial-statements
+description: "The statement of net position and statement of activities, prepared from trial balances. Free BAR chapter with practice questions."
 ---
 
 # Government-Wide Financial Statements

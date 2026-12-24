@@ -1,0 +1,1321 @@
+{
+  "chapter": "aud-coso-framework",
+  "cards": [
+    {
+      "question": "aud-coso-framework.internal-control-definition",
+      "hash": "4620ac53cbb3",
+      "answers": [
+        {
+          "id": "aud-coso-framework.internal-control-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A recipe on the shelf does not cook dinner. Internal control is the cooking: what people really do, day after day, so that the company runs well, reports honestly, and obeys the law.\n\nThat is why the definition says \"process\" and names people at every level, from the directors to the clerk who matches invoices. It also says \"reasonable.\" People get tired, make bad calls, or cheat together, and no company will spend $10 to protect $1. So controls make trouble much less likely without ever making it impossible.",
+          "followups": [
+            "What are the three kinds of objectives?",
+            "Why can controls never give absolute assurance?",
+            "Who is responsible for internal control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.internal-control-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. bought a 90-page control manual. It says that two people must be present when the safe is opened.\n\nOn a normal Tuesday, the night manager opens the safe alone, because the second person leaves at eight. Koala has a manual, but at that safe it has no control.\n\nAt Cub Co., nothing fancy is written down, but two people open the safe every night, each signs a sheet, and the owner looks at the sheets on Friday. That is internal control: a process that people carry out. It still gives only reasonable assurance, since both of them could agree to take $500.",
+          "followups": [
+            "Would an auditor count Koala's manual as a control?",
+            "Which control type is Cub's two-person rule?",
+            "What are the inherent limitations of controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.internal-control-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Directors who believe that control is a binder tend to approve the binder and stop asking. The first sign that nobody follows it may be a missing $300,000.\n\nThe word \"reasonable\" guards against the opposite mistake. A board that expects perfection will blame the system for any loss, or pile on approvals until customers leave. And an auditor who forgets it may trust good controls completely and test too little. Investors are served by a company that knows its controls can fail, and keeps checking them, more than by one that thinks they cannot.",
+          "followups": [
+            "How does COSO judge whether controls are effective?",
+            "What role does the board play?",
+            "Which framework do auditors use to evaluate controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.internal-control-definition.card-plain": 1,
+        "aud-coso-framework.internal-control-definition.card-example": 1,
+        "aud-coso-framework.internal-control-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.objective-categories",
+      "hash": "ae0c78c614db",
+      "answers": [
+        {
+          "id": "aud-coso-framework.objective-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company wants three things from its controls: to run well, to tell the truth about how it ran, and to stay within the law. Ask which one an activity serves.\n\nTracking when machines stop is about running well. Checking that detailed records agree with the main ledger is about telling the truth. Keeping logs of waste is about the law. The trap is safeguarding assets. A lock on a warehouse feels like accounting, since inventory is in the statements, but its first job is to keep the goods from walking off, so it belongs with running the business.",
+          "followups": [
+            "Can one control serve two objectives?",
+            "Does the reporting category include nonfinancial reports?",
+            "When do operations controls matter to an auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.objective-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "Sort four things that Polar Inc., an ice cream maker, does.\n\n- It checks freezer temperatures hourly so that stock does not melt: **operations**, since it protects assets.\n- It has an accountant review the quarter-end inventory valuation: **reporting**.\n- It trains staff on the food labeling law: **compliance**.\n- It times deliveries to cut fuel cost: **operations**.\n\nThe auditor is most interested in the second. The first may earn a look too: if the freezers failed in December, $250,000 of ice cream on the balance sheet might be worth nothing.",
+          "followups": [
+            "Why would an auditor care about freezer checks?",
+            "Which objective covers a report on energy use?",
+            "How do the components relate to the objectives?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.objective-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Auditors have limited time, and a large company may run thousands of controls. Knowing which goal a control serves tells the auditor which ones could let a wrong number into the statements. Studying delivery schedules in detail would use up hours that the revenue cutoff needed.\n\nManagers face the reverse problem. A company whose reporting controls are excellent may still lose its license, because nobody was assigned the waste logs. Strong results in one category say nothing about the others, and a director who hears \"our controls are fine\" should ask, \"For which objective?\"",
+          "followups": [
+            "What controls fall under financial reporting?",
+            "Where do anti-fraud controls fit?",
+            "Is safeguarding assets ever a reporting matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.objective-categories.card-plain": 1,
+        "aud-coso-framework.objective-categories.card-example": 1,
+        "aud-coso-framework.objective-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.responsibility-roles",
+      "hash": "a43cfd1a68b7",
+      "answers": [
+        {
+          "id": "aud-coso-framework.responsibility-roles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are three jobs here: running the controls, watching over them, and testing them.\n\nManagement runs them. It decides which approvals are needed, puts them in place, and keeps them working. The board watches: it asks hard questions and holds management to account, but does not design approval forms. Internal auditors test, by checking how the controls are doing and reporting what should be better. Each job is weaker if someone else takes it over. A board that runs the controls has nobody left to oversee them, and an internal auditor who operates one ends up grading their own work.",
+          "followups": [
+            "What do other employees do for internal control?",
+            "Where does the external auditor fit?",
+            "Which COSO principle covers board oversight?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.responsibility-roles.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. learns that former employees can still log in to its payment system.\n\nThe **chief information officer** (management) changes the process so that access ends on the last working day. The **audit committee** (board) asks why it happened, sets a date for the fix, and wants a report in June. **Internal audit** tests 30 departures in May and finds that 28 accounts were closed on time and 2 were not. It recommends an automatic link with the payroll system.\n\nNobody stepped into anyone else's role. If the audit committee had closed the accounts itself, no one would have been left to ask whether it was done well.",
+          "followups": [
+            "What should management do about the two late accounts?",
+            "Which component does internal audit's test belong to?",
+            "Is internal audit independent of management?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.responsibility-roles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When something fails, the first question is whose job it was. Blurred roles produce a circle: management thought internal audit was checking, internal audit reported to management and assumed it would act, and the board assumed both.\n\nIn that circle, a control can be broken for a year with everyone feeling covered. The shareholders pay for whatever slips through. Auditors care for a practical reason too. Management must accept responsibility for the controls before an audit can go ahead, because an auditor cannot build a client's controls and then judge the numbers that come out of them.",
+          "followups": [
+            "Why must management acknowledge this responsibility?",
+            "How does the audit committee oversee controls?",
+            "What happens when a deficiency is reported but ignored?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.responsibility-roles.card-plain": 1,
+        "aud-coso-framework.responsibility-roles.card-example": 1,
+        "aud-coso-framework.responsibility-roles.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.external-auditor-role",
+      "hash": "360e95670ca1",
+      "answers": [
+        {
+          "id": "aud-coso-framework.external-auditor-role.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A driving examiner may notice that your brake lights are out. That is useful to know, but the examiner is not part of your car's safety system, and you cannot skip servicing the brakes because a test is coming up.\n\nThe outside auditor is in the examiner's position. The auditor comes in, checks whether the statements are fairly presented, and leaves. If the auditor happens to catch a mistake, the company was lucky that time. Its own people and systems should have caught it, and the fact that they did not is a point against them.",
+          "followups": [
+            "Are internal auditors part of the system?",
+            "What if the auditor corrects a material misstatement?",
+            "Can the auditor recommend control improvements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.external-auditor-role.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s auditor finds that $120,000 of freight was never recorded. Grizzly books it before issuing its statements. The controller says, \"Good, the system works. We caught it.\"\n\nBut \"we\" did not catch it. The auditor did. None of Grizzly's own checks, such as comparing freight bills with shipments, had raised a question. The statements are now right, and the control problem is still there.\n\nSo the auditor evaluates it as a deficiency. If the $120,000 had been material and nothing else would have found it, that would be an indicator of a material weakness.",
+          "followups": [
+            "What should Grizzly change in its process?",
+            "How is a deficiency different from a misstatement?",
+            "Who should hear about this deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.external-auditor-role.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Some small companies stop reconciling accounts in the fall because \"the auditors will find it.\" That leaves ten months of unchecked records and a yearly visit that looks at samples. Mistakes that fall outside the samples stay in the numbers the owner uses to set prices and pay bonuses.\n\nIt also puts the auditor in a bind. An auditor who becomes the client's safety net starts to do management's job, and cannot then judge that work with a fresh eye. A lender reading the report expects two separate lines of defense. If the client leans on the auditor, there is only one.",
+          "followups": [
+            "Why does an auditor study controls at all?",
+            "What role do regulators play in internal control?",
+            "What makes a weakness material?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.external-auditor-role.card-plain": 1,
+        "aud-coso-framework.external-auditor-role.card-example": 1,
+        "aud-coso-framework.external-auditor-role.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.framework-layers",
+      "hash": "95d8be6b8eab",
+      "answers": [
+        {
+          "id": "aud-coso-framework.framework-layers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think of good health. \"Eat well\" is a broad area. \"Get enough vegetables\" is something you can be held to. \"For example, some leafy greens most days\" is a hint that helps you judge how you are doing.\n\nCOSO is layered in the same way, from broad to specific. The five components are the areas. The seventeen principles say what each area really requires. The points of focus are hints for judging a principle. You can skip the leafy greens and still eat your vegetables, and in the same way a company can meet a principle without ticking every point of focus.",
+          "followups": [
+            "How many principles does each component have?",
+            "Can a principle ever be irrelevant to a company?",
+            "What happens if one principle is missing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.framework-layers.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. looks at one slice of the framework.\n\nThe **component** is the control environment. One **principle** under it says that the company is committed to integrity and ethical values. A **point of focus** for that principle is whether the company has set standards of conduct.\n\nKodiak has 12 employees and no written code. But the owner talks about honesty in every staff meeting, let go of a salesperson who padded an invoice, and puts expectations in every offer letter. Management may well conclude that the principle is met, although one hint pointed to a document that Kodiak does not have.",
+          "followups": [
+            "Would a larger company need a written code?",
+            "What does present and functioning mean?",
+            "Which component has only two principles?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.framework-layers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treating the bottom layer as a checklist causes trouble at both ends. A small company might spend $40,000 writing policies that nobody needs so that every box has a tick. A large one might tick every box and declare success, while its people ignore the policies.\n\nThe principles are where the test lies. Management has to be able to say that each relevant one is in place and working, and an investor relies on that statement. If an executive says that controls are effective and one principle has clearly failed, no number of ticked points underneath rescues the claim.",
+          "followups": [
+            "Which layer decides whether control is effective?",
+            "What is a major deficiency in COSO terms?",
+            "What does the COSO cube show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.framework-layers.card-plain": 1,
+        "aud-coso-framework.framework-layers.card-example": 1,
+        "aud-coso-framework.framework-layers.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.five-components",
+      "hash": "a25f7a895721",
+      "answers": [
+        {
+          "id": "aud-coso-framework.five-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a family trying to keep its money straight. The parents set an example by not overspending themselves. They think about what could go wrong, like a job loss. They have rules, such as both agreeing before any big purchase. They tell each other what was spent. And once a month they look at whether all this is working.\n\nThose are the five, in order: control environment, risk assessment, control activities, information and communication, and monitoring. Most people picture only the rules, but the rules fail without the example behind them, the thinking before them, and the checking after.",
+          "followups": [
+            "In what order does COSO present the five?",
+            "Which component is the foundation for the others?",
+            "What do most people mean by internal control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.five-components.card-example.v1",
+          "preset": "card-example",
+          "text": "Follow one worry through Panda Industries: refunds that nobody approved.\n\n- **Environment:** the CEO makes clear that false refunds will cost people their jobs.\n- **Risk assessment:** managers note that a cashier could refund a friend, and that the holiday rush makes this likelier.\n- **Control activities:** any refund above $100 needs a supervisor's code.\n- **Information and communication:** a daily refund report goes to each store manager.\n- **Monitoring:** internal audit tests refunds twice a year and finds one store sharing the code.\n\nRemove the last one, and the shared code would have made the $100 rule meaningless, with no one the wiser.",
+          "followups": [
+            "What should Panda do about the shared code?",
+            "Is the refund code preventive or detective?",
+            "Could the store manager's review also be a control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.five-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies that suffer big losses often had plenty of control activities. What was missing was somewhere else: a CEO who punished bad news, a risk nobody had thought about, a report that never reached the person who could act.\n\nThe five give an auditor and a board a way to look for the missing piece. Without them, a review tends to count approvals and signatures and declare the company safe. Shareholders then learn that every form was signed and the forms were about last decade's business, because no one had looked at how the risks had changed.",
+          "followups": [
+            "Must all five be present for control to be effective?",
+            "Does the auditor have to understand all five?",
+            "How do the principles relate to these components?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.five-components.card-plain": 1,
+        "aud-coso-framework.five-components.card-example": 1,
+        "aud-coso-framework.five-components.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.sort-components",
+      "hash": "5837de68b620",
+      "answers": [
+        {
+          "id": "aud-coso-framework.sort-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what each thing is for. A code of conduct sets the mood for how people behave, so it is environment. A bank reconciliation finds a mistake in the cash records, so it is a control activity. A hotline is a pipe that carries news to someone who can act, so it is communication. Internal audit's testing checks whether the other controls work, so it is monitoring.\n\nThe two easiest to mix up are the last and the second. If the work fixes transactions, it is a control. If the work checks on a control, it is monitoring.",
+          "followups": [
+            "Where does a fraud risk workshop belong?",
+            "Is training on accounting policies communication?",
+            "Is a supervisor's review a control or monitoring?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.sort-components.card-example.v1",
+          "preset": "card-example",
+          "text": "Here are four things at Cub Co. to sort.\n\n- The board has three outside directors who question the CEO: **control environment**.\n- The system blocks any payment over $5,000 that has no second approval: **control activities**.\n- Before opening in Canada, managers list what could go wrong with a new currency: **risk assessment**.\n- The controller watches monthly how often staff bypass the payment block: **monitoring activities**.\n\nThe second and fourth are about the same payments. The block acts on each payment. The controller looks at whether the block itself is doing its job.",
+          "followups": [
+            "What would be an information and communication example at Cub?",
+            "Is the controller's work ongoing or separate?",
+            "What if the controller also corrected the payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.sort-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sorting shows what a company does not have. A manager who lists 40 controls may find that 38 are control activities, one is a code of conduct, and one is a report. Nothing on the list checks whether any of them still work, and nothing asks which risks are new.\n\nFor an auditor, a gap in one component changes what the others are worth. Good reconciliations at a company with a dishonest CFO deserve less trust. If the auditor sees only a long list, the client looks strong, and the testing gets cut back in the very place where someone at the top can step around it.",
+          "followups": [
+            "Why does a weak environment undermine control activities?",
+            "Which component covers assessing the risk of fraud?",
+            "How does the auditor learn about each component?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.sort-components.card-plain": 1,
+        "aud-coso-framework.sort-components.card-example": 1,
+        "aud-coso-framework.sort-components.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.effective-internal-control",
+      "hash": "ae6df74c3b00",
+      "answers": [
+        {
+          "id": "aud-coso-framework.effective-internal-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Owning a smoke alarm is one thing. Having a battery in it is another. And it needs to be connected to someone who will wake up and act.\n\n\"Present\" means the control exists as designed: the alarm is on the ceiling. \"Functioning\" means it does what it should: it goes off when there is smoke. \"Operating together\" means the pieces support each other, so that the warning reaches a person who knows the way out. A company needs all three, for every component. Four excellent components and one broken one is not a passing score of 80%.",
+          "followups": [
+            "What is an example of present but not functioning?",
+            "Can one component make up for another?",
+            "Who decides whether internal control is effective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.effective-internal-control.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has a written rule that every new vendor must be checked before the first payment. The design is sound, so the control is **present**.\n\nA reviewer picks 20 vendors added this year and finds that 11 were paid before anyone checked them. The control is **not functioning**.\n\nNow suppose the checks were done, and the checker kept noticing odd vendors but had no one to tell, because Grizzly never set up a way to report them. The control works on its own and the information goes nowhere, so the components are **not operating together**. Management could not simply point to the written rule in either case.",
+          "followups": [
+            "What would make this a major deficiency?",
+            "Which component is failing in the second case?",
+            "How would an auditor test whether it functions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.effective-internal-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Executives tell investors whether their company's controls over financial reporting are effective. If \"effective\" meant only that policies exist, the statement would be worth nothing, since nearly every company with a scandal had policies.\n\nRequiring the controls to work, and to work together, gives the claim some substance. A company that skips the second and third tests may report effective controls in March and announce in August that a year's revenue was wrong. The share price falls on people who took the March statement at its word, and the executives who signed it have to explain what they had checked.",
+          "followups": [
+            "What stops management from concluding control is effective?",
+            "Do auditors also report on internal control?",
+            "Does effective control guarantee correct statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.effective-internal-control.card-plain": 1,
+        "aud-coso-framework.effective-internal-control.card-example": 1,
+        "aud-coso-framework.effective-internal-control.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.major-deficiency",
+      "hash": "511ec6570c3e",
+      "answers": [
+        {
+          "id": "aud-coso-framework.major-deficiency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A car with a scratched door has a flaw. A car with no brakes has a different sort of flaw, and it would be silly to say that it is \"in good condition apart from the brakes.\"\n\nA major deficiency is the brakes. It is so serious that the company is much less likely to reach its goals, whether those are good operations, honest reporting, or staying legal. Once one exists, the overall answer has to be \"not effective,\" however good everything else is. Fixing it changes the answer. Explaining it away does not.",
+          "followups": [
+            "Is this the same as a material weakness?",
+            "Who decides whether a deficiency is major?",
+            "What must management do after finding one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.major-deficiency.card-example.v1",
+          "preset": "card-example",
+          "text": "Internal audit at Polar Inc. reports two problems.\n\nFirst, 3 of 200 expense claims were missing a receipt. That is a deficiency, but it hardly touches Polar's chances of reporting correctly.\n\nSecond, one accountant can create, approve, and post any journal entry, and no one looks at them afterward. Polar has $80,000,000 of sales, and any amount could be moved without a trace. This one **severely reduces** the chance of reliable reporting.\n\nManagement wants to say, \"Controls are effective, with one exception.\" It cannot. While the second problem is open, internal control is **not effective**.",
+          "followups": [
+            "How could Polar fix the second problem?",
+            "Would an auditor call this a material weakness?",
+            "What if a manager began reviewing all the entries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.major-deficiency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a hard stop like this, serious problems would be averaged away. A report could say that 95% of controls passed, leaving out that the other 5% included the only control over journal entries.\n\nA board that reads \"95%\" feels no urgency. A board that reads \"not effective\" asks when it will be fixed and who is on it. Outside the company, a lender may want more collateral, or an investor a lower price, until the hole is closed. The rule forces the bad news to the front page at a time when something can still be done about it.",
+          "followups": [
+            "What does effective internal control require?",
+            "How are deficiencies communicated under COSO?",
+            "What terms do auditors use for control problems?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.major-deficiency.card-plain": 1,
+        "aud-coso-framework.major-deficiency.card-example": 1,
+        "aud-coso-framework.major-deficiency.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.control-environment",
+      "hash": "270dd2059c46",
+      "answers": [
+        {
+          "id": "aud-coso-framework.control-environment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Children notice whether their parents wear seat belts far more than they notice the lecture about seat belts. Employees watch their bosses the same way.\n\nThe control environment is what people learn about how things are really done here. Does the CEO follow the travel policy? Does someone who reports a problem get thanked or moved to the basement? If the leaders treat rules as something for others, staff start signing forms without reading them, and even well-designed controls turn into theater. That is why it is described as the base under everything else.",
+          "followups": [
+            "How does an auditor evaluate tone at the top?",
+            "What are the five principles behind it?",
+            "Can strong controls make up for poor tone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.control-environment.card-example.v1",
+          "preset": "card-example",
+          "text": "Two companies have the same rule: no sale is recorded without a signed contract.\n\nAt Bear Co., the CEO once lost a big quarter by refusing to book a $400,000 sale that was signed a day late, and said so at the staff meeting. The accountants still tell the story.\n\nAt Kodiak Co., the CEO told an accountant to \"use some common sense\" when a contract was missing on December 31. The accountant booked the sale, and the rule has been optional ever since.\n\nThe written control is identical. An auditor would put far less trust in it at Kodiak, because everyone there knows what happens when it gets in the way.",
+          "followups": [
+            "What would the auditor do differently at Kodiak?",
+            "Does Kodiak's board have a role here?",
+            "Is Kodiak's unsigned sale a misstatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.control-environment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many large frauds happened at companies that had approvals, reconciliations, and an audit committee on paper. They gave way because someone senior wanted a number and the people below had learned not to argue.\n\nAn auditor who tests the approvals and never asks about the people can end up relying on signatures given under pressure. Investors then hold shares valued on results that dozens of employees privately doubted. A weak environment affects every account at once, so it calls for a broad response, such as more experienced staff and less reliance on controls, not one extra test.",
+          "followups": [
+            "Which other components depend on the environment?",
+            "How does accountability strengthen the environment?",
+            "What is management override?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.control-environment.card-plain": 1,
+        "aud-coso-framework.control-environment.card-example": 1,
+        "aud-coso-framework.control-environment.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.control-environment-principles",
+      "hash": "d31c3041403a",
+      "answers": [
+        {
+          "id": "aud-coso-framework.control-environment-principles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All five are about people and power, and none is about a particular transaction. Are the leaders honest, and does everyone know that they expect honesty? Is there a board that can tell the CEO no? Is it clear who reports to whom and who may approve what? Do the people in important jobs know how to do them? And does anything happen to someone who ignores a control?\n\nIf the answers are yes, the detailed rules have a fair chance of being followed. If they are no, a company can write as many rules as it likes, and people will learn which ones can be skipped.",
+          "followups": [
+            "Why must the board be independent of management?",
+            "How can a company show commitment to competence?",
+            "What evidence would an auditor look for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.control-environment-principles.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s controller has just retired. The CEO gives the job to a cousin who has never worked in accounting and tells the staff to \"help out.\"\n\nThat fails the principle on **competent individuals**. Now see what follows. The cousin does not know that revenue should wait until goods ship, and approves entries that look odd. If nobody at Koala is blamed when the books close three weeks late, the principle on **accountability** is failing as well.\n\nThe other three may be fine: honest leaders, an independent board, and a clear chart of who reports to whom. An honest company with an untrained controller can still publish the wrong numbers.",
+          "followups": [
+            "What could Koala do short of replacing the cousin?",
+            "Should the board have been involved in this choice?",
+            "How would this affect the auditor's risk assessment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.control-environment-principles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"The culture is bad\" is hard to act on. The principles turn it into questions with answers. Do any directors work for the CEO? Can anyone say who approves a write-off? When did someone last lose a bonus for ignoring a control?\n\nA board that never asks can miss a plain weakness for years, such as three of its five members being the founder's friends. When the founder then wants to delay bad news, nobody at the table will say no. The shareholders outside the room pay for that silence, since they were told that a board was watching on their behalf.",
+          "followups": [
+            "Which principle covers reporting lines?",
+            "How do audit committees support these principles?",
+            "What does holding people accountable look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.control-environment-principles.card-plain": 1,
+        "aud-coso-framework.control-environment-principles.card-example": 1,
+        "aud-coso-framework.control-environment-principles.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.risk-assessment-principles",
+      "hash": "21d6f14fc7f4",
+      "answers": [
+        {
+          "id": "aud-coso-framework.risk-assessment-principles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before a long drive, you decide where you are going, think about what could stop you, wonder whether the car might be stolen at a rest stop, and check whether the road has changed since last time.\n\nA company's risk assessment asks the same four things. Where are we trying to get to? What might get in the way? Could someone cheat us, or cheat for us? And what is different from last year? The order matters at the start: with no destination, \"what could go wrong?\" has no answer. The last question keeps the list from going stale.",
+          "followups": [
+            "What comes after a risk is identified?",
+            "Why does fraud get a principle of its own?",
+            "How is this different from the auditor's risk assessment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.risk-assessment-principles.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. sells furniture in stores and plans to start selling online in the spring.\n\nIts **objective** is clear: record every online sale once, in the right month. The team then **identifies risks**: the website might send an order to accounting twice, or not at all. It thinks about **fraud**: someone could change a delivery address after payment. And the whole project is a **change**: the monthly check of store cash counts will not cover card payments made online, so a new check is needed before the launch.\n\nA company that skipped the last step would open the website with controls built for a cash register.",
+          "followups": [
+            "How would Bear analyze the duplicate order risk?",
+            "What control would respond to the address fraud?",
+            "Which component comes next?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.risk-assessment-principles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Controls are answers, and this component supplies the questions. If the questions are old, the answers will be neat and useless: a company can guard petty cash carefully while $2,000,000 a month moves through a payment app that no one has thought about.\n\nLosses often follow change. New systems, quick growth, and new products leave old controls behind, and nobody notices because the old controls still pass their tests. Leaving fraud off the list has its own price, since honest managers rarely think of it unprompted, and the first person to think about it is then the one planning to commit it.",
+          "followups": [
+            "What are the four responses to a risk?",
+            "How often should risk assessment be done?",
+            "What kinds of change matter most?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.risk-assessment-principles.card-plain": 1,
+        "aud-coso-framework.risk-assessment-principles.card-example": 1,
+        "aud-coso-framework.risk-assessment-principles.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.risk-responses",
+      "hash": "05271c64639e",
+      "answers": [
+        {
+          "id": "aud-coso-framework.risk-responses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you live near a river. You can sell the house and move (avoid). You can buy flood insurance (share). You can put in a pump and a wall (reduce). Or you can shrug, because the basement holds nothing but old paint (accept).\n\nEvery response to a risk is one of these. The pair people mix up is share and avoid. With insurance, the flood can still happen to you, and somebody else pays part of the bill. When you avoid a risk, you have stopped doing the thing that could go wrong.",
+          "followups": [
+            "When is accepting a risk sensible?",
+            "Which response leads to control activities?",
+            "Can a company combine two responses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.risk-responses.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. buys fish in Norwegian kroner and worries about four things.\n\n- The krone might rise. Polar signs a contract with a bank that fixes the rate: **share**, through a hedge.\n- A new product, raw oysters, could make people ill. Polar drops it: **avoid**.\n- Someone might send a wire to the wrong account. Polar now requires a call back to the supplier: **reduce**.\n- Pens go missing from the office, perhaps $200 a year. Polar does nothing: **accept**.\n\nOnly the third creates a new control activity. The others are still real decisions, and somebody should have made each one on purpose.",
+          "followups": [
+            "What makes the pens an acceptable risk?",
+            "Is outsourcing the shipping also sharing?",
+            "What if the bank failed to honor the hedge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.risk-responses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A risk with no decision attached has been accepted by accident. If managers list \"warehouse fire\" and move to the next item, the company is carrying the whole loss, and the owners will find out on the day of the fire that nobody chose that.\n\nNaming the response also shows where the money should go. Insuring something that better locks would solve wastes premiums, and building controls around a product that loses money anyway wastes effort when leaving would be cheaper. An auditor reads these choices too: a risk that was accepted has no control to test, so it needs more direct work if it could misstate the statements.",
+          "followups": [
+            "How do likelihood and impact guide the choice?",
+            "What risk is left after a response?",
+            "Who in the company decides on the response?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.risk-responses.card-plain": 1,
+        "aud-coso-framework.risk-responses.card-example": 1,
+        "aud-coso-framework.risk-responses.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.analyzing-a-risk",
+      "hash": "41731d9eab0e",
+      "answers": [
+        {
+          "id": "aud-coso-framework.analyzing-a-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You probably worry more about a car crash than about a meteor, and more about a car crash than about a paper cut. Without noticing, you are weighing two things: how often something happens, and how bad it is when it does.\n\nA company does this on purpose for each risk on its list. The meteor is terrible but almost never comes. The paper cut comes weekly and hardly matters. Real attention goes to what could easily happen and would also hurt. A severe but rare risk still deserves some thought, often insurance.",
+          "followups": [
+            "What are the four ways to respond?",
+            "How should a rare but severe risk be handled?",
+            "Do likelihood and impact change over time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.analyzing-a-risk.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. rates three risks for the coming year.\n\n- Customers dispute small delivery charges. Likely, about $50 each: a simple refund policy is enough.\n- A flood closes its only plant. Unlikely, but it could cost $12,000,000: Grizzly buys insurance and keeps copies of its records elsewhere.\n- A new pricing system bills the wrong price. Likely in the first months, and on $30,000,000 of sales even a 2% error is 2% × $30,000,000 = $600,000: Grizzly assigns two people to check every price for the first quarter.\n\nThe third gets the most effort. The flood would cost more but is far less likely.",
+          "followups": [
+            "Which response did Grizzly choose for the flood?",
+            "When could the price checks be reduced?",
+            "What would the auditor do about the pricing system?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.analyzing-a-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Money and attention spent on one risk are taken from another. A company that weighs only size may build a bunker against a once-a-century flood while its billing system overcharges customers every day. One that weighs only frequency will chase coffee-machine thefts and ignore the wire transfer that could empty its account.\n\nLooking at both also gives managers a reason they can defend. When a loss does come, \"we judged it unlikely and insured it\" is a decision the board can examine. \"We never thought about it\" is what owners hear when the analysis was skipped, along with the size of the loss.",
+          "followups": [
+            "When might no action be the right answer?",
+            "Which COSO principle covers analyzing risks?",
+            "How does this link to control activities?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.analyzing-a-risk.card-plain": 1,
+        "aud-coso-framework.analyzing-a-risk.card-example": 1,
+        "aud-coso-framework.analyzing-a-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.control-activities-principles",
+      "hash": "fa13deb4af0c",
+      "answers": [
+        {
+          "id": "aud-coso-framework.control-activities-principles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Say a bakery worries about selling stale bread. First it chooses what to do: check every loaf's date before opening. Second, if a computer prints the dates, it makes sure the computer can be relied on. Third, it writes down the rule (\"nothing older than two days\") and the steps (\"at 6 a.m., the opener checks each shelf and signs\").\n\nThose are the three principles: pick actions that fit the risk, look after the technology they depend on, and turn intentions into a rule plus steps. A rule with no steps is a wish, and steps with no rule leave people guessing why.",
+          "followups": [
+            "What are general controls over technology?",
+            "What types of control activities are there?",
+            "How are policies different from procedures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.control-activities-principles.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is worried about paying the same invoice twice.\n\nIt **selects a control**: the system rejects an invoice number already on file for that vendor. It adds a **general control over technology**: only two administrators may change that setting, and each change is logged, since anyone who could switch it off would undo it. It then issues a **policy** (\"every invoice is entered with the vendor's own number\") and a **procedure** (\"type the number exactly as printed, including any letters\").\n\nWithout the last piece, a clerk could enter \"1045\" one day and \"1045A\" the next, and the clever system would pay both.",
+          "followups": [
+            "Is Panda's duplicate check preventive or detective?",
+            "What if a vendor sends invoices with no number?",
+            "How would Panda know the check still works?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.control-activities-principles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Technology is the principle that slips most quietly. A company may be proud that its software approves payments automatically, without asking who can change the software. If a programmer can edit the approval limit, every \"approved\" payment rests on that person's honesty, and an auditor who tests 25 approvals has tested very little.\n\nThe third principle saves companies from depending on memory. When the one person who knew how to do the reconciliation leaves, a control with nothing written behind it leaves as well. The gap shows up later as an unexplained $70,000 in the cash account that the owners must absorb.",
+          "followups": [
+            "Why do IT controls matter to an auditor?",
+            "How are control activities linked to risk assessment?",
+            "What does an acceptable level of risk mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.control-activities-principles.card-plain": 1,
+        "aud-coso-framework.control-activities-principles.card-example": 1,
+        "aud-coso-framework.control-activities-principles.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.physical-vs-logical",
+      "hash": "b7fbb44dd006",
+      "answers": [
+        {
+          "id": "aud-coso-framework.physical-vs-logical.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One kind keeps hands off things, and the other keeps people out of the system. A locked storeroom is physical. A password is logical.\n\nThe names can mislead when a gadget is involved. A badge reader is electronic, but it guards a door, so it is physical. Encryption never touches a door: it guards data. Ask what is being protected. Companies need both, because money and records now live mostly inside systems. A thief who can log in from home does not care how good the lock on the office is.",
+          "followups": [
+            "Is a fingerprint scanner physical or logical?",
+            "What are role-based permissions?",
+            "Which IT controls does an auditor look at?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.physical-vs-logical.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. keeps its server in a steel room with a guard and two cameras. Those are **physical** controls, and good ones.\n\nBut the accounting system still has a user called \"temp\" with the password \"temp,\" and it can change vendors' bank details from anywhere. In July, someone uses it to send $48,000 to a new account. The guard saw nothing, because no one came near the room.\n\nA **logical** control would have stopped it: individual logins, a second code sent to a phone, and permissions that let only one role edit bank details. The steel room protected the machine. Nothing protected what was on it.",
+          "followups": [
+            "Which detective control could have caught the change?",
+            "Does the missing $48,000 affect the financial statements?",
+            "Who should be allowed to change vendor details?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.physical-vs-logical.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Physical security is visible, so it reassures people. Directors tour the warehouse, see the fence, and feel safe. Nobody tours the list of users who can post to the ledger.\n\nIf that list is loose, someone can hide a theft by changing the records, and the fence never comes into it. The inventory on paper then agrees with whatever story the thief needs. An auditor who credits the locks and never asks about access may accept records that anyone could have edited, and the bank lends against goods that left through the gate with perfect paperwork.",
+          "followups": [
+            "How do physical counts work with these controls?",
+            "What is multi-factor authentication?",
+            "What objective do physical safeguards serve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.physical-vs-logical.card-plain": 1,
+        "aud-coso-framework.physical-vs-logical.card-example": 1,
+        "aud-coso-framework.physical-vs-logical.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.segregation-of-duties",
+      "hash": "f357c3418a88",
+      "answers": [
+        {
+          "id": "aud-coso-framework.segregation-of-duties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In many families, one child cuts the cake and the other chooses the first slice. Neither has to be a saint, because the setup keeps them honest.\n\nA business splits three jobs for the same reason: saying yes to a transaction, writing it down, and holding the asset. Someone who holds the cash but cannot touch the records can steal, but the shortage will show. Someone who keeps the records but never touches cash could lie, but has nothing to gain by it. Give one person two of the jobs, and theft and cover-up fit in one pair of hands.",
+          "followups": [
+            "What is an example of a conflict between two duties?",
+            "How does collusion defeat this control?",
+            "What can a very small business do instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.segregation-of-duties.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. sells scrap metal for cash, about $3,000 a week.\n\nThe yard manager agrees on the price (**authorization**). A cashier takes the money and banks it (**custody**). A bookkeeper in the office records the sale from the weigh ticket (**recordkeeping**).\n\nOne week the cashier keeps $400. The bookkeeper's record shows $3,000 and the bank shows $2,600, so the gap is visible by Friday. For the $400 to vanish without trace, the cashier would need the bookkeeper to record less, which means two people agreeing to steal. That is possible, but much less likely than one person being tempted.",
+          "followups": [
+            "What if the cashier also recorded the sales?",
+            "Could the yard manager cheat in this setup?",
+            "Is segregation preventive or detective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.segregation-of-duties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Honest mistakes slip through one person's hands as easily as theft does. If the clerk who types a payment also checks it, a misplaced zero that turns $1,500 into $15,000 looks right twice.\n\nWhen duties overlap, a loss can last for years, because the person hiding it also produces the records everyone else trusts. Small businesses are hit hardest: a single loyal bookkeeper may order, record, and pay. The owner sees tidy books and a bank balance that never quite grows. For the auditor, a missing split means that those records cannot be relied on without checking them against something outside that person's control.",
+          "followups": [
+            "What are compensating controls?",
+            "How do auditors test segregation of duties?",
+            "Does software help keep duties apart?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.segregation-of-duties.card-plain": 1,
+        "aud-coso-framework.segregation-of-duties.card-example": 1,
+        "aud-coso-framework.segregation-of-duties.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.incompatible-duties-scenario",
+      "hash": "04cd1b1270da",
+      "answers": [
+        {
+          "id": "aud-coso-framework.incompatible-duties-scenario.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you both collect the money at a party and keep the only list of who has paid, you could pocket $20 and simply leave a name off. Nobody could tell.\n\nThat is this employee's position. Handling the check is custody, because the check is money in hand. Entering it in the books is recordkeeping. On their own, each is an ordinary job. Together, they let one person take a payment and fix the record so that nothing looks missing. The question to ask of any pair of tasks is, \"Could this person take something and also hide it?\"",
+          "followups": [
+            "Which duty should be moved to someone else?",
+            "How might the employee hide the theft?",
+            "Is there a risk even if the employee is honest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.incompatible-duties-scenario.card-example.v1",
+          "preset": "card-example",
+          "text": "At Koala Co., one person opens the mail, deposits customers' checks, and records them against each account. A $1,800 check from a customer arrives.\n\nThe person diverts the check, then records $1,800 as a \"discount\" so that the customer's balance clears. The customer is happy, the books balance, and Koala is out $1,800.\n\nKoala then splits the work. The receptionist lists each check as the mail is opened, the cashier deposits them, and a clerk records them from the list. Now the list, the deposit slip, and the ledger come from three people, and a difference among them needs explaining.",
+          "followups": [
+            "What if the receptionist left a check off the list?",
+            "Would a bank reconciliation have found this theft?",
+            "How would an auditor test for false discounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.incompatible-duties-scenario.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Customers' payments are the moment when a company's money is easiest to steal, and combining these two duties removes the one thing that would reveal it. The usual alarms stay quiet: the customer gets no reminder, and the bank balance matches the books, since neither shows the check.\n\nThe loss turns up as something else. Discounts or bad debts creep up, managers blame the sales team or the economy, and profit is lower for reasons nobody can name. An auditor who spots the overlap in the first week knows to look at credits given to customers, where the missing money would have been buried.",
+          "followups": [
+            "Which control activities would compensate for the overlap?",
+            "What are the three functions to separate?",
+            "Would this be reported as a control deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.incompatible-duties-scenario.card-plain": 1,
+        "aud-coso-framework.incompatible-duties-scenario.card-example": 1,
+        "aud-coso-framework.incompatible-duties-scenario.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.more-incompatible-duties",
+      "hash": "9b33d8110a34",
+      "answers": [
+        {
+          "id": "aud-coso-framework.more-incompatible-duties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine letting a contractor decide what to buy for your house, take delivery, and tell you, \"Yes, it all came.\" You would have only one person's word for everything.\n\nThe buyer who also receives the goods is that contractor. They choose the order, which is authorization, and then hold the goods, which is custody. They could order extra and take it home, or sign for goods that never came. The second case is money instead of goods. Entering invoices is recordkeeping, and sending the payment puts the clerk's hand on the cash, which counts as custody.",
+          "followups": [
+            "Why does releasing a payment count as custody?",
+            "Who should receive goods instead of the buyer?",
+            "What pair is left: authorization and recordkeeping?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.more-incompatible-duties.card-example.v1",
+          "preset": "card-example",
+          "text": "At Grizzly Inc., the purchasing manager orders 100 laptops at $900 and also signs for the delivery. Only 90 arrive at the office. The other 10, worth $9,000, went to the manager's garage, and the receiving form says 100.\n\nAt Cub Co., a clerk enters a $4,200 invoice from a company that does not exist, then releases the payment to an account the clerk opened.\n\nThe cures differ. Grizzly needs a separate receiving desk that counts without knowing the quantity ordered. Cub needs someone other than the clerk to release payments after looking at the support for each one.",
+          "followups": [
+            "Why hide the ordered quantity from the receiver?",
+            "How could Grizzly discover the 10 missing laptops?",
+            "What would vendor approval add at Cub?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.more-incompatible-duties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Purchasing is where money leaves a company, and both overlaps let it leave with complete paperwork. There is an order, a receiving form, an invoice, and a payment, all in agreement, because one person made sure they agreed.\n\nThat defeats the check many companies rely on most, matching documents before paying. A match means something only when different people prepared the documents. If the auditor accepts a neat set without asking who prepared it, $9,000 of laptops that are not there go on the books, and the company keeps paying to depreciate, insure, and replace them.",
+          "followups": [
+            "What is a three-way match?",
+            "Are the same duties a conflict in payroll?",
+            "What detective control would help here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.more-incompatible-duties.card-plain": 1,
+        "aud-coso-framework.more-incompatible-duties.card-example": 1,
+        "aud-coso-framework.more-incompatible-duties.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.compensating-controls",
+      "hash": "e442c2c8a751",
+      "answers": [
+        {
+          "id": "aud-coso-framework.compensating-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A shop with two employees cannot split a job three ways. So it needs another pair of eyes from somewhere, and the best pair belongs to the person whose money it is.\n\nIf the owner opens the bank statement and approves each payment, the bookkeeper may still do several jobs at once but no longer does them unseen. A strange check would have to get past someone with every reason to notice it. This does not separate the duties. It makes up for some of what is lost, and it works only if the owner really looks and knows what normal looks like.",
+          "followups": [
+            "Why is the owner a good reviewer?",
+            "What if the owner signs without looking?",
+            "Does a compensating control remove the deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.compensating-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. is a flower shop with one bookkeeper, who pays the bills, records them, and reconciles the bank account. The owner cannot afford a second person.\n\nSo the bank now sends statements to the owner's home. On the first Sunday of each month, the owner reads every line and asks about anything unfamiliar. In March, there is a $650 payment to \"RJ Supply.\" The owner has never heard of it. The bookkeeper cannot produce an invoice.\n\nThe duties are as combined as they ever were. The $650 came to light because someone with no part in recording it read the statement before anyone could tidy it up.",
+          "followups": [
+            "Why should statements go to the owner directly?",
+            "Is the owner's review preventive or detective?",
+            "How would an auditor test this review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.compensating-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without this idea, small companies face a false choice: hire people they cannot afford or give up on control. An hour a month of the owner's time can cover much of the gap at almost no cost.\n\nIt also shapes what an auditor concludes. An auditor who writes \"no segregation of duties\" and stops may overlook a review that really does catch errors. One who hears \"the owner reviews everything\" and stops may be trusting signatures on blank checks. The people at risk are the owner and the bank that lent on the shop's books, since the bookkeeper's version is otherwise the only one there is.",
+          "followups": [
+            "Can the owner override this control?",
+            "What other compensating controls could a small firm use?",
+            "Which duties matter most to separate first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.compensating-controls.card-plain": 1,
+        "aud-coso-framework.compensating-controls.card-example": 1,
+        "aud-coso-framework.compensating-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.preventive-vs-detective",
+      "hash": "e947047d428c",
+      "answers": [
+        {
+          "id": "aud-coso-framework.preventive-vs-detective.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A locked door keeps the burglar out. A camera shows you who came in. You need to know which one you have, because the camera will not save the television.\n\nThe dividing line is the moment when the thing happens. For a payment, that moment is its release. Look at it before, and you can stop it. Look at it after, and you can only find it and try to get the money back. That is why the same person doing the same review can be running a preventive control on Monday and a detective one at the end of the month.",
+          "followups": [
+            "Is a bank reconciliation preventive or detective?",
+            "Is segregation of duties preventive?",
+            "Which kind is cheaper for a company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.preventive-vs-detective.card-example.v1",
+          "preset": "card-example",
+          "text": "Sort four controls at Polar Inc.\n\n- The system refuses a sale that would take a customer over its credit limit: **preventive**, since the sale never happens.\n- Staff count the freezer stock each quarter and compare it with the records: **detective**. Any loss has already occurred.\n- A manager approves overtime before it is worked: **preventive**.\n- A manager looks over last week's overtime report: **detective**.\n\nThe last two are the same manager and the same subject. In the first case, $500 of needless overtime is never paid. In the second, it has been worked, it will have to be paid, and the best result is that it does not happen again.",
+          "followups": [
+            "Can an automated control be detective?",
+            "What should happen after the count finds a loss?",
+            "Which of these matters most to an auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.preventive-vs-detective.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mislabeling leads to false comfort. A manager who says \"we review all payments\" may mean that last month's list gets a glance on the tenth. If a false invoice for $85,000 was paid on the third of last month, the review finds it five weeks after the money left.\n\nFor losses that cannot be undone, such as wires, only the \"before\" kind really protects the owners. For errors that can be corrected, such as a posting in the wrong account, \"after\" may be enough, provided that it comes before the statements are issued. Asking when a control acts tells you what it can save.",
+          "followups": [
+            "Why do companies use both kinds?",
+            "What makes a detective control fail?",
+            "Does a late review still have value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.preventive-vs-detective.card-plain": 1,
+        "aud-coso-framework.preventive-vs-detective.card-example": 1,
+        "aud-coso-framework.preventive-vs-detective.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.mix-of-controls",
+      "hash": "4217b3f41cdd",
+      "answers": [
+        {
+          "id": "aud-coso-framework.mix-of-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Preventive controls stop the problems their designer thought of. But people find new tricks, share passwords, or make mistakes that no one imagined, so some errors always get through.\n\nDetective controls are there for those. They look back and point out what does not fit: a bank balance that disagrees with the books, or a payment nobody recognizes. They have a weak point too, since a list of odd items is only paper until someone reads it, asks why, and fixes the problem. With one kind alone, a company either trusts that nothing gets past the gate or is always cleaning up afterward.",
+          "followups": [
+            "What if a company can afford only one kind?",
+            "Should the mix also include automated controls?",
+            "Which COSO principle calls for a mix?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.mix-of-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' system pays an invoice only if it matches a purchase order. That stops invented invoices.\n\nIt does not stop a buyer who creates a false purchase order first. In April, one does, for $7,300. Everything matches, and the payment goes out.\n\nPanda also sends each department head a monthly list of spending. The head of the art department sees $7,300 for printer parts and knows that the department has no such printer. One call later, the scheme is over. If the list had gone unread, as it does in two other departments, the buyer could have kept going all year.",
+          "followups": [
+            "What should Panda do about the two other departments?",
+            "Which preventive control would have stopped the buyer?",
+            "Is the monthly list a control by itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.mix-of-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies tend to trust the wall they built and stop looking at what is behind it. When a fraud gets around the preventive control, nothing else sounds, and it can run until it is too big to hide.\n\nThe other failure is quieter. The exception report is produced every week, initialed, and filed, and nobody follows it up. Afterward, the report shows that the warning had been there since February, which is hard to explain to the owners who lost the money. An auditor who checks only for the initials would call that control good. One who asks, \"What did you do about this item?\" would not.",
+          "followups": [
+            "How would an auditor test a detective control?",
+            "Why can preventive controls be circumvented?",
+            "How do risks guide the choice of controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.mix-of-controls.card-plain": 1,
+        "aud-coso-framework.mix-of-controls.card-example": 1,
+        "aud-coso-framework.mix-of-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.same-report-three-components",
+      "hash": "65966aec46fc",
+      "answers": [
+        {
+          "id": "aud-coso-framework.same-report-three-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A thermometer reading can be three things. Taking it is gathering information. Giving medicine because it is high is treatment. Noticing that the medicine has not worked for a week is checking the treatment.\n\nThe report is the reading. When the system prints it and sends it to someone, that is information and communication. When a clerk uses it to fix the 12 wrong time cards, that is a control activity. When the controller asks why there are 12 every week and whether the time card check works at all, that is monitoring. What counts is what the person does with the paper.",
+          "followups": [
+            "Can one person perform two of these at once?",
+            "What if nobody acts on the report?",
+            "Is the controller's review ongoing or separate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.same-report-three-components.card-example.v1",
+          "preset": "card-example",
+          "text": "Each night, Bear Co.'s system lists shipments that have no invoice.\n\n- At midnight, the list is created and emailed to the billing team: **information and communication**.\n- At 9 a.m., a billing clerk finds three shipments worth $14,000 on it and sends the invoices: **control activities**.\n- At month-end, the billing manager counts the entries, sees that they doubled after a new shipping app was installed, and concludes that the automatic billing link is no longer working: **monitoring activities**.\n\nThe clerk fixed three sales. The manager found out why there would be three more tomorrow.",
+          "followups": [
+            "What assertion does the list protect?",
+            "What should happen after the manager's finding?",
+            "Is the clerk's work preventive or detective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.same-report-three-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can do the first two for years and miss the third. Clerks correct the same kind of error every day, the numbers come out right, and everyone is satisfied, until the clerk is ill in December and $400,000 of shipments go unbilled.\n\nIt works the other way as well. Managers may study the trends and assume that somebody corrected the items on the list, when no one did. Asking which of the three is being done with each report shows whether errors are really fixed, and whether the control that lets them through is getting any better. Otherwise, missing revenue is the first anyone hears of it.",
+          "followups": [
+            "Which component covers fixing the broken link?",
+            "How does COSO define control activities?",
+            "Who should receive an exception report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.same-report-three-components.card-plain": 1,
+        "aud-coso-framework.same-report-three-components.card-example": 1,
+        "aud-coso-framework.same-report-three-components.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.information-principles",
+      "hash": "70d444e5be8e",
+      "answers": [
+        {
+          "id": "aud-coso-framework.information-principles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A control is only as good as what the person doing it knows. Someone approving credit needs up-to-date balances. Someone who is supposed to review a report has to be told that it is their job, and why. And someone at the company has to be listening when a customer or a regulator writes in.\n\nThose are the three: good information, talk inside, and talk outside. \"Quality\" means correct, on time, and useful for the task. Talking inside also covers bad news on its way up. Talking outside goes in both directions, so a complaint about a wrong bill can reach someone who will fix it.",
+          "followups": [
+            "What makes information relevant and of good quality?",
+            "How does a hotline fit into this component?",
+            "Who are the external parties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.information-principles.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has a sound control: the credit manager must approve new customers above $20,000.\n\nBut the sales system shows the manager last quarter's balances, so approvals rest on **old information**. New salespeople were never told about the $20,000 rule, a failure to **communicate internally**. And when a bank wrote to warn that a customer was in trouble, the letter went to a general mailbox that nobody reads, a failure with **external parties**.\n\nIn May, the customer fails owing $95,000. The approval was made, on time, by the right person. It was the information around it that let Kodiak down.",
+          "followups": [
+            "Which of the three would you fix first?",
+            "Is the credit approval still a control activity?",
+            "Does this suggest a deficiency to report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.information-principles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People blame the clerk when a control fails, and often the clerk was working from a bad report or had never been told what to look for. The loss still lands on the company, and firing the clerk fixes nothing.\n\nOutside talk is the part most often forgotten. A vendor who keeps writing about an unpaid bill may be describing a payment that someone inside diverted. If those letters have no clear destination, the fraud goes on while the evidence piles up in a mailbox. For an auditor, poor information has a wide effect, since any control that runs on it is weaker than it looks.",
+          "followups": [
+            "How does the auditor learn how information flows?",
+            "What systems does this component include?",
+            "When does using information become monitoring?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.information-principles.card-plain": 1,
+        "aud-coso-framework.information-principles.card-example": 1,
+        "aud-coso-framework.information-principles.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.monitoring-principles",
+      "hash": "4a9f9c777e98",
+      "answers": [
+        {
+          "id": "aud-coso-framework.monitoring-principles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Controls are set up once and then live among busy people. Monitoring is how a company finds out whether they still work.\n\nThe first principle is about looking, either as part of the daily routine or through a special review now and then. The second is about telling: the news has to get quickly to a person who can repair the problem, and further up if it is serious. A weakness that is found and written in a notebook helps nobody. And because promises to fix things are easily forgotten, management goes back later to see whether it was done.",
+          "followups": [
+            "How do ongoing and separate evaluations differ?",
+            "Which deficiencies must reach the board?",
+            "Does monitoring mean checking transactions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.monitoring-principles.card-example.v1",
+          "preset": "card-example",
+          "text": "At Bear Co., store managers must approve all refunds. The operations team looks at refund approvals each week (an **ongoing evaluation**), and internal audit tests five stores in August (a **separate** one).\n\nInternal audit finds that one store approved refunds in bulk on Fridays, without looking at them. It tells the store manager's boss that week, and because $60,000 went through, it tells the audit committee as well. That is the **second principle**.\n\nIn October, someone goes back. The store now approves each refund when it is made. Without that visit, Bear would have had only a promise in an email.",
+          "followups": [
+            "Why did the weekly review miss the bulk approvals?",
+            "Who should have been told first?",
+            "Is the store manager's approval itself monitoring?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.monitoring-principles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Controls wear out. Staff leave, systems change, and a careful review becomes a quick signature. No one decides to weaken the control, so no one announces it.\n\nIf the company does not look, the first person to notice may be a thief or an auditor. If it looks and tells the wrong person, the report ends up with the manager who caused the problem, who has little reason to pass it on. In either case, directors go on telling shareholders that controls are effective, using last year's facts. Following up is the cheap part, and its absence is what makes a repeated finding so embarrassing.",
+          "followups": [
+            "What happens when a deficiency is never corrected?",
+            "How often should separate evaluations be done?",
+            "Is the external audit part of monitoring?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.monitoring-principles.card-plain": 1,
+        "aud-coso-framework.monitoring-principles.card-example": 1,
+        "aud-coso-framework.monitoring-principles.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.ongoing-vs-separate",
+      "hash": "829ceeb381a8",
+      "answers": [
+        {
+          "id": "aud-coso-framework.ongoing-vs-separate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You step on the bathroom scale every morning, and once in a while you see a doctor. The scale is quick, built into your day, and catches a change early. The doctor comes to it fresh and may notice what you have stopped seeing.\n\nOngoing evaluations are the scale, done by people in the process as part of the work. Separate ones are the visit, done now and then by someone from outside the process, such as internal audit. If the daily readings are good and reliable, you need fewer visits. You would not stop them altogether, since a scale can also be wrong.",
+          "followups": [
+            "Who performs separate evaluations?",
+            "What decides how often separate ones are done?",
+            "Can a company use only ongoing evaluations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.ongoing-vs-separate.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. pays 600 employees every two weeks.\n\nThe payroll manager reviews an exception report each payday, looking for signs that the time clock controls are failing. That is **ongoing**: 26 looks a year, and a broken clock is noticed within days.\n\nOnce a year, internal audit picks 40 employees, checks that they exist, and compares their pay rates with their contracts. That is **separate**. This year, it finds three rates that the payroll manager had been \"adjusting.\" The manager's own reviews would never have reported that.\n\nSpeed came from the first kind and independence from the second. Koala needed both.",
+          "followups": [
+            "Who should hear about the adjusted rates?",
+            "Would more frequent internal audits be worth the cost?",
+            "What if the manager's exception report stopped working?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.ongoing-vs-separate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Relying on the yearly visit alone means that a control can fail in February and be found in November. Nine months of transactions then have to be checked again, and some of the money will not come back.\n\nRelying on the daily kind alone has a blind spot: people get used to what they see every day, or they are the problem. A manager will not report their own shortcut. Boards that cut internal audit because \"the dashboards are green\" should ask who built the dashboards. A sensible mix lets a company spend less on outside checks where daily ones have earned trust, and keep them where they have not.",
+          "followups": [
+            "Which factors call for a deeper separate evaluation?",
+            "Is a monthly bank reconciliation an ongoing evaluation?",
+            "What makes ongoing evaluations effective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.ongoing-vs-separate.card-plain": 1,
+        "aud-coso-framework.ongoing-vs-separate.card-example": 1,
+        "aud-coso-framework.ongoing-vs-separate.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.separate-evaluation-frequency",
+      "hash": "ea9783cb7220",
+      "answers": [
+        {
+          "id": "aud-coso-framework.separate-evaluation-frequency.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Reviews cost time, so a company has to decide where the next one should go. Two questions settle most of it: how much could go wrong here, and how much has changed since we last looked?\n\nA process that handles little money and runs as it always has can wait. One that moves millions, or was rebuilt last month, or has a new person in charge, should be looked at soon and in more detail. Past trouble counts too, since a place that failed before may fail again. The calendar alone is a poor guide, because risk does not arrive once a year on schedule.",
+          "followups": [
+            "What counts as a significant change?",
+            "How do ongoing evaluations affect the timing?",
+            "What is a baseline understanding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.separate-evaluation-frequency.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s internal audit team can do six reviews this year.\n\nFixed assets have had the same system and the same accountant for nine years, with no findings. The next review can wait until Year 3.\n\nTreasury moves $20,000,000 a month, so **risk** is high, and it gets a review every year. Billing switched to new software in April, so there is a lot of **change**: the team looks at it in May, and again in December. Billing also had two findings last year, which is one more reason to go deeper.\n\nAn equal share for every department would have looked fair and missed the point.",
+          "followups": [
+            "Why review billing twice in one year?",
+            "What if the fixed asset accountant left?",
+            "Who approves internal audit's plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.separate-evaluation-frequency.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Fixed rotations are easy to schedule and easy to beat. If payroll is due every third year, a weakness that starts in the month after a review has almost three years to grow.\n\nNew systems are where this hurts most. Controls that worked in the old software may not exist in the new one, and everyone is too busy learning the screens to notice. Waiting for the normal turn can leave a year of invoices billed at the wrong prices, with customers to repay and revenue to correct. Spending the same number of days where risk and change are high costs nothing extra and finds the problem while it is small.",
+          "followups": [
+            "Can a low-risk process be skipped entirely?",
+            "How does a history of problems affect the plan?",
+            "What role does the audit committee have here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.separate-evaluation-frequency.card-plain": 1,
+        "aud-coso-framework.separate-evaluation-frequency.card-example": 1,
+        "aud-coso-framework.separate-evaluation-frequency.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-coso-framework.purpose-of-understanding",
+      "hash": "6c671c67862c",
+      "answers": [
+        {
+          "id": "aud-coso-framework.purpose-of-understanding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A plumber called to a house first asks how the water runs through it: where it comes in, where it is shut off, which pipes are old. The plumber does this to work out where a leak is likely, not to award the house a score.\n\nAn auditor studies a client's controls for that reason. Where they are weak, wrong numbers can get in and stay in, so more checking is needed there. Where they are sound, a different approach may do. This has to be done even when the auditor means to check everything directly, because you still need to know where to check.",
+          "followups": [
+            "How does the auditor get this understanding?",
+            "When must the auditor test operating effectiveness?",
+            "What does placed in operation mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.purpose-of-understanding.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is a small private company, and its auditor has already decided not to rely on its controls. Someone on the team suggests skipping them.\n\nThe auditor looks anyway and follows one sale from order to cash. It turns out that a salesperson can change a price after the invoice has gone out, and that no one reviews the changes. Nothing in the numbers had hinted at this.\n\nThe auditor raises the assessed risk for the accuracy of revenue, and plans to compare 60 invoices with signed price agreements. Without the walkthrough, the team would have tested whether the sales existed and never looked at the prices.",
+          "followups": [
+            "Should the auditor report the pricing problem?",
+            "Would asking the sales manager have been enough?",
+            "What are the five components the auditor covers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-coso-framework.purpose-of-understanding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skipping this step means planning blind. The team spreads its effort evenly, or copies last year's program, and a gap in how customers' credits are handled goes unseen. If credits are promised but never recorded, revenue is overstated, and a lender counts on cash that customers do not owe.\n\nThere is a misreading on the client's side as well. Owners sometimes hear \"the auditors looked at our controls\" and take it as approval. In a normal audit, the auditor gives no opinion on them, and an owner who relies on that supposed approval may leave a serious gap open for another year.",
+          "followups": [
+            "When does an auditor give an opinion on controls?",
+            "What is a walkthrough?",
+            "How do weak controls change substantive testing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-coso-framework.purpose-of-understanding.card-plain": 1,
+        "aud-coso-framework.purpose-of-understanding.card-example": 1,
+        "aud-coso-framework.purpose-of-understanding.card-matters": 1
+      }
+    }
+  ]
+}

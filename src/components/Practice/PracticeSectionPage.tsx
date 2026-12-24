@@ -11,6 +11,7 @@ import ChapterPicker, {
   pickerStyles as picker,
 } from "@site/src/components/ChapterPicker";
 import {
+  number,
   picksName,
   plural,
   readPicks,
@@ -20,12 +21,21 @@ import {
 import { examSection } from "@site/src/components/sections";
 import { newSeed } from "@site/src/components/shuffle";
 import PracticeOptions from "./PracticeOptions";
-import { countQuestions, sessionUrl, type PracticeCatalog, type PracticeChapter } from "./session";
+import {
+  checkCount,
+  countQuestions,
+  readCount,
+  sessionUrl,
+  versionOf,
+  type PracticeCatalog,
+  type PracticeChapter,
+} from "./session";
 import {
   usePracticeKind,
   usePracticeLength,
   useRandomOrder,
   useTextbookQuestions,
+  useTypedCount,
 } from "./settings";
 import styles from "./pages.module.css";
 
@@ -64,12 +74,20 @@ export default function PracticeSectionPage({
   // The draw and the order, picked anew each time the page opens.
   const [seed, setSeed] = useState(1);
   useEffect(() => setSeed(newSeed()), []);
+  const length = usePracticeLength();
+  const typed = useTypedCount();
   const options = {
     kind: usePracticeKind(),
     textbook: useTextbookQuestions(),
-    count: usePracticeLength(),
+    count: readCount(length === "custom" ? typed.trim() : length),
     random: useRandomOrder(),
     seed,
+  };
+  /** The session's address. It says which questions there are now, so that it
+   *  opens the same ones later. */
+  const start = (list: string) => {
+    const exams = readPicks(catalog, list).map((pick) => pick.exam);
+    return sessionUrl(list, { ...options, version: versionOf(catalog, exams) });
   };
   const count = (list: PracticeChapter[]) => {
     const { mcq, tbs } = countQuestions(list, options);
@@ -79,10 +97,12 @@ export default function PracticeSectionPage({
   const all = count(chapters);
   const drawn = Math.min(options.count ?? all, all);
   const one = options.kind === "tbs" ? "simulation" : "question";
+  /** The number typed is not one this choice of chapters can give. */
+  const stuck = length === "custom" && all > 0 && checkCount(typed, all).state !== "ok";
   return (
     <Layout
-      title={`${code} practice questions`}
-      description={`Practice questions and task-based simulations for ${name} (${code}) on the CPA exam, by chapter.`}
+      title={`Free ${code} CPA Practice Questions and TBS`}
+      description={`Free ${code} CPA practice questions and task-based simulations, by chapter, with an explanation for every answer. All of ${name}, with no paywall.`}
       noFooter
     >
       <main className={picker.page}>
@@ -92,7 +112,7 @@ export default function PracticeSectionPage({
           lead="Tick any chapters, whole parts, or the entire section. You can mix exam sections too."
         />
         <SectionTabs current={sectionId} picks={picks} to={(id) => pageUrl(id, from)} />
-        <PracticeOptions />
+        <PracticeOptions available={all} unit={`${one}s`} />
         <ChapterPicker
           section={section}
           picked={picked}
@@ -102,18 +122,24 @@ export default function PracticeSectionPage({
           count={count}
           unit={`${one}s`}
           verb="Practice"
-          to={(list) => sessionUrl(list, options)}
+          to={start}
         />
         <p className={styles.note}>
           The exam view is not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
         </p>
         <Dock
           name={chapters.length > 0 ? picksName(catalog, picks) : null}
-          detail={drawn < all ? `${drawn} of ${plural(all, one)}` : plural(all, one)}
+          detail={
+            stuck
+              ? `Enter 1 to ${number(all)}`
+              : drawn < all
+                ? `${number(drawn)} of ${plural(all, one)}`
+                : plural(all, one)
+          }
           onClear={() => history.replace(pageUrl(sectionId, ""))}
         >
-          {all > 0 ? (
-            <Link to={sessionUrl(from, options)} className={clsx(picker.button, picker.start)}>
+          {all > 0 && !stuck ? (
+            <Link to={start(from)} className={clsx(picker.button, picker.start)}>
               Start
             </Link>
           ) : (

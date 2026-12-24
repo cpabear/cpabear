@@ -1,5 +1,6 @@
 ---
 uid: aud-materiality
+description: "Materiality for the statements as a whole, performance materiality, tolerable misstatement, and revisions. Free AUD chapter with practice questions."
 ---
 
 # Materiality

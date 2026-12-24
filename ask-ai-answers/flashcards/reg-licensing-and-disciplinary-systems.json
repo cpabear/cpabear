@@ -1,0 +1,757 @@
+{
+  "chapter": "reg-licensing-and-disciplinary-systems",
+  "cards": [
+    {
+      "question": "reg-licensing-and-disciplinary-systems.board-functions",
+      "hash": "cb147c9a4014",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.board-functions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A state board is the gatekeeper of the profession in its state. It decides who gets in, checks that they keep up, and can put them out.\n\nThat is why such different jobs sit in one place. Whoever hands out the license also has to be able to take it back, or the license would mean little. The board looks after firms as well as people, since clients usually hire a firm: the firm needs a permit, and if it does attest work, other professionals must review that work from time to time.",
+          "followups": [
+            "Where does a board get its authority?",
+            "How often is a firm peer reviewed?",
+            "Who sets the CPA exam's credit window?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.board-functions.card-example.v1",
+          "preset": "card-example",
+          "text": "Follow Ava through one board. It checks Ava's education, exam results, and experience, and grants a license. Later Ava opens a firm that audits small companies, so the board issues the firm a permit and requires peer review. Every reporting period, Ava must complete CPE to renew.\n\nThen a client complains that an audit was careless. The same board investigates, holds a hearing, and may discipline Ava.\n\nThe state CPA society and the AICPA may offer Ava courses and guidance along the way, but none of these decisions belongs to them.",
+          "followups": [
+            "What steps must the board follow before a sanction?",
+            "Would Ava's firm need peer review for tax work alone?",
+            "What if Ava misses the CPE requirement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.board-functions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Most people who hire a CPA cannot judge the work themselves. A bank reading an audit report, or a family handing over its tax papers, relies on the license to mean that someone checked this person and can act if things go wrong.\n\nIt also tells a harmed client where to go. A complaint to a professional association can cost a CPA a membership. A complaint to the board can cost the CPA the right to practice, which is the outcome that protects the next client.",
+          "followups": [
+            "What are the grounds for discipline?",
+            "How does the AICPA's role differ?",
+            "Can a board act against someone it never licensed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.board-functions.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.board-functions.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.board-functions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.board-vs-aicpa",
+      "hash": "c479467765a1",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.board-vs-aicpa.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One is the government, the other is a club. The state board exists because a law created it, so its rules are law for every CPA it licenses, whether they like it or not.\n\nThe AICPA is a professional association that people choose to join. Joining means agreeing to follow its Code of Professional Conduct, and leaving means the association no longer has a hold on them. It can throw a member out, but it cannot stop that person from practicing, because it never gave the permission in the first place.",
+          "followups": [
+            "What happens to a license after AICPA expulsion?",
+            "What does the AICPA do for peer review?",
+            "What gives a board's rules the force of law?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.board-vs-aicpa.card-example.v1",
+          "preset": "card-example",
+          "text": "Ben and Dana are CPAs licensed in the same state. Dana belongs to the AICPA, and Ben does not. Both do grossly careless audits of the same kind.\n\nThe state board can discipline both, up to revoking their licenses, because both are its licensees. The AICPA can act only against Dana, and the most it can do is end Dana's membership.\n\nIf the AICPA expels Dana first, Dana may still sign reports the next morning. Only the board can change that.",
+          "followups": [
+            "Could the board use the expulsion as a lead?",
+            "What other regulators could act against Ben?",
+            "What process does the board owe them?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.board-vs-aicpa.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A CPA who thinks \"I never joined the AICPA, so nobody can discipline me\" is badly mistaken, and so is a client who assumes that an expelled member can no longer practice. The two bodies hold different powers.\n\nFor someone harmed by a CPA, the choice of where to complain has consequences. The association can end a membership. The board can suspend the license, order extra training, or fine the CPA, and its decision reaches people who never joined anything. Sending the complaint only to the association may leave the CPA free to do the same to someone else.",
+          "followups": [
+            "Which sanctions can a state board impose?",
+            "Where do the SEC and PCAOB fit in?",
+            "Who oversees discipline before the IRS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.board-vs-aicpa.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.board-vs-aicpa.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.board-vs-aicpa.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.uniform-accountancy-act",
+      "hash": "edc43415f1ef",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.uniform-accountancy-act.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Despite its name, the Uniform Accountancy Act is not a law anyone has to obey. It is a carefully written draft that states can copy.\n\nTwo national groups wrote it so that states would not each have to start from a blank page, and so that their rules would end up looking alike. A legislature may adopt all of it, change parts, or be slow to pick up a new version. Once adopted, the state's own wording is what counts, so two states that both \"follow the UAA\" can still differ on details.",
+          "followups": [
+            "What is NASBA?",
+            "Which rules does the UAA cover?",
+            "Why do licensing rules differ between states?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.uniform-accountancy-act.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose the UAA is revised to add a new route to the license. State A passes a law adopting the change this year. State B has not acted.\n\nKai, with a bachelor's degree, an accounting concentration, and 2 years of experience, can use the new route in State A. In State B the same record is not enough, although State B's accountancy law was also based on the UAA. Pointing to the model does not help Kai there, because State B's board applies State B's law.",
+          "followups": [
+            "What does the traditional pathway require?",
+            "Could Kai move to State B later by reciprocity?",
+            "How would Kai check a state's current rules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.uniform-accountancy-act.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A shared model is what makes it workable for a CPA to serve clients in several states. Because most states start from the same text, they can trust each other's licenses, and a CPA can usually serve clients across a state line without applying again.\n\nRelying on the model alone is risky, though. A candidate who plans around the UAA's requirements, in a state that has not adopted that part, may finish school and work and then find the application refused. The cost is another year of classes or experience that a look at the state's own rules would have revealed.",
+          "followups": [
+            "How does mobility depend on the UAA?",
+            "Who wrote the newer licensure pathway?",
+            "What role does NASBA play?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.uniform-accountancy-act.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.uniform-accountancy-act.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.uniform-accountancy-act.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.licensure-pathways",
+      "hash": "d4b1973332b9",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.licensure-pathways.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two routes ask for the same thing in different proportions: proof that you know enough and have done enough. The traditional route leans on school, usually about a fifth year of college classes, with a year of work. The newer one lets you skip the extra classes and spend a second year working under supervision instead.\n\nThe exam does not change. Everyone passes the same four sections.\n\nThe choice exists only where a state has written the newer route into its law. Elsewhere, the traditional route is the only one.",
+          "followups": [
+            "When was the newer pathway approved as a model?",
+            "Can I sit for the exam before finishing school?",
+            "How long do I have to pass all four sections?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.licensure-pathways.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira and Sam have each passed all four sections, and their state has adopted the newer pathway.\n\n- **Mira** has 150 semester hours, a bachelor's degree with the required courses, and 1 year of supervised experience. Mira qualifies under the traditional route.\n- **Sam** has a bachelor's degree with an accounting concentration, 126 hours, and 1 year of experience. Sam does not qualify yet: too few hours for the traditional route, and one year short on the newer one.\n\nAfter one more year of work, Sam can apply. In a state without the newer route, Sam would need the extra hours instead.",
+          "followups": [
+            "What if Sam earned the extra hours instead?",
+            "Does Sam's CPA title start on passing the exam?",
+            "Can Mira use the license in other states?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.licensure-pathways.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A year of extra classes can cost a candidate tuition and a year of full salary. The newer route lets someone earn while they qualify, which opens the profession to people who could not afford the extra year.\n\nThe mistake to avoid is assuming that your state offers it. A graduate who stops at a bachelor's degree and works two years, in a state that still requires 150 hours, cannot be licensed there and has to go back to school. Checking the board's rules before leaving college costs nothing.",
+          "followups": [
+            "Why do states set different requirements?",
+            "Does mobility cover a newer-pathway CPA?",
+            "Who decides which pathway a state offers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.licensure-pathways.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.licensure-pathways.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.licensure-pathways.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.cpe-typical-rule",
+      "hash": "81dfa2d55b2c",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.cpe-typical-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A license proves what someone knew on the day they earned it. Tax law and accounting standards keep moving, so boards make CPAs keep studying to stay licensed.\n\nForty hours a year is roughly one full work week of classes. Measuring it over two or three years gives some room: a light year can be made up by a heavier one, as long as the total is there when the period ends. The ethics portion is there because knowing the rules and following them are different skills.",
+          "followups": [
+            "Do auditors need special CPE hours?",
+            "Which course sponsors qualify?",
+            "Does every state use the same CPE rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.cpe-typical-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Suppose Riley's board requires 120 hours over three years, including 4 hours of ethics. Riley completes 30 hours in Year 1, 55 in Year 2, and 35 in Year 3.\n\nThe total is 30 + 55 + 35 = **120 hours**. The first and third years fell under 40, but this board looks at the three-year total, so the hours are enough. If no ethics course is among them, though, Riley still falls short. The hours are there and the required content is not, and the board could refuse to renew the license.",
+          "followups": [
+            "What if Riley had finished only 100 hours?",
+            "Must the courses come from a registered sponsor?",
+            "What happens if Riley misses the requirement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.cpe-typical-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client pays for advice that is correct today. A CPA working from rules learned ten years ago can miss a deduction that now exists, or claim one that was repealed, and the client pays the tax, interest, and penalty for it.\n\nFor the CPA, the hours are a deadline with teeth. Someone who puts them off until the last month and falls short may be unable to renew. Without an active license they cannot use the CPA title or sign reports, so the firm loses that work until the hours are made up.",
+          "followups": [
+            "What happens to the CPA title after a lapse?",
+            "Is falling short a ground for discipline?",
+            "How is suspension different from revocation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.cpe-typical-rule.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.cpe-typical-rule.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.cpe-typical-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.firm-permit",
+      "hash": "45928c8113f0",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.firm-permit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A license belongs to a person, and a permit belongs to a firm. A firm that is based in a state, and calls itself a CPA firm or does attest work there, needs that state's permit.\n\nA firm from elsewhere can do a good deal of work without one. The line is drawn at audits and similar attest work for a client whose home office is in the state, because people in that state will rely on the report. Preparing a tax return for the same client does not cross it.",
+          "followups": [
+            "What ownership rules must a permit holder meet?",
+            "What does peer review have to do with permits?",
+            "Does the individual CPA need a second license too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.firm-permit.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak CPAs has its only office in State A, under a State A permit. It picks up two clients whose home offices are in State B.\n\n- **Panda Industries** wants help with its tax returns. Kodiak has no office in State B and does no attest work for Panda, so it needs no State B permit.\n- **Cub Co.** wants an audit. That is attest work for a client based in State B, so Kodiak needs a **State B permit** first, office or no office.\n\nIf Kodiak later opened an office in State B under the name Kodiak CPAs, it would need the permit even for tax work alone.",
+          "followups": [
+            "How do Kodiak's individual CPAs qualify in State B?",
+            "Which board could discipline Kodiak's staff?",
+            "Would a review of Cub need a permit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.firm-permit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Banks and owners rely on an audit report, often with no way to check it. The permit gives the state where the client sits some control over who issues those reports, and it brings the ownership rules and peer review with it.\n\nA firm that audits an out-of-state client without checking has practiced without a required permit. It can be disciplined, and the client may have to explain to its lender why the auditor was not authorized, or pay for the audit again. A phone call to the board before accepting the client avoids all of that.",
+          "followups": [
+            "What are the grounds for discipline?",
+            "How does mobility work for individual CPAs?",
+            "How often is peer review required?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.firm-permit.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.firm-permit.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.firm-permit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.firm-ownership",
+      "hash": "452e30de8bab",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.firm-ownership.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A CPA firm may have owners who are not CPAs, but two limits keep it a professional practice rather than an investment. CPAs must hold more than half, by money and by votes. And every other owner has to work there.\n\nThis firm passes the first: 6 of 10 equal owners are CPAs, or 60%. The three consultants are fine because they work in the firm. The tenth owner only put in money and waits for a return, and even a small stake of that kind breaks the second rule.",
+          "followups": [
+            "Can another company own part of a CPA firm?",
+            "What if CPAs held exactly 50%?",
+            "Must the CPA owners be licensed in this state?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.firm-ownership.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly CPAs has five owners. Three licensed CPAs hold 48% of the profits and capital but 60% of the votes. Two technology specialists, who work in the firm full-time, hold the rest.\n\nEveryone participates, so there is no passive owner. But the majority test covers **both** financial interests and voting rights, and 48% of the money is less than half. Grizzly does not meet the rules.\n\nIf the CPAs raised their financial interest to 51%, both measures would be above half and Grizzly would qualify.",
+          "followups": [
+            "What happens to the permit if ownership slips?",
+            "What if one specialist stopped working there?",
+            "What other conditions apply to a permit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.firm-ownership.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An outside investor wants profit, and may press the firm to cut hours on an audit or to please a large client. Keeping control with licensed CPAs means that the people who decide can lose their licenses if the work is bad. Requiring other owners to work there keeps out money with no stake in how the job is done.\n\nFor a firm, the consequence is its permit. Selling even a small share to a relative or a friendly investor who does not work there can put the whole firm out of compliance.",
+          "followups": [
+            "When does a firm need a permit?",
+            "Can an owner work for an affiliated entity instead?",
+            "Which firms need peer review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.firm-ownership.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.firm-ownership.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.firm-ownership.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.using-the-cpa-title",
+      "hash": "14f19b70358d",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Passing the exam is one of three steps, along with education and experience, and even all three do not make someone a CPA. The board has to issue the license.\n\nUntil then, the letters are off-limits everywhere they might be read: a business card, an email signature, a website. The reverse holds as well. Someone who was a CPA for twenty years and let the license lapse has to stop using the title, because it says that a person is licensed now, not that they once were.",
+          "followups": [
+            "What can an unlicensed accountant do for clients?",
+            "Can a CPA licensed elsewhere use the title here?",
+            "What is the credit window for the exam?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan passed the fourth section in May and needs six more months of experience. Jordan's new business card reads \"Jordan, CPA.\" That is a violation, even though the exam is done and the license is nearly certain. \"Staff accountant\" would be fine.\n\nMorgan holds an active license in State A and is meeting a client in State B under the mobility privilege. Morgan may use the title in State B, because the privilege rests on a current license in good standing.",
+          "followups": [
+            "What could the board do about Jordan's card?",
+            "What work may Jordan do in the meantime?",
+            "What if Morgan's license had lapsed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Clients act on those three letters. They share private records, pay higher fees, and trust the advice, because the title tells them that a board has checked this person and can discipline them. If anyone could use it early, or keep using it after losing a license, it would tell them nothing.\n\nThe person who jumps the gun has the most to lose. In many states unlicensed use is a crime, a board can ask a court to stop it, and the board that receives the complaint is the same one that will decide the license application.",
+          "followups": [
+            "Which services are reserved for licensees?",
+            "When may a firm call itself a CPA firm?",
+            "Can a board act against someone never licensed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.services-reserved-for-licensees",
+      "hash": "de6fd27fda71",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.services-reserved-for-licensees.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law reserves the **report**, not the arithmetic. Anyone may keep books, prepare tax returns, or put together financial statements. What an unlicensed person may not do is issue a report on another company's statements.\n\nA report tells outsiders that an independent professional stands behind it in some way. People read that signal even in a compilation report, the lightest of the three, where the accountant gives no assurance at all. So the law keeps all three for people a board can hold to account.",
+          "followups": [
+            "What does a compilation report say?",
+            "Do unlicensed preparers have to follow IRS rules?",
+            "Does the firm need a permit for compilations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.services-reserved-for-licensees.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex is not a CPA and runs a bookkeeping business. For Koala Co., Alex keeps the books, prepares the tax return, and prints financial statements each quarter. All of that is allowed, and Alex needs a PTIN for the paid return.\n\nKoala's bank asks for a compilation report. If Alex types a page saying \"I have compiled the accompanying financial statements,\" Alex has crossed the line. Koala needs a licensed CPA for the report. Alex may still prepare the statements that the CPA then compiles.",
+          "followups": [
+            "What could happen to Alex for issuing the report?",
+            "Could Alex represent Koala before the IRS?",
+            "Would a review report be treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.services-reserved-for-licensees.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lenders make decisions on the strength of a report. If a bank lends $200,000 because a page looks like a professional's report, and its author answers to no board and no standards, the bank bears the loss when the numbers prove wrong.\n\nKnowing where the line sits also protects unlicensed accountants. Most of the work small businesses need is open to them. A single sentence that sounds like a report, added to be helpful, can turn a legal service into an illegal one and leave the client with a report its bank will reject.",
+          "followups": [
+            "Who may use the CPA title?",
+            "What is an engagement review?",
+            "How can a board stop unlicensed practice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.services-reserved-for-licensees.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.services-reserved-for-licensees.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.services-reserved-for-licensees.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.discipline-grounds",
+      "hash": "3ea0470715c5",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.discipline-grounds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All of these ask whether the public can still trust this person with a license. Some look at how the license was obtained, some at how the work was done, and some at the person's character outside work.\n\nThe word **gross** deserves attention. An ordinary mistake is not gross negligence, which means carelessness so serious that it shows little regard for the client. The last ground surprises people: trouble with another regulator is enough by itself, so the board does not have to prove the whole case over again.",
+          "followups": [
+            "What process must the board follow?",
+            "Which sanctions can the board choose from?",
+            "Can a crime unrelated to accounting count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.discipline-grounds.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam, a CPA, is convicted of a felony for insurance fraud on a house fire. No client was involved and no return or audit was wrong. The board may still discipline Sam: a felony conviction is a ground, and this one involved dishonesty as well.\n\nDana, another CPA, adds up a column wrong on a client's return and corrects it the same week. That is an ordinary error. Without gross negligence, dishonesty, or a broken standard, it is not a ground on this list.",
+          "followups": [
+            "Would Sam get a hearing first?",
+            "Could Sam also lose the right to IRS practice?",
+            "When does carelessness become gross negligence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.discipline-grounds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A client choosing a CPA cannot run a background check on every past job. The board's grounds do some of that work, by letting it remove people whose conduct, at work or elsewhere, shows that they should not hold other people's money or sign reports.\n\nFor the CPA, the list is a reminder of how far the license reaches. Lying on the license application, or a conviction that has nothing to do with accounting, can end a career as surely as a false audit report, and years of good work are no defense.",
+          "followups": [
+            "What is the difference between probation and suspension?",
+            "Can a CPA challenge the board's decision?",
+            "Does an SEC suspension count as a ground?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.discipline-grounds.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.discipline-grounds.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.discipline-grounds.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.discipline-by-another-authority",
+      "hash": "d60eb2443a0d",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.discipline-by-another-authority.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If one regulator has already found that a CPA did something serious, the state board does not have to start from nothing. The other body's action is a reason of its own to open a case.\n\nIt is permission, not an automatic result. An SEC suspension does not switch off the license. The board still has to give notice and offer a hearing, and it then chooses its own sanction, which may be lighter or heavier than the first one, or none.",
+          "followups": [
+            "Which other authorities can trigger this?",
+            "What can the SEC do to an accountant?",
+            "Would the CPA get to retell their side?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.discipline-by-another-authority.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley holds licenses in State A and State B. State A's board suspends Riley's license for a year over a careless audit there. Riley has never done anything wrong in State B.\n\nState B's board may still open its own case, because discipline by another state board is a ground in State B. After notice and a hearing, it might suspend Riley's State B license, place Riley on probation, or take no action.\n\nUntil it decides, the State B license stays in force. State A's order reaches only the license that State A issued.",
+          "followups": [
+            "Can State A revoke the State B license?",
+            "What does mobility require of a CPA's license?",
+            "Would AICPA expulsion have the same effect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.discipline-by-another-authority.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Regulators watch different corners: the SEC and PCAOB look at public companies, and the IRS looks at tax practice. Without this ground, a CPA barred by one of them for lying could keep serving small businesses and families who never heard about it, because no local client had complained.\n\nFor the CPA, one case rarely stays one case. Agreeing to a quick settlement with a federal agency may look like the end of it, but it can bring a second proceeding that puts the license itself at risk.",
+          "followups": [
+            "What does the IRS discipline CPAs for?",
+            "What must a board provide before a sanction?",
+            "What other grounds can a board use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.discipline-by-another-authority.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.discipline-by-another-authority.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.discipline-by-another-authority.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.disciplinary-process",
+      "hash": "f2c4de122f7e",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.disciplinary-process.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A license is how a CPA earns a living, and a government agency cannot take it away on a rumor. First it must tell the person what they are accused of. Then it must give them a chance to answer, with evidence, before it decides.\n\nIf the CPA still thinks the board got it wrong, there is a next step: asking a court to look at the final decision. The word **final** counts. The case normally goes through the board first, and to a judge afterward.",
+          "followups": [
+            "How does a board case usually begin?",
+            "What sanctions can follow a hearing?",
+            "What are the board's grounds for acting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.disciplinary-process.card-example.v1",
+          "preset": "card-example",
+          "text": "A client complains that Morgan, a CPA, signed an audit report without doing the work. The board investigates and finds grounds. It sends Morgan a notice describing the charge and a date for a hearing. Morgan brings the audit files, and the board decides on a one-year suspension. Morgan disagrees and asks a court to review it.\n\nCompare a board that revoked Morgan's license the day the complaint arrived. Even if the complaint were true, that decision could be attacked, because Morgan had no notice and no hearing.",
+          "followups": [
+            "Could the SEC act on the same audit?",
+            "Who can file a complaint?",
+            "What might the board order besides suspension?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.disciplinary-process.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Complaints are sometimes wrong. A client angry about a bill, or a competitor, can accuse a CPA of anything, and a sudden loss of the license could close a practice before the facts came out. Notice and a hearing keep one angry letter from doing that.\n\nThe process serves the public as well. A sanction reached fairly is much harder to overturn, so a dangerous practitioner is less likely to win their license back in court because the board skipped a step.",
+          "followups": [
+            "What are the grounds for discipline?",
+            "Can another agency's findings be used?",
+            "What sanctions can a board impose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.disciplinary-process.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.disciplinary-process.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.disciplinary-process.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.board-sanctions",
+      "hash": "01fa17d82cef",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.board-sanctions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sort these by one question: can the CPA go to work tomorrow? After a reprimand, yes, with a mark on the record. On probation, yes, but with conditions to meet and someone checking. Under suspension, no, not until the time is up. After revocation, no, because there is no license anymore.\n\nA fine is a separate matter. It takes money, not the right to practice, and it can be added to any of the others.",
+          "followups": [
+            "What conditions can come with probation?",
+            "How do these compare with Circular 230 sanctions?",
+            "Who decides which sanction applies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.board-sanctions.card-example.v1",
+          "preset": "card-example",
+          "text": "A board hears three cases:\n\n- Dana missed a professional standard on one small engagement. **Reprimand:** Dana keeps working.\n- Ben's compilations have repeated errors. **Probation:** Ben keeps working but must take 24 extra hours of CPE and have the work reviewed for a year.\n- Kai signed audit reports without auditing. **Suspension** for two years and a $5,000 fine: Kai cannot practice as a CPA until the period ends.\n\nHad Kai obtained the license with a forged transcript, the board might well have chosen **revocation**.",
+          "followups": [
+            "Can Kai prepare tax returns while suspended?",
+            "How is Ben's probation different from a reprimand?",
+            "Can Kai ask a court to review this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.board-sanctions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A range of sanctions lets the board fit the response to the problem. If its only tool were revocation, it would either destroy a career over a small lapse or let the lapse go. Probation often serves clients best: the CPA keeps serving them, while someone makes sure the work improves.\n\nFor anyone hiring a CPA, the difference is practical. A censured CPA may still sign the audit report a lender needs. A suspended one may not, and an engagement in progress has to move to someone else.",
+          "followups": [
+            "Can a board bring back a suspended license?",
+            "What conduct leads to revocation?",
+            "Can the AICPA impose any of these?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.board-sanctions.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.board-sanctions.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.board-sanctions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.who-can-revoke",
+      "hash": "1ad089a0cc8b",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.who-can-revoke.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can lose your gym membership and still keep your driver's license, because different people issued them. The AICPA granted a membership, so it can end a membership. The state board granted the license, so only that board can take it away.\n\nThe two are still connected in practice. Expulsion usually means something serious happened, and a board that hears of it may look into the same facts. If it finds grounds, it follows its own process and reaches its own decision.",
+          "followups": [
+            "What can the AICPA discipline a member for?",
+            "Can one state revoke another state's license?",
+            "Can the IRS revoke a CPA license?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.who-can-revoke.card-example.v1",
+          "preset": "card-example",
+          "text": "The AICPA expels Alex for breaking its Code of Professional Conduct. Alex holds a license from State A.\n\nThe next day Alex may still use the CPA title, sign reports, and serve clients. Alex may not claim to be an AICPA member.\n\nTwo months later, State A's board opens an investigation into the same conduct. It gives notice, holds a hearing, and finds gross negligence. **Now** the board can suspend or revoke the license. The expulsion did not do that. It only drew the board's attention.",
+          "followups": [
+            "What if Alex had never joined the AICPA?",
+            "Could State B's board revoke Alex's State A license?",
+            "What sanctions short of revocation are possible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.who-can-revoke.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The confusion can hurt a client directly. Someone who reads that a CPA was expelled by \"the national CPA organization\" may assume the person can no longer practice, and never report the harm to the one body that could stop it.\n\nIt works the other way for the CPA. An expelled member who tells clients that the license is gone gives up work they are still entitled to do, while one who thinks that expulsion settles the matter may be unprepared when the board's own notice arrives.",
+          "followups": [
+            "Who can bring a complaint to a board?",
+            "What does each federal regulator control?",
+            "What process must the board follow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.who-can-revoke.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.who-can-revoke.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.who-can-revoke.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.mobility-jurisdiction",
+      "hash": "6681c870ff47",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.mobility-jurisdiction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Mobility works a bit like driving through another state. Your own license is good there and you do not have to apply for another. But you follow the local rules, and the local police can stop you.\n\nFor a CPA, the home board keeps its authority because it issued the license, and the visited state's board gains authority because the CPA chose to work there. That consent comes automatically with the privilege. No one signs anything, which is why it is easy to overlook.",
+          "followups": [
+            "What if the CPA's qualifications fall short of the model?",
+            "Does the firm need a permit in State B?",
+            "What did the 2025 model legislation change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.mobility-jurisdiction.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan is licensed in State A and spends three weeks advising Polar Inc. at its office in State B. Morgan's license is in good standing and meets the model's standards, so there is no application, notice, or fee.\n\nPolar later complains that Morgan's work was grossly careless. State B's board can investigate and bar Morgan from practicing there. State A's board, which issued the license, can act as well, and discipline by State B is itself a ground in State A.\n\nOnly State A can suspend or revoke the State A license.",
+          "followups": [
+            "What if Morgan moved to State B for good?",
+            "Would an audit of Polar change the answer?",
+            "What process would each board owe Morgan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.mobility-jurisdiction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The trade is what makes mobility acceptable to the states. CPAs get to follow their clients across state lines without collecting licenses and fees. In return, a client in State B who is harmed can complain at home, instead of chasing a distant board that has little reason to care.\n\nA CPA who overlooks the second half may ignore State B's rules on the ground that \"I'm not licensed there.\" That is no defense, and a mistake made on a short trip can put the home license at risk.",
+          "followups": [
+            "When does mobility stop applying?",
+            "Can the CPA use the title in State B?",
+            "Are state rules the same everywhere?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.mobility-jurisdiction.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.mobility-jurisdiction.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.mobility-jurisdiction.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-licensing-and-disciplinary-systems.moving-principal-place-of-business",
+      "hash": "94bd1e0c9094",
+      "answers": [
+        {
+          "id": "reg-licensing-and-disciplinary-systems.moving-principal-place-of-business.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Mobility is for visitors. It lets a CPA based in one state serve clients in others, and it always leaves out the state where the CPA is based. Once the main office moves to State B, the CPA lives there professionally and is no longer visiting.\n\nSo State B has to issue a license. Reciprocity makes that much easier than the first time: the board relies on the license the CPA already holds and on their record, not on a new round of exams. State A then becomes the place to visit.",
+          "followups": [
+            "What does the new board look at for reciprocity?",
+            "Must the CPA keep the State A license?",
+            "What is a principal place of business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.moving-principal-place-of-business.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan, licensed in State A for eight years, moves to State B to become a partner in a firm there. Jordan designates the State B office as the main place of practice.\n\nJordan applies to State B's board for a license by reciprocity, and does not retake the exam. If State B's board finds Jordan's education or exam not quite equivalent, many states would still accept four years of experience within the last ten.\n\nOnce licensed in State B, Jordan can let the State A license lapse and still serve old clients there under State A's practice privilege.",
+          "followups": [
+            "What if Jordan kept the main office in State A?",
+            "Can Jordan use the title before State B approves?",
+            "Which boards could discipline Jordan afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-licensing-and-disciplinary-systems.moving-principal-place-of-business.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The slip is easy to make, because nothing seems to change: same CPA, same skills, same license on the wall. But a CPA who relocates and keeps working under mobility is practicing without a license in the new state. Using the title there can bring discipline, and in many states it is a crime.\n\nClients may be left with a report signed by someone who was not authorized to issue it. Applying to the new board early, before the move if it allows that, avoids a gap in which the CPA cannot work.",
+          "followups": [
+            "Does the firm need a new permit as well?",
+            "What are the usual requirements for reciprocity?",
+            "Can the old license be allowed to lapse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-licensing-and-disciplinary-systems.moving-principal-place-of-business.card-plain": 1,
+        "reg-licensing-and-disciplinary-systems.moving-principal-place-of-business.card-example": 1,
+        "reg-licensing-and-disciplinary-systems.moving-principal-place-of-business.card-matters": 1
+      }
+    }
+  ]
+}

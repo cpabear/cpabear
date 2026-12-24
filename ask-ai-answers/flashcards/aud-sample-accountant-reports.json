@@ -1,0 +1,381 @@
+{
+  "chapter": "aud-sample-accountant-reports",
+  "cards": [
+    {
+      "question": "aud-sample-accountant-reports.omitted-notes-paragraph",
+      "hash": "fb2f82a6a8ea",
+      "answers": [
+        {
+          "id": "aud-sample-accountant-reports.omitted-notes-paragraph.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company chose to leave out the notes, and the accountant wants two things on record.\n\nThe first is whose idea it was. Management elected to do this; the accountant did not forget, or run out of time.\n\nThe second is what it means for you. The missing notes might have changed your mind, so if you do not already know this business from the inside, these statements were not made for you. The owner knows about the lawsuit and the loan due in June. A stranger does not, and will not find them here.\n\nIt also has to stop mentioning \"the related notes\" at the top, since there are none.",
+          "followups": [
+            "Can notes be left out of a review?",
+            "What if management omits them to hide something?",
+            "Where in the report does the paragraph go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.omitted-notes-paragraph.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. asks its CPA to compile annual statements without notes, since the owners run the business themselves. The CPA agrees and changes the report in two places.\n\nThe opening now lists the balance sheet and the statements of income, changes in equity, and cash flows, and stops there. A new paragraph says that management **has elected to omit** substantially all the disclosures, that these **might influence the user's conclusions**, and that the statements are not designed for those who are not informed about such matters.\n\nA year later a stranger offers to buy a third of Kodiak. Reading that paragraph, she asks for the notes before she names a price.",
+          "followups": [
+            "Would the CPA have to write the notes for her?",
+            "What would a preparation say instead?",
+            "Does the omission count as a GAAP departure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.omitted-notes-paragraph.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Notes hold the things that do not fit in a column of numbers: when debts fall due, who is suing, what was pledged to whom. A lender who reads a tidy balance sheet with \"Notes payable $750,000\" may not learn that the whole amount is payable in 60 days.\n\nWithout the paragraph, the lender would have no reason to suspect a gap, because statements with no notes do not look broken. The CPA would also be tied to it. If the report still mentioned \"the related notes\", the lender might think that a page was lost in the mail, and nobody would be sure who had left it out.",
+          "followups": [
+            "What if only one disclosure is missing?",
+            "Does the accountant suggest which notes matter?",
+            "Can such statements be sent to a bank?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sample-accountant-reports.omitted-notes-paragraph.card-plain": 1,
+        "aud-sample-accountant-reports.omitted-notes-paragraph.card-example": 1,
+        "aud-sample-accountant-reports.omitted-notes-paragraph.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sample-accountant-reports.compilation-departure-effects",
+      "hash": "a8fb0c4aa9eb",
+      "answers": [
+        {
+          "id": "aud-sample-accountant-reports.compilation-departure-effects.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The accountant has to tell readers that something departs from GAAP. It does not have to work out by how much.\n\nThat would be a job in itself. To measure what inventory would be with overhead included, someone has to study the factory's costs. In a compilation, the accountant was not even asked to check the numbers that it was given.\n\nSo it reports what is known. If management has worked out the difference, the amount goes in. If nobody has, the report says so plainly. \"We don't know the size\" is useful to a reader. Saying nothing about it would suggest that the size did not matter.",
+          "followups": [
+            "What does the departure paragraph look like?",
+            "Is a review different on this point?",
+            "When is a paragraph not enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.compilation-departure-effects.card-example.v1",
+          "preset": "card-example",
+          "text": "A CPA compiles statements for two private companies.\n\nBear Co. does not depreciate its building. Its bookkeeper has already figured that depreciation would have been $40,000 for the year. The CPA's paragraph describes the departure and gives **that amount**, because management determined it.\n\nCub Co. leaves overhead out of its inventory. Nobody at Cub has any idea what the overhead would be. The CPA's paragraph says that GAAP requires overhead in the cost of inventory, that Cub's inventory leaves it out, and that **the effects of this departure have not been determined**.\n\nThe CPA does not go to Cub's factory to find out. Both reports are complete.",
+          "followups": [
+            "Could Cub's bank insist on a number?",
+            "What if the CPA happens to know the effect?",
+            "Does the disclaimer paragraph change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.compilation-departure-effects.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the accountant had to calculate every effect, the lowest-priced service would turn into a costly one the moment that something was wrong. Owners might then avoid mentioning problems, or give up on having a CPA at all.\n\nThere is a price, and the reader pays it. A lender who sees \"not determined\" cannot adjust the numbers and has to ask Cub, or cut the loan. That is better than guessing. The real harm comes when the sentence is left off: a lender who reads about a departure with no amount may assume that it is small, when the truth is that nobody has looked.",
+          "followups": [
+            "What should a lender do with such a report?",
+            "Who decides whether the departure is material?",
+            "Can the accountant withdraw instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sample-accountant-reports.compilation-departure-effects.card-plain": 1,
+        "aud-sample-accountant-reports.compilation-departure-effects.card-example": 1,
+        "aud-sample-accountant-reports.compilation-departure-effects.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sample-accountant-reports.review-report-conclusion-place",
+      "hash": "6d8e7fc53c25",
+      "answers": [
+        {
+          "id": "aud-sample-accountant-reports.review-report-conclusion-place.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Open an audit report, and the answer is in the first section: here is our opinion. Open a review report, and you have to read to the end: here is what we did, here is who is responsible for what, and finally here is our conclusion.\n\nThe two come from different standards, and the audit report was redesigned to put the opinion first because that is what most people look for. The SSARS review report kept the older order.\n\nThe older order has one advantage. By the time that you reach \"not aware of any material modifications\", you have already read that a review is much less than an audit.",
+          "followups": [
+            "What headings does a review report have?",
+            "What does the first paragraph of a review report say?",
+            "Does a compilation report have sections?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.review-report-conclusion-place.card-example.v1",
+          "preset": "card-example",
+          "text": "A loan officer gets two reports on two private borrowers.\n\nPolar Inc.'s is headed \"Independent Auditor's Report\". Right under the addressee comes \"Opinion\", and she has what she needs in ten seconds.\n\nKoala Co.'s is headed \"Independent Accountant's Review Report\". The first paragraph says what was reviewed and that no opinion is expressed. Then come **Management's Responsibility** and **Accountant's Responsibility**. Only at the bottom, just above the signature, does she find the **Accountant's Conclusion**.\n\nIf she had stopped after the first paragraph, she would have learned that there is no opinion, but not whether the accountant had noticed anything wrong.",
+          "followups": [
+            "Where would a qualified conclusion appear?",
+            "Where does the independence statement go?",
+            "Does an interim review report use the same order?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.review-report-conclusion-place.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Busy readers skim the top. In an audit report, that works, because a qualified or adverse opinion is right there. In a review report, a \"Qualified Conclusion\" sits near the bottom, after three paragraphs that read the same for every company. A banker who skims Koala's report the way she skims audits could miss that inventory is misstated.\n\nFor the CPA, order is a matter of using the right model. A review report that opens with its conclusion, in the style of an audit, invites the reader to think that it is one, before the sentence that explains the difference.",
+          "followups": [
+            "What comes right before a qualified conclusion?",
+            "Why does an audit report start with the opinion?",
+            "How long is a typical review report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sample-accountant-reports.review-report-conclusion-place.card-plain": 1,
+        "aud-sample-accountant-reports.review-report-conclusion-place.card-example": 1,
+        "aud-sample-accountant-reports.review-report-conclusion-place.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sample-accountant-reports.qualified-conclusion-wording",
+      "hash": "e9b1cb7b5718",
+      "answers": [
+        {
+          "id": "aud-sample-accountant-reports.qualified-conclusion-wording.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One thing is wrong, and the rest seems fine. The report handles this in two moves.\n\nFirst it explains. A new section says what GAAP requires, what the company did instead, and how much difference it makes, if anyone knows.\n\nThen it adjusts its closing sentence. The usual words stay, \"we are not aware of any material modifications\", but they are now fenced: except for the matter we just described.\n\nEach move needs the other. An explanation without the \"except\" would leave a clean conclusion that contradicts it, and an \"except\" with no explanation would leave the reader wondering what was wrong.",
+          "followups": [
+            "When is the conclusion adverse instead?",
+            "Must the section give the dollar effect?",
+            "How does this compare with a qualified audit opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.qualified-conclusion-wording.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. is private. It leased a building for six years and did not record the lease, which would add about $1.1 million of assets and liabilities. It is material, but limited to those items, and Grizzly will not change it.\n\nThe review report gains a section, **Basis for Qualified Conclusion**: GAAP requires the lease to be recognized; it was not; assets and liabilities are understated by about $1.1 million.\n\nThe last section is now headed **Qualified Conclusion**: \"Based on our review, **except for the effect of the matter described in the Basis for Qualified Conclusion paragraph**, we are not aware of any material modifications that should be made...\"\n\nNothing before those two sections changes.",
+          "followups": [
+            "What if Grizzly had disclosed the lease in a note?",
+            "What would a compilation report do with this?",
+            "Could several departures share one section?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.qualified-conclusion-wording.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Readers need to know both how bad and what. A lender who sees only the word \"qualified\" might refuse the loan over something that would not bother it. One who reads the basis section can add $1.1 million to Grizzly's debts, run its ratios again, and decide.\n\nThe phrase does a job for the CPA too. \"We are not aware of any material modifications\", with no exception, would be false, because the CPA is aware of one. Burying the lease in a note and leaving the conclusion untouched would put the firm's signature under a sentence that it knew to be wrong.",
+          "followups": [
+            "What makes a departure pervasive?",
+            "Is there such a thing as a review disclaimer?",
+            "Who should be told before the report is modified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sample-accountant-reports.qualified-conclusion-wording.card-plain": 1,
+        "aud-sample-accountant-reports.qualified-conclusion-wording.card-example": 1,
+        "aud-sample-accountant-reports.qualified-conclusion-wording.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sample-accountant-reports.going-concern-by-engagement",
+      "hash": "e758bfea25b6",
+      "answers": [
+        {
+          "id": "aud-sample-accountant-reports.going-concern-by-engagement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The more an engagement asks of the CPA, the more it has to say about survival.\n\nAn audit and a review both include some work on whether the company can keep going. If serious doubt remains at the end, the CPA has reached a view, and the report must give it a section of its own.\n\nA compilation involves no such work. The accountant read the statements and nothing more, so it is not required to speak up, though it may point readers to the note if it wants to.\n\nWhere the section is used, it is blunt. Doubt \"exists\". \"May exist\" would leave the reader guessing whether the CPA had made up its mind.",
+          "followups": [
+            "What work does a review do on going concern?",
+            "What if the doubt is not disclosed in the notes?",
+            "What if management's plans solve the problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.going-concern-by-engagement.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries is private and is down to two months of cash. Its Note 2 describes this and says that substantial doubt exists. The same facts, three services:\n\n- **Audit:** the report has a separate going concern section. The opinion stays unmodified.\n- **Review:** the report has a separate section with the same heading. The conclusion stays unmodified.\n- **Compilation:** the accountant may add an emphasis-of-matter paragraph about Note 2, or leave the report as it is.\n\nIn the review draft, someone wrote, \"If Panda cannot find a buyer, there may be substantial doubt.\" That goes. The section has to say that substantial doubt **exists**.",
+          "followups": [
+            "What would the compilation paragraph say?",
+            "What if Panda deleted Note 2?",
+            "How does a public company's report differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.going-concern-by-engagement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone about to pay a deposit for next year's delivery wants to know whether the company will be around to make it. With a compilation, silence in the report means nothing at all: the accountant was not obliged to mention the note. A customer who takes that silence for good news could lose the deposit.\n\nWith a review, silence means more, so leaving the section out by mistake does more damage. And soft wording does the most. \"May\" and \"if\" give the owners something to point to when they tell worried suppliers that the accountant was not really concerned.",
+          "followups": [
+            "Does the section change the conclusion?",
+            "What does the accountant look at in the notes?",
+            "When is an emphasis paragraph optional in a review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sample-accountant-reports.going-concern-by-engagement.card-plain": 1,
+        "aud-sample-accountant-reports.going-concern-by-engagement.card-example": 1,
+        "aud-sample-accountant-reports.going-concern-by-engagement.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sample-accountant-reports.forecast-opinion-coverage",
+      "hash": "1f559affa04f",
+      "answers": [
+        {
+          "id": "aud-sample-accountant-reports.forecast-opinion-coverage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody can check a future that has not happened. A CPA can check two things that exist today.\n\nOne is the form: are the statements laid out as a forecast should be, with the assumptions shown? The other is the thinking: do those assumptions hang together, and is there support for them? If management expects sales to grow by 6%, is there a reason to expect 6%?\n\nAn opinion on those two is worth having. But a well-made plan can still fail. A customer leaves, or prices rise. The report says that differences are usual and may be large, so that nobody mistakes \"reasonable\" for \"certain\".",
+          "followups": [
+            "How does the opinion differ for a projection?",
+            "Must the CPA update the report later?",
+            "Can a forecast be reviewed instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.forecast-opinion-coverage.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. forecasts Year 2 revenue of $12 million, up from $11 million, because it has signed two new customers. A CPA firm examines the forecast for Koala's lenders.\n\nIt reads the two contracts, compares the assumed prices and wages with recent ones, and checks that the statements follow the AICPA's guidelines. Its opinion says that the forecast is **presented in accordance with those guidelines** and that the assumptions **provide a reasonable basis** for it.\n\nIn August, one of the new customers goes bankrupt, and revenue ends at $10.8 million. The opinion was still right when it was given. The firm has nothing to correct, and it never said that $12 million would come in.",
+          "followups": [
+            "What caveat would the report have included?",
+            "What if the contracts had not been signed yet?",
+            "What makes an assumption unreasonable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.forecast-opinion-coverage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender who hears \"the CPA examined the forecast\" may lend as if the $12 million were already in the bank. The opinion's two points, and the warning beside them, tell it that it still carries the risk of the future.\n\nFor the CPA, a careless sentence is costly. \"In our opinion, the forecast results are fairly stated\" would come close to a promise, and every missed target would become a claim against the firm. Leaving out the second point is no better: a report on layout alone would bless a neat page of wishful numbers.",
+          "followups": [
+            "Who may use a report on a forecast?",
+            "What does compiling a forecast involve?",
+            "Are the assumptions listed in the report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sample-accountant-reports.forecast-opinion-coverage.card-plain": 1,
+        "aud-sample-accountant-reports.forecast-opinion-coverage.card-example": 1,
+        "aud-sample-accountant-reports.forecast-opinion-coverage.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sample-accountant-reports.aup-findings-wording",
+      "hash": "c1a5fb7cc68b",
+      "answers": [
+        {
+          "id": "aud-sample-accountant-reports.aup-findings-wording.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two sentences sound alike, but they claim different things.\n\n\"We found no exceptions\" is about the steps on the page. We compared 25 invoices with the ledger, and all 25 matched. Anyone could repeat it and get the same answer.\n\n\"Nothing came to our attention\" is about the accountant's overall impression. It hints that the accountant was keeping an eye out for trouble in general and did not see any. That is what a review says, and nobody did a review here.\n\nSo the first sentence stays inside the work that was done, and the second quietly promises more.",
+          "followups": [
+            "How should an exception be worded?",
+            "Which other words should a finding avoid?",
+            "What does the report say about additional procedures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.aup-findings-wording.card-example.v1",
+          "preset": "card-example",
+          "text": "A CPA compares 40 of Polar Inc.'s payroll checks with approved timesheets. In three cases the hours differ. A first draft reads: \"Hours appeared reasonable, and nothing significant came to our attention, apart from minor differences.\"\n\nThe final version reads: \"We compared the hours paid on 40 checks with the approved timesheets. **We found three exceptions.** Check 2207 was paid for 44 hours, and the timesheet showed 40. ...\" The other two are listed the same way.\n\nNow the lender who ordered the work can decide whether three in 40 is minor. The draft had decided for it, using three words, \"reasonable\", \"significant\", and \"minor\", that the CPA was not hired to say.",
+          "followups": [
+            "What if the lender asks the CPA for its view?",
+            "May small exceptions be left out?",
+            "How does the finding read with no exceptions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.aup-findings-wording.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Imagine that Polar's payroll later turns out to include four people who do not exist. The lender pulls out the report. If it says, \"nothing came to our attention\", the lender will argue that the CPA told it that payroll was clean. If it says, \"we found no exceptions in comparing 40 checks with timesheets\", the claim is exactly as wide as the work.\n\nThe user is better served by the narrow sentence, too. It can see what was tested, notice that nobody checked whether the workers were real, and ask for that step before it lends.",
+          "followups": [
+            "Which report does use negative wording?",
+            "Why are the procedures listed one by one?",
+            "Who decides whether the procedures were enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sample-accountant-reports.aup-findings-wording.card-plain": 1,
+        "aud-sample-accountant-reports.aup-findings-wording.card-example": 1,
+        "aud-sample-accountant-reports.aup-findings-wording.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sample-accountant-reports.key-sentence-by-report",
+      "hash": "1551066a7036",
+      "answers": [
+        {
+          "id": "aud-sample-accountant-reports.key-sentence-by-report.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Four reports can look nearly the same: a CPA firm's letterhead, careful language, a signature. One sentence in each tells you what you are holding.\n\n\"We do not express...\" means that you are on your own. \"We are not aware...\" means that somebody looked and noticed nothing. \"In our opinion...\" means that somebody tested it and will say that it is right. \"The findings are as follows...\" means that you get facts and do the judging.\n\nFind that sentence first, and read the rest in its light. It is like checking whether a letter is a job offer or a thank-you note before you study the details.",
+          "followups": [
+            "Which of the four can a nonindependent CPA issue?",
+            "What wording does an audit report use?",
+            "Which reports have a required title?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.key-sentence-by-report.card-example.v1",
+          "preset": "card-example",
+          "text": "A bank officer sorts four reports about Kodiak Co. by their key sentences:\n\n1. \"We do not express an opinion, a conclusion, nor provide any assurance on these financial statements.\" A **compilation**.\n2. \"We are not aware of any material modifications that should be made to the schedule of water use.\" A **review**.\n3. \"In our opinion, the schedule of emissions is presented in accordance with the criteria set forth in Note 1, in all material respects.\" An **examination**.\n4. \"The procedures and the associated findings are as follows.\" **Agreed-upon procedures**.\n\nShe gives real weight to the third, some to the second, and none to the first. From the fourth she takes the facts and draws her own conclusion.",
+          "followups": [
+            "Would an audit sit above or below the examination?",
+            "How do the two kinds of review differ?",
+            "What if a report mixed two of these sentences?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "aud-sample-accountant-reports.key-sentence-by-report.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mix-ups between these sentences have a price. A buyer who reads \"in accordance with standards established by the AICPA\" and stops there has learned nothing about assurance, since every one of the four mentions professional standards. If the report was a compilation, the buyer is about to rely on numbers that nobody checked.\n\nIt cuts the same way for the person who drafts it. One borrowed phrase, \"in our opinion\" in a compilation, say, turns a report with no assurance into a claim of the highest level, and the firm may be held to it although it did none of the work.",
+          "followups": [
+            "What procedures stand behind each sentence?",
+            "Where in each report is the sentence found?",
+            "What does a preparation engagement have instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "aud-sample-accountant-reports.key-sentence-by-report.card-plain": 1,
+        "aud-sample-accountant-reports.key-sentence-by-report.card-example": 1,
+        "aud-sample-accountant-reports.key-sentence-by-report.card-matters": 1
+      }
+    }
+  ]
+}

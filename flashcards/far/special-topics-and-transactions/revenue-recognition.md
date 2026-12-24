@@ -2,11 +2,23 @@
 chapter: far-revenue-recognition
 ---
 
+## core-principle
+title: Core principle
+section: step-1-identify-the-contract
+
+ASC 606: core principle
+
+???
+
+Recognize revenue when (or as) promised goods or services are **transferred to customers**, in the amount of consideration the entity **expects to be entitled to**.
+
+The trigger is transfer of **control**, not the receipt of cash or the signing of a contract.
+
 ## five-steps
 title: Five steps
 section: step-1-identify-the-contract
 
-What are the five steps of the revenue recognition model, in order?
+Five steps of revenue recognition, in order
 
 ???
 
@@ -20,7 +32,7 @@ What are the five steps of the revenue recognition model, in order?
 title: Contract criteria
 section: step-1-identify-the-contract
 
-What five criteria must an agreement meet before it counts as a contract with a customer under the revenue standard?
+Revenue contract: five criteria
 
 ???
 
@@ -34,17 +46,31 @@ What five criteria must an agreement meet before it counts as a contract with a 
 title: Cash received before a contract exists
 section: step-1-identify-the-contract
 
-A customer pays cash under an agreement that fails the contract criteria. How is the cash recorded, and when can it become revenue?
+Cash received, contract criteria not met: how recorded?
 
 ???
 
 As a **liability**. It becomes revenue only when the criteria are later met, or when the cash is nonrefundable and the seller's obligations have ended, such as when the contract has been terminated.
 
+## contract-combination
+title: Combining contracts
+section: contract-combination
+
+Contracts signed together with one customer: combine when?
+
+???
+
+When **any one** of these applies:
+
+1. They were negotiated as a package with a **single commercial objective**.
+2. The **price** in one depends on the price or performance of the other.
+3. Their goods or services are a **single performance obligation**.
+
 ## modification-treatment
 title: Modification treatment
 section: contract-modifications
 
-What are the three ways to account for a contract modification, and when does each apply?
+Contract modification: three accounting treatments
 
 ???
 
@@ -52,11 +78,25 @@ What are the three ways to account for a contract modification, and when does ea
 - **Prospectively:** not a separate contract, but what remains is distinct from what was already transferred.
 - **Cumulative catch-up adjustment:** what remains is not distinct.
 
+## modification-prospective
+title: Modification at a reduced price
+section: contract-modifications
+
+120 units at \$100; after 60 delivered, 30 more added at \$70, below standalone price. All units distinct.
+
+Revenue per remaining unit?
+
+???
+
+**\$90**: (60 × \$100 + 30 × \$70) ÷ 90 = \$8,100 ÷ 90.
+
+The added units are not priced at their standalone selling price, so this is not a separate contract. The remaining consideration is pooled **prospectively**; revenue on the first 60 units is not adjusted.
+
 ## distinct-test
 title: Distinct test
 section: step-2-identify-performance-obligations
 
-What two conditions make a promised good or service distinct, and so its own performance obligation?
+Distinct good or service: two conditions
 
 ???
 
@@ -65,11 +105,51 @@ What two conditions make a promised good or service distinct, and so its own per
 
 Both must be met.
 
+## shipping-and-handling
+title: Shipping and handling
+section: step-2-identify-performance-obligations
+
+Shipping before vs. after the customer gets control: a performance obligation?
+
+???
+
+**Before:** no. It is a cost of fulfilling the contract.
+
+**After:** yes, a promised service, unless the entity **elects** to treat it as a fulfillment cost too.
+
+## software-and-support
+title: Software sold with support
+section: step-2-identify-performance-obligations
+
+Working software license plus two years of support: how many performance obligations?
+
+???
+
+**Two.** The software works without the support, so the license is distinct. Allocate the price by standalone selling prices.
+
+- **License:** revenue at a point in time, when the customer can first use it
+- **Support:** revenue over the two years
+
+## transaction-price-items
+title: Items that change the transaction price
+section: step-3-determine-the-transaction-price
+
+Transaction price: four items that move it from the stated price
+
+???
+
+1. **Variable consideration**
+2. A **significant financing** component
+3. **Noncash** consideration
+4. Consideration **payable to the customer**
+
+Sales tax and other amounts collected for third parties are left out.
+
 ## variable-consideration-methods
 title: Variable consideration methods
 section: variable-consideration
 
-What two methods estimate variable consideration, and when does each fit?
+Variable consideration: two estimation methods
 
 ???
 
@@ -82,29 +162,61 @@ Use whichever better predicts the amount.
 title: The constraint
 section: variable-consideration
 
-What limit does the constraint place on variable consideration in the transaction price?
+Constraint on variable consideration
 
 ???
 
 Include it only to the extent it is **probable that a significant reversal of cumulative revenue will not occur** when the uncertainty is resolved. The limit is reassessed at each reporting date.
 
+## bonus-most-likely-amount
+title: All-or-nothing bonus
+section: variable-consideration
+
+Fee \$200,000 plus an all-or-nothing \$50,000 bonus, 80% likely. A significant reversal is not expected.
+
+Transaction price?
+
+???
+
+**\$250,000.** With only two possible outcomes, use the **most likely amount**, and the constraint is met.
+
+The expected value, \$240,000, is an amount the seller can never receive.
+
+## volume-discount
+title: Retroactive volume discount
+section: variable-consideration
+
+\$100 a unit, or \$90 on **all** units if the customer buys over 1,000 this year, which is expected. 300 sold in March.
+
+March revenue?
+
+???
+
+**\$27,000** (300 × \$90). The discount is variable consideration, so it is estimated from the first sale.
+
+The other \$3,000 billed is a **refund liability**, not revenue.
+
 ## significant-financing
 title: Significant financing
 section: significant-financing-component
 
-A customer pays three years before delivery, which gives the seller a significant financing benefit. What does the seller do, and when could it skip the adjustment?
+Significant financing: customer pays late vs. early
 
 ???
 
-The seller is the borrower: it **accrues interest expense on the contract liability**, and the revenue it records on delivery includes that interest.
+**Late:** revenue is the **cash selling price**, and the rest is **interest income**.
 
-As a practical expedient, no adjustment is needed when payment and transfer are expected to be **one year or less** apart.
+**Early:** the seller is the borrower. It accrues **interest expense** on the contract liability, and revenue on delivery includes that interest.
+
+No adjustment is needed when payment and transfer are expected to be **one year or less** apart.
 
 ## noncash-consideration
 title: Noncash consideration
 section: noncash-consideration
 
-Polar Co. performs a service in exchange for 2,000 of its customer's shares, worth \$15 each at contract inception and \$18 each when the service is finished. What is the transaction price?
+Service performed for 2,000 customer shares, worth \$15 at contract inception, \$18 at completion.
+
+Transaction price?
 
 ???
 
@@ -114,7 +226,9 @@ Polar Co. performs a service in exchange for 2,000 of its customer's shares, wor
 title: Consideration payable to a customer
 section: consideration-payable-to-a-customer
 
-Polar Co. pays a retailer that buys its products \$30,000 for advertising, a distinct service with a fair value of \$22,000. How much of the payment reduces Polar's revenue?
+Polar pays a customer \$30,000 for advertising, a distinct service with a fair value of \$22,000.
+
+Reduction of Polar's revenue?
 
 ???
 
@@ -124,7 +238,9 @@ Polar Co. pays a retailer that buys its products \$30,000 for advertising, a dis
 title: Revenue and credit loss expense
 section: implicit-price-concessions
 
-Panda Industries sells goods for a stated \$300,000 but expects from the start to accept \$260,000. After delivery the customer runs into financial trouble, and Panda expects to collect \$200,000. What are revenue and credit loss expense?
+\$300,000 stated price, \$260,000 acceptable from the start. Customer later in financial trouble; Panda expects \$200,000.
+
+Revenue and credit loss expense?
 
 ???
 
@@ -132,11 +248,27 @@ Panda Industries sells goods for a stated \$300,000 but expects from the start t
 
 The \$40,000 Panda chose to give up is an implicit price concession, which reduces the transaction price. The later \$60,000 comes from the customer's inability to pay, so it never reduces revenue.
 
+## ssp-estimates
+title: Estimating a standalone selling price
+section: determining-standalone-selling-price
+
+Standalone selling price not observable: three ways to estimate
+
+???
+
+1. **Adjusted market assessment**
+2. **Expected cost plus a margin**
+3. **Residual approach:** total price less the observable prices of the other items, only if the price is **highly variable or uncertain**
+
+An observable price from separate sales is always the best evidence.
+
 ## allocate-by-ssp
 title: Allocating the transaction price
 section: allocating-discounts
 
-Grizzly Inc. sells a machine and a service plan together for \$72,000. Their standalone selling prices are \$60,000 and \$20,000. How much of the price goes to each?
+Machine and service plan sold together for \$72,000. Standalone prices \$60,000 and \$20,000.
+
+Allocation to each?
 
 ???
 
@@ -148,7 +280,9 @@ The \$8,000 discount is spread over both, unless observable evidence ties it to 
 title: Bonus earned after delivery
 section: changes-in-the-transaction-price
 
-At inception, a contract's price is allocated 75% to a machine and 25% to training. After the machine is delivered but before training starts, an \$8,000 bonus that depends on both is earned. When is it recognized?
+Price allocated 75% to a machine, 25% to training. Machine delivered, training not begun, \$8,000 bonus on both earned.
+
+Recognized when?
 
 ???
 
@@ -158,7 +292,7 @@ At inception, a contract's price is allocated 75% to a machine and 25% to traini
 title: Over-time criteria
 section: satisfaction-over-time
 
-A performance obligation is satisfied over time if it meets any one of what three criteria?
+Over-time revenue: three criteria, any one enough
 
 ???
 
@@ -166,21 +300,25 @@ A performance obligation is satisfied over time if it meets any one of what thre
 2. The work creates or enhances an asset the **customer controls**.
 3. The work creates no asset with an **alternative use** to the entity, **and** the entity has an enforceable **right to payment** for performance to date.
 
-## meeting-no-over-time-criterion
-title: Meeting no over-time criterion
+## input-vs-output-methods
+title: Input vs. output methods
 section: satisfaction-over-time
 
-A performance obligation meets none of the three over-time criteria. When is its revenue recognized?
+Measuring progress: input vs. output methods
 
 ???
 
-At a **point in time**, when control passes to the customer.
+**Input:** the seller's efforts, most often **costs incurred** relative to total expected costs (cost-to-cost).
+
+**Output:** value transferred to the customer, such as **units delivered**, milestones reached, or surveys of work done.
 
 ## cost-to-cost-later-year
 title: Cost-to-cost in a later year
 section: satisfaction-over-time
 
-Kodiak has a \$1,000,000 contract. Through Year 1, costs are \$200,000 of an estimated \$800,000. Through Year 2, costs total \$540,000 of a revised \$900,000. What is Year 2 revenue under cost-to-cost?
+\$1,000,000 contract. Year 1 costs \$200,000 of estimated \$800,000; through Year 2, \$540,000 of revised \$900,000.
+
+Cost-to-cost Year 2 revenue?
 
 ???
 
@@ -196,7 +334,9 @@ The revised estimate is a cumulative catch-up in Year 2. Year 1 is not restated.
 title: Construction costs revised upward
 section: satisfaction-over-time
 
-On a \$500,000 construction contract, Bear Co. recognized \$40,000 of gross profit in Year 1. In Year 2, its estimate of total costs rises to \$530,000. What gross profit or loss does Year 2 report?
+\$500,000 construction contract, \$40,000 gross profit recognized in Year 1. In Year 2, total costs estimated at \$530,000.
+
+Year 2 profit or loss?
 
 ???
 
@@ -204,11 +344,27 @@ On a \$500,000 construction contract, Bear Co. recognized \$40,000 of gross prof
 
 When a construction contract becomes unprofitable, the entire estimated loss is recognized immediately, not spread over the remaining work.
 
+## cost-to-cost-first-year
+title: Cost-to-cost in the first year
+section: satisfaction-over-time
+
+\$2,000,000 contract. Year 1 costs \$600,000; estimated costs **to complete** \$900,000.
+
+Cost-to-cost revenue and gross profit?
+
+???
+
+**Revenue \$800,000; gross profit \$200,000.**
+
+Total estimated cost is \$600,000 + \$900,000 = \$1,500,000, so the work is 40% complete. Gross profit is \$800,000 - \$600,000.
+
+Dividing by the \$900,000 left to spend is the trap.
+
 ## progress-not-measurable
 title: Progress that cannot be measured
 section: when-progress-cannot-be-reasonably-measured
 
-A company cannot yet reasonably measure progress on an over-time obligation but expects to recover its costs. How much revenue does it recognize?
+Progress not yet measurable, costs recoverable: how much revenue?
 
 ???
 
@@ -218,7 +374,7 @@ A company cannot yet reasonably measure progress on an over-time obligation but 
 title: Point-in-time indicators
 section: satisfaction-at-a-point-in-time
 
-What five indicators show that control has passed to the customer at a point in time?
+Point-in-time control transfer: five indicators
 
 ???
 
@@ -228,21 +384,54 @@ What five indicators show that control has passed to the customer at a point in 
 4. The customer has the significant risks and rewards of ownership.
 5. The customer has accepted the asset.
 
-## contract-asset-vs-receivable
-title: Contract asset vs. receivable
-section: contract-assets-and-contract-liabilities
+## acceptance-clause
+title: Customer acceptance clause
+section: customer-acceptance-clauses
 
-What separates a contract asset from a receivable?
+Customer acceptance clause: when does it delay revenue?
 
 ???
 
-A **receivable** is an unconditional right to consideration: only the passage of time is required. A **contract asset** is a right that still depends on something else, most often delivering something else in the same contract. When that condition is met, the contract asset becomes a receivable.
+When the seller **cannot objectively determine** that the product meets the agreed specifications, or the product is out on **trial**. Revenue then waits for acceptance or the end of the trial.
+
+If the seller can test it against the specifications itself, acceptance is a formality.
+
+## contract-asset-vs-receivable
+title: Three contract balances
+section: contract-assets-and-contract-liabilities
+
+Contract asset vs. receivable vs. contract liability
+
+???
+
+- **Contract asset:** performed, but payment depends on something besides time, such as delivering another item.
+- **Receivable:** an unconditional right to payment; only time must pass.
+- **Contract liability:** paid (or payment due) before performing.
+
+## contract-asset-entry
+title: Delivery before the right to bill
+section: contract-assets-and-contract-liabilities
+
+Product A (allocated \$30,000) delivered. Payment is due only once product B is delivered too.
+
+Entry for A?
+
+???
+
+```journal
+Dr. Contract asset[a] 30,000
+Cr. Sales revenue[r] 30,000
+```
+
+It is not a receivable yet, because the right to payment depends on delivering B. On B's delivery, the contract asset is reclassified to accounts receivable.
 
 ## long-term-contract-balances
 title: Long-term contract balances
 section: contract-balances-on-long-term-contracts
 
-On a long-term contract accounted for over time, cumulative revenue is \$700,000, billings are \$550,000, and collections are \$480,000. What two balances are reported?
+Over-time contract: cumulative revenue \$700,000, billings \$550,000, collections \$480,000.
+
+Two balances reported?
 
 ???
 
@@ -255,29 +444,35 @@ If billings had exceeded revenue, the difference would be a contract liability. 
 title: Costs to obtain a contract
 section: costs-to-obtain-and-fulfill-a-contract
 
-Which costs of obtaining a contract are capitalized, and which are expensed?
+Costs to obtain a contract: capitalize vs. expense
 
 ???
 
-**Capitalized:** incremental costs, incurred only because the contract was won, such as a sales commission, if the company expects to recover them.
+**Capitalize** incremental costs, incurred only because the contract was won, such as a sales commission, if recoverable.
 
-**Expensed:** costs incurred whether or not it wins, such as legal fees for drafting a bid.
+**Expense** costs incurred whether or not it is won, such as legal fees for a bid.
 
-## expensing-commissions-expedient
-title: Practical expedient for commissions
+As a practical expedient, a commission may be expensed if its amortization period is **one year or less**.
+
+## commission-amortization
+title: Amortizing a commission
 section: costs-to-obtain-and-fulfill-a-contract
 
-A sales commission is an incremental cost of obtaining a contract. When may the company expense it right away instead of capitalizing it?
+\$15,000 commission on a three-year contract. A two-year renewal is expected, with no commission on it.
+
+Annual amortization?
 
 ???
 
-When the amortization period would be **one year or less**. This is a practical expedient.
+**\$3,000**: \$15,000 ÷ 5 years. The asset is amortized as the services transfer, including **anticipated renewals** the commission relates to.
+
+If renewals earned their own commission of similar size, the period would be the three-year contract.
 
 ## costs-to-fulfill
 title: Costs to fulfill a contract
 section: costs-to-obtain-and-fulfill-a-contract
 
-What three conditions must costs to fulfill a contract meet to be capitalized, if no other standard covers them?
+Capitalizing costs to fulfill: three conditions
 
 ???
 
@@ -287,11 +482,23 @@ What three conditions must costs to fulfill a contract meet to be capitalized, i
 
 The asset is amortized in the pattern in which the goods or services transfer.
 
+## contract-cost-impairment
+title: Contract cost impairment
+section: costs-to-obtain-and-fulfill-a-contract
+
+Impairment of capitalized contract costs: when, and reversible?
+
+???
+
+When the carrying amount exceeds the **remaining consideration expected, less the costs still to be expensed** in providing the goods or services.
+
+An impairment loss is **never reversed** under U.S. GAAP.
+
 ## principal-vs-agent
 title: Principal vs. agent
 section: principal-vs-agent
 
-What decides whether a company is a principal or an agent, and how much revenue does each report?
+Principal vs. agent: the deciding test
 
 ???
 
@@ -299,23 +506,63 @@ Whether it **controls the good or service before it is transferred to the custom
 
 Control is indicated by primary responsibility for fulfillment, inventory risk, and discretion to set the price.
 
-## warranty-types
-title: Warranty types
-section: warranties
+## agent-revenue
+title: Ticket marketplace revenue
+section: principal-vs-agent
 
-How does revenue recognition differ between an assurance-type and a service-type warranty?
+Site sells a \$200 ticket for its owner, never controls it, keeps a 15% commission.
+
+Site's revenue?
 
 ???
 
-**Assurance-type:** not a performance obligation. Recognize the full price at the sale, and accrue the expected warranty cost as a liability.
+**\$30.** The site is an **agent**, so it reports only its commission. A principal would report the full \$200 as revenue and the \$170 as cost.
 
-**Service-type:** a separate performance obligation. Recognize its share of the price over the coverage period.
+## repurchase-agreement
+title: Agreement to buy goods back
+section: repurchase-agreements
+
+Seller must or may buy the goods back: accounting by price
+
+???
+
+No sale, because the customer never gets control.
+
+- Repurchase price **below** the original selling price: a **lease**
+- **At or above** it: a **financing**. The goods stay in the seller's inventory, the cash is a liability, and the excess is interest.
+
+## bill-and-hold
+title: Bill-and-hold criteria
+section: bill-and-hold-arrangements
+
+Bill-and-hold: four criteria for revenue before delivery
+
+???
+
+1. A **substantive reason**, such as the customer's lack of space
+2. Goods **separately identified** as the customer's
+3. Goods **ready for transfer** now
+4. The seller **cannot use** them or sell them to anyone else
+
+If any one fails, there is no revenue, and the goods stay in the seller's inventory.
+
+## consignment-revenue
+title: Revenue on consigned goods
+section: consignment-arrangements
+
+Consignment: when does the consignor recognize revenue?
+
+???
+
+When the **consignee sells the goods to the end customer** (or a defined holding period expires), not on delivery to the consignee.
+
+Until then the goods stay in the **consignor's** inventory.
 
 ## service-type-warranty-signs
 title: Signs of a service-type warranty
 section: warranties
 
-A warranty comes with a product. What three signs suggest that it is a service-type warranty rather than an assurance-type one?
+Three signs of a service-type warranty
 
 ???
 
@@ -329,7 +576,9 @@ A warranty sold separately is always a service-type warranty.
 title: Right of return
 section: customer-right-of-return
 
-Kodiak sells \$200,000 of goods on account and expects 10% to be returned. The goods cost 70% of the selling price. Record the sale and its cost.
+\$200,000 of goods sold on account, 10% expected back. Cost is 70% of selling price.
+
+Sale and cost entries?
 
 ???
 
@@ -351,7 +600,9 @@ The return asset is the **cost** of the expected returns: \$20,000 × 70%.
 title: Loyalty points
 section: customer-options-and-gift-cards
 
-Bear Co. sells goods for \$20,000, their standalone selling price, and awards loyalty points with an estimated standalone selling price of \$5,000. How much revenue is recognized at the sale?
+Goods sold for \$20,000, their standalone price, with loyalty points worth \$5,000 standalone.
+
+Revenue at the sale?
 
 ???
 
@@ -361,7 +612,9 @@ Bear Co. sells goods for \$20,000, their standalone selling price, and awards lo
 title: Gift card breakage
 section: customer-options-and-gift-cards
 
-Cub Entertainment sells \$50,000 of gift cards and expects to be entitled to 10% that will never be redeemed. Customers redeem \$18,000 in Year 1. What is Year 1 revenue?
+Cub sells \$50,000 of gift cards and expects to be entitled to 10% breakage. \$18,000 redeemed in Year 1.
+
+Year 1 revenue?
 
 ???
 
@@ -373,7 +626,7 @@ If Cub did not expect to be entitled to breakage, it would wait until the chance
 title: License timing
 section: licenses-of-intellectual-property
 
-When is revenue from a distinct license recognized for functional and for symbolic intellectual property?
+License revenue timing: functional vs. symbolic IP
 
 ???
 
@@ -384,17 +637,31 @@ When is revenue from a distinct license recognized for functional and for symbol
 title: Sales-based royalty
 section: licenses-of-intellectual-property
 
-When is a royalty based on a licensee's sales or usage recognized as revenue?
+Sales- or usage-based royalty: when is it revenue?
 
 ???
 
 At the **later** of the customer's sale or usage, or the satisfaction of the performance obligation the royalty relates to. The licensor does not estimate future royalties as variable consideration.
 
+## logo-license
+title: Logo license with a royalty
+section: licenses-of-intellectual-property
+
+Five-year logo license: \$100,000 upfront plus 5% of the licensee's sales, \$400,000 in Year 1.
+
+Year 1 revenue?
+
+???
+
+**\$40,000**: \$100,000 ÷ 5 + 5% × \$400,000.
+
+A logo is **symbolic**, so the fixed fee is earned over the license. A software license is **functional**: the whole \$100,000 would be revenue when the license began.
+
 ## upfront-fee
 title: Upfront fee
 section: nonrefundable-upfront-fees
 
-A customer pays a nonrefundable setup fee and then a monthly fee for one year of service. When is the setup fee recognized as revenue, if each renewal requires a new fee?
+Setup fee, one-year service, new fee at renewal: when recognized?
 
 ???
 

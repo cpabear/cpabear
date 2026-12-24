@@ -14,30 +14,29 @@ import styles from "./styles.module.css";
 
 export { styles as pickerStyles };
 
-/** The page's title, beside the exam section's bear. */
+/** The page's title, beside the exam section's bear, or what the page shows in
+ *  its place. */
 export function PageHead({
   section,
   title,
   lead,
+  children,
 }: {
   section: string;
   title: string;
   lead?: ReactNode;
+  children?: ReactNode;
 }): React.JSX.Element {
+  const bear = useBaseUrl(`/img/home/sections/bear-${section}.webp`);
   return (
-    <header className={styles.header}>
+    <header className={styles.header} data-stacked={children ? "" : undefined}>
       <div>
         <h1 className={styles.title}>{title}</h1>
         {lead ? <p className={styles.lead}>{lead}</p> : null}
       </div>
-      <img
-        key={section}
-        className={styles.bear}
-        src={useBaseUrl(`/img/home/sections/bear-${section}.webp`)}
-        alt=""
-        width={112}
-        height={112}
-      />
+      {children ?? (
+        <img key={section} className={styles.bear} src={bear} alt="" width={112} height={112} />
+      )}
     </header>
   );
 }
@@ -48,13 +47,11 @@ export function SectionTabs({
   current,
   picks,
   to,
-  replace = false,
 }: {
   current: string;
   picks: Pick<Chapter>[];
   to: (section: string) => string;
   /** Changes the page's address in place, for a page that holds them all. */
-  replace?: boolean;
 }): React.JSX.Element {
   return (
     <nav className={styles.tabs} aria-label="Exam sections">
@@ -62,7 +59,6 @@ export function SectionTabs({
         <Link
           key={tab.id}
           to={to(tab.id)}
-          replace={replace}
           className={clsx(styles.tab, tab.id === current && styles.tabCurrent)}
           aria-current={tab.id === current ? "page" : undefined}
           title={tab.name}
@@ -85,6 +81,7 @@ export default function ChapterPicker<C extends Chapter>({
   onToggle,
   count,
   unit,
+  stacks = false,
   verb,
   to,
 }: {
@@ -95,6 +92,8 @@ export default function ChapterPicker<C extends Chapter>({
   count: (chapters: C[]) => number;
   /** What is counted, for screen readers: "cards". */
   unit: string;
+  /** Draws each count on a small stack of cards. */
+  stacks?: boolean;
   /** The link's word: "Study". */
   verb: string;
   /** The link that starts a chapter, or the section, alone. */
@@ -111,7 +110,10 @@ export default function ChapterPicker<C extends Chapter>({
     const n = count(chapters);
     return (
       <span className={styles.rowEnd}>
-        <span className={styles.count} data-none={n === 0 ? "" : undefined}>
+        <span
+          className={clsx(styles.count, stacks && styles.stack)}
+          data-none={n === 0 ? "" : undefined}
+        >
           {number(n)}
           <span className={styles.hidden}> {unit}</span>
         </span>
@@ -189,12 +191,15 @@ function Tick({
 export function Dock({
   name,
   detail,
+  mark,
   onClear,
   children,
 }: {
   /** What is ticked, or null for nothing. */
   name: string | null;
   detail: string;
+  /** A picture of it, before its name. */
+  mark?: ReactNode;
   onClear: () => void;
   /** The buttons that start it. */
   children: ReactNode;
@@ -202,6 +207,7 @@ export function Dock({
   const open = name !== null;
   return (
     <div className={styles.dock} data-open={open ? "" : undefined} inert={!open}>
+      {open ? mark : null}
       <p className={styles.dockText} role="status">
         {open ? (
           <>

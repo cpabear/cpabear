@@ -1,0 +1,1368 @@
+{
+  "chapter": "reg-business-structures",
+  "cards": [
+    {
+      "question": "reg-business-structures.entities-without-filing",
+      "hash": "66ca861025fb",
+      "answers": [
+        {
+          "id": "reg-business-structures.entities-without-filing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some businesses simply happen. You start selling something, and you are a sole proprietor. A friend joins you and you share the profits, and now you are partners. Nobody had to approve it.\n\nThe other forms offer something special: some or all of the owners are protected from the business's debts. The state grants that protection only to those who ask, and filing the papers is how you ask. That is why no filing and no protection go together. If you never told the state you wanted a shield, you do not have one.",
+          "followups": [
+            "Which owners stay liable in a limited partnership?",
+            "What is filed to form an LLC?",
+            "Does registering a business name create an entity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.entities-without-filing.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava starts selling candles at a market. Ava files nothing, so the business is a sole proprietorship. A year later Ben joins as co-owner and they split the profits. Still nothing is filed, and it is now a general partnership.\n\nA customer wins a $50,000 claim against the shop, which has only $10,000. The other **$40,000** can be collected from Ava's and Ben's own savings.\n\nHad they filed articles of organization for an LLC before the claim arose, the customer could generally have reached only what the LLC owned.",
+          "followups": [
+            "Could the customer collect everything from Ben alone?",
+            "What if Ben had only been an employee?",
+            "How would the LLC be taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.entities-without-filing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many people intend to form an LLC and never get around to it. In the meantime they sign a lease, hire staff, and borrow, all with their homes and savings behind every promise. Filing later does not undo the liability for what was signed earlier.\n\nCreditors read the situation the other way. A supplier dealing with a corporation or an LLC knows that only the business stands behind the bill, and may ask for an owner's guarantee. With a sole proprietor or a general partner, the owner is already on the hook.",
+          "followups": [
+            "When does a corporation begin to exist?",
+            "Who is liable on contracts signed before incorporation?",
+            "Can a court ignore a corporation's shield?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.entities-without-filing.card-plain": 1,
+        "reg-business-structures.entities-without-filing.card-example": 1,
+        "reg-business-structures.entities-without-filing.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.sole-proprietorship",
+      "hash": "abeb6b337b5c",
+      "answers": [
+        {
+          "id": "reg-business-structures.sole-proprietorship.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In law, the owner and the business are the same person. There is no company standing beside you to own things or owe money. The shop's sales are your income, and the shop's debts are your debts.\n\nThat is why it is so easy to start: there is nothing to create. It is also why there is no protection. A creditor of the business is simply a creditor of yours, and can look to your car, savings, and house. Registering a trade name only tells the public who is behind the sign.",
+          "followups": [
+            "How is a sole proprietor's profit taxed?",
+            "What happens to the business when the owner dies?",
+            "Would a single-member LLC change the liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.sole-proprietorship.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira opens a bakery called Golden Crust. Mira registers the assumed name, because it is not Mira's own, and files nothing else.\n\nA fire that starts in the kitchen damages the store next door, and Mira owes $70,000. The bakery's account holds $20,000. The neighbor can collect the remaining $70,000 - $20,000 = **$50,000** from Mira's personal savings and other property.\n\nThe registered name does not help. It gave the bakery a sign, not a separate legal existence.",
+          "followups": [
+            "What if an employee had caused the fire?",
+            "Would incorporating now protect Mira from this debt?",
+            "Where does Mira report the bakery's income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.sole-proprietorship.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One bad event can take everything the owner has. A shop whose employee injures a customer, or a store with two years left on its lease when sales dry up, puts the owner's home and savings at risk, not just the business account.\n\nOwners often misjudge this because the paperwork feels official: a registered name, a business bank account, perhaps a local license. None of them limits liability. For someone with little to lose and a low-risk trade, the simplicity may be worth it. For others, the cost of an LLC filing is small beside what it protects.",
+          "followups": [
+            "How does an LLC differ from a sole proprietorship?",
+            "What if two spouses run the business together?",
+            "Does the owner pay self-employment tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.sole-proprietorship.card-plain": 1,
+        "reg-business-structures.sole-proprietorship.card-example": 1,
+        "reg-business-structures.sole-proprietorship.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.general-partnership-formation",
+      "hash": "a12ca91adfb2",
+      "answers": [
+        {
+          "id": "reg-business-structures.general-partnership-formation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law looks at what people do, not at what they call themselves. If two people run something together, both have a say, and both share the profit, they are partners, even if neither has ever used the word.\n\nA partnership is the default for more than one owner. You avoid it only by choosing another form and filing for it. So a handshake over a food stall can create the same legal relationship as a signed agreement, with the same power to bind each other and the same personal liability.",
+          "followups": [
+            "Does sharing gross revenue also make people partners?",
+            "What rules apply when nothing is agreed?",
+            "Can one partner sign contracts for both?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.general-partnership-formation.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai buys a food truck, and Sam cooks. They run it together, decide the menu and prices jointly, and split the profit in half. Nothing is written down. They have a **general partnership**.\n\nWhen the truck closes, it owes a food supplier $12,000. Sam says, \"It was Kai's truck. I just cooked.\" That fails: sharing the profit and the decisions made Sam a co-owner, so the supplier can hold Sam personally liable once the partnership's assets are used up.\n\nIf Kai had instead paid Sam an hourly wage and made all the decisions, Sam would be an employee and owe nothing.",
+          "followups": [
+            "Can the supplier collect the whole $12,000 from Sam?",
+            "What if Sam's profit share was really wages?",
+            "Who owns the truck in this partnership?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.general-partnership-formation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People become partners without knowing it, and find out when a bill arrives. A friend who helped with a business in return for \"half of what we make\" can end up personally liable for its lease and loans, including those the other person signed alone.\n\nThe other side of it is protection. Someone who put years into a business with nothing in writing can still claim an equal share of the profits and a vote, because the partnership existed whether or not the other owner admits it.",
+          "followups": [
+            "How are profits shared without an agreement?",
+            "How can partners limit their liability?",
+            "How does a partnership like this end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.general-partnership-formation.card-plain": 1,
+        "reg-business-structures.general-partnership-formation.card-example": 1,
+        "reg-business-structures.general-partnership-formation.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.partnership-profit-default",
+      "hash": "9929b97ccc27",
+      "answers": [
+        {
+          "id": "reg-business-structures.partnership-profit-default.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Partners put in more than money. One may bring cash, another customers, another long hours. RUPA does not try to weigh them. If the partners did not say how to split the profit, it assumes they meant to be equals, just as each has one vote.\n\nA limited partnership is different because the limited partners do not work in the business. Money is all they bring, so money is the natural measure of what each should get.\n\nEither way, this is only a fallback. A sentence in the agreement would replace it.",
+          "followups": [
+            "How are losses shared under the same default?",
+            "Does a partner who works more get a salary?",
+            "What if the partners agreed orally on a split?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.partnership-profit-default.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira and Sam each put $50,000 into a general partnership. Dana contributes no money but runs the business full time. They never discuss profits, and the partnership earns $90,000.\n\nUnder RUPA each partner gets **$30,000**. Mira and Sam receive nothing extra for their cash, and Dana receives no salary for the work, because the default does not pay partners for services except in winding up.\n\nIf this were a limited partnership with the same silence, profits would follow the contributions: $45,000 each to Mira and Sam, and none to Dana.",
+          "followups": [
+            "What if Dana wanted a salary first?",
+            "How would a $30,000 loss be shared here?",
+            "When does a promised contribution count in an LP?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.partnership-profit-default.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The partner who put in the most money loses the most from silence. Ava supplied 75% of the capital, and a split by capital would have paid $45,000 of the $60,000. The default pays $30,000, so one missing sentence costs Ava $15,000 in this year alone.\n\nIt can hurt the working partner as well, who may expect to be paid for long hours and has no claim to a salary. These disputes usually surface once there is real money to divide, when it is too late for easy agreement. Partners who expect anything other than equal shares have to write it down.",
+          "followups": [
+            "Do partners also vote equally by default?",
+            "Can the split be changed later?",
+            "Does the tax return follow the same split?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.partnership-profit-default.card-plain": 1,
+        "reg-business-structures.partnership-profit-default.card-example": 1,
+        "reg-business-structures.partnership-profit-default.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.partnership-loss-default",
+      "hash": "667a7f17c923",
+      "answers": [
+        {
+          "id": "reg-business-structures.partnership-loss-default.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you agreed to take the bigger slice when things go well, the law assumes you also take the bigger slice when they go badly. It would be odd to read the agreement as saying \"70% of the good, but only half of the bad\" when nobody wrote that.\n\nEqual sharing comes in only when the partners said nothing at all about how to split. Here they did say something, so their own ratio fills the gap.",
+          "followups": [
+            "What if the agreement sets a loss ratio but no profit ratio?",
+            "Can partners choose different ratios for each?",
+            "Does the ratio limit what a creditor can collect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.partnership-loss-default.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex and Jordan are general partners. Their agreement gives Alex 60% of the profits and Jordan 40%, and never mentions losses. The partnership loses $50,000.\n\n- Alex bears 60% × $50,000 = **$30,000**\n- Jordan bears 40% × $50,000 = **$20,000**\n\nIf the agreement had set no ratio at all, each would bear $25,000. If it had said \"losses are shared equally\", that would control too, even with profits at 60:40. The default only fills a silence.",
+          "followups": [
+            "How do these losses affect the capital accounts?",
+            "What if the partnership cannot pay its creditors?",
+            "Would a limited partner share losses the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.partnership-loss-default.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A partner who bargains hard for 70% of the profit has also taken on 70% of the losses, perhaps without noticing. On a $100,000 loss that is $70,000 rather than $50,000. Because general partners are personally liable, it may come out of savings, not just out of the partner's capital.\n\nThe ratio works only among the partners. A creditor who is still unpaid after the partnership's assets are gone can collect the full amount from either one. The partner who paid too much then has to recover the difference from the other, who may have nothing left.",
+          "followups": [
+            "What does joint and several liability mean?",
+            "What if a partner's capital account goes negative?",
+            "How could the 70% partner limit this risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.partnership-loss-default.card-plain": 1,
+        "reg-business-structures.partnership-loss-default.card-example": 1,
+        "reg-business-structures.partnership-loss-default.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.partner-voting",
+      "hash": "11be7f80b4b2",
+      "answers": [
+        {
+          "id": "reg-business-structures.partner-voting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Running the business day to day would be impossible if everyone had to agree on everything, so a majority is enough for ordinary choices. But some decisions change what the partners signed up for, such as selling the building or rewriting the agreement. No one can be forced into a different deal, so those need every partner to say yes.\n\nVotes are counted by person, not by money. Someone who put in most of the cash has the same single vote as someone who put in none, unless the agreement says otherwise.",
+          "followups": [
+            "What happens if two partners disagree and it's a tie?",
+            "Can the agreement give votes based on capital?",
+            "Does bringing in a new partner need everyone's consent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.partner-voting.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana, Kai, and Riley run a bakery as general partners, with no agreement on voting. Dana supplied 80% of the capital.\n\n- **Buying a new mixer.** Kai and Riley are for it and Dana is against. This is ordinary business, so it passes 2 to 1. Dana's larger investment does not add a vote.\n- **Selling the bakery's building.** Kai and Riley are for it and Dana is against. This is outside the ordinary course, so it **fails**: all three must agree.\n\nChanging the profit split would need all three as well, because it amends the agreement.",
+          "followups": [
+            "What if Kai signed the building sale anyway?",
+            "Could Dana leave the partnership over this?",
+            "What counts as outside the ordinary course?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.partner-voting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each partner is personally liable for what the business does, so no one should be dragged into a new venture against their will. The unanimity rule gives a single partner a veto over the decisions that could ruin them.\n\nIt also catches the biggest investor by surprise. Someone who puts in $400,000 beside two partners with $50,000 each can be outvoted on every ordinary decision. And a majority that pushes through an extraordinary deal without full consent risks having it challenged, with the buyer or lender caught in the middle.",
+          "followups": [
+            "Can one partner bind the partnership without a vote?",
+            "How do votes work in an LLC?",
+            "What rights does each partner have to see the books?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.partner-voting.card-plain": 1,
+        "reg-business-structures.partner-voting.card-example": 1,
+        "reg-business-structures.partner-voting.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.partnership-interest-transfer",
+      "hash": "3713a982fa1c",
+      "answers": [
+        {
+          "id": "reg-business-structures.partnership-interest-transfer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You can sell your share of the money, but you cannot choose your partners' new partner for them. Partners can sign contracts for one another and are personally liable for one another's business acts, so the law does not let a stranger walk in uninvited.\n\nThe buyer therefore gets a stream of payments and nothing more: whatever distributions the seller would have received. No vote, no say in the business, no power to sign. Only if all the partners agree does the buyer take a seat at the table.",
+          "followups": [
+            "Is the seller still a partner after the sale?",
+            "How does this compare with selling corporate stock?",
+            "Does the same rule apply to an LLC?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.partnership-interest-transfer.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley, one of three equal partners in Bear Partners, sells the interest to Morgan for $40,000 without asking the others.\n\nThat year Bear distributes $30,000. Morgan receives Riley's third, **$10,000**. When Morgan comes to the next meeting to vote on a new supplier, the others can refuse, because Morgan holds only the right to distributions.\n\nRiley is still a partner, with a vote and with personal liability, but no longer receives the money. If all the partners agree to admit Morgan, Morgan becomes a partner with full rights.",
+          "followups": [
+            "Could Morgan force Bear to make a distribution?",
+            "Is Morgan liable for Bear's debts?",
+            "What if two of the three partners approve Morgan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.partnership-interest-transfer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyer who does not know this can pay for control and receive only a hope. If the partners decide to keep the profits in the business, the buyer waits, with no vote to change it.\n\nFor the other partners, the rule is a safeguard. Without it, a partner in financial trouble could hand a stranger the power to sign contracts that bind them all, backed by their personal assets.\n\nIt also makes a partnership interest hard to sell, and therefore worth less than the same share of a corporation, whose stock can usually be sold without anyone's permission.",
+          "followups": [
+            "How can a partner leave and get paid?",
+            "Why are corporate shares freely transferable?",
+            "Can the agreement allow free transfers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.partnership-interest-transfer.card-plain": 1,
+        "reg-business-structures.partnership-interest-transfer.card-example": 1,
+        "reg-business-structures.partnership-interest-transfer.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.partner-authority-limit",
+      "hash": "5db70de71c2f",
+      "answers": [
+        {
+          "id": "reg-business-structures.partner-authority-limit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Outsiders cannot see a partnership's private agreement. When a partner places a normal order for the kind of goods the business buys, the supplier is entitled to assume that everything is in order. The law protects that assumption.\n\nSo the limit works inside the partnership, not outside it. The partners have to pay the supplier, and then they can turn to the one who broke the rule. That is fair: they chose this partner and wrote the limit, while the supplier knew nothing about either.",
+          "followups": [
+            "How could the partners make the limit bind outsiders?",
+            "What if the order was for something unusual?",
+            "Is the partner liable even if no loss results?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.partner-authority-limit.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Partners is a landscaping business. Its agreement says that only Dana may rent equipment. Sam, another partner, rents a mower for $3,000 from a dealer who has never heard of this rule. Cub **is bound**: renting a mower is ordinary for a landscaper, and the dealer had no notice.\n\nNow suppose Dana had written to the dealer the month before, saying that Sam has no authority to rent equipment. Sam rents the mower anyway. Cub is **not bound**, because Sam lacked authority and the dealer knew it.",
+          "followups": [
+            "What can Cub recover from Sam in the first case?",
+            "What if Sam had rented a sports car?",
+            "Would the same rule apply to an LLC member?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.partner-authority-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Business would slow to a crawl if every supplier had to ask for the partnership agreement before filling an order. This rule lets them ship on trust.\n\nThe cost lands on the partners. A careful partner may insist on a $5,000 limit and feel safe, yet end up paying for a careless one's $8,000 order, and personally if the partnership runs out of money. The claim against the partner who broke the limit is only as good as that person's ability to pay. The limit protects them only if they tell the people they deal with.",
+          "followups": [
+            "Which acts always need the other partners' approval?",
+            "Does a manager-managed LLC avoid this problem?",
+            "Are partners personally liable for this order?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.partner-authority-limit.card-plain": 1,
+        "reg-business-structures.partner-authority-limit.card-example": 1,
+        "reg-business-structures.partner-authority-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.incoming-partner-liability",
+      "hash": "29690bf85186",
+      "answers": [
+        {
+          "id": "reg-business-structures.incoming-partner-liability.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You should not have to pay for a party that ended before you arrived. The lenders who dealt with the old partnership were relying on the old partners, not on you.\n\nThe money you put in is another matter. Once it is in the business, it belongs to the partnership, and all of the partnership's creditors can reach it, old and new. From the day you join, though, you are a partner like any other: for new debts, your own savings stand behind the business too.",
+          "followups": [
+            "Which debts count as incurred after joining?",
+            "What does jointly and severally liable mean?",
+            "Can a new partner agree to take on old debts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.incoming-partner-liability.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Partners owes a bank $100,000 when Jordan joins and contributes $25,000. Later the partnership orders $15,000 of supplies. Then it fails, and its assets are used up with $40,000 of the old bank loan and all $15,000 of the supply bill still unpaid.\n\n- **Bank loan:** Jordan loses the $25,000 contribution but owes the bank nothing more. The earlier partners must cover the $40,000.\n- **Supplies:** this debt came after Jordan joined, so the supplier can collect the full **$15,000** from Jordan or from any other partner.",
+          "followups": [
+            "If Jordan pays the $15,000, who shares the cost?",
+            "What if Jordan had joined an LLP instead?",
+            "Are the original partners liable for the supplies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.incoming-partner-liability.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Few people would buy into an existing firm if doing so made them answer for every old loan and lawsuit. This rule caps that risk at the price of entry.\n\nBut the price of entry is truly at risk. A partnership deep in debt may be looking for a new partner precisely because it needs cash to pay old creditors, and the newcomer's $25,000 can be gone in a month. Reading the balance sheet first is the only protection. After joining, the exposure has no ceiling, so what the partners plan to borrow next matters even more.",
+          "followups": [
+            "Is a partner who leaves still liable for old debts?",
+            "What could a new partner check before joining?",
+            "How do limited partners avoid this exposure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.incoming-partner-liability.card-plain": 1,
+        "reg-business-structures.incoming-partner-liability.card-example": 1,
+        "reg-business-structures.incoming-partner-liability.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.dissociation-vs-dissolution",
+      "hash": "5b19827a1f00",
+      "answers": [
+        {
+          "id": "reg-business-structures.dissociation-vs-dissolution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One word is about a person, and the other is about the business. Dissociation means that someone is out. Dissolution means that the business has started to shut down.\n\nA band can lose its drummer and keep playing. In the same way, a partnership can pay a departing partner for their share and open as usual on Monday. When it dissolves instead, the partners stop taking new work, finish what they have, sell what they own, pay the bills, and divide what is left. A departure sometimes leads to that, but not always.",
+          "followups": [
+            "When does a withdrawal force dissolution?",
+            "What happens during winding up?",
+            "Is a departed partner still liable for old debts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.dissociation-vs-dissolution.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava, Ben, and Kai run Polar Partners with no fixed term, so it is a partnership at will.\n\n- **Ben dies.** Ben is dissociated. Ava and Kai can buy out the interest from Ben's estate, for $50,000, say, and Polar **continues**.\n- **Ben gives notice of withdrawal instead.** Because Polar is at will, the notice **dissolves** the partnership. Polar finishes its jobs, sells its assets, pays its creditors, and distributes the rest.\n\nThe second result surprises people: at will, one partner's decision to quit can end the business for everyone.",
+          "followups": [
+            "How could they have prevented this result?",
+            "Who gets paid first in winding up?",
+            "What if Ben were expelled by the others?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.dissociation-vs-dissolution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A business is usually worth more alive than sold off in pieces. If every death or retirement ended the partnership, employees would lose their jobs, customers would leave, and the partners who stayed would recover only what the used equipment brought at a sale.\n\nKnowing which one has happened tells people what to do. After a dissociation, someone has to value and pay for the departing interest. After a dissolution, a partner who keeps signing up new customers creates debts that the others will not want to share.",
+          "followups": [
+            "What events cause a partnership to dissolve?",
+            "Can the partners simply agree to dissolve?",
+            "How is a corporation different when an owner dies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.dissociation-vs-dissolution.card-plain": 1,
+        "reg-business-structures.dissociation-vs-dissolution.card-example": 1,
+        "reg-business-structures.dissociation-vs-dissolution.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.winding-up-distribution",
+      "hash": "577d5bcafaf0",
+      "answers": [
+        {
+          "id": "reg-business-structures.winding-up-distribution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A capital account is a running score of what the partnership owes each partner. When the business closes, the last loss is shared out first, and then each score is settled.\n\nThey share losses equally, so each takes the same hit. Ava started with a lot and still has something coming. Ben started with little, and the hit was bigger than what was there. Ben has used up more than Ben put in, and has to pay the difference so that Ava can be paid in full.",
+          "followups": [
+            "What if Ben cannot pay the $10,000?",
+            "What if the assets had been sold at a gain?",
+            "Would losses always be shared equally?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.winding-up-distribution.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Split the loss.** They share losses equally, so each bears $60,000 ÷ 2 = $30,000.\n2. **Update Ava's account.** $80,000 - $30,000 = **$50,000**, which Ava receives.\n3. **Update Ben's account.** $20,000 - $30,000 = -$10,000, a deficit, so Ben **contributes $10,000**.\n4. **Check the cash.** Capital totaled $100,000 and the loss took $60,000, so $40,000 is left. Ben's $10,000 brings it to $50,000, exactly what Ava is owed.\n\nThe tempting shortcut is to divide the remaining $40,000 equally, or in the 80:20 ratio of capital. Neither works. The loss follows the loss-sharing ratio, and only then does the cash follow the capital accounts.",
+          "followups": [
+            "What if they shared losses 80:20?",
+            "What if a creditor were still unpaid?",
+            "How does a partner's loan fit into this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.winding-up-distribution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The partner with the smaller account is often the one with a shock coming. Ben may expect to walk away with a share of the $40,000 left in the bank, and instead has to write a check for $10,000.\n\nAva carries a risk too. The $50,000 depends on Ben paying. If Ben is broke, Ava can count only on the $40,000 in the bank, and has effectively absorbed Ben's loss as well. Partners with very unequal capital who share losses equally should see this coming, and either set a different ratio or ask for more capital at the start.",
+          "followups": [
+            "Where does the loss-sharing ratio come from?",
+            "Do limited partners have to cover a deficit?",
+            "Why are creditors paid before partners?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.winding-up-distribution.card-plain": 1,
+        "reg-business-structures.winding-up-distribution.card-steps": 1,
+        "reg-business-structures.winding-up-distribution.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.winding-up-priority",
+      "hash": "3e30eabe259c",
+      "answers": [
+        {
+          "id": "reg-business-structures.winding-up-priority.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A partner can wear two hats. As an owner, you put money in and take your chances. As a lender, you handed over money that was to be paid back whatever happened. When the partnership closes, the law asks which hat each dollar came from.\n\nThe loan is a debt of the business, so it is settled along with the supplier and the bank. The ownership money comes last, because owners are the ones who agreed to carry the risk. Only what remains after every debt is shared among the partners.",
+          "followups": [
+            "How is it decided that money was a loan?",
+            "What if there isn't enough to pay all creditors?",
+            "How is the remainder divided among partners?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.winding-up-priority.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Partners closes and turns everything into $100,000 of cash. It owes suppliers $50,000 and owes $20,000 to Dana, a partner who lent it money. After all losses, the capital accounts are $18,000 for Dana and $12,000 for Sam.\n\n1. Creditors first: $50,000 to the suppliers and $20,000 to Dana for the loan.\n2. Partners next: the remaining $30,000 follows the capital accounts, $18,000 to Dana and $12,000 to Sam.\n\nDana leaves with $20,000 + $18,000 = **$38,000**. The loan was paid in full before either partner received any capital.",
+          "followups": [
+            "What if the assets had brought only $70,000?",
+            "What if Dana's $20,000 had been a contribution?",
+            "Does Sam owe anything to Dana?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.winding-up-priority.card-matters.v1",
+          "preset": "card-matters",
+          "text": "How the money went in decides whether it comes back. If Dana's $20,000 is a loan, it is owed in full, however badly the business did. If the same $20,000 is a contribution, it goes into the capital account, where losses eat it first.\n\nA partner who keeps the business alive with cash and no paperwork may face an argument about which it was at the worst possible time. A signed note settles it. The order also protects outside creditors, because partners cannot pull out their capital while the suppliers are still waiting.",
+          "followups": [
+            "What if a partner's capital account ends in deficit?",
+            "What does winding up involve besides paying creditors?",
+            "Is the order the same for a corporation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.winding-up-priority.card-plain": 1,
+        "reg-business-structures.winding-up-priority.card-example": 1,
+        "reg-business-structures.winding-up-priority.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.dissociated-partner-old-debts",
+      "hash": "80d387db79f6",
+      "answers": [
+        {
+          "id": "reg-business-structures.dissociated-partner-old-debts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you and two friends borrow money together. You cannot get out of it by having your friends promise to pay your part. The lender never agreed to that. It lent the money counting on all three of you, and it can still come to you.\n\nA partner who leaves is in the same position. The partners who stay may have promised to take over every bill, and that promise is real, but it is a promise to the one leaving. If the lender collects from the departed partner anyway, the partnership has to pay that partner back.",
+          "followups": [
+            "How does a creditor release a departing partner?",
+            "What about debts incurred after the partner left?",
+            "What is a statement of dissociation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.dissociated-partner-old-debts.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai leaves Koala Partners in Year 2. The others buy out the interest and agree in writing that Koala will pay all its debts. One is a $30,000 bill for supplies delivered in Year 1.\n\nKoala runs out of money in Year 3. The supplier, which never released anyone, can collect the **$30,000** from Kai. Kai then has a claim against Koala, though it may be worth little by now.\n\nThe supplier also shipped a $10,000 order in Year 3, knowing that Kai had left. Kai owes nothing on that one, because it came after the departure.",
+          "followups": [
+            "What if the supplier hadn't known Kai left?",
+            "Could Kai recover from the remaining partners?",
+            "Would filing a statement have helped with the $30,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.dissociated-partner-old-debts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A retiring partner may believe the buyout closed the book, and then, two years later, a bank asks for a loan that partner signed for long ago. The right to be repaid sounds comforting, but it is a claim against a business that has already failed to pay the bank.\n\nSo the time to fix it is before leaving, while the partnership is healthy: list the debts, and ask the major creditors to agree to a release. Creditors gain from the rule as well. Otherwise the wealthiest partner could walk away the moment things looked bad.",
+          "followups": [
+            "How long can new creditors reach a departed partner?",
+            "Is a new partner liable for these old debts?",
+            "Would an LLP have protected the departing partner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.dissociated-partner-old-debts.card-plain": 1,
+        "reg-business-structures.dissociated-partner-old-debts.card-example": 1,
+        "reg-business-structures.dissociated-partner-old-debts.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.general-vs-limited-partner",
+      "hash": "7c22f0e28eea",
+      "answers": [
+        {
+          "id": "reg-business-structures.general-vs-limited-partner.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A limited partnership brings together someone who runs things and someone who pays for them. The general partner makes the decisions, signs the contracts, and answers for the debts with everything they own. The limited partner writes a check, waits for a share of the profit, and can lose no more than that check.\n\nPower and risk travel together. The one who can commit the business is the one who stands behind it, and the one who stays out of the way is protected.",
+          "followups": [
+            "Can the general partner be a corporation?",
+            "How do limited partners share profits by default?",
+            "What happens if a limited partner gets involved?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.general-vs-limited-partner.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. is the general partner of a limited partnership that owns an apartment building. Mira is a limited partner who contributed $40,000.\n\nThe building fails. The partnership owes $300,000 and its assets bring $180,000, so $120,000 is still unpaid.\n\n- **Grizzly**, the general partner, is liable for the full $120,000.\n- **Mira** loses the $40,000 invested and owes nothing more.\n\nIf Mira had tried to sign a contract to sell the building, it would not have bound the partnership. Only Grizzly could do that.",
+          "followups": [
+            "What if Mira had promised but not paid $10,000 more?",
+            "What does the partnership have to file?",
+            "Can limited partners vote on selling the building?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.general-vs-limited-partner.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Real estate and film projects need money from people who have no time or wish to run them, and who would never invest if one bad project could take their homes. Capping the loss at the amount invested brings that money in.\n\nThe price is dependence. A limited partner who is unhappy with how the business is run cannot step in, so choosing the general partner is most of the decision. Anyone lending to the partnership should also look hard at the general partner. If that partner is a corporation with few assets, its \"unlimited\" liability may not be worth much.",
+          "followups": [
+            "How does a limited partner lose this protection?",
+            "How is an LP different from an LLP?",
+            "What happens if the general partner withdraws?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.general-vs-limited-partner.card-plain": 1,
+        "reg-business-structures.general-vs-limited-partner.card-example": 1,
+        "reg-business-structures.general-vs-limited-partner.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.limited-partner-control-rule",
+      "hash": "cc5b00f9cd62",
+      "answers": [
+        {
+          "id": "reg-business-structures.limited-partner-control-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Limited partners are protected because they stay in the background. If one steps forward and starts running the business, outsiders may take them for the person in charge and extend credit on that basis. RULPA says that someone who acts like a general partner can be treated like one.\n\nThe exposure is narrow, though. It runs only to people who were reasonably misled. A lender who knew all along that this was a limited partner cannot complain. Many newer state laws have given up the idea and protect limited partners whatever they do.",
+          "followups": [
+            "What may a limited partner do safely?",
+            "Does guaranteeing a loan count as control?",
+            "What if a limited partner works as an employee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.limited-partner-control-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam is a limited partner in Kodiak LP, in a state that follows RULPA. Sam hires the staff, sets prices, and tells a new supplier, \"I run this place.\" The supplier ships $25,000 of goods on credit, believing that Sam is a general partner. If Kodiak cannot pay, Sam is **personally liable** to that supplier.\n\nA bank that lent to Kodiak had read the certificate and knew that Sam was a limited partner. It was not misled, so it cannot collect from Sam.\n\nHad Sam only advised the general partner and voted on a sale of the business, Sam would have kept full protection.",
+          "followups": [
+            "What if Sam's state follows the 2001 act?",
+            "Could Sam have been a paid employee safely?",
+            "Is Sam now a general partner for all purposes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.limited-partner-control-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors tend to get involved exactly when things go wrong. The business is slipping, the general partner seems lost, and the limited partner starts calling suppliers and approving payments. Under RULPA, that is the moment when a $40,000 investment can turn into liability for a debt many times larger.\n\nThe list of safe activities is what makes the position workable. A limited partner can advise, vote on fundamental matters, and even guarantee one of the debts without becoming liable for the rest. Knowing where the line is, and which version of the law the state has adopted, lets an investor protect the money without betting the house.",
+          "followups": [
+            "Which votes can limited partners safely cast?",
+            "Is liability owed to every creditor or only some?",
+            "Would an LLC avoid this problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.limited-partner-control-rule.card-plain": 1,
+        "reg-business-structures.limited-partner-control-rule.card-example": 1,
+        "reg-business-structures.limited-partner-control-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.llc-documents",
+      "hash": "b67901a0eb5b",
+      "answers": [
+        {
+          "id": "reg-business-structures.llc-documents.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One document talks to the outside world, and the other talks to the owners. The articles are like a birth certificate: a short public form that tells the state the LLC exists. Until they are filed, there is no LLC and no shield.\n\nThe operating agreement is the owners' private rule book. It says who runs things, who gets what share of the profit, and what happens when someone wants to leave. The state does not need to see it. If the owners never write one, the state's standard rules fill in, and those may not be what anyone wanted.",
+          "followups": [
+            "What are the corporation's versions of these documents?",
+            "Who manages the LLC if the agreement is silent?",
+            "How does an LLC end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.llc-documents.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava, Ben, and Kai file **articles of organization** for Polar LLC, and from then on the LLC exists and shields them.\n\nAva put in most of the money, so they sign an **operating agreement** that gives Ava 50% of the profits and Ben and Kai 25% each, with Ava as the only manager. Polar earns $80,000, so Ava's share is $40,000 and the others get $20,000 each.\n\nA landlord checking whether Polar is a real entity looks at the state's record of the articles. Ben, wondering whether a 25% share is right, looks at the operating agreement.",
+          "followups": [
+            "Could Ben sign a lease for Polar?",
+            "What if they had never signed an agreement?",
+            "How is Polar's income taxed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.llc-documents.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Confusing the two leaves a gap in one direction or the other. Owners who sign a careful operating agreement but never file the articles have no LLC at all, and are probably general partners with unlimited liability. Owners who file the articles and stop there have the shield, but state default rules decide who manages and how money is divided.\n\nThat second gap is where friendships end. When one member wants out or the first large profit arrives, there is no document that says what they agreed to, only different memories of it.",
+          "followups": [
+            "Can the operating agreement change who may bind the LLC?",
+            "Can a member sell their interest freely?",
+            "Who owes fiduciary duties in an LLC?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.llc-documents.card-plain": 1,
+        "reg-business-structures.llc-documents.card-example": 1,
+        "reg-business-structures.llc-documents.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.llc-management",
+      "hash": "690f92fc63c4",
+      "answers": [
+        {
+          "id": "reg-business-structures.llc-management.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An LLC's owners choose whether everyone drives or only someone they appoint. If every member manages, each can sign for the company, and each has to put the company's interests ahead of their own. If they appoint managers, only those people have the power, and so only they carry that duty. The rest are closer to investors.\n\nBeing shielded has nothing to do with this choice. Whether you manage or not, the LLC's debts belong to the LLC, not to you.",
+          "followups": [
+            "What are the fiduciary duties of an LLC manager?",
+            "Can a manager be someone who is not a member?",
+            "Is a member liable for their own negligence?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.llc-management.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub LLC has three members. Its operating agreement makes Dana the only manager. Riley, a member, signs a $20,000 order for equipment in Cub's name.\n\nCub is **manager-managed**, so being a member gives Riley no power to bind it, and Cub is not bound unless Dana had authorized the order.\n\nIf Cub had been **member-managed**, Riley could have bound it to an ordinary purchase like this one. Either way, if the LLC could not pay for goods it had validly ordered, neither Riley nor Dana would owe the money personally.",
+          "followups": [
+            "What if Dana takes a business opportunity from Cub?",
+            "How would the seller know who manages Cub?",
+            "Does Riley owe Cub fiduciary duties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.llc-management.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An investor who wants only a share of the profit may not realize that, without a choice in the agreement, an LLC is usually member-managed. Any other member can then commit the company, and the investor may owe it duties they never thought about, such as not competing with it.\n\nPeople dealing with the LLC need to know as well. A supplier who takes an order from a member of a manager-managed LLC may find that nobody has to pay. Asking who manages before shipping costs nothing. Assuming can cost the whole invoice.",
+          "followups": [
+            "Where do the owners record this choice?",
+            "How is this different from a general partnership?",
+            "How do corporations divide these roles?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.llc-management.card-plain": 1,
+        "reg-business-structures.llc-management.card-example": 1,
+        "reg-business-structures.llc-management.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.llp-shield",
+      "hash": "53ac76064117",
+      "answers": [
+        {
+          "id": "reg-business-structures.llp-shield.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In an ordinary partnership, one partner's mistake can cost every partner their home. An LLP takes that away. You answer for what you did yourself, not for what a colleague down the hall did without you.\n\nThe firm itself still answers for everything done in its name, so its cash and property can go. And \"what you did yourself\" includes supervising. If a junior's error got through because you never looked at the work, that is partly your own carelessness.",
+          "followups": [
+            "Does the shield cover the firm's lease and loans?",
+            "How does a partnership become an LLP?",
+            "What if two partners worked on the same job?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.llp-shield.card-example.v1",
+          "preset": "card-example",
+          "text": "Ava, Ben, and Kai are partners in an accounting firm organized as an LLP. Ben's careless tax advice costs a client $500,000. The firm has $200,000 of assets.\n\n- **The firm** pays its $200,000.\n- **Ben** is personally liable for the remaining $300,000.\n- **Ava and Kai** lose the value of their stake in the firm, but their personal savings are safe.\n\nIf Ava had been supervising Ben's work on this client and never reviewed it, Ava could be personally liable too, for Ava's own careless supervision.",
+          "followups": [
+            "What would happen in a general partnership?",
+            "What if an employee had made the error?",
+            "Can Ben avoid liability by leaving the firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.llp-shield.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Professional firms can have hundreds of partners in many cities. Few would join if an audit they never heard of, in an office they never visited, could take their retirement savings. The LLP form makes firms of that size possible.\n\nClients are still protected in two ways: the firm's assets, and usually its insurance, stand behind every engagement, and the person who made the mistake cannot hide. For a partner, the practical lesson is about reviewing. Signing off on work without reading it is the surest way to turn a colleague's error into your own.",
+          "followups": [
+            "How does an LLP differ from an LLC?",
+            "Are LLP partners liable for ordinary business debts?",
+            "Do LLP partners all have a say in management?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.llp-shield.card-plain": 1,
+        "reg-business-structures.llp-shield.card-example": 1,
+        "reg-business-structures.llp-shield.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.articles-vs-bylaws",
+      "hash": "efe52531524b",
+      "answers": [
+        {
+          "id": "reg-business-structures.articles-vs-bylaws.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The articles bring the corporation to life, and the bylaws tell it how to behave. The first is a short public document that the state must receive: the name, how many shares may be issued, and whom to contact. Without it there is no corporation.\n\nThe second is a set of house rules that the board adopts once the corporation exists: when meetings are held, how many directors make a quorum, what each officer does. Nobody files it. Because it is internal, it is also much easier to change.",
+          "followups": [
+            "What must the articles contain?",
+            "Who signs contracts before the articles are filed?",
+            "Are bylaws like an LLC's operating agreement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.articles-vs-bylaws.card-example.v1",
+          "preset": "card-example",
+          "text": "Morgan files articles of incorporation for Panda Industries on March 1, authorizing 10,000 shares. Panda exists from that filing. On March 10 its board adopts bylaws that set the annual meeting in May and list the officers' duties.\n\n- To move the annual meeting to June, Panda changes its **bylaws**, with nothing to file.\n- To issue 15,000 shares, Panda must amend its **articles**. That is a fundamental change, so the shareholders vote on it, and the amendment is filed with the state.",
+          "followups": [
+            "What if Morgan had signed a lease in February?",
+            "Who elects Panda's officers?",
+            "Do shareholders have a right to buy new shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.articles-vs-bylaws.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who thinks the corporation began with a board meeting, or with a lawyer's draft in a drawer, may sign contracts too early. Before the filing there is no corporation to be bound, so the person who signed is personally liable.\n\nThe split protects shareholders afterward. The number of shares is in the articles, where the board cannot raise it alone, so directors cannot quietly dilute the owners by printing more stock. An investor who wants a right to last should ask for it in the articles rather than in rules that are easier to rewrite.",
+          "followups": [
+            "What is a promoter's liability?",
+            "What is a preemptive right?",
+            "What happens if the corporation stops filing reports?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.articles-vs-bylaws.card-plain": 1,
+        "reg-business-structures.articles-vs-bylaws.card-example": 1,
+        "reg-business-structures.articles-vs-bylaws.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.promoter-contracts",
+      "hash": "6732d369904f",
+      "answers": [
+        {
+          "id": "reg-business-structures.promoter-contracts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before the corporation exists, there is nobody there to make a promise except the person holding the pen. So that person is bound. When the corporation is born, it does not inherit the deal automatically. It has to accept it, by a vote or just by using what the contract provides.\n\nAccepting adds a second person who owes the money. It does not let the first one go. The other side made a deal with the promoter, and only the other side can agree to swap one debtor for the other. That swap is called a novation.",
+          "followups": [
+            "What counts as adopting a contract?",
+            "What does a novation require?",
+            "What if the corporation is never formed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.promoter-contracts.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex plans to form Polar Inc. and signs a $30,000 contract for ovens in its name. Polar is formed a month later, takes delivery, and starts using the ovens. That is **adoption**, so Polar is now liable.\n\nPolar pays $18,000 and then runs out of cash. The seller can collect the other $12,000 from Polar **or from Alex**, who never got a release.\n\nIf the seller had agreed in writing to accept Polar in Alex's place, that **novation** would leave only Polar owing. If Polar had refused the ovens, only Alex would owe.",
+          "followups": [
+            "What if the seller knew Polar did not exist yet?",
+            "Would using the ovens without a vote be enough?",
+            "Could Alex have avoided this by filing first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.promoter-contracts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Founders are often in a hurry. They sign a lease or order equipment in the company's name, form the company, and assume that the debt moved with it. When the business fails a year later, the landlord turns to them personally for the rest of the lease, although they thought the corporation protected them.\n\nThe fix is cheap at the start and nearly impossible at the end: file the articles before signing, or have the other party agree to a release. A landlord has little reason to release anyone once the rent is late.",
+          "followups": [
+            "When does a corporation legally exist?",
+            "Are shareholders liable for contracts signed later?",
+            "Is a novation the same as adoption?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.promoter-contracts.card-plain": 1,
+        "reg-business-structures.promoter-contracts.card-example": 1,
+        "reg-business-structures.promoter-contracts.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.shareholder-vs-board-powers",
+      "hash": "c0d118f8ee16",
+      "answers": [
+        {
+          "id": "reg-business-structures.shareholder-vs-board-powers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Shareholders own the corporation, but they do not steer it. They choose the people who do. Much like voters in a city, they pick the council, can replace it, and are asked directly only about the biggest questions, such as merging or closing down.\n\nEverything in between belongs to the board: what the strategy is, who the officers are, whether to pay out profits or keep them. A shareholder who dislikes a decision cannot overrule it. The remedy is to vote in different directors.",
+          "followups": [
+            "What do officers do, compared with the board?",
+            "Can shareholders inspect the books?",
+            "What if the board will not act against a wrongdoer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.shareholder-vs-board-powers.card-example.v1",
+          "preset": "card-example",
+          "text": "Mira owns 60% of Kodiak Co. The company had a strong year, and Mira wants it to pay a $200,000 dividend and dismiss the chief financial officer. The board says no to both.\n\nMira cannot order either one, even with a majority of the shares. Dividends and officers are the **board's** decisions. What Mira can do is use those votes to elect or remove directors, and the new board may decide differently.\n\nIf the board proposed to merge Kodiak into Polar Inc., the question would go to the **shareholders** for a vote.",
+          "followups": [
+            "What if the board had already declared the dividend?",
+            "Can one director make a decision alone?",
+            "Can Mira sue the board for refusing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.shareholder-vs-board-powers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Minority investors in small corporations feel this most. They may own 30% of a profitable company and receive nothing for years, because no one has a right to a dividend until the board declares it. Someone buying in for income should ask about that first.\n\nThe split also keeps the business workable. Hundreds of owners cannot run it by vote, and outsiders need to know who can commit the company. A bank that takes a shareholder's word for a loan, however many shares they hold, may find that the corporation never agreed to it.",
+          "followups": [
+            "What limits the board's power to declare dividends?",
+            "When can a shareholder sue for the corporation?",
+            "What duties do directors owe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.shareholder-vs-board-powers.card-plain": 1,
+        "reg-business-structures.shareholder-vs-board-powers.card-example": 1,
+        "reg-business-structures.shareholder-vs-board-powers.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.distribution-limits",
+      "hash": "e8b06fc43275",
+      "answers": [
+        {
+          "id": "reg-business-structures.distribution-limits.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Creditors get paid before owners. A dividend moves money to the owners now, so the law first checks whether enough stays behind for everyone ahead of them.\n\nThe first check is about cash and timing: can the company still pay its bills as they arrive? The second is about the whole picture: does it still own at least as much as it owes, counting what preferred shareholders were promised? A company can pass one and fail the other. A profitable company may be out of cash, and one with plenty of cash today may owe more than it is worth. It has to pass both.",
+          "followups": [
+            "Are the tests applied before or after the dividend?",
+            "Do shareholders ever have to return a dividend?",
+            "What if the directors relied on a careful analysis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.distribution-limits.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has assets of $500,000 and liabilities of $380,000. Its preferred shareholders would receive $50,000 in a dissolution. It can pay its bills, and the board wants to pay a $100,000 dividend.\n\nAfter the dividend, assets would be $400,000. They must cover $380,000 + $50,000 = $430,000. The second test **fails** by $30,000.\n\nThe most Grizzly could pay is $500,000 - $430,000 = **$70,000**. Directors who carelessly voted for the full $100,000 would be personally liable to the corporation for the extra $30,000.",
+          "followups": [
+            "What if Grizzly had no preferred stock?",
+            "Could directors recover the $30,000 from shareholders?",
+            "Would a $70,000 dividend pass if cash were short?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.distribution-limits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Owners who see trouble coming have every reason to pull money out before the creditors arrive. Limited liability would then be an easy trick: borrow, pay yourself a dividend, and let the company collapse. These two tests close that door.\n\nThe people at risk are the directors. If they approve a dividend without looking at the numbers, the excess comes out of their own pockets. A director can guard against it by asking for a current balance sheet and a cash forecast before voting. Trade creditors, who are owed for goods already delivered, are the ones the rule protects most.",
+          "followups": [
+            "Who decides whether to pay a dividend?",
+            "Does the business judgment rule help these directors?",
+            "Can creditors reach the shareholders directly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.distribution-limits.card-plain": 1,
+        "reg-business-structures.distribution-limits.card-example": 1,
+        "reg-business-structures.distribution-limits.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.derivative-vs-direct",
+      "hash": "37d8695018d3",
+      "answers": [
+        {
+          "id": "reg-business-structures.derivative-vs-direct.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask whose pocket was picked. When an officer steals from the company, the money was the company's. You feel it only because your shares are worth less, and so does every other owner. The claim belongs to the company, and a shareholder can only bring it on the company's behalf. That is a derivative suit.\n\nWhen the board declares a dividend and does not pay you, the money was yours. Nobody else can claim it for you, so you sue in your own name. That is a direct suit.",
+          "followups": [
+            "What must a shareholder do before a derivative suit?",
+            "What if the act harmed both?",
+            "Is a denied right to vote direct or derivative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.derivative-vs-direct.card-example.v1",
+          "preset": "card-example",
+          "text": "Two things go wrong at Cub Co., where Sam owns 10% of the shares.\n\n- The chief executive takes for a private business a contract that Cub was about to win, costing Cub $300,000. Cub was injured, so Sam's suit is **derivative**, and a $300,000 recovery goes to Cub.\n- Sam asks to inspect the records for a proper purpose, and Cub refuses. That right is Sam's own, so the suit is **direct**.\n\nSam cannot recast the first claim as a personal $30,000 loss. The drop in Sam's shares only reflects the harm to Cub.",
+          "followups": [
+            "Which duty did the chief executive break?",
+            "Why would the board not sue on its own?",
+            "Could Sam bring both claims?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.derivative-vs-direct.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing the wrong kind can sink a good claim. A shareholder who sues in their own name over money stolen from the company is likely to be thrown out of court, after paying a lawyer, because the claim was never theirs.\n\nThere is a reason not to let it through. If each shareholder could collect a share of the stolen money directly, the company would be left poorer, and its creditors would lose what should have come back to it. Sending the recovery to the corporation makes everyone whole at once: the creditors first, and then all the owners in proportion.",
+          "followups": [
+            "Who pays the lawyer in a derivative suit?",
+            "How long must a shareholder wait after making a demand?",
+            "Is a fall in share price a direct injury?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.derivative-vs-direct.card-plain": 1,
+        "reg-business-structures.derivative-vs-direct.card-example": 1,
+        "reg-business-structures.derivative-vs-direct.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.derivative-suit-procedure",
+      "hash": "968d408c2af6",
+      "answers": [
+        {
+          "id": "reg-business-structures.derivative-suit-procedure.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The claim belongs to the company, so the company gets the first chance to bring it. The shareholder writes to it, says what went wrong, and gives it about three months to act. If it refuses, or if the wait itself would do serious damage, the shareholder can go ahead.\n\nYou also must have been an owner when the wrong happened. Otherwise people could buy a few shares after a scandal just to start a lawsuit. And whatever is won goes to the company, because the company was the one that lost it.",
+          "followups": [
+            "What does the shareholder gain by suing?",
+            "What happens if the board ignores the demand?",
+            "What counts as irreparable injury?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.derivative-suit-procedure.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley has owned 5% of Panda Industries since January. In March the finance chief diverts $120,000 of Panda's money. On April 1 Riley sends Panda a **written demand** to recover it, and hears nothing.\n\nRiley may sue once 90 days have passed, at the end of June. If the board had refused on April 20, Riley could have sued right away. Riley wins, and the **$120,000 goes to Panda**, not to Riley. The court may order Panda to pay Riley's reasonable legal costs, because the suit brought it a substantial benefit.\n\nMorgan, who bought shares in May, could not have brought this suit.",
+          "followups": [
+            "Could Riley have sued directly instead?",
+            "How does Riley benefit if Panda gets the money?",
+            "What if the money was about to leave the country?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.derivative-suit-procedure.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Directors are the ones who decide whether the company sues, and sometimes they are the wrongdoers, or their friends. Without this suit, a theft from the top might never be answered for.\n\nBut lawsuits are expensive and distracting, so the steps keep out the hasty ones. A shareholder who skips the written demand can have a strong case dismissed and lose months. One who expects a personal payday will be let down: with 5% of the shares and a $120,000 recovery, the gain is only what it adds to the value of those shares. The rules reward people who want the company made whole.",
+          "followups": [
+            "What makes a claim derivative rather than direct?",
+            "Can the corporation pay the shareholder's attorney?",
+            "Which duties do these suits usually enforce?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.derivative-suit-procedure.card-plain": 1,
+        "reg-business-structures.derivative-suit-procedure.card-example": 1,
+        "reg-business-structures.derivative-suit-procedure.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.piercing-the-veil",
+      "hash": "c73ffdbebb0d",
+      "answers": [
+        {
+          "id": "reg-business-structures.piercing-the-veil.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A corporation protects its owners because it is a separate person in the eyes of the law. The protection depends on treating it as one. If an owner uses its bank account like a personal wallet, never holds a meeting, gives it almost no money to work with, or uses it to cheat people, then there is no real separate person, just the owner wearing a mask.\n\nA court can then look behind the mask and make the owner pay. It is the exception. An honest business that simply fails does not qualify.",
+          "followups": [
+            "Does one missed meeting put owners at risk?",
+            "Can an owner of a one-person corporation be safe?",
+            "Who decides whether to pierce the veil?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.piercing-the-veil.card-example.v1",
+          "preset": "card-example",
+          "text": "Jordan forms Koala Co. to haul freight, puts in $500, and buys no insurance. In the first month a Koala truck causes a $200,000 accident. A freight business with $500 and no insurance never had enough to meet the risks it was sure to face, so a court may find it **inadequately capitalized from the start** and hold Jordan personally liable.\n\nCompare Kodiak Co., formed with $150,000 and proper insurance, which loses its money over five years as customers leave. It is broke too, but it was adequately funded when it began, so the owners lose only their investment.",
+          "followups": [
+            "What if Jordan had also mixed personal funds in?",
+            "Would an S corporation change this result?",
+            "Could the injured party sue Koala itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.piercing-the-veil.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Small business owners usually lose this protection through habits, not schemes. They pay a personal credit card from the company account, skip the minutes, and see no harm in it. Then a customer is hurt, the company cannot pay, and those bank statements become the reason the owner's house is on the table.\n\nFor the injured person or the unpaid supplier, the rule may be the only way to collect from someone who drained the company. The habits that protect an owner are dull and cheap: a separate account, real records, enough money and insurance for the risks.",
+          "followups": [
+            "Is a shareholder usually liable for corporate debts?",
+            "Can unlawful dividends create personal liability too?",
+            "How is this different from a promoter's liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.piercing-the-veil.card-plain": 1,
+        "reg-business-structures.piercing-the-veil.card-example": 1,
+        "reg-business-structures.piercing-the-veil.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.administrative-vs-judicial-dissolution",
+      "hash": "c6382259c340",
+      "answers": [
+        {
+          "id": "reg-business-structures.administrative-vs-judicial-dissolution.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The difference is who decides that the corporation should end. In a voluntary dissolution, its own people do: the board proposes it and the owners agree. In an administrative one, the state's filing office does, because the corporation ignored its paperwork. In a judicial one, a judge does, because something has gone badly wrong inside and nobody there can or will fix it.\n\nWhichever way it starts, the ending is the same: collect what the corporation owns, pay the creditors, and give the owners what is left.",
+          "followups": [
+            "What gets filed in a voluntary dissolution?",
+            "Who gets paid first after dissolution?",
+            "Does an S corporation dissolve the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.administrative-vs-judicial-dissolution.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana and Alex each own half of Polar Inc. and are its only two directors. They fall out and cannot agree on anything.\n\n- **Voluntary** dissolution is blocked, because the board and the shareholders would both have to approve it, and every vote is a tie.\n- Dana can ask a court for **judicial** dissolution, since the directors are deadlocked.\n- Meanwhile nobody files the annual report or pays the state's fees. If that goes on, the state can dissolve Polar **administratively**, whatever Dana and Alex want.",
+          "followups": [
+            "Who receives Polar's assets in the end?",
+            "What happens to Polar's debts after dissolution?",
+            "What if Alex were wasting Polar's assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.administrative-vs-judicial-dissolution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The administrative kind catches people who did not mean to close at all. A busy owner ignores a small annual fee, the state dissolves the corporation, and the owner keeps trading. Someone who signs contracts for a corporation that has been dissolved can end up personally liable for them.\n\nThe judicial kind protects owners who are trapped. A shareholder cannot always sell out of a small company, so when those in control are stealing from it or have frozen it, asking a court to end it may be the only way to get any value back.",
+          "followups": [
+            "What must a corporation file each year?",
+            "Can a shareholder sue instead of seeking dissolution?",
+            "How does a partnership dissolve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.administrative-vs-judicial-dissolution.card-plain": 1,
+        "reg-business-structures.administrative-vs-judicial-dissolution.card-example": 1,
+        "reg-business-structures.administrative-vs-judicial-dissolution.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.managers-fiduciary-duties",
+      "hash": "c732e42a0c45",
+      "answers": [
+        {
+          "id": "reg-business-structures.managers-fiduciary-duties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "People who run a business with other people's money owe them three things. Pay attention and do your homework: that is care. Put the company ahead of yourself: that is loyalty. Be honest about what you are doing and why: that is good faith.\n\nThey cover different failings. A director who never reads the reports is careless but perhaps not greedy. One who steers a contract to a relative may be very well informed and still disloyal. Meeting two of the duties does not excuse breaking the third.",
+          "followups": [
+            "Which duty does the business judgment rule protect?",
+            "Do shareholders owe these duties too?",
+            "What happens to profits from a breach of loyalty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.managers-fiduciary-duties.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley sits on the board of Grizzly Inc., which is looking for land for a warehouse. At a board meeting Riley learns that the perfect site is about to be sold. Riley buys it privately and resells it for a $90,000 profit.\n\nRiley has broken the duty of **loyalty** by taking an opportunity that belonged to Grizzly, and can be made to hand over the $90,000. It does not help that Riley prepares carefully for every meeting, or that Grizzly had not yet made an offer.\n\nIf Riley had told the board everything and it had turned the land down, there would likely be no breach.",
+          "followups": [
+            "Could a shareholder bring this claim for Grizzly?",
+            "Would the business judgment rule protect Riley?",
+            "Do officers owe the same duties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.managers-fiduciary-duties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Owners cannot watch every decision, and the people making them have daily chances to help themselves: a contract for a cousin, a good deal kept quiet, a report signed without reading. These duties let the owners take back what was lost, from the person's own assets.\n\nFor someone invited onto a board as an honor, that is the part to notice. The seat comes with work. Missing meetings and approving whatever is put in front of you can breach the duty of care, and if the company is harmed, \"I trusted the others\" is a weak answer.",
+          "followups": [
+            "When is a conflict of interest allowed?",
+            "How do shareholders enforce these duties?",
+            "What does acting on an informed basis require?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.managers-fiduciary-duties.card-plain": 1,
+        "reg-business-structures.managers-fiduciary-duties.card-example": 1,
+        "reg-business-structures.managers-fiduciary-duties.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.business-judgment-rule",
+      "hash": "9d4c8143fe45",
+      "answers": [
+        {
+          "id": "reg-business-structures.business-judgment-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Courts do not grade business decisions with hindsight. Running a company means taking chances, and some honest, careful choices lose money. So a judge asks how the decision was made, not how it turned out.\n\nDid the directors do their homework? Did they mean well? Did they truly think it was good for the company? If so, the court leaves it alone. But if a director stood to gain personally, there is reason to doubt whose interest came first, and the benefit of the doubt disappears.",
+          "followups": [
+            "What makes a decision informed?",
+            "Does the rule protect officers too?",
+            "What if a conflicted director gives full disclosure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.business-judgment-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s board spends $2 million on a new plant. It hires an engineer, studies demand forecasts, and debates at two meetings. A year later the market collapses, and the money is lost. The directors are **protected**: they acted honestly and on good information.\n\nChange one fact at a time:\n\n- The board approved the plant in ten minutes, without reading the study. It was not **informed**, so the protection is lost.\n- The chair secretly owned the land that Kodiak bought for the plant. The chair had a **conflict**, so the rule does not protect the chair.",
+          "followups": [
+            "Would the other directors still be protected?",
+            "How could the chair have handled the land properly?",
+            "Who could sue the directors for the loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.business-judgment-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If every failed product led to a lawsuit, sensible people would refuse to be directors, and those who agreed would avoid all risk. Shareholders would suffer most, since they own the company in order to share in the gains that come from taking chances.\n\nThe protection has to be earned at the time, though. Directors who keep records of what they read, whom they asked, and why they decided can show a court how they got there. Those who rubber-stamp a proposal may lose the shield and pay the company from their own money for the same loss.",
+          "followups": [
+            "What are the three fiduciary duties?",
+            "Does the rule cover unlawful dividends?",
+            "Does bad faith always lead to liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.business-judgment-rule.card-plain": 1,
+        "reg-business-structures.business-judgment-rule.card-example": 1,
+        "reg-business-structures.business-judgment-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-business-structures.conflicting-interest-safe-harbors",
+      "hash": "9acafe7fb646",
+      "answers": [
+        {
+          "id": "reg-business-structures.conflicting-interest-safe-harbors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A director who does business with the company is on both sides of the table. That looks bad, but it is not always bad: the director's building may be the best one for rent. So the law does not ban such deals. It asks for someone neutral to check them.\n\nDirectors with no stake can approve the deal. Shareholders with no stake can approve it. Or, if nobody neutral did, the deal can still stand when it was fair to the company. The first two work only if the director revealed everything that mattered.",
+          "followups": [
+            "What makes a director qualified to vote?",
+            "What happens if none of the three is met?",
+            "Who decides whether the deal was fair?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.conflicting-interest-safe-harbors.card-example.v1",
+          "preset": "card-example",
+          "text": "Sam, one of five directors of Panda Industries, owns a trucking firm that Panda wants to hire. Sam tells the board about owning the firm and about a cheaper rival bid, and does not vote. Three of the other four directors approve. The deal is **safe**: a majority of the qualified directors who voted said yes after full disclosure.\n\nSuppose Sam had kept quiet about the cheaper bid. The same 3 to 1 vote would not count, because a material fact was hidden. Sam would then need approval from qualified shares after full disclosure, or proof that the price was fair, which the cheaper bid makes hard.",
+          "followups": [
+            "What if Sam had cast the deciding vote?",
+            "What could Panda recover from Sam?",
+            "Which shares are not qualified to vote?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "reg-business-structures.conflicting-interest-safe-harbors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Small companies often buy from the people who run them, because those people have the land, the equipment, or the contacts. A flat ban would cost the company good deals. No check at all would let a director sell it a $200,000 building for $400,000.\n\nFor the director, following the steps is cheap insurance. A deal that meets none of the three can be undone years later, or the director can be made to pay for the harm. Even a fair deal is safer with a vote, since otherwise the director has to prove in court that the price was right at the time.",
+          "followups": [
+            "Why doesn't the business judgment rule apply here?",
+            "Which fiduciary duty is involved?",
+            "Could a shareholder challenge the deal for the corporation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "reg-business-structures.conflicting-interest-safe-harbors.card-plain": 1,
+        "reg-business-structures.conflicting-interest-safe-harbors.card-example": 1,
+        "reg-business-structures.conflicting-interest-safe-harbors.card-matters": 1
+      }
+    }
+  ]
+}

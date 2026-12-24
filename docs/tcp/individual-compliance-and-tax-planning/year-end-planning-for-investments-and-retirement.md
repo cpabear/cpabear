@@ -1,5 +1,6 @@
 ---
 uid: tcp-year-end-planning-for-investments-and-retirement
+description: "Loss harvesting, the NIIT, retirement contributions, and safe harbors at year end. Free TCP chapter with practice questions."
 ---
 
 # Year-End Planning for Investments and Retirement

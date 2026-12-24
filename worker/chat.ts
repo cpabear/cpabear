@@ -28,6 +28,7 @@ import { questionLimit } from "./plans";
 import {
   buildTurn,
   FollowupSplitter,
+  turnedCard,
   type BuiltTurn,
   type Quote,
   type TurnContext,
@@ -313,6 +314,7 @@ async function savedTurns(env: Env, turns: SavedTurn[]): Promise<SavedExchange[]
         question: { id: parsed.question, picked: turn.picked },
         quotes: [],
         view: null,
+        ...(question.kind === "flashcard" ? turnedCard(parsed.question) : {}),
       },
     });
   }

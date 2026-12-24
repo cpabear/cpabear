@@ -1,0 +1,381 @@
+{
+  "chapter": "bar-fiduciary-funds-financial-statements",
+  "cards": [
+    {
+      "question": "bar-fiduciary-funds-financial-statements.fiduciary-activity-test",
+      "hash": "f05b260aeea1",
+      "answers": [
+        {
+          "id": "bar-fiduciary-funds-financial-statements.fiduciary-activity-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you are the treasurer of a school trip. The money is in your account, but it is the families' money. Two things make you a keeper and not an owner: you have it in your hands, and it is for somebody else.\n\nA government asks the same two things about any pot of money. If it has no hold on the money, there is nothing for it to report. If it has hold of the money and may use it for its own programs, the money is simply its own.\n\nOnly when it holds the money and must pass it on or keep it for others is it acting as a fiduciary.",
+          "followups": [
+            "What counts as controlling the assets?",
+            "Can money from the government's own taxes be fiduciary?",
+            "What does administrative involvement mean here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.fiduciary-activity-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala County collects property taxes for itself and for an independent library district, all in one bill.\n\n- **The library's share:** the county has the cash in its bank account, so it controls it. The money was levied by the library, and the county has no say in how it is spent. Both answers are yes, so it is a fiduciary activity.\n- **The county's share:** the county controls this too, but it will pay for the county's own roads and sheriff. The second answer is no, so it goes in the General Fund.\n\nOne payment from one homeowner ends up in two different kinds of fund.",
+          "followups": [
+            "Which fiduciary fund holds the library's share?",
+            "What if the county decided how the library spent it?",
+            "When does a grant passed along count as fiduciary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.fiduciary-activity-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Getting the first question wrong can hide money. If officials say, \"it is not ours, so we did not mention it,\" then cash that really sits in the government's bank account is reported nowhere, and nobody checks whether all of it reached its owners.\n\nGetting the second wrong makes a government look richer than it is. If a county counted the schools' tax money as its own, its council could plan to spend it, or its bondholders could think that it stood behind their bonds. Then the schools would be the ones left waiting for their money.",
+          "followups": [
+            "Why are fiduciary funds left out of government-wide statements?",
+            "What makes a pension trust a qualifying trust?",
+            "Where do gifts to a government go instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fiduciary-funds-financial-statements.fiduciary-activity-test.card-plain": 1,
+        "bar-fiduciary-funds-financial-statements.fiduciary-activity-test.card-example": 1,
+        "bar-fiduciary-funds-financial-statements.fiduciary-activity-test.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types",
+      "hash": "a2b7462a85c3",
+      "answers": [
+        {
+          "id": "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each fund answers \"whose money are we holding, and why?\"\n\nIt may be for workers who will retire: a pension trust. It may be other governments' savings, which this one invests along with its own: an investment trust. It may be for some other person or group under a trust: a private-purpose trust. Or it may just be passing through, like taxes collected for the school district, and that is a custodial fund.\n\nThe first three depend on a formal trust, a legal wall that keeps the money from being used for anything else. If there is no trust, the custodial fund is where a fiduciary activity goes.",
+          "followups": [
+            "What did custodial funds replace?",
+            "What makes a trust qualify?",
+            "Which basis of accounting do all four use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly County holds four pots of money for others:\n\n- $90,000,000 in a trust for retired sheriffs and clerks: **pension trust fund**\n- $12,000,000 that two towns put into the county's investment pool, held in trust: **investment trust fund**\n- $400,000 of unclaimed property, held in trust for its owners: **private-purpose trust fund**\n- $1,100,000 of taxes collected for a fire district, with no trust: **custodial fund**\n\nThe county has its own $30,000,000 in the same investment pool. That is not fiduciary, because the county is investing it for itself. It stays in the funds that own it.",
+          "followups": [
+            "Do all four appear in one statement?",
+            "What if there were no trust for the pool?",
+            "Would a scholarship gift belong in one of these?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each group of owners wants to know something different. A retired deputy asks whether there is enough to pay pensions for decades. A town with cash in the pool asks what it earned. A fire district asks when its taxes will arrive. One combined pot would answer none of them.\n\nCalling something a trust that is not one is worse than untidy. The trust funds tell people that their money is legally walled off from the government's creditors. If it is not, and the government goes broke, retirees could find that the protection they were counting on never existed.",
+          "followups": [
+            "How do I choose between a custodial and a trust fund?",
+            "What do pension plans disclose about their liability?",
+            "Do custodial funds report net position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-plain": 1,
+        "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-example": 1,
+        "bar-fiduciary-funds-financial-statements.four-fiduciary-fund-types.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund",
+      "hash": "c511d8456f8d",
+      "answers": [
+        {
+          "id": "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Go by who the owner is and whether there is a trust.\n\nTaxes collected for schools are only passing through. The county takes them in and hands them over, with no trust, so it is a custodian.\n\nUnclaimed property belongs to people who have not turned up yet, and here it is kept in a trust for them. They are private owners, so the fund is a private-purpose trust.\n\nIn the pool, towns or schools have handed over money to be invested. \"External portion\" means the part that belongs to them, not to the government running the pool, and a trust for investors is an investment trust.",
+          "followups": [
+            "Where is the government's own share of the pool reported?",
+            "What if the unclaimed property were not in a trust?",
+            "What other activities use a custodial fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear County adds three new activities in Year 2:\n\n- It collects assessments from homeowners and pays holders of sidewalk bonds that the county has no obligation to repay: **custodial fund**. It is only an agent.\n- It sets up a trust for its retirees' health insurance: **pension (and other employee benefit) trust fund**.\n- It receives a donor's gift for scholarships. This one is a trap. Older books call it a private-purpose trust, but gifts to a government are not fiduciary. It goes in a **special revenue fund**, or a **permanent fund** if only the earnings may be spent.",
+          "followups": [
+            "What if the county had to cover the sidewalk bonds?",
+            "Why are donations excluded from fiduciary activities?",
+            "How is a pass-through grant classified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The fund's name tells owners how well protected they are. Money in a trust fund is dedicated to them by law. Money in a custodial fund is being held for them, but often without that wall. Someone deciding whether to leave $5 million in a county's investment pool should be able to see which it is.\n\nThe choice also decides whether a loss can be noticed. If the pool's outside investors were mixed with taxes passing through, a bad year of investing would be lost among large sums coming and going. In a fund of its own, the pool's result is plain to the towns whose money is at stake.",
+          "followups": [
+            "What statements do all of these funds present?",
+            "What is escheat property?",
+            "What did GASB 84 change about custodial activities?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-plain": 1,
+        "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-example": 1,
+        "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fiduciary-funds-financial-statements.fiduciary-fund-statements",
+      "hash": "55710fbd365d",
+      "answers": [
+        {
+          "id": "bar-fiduciary-funds-financial-statements.fiduciary-fund-statements.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When you look after someone's money, you owe them two answers: how much of it is there, and what happened to it this year?\n\nThe first statement gives the year-end amount. The second lists what was added and what was taken out.\n\nThe words are chosen with care. \"Revenue\" would suggest that the government had earned something for itself, and \"expense\" that it had used something up in serving its citizens. It did neither. It took in and paid out other people's money, so the plain words \"additions\" and \"deductions\" fit better.",
+          "followups": [
+            "What makes up the additions of a pension trust?",
+            "Is there a statement of cash flows for these funds?",
+            "How do the two statements tie together?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.fiduciary-fund-statements.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub City has two pension trust funds and three custodial funds. Its fiduciary statements have two columns, one for each type:\n\n| | Pension trust | Custodial |\n| --- | ---: | ---: |\n| Beginning net position | $30,000,000 | $100,000 |\n| Additions | 4,000,000 | 5,000,000 |\n| Deductions | 2,500,000 | 4,950,000 |\n| **Ending net position** | **$31,500,000** | **$150,000** |\n\nThe pension figures build up over decades, while the custodial money comes in and goes right out again. Neither column appears in the city's government-wide statements.",
+          "followups": [
+            "Where would an investment trust fund appear?",
+            "Which items are deductions in a pension trust?",
+            "Are major fund rules used here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.fiduciary-fund-statements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A government that holds other people's money has to be able to prove where it went. Without a statement of changes, a fund could end the year at the same $1 million it began with, after $60 million had passed through. The people it belonged to would have no way to see whether all $60 million was paid to the right places.\n\nThe old agency funds had exactly that gap: they showed what was held and owed, not what had moved. Custodial funds now show both, so a school district can compare what the county says it paid with what actually arrived.",
+          "followups": [
+            "Can a custodial fund show additions as one line?",
+            "What does net position restricted for pensions mean?",
+            "Why are these funds not in the government-wide statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fiduciary-funds-financial-statements.fiduciary-fund-statements.card-plain": 1,
+        "bar-fiduciary-funds-financial-statements.fiduciary-fund-statements.card-example": 1,
+        "bar-fiduciary-funds-financial-statements.fiduciary-fund-statements.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fiduciary-funds-financial-statements.pension-trust-net-position",
+      "hash": "ac0470f9bda3",
+      "answers": [
+        {
+          "id": "bar-fiduciary-funds-financial-statements.pension-trust-net-position.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The trust began the year with $20,000,000 for retirees. It grew because people paid in and the investments earned something, $3,500,000 together. It shrank because retirees were paid, some workers left and took back what they had put in, and the plan had running costs, $2,100,000 together.\n\nSo it ended $1,400,000 larger.\n\nBenefits and refunds may look like bad news, since they make the fund smaller. But paying them is what the fund is for. The question is whether what comes in can keep up over the long run.",
+          "followups": [
+            "What are refunds in a pension trust?",
+            "Is $21,400,000 enough to pay all future benefits?",
+            "Where would investment managers' fees go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.pension-trust-net-position.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up the additions:** $2,200,000 + $1,300,000 = $3,500,000.\n2. **Add up the deductions:** $1,800,000 + $100,000 + $200,000 = $2,100,000.\n3. **Find the net increase:** $3,500,000 - $2,100,000 = $1,400,000.\n4. **Add the opening balance:** $20,000,000 + $1,400,000 = **$21,400,000**.\n\nThis figure must equal the trust's assets less its liabilities at year-end, which is a quick way to catch an error.\n\nOne item is easy to miss: the $100,000 of refunds. They go to workers who left before earning a pension and took back their own contributions, so they are deductions, just as benefits are. They do not reduce the contributions of the year.",
+          "followups": [
+            "What if $150,000 of benefits were owed but unpaid?",
+            "How does the net pension liability use this figure?",
+            "What if investments had lost $1,300,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.pension-trust-net-position.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The ending balance is what the plan has set aside, and it is one side of the most watched figure in public finance. Take it from what the plan owes its members for past service, and you have the net pension liability, the hole that taxpayers may have to fill. Miss a deduction, and the hole looks smaller than it is.\n\nThe pieces matter to the people paying. Here contributions of $2,200,000 barely covered the $2,100,000 going out. In a bad year for investments the trust would shrink, and the city would have to put in more from its budget, or workers would.",
+          "followups": [
+            "Where is the net pension liability reported?",
+            "How is investment income measured in the trust?",
+            "Which account names does this statement use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fiduciary-funds-financial-statements.pension-trust-net-position.card-plain": 1,
+        "bar-fiduciary-funds-financial-statements.pension-trust-net-position.card-steps": 1,
+        "bar-fiduciary-funds-financial-statements.pension-trust-net-position.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fiduciary-funds-financial-statements.investment-vs-administrative-expense",
+      "hash": "f2790683af16",
+      "answers": [
+        {
+          "id": "bar-fiduciary-funds-financial-statements.investment-vs-administrative-expense.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A pension plan pays two kinds of bills. One is the price of making money: fees to the people who manage its investments. The other is the price of running the office: the actuary, the auditor, and the staff who send out checks.\n\nIf you earned $100 on a rental house and paid an agent $10 to run it, you would say you made $90. The plan talks about its investments the same way, so managers' fees come straight off the income.\n\nOffice costs did not produce that income. They are part of what the plan pays out, so they are listed with the benefits.",
+          "followups": [
+            "Where do custodians' fees go?",
+            "What makes up net investment income?",
+            "Are staff salaries administrative expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.investment-vs-administrative-expense.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda County's pension trust has a $900,000 rise in the fair value of its investments, $600,000 of interest and dividends, $110,000 of fund managers' fees, and $75,000 of audit and actuarial fees.\n\nNet investment income, among the additions: $900,000 + $600,000 - $110,000 = **$1,390,000**\n\nAdministrative expense, among the deductions: **$75,000**\n\nIf the managers' fees were listed as a deduction instead, additions would show $1,500,000 and deductions $185,000. The difference between them would still be $1,315,000, so the net increase would hide the mistake.",
+          "followups": [
+            "How would a fall in fair value be shown?",
+            "Is the $110,000 shown separately or just netted?",
+            "What other deductions would this trust have?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.investment-vs-administrative-expense.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Retirees and taxpayers want to know what the plan's investments really earned for them. Income of $1,500,000 that took $400,000 of fees to produce is not as good as $1,300,000 that took $50,000. Setting the fees against the income shows the result after costs, and an expensive manager has nowhere to hide.\n\nPut the fees among the deductions, and the board could boast about its gross returns while the cost sat on another part of the page, looking like office overhead. The net increase would be the same either way, so nobody would be alerted by the bottom line.",
+          "followups": [
+            "What is the money-weighted rate of return?",
+            "What if investment and office costs cannot be separated?",
+            "Do benefit plans of companies follow the same rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fiduciary-funds-financial-statements.investment-vs-administrative-expense.card-plain": 1,
+        "bar-fiduciary-funds-financial-statements.investment-vs-administrative-expense.card-example": 1,
+        "bar-fiduciary-funds-financial-statements.investment-vs-administrative-expense.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fiduciary-funds-financial-statements.custodial-collection-entry",
+      "hash": "e1cf488cca91",
+      "answers": [
+        {
+          "id": "bar-fiduciary-funds-financial-statements.custodial-collection-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The county has taken in $3,000,000, but it is not $3,000,000 better off. It is doing the school district a favor by collecting taxes that belong to the district.\n\nThe custodial fund still has to show that the money came in, so it calls it an addition. When the money goes to the district, the fund shows a deduction. Neither word suggests that the county earned or spent anything.\n\nThe district is the one with revenue. These are its taxes, no matter whose name is on the envelope that the taxpayer mailed.",
+          "followups": [
+            "What entry records payment to the district?",
+            "What if the county keeps a collection fee?",
+            "How would undistributed cash be shown at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.custodial-collection-entry.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 2, Polar County collects $800,000 of property taxes for a park district and sends on $760,000. Its custodial fund records the payment like this:\n\n```journal\nDr. Deductions: Payments of Property Tax to Other Governments[ded] 760,000\nCr. Cash[a] 760,000\n```\n\nWith additions of $800,000 and deductions of $760,000, the fund still holds $40,000 for the park district.\n\nThe county also collected $5,000,000 of its own property taxes on the same bills. That is revenue in its General Fund and never touches the custodial fund.",
+          "followups": [
+            "Is the $40,000 a liability or net position?",
+            "Would the park district record a receivable?",
+            "Do these amounts appear government-wide?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.custodial-collection-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the county recorded the $3,000,000 as its own revenue, and the payment as its own spending, it would look like a bigger government than it is. Residents comparing taxes per person would think that the county was taking and spending $3,000,000 more, when that money went to the schools.\n\nIt would also be counted twice, once by the county and once by the district. And a county that saw the money as its own might be tempted to hold on to it for a while to cover its bills, while the schools borrowed to meet payroll.",
+          "followups": [
+            "What did agency funds report before custodial funds?",
+            "What other collections go through custodial funds?",
+            "Can short-term collections be reported as one line?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fiduciary-funds-financial-statements.custodial-collection-entry.card-plain": 1,
+        "bar-fiduciary-funds-financial-statements.custodial-collection-entry.card-example": 1,
+        "bar-fiduciary-funds-financial-statements.custodial-collection-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-fiduciary-funds-financial-statements.custodial-liability-or-net-position",
+      "hash": "79edb3484bf4",
+      "answers": [
+        {
+          "id": "bar-fiduciary-funds-financial-statements.custodial-liability-or-net-position.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You are holding $500 for a friend. If they have asked for it, or it is simply due to them now, you owe it. If they get it only once something else happens, such as turning in a form, you are holding it for them, but you do not owe it yet.\n\nThe county sorts its cash the same way. The money belongs to others in either case. The only question is whether the county has to hand it over now.\n\nIf so, it is a debt, a liability. If not, it stays in net position, labeled as set aside for those governments.",
+          "followups": [
+            "What events compel the county to pay?",
+            "Can one fund have both at year-end?",
+            "How did agency funds treat this cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.custodial-liability-or-net-position.card-example.v1",
+          "preset": "card-example",
+          "text": "At December 31, Year 2, Kodiak County's custodial fund holds $700,000.\n\n- $450,000 is property tax for a school district. The law says that it belongs to the district as soon as it is collected, with nothing more for the district to do. It is a **liability**, due to other governments.\n- $250,000 is a fire district's share of a tax. The county pays it only after the fire district files its yearly report, and it has not filed yet. It is **net position restricted for other governments**.\n\nThe statement of fiduciary net position shows $700,000 of assets, $450,000 of liabilities, and $250,000 of net position.",
+          "followups": [
+            "What happens when the fire district files its report?",
+            "Does either amount affect the county's own net position?",
+            "What if the school district demanded payment early?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-fiduciary-funds-financial-statements.custodial-liability-or-net-position.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A school district counting on its taxes wants to know whether the county owes it the money today. A liability says yes. If the county reported the cash as net position when payment was already due, the district would have no sign in the statements that the county was late.\n\nThe opposite mistake promises too much. Showing a liability for money that still depends on a condition tells the recipient to expect cash that may not come, and it might budget to spend it. For the people on the other side of the fund, this line is the difference between \"yours now\" and \"yours if.\"",
+          "followups": [
+            "Do trust funds also report liabilities to beneficiaries?",
+            "What is net position restricted for pensions?",
+            "Which statement shows the undistributed amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-fiduciary-funds-financial-statements.custodial-liability-or-net-position.card-plain": 1,
+        "bar-fiduciary-funds-financial-statements.custodial-liability-or-net-position.card-example": 1,
+        "bar-fiduciary-funds-financial-statements.custodial-liability-or-net-position.card-matters": 1
+      }
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 ---
 uid: far-investments
+description: "Trading, AFS, and HTM debt securities, equity securities, and the equity method, with journal entries. Free FAR chapter with practice questions."
 ---
 
 # Investments

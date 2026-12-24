@@ -1,5 +1,6 @@
 ---
 uid: bar-planning-techniques
+description: "Cost-benefit and breakeven analysis, worked through one company's decision to automate. Free BAR chapter with practice questions."
 ---
 
 # Planning Techniques

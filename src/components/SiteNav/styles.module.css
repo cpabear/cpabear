@@ -1,56 +1,5 @@
-/* The navbar's menus and buttons after Dataslope's header: the section links
-   in the Textbook, Practice, and Flashcards menus, the light and dark pill,
-   and the Sign in button or account menu. All in Inter. */
-
-/* Section links in the menus: code and full name, like the home page's
-   section pickers. Rows shift color subtly on hover with no background fill. */
-.sectionLink {
-  display: flex;
-  align-items: center;
-  gap: 0.625rem;
-  font-family: var(--ifm-font-family-base);
-  font-size: 0.875rem;
-  white-space: nowrap;
-}
-
-.sectionCode {
-  flex-shrink: 0;
-  min-width: 1.9rem;
-  font-weight: 600;
-}
-
-.sectionName {
-  color: var(--ifm-color-emphasis-500);
-  font-weight: 400;
-  transition: color 0.15s;
-}
-
-[data-theme="dark"] .sectionName {
-  color: var(--ifm-color-emphasis-300);
-}
-
-.sectionLink:not(.sectionLinkActive):hover .sectionName {
-  color: var(--ifm-color-emphasis-700);
-}
-
-[data-theme="dark"] .sectionLink:not(.sectionLinkActive):hover .sectionName {
-  color: var(--ifm-color-emphasis-400);
-}
-
-/* The section the reader is in, in the link color. The element and both
-   classes outrank the menu's own row color (.center .dropdown__link in
-   src/theme/Navbar/Content). */
-a.sectionLink.sectionLinkActive,
-a.sectionLink.sectionLinkActive:hover,
-[data-theme="dark"] a.sectionLink.sectionLinkActive,
-[data-theme="dark"] a.sectionLink.sectionLinkActive:hover {
-  color: var(--ifm-link-color);
-}
-
-a.sectionLink.sectionLinkActive .sectionName,
-[data-theme="dark"] a.sectionLink.sectionLinkActive .sectionName {
-  color: var(--ifm-link-color);
-}
+/* The navbar's buttons after Dataslope's header: the light and dark pill, and
+   the Sign in button or account menu. All in Inter. */
 
 /* The light and dark pill, after Dataslope's .ds-theme-pill: 1.75rem tall and
    3.25rem wide, on a pale gray track (white at 7% in dark mode), with a sun
@@ -232,7 +181,7 @@ a.sectionLink.sectionLinkActive .sectionName,
   z-index: calc(var(--ifm-z-index-fixed) + 10);
 }
 
-/* The account menu: the same surface as the navbar's dropdowns. */
+/* The account menu: the page color with a hairline and a soft shadow. */
 .menuPopup {
   min-width: 14rem;
   padding: 0.375rem;

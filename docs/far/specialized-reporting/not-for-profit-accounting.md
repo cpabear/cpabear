@@ -1,5 +1,6 @@
 ---
 uid: far-not-for-profit-accounting
+description: "Not-for-profit accounting: net assets with and without donor restrictions, contributions, and the statements. Free FAR chapter with practice questions."
 ---
 
 # Not-for-Profit Accounting

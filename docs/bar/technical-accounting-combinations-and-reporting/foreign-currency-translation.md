@@ -1,5 +1,6 @@
 ---
 uid: bar-foreign-currency-translation
+description: "The functional currency, the current rate method, and the cumulative translation adjustment. Free BAR chapter with practice questions."
 ---
 
 # Foreign Currency Translation

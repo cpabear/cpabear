@@ -1,0 +1,381 @@
+{
+  "chapter": "bar-financial-reporting-entity",
+  "cards": [
+    {
+      "question": "bar-financial-reporting-entity.primary-government-criteria",
+      "hash": "575151696802",
+      "answers": [
+        {
+          "id": "bar-financial-reporting-entity.primary-government-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some governments do one job, such as running schools. The question here is whether such a government stands on its own or is really an arm of a bigger one.\n\nThe three tests ask who it answers to. Do voters choose its leaders directly, or does a mayor appoint them? Could it sign a contract or be taken to court in its own name? Can it set its budget, raise money, and borrow without asking another government first?\n\nIf all three point back to the government itself, it publishes its own report as a primary government. One \"ask the city first\" is enough to show that it leans on somebody else. States, cities, and counties do not have to pass these tests.",
+          "followups": [
+            "Which corporate powers make an organization legally separate?",
+            "Does approval of the budget by a county end fiscal independence?",
+            "What if the organization is not legally separate at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.primary-government-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Two school districts serve the Bear City area. Both have boards elected by the voters, and both can sue, own property, and sign contracts in their own names.\n\n- **Hillside School District** adopts its budget, sets its property tax levy, and issues bonds on its own authority. It meets all three criteria, so it is a primary government.\n- **Riverside School District** must send its budget and tax levy to the city council for approval. It fails fiscal independence, so it is not a primary government.\n\nRiverside is likely a component unit of Bear City. The next step is to apply the component unit criteria, where fiscal dependency counts only together with a financial benefit or burden relationship.",
+          "followups": [
+            "What would count as a financial burden for Bear City?",
+            "Would Riverside be blended or discretely presented?",
+            "What if Riverside's board were appointed instead of elected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.primary-government-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This decides whose annual report the organization belongs in. Treat a dependent school district as a primary government, and the city's report leaves out an organization whose budget, taxes, and borrowing the city controls. A bond investor reading that report would not see debt that the city has a hand in.\n\nThe opposite error hurts too. Folding an independent district into the city's report suggests that the council answers for schools it cannot direct, and taxpayers may blame the wrong elected officials for the district's tax rate. The criteria follow accountability: the government that voters can hold responsible is the one that reports.",
+          "followups": [
+            "Can a primary government have component units of its own?",
+            "Which governments skip the three criteria?",
+            "What makes a district fiscally dependent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-reporting-entity.primary-government-criteria.card-plain": 1,
+        "bar-financial-reporting-entity.primary-government-criteria.card-example": 1,
+        "bar-financial-reporting-entity.primary-government-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-reporting-entity.component-unit-criteria",
+      "hash": "f71c418b8068",
+      "answers": [
+        {
+          "id": "bar-financial-reporting-entity.component-unit-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A city often sets up separate organizations to run buses, housing, or stadiums. On paper each is its own legal body. The question is whether the city is still answerable for it.\n\nThere are three ways to say yes. The city picks most of the board and also has real power over the organization or money riding on it. Or the organization cannot tax, borrow, or budget without the city, and money ties the two together. Or the tie is so close that a reader would be misled if it were missing.\n\nNotice that the first two each need two things. Choosing the board alone, or approving the budget alone, is not enough without the second half.",
+          "followups": [
+            "What counts as imposing will?",
+            "What is a financial benefit or burden?",
+            "When would leaving out a foundation be misleading?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.component-unit-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City's mayor appoints six of the nine directors of the Bear City Stadium Authority, a legally separate organization. The city cannot remove them at will or change the authority's budget or prices, but it has guaranteed the authority's bonds.\n\nSix of nine is a voting majority, and the guarantee is a financial burden, because the city is obligated for the authority's debt. Both halves of the first condition are met, so the authority is a **component unit**.\n\nTake the guarantee away and nothing else changes on the board, yet the answer does. With no power to impose its will and no benefit or burden, the city would only disclose the authority as a related organization.",
+          "followups": [
+            "Is the Stadium Authority blended or discretely presented?",
+            "What if the mayor appointed only four of nine?",
+            "Would the power to approve ticket prices be enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.component-unit-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Governments can move borrowing and services into separate authorities. If legal form decided what goes in the report, a city could guarantee a stadium's bonds and show readers a balance sheet with no sign of the stadium. When fares or rents fall short, taxpayers would learn about the guarantee by paying for it.\n\nThe criteria also keep out organizations that a government cannot control and does not stand behind. Including one of those would make the reporting entity look richer, or deeper in debt, than what its officials actually answer for, and a lender could count on resources the city has no claim to.",
+          "followups": [
+            "How are major component units shown under GASB 103?",
+            "What happens to an organization that meets none of these?",
+            "Does legal separation come before these tests?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-reporting-entity.component-unit-criteria.card-plain": 1,
+        "bar-financial-reporting-entity.component-unit-criteria.card-example": 1,
+        "bar-financial-reporting-entity.component-unit-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-reporting-entity.imposing-will",
+      "hash": "abd6f50add5b",
+      "answers": [
+        {
+          "id": "bar-financial-reporting-entity.imposing-will.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine that the city council disagrees with something a bus authority wants to do. Can it get its way? If so, it can impose its will.\n\nThe five powers are the usual levers: replace the board members, change the budget, say no to a fare increase, overrule a decision, or pick the people who run the place each day. Holding one lever is enough, because any of them lets the city shape what the authority does and how much service it gives.\n\nPower that works only in special cases does not count. If board members can be removed only for misconduct, the city cannot use the threat of removal to steer an ordinary decision.",
+          "followups": [
+            "Is imposing will enough without appointing the board?",
+            "Does appointing the authority's director count?",
+            "What if the city never uses its power?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.imposing-will.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City appoints all seven members of its Water Authority's board. By law they can be removed only for misconduct, and the council has no say over the budget. However, any increase in water rates needs the council's approval.\n\nRemoval for cause does not count, but approving rate changes that affect the authority's revenues does. That single power lets Bear City impose its will. Together with the voting majority, it makes the Water Authority a component unit.\n\nSuppose instead that the authority could raise its rates by itself. The city would then hold none of the five powers, and the answer would turn on whether there is a financial benefit or burden.",
+          "followups": [
+            "Would a guarantee of the authority's bonds change the answer?",
+            "What if the council could veto board decisions?",
+            "Is the Water Authority blended or discretely presented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.imposing-will.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Appointing a board and then having no further say is very different from being able to redirect the organization next week. The five powers separate those two cases, so the city's report covers what its officials can actually steer.\n\nMiss one of them, for instance a veto over fares buried in the state law that created a transit authority, and the authority drops out of the statements and into a note. Residents then lose sight of an organization whose prices their own council controls, and the council can blame \"an independent authority\" for a fare increase that it approved.",
+          "followups": [
+            "Where would I find these powers in a question?",
+            "How does a financial burden differ from imposing will?",
+            "What is disclosed about a related organization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-reporting-entity.imposing-will.card-plain": 1,
+        "bar-financial-reporting-entity.imposing-will.card-example": 1,
+        "bar-financial-reporting-entity.imposing-will.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-reporting-entity.financial-benefit-or-burden",
+      "hash": "01174cb233de",
+      "answers": [
+        {
+          "id": "bar-financial-reporting-entity.financial-benefit-or-burden.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Forget control for a moment and follow the money. If the other organization does well, can the city get at the cash? If it does badly, does the city have to pay?\n\nA yes to either ties their finances together. The benefit side is a right to the organization's resources, such as a law that sends its surplus to the city. The burden side has two forms: covering its losses or supporting it, and standing behind its debt, as a guarantor does.\n\nNothing has to have been paid yet. A guarantee is a burden on the day it is signed, even if the organization always pays its own bills.",
+          "followups": [
+            "Is a benefit or burden enough to make a component unit?",
+            "Does an annual subsidy count as a burden?",
+            "Does this matter if the city can impose its will?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.financial-benefit-or-burden.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear County appoints most of the board of each of two legally separate organizations, and it cannot impose its will on either.\n\n- **Bear County Hospital Authority:** state law requires the county to cover the hospital's operating deficits. That is a financial burden, so the county is financially accountable and the hospital is a component unit, even in a year with no deficit.\n- **Bear County Arts Council:** it lives on donations and ticket sales. The county has no right to its money, does not fund its losses, and has not backed its loans. There is no benefit or burden, so it is a related organization, disclosed in the notes.",
+          "followups": [
+            "What if the county chose to give the Arts Council a grant?",
+            "Would the hospital be blended?",
+            "What if the county appointed no one to the hospital's board?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.financial-benefit-or-burden.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A promise to cover someone else's losses costs nothing until the bad year comes, which makes it easy to overlook. If a county must fund its hospital's deficits and the report never includes the hospital, bond investors see only the county's own healthy numbers. The strain appears later, as a surprise tax increase or a cut to other services.\n\nThe benefit side matters for the same reason in reverse: a city entitled to a parking authority's surplus has a source of money that readers should know about. Tying the test to money, not just to votes on a board, brings both kinds of exposure into view.",
+          "followups": [
+            "How is a city's subsidy to a component unit reported?",
+            "What does fiscally dependent mean?",
+            "Can an organization have both a benefit and a burden?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-reporting-entity.financial-benefit-or-burden.card-plain": 1,
+        "bar-financial-reporting-entity.financial-benefit-or-burden.card-example": 1,
+        "bar-financial-reporting-entity.financial-benefit-or-burden.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-reporting-entity.blending-criteria",
+      "hash": "dd9c47bf15f2",
+      "answers": [
+        {
+          "id": "bar-financial-reporting-entity.blending-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some component units are separate only on paper. The same people run them, or they work only for the city, or the city pays off their debts, or the city is the only member of the nonprofit. Showing such a unit in its own column would suggest a separate operation that does not really exist.\n\nSo its numbers are blended in, as if it were another department: its funds sit among the city's own funds. The four criteria describe different ways of being that close, and any one will do.\n\nBlending is the exception. An organization that serves the public and pays its own way is shown beside the city instead, even if the city controls it.",
+          "followups": [
+            "What happens to a blended unit's general fund?",
+            "Is sharing the same board enough by itself?",
+            "Where do blended units appear in the statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.blending-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "The Bear City Council also sits as the board of the Bear City Redevelopment Agency, a component unit. The agency renews neighborhoods for the public and repays its bonds from its own tax revenues.\n\n- **Same board:** yes. The city also guarantees the agency's bonds, a financial burden, so this criterion is fully met.\n- **Exclusive benefit:** no, it serves the public.\n- **Debt repaid by the city:** no, the agency repays it.\n\nOne criterion is enough, so the agency is **blended**. Without the guarantee, or any other financial link, and with its own managers running it, the shared board would fall short and the agency would be discretely presented.",
+          "followups": [
+            "What counts as operational responsibility?",
+            "What if only four of nine board members overlapped?",
+            "Which of the city's funds would hold the agency's activity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.blending-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a city sets up a building corporation that borrows $30,000,000 for a new city hall, all of it to be repaid by the city. If that corporation appeared in a column of its own, a reader could conclude that some other organization owes the money. Blending puts the debt with the primary government, whose taxpayers will pay it.\n\nBlending too freely misleads in the other direction. A housing authority's rents and restricted cash, mixed into the city's funds, would make the city look as if it had money to spend on police and parks. That is why the bar is high and most component units are discretely presented.",
+          "followups": [
+            "How are transactions with a blended unit reported?",
+            "Why does GASB 80 single out nonprofit corporations?",
+            "Does the size of the unit affect blending?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-reporting-entity.blending-criteria.card-plain": 1,
+        "bar-financial-reporting-entity.blending-criteria.card-example": 1,
+        "bar-financial-reporting-entity.blending-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-reporting-entity.blended-or-discrete-scenario",
+      "hash": "f12aa8b3e9e6",
+      "answers": [
+        {
+          "id": "bar-financial-reporting-entity.blended-or-discrete-scenario.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This authority has one customer, the city, and one source of money, also the city. It puts up the city's offices, and the city pays off the loans. Take the city away and it would have nothing to do and no way to pay.\n\nA unit like that is a tool the city uses to borrow and build, not a separate operation. So its numbers are reported as if they were the city's own. Either fact, the single customer or the city-paid debt, would settle it. Having both only makes the case plainer.",
+          "followups": [
+            "What if the authority also built offices for the county?",
+            "In which funds would its bonds and construction appear?",
+            "What would make it discretely presented instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.blended-or-discrete-scenario.card-example.v1",
+          "preset": "card-example",
+          "text": "Compare two component units of Kodiak City.\n\nThe **Kodiak School Buildings Corporation** issues bonds to build schools that the city itself operates, and the city's lease payments repay the bonds. It works only for the city and lives on the city's money, so it is blended.\n\nThe **Kodiak Housing Authority** also issues bonds and builds. But families rent its apartments, and those rents repay its bonds. It serves the public and pays its own debt. Its board members are not on the council, and it is not a nonprofit whose only member is the city, so no criterion is met and it is **discretely presented**.\n\nBoth build with borrowed money. What differs is who benefits and who repays.",
+          "followups": [
+            "What if the city guaranteed the Housing Authority's bonds?",
+            "How are the lease payments reported once the unit is blended?",
+            "Would the Housing Authority appear in the fund statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.blended-or-discrete-scenario.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Building authorities are a common way for cities to borrow, often because debt limits or voter approval rules apply to the city itself. If this one were shown as a discretely presented unit, its bonds would sit in a column marked as someone else's, and the city's own column would look lighter on debt than it is.\n\nA rating analyst adding up what taxpayers must repay could miss the city hall bonds entirely. The fund statements would also be silent about the construction spending, since discretely presented units never appear there. Blending puts both the debt and the spending where the city's own are.",
+          "followups": [
+            "Which statement shows the authority's long-term bonds?",
+            "Does it matter who sits on the authority's board?",
+            "Which criterion covers debt the city will repay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-reporting-entity.blended-or-discrete-scenario.card-plain": 1,
+        "bar-financial-reporting-entity.blended-or-discrete-scenario.card-example": 1,
+        "bar-financial-reporting-entity.blended-or-discrete-scenario.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-reporting-entity.component-units-by-statement",
+      "hash": "ea9938f61edc",
+      "answers": [
+        {
+          "id": "bar-financial-reporting-entity.component-units-by-statement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A government's report shows the same finances in two layers. The government-wide statements give the big picture, and the fund statements show the separate pots of money.\n\nA blended unit is treated as part of the city, so it goes wherever the city goes: both layers. A discretely presented unit is a neighbor the city answers for. It gets its own space in the big picture, but its money is not in the city's pots, so it is not in the fund statements.\n\nA fiduciary unit, such as a pension plan, holds money for other people. It is left out of the big picture, because the city cannot spend that money, and shown only with the funds held in trust.",
+          "followups": [
+            "Do discretely presented units each get their own column?",
+            "Why are fiduciary activities kept out of the government-wide statements?",
+            "What if a blended unit has its own general fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.component-units-by-statement.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City has three component units, and here is where a reader would find each one:\n\n- **Building Authority** (blended): its construction spending is in a capital projects fund of the city, and its bonds are in the city's governmental activities column.\n- **Transit Authority** (discretely presented, major): a column to the right of the primary government's total in the government-wide statements. A search of the fund statements finds nothing.\n- **Employees' Pension Plan** (fiduciary): the statement of fiduciary net position and the statement of changes in it, and nowhere in the government-wide statements.\n\nThe same city, three units, three different places to look.",
+          "followups": [
+            "How would a nonmajor component unit be shown?",
+            "What makes the Transit Authority a major component unit?",
+            "How is a city loan to the Transit Authority reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.component-units-by-statement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each placement answers the question \"whose money is this?\" Put a pension plan's $200,000,000 of investments in the government-wide statements, and the city looks rich with money that belongs to its retirees. Put a housing authority in the city's fund statements, and its rents look like cash that the council could budget.\n\nLeaving a discretely presented unit out of the government-wide statements would hide an organization that the city must answer for. A reader who knows the layout also avoids a common mistake: finding no transit authority in the fund statements and concluding that the city has none.",
+          "followups": [
+            "What did GASB 103 change about major component units?",
+            "When are combining statements used?",
+            "Are balances with component units eliminated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-reporting-entity.component-units-by-statement.card-plain": 1,
+        "bar-financial-reporting-entity.component-units-by-statement.card-example": 1,
+        "bar-financial-reporting-entity.component-units-by-statement.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-financial-reporting-entity.related-organization",
+      "hash": "87c7a1734ada",
+      "answers": [
+        {
+          "id": "bar-financial-reporting-entity.related-organization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Here the city chooses the people but then has no further say. It names most of the board, and after that it cannot overrule them, has no right to the organization's money, and does not owe anything if the organization fails.\n\nIt is a bit like a judge who picks the members of a panel and then leaves them alone. The connection is real, so readers are told about it in a note. But the city does not answer for the results, so the organization's numbers stay out of the city's statements.\n\nThe word to hold on to is accountable. Appointing the board is only half of financial accountability. The other half is control or money.",
+          "followups": [
+            "What would turn it into a component unit?",
+            "How does this differ from a jointly governed organization?",
+            "What if leaving it out would be misleading?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.related-organization.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda City's mayor appoints five of the eight trustees of the Panda City History Museum, a separate legal body. Trustees serve fixed terms and can be removed only for misconduct. The museum sets its own budget and admission prices, pays its own debts, and keeps whatever it earns.\n\nFive of eight is a voting majority, but the city holds no power to impose its will and has no financial benefit or burden. Nor could it reach the museum's money, so omitting it misleads no one. The museum is a **related organization**: Panda City describes the relationship in the notes and includes none of the museum's amounts.",
+          "followups": [
+            "What if the city agreed to cover the museum's losses?",
+            "What if the council had to approve the museum's budget?",
+            "What if the museum were not legally separate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-financial-reporting-entity.related-organization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If appointing a board were enough, a city would report the assets and debts of every hospital or museum whose trustees the mayor names. Its totals would swell with money that the council can never spend and loans that taxpayers will never repay, and a lender would misjudge both.\n\nThe note still has a purpose. A resident who sees the mayor's appointees running a troubled hospital can learn that the city chose them but does not control the hospital or stand behind its debt. Saying nothing would leave people guessing how far the city's responsibility goes.",
+          "followups": [
+            "How is a joint venture reported instead?",
+            "What makes a government financially accountable?",
+            "Is a legally inseparable commission a related organization?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-financial-reporting-entity.related-organization.card-plain": 1,
+        "bar-financial-reporting-entity.related-organization.card-example": 1,
+        "bar-financial-reporting-entity.related-organization.card-matters": 1
+      }
+    }
+  ]
+}

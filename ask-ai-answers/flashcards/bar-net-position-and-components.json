@@ -1,0 +1,428 @@
+{
+  "chapter": "bar-net-position-and-components",
+  "cards": [
+    {
+      "question": "bar-net-position-and-components.three-components",
+      "hash": "76a6a996b174",
+      "answers": [
+        {
+          "id": "bar-net-position-and-components.three-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Net position is what a government would have left after setting its debts against what it owns. One total hides a lot, because not all of it can be used the same way.\n\nSo it is split by what stands in the way. Some is roads and buildings, net of what is still owed on them, and nobody can pay a salary with a bridge. Some is money that outsiders or the law have reserved for one purpose. The rest is free of both ties.\n\nA household could do the same: equity in the house, the college fund, and everything else, which might well be less than zero once the other debts are counted.",
+          "followups": [
+            "How does net position differ from fund balance?",
+            "Can the unrestricted component be negative?",
+            "Which statements report these three components?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.three-components.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub City's governmental activities report net position of $10,000,000 in the government-wide statements:\n\n| Component | Amount |\n|---|---:|\n| Net investment in capital assets | $11,500,000 |\n| Restricted for road repairs (state grant) | $900,000 |\n| Unrestricted | ($2,400,000) |\n\nThey add up: $11,500,000 + $900,000 - $2,400,000 = $10,000,000.\n\nThe total looks comfortable, but most of it is streets and buildings, the grant can go only to roads, and the last line is a deficit. Nothing here is labeled committed or assigned. Those words appear in the city's governmental funds, not in these statements.",
+          "followups": [
+            "What could cause the $2,400,000 deficit?",
+            "Where would money committed by the council appear?",
+            "Does an enterprise fund show the same components?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.three-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A council member who sees net position of $50,000,000 might ask why taxes are going up. The split answers: if $48,000,000 is the sewer system and $5,000,000 belongs to grant programs, the government is actually $3,000,000 short of everything else it owes.\n\nShow only the total, and residents may demand tax cuts that the government cannot afford. Lenders read the same split to see what is left to meet obligations that have no building behind them, such as pensions. Borrowing the funds' labels here would confuse them further, since money the council set aside on its own can be freed by the council.",
+          "followups": [
+            "Which component do pension liabilities reduce?",
+            "What makes net position restricted?",
+            "In what order should I compute the components?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-net-position-and-components.three-components.card-plain": 1,
+        "bar-net-position-and-components.three-components.card-example": 1,
+        "bar-net-position-and-components.three-components.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-net-position-and-components.nica-definition",
+      "hash": "db72d9d86cea",
+      "answers": [
+        {
+          "id": "bar-net-position-and-components.nica-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It is the government's equity in its roads, buildings, and equipment, like the equity in a house: what the house is carried at, less what you still owe on it.\n\nOnly debt that paid for those assets counts, because the aim is to match each asset with its own loan. A pension bond has nothing to do with the library, so it stays out. So does money borrowed but still sitting in the bank, since it has not become a building yet.\n\nThe deferred items are leftovers tied to the same assets or loans, such as a loss from refinancing the bonds. They travel with the debt they belong to.",
+          "followups": [
+            "Do lease liabilities count as capital-related debt?",
+            "How do premiums and discounts change the debt?",
+            "Is a refunding bond still capital-related?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.nica-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak County owns buildings that cost $30,000,000, with $12,000,000 of accumulated depreciation. It owes $10,000,000 on bonds that paid for them, all spent, and has a $300,000 deferred outflow from a loss on refunding those bonds. It also owes $6,000,000 of pension obligation bonds.\n\n- Capital assets, net: $30,000,000 - $12,000,000 = $18,000,000\n- Less capital-related debt: $18,000,000 - $10,000,000 = $8,000,000\n- Plus the deferred outflow: $8,000,000 + $300,000 = **$8,300,000**\n\nThe pension bonds are left out. They paid for no building, so they reduce unrestricted net position instead.",
+          "followups": [
+            "What if $1,000,000 of the bonds were unspent?",
+            "How would a $200,000 premium change the answer?",
+            "What if the bonds built schools the county does not own?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.nica-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This component tells readers how much of the government's wealth is locked in things it uses and cannot spend. Get the debt wrong and the money seems to move to a different shelf.\n\nSuppose someone subtracts pension bonds here. The buildings look more heavily mortgaged than they are, and unrestricted net position looks better by the same amount, so the pension shortfall is hidden among the streets and buildings. Investors would misread the very weakness they were checking for. Leaving out debt that did pay for buildings does the opposite: it overstates the equity in them and makes the unrestricted line look worse than it is.",
+          "followups": [
+            "What does a falling balance here suggest?",
+            "How does depreciation affect this component?",
+            "Can net investment in capital assets be negative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-net-position-and-components.nica-definition.card-plain": 1,
+        "bar-net-position-and-components.nica-definition.card-example": 1,
+        "bar-net-position-and-components.nica-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-net-position-and-components.unspent-debt-proceeds",
+      "hash": "3164ab2ac48e",
+      "answers": [
+        {
+          "id": "bar-net-position-and-components.unspent-debt-proceeds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Net investment in capital assets compares buildings with the loans that paid for them. If part of a loan is still in the bank, there is no building yet for that part, so counting it would make the buildings look more indebted than they are.\n\nThe leftover cash has to sit in one of the other components, and the loan behind it goes along. The bond agreement usually says the cash may be used only for construction, so that place is restricted. Borrowed cash and the debt for it cancel out, which makes sense: holding money you have borrowed does not make you richer.",
+          "followups": [
+            "What happens as the remaining proceeds are spent?",
+            "What if the unspent cash were not restricted?",
+            "Does borrowing ever change total net position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.unspent-debt-proceeds.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar City borrows $12,000,000 to build a fire station. By year-end it has spent $9,500,000, and $2,500,000 is in the bank, restricted to construction.\n\n- **Net investment in capital assets:** $9,500,000 of construction in progress less the $9,500,000 of debt that paid for it = $0.\n- **Restricted:** $2,500,000 of cash less $2,500,000 of debt = $0.\n\nHad all $12,000,000 been charged against the station, net investment in capital assets would show $9,500,000 - $12,000,000 = -$2,500,000, and restricted would show $2,500,000. The total is the same, but both components would be wrong.",
+          "followups": [
+            "What do the components look like once construction ends?",
+            "How does a bond premium fit into this?",
+            "What entry records the bond issue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.unspent-debt-proceeds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Halfway through a big project is when readers look hardest at a government's borrowing. Charge the whole bond issue against a half-built courthouse, and the county seems to have overpaid for it. At the same time, restricted net position swells with borrowed cash, as if a grantor had handed the county money for construction.\n\nA resident could reasonably ask why the county needs next year's tax increase when it holds millions \"restricted for construction\". The answer is that every dollar of it is owed to bondholders. Keeping the debt beside the cash makes that plain, and the component shows zero.",
+          "followups": [
+            "What else can make net position restricted?",
+            "Is the unspent cash part of fund balance?",
+            "How do I find the debt behind the spent part?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-net-position-and-components.unspent-debt-proceeds.card-plain": 1,
+        "bar-net-position-and-components.unspent-debt-proceeds.card-example": 1,
+        "bar-net-position-and-components.unspent-debt-proceeds.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-net-position-and-components.nica-computation",
+      "hash": "580f2a7f3740",
+      "answers": [
+        {
+          "id": "bar-net-position-and-components.nica-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is how much of these assets the government truly owns after its loans on them.\n\nIt borrowed by selling $9,000,000 of bonds, but it has not finished using the money. The $1,000,000 in the bank has not bought anything, so the loan for that part does not belong against the buildings.\n\nThe bonds were also sold for a little less than face value. The $200,000 discount means that the debt is carried at less than $9,000,000, so it comes off too.\n\nThat leaves $7,800,000 of debt standing against $14,000,000 of assets.",
+          "followups": [
+            "What if the bonds had been sold at a premium?",
+            "Where does the $1,000,000 of excluded debt go?",
+            "Is the discount amortized over time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.nica-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the carrying amount of the debt.** An unamortized discount lowers it: $9,000,000 - $200,000 = $8,800,000.\n2. **Take out the part that has not bought anything yet.** The debt for unspent proceeds follows the cash to restricted net position: $8,800,000 - $1,000,000 = $7,800,000.\n3. **Subtract the rest from the assets:** $14,000,000 - $7,800,000 = **$6,200,000**.\n\nTwo slips to watch for. Adding the discount, as you would a premium, gives $14,000,000 - $8,200,000 = $5,800,000. Leaving in the debt for the unspent $1,000,000 gives $14,000,000 - $8,800,000 = $5,200,000.",
+          "followups": [
+            "How would a deferred loss on refunding change this?",
+            "Is accumulated depreciation already deducted from the $14,000,000?",
+            "What is restricted net position here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.nica-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Rating analysts track this figure over time. If it shrinks year after year, the government is wearing out its assets, or borrowing against them, faster than it replaces and pays them off.\n\nAn error of $1,000,000 here does not change total net position, so nothing fails to add up and nobody is alerted. It simply lands in another component. Leave the unspent proceeds in the debt, and this government looks as though it owes more on its buildings than it does, while restricted net position shows $1,000,000 of borrowed cash with no debt beside it, looking like money it was given.",
+          "followups": [
+            "What if some of the bonds paid for operations?",
+            "Which component changes when the proceeds are spent?",
+            "Do lease liabilities belong in this computation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-net-position-and-components.nica-computation.card-plain": 1,
+        "bar-net-position-and-components.nica-computation.card-steps": 1,
+        "bar-net-position-and-components.nica-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-net-position-and-components.committed-amounts-in-net-position",
+      "hash": "eeb8be7b3d6d",
+      "answers": [
+        {
+          "id": "bar-net-position-and-components.committed-amounts-in-net-position.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A promise to yourself is easier to break than a promise to somebody else. When a council passes an ordinance setting money aside, the same council can pass another one and take it back. Nobody outside can stop it.\n\nFor net position, \"restricted\" is saved for ties the government cannot undo on its own: a lender's covenant, a grant agreement, a state law. A setting-aside by the council is a plan, however formal, so the money counts as unrestricted.\n\nThe governmental funds do show committed and assigned amounts separately, because there the question is how the council means to use its spendable money.",
+          "followups": [
+            "When does a city's own law create a restriction?",
+            "What is the difference between committed and assigned?",
+            "Would a board-designated reserve be restricted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.committed-amounts-in-net-position.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly County has two pots of money for parks.\n\n- The commissioners passed an ordinance **committing** $600,000 of general tax revenue to a new playground. They can repeal it at any meeting.\n- A donor gave $250,000 under an agreement that it be used only for trails.\n\nIn the General Fund, the first is committed fund balance and the second restricted. In the government-wide statements, the $600,000 is part of **unrestricted** net position, and only the donor's $250,000 is **restricted**.\n\nIf a commissioner adds the two and reports $850,000 \"restricted for parks\", the figure overstates the restriction by $600,000.",
+          "followups": [
+            "What if the ordinance also levied a tax for parks?",
+            "What if the trail money had bills against it?",
+            "How does the council remove a commitment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.committed-amounts-in-net-position.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In a bad year, the first thing everyone asks is how much a government could redirect if it had to. Money committed by ordinance can be redirected with a vote. Money restricted by a grantor cannot.\n\nIf committed amounts were called restricted, a county could tell its unions, or a judge, that it has no free resources when its own commissioners could release them that evening. It would also be easy to make a large surplus look untouchable just by passing resolutions. Holding \"restricted\" to outside or legally enforceable ties keeps the government from drawing that line for itself.",
+          "followups": [
+            "What makes enabling legislation legally enforceable?",
+            "Where are committed amounts shown instead?",
+            "Which money is spent first, restricted or unrestricted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-net-position-and-components.committed-amounts-in-net-position.card-plain": 1,
+        "bar-net-position-and-components.committed-amounts-in-net-position.card-example": 1,
+        "bar-net-position-and-components.committed-amounts-in-net-position.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-net-position-and-components.restricted-net-of-liabilities",
+      "hash": "e1333f4825f4",
+      "answers": [
+        {
+          "id": "bar-net-position-and-components.restricted-net-of-liabilities.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The county has $500,000 of grant cash in the bank, but $80,000 of it is already spoken for: suppliers have done the work and are waiting to be paid from it. What is left for the program is $420,000.\n\nNet position is always what remains after bills, and that holds inside each component too. Showing the full $500,000 as restricted would put the $80,000 of bills somewhere else, and make the unrestricted part look worse for a debt that the grant will cover.",
+          "followups": [
+            "When is a liability related to restricted assets?",
+            "What if the grant cash arrived a year early?",
+            "What happens once the $80,000 is paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.restricted-net-of-liabilities.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the restricted assets.** The unspent grant cash is $500,000.\n2. **Find the liabilities tied to them.** The $80,000 of payables will be paid from the grant, so they belong with it. A bill to be paid from general cash would not.\n3. **Subtract:** $500,000 - $80,000 = **$420,000**.\n\nIt is tempting to stop at $500,000 because the cash is all restricted. A quick test helps: pay the bills in your head. Cash falls to $420,000, the payables fall to zero, and restricted net position is still $420,000. Paying a bill should not change it, and with the right answer it does not.",
+          "followups": [
+            "Would a deferred inflow be subtracted the same way?",
+            "How do unspent bond proceeds fit this rule?",
+            "What if the payables were for a different program?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.restricted-net-of-liabilities.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A grantor or a program director reading $500,000 would plan another $500,000 of work. The county could deliver only $420,000 of it, and would find that out when the invoices cleared.\n\nThere is a second victim. The $80,000 has to be subtracted somewhere, so if it is not taken from restricted, it lands on unrestricted net position. The county then looks $80,000 weaker in the very component that readers watch for signs of trouble, because of a bill that general taxpayers will never pay.",
+          "followups": [
+            "What sources create restricted net position?",
+            "Can restricted assets exceed restricted net position by a lot?",
+            "How is a permanent endowment shown?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-net-position-and-components.restricted-net-of-liabilities.card-plain": 1,
+        "bar-net-position-and-components.restricted-net-of-liabilities.card-steps": 1,
+        "bar-net-position-and-components.restricted-net-of-liabilities.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-net-position-and-components.grant-spent-on-capital-asset",
+      "hash": "eaf790d8c955",
+      "answers": [
+        {
+          "id": "bar-net-position-and-components.grant-spent-on-capital-asset.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The county became richer on the day it earned the grant. Spending the money on a bridge does not make it richer or poorer. It trades $700,000 of cash for a $700,000 bridge.\n\nWhat changes is the label. Before, the wealth was cash that could be used only as the grantor allowed. Now it is a bridge, so it moves to the component for capital assets. No loan paid for the bridge, so the full amount goes over with nothing taken off.",
+          "followups": [
+            "What if the money had paid for ordinary repairs?",
+            "What does depreciation do to the components later?",
+            "When is the grant recognized as revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.grant-spent-on-capital-asset.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala City receives a $300,000 state grant for buses and meets every eligibility requirement in Year 1. In Year 2 it uses the grant to buy buses.\n\n```journal\nDr. Equipment (Buses)[a] 300,000\nCr. Cash[a] 300,000\n```\n\n- **Year 1:** grant revenue raises restricted net position, and the total, by $300,000.\n- **Year 2, the purchase:** restricted falls by $300,000, net investment in capital assets rises by $300,000, and the total stays put.\n\nFrom then on, depreciation of the buses lowers net investment in capital assets and the total each year.",
+          "followups": [
+            "How would this purchase look in a governmental fund?",
+            "What if bonds had paid for half of the buses?",
+            "What if only $200,000 of the grant had been spent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.grant-spent-on-capital-asset.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forget the move, and the county appears to have $700,000 still waiting for the grantor's purpose. Residents might press for another bridge that no money exists for, and the grantor might ask why the funds are sitting idle.\n\nThe other common mistake is to treat the purchase as a loss of wealth, as the governmental fund's expenditure seems to suggest. The county did not consume $700,000. It turned the money into a bridge that will serve drivers for decades, and the cost will show up a little each year through depreciation.",
+          "followups": [
+            "Which component falls when the bridge depreciates?",
+            "How do the funds report the bridge?",
+            "What if part of the grant is still unspent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-net-position-and-components.grant-spent-on-capital-asset.card-plain": 1,
+        "bar-net-position-and-components.grant-spent-on-capital-asset.card-example": 1,
+        "bar-net-position-and-components.grant-spent-on-capital-asset.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-net-position-and-components.paying-capital-debt",
+      "hash": "0a5393d2c70f",
+      "answers": [
+        {
+          "id": "bar-net-position-and-components.paying-capital-debt.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Paying down a mortgage does not change your wealth. You have less in the bank and owe less on the house. But you own more of the house.\n\nIt is the same for the city. Its equity in the library goes up by $200,000 because it owes $200,000 less on it. Its free cash goes down by $200,000. One component gains what the other loses, and the total stands still.\n\nSo money that could have been used for anything has become equity in a building, which cannot be spent.",
+          "followups": [
+            "How does the interest payment affect net position?",
+            "What if restricted cash had been used instead?",
+            "How does a governmental fund record this payment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.paying-capital-debt.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda City owes $3,000,000 on city hall bonds, and city hall is carried at $8,000,000. It pays $400,000 of principal from general cash.\n\n```journal\nDr. Bonds Payable[l] 400,000\nCr. Cash[a] 400,000\n```\n\n- **Net investment in capital assets** was $8,000,000 - $3,000,000 = $5,000,000. It becomes $8,000,000 - $2,600,000 = $5,400,000, up $400,000.\n- **Unrestricted** falls by $400,000, the cash that left.\n\nTotal net position is the same before and after. If the city also pays $90,000 of interest that it had not accrued, that part is an expense, and the total falls by $90,000.",
+          "followups": [
+            "What if the bonds had financed a deficit instead?",
+            "How does amortizing a premium affect these components?",
+            "What does city hall's depreciation do meanwhile?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.paying-capital-debt.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A city that pays off its debt quickly can report shrinking unrestricted net position year after year. Read alone, that line looks like decline. Read with the other component, it shows a city buying back its own buildings from its lenders.\n\nSomeone who misses the shift may tell residents that the city \"lost\" $200,000 and call for cuts, or may praise a neighboring city that keeps its cash and its debts. The movement is still worth watching, though. Equity in a library does not pay the police, so a government can weaken its flexibility even while it reduces its debt.",
+          "followups": [
+            "What usually makes unrestricted net position negative?",
+            "Is principal an expense in the statement of activities?",
+            "What other events move amounts between components?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-net-position-and-components.paying-capital-debt.card-plain": 1,
+        "bar-net-position-and-components.paying-capital-debt.card-example": 1,
+        "bar-net-position-and-components.paying-capital-debt.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-net-position-and-components.components-computation",
+      "hash": "a8587b002284",
+      "answers": [
+        {
+          "id": "bar-net-position-and-components.components-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Take the whole, remove what is tied up, and see what is left. The government is worth $4,000,000 in total. But its equity in buildings is $6,000,000, and grants reserved for special uses are another $700,000. Those two alone come to more than the whole.\n\nThe only way that works is if everything else is below zero, by $2,700,000. Somewhere there are debts with no building or grant behind them, and pension promises are the usual ones.\n\nIt is not a mistake in the arithmetic, and it does not mean that the cash account is overdrawn. It means that future revenue will have to cover those promises.",
+          "followups": [
+            "Does a negative balance mean the government is failing?",
+            "Can fund balances be positive at the same time?",
+            "What else could cause the deficit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.components-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Net investment in capital assets.** All of the bond money was spent, so all of the debt counts: $15,000,000 - $9,000,000 = $6,000,000.\n2. **Restricted.** The grants have no related liabilities given, so the full $700,000 counts.\n3. **Unrestricted is the residual.** $4,000,000 - $6,000,000 = -$2,000,000, and -$2,000,000 - $700,000 = **-$2,700,000**.\n4. **Check that the parts add up:** $6,000,000 + $700,000 - $2,700,000 = $4,000,000.\n\nThe usual slip is to subtract the full $15,000,000 of capital assets. The bonds have already reduced total net position, so skipping them here counts the assets too high and makes the deficit $9,000,000 too large.",
+          "followups": [
+            "What if $1,000,000 of the bonds were unspent?",
+            "Where do compensated absences fall?",
+            "Why compute unrestricted last?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-net-position-and-components.components-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The minus sign is a message to tomorrow's taxpayers. Some of what earlier years cost, often the pensions of people who worked then, has not been paid for, and the bill has been passed forward.\n\nA council that quotes only the $4,000,000 total tells residents that things are fine. The opposite misreading is just as costly: a newspaper that reports \"$2,700,000 in the red\" may frighten people away from a government with healthy cash and a solid tax base. The number is useful when its cause is known, so readers should look for the pension and OPEB liabilities before they judge.",
+          "followups": [
+            "Why do pension liabilities have no related asset?",
+            "Do governmental funds show the same deficit?",
+            "How would paying down the bonds change unrestricted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-net-position-and-components.components-computation.card-plain": 1,
+        "bar-net-position-and-components.components-computation.card-steps": 1,
+        "bar-net-position-and-components.components-computation.card-matters": 1
+      }
+    }
+  ]
+}

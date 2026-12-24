@@ -1,0 +1,1650 @@
+{
+  "chapter": "bar-stock-compensation",
+  "cards": [
+    {
+      "question": "bar-stock-compensation.equity-vs-liability-measurement",
+      "hash": "430767e78aea",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.equity-vs-liability-measurement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Paying employees in shares and paying them in cash based on the share price can look alike, but the company gives up different things.\n\nWhen it promises its own shares, it makes a trade on day one: these shares for your work. The value of that trade is set then, and what the shares do later is the employee's luck, good or bad. When it promises cash, it owes a bill whose size follows the share price. The bill keeps changing until it is paid, so the company keeps updating it.",
+          "followups": [
+            "What counts as the grant date?",
+            "What if an award changes from equity to liability?",
+            "Can a private company measure a liability differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.equity-vs-liability-measurement.card-example.v1",
+          "preset": "card-example",
+          "text": "On January 1, Year 1, Panda Industries makes two grants that vest after two years. Its share price is $20 then and $26 at year-end.\n\n- **1,000 stock units, paid in shares.** Year 1 cost: 1,000 × $20 ÷ 2 = **$10,000**. The $26 is ignored, this year and every year.\n- **1,000 phantom units, paid in cash at the share price.** Year 1 cost: 1,000 × $26 × 1/2 = **$13,000**, and the figure is computed again at the end of Year 2.\n\nThe employees receive the same value. Panda's expense differs because only the second promise can cost it more cash.",
+          "followups": [
+            "What if the share price fell to $15?",
+            "What is the Year 2 expense for each award?",
+            "Which accounts are credited for each award?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.equity-vs-liability-measurement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company with a rising share price and cash-settled awards can see compensation expense climb although nobody was hired or given a raise. If it kept the grant-date value, its balance sheet would understate a real cash bill, and the treasurer would find out when employees cashed in.\n\nRemeasuring equity awards would be the opposite error: the company would show large expenses because its shares did well, though it will never pay out more cash. Investors comparing two firms with similar pay need to know which kind of promise each has made.",
+          "followups": [
+            "Why do companies choose cash-settled awards at all?",
+            "How does each type affect cash flow?",
+            "Where is the credit recorded for each type?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.equity-vs-liability-measurement.card-plain": 1,
+        "bar-stock-compensation.equity-vs-liability-measurement.card-example": 1,
+        "bar-stock-compensation.equity-vs-liability-measurement.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.three-vesting-conditions",
+      "hash": "d76af38099bf",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.three-vesting-conditions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Employees earn stock by meeting conditions, and there are three kinds. Stay long enough. Hit a business goal, such as a level of sales. Or see the share price reach a certain level.\n\nThe first is simple: spread the cost over the time. For a business goal, the company keeps asking, \"Will we make it?\" and counts the cost only while the answer is probably yes. A share price goal is different, because the chance of missing it already made the award cheaper on the first day. That discount is baked in, so the cost is counted whatever happens later.",
+          "followups": [
+            "Can one award have two conditions?",
+            "What if the employee leaves before the target is met?",
+            "Is total shareholder return a market condition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.three-vesting-conditions.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. gives its CEO three awards. Each has a grant-date fair value of $90,000 and requires three years of service.\n\n- **A: service only.** $30,000 a year.\n- **B: revenue must also reach $50 million.** At the end of Year 1 that is not probable, so the cost is **$0** for now.\n- **C: the share price must also reach $60.** The odds are already in the $90,000, so the cost is $30,000 a year, even if the price never gets there.\n\nIf the CEO quits in Year 2, all three awards are forfeited, because each one needs the service.",
+          "followups": [
+            "What if B becomes probable in Year 2?",
+            "Would C have more shares than A?",
+            "What if B becomes improbable again?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.three-vesting-conditions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The kind of condition decides whether missing the goal gives expense back. Boards choose between them for that reason among others: a revenue goal costs nothing if it is missed, and a share price goal costs the full amount even if the executive gets nothing.\n\nA finance team that confuses the two gives the board a wrong price for the pay plan. It also misstates profit: reversing the cost of a missed share price goal lifts income in exactly the year the shares did badly, when investors most need a true picture.",
+          "followups": [
+            "Which conditions do boards use most for executives?",
+            "How does each condition affect the fair value?",
+            "What disclosures explain these conditions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.three-vesting-conditions.card-plain": 1,
+        "bar-stock-compensation.three-vesting-conditions.card-example": 1,
+        "bar-stock-compensation.three-vesting-conditions.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.market-vs-performance-condition",
+      "hash": "d64d91b55e03",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.market-vs-performance-condition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two people miss their goals, and only one company gets its expense back. Why?\n\nAn award tied to a share price is like a lottery ticket. Its price already allows for the chance of losing, so if it loses, nobody refunds the ticket. The company bought work with a ticket of known value, and it got the work.\n\nAn award tied to revenue has no such allowance in its value. The company counts the cost only as long as the goal looks reachable. Once it does not, the reason for counting it is gone, and the cost comes back out.",
+          "followups": [
+            "When exactly is the reversal recorded?",
+            "What if the employee also quits early?",
+            "How is a market condition valued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.market-vs-performance-condition.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. grants two managers awards worth $90,000 each, vesting after three years of service if a target is met. Through Year 2, it has recognized $60,000 on each. Both managers stay all three years, and both miss their targets.\n\n- **Target: 20 new stores (performance).** Polar takes back the $60,000 in Year 3, when the target is no longer probable. Total cost: **$0**.\n- **Target: a share price of $80 (market).** Polar records the last $30,000 in Year 3. Total cost: **$90,000**, though the manager receives nothing.",
+          "followups": [
+            "What if the store target were met in Year 4?",
+            "What if the second manager left in Year 2?",
+            "What entry reverses the $60,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.market-vs-performance-condition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reversals land in income, and they can be large. A company that wrongly reverses a missed share price award shows a sudden gain in a year when its shares disappointed, as if failure had saved money. Shareholders gave up something real for the work, and the books would say they had not.\n\nLeaving a missed revenue award on the books is wrong in the other direction: it charges income for pay that no one will receive. Executives' cost also shapes votes on pay, so investors reading the wrong total judge the plan on a number that never existed.",
+          "followups": [
+            "Why is a market condition's value lower at grant?",
+            "Can probable targets be reassessed every quarter?",
+            "How do these awards affect diluted earnings per share?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.market-vs-performance-condition.card-plain": 1,
+        "bar-stock-compensation.market-vs-performance-condition.card-example": 1,
+        "bar-stock-compensation.market-vs-performance-condition.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.performance-condition-catch-up",
+      "hash": "bb9afd4db4b6",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.performance-condition-catch-up.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In Year 1 the company did not expect to hit its goal, so it counted no cost. In Year 2 the picture changes, and the award will probably be paid.\n\nBy then, employees have already worked two of the three years for it. The first year's work was not free; the company just did not know it would have to pay for it. So Year 2 carries both years at once. It looks like a spike, but it is only the books catching up with work already done.",
+          "followups": [
+            "What is Year 3's expense?",
+            "What if the target becomes improbable in Year 3?",
+            "Is Year 1 restated for the missed cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.performance-condition-catch-up.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the total cost** at the grant-date price: 3,000 × $20 = $60,000.\n2. **Find what should be recognized by now.** Two of three service years are complete: $60,000 × 2/3 = $40,000.\n3. **Subtract what was recognized before.** The target was not probable in Year 1, so that was $0: $40,000 - $0 = **$40,000**.\n\nYear 3 then takes the last $20,000.\n\nTwo slips are common. One is to record only one year's share, $20,000, which leaves Year 1's work out for good. The other is to spread the $60,000 over the two years that are left, $30,000 each. The change is a catch-up, not a fresh start.",
+          "followups": [
+            "What if half the units were forfeited?",
+            "What entry records the Year 2 expense?",
+            "What if it had been probable from the start?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.performance-condition-catch-up.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manager reading Year 2 may think pay went out of control, when two thirds of the cost is a catch-up. Budgets and forecasts should expect such jumps as soon as a target comes within reach, because good news about sales brings a bill with it.\n\nJudging \"probable\" is also a place to be careful. A company that is slow to admit that a target is likely keeps earnings high, then drops the whole cost into a later quarter. Shareholders who bought in between paid for profit that was already spoken for.",
+          "followups": [
+            "What evidence shows that a target is probable?",
+            "How should a budget handle this uncertainty?",
+            "Do market conditions ever create a catch-up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.performance-condition-catch-up.card-plain": 1,
+        "bar-stock-compensation.performance-condition-catch-up.card-steps": 1,
+        "bar-stock-compensation.performance-condition-catch-up.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.nonemployee-awards",
+      "hash": "b63b5799d0f7",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.nonemployee-awards.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company can pay a supplier in stock options instead of cash. Two questions follow: how much, and where does it go?\n\nHow much: whatever the options were worth when granted. That number stays put. Where: wherever the cash would have gone. If you had written a check for a truck, you would have a truck on the books. If you had written one for advice, you would have an expense. Paying in options changes the form of payment, not what you bought.",
+          "followups": [
+            "What if the consultant works over two years?",
+            "Is there a vesting period for a supplier?",
+            "Does this apply to awards given to customers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.nonemployee-awards.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. is short of cash, so it pays two suppliers with 2,000 fully vested options each, worth $5 at the grant date.\n\n- One delivers a **delivery van**. Cub would have capitalized a cash purchase, so it records equipment of 2,000 × $5 = **$10,000**.\n- The other **trains the sales staff** for a day. Cub would have expensed that, so it records training expense of **$10,000**.\n\nBy year-end, the options are worth $9 each. Neither amount changes.",
+          "followups": [
+            "What account is credited in both cases?",
+            "How is the van depreciated?",
+            "What if the training ran into next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.nonemployee-awards.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Young companies often pay for things with equity because it feels free. If those purchases were left out, or recorded at a guess, the company would look as if it ran on air, and an investor would not see how much ownership was given away to keep the doors open.\n\nUsing the grant-date value also keeps an old problem away: a growing company once could watch the cost of a consulting job still under way keep rising with its own share price. The people negotiating such deals can now know the cost when they sign.",
+          "followups": [
+            "How does this affect dilution for shareholders?",
+            "Which term may be used to value these options?",
+            "Are warrants given to a lender treated this way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.nonemployee-awards.card-plain": 1,
+        "bar-stock-compensation.nonemployee-awards.card-example": 1,
+        "bar-stock-compensation.nonemployee-awards.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.noncompensatory-purchase-plan",
+      "hash": "c98cef0e755c",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.noncompensatory-purchase-plan.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Many companies let staff buy shares straight from their paychecks. Is that pay, or just a convenient way to sell shares?\n\nIt is only a convenience if employees get nothing special: a price about as good as anyone else could get, an offer open to nearly everyone, and no hidden \"heads I win, tails I don't lose\" features. A small discount is allowed because the company saves the cost of selling shares through a bank. If the deal is better than that, the extra is a reward for working there, and rewards are a cost.",
+          "followups": [
+            "What are the narrow exceptions for option features?",
+            "What if the discount is 7%?",
+            "Who can be excluded from the plan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.noncompensatory-purchase-plan.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. lets every employee with 60 days of service buy shares at 4% below the market price on the purchase date. When the price is $50, employees buy 5,000 shares at a $2 discount.\n\nThe discount is under 5%, nearly everyone may join, and the price depends only on that day's market. All three conditions hold, so Kodiak records **no** compensation cost for the 5,000 × $2 = $10,000 discount.\n\nIf the plan were open only to managers, it would fail the second condition, and the whole **$10,000** would be compensation cost.",
+          "followups": [
+            "How does Kodiak record the share sale?",
+            "What if the discount were 6%?",
+            "What if employees could cancel before the purchase date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.noncompensatory-purchase-plan.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The conditions draw a line between raising capital and paying staff. Without one, a company could move part of its payroll into a generous share plan and report lower wages, while existing shareholders were diluted by cheap shares.\n\nThe person designing the plan needs the line even more. Raising the discount from 5% to 6% looks like a small kindness, but it can turn the whole discount into an expense, every offering period, for thousands of employees. Knowing that beforehand lets the company decide whether the extra goodwill is worth the hit to earnings.",
+          "followups": [
+            "Why is 5% the safe amount?",
+            "How are issuance costs used to justify a discount?",
+            "Do employees owe tax on the discount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.noncompensatory-purchase-plan.card-plain": 1,
+        "bar-stock-compensation.noncompensatory-purchase-plan.card-example": 1,
+        "bar-stock-compensation.noncompensatory-purchase-plan.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.look-back-feature",
+      "hash": "a7ac671d1fe9",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.look-back-feature.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a shop that lets you pay today's price or the price from six months ago, whichever is lower. If prices rise, you win. If they fall, you pay the lower price and lose nothing by having waited. That right is worth something, even if the shop never puts up a \"sale\" sign.\n\nA look-back gives employees the same right over the company's shares. Ordinary investors cannot buy that way without paying for it. Because it is a benefit employees get for working there, the plan counts as pay.",
+          "followups": [
+            "Does a look-back always cost the company more?",
+            "How long can the offering period be?",
+            "What if the plan has a discount too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.look-back-feature.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s plan takes money from paychecks for six months. Employees then buy at the lower of the price at the start or the end. There is no percentage off.\n\nThe shares start at $40.\n- If they end at $52, employees pay $40 and are $12 ahead on each share.\n- If they end at $30, they pay $30.\n\nEither way, they never pay more than the market price, and sometimes pay much less. That is an option, so the plan fails the \"no option features\" condition and is **compensatory**. Koala recognizes compensation cost.",
+          "followups": [
+            "What if the price depended only on the end date?",
+            "Over what period is the cost recognized?",
+            "Would a 3% discount alone be allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.look-back-feature.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A look-back is easy to miss, because the plan's summary may proudly say \"no discount\". A payroll or benefits team that reads only that line would treat the plan as free, and compensation cost would be understated in every offering period.\n\nThe amounts can be real. In a year when the shares climb by half, employees buy well below market, and other shareholders' stake is diluted to pay for it. Recording a cost tells those owners that something of value changed hands, not only that some shares were sold.",
+          "followups": [
+            "Why do companies offer look-backs anyway?",
+            "Which other features count as option features?",
+            "How does volatility affect a look-back's value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.look-back-feature.card-plain": 1,
+        "bar-stock-compensation.look-back-feature.card-example": 1,
+        "bar-stock-compensation.look-back-feature.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.purchase-plan-discount",
+      "hash": "059529843f79",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.purchase-plan-discount.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A discount of up to 5% gets a free pass: it is treated as roughly what the company saves by not hiring a bank to sell the shares. Ten percent is too much for that excuse.\n\nOnce the excuse fails, it fails for all of it. The company cannot say that half the discount is a saving and only the other half is pay. The plan as a whole is a reward for employees, so the full $5 a share is part of what the company pays them.",
+          "followups": [
+            "What if issuance costs did justify 10%?",
+            "When is the cost recognized?",
+            "Would a 5% discount have cost nothing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.purchase-plan-discount.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the discount per share:** 10% × $50 = $5. Employees pay $45.\n2. **Test the plan.** The discount is above 5%, and avoided issuance costs do not justify it, so the plan is compensatory.\n3. **Compute the cost on the whole discount:** 4,000 × $5 = **$20,000**.\n\nEmployees pay in 4,000 × $45 = $180,000, and the $20,000 of cost is recognized over the offering period.\n\nThe slip is to treat 5% as an exemption and charge only the excess: 5% × $50 = $2.50, or $10,000. The 5% is a test the plan passes or fails, not an amount that is always free.",
+          "followups": [
+            "What entry records the purchase and the cost?",
+            "What if the discount were exactly 5%?",
+            "How would a look-back change the cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.purchase-plan-discount.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule works like a cliff. At 5%, this plan would cost nothing in the income statement; at 10%, it costs $20,000, all of it. A human resources team that assumes only the excess counts will tell the board half the true cost.\n\nMultiply that by thousands of employees and two offerings a year, and the difference can reach reported earnings. Seeing the cliff early gives managers a real choice: stay at 5% and report no cost, or offer more and accept the full expense as the price of a better benefit.",
+          "followups": [
+            "How do companies estimate avoided issuance costs?",
+            "Do employees value a discount more than cash?",
+            "Which other conditions could make this plan compensatory?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.purchase-plan-discount.card-plain": 1,
+        "bar-stock-compensation.purchase-plan-discount.card-steps": 1,
+        "bar-stock-compensation.purchase-plan-discount.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.option-expense-entry",
+      "hash": "cd5d4d9851a7",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.option-expense-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company struck a deal on January 1: options worth $54,000 that day, in return for three years of work. Each year of work uses up a third of that, so $18,000 is this year's pay.\n\nWhy not use the $14 the options are worth now? Because the deal does not change when the share price does. The employees may turn out to be lucky, but the company gave up something worth $9 when it made the promise. The credit goes to equity, since it will hand over shares, not cash.",
+          "followups": [
+            "What is the entry in Years 2 and 3?",
+            "What if some employees leave?",
+            "What if the options were settled in cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.option-expense-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Measure the total at the grant date:** 6,000 × $9 = $54,000. These are equity awards, so the figure is fixed.\n2. **Spread it over the service period.** Cliff vesting after three years means three equal parts: $54,000 ÷ 3 = $18,000.\n3. **Record Year 1:**\n\n```journal\nDr. Compensation expense[x] 18,000\nCr. Additional paid-in capital (stock options)[e] 18,000\n```\n\nThe slip is to use the year-end value: 6,000 × $14 ÷ 3 = $28,000. Updating the value is right for cash-settled awards, not for options settled in shares. The other slip is to credit a liability, though no cash will be paid.",
+          "followups": [
+            "What is the balance in APIC after Year 3?",
+            "What if the grant date were July 1?",
+            "What deferred tax entry goes with this one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.option-expense-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For years, many companies gave out options and reported no cost, because no cash moved. Pay looked cheap, profit looked high, and shareholders found out through dilution. Recording $18,000 a year puts the price of the employees' work in the years they did it.\n\nFixing the value at the grant keeps the expense about the bargain struck. If it followed the share price, a good year in the market would cut this company's reported profit by $10,000 more, although it paid nobody anything extra. Investors would be reading market noise as pay.",
+          "followups": [
+            "Why does expensing options leave total equity unchanged?",
+            "How do analysts treat stock compensation in adjusted earnings?",
+            "What if the options never pay off?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.option-expense-entry.card-plain": 1,
+        "bar-stock-compensation.option-expense-entry.card-steps": 1,
+        "bar-stock-compensation.option-expense-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.option-exercise-entry",
+      "hash": "67233774455a",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.option-exercise-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Employees have paid for these shares twice, in a way: first with their work, worth $6 an option, and now with $20 in cash. The company records both. The $6 was already sitting in an equity account, waiting for this day, so it moves over and joins the cash.\n\nThe shares are worth $35 now, but that is between the employees and the market. The company received $26 a share in work and cash, so $26 a share is what it records for them.",
+          "followups": [
+            "Does exercising options create any expense?",
+            "What if treasury shares are used?",
+            "What tax effect comes with the exercise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.option-exercise-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cash received:** 1,000 × $20 = $20,000.\n2. **Close the option account.** It holds the cost recognized while the options were earned: 1,000 × $6 = $6,000.\n3. **Common stock at par:** 1,000 × $1 = $1,000.\n4. **The rest is APIC:** $20,000 + $6,000 - $1,000 = **$25,000**.\n\n```journal\nDr. Cash[a] 20,000\nDr. Additional paid-in capital (stock options)[e] 6,000\nCr. Common stock[e] 1,000\nCr. Additional paid-in capital[e] 25,000\n```\n\nThe slips are to record the shares at their $35,000 market value, with a $9,000 loss to balance, and to forget the option account, which leaves $6,000 stranded there.",
+          "followups": [
+            "What if only 600 options were exercised?",
+            "How much does total equity rise?",
+            "What is the employee's gain at exercise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.option-exercise-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On the day of exercise, the company sells $35,000 of shares for $20,000. It is tempting to call the gap a loss. But the options were priced when granted, and their cost has already been charged to income. Recording a loss now would count the same pay twice.\n\nShareholders do bear a cost here, and it shows up as dilution rather than expense: more shares, sold below the market. An analyst looks for it in the share count and in diluted earnings per share, not in the income statement of the exercise year.",
+          "followups": [
+            "How do options enter diluted earnings per share?",
+            "Why do companies buy back shares after exercises?",
+            "Where do exercise proceeds go in cash flows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.option-exercise-entry.card-plain": 1,
+        "bar-stock-compensation.option-exercise-entry.card-steps": 1,
+        "bar-stock-compensation.option-exercise-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.expired-options",
+      "hash": "87fe3925fdf4",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.expired-options.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The employees did the work and earned the options. Then the share price stayed too low, and nobody wanted to use them. Does the company get its expense back?\n\nNo. It received the work, and it paid with options that had real value when granted. That they turned out worthless is bad luck for the employees, not a refund for the company. The account that held the options has no purpose anymore, so its balance simply moves to the general one. It stays in equity the whole time.",
+          "followups": [
+            "What if the options were forfeited before vesting?",
+            "What happens to the related deferred tax asset?",
+            "What if they were cash-settled SARs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.expired-options.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. granted 4,000 options worth $5 each, exercisable at $30. Employees worked the full vesting period, and Grizzly recognized 4,000 × $5 = $20,000 of cost. The share price never got above $30, and the options expire.\n\n```journal\nDr. Additional paid-in capital (stock options)[e] 20,000\nCr. Additional paid-in capital[e] 20,000\n```\n\nCompensation expense from earlier years stays as it was. Ignoring income taxes, total equity does not change either.\n\nCompare an employee who quits **before** vesting: that award was never earned, so its cost would be reversed.",
+          "followups": [
+            "Can Grizzly extend the options before they expire?",
+            "What if half were exercised before expiration?",
+            "Is there a tax deduction for expired options?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.expired-options.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reversing the cost would boost income just when the share price had fallen, so a poor stretch for shareholders would be dressed up as a good year. It would also erase the price of work that was done and used.\n\nThe rule protects comparisons over time. The years when employees earned the options keep their full cost, so an investor can trust old margins and does not have to wonder whether a later expiry will rewrite them. Managers, too, cannot count on a falling share price to give back what they spent on pay.",
+          "followups": [
+            "Why is a forfeiture treated differently?",
+            "How do underwater options affect employee morale?",
+            "What is an alternative to letting options expire?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.expired-options.card-plain": 1,
+        "bar-stock-compensation.expired-options.card-example": 1,
+        "bar-stock-compensation.expired-options.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.restricted-stock-units",
+      "hash": "ee88c393827e",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.restricted-stock-units.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A restricted stock unit is a promise: stay with us, and we will hand you a share. You pay nothing for it. So what is the promise worth on the day it is made? About what one share costs that day, $30.\n\nThat is the price the company agreed to pay for three years of work, and it does not go back and change it because the shares later rose to $45. The extra $15 is the employee's gain from holding on. The company's cost stays $60,000.",
+          "followups": [
+            "How does a unit differ from a stock option?",
+            "What if the shares pay dividends before vesting?",
+            "What if the price had dropped to $18?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.restricted-stock-units.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Value one unit.** There is no exercise price, so it is worth the share price on the grant date: $30.\n2. **Total cost:** 2,000 × $30 = **$60,000**.\n3. **Spread it over the three years:** $60,000 ÷ 3 = $20,000 a year.\n\nThe $45 at vesting is not used. The slip is to multiply by it, 2,000 × $45 = $90,000, on the thinking that this is what the employees received. Equity awards are measured once, at the grant. Had the units been payable in cash, the $45 would count, because the company would owe that much.",
+          "followups": [
+            "What is the entry for one year's cost?",
+            "What if 10% of the units are forfeited?",
+            "What tax deduction does the employer get?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.restricted-stock-units.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Restricted stock units have replaced options at many companies, partly because employees understand them: a share is worth something even if the price falls. For the reader of the statements, a $60,000 cost against $90,000 received is a fact worth knowing, not an error. It shows how much of the employees' gain came from the market.\n\nUsing the vesting price would make pay look 50% higher after a good run in the shares, and lower after a bad one. A board comparing pay between years would be measuring the stock market.",
+          "followups": [
+            "Which costs a company more, units or options?",
+            "How do units affect the number of shares?",
+            "Why do units keep value when prices fall?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.restricted-stock-units.card-plain": 1,
+        "bar-stock-compensation.restricted-stock-units.card-steps": 1,
+        "bar-stock-compensation.restricted-stock-units.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.rsu-vesting-entry",
+      "hash": "4d07a6da5e24",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.rsu-vesting-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "For three years the company set aside, on paper, the value of the shares it had promised: $60,000 in all. Now the promise comes due and it hands over 2,000 real shares.\n\nNo cash moves, and nothing new is earned or spent. The $60,000 only changes its label, from \"shares we owe for work\" to \"shares we have issued\". A small part, $1 a share, goes in the common stock account because of par value, and the rest sits beside it. The $45 price is today's news about the market, not part of the deal.",
+          "followups": [
+            "Does total equity change when the units vest?",
+            "What if some shares are withheld for taxes?",
+            "What if vesting happened one unit at a time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.rsu-vesting-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the balance built up** while the units were earned: 2,000 × $30 = $60,000. Debit it to close the account.\n2. **Common stock at par:** 2,000 × $1 = $2,000.\n3. **The rest is APIC:** $60,000 - $2,000 = **$58,000**.\n\n```journal\nDr. Additional paid-in capital (RSUs)[e] 60,000\nCr. Common stock[e] 2,000\nCr. Additional paid-in capital[e] 58,000\n```\n\nThe slip is to issue the shares at $45, or $90,000, and look for $30,000 more to debit, often as expense. All the cost was recognized over the service period, so none is left at vesting.",
+          "followups": [
+            "What was the entry in each earlier year?",
+            "How does this differ from an option exercise?",
+            "What if the stock had no par value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.rsu-vesting-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Vesting day brings headlines inside the company: employees receive $90,000 of shares. A bookkeeper who records that amount would add $30,000 of expense that the company never agreed to, in one month, and make an ordinary quarter look costly.\n\nThe entry also shows owners where the cost really falls. Equity does not shrink by a dollar when the units vest, but the same company is now divided among 2,000 more shares. Existing shareholders pay through a smaller slice, which appears in per-share figures and not in net income.",
+          "followups": [
+            "When do units enter basic earnings per share?",
+            "What tax effect arises on vesting?",
+            "Why keep a separate account for the units?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.rsu-vesting-entry.card-plain": 1,
+        "bar-stock-compensation.rsu-vesting-entry.card-steps": 1,
+        "bar-stock-compensation.rsu-vesting-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.graded-vesting",
+      "hash": "493004b4092b",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.graded-vesting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Half of this award belongs to the employee after one year, the other half after two. How much of the cost belongs to Year 1?\n\nOne view treats it as a single deal over two years, so each year gets half. The other sees two separate deals that start on the same day. The first is finished in Year 1. The second takes both years, so half of it belongs to Year 1 too. That puts more cost up front. In the end, both views reach the same total; they only disagree about when.",
+          "followups": [
+            "Which method do companies usually prefer?",
+            "Why must performance awards use the graded method?",
+            "What is a tranche?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.graded-vesting.card-steps.v1",
+          "preset": "card-steps",
+          "text": "**Straight-line:** one award over two years, $80,000 ÷ 2 = **$40,000** in Year 1. Check the floor: cumulative cost must at least equal what has vested. Half has vested, $40,000, so it does.\n\n**Graded:** two awards of $40,000 each.\n\n1. First half, earned in one year: $40,000 in Year 1.\n2. Second half, earned over two years: $40,000 ÷ 2 = $20,000 in Year 1.\n3. Year 1 total: $40,000 + $20,000 = **$60,000**.\n\nYear 2 is $40,000 under straight-line and $20,000 under graded, so both total $80,000.\n\nThe slip under graded is to expense only the $40,000 that vested and forget that work on the second half has begun.",
+          "followups": [
+            "What if the award vested in three parts?",
+            "When would straight-line fall below the floor?",
+            "Is the choice made award by award?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.graded-vesting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A $20,000 swing in the first year can matter to a young company granting awards every year, because the graded method keeps loading cost into the early periods. Two companies with the same pay plans can report different profits just because of this election.\n\nAn analyst comparing them should read the policy note before deciding that one is more generous. Management, for its part, cannot pick freely: once vesting depends on a sales or share price goal, the smoother method is off the table, and a forecast built on it will come in too low for Year 1.",
+          "followups": [
+            "Where is this policy election disclosed?",
+            "Does the election affect the tax deduction?",
+            "How does cliff vesting avoid the question?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.graded-vesting.card-plain": 1,
+        "bar-stock-compensation.graded-vesting.card-steps": 1,
+        "bar-stock-compensation.graded-vesting.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.option-deferred-tax",
+      "hash": "7dd6a711f1db",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.option-deferred-tax.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company expenses its options now but, for tax, has to wait. With ordinary (nonqualified) options, the government lets it deduct the employees' gain when they use the options. So today's expense carries a future tax saving, and that expected saving is an asset.\n\nIncentive options give employees a better tax deal, and the price of it is that the employer usually gets no deduction at all. No deduction is coming, so there is no saving to put on the books. Same expense, different tax future.",
+          "followups": [
+            "When might an incentive option produce a deduction?",
+            "Do restricted stock units create a deferred tax asset?",
+            "Why isn't the asset updated for the share price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.option-deferred-tax.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. grants two kinds of options in the same year and recognizes $60,000 of cost on each. Its tax rate is 25%.\n\n- **Nonqualified options:** a deduction is expected at exercise, so Polar records a deferred tax asset of $60,000 × 25% = **$15,000**.\n- **Incentive stock options:** no deduction is expected, so the deferred tax asset is **$0**.\n\nThen Polar's share price doubles. The likely deduction on the nonqualified options is now much larger, but the asset stays at $15,000. Polar deals with the difference when employees exercise.",
+          "followups": [
+            "What happens to the $15,000 at exercise?",
+            "How does the ISO cost affect the effective tax rate?",
+            "What if the tax rate changes to 21%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.option-deferred-tax.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The kind of option changes the after-tax price of the same pay. On $100,000 of cost at a 25% rate, nonqualified options cost the company $75,000 after tax, and incentive options the full $100,000. A board that compares only the pretax expense misses that.\n\nRecording an asset for incentive options would promise shareholders a tax saving that will probably never come. It would also hide why the company's effective tax rate is high: an expense that brings no deduction raises it, and an analyst should be able to see the cause.",
+          "followups": [
+            "What is a disqualifying disposition?",
+            "Why would a company still grant incentive options?",
+            "Could the deferred tax asset need a valuation allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.option-deferred-tax.card-plain": 1,
+        "bar-stock-compensation.option-deferred-tax.card-example": 1,
+        "bar-stock-compensation.option-deferred-tax.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.option-deferred-tax-entry",
+      "hash": "ebec273f9a75",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.option-deferred-tax-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company has counted $40,000 of pay this year, but its tax return shows nothing yet. The deduction arrives when employees use their options, maybe years from now.\n\nIf the income statement took the expense now and the tax saving much later, the two halves of one event would sit in different years. So the company records the saving it expects, 25% of the $40,000, alongside the expense. It is a kind of IOU from future tax returns, and it lowers this year's tax expense.",
+          "followups": [
+            "How large does the asset become over four years?",
+            "What if the options are never exercised?",
+            "Is the asset current or noncurrent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.option-deferred-tax-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the temporary difference.** The $40,000 is an expense on the books now and on the tax return later, so the whole amount is deductible in the future.\n2. **Multiply by the tax rate:** $40,000 × 25% = **$10,000**.\n3. **Record it:**\n\n```journal\nDr. Deferred tax asset[a] 10,000\nCr. Income tax benefit[cx] 10,000\n```\n\nThe slip is to base the entry on the options' current intrinsic value, because the real deduction will depend on it. The asset follows the cost recognized, not the share price. The other slip is to credit additional paid-in capital, as in the compensation entry; the tax effect goes through income tax.",
+          "followups": [
+            "What is the balance after a second $40,000 year?",
+            "What if these were incentive stock options?",
+            "What entry is made at exercise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.option-deferred-tax-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave this entry out, and the $40,000 cuts pretax income while tax expense stays put, so net income falls by the full $40,000 instead of $30,000. Then, in the year of exercise, tax expense drops suddenly for no reason a reader can see.\n\nFor a company that pays heavily in options, that would distort the effective tax rate in both years. Investors who use the rate to forecast earnings would be wrong twice: too gloomy while the options are being earned, and too cheerful after they are used.",
+          "followups": [
+            "How does the exercise change the effective tax rate?",
+            "When is this deferred tax asset at risk?",
+            "Does taxable income change this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.option-deferred-tax-entry.card-plain": 1,
+        "bar-stock-compensation.option-deferred-tax-entry.card-steps": 1,
+        "bar-stock-compensation.option-deferred-tax-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.excess-tax-benefit",
+      "hash": "518c98d56833",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.excess-tax-benefit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company told its shareholders that the options cost $100,000. The tax authority, looking at what employees actually gained, allows a deduction of $160,000. The extra $60,000 saves tax that the books had never counted on.\n\nAt a 25% rate, that is a $15,000 bonus from the tax side. It goes where tax savings go, as lower tax expense this year. If the share price had disappointed and the deduction had come in below $100,000, the same logic would run backward and tax expense would rise.",
+          "followups": [
+            "Why is the deduction based on employees' gain?",
+            "What happened to the deferred tax asset?",
+            "Does this affect cash taxes paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.excess-tax-benefit.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the extra deduction:** $160,000 - $100,000 = $60,000.\n2. **Multiply by the tax rate:** $60,000 × 25% = **$15,000**.\n3. **Report it** as a reduction of income tax expense in the year of exercise.\n\nA check from the other side: the deduction saves $160,000 × 25% = $40,000 in all. Of that, $100,000 × 25% = $25,000 was already booked as a deferred tax asset while the options were earned. The remaining $15,000 is new.\n\nThe slip is to report the full $40,000 as the benefit of the exercise year. $25,000 of it lowered tax expense in earlier years.",
+          "followups": [
+            "What if the deduction were only $70,000?",
+            "What entry records the exercise-year tax effect?",
+            "What share price gain produced the $160,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.excess-tax-benefit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These benefits come when employees choose to exercise, often after a jump in the share price, and they can make net income swing with no change in the business. A company may beat its earnings target because its staff cashed in options in March.\n\nAn analyst who does not separate the $15,000 treats a one-time tax windfall as better performance, and forecasts a low tax rate that will not last. Management needs to see it coming as well: a falling share price turns the windfall into extra tax expense in an already weak year.",
+          "followups": [
+            "How do companies disclose the effect on tax rate?",
+            "What is a tax deficiency?",
+            "Do restricted stock units create the same effect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.excess-tax-benefit.card-plain": 1,
+        "bar-stock-compensation.excess-tax-benefit.card-steps": 1,
+        "bar-stock-compensation.excess-tax-benefit.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.equity-or-liability-award",
+      "hash": "234fd76e4b6e",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.equity-or-liability-award.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what leaves the company when the award pays out. If it is freshly issued shares, no money goes out; the owners simply share the company with one more person. That is equity.\n\nIf it is cash, the company has a bill to pay, and a bill is a liability, even if its size is linked to the share price. The names can mislead. \"Stock appreciation rights\" and \"phantom stock\" sound like shares, but in their cash-settled form the employee never owns any. The company only uses its share price to work out how much to pay.",
+          "followups": [
+            "What if the employee can choose cash or shares?",
+            "Can SARs ever be equity?",
+            "How does the class change the yearly expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.equity-or-liability-award.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. wants to give a manager the gain above $30 on 1,000 shares. When the manager uses the award, the shares trade at $50.\n\n- **Stock options.** The manager pays $30 a share and receives 1,000 new shares. Cub gives up shares and takes in cash. The award is **equity**, measured once at the grant.\n- **Cash-settled SARs.** Cub pays 1,000 × ($50 - $30) = $20,000 in cash. The award is a **liability**, remeasured every reporting date until then.\n\nThe manager gains $20,000 either way. Only the second plan drains Cub's bank account.",
+          "followups": [
+            "Which plan gives Cub a more predictable expense?",
+            "What if the SARs paid out in shares?",
+            "What entry settles the SARs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.equity-or-liability-award.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender reading the balance sheet wants to know which promises will take cash. Cash-settled awards filed under equity would hide a debt that grows as the share price rises, and could breach a covenant the day it was corrected.\n\nThe label also decides how bumpy earnings will be. Equity awards give a cost that is known on the grant date; liability awards bring a new surprise every quarter. A private company that picks phantom stock so it does not have to add shareholders should know that it is choosing that uncertainty, and a cash outlay at the end.",
+          "followups": [
+            "Why might owners prefer phantom stock?",
+            "How does the liability affect debt ratios?",
+            "Can an award's class change after the grant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.equity-or-liability-award.card-plain": 1,
+        "bar-stock-compensation.equity-or-liability-award.card-example": 1,
+        "bar-stock-compensation.equity-or-liability-award.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.puttable-shares",
+      "hash": "174ac5903f76",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.puttable-shares.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An employee receives shares and can hand them back for cash almost at once. Is that person really an owner? Owners live with ups and downs. Someone who can cash out within weeks has, in effect, been promised money, with shares as a brief stop on the way.\n\nAccounting looks at that substance. Until the employee has held the shares, with the risk of losing value and the chance of gaining it, for a reasonable time, the company treats the award as cash it will probably have to pay.",
+          "followups": [
+            "What counts as a reasonable period?",
+            "What if only the company can demand a buyback?",
+            "How is this liability measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.puttable-shares.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co., a private company, gives a manager 1,000 vested shares. There is no market for them, so the plan lets the manager sell them back to Koala at their current fair value.\n\n- **Sale allowed after two months.** The manager can turn the shares into cash before really living with their ups and downs, so the award is a **liability**.\n- **Sale allowed only after nine months.** The manager carries the gains and losses of ownership for more than six months first, so the sell-back right does not by itself make the award a liability.",
+          "followups": [
+            "What if the buyback price were fixed at grant?",
+            "What happens once six months have passed?",
+            "Why do private companies offer sell-back rights?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.puttable-shares.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Private companies often add a sell-back right because employees have nowhere else to sell. It is a kindness that comes with a bill: if several people leave together, the company may have to find a large sum quickly.\n\nShown as equity, that possible outflow would be invisible to the bank and the other owners. Shown as a liability, it is in plain view, and the expense moves with the value of the shares. Owners drafting a plan can also use the rule: a longer wait before the first sale protects their cash and changes the accounting.",
+          "followups": [
+            "How should a company plan for these buybacks?",
+            "Do repurchases of older shares affect income?",
+            "How is a put right different from phantom stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.puttable-shares.card-plain": 1,
+        "bar-stock-compensation.puttable-shares.card-example": 1,
+        "bar-stock-compensation.puttable-shares.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.liability-award-cumulative-cost",
+      "hash": "8977d05e8ba5",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.liability-award-cumulative-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each year-end asks one question: if we had to describe this debt today, how big is it? Take what the awards are worth now and count only the part employees have worked for so far. Halfway through the vesting period, half of today's value is owed.\n\nThen compare it with last year's answer. The difference is this year's expense. It mixes two things: another year of work, and a new price for all the work done before. That is why the expense can leap one year and shrink the next.",
+          "followups": [
+            "What happens after the awards vest?",
+            "Can the expense for a year be negative?",
+            "How does this differ from an equity award?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.liability-award-cumulative-cost.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries grants 1,000 phantom units, paid in cash, that vest after four years. The fair value is $12 after Year 1, $15 after Year 2, and $8 after Year 3.\n\n- **Year 1:** $12 × 1,000 × 1/4 = $3,000. Expense: **$3,000**.\n- **Year 2:** $15 × 1,000 × 2/4 = $7,500. Expense: $7,500 - $3,000 = **$4,500**.\n- **Year 3:** $8 × 1,000 × 3/4 = $6,000. Expense: $6,000 - $7,500 = **-$1,500**, a credit.\n\nIn Year 3 the employees worked as usual, but the debt shrank, so Panda records negative expense.",
+          "followups": [
+            "What entry records the Year 3 credit?",
+            "What if the value is $10 after Year 4?",
+            "What is the total cost once paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.liability-award-cumulative-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The formula keeps the liability equal to what the company would say it owes today. A shortcut, such as charging a quarter of the grant value every year, would leave a gap that opens on the day employees are paid, and that quarter would absorb several years of price increases.\n\nManagers can use it for planning as well. Because the whole earned part is repriced at once, a $1 move in the share price hurts more each year as vesting gets closer. A treasurer who sees that can decide to hedge or set cash aside before the bill arrives.",
+          "followups": [
+            "How could a company hedge this exposure?",
+            "Why does sensitivity grow as vesting nears?",
+            "How should a budget include these awards?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.liability-award-cumulative-cost.card-plain": 1,
+        "bar-stock-compensation.liability-award-cumulative-cost.card-example": 1,
+        "bar-stock-compensation.liability-award-cumulative-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.sar-first-year-entry",
+      "hash": "1ad63ebaf2f0",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.sar-first-year-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These rights will be paid in cash, so the company keeps asking what it owes. At the end of the first year each one is worth $10, and employees have done one of the four years needed to earn them. One quarter of today's value is the debt so far: $5,000.\n\nWhat about the $8 at the grant? It was the right price on the first day, but nobody will be paid at that price. For a cash promise, only the latest value matters.",
+          "followups": [
+            "What if the value fell to $6 next year?",
+            "Why is the credit a liability, not equity?",
+            "How would stock options differ here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.sar-first-year-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the current fair value:** $10, not the $8 at the grant.\n2. **Value the whole award:** 2,000 × $10 = $20,000.\n3. **Count the service so far:** one of four years, so $20,000 × 1/4 = **$5,000**.\n4. **Subtract the opening liability.** This is the first year, so it is $0, and the full $5,000 is expense.\n\n```journal\nDr. Compensation expense[x] 5,000\nCr. SAR liability[l] 5,000\n```\n\nThe slip is to treat the SARs like stock options: 2,000 × $8 ÷ 4 = $4,000, credited to equity. The other is to record the whole $20,000, though three years of work are still to come.",
+          "followups": [
+            "What would Year 2 expense be at $13?",
+            "What deferred tax asset goes with this cost?",
+            "What if the SARs were settled in shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.sar-first-year-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In the first year the difference is small: $5,000 or $4,000. The habit is what costs money. A company that freezes the $8 value keeps charging $4,000 a year while the shares climb, and then finds out at payment that it owes far more than its books show.\n\nAt that point the shortfall lands in a single period, and the lender who approved the last loan on the old balance sheet has reason to be annoyed. Using today's value from the first year lets the cost grow in the open.",
+          "followups": [
+            "Who decides the fair value each year?",
+            "Can a private company use a simpler measure?",
+            "Where is the SAR liability on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.sar-first-year-entry.card-plain": 1,
+        "bar-stock-compensation.sar-first-year-entry.card-steps": 1,
+        "bar-stock-compensation.sar-first-year-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.sar-second-year",
+      "hash": "849cf15b5509",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.sar-second-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Year 2 has to do two jobs. It pays for this year's work, and it brings last year's work up to the new, higher price.\n\nA year ago, a third of the job was done and each right was worth $6. Now two thirds is done and each is worth $9. The debt has tripled, from $6,000 to $18,000, because both the amount earned and the price went up. The $12,000 difference is Year 2's cost, even though one year of work at $9 would be only $9,000.",
+          "followups": [
+            "How much of the $12,000 is from the price?",
+            "What if the value falls to $7 in Year 3?",
+            "Is Year 1's expense restated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.sar-second-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Liability now:** 3,000 × $9 × 2/3 = $18,000.\n2. **Liability a year ago:** 3,000 × $6 × 1/3 = $6,000.\n3. **Expense is the increase:** $18,000 - $6,000 = **$12,000**.\n\nIt splits into two parts. This year's work at today's value is 3,000 × $9 × 1/3 = $9,000. Last year's work rose by $3 a right: 3,000 × $3 × 1/3 = $3,000. Together, $12,000.\n\nThat split shows the usual slip: recording only the $9,000 and forgetting to reprice Year 1. Another is to report the whole $18,000 as the year's expense, though it is the running total.",
+          "followups": [
+            "What is Year 3's expense at $10?",
+            "What entry records the $12,000?",
+            "What if 500 rights were forfeited?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.sar-second-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Expense doubled, from $6,000 to $12,000, and nobody was promoted or hired. A department head who sees that in a report needs to know that the share price did it, or the wrong things will be cut.\n\nFor shareholders, the pattern has a sting: these plans cost the most when the shares rise fastest. Repricing the earlier work each year spreads that cost as it builds. Without it, the debt on the balance sheet would be $3,000 short after Year 2, and a buyer of the company would inherit the difference.",
+          "followups": [
+            "How would stock options have behaved instead?",
+            "Can a company cap the payout on SARs?",
+            "What disclosures help readers understand the change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.sar-second-year.card-plain": 1,
+        "bar-stock-compensation.sar-second-year.card-steps": 1,
+        "bar-stock-compensation.sar-second-year.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.vested-sar-decline",
+      "hash": "367575f8f72f",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.vested-sar-decline.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The work is finished, but the bill has not been paid. Employees may cash in whenever they like, and what they would get today keeps moving with the share price. So the debt moves too.\n\nThis year each right is worth $3 less, so the company owes $6,000 less. Nothing was earned back and nobody returned any pay. The company had simply expected to pay more than it now does, and it corrects the cost on the same line where it first recorded it, compensation expense.",
+          "followups": [
+            "When does the remeasuring finally stop?",
+            "Why isn't the decline reported as a gain?",
+            "What if the value rises again next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.vested-sar-decline.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Liability at the start of the year:** 2,000 × $12 = $24,000. The awards are vested, so the full value counts, with no service fraction.\n2. **Liability now:** 2,000 × $9 = $18,000.\n3. **Decrease:** $24,000 - $18,000 = **$6,000**.\n4. **Record it** against the same expense that built the liability:\n\n```journal\nDr. SAR liability[l] 6,000\nCr. Compensation expense[x] 6,000\n```\n\nThe slip is to stop remeasuring at vesting, as if the amount were settled when the work was done, and leave $24,000 on the books. Vesting only ends the service fraction. The price keeps moving until the cash is paid.",
+          "followups": [
+            "What if employees exercise at a $10 payout?",
+            "Can compensation expense be a credit balance?",
+            "What is the total cost recognized so far?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.vested-sar-decline.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Rights can stay outstanding for years after vesting, and freezing the debt at $24,000 would make the balance sheet wrong for all of them. Here it would overstate what the company owes by $6,000. After a price rise it would understate it, which is the more dangerous mistake for a bank relying on the figure.\n\nAnyone reading the income statement should also look for the credit. A lower share price has just made pay look cheaper, and a manager could mistake the $6,000 for savings that will repeat next year.",
+          "followups": [
+            "How can a reader find this credit?",
+            "Do vested stock options get remeasured too?",
+            "What happens if the shares fall below the base price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.vested-sar-decline.card-plain": 1,
+        "bar-stock-compensation.vested-sar-decline.card-steps": 1,
+        "bar-stock-compensation.vested-sar-decline.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.sar-settlement-entry",
+      "hash": "beaedb9f412c",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.sar-settlement-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each right pays the climb in the share price above a starting line. The line is $30 and the shares are at $42, so each pays $12. Nobody buys or sells a share; the company just hands over the difference in cash.\n\nThe debt had been building on the books while the employees worked and the price moved. Paying it removes it, the same way paying any bill does. If the books were kept up to date, the balance matches the payment, and settlement day brings no new cost.",
+          "followups": [
+            "What if the liability showed $22,000 before payment?",
+            "What if the shares were at $28?",
+            "How would stock options be settled instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.sar-settlement-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Payment per right:** $42 - $30 = $12.\n2. **Total cash:** 2,000 × $12 = **$24,000**.\n3. **Bring the liability to that amount.** If it stood at, say, $22,000, first record $2,000 more compensation expense.\n4. **Pay it:**\n\n```journal\nDr. SAR liability[l] 24,000\nCr. Cash[a] 24,000\n```\n\nThe slip is to pay out the whole share price, 2,000 × $42 = $84,000. A SAR pays only the increase over its base price. Another is to debit compensation expense for the payment: the cost was recognized as the liability built up, so that would count it twice.",
+          "followups": [
+            "What tax deduction does the payment bring?",
+            "What if employees exercised only 500 SARs?",
+            "How is this payment classified in cash flows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.sar-settlement-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Settlement day is when the estimates meet the bank account. A company that remeasured faithfully pays $24,000 and reports no surprise. One that did not has a loss to explain, in a quarter when nothing happened except that employees were paid.\n\nThe timing is not the company's to choose, either. Vested employees can exercise when the price is high, often all together, so $24,000 for one team can be millions across a workforce. Finance staff who watch the liability know roughly how much cash to keep on hand.",
+          "followups": [
+            "How do companies limit the cash drain from SARs?",
+            "Why offer SARs instead of stock options?",
+            "Is any cost recognized on settlement day?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.sar-settlement-entry.card-plain": 1,
+        "bar-stock-compensation.sar-settlement-entry.card-steps": 1,
+        "bar-stock-compensation.sar-settlement-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.who-chooses-settlement",
+      "hash": "26520ee6380b",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.who-chooses-settlement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An award that can be paid in shares or cash raises one question: who gets to pick?\n\nIf the employee picks, the company has to be ready to pay cash, like it or not. That is a debt. If the company picks, it can always hand over shares and keep its money, so it owes nothing it cannot avoid. But actions speak louder than the contract. A company that says \"shares or cash, our choice\" and always writes a check has shown what it really does, and its award counts as a debt too.",
+          "followups": [
+            "What if the employee never asks for cash?",
+            "How many cash settlements make a practice?",
+            "How does the answer change the expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.who-chooses-settlement.card-example.v1",
+          "preset": "card-example",
+          "text": "- **Grizzly Inc.** lets each manager choose shares or cash. Every manager so far has taken shares. The award is still a **liability**, because the next one can demand cash and Grizzly cannot refuse.\n- **Polar Inc.** keeps the choice for itself and has always issued shares. Its award is **equity**, measured once at the grant.\n\nThen Polar starts paying cash to any employee who asks. Its plan document has not changed by a word, but its practice has made cash the substance, so the award belongs in liabilities and is remeasured each reporting date.",
+          "followups": [
+            "How would Polar account for the switch?",
+            "What if Polar lacked shares to issue?",
+            "Would one cash settlement be enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.who-chooses-settlement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies like the label \"our choice\" because it keeps awards in equity, with a fixed cost and no debt on the balance sheet. If wording alone settled it, a business could pay out large sums every year and never show the obligation beforehand.\n\nLooking at practice protects the lender, who needs to know about cash that is almost certain to leave. It also warns managers: agreeing to cash out a few favored employees may seem generous and harmless, but it can turn the entire plan into a liability whose cost moves with the share price.",
+          "followups": [
+            "What policies help keep an award in equity?",
+            "Does withholding shares for taxes count as cash settlement?",
+            "Which documents show a company's past practice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.who-chooses-settlement.card-plain": 1,
+        "bar-stock-compensation.who-chooses-settlement.card-example": 1,
+        "bar-stock-compensation.who-chooses-settlement.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.share-withholding",
+      "hash": "50ceb481f66a",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.share-withholding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When shares are handed to an employee, tax is due at once, and the employee may not have the cash. So the company keeps some of the shares and pays the tax itself. That is a convenience, not a cash bonus, as long as it covers the tax and no more.\n\nIf the plan allows keeping back more than the highest possible tax, the extra is really a way to turn shares into cash. Then the company has promised cash, and the whole award is treated as a debt, not only the extra part.",
+          "followups": [
+            "Whose tax rate sets the limit?",
+            "Why is the payment not an operating cash flow?",
+            "What does net share settlement mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.share-withholding.card-example.v1",
+          "preset": "card-example",
+          "text": "An employee's 1,000 stock units vest when Bear Co.'s shares are at $50, so $50,000 is taxable. The highest statutory rate that applies to the employee is 40%, a tax of $20,000, or 400 shares.\n\n- **The plan caps withholding at that rate.** Bear issues 600 shares, keeps 400, and sends $20,000 to the tax authority. The award stays **equity**, and the $20,000 is a **financing** outflow.\n- **The plan lets employees ask for 600 shares to be withheld.** That is $30,000, more than the tax could be. The whole award, all 1,000 units, is a **liability**.",
+          "followups": [
+            "What entry records the withheld shares?",
+            "What if employees never ask for the extra?",
+            "What if the employee's own rate is only 24%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.share-withholding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One generous sentence in a plan document can change the accounting for every award under it. Allow a little too much withholding, and a cost that was fixed at the grant starts to move with the share price each quarter, with a debt to match. Companies usually learn this when it is expensive to fix.\n\nThe cash flow rule matters to analysts. Calling the $20,000 an operating outflow would make the business look less able to generate cash, when in substance it bought back its own shares from an employee.",
+          "followups": [
+            "Which department should review the plan's wording?",
+            "Does withholding reduce dilution?",
+            "How are ordinary share buybacks classified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.share-withholding.card-plain": 1,
+        "bar-stock-compensation.share-withholding.card-example": 1,
+        "bar-stock-compensation.share-withholding.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.option-value-inputs",
+      "hash": "358accb66e70",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.option-value-inputs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An option is the right to buy a share later at a set price. What makes that right less appealing? A higher set price, obviously: you would rather lock in $20 than $30. The other is dividends. Money paid out to today's shareholders leaves the company, and the option holder, who owns no share yet, gets none of it.\n\nEverything else helps. A higher share price is a head start. More time and bigger swings give more chances of a big win, while the loss can never go below zero.",
+          "followups": [
+            "Why does more risk make an option worth more?",
+            "Why do higher interest rates help the holder?",
+            "Which input is hardest to estimate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.option-value-inputs.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s shares trade at $40. It is about to grant five-year options and compares some versions.\n\n- **Exercise price of $35 or $45.** The $35 version is already $5 ahead, and the $45 version still needs the shares to rise by $5. The higher price makes the option worth **less**.\n- **No dividend or $2 a year.** Over five years, $10 a share would go to shareholders, and option holders would receive none of it. The higher dividend makes the option worth **less** too.\n\nExtending the term from five years to eight would go the other way and raise the value.",
+          "followups": [
+            "How would higher volatility change these values?",
+            "Does a lower option value mean lower expense?",
+            "Which exercise price do companies usually choose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.option-value-inputs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These inputs set the compensation expense for years, and most of them are management's estimates. A company that wants a smaller expense can lean on them: assume calmer shares, a shorter wait before exercise, or a larger dividend, and each option looks cheaper.\n\nBecause the value is fixed at the grant, a biased guess never corrects itself; shareholders see understated pay in every year of the vesting period. Knowing which way each input pushes lets a controller, an auditor, or an analyst look at an assumption and ask whether it always leans toward the answer the company wanted.",
+          "followups": [
+            "How is expected volatility usually estimated?",
+            "What if actual volatility differs from the estimate?",
+            "Where are the valuation inputs disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.option-value-inputs.card-plain": 1,
+        "bar-stock-compensation.option-value-inputs.card-example": 1,
+        "bar-stock-compensation.option-value-inputs.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.valuation-models",
+      "hash": "c82b00b21d06",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.valuation-models.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three tools, three kinds of question. The simple formula, Black-Scholes-Merton, pictures one journey: the option is used on one date, and conditions stay the same until then.\n\nReal life can be messier. If employees may cash in early, or conditions change over the years, a model shaped like a branching tree follows each fork along the way. If the award pays only when the shares beat a target, you need to know not just where the price ends but how it gets there, so a computer runs thousands of possible futures and averages the results.",
+          "followups": [
+            "What are the inputs to Black-Scholes-Merton?",
+            "Do different models give very different values?",
+            "Which model suits a plain stock option?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.valuation-models.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. grants three awards in one year.\n\n- **Units that vest if its total return beats its rivals' over three years.** The result depends on how several share prices move together, so Polar uses a **Monte Carlo simulation**.\n- **Ten-year options that staff tend to exercise early**, soon after the price doubles. A **lattice model** can build in that habit.\n- **Plain options** that Polar expects to be exercised after about six years, with steady assumptions. **Black-Scholes-Merton** fits.\n\nFor each award, Polar uses the resulting value as the cost to spread over the service period.",
+          "followups": [
+            "What if the target were revenue, not return?",
+            "Who usually runs these models?",
+            "Can Polar change models next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.valuation-models.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The wrong model does not fail loudly; it returns a neat number that is wrong. Run a plain formula on an award that pays only if the shares beat a target, and it ignores the chance of missing it. The award looks more valuable than it is, and the company overstates pay for the whole vesting period.\n\nThat cost can never be reversed when the target is missed, so the error stays. The board feels it too: it may choose between two pay plans on their stated values, and one of the values was never real.",
+          "followups": [
+            "Why is a missed market target not reversed?",
+            "What should a reviewer ask a valuation specialist?",
+            "How does early exercise change an option's value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.valuation-models.card-plain": 1,
+        "bar-stock-compensation.valuation-models.card-example": 1,
+        "bar-stock-compensation.valuation-models.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.nonpublic-expedients",
+      "hash": "e8010b8bad3a",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.nonpublic-expedients.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Valuing an option needs things a private company does not have: a daily share price, a record of how much it swings, and years of data on when employees cash in.\n\nSo private companies may use sensible stand-ins. Borrow the ups and downs of their industry. Use the appraisal they already need for tax. Assume that people exercise about halfway between vesting and the final deadline. And for awards paid in cash, skip the modeling and use the simple gap between the share value and the exercise price. All four are optional.",
+          "followups": [
+            "What makes a company nonpublic?",
+            "What happens if the company goes public?",
+            "What is a Section 409A valuation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.nonpublic-expedients.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co., a private restaurant chain, grants options with a ten-year life that vest after four years of service. The exercise price equals the share's current value.\n\n- **Expected term:** the midpoint of 4 and 10 years, (4 + 10) ÷ 2 = **7 years**.\n- **Share price:** $12, from an independent appraisal it had done for tax.\n- **Volatility:** Cub has no trading history to measure, so it uses the past volatility of a restaurant industry index.\n\nWith an exercise price, an interest rate, and expected dividends, Cub can now value the options without paying for a full market study.",
+          "followups": [
+            "What if vesting depended on a sales target?",
+            "How old can the appraisal be?",
+            "What would Cub do for cash-settled SARs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.nonpublic-expedients.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without shortcuts, a 40-person company could spend more on measuring its options than the options are worth, or give up on granting them. Its owners would lose a way to attract people they cannot pay in cash.\n\nThere is a trade-off that readers should know about. An industry index may be calmer than a small company really is, so its options, and its pay, can look cheaper than they are. An investor or a buyer comparing a private company with public ones should check which stand-ins were used. If the company plans to go public, it should expect to lose them.",
+          "followups": [
+            "Can a company use only some of these?",
+            "How would a buyer adjust for the index volatility?",
+            "Does intrinsic value usually understate the liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.nonpublic-expedients.card-plain": 1,
+        "bar-stock-compensation.nonpublic-expedients.card-example": 1,
+        "bar-stock-compensation.nonpublic-expedients.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.forfeiture-policy",
+      "hash": "6babd7cd8d3b",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.forfeiture-policy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some people will leave before they earn their awards, and those awards cost the company nothing. There are two honest ways to deal with it.\n\nOne is to guess ahead: \"about one in ten will leave,\" so count nine tenths of the cost and correct the guess along the way. The other is to assume everyone stays and take the cost back whenever someone goes. Both end at the same total, the cost of the awards that were really earned. For awards given to customers, only the first way is allowed.",
+          "followups": [
+            "Why can't customer awards use the second method?",
+            "Can a company change its policy later?",
+            "Which policy makes expense smoother?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.forfeiture-policy.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. grants 1,000 options worth $9 each that vest after three years. It expects 10% to be forfeited.\n\n- **Estimate:** 900 × $9 ÷ 3 = **$2,700** of cost in Year 1.\n- **As they occur:** 1,000 × $9 ÷ 3 = **$3,000** in Year 1.\n\nIn Year 2, an employee with 100 options quits. Under the first policy, that was expected, so nothing special happens. Under the second, Bear reverses the cost recorded for those options, 100 × $9 × 1/3 = $300.\n\nEither way, the total for 900 vested options is 900 × $9 = $8,100.",
+          "followups": [
+            "What is Year 2's expense under each policy?",
+            "What if 200 options were forfeited instead?",
+            "Does a forfeiture after vesting reverse cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.forfeiture-policy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice shifts cost between years, and it decides who has to do the work. Estimating needs turnover data and a fresh look every period; waiting needs none, but it charges too much at first and gives some back in lumps when people leave.\n\nIn a year of layoffs, the second method can hand a company a visible drop in expense at the very moment it is in trouble. A reader who does not know the policy might credit management for cutting costs. The note on accounting policies says which way a company went.",
+          "followups": [
+            "How do layoffs affect stock compensation expense?",
+            "What data supports a good forfeiture estimate?",
+            "Which policy suits a small company better?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.forfeiture-policy.card-plain": 1,
+        "bar-stock-compensation.forfeiture-policy.card-example": 1,
+        "bar-stock-compensation.forfeiture-policy.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.forfeiture-true-up",
+      "hash": "ff64fad70b2c",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.forfeiture-true-up.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A year ago the company thought 4,500 options would be earned, and charged one third of their cost. Now it thinks only 4,000 will be.\n\nSo it asks what the total should be by now if it had known: two thirds of the cost of 4,000 options, $16,000. It has already charged $9,000, so $7,000 is left for this year. Part of last year's charge was for people who will not make it, and that small overcharge quietly comes back through this year's lower number.",
+          "followups": [
+            "What if more people stay than expected?",
+            "Is Year 1 corrected separately?",
+            "What is Year 3's expense if 4,000 vest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.forfeiture-true-up.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cost that should be recognized by the end of Year 2**, at the new estimate: 4,000 × $6 × 2/3 = $16,000.\n2. **Cost recognized in Year 1**, at the old estimate: 4,500 × $6 × 1/3 = $9,000.\n3. **Year 2 expense:** $16,000 - $9,000 = **$7,000**.\n\nA check: a normal year for 4,000 options is 4,000 × $6 ÷ 3 = $8,000. Year 1 was too high by 500 × $6 × 1/3 = $1,000, and $8,000 - $1,000 = $7,000.\n\nThe usual slip is to stop at $8,000 and leave last year's extra $1,000 in place. The fair value stays at the grant-date $6 throughout; only the number of options changes.",
+          "followups": [
+            "What if 4,200 options finally vest?",
+            "What entry records Year 2's expense?",
+            "How would the as-they-occur policy differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.forfeiture-true-up.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Turnover rarely matches the plan. If the company never adjusted, it would finish with cost recorded for people who left, and pay would be overstated to the owners by the value of awards that nobody received.\n\nCorrecting a little each year also avoids a jolt at vesting, when every leaver would otherwise have to be counted at once. For managers, the change is a signal worth reading for its own sake: 500 fewer options expected to vest means more people are leaving than planned, and replacing them will cost more than the $1,000 saved.",
+          "followups": [
+            "How often should the estimate be reviewed?",
+            "Does this adjustment affect diluted shares?",
+            "What if one executive holds most of the options?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.forfeiture-true-up.card-plain": 1,
+        "bar-stock-compensation.forfeiture-true-up.card-steps": 1,
+        "bar-stock-compensation.forfeiture-true-up.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.option-repricing",
+      "hash": "ccaabba9ae0e",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.option-repricing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The shares have dropped so far that the old options are nearly useless as a reward. The company makes them attractive again by changing the terms, which hands employees something new, worth $2 more on each option.\n\nThat gift is extra pay. The cost of the original promise does not go away either, because the employees are still working for it. So the company adds the leftover old cost and the new gift together, and spreads the sum over the two years of work that remain.",
+          "followups": [
+            "Can a repricing ever reduce total cost?",
+            "Why compare values just before and after?",
+            "What if the options had been canceled instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.option-repricing.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Value added per option:** $5 - $3 = $2.\n2. **Incremental cost:** $2 × 10,000 = $20,000.\n3. **Add the original cost not yet recognized:** $20,000 + $30,000 = $50,000.\n4. **Spread it over the service left:** $50,000 ÷ 2 = **$25,000** a year.\n\nWithout the repricing, each year would have carried $30,000 ÷ 2 = $15,000, so the change adds $10,000 a year.\n\nThe slips are to use the full new value, $5 × 10,000 = $50,000, as the incremental cost, and to drop the old $30,000, as if the new terms replaced it. For vested options, no service is left, so the $20,000 is expensed at once.",
+          "followups": [
+            "What is the total cost over the award's life?",
+            "What if three years of service were left?",
+            "Which fair values are used, and when?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.option-repricing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Repricing is popular with staff and unpopular with shareholders, who lost money on the same shares and get no second chance. The accounting makes sure that the favor has a visible price: $20,000 here, on top of what was already promised.\n\nIf it had none, boards could rescue underwater options whenever the shares fell, and pay would look unchanged. The number also helps the board decide. It can compare $20,000 with what it would cost to lose the people it is trying to keep, instead of approving the change because it seems free.",
+          "followups": [
+            "Do shareholders usually vote on repricings?",
+            "What are the alternatives to repricing?",
+            "Does extending the exercise period work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.option-repricing.card-plain": 1,
+        "bar-stock-compensation.option-repricing.card-steps": 1,
+        "bar-stock-compensation.option-repricing.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.modification-cost",
+      "hash": "d058afee23a2",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.modification-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Changing an award after the fact is like swapping someone's gift card for a better one. The cost of the swap is not the full value of the new card. It is how much more it is worth than the one you took back.\n\nWhen does that extra count? If the employee has already earned the award, nothing more is asked in return, so it counts at once. If the employee is still earning it, the extra is part of the pay for the remaining time, and it is spread with the cost that was left.",
+          "followups": [
+            "What if the change lowers the award's value?",
+            "Which changes need no accounting at all?",
+            "What counts as a modification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.modification-cost.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. gives option holders two more years to exercise. On the date of the change, the 2,000 options rise from $4 to $6 each, so the incremental cost is 2,000 × ($6 - $4) = $4,000.\n\n- **If they are vested:** Grizzly expenses the **$4,000** now.\n- **If they are unvested,** with $6,000 of grant-date cost left and two years of service to go: ($6,000 + $4,000) ÷ 2 = **$5,000** a year.\n\nThe original cost stays either way. The $4,000 comes on top of it.",
+          "followups": [
+            "Why did more time raise the options' value?",
+            "What if the options were worth $0 before?",
+            "What if some employees leave next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.modification-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Changes to awards are often agreed quietly, for one departing executive or a struggling division, and nobody tells the accountants. \"We only extended the deadline\" sounds free, but an extra two years can be worth thousands of dollars to the holder.\n\nMeasuring just before and just after the change stops an error in each direction: ignoring the gift, or charging the full new value and counting the original award twice. Shareholders then see exactly what the sweetener cost, in the period it was given or over the work it is meant to keep.",
+          "followups": [
+            "Is faster vesting for a departing executive a modification?",
+            "How would a company track award changes?",
+            "Why can total cost never drop below the original?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.modification-cost.card-plain": 1,
+        "bar-stock-compensation.modification-cost.card-example": 1,
+        "bar-stock-compensation.modification-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.canceled-options",
+      "hash": "b74f5d20a979",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.canceled-options.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You might think that canceling an award saves the cost that is left. It works the other way: the remaining cost arrives all at once.\n\nThe company, not the employee, ended the deal. The employee was willing to keep working for those options, so from the company's side nothing more has to happen before the promise is over. With no future work to attach the cost to, there is no reason to wait. Contrast someone who quits: that person never finished earning the award, so its cost is taken back.",
+          "followups": [
+            "What if a new award replaces the old one?",
+            "How is a forfeiture different from a cancellation?",
+            "What if the options were already vested?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.canceled-options.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. granted 5,000 options worth $6 each, vesting after three years. The total is $30,000, or $10,000 a year. After Year 1, the share price has collapsed, and Koala cancels the options and offers nothing in return.\n\nThe $20,000 not yet recognized is expensed immediately:\n\n```journal\nDr. Compensation expense[x] 20,000\nCr. Additional paid-in capital (stock options)[e] 20,000\n```\n\nIf the employees had quit instead, the options would be forfeited, and Koala would reverse the $10,000 already recorded.",
+          "followups": [
+            "What if Koala had repriced them instead?",
+            "What happens to the balance in APIC?",
+            "What if Koala had waited for them to expire?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.canceled-options.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Underwater options tempt managers: they motivate no one, and they cost $10,000 a year on the books. If canceling erased the rest, every fall in the share price would bring a round of cancellations and a boost to profit.\n\nBecause the full cost lands at once, there is nothing to gain from it on paper. A finance director who does not know this may promise the board a saving and deliver a $20,000 charge. The rule nudges the company toward a better question: what would actually keep these employees working hard?",
+          "followups": [
+            "Does cancellation ever make sense for a company?",
+            "How would repricing compare in cost?",
+            "What tax effect follows a cancellation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.canceled-options.card-plain": 1,
+        "bar-stock-compensation.canceled-options.card-example": 1,
+        "bar-stock-compensation.canceled-options.card-matters": 1
+      }
+    },
+    {
+      "question": "bar-stock-compensation.vesting-on-sale",
+      "hash": "bdc285e00248",
+      "answers": [
+        {
+          "id": "bar-stock-compensation.vesting-on-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Employees will get their shares only if someone buys the company. Will that happen? Until the papers are signed and the deal closes, nobody can truly say: buyers walk away, financing falls through, and regulators refuse.\n\nAccounting does not count a cost that hangs on such an event until it is probable, and a sale is treated as not probable until it actually happens. So for years the books may show nothing, and then the whole cost for the work done appears on the day of the sale.",
+          "followups": [
+            "Does a signed purchase agreement make it probable?",
+            "What if employees must also stay two years?",
+            "How is the award measured if it is equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.vesting-on-sale.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co., a private company, grants its managers units with a grant-date fair value of $300,000. They vest only if the company is sold.\n\n- **Years 1 and 2:** no sale. Cost: **$0**.\n- **Year 3:** Kodiak hires a bank and receives an offer. Still **$0**, because a sale is not considered probable until it occurs.\n- **Year 4:** the sale closes. Kodiak recognizes the full **$300,000**.\n\nIf the managers' units had vested with three years of service instead, the cost would have been $100,000 a year from the start.",
+          "followups": [
+            "What if the sale falls through in Year 4?",
+            "What if the units paid out in cash?",
+            "Would an IPO condition work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "bar-stock-compensation.vesting-on-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A cost that is invisible for years can surprise the person who most needs to see it: the buyer. The seller's income statements show healthy margins, with no hint that $300,000 of pay will come due the moment the deal closes.\n\nBuyers therefore ask for a list of unvested awards and read the notes, not only the statements. Owners should know it too. Such awards look free while they are used to keep managers in place, but the cost is waiting, and it takes a share of the value just as everyone sits down to divide the price.",
+          "followups": [
+            "Where would the notes disclose these awards?",
+            "Why do private companies like sale-based vesting?",
+            "How do profits interests fit this rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "bar-stock-compensation.vesting-on-sale.card-plain": 1,
+        "bar-stock-compensation.vesting-on-sale.card-example": 1,
+        "bar-stock-compensation.vesting-on-sale.card-matters": 1
+      }
+    }
+  ]
+}

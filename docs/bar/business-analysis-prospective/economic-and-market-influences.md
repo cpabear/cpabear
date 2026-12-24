@@ -1,5 +1,6 @@
 ---
 uid: bar-economic-and-market-influences
+description: "Supply and demand, inflation, interest rate and currency risk, and market influences on strategy. Free BAR chapter with practice questions."
 ---
 
 # Economic and Market Influences on Business

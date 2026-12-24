@@ -1,5 +1,6 @@
 ---
 uid: aud-compliance-with-laws-and-regulations
+description: "Noncompliance with laws and regulations: direct and indirect effects, procedures, and whom to tell. Free AUD chapter with practice questions."
 ---
 
 # Compliance with Laws and Regulations

@@ -1,0 +1,428 @@
+{
+  "chapter": "tcp-reviewing-basis-schedules",
+  "cards": [
+    {
+      "question": "tcp-reviewing-basis-schedules.losses-taken-before-distributions",
+      "hash": "35f34a10b4ae",
+      "answers": [
+        {
+          "id": "tcp-reviewing-basis-schedules.losses-taken-before-distributions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two things want the same $50,000 of basis: $45,000 of cash paid to the shareholder and a $30,000 loss. There is not enough for both, so somebody has to go second.\n\nThe rules put the cash first, which is kind to the shareholder. Money coming out of the business is tax-free as long as basis covers it, and here it does. The loss takes the scraps, $5,000, and the rest is put on hold rather than wiped out. The shareholder gives up a deduction for now instead of paying tax on their own money today.",
+          "followups": [
+            "Where do nondeductible expenses fit in this order?",
+            "When can the $25,000 be deducted?",
+            "How would $20,000 of debt basis change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.losses-taken-before-distributions.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the distribution first.** Basis after income is $50,000, so the $45,000 is fully covered: $50,000 - $45,000 = $5,000 left, and **no gain**.\n2. **Apply the loss to what is left.** With no debt basis, only **$5,000** of the $30,000 clears.\n3. **Suspend the rest:** $30,000 - $5,000 = $25,000, carried to next year. Stock basis ends at zero.\n\nThe draft error to look for is the loss going first. That leaves $50,000 - $30,000 = $20,000 for a $45,000 distribution, so the draft shows a $25,000 gain and a $30,000 deduction. Both are wrong.",
+          "followups": [
+            "What if the distribution were $60,000?",
+            "Does the election for losses affect distributions?",
+            "Which Form 7203 lines show this order?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.losses-taken-before-distributions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reverse the order and the shareholder reports a $25,000 capital gain that does not exist, together with $25,000 too much ordinary loss. The two may look as if they cancel, but they do not: one is taxed at capital gain rates and the other saves tax at ordinary rates, so the return is wrong in both places.\n\nThe suspended loss goes missing too. A draft that deducts everything carries nothing forward, so next year's preparer has no idea that $25,000 is waiting. Putting the two lines in order fixes the gain, the deduction, and the carryforward together.",
+          "followups": [
+            "What still limits the $5,000 loss after basis?",
+            "Did S corporations ever take losses first?",
+            "How would a second K-1 loss item share the $5,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-basis-schedules.losses-taken-before-distributions.card-plain": 1,
+        "tcp-reviewing-basis-schedules.losses-taken-before-distributions.card-steps": 1,
+        "tcp-reviewing-basis-schedules.losses-taken-before-distributions.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-basis-schedules.debt-basis-at-face",
+      "hash": "0cc56818d7aa",
+      "answers": [
+        {
+          "id": "tcp-reviewing-basis-schedules.debt-basis-at-face.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What the company owes and what the loan is still worth for tax are two different numbers. The company owes $60,000 because it has not paid anything back. But the shareholder has already used $25,000 of that loan to deduct earlier losses, and basis can be used only once.\n\nIt is like a gift card. The plastic still says $60, but $25 has been spent, so $35 is what you can use. Entering the printed amount would let the shareholder spend the same $25,000 again.",
+          "followups": [
+            "How does debt basis get back to $60,000?",
+            "Where does last year's ending debt basis appear?",
+            "What if the company repays the loan now?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.debt-basis-at-face.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start from last year's ending balance,** not from the note: **$35,000**.\n2. **Explain the gap.** The company still owes $60,000, so $60,000 - $35,000 = $25,000 is basis that earlier losses used up.\n3. **Measure the error.** Starting at $60,000 adds that $25,000 back, so up to $25,000 of this year's losses would clear a limit they should not. In effect it is a second deduction for the same dollars.\n4. **Look for a net increase.** Only this year's income items above all of the year's decreases can raise the $35,000, up to $60,000.\n\nThe note is the right document for the face amount of the loan and the wrong one for its basis.",
+          "followups": [
+            "How is a net increase computed?",
+            "Which exception message would catch this error?",
+            "What if the shareholder lent another $10,000 this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.debt-basis-at-face.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The preparer who types in the loan balance hands the shareholder up to $25,000 of extra deductions, worth $25,000 × 24% = $6,000 at a 24% rate, and the IRS can take it back with interest.\n\nThe second cost comes later. If the company repays the whole loan with $35,000 of basis in it, the shareholder has a $25,000 gain. A schedule that says $60,000 shows none, so nobody warns the shareholder that part of the repayment check is taxable. The number to protect is last year's ending figure, because it carries the history that the note does not.",
+          "followups": [
+            "How is a partial repayment split between basis and gain?",
+            "Is the repayment gain capital or ordinary?",
+            "Does a distribution ever reduce debt basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-basis-schedules.debt-basis-at-face.card-plain": 1,
+        "tcp-reviewing-basis-schedules.debt-basis-at-face.card-steps": 1,
+        "tcp-reviewing-basis-schedules.debt-basis-at-face.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-basis-schedules.prorating-allowed-losses",
+      "hash": "710dc5976785",
+      "answers": [
+        {
+          "id": "tcp-reviewing-basis-schedules.prorating-allowed-losses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The shareholder has $50,000 of deductions and room for only $30,000. It would be tempting to choose the more valuable ones first, so the rules do not allow a choice. Every item gets the same share, here 60 cents on the dollar.\n\nWhat does not fit waits for next year with its label still on. The held-back business loss will be a business loss when it is finally used, and the held-back contributions will still be contributions. They do not melt into one general loss.",
+          "followups": [
+            "What if one item were a capital loss?",
+            "How does the split change when debt basis is available?",
+            "What are the later limits on the allowed $27,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.prorating-allowed-losses.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the items:** $45,000 + $5,000 = $50,000.\n2. **Find the share that basis covers:** $30,000 ÷ $50,000 = 60%.\n3. **Apply it to each item.** Loss: 60% × $45,000 = **$27,000**. Contributions: 60% × $5,000 = **$3,000**. Together they use the $30,000 exactly.\n4. **Carry the rest forward.** Loss: $45,000 - $27,000 = $18,000. Contributions: $5,000 - $3,000 = $2,000.\n\nThe slip is to give the ordinary loss all $30,000 because it is listed first, and to suspend all of the contributions. The items share the shortage, whatever order the K-1 lists them in.",
+          "followups": [
+            "Where does Form 7203 show this split?",
+            "What if basis left were $50,000 or more?",
+            "What happens to the $18,000 next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.prorating-allowed-losses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The items are not worth the same to the shareholder. An ordinary business loss reduces adjusted gross income directly, while charitable contributions generally help only someone who itemizes. Giving the loss all $30,000 of basis would deduct $3,000 of loss too much and $3,000 of contributions too little.\n\nThe labels matter in later years as well. If the $20,000 left over is carried as one lump called \"suspended loss\", next year's preparer may deduct $2,000 of contributions as a business loss. A carryforward schedule with one line for each item keeps that from happening, long after everyone has forgotten the original K-1.",
+          "followups": [
+            "Do nondeductible expenses share in the proration?",
+            "Is a partner's limited loss split the same way?",
+            "What frees the suspended contributions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-basis-schedules.prorating-allowed-losses.card-plain": 1,
+        "tcp-reviewing-basis-schedules.prorating-allowed-losses.card-steps": 1,
+        "tcp-reviewing-basis-schedules.prorating-allowed-losses.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-basis-schedules.distributed-property-by-entity",
+      "hash": "9822ad9346e2",
+      "answers": [
+        {
+          "id": "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Land that has gone up in value carries an untaxed gain. When it leaves the business, somebody has to be taxed on that gain, and the two kinds of entity pick different moments.\n\nAn S corporation is treated as if it sold the land that day. The gain is taxed now, through the owner's K-1, so the owner gets the land with a clean slate: today's value and a new clock.\n\nA partnership treats the move as a change of pockets. Nobody is taxed yet, so the old cost and the old holding period travel with the land, and the gain waits until the owner sells.",
+          "followups": [
+            "What if outside basis is less than the partnership's basis?",
+            "How are distributed marketable securities treated?",
+            "What does the distribution do to the owner's basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-example.v1",
+          "preset": "card-example",
+          "text": "An entity distributes land it bought years ago for $20,000, now worth $50,000, to Mira. Mira's basis in the entity is $40,000 beforehand.\n\n**S corporation, owned entirely by Mira:** the $30,000 gain passes through to Mira. Stock basis becomes $40,000 + $30,000 - $50,000 = $20,000. Mira's land basis is $50,000, and a new holding period begins.\n\n**Partnership:** no gain. Mira takes the land at $20,000, and outside basis falls to $40,000 - $20,000 = $20,000. The partnership's years of ownership count as Mira's.\n\nIf Mira sells for $50,000 the next month, the first case adds no gain. The second brings a $30,000 long-term gain.",
+          "followups": [
+            "What if Mira's outside basis were only $15,000?",
+            "What if the land had fallen in value?",
+            "Which form reports property received from a partnership?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Owners who put real estate in an S corporation often learn this on the way out. Taking out land with a $30,000 gain costs $30,000 × 15% = $4,500 at a 15% rate, and no sale has produced the cash to pay it. In a partnership the same step can be free of tax for now.\n\nThe reviewer's stake is the owner's basis in the land. Give a partner fair market value, and the $30,000 is never taxed when the land is sold. Give an S corporation shareholder the corporation's old basis, and the same $30,000 is taxed twice. The first question is always which entity the property came from.",
+          "followups": [
+            "Why does an S corporation recognize gain on a distribution?",
+            "Which K-1 amount shows the property's value?",
+            "When does the partner's holding period begin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-plain": 1,
+        "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-example": 1,
+        "tcp-reviewing-basis-schedules.distributed-property-by-entity.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-basis-schedules.refinancing-recourse-debt",
+      "hash": "d173cc622d8b",
+      "answers": [
+        {
+          "id": "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-plain.v1",
+          "preset": "card-plain",
+          "text": "With the first loan, the bank could come after the general partner for every dollar, so the whole debt counted toward that partner's basis. With the new loan, the bank can take only the property. Nobody is personally on the hook, so the partners share it the way they share profits.\n\nThe partnership owes exactly what it owed before. But this partner has been let off a $120,000 obligation and given a $48,000 share of a different one. Being relieved of debt is treated like being handed cash, so the $72,000 difference counts as money received.",
+          "followups": [
+            "Whose share of the debt goes up?",
+            "What if the partner's basis is less than $72,000?",
+            "Where does the K-1 report this drop?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Old share:** the partner bore all of the recourse loan, so $120,000.\n2. **New share:** nonrecourse debt follows profits: 40% × $120,000 = $48,000.\n3. **The drop is deemed cash:** $120,000 - $48,000 = **$72,000**, subtracted from basis with the year's other distributions.\n4. **Test it against basis.** Anything beyond the partner's outside basis is gain. The facts here do not give basis, so the entry stops at $72,000.\n\nWatching the partnership's total debt is what misleads people. The total stays at $120,000, so a preparer sees no change and makes no entry. The question is whose debt it is, not how much there is.",
+          "followups": [
+            "What if the general partner guaranteed the new loan?",
+            "Which K-1 item shows the change by type of debt?",
+            "Does new borrowing in the same year offset the drop?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A refinancing can create taxable income without a dollar changing hands between the partnership and the partner. If this partner's basis is $60,000, the $72,000 deemed distribution produces a $12,000 gain, and there is no cash from the deal to pay the tax.\n\nLeave the entry out, and basis stays $72,000 too high. Losses that should wait are deducted, and later distributions look tax-free when they are not. The other partners are affected in the opposite direction: their shares rise by the same $72,000, which can free losses they had suspended. A partner who hears about the refinancing before the closing can still offer to guarantee the new loan, or add capital.",
+          "followups": [
+            "How would a guarantee change the shares?",
+            "Is the gain on excess deemed cash capital?",
+            "Does this partner's amount at risk change too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-plain": 1,
+        "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-steps": 1,
+        "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-basis-schedules.gain-and-suspended-loss-same-year",
+      "hash": "39a36bad8a29",
+      "answers": [
+        {
+          "id": "tcp-reviewing-basis-schedules.gain-and-suspended-loss-same-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It sounds unfair: the partnership lost money, and the partner still pays tax. The reason is that the two items are measured one after the other, not together.\n\nCash comes first. The partner took out $8,000 more than they had left invested, and that extra is a taxable gain. By then basis is at zero. The loss arrives next and finds nothing to stand on, so all of it waits. The loss cannot go back and cover the $8,000, because the line moves in one direction only.",
+          "followups": [
+            "When can the $12,000 be deducted?",
+            "Why not subtract the loss from the gain?",
+            "What kind of gain is the $8,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.gain-and-suspended-loss-same-year.card-example.v1",
+          "preset": "card-example",
+          "text": "Kai has $20,000 of outside basis after the year's income items. During the year the partnership pays Kai $26,000 of cash distributions, and Kai's share of its loss is $9,000. Kai's share of its debt does not change.\n\n- **Cash:** $26,000 - $20,000 = **$6,000 of gain**. Basis is now zero.\n- **Loss:** nothing is left to absorb it, so **no deduction**, and $9,000 is suspended.\n\nSuppose Kai had left $6,000 of the cash in the partnership. Then there would be no gain. The loss would still be suspended, because $20,000 of cash uses up all of the basis.",
+          "followups": [
+            "How much must Kai leave in to deduct the loss?",
+            "What if Kai's share of debt rose by $10,000?",
+            "Where is the $6,000 gain reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.gain-and-suspended-loss-same-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A partner who sees a loss on the K-1 expects a smaller tax bill. Here the return shows the reverse: $8,000 of gain, or $1,200 of tax at a 15% rate, and no deduction to set against it.\n\nPreparers who find that odd are tempted to net the two and report a $4,000 loss. That understates income by $8,000 of gain and claims $4,000 of a loss that had no basis. The time to act is before the cash goes out. Holding back $8,000 until a year with income avoids the gain altogether, since next year's income raises basis before next year's distributions are tested.",
+          "followups": [
+            "Can the partner add basis before year-end?",
+            "Can an S corporation shareholder face the same result?",
+            "What happens to nondeductible expenses here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-basis-schedules.gain-and-suspended-loss-same-year.card-plain": 1,
+        "tcp-reviewing-basis-schedules.gain-and-suspended-loss-same-year.card-example": 1,
+        "tcp-reviewing-basis-schedules.gain-and-suspended-loss-same-year.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-basis-schedules.section-734b-after-shortfall",
+      "hash": "aa44844c0542",
+      "answers": [
+        {
+          "id": "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When the stock left the partnership, it was carried at $9,000. The partner who received it got to use zero, because the cash had already used up their basis. So $9,000 of cost disappeared. The same partner was also taxed on $6,000 of gain.\n\nUnless something is done, the partnership's remaining property still holds that $15,000 of gain, waiting to be taxed when it is sold. The election lets the partnership write the $15,000 onto what it still owns. The adjustment sits on the partnership's own property, so every partner shares in it.",
+          "followups": [
+            "What is a Section 754 election?",
+            "How does this differ from a Section 743(b) adjustment?",
+            "Which assets receive the $15,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the gain the partner recognized:** $6,000 on the excess cash.\n2. **Find the basis the stock lost.** The partnership had $9,000, and the partner takes it at zero: $9,000 - $0 = $9,000.\n3. **Add the two:** $6,000 + $9,000 = **$15,000 increase**.\n4. **Place it.** Both parts come from capital gain property, so the increase goes to the partnership's remaining capital assets and Section 1231 property, not to inventory.\n\nThe usual miss is step 2. The $6,000 gain appears on the partner's return, so people remember it. The lost $9,000 shows up nowhere unless someone compares the two basis figures.",
+          "followups": [
+            "What if the partner took the stock at $4,000?",
+            "When does the adjustment go down instead of up?",
+            "What if the partnership has no election in effect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Miss the election and $15,000 of basis is gone for good. When the partnership sells its building or other capital property, the partners pay tax on $15,000 more gain, or $2,250 at a 15% rate, even though one of them already reported $6,000 of it. If the property is depreciable, the partners also lose the extra depreciation in the meantime.\n\nThere is a trade-off. The election stays in effect for later years, and some later events call for basis to go **down**. So the partnership should decide with the whole picture in view: the size of this adjustment, the likely future ones, and the record keeping.",
+          "followups": [
+            "When is a downward adjustment required without an election?",
+            "Does the partner who got the stock benefit too?",
+            "Who makes the election, the partner or the partnership?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-plain": 1,
+        "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-steps": 1,
+        "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-basis-schedules.ending-amount-at-risk",
+      "hash": "6395fe41826a",
+      "answers": [
+        {
+          "id": "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture two gates in a row. The at-risk gate asks whether you stood to lose your own money. The passive gate asks whether you have the right kind of income to use the loss against.\n\nThe whole $50,000 went through the first gate, and that used up all $50,000 of the money at risk. What the second gate did afterward does not refund any of it. The $35,000 held there has already paid its way through the first gate and will not have to pay again. That is why the at-risk balance is zero even though only $15,000 was deducted.",
+          "followups": [
+            "What will release the $35,000?",
+            "Does outside basis fall the same way?",
+            "Can the amount at risk go below zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the loss that cleared the at-risk limit.** The taxpayer had $50,000 at risk and a $50,000 loss, so all of it cleared.\n2. **Reduce the amount at risk by that whole loss:** $50,000 - $50,000 = **$0**.\n3. **Then apply the passive limit.** It suspends $35,000 and allows $50,000 - $35,000 = $15,000. This step does not touch the at-risk figure.\n\nSubtracting only the $15,000 deducted would leave $35,000 at risk. Next year another $35,000 of losses could then clear the limit on money the taxpayer has already used, while this year's $35,000 is still waiting to be deducted.",
+          "followups": [
+            "What if only $40,000 had been at risk?",
+            "Which form tracks the amount at risk?",
+            "How would new cash invested next year change this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The error is quiet, because this year's deduction is $15,000 either way. The trouble starts next year: with $35,000 wrongly shown as at risk, a new $35,000 loss passes a limit that should have stopped it. If the taxpayer then has passive income, or sells the interest and frees everything, $85,000 of losses ends up deducted on $50,000 of real money.\n\nBy then the mistake is a year or more old, and the only clue is the opening balance. A reviewer who checks that the ending amount fell by the loss that **cleared**, not the loss **deducted**, stops it at the start.",
+          "followups": [
+            "Why must each suspended loss sit under its own limit?",
+            "What raises the amount at risk?",
+            "Does the excess business loss limit work the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-plain": 1,
+        "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-steps": 1,
+        "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-matters": 1
+      }
+    },
+    {
+      "question": "tcp-reviewing-basis-schedules.gains-off-the-k1",
+      "hash": "d388c39c94b0",
+      "answers": [
+        {
+          "id": "tcp-reviewing-basis-schedules.gains-off-the-k1.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The K-1 reports what happened inside the business, divided among the owners. These four gains happen between the owner and the business, and they depend on something the business may not know: the owner's own basis.\n\nThe entity cannot tell you that a repayment is taxable if it does not know the loan's basis was used up by earlier losses. It cannot tell a partner that a distribution went past their basis. So the K-1 stays silent, and the owner's preparer has to work the gain out from the basis schedule and the underlying documents.",
+          "followups": [
+            "Which documents reveal each of these gains?",
+            "Where are these gains reported on the return?",
+            "What does box 19, code D tell a reviewer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.gains-off-the-k1.card-example.v1",
+          "preset": "card-example",
+          "text": "Alex owns all of Polar Inc., an S corporation. This year Alex contributes a building with an adjusted basis of $40,000, and Polar takes over its $55,000 mortgage, which Alex took out years ago to buy the building. Polar also repays $10,000 of a loan from Alex that has never lost any basis.\n\n- **The building:** the mortgage is more than the basis, so Alex has a $55,000 - $40,000 = **$15,000 gain**.\n- **The repayment:** no gain, because the loan's basis is still whole.\n\nAlex's K-1 mentions neither. A reviewer finds the first gain by reading the deed and the mortgage papers.",
+          "followups": [
+            "What stock basis does Alex get for the building?",
+            "What if the loan's basis had been cut in half?",
+            "What is Polar's basis in the building?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "tcp-reviewing-basis-schedules.gains-off-the-k1.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A preparer who enters the K-1 perfectly can still leave a five-figure gain off the return. No box holds it, and the software may raise no message, so nothing on the screen looks incomplete. A missed $15,000 gain at a 15% rate is $2,250 of unpaid tax, and the client pays it later with interest and possibly a penalty.\n\nThe clues are in the events, not in the form: property came in with a mortgage, a shareholder's loan was paid down, a partner's debt share dropped, or cash went back to a partner who had just contributed property. Asking about those four each year is how the gains get found.",
+          "followups": [
+            "What makes a contribution and distribution a disguised sale?",
+            "How much gain arises when a reduced-basis loan is repaid?",
+            "Can liabilities above basis create gain in a partnership?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "tcp-reviewing-basis-schedules.gains-off-the-k1.card-plain": 1,
+        "tcp-reviewing-basis-schedules.gains-off-the-k1.card-example": 1,
+        "tcp-reviewing-basis-schedules.gains-off-the-k1.card-matters": 1
+      }
+    }
+  ]
+}

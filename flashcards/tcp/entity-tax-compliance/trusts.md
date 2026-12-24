@@ -2,11 +2,24 @@
 chapter: tcp-trusts
 ---
 
+## trust-parties
+title: Parties to a trust
+section: the-parties-and-the-corpus
+
+Grantor, trustee, beneficiary, and corpus
+
+???
+
+- **Grantor:** creates and funds the trust.
+- **Trustee:** manages the assets and makes distributions under the trust instrument.
+- **Beneficiary:** is entitled to income, corpus, or both.
+- **Corpus:** the principal, meaning the property transferred in plus items added to it, such as most capital gains.
+
 ## income-beneficiary-vs-remainderman
 title: Income beneficiary vs. remainderman
 section: the-parties-and-the-corpus
 
-What does a trust's income beneficiary receive, and what does a remainderman receive?
+Trust's income beneficiary vs. remainderman
 
 ???
 
@@ -18,7 +31,7 @@ Their interests can conflict, so it matters whether an item, such as a capital g
 title: Simple trust conditions
 section: simple-and-complex-trusts
 
-What three conditions must a trust meet for the year to be a simple trust?
+Simple trust: three conditions
 
 ???
 
@@ -28,11 +41,23 @@ What three conditions must a trust meet for the year to be a simple trust?
 
 Any other trust is complex. The test is applied each year.
 
+## who-pays-a-trusts-tax
+title: Taxpayer by type of trust
+section: simple-and-complex-trusts
+
+Who is taxed on the income: simple, complex, or grantor trust?
+
+???
+
+- **Simple:** the **beneficiaries**, on accounting income, even if not yet paid. The trust pays on gains kept in corpus.
+- **Complex:** **beneficiaries** on what is distributed, the **trust** on what it keeps.
+- **Grantor:** the **grantor**, on everything.
+
 ## discretionary-payout
 title: Discretionary trust that pays out all income
 section: simple-and-complex-trusts
 
-A trust instrument lets the trustee accumulate income or pay it out. This year, the trustee pays out all of it. Is the trust simple or complex?
+Trustee may accumulate income but pays it all: simple or complex?
 
 ???
 
@@ -44,12 +69,12 @@ Keeping capital gains in corpus, on the other hand, does not make a trust comple
 title: Trust and estate exemptions
 section: simple-and-complex-trusts
 
-What income tax exemption does each get: a simple trust, a complex trust, and a decedent's estate?
+Income tax exemption: two amounts for trusts, one for estates
 
 ???
 
-- Simple trust: **\$300**
-- Complex trust: **\$100**
+- Trust that must distribute all income currently: **\$300**, even if a corpus distribution or a charitable gift makes it complex that year
+- Any other trust: **\$100**
 - Estate: **\$600**
 
 These amounts are fixed in the Code and are not indexed for inflation.
@@ -58,7 +83,7 @@ These amounts are fixed in the Code and are not indexed for inflation.
 title: Interests that create a grantor trust
 section: grantor-trusts
 
-Name five powers or interests that make a trust a grantor trust.
+Grantor trust: five triggering powers or interests
 
 ???
 
@@ -72,17 +97,29 @@ Name five powers or interests that make a trust a grantor trust.
 title: Income of a grantor trust
 section: grantor-trusts
 
-A grantor creates a trust and keeps the power to revoke it. This year, the trust earns \$30,000 of interest and pays all of it to the grantor's adult child. Who is taxed on the interest?
+Revocable trust pays its \$30,000 of interest to the grantor's adult child: who is taxed?
 
 ???
 
 **The grantor.** All of a grantor trust's income, deductions, and credits are taxed to the grantor, no matter who receives the money.
 
+## revocable-vs-irrevocable
+title: Can the grantor take it back
+section: revocable-trusts
+
+Revocable vs. irrevocable trust: income tax and gross estate
+
+???
+
+**Revocable:** the grantor can take it back, so the grantor is taxed on the income, and the assets are **in** the gross estate. It avoids probate only.
+
+**Irrevocable, with no strings kept:** a separate taxpayer, with assets generally **out** of the gross estate. Funding it is a completed gift.
+
 ## revocable-trust-stages
 title: Revocable trust before and after death
 section: revocable-trusts
 
-Who is taxed on a revocable trust's income while the grantor is alive and after the grantor dies, and are the assets in the grantor's gross estate?
+Revocable trust: who is taxed, before vs. after death?
 
 ???
 
@@ -96,7 +133,7 @@ The assets **are** in the gross estate, so they take a basis equal to FMV at dea
 title: Section 645 election
 section: the-645-election
 
-What does the Section 645 election do for a decedent's revocable trust, and what two income tax advantages does it bring?
+Section 645 election: effect
 
 ???
 
@@ -104,31 +141,35 @@ It treats the trust as **part of the decedent's estate** for income tax purposes
 
 The estate's rules allow a **fiscal year** and a **\$600 exemption**.
 
-## making-the-section-645-election
-title: Making the Section 645 election
-section: the-645-election
-
-Who makes the Section 645 election, by when, and can it be undone?
-
-???
-
-The **trustee and the executor together**, by the due date (including extensions) of the estate's **first income tax return**. The election **cannot be revoked**.
-
 ## sixty-five-day-election
 title: Year-end planning for a complex trust
 section: the-trust-as-a-conduit
 
-A complex trust reaches year-end with undistributed income that would be taxed at its compressed rates. What election lets the trustee still reduce that year's taxable income?
+Complex trust, undistributed income at year-end: tax-cutting election
 
 ???
 
 The trust can elect to treat distributions made within the first **65 days of the next year** as made on the last day of the current year. They then count toward the current year's income distribution deduction.
 
+## why-distribute-trust-income
+title: Cost of keeping income in a trust
+section: the-trust-as-a-conduit
+
+Accumulating trust income vs. distributing it: tax effect
+
+???
+
+**Accumulating** usually costs more. Trust brackets are **compressed**, so the top 37% rate, and the 3.8% net investment income tax, start at a very low income.
+
+**Distributing** moves the income to beneficiaries, who may be in lower brackets.
+
 ## trust-accounting-income
 title: Trust accounting income computation
 section: trust-accounting-income
 
-A trust has \$60,000 of taxable interest and rent, \$10,000 of tax-exempt interest, a \$30,000 capital gain, and \$4,000 of fees. State law puts gains and half the fees in corpus, and the instrument is silent. What is accounting income?
+Trust: interest and rent \$60,000, tax-exempt interest \$10,000, gain \$30,000, fees \$4,000. Gains and half the fees go to corpus.
+
+Accounting income?
 
 ???
 
@@ -138,17 +179,31 @@ A trust has \$60,000 of taxable interest and rent, \$10,000 of tax-exempt intere
 title: Who defines accounting income
 section: trust-accounting-income
 
-A trust's instrument and state law treat an item differently in deciding whether it belongs to income or to corpus. Which one controls trust accounting income?
+Trust income vs. corpus: instrument or state law controls?
 
 ???
 
 **The trust instrument.** State law fills in only where the instrument is silent.
 
+## income-vs-corpus-items
+title: Sorting receipts and costs
+section: trust-accounting-income
+
+Income or corpus when the trust instrument is silent: usual rule
+
+???
+
+**Income:** interest (tax-exempt included), dividends, and rents.
+
+**Corpus:** capital gains, stock dividends, and stock splits.
+
+**Split, often half each:** trustee fees.
+
 ## dni-functions
 title: What DNI does
 section: distributable-net-income
 
-What three jobs does distributable net income (DNI) do?
+DNI: three jobs
 
 ???
 
@@ -156,11 +211,30 @@ What three jobs does distributable net income (DNI) do?
 2. It **caps what the beneficiaries report**.
 3. It **sets the character** of what they report, because each distribution carries out a proportionate share of each kind of income in DNI.
 
+## dni-formula
+title: Steps from taxable income to DNI
+section: distributable-net-income
+
+DNI formula
+
+???
+
+Taxable income **before** the distribution deduction
+
+- **+** exemption
+- **+** net tax-exempt interest
+- **-** capital gains allocated to corpus
+- **+** net capital loss deducted
+
+= DNI
+
 ## dni-computation
 title: DNI computation
 section: distributable-net-income
 
-A complex trust's taxable income before the distribution deduction is \$75,900, after a \$100 exemption. It includes a \$20,000 capital gain allocated to corpus. The trust also has \$4,000 of tax-exempt interest, net of expenses. What is its DNI?
+Complex trust: taxable income \$75,900 after \$100 exemption, with \$20,000 corpus gain. Net tax-exempt interest \$4,000.
+
+DNI?
 
 ???
 
@@ -178,7 +252,9 @@ A complex trust's taxable income before the distribution deduction is \$75,900, 
 title: Fees charged to corpus
 section: distributable-net-income
 
-A trust pays \$10,000 of trustee fees and charges \$5,000 of them to corpus. How much reduces DNI?
+Trustee fees \$10,000, of which \$5,000 is charged to corpus.
+
+Reduction in DNI?
 
 ???
 
@@ -190,7 +266,7 @@ Any part allocable to tax-exempt income is not deductible, but it still reduces 
 title: Capital gains included in DNI
 section: when-capital-gains-are-part-of-dni
 
-A trust's capital gains usually stay out of DNI and are taxed to the trust. In what three situations are they included?
+Trust capital gains included in DNI: three situations
 
 ???
 
@@ -202,7 +278,9 @@ A trust's capital gains usually stay out of DNI and are taxed to the trust. In w
 title: Taxable income of a simple trust
 section: income-distribution-deduction
 
-A simple trust has \$10,000 of taxable interest, all paid to its beneficiary, and a \$5,000 capital gain allocated to corpus. It has no expenses. What is its taxable income?
+Simple trust: \$10,000 taxable interest, all paid out, \$5,000 capital gain in corpus, no expenses.
+
+Taxable income?
 
 ???
 
@@ -214,7 +292,9 @@ A simple trust's taxable income is usually just its corpus capital gains less th
 title: Complex trust distribution deduction
 section: income-distribution-deduction
 
-A complex trust with \$40,000 of DNI, all taxable, must distribute \$25,000 of income and also pays a \$30,000 discretionary distribution. What is its income distribution deduction?
+Complex trust: DNI \$40,000, all taxable. Pays \$25,000 of required income and \$30,000 discretionary.
+
+Distribution deduction?
 
 ???
 
@@ -222,11 +302,27 @@ A complex trust with \$40,000 of DNI, all taxable, must distribute \$25,000 of i
 
 If DNI included tax-exempt income, the deduction would be reduced by the tax-exempt income in the amount distributed.
 
+## complex-trust-taxable-income
+title: Taxable income of a complex trust
+section: income-distribution-deduction
+
+Complex trust: \$50,000 interest, \$12,000 capital gain in corpus, no expenses. Distributes \$20,000.
+
+Taxable income?
+
+???
+
+**\$41,900** = \$62,000 - \$20,000 distribution deduction - \$100 exemption.
+
+The \$20,000 is below DNI of \$50,000. The trust pays tax on the interest it kept and on the gain.
+
 ## in-kind-distribution
 title: Distribution of property in kind
 section: distributions-of-property-in-kind
 
-A complex trust with ample DNI distributes stock (basis \$10,000, FMV \$18,000) to a beneficiary in place of cash. Compare the results with and without the election to recognize gain.
+Trustee with ample DNI chooses to distribute stock (basis \$10,000, FMV \$18,000).
+
+With vs. without the election to recognize gain?
 
 ???
 
@@ -242,7 +338,9 @@ Without the election, the distribution counts at the **lesser of** basis or FMV.
 title: Tax-exempt income in a distribution
 section: character-of-distributions
 
-A complex trust's \$50,000 of DNI is \$40,000 of taxable interest and \$10,000 of net tax-exempt interest. It distributes \$30,000 to its only beneficiary. What does the beneficiary report as taxable, and what does the trust deduct?
+Trust's DNI: \$40,000 taxable, \$10,000 tax-exempt interest. Distributes \$30,000 to its only beneficiary.
+
+Taxable to beneficiary, deducted by trust?
 
 ???
 
@@ -254,7 +352,9 @@ The beneficiary excludes the \$6,000, and the trust cannot deduct it.
 title: First-tier and second-tier distributions
 section: character-of-distributions
 
-A complex trust with \$60,000 of DNI must pay Dana \$40,000 of income. It also makes discretionary distributions of \$30,000 to Alex and \$10,000 to Sam. How much DNI does each beneficiary receive?
+DNI \$60,000. Trust must pay Dana \$40,000 of income, chooses to pay Alex \$30,000 and Sam \$10,000.
+
+DNI to each?
 
 ???
 
@@ -267,7 +367,7 @@ The rest of Alex's and Sam's distributions is tax-free corpus.
 title: Dividing depreciation
 section: other-deduction-rules
 
-How is the depreciation deduction on trust property divided between the trust and its beneficiaries?
+Trust property depreciation: split with beneficiaries
 
 ???
 
@@ -277,7 +377,9 @@ In proportion to the **accounting income allocated to each**, unless the trust i
 title: Charitable gift from mixed income
 section: charitable-contributions-from-gross-income
 
-A complex trust's income is 75% taxable interest and 25% tax-exempt interest. As its instrument authorizes, it pays \$8,000 of the year's income to charity, with no source specified. How much can it deduct?
+Trust income 75% taxable, 25% tax-exempt interest. Pays \$8,000 of income to charity as authorized, no source specified.
+
+Deduction?
 
 ???
 
@@ -289,7 +391,7 @@ There is no percentage limit, but the instrument must authorize the gift, and it
 title: Form 1041 filing requirement
 section: filing-form-1041
 
-When must a nongrantor trust file Form 1041, and when is it due?
+Nongrantor trust: when must it file Form 1041?
 
 ???
 
@@ -301,7 +403,7 @@ It is due the 15th day of the 4th month after year-end, April 15 for a trust, wh
 title: Unused losses when a trust ends
 section: terminating-a-trust
 
-When a trust terminates, what happens to its unused capital loss and NOL carryovers, and to final-year deductions above its gross income?
+Trust terminates: unused loss carryovers and excess deductions
 
 ???
 

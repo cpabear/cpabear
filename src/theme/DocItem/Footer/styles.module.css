@@ -1,0 +1,26 @@
+/* Where to go on from the end of a chapter: two text links in the interface's
+   type, like the links to the previous and next pages below them. */
+.next {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  margin-top: 3.5rem;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.next a {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.next a:hover {
+  color: color-mix(in srgb, var(--ifm-link-color) 65%, var(--ifm-font-color-base));
+  text-decoration: none;
+}
+
+.next svg {
+  flex: none;
+}

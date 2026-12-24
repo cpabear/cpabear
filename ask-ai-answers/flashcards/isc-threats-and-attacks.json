@@ -1,0 +1,2308 @@
+{
+  "chapter": "isc-threats-and-attacks",
+  "cards": [
+    {
+      "question": "isc-threats-and-attacks.internal-vs-external-threat",
+      "hash": "d8770065af78",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.internal-vs-external-threat.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What counts is how the person came to have access. The company itself gave the temp that login. A stranger would have had to break in. The end of the job did not change how it started, and nobody switched the login off.\n\nSo \"insider\" here means someone the company once let in, whether or not they are still on the payroll. It does not mean bad intentions either. An employee who emails a file to the wrong address does harm through access the company gave, and that makes the employee an internal threat too.",
+          "followups": [
+            "Are business partners with system access insiders?",
+            "What if a stranger steals the temp's password?",
+            "Why are insiders harder to detect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.internal-vs-external-threat.card-example.v1",
+          "preset": "card-example",
+          "text": "Three people get hold of Koala Co.'s customer list:\n\n- A sales rep who left in April signs in from home and copies it for a new employer: **internal**.\n- A current assistant attaches it to the wrong email: **internal**, though unintentional.\n- A stranger finds a flaw in the website and downloads it: **external**.\n\nKoala gave the first two their access, and the stranger never had any. The repairs differ to match. Logins should end on a person's last day, staff need training and a way to catch misdirected files, and the website needs fixing.",
+          "followups": [
+            "Which control would have stopped the former sales rep?",
+            "What if the rep had shared the login?",
+            "Is the stranger likely to be state-sponsored?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.internal-vs-external-threat.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An insider walks past the defenses built for outsiders. The login is valid, the activity looks normal, and no alarm goes off.\n\nIf the company files the former temp under \"outside attacker,\" it spends its money on stronger walls, and the next person to leave keeps a working login too. The real repair is dull and cheap: HR tells IT on the last day, and the access ends. Until that happens, financial data and customer records stay open to people who no longer owe the company anything and may be angry with it.",
+          "followups": [
+            "How can a company find logins that should be closed?",
+            "Which controls limit what an insider can do?",
+            "Should contractors get different access from employees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.internal-vs-external-threat.card-plain": 1,
+        "isc-threats-and-attacks.internal-vs-external-threat.card-example": 1,
+        "isc-threats-and-attacks.internal-vs-external-threat.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.advanced-persistent-threat",
+      "hash": "40e6769a68b0",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.advanced-persistent-threat.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Most criminals grab what they can and run. This kind of group moves in quietly, like a lodger nobody knows about, and reads the mail for months.\n\nEach word of the name counts. \"Advanced\" means skilled, often with tools built for the job. \"Persistent\" means patient: they intend to stay. Staying hidden is the whole point, because the information keeps coming only as long as nobody notices. All of that takes money and time with no quick payoff, which is why a government is often behind it.",
+          "followups": [
+            "How do such groups stay hidden so long?",
+            "What signs could give an APT away?",
+            "Is every nation-state attacker an APT?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.advanced-persistent-threat.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. designs batteries. Its engineers find a small program, unlike anything known, that has been copying design files every Friday for 14 months. Nothing was broken, and nobody asked for money. The patience, the custom tool, and the interest in designs all point to an **APT**.\n\nThe same week, someone using a downloaded tool scrawls a joke across Polar's careers page. That is the work of a **script kiddie**. Polar noticed it in ten minutes and fixed it in an hour. The noisy attack got all the attention, and the quiet one took the product.",
+          "followups": [
+            "Which attack stage does the Friday copying belong to?",
+            "How should Polar classify the group behind it?",
+            "Why did antivirus software miss the program?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.advanced-persistent-threat.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This damage does not announce itself. No system goes down and no demand arrives, so a company may learn of it only when a foreign rival starts selling its product at half the price. Years of research spending are lost, and shareholders and employees bear it.\n\nIt also changes what a cleanup requires. Removing the one infected file someone found can leave the group's other ways in untouched. And a company that expects only quick, loud attacks is not looking for small, steady, unexplained traffic, which may be the one trace such a group leaves.",
+          "followups": [
+            "Which industries do APTs target most?",
+            "How does an attacker keep access for months?",
+            "What would help a company spot them sooner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.advanced-persistent-threat.card-plain": 1,
+        "isc-threats-and-attacks.advanced-persistent-threat.card-example": 1,
+        "isc-threats-and-attacks.advanced-persistent-threat.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.hacker-hats",
+      "hash": "a208dd313cd2",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.hacker-hats.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The hats come from old Western films, where the hero wore white and the villain black. For hackers, two questions settle the color. Did the owner agree to this? And what was the person after?\n\nGray means the owner did not agree, and the person was not after anything bad. Good intentions are not enough to make it white. A stranger who lets themselves into your house to show you that the lock is weak may mean well, but you still did not invite them.",
+          "followups": [
+            "What does a penetration tester actually do?",
+            "Can a white hat turn into a gray hat?",
+            "Is \"adversary\" the same as \"hacker\"?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.hacker-hats.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. signs a contract with a security firm to try to break into its order system and report what it finds: **white hat**.\n\nA student tests the same system without asking, finds a hole, and emails Kodiak about it: **gray hat**. A third person finds the same hole and sells the customer list: **black hat**.\n\nAll three used the same method on the same flaw. Kodiak's permission is what separates the first from the second. Intent is what separates the second from the third.",
+          "followups": [
+            "How should Kodiak respond to the student?",
+            "What should the contract with the testers say?",
+            "What if the security firm tests other systems too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.hacker-hats.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Permission in writing protects both sides. A tester who strays beyond the agreed systems, or starts before the contract is signed, is an uninvited intruder whatever the motive, and may crash something customers rely on.\n\nThe company also cannot tell a curious visitor from a thief while it is happening. It has to treat both as attacks, with staff called in at night to investigate. So before testing begins, whoever is paying for it should see the signed scope: which systems, which dates, and who gets the results.",
+          "followups": [
+            "What separates a gray hat from a black hat?",
+            "Why would a company pay someone to attack it?",
+            "What happens to the flaws a tester finds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.hacker-hats.card-plain": 1,
+        "isc-threats-and-attacks.hacker-hats.card-example": 1,
+        "isc-threats-and-attacks.hacker-hats.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.stolen-credentials-threat-agent",
+      "hash": "ea984a62d33f",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.stolen-credentials-threat-agent.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A thief who drives off in your car is still a thief, even though the car is registered to you. The login says \"controller,\" but the person typing is someone the company never let in. So ask who is at the keyboard, and ignore whose name is on the account.\n\nIf carelessness gave the password away, the controller shares a little of the blame, which is why one event can also include an unintentional insider. That does not turn the attacker into one.",
+          "followups": [
+            "What if the controller sold the password?",
+            "How does multi-factor authentication stop this?",
+            "How can a company tell the two apart in logs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.stolen-credentials-threat-agent.card-example.v1",
+          "preset": "card-example",
+          "text": "At Cub Co., the payments clerk's login approves a refund at 2 a.m. from a device Cub has never seen. The clerk was asleep. The password had been stolen from another website where the clerk used the same one. The threat agent is **external**.\n\nNow suppose the clerk had stayed up and approved a false refund for a friend. The log would show the same name and the same refund, but the threat agent would be **internal**.\n\nA second sign-in step answers the first case. A second person's approval of refunds answers the second.",
+          "followups": [
+            "What clue in the first case points to an outsider?",
+            "Is the clerk a threat agent in the first case?",
+            "What is it called when stolen passwords are reused?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.stolen-credentials-threat-agent.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Logs record accounts, and people read them as if they named culprits. An honest controller can be suspended while the real attacker still holds the password and goes on using it.\n\nThe wrong label also pays for the wrong control. Background checks and separate duties are aimed at people the company let in, and they do little to keep a stranger with a stolen password from signing in. A second sign-in proof, or an alert on an unfamiliar device, does. Getting this right protects an employee's good name and puts the money where the attack came from.",
+          "followups": [
+            "What should happen first after a password is stolen?",
+            "Which alerts would catch a sign-in like this?",
+            "How do attackers get employees' passwords?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.stolen-credentials-threat-agent.card-plain": 1,
+        "isc-threats-and-attacks.stolen-credentials-threat-agent.card-example": 1,
+        "isc-threats-and-attacks.stolen-credentials-threat-agent.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.recruited-insider",
+      "hash": "de787aef9d4f",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.recruited-insider.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One side has the access, and the other has the money and the motive. The competitor could not reach the secrets alone, and the employee might never have thought of taking them. They work together, but each is a source of danger in its own right, so you count two.\n\nCounting both is useful because different defenses apply. You cannot stop a competitor from making an offer. You can keep down what any one employee is able to sell.",
+          "followups": [
+            "What if the employee is pressured, not paid?",
+            "How is this different from a stolen password?",
+            "What does segregation of duties add here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.recruited-insider.card-example.v1",
+          "preset": "card-example",
+          "text": "A rival offers a warehouse supervisor at Grizzly Inc. $10,000 for the supplier price list. The supervisor's login opens shipping schedules but not prices, because access at Grizzly matches the job. The plan fails.\n\nThe rival then makes the same offer to a purchasing manager, who can open the list and copies it. Now two threat agents have done harm: the manager (**internal**) and the rival (**external**).\n\nGrizzly could not prevent the offers. By limiting who could see prices, it did decide how few of its employees were worth bribing.",
+          "followups": [
+            "How could Grizzly detect the copying?",
+            "Which control stopped the first attempt?",
+            "What if the rival had planted malware instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.recruited-insider.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that finds the employee, ends their job, and closes the case has dealt with half of it. The rival or criminal group is still there, still has the secrets, and may already be talking to someone else.\n\nLooking only outward is just as bad. A stronger firewall does nothing about an authorized person copying files at their own desk. And what is usually for sale is what makes the business worth more than its rivals: its prices, its designs, its customer list. Owners feel that loss for years.",
+          "followups": [
+            "Which employees are most likely to be recruited?",
+            "How do background checks help with insiders?",
+            "What should a company do about the outside party?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.recruited-insider.card-plain": 1,
+        "isc-threats-and-attacks.recruited-insider.card-example": 1,
+        "isc-threats-and-attacks.recruited-insider.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.threat-agent-motives",
+      "hash": "5218c1b80526",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.threat-agent-motives.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what each would call a success. Hacktivists want people to see their message. A criminal gang wants money, and if you are hard work it may move on to someone easier. A government's group wants an advantage for its country, such as secrets or the ability to switch something off. It can spend years on that, because it does not need to make a profit.\n\nThe motive tells you what each will go after, and how long it will keep trying.",
+          "followups": [
+            "What motivates insiders?",
+            "Where do competitors fit in this list?",
+            "Which of these are external threats?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.threat-agent-motives.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries runs a chemical plant and has three visitors in one year. Protesters replace its home page with a statement about pollution: **hacktivists**. A gang locks its billing files and demands $400,000: **organized crime**. A quiet, highly skilled group maps the controls for the plant's valves and takes nothing, which points to a **nation-state** preparing for sabotage.\n\nOne company, three targets: the website, the billing files, and the valves. The second visitor wanted to be paid, the first wanted to be seen, and the third wanted never to be noticed.",
+          "followups": [
+            "Which visitor should worry Panda the most?",
+            "What defenses fit each of the three?",
+            "How could Panda tell the third from a competitor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.threat-agent-motives.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Defenses cost money, and the motive shows where to put it. A charity with a controversial cause should guard its website. A payroll firm should expect criminals after bank details and Social Security numbers. A maker of military equipment should expect patient spies. A company that prepares for the wrong visitor is surprised by the right one.\n\nMotive shapes the response too. A gang that locks your files has something it wants and will make a demand. A spy asks for nothing, so silence is no sign that nobody is there.",
+          "followups": [
+            "How does a company work out who might target it?",
+            "What makes nation-state attackers so sophisticated?",
+            "Can one attack have two motives?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.threat-agent-motives.card-plain": 1,
+        "isc-threats-and-attacks.threat-agent-motives.card-example": 1,
+        "isc-threats-and-attacks.threat-agent-motives.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.physical-attack-matching",
+      "hash": "d0e659f69dfe",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.physical-attack-matching.card-plain.v1",
+          "preset": "card-plain",
+          "text": "None of these takes any computer skill. Someone carries a heavy box, smiles, and you hold the door. Someone sitting behind you on a train reads your password as you type. And what you threw away yesterday is still lying in a bin for anyone to pick up.\n\nEach defense removes the chance. A mantrap is a small entry with two linked doors, so only one person gets through at a time. A privacy screen can be read only from straight ahead. A cross-cut shredder leaves nothing worth taping together.",
+          "followups": [
+            "What are the other two physical attacks?",
+            "How does encryption help with a stolen laptop?",
+            "Is holding a door open really a security risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.physical-attack-matching.card-example.v1",
+          "preset": "card-example",
+          "text": "A visitor in a delivery uniform follows an employee into Polar Inc.'s office (**tailgating**) and pauses behind a desk to read a password as it is typed (**shoulder surfing**). On the way out, the visitor lifts two old hard drives from a trash bin (**dumpster diving**).\n\nPolar's network defenses saw none of it. A guard at the door would have ended the visit at the first step. Even without one, a privacy screen and wiped drives would have sent the visitor away with nothing.",
+          "followups": [
+            "Why do old drives count as trash to search?",
+            "What should the employee at the door have done?",
+            "What can the visitor do with the password?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.physical-attack-matching.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies spend heavily on the network and forget the lobby. A stranger inside the building can plug into the network, or walk out with a laptop full of client files, and never touch the firewall.\n\nAn accounting firm's trash is especially rich: draft tax returns show names, Social Security numbers, and bank details. The clients pay for the missing shredder, through identity theft that nobody traces back to a bin. And because no computer was broken into, there may be no record at all of what was taken or when.",
+          "followups": [
+            "What does a clean-desk rule require?",
+            "How should a firm dispose of old computers?",
+            "Which of these attacks is hardest to detect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.physical-attack-matching.card-plain": 1,
+        "isc-threats-and-attacks.physical-attack-matching.card-example": 1,
+        "isc-threats-and-attacks.physical-attack-matching.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.ddos-target",
+      "hash": "9c506c7e915a",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.ddos-target.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a thousand people crowding into a small shop with no intention of buying. Real customers cannot get through the door. Nothing is stolen and nothing is altered. The shop is simply out of reach.\n\nThe attacker gets the crowd by hijacking other people's computers and cameras, often without the owners knowing. \"Distributed\" means that the traffic comes from many places at once, so turning away one visitor, or a hundred, makes little difference.",
+          "followups": [
+            "How does a device end up in a botnet?",
+            "Why might a DDoS attack hide something else?",
+            "What defends a website against DDoS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.ddos-target.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells concert tickets. At 10 a.m., just as a big sale opens, 200,000 hijacked devices start asking for its home page over and over. Buyers see an error for three hours.\n\nNo record was read, and none was changed. When the flood stops, all of Koala's data is exactly as it was. Confidentiality and integrity held, and **availability** was lost.\n\nKoala should still check its other systems, because attackers sometimes use a flood to keep the staff busy while they try something elsewhere.",
+          "followups": [
+            "What should Koala tell its customers?",
+            "Would encryption have helped here?",
+            "Who might want to do this to Koala?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.ddos-target.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An online store that cannot be reached earns nothing, and its competitor is one click away. When the target is a bank's payments or a hospital's scheduling, the lost hours hurt people directly.\n\nMistaking what is under attack leads to the wrong response. Changing passwords and encrypting files do nothing against a flood, which calls for ways to filter or absorb traffic. It also leads to false statements. \"Your data was stolen\" would be untrue here, and \"everything is fine\" might be too, until someone has checked what the flood was covering.",
+          "followups": [
+            "What is rate limiting?",
+            "How do IoT devices make DDoS attacks bigger?",
+            "Which STRIDE category does this fall under?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.ddos-target.card-plain": 1,
+        "isc-threats-and-attacks.ddos-target.card-example": 1,
+        "isc-threats-and-attacks.ddos-target.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.virus-worm-trojan",
+      "hash": "a687ea0ce842",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.virus-worm-trojan.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask who does the work of spreading it. With a virus, you do, by opening the infected file. With a worm, nobody does: it goes from machine to machine by itself, through holes in the software. With a Trojan, you invite it in, because it looks like something you want.\n\nThe names help. A virus needs a host, as in biology. A worm crawls. And the Trojan horse was a gift with soldiers inside.",
+          "followups": [
+            "Which of the three does patching stop best?",
+            "Can one piece of malware be two of these?",
+            "Where does ransomware fit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.virus-worm-trojan.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has a bad month:\n\n- An employee opens a spreadsheet from a supplier. Hidden code runs and copies itself into other spreadsheets: **virus**.\n- Over a holiday weekend, with the office empty, 80 computers catch the same infection through a flaw nobody had patched: **worm**.\n- A manager installs a free program that converts files. It does convert them, and it also opens a hidden way in: **Trojan horse**.\n\nThe empty office gives the second one away, since nobody was there to click on anything.",
+          "followups": [
+            "How could Kodiak have prevented each one?",
+            "What should Kodiak do with the infected computers?",
+            "Why did the free program really work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.virus-worm-trojan.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each is stopped at a different point. Warning staff about strange attachments slows a virus and does nothing about a worm, which needs no one's help. Only closing the hole stops that. A rule against installing your own software is what keeps the Trojan out.\n\nA company that calls all of them \"a virus problem\" may schedule a training course while a worm crosses its network overnight. By morning, every machine with that hole can be down, and orders do not ship until each one is cleaned.",
+          "followups": [
+            "Does antivirus software catch all three?",
+            "Why do worms spread faster than viruses?",
+            "Who should be allowed to install software?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.virus-worm-trojan.card-plain": 1,
+        "isc-threats-and-attacks.virus-worm-trojan.card-example": 1,
+        "isc-threats-and-attacks.virus-worm-trojan.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.ransomware-spyware-rootkit",
+      "hash": "1805deab4e57",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.ransomware-spyware-rootkit.card-plain.v1",
+          "preset": "card-plain",
+          "text": "They behave very differently because they want different things. Ransomware wants to be noticed: it scrambles your files and sends you a bill. Spyware hopes never to be noticed: it watches and reports back. A rootkit is there to help the attacker stay. It burrows so deep into the computer's basic software that ordinary checks cannot see it.\n\nSo one shouts, one listens, and one hides. An attacker can use several together, such as a rootkit to keep a keylogger out of sight.",
+          "followups": [
+            "How does ransomware usually get in?",
+            "Can antivirus software find a rootkit?",
+            "Do backups fully solve a ransomware attack?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.ransomware-spyware-rootkit.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. finds three problems in one sweep:\n\n- The shipping files will not open, and a note asks for $50,000: **ransomware**.\n- A sales laptop has been sending out every keystroke, card numbers included: a **keylogger**, one kind of spyware.\n- A server passes every scan but goes back to contacting an unknown address after each cleanup, which suggests a **rootkit**.\n\nBear restores the files from backup, changes every password typed on the laptop, and wipes and rebuilds the server, because it can no longer believe what that machine reports about itself.",
+          "followups": [
+            "Should Bear pay the $50,000?",
+            "What if the gang also copied the shipping files?",
+            "Which attack stage does a rootkit belong to?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.ransomware-spyware-rootkit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The repair that works for one fails for the others. Good backups bring back locked files, but they do nothing about the customer records a gang copied and now threatens to publish. Removing spyware does not take back the passwords it already sent. And a server with a rootkit can look clean while the attacker is still inside.\n\nCustomers live with the difference. They are told the problem is fixed, and their card numbers go on leaking. Knowing which kind it was tells the company what it still has to do.",
+          "followups": [
+            "Why do ransomware groups steal data as well?",
+            "How can a company tell that spyware is present?",
+            "What has to be changed after a keylogger is found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.ransomware-spyware-rootkit.card-plain": 1,
+        "isc-threats-and-attacks.ransomware-spyware-rootkit.card-example": 1,
+        "isc-threats-and-attacks.ransomware-spyware-rootkit.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.logic-bomb",
+      "hash": "8a784f9514f0",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.logic-bomb.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A logic bomb is a booby trap inside a program that otherwise works. It sits there doing nothing until its trigger comes: a certain date, or an event such as its author's name disappearing from the payroll.\n\nAntivirus software works from descriptions of known harmful code. This code was written once, for one company, so there is no description to match. What can catch it is another person reading the change before it goes live and asking what those lines are for.",
+          "followups": [
+            "What is a time bomb?",
+            "Who usually plants a logic bomb?",
+            "Would testing the program reveal it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.logic-bomb.card-example.v1",
+          "preset": "card-example",
+          "text": "An administrator at Grizzly Inc. adds a few lines to the backup program: if my login is ever disabled, erase the backups.\n\nGrizzly requires someone other than the author to read and approve every change, and a separate team puts approved changes into use. The reviewer asks why a backup program is checking one person's login. The change is refused, and the administrator has some explaining to do.\n\nHad the administrator been able to install it alone, the trap could have waited for years and passed every antivirus scan.",
+          "followups": [
+            "What if the reviewer had approved it without reading?",
+            "Is the administrator an internal threat?",
+            "What should happen to the administrator's other changes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.logic-bomb.card-matters.v1",
+          "preset": "card-matters",
+          "text": "It goes off when the company is least able to cope. The person who knew the system best has just left on bad terms, and the backups may be the target. Payroll does not run, or a year of orders vanishes.\n\nBecause it comes from inside, money spent on keeping strangers out buys no protection here. That gives change controls a value beyond catching honest mistakes. A company that lets programmers put their own code into live systems is trusting each of them with the whole business, and it will find out whether it was right only on the day someone leaves.",
+          "followups": [
+            "Which change controls would an auditor test?",
+            "How quickly should access end when someone leaves?",
+            "How can a very small IT team separate these duties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.logic-bomb.card-plain": 1,
+        "isc-threats-and-attacks.logic-bomb.card-example": 1,
+        "isc-threats-and-attacks.logic-bomb.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.fileless-malware",
+      "hash": "6f3ad43590d7",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.fileless-malware.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Antivirus software is like a guard who checks bags against a list of banned items. This attacker carries no bag. The attack uses tools that are already in the building, such as PowerShell, which administrators use every day to give a computer commands. Nothing new is saved to the disk, so there is nothing to inspect.\n\nEDR asks a different question: what is this computer doing? A word processor that suddenly starts running administrator commands looks wrong, even though every file on the machine is genuine.",
+          "followups": [
+            "Does restarting the computer remove it?",
+            "Why not just remove PowerShell?",
+            "How does fileless malware get in at first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.fileless-malware.card-example.v1",
+          "preset": "card-example",
+          "text": "A clerk at Panda Industries opens a document that quietly starts PowerShell. It runs commands straight from memory and begins collecting passwords. The antivirus software scans every file on the disk, finds them all clean, and reports no problem.\n\nThe EDR tool sees something else. This clerk has never used PowerShell, and it is now contacting an address outside the company. The tool cuts the computer off from the network and alerts the security team. The files were fine. The behavior was not.",
+          "followups": [
+            "How did the document start PowerShell?",
+            "Which passwords should Panda change?",
+            "What would logging the commands show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.fileless-malware.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A clean antivirus report is easy to take as proof that all is well. Here it proves very little. Passwords and files can leave for weeks from a computer that passes every scan, and a manager who tells customers \"we found no infection\" is telling them something untrue without knowing it.\n\nRestarting the computer clears its memory and seems to cure the problem, but attackers often arrange for the attack to start again. Records of the commands that were run may be the only way to learn what was taken.",
+          "followups": [
+            "What do attackers add so it survives a restart?",
+            "Does EDR replace antivirus software?",
+            "Who should be allowed to use scripting tools?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.fileless-malware.card-plain": 1,
+        "isc-threats-and-attacks.fileless-malware.card-example": 1,
+        "isc-threats-and-attacks.fileless-malware.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.targeted-email-attacks",
+      "hash": "c53da0a57098",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.targeted-email-attacks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The first two are named for the victim. Spear phishing is a letter written for you, with your name, your boss, and your current project in it. Whaling is the same thing written for the biggest fish in the company.\n\nThe third is named for the con. Someone borrows the name of a boss or a supplier to get the staff to move money. There may be nothing to click at all, only a polite request that looks like a hundred others.",
+          "followups": [
+            "How do attackers find the personal details?",
+            "Can whaling and business email compromise be combined?",
+            "What makes these harder to filter than mass phishing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.targeted-email-attacks.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. receives three emails in a week. An engineer gets one that mentions the trade show they just attended, with a link to \"photos\": **spear phishing**. The chief executive gets a fake court notice about a lawsuit that really exists: **whaling**. A payables clerk gets a note from a \"supplier\" whose invoice is really due, giving a new bank account number: **business email compromise**.\n\nThe third has no link and no attachment, so a filter that looks for those finds nothing wrong. A phone call to the supplier would.",
+          "followups": [
+            "Which number should the clerk call?",
+            "How did the attacker know about the invoice?",
+            "What should Polar do about the engineer's email?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.targeted-email-attacks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "General training teaches people to spot clumsy messages. These are careful: the names, the projects, and the timing are all right.\n\nFor an accountant, business email compromise is the costliest to miss. The payment is approved by the right people, recorded in the right account, and sent to the wrong bank. The books look perfect until the real supplier calls about an unpaid bill, and the company may end up paying twice. Checking a change of bank details by calling a number already on file takes two minutes.",
+          "followups": [
+            "Who should approve a change to bank details?",
+            "How does AI make these emails more convincing?",
+            "Would multi-factor authentication stop a fake supplier email?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.targeted-email-attacks.card-plain": 1,
+        "isc-threats-and-attacks.targeted-email-attacks.card-example": 1,
+        "isc-threats-and-attacks.targeted-email-attacks.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.phishing-vs-pretexting",
+      "hash": "6c50de15d87d",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.phishing-vs-pretexting.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Phishing casts a net: the same message goes to thousands of people in the hope that a few will bite. Pretexting is closer to acting. Someone invents a role and a story, and plays it until you trust them enough to answer their questions.\n\nThe two can overlap, since a phishing email tells a small story too. The difference lies in where the effort goes. Phishing relies on numbers. A pretext relies on being believed by one person, in an email, on the phone, or at your front desk.",
+          "followups": [
+            "What is spear phishing?",
+            "What kinds of roles do pretexters play?",
+            "Why is technology not enough to stop them?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.phishing-vs-pretexting.card-example.v1",
+          "preset": "card-example",
+          "text": "All 40 employees of Cub Co. get the same email saying their mailbox is full, with a link to sign in: **phishing**.\n\nLater, a caller tells the bookkeeper that they are with the outside audit firm. They name the right partner, grumble about a deadline, and ask for a list of bank accounts. There is nothing to click, and the story does all the work: **pretexting**.\n\nThe bookkeeper offers to call back through the audit firm's main number, which Cub has on file. The caller hangs up.",
+          "followups": [
+            "Is the phone call also vishing?",
+            "How did the caller know the partner's name?",
+            "What should the bookkeeper do next?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.phishing-vs-pretexting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Staff who learn only \"do not click on strange links\" are unprepared for a friendly voice with a good story. A list of bank accounts, an organization chart, the name of the payroll system: each seems harmless to give away, and together they make the next attack convincing.\n\nAccountants are natural targets, because auditors, banks, and suppliers ask them for information all day. What protects the company is the habit of checking who is asking, by a route the caller did not supply.",
+          "followups": [
+            "What information should never be given by phone?",
+            "Which attack stage does this information gathering support?",
+            "How often should security awareness training be repeated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.phishing-vs-pretexting.card-plain": 1,
+        "isc-threats-and-attacks.phishing-vs-pretexting.card-example": 1,
+        "isc-threats-and-attacks.phishing-vs-pretexting.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.executive-in-email-attacks",
+      "hash": "c0aca48801f6",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.executive-in-email-attacks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Look at which end of the email the executive is on. In whaling, the executive receives it and is the one being fooled. In business email compromise, the executive supposedly sent it, and someone in accounting is being fooled.\n\nIt says \"may be\" the disguise because the attacker can pose as a supplier instead, and then no executive is involved at all. What makes it business email compromise is a borrowed identity used to get money moved.",
+          "followups": [
+            "Why are executives worth a special attack?",
+            "What if the email comes from the executive's real account?",
+            "Is a deepfake call the same idea?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.executive-in-email-attacks.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s CFO is Lee. On Monday, Lee gets an email about a tax inquiry with a link to sign in and respond. Lee is the target: **whaling**.\n\nOn Tuesday, a payables clerk gets this: \"This is Lee. I'm in a meeting. Please wire $38,000 today and keep it quiet.\" Lee knows nothing about it. The clerk is the target, and Lee's name is the disguise: **business email compromise**.\n\nIf Monday's attack had worked, Tuesday's message could have come from Lee's real mailbox, which would have made it much harder to spot.",
+          "followups": [
+            "What in Tuesday's message should worry the clerk?",
+            "What should the clerk do before paying?",
+            "How could Kodiak protect Lee's mailbox?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.executive-in-email-attacks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two different people need protecting, in two different ways. Executives need strong sign-in and warnings about messages written just for them. A busy director who skips the training because it is \"for staff\" is often the person with the most access.\n\nClerks need permission to question the boss. If someone is scolded for calling to check an urgent wire, the next one will simply be sent. The money leaves as an ordinary, approved payment, so nobody downstream has much reason to stop it, and the clerk often gets the blame.",
+          "followups": [
+            "What procedure lets a clerk question an executive safely?",
+            "Should executives be able to approve wires alone?",
+            "Which controls work even when the email looks perfect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.executive-in-email-attacks.card-plain": 1,
+        "isc-threats-and-attacks.executive-in-email-attacks.card-example": 1,
+        "isc-threats-and-attacks.executive-in-email-attacks.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.social-engineering-matching",
+      "hash": "a4189902cf6a",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.social-engineering-matching.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It is one con sent through different channels. SMS plus phishing gives smishing, and voice plus phishing gives vishing. Baiting works on curiosity: who would not want to know what is on a USB drive labeled \"Salaries\"?\n\nThose three names say how the trick reaches you. Pretexting says what kind of trick it is, an invented story. So one call can earn two names: a fake help desk on the phone is vishing because of the phone, and pretexting because of the story.",
+          "followups": [
+            "What does an infected USB drive do when plugged in?",
+            "What is whaling?",
+            "Can caller ID be trusted to spot vishing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.social-engineering-matching.card-example.v1",
+          "preset": "card-example",
+          "text": "On one day at Grizzly Inc., a driver gets a text saying a parcel is held and a $2 fee is due: **smishing**. The receptionist gets a call from \"the phone company,\" which needs a code read back: **vishing**, with a pretext. In the parking lot, someone finds a USB drive marked \"Bonus list\" and hands it to IT without plugging it in: **baiting** that failed.\n\nNone of the three went anywhere near Grizzly's email filter, the only defense it had bought against this kind of trick.",
+          "followups": [
+            "What should IT do with the USB drive?",
+            "Why would a caller want a code read back?",
+            "Is a text to a personal phone Grizzly's problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.social-engineering-matching.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies put their money into filtering email, and these attacks walk around it. A text reaches an employee's own phone, a call reaches anyone at a desk, and a drive is carried in by hand. One infected drive in a payroll computer puts malware behind the firewall in seconds.\n\nThat leaves people as the defense, so training has to cover every channel. Someone who is wary of email may still read a login code to a polite caller, and hand over an account full of customer data.",
+          "followups": [
+            "How can a company test its staff's awareness?",
+            "Can a company block USB drives altogether?",
+            "What should a good help desk never ask for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.social-engineering-matching.card-plain": 1,
+        "isc-threats-and-attacks.social-engineering-matching.card-example": 1,
+        "isc-threats-and-attacks.social-engineering-matching.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.pharming",
+      "hash": "1565ff2b1053",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.pharming.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You look up a friend in the phone book, dial the number exactly as printed, and reach a con artist, because someone altered the book. Computers rely on a phone book too. The name you type has to be turned into a number before the browser can go anywhere, and pharming tampers with that step.\n\nSo \"be careful what you click\" is no help. There was no bad link. The one visible clue may be a warning from the browser that the site's certificate, its proof of identity, is not valid.",
+          "followups": [
+            "What is a hosts file?",
+            "How does DNSSEC help?",
+            "How does pharming differ from phishing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.pharming.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s payroll manager types the bank's address from memory, correctly. Last week, malware changed the hosts file on the manager's computer, so the browser goes to a look-alike site. It also shows a warning that the site's certificate is not valid.\n\nIf the manager clicks past the warning and signs in, the attacker has the password. If the manager stops and calls the bank, the attack ends there. IT then repairs the file and limits who can change it.\n\nTyping the right address was never any protection.",
+          "followups": [
+            "What if the browser had shown no warning?",
+            "How could malware change the hosts file?",
+            "Would a bookmark have been safer than typing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.pharming.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People who did everything right still lose their passwords here. Blaming or retraining them fixes nothing, and the next person is caught in the same way.\n\nThe harm can be wide. If the tampering is on a shared DNS server, everyone who uses that server is sent to the fake site at once. When it is a company's own address that leads to the fake, its customers go to the company's website and get robbed there, or so it looks to them. Tight control over who can change those records is what stands between the company and that conversation.",
+          "followups": [
+            "Who should be able to change a company's DNS records?",
+            "What should users do about certificate warnings?",
+            "How would a company discover it was being pharmed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.pharming.card-plain": 1,
+        "isc-threats-and-attacks.pharming.card-example": 1,
+        "isc-threats-and-attacks.pharming.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.watering-hole",
+      "hash": "6c2c24a4aa5c",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.watering-hole.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A lion does not chase every zebra. It waits where the zebras come to drink. In the same way, this attacker leaves you alone and poisons a website that you and your colleagues already visit.\n\nThere is no strange email and no odd address, because the site is the real one, with harmful code planted in it. Your browser picks the code up as the page loads. An updated browser usually stops it, since the code depends on a flaw that the update has closed.",
+          "followups": [
+            "How does the attacker choose which site to use?",
+            "How is this different from pharming?",
+            "What does endpoint protection add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.watering-hole.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s engineers download price sheets from their trade association's website. Attackers who want Koala's designs break into that site and plant code in it.\n\nEleven engineers visit that week. Nine have up-to-date browsers, and nothing happens to them. Two had put off their updates for months, and their laptops are infected.\n\nNobody attacked Koala directly, and the association may have no idea that its site is being used. The only thing separating the nine from the two was a **browser update**.",
+          "followups": [
+            "Why did the attackers not just email the engineers?",
+            "What should Koala tell the association?",
+            "How could Koala force updates to happen?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.watering-hole.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Stick to sites you trust\" is the usual advice, and here the trusted site is the trap. Employees cannot see anything wrong, so the job falls to IT. A browser update that is two months late is what turns an ordinary visit into an infection.\n\nThe attack is also aimed at a group. One industry website can give an attacker a way into dozens of firms in the same trade at once. The site's owner suffers as well, because its own members were harmed by visiting it.",
+          "followups": [
+            "What can the owner of a website do to prevent this?",
+            "How does web filtering help?",
+            "Who is most likely to be targeted this way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.watering-hole.card-plain": 1,
+        "isc-threats-and-attacks.watering-hole.card-example": 1,
+        "isc-threats-and-attacks.watering-hole.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.sim-swapping",
+      "hash": "c2865f8d213d",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.sim-swapping.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Your phone number does not live in your phone. The carrier decides which SIM card, the small chip that identifies a customer, the number belongs to. The attacker contacts the carrier, pretends to be you with a new phone, and has the number moved.\n\nYour phone goes dead, and every text meant for you now arrives on theirs, login codes included. Codes from an authenticator app are made on your own device, so taking over the number gets the attacker nothing.",
+          "followups": [
+            "How does the attacker convince the carrier?",
+            "What should I do if my phone loses service?",
+            "Is a text code still better than no code?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.sim-swapping.card-example.v1",
+          "preset": "card-example",
+          "text": "On Saturday at noon, the phone of Cub Co.'s owner shows \"no service\" in a spot where reception is always good. An attacker who already has the owner's bank password asks the bank to text a login code, and receives it. By 12:40, $25,000 has left the account.\n\nHad the owner used an authenticator app, the phone would still have lost its service. But the codes would have stayed on it, and the attacker's sign-in would have failed. The owner's first two calls should go to the carrier and the bank.",
+          "followups": [
+            "How did the attacker get the bank password?",
+            "What would a carrier PIN have changed?",
+            "Would a hardware security key have worked too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.sim-swapping.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Text codes feel safe, and for many accounts they are the second lock. This attack hands that lock over through a customer service agent at the phone company, someone the victim's employer neither hired nor trained.\n\nDamage spreads quickly from there. Once inside the victim's email, the attacker can reset other passwords, so one phone number can open the bank, the payroll, and the cloud files. Minutes count. A person who shrugs off the dead phone as a bad signal gives the attacker all the time they need.",
+          "followups": [
+            "Which employees should stop using text codes first?",
+            "Is SIM swapping a kind of social engineering?",
+            "How can a company protect its executives' numbers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.sim-swapping.card-plain": 1,
+        "isc-threats-and-attacks.sim-swapping.card-example": 1,
+        "isc-threats-and-attacks.sim-swapping.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.password-attack-types",
+      "hash": "c2cf898b4bdd",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.password-attack-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All three are ways of guessing, and they differ in what the attacker knows beforehand. Brute force knows nothing and tries everything, like turning a bicycle lock through every combination. Spraying knows that in any large group someone chose a terrible password, so it tries that one on everybody. Credential stuffing starts with your real password, stolen from another website, and checks whether you used it here as well.",
+          "followups": [
+            "Which of these does account lockout stop?",
+            "What is an offline password attack?",
+            "Why does a unique password defeat credential stuffing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.password-attack-types.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries looks through its sign-in records and sees three patterns:\n\n- One account, with failure after failure on random strings until it locks: **brute force**.\n- 900 accounts, one failure each, all within the same hour: **password spraying**.\n- 9,000 attempts, mostly for names Panda has never had, and 12 real accounts that open on the first try: **credential stuffing**.\n\nThe names tell the second and third apart. A sprayer works from a list of Panda's own accounts. Credential stuffing works from another website's list, so most of the names mean nothing here, and the few that match open at once if the person reused the password.",
+          "followups": [
+            "What should Panda do about the 12 accounts?",
+            "How could Panda tell where the passwords came from?",
+            "Which pattern would a dictionary attack look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.password-attack-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A defense against one lets the others by. Lockout ends brute force on a sign-in page. Spraying stays below the limit, and stuffing may need only a single try. A long, clever password does not help a customer who also used it on a site that was robbed.\n\nA company that watches only its count of locked accounts sees a quiet week while its customers' accounts are being emptied. Asking for a second proof at sign-in helps against all three, because knowing the password is no longer enough.",
+          "followups": [
+            "Why do people reuse passwords so often?",
+            "How can a company screen out weak passwords?",
+            "Which attack is most likely on a customer portal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.password-attack-types.card-plain": 1,
+        "isc-threats-and-attacks.password-attack-types.card-example": 1,
+        "isc-threats-and-attacks.password-attack-types.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.spraying-vs-lockout",
+      "hash": "ac6b456a6c41",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.spraying-vs-lockout.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lockout rule counts failures on each account separately. This attacker spreads the guesses thin, a few on each account and slowly, so no single count ever reaches the limit.\n\nIt is like a shoplifter who takes one small item from each of 1,500 shops. No shop loses enough to call the police. Someone who looked at all the shops together would see it at once, and that is why the useful alarms here add up the failures across every account.",
+          "followups": [
+            "Why does the attacker wait an hour between passwords?",
+            "Would a lower lockout limit help?",
+            "How does password screening stop spraying?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.spraying-vs-lockout.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Test the lockout.** The limit is 5 failures on one account. Each account sees only 4 wrong passwords, and 4 is below 5, so **no account locks**.\n2. **Count the guesses.** The attacker tries 4 passwords on each of 1,500 accounts: 4 × 1,500 = **6,000 guesses**.\n3. **Compare with one account.** Aimed at a single account, the attacker would have been stopped after 5 guesses. Spreading them out allowed 6,000 ÷ 5 = 1,200 times as many.\n\nThe usual slip is to set 6,000 failures against a limit of 5 and conclude that accounts must have locked. The limit applies to each account by itself, and the total never comes into it.",
+          "followups": [
+            "What if the attacker tried a fifth password?",
+            "How many failures would appear each hour?",
+            "What would trigger an alert in this case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.spraying-vs-lockout.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"We lock accounts after five tries\" sounds like a full answer to password guessing, and boards accept it. This attack leaves only a scatter of single failures that look like typing mistakes, and nobody is locked out, so nobody complains.\n\nOut of 1,500 users, the attacker needs one who picked something common. A single ordinary mailbox is enough to start reading messages and writing convincing ones to colleagues. Refusing common passwords on the day they are chosen takes away what the attack feeds on.",
+          "followups": [
+            "How does multi-factor authentication change the outcome?",
+            "Which monitoring would have caught this?",
+            "What does the attacker do after getting in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.spraying-vs-lockout.card-plain": 1,
+        "isc-threats-and-attacks.spraying-vs-lockout.card-steps": 1,
+        "isc-threats-and-attacks.spraying-vs-lockout.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.sql-injection-vs-xss",
+      "hash": "4197a8791657",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.sql-injection-vs-xss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In both, someone types commands where the website expected ordinary text, like writing instructions in the \"name\" box of a paper form. The question is who obeys them.\n\nWith SQL injection, the company's database does, and it hands over or changes its records. With cross-site scripting (XSS), the website passes the text along to other visitors, and their browsers obey it. The first attacks the company's data, and the second uses the company's website against its visitors. The cure is the same: treat whatever people type as plain text, never as instructions.",
+          "followups": [
+            "What is a parameterized query?",
+            "What can an attacker do with a stolen session?",
+            "Would a web application firewall stop both?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.sql-injection-vs-xss.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s website has a search box and a page of customer reviews. Someone types database commands into the search box and gets back a list of every customer: **SQL injection**.\n\nSomeone else posts a review with a hidden script in it. Every customer who opens the page to read reviews has their signed-in session sent to the attacker: **cross-site scripting**.\n\nIn the first case, Kodiak's own records left in one request. In the second, the database gave nothing away, and the victims were the people reading reviews.",
+          "followups": [
+            "How should Kodiak fix the search box?",
+            "What should Kodiak do for the affected reviewers?",
+            "Who has to act for each attack to work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.sql-injection-vs-xss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The cleanup depends on which one it was. After SQL injection, the company has to work out which records were read or altered, and any figures drawn from that database are in doubt until it does. After cross-site scripting, the records may be intact while customers' sessions were stolen through the company's own pages, so those customers have to be warned and signed out.\n\nBoth come from the same shortcut, a program that trusts whatever is typed. Checking input while the site is being built costs far less than explaining to customers that a review page took their logins.",
+          "followups": [
+            "How can a company test for these flaws?",
+            "Can SQL injection change accounting data?",
+            "Whose job is input validation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.sql-injection-vs-xss.card-plain": 1,
+        "isc-threats-and-attacks.sql-injection-vs-xss.card-example": 1,
+        "isc-threats-and-attacks.sql-injection-vs-xss.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.csrf-vs-session-hijacking",
+      "hash": "71561579fa33",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.csrf-vs-session-hijacking.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When you sign in, the website gives your browser a token, much like a wristband at a festival, so that you do not have to show your ticket at every gate.\n\nIn session hijacking, the attacker gets a copy of your wristband and walks around as you. In cross-site request forgery, you still have the only wristband, but the attacker gets your browser to ask for something you never wanted, and the staff serve you because you are clearly a guest. One impersonates you. The other borrows your hand.",
+          "followups": [
+            "How does an attacker steal a session token?",
+            "Does signing out protect me from both?",
+            "Would a stronger password help here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.csrf-vs-session-hijacking.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s treasurer is signed in to the bank and opens a second tab. A page there hides a request to add a new payee. The treasurer's own browser sends it, and the bank, seeing a signed-in customer, accepts: **cross-site request forgery**.\n\nOn another day, the treasurer works over unsecured Wi-Fi, and an attacker captures the session token. The attacker then sends payments from their own computer: **session hijacking**.\n\nThe bank's records show the difference. The first request came from the treasurer's usual computer, and the second came from a strange one.",
+          "followups": [
+            "How could the bank have stopped the first request?",
+            "Would a VPN have prevented the second?",
+            "Did the treasurer do anything wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.csrf-vs-session-hijacking.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nobody stole a password in either attack, so changing it is not the cure, and a strong one would not have prevented them. The website sees a customer who is properly signed in and does what it is asked.\n\nThe customer then says, truthfully, \"I never sent that,\" while the records say otherwise. A company that does not know about these attacks sides with its records, and an honest customer takes the loss. Asking people to confirm sensitive actions and ending idle sessions quickly are simple ways to make both harder.",
+          "followups": [
+            "How can a website prove who sent a request?",
+            "Which of the two is easier to spot in a log?",
+            "Is cross-site scripting related to session theft?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.csrf-vs-session-hijacking.card-plain": 1,
+        "isc-threats-and-attacks.csrf-vs-session-hijacking.card-example": 1,
+        "isc-threats-and-attacks.csrf-vs-session-hijacking.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.sql-injection-login",
+      "hash": "78f60c60b68f",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.sql-injection-login.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The sign-in page asks the database, in effect, \"Is there a user with this name?\" The attacker types something that turns the question into \"Is there a user with this name, or does 1 equal 1?\" Since 1 always equals 1, the answer is yes, and the door opens. The two dashes tell the database to ignore the rest of the line, including the password check.\n\nA parameterized query fixes the question in advance and treats the whole entry as a name. It is a strange name that belongs to nobody, so the answer is no.",
+          "followups": [
+            "What does input validation do differently from parameterizing?",
+            "What else could an attacker do with this flaw?",
+            "Would account lockout stop this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.sql-injection-login.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s sign-in page looks up the typed name in this table:\n\n| username | role |\n|---|---|\n| ana | clerk |\n| ben | buyer |\n| cam | admin |\n\nType `ana`, and one row matches. With the attacker's entry, the condition becomes:\n\n```sql\nWHERE username = '' OR 1=1 --\n```\n\nNo username is blank, but `1=1` is true for every row, so all **three rows** match, and the page lets the visitor in.\n\nAfter Koala switches to a parameterized query, the database looks for a user whose name is literally `' OR 1=1 --`. It finds **no rows**, and the sign-in fails.",
+          "followups": [
+            "Which account does the attacker end up using?",
+            "What if the page never showed an error?",
+            "How would input validation have handled the entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.sql-injection-login.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One line typed by a stranger can open every customer's record, with no password guessed and no account locked. The same weakness often lets the attacker change or delete data, so the figures a finance team draws from that database cannot be trusted until someone has checked them.\n\nThe remedy is a standard way of writing queries that has been known for a long time, which makes a breach like this hard to explain to customers. Anyone reviewing a system should ask how it handles what users type, because a strict password policy gives no protection here.",
+          "followups": [
+            "How can an auditor find out whether queries are parameterized?",
+            "Can a web application firewall catch this entry?",
+            "What should a company check after such an attack?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.sql-injection-login.card-plain": 1,
+        "isc-threats-and-attacks.sql-injection-login.card-example": 1,
+        "isc-threats-and-attacks.sql-injection-login.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.overflow-vs-return-oriented",
+      "hash": "edcdaa991d87",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.overflow-vs-return-oriented.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Pour a gallon of water into a cup and the extra spills onto whatever is next to it. A buffer overflow does that to a computer's memory, and an attacker who chooses what spills can get the computer to run it as instructions.\n\nDefenders answered by refusing to run instructions that arrive this way. Return-oriented programming gets around that, like a ransom note made of words cut from magazines already in the house. It brings in no new code, so a defense that looks for foreign code finds none.",
+          "followups": [
+            "What is a memory buffer?",
+            "What prevents a buffer overflow?",
+            "What are \"gadgets\" in this attack?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.overflow-vs-return-oriented.card-example.v1",
+          "preset": "card-example",
+          "text": "A Grizzly Inc. program sets aside room for a 50-character name. An attacker sends 5,000 characters, some of which are instructions. The program crashes, or worse, runs them: **buffer overflow**.\n\nThe software's maker adds a protection that refuses to run code arriving as data. The next attacker sends no code. The attack strings together snippets of the program that are already in memory, in an order its authors never intended: **return-oriented programming**.\n\nIf the program had checked the length of the name in the first place, it would have closed the usual starting point for both.",
+          "followups": [
+            "Is checking the length a form of input validation?",
+            "What can Grizzly do if it did not write the program?",
+            "What would users notice during an overflow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.overflow-vs-return-oriented.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Users see a crash, or nothing at all. Behind it, an attacker may be running their own instructions with all the rights the program has. The repair has to come from whoever wrote the software, so the company's part is to install updates promptly and to ask its suppliers how they check for such flaws.\n\nThe second technique punishes faith in a single defense. A manager who hears \"our system blocks injected code\" may think the subject is closed. And a company that still runs payroll on a program nobody maintains has no one left to fix it.",
+          "followups": [
+            "Which control covers installing these updates?",
+            "How do secure coding practices prevent overflows?",
+            "Why do attackers want a program's rights?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.overflow-vs-return-oriented.card-plain": 1,
+        "isc-threats-and-attacks.overflow-vs-return-oriented.card-example": 1,
+        "isc-threats-and-attacks.overflow-vs-return-oriented.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.mobile-code",
+      "hash": "dca7b1a8823f",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.mobile-code.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Mobile\" here means that the code travels. When you open a web page, small programs often come along with it and run on your computer, perhaps to play a video or check a form. Most are useful.\n\nThe catch is that you never chose to install anything, and you may not know that something ran. If the person who wrote the code meant harm, it acts on your device without your say. A desktop computer that has never left the office can be hit just as easily as a phone.",
+          "followups": [
+            "How is this different from a mobile device attack?",
+            "How does cross-site scripting use code like this?",
+            "Can a browser be set to block scripts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.mobile-code.card-example.v1",
+          "preset": "card-example",
+          "text": "A buyer at Bear Co. opens a supplier's web page on an office desktop. A script on the page adds up the order as the quantities change. That is **mobile code** doing honest work.\n\nThe next page the buyer visits carries a script that sends everything typed into its form to a stranger. That is mobile code too, and this time it is hostile.\n\nIn neither case did the buyer install anything or touch a phone. The code came from somewhere else and ran on the buyer's computer because a page was opened.",
+          "followups": [
+            "How could Bear protect the buyer's computer?",
+            "Would antivirus software notice the second script?",
+            "Is this the same as a Trojan horse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.mobile-code.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Blocking every script would break most websites, so a company has to decide which sources it trusts. Many never do, and then code written by strangers runs on the same computer the controller uses to approve payments.\n\nMistaking the name for something about phones sends the effort to the wrong place. The company manages its phones carefully and leaves its office browsers out of date. The loss shows up as passwords or payments leaving a machine on which nobody remembers installing anything.",
+          "followups": [
+            "Why do browser updates matter so much here?",
+            "What does web filtering block?",
+            "How does a watering hole attack use mobile code?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.mobile-code.card-plain": 1,
+        "isc-threats-and-attacks.mobile-code.card-example": 1,
+        "isc-threats-and-attacks.mobile-code.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.replay-vs-covert-channel",
+      "hash": "02f780289ba5",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.replay-vs-covert-channel.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A replay attack is like recording someone saying the secret word at a door and playing the recording back that night. The attacker does not need to understand the message, only to repeat it. If every message works once, or carries the time, the recording is useless.\n\nA covert channel is like prisoners tapping on a water pipe. The pipe was never meant for talking, so the guards listening on the telephones hear nothing. The first reuses something genuine to get in. The second smuggles information out.",
+          "followups": [
+            "What is a one-time token?",
+            "Does encrypting a message stop a replay?",
+            "How could a covert channel ever be detected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.replay-vs-covert-channel.card-example.v1",
+          "preset": "card-example",
+          "text": "At Panda Industries, the warehouse gate opens when it receives a signal from a badge. A thief records the signal from an employee's badge and plays it back at midnight: **replay attack**. Once every signal carries a one-time code, the recording no longer opens anything.\n\nInside the same company, a dishonest programmer has a server answer requests a little faster or slower, in a pattern that spells out account numbers to a friend timing the replies: **covert channel**. The firewall sees a server giving normal answers.",
+          "followups": [
+            "Why did the badge signal work the second time?",
+            "What threat agent is the programmer?",
+            "Would logging have shown either attack?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.replay-vs-covert-channel.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A replayed payment instruction is genuine in every way: the right sender, the right amount, the right approval. Only its second arrival is false, so the company pays twice unless each message can be used once. Encryption alone does not prevent this, because the attacker can resend a message without being able to read it.\n\nWith a covert channel, there may be nothing to see at all. Data leaves while the monitoring says that nothing was sent, and the company goes on assuring customers that their records are safe.",
+          "followups": [
+            "How would a timestamp catch the second payment?",
+            "Why does ordinary monitoring miss covert channels?",
+            "Which STRIDE categories do these two fall under?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.replay-vs-covert-channel.card-plain": 1,
+        "isc-threats-and-attacks.replay-vs-covert-channel.card-example": 1,
+        "isc-threats-and-attacks.replay-vs-covert-channel.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.race-condition-loss",
+      "hash": "03f8465447a4",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.race-condition-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Four clerks share one paper ledger. Each looks up the gift card, sees $80, and approves the sale, and only afterward does anyone write the sale down. A computer goes through the same steps in a fraction of a second, and the attacker sends the orders together on purpose, so that all of them read the balance before any of them changes it.\n\nNothing the attacker typed was wrong, so checking the input does not help. What helps is letting one order at a time hold the ledger.",
+          "followups": [
+            "What does locking a record mean?",
+            "Why does input validation miss this?",
+            "Can this happen by accident, without an attacker?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.race-condition-loss.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **See what each order saw.** All four read the balance before any of them saved a deduction. Each saw $80, enough for its own $80 order, so all four were approved.\n2. **Add up the goods shipped.** 4 × $80 = $320.\n3. **Take off what the card really paid for.** It held $80, so one order was covered.\n4. **Find the loss.** $320 - $80 = **$240**.\n\nThe usual slip is to report the whole $320. The store did receive $80 when it sold the card, so only three of the four orders were given away: 3 × $80 = $240. With the record locked, the second order would have waited, read $0, and been refused.",
+          "followups": [
+            "What balance does the card show afterward?",
+            "How would a reconciliation reveal the loss?",
+            "What if only two orders had been sent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.race-condition-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every order looks valid, so no alarm sounds, and the losses repeat until someone compares gift card sales with card balances. An attacker who finds the gap can use it on a hundred cards in one night.\n\nProgrammers seldom notice the flaw, because testers place one order at a time and everything works. The same gap can give away access instead of goods, when a file is swapped between the check of a user's rights and its opening. The reconciliation tells the store how much it lost. Only the lock stops the next loss.",
+          "followups": [
+            "How should a store test for this flaw?",
+            "What is a time-of-check to time-of-use flaw?",
+            "Which other systems check first and act later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.race-condition-loss.card-plain": 1,
+        "isc-threats-and-attacks.race-condition-loss.card-steps": 1,
+        "isc-threats-and-attacks.race-condition-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.attack-stages-order",
+      "hash": "1bf28a1539b2",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.attack-stages-order.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It goes like a careful burglary. Watch the house, get in, find the master keys, leave a window unlatched for next time, go from room to room and take what you came for, then wipe off the fingerprints.\n\nThe order makes sense because each step makes the next one easier. That is good news for the defender. An attacker who is after your data has several steps to get through, and being caught at any one of them can end the whole thing.",
+          "followups": [
+            "How does the Cyber Kill Chain compare with these stages?",
+            "Which stage is hardest to detect?",
+            "Can an attacker skip a stage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.attack-stages-order.card-example.v1",
+          "preset": "card-example",
+          "text": "On Monday, an attacker collects staff names from Kodiak Co.'s website. On Wednesday, the attacker phishes a dispatcher's password and signs in. On Thursday, the attacker tries to give the dispatcher's account administrator rights. That sets off an alert, and Kodiak disables the account.\n\nThe attack ended at the **third stage**. No backdoor was left, no files were copied, and no logs were erased. If the alert had been missed, Kodiak might have found out weeks later, from someone else, with little evidence of what had happened.",
+          "followups": [
+            "Should Kodiak still look for other damage?",
+            "What could have stopped the attacker on Wednesday?",
+            "Why would a dispatcher need administrator rights?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.attack-stages-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The cost climbs with every stage. At the second, the repair may be a password reset. At the fourth, the company has to hunt for hidden ways in and perhaps rebuild servers. At the fifth, customers' data is gone and cannot be called back. At the sixth, the company may not even be able to say what was taken, and has to tell everyone to assume the worst.\n\nA company that watches only its front door has one chance to stop an attack. One with alerts further along has several, and its customers are safer for it.",
+          "followups": [
+            "Which controls work at each stage?",
+            "Why do attackers erase logs last?",
+            "What would an alert at stage three look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.attack-stages-order.card-plain": 1,
+        "isc-threats-and-attacks.attack-stages-order.card-example": 1,
+        "isc-threats-and-attacks.attack-stages-order.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.attack-stage-matching",
+      "hash": "e4ba08e7b486",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.attack-stage-matching.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what the step buys the attacker. Researching the staff buys knowledge. Going from a clerk's account to an administrator's buys power. A backdoor, which is a hidden way in, buys time, because the attacker can come back even after the password is changed. Copying files is the prize itself.\n\nThe backdoor is the one people misplace. It sounds like getting in, but the attacker had to be inside already to build it.",
+          "followups": [
+            "Which two stages are missing from this list?",
+            "Is creating a new user account the same as a backdoor?",
+            "Where does phishing an employee belong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.attack-stage-matching.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. pieces together an attack from its logs:\n\n1. Someone scans its web servers from outside: **reconnaissance**.\n2. They sign in with a stolen password: **gaining access**.\n3. They create an account named \"svc-update\": **maintaining access**.\n4. They move from the email server to the payroll server: **network exploitation**.\n5. They clear the email server's log: **covering tracks**.\n\nNothing here shows an escalation of privileges. That gap is worth a question of its own: did the stolen password already belong to an administrator?",
+          "followups": [
+            "How did Polar still have the cleared log's entries?",
+            "What should Polar do about \"svc-update\"?",
+            "Which step was the best chance to stop this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.attack-stage-matching.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The stage tells the people responding what is already lost and what to do next. A backdoor means that the attacker has been inside long enough to settle in, so resetting one password and closing the case leaves them there. A scan from outside, with nothing more, calls for a look at the defenses and no announcement to customers.\n\nMistakes hurt in both directions. A company can shut itself down over a scan. It can also reassure its customers while their files are still being copied.",
+          "followups": [
+            "How does a company work out the attacker's stage?",
+            "When do customers need to be told?",
+            "What does network exploitation include besides copying files?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.attack-stage-matching.card-plain": 1,
+        "isc-threats-and-attacks.attack-stage-matching.card-example": 1,
+        "isc-threats-and-attacks.attack-stage-matching.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.gaining-vs-maintaining-access",
+      "hash": "d8e23856be12",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.gaining-vs-maintaining-access.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Slipping into a theater through a side door gets you in once. Printing yourself a staff pass gets you in every night.\n\nThe first way in depends on something that can end at any moment: a flaw someone may repair, or a password someone may change. So the attacker soon sets up a second way that nobody else controls, such as a hidden program or an account with a dull name. A simple test tells the two apart: would changing the stolen password keep the attacker out?",
+          "followups": [
+            "What is a backdoor?",
+            "Which stage comes between these two?",
+            "Why are rootkits hard to remove?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.gaining-vs-maintaining-access.card-example.v1",
+          "preset": "card-example",
+          "text": "An attacker signs in to Grizzly Inc.'s network with a warehouse clerk's stolen password: **gaining access**. Within the hour, the attacker creates an account called \"printer-admin\" and installs a hidden program that contacts the attacker every night: **maintaining access**.\n\nOn Friday, the clerk notices something odd, and IT changes the password. On Monday, the attacker is back through \"printer-admin.\" The reset undid the first stage and left the second exactly as it was.",
+          "followups": [
+            "How could Grizzly find the new account?",
+            "What does the nightly contact correspond to in the Kill Chain?",
+            "What rights did the attacker need to create an account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.gaining-vs-maintaining-access.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many companies stop at the password reset. They close the case and tell customers it is contained, while the attacker's own door stays open for months.\n\nA real repair looks for everything added since the break-in: new accounts, hidden programs, tasks set to run at night. Sometimes the machine has to be rebuilt. That is slower and costs more, so managers push back. The question that settles the argument, for a security team or for an auditor reading the incident report, is \"What did they leave behind?\"",
+          "followups": [
+            "When is rebuilding a server the right choice?",
+            "How long can attackers stay hidden?",
+            "What evidence shows that an attacker is really gone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.gaining-vs-maintaining-access.card-plain": 1,
+        "isc-threats-and-attacks.gaining-vs-maintaining-access.card-example": 1,
+        "isc-threats-and-attacks.gaining-vs-maintaining-access.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.cyber-kill-chain",
+      "hash": "9f86100a0a86",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.cyber-kill-chain.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This is an older model from Lockheed Martin, a defense company, and it tells the story from the attacker's side. They study you, build the weapon, send it, and it goes off. It settles in, calls home, and they do what they came to do.\n\n\"Command and control\" is the call home: the infected computer contacts the attacker to ask what to do next. It is a good place to catch an attack, because a computer in accounting has no reason to contact an unknown address every night.",
+          "followups": [
+            "How do these steps line up with the blueprint's stages?",
+            "What does weaponization mean?",
+            "Which step comes right after delivery?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.cyber-kill-chain.card-example.v1",
+          "preset": "card-example",
+          "text": "Attackers choose Koala Co. and learn who its suppliers are. They build a fake invoice with hidden code in it and email it to the payables team. A clerk opens it, the code runs, and a small program installs itself. Five steps have now succeeded.\n\nThat night, the program tries to contact a server abroad for its orders. Koala's network blocks connections to unknown addresses, so nothing answers. With **command and control** cut off, the program sits idle until the security team finds the blocked attempts and removes it. No data was taken.",
+          "followups": [
+            "Which step was the clerk opening the invoice?",
+            "What would actions on objectives have been here?",
+            "What earlier step could Koala have blocked?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.cyber-kill-chain.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The step names let the security team and the board understand each other. \"We stopped it at delivery\" means that nothing was opened. \"We saw command and control\" means that a computer inside the company is already taking orders from someone else. A director who hears both as near misses will fund neither properly.\n\nThe model also shows why one defense is not enough. Weaponization happens where no company can see it, and a company that bets everything on its email filter has no second chance once one message gets through.",
+          "followups": [
+            "Which defenses work after installation?",
+            "Why is reconnaissance so hard to notice?",
+            "Does every attack follow all seven steps?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.cyber-kill-chain.card-plain": 1,
+        "isc-threats-and-attacks.cyber-kill-chain.card-example": 1,
+        "isc-threats-and-attacks.cyber-kill-chain.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.protecting-logs",
+      "hash": "869721ba1b22",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.protecting-logs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A security camera is no use if the burglar can get to the recording. So you send the pictures, second by second, to a room the burglar cannot enter.\n\nCopying the logs each night is not enough, since an attacker could erase the day's entries before evening. And different people have to run the central system, because someone with full control of a server should not also control the record of what was done on it. A SIEM is a system that collects logs from many machines and raises alerts.",
+          "followups": [
+            "What does SIEM stand for?",
+            "How can a company show a log was never changed?",
+            "Why do synchronized clocks matter for logs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.protecting-logs.card-example.v1",
+          "preset": "card-example",
+          "text": "At 3 p.m., an administrator at Cub Co. opens the salary files without permission, and then deletes the log entry that shows it.\n\nEach entry had already gone, within seconds, to a system the security team runs, where the administrator has no rights. The visit to the files is there, and so is the deletion, which sets off an **alert**.\n\nSuppose Cub copied its logs only at midnight. The entry would have been written and erased in the afternoon and never reached the safe copy. Speed and separate hands were both needed.",
+          "followups": [
+            "What if the administrator had turned logging off?",
+            "Is the administrator an insider threat?",
+            "Who should receive the alert?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.protecting-logs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "After a break-in, everyone's first question is what was taken. Without logs it can trust, the company's honest answer is \"we do not know,\" and it has to act as if everything was: warn every customer and rebuild every server.\n\nAn auditor loses something too. A log that administrators can edit is no evidence of what administrators did. It is unfair to honest ones as well, because they have no way to clear their names. Next to any of that, a separate log server is cheap.",
+          "followups": [
+            "How long should logs be kept?",
+            "Which attack stage does erasing logs belong to?",
+            "What should set off an alert besides a cleared log?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.protecting-logs.card-plain": 1,
+        "isc-threats-and-attacks.protecting-logs.card-example": 1,
+        "isc-threats-and-attacks.protecting-logs.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.cloud-storage-exposure",
+      "hash": "a431fb77fad9",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.cloud-storage-exposure.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you rent a storage unit. The owner supplies the building, the gate, and a lock for your door. If you leave your own door open, that is your doing.\n\nThe cloud provider's equipment worked exactly as designed. The setting that says who may open the files belongs to the customer, and someone at Panda left it on \"anyone.\" No one had to break in. The files were simply sitting there for whoever found the address.",
+          "followups": [
+            "What does the shared responsibility model divide up?",
+            "How can a company find out its storage is public?",
+            "Would encryption have protected the files?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.cloud-storage-exposure.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. and Polar Inc. keep invoices with the same cloud provider, on the same service. Bear's administrator opened its storage to the public one afternoon to share a file with a supplier, and never closed it again. Anyone with the address can read 12,000 invoices. Polar's storage opens only for its accounting staff.\n\nBoth had the same tools and the same provider. The only difference is **Bear's setting**, so the repair is Bear's too: restrict the access, check who opened the files, and set up a tool that watches for open storage.",
+          "followups": [
+            "How else could Bear have shared the file?",
+            "What if the provider's own staff read the invoices?",
+            "Should Bear tell the customers on those invoices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.cloud-storage-exposure.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many companies assume that moving to the cloud hands over the security as well. So nobody checks the settings, and since no one breaks in, no alarm goes off. A stranger may find the files before the company does, and the storage may have been open for years with no record of who looked.\n\nPeople whose Social Security numbers were in those files gave them to Panda, and Panda has to answer to them. Complaining to the provider will get it nowhere. A regular check of who can read each storage area would have taken minutes.",
+          "followups": [
+            "What does the provider remain responsible for?",
+            "Who in the company should check cloud settings?",
+            "Does a provider's SOC report cover this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.cloud-storage-exposure.card-plain": 1,
+        "isc-threats-and-attacks.cloud-storage-exposure.card-example": 1,
+        "isc-threats-and-attacks.cloud-storage-exposure.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.cloud-risks",
+      "hash": "d99246280dc3",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.cloud-risks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Moving to the cloud is a bit like moving into an apartment building. (a) You think the landlord tests the smoke alarm, and the landlord thinks you do. (b) You share walls with neighbors, and a weak wall could expose one tenant to another.\n\n(c) An API is a doorway that programs, rather than people, use to talk to a service. A faulty one lets the wrong program in or shows it too much. In a data center of your own, you have no landlord and no neighbors, so the first two hardly come up.",
+          "followups": [
+            "Why does the location of data matter?",
+            "What is account hijacking in the cloud?",
+            "How does a contract settle who secures what?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.cloud-risks.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. rents servers in the cloud, and three things go wrong. Nobody has updated the servers' operating system for a year, because Grizzly thought the provider did it: a **shared responsibility gap**. A fault at the provider shows Grizzly's staff another customer's file names: a **multi-tenancy** failure. And a billing interface hands over any customer's bill to a program that changes one number in its request: an **insecure API**.\n\nThe updates are Grizzly's to fix, since its agreement says so. The other two are the provider's.",
+          "followups": [
+            "How should Grizzly check who does what?",
+            "Has Grizzly's own data been exposed too?",
+            "What would a SOC report have told Grizzly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.cloud-risks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each of these needs a different person to act. If nobody reads the division of duties line by line, nobody installs updates or makes backups, and an outage is what reveals it.\n\nWith shared systems, a customer cannot inspect the provider's walls, so it relies on an independent report about the provider's controls. Skipping that report means trusting a sales promise. A company that moves its payroll to the cloud and thinks its old risks are gone has traded some of them for new ones, and its employees' data depends on whether anyone noticed.",
+          "followups": [
+            "Which cloud risk is the most common mistake by customers?",
+            "What can a customer do about provider insiders?",
+            "How does multi-factor authentication limit account hijacking?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.cloud-risks.card-plain": 1,
+        "isc-threats-and-attacks.cloud-risks.card-example": 1,
+        "isc-threats-and-attacks.cloud-risks.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.iot-controls",
+      "hash": "459b9431868a",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.iot-controls.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A smart camera or thermostat is a small computer that cannot look after itself, so most of its protection has to come from outside. Change the password that is printed in the manual. Install the maker's updates, when there are any. And keep the device in its own corner of the network, so that a hijacked camera cannot reach the payroll.\n\nThe third is the safety net. It still works when the device cannot be updated or when someone forgot to change the password.",
+          "followups": [
+            "What is a network segment?",
+            "What did the Mirai botnet do?",
+            "Why can these devices not run security software?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.iot-controls.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. installs 60 security cameras. It changes every factory password and puts the cameras on a **network segment of their own**, which can reach the recording server and nothing else.\n\nIn the second year, the maker stops issuing updates, and a known flaw stays open. An intruder uses it to take over one camera. From there the intruder can reach the recording server, but accounting and payroll are out of sight.\n\nThe control that depended on the maker failed. The one that depended on Koala kept the trouble small.",
+          "followups": [
+            "Should Koala replace the cameras now?",
+            "What could the intruder do on the recording server?",
+            "What questions should Koala ask before buying cameras?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.iot-controls.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nobody thinks of a vending machine as a way into the accounts. On a network with no divisions, it is one: the weakest device sits right beside the most valuable server.\n\nHijacked devices harm outsiders too. Cameras with factory passwords get drafted into floods of traffic, so a company's own equipment may be helping to knock a hospital's website offline. These devices are often bought by the people who run the building, and nobody in IT is told. Then no one changes the password, and the company first hears of it from someone else.",
+          "followups": [
+            "Who should own the security of building devices?",
+            "How would a company notice a hijacked camera?",
+            "How does segmentation limit an attacker's movement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.iot-controls.card-plain": 1,
+        "isc-threats-and-attacks.iot-controls.card-example": 1,
+        "isc-threats-and-attacks.iot-controls.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.iot-risks",
+      "hash": "17e9ce20d49c",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.iot-risks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These devices are built to be cheap, small, and easy to install. Security takes money and computing power, so it gets left out. Your laptop nags you to update it. A door sensor cannot, and its maker may no longer exist.\n\nThen there are the numbers. When there are thousands of them, in hallways, trucks, and parking lots, nobody looks at one again after the day it goes up. Each is a small computer with a network connection that everyone has come to see as part of the wall.",
+          "followups": [
+            "What is firmware?",
+            "What can be done when no update exists?",
+            "What does \"attack surface\" mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.iot-risks.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has 400 laptops and 3,000 temperature sensors in its trucks and warehouses. A serious flaw is announced that affects both.\n\nThe laptops are repaired overnight from one central system. For the sensors, there is no update and no way to add security software. Nobody has a full list of where they are, and some sit in truck yards that anyone can walk into.\n\nThe best Panda can do this year is to **wall the sensors off** from the rest of its network, and to buy the next ones from a maker that commits to updates.",
+          "followups": [
+            "What harm could altered temperature readings cause?",
+            "How would an asset inventory help Panda?",
+            "Can sensors encrypt what they send?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.iot-risks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Patch it, encrypt it, and run security software on it\" is a sound plan that these devices cannot follow. A company that writes that policy for everything it owns has a rule that is untrue for thousands of machines, and an auditor who relies on it is misled.\n\nThe time to deal with this is before buying. Once 3,000 sensors are on the walls, the choices left are to isolate them, replace them, or live with the risk. A buyer who compares only prices has made that choice for years to come, usually without knowing it.",
+          "followups": [
+            "Which IoT risk is the easiest to fix?",
+            "What should a purchase policy for devices require?",
+            "How do botnets find these devices?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.iot-risks.card-plain": 1,
+        "isc-threats-and-attacks.iot-risks.card-example": 1,
+        "isc-threats-and-attacks.iot-risks.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.mobile-device-risks",
+      "hash": "7e76e852ce12",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.mobile-device-risks.card-plain.v1",
+          "preset": "card-plain",
+          "text": "(a) Phone makers build walls around what an app may do. Jailbreaking (or rooting, on some phones) knocks the walls down so the owner can install anything. Harmful software then gets the same freedom.\n\n(b) Data leakage is work drifting into places the company cannot see: a personal cloud folder, a chat, a screenshot. Often there is no attacker at all, only someone trying to finish a job at home. The file is out of the company's hands either way.",
+          "followups": [
+            "What is mobile device management?",
+            "What does BYOD mean for a company's controls?",
+            "How does a remote wipe work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.mobile-device-risks.card-example.v1",
+          "preset": "card-example",
+          "text": "A salesperson at Polar Inc. removes the restrictions on a phone to install a free game, then reads company email on it. The phone's own protections are off, so the game may be able to read what the email app stores: **jailbreaking or rooting**.\n\nA colleague saves a customer's contract to a personal cloud folder to work on over the weekend, and leaves Polar in June. The contract is still in that folder, and Polar cannot delete it: **data leakage**. Nobody attacked anyone in the second case, and Polar has still lost control of the contract.",
+          "followups": [
+            "How could Polar keep altered phones away from email?",
+            "What safer way could the colleague have used?",
+            "Would encrypting the phone have helped in either case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.mobile-device-risks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "What the company loses is sight of its own data. If an employee loses a managed phone, IT wipes it from a distance and the matter is over. If the files are in someone's personal account, nobody can wipe them, count them, or show a customer that they are gone, even when the contract promises exactly that.\n\nA phone with its restrictions removed looks perfectly ordinary, so no one worries until it is lost or infected. Banning phones seldom works. Giving people an approved, convenient way to work on them does more.",
+          "followups": [
+            "What rules should a BYOD policy include?",
+            "What happens to company data when someone leaves?",
+            "How can a company detect data leakage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.mobile-device-risks.card-plain": 1,
+        "isc-threats-and-attacks.mobile-device-risks.card-example": 1,
+        "isc-threats-and-attacks.mobile-device-risks.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.man-in-the-middle",
+      "hash": "878033a88e24",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.man-in-the-middle.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a mail carrier who opens your letters, reads them, perhaps changes a line, seals them again, and delivers them. You and your friend both believe you are writing to each other.\n\nOn a network, an attacker who gets between two computers can do the same thing. Public Wi-Fi makes it easier, because you share it with strangers. A VPN puts everything in a sealed box before it leaves your laptop. The attacker can still carry the box, but cannot read or edit what is inside.",
+          "followups": [
+            "What does VPN stand for?",
+            "Is an evil twin a man-in-the-middle attack?",
+            "Is mobile data safer than public Wi-Fi?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.man-in-the-middle.card-example.v1",
+          "preset": "card-example",
+          "text": "A buyer for Kodiak Co. sits in a hotel lobby and emails a supplier to confirm the bank details for a $30,000 deposit. Someone on the same network has slipped in between them and changes the account number in the supplier's reply. To both sides it looks like an ordinary exchange.\n\nWith Kodiak's **VPN** switched on, the messages would have been encrypted all the way from the laptop to the company. The person in the lobby would have seen scrambled text, with no account number to find and nothing to edit.",
+          "followups": [
+            "How could the buyer have checked the account number?",
+            "Would the same attack work without email?",
+            "Who is likely to bear the $30,000 loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.man-in-the-middle.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Neither side sees anything wrong, so there is no moment when someone would think to stop. The money goes to a changed account, or a captured password opens a mailbox holding years of client letters, and each side first suspects the other.\n\nIt also shows the limit of a strong password, since a captured one works just as well for the thief as a weak one. For a company whose people travel, requiring a VPN costs little beside one diverted payment or one client's file read in an airport.",
+          "followups": [
+            "How can a company require the VPN on every device?",
+            "Would multi-factor authentication limit a captured password?",
+            "Does this attack break confidentiality, integrity, or both?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.man-in-the-middle.card-plain": 1,
+        "isc-threats-and-attacks.man-in-the-middle.card-example": 1,
+        "isc-threats-and-attacks.man-in-the-middle.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.evil-twin",
+      "hash": "8afd5b640768",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.evil-twin.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Typing the Wi-Fi password proves to the hotel that you are a guest. It does nothing to prove to you that this is the hotel. The attacker reads the same sign at reception, sets up a network with the same name and password, and your phone joins whichever signal is stronger.\n\nFrom then on, everything you send passes through the attacker's equipment. A VPN helps because it scrambles your traffic before it leaves the device, so it hardly matters who runs the network.",
+          "followups": [
+            "How can I tell a twin from the real network?",
+            "What is 802.1X?",
+            "Why do phones join these networks by themselves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.evil-twin.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s office Wi-Fi has one password that every employee knows. A former employee parks outside with equipment that broadcasts the same name and accepts the same password. Three laptops join it, and a fake sign-in page collects a password.\n\nGrizzly switches to **certificates**. Each laptop now checks the network's certificate before connecting, the way you might ask a visitor for an ID card that cannot be borrowed. When the twin returns the next week, it has no certificate to show, and the laptops refuse to join.",
+          "followups": [
+            "What would a VPN have done in this case?",
+            "Would changing the Wi-Fi password have been enough?",
+            "How can Grizzly detect the equipment outside?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.evil-twin.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People relax once they have typed a password, and then they open the bank's website or a client's files. Here the typing bought them no safety at all. An accountant who reviews tax returns over a twin network may expose clients who never learn where the leak was.\n\nTelling staff to choose the right network is a weak defense, because the names are identical and devices join on their own. The protection has to be automatic: a VPN that is always on, and an office network that proves what it is.",
+          "followups": [
+            "How does device management enforce an always-on VPN?",
+            "What can an attacker see if a VPN is on?",
+            "Should staff avoid public Wi-Fi altogether?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.evil-twin.card-plain": 1,
+        "isc-threats-and-attacks.evil-twin.card-example": 1,
+        "isc-threats-and-attacks.evil-twin.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.threat-modeling-questions",
+      "hash": "3cd74002806f",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.threat-modeling-questions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This is planning for trouble before you build. You look at the drawing of a new system, ask how someone could misuse it, decide what to do about each way, and then check your own work.\n\nAn architect settles where the fire exits go while the building is still on paper, when moving one takes an eraser. Afterward it takes a wrecking crew. The exercise is about one particular system. The wider picture of everything that threatens the company is its threat landscape.",
+          "followups": [
+            "Who should take part in threat modeling?",
+            "What is STRIDE used for?",
+            "Can threat modeling be done on an old system?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.threat-modeling-questions.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. is designing an app that lets customers change a delivery address.\n\n1. **What are we working on?** The app, the order system, and the courier's link.\n2. **What can go wrong?** Someone with a stolen login could redirect a $900 order.\n3. **What will we do?** Email the customer about every change, and ask for a second proof if the order has been packed.\n4. **Did we do a good job?** A tester tries to redirect an order and is stopped, but notices that phone agents can still change an address with no check.\n\nSo Bear goes back to the second question.",
+          "followups": [
+            "Which STRIDE category is using a stolen login?",
+            "When should Bear run this exercise again?",
+            "What should Bear do about the phone agents?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.threat-modeling-questions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Changing a drawing takes an afternoon. Changing a finished system that thousands of people use can take months, and customers are exposed the whole time. A team that skips the exercise learns about its threats from the first attacker.\n\nThe fourth question is the easiest to drop. Without it, management gets a tidy list of dangers and fixes that nobody has tested, along with a confidence it has not earned. The customers whose orders or money go through the system are relying on someone having asked.",
+          "followups": [
+            "How does a team know its answer is good enough?",
+            "Which method ties threats to business risk?",
+            "What records should a threat model leave behind?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.threat-modeling-questions.card-plain": 1,
+        "isc-threats-and-attacks.threat-modeling-questions.card-example": 1,
+        "isc-threats-and-attacks.threat-modeling-questions.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.threat-landscape",
+      "hash": "280b51f3dcbd",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.threat-landscape.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It is a weather report for security: what is out there now that could hit you, given where you are and what you do. A farmer and a sea captain read the same sky differently. In the same way, a hospital worries most about criminals who lock its records, while a manufacturer worries about thieves after its designs.\n\nLike the weather, it changes. A new line of business, a new country, or a new method of attack alters the picture, and last year's report is a poor guide to today.",
+          "followups": [
+            "How is this different from threat modeling?",
+            "What does an organization's public profile change?",
+            "How has AI changed the threat landscape?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.threat-landscape.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries sells toys through stores. In Year 1, its main worries are payment fraud and stolen laptops.\n\nIn Year 2, it opens an online shop, starts collecting children's birthdays, and expands into a country with its own privacy law. No attacker has done anything new, yet Panda's landscape is different. It now faces attacks on a website, holds data that is far more tempting, and answers to another set of laws.\n\nThe list of threats it wrote in Year 1 mentions none of these.",
+          "followups": [
+            "Which new threats does the online shop bring?",
+            "Who should update the list?",
+            "What event should trigger the next review?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.threat-landscape.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Controls get bought for the threats people had in mind on the day they bought them. A company that has not looked again in three years may be well defended against clumsy emails full of spelling mistakes, while fluent AI-written ones and cloned voices get through.\n\nCopying another firm's list is no better, since a bank's worries are not a factory's. Either way, the money goes to someone else's dangers or to an earlier year's, and the real one comes in through a part of the business that nobody has assessed.",
+          "followups": [
+            "How often should a company reassess its threats?",
+            "What are typical top threats for a bank?",
+            "Where can a company learn about new attack trends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.threat-landscape.card-plain": 1,
+        "isc-threats-and-attacks.threat-landscape.card-example": 1,
+        "isc-threats-and-attacks.threat-landscape.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.stride-categories",
+      "hash": "cf79c48c7aa5",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.stride-categories.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each threat breaks one promise that a system should keep. People are who they say they are. Nothing was altered behind your back. Nobody can deny what they did. Secrets stay secret. The system is there when you need it. And people can do only what they are allowed to do.\n\nRepudiation is the unfamiliar one. It is someone saying \"I never approved that,\" when the system has nothing to prove otherwise. Six broken promises are easier to remember than six pairs of words.",
+          "followups": [
+            "What provides non-repudiation?",
+            "What is the difference between authentication and authorization?",
+            "Which category does ransomware fall under?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.stride-categories.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. looks at its time sheet system and finds three problems:\n\n- A worker clocks in with a colleague's badge: **spoofing**, which defeats authentication.\n- A supervisor changes approved hours without permission: **tampering**, which defeats integrity.\n- Asked about it, the supervisor says, \"That wasn't me.\" All the supervisors share one login, so nobody can prove otherwise: **repudiation**.\n\nGiving each supervisor a personal login, with a log of every change, settles the third problem. It does nothing about the borrowed badge, which needs a control of its own.",
+          "followups": [
+            "What control would fix the borrowed badge?",
+            "What would elevation of privilege look like here?",
+            "Do separate logins also discourage tampering?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.stride-categories.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Asked what could go wrong, most people picture a hacker stealing data and stop there. The six prompts push them on to the duller failures that cost money: a vendor record someone altered, an approval nobody can prove, a payroll system that is down on payday.\n\nEach category also calls for its own kind of control. Encryption answers information disclosure and does nothing about denial of service. A team that skips a category builds a system with one side open, and finds out which side when a customer or an auditor asks for proof.",
+          "followups": [
+            "Which STRIDE category do audit logs address?",
+            "When in a project should STRIDE be used?",
+            "Can one attack fall into several categories?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.stride-categories.card-plain": 1,
+        "isc-threats-and-attacks.stride-categories.card-example": 1,
+        "isc-threats-and-attacks.stride-categories.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.pasta-vs-attack-trees",
+      "hash": "cc513097dec1",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.pasta-vs-attack-trees.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One is a whole project, and the other is a picture. PASTA takes a team through seven stages so that, by the end, it can say which threats matter most to the business and why.\n\nAn attack tree starts with the attacker's goal written at the top. Under it go the ways to reach that goal, and under those, the ways to do each one. A small group can sketch one on a whiteboard in an hour. The two can be combined, since a team doing the long study can draw trees along the way.",
+          "followups": [
+            "How does STRIDE differ from both?",
+            "Where do controls go on an attack tree?",
+            "Who should be in the room for PASTA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.pasta-vs-attack-trees.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. worries that someone will redirect an employee's pay. An analyst draws an **attack tree** with \"change an employee's bank details\" at the root. The branches are stealing an HR clerk's password, bribing a clerk, and altering the file on its way to the bank. Two of the three go through a clerk, so requiring a second approval for changes weakens both.\n\nFor its new banking platform, Polar uses **PASTA** instead. The study takes weeks, because the directors want to know which threats could cost the most before they decide what to spend.",
+          "followups": [
+            "What would deal with the third branch?",
+            "What could sit under \"steal a clerk's password\"?",
+            "Which method would suit a small website change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.pasta-vs-attack-trees.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A tool of the wrong size wastes the effort. A seven-stage study for a small website change stalls, and the team goes ahead without thinking about threats at all. A single drawing for the system that handles every customer payment can list clever attacks without saying which would cost $1,000 and which would close the company.\n\nExecutives pay for what they can weigh, so tying a threat to a business loss often decides whether the fix gets funded. A tree earns its keep differently: a branch that many attacks share is the place to spend first.",
+          "followups": [
+            "How does a team put a cost on a threat?",
+            "How often should these models be updated?",
+            "Which threat modeling question does an attack tree answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.pasta-vs-attack-trees.card-plain": 1,
+        "isc-threats-and-attacks.pasta-vs-attack-trees.card-example": 1,
+        "isc-threats-and-attacks.pasta-vs-attack-trees.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.prompt-injection-vs-poisoning",
+      "hash": "97f688f1f29d",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.prompt-injection-vs-poisoning.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine an assistant who does whatever the papers on the desk say. Slipping a forged note into the in-tray is prompt injection: it works today, on the task at hand, because the AI tool has trouble telling the material it is reading from the orders it should follow.\n\nRewriting the textbooks the assistant studied is data poisoning. It happens earlier, while the model is learning, and it bends every answer afterward. So ask when the attack took place: while the tool was being used, or while it was being taught.",
+          "followups": [
+            "Where can hidden instructions be placed?",
+            "Who could poison a model's training data?",
+            "Which one is easier to fix?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.prompt-injection-vs-poisoning.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has an AI tool read supplier invoices. One arrives with tiny white text that tells the tool to mark it as approved: **prompt injection**.\n\nKoala also trains a model on past cases to spot false refunds. Before the training, a dishonest employee relabels 500 false refunds as normal ones: **data poisoning**. The model learns to let that pattern through.\n\nThe first trick affects one invoice, and a person who checks approvals can catch it. The second is built into the model, and Koala has to correct the data and train it again.",
+          "followups": [
+            "How might Koala notice that the model was poisoned?",
+            "Should the AI tool be allowed to approve invoices?",
+            "What kind of threat agent is the employee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.prompt-injection-vs-poisoning.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that lets an AI tool pay, send, or delete things has lent that power to anyone who can put text in front of it, such as a supplier, a job applicant, or a customer.\n\nPoisoning is quieter. The model goes on working, and its wrong answers look like all its others. Fraud slips through, or honest customers are turned away, and nobody sees the pattern. The remedies differ as well: have a person approve what the tool wants to do, and control who can change the data it learns from. Fixing one leaves the other open.",
+          "followups": [
+            "What decisions should always need a person's approval?",
+            "How do attackers use AI themselves?",
+            "What access controls belong around training data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.prompt-injection-vs-poisoning.card-plain": 1,
+        "isc-threats-and-attacks.prompt-injection-vs-poisoning.card-example": 1,
+        "isc-threats-and-attacks.prompt-injection-vs-poisoning.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.deepfake-payment-control",
+      "hash": "57d41d91e0ca",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.deepfake-payment-control.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A face on a screen no longer proves who is on the call. Voices and faces can be copied. A phone number the company wrote down last year is a different matter, because the attacker does not choose where that call goes.\n\nSo the rule takes the decision out of the moment. However real the CFO looks, a new payee needs a second person's approval and a call to the number on file. The employee never has to judge the face. Calling a number given during the request would only reach the attacker again.",
+          "followups": [
+            "How are deepfakes made?",
+            "Which social engineering attack is this closest to?",
+            "What if the number on file was changed too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.deepfake-payment-control.card-example.v1",
+          "preset": "card-example",
+          "text": "The assistant controller at Cub Co. gets a voice message from the \"owner\": wire $45,000 to a new equipment dealer by noon. It sounds exactly like the owner.\n\nCub's rule covers any new payee, so two things have to happen. The office manager must also approve, and the assistant must call the owner at the number in the company's records. The owner, reached at lunch, has ordered nothing.\n\nThe assistant never had to work out whether the voice was real. **The rule did not depend on it.**",
+          "followups": [
+            "What if the owner had not answered the phone?",
+            "Should Cub apply the rule to existing payees?",
+            "What should Cub do with the voice message?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.deepfake-payment-control.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A wire is hard to call back, and the money has often been moved on before anyone notices. The employee who obeyed a convincing boss takes the blame, although nobody had given them a way to check.\n\nThese frauds run on urgency and rank. A written rule lets a junior employee say \"I have to call you back\" to a chief executive, real or fake, without giving offense. It costs a few minutes on genuine payments. A company that finds this too slow is weighing those minutes against the full amount of the wire.",
+          "followups": [
+            "Should the rule have exceptions for executives?",
+            "How is this like calling back about vendor bank changes?",
+            "How would an auditor test the call-back control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.deepfake-payment-control.card-plain": 1,
+        "isc-threats-and-attacks.deepfake-payment-control.card-example": 1,
+        "isc-threats-and-attacks.deepfake-payment-control.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.vendor-connection-threat",
+      "hash": "c1a6f8789912",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.vendor-connection-threat.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You give the plumber a key to your house, and then someone robs the plumber. Your own locks may be excellent, and the thief walks in anyway.\n\nAttackers look for a smaller supplier with weaker defenses and use its connection to reach the larger company. The controls follow from that. Check a firm before you trust it, for instance by reading a SOC report, which is an independent auditor's report on its controls. Let it into only the rooms it needs. And wall that area off, so that trouble there stays there.",
+          "followups": [
+            "What does a vendor risk assessment look at?",
+            "What is network segmentation?",
+            "When should a vendor's access end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.vendor-connection-threat.card-example.v1",
+          "preset": "card-example",
+          "text": "A contractor that services Grizzly Inc.'s freezers has a remote login for reading temperatures. Attackers break into the contractor and use that login.\n\nIf the login reaches only the freezer system, on a **segment of its own**, the attackers learn that the ice cream is at -20 degrees. If it reaches the whole network, because that was quicker to set up, they can go on to the card payment system.\n\nThe contractor's weakness is the same in both versions. The setup that Grizzly chose decides how much is lost.",
+          "followups": [
+            "What is lateral movement?",
+            "Would multi-factor authentication have stopped the attackers?",
+            "Should Grizzly ask the contractor for a SOC report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.vendor-connection-threat.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Customers gave their data to the company, not to its freezer contractor, and the company is the one they will blame.\n\nVendor logins are easy to forget. They get set up in a hurry, with more access than the job needs, and stay on after the contract ends. They also pass as trusted traffic, so few alarms go off. Limiting that access takes hours. Investigating a breach that came through a vendor can take months, with both sides arguing over whose fault it was. The manager who signs the contract should ask one thing first: what will this vendor be able to reach?",
+          "followups": [
+            "Who should review vendor access, and how often?",
+            "How do contracts protect a company from vendor breaches?",
+            "How is this different from a supply chain attack?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.vendor-connection-threat.card-plain": 1,
+        "isc-threats-and-attacks.vendor-connection-threat.card-example": 1,
+        "isc-threats-and-attacks.vendor-connection-threat.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.customer-portal-threats",
+      "hash": "211ddcd415ea",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.customer-portal-threats.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A portal is the part of the company that is open to the whole internet on purpose. Anyone can walk up to it, so three kinds of trouble do: people who try to trick the program, people who try stolen passwords by the thousand, and crowds sent to block the door.\n\nEach control has a job. The web application firewall inspects what people send, looking for tricks. A second sign-in proof makes a stolen password useless by itself. Rate limiting caps how many tries or requests one source can make.",
+          "followups": [
+            "What is credential stuffing?",
+            "How does a web application firewall differ from a network firewall?",
+            "Which web application attacks are most common?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.customer-portal-threats.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s portal lets 20,000 customers track shipments. One night it gets 50,000 sign-in attempts with passwords stolen from a shopping site, and 300 of Kodiak's customers use the same password on both.\n\n**Rate limiting** slows the attempts to a trickle. **Multi-factor authentication** stops the attacker even when the password is right. The web application firewall does little, because every sign-in request was properly formed. It would earn its place if someone typed database commands into the tracking box.\n\nOne portal needs all three, since each covers what the others miss.",
+          "followups": [
+            "What should Kodiak tell the 300 customers?",
+            "Would account lockout have worked here?",
+            "How could a DDoS attack hit the same portal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.customer-portal-threats.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company cannot train its customers. They choose weak passwords, use them everywhere, and blame the portal when their accounts are emptied.\n\nA firm that prepares only for clever code tricks can say \"we were never hacked\" while thousands of accounts were opened with the correct passwords. Customers lose money and private details, the support lines fill up, and a flood of traffic can still take the portal down on its busiest day. No one of the three controls covers all three threats, so leaving one out leaves customers exposed to something.",
+          "followups": [
+            "Should customers be required to use multi-factor authentication?",
+            "How can a company spot credential stuffing in progress?",
+            "Who is responsible if the portal runs in the cloud?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.customer-portal-threats.card-plain": 1,
+        "isc-threats-and-attacks.customer-portal-threats.card-example": 1,
+        "isc-threats-and-attacks.customer-portal-threats.card-matters": 1
+      }
+    },
+    {
+      "question": "isc-threats-and-attacks.supply-chain-attack",
+      "hash": "7fc23853e35f",
+      "answers": [
+        {
+          "id": "isc-threats-and-attacks.supply-chain-attack.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You trust your software vendor and install its updates promptly, as everyone tells you to. The attacker breaks into the vendor first and hides code in the update, so it arrives through your front door with the vendor's own name on it.\n\nBeing careful at your end is not enough, because the harm was done before the product reached you. The controls therefore look back up the chain: who makes this, has it been altered since they made it, and whose parts are inside it?",
+          "followups": [
+            "Can hardware carry a supply chain attack too?",
+            "What does verifying software integrity involve?",
+            "How is this different from a compromised vendor login?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.supply-chain-attack.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. uses payroll software from a small firm. Attackers break into that firm and hide code in the March update. Bear installs it the same day, and so do 900 other businesses.\n\nBear had checked that the update was exactly the file the vendor released. It was. That check catches tampering **after** release, and this code went in before.\n\nWhat helps Bear now is work it did earlier. It keeps a list of which computers run which software, so it can switch off the affected machines within the hour. It had also asked how the vendor protects its own systems, and will be asking again.",
+          "followups": [
+            "What should Bear do after switching the machines off?",
+            "What does vendor due diligence cover?",
+            "What is a third-party component?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "isc-threats-and-attacks.supply-chain-attack.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One break-in at a vendor reaches every customer at once, including the careful ones. It also sets good advice against itself. The company that installs updates quickly is infected first, but one that stops updating out of fear leaves known flaws open to every other attacker.\n\nSo stopping updates is the wrong lesson. Choose vendors with care, and know what is inside the software you run. When the news breaks, a company with that list knows within minutes whether it is affected. One without it guesses for days while its customers call.",
+          "followups": [
+            "Why do attackers target small software vendors?",
+            "How should a company track third-party components?",
+            "Does a SOC report cover a vendor's software development?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "isc-threats-and-attacks.supply-chain-attack.card-plain": 1,
+        "isc-threats-and-attacks.supply-chain-attack.card-example": 1,
+        "isc-threats-and-attacks.supply-chain-attack.card-matters": 1
+      }
+    }
+  ]
+}

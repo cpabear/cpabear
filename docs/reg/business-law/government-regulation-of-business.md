@@ -1,5 +1,6 @@
 ---
 uid: reg-government-regulation-of-business
+description: "Employment taxes, worker classification, the Affordable Care Act, and the Foreign Corrupt Practices Act. Free REG chapter with practice questions."
 ---
 
 # Government Regulation of Business

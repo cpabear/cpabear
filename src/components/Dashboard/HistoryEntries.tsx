@@ -42,6 +42,10 @@ function describe({ mcq, tbs }: PracticeResults): string[] {
   return parts;
 }
 
+/** The page, at the question a practice session was left on. */
+const addressOf = ({ path, results }: HistoryEntry): string =>
+  results?.at ? `${path}#${results.at}` : path;
+
 function kindName({ kind, path, part }: HistoryEntry): string {
   if (kind === "chapter") return part ?? "Textbook";
   return path.startsWith(SESSION_PATH) ? "Practice session" : "Practice set";
@@ -77,13 +81,13 @@ export default function HistoryEntries<E extends HistoryEntry>({
               <li key={entry.id} className={styles.entry}>
                 <span className={styles.entryTime}>{formatTime(entry.viewedAt)}</span>
                 <span className={styles.entryText}>
-                  <Link to={entry.path} className={styles.entryTitle}>
+                  <Link to={addressOf(entry)} className={styles.entryTitle}>
                     {entry.title}
                   </Link>
                   <span className={styles.entryMeta}>
                     {who?.(entry)}
                     {entry.exam ? (
-                      <span className={styles.exam} data-exam={entry.exam}>
+                      <span className={styles.exam}>
                         {entry.exam.toUpperCase()}
                       </span>
                     ) : null}

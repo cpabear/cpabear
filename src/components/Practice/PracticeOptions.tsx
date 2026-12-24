@@ -1,18 +1,34 @@
-import React, { useId, type ReactNode } from "react";
-import { Check } from "lucide-react";
+import React, { useEffect, useId, useRef, type ReactNode } from "react";
+import {
+  Blend,
+  BookOpen,
+  Check,
+  CircleAlert,
+  ClipboardList,
+  ListChecks,
+  ListOrdered,
+  Shapes,
+  Shuffle,
+  type LucideIcon,
+} from "lucide-react";
+import clsx from "clsx";
+import { number } from "@site/src/components/ChapterPicker/picks";
+import InfoTip from "@site/src/components/InfoTip";
 import { BookThumbnail, ExamThumbnail } from "./thumbnails";
-import { LENGTHS, type PracticeKind } from "./session";
+import { checkCount, LENGTHS, type PracticeKind, type PracticeLength } from "./session";
 import {
   setPracticeKind,
   setPracticeLength,
   setPracticeView,
   setRandomOrder,
   setTextbookQuestions,
+  setTypedCount,
   usePracticeKind,
   usePracticeLength,
   usePracticeView,
   useRandomOrder,
   useTextbookQuestions,
+  useTypedCount,
   type PracticeView,
 } from "./settings";
 import styles from "./pages.module.css";
@@ -26,24 +42,45 @@ const VIEWS: { id: PracticeView; name: string; about: string; Thumbnail: () => R
   },
   {
     id: "book",
-    name: "CPA Bear view",
-    about: "Like the textbook, with Ask AI",
+    name: "Study view",
+    about: "One page to scroll, with no clock",
     Thumbnail: BookThumbnail,
   },
 ];
 
-const KINDS: [PracticeKind, string][] = [
-  ["both", "Both"],
-  ["mcq", "Multiple choice"],
-  ["tbs", "Simulations"],
+type Option<T extends string> = {
+  value: T;
+  label: string;
+  /** What a short label stands for, for screen readers and on hover. */
+  name?: string;
+  icon?: LucideIcon;
+};
+
+const KINDS: Option<PracticeKind>[] = [
+  { value: "both", label: "Both", icon: Blend },
+  { value: "mcq", label: "MCQ", name: "Multiple-choice questions", icon: ListChecks },
+  { value: "tbs", label: "TBS", name: "Task-based simulations", icon: ClipboardList },
+];
+
+const LENGTH_OPTIONS: Option<PracticeLength>[] = [
+  { value: "all", label: "All" },
+  ...LENGTHS.map((n) => ({ value: n, label: n })),
+  { value: "custom", label: "Custom" },
 ];
 
 /** How to practice: the view, picked by a small picture of each, the kind of
  *  question, and how they are drawn. */
-export default function PracticeOptions(): React.JSX.Element {
+export default function PracticeOptions({
+  available,
+  unit,
+}: {
+  /** How many questions the ticked chapters have, of the kind picked. */
+  available: number;
+  /** "questions" or "simulations". */
+  unit: string;
+}): React.JSX.Element {
   const view = usePracticeView();
   const kind = usePracticeKind();
-  const length = usePracticeLength();
   const group = useId();
   return (
     <div className={styles.options}>
@@ -59,7 +96,7 @@ export default function PracticeOptions(): React.JSX.Element {
             <span className={styles.thumbnail}>
               <Thumbnail />
               <span className={styles.viewMark} aria-hidden>
-                <Check size={13} strokeWidth={3} />
+                <Check size={14} strokeWidth={3} />
               </span>
             </span>
             <span className={styles.viewName}>{name}</span>
@@ -69,20 +106,18 @@ export default function PracticeOptions(): React.JSX.Element {
       </div>
       <div className={styles.settings}>
         <Segments
+          icon={Shapes}
           label="Question type"
           options={KINDS}
           value={kind}
           onChange={setPracticeKind}
         />
-        <Segments
-          label="Number of questions"
-          options={[["all", "All"], ...LENGTHS.map((n): [string, string] => [String(n), String(n)])]}
-          value={length === null ? "all" : String(length)}
-          onChange={(value) => setPracticeLength(value === "all" ? null : Number(value))}
-        />
-        <Switch label="Random order" on={useRandomOrder()} onChange={setRandomOrder} />
+        <Length available={available} unit={unit} />
+        <Switch icon={Shuffle} label="Random order" on={useRandomOrder()} onChange={setRandomOrder} />
         <Switch
+          icon={BookOpen}
           label="Include questions from the textbook"
+          info="The textbook has multiple-choice questions of its own, at the end of its sections and chapters. While this is on, they join the practice questions, which are not in the textbook. Turn it off to skip questions you may have seen while reading."
           on={useTextbookQuestions()}
           onChange={setTextbookQuestions}
           // Every simulation is outside the textbook.
@@ -93,63 +128,173 @@ export default function PracticeOptions(): React.JSX.Element {
   );
 }
 
+/** A setting's name, after its icon. */
+function Name({ icon: Icon, children }: { icon: LucideIcon; children: ReactNode }) {
+  return (
+    <>
+      <Icon className={styles.settingIcon} aria-hidden />
+      {children}
+    </>
+  );
+}
+
 /** One of a few choices, side by side on a gray track. */
 function Segments<T extends string>({
+  icon,
   label,
   options,
   value,
   onChange,
+  children,
 }: {
+  icon: LucideIcon;
   label: string;
-  options: [value: T, label: string][];
+  options: Option<T>[];
   value: T;
-  onChange: (value: T) => void;
+  onChange: (value: T, byPointer: boolean) => void;
+  /** Takes the place of the last choice's label while it is picked. */
+  children?: ReactNode;
 }) {
   const id = useId();
+  const pointer = useRef(false);
   return (
     <div className={styles.setting}>
-      <span id={id}>{label}</span>
+      <span id={id} className={styles.settingName}>
+        <Name icon={icon}>{label}</Name>
+      </span>
       <span className={styles.segments} role="radiogroup" aria-labelledby={id}>
-        {options.map(([option, text]) => (
-          <label key={option}>
-            <input
-              type="radio"
-              name={id}
-              checked={value === option}
-              onChange={() => onChange(option)}
-            />
-            <span>{text}</span>
-          </label>
-        ))}
+        {options.map(({ value: option, label: text, name, icon: Icon }, i) => {
+          const replaced = children && i === options.length - 1 && value === option;
+          return (
+            <span key={option} className={styles.segment}>
+              <label
+                title={name}
+                className={clsx(replaced && styles.replaced)}
+                onPointerDown={() => (pointer.current = true)}
+              >
+                <input
+                  type="radio"
+                  name={id}
+                  checked={value === option}
+                  aria-label={name ? `${text}: ${name}` : undefined}
+                  onChange={() => {
+                    onChange(option, pointer.current);
+                    pointer.current = false;
+                  }}
+                />
+                <span>
+                  {Icon ? <Icon aria-hidden /> : null}
+                  {text}
+                </span>
+              </label>
+              {replaced ? children : null}
+            </span>
+          );
+        })}
       </span>
     </div>
   );
 }
 
+/** How many questions: all, a round number, or one the reader types, which the
+ *  chapters they ticked must be able to give. */
+function Length({ available, unit }: { available: number; unit: string }) {
+  const length = usePracticeLength();
+  const typed = useTypedCount();
+  const { state } = checkCount(typed, available);
+  const field = useRef<HTMLInputElement>(null);
+  const hint = useId();
+  // A click on Custom goes on to the field. With the arrow keys, which pick
+  // each choice they pass, the field is the next stop of the Tab key.
+  const goToField = useRef(false);
+  useEffect(() => {
+    if (length === "custom" && goToField.current) field.current?.focus();
+    goToField.current = false;
+  }, [length]);
+
+  const most = number(available);
+  const wrong = state === "wrong";
+  return (
+    <>
+      <Segments
+        icon={ListOrdered}
+        label="Number of questions"
+        options={LENGTH_OPTIONS}
+        value={length}
+        onChange={(value, byPointer) => {
+          goToField.current = byPointer;
+          setPracticeLength(value);
+        }}
+      >
+        <input
+          ref={field}
+          type="text"
+          inputMode="numeric"
+          autoComplete="off"
+          maxLength={6}
+          className={styles.count}
+          value={typed}
+          placeholder={available > 0 ? `1-${available}` : "Number"}
+          aria-label={`Number of ${unit}`}
+          aria-invalid={wrong}
+          aria-describedby={hint}
+          onChange={(event) => setTypedCount(event.target.value)}
+        />
+      </Segments>
+      {length === "custom" ? (
+        <p id={hint} className={styles.hint} data-wrong={wrong ? "" : undefined} role="status">
+          {wrong ? <CircleAlert aria-hidden /> : null}
+          {available > 0
+            ? wrong
+              ? `Enter a whole number from 1 to ${most}`
+              : `From 1 to ${most} ${unit}`
+            : wrong
+              ? "Enter a whole number, 1 or more"
+              : "Tick chapters below to see how many there are"}
+        </p>
+      ) : null}
+    </>
+  );
+}
+
 function Switch({
+  icon,
   label,
+  info,
   on,
   onChange,
   disabled = false,
 }: {
+  icon: LucideIcon;
   label: string;
+  /** What it does, in a popover beside its name. */
+  info?: string;
   on: boolean;
   onChange: (on: boolean) => void;
   disabled?: boolean;
 }) {
   const id = useId();
   return (
-    <label className={styles.setting} data-disabled={disabled ? "" : undefined}>
-      <span id={id}>{label}</span>
+    <div className={styles.setting} data-disabled={disabled ? "" : undefined}>
+      <span className={styles.settingName}>
+        <label htmlFor={id}>
+          <Name icon={icon}>{label}</Name>
+        </label>
+        {info ? (
+          <InfoTip label={`About "${label}"`} className={styles.info}>
+            {info}
+          </InfoTip>
+        ) : null}
+      </span>
       <button
         type="button"
         role="switch"
-        className={styles.switch}
+        id={id}
+        className={clsx(styles.switch, "cpab-tap")}
         aria-checked={on}
-        aria-labelledby={id}
         disabled={disabled}
         onClick={() => onChange(!on)}
       />
-    </label>
+    </div>
   );
 }

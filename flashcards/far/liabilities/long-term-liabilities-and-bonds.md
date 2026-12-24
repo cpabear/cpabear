@@ -6,7 +6,9 @@ chapter: far-long-term-liabilities-and-bonds
 title: Noninterest-bearing note
 section: noninterest-bearing-notes
 
-On January 1, Year 1, Polar Co. issues a two-year, \$121,000 noninterest-bearing note for cash when the market rate is 10%. Its present value is \$100,000. Record the note, and compute Year 1 interest expense.
+Two-year, \$121,000 noninterest-bearing note issued for cash January 1. Market rate 10%, present value \$100,000.
+
+Entry and Year 1 interest?
 
 ???
 
@@ -18,23 +20,13 @@ Cr. Notes payable[l] 121,000
 
 Year 1 interest expense is \$100,000 × 10% = **\$10,000**, credited to the discount.
 
-## note-issued-for-property
-title: Note issued for property
-section: noninterest-bearing-notes
-
-A buyer gives a noninterest-bearing note for a machine. At what amount are the note and the machine recorded?
-
-???
-
-At the **fair value of the machine** or the **market value of the note**, whichever is more clearly determinable. A cash price for the asset is usually the clearer measure.
-
-Only when neither can be determined does the buyer impute an interest rate and use the note's present value.
-
 ## installment-note-current-portion
 title: Installment note current portion
 section: installment-notes
 
-After this year's payment, an 8% installment note has a balance of \$200,000. The next annual installment is \$50,000. How much of the note is a current liability?
+8% installment note, balance \$200,000 after this year's payment. Next annual installment \$50,000.
+
+Current liability?
 
 ???
 
@@ -42,11 +34,24 @@ After this year's payment, an 8% installment note has a balance of \$200,000. Th
 
 The \$16,000 of interest has not been incurred yet, so it is not a liability.
 
+## bond-types
+title: Types of bonds
+section: bonds-payable
+
+Debenture, callable, convertible, and zero-coupon bonds
+
+???
+
+- **Debenture:** unsecured, backed only by the issuer's credit.
+- **Callable:** the issuer can retire it early at a call price.
+- **Convertible:** the holder can convert it into common stock.
+- **Zero-coupon:** pays no periodic interest and is issued at a deep discount.
+
 ## premium-or-discount
 title: Premium or discount
 section: bonds-payable
 
-When does a bond sell at a premium, and when at a discount?
+Bond premium vs. discount: when each occurs
 
 ???
 
@@ -59,7 +64,9 @@ The stated rate fixes the cash interest. The market rate sets the price.
 title: Bond pricing inputs
 section: bond-pricing
 
-To price \$1,000,000 of 10-year, 6% bonds with semiannual interest when the market rate is 8%, what interest payment, number of periods, and discount rate do you use?
+\$1,000,000 of 10-year, 6% bonds, semiannual interest, 8% market rate.
+
+Interest payment, periods, and discount rate for pricing?
 
 ???
 
@@ -67,11 +74,48 @@ To price \$1,000,000 of 10-year, 6% bonds with semiannual interest when the mark
 
 Price = present value of the \$1,000,000 face + present value of the \$30,000 payments. Both are discounted at the **market** rate, never the coupon rate.
 
+## bond-price-computation
+title: Computing a bond's issue price
+section: bond-pricing
+
+\$100,000 of five-year, 6% bonds, annual interest, 8% market rate. Factors: single sum 0.6806, annuity 3.9927.
+
+Issue price?
+
+???
+
+**\$92,016:**
+
+- Face: \$100,000 × 0.6806 = \$68,060
+- Interest: \$6,000 × 3.9927 = \$23,956
+
+The cash interest uses the **stated** rate; the factors use the **market** rate.
+
+## bonds-issued-at-103
+title: Entry for bonds issued at 103
+section: bond-pricing
+
+\$500,000 of bonds issued at 103.
+
+Entry?
+
+???
+
+```journal
+Dr. Cash[a] 515,000
+Cr. Bonds payable[l] 500,000
+Cr. Premium on bonds payable[l] 15,000
+```
+
+A price quote is a percentage of face value. The premium is **added** to face in the carrying amount.
+
 ## debt-issue-costs
 title: Debt issue costs
 section: carrying-value-and-issue-costs
 
-Grizzly Inc. issues \$1,000,000 of bonds at 97 and pays \$20,000 of legal and underwriting fees. At what net amount are the bonds first reported?
+\$1,000,000 of bonds issued at 97, with \$20,000 of legal and underwriting fees.
+
+Initial net carrying amount?
 
 ???
 
@@ -83,7 +127,9 @@ They are amortized to interest expense, so they raise the effective rate of the 
 title: Effective interest: first year
 section: amortizing-a-discount-or-premium
 
-Bonds with a face of \$500,000 and a 6% coupon, paid annually, have a carrying amount of \$460,000 at an 8% market rate. What are the first year's interest expense and the ending carrying amount?
+\$500,000 bonds, 6% annual coupon, carrying amount \$460,000 at an 8% market rate.
+
+Year 1 interest expense and ending carrying amount?
 
 ???
 
@@ -93,11 +139,27 @@ Bonds with a face of \$500,000 and a 6% coupon, paid annually, have a carrying a
 2. Cash interest: \$500,000 × 6% = \$30,000.
 3. Discount amortized: \$6,800, added to the carrying amount.
 
+## premium-bond-first-year
+title: Effective interest on a premium bond
+section: amortizing-a-discount-or-premium
+
+\$500,000 of 8% bonds, carrying amount \$520,000 at a 7% market rate, annual interest.
+
+Year 1 interest expense and ending carrying amount?
+
+???
+
+**\$36,400 and \$516,400.**
+
+1. Interest expense: \$520,000 × 7% = \$36,400.
+2. Cash interest: \$500,000 × 8% = \$40,000.
+3. Premium amortized: \$3,600, **subtracted** from the carrying amount.
+
 ## interest-expense-direction
 title: Direction of interest expense
 section: amortizing-a-discount-or-premium
 
-Under the effective interest method, does interest expense rise or fall each period on a discount bond, and on a premium bond?
+Interest expense trend: discount vs. premium bond
 
 ???
 
@@ -110,17 +172,69 @@ The rate stays constant, so interest expense follows the carrying amount.
 title: Straight-line amortization
 section: amortizing-a-discount-or-premium
 
-When may an issuer amortize a bond discount or premium by the straight-line method?
+Straight-line bond amortization: when allowed?
 
 ???
 
 Only when the results are **not materially different** from the effective interest method, which GAAP otherwise requires.
 
+## discount-bond-interest-entry
+title: Semiannual interest on discount bonds
+section: amortizing-a-discount-or-premium
+
+\$400,000 of 6% bonds issued for \$380,000 to yield 7%, semiannual interest.
+
+First interest entry?
+
+???
+
+Expense is \$380,000 × 3.5%, and cash is \$400,000 × 3%:
+
+```journal
+Dr. Interest expense[x] 13,300
+Cr. Discount on bonds payable[cl] 1,300
+Cr. Cash[a] 12,000
+```
+
+Halve both rates for semiannual interest.
+
+## second-period-interest
+title: Interest expense in the second period
+section: amortizing-a-discount-or-premium
+
+\$200,000 of 8% bonds issued for \$190,000 to yield 10%, semiannual interest.
+
+Interest expense, second six months?
+
+???
+
+**\$9,575**, on the updated carrying amount:
+
+1. First six months: \$190,000 × 5% = \$9,500, less \$8,000 cash = \$1,500 amortized.
+2. New carrying amount: \$191,500.
+3. Second six months: \$191,500 × 5%.
+
+## straight-line-interest-expense
+title: Interest expense under straight-line
+section: amortizing-a-discount-or-premium
+
+\$100,000 of 10-year, 6% bonds issued at 96. Straight-line amortization.
+
+Annual interest expense?
+
+???
+
+**\$6,400**: \$6,000 of cash interest + \$400 of discount (\$4,000 ÷ 10).
+
+A discount adds to interest expense. A premium reduces it.
+
 ## detachable-warrants
 title: Detachable warrants
 section: bonds-issued-with-detachable-warrants
 
-Bear Co. issues \$1,000,000 of bonds with detachable warrants for \$1,020,000. The bonds alone are worth \$950,000 and the warrants \$50,000. Record the issue.
+\$1,000,000 of bonds with detachable warrants issued for \$1,020,000. Alone, bonds are worth \$950,000, warrants \$50,000.
+
+Entry?
 
 ???
 
@@ -133,21 +247,13 @@ Cr. Bonds payable[l] 1,000,000
 Cr. Additional paid-in capital, warrants[e] 51,000
 ```
 
-## nondetachable-warrants
-title: Nondetachable warrants
-section: bonds-issued-with-detachable-warrants
-
-How are the proceeds of bonds with **nondetachable** warrants recorded?
-
-???
-
-**All as debt**, with nothing allocated to equity. The holder must surrender the bonds to exercise the warrants, so the two cannot be held apart, and the bonds are treated like convertible bonds.
-
 ## bonds-between-interest-dates
 title: Bonds between interest dates
 section: bonds-issued-between-interest-dates
 
-Kodiak Partners issues \$300,000 of 8% bonds at par on April 1. Interest is paid January 1 and July 1. Record the issue.
+\$300,000 of 8% bonds issued at par April 1. Interest paid January 1 and July 1.
+
+Issue entry?
 
 ???
 
@@ -159,13 +265,34 @@ Cr. Bonds payable[l] 300,000
 Cr. Interest payable[l] 6,000
 ```
 
-On July 1, Kodiak pays the full \$12,000, but only \$6,000 is interest expense.
+On July 1, the issuer pays the full \$12,000, but only \$6,000 is interest expense.
+
+## bond-interest-year-end-accrual
+title: Accruing bond interest at year-end
+section: year-end-accrual
+
+\$600,000 of 6% bonds issued at par. Interest paid March 1 and September 1.
+
+December 31 entry?
+
+???
+
+Four months, September through December: \$600,000 × 6% × 4/12.
+
+```journal
+Dr. Interest expense[x] 12,000
+Cr. Interest payable[l] 12,000
+```
+
+With a discount or premium, also record four months of amortization.
 
 ## covenant-compliance
 title: Covenant compliance
 section: debt-covenants
 
-A loan requires times interest earned of at least 4.0. Earnings before interest and taxes are \$450,000 and interest expense is \$150,000. All payments were made on time. Is the borrower in default?
+Loan requires times interest earned of 4.0. EBIT \$450,000, interest expense \$150,000, all payments on time.
+
+In default?
 
 ???
 
@@ -177,18 +304,46 @@ Compute each ratio using the definitions in the agreement.
 title: Callable debt classification
 section: debt-covenants
 
-A covenant violation makes long-term debt callable at the balance sheet date. The entire debt becomes a current liability, with what two exceptions?
+Covenant violation makes debt current: two exceptions
 
 ???
 
 1. **Waiver:** before the statements are issued (or available to be issued), the lender waives or loses its right to demand repayment for **more than one year** from the balance sheet date.
 2. **Grace period:** the agreement gives the borrower time to cure the violation, and it is **probable** that it will do so within that period.
 
+## two-covenants
+title: Testing two covenants
+section: debt-covenants
+
+Current assets \$600,000, current liabilities \$500,000, total debt \$1,500,000, equity \$1,000,000.
+
+Current ratio 1.5 or more, debt-to-equity 2.0 or less?
+
+???
+
+- **Current ratio: violated.** \$600,000 ÷ \$500,000 = 1.2.
+- **Debt-to-equity: met.** \$1,500,000 ÷ \$1,000,000 = 1.5.
+
+One violation is enough for a technical default.
+
+## changed-debt-terms-order
+title: Two questions when debt terms change
+section: changing-the-terms-of-debt
+
+Debt terms change: two questions, in order
+
+???
+
+1. Is it a **troubled debt restructuring**: a debtor in financial difficulty, and a concession?
+2. If not, do the present values of the cash flows differ by **at least 10%**?
+   - Yes: **extinguishment**, with a gain or loss now
+   - No: **modification**, with no gain or loss
+
 ## tdr-two-elements
 title: Two elements of a TDR
 section: troubled-debt-restructuring
 
-What two elements make a change in debt terms a troubled debt restructuring for the debtor?
+Troubled debt restructuring: two elements
 
 ???
 
@@ -201,7 +356,9 @@ A concession exists when the effective rate on the restructured debt is lower th
 title: TDR asset transfer
 section: transfer-of-assets
 
-In a troubled debt restructuring, Panda Industries settles a \$400,000 note by transferring land with a book value of \$250,000 and a fair value of \$320,000. Record the settlement.
+Troubled debt restructuring: \$400,000 note settled with land, book value \$250,000, fair value \$320,000.
+
+Debtor's entry?
 
 ???
 
@@ -218,7 +375,7 @@ Cr. Gain on restructuring[g] 80,000
 title: TDR modification test
 section: modification-of-terms
 
-When a troubled debt restructuring modifies terms, what two amounts does the debtor compare, and when is there a gain?
+TDR with modified terms: two amounts compared
 
 ???
 
@@ -231,7 +388,9 @@ The **total undiscounted future payments** under the new terms and the **carryin
 title: TDR modification gain
 section: modification-of-terms
 
-Sloth Security, in financial difficulty, owes a \$300,000 note plus \$20,000 of accrued interest. The lender forgives the interest and cuts the principal to \$260,000, due in two years with 5% annual interest. What gain does Sloth recognize?
+TDR: \$300,000 note plus \$20,000 accrued interest becomes \$260,000, due in two years with 5% annual interest.
+
+Debtor's gain?
 
 ???
 
@@ -239,23 +398,11 @@ Sloth Security, in financial difficulty, owes a \$300,000 note plus \$20,000 of 
 
 The payments are not discounted. The note goes on the books at \$286,000, and later payments only reduce it.
 
-## tdr-combination
-title: TDR combination
-section: combination-of-types
-
-A troubled debt restructuring combines a transfer of land with new terms for the rest of the debt. By what amount does the land reduce the debt, and does that step produce a gain on restructuring?
-
-???
-
-By the land's **fair value**, and **no**. That step produces only the ordinary gain or loss on disposing of the land.
-
-Then compare the remaining carrying amount with the total undiscounted future payments. A gain on restructuring arises only if the carrying amount is greater.
-
 ## ten-percent-test
 title: Extinguishment or modification of debt
 section: modification-or-extinguishment
 
-A change in debt terms is not a troubled debt restructuring. When is it accounted for as an extinguishment instead of a modification?
+Extinguishment vs. modification (not a TDR): the test
 
 ???
 
@@ -265,7 +412,7 @@ When the present value of the cash flows under the new terms differs by **at lea
 title: Lender fees and third-party costs
 section: modification-or-extinguishment
 
-How are fees paid to the lender and third-party costs treated when debt is extinguished, and when it is only modified?
+Lender and third-party costs: extinguishment vs. modification
 
 ???
 
@@ -274,11 +421,27 @@ How are fees paid to the lender and third-party costs treated when debt is extin
 | **Lender fees** | Included in the gain or loss | Amortized to interest expense |
 | **Third-party costs** | Issue costs of the new debt | Expensed as incurred |
 
+## ten-percent-computation
+title: Applying the 10% test
+section: modification-or-extinguishment
+
+New note terms, not a TDR. Present value at the original rate: old cash flows \$1,000,000, new \$930,000.
+
+Accounting?
+
+???
+
+**A modification**, because 7% is under 10%.
+
+Keep the carrying amount, recognize **no gain**, and apply a new effective rate from now on.
+
 ## early-extinguishment-loss
 title: Retiring bonds early
 section: extinguishment-of-debt
 
-Cub Entertainment calls \$400,000 of bonds at 101. The unamortized discount is \$10,000 and unamortized issue costs are \$4,000. Record the retirement.
+\$400,000 of bonds called at 101. Unamortized discount \$10,000, unamortized issue costs \$4,000.
+
+Entry?
 
 ???
 
@@ -294,11 +457,25 @@ Cr. Cash[a] 404,000
 
 The loss is part of income from continuing operations.
 
+## extinguishment-gain
+title: Buying back premium bonds
+section: extinguishment-of-debt
+
+\$100,000 of bonds, unamortized premium \$5,000, bought back at 98.
+
+Gain or loss?
+
+???
+
+**\$7,000 gain.** The carrying amount is \$105,000, and the price is \$98,000.
+
+Paying **less** than the carrying amount is a gain; paying more is a loss.
+
 ## retirement-accrued-interest
 title: Accrued interest at retirement
 section: retirements-between-interest-dates-and-partial-retirements
 
-An issuer buys back its bonds between interest dates at 99 plus accrued interest. Is the accrued interest part of the reacquisition price?
+Is accrued interest part of a bond's reacquisition price?
 
 ???
 
@@ -310,7 +487,9 @@ Before measuring the gain or loss, the issuer records interest and amortizes the
 title: Partial retirement
 section: retirements-between-interest-dates-and-partial-retirements
 
-Bonds with a \$1,000,000 face have an unamortized discount of \$40,000. The issuer retires 25% of them at 98. What is the gain or loss?
+\$1,000,000 face bonds, unamortized discount \$40,000. 25% retired at 98.
+
+Gain or loss?
 
 ???
 
@@ -318,32 +497,35 @@ Bonds with a \$1,000,000 face have an unamortized discount of \$40,000. The issu
 
 Only the retired part's share of the discount comes off. The other \$30,000 continues to be amortized.
 
-## liability-derecognition
-title: Liability derecognition
-section: in-substance-defeasance
-
-Under ASC 405-20, what are the two ways a liability is extinguished and comes off the balance sheet?
-
-???
-
-1. The debtor **pays the creditor** and is relieved of the obligation. Buying back its own bonds counts, even if it holds them as treasury bonds.
-2. The debtor is **legally released** from being the primary obligor, by the creditor or by a court.
-
 ## in-substance-defeasance
 title: In-substance defeasance
 section: in-substance-defeasance
 
-Polar Co. places Treasury securities in an irrevocable trust that will make every payment on its bonds. The bondholders have not released Polar. How do the bonds and securities appear on its balance sheet?
+In-substance defeasance of Polar's bonds: balance sheet effect
 
 ???
 
 **Both stay on Polar's balance sheet**, and no gain or loss is recognized. The bondholders have neither been paid nor released Polar, so an in-substance defeasance does not extinguish the debt.
 
+## equity-share-of-bond-proceeds
+title: Bond proceeds recorded in equity
+section: convertible-bonds-and-induced-conversions
+
+Detachable warrants vs. convertible bonds: are proceeds split between debt and equity?
+
+???
+
+**Detachable warrants: yes**, by relative fair value, because the warrants can be traded on their own.
+
+**Convertible bonds: no.** Generally all of the proceeds are a liability. **Nondetachable** warrants are treated the same way.
+
 ## bond-conversion
 title: Bond conversion
 section: convertible-bonds-and-induced-conversions
 
-Holders convert \$200,000 of bonds, with an unamortized discount of \$10,000, into 8,000 shares of \$1 par common stock under the original terms. The stock trades at \$30. Record the conversion.
+\$200,000 of bonds, unamortized discount \$10,000, converted on original terms into 8,000 \$1 par shares trading at \$30.
+
+Entry?
 
 ???
 
@@ -360,22 +542,12 @@ The debt's **carrying amount** moves into equity with **no gain or loss**. The s
 title: Induced conversion expense
 section: convertible-bonds-and-induced-conversions
 
-Each of Polar Co.'s 500 bonds converts into 30 shares. To induce conversion, Polar offers 33 shares a bond, and all holders accept when the stock is worth \$40. What expense does Polar recognize?
+500 bonds, each convertible into 30 shares. Offer of 33 shares a bond accepted when the stock is worth \$40.
+
+Induced conversion expense?
 
 ???
 
 **\$60,000**, the fair value of the extra shares only: 500 × 3 × \$40.
 
 Fair value is measured on the date the holder **accepts** the offer.
-
-## induced-conversion-qualification
-title: Induced conversion qualification
-section: convertible-bonds-and-induced-conversions
-
-What must an offer give the holder for a settlement of convertible debt to count as an induced conversion, and how is it treated if it does not?
-
-???
-
-At least the consideration, in **form and amount**, issuable under the **existing conversion privileges**, tested on the date the holder accepts.
-
-A settlement that fails the test is accounted for as a debt extinguishment.
