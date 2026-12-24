@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00035",
+  "hash": "82f96cc3b93d",
+  "answers": [
+    {
+      "id": "TBS-ISC-00035.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Data loss prevention (DLP) can stop only what it can see and has been told to recognize. It starts with classifying data by the harm disclosure would cause.\n\n- **Rules.** Content that matches no rule passes, however sensitive it is.\n- **Encryption.** Protected attachments and uninspected HTTPS traffic cannot be read.\n- **Images.** Without optical character recognition, text in a picture is invisible.\n- **Coverage.** Each tool watches only certain channels.\n- **Approved channels.** A transfer that policy permits needs no alert.\n\nClassify each item against Quillon's standard, then match each event to the tool settings. See [What DLP Cannot See](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#what-dlp-cannot-see).",
+      "followups": [
+        "What are network DLP and endpoint DLP?",
+        "Why does TLS inspection matter for DLP?",
+        "How does data classification guide DLP rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00035.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Patient spreadsheet (B2).** Restricted, because Standard DS-1 counts names with diagnosis codes or record numbers as protected health information.\n2. **Draft financial statements (B3).** Confidential, because DS-1 lists unreleased financial results as Confidential information.\n3. **Training schedule (B4).** Internal, because it is for the workforce and disclosure would cause minor harm.\n4. **Services agreement (B5).** Confidential, because DS-1 lists client contracts and fee terms there.\n5. **Web upload (second table, B2).** Network DLP could not read the encrypted web traffic, since TLS inspection was off. Endpoint DLP does not check uploads.\n6. **Zip file (B3).** The gateway could not open the protected attachment, so it delivered it uninspected.\n7. **Diagnosis spreadsheet (B4).** No DLP rule covers this data, because the active rules look only for Social Security and card numbers.\n8. **Scanned list (B5).** The data was in an image, which the DLP tools do not read.\n9. **Claims file (B6).** The transfer used the approved channel, which policy permits. DS-1 allows Restricted data to go to insurers by SFTP.",
+      "followups": [
+        "How could Quillon catch protected attachments?",
+        "What new DLP rule would catch diagnosis data?",
+        "Why did endpoint DLP miss the web upload?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00035.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Data Classification Standard.** Use the definitions and examples to set each level in the first table. The handling rules below the table matter when you judge what was allowed to leave Quillon, and by which channel. Weigh them against the level of the data in each transfer.\n\n**DLP Configuration.** For each event, find the tool on that channel. Then check its active rules, what it cannot open or read, and which traffic bypasses it.\n\n**October Event Review.** For the second table, note each event's channel, file format, type of data and recipient. The DLP result column shows whether anything was flagged. The sentence about how the team learned of events changes no answer.",
+      "followups": [
+        "What separates Confidential from Restricted data?",
+        "What can a DLP tool not inspect?",
+        "Which channels can network DLP watch?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00035.tbs-concept": 1,
+    "TBS-ISC-00035.tbs-steps": 1,
+    "TBS-ISC-00035.tbs-exhibits": 1
+  }
+}

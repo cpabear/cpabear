@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00054",
+  "hash": "0323d167e88b",
+  "answers": [
+    {
+      "id": "TBS-ISC-00054.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Data governance gives each data set clear roles and one authoritative source, and measures its quality on separate dimensions.\n\n- **Owner.** A business manager accountable for the data, who approves access and retention.\n- **Steward.** Looks after definitions and data quality day to day.\n- **Custodian.** Runs the technology and carries out the owner's decisions.\n- **Data dictionary.** Records what each field means and allows. One kept by hand must be updated by hand.\n- **Quality.** Completeness, validity, uniqueness, consistency, and accuracy are different tests. Passing format rules does not make a value right.\n\nHere, check the draft against the council's decisions and these principles. See [Data Quality Dimensions](/isc/data-management/#data-quality-dimensions).",
+      "followups": [
+        "How do validity and accuracy differ?",
+        "What does master data management achieve?",
+        "How is an active data dictionary different from a passive one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00054.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"The controller is the data owner\".** The council named the controller, with those same approvals, so keep it.\n2. **\"The data steward approves requests\".** Approving access is the owner's job. Choose the version where the steward maintains definitions and quality rules and helps correct errors.\n3. **\"The database team, as data custodian, decides\".** A custodian does not decide who gets access. Choose the version where it runs the database and makes changes only after the controller approves.\n4. **\"Vendors are created and changed only\".** This matches the council's single source, so keep it.\n5. **\"When the ERP is unavailable\".** The council allowed no exceptions, so delete it.\n6. **\"A change to a vendor's bank account\".** Choose the version requiring a second AP specialist to call a number already on file, then approve.\n7. **\"The data dictionary records\".** It already lists the metadata a dictionary should hold, so keep it.\n8. **\"Because the data dictionary is generated\".** It is a hand-kept spreadsheet, so choose the version that makes updating it part of every field change.\n9. **\"Because the ERP will require\".** Required fields and format checks cannot make data accurate, so delete it.\n10. **Findings 1 and 2 (response table, B2, B3).** A blank required field fails completeness. One vendor recorded twice fails uniqueness.\n11. **Findings 3 and 4 (B4, B5).** Letters in a ZIP code fail validity. A status that differs between systems fails consistency.\n12. **Finding 5 (B6).** The numbers pass format rules but do not match the bank letters, so accuracy fails.",
+      "followups": [
+        "Why shouldn't the steward enter vendor records?",
+        "Why call a number already on file?",
+        "What happens when any system can create vendors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00054.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Data Governance Council Decisions.** Check the role passages against decisions 1 to 3. Check the passages on the single source and bank changes against decisions 4 and 5. Read each condition, such as who confirms and which phone number is used.\n\n**Email from Database Team Lead.** Use the first point for the data dictionary passages and the second for the single source passages. You can skip the backup retention and record counts.\n\n**Vendor Master Profiling Results.** Each finding is a row of the response table. Ask whether the problem is a blank, a repeat, a bad format, a disagreement between systems, or a wrong value. Also test the draft's data quality claim against these findings.",
+      "followups": [
+        "What is a data custodian?",
+        "What goes into a data dictionary?",
+        "How is data quality measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00054.tbs-concept": 1,
+    "TBS-ISC-00054.tbs-steps": 1,
+    "TBS-ISC-00054.tbs-exhibits": 1
+  }
+}

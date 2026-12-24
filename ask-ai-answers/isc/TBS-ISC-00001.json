@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00001",
+  "hash": "19a5787c8313",
+  "answers": [
+    {
+      "id": "TBS-ISC-00001.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Moving a system to the cloud does not move all of its security to the provider. The customer still secures what it installs, writes, or sets up.\n\n- **IaaS.** The customer patches and configures the operating system and software it puts on rented servers.\n- **PaaS.** The customer secures the application code it writes and watches for attacks on it.\n- **SaaS.** The customer still manages its users, their sign-in settings, and review of their activity.\n\nControls are also classed by main purpose. Preventive controls stop an event, detective controls find it, and corrective controls fix its cause or restore operations.\n\nHere, start each finding by asking what Ostrander itself controls under that system's service model. See [Preventive, Detective, and Corrective Controls](/isc/security/mitigation#preventive-detective-and-corrective-controls).",
+      "followups": [
+        "Why are patches classed as corrective rather than preventive?",
+        "What does a SIEM system do with logs?",
+        "Can one control be both preventive and detective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00001.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **F-1, missing patch (B2, C2).** The Cloud Migration Plan shows that Ostrander's staff installed the operating system on rented servers, so patching is Ostrander's job. Apply the vendor's security patch to the operating system. It removes a known flaw that was already used, so it is Corrective.\n2. **F-2, default settings (B3, C3).** Unneeded services and a default password are fixed by hardening, which Ostrander controls under IaaS. Harden the servers to a secure configuration baseline. This closes ways in before an attack, so it is Preventive.\n3. **F-3, SQL injection (B4, C4).** Ostrander's developers wrote the quoting code, so Quenby cannot fix it. Correct the flaw in the application's code. The fix removes a weakness already exploited in production, so it is Corrective.\n4. **F-4, unreviewed logs (B5, C5).** A log detects nothing until someone reviews it. Feed the system's logs into a SIEM (a central log analysis system) with alert rules. It finds attacks during or after they happen, so it is Detective.\n5. **F-5, captured password (B6, C6).** The attacker needed only the password, and Brindmoor lets each customer switch on a second factor. Turn on multi-factor authentication for the users. It stops unauthorized sign-ins, so it is Preventive.\n6. **F-6, bank account changes (B7, C7).** The application cannot require a second approver. Review a bank account change report before each payroll, using someone other than the clerks. It finds bad changes already made, before money is paid, so it is Detective.",
+      "followups": [
+        "Why won't an intrusion prevention system solve F-3?",
+        "Why doesn't multi-factor authentication address F-6?",
+        "Why is relying on a provider's SOC 2 report not enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00001.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Cloud Migration Plan.** This decides who is responsible for each finding. For each system, note the service model and which parts Ostrander installs, writes, or sets up. Note too that Quenby's customers may not install devices or security software on its platform. You can skip the contract length and the availability commitment.\n\n**Security Assessment Findings.** Each row is one row of your response table. Ask what exactly is missing or weak, and whether something is already in place. The dates and the 30-day patch standard matter for F-1. The note on SOC 2 reports tells you what Sablecrest's report covers.\n\n**Email from Controller.** It sets the task: name the control Ostrander itself will operate, then classify it. Test the IT director's view against each system's service model before accepting it.",
+      "followups": [
+        "What security duties stay with a SaaS customer?",
+        "How do IaaS and PaaS divide security work?",
+        "What makes a control detective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00001.tbs-concept": 1,
+    "TBS-ISC-00001.tbs-steps": 1,
+    "TBS-ISC-00001.tbs-exhibits": 1
+  }
+}

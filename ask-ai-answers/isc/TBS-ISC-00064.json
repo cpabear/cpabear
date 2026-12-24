@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00064",
+  "hash": "5bc5b027068f",
+  "answers": [
+    {
+      "id": "TBS-ISC-00064.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Change management makes sure only authorized, reviewed, and tested changes reach production. You test it by comparing what actually changed with what the policy requires.\n\n- **Independent review.** Someone other than the author approves code, including changes to the pipeline itself.\n- **Gates.** A build deploys only after every required stage passes.\n- **Emergencies.** A faster path applies only to true emergencies, with approval afterward on time.\n- **Parameters.** Settings such as credit limits need approval before they change.\n- **Completeness.** Start from production logs, because changes that skip the process leave no ticket.\n\nHarlowe's policy sets the exact conditions for each, so test every change against them.\n\nSee [Testing Change Control Policies](/isc/information-systems/change-management#testing-change-control-policies).",
+      "followups": [
+        "What makes a change an emergency?",
+        "Why protect the deployment pipeline's configuration?",
+        "Why is detecting an unauthorized change not enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00064.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **D-1 and D-6 (first table, B2, B7).** D-1 had a ticket, independent approval, and passed all stages. D-6 restored stopped disbursements, had phone approval, and the owner approved it the next business day. Choose No exception for both.\n2. **D-2 (B3).** R. Dyal wrote and approved the pull request, so no independent engineer reviewed it. Choose merged without that approval.\n3. **D-3 (B4).** The security scan failed, but an override deployed the build. Choose deployed although a required stage failed.\n4. **D-4 (B5).** Files were copied to production with no pull request or ticket. Choose reached production outside the pipeline.\n5. **D-5 (B6).** S. Novak committed pipeline configuration directly to the main branch. A ticket does not replace a reviewed pull request, so choose the pipeline configuration result.\n6. **D-7 (B8).** A banner neither restores loan processing nor closes an exploited vulnerability. Choose handled as an emergency although it did not qualify.\n7. **P-1 and P-4 (second table, B2, B5).** The chief credit officer approved each ticket before the change. Choose No exception.\n8. **P-2 (B3).** The change on November 12 preceded approval on November 16. Choose changed before approval.\n9. **P-3 (B4).** The vendor account raised the limit with no ticket. Detection later does not authorize it, so choose no approved ticket.\n10. **Population (third table, B2).** Trace the production change log and admin console log back to tickets. Starting from tickets would miss changes that never had one.\n11. **Prevention (B3).** Choose removing developers' standing administrator access, which stops direct copying. Log reviews only detect it, and tickets or scans can be skipped.",
+      "followups": [
+        "Why start from production logs rather than tickets?",
+        "How should emergency access to production be granted?",
+        "Why can't a repository administrator approve their own change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00064.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Change Management Policy.** Each row is judged against one of its sections. Note who may approve, which stages must pass, what qualifies as an emergency, the deadline for later approval, and when parameter approval must come.\n\n**Production Change Log.** For every row in the first table, compare author with approver, how the change reached production, the ticket, and for emergencies what was fixed and the approval day. The quarter's deployment total changes no answer.\n\n**Credit Parameter Change Log.** For the second table, compare each change date with its approval date and who approved it, and check whether a ticket exists. These logs also help with the questions in the third table.",
+      "followups": [
+        "What should a change ticket show?",
+        "How do auditors test completeness of changes?",
+        "What does file integrity monitoring detect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00064.tbs-concept": 1,
+    "TBS-ISC-00064.tbs-steps": 1,
+    "TBS-ISC-00064.tbs-exhibits": 1
+  }
+}

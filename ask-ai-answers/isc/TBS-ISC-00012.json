@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00012",
+  "hash": "77242e25e0f7",
+  "answers": [
+    {
+      "id": "TBS-ISC-00012.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A normalized design stores each fact once, in the table whose key determines it.\n\n- **First normal form.** Each field holds one value, not a list.\n- **Second normal form.** With a composite key, every other field depends on the whole key, not just part of it.\n- **Third normal form.** A field depends on the key, not on another non-key field.\n- **Keys.** A candidate key could identify each row. The one chosen is the primary key, and the others are alternate keys. A foreign key points to a row in a table.\n\nHere, the managing partner's rules say what depends on what and how the tables relate. See [Second Normal Form](/isc/data-management/normalization-and-database-review#second-normal-form).",
+      "followups": [
+        "What is a transitive dependency?",
+        "How is a many-to-many relationship built in tables?",
+        "What makes a field a candidate key?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00012.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Assignment pair (first table, B2).** In the Draft Table Design, ProjectID and EmployeeID identify a row only together. E-112 appears on two projects and P-410 has two employees. So the pair is a Composite primary key.\n2. **TaxID (B3).** TaxID is unique and required, so it could be the key. EmployeeID was chosen instead, which makes TaxID an Alternate key.\n3. **ManagerID (B4).** It holds another employee's EmployeeID in the same table, so it is a Foreign key.\n4. **Clients and Projects (second table, B2).** The email says each project has one client and a client can have many projects: One-to-many.\n5. **Projects and Employees (B3).** Engineers work on several projects, and each project has several engineers: Many-to-many.\n6. **Clearances (B4).** EmployeeID is the primary key of EmployeeClearances and points to Employees. Each employee has at most one record: One-to-one.\n7. **TasksAssigned (third table, B2).** The Sample Rows show lists such as \"Design review; Site visits\", so it Breaks first normal form: more than one value in the field.\n8. **EmployeeName (B3).** It depends on EmployeeID alone, part of the key, so it Breaks second normal form: depends on part of the key.\n9. **ClientName (B4).** It depends on ClientID, which is not the key of Projects, so it Breaks third normal form: depends on a non-key field.\n10. **BillingRate (B5).** Rates differ by employee and project, so it has No problem: depends on the whole key and nothing else.",
+      "followups": [
+        "Where should the list of tasks be stored?",
+        "Why can't Projects have a partial dependency?",
+        "Why put clearances in a separate table?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00012.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Draft Table Design.** This drives all three tables. Use each table's primary key and its Notes to classify the three fields in the first table. Use the fields listed in each table to see where a name is repeated outside its home table. The EmployeeClearances key matters for the last relationship.\n\n**Sample Rows.** Use these to test dependencies. Check whether any cell holds more than one value, whether a name repeats when the same ID repeats, and whether one person's rate changes between projects.\n\n**Email from Managing Partner.** The bullets set the relationships and the dependencies. Read who can be on how many projects, how many clearance records each person has, and how tax IDs must be handled. You can skip the headcount, the vendor hosting, and the migration date.",
+      "followups": [
+        "How do you find dependencies in sample rows?",
+        "What is a composite key?",
+        "When is a one-to-one table useful?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00012.tbs-concept": 1,
+    "TBS-ISC-00012.tbs-steps": 1,
+    "TBS-ISC-00012.tbs-exhibits": 1
+  }
+}

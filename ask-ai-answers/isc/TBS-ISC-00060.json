@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00060",
+  "hash": "89e3e0b83d56",
+  "answers": [
+    {
+      "id": "TBS-ISC-00060.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "What a service auditor does with a matter depends on when it happened, when it was learned, and whether it affects the period covered.\n\n- **Changes during the period.** A Type 2 description must give significant changes, with the date and the controls before and after.\n- **Subsequent events.** Those learned before the report date may affect the opinions, or only need disclosure if they arose afterward.\n- **Facts learned after the report date.** Consider whether the report would have changed.\n- **Representations.** They are dated as of the report date. Refusing one limits the scope.\n\nHere, place each matter on the timeline first. See [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts).",
+      "followups": [
+        "What makes a change to a system significant?",
+        "What are subsequently discovered facts?",
+        "How does the inclusive method work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00060.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Matter A (first table, B2).** The description gives the date and both processes, and tests found no exceptions. So it is described, with no modification.\n2. **Matter B (B3).** Leaving out the earlier process is material but confined to change management. The description opinion is qualified.\n3. **Matter C (B4).** The attack happened in the period and was learned before the report date. Evaluate it for the description, as a system incident, and for the control opinions.\n4. **Matter D (B5).** The move came after the period, but users would be misled without it. Disclose it, with opinions unaffected.\n5. **Matter E (B6).** Routine patching is the described control working, so it has no effect.\n6. **Matter F (B7).** It surfaced after the report date, so discuss with management whether the issued report must be revised.\n7. **Representations (second table, B2).** Cumberline is included, so get them from both Verrill's and Cumberline's management.\n8. **Date (B3).** They must cover events through the report date, March 6, Year 2.\n9. **Refusal (B4).** Refusing a requested representation is a scope limitation that generally rules out an unmodified opinion.",
+      "followups": [
+        "Why can't an emphasis paragraph fix an omission?",
+        "Who discloses an event if management declines?",
+        "When would an opinion be adverse instead of qualified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00060.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Summary.** Use the period, the planned report date, and the date tests ended to place each matter on a timeline. Note how Cumberline is presented, for the question about who gives representations.\n\n**Matters for the Engagement Partner.** For each matter, note when it happened, when it was learned, whether the description mentions it, and what testing found. Matter F is in the task itself, not this table. Read its dates there, and compare them with the planned report date.\n\n**Email from Verrill's General Counsel.** This is for the last question. Note exactly which statement management will not make, and why, and consider what that leaves the auditor unable to confirm.",
+      "followups": [
+        "What must management represent in a SOC 2 engagement?",
+        "How are representations dated?",
+        "What is a subservice organization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00060.tbs-concept": 1,
+    "TBS-ISC-00060.tbs-steps": 1,
+    "TBS-ISC-00060.tbs-exhibits": 1
+  }
+}

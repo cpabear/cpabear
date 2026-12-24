@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00066",
+  "hash": "a1b4cd535355",
+  "answers": [
+    {
+      "id": "TBS-ISC-00066.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Good access design matches the method to the need: how people prove who they are, and how their access is decided.\n\n- **Single sign-on.** One MFA-protected sign-in serves many applications.\n- **Federation.** A partner's identity provider signs in its own people.\n- **Phishing-resistant MFA.** A security key answers only the genuine site, so a fake page cannot replay it.\n- **RBAC and ABAC.** Use roles when job function decides access, and attributes when facts change with each request.\n- **Privileged access.** Use separate accounts, with rights granted only for a limited time.\n\nControls are also classed by timing: preventive stops an event, detective finds it, and corrective repairs afterward.\n\nSee [Authorization Models](/isc/security/mitigation#authorization-models).",
+      "followups": [
+        "How does federation differ from single sign-on?",
+        "Why can push notifications still be phished?",
+        "When do roles stop being enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00066.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **R-1 (first table, B2).** Twenty-two passwords cause resets and reuse, and section 1 sends applications through the identity provider. Choose single sign-on with MFA.\n2. **R-2 (B3).** Inchcape has its own identity provider with MFA and a signed trust agreement. Choose federation, so Inchcape disables adjusters it releases.\n3. **R-3 (B4).** The April Incident Summary shows a password and code relayed within seconds. Section 2 requires phishing resistance, so choose FIDO2 security keys.\n4. **R-4 (B5).** State license, authority limit, and device change by request, so choose attribute-based access control.\n5. **R-5 (B6).** Each of the 4 job functions needs identical access, so choose role-based access control.\n6. **R-6 (B7).** Section 5 bars standing rights and using administrator accounts for email. Choose separate vaulted accounts, checked out for limited time.\n7. **Blocking controls (second table, B2, B6).** Blocking unmanaged devices and locking accounts after failed attempts stop access before harm. Choose Preventive.\n8. **Alert and review (B3, B5).** The SIEM alert and quarterly review find problems that already exist. Choose Detective.\n9. **Playbook and restore (B4, B7).** Ending sessions, resetting passwords, and restoring approved settings repair after an event. Choose Corrective.",
+      "followups": [
+        "Why is a quarterly access review detective, not preventive?",
+        "Why aren't text message codes strong enough?",
+        "Why record privileged sessions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00066.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Identity and Access Standard.** Each requirement in the first table is judged against it. Note the sign-in rules, who needs phishing resistance, when federation is preferred, how to choose between roles and request-time policy, and the privileged account limits.\n\n**Access Requirements.** For each requirement, ask who the people are, whether they are outsiders, what decides their access, and how risky the action is. The help desk reset cost does not change the design choice.\n\n**April Incident Summary.** This matters for the treasury row. Note how the attacker captured the sign-in, which factors were passed along, and what the summary says about the push pilot. The wire amount and callback change no answer.",
+      "followups": [
+        "What makes a sign-in method phishing-resistant?",
+        "How does least privilege apply to administrators?",
+        "What is the difference between detective and corrective controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00066.tbs-concept": 1,
+    "TBS-ISC-00066.tbs-steps": 1,
+    "TBS-ISC-00066.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00028",
+  "hash": "508ee38200bf",
+  "answers": [
+    {
+      "id": "TBS-ISC-00028.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Vulnerability management turns each finding into a priority, a deadline, and proof that the fix worked.\n\n- **Priority.** Start with the CVSS base severity, then adjust for exposure. Internet reach or a KEV listing raises it one level, only once. An isolated test lab lowers it one level.\n- **Deadline.** The priority sets the number of days, counted from the scan that first reported the finding.\n- **Proof.** A closed ticket is not evidence. A later scan must stop reporting the finding.\n- **Risk acceptance.** A written CIO acceptance before the deadline means the finding is not overdue.\n\nOstrova's standard supplies every limit, so apply it rather than your own judgment of severity. See [Vulnerability Management](/isc/security/mitigation#vulnerability-management).",
+      "followups": [
+        "What is the KEV catalog?",
+        "Why isn't a closed ticket proof of remediation?",
+        "How does a credentialed scan differ from an uncredentialed one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00028.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **V-01 and V-02 (first table, B2, B3).** V-01 scores 8.1, High, and is internet-reachable, so it rises to Critical. V-02 scores 9.8, already Critical, and stays Critical.\n2. **V-03 and V-06 (B4, B7).** Both are internal and not in KEV, so the base score decides. 6.9 is Medium, and 7.0 is High.\n3. **V-04 (B5).** It scores 9.1, Critical, but sits in the isolated lab, so it drops to High.\n4. **V-05 (B6).** It scores 6.1, Medium. Internet reach and KEV together raise it only one level, to High.\n5. **R-1 (second table, B2).** Critical is 7 days from March 4, so it was due March 11. The April 1 scan still showed it, and April 22 is the first clean scan. Count 20 days left in March and 22 in April: 20 + 22 = 42.\n6. **R-2 (B3).** It was due April 3, and the CIO accepted the risk on March 30, so enter 0.\n7. **R-3 (B4).** Medium is 90 days, so it was due June 2. It is still open with no acceptance. Count from June 2 to June 30: 30 - 2 = 28.\n8. **R-4 (B5).** Low is 180 days, so it is not due until August 31. Enter 0.",
+      "followups": [
+        "What if the CIO accepted risk after the deadline?",
+        "Why does V-05 not become Critical?",
+        "How is the CVSS base score grouped into severity levels?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00028.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Vulnerability Management Standard.** Use 7.2.2 and 7.2.3 for the first table: the score bands and the exposure adjustments, including their limits. Use 7.2.4 to 7.2.6 for the second table: deadlines, what counts as remediation, and risk acceptance. The scanning schedule in 7.2.1 changes no number.\n\n**Scan Results.** For each finding, note the base score, where the asset sits, and the KEV column. These feed the first table. The Vulnerability descriptions do not change the priority rule.\n\n**Remediation Tracker.** For the second table, use the priority, the first clean scan date, and any CIO acceptance date. The March 4 scan starts each clock. Note the status date of June 30, and check what the Ticket closed column proves.",
+      "followups": [
+        "When is a finding considered remediated?",
+        "What raises a finding's priority?",
+        "Who can accept the risk of a finding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00028.tbs-concept": 1,
+    "TBS-ISC-00028.tbs-steps": 1,
+    "TBS-ISC-00028.tbs-exhibits": 1
+  }
+}

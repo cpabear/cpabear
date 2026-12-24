@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00006",
+  "hash": "7f83844f61af",
+  "answers": [
+    {
+      "id": "TBS-ISC-00006.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "First ask whether a control could meet the commitment if it ran perfectly. Then ask whether it actually ran.\n\n- **Design deficiency.** Even run as described, the control would not meet the commitment.\n- **Operating deviation.** A suitably designed control was not performed as described.\n- **Not tested.** The event that triggers the control never happened, so there was nothing to test.\n- **Availability criteria.** A1.1 covers capacity, A1.2 covers protections, backups, and recovery infrastructure, and A1.3 covers testing recovery.\n\nHere, hold each of Fairhaven's controls against its commitments and test results. See [Design and Operation](/isc/soc-engagements/evaluating-soc-2-controls#design-and-operation).",
+      "followups": [
+        "How do Type 1 and Type 2 engagements differ?",
+        "When a control never operates, what does the report say?",
+        "Can a control with no deviations still be deficient?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00006.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **AV-1 (B2, C2).** In Controls and Test Results, the alert at 85% leaves (100 - 85) ÷ 5 = 3 days of warning, but new storage takes 5 days. Even run perfectly it can fail, so it is a Design deficiency. Watching and adding capacity is A1.1.\n2. **AV-2 (B3, C3).** A copy every 2 hours can lose up to 2 hours of data, and the commitment is 1 hour. Running on schedule cannot fix that: Design deficiency. Copying backups to another region is A1.2.\n3. **AV-3 (B4, C4).** The history for the whole period shows no failed copies, so nothing triggered the rerun: Not tested: the circumstances did not occur. Rerunning copies keeps backups complete, which is A1.2.\n4. **AV-4 (B5, C5).** The monthly generator run is sound, but August's was skipped. The fuel delay explains the miss but does not remove it: Operating deviation. A generator is an environmental protection, so A1.2.\n5. **AV-5 (B6, C6).** Both sampled quarters had complete, matching, signed records: No exception noted. Restoring data and checking it tests recovery, so A1.3.\n6. **AV-6 (B7, C7).** The yearly exercise did not happen in Year 2, so it is an Operating deviation. The February, Year 3, date does not cover Year 2. Failing over to test recovery is A1.3.",
+      "followups": [
+        "Why doesn't the fuel delay excuse the missed generator run?",
+        "Why is AV-6 not classed as untested?",
+        "Why didn't full storage prove AV-1 works?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00006.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Availability Commitments.** These are the yardsticks for judging design. Note the monthly availability, the restore time, and the data loss limit, and match each control to the commitment it serves.\n\n**Availability Criteria.** This gives the choices for column C. For each control, ask whether it manages capacity, provides protection or backup, or tests that recovery works.\n\n**Controls and Test Results.** For each control, first check the description against the commitments, doing any timing arithmetic. For AV-1, the growth rate and delivery time are in the test column. Then read what the test found. Check whether the control ran, how often it should have run, and whether anything happened that would trigger it.",
+      "followups": [
+        "What does A1.3 cover?",
+        "How does design differ from operating effectiveness?",
+        "Why test whether a population is complete?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00006.tbs-concept": 1,
+    "TBS-ISC-00006.tbs-steps": 1,
+    "TBS-ISC-00006.tbs-exhibits": 1
+  }
+}

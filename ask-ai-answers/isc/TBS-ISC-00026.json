@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00026",
+  "hash": "98a33b1afb22",
+  "answers": [
+    {
+      "id": "TBS-ISC-00026.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Sign-in strength depends on factor categories, and permissions depend on who or what decides them.\n\n- **Factors.** The categories are something you know, have, or are. Two items from one category count once.\n- **Discretionary.** The resource owner decides.\n- **Mandatory.** A central authority enforces labels and clearances.\n- **Role-based.** Permissions follow job roles.\n- **Rule-based and attribute-based.** Rule-based applies set rules to everyone. Attribute-based weighs attributes of the user, resource, and setting.\n\nLeast privilege then gives each user only what the current job needs, and keeps conflicting duties apart. Fenwick's requests test that idea. See [Authorization Models](/isc/security/mitigation#authorization-models).",
+      "followups": [
+        "Why is a security question not a second factor?",
+        "What is segregation of duties?",
+        "How do rule-based and attribute-based control differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00026.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Factor counts (first table, B2 to B5).** The Access Design Summary lists each method. The VPN uses a password and a phone code, so enter 2. The treasury portal uses two things you know, so enter 1. The data center door uses a card, a PIN, and a fingerprint, so enter 3. The executive door uses two biometrics, so enter 1.\n2. **Models (second table, B2 to B4).** Project leads decide who may use their own folders, which is Discretionary access control (DAC). ERP permissions come only through job roles, which is Role-based access control (RBAC). The pricing application checks region, limit, and device on each request, which is Attribute-based access control (ABAC).\n3. **Dana (third table, B2).** The policy bars holding AP Clerk and AP Supervisor together. Grant AP Clerk only.\n4. **Owen (B3).** Old roles must go on the transfer date. Grant AP Clerk and remove Payroll Clerk on June 1.\n5. **Mei (B4).** An auditor needs to view changes, not make them. Grant Read-Only Auditor.",
+      "followups": [
+        "Why not let Dana approve with a monthly review?",
+        "Why is access creep a risk?",
+        "When is mandatory access control used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00026.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Access Design Summary.** Part A is for the factor counts in the first table. Sort each item a user presents into something known, held, or physical to the user. Part B is for the models in the second table: find who decides access and what gets checked.\n\n**ERP Role Matrix.** Use the permissions for each role and all three sentences of the access policy. They cover needed roles, combinations one person may not hold, and what happens on a transfer.\n\n**Pending Access Requests.** Each request is one row of the third table. Compare the roles requested with the person's job, the reason given, the roles already held, and any transfer date.",
+      "followups": [
+        "What are the three authentication factor categories?",
+        "What does least privilege mean?",
+        "How does role-based access support segregation of duties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00026.tbs-concept": 1,
+    "TBS-ISC-00026.tbs-steps": 1,
+    "TBS-ISC-00026.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00031",
+  "hash": "7961b64600f6",
+  "answers": [
+    {
+      "id": "TBS-ISC-00031.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A security awareness program is judged by whether it reaches everyone it should and changes what they do, not by a completion report alone.\n\n- **Coverage.** Measure completion against independent lists of everyone required to train. A training system reports only on the people enrolled in it.\n- **Behavior.** Phishing simulations give a click rate and a report rate. Use the standard's own definitions, here both based on emails delivered.\n- **Content.** Courses must keep up with current attack techniques and fit the risks of particular roles.\n- **Follow-up and reporting.** Repeat clickers get extra training on time, and results reach those charged with governance.\n\nHere you calculate the measures, then tie each observation to the weakness it shows, if any. See [Procedures to Understand and Evaluate the Program](/isc/security/security-testing#procedures-to-understand-and-evaluate-the-program).",
+      "followups": [
+        "Why measure completion against HR's roster?",
+        "What does a phishing report rate tell an evaluator?",
+        "What deficiencies are common in awareness programs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00031.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Q1 click rate (B2).** The Security Awareness Standard divides by emails delivered, which are those sent less those bounced: 1,250 - 50 = 1,200. The click rate is 198 ÷ 1,200 = 16.5%.\n2. **Q4 click and report rates (B3, B4).** Delivered emails are 1,300 - 20 = 1,280. The click rate is 96 ÷ 1,280 = 7.5%. The report rate is 704 ÷ 1,280 = 55.0%.\n3. **Completion rate (B5).** Count everyone in scope on September 1, which is 1,250 employees plus 40 contractors, or 1,290. Completion is 1,181 ÷ 1,290 = 91.6%.\n4. **Late repeat clickers (B6).** The 14 days run from November 12, so the deadline is November 26. Three users finished late and three never finished, giving 6. A late assignment does not move the deadline.\n5. **Accounts payable and treasury (second table, B2).** Choose \"Content does not address role-specific risks.\" This group clicked at 14 ÷ 40 = 35.0% on a fake bank-detail notice, and no course targets higher-risk roles.\n6. **Q3 results (B3).** Choose \"Training content is not kept current.\" The QR code lure reversed the falling click rate, and both courses date from February, Year 1.\n7. **Enrollment comparison (B4).** Choose \"Not all required personnel complete the training,\" because 20 employees and all 40 contractors were never enrolled.\n8. **Remedial records (B5).** Choose \"Repeat clickers are not followed up as required,\" because six of the 14 missed the 14-day limit.\n9. **Audit committee reports (B6).** Choose \"No weakness indicated,\" because each report shows the current rates beside earlier ones, as required.",
+      "followups": [
+        "Why use delivered emails instead of opened emails?",
+        "Is the Q4 click rate within Larchmont's target?",
+        "How could Larchmont train its payment staff better?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00031.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Security Awareness Standard.** This sets every test. Use section 4 for the rate formulas, sections 1 and 2 for who must train, and sections 2 and 6 for deadlines. Sections 3, 5 and 7 help you judge the second table.\n\n**Phishing Simulation Results.** For the first table, take the sent, bounced, clicked and reported figures for the campaign named. You can skip the opened counts, which the standard's rates do not use. Use the department table and the Q3 lure for the second table.\n\n**Training and Remediation Records.** Compare the enrollment figures with HR's roster and the contractor list. Check each remedial completion date against the standard's time limit. Weigh the course catalog against the lures, and read the reporting note against section 7. You can skip the average quiz score.",
+      "followups": [
+        "How is a phishing click rate defined?",
+        "Who must take an awareness course?",
+        "What should reports to the audit committee show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00031.tbs-concept": 1,
+    "TBS-ISC-00031.tbs-steps": 1,
+    "TBS-ISC-00031.tbs-exhibits": 1
+  }
+}

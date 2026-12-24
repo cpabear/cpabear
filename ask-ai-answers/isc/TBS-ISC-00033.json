@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00033",
+  "hash": "da75878842cc",
+  "answers": [
+    {
+      "id": "TBS-ISC-00033.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Choose a protection technique by what must stay usable and whether anyone may ever get the original back.\n\n- **Masking.** Static masking permanently changes a copy. Dynamic masking hides a value only on display.\n- **Tokenization.** A random token stands in for the value, and only the token vault can reverse it.\n- **Encryption.** A key reverses it. Symmetric suits bulk data, and a recipient's public key lets only that recipient read.\n- **Hashing.** It is one-way. Passwords also need a salt.\n- **Anonymization.** It removes identity for good, while pseudonymization keeps a way back.\n\nPCI DSS covers systems that store, process or transmit card data, or could affect those systems' security. See [Protecting Confidential Data in Applications](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#protecting-confidential-data-in-applications).",
+      "followups": [
+        "How is tokenization different from encryption?",
+        "Why does a password need a salt?",
+        "How can tokenization shrink PCI DSS scope?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00033.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Test data (B2).** Choose static data masking. It permanently puts realistic substitutes in the right format into the copy, so edit checks work and real numbers are unrecoverable.\n2. **Agent screens (B3).** Choose dynamic data masking, which shows only the last four digits while the stored number stays unchanged.\n3. **Monthly charges (B4).** Choose tokenization. No key turns a token back into a card number, yet the processor can charge it.\n4. **Backups (B5).** Choose symmetric encryption (AES-256), which is fast enough for about 2 terabytes a night.\n5. **Research data (B6).** Choose anonymization, since no record may ever be traceable to a member.\n6. **Passwords (B7).** Choose salted hashing with a password-hashing function. Hashing is one-way, and salts make identical passwords store differently.\n7. **Actuary files (B8).** Choose asymmetric encryption with the recipient's public key, so only the actuary's private key opens the file.\n8. **Premium billing (second table, B2).** It can fall outside scope, because it holds only tokens, cannot reverse them, and is segmented.\n9. **Refunds database (B3).** It is in scope, because Fernbrook holds the key and decrypts the stored card numbers.\n10. **Member portal (B4).** It is in scope, because a supervisor can exchange a token for the full card number.",
+      "followups": [
+        "Why not use scrambling for the test data?",
+        "Why is SHA-256 alone weak for passwords?",
+        "Would removing detokenization change the portal's scope?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00033.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Data Protection Requirements.** This drives the first table. In each project, note whether the original must be recoverable, by whom, what must stay usable, and any format or speed limit. The note on AES-256 and separate keys applies wherever you encrypt.\n\n**Payment Card Systems.** This drives the second table. For each system, check what it stores, whether it can obtain a full card number, and which network it is on. The sentence below the table tells you how card numbers first reach the processor and who runs the vault.",
+      "followups": [
+        "When is dynamic data masking the right choice?",
+        "What makes a system in scope for PCI DSS?",
+        "Which key decrypts a file for its recipient?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00033.tbs-concept": 1,
+    "TBS-ISC-00033.tbs-steps": 1,
+    "TBS-ISC-00033.tbs-exhibits": 1
+  }
+}

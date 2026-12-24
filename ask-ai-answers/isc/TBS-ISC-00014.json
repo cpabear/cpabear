@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00014",
+  "hash": "592483e221b2",
+  "answers": [
+    {
+      "id": "TBS-ISC-00014.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A combined data set can be relied on only after it reconciles to independent totals from each source and its records are matched correctly.\n\n- **Completeness.** An inner join silently drops records with no match, and an early extract misses later activity.\n- **Matching.** A crosswalk links one vendor's codes across systems. A wrong row moves money to the wrong vendor, so test it against a reliable key such as a Tax ID.\n- **Integration challenges.** Sources may differ in format, record the same thing twice, hold missing or stale values, be captured at different times, or define a code differently.\n\nHere, Calloway and Ashgrove payments must be checked before the director picks suppliers over $2 million. See [Data Integration](/isc/data-management/#data-integration).",
+      "followups": [
+        "Why reconcile to the check registers?",
+        "How can an inner join lose records?",
+        "What is a vendor crosswalk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00014.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Total shortfall (first table, B2).** The Extract Control Summary shows registers of $41,250,000 + $9,870,000 = $51,120,000. Subtract the combined total: $51,120,000 - $50,694,500 = $425,500.\n2. **Missing crosswalk rows (B3).** The inner join dropped A-093 and A-097, which have no row. Their payments total $158,000 + $87,500 = $245,500.\n3. **Pinecrest (B4).** Add both extracts and the $40,000 paid to A-077 on December 28: $2,340,000 + $610,000 + $40,000 = $2,990,000.\n4. **Juniper (B5).** The crosswalk wrongly maps A-091 to Velden. Its Tax ID matches Juniper, so add it there: $1,780,000 + $296,000 = $2,076,000.\n5. **Dates (second table, B2).** The same date is stored in two layouts: Format differences.\n6. **Pinecrest records (B3).** One supplier has two numbers and spellings: Duplicate records.\n7. **Blank Tax ID (B4).** Some Ashgrove vendor records lack a value needed for matching. That is a problem of Data quality.\n8. **Old address (B5).** Ashgrove still holds an address that Ostrow has left. An out-of-date record is also Data quality.\n9. **Extract dates (B6).** The sources were captured at different moments, so this is Timing.\n10. **Class \"S\" (B7).** One code has two definitions, a difference of Meaning.",
+      "followups": [
+        "Why does the wrong crosswalk row matter for the rebate?",
+        "How is the December 28 payment run found?",
+        "What fixes the two meanings of class \"S\"?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00014.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Email from Procurement Director.** It gives the purpose: one total for each supplier across both companies, compared with the $2 million threshold. You can skip the meeting dates and the rebate rate.\n\n**Extract Control Summary.** Use it for the first table. Compare the combined total with the check registers. Note how the join was done, when each extract was taken, and what was paid afterward and to whom.\n\n**Payments by Vendor.** Take the Pinecrest and Juniper amounts from here. Compare vendor names and Tax IDs across the two systems.\n\n**Crosswalk and Profiling Notes.** Check each crosswalk row against the Tax IDs, and check whether every listed Ashgrove code has a row. Notes 1 to 5 are the differences to classify in the second table.",
+      "followups": [
+        "What makes an integrated data set complete?",
+        "Why are Tax IDs useful for matching vendors?",
+        "What are common data integration challenges?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00014.tbs-concept": 1,
+    "TBS-ISC-00014.tbs-steps": 1,
+    "TBS-ISC-00014.tbs-exhibits": 1
+  }
+}

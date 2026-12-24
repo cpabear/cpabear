@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00038",
+  "hash": "1372aa41e043",
+  "answers": [
+    {
+      "id": "TBS-ISC-00038.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A security event is anything observable that may matter to security. It becomes an incident when it actually or imminently threatens information or systems, or violates a security policy.\n\n- **Severity.** Under this plan it depends on confirmed harm to Restricted data or major business impact, then on attacker control, then on suspicion or violations.\n- **Preparation.** Readiness work before an incident.\n- **Detection and analysis.** Confirming and scoping it.\n- **Containment, eradication, and recovery.** Stopping it, removing its cause, and restoring.\n- **Post-incident activity.** Learning from it.\n\nRate each log entry against the plan, and place each activity in its phase. See [Phases of Incident Response](/isc/confidentiality-privacy-and-incident-response/incident-response#phases-of-incident-response).",
+      "followups": [
+        "What turns a security event into an incident?",
+        "Why capture memory before disconnecting servers?",
+        "What happens in a lessons-learned review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00038.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Blocked scan (B2).** Choose security event: log and monitor. The firewall handled it as designed, with nothing getting through.\n2. **Payroll account (B3).** Choose Severity 2. Many failures then a foreign success suggest an attacker controls the account, but no payroll data was opened.\n3. **Quarantined attachment (B4).** Choose security event: log and monitor, since it was stopped before opening and scans were clean.\n4. **Cloud upload (B5).** Choose Severity 3. It violates the acceptable use policy, with no attacker and no Restricted data.\n5. **Ransomware (B6).** Choose Severity 1, because production servers are compromised and dispatchers cannot assign loads.\n6. **Exercise and retainer (second table, B2).** Choose Preparation, since both happened before any incident.\n7. **Correlating alerts (B3).** Choose Detection and analysis, because the team was confirming and scoping the attack.\n8. **Memory capture and disconnection (B4).** Choose Containment, eradication, and recovery, which covers preserving evidence and isolating systems.\n9. **Rebuild and restore (B5).** Choose the same phase, since removing malware and restoring from backups are eradication and recovery.\n10. **Review and updates (B6).** Choose Post-incident activity, because it applies lessons from the incident.",
+      "followups": [
+        "Why isn't the payroll case Severity 1?",
+        "Why is a policy violation an incident?",
+        "Which phase does adding MFA prepare for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00038.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Incident Response Plan (Excerpt).** This decides the first table. Use the two definitions to separate events from incidents, then the severity criteria. The classification sentence below the table says which data is Restricted.\n\n**Security Triage Log.** For each entry, check whether a control stopped the activity, whether an attacker has or likely has control, what data was touched, whether a policy was broken and whether business operations suffered.\n\n**Response Record.** This drives the second table. For each activity, note its date and time compared with the attack. Then decide what the team was trying to do with it: get ready, find out, stop and repair, or learn.",
+      "followups": [
+        "What are the plan's severity levels for?",
+        "Which data does Tidewater treat as Restricted?",
+        "What are the NIST incident response phases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00038.tbs-concept": 1,
+    "TBS-ISC-00038.tbs-steps": 1,
+    "TBS-ISC-00038.tbs-exhibits": 1
+  }
+}

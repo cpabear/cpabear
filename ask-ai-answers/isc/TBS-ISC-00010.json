@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00010",
+  "hash": "ac6ee1bf2b97",
+  "answers": [
+    {
+      "id": "TBS-ISC-00010.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A walkthrough follows one transaction or change through a process. It shows whether controls are in place as documented, but not much more.\n\n- **What it supports.** Whether each step happened for that item, judged by evidence rather than inquiry alone.\n- **What it cannot show.** That controls operated all year. That takes a sample of changes across the period.\n- **Who could, not who did.** Access listings show who is able to deploy, whatever happened this time.\n- **Bypassed changes.** Trace from the production deployment log back to tickets, because a ticket list omits unticketed changes.\n\nHere, keep only claims that the CHG-3318 evidence and the access listing can support. See [Walking Through the Change Management Process](/isc/information-systems/change-management#walking-through-the-change-management-process).",
+      "followups": [
+        "How does a walkthrough differ from a test of controls?",
+        "Why is inquiry alone not enough evidence?",
+        "How can auditors find unauthorized changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00010.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"I selected change CHG-3318\".** Keep the original text, because it describes what was actually done.\n2. **\"K. Lindahl, the business owner\".** Keep the original text. The ticket shows criteria recorded April 6, before the April 10 build.\n3. **\"D. Ferrante, the application owner\".** Use the version saying approval came April 9, before the April 18 deployment, as CM-2 requires. Approval before testing is no exception.\n4. **\"The developer's unit test results\".** Keep the original text. Each testing level was done by its owner and attached.\n5. **\"R. Osei, the release manager, deployed\".** Keep the original text. Build 4.7.2's hash matches the tested one.\n6. **\"Because the release manager deployed\".** Report that J. Kwan and M. Ferris, both developers, are in Prod-Deploy, which CM-4 forbids, and that Kwan wrote this change.\n7. **\"The release manager monitored\".** Say there is no record, so no evidence CM-5 was performed, and report a deviation.\n8. **\"Based on this walkthrough, the change management controls\".** Say the controls are implemented as documented, except for the matters noted. One change cannot show operation all year.\n9. **\"Because CHG-3318 followed\".** Delete the text. A ticketed change says nothing about changes that skipped tickets.\n10. **\"To find changes that bypassed\".** Trace deployments from the production log back to approved tickets, since starting from tickets misses bypasses.",
+      "followups": [
+        "Why is the next-morning log check not enough?",
+        "Why does Kwan's deployment access matter here?",
+        "What sample would test operating effectiveness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00010.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Change Management Policy.** Each passage about a control should be checked against its policy, CM-1 to CM-5. Note the order, the person, and the environment that each requires.\n\n**Evidence for CHG-3318.** Use it for the passages on selection, criteria, approval, testing, deployment, and monitoring. Compare dates and roles, and ask whether each claim rests on a document or only on inquiry. Its opening line says where the change was selected from, which matters for the last claims.\n\n**Production Deployment Rights.** Use it to check the claim about developers' access. Compare each member's job title and request note with CM-4, and note who wrote the change.",
+      "followups": [
+        "What does a walkthrough show about controls?",
+        "Why separate developers from production deployment?",
+        "What should deployment evidence include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00010.tbs-concept": 1,
+    "TBS-ISC-00010.tbs-steps": 1,
+    "TBS-ISC-00010.tbs-exhibits": 1
+  }
+}

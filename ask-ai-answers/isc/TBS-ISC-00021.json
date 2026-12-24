@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00021",
+  "hash": "06aad30ee832",
+  "answers": [
+    {
+      "id": "TBS-ISC-00021.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Each rule set assigns roles by what a party does with the data, and each limits how much data is kept or seen.\n\n- **HIPAA.** A vendor that handles patient information for a covered entity is a business associate. Uses of the information are limited to the minimum necessary, but disclosures for treatment are not. An \"addressable\" safeguard is not optional.\n- **GDPR.** The controller decides why and how data is processed, and a processor acts on its instructions. Keep only data that is needed, and only as long as needed.\n- **PCI DSS.** The merchant stays responsible for its service providers. The security code may never be kept after authorization.\n\nWrenfield's open items each test one of these limits against how the practice uses the data. See [Controls Over Confidential and Personal Data](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data).",
+      "followups": [
+        "What is the difference between a controller and a processor?",
+        "What does an addressable specification require?",
+        "How does tokenization reduce PCI DSS scope?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00021.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Roles (first table, C2 to C4).** The Vendor and Data Inventory shows what each party does. Strata Vault holds patient records for Wrenfield, so it is a business associate, even without a key. Medilink acts only on Wrenfield's instructions, so it is a processor. Paywell handles card data for the merchant, so it is a third-party service provider.\n2. **Phone forms (second table, B2).** The security code cannot be kept after authorization, and Paywell's transaction number handles refunds without the card number. Cross-cut shred each form once the payment is authorized.\n3. **Cards on file (B3).** Wrenfield must still charge these cards. Replace each stored card number with a Paywell token.\n4. **Passport scans (B4).** A one-time code already identifies patients, so the scans serve no purpose. Stop collecting passport scans and delete those already held.\n5. **Recordings (B5).** Their only purpose ends when the notes are signed. Have Medilink delete each recording then.\n6. **Erasure request (B6).** No legal exception requires keeping her data. Erase her data at Wrenfield and have Medilink erase its copy.\n7. **Ostia Cloud (B7).** A new sub-processor needs written authorization and the same duties. Authorize it in writing if Medilink binds Ostia to the same terms.\n8. **Front desk (B8).** Their duties do not need clinical detail. Assign a front desk role limited to the data their duties need.\n9. **Laptops (B9).** The risk is high and encryption costs nothing extra. Turn on the built-in full-disk encryption on each laptop.\n10. **Requisitions (B10).** Ordinary email exposes patient information, and Corbel offers secure options. Send requisitions only by encrypted email or Corbel's portal.",
+      "followups": [
+        "Why is a hashed card number not enough here?",
+        "Why does Corbel need no business associate agreement?",
+        "Why is pseudonymizing data not the same as erasing it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00021.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Email from Practice Administrator.** Use it for the roles. Note how Wrenfield bills, that the GDPR applies to the Dutch patients, and how card payments reach Paywell.\n\n**Vendor and Data Inventory.** The rows for Strata Vault, Medilink, and Paywell answer the first table. Check whose behalf each works on and what data it touches. Medilink's row also matters for the recordings, erasure, and hosting items. Corbel's row is for the requisitions. You can skip Northgate Fiber and Ledgerwood & Pike.\n\n**Data Handling Review.** Each row drives one choice in the second table. For each, ask what the data is still needed for and who needs to see it. Watch for facts that show another way to do the job, or a legal duty to keep something.",
+      "followups": [
+        "What counts as sensitive authentication data?",
+        "What does data minimization require?",
+        "When is a hosting vendor a business associate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00021.tbs-concept": 1,
+    "TBS-ISC-00021.tbs-steps": 1,
+    "TBS-ISC-00021.tbs-exhibits": 1
+  }
+}

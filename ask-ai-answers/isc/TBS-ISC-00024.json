@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00024",
+  "hash": "bb269e512df6",
+  "answers": [
+    {
+      "id": "TBS-ISC-00024.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Each connection or cloud asset creates a particular way in, and the best control closes that specific weakness.\n\n- **Customer accounts.** Passwords reused from breached sites invite credential stuffing.\n- **Vendors.** A vendor with broad network access can carry its own compromise into yours. Give it only what it needs.\n- **APIs.** A fixed, shared key with wide permissions is a weak link.\n- **Cloud.** Under shared responsibility, the customer must configure its own storage and protect its administrator account.\n\nMarlow's five observations each show one of these weaknesses, so match the threat to the evidence rather than to the most serious-sounding attack. See [Determining the Threats to an Organization](/isc/security/threats-and-attacks#determining-the-threats-to-an-organization).",
+      "followups": [
+        "What is credential stuffing?",
+        "What is the shared responsibility model?",
+        "How should a company manage vendor network access?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00024.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Ordering portal (B2, C2).** O-1 shows stolen email and password pairs from another retailer being tried in bulk. That is Credential stuffing. Choose Multi-factor authentication for customer accounts, so a reused password alone fails.\n2. **Coldfront (B3, C3).** Its account reaches the whole network, and it had ransomware last year. The threat is A compromised vendor used as a path into the network. Restrict the VPN account to a segment holding only the HVAC controllers.\n3. **Tidewater (B4, C4).** A fixed, shared key that can read customer records makes it an Insecure application programming interface (API). Use strong authentication between the two systems, with access limited to the functions the partner needs.\n4. **Cloud storage (B5, C5).** \"Public read\" is a Misconfigured cloud storage problem. Choose Automated configuration monitoring that alerts when any storage is publicly readable.\n5. **Administrator account (B6, C6).** A shared password guards everything, so the threat is Hijacking of the cloud administrator account. Choose Multi-factor authentication and an individual named account for each administrator.",
+      "followups": [
+        "Why is O-1 not a denial of service attack?",
+        "Why doesn't the provider's SOC 2 report fix the storage?",
+        "Why give each administrator a named account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00024.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Connection and Cloud Asset Inventory.** Use it for what each item does and needs. Note Coldfront's monitoring job, Tidewater's status updates, what the cloud storage holds, and who the portal serves. The scanners and the payroll provider have no row in the response table.\n\n**Field Notes.** Each observation, O-1 to O-5, drives one row. For each, ask what an attacker could use: how sign-ins look, what a connection can reach, how a key is handled, who can read files, and how an account is protected. Then pick the control aimed at that exact weakness.",
+      "followups": [
+        "What makes an application programming interface insecure?",
+        "What is least privilege?",
+        "Why monitor cloud configurations automatically?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00024.tbs-concept": 1,
+    "TBS-ISC-00024.tbs-steps": 1,
+    "TBS-ISC-00024.tbs-exhibits": 1
+  }
+}

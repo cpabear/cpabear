@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00059",
+  "hash": "79ce4cb50710",
+  "answers": [
+    {
+      "id": "TBS-ISC-00059.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Testing incident response means comparing what happened with what the plan requires, using the plan's own starting points and severity levels.\n\n- **Clocks.** Each time measure has its own start and end. Detection starts at the first malicious activity, while other clocks may start at the ticket or acknowledgment.\n- **Severity.** Targets and duties can differ by severity, so a step may not be required at all.\n- **Evidence.** Image a server before wiping it, when the plan requires it.\n- **Completeness.** A notice sent on time can still fail if it misses people.\n\nHere, check each incident separately, even when a quarterly average looks fine. See [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
+      "followups": [
+        "Why can an average hide a missed target?",
+        "What is a forensic image?",
+        "How do incidents and breaches differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00059.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Detection (first table, B2, B3).** INC-340 ran from September 3 at 6:00 a.m. to September 5 at 10:00 a.m., which is 52 hours. The quarter's mean is (18.5 + 1 + 0.5 + 52) ÷ 4 = 18.00 hours.\n2. **Response (B4).** Response runs from the ticket opening to acknowledgment. Average the four incidents' minutes from the Incident Log: (18 + 26 + 90 + 20) ÷ 4 = 38.50.\n3. **Containment (B5).** Containment runs from the ticket opening until it is confirmed, not until closure. The average in hours is (3.75 + 3.75 + 23 + 10.5) ÷ 4 = 10.25.\n4. **Targets (second table, B2, B3, B4, B5).** INC-301 and INC-322 met both. INC-317 missed only response, at 26 minutes against 15. INC-340 missed only containment, at 10.5 hours against 8.\n5. **Critical call and image (third table, B2, B3).** The call came 24 minutes after acknowledgment, so it was met. No image was made before the rebuild, so it was not done.\n6. **INC-322 call (B4).** Section 6.1 requires a call only for critical and high incidents. INC-322 is medium, so a call was not required.\n7. **Tenant notices (B5).** Only 1,190 of 1,214 tenants got one, so it was done for only some.\n8. **Insurer report (B6).** The 72 hours ended September 8 at 10:00 a.m. The 3:00 p.m. report was late.",
+      "followups": [
+        "When does the insurer's 72-hour clock start?",
+        "Why image a server before rebuilding it?",
+        "What happens in a lessons-learned meeting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00059.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Incident Response Plan Excerpt.** Note where each clock in Section 5 starts and ends, and the target for each severity. For Section 6, check who must act, by when, and which incidents are covered.\n\n**Incident Log.** Use the times for both of the first two tables, and each severity to pick the targets. Use the notice list and the paragraph below it for the third table, counting who was covered. The closing dates are not containment times.\n\n**INC-317 Response Record.** This is for the two INC-317 rows in the third table. Check the times of the acknowledgment and call, and what was done to the server before rebuilding. Check the evidence log line at the end. The June exercise changes no answer.",
+      "followups": [
+        "What are the phases of incident response?",
+        "Which metrics measure incident response?",
+        "Who decides whether tenants must be notified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00059.tbs-concept": 1,
+    "TBS-ISC-00059.tbs-steps": 1,
+    "TBS-ISC-00059.tbs-exhibits": 1
+  }
+}

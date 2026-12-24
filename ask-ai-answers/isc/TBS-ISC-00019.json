@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00019",
+  "hash": "9b17e837e2ed",
+  "answers": [
+    {
+      "id": "TBS-ISC-00019.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An integrated ERP handles each activity in a module, and every link to an outside system needs a control that fits its risk.\n\n- **Modules.** Sales and distribution takes orders, procurement buys, production planning schedules, and treasury manages cash.\n- **EDI.** Orders arrive with no one reviewing them. Parties need an agreement, edit checks, acknowledgments, and matching counts.\n- **Blockchain.** Whoever holds the private key can sign transactions. The shared ledger does not replace your books, so reconcile the two.\n\nMarlowe's EDI and blockchain links show these risks. See [Electronic Data Interchange (EDI)](/isc/information-systems/enterprise-and-accounting-information-systems#electronic-data-interchange-edi).",
+      "followups": [
+        "What does a trading partner agreement cover?",
+        "What is a functional acknowledgment?",
+        "What is a smart contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00019.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Retail order (first table, B2).** Orders with pricing, reserved stock, and ship dates belong to Sales and distribution.\n2. **Mixer schedule (B3).** Scheduling from a bill of materials is Production planning.\n3. **Compressor purchase order (B4).** A buyer turning approved requisitions into purchase orders is doing the work of Procurement.\n4. **Bank and cash (B5).** Matching bank activity and forecasting cash is Treasury.\n5. **Disputed order (second table, B2).** The Interface Issues Log says nothing in writing assigns responsibility, so use a Trading partner agreement.\n6. **Low price (B3).** Choose the Edit check against the customer master file and price list to hold the order.\n7. **Resent orders (B4).** A Functional acknowledgment of each transmission tells retailers their order arrived.\n8. **Lost documents (B5).** A Comparison of record counts and control totals on both sides would show the three missing orders that day.\n9. **Old analyst's key (B6).** Use Restricted custody of the private keys, changed when roles change.\n10. **Unit gap (B7).** A Reconciliation of blockchain records to the ERP records finds the 18,950 - 18,400 = 550 units missing from receipts.",
+      "followups": [
+        "How does an edit check differ from an acknowledgment?",
+        "Why doesn't the blockchain replace Marlowe's own records?",
+        "Why compare counts every day?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00019.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**System Landscape Summary.** Use it to see how each connection works. EDI orders become sales orders without keying, a smart contract releases payment, and an interface creates goods receipts. The module list matches the first table's choices. You can skip the user count and the data centers.\n\n**Interface Issues Log.** Each numbered issue is one row of the second table. For each, ask what went wrong, at which step or link, and which control would have prevented or caught it. The amounts and counts show what a control could compare.",
+      "followups": [
+        "What are the main ERP modules?",
+        "How does EDI work through a value-added network?",
+        "What makes a blockchain permissioned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00019.tbs-concept": 1,
+    "TBS-ISC-00019.tbs-steps": 1,
+    "TBS-ISC-00019.tbs-exhibits": 1
+  }
+}

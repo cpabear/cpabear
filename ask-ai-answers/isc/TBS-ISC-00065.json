@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00065",
+  "hash": "a10e1dc8008b",
+  "answers": [
+    {
+      "id": "TBS-ISC-00065.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Outside connections and poorly managed assets each open a specific route for an attack. Name the route first, then pick the response that closes it.\n\n- **Vendor access.** A vendor with broad rights can be a way in.\n- **Partner integrations.** A connected system that is compromised can send bad data or commands.\n- **Supply chain.** Harmful code can arrive inside a trusted product or update.\n- **Cloud.** The contract splits duties, and a duty nobody takes on is a gap.\n- **People and devices.** Impersonators redirect payments, and default passwords are widely known.\n\nFor Varrick, the response should act on that exact exposure, not just add general protection.\n\nSee [Determining the Threats to an Organization](/isc/security/threats-and-attacks#determining-the-threats-to-an-organization).",
+      "followups": [
+        "How does a supply chain attack differ from vendor access?",
+        "What is business email compromise?",
+        "Who patches servers under infrastructure as a service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00065.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Ironvale (B2, C2).** From Connections and Assets, its agent has administrator rights on all 300 computers, and its console needs only a password. Choose a compromised vendor as a way in, then cut its rights and require MFA.\n2. **Controllers (B3, C3).** They still use the password printed in the manual. Choose default credentials, then change the passwords and move the controllers to a separate network.\n3. **Email (B4, C4).** The Forwarded Email comes from a look-alike domain, asks for a new account, and discourages calls. Choose business email compromise, then call the customer at a number already on file.\n4. **Rateway (B5, C5).** It was hacked, and its API account can change orders and customers. Choose a compromised partner system, then limit the account to shipment status and authenticate each call.\n5. **Design servers (B6, C6).** Varrick is responsible for the operating systems but assumed Altamira patched them. Choose the shared responsibility gap, and make Varrick's IT team patch them. Altamira's SOC 2 report does not patch Varrick's servers.\n6. **Firmware (B7, C7).** Updates arrive by emailed link and are installed without checking signatures. Choose software supply chain compromise, then download only from the vendor's site and verify the digital signature.",
+      "followups": [
+        "Why isn't annual training the best response to the email?",
+        "Why separate plant controllers from office computers?",
+        "Why isn't the server problem misconfigured storage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00065.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Connections and Assets.** Five rows of the response table come from here. For each, note who has access, how they sign in, what the account or password allows, and who is responsible for upkeep. For firmware, look at how updates arrive and whether they are checked.\n\n**Forwarded Email.** This is for the Dana Brockley row. Compare the sender's domain with the customer record, and weigh what the message asks, how urgent it is, and what it discourages. Decide what the earlier duplicate payment does and does not prove.\n\n**Company Profile.** It shows what the board most wants protected and that there is no customer portal or ordering site. That helps you judge the portal choices. The sales figure changes no answer.",
+      "followups": [
+        "How can a company assess vendor access risk?",
+        "What makes connected plant devices risky?",
+        "How do digital signatures protect software updates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00065.tbs-concept": 1,
+    "TBS-ISC-00065.tbs-steps": 1,
+    "TBS-ISC-00065.tbs-exhibits": 1
+  }
+}

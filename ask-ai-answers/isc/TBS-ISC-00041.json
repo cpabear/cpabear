@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00041",
+  "hash": "2353a15e143d",
+  "answers": [
+    {
+      "id": "TBS-ISC-00041.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Each control in a SOC 2 examination is matched to the trust services criterion it most directly addresses. The common criteria (the CC series) apply in every SOC 2 examination. Other criteria apply only when their category is in scope.\n\n- **Availability.** Backup, recovery infrastructure, and testing of recovery plans.\n- **Confidentiality.** Protecting and disposing of information designated as confidential.\n- **Processing integrity.** Processing that is complete, valid, accurate, timely, and authorized.\n- **Privacy.** How personal information about individuals is collected, used, retained, disclosed, and disposed of.\n\nFor Quaystone, match each control to what it mainly does, then decide which category each new customer request concerns. See [How the Criteria Are Organized](/isc/soc-engagements/planning-and-performing-soc-engagements#how-the-criteria-are-organized).",
+      "followups": [
+        "Which trust services category is always included?",
+        "How do confidentiality and privacy differ?",
+        "What does processing integrity cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00041.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The criterion numbers and wording come from the Trust Services Criteria Excerpt.\n\n1. **Audit committee (B2 in the first table).** An independent committee oversees internal control, so this is governance. Select CC1.2.\n2. **Online help center (B3).** It tells customers the commitments and how to report problems. That is communication with outside parties, so select CC2.3.\n3. **New accounts (B4).** Users are authorized before they receive credentials, which is CC6.2.\n4. **Encryption and removable drives (B5).** Both protect information that is moving or being removed. Select CC6.7, not CC6.6, which is about outside threats.\n5. **Tested and approved changes (B6).** Testing and approving a change before it is deployed is change management, so select CC8.1.\n6. **Vendor report review (B7).** Reading Halden Ridge Cloud's report each year assesses vendor risk, so select CC9.2.\n7. **Restore test (B8).** Restoring a backup tests whether recovery works. That is A1.3, while A1.2 is about having backup and recovery in place.\n8. **Deletion after a subscription ends (B9).** Deleting a former customer's confidential documents is disposal, so select C1.2.\n9. **Audit certificates (B2 in the second table).** Complete and accurate recording with no skipped step concerns processing, so select Processing integrity.\n10. **Signers' personal data (B3 in the second table).** Names, email addresses, and phone numbers are personal information, used and disposed of under a privacy notice. Select Privacy.",
+      "followups": [
+        "Why is a restore test A1.3 rather than A1.2?",
+        "What is the difference between CC6.6 and CC6.7?",
+        "What does CC9.1 cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00041.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Scope Memo.** Note which categories are in scope and which are left out. The commitments show what Quaystone promises on availability, access, encryption, and deletion. Halden Ridge Cloud's role as a carved-out subservice organization helps with the vendor control. You can skip the customer count and the 86 controls.\n\n**Trust Services Criteria Excerpt.** Every choice in the first table comes from here. Read neighboring criteria together, such as CC6.6 and CC6.7, or A1.2 and A1.3, and pick by what the control mainly does. The PI1 and privacy rows matter for the second table.\n\n**Email from Chief Revenue Officer.** This drives the second table only. For each request, decide whether the concern is how processing works, or how information about individuals is handled. Note what kind of information each group names.",
+      "followups": [
+        "What makes information personal rather than confidential?",
+        "When do the availability criteria apply?",
+        "Who chooses the categories in a SOC 2 examination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00041.tbs-concept": 1,
+    "TBS-ISC-00041.tbs-steps": 1,
+    "TBS-ISC-00041.tbs-exhibits": 1
+  }
+}

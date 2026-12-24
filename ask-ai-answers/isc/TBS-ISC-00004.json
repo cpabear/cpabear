@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00004",
+  "hash": "2ce23abee9b6",
+  "answers": [
+    {
+      "id": "TBS-ISC-00004.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A recovery design is judged against two separate targets, and measured service levels use their own defined base.\n\n- **Recovery time objective (RTO).** The longest acceptable time to restore the system. It can be no longer than the maximum tolerable downtime.\n- **Recovery point objective (RPO).** The most data loss acceptable, measured in time. The gap between backups or copies sets the worst case.\n- **Service level availability.** Agreed service time minus downtime within it, divided by agreed service time.\n- **Reliability.** MTBF ÷ (MTBF + MTTR), from the average time between failures and to repair.\n\nHere, check each system's backup timing against its RPO and its restore result against its RTO. See [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).",
+      "followups": [
+        "How does RPO differ from RTO?",
+        "How do hot, warm, and cold sites differ?",
+        "Why does synchronous replication avoid data loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00004.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Counted downtime (first table, B2).** Count only outages between 6:00 a.m. and 10:00 p.m. June 4 falls outside. June 11, 19, and 26 give 90 + 60 + 15 = 165 minutes.\n2. **June availability (B3).** The agreed time is 16 hours a day for 30 days, or 28,800 minutes. Availability is the share of that time not lost: (28,800 - 165) ÷ 28,800 = 99.43%.\n3. **Allowed downtime (B4).** A 99.5% commitment leaves 0.5% of the agreed time for outages: 28,800 × 0.5% = 144 minutes.\n4. **Reliability (B5).** Divide the average hours between failures by those hours plus repair hours: 594 ÷ (594 + 6) = 99.00%. Both averages are in the Hosting Report.\n5. **Online order entry (second table, B2).** Replication loses no data, but failover took 3 hours against a 2-hour RTO. It Meets the RPO but not the RTO.\n6. **Warehouse management (B3).** Backups are 6 hours apart, over the 4-hour RPO, but the 5-hour restore beats 8 hours. It Meets the RTO but not the RPO.\n7. **General ledger (B4).** Nightly backups satisfy the 24-hour RPO, and the 20-hour restore beats the 24-hour RTO. It Meets both objectives.\n8. **Fixed assets (B5).** Backups every other Sunday can lose 14 days, over the 168-hour RPO. The 7-day cold site exceeds 120 hours. It Meets neither objective.\n9. **Inconsistent objectives (third table, B2).** Payroll. The Business Impact Analysis gives it a 72-hour RTO but only 48 hours of maximum tolerable downtime, so recovery could meet its target too late.",
+      "followups": [
+        "Did Harlan meet its availability commitment for June?",
+        "Why is fixed assets' long RPO not inconsistent with its RTO?",
+        "What would bring warehouse management within its RPO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00004.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Business Impact Analysis.** Take each system's RTO and RPO for the second table. For the last question, compare each system's objectives and maximum tolerable downtime, asking which of them limit one another.\n\n**Disaster Recovery Plan.** For each system in the second table, work out the most data that could be lost from how often data is copied. Set the latest test or estimate against the RTO. The data protection and recovery columns give what you need for each.\n\n**Hosting Report.** It feeds the first table. Note the agreed service hours and the 99.5% commitment, then check how much of each outage falls inside those hours. The reliability averages are for the last measure only.",
+      "followups": [
+        "What time counts in a service level availability measure?",
+        "How is availability found from MTBF and MTTR?",
+        "How should an RTO relate to maximum tolerable downtime?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00004.tbs-concept": 1,
+    "TBS-ISC-00004.tbs-steps": 1,
+    "TBS-ISC-00004.tbs-exhibits": 1
+  }
+}

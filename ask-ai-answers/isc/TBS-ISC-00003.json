@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00003",
+  "hash": "cbb2458be973",
+  "answers": [
+    {
+      "id": "TBS-ISC-00003.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Judge an improvement by its lasting benefits against its full costs, then add controls for the new risks it creates.\n\n- **Annual cost and net benefit.** Annual cost includes the work that remains, such as exceptions and oversight, plus yearly fees. One-time costs come out once, from the multi-year savings.\n- **Bots.** A bot needs its own limited access, controlled changes to its rules, and monitoring, because a changed screen can stop it.\n- **Outsourcing.** The company stays responsible. It needs assurance over the provider's controls and must perform its own user entity controls, the ones the provider's report assumes.\n\nHere, price each option against today's manual process, then match each risk to the control that acts on its cause. See [Comparing Costs and Benefits](/isc/data-management/reconciling-and-improving-processes#comparing-costs-and-benefits).",
+      "followups": [
+        "Which costs are one-time and which recur?",
+        "Why is a bot fragile when screens change?",
+        "What risks does robotic process automation add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00003.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Current cost (first table, B2).** The Settlement Process Summary gives 9 sources × 260 days = 2,340 settlements. At 30 minutes each, that is 1,170 hours, and 1,170 × $45 = $52,650.\n2. **Option A annual cost (B3).** Exceptions are 10% of 2,340, or 234, at 40 minutes each: 156 hours. Daily review adds 260 × 15 minutes = 65 hours. So (156 + 65) × $45 = $9,945, plus $14,000 in fees = $23,945.\n3. **Option A net benefit (B4).** Yearly savings are $52,650 - $23,945 = $28,705. Three years give $86,115, and subtracting the $26,000 build cost leaves $60,115.\n4. **Option B annual cost (B5).** Keystone's fees are 2,340 × $17 = $39,780. Oversight is 120 × $45 = $5,400. The total is $45,180.\n5. **Option B net benefit (B6).** Yearly savings are $52,650 - $45,180 = $7,470. Three years give $22,410, less the $12,000 transition cost: $10,410.\n6. **Borrowed user ID (second table, B2).** Give the bot its own account with only the access its task needs. The assistant controller's ID can also approve payments.\n7. **Wider tolerance (B3).** Route every change to the bot's rules through change management. Widened differences would never reach the exception queue.\n8. **Portal redesign (B4).** Review the bot's run log and exception queue each business day, which catches a failed download quickly. Pell & Rowan cannot control the marketplace's changes.\n9. **Reliance on Keystone (B5).** Obtain Keystone's SOC 1 Type 2 report each year, because it tests financial reporting controls over a period.\n10. **Controls Keystone assumes (B6).** Perform the user entity controls listed in Keystone's report. Just obtaining the report does not perform them.",
+      "followups": [
+        "Why isn't a SOC 2 report the right one here?",
+        "What are complementary user entity controls?",
+        "Why won't the daily exception review catch a wider tolerance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00003.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Settlement Process Summary.** Use it for the current cost and both options' settlement volume: sources, business days, minutes per settlement, and hourly cost. Skip the $84 million of deposits.\n\n**Proposals.** For Option A, take the exception rate and time, the daily review time, and the two costs. For Option B, take the fee per settlement, oversight hours, and transition cost. Sort each cost into one-time or annual. Keystone's SOC 1 statement matters for the Option B risks.\n\n**Email from Assistant Controller.** The pilot's user ID and the tolerance feed the bot risks in the second table, as does the portal redesign. Note who can change the tolerance and what else that user ID can do. The lost staff accountant changes no response.",
+      "followups": [
+        "How is a 3-year net benefit worked out?",
+        "What controls does a software bot need?",
+        "What does a SOC 1 Type 2 report cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00003.tbs-concept": 1,
+    "TBS-ISC-00003.tbs-steps": 1,
+    "TBS-ISC-00003.tbs-exhibits": 1
+  }
+}

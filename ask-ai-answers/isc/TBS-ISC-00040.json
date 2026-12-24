@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00040",
+  "hash": "2ba9f1f0cf48",
+  "answers": [
+    {
+      "id": "TBS-ISC-00040.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A cyber policy splits costs into the insured's own losses and claims by others, then limits what the insurer pays.\n\n- **First-party.** The insured's own costs, such as investigation, ransom and lost income.\n- **Third-party.** Claims brought by others, including defense and settlements.\n- **Retention.** The part the insured absorbs, applied as the policy states.\n- **Sub-limit.** A cap on one coverage, inside the aggregate limit.\n- **Waiting period.** Early outage hours whose lost income is not covered.\n- **Exclusions and conditions.** Betterment is excluded, and required controls and notice must be met.\n\nSort each cost first, then apply these limits. See [Retentions, Sub-limits, and Waiting Periods](/isc/confidentiality-privacy-and-incident-response/incident-response#retentions-sub-limits-and-waiting-periods).",
+      "followups": [
+        "How do first-party and third-party coverage differ?",
+        "What is betterment?",
+        "Why do insurers require offline backups?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00040.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Forensics and ransom (first table, B2, B3).** Both are Penhallow's own losses, so choose First-party coverage.\n2. **Claim settlement (B4).** Customers brought the claim, so choose Third-party coverage.\n3. **Firewall upgrade (B5).** Choose Not covered: excluded by the policy, because a firewall Penhallow never had is betterment.\n4. **Incident response costs (second table, B2).** Forensics, counsel, notification and restoration total $210,000 + $65,000 + $48,000 + $92,000 = $415,000. Taking off the one $75,000 retention leaves $340,000.\n5. **Ransom (B3).** The $320,000 payment is capped by the sub-limit, so the insurer pays $250,000.\n6. **Business interruption (B4).** Skip the first 12 of the 54 hours: 42 × $5,500 = $231,000, within the $500,000 sub-limit.\n7. **Total insurer payment (B5).** Add third-party costs of $140,000 + $35,000 = $175,000. The total is $340,000 + $250,000 + $231,000 + $175,000 = $996,000, within the $1,500,000 aggregate.\n8. **Penhallow's share (B6).** Lost income is 54 × $5,500 = $297,000, and adding $995,000 of costs paid gives $1,292,000. Less $996,000 of insurance, Penhallow bears $296,000.",
+      "followups": [
+        "Why is the retention applied only once?",
+        "What makes up the amount Penhallow bears?",
+        "What if the backups had not been offline?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00040.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Cyber Insurance Policy.** This sets the treatment and limits. For each cost, find its coverage, any sub-limit, retention or waiting period, and check the exclusions and conditions.\n\n**Incident Cost Summary.** Use the cost table for both parts. The paragraph above it gives the dates, notice, controls, insurer consent and panel firms to check against the policy's conditions and exclusions. Below the table, use the outage hours and hourly lost income for business interruption and Penhallow's share. The note on other claims matters for the aggregate limit.",
+      "followups": [
+        "What conditions can a cyber policy impose?",
+        "How does a waiting period work?",
+        "How do sub-limits relate to the aggregate limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00040.tbs-concept": 1,
+    "TBS-ISC-00040.tbs-steps": 1,
+    "TBS-ISC-00040.tbs-exhibits": 1
+  }
+}

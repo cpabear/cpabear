@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00067",
+  "hash": "128ee1e02fc4",
+  "answers": [
+    {
+      "id": "TBS-ISC-00067.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Protect personal data at every stage, from collection to deletion, and keep and expose no more than the purpose needs.\n\n- **Minimize.** Collect only what is needed, and let only those who need it see it.\n- **Protect.** Encrypt stored data, and keep the keys apart from the people who run the database. TLS protects data only in transit.\n- **Disguise.** Synthetic data suits testing. Data with IDs that can be linked back is pseudonymized, so it is still personal data.\n- **Delete.** Follow the retention schedule, unless a legal hold applies.\n\nEach sentence of Strideline's draft should match its standard and the inventory notes.\n\nSee [Controls Over Confidential and Personal Data](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data).",
+      "followups": [
+        "How does pseudonymization differ from anonymization?",
+        "What does a legal hold change?",
+        "Why doesn't TLS protect stored data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00067.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"The sign-up form asks.\"** Note 1 says only age 18 matters. Have the member confirm being at least 18, and keep only that confirmation.\n2. **\"Members enter their card number.\"** Section 2 sends numbers only to Paygrove's hosted payment form. Strideline keeps only the token, which billing uses to charge dues.\n3. **\"Customer service agents.\"** Health answers are Restricted, and only the assigned trainer needs them. Limit viewing to that trainer.\n4. **\"Member data is encrypted.\"** Section 3 puts keys in the cloud key management service run by information security, apart from database administrators.\n5. **\"Each quarter, the developers.\"** A full copy exposes real members to 20 developers and contractors. Use synthetic records in the production layout.\n6. **\"Each week, marketing.\"** Sending names and email addresses by SFTP meets section 4 and the welcome purpose. Keep the original text.\n7. **\"Because the member app connects.\"** TLS covers only data in transit, so delete the text.\n8. **\"Visit histories sent.\"** Member IDs with a separate linking table protect members while allowing analysis. Keep the original text.\n9. **\"Because the analytics data.\"** The linking table means the data is not anonymized and the schedule still applies. Delete the text.\n10. **\"Member records are kept.\"** Delete profiles, visit histories, and health answers 24 months after membership ends, unless under a legal hold. Keep dues payment history 7 years.",
+      "followups": [
+        "Why can't a hashed card number be charged?",
+        "Why separate key management from database administration?",
+        "Why use synthetic data instead of encrypted copies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00067.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Data Protection Standard.** Check the card passage against section 2, keys against section 3, transfers against section 4, and deletion against section 5 and the retention table. The class table tells you how sensitive each data item is.\n\n**Data Inventory Notes.** Check the date of birth, health answers, testing, marketing, and analytics passages against notes 1 to 5. For each, note who needs the data, for what purpose, and whether any link back to members remains. The member and club counts change no answer.",
+      "followups": [
+        "Which data classes need encryption at rest?",
+        "What does data minimization require?",
+        "How long should backups be kept?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00067.tbs-concept": 1,
+    "TBS-ISC-00067.tbs-steps": 1,
+    "TBS-ISC-00067.tbs-exhibits": 1
+  }
+}

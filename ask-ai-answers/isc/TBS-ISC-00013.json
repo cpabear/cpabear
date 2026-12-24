@@ -1,0 +1,47 @@
+{
+  "question": "TBS-ISC-00013",
+  "hash": "088046bfac25",
+  "answers": [
+    {
+      "id": "TBS-ISC-00013.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Each kind of data storage, table design, and control fits a particular job in handling data.\n\n- **Storage.** An operational database records transactions as they happen. A data warehouse holds cleaned, integrated history. A data mart is a subset for one function. A data lake keeps raw data in its native format.\n- **Schema.** A star joins the fact table to single dimension tables. A snowflake splits dimensions into sub-tables, which repeats less data but needs more joins.\n- **Grain.** A summary table can be rolled up to coarser levels, never broken down below its own rows.\n- **Life cycle.** Controls differ as data is created, stored, used, archived, and disposed of.\n\nHere, you match Corvane's plan, schema, and records notes to these ideas. See [Data Storage Types](/isc/data-management/#data-storage-types).",
+      "followups": [
+        "How does a data lake differ from a warehouse?",
+        "What does the grain of a table mean?",
+        "How is archiving different from a backup?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00013.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Sales as they happen (first table, B2).** The Data Platform Plan's POS and web databases process many small transactions, so this is an Operational database.\n2. **Five-year history (B3).** Cleaned, integrated data from four systems for company-wide reporting is a Data warehouse.\n3. **Merchandising (B4).** A smaller subset for one team, loaded from the central repository, is a Data mart.\n4. **Raw files (B5).** Keeping original formats and deciding structure later describes a Data lake.\n5. **Design (second table, B2).** In the Draft Sales Schema, products split into subcategory and category tables, so it is a Snowflake schema.\n6. **Combining them (B3).** One product table means fewer joins. The effect is Faster queries with fewer joins, but category names repeated on many rows.\n7. **Weekly summary (B4).** WeeklyStoreSales has one row per store per week. Stores roll up to regions and weeks to quarters, so it supports Net sales by region for each fiscal quarter.\n8. **SKU check (third table, B2).** In the Records Management Notes, it acts as the sale is entered: Creation or collection.\n9. **Long-term storage (B3).** Older data is still kept, protected, and retrievable, which is Archival.\n10. **Secure deletion (B4).** Destroying data after its retention period is Disposition.",
+      "followups": [
+        "Why can't the weekly table show sales by category?",
+        "Why keep operational and analytical work separate?",
+        "What controls belong to the disposition stage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-ISC-00013.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Data Platform Plan.** Use paragraphs 1 to 4 for the first table. In each, look at who uses the data, whether it is cleaned or raw, how broad it is, and when its structure is decided. You can skip the cost in paragraph 5.\n\n**Draft Sales Schema.** This is for the second table. Follow how the product tables link to one another. For the weekly table, check what one row stands for and which columns it has, then what the dimension tables can add. The note on the fiscal calendar matters here.\n\n**Records Management Notes.** Only notes (a), (c), and (d) are asked about. For each, ask what is happening to the data at that moment. You can skip notes (b) and (e).",
+      "followups": [
+        "What is the difference between star and snowflake schemas?",
+        "What is a data mart?",
+        "What are the stages of the data life cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-ISC-00013.tbs-concept": 1,
+    "TBS-ISC-00013.tbs-steps": 1,
+    "TBS-ISC-00013.tbs-exhibits": 1
+  }
+}
