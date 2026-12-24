@@ -18,6 +18,7 @@ import { McqItem } from "./components/McqItem";
 import { Overview } from "./components/Overview";
 import { Toolbar } from "./components/Toolbar";
 import { ArrowIcon, BookmarkIcon } from "./icons";
+import { useSmallScreen } from "./screen";
 import { initialSession, sessionReducer } from "./session";
 import type { Exam } from "./types";
 
@@ -88,6 +89,10 @@ export default function ExamShell(props: ExamShellProps) {
   const [helpOpen, setHelpOpen] = useState(false);
   // The spreadsheet stays mounted once opened, so that closing it keeps its contents.
   const [spreadsheet, setSpreadsheet] = useState<"unused" | "open" | "closed">("unused");
+  // A phone has no room for it beside a question. A window made that small only
+  // hides it, contents and all.
+  const small = useSmallScreen();
+  const spreadsheetOpen = spreadsheet === "open" && !small;
   // The floating windows, from back to front: the one pressed comes to the
   // front, and the others keep their order.
   const [stack, setStack] = useState<WindowKey[]>([]);
@@ -182,7 +187,11 @@ export default function ExamShell(props: ExamShellProps) {
   );
 
   return (
-    <div ref={shell} className="exam" hidden={!visible}>
+    <div
+      ref={shell}
+      className={`exam${calculatorOpen ? " exam--calculator" : ""}`}
+      hidden={!visible}
+    >
       <HeaderRibbon
         title={exam.title}
         // As in the exam, this leaves at once, without asking.
@@ -192,7 +201,7 @@ export default function ExamShell(props: ExamShellProps) {
       <Toolbar
         secondsRemaining={remaining}
         calculatorOpen={calculatorOpen}
-        spreadsheetOpen={spreadsheet === "open"}
+        spreadsheetOpen={spreadsheetOpen}
         overviewOpen={overviewOpen}
         helpOpen={helpOpen}
         onToggleCalculator={() => {
@@ -203,6 +212,7 @@ export default function ExamShell(props: ExamShellProps) {
           setSpreadsheet((now) => (now === "open" ? "closed" : "open"));
           raise(["spreadsheet"]);
         }}
+        hasSpreadsheet={!small}
         onOpenOverview={() => setOverviewOpen(true)}
         onToggleHelp={() => {
           setHelpOpen((open) => !open);
@@ -247,7 +257,7 @@ export default function ExamShell(props: ExamShellProps) {
         <div className="exam-layer" style={{ zIndex: zIndex("spreadsheet") }}>
           <Suspense fallback={null}>
             <SpreadsheetWindow
-              open={visible && spreadsheet === "open"}
+              open={visible && spreadsheetOpen}
               front={stack[stack.length - 1] === "spreadsheet"}
               onActivate={() => raise(["spreadsheet"])}
               onClose={() => setSpreadsheet("closed")}

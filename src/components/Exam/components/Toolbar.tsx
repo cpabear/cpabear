@@ -5,6 +5,8 @@ import { CalculatorIcon, ClockFace, HelpIcon, OverviewIcon, SpreadsheetIcon } fr
 interface ToolbarProps {
   secondsRemaining: number;
   calculatorOpen: boolean;
+  /** False on a phone, which has no room for it. */
+  hasSpreadsheet: boolean;
   spreadsheetOpen: boolean;
   overviewOpen: boolean;
   helpOpen: boolean;
@@ -68,13 +70,15 @@ export function Toolbar(props: ToolbarProps) {
           pressed={props.calculatorOpen}
           onClick={props.onToggleCalculator}
         />
-        <Tool
-          name="spreadsheet"
-          label="Spreadsheet"
-          icon={<SpreadsheetIcon />}
-          pressed={props.spreadsheetOpen}
-          onClick={props.onToggleSpreadsheet}
-        />
+        {props.hasSpreadsheet && (
+          <Tool
+            name="spreadsheet"
+            label="Spreadsheet"
+            icon={<SpreadsheetIcon />}
+            pressed={props.spreadsheetOpen}
+            onClick={props.onToggleSpreadsheet}
+          />
+        )}
         <Tool
           name="overview"
           label="Overview"

@@ -1,15 +1,11 @@
 import { useSyncExternalStore } from "react";
 
-// Small screens. The screen the exam copies is a wide desktop layout; on a
-// phone it is rearranged, in exam.css and spreadsheet.css, whose media queries
-// repeat these two.
-
-/** A phone held upright, or a window as narrow. */
-const NARROW = "(max-width: 760px)";
-/** That, or a phone on its side. */
-const SMALL = "(max-width: 760px), (max-height: 500px)";
-
-export const isNarrow = (): boolean => window.matchMedia(NARROW).matches;
+/**
+ * A phone, held upright or on its side, or a window as small. The screen the
+ * exam copies is a wide desktop layout; here it is rearranged, in exam.css,
+ * whose media queries repeat this one, and has no spreadsheet.
+ */
+const SMALL = "(max-width: 700px), (max-height: 500px)";
 
 function subscribe(onChange: () => void): () => void {
   const query = window.matchMedia(SMALL);

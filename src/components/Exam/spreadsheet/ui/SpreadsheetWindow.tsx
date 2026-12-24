@@ -1,7 +1,6 @@
 import { useEffect, useReducer, useRef, useState } from "react";
-import type { CSSProperties, PointerEvent, RefObject } from "react";
+import type { PointerEvent } from "react";
 
-import { useSmallScreen } from "../../screen";
 import { newSession } from "../engine/session";
 import type { Session } from "../engine/session";
 import { Spreadsheet } from "./Spreadsheet";
@@ -28,40 +27,7 @@ interface Box {
 const SIZERS = ["n", "e", "s", "w", "ne", "se", "sw", "nw"] as const;
 type Sizer = (typeof SIZERS)[number];
 
-type Grip =
-  | { kind: "move"; dx: number; dy: number }
-  /** On a phone: the title bar moves the top edge, and the bottom stays at the foot of the screen. */
-  | { kind: "pull"; dy: number }
-  | { kind: "size"; edges: Sizer; x: number; y: number; box: Box };
-
-/** On a phone, how much of the window always stays on the screen. */
-const LEAST_PULLED = 200;
-
-/**
- * The part of the screen above a phone's on-screen keyboard, while the reader
- * types in the spreadsheet with it; otherwise null.
- */
-function useRoomAboveKeyboard(frame: RefObject<HTMLElement | null>, active: boolean) {
-  const [room, setRoom] = useState<{ top: number; height: number } | null>(null);
-  useEffect(() => {
-    const view = window.visualViewport;
-    if (!active || !view) return;
-    const measure = () => {
-      const typing = document.activeElement?.matches("input, textarea") && frame.current?.contains(document.activeElement);
-      // Zooming in shrinks the view as well, but not by this measure.
-      const up = window.innerHeight - view.height * view.scale > 120;
-      setRoom(typing && up ? { top: view.offsetTop, height: view.height } : null);
-    };
-    view.addEventListener("resize", measure);
-    view.addEventListener("scroll", measure);
-    return () => {
-      view.removeEventListener("resize", measure);
-      view.removeEventListener("scroll", measure);
-      setRoom(null);
-    };
-  }, [active, frame]);
-  return room;
-}
+type Grip = { kind: "move"; dx: number; dy: number } | { kind: "size"; edges: Sizer; x: number; y: number; box: Box };
 
 /**
  * Text left selected outside the spreadsheet, in the question say, would take
@@ -92,10 +58,6 @@ export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
   const grip = useRef<Grip | null>(null);
   // Null until moved or resized: the stylesheet then decides where it opens.
   const [box, setBox] = useState<Box | null>(null);
-  // On a phone the window fills the screen from its top edge down.
-  const small = useSmallScreen();
-  const [top, setTop] = useState<number | null>(null);
-  const room = useRoomAboveKeyboard(frame, open && small);
 
   // On opening, the window takes the focus, not the cells: as in the exam,
   // keys do nothing until a cell is clicked.
@@ -105,8 +67,7 @@ export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
 
   // Keep the window on the screen when the browser window shrinks.
   useEffect(() => {
-    const onResize = () => {
-      setTop((now) => now && Math.max(0, Math.min(now, window.innerHeight - LEAST_PULLED)));
+    const onResize = () =>
       setBox((now) =>
         now && {
           ...now,
@@ -114,7 +75,6 @@ export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
           top: Math.max(0, Math.min(now.top, window.innerHeight - 40)),
         },
       );
-    };
     window.addEventListener("resize", onResize);
     return () => window.removeEventListener("resize", onResize);
   }, []);
@@ -127,7 +87,7 @@ export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
   const startMove = (event: PointerEvent<HTMLDivElement>) => {
     if ((event.target as HTMLElement).closest("button")) return;
     const now = measured();
-    grip.current = small ? { kind: "pull", dy: event.clientY - now.top } : { kind: "move", dx: event.clientX - now.left, dy: event.clientY - now.top };
+    grip.current = { kind: "move", dx: event.clientX - now.left, dy: event.clientY - now.top };
     event.currentTarget.setPointerCapture(event.pointerId);
   };
 
@@ -140,10 +100,6 @@ export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
   const drag = (event: PointerEvent<HTMLElement>) => {
     const held = grip.current;
     if (!held) return;
-    if (held.kind === "pull") {
-      setTop(Math.max(0, Math.min(event.clientY - held.dy, window.innerHeight - LEAST_PULLED)));
-      return;
-    }
     if (held.kind === "move") {
       const now = measured();
       setBox({
@@ -178,11 +134,6 @@ export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
     grip.current = null;
   };
 
-  let place: CSSProperties | undefined;
-  if (!small) place = box ? { ...box, right: "auto", bottom: "auto" } : undefined;
-  else if (room) place = { ...room, bottom: "auto" };
-  else if (top !== null) place = { top };
-
   return (
     <div
       ref={frame}
@@ -191,7 +142,7 @@ export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
       tabIndex={-1}
       hidden={!open}
       className={`exam-window exam-window--sheet${props.front ? " exam-window--front" : ""}`}
-      style={place}
+      style={box ? { ...box, right: "auto", bottom: "auto" } : undefined}
       onPointerDownCapture={() => {
         releaseOutsideSelection(frame.current!);
         props.onActivate();

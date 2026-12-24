@@ -1,8 +1,12 @@
 import { type ReactNode, useState } from "react";
 
+import { useSmallScreen } from "../screen";
+
 interface Topic {
   title: string;
   body: ReactNode;
+  /** What a phone shows in its place. */
+  phoneBody?: ReactNode;
 }
 
 /** Help for this practice interface. Written for it; not the exam's own help text. */
@@ -111,6 +115,11 @@ const TOPICS: Topic[] = [
           you move to another question, but keeps its numbers: open it again and the display,
           memory and tape are as you left them. The exam clears it at the end of each testlet.
         </p>
+        <p>
+          On a phone, the calculator stays at the edge of the screen, and the question scrolls beside
+          or above it. Tape and Memory, in its title bar, show the tape, the memory keys and the
+          number in memory.
+        </p>
         <ul>
           <li>
             It works through a calculation in the order you key it, without applying multiplication
@@ -171,6 +180,12 @@ const TOPICS: Topic[] = [
   },
   {
     title: "Spreadsheet",
+    phoneBody: (
+      <p>
+        The exam has a spreadsheet for your own calculations. It needs more room than a phone has, so
+        it is not shown here. To practice with it, open this set on a computer or a tablet.
+      </p>
+    ),
     body: (
       <>
         <p>
@@ -181,10 +196,9 @@ const TOPICS: Topic[] = [
           practice test. On the exam, each testlet starts with a blank workbook.
         </p>
         <p>
-          On a phone, the spreadsheet fills the screen below the clock; drag its title bar down to
-          see the question. On any touch screen, tap a cell to select it and tap it again to type in
-          it, and swipe to scroll. Hold a finger on a cell, then drag to select more cells, or let go
-          for the menu a right-click opens. The commands wait behind the tabs along the top.
+          On a touch screen, tap a cell to select it and tap it again to type in it, and swipe to
+          scroll. Hold a finger on a cell, then drag to select more cells, or let go for the menu a
+          right-click opens.
         </p>
         <p>
           As in the exam, some hotkeys have been disabled, F2 and F4 among them. Use the ways
@@ -332,6 +346,7 @@ export function HelpWindow() {
   // Opens on a bare title page, with no topic chosen yet.
   const [selected, setSelected] = useState<number | null>(null);
   const topic = selected === null ? null : TOPICS[selected];
+  const small = useSmallScreen();
   return (
     // A phone has room for the topics or for one of them (exam.css).
     <div className={`exam-help${topic ? " exam-help--open" : ""}`}>
@@ -356,7 +371,7 @@ export function HelpWindow() {
           All topics
         </button>
         <h2>{topic ? topic.title : "Practice Test Help"}</h2>
-        {topic ? topic.body : <p>Select a topic from the list.</p>}
+        {topic ? ((small && topic.phoneBody) || topic.body) : <p>Select a topic from the list.</p>}
       </article>
     </div>
   );

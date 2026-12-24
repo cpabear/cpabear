@@ -19,7 +19,7 @@ import {
   worksOnError,
 } from "../calculator/engine";
 import { BackspaceIcon } from "../icons";
-import { isNarrow } from "../screen";
+import { useSmallScreen } from "../screen";
 import { FloatingWindow } from "./FloatingWindow";
 
 interface CalculatorProps {
@@ -28,6 +28,8 @@ interface CalculatorProps {
   /** Whether the tape shows beside the keys. */
   tapeOpen: boolean;
   onToggleTape: () => void;
+  /** False leaves out the memory's keys and value, which a phone folds away. */
+  memoryOpen: boolean;
 }
 
 interface KeyDef {
@@ -46,13 +48,15 @@ const operator = (key: CalcKey, name: string): KeyDef => ({
   className: "exam-calc__key--operator",
 });
 
-/** Five columns, read left to right and top to bottom. */
-const KEYS: KeyDef[] = [
+/** Five columns, read left to right and top to bottom, under the memory's row. */
+const MEMORY_KEYS: KeyDef[] = [
   { key: "MC", tip: "Memory Clear" },
   { key: "MR", tip: "Memory Recall" },
   { key: "MS", tip: "Memory Store" },
   { key: "M+", tip: "Add to memory" },
   { key: "M-", tip: "Subtract from memory" },
+];
+const KEYS: KeyDef[] = [
   { key: "⌫", tip: "Backspace", label: <BackspaceIcon /> },
   { key: "CE", tip: "Clear Entry" },
   { key: "C", tip: "Clear Calculator" },
@@ -78,7 +82,7 @@ const KEYS: KeyDef[] = [
   operator("+", "Add"),
 ];
 
-export function Calculator({ state, press, tapeOpen, onToggleTape }: CalculatorProps) {
+export function Calculator({ state, press, tapeOpen, onToggleTape, memoryOpen }: CalculatorProps) {
   const tipId = useId();
   const rootRef = useRef<HTMLDivElement>(null);
   const tapeRef = useRef<HTMLDivElement>(null);
@@ -167,7 +171,7 @@ export function Calculator({ state, press, tapeOpen, onToggleTape }: CalculatorP
         {/* Read out as it changes, which the box itself is not. */}
         <output className="exam-sr-only">{state.display}</output>
         <div className="exam-calc__keys">
-          {KEYS.map(({ key, label, name, tip, className }) => (
+          {[...(memoryOpen ? MEMORY_KEYS : []), ...KEYS].map(({ key, label, name, tip, className }) => (
             <button
               key={key}
               type="button"
@@ -181,12 +185,14 @@ export function Calculator({ state, press, tapeOpen, onToggleTape }: CalculatorP
             </button>
           ))}
         </div>
-        <div className="exam-calc__memory">
-          <span className="exam-calc__memorylabel">MEM:</span>
-          <span className="exam-calc__memoryvalue" aria-label="Memory">
-            {state.memory}
-          </span>
-        </div>
+        {memoryOpen && (
+          <div className="exam-calc__memory">
+            <span className="exam-calc__memorylabel">MEM:</span>
+            <span className="exam-calc__memoryvalue" aria-label="Memory">
+              {state.memory}
+            </span>
+          </div>
+        )}
       </div>
       {tapeOpen && (
         <div ref={tapeRef} className="exam-calc__tape" aria-label="Calculator tape">
@@ -222,17 +228,47 @@ interface CalculatorWindowProps {
  */
 export function CalculatorWindow(props: CalculatorWindowProps) {
   const [state, press] = useReducer(pressKey, initialCalcState);
-  // On a phone the tape takes room from the question, so it waits to be asked for.
-  const [tapeOpen, setTapeOpen] = useState(() => !isNarrow());
+  const [tapeOpen, setTapeOpen] = useState(true);
+  // On a phone the tape and the memory take room from the question, so they
+  // wait behind buttons in the title bar, and show one at a time. Everywhere
+  // else the calculator is the exam's own.
+  const small = useSmallScreen();
+  const [unfolded, setUnfolded] = useState<"Tape" | "Memory" | null>(null);
+  const fold = (name: "Tape" | "Memory") => (
+    <button
+      type="button"
+      className="exam-calc__fold"
+      aria-expanded={unfolded === name}
+      onClick={() => setUnfolded((now) => (now === name ? null : name))}
+    >
+      {name}
+    </button>
+  );
   return (
     // Like the exam's, it opens in its usual place each time and can be dragged
     // anywhere, off the screen included.
-    <FloatingWindow title="Calculator" className="exam-window--calculator" freeDrag reopenInPlace {...props}>
+    <FloatingWindow
+      title="Calculator"
+      className="exam-window--calculator"
+      freeDrag
+      reopenInPlace
+      docked={small}
+      tools={
+        small && (
+          <>
+            {fold("Tape")}
+            {fold("Memory")}
+          </>
+        )
+      }
+      {...props}
+    >
       <Calculator
         state={state}
         press={press}
-        tapeOpen={tapeOpen}
+        tapeOpen={small ? unfolded === "Tape" : tapeOpen}
         onToggleTape={() => setTapeOpen((open) => !open)}
+        memoryOpen={!small || unfolded === "Memory"}
       />
     </FloatingWindow>
   );

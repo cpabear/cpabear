@@ -1102,7 +1102,7 @@ html[data-practice-view="exam"] body {
 }
 
 /* On a phone the two bands are other heights (exam.css). */
-@media (max-width: 760px) {
+@media (max-width: 700px) {
   html[data-practice-view="exam"] body {
     background-image: linear-gradient(
       #043a4e 40px,

@@ -11,6 +11,10 @@ interface FloatingWindowProps {
   freeDrag?: boolean;
   /** Opens the window where the stylesheet puts it, not where it was left. */
   reopenInPlace?: boolean;
+  /** Keeps the window where the stylesheet puts it, as on a phone. */
+  docked?: boolean;
+  /** Buttons for the title bar, beside the close button. */
+  tools?: ReactNode;
   onActivate: () => void;
   children: ReactNode;
 }
@@ -64,7 +68,7 @@ export function FloatingWindow(props: FloatingWindowProps) {
   if (!open) return null;
 
   const startDrag = (event: PointerEvent<HTMLDivElement>) => {
-    if ((event.target as HTMLElement).closest("button")) return;
+    if (props.docked || (event.target as HTMLElement).closest("button")) return;
     const box = windowRef.current!.getBoundingClientRect();
     grip.current = { dx: event.clientX - box.left, dy: event.clientY - box.top };
     event.currentTarget.setPointerCapture(event.pointerId);
@@ -99,7 +103,7 @@ export function FloatingWindow(props: FloatingWindowProps) {
       aria-label={props.title}
       tabIndex={-1}
       className={`exam-window ${props.className ?? ""}`}
-      style={{ ...(position && { ...position, right: "auto" }), zIndex: props.zIndex }}
+      style={{ ...(position && !props.docked && { ...position, right: "auto" }), zIndex: props.zIndex }}
       onPointerDownCapture={(event) => {
         props.onActivate();
         clearSelectionOutside(event.currentTarget);
@@ -113,6 +117,7 @@ export function FloatingWindow(props: FloatingWindowProps) {
         onPointerCancel={endDrag}
       >
         <span className="exam-window__title">{props.title}</span>
+        {props.tools}
         <button
           type="button"
           className="exam-window__close"
