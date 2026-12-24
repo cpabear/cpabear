@@ -23,7 +23,7 @@ export default function ThemePill({ className }: { className?: string }): React.
       aria-checked={dark}
       aria-label="Dark mode"
       title={dark ? "Switch to light mode" : "Switch to dark mode"}
-      className={clsx(styles.pill, className)}
+      className={clsx("cpab-tap", styles.pill, className)}
       onClick={() => setColorMode(dark ? "light" : "dark")}
     >
       <Sun size={13} aria-hidden className={clsx(styles.pillMarker, styles.pillMarkerSun)} />

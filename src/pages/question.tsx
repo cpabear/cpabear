@@ -78,15 +78,15 @@ export default function QuestionLookup(): React.JSX.Element {
       description="Find a CPA Bear practice question by its ID."
     >
       <main className="container margin-vert--xl" style={{ maxWidth: 640 }}>
-        <h1>Find a question</h1>
+        <h1 style={{ fontSize: "2rem" }}>Find a question</h1>
         {state.kind === "looking" ? (
           <p>Finding question {state.id}...</p>
         ) : (
           <>
             <p>
-              Every practice question in the book has an ID, such as{" "}
-              <code>MCQ-REG-00425</code>, shown at the top right of the
-              question. Type one to go to it.
+              Every practice question has an ID, such as{" "}
+              <code>MCQ-REG-00425</code>, shown under its label. Type one to go
+              to it.
             </p>
             <form onSubmit={onSubmit} style={{ display: "flex", gap: "0.5rem" }}>
               <input
@@ -100,13 +100,25 @@ export default function QuestionLookup(): React.JSX.Element {
                   flex: 1,
                   padding: "0.5rem 0.75rem",
                   border: "1px solid var(--ifm-color-emphasis-400)",
-                  borderRadius: "var(--ifm-global-radius)",
+                  borderRadius: "0.375rem",
                   background: "var(--ifm-background-color)",
                   color: "var(--ifm-font-color-base)",
                   font: "inherit",
                 }}
               />
-              <button type="submit" className="button button--primary">
+              {/* Filled like the site's other main buttons. */}
+              <button
+                type="submit"
+                style={{
+                  minWidth: "4rem",
+                  border: 0,
+                  borderRadius: "0.375rem",
+                  background: "var(--cpab-link-accent)",
+                  color: "var(--cpab-on-green)",
+                  font: "500 0.9375rem var(--ifm-font-family-base)",
+                  cursor: "pointer",
+                }}
+              >
                 Go
               </button>
             </form>
@@ -114,7 +126,7 @@ export default function QuestionLookup(): React.JSX.Element {
               <p className="margin-top--md">
                 "{state.id}" is not a question ID. An ID is MCQ, PRB, or EX,
                 then the exam section and a five-digit number, such as
-                MCQ-REG-00425.
+                MCQ-REG-00425. Simulations (TBS) cannot be looked up here yet.
               </p>
             ) : null}
             {state.kind === "missing" ? (

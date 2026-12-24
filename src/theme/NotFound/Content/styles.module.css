@@ -1,0 +1,30 @@
+/* The 404 page (index.tsx): a bear with a lantern over a few lines of text. */
+
+.page {
+  max-width: 40rem;
+  padding-block: 4rem 2rem;
+}
+
+.bear {
+  display: block;
+  width: 5rem;
+  height: auto;
+  margin-bottom: 1.5rem;
+}
+
+/* The size of the site's other page titles. */
+.title {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.page p a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+  text-decoration-color: var(--cpab-link-underline);
+}
+
+.page p a:hover {
+  text-decoration-color: currentColor;
+}

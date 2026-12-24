@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
+import clsx from "clsx";
 import { useHistory } from "@docusaurus/router";
 import { Search } from "lucide-react";
 import { isExamShown } from "@site/src/components/Practice/settings";
@@ -10,9 +11,10 @@ interface PagefindResult {
 }
 
 interface PagefindResultData {
+  /** The file Pagefind read, such as /far/assets/inventory.html. */
   url: string;
-  title: string;
   excerpt: string;
+  meta: { title?: string };
 }
 
 interface PagefindInstance {
@@ -33,6 +35,12 @@ async function getPagefind(): Promise<PagefindInstance | null> {
   } catch {
     return null;
   }
+}
+
+/** The page's own address, which the site, its links, and Ask AI know it by:
+ *  /far/assets/inventory rather than the file Pagefind read. */
+function pageUrl(file: string): string {
+  return file.replace(/(?:\/index)?\.html(?=$|[?#])/, "") || "/";
 }
 
 // The shortcut as the reader's keyboard labels it: Command on Apple devices,
@@ -57,6 +65,7 @@ export default function SearchBar(): React.ReactElement {
   const [results, setResults] = useState<PagefindResultData[]>([]);
   const [isLoading, setIsLoading] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
+  const modalRef = useRef<HTMLDivElement>(null);
   const history = useHistory();
   const shortcut = useShortcutLabel();
 
@@ -123,16 +132,34 @@ export default function SearchBar(): React.ReactElement {
     };
   }, [query]);
 
-  const handleResultClick = (url: string) => {
+  const goTo = (result: PagefindResultData) => {
     closeModal();
-    history.push(url);
+    history.push(pageUrl(result.url));
+  };
+
+  // The up and down arrows move between the box and the results, and Enter in
+  // the box opens the first one.
+  const onKeyDown = (event: React.KeyboardEvent) => {
+    if (event.key === "Enter" && event.target === inputRef.current) {
+      if (results.length > 0 && !isLoading) goTo(results[0]);
+      return;
+    }
+    const step = { ArrowDown: 1, ArrowUp: -1 }[event.key];
+    if (!step) return;
+    const stops = [
+      inputRef.current,
+      ...(modalRef.current?.querySelectorAll<HTMLElement>("[data-result]") ?? []),
+    ];
+    const next = stops[stops.indexOf(document.activeElement as HTMLInputElement) + step];
+    event.preventDefault();
+    next?.focus();
   };
 
   return (
     <>
       <button
         type="button"
-        className={styles.searchButton}
+        className={clsx("cpab-tap", styles.searchButton)}
         onClick={openModal}
         aria-label="Search"
         aria-keyshortcuts="Control+K Meta+K"
@@ -151,7 +178,7 @@ export default function SearchBar(): React.ReactElement {
           aria-modal="true"
           aria-label="Search"
         >
-          <div className={styles.modal}>
+          <div ref={modalRef} className={styles.modal} onKeyDown={onKeyDown}>
             <div className={styles.inputWrapper}>
               <svg
                 className={styles.inputIcon}
@@ -173,7 +200,8 @@ export default function SearchBar(): React.ReactElement {
                 ref={inputRef}
                 className={styles.input}
                 type="search"
-                placeholder="Search documentation..."
+                aria-label="Search the book"
+                placeholder="Search the book..."
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 autoComplete="off"
@@ -197,21 +225,23 @@ export default function SearchBar(): React.ReactElement {
               )}
               {!isLoading && query && results.length === 0 && (
                 <div className={styles.statusMessage}>
-                  No results for &ldquo;{query}&rdquo;
+                  No results for "{query}"
                 </div>
               )}
               {!isLoading && !query && (
                 <div className={styles.statusMessage}>
-                  Type to search the documentation
+                  Type to search every chapter
                 </div>
               )}
               {results.map((result, i) => (
                 <button
                   key={i}
+                  type="button"
                   className={styles.result}
-                  onClick={() => handleResultClick(result.url)}
+                  data-result=""
+                  onClick={() => goTo(result)}
                 >
-                  <div className={styles.resultTitle}>{result.title}</div>
+                  <div className={styles.resultTitle}>{result.meta.title}</div>
                   <div
                     className={styles.resultExcerpt}
                     // pagefind wraps matches in <mark> tags

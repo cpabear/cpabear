@@ -249,19 +249,22 @@ h6 {
   --ifm-link-hover-color: var(--cpab-link-on-fill);
 }
 
-/* Links in chapter text are underlined, so they never depend on color
+/* Links in chapter text, and on the pages written in Markdown (the license,
+   changelog, terms, and privacy pages), are underlined, so they never depend on color
    alone (green is also the hue of a right answer). The
    underline rests in the link accent (half the link color in dark mode)
    and takes the link's own color on hover. Heading anchors (#) are left
    alone. */
-.markdown a:not(.hash-link) {
+.markdown a:not(.hash-link),
+.mdx-page article a:not(.hash-link) {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
   text-decoration-color: var(--cpab-link-underline);
 }
 
-.markdown a:not(.hash-link):hover {
+.markdown a:not(.hash-link):hover,
+.mdx-page article a:not(.hash-link):hover {
   text-decoration-color: currentColor;
 }
 
@@ -617,6 +620,26 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 
 .navbar-sidebar__close:hover {
   background: var(--ifm-color-emphasis-200);
+}
+
+/* Touch screens: a control smaller than a fingertip keeps its look and takes
+   taps on 44px around its center. */
+@media (pointer: coarse) {
+  :where(.cpab-tap, .navbar__toggle, .navbar-sidebar__close) {
+    position: relative;
+  }
+
+  .cpab-tap::before,
+  .navbar__toggle::before,
+  .navbar-sidebar__close::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: max(100%, 44px);
+    height: max(100%, 44px);
+    transform: translate(-50%, -50%);
+  }
 }
 
 /* Sidebar and mobile drawer menu items: a touch lighter than Infima's 500 */

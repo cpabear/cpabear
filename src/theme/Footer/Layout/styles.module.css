@@ -106,11 +106,17 @@
 /* Phones: one column, the logo and name first, then each link column */
 @media (max-width: 996px) {
   .footer {
-    padding-inline: 1.5rem;
+    padding-inline: 1rem;
   }
 
   .band {
-    margin-inline: -1.5rem;
+    margin-inline: -1rem;
+  }
+
+  /* Links a fingertip tall. */
+  .grid :global(.footer__link-item) {
+    display: block;
+    padding-block: 0.5rem;
   }
 
   .grid {

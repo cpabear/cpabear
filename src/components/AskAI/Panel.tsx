@@ -1,4 +1,5 @@
 import React, {
+  useCallback,
   useEffect,
   useId,
   useLayoutEffect,
@@ -909,6 +910,24 @@ function Conversation({
     lastTop.current = el.scrollTop;
   };
 
+  // The end of the conversation, for the effects below. In the phone's half
+  // sheet an answer is longer than the view, and following it to its end
+  // would leave the reader at its last lines. There the view follows it only
+  // until the question reaches the top, and never moves back up.
+  const toEnd = useCallback(() => {
+    const el = scrollRef.current;
+    if (!el) return;
+    if (!phone) {
+      el.scrollTop = el.scrollHeight;
+      return;
+    }
+    const asked = [...el.querySelectorAll<HTMLElement>("[data-asked]")].pop();
+    const top = asked
+      ? asked.getBoundingClientRect().top - el.getBoundingClientRect().top + el.scrollTop - 8
+      : el.scrollHeight;
+    el.scrollTop = Math.max(el.scrollTop, Math.min(top, el.scrollHeight));
+  }, [phone]);
+
   // A new question scrolls to the bottom; an answer coming in keeps the
   // view at the bottom only if the reader has not scrolled up to read.
   const last = state.messages[count - 1];
@@ -916,9 +935,8 @@ function Conversation({
     stick.current = count > 0;
   }, [count]);
   useLayoutEffect(() => {
-    const el = scrollRef.current;
-    if (el && stick.current) el.scrollTop = el.scrollHeight;
-  }, [count, last?.role === "assistant" ? last.text : null, state.notice]);
+    if (stick.current) toEnd();
+  }, [toEnd, count, last?.role === "assistant" ? last.text : null, state.notice]);
   // Anything else that makes the conversation taller while the reader is at
   // its end keeps the end in view too: the buttons under a finished answer,
   // the suggested questions after it, and math or a table that lays out late.
@@ -928,11 +946,11 @@ function Conversation({
     const content = el?.firstElementChild;
     if (!el || !content || typeof ResizeObserver === "undefined") return;
     const observer = new ResizeObserver(() => {
-      if (stick.current) el.scrollTop = el.scrollHeight;
+      if (stick.current) toEnd();
     });
     observer.observe(content);
     return () => observer.disconnect();
-  }, [intro]);
+  }, [intro, toEnd]);
 
   return (
     <>
@@ -1003,7 +1021,7 @@ function Conversation({
 
 function UserBubble({ message }: { message: UserMessage }): React.JSX.Element {
   return (
-    <div className={styles.userTurn}>
+    <div className={styles.userTurn} data-asked="">
       {message.question ? (
         <span className={styles.attachmentLabel}>
           <ScrollText aria-hidden="true" />
