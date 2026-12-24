@@ -6,7 +6,7 @@ chapter: bar-employee-benefit-plans
 title: Defined benefit vs. defined contribution
 section: two-kinds-of-pension-plan
 
-What does a defined benefit plan promise, what does a defined contribution plan promise, and who bears the investment risk in each?
+Defined benefit vs. defined contribution plan
 
 ???
 
@@ -21,7 +21,7 @@ A 401(k) plan is a defined contribution plan.
 title: Plans that report an obligation
 section: two-kinds-of-pension-plan
 
-Which kind of pension plan reports a benefit obligation in its own statements, and how is it measured?
+Which kind of pension plan reports a benefit obligation?
 
 ???
 
@@ -33,7 +33,7 @@ A defined contribution plan has none, because each participant is entitled only 
 title: Statements every pension plan presents
 section: required-financial-statements
 
-Which two financial statements must both defined benefit and defined contribution pension plans present?
+Two statements every pension plan presents
 
 ???
 
@@ -44,7 +44,7 @@ Which two financial statements must both defined benefit and defined contributio
 title: Extra information for defined benefit plans
 section: required-financial-statements
 
-What two items must a defined benefit plan present in addition to the two net asset statements, and where may they appear?
+Defined benefit plan statements: two extra items
 
 ???
 
@@ -57,7 +57,7 @@ They may be separate statements, combined with the net asset statements, or **in
 title: Benefit information date
 section: required-financial-statements
 
-A defined benefit plan presents its accumulated plan benefits as of the **beginning** of the year. What else must it present?
+Accumulated plan benefits at beginning of year: what else is required?
 
 ???
 
@@ -69,7 +69,7 @@ An end-of-year benefit date is preferred.
 title: Statement of cash flows for a plan
 section: the-statement-of-cash-flows
 
-Must a pension plan present a statement of cash flows?
+Pension plan: statement of cash flows required?
 
 ???
 
@@ -81,7 +81,7 @@ A plan is encouraged to add one when it would show something relevant about its 
 title: Measuring participant loans
 section: measuring-plan-assets
 
-How does a 401(k) plan report and measure loans to its participants?
+401(k) plan's loans to participants: measurement
 
 ???
 
@@ -91,7 +91,7 @@ As **notes receivable from participants**, at **unpaid principal plus accrued in
 title: Benefit-responsive investment contracts
 section: measuring-plan-assets
 
-At what amount does a defined contribution plan measure a fully benefit-responsive investment contract?
+Fully benefit-responsive investment contract: measured at?
 
 ???
 
@@ -101,7 +101,7 @@ At **contract value**, the amount participants would receive if they transacted 
 title: Evidence of an employer's commitment
 section: contributions-receivable
 
-What four things can each show that an employer has formally committed to a plan contribution it has not yet paid?
+Formal commitment to a plan contribution: four signs
 
 ???
 
@@ -114,7 +114,7 @@ What four things can each show that an employer has formally committed to a plan
 title: Unpaid employer contributions
 section: contributions-receivable
 
-An employer has not yet paid a contribution at year-end. When does the pension plan report it as a receivable?
+Unpaid employer contribution: when is it a plan receivable?
 
 ???
 
@@ -124,7 +124,7 @@ When it is due at the reporting date under a **legal or contractual requirement*
 title: Accrued pension cost and the plan
 section: contributions-receivable
 
-At year-end, a sponsor has accrued pension cost but has no legal requirement or formal commitment to contribute. Does the plan record a contribution receivable?
+Sponsor's accrued pension cost alone: a plan receivable?
 
 ???
 
@@ -134,7 +134,9 @@ At year-end, a sponsor has accrued pension cost but has no legal requirement or 
 title: Net assets available for benefits
 section: statement-of-net-assets-available-for-benefits
 
-A defined benefit plan has assets of \$5,250,000, accrued expenses of \$30,000, and \$120,000 due to a broker. Accumulated plan benefits are \$4,800,000. What are net assets available for benefits?
+Plan assets \$5,250,000, accrued expenses \$30,000, due to broker \$120,000, accumulated benefits \$4,800,000.
+
+Net assets available for benefits?
 
 ???
 
@@ -146,7 +148,9 @@ The benefit obligation is **not** a liability on this statement.
 title: Unsettled trades at year-end
 section: trade-date-accounting
 
-A pension plan sells bonds for \$80,000 on December 30, and the sale settles on January 3. How does its December 31 statement of net assets show the sale?
+Pension plan sells bonds for \$80,000 December 30, settling January 3.
+
+Shown how at December 31?
 
 ???
 
@@ -158,7 +162,7 @@ For an unsettled purchase, the securities are in investments and the unpaid pric
 title: Additions and deductions
 section: statement-of-changes-in-net-assets-available-for-benefits
 
-In a plan's statement of changes in net assets available for benefits, what are the main additions and the two main deductions?
+Benefit plan's net assets: main additions vs. deductions
 
 ???
 
@@ -170,7 +174,9 @@ In a plan's statement of changes in net assets available for benefits, what are 
 title: Net appreciation in fair value
 section: statement-of-changes-in-net-assets-available-for-benefits
 
-A plan has a \$40,000 realized gain on bonds it sold and a \$25,000 unrealized loss on stock it still holds. What net appreciation in fair value does it report?
+Plan's realized gain \$40,000, unrealized loss \$25,000.
+
+Net appreciation in fair value?
 
 ???
 
@@ -180,7 +186,9 @@ A plan has a \$40,000 realized gain on bonds it sold and a \$25,000 unrealized l
 title: Ending net assets
 section: statement-of-changes-in-net-assets-available-for-benefits
 
-A plan starts the year with net assets of \$8,000,000. Interest and dividends are \$300,000, net appreciation \$500,000, contributions \$600,000, benefits paid \$900,000, and administrative expenses \$100,000. What are ending net assets?
+Plan opens at \$8,000,000. Interest \$300,000, appreciation \$500,000, contributions \$600,000, benefits \$900,000, expenses \$100,000.
+
+Ending net assets?
 
 ???
 
@@ -190,7 +198,7 @@ A plan starts the year with net assets of \$8,000,000. Interest and dividends ar
 title: Accumulated plan benefit categories
 section: accumulated-plan-benefits-defined-benefit-plans-only
 
-In what three categories does a defined benefit plan report accumulated plan benefits?
+Accumulated plan benefits: three categories
 
 ???
 
@@ -204,7 +212,9 @@ Only benefits attributable to service to date are included, at their actuarial p
 title: Funded status of a plan
 section: example-statement-of-accumulated-plan-benefits
 
-A defined benefit plan has net assets available for benefits of \$5,100,000. The actuarial present value of its accumulated plan benefits is \$5,600,000 at the same date. What is its funded status?
+Net assets available for benefits \$5,100,000, accumulated plan benefits \$5,600,000.
+
+Funded status?
 
 ???
 
@@ -214,7 +224,7 @@ A defined benefit plan has net assets available for benefits of \$5,100,000. The
 title: Changes in accumulated plan benefits
 section: example-statement-of-changes-in-accumulated-plan-benefits
 
-At a minimum, the effects of which three factors must a defined benefit plan show, when significant, in explaining the change in accumulated plan benefits?
+Change in accumulated plan benefits: three factors to show
 
 ???
 
@@ -226,7 +236,7 @@ At a minimum, the effects of which three factors must a defined benefit plan sho
 title: Effect of a new participant loan
 section: defined-contribution-plan-example
 
-A participant borrows \$10,000 from a 401(k) account and later repays it with interest. What effect do the loan, the principal repayments, and the interest have on the plan's net assets?
+401(k) participant loan: effect on the plan's net assets
 
 ???
 
@@ -236,7 +246,7 @@ The loan and the principal repayments have **no effect**: money only moves betwe
 title: Participant loans in default
 section: participant-loans-in-default
 
-How does a 401(k) plan report a participant's loan that defaults, and how does the default affect net assets?
+401(k) participant loan defaults: how reported
 
 ???
 
@@ -246,7 +256,9 @@ The unpaid balance leaves notes receivable and is reported as **benefits paid**,
 title: Ending balance of participant loans
 section: participant-loans-in-default
 
-A 401(k) plan starts the year with \$300,000 of notes receivable from participants. Participants borrow \$100,000 and repay \$60,000 of principal, and \$15,000 of loans default. What is the ending balance?
+401(k) participant notes \$300,000, new loans \$100,000, principal repaid \$60,000, defaults \$15,000.
+
+Ending balance?
 
 ???
 
@@ -256,7 +268,9 @@ A 401(k) plan starts the year with \$300,000 of notes receivable from participan
 title: Forfeited account balance
 section: forfeitures
 
-A participant leaves a 401(k) plan with an account of \$40,000, of which \$25,000 is vested. How do the two parts affect the plan's net assets?
+Participant leaves 401(k): account \$40,000, vested \$25,000.
+
+Effect of each part on plan net assets?
 
 ???
 
@@ -266,7 +280,9 @@ The **\$25,000** vested balance is a benefit paid, a deduction. The **\$15,000**
 title: Forfeitures used for contributions
 section: forfeitures
 
-An employer's match under the plan formula is \$900,000, and the plan applies \$35,000 of forfeitures against it. What does the plan report as employer contributions?
+Employer match \$900,000, forfeitures applied \$35,000.
+
+Employer contributions reported by the plan?
 
 ???
 
@@ -276,7 +292,7 @@ An employer's match under the plan formula is \$900,000, and the plan applies \$
 title: Defined benefit plan disclosures
 section: note-disclosures
 
-Which four note disclosures does a defined benefit plan add that a defined contribution plan does not need?
+Four note disclosures only a defined benefit plan needs
 
 ???
 
@@ -289,7 +305,7 @@ Which four note disclosures does a defined benefit plan add that a defined contr
 title: Disclosures no longer required
 section: note-disclosures
 
-Which two investment disclosures that older materials list are no longer required of employee benefit plans?
+Benefit plans: two investment disclosures no longer required
 
 ???
 

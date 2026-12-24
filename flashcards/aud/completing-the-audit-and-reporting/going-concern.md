@@ -6,7 +6,7 @@ chapter: aud-going-concern
 title: Substantial doubt
 section: managements-evaluation-and-the-auditors
 
-Under U.S. GAAP, when does substantial doubt about an entity's ability to continue as a going concern exist?
+Substantial doubt about going concern, U.S. GAAP
 
 ???
 
@@ -16,7 +16,7 @@ When, considering conditions and events in the aggregate, it is **probable** tha
 title: Management's role vs. the auditor's
 section: managements-evaluation-and-the-auditors
 
-What does management evaluate about going concern under U.S. GAAP, and what does the auditor evaluate?
+Going concern evaluation: management vs. auditor
 
 ???
 
@@ -28,7 +28,7 @@ What does management evaluate about going concern under U.S. GAAP, and what does
 title: Designing procedures for an issuer
 section: managements-evaluation-and-the-auditors
 
-For an issuer, must the auditor design procedures solely to look for going concern problems?
+Issuer: audit procedures solely for going concern required?
 
 ???
 
@@ -38,7 +38,7 @@ For an issuer, must the auditor design procedures solely to look for going conce
 title: Notes when substantial doubt is raised
 section: what-management-must-disclose
 
-Conditions raise substantial doubt under U.S. GAAP. What three things must the notes cover, whether or not management's plans alleviate the doubt?
+U.S. GAAP substantial doubt: three disclosures, alleviated or not
 
 ???
 
@@ -50,7 +50,7 @@ Conditions raise substantial doubt under U.S. GAAP. What three things must the n
 title: Statement that substantial doubt exists
 section: what-management-must-disclose
 
-Under U.S. GAAP, when must the notes state that there is substantial doubt about the entity's ability to continue as a going concern?
+When notes must state that substantial doubt exists
 
 ???
 
@@ -62,7 +62,7 @@ If the plans do alleviate the doubt, the notes still describe the conditions, ma
 title: Look-ahead period, nonissuer
 section: the-look-ahead-period
 
-For a nonissuer under U.S. GAAP, how far ahead does the going concern evaluation look, and from what date?
+Going concern look-ahead period: nonissuer, U.S. GAAP
 
 ???
 
@@ -72,7 +72,7 @@ For a nonissuer under U.S. GAAP, how far ahead does the going concern evaluation
 title: Look-ahead period, issuer
 section: the-look-ahead-period
 
-Under PCAOB standards, how far ahead does the auditor's going concern evaluation look?
+Auditor's going concern look-ahead period: PCAOB
 
 ???
 
@@ -84,7 +84,7 @@ Management of an issuer still uses the longer GAAP period, one year after issuan
 title: Look-ahead period, government
 section: the-look-ahead-period
 
-For a city that follows GASB standards, what is the going concern look-ahead period?
+Going concern look-ahead period: GASB
 
 ???
 
@@ -94,7 +94,9 @@ For a city that follows GASB standards, what is the going concern look-ahead per
 title: Working out the end dates
 section: the-look-ahead-period
 
-Statements for the year ended June 30, Year 1, are issued on September 20, Year 1. When does the auditor's look-ahead period end for a nonissuer under U.S. GAAP, and what is the latest it can end for an issuer?
+Year ended June 30, Year 1, issued September 20, Year 1.
+
+Auditor's going concern look-ahead ends: nonissuer vs. issuer?
 
 ???
 
@@ -106,7 +108,7 @@ Statements for the year ended June 30, Year 1, are issued on September 20, Year 
 title: Evaluation that stops too soon
 section: when-managements-evaluation-falls-short
 
-A nonissuer's management evaluated going concern for only 12 months from the balance sheet date, which is shorter than U.S. GAAP requires. What does the auditor do?
+Nonissuer's going concern evaluation too short: auditor's response
 
 ???
 
@@ -118,7 +120,7 @@ The evaluation stays management's. The auditor evaluates it but does not prepare
 title: Management will not evaluate
 section: when-managements-evaluation-falls-short
 
-A nonissuer's management refuses to make or extend its going concern evaluation, and the auditor cannot obtain sufficient appropriate evidence. How is the report affected?
+Nonissuer won't evaluate going concern, evidence lacking: opinion
 
 ???
 
@@ -128,7 +130,7 @@ It is a **scope limitation**: a **qualified opinion** if the possible effects ar
 title: Where going concern problems surface
 section: procedures-that-surface-going-concern-problems
 
-What six audit procedures, done for other purposes, often bring going concern problems to light?
+Going concern problems: six procedures that reveal them
 
 ???
 
@@ -143,7 +145,7 @@ What six audit procedures, done for other purposes, often bring going concern pr
 title: Groups of warning conditions
 section: conditions-and-events-that-may-raise-substantial-doubt
 
-Into what four groups do the conditions that may raise substantial doubt fall?
+Conditions raising substantial doubt: four groups
 
 ???
 
@@ -156,7 +158,7 @@ Into what four groups do the conditions that may raise substantial doubt fall?
 title: Effect of a single warning condition
 section: conditions-and-events-that-may-raise-substantial-doubt
 
-Koala Co. has defaulted on a loan. Does that condition by itself mean that substantial doubt exists?
+Loan default alone: does substantial doubt exist?
 
 ???
 
@@ -166,7 +168,7 @@ Koala Co. has defaulted on a loan. Does that condition by itself mean that subst
 title: When plans alleviate doubt
 section: evaluating-managements-plans
 
-Management's plans alleviate substantial doubt only if they pass what two-part test?
+Plans that alleviate substantial doubt: two-part test
 
 ???
 
@@ -177,7 +179,7 @@ Management's plans alleviate substantial doubt only if they pass what two-part t
 title: Refinancing plan without a lender
 section: evaluating-managements-plans
 
-Polar Co.'s loan matures in five months. Management plans to refinance it and has contacted several banks, but none has committed. Does the plan alleviate substantial doubt?
+Refinancing plan, no lender committed: doubt alleviated?
 
 ???
 
@@ -187,7 +189,7 @@ Polar Co.'s loan matures in five months. Management plans to refinance it and ha
 title: Support from an owner or parent
 section: support-from-an-owner-or-parent
 
-Management's plan relies on a parent company to cover shortfalls. What two things must the auditor find evidence of, and where does that evidence usually come from?
+Parent support in a going concern plan: two things to prove
 
 ???
 
@@ -200,7 +202,7 @@ Management's written representations add to this evidence but cannot replace it.
 title: Support letter from a weak parent
 section: support-from-an-owner-or-parent
 
-A subsidiary has a signed support letter from its parent, but the parent has defaulted on its own debt and has little cash. What does the letter prove?
+Support letter from a parent in default: what it proves
 
 ???
 
@@ -210,7 +212,7 @@ A subsidiary has a signed support letter from its parent, but the parent has def
 title: Required wording in the report
 section: when-substantial-doubt-remains-and-disclosure-is-adequate
 
-When the auditor adds going concern language to a report, which two terms must it use, and what kind of language must it avoid?
+Going concern report language: required vs. avoided
 
 ???
 
@@ -222,7 +224,7 @@ It should avoid **conditional language**, such as saying the entity "may" be una
 title: Report placement, issuer vs. nonissuer
 section: when-substantial-doubt-remains-and-disclosure-is-adequate
 
-Substantial doubt remains and is adequately disclosed. What does the auditor add to the report for a nonissuer, and what for an issuer?
+Reporting substantial doubt: nonissuer vs. issuer
 
 ???
 
@@ -234,7 +236,7 @@ Substantial doubt remains and is adequately disclosed. What does the auditor add
 title: Opinion when disclosure is adequate
 section: when-substantial-doubt-remains-and-disclosure-is-adequate
 
-Substantial doubt about Grizzly Inc. remains, and its notes disclose it adequately. What type of opinion does the auditor normally issue?
+Substantial doubt adequately disclosed: opinion
 
 ???
 
@@ -244,7 +246,7 @@ An **unmodified opinion**, with a going concern section (nonissuer) or explanato
 title: Opinion when disclosure is inadequate
 section: other-outcomes
 
-Substantial doubt remains, but management's going concern disclosure is inadequate. What type of opinion results, and why?
+Substantial doubt inadequately disclosed: opinion
 
 ???
 
@@ -254,7 +256,7 @@ A **qualified or adverse** opinion, because inadequate disclosure is a **departu
 title: Report when doubt is alleviated
 section: other-outcomes
 
-Management's plans alleviate substantial doubt. What going concern language goes in the auditor's report?
+Substantial doubt alleviated: going concern report language
 
 ???
 
@@ -266,7 +268,7 @@ The auditor still evaluates the disclosures GAAP requires about the conditions a
 title: Going concern basis is wrong
 section: other-outcomes
 
-The statements use the going concern basis, but the auditor judges that basis inappropriate. What opinion does the auditor issue?
+Going concern basis used but inappropriate: opinion
 
 ???
 
@@ -278,7 +280,7 @@ Compare inadequate disclosure of substantial doubt, which leads to a qualified o
 title: Several significant uncertainties
 section: other-outcomes
 
-In a rare case, an entity faces several significant uncertainties together, including going concern. What may the auditor do instead of adding a going concern section or paragraph?
+Several significant uncertainties at once: rare option
 
 ???
 
@@ -288,7 +290,7 @@ In a rare case, an entity faces several significant uncertainties together, incl
 title: Prior-year doubt since removed
 section: other-outcomes
 
-Last year's report had a going concern section. The doubt has been removed this year, and both years' statements are presented. Is last year's section repeated?
+Going concern doubt removed: repeat last year's section?
 
 ???
 

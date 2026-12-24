@@ -6,7 +6,7 @@ chapter: far-public-company-reporting
 title: Regulation S-X vs. S-K
 section: the-secs-role
 
-What does SEC Regulation S-X govern, and what does Regulation S-K govern?
+Regulation S-X vs. Regulation S-K
 
 ???
 
@@ -17,7 +17,7 @@ What does SEC Regulation S-X govern, and what does Regulation S-K govern?
 title: Filer categories
 section: filer-categories
 
-What public float puts a company in each of the three SEC filer categories, and when is the float measured?
+SEC filer categories: three public float ranges
 
 ???
 
@@ -31,7 +31,7 @@ Public float is the market value of common equity held by **nonaffiliates**, mea
 title: Smaller reporting company
 section: filer-categories
 
-What two tests, either of which is enough, make a company a smaller reporting company?
+Smaller reporting company: two alternative tests
 
 ???
 
@@ -44,7 +44,7 @@ A company that qualifies under the revenue test is a **non-accelerated filer** e
 title: ICFR reports
 section: form-10-k-annual-report
 
-Which SEC filers must include management's report on internal control over financial reporting (ICFR) in the 10-K, and which must include the auditor's attestation?
+10-K ICFR reports: management's vs. auditor's
 
 ???
 
@@ -55,7 +55,7 @@ Which SEC filers must include management's report on internal control over finan
 title: Form 10-K items
 section: form-10-k-annual-report
 
-What are Items 7, 7A, and 8 of Form 10-K?
+Form 10-K: Items 7, 7A, and 8
 
 ???
 
@@ -69,7 +69,7 @@ Smaller reporting companies may omit Item 7A.
 title: Form 10-K years
 section: form-10-k-annual-report
 
-How many years of each audited financial statement does a 10-K present?
+Form 10-K: years of audited statements
 
 ???
 
@@ -79,7 +79,7 @@ Balance sheets for **two** years, and the other statements generally for **three
 title: Form 10-K deadlines
 section: form-10-k-annual-report
 
-How many days after fiscal year-end is the 10-K due for each filer category?
+10-K due dates by filer category
 
 ???
 
@@ -93,7 +93,7 @@ The largest filers have the shortest deadline.
 title: Form 10-Q: number and auditor's role
 section: form-10-q-quarterly-report
 
-How many 10-Qs does a public company file each year, and what does the auditor do with their financial statements?
+Form 10-Q: how many per year?
 
 ???
 
@@ -103,7 +103,7 @@ How many 10-Qs does a public company file each year, and what does the auditor d
 title: Form 10-Q items
 section: form-10-q-quarterly-report
 
-What are the first three items in Part I of Form 10-Q?
+Form 10-Q, Part I: first three items
 
 ???
 
@@ -115,7 +115,7 @@ What are the first three items in Part I of Form 10-Q?
 title: Form 10-Q deadlines
 section: form-10-q-quarterly-report
 
-How many days after quarter-end is the 10-Q due for each filer category?
+10-Q due dates by filer category
 
 ???
 
@@ -126,7 +126,7 @@ How many days after quarter-end is the 10-Q due for each filer category?
 title: How GAAP views a quarter
 section: form-10-q-quarterly-report
 
-Under U.S. GAAP, is a quarter a stand-alone period or part of the year, and what does that mean for income tax expense?
+Quarter under GAAP: stand-alone or part of the year?
 
 ???
 
@@ -136,7 +136,7 @@ It is an **integral part of the year**. Each quarter's income tax expense applie
 title: Form 10-Q: balance sheet dates
 section: periods-presented-in-a-10-q
 
-Which two balance sheets appear in a calendar-year company's 10-Q for the quarter ended June 30, Year 2?
+Calendar-year 10-Q for June 30, Year 2: two balance sheets
 
 ???
 
@@ -148,7 +148,7 @@ June 30, Year 1, is added only when it is needed to understand the effect of sea
 title: Form 10-Q: periods covered
 section: periods-presented-in-a-10-q
 
-In a third-quarter 10-Q, what periods do the income statement and the statement of cash flows cover?
+Third-quarter 10-Q: income statement vs. cash flow periods
 
 ???
 
@@ -161,7 +161,9 @@ Each is compared with the same periods of the preceding year.
 title: Interim inventory recovery
 section: inventory-in-interim-periods
 
-In the first quarter, Polar Co. writes inventory down \$30,000 for a decline it does not expect to reverse. In the third quarter, the same inventory's value rises \$45,000. What does each quarter report?
+First quarter: \$30,000 inventory write-down, no reversal expected. Third quarter: value rises \$45,000.
+
+Reported in each?
 
 ???
 
@@ -171,7 +173,9 @@ In the first quarter, Polar Co. writes inventory down \$30,000 for a decline it 
 title: Interim LIFO liquidation
 section: inventory-in-interim-periods
 
-During a quarter, a LIFO company sells 1,000 units from a base layer that cost \$10 each. It expects to replace them by year-end at \$16. What cost of goods sold does it charge for them?
+Interim LIFO liquidation: 1,000 units that cost \$10, to be replaced by year-end at \$16.
+
+Cost of goods sold?
 
 ???
 
@@ -181,7 +185,7 @@ During a quarter, a LIFO company sells 1,000 units from a base layer that cost \
 title: Form 8-K deadline
 section: form-8-k-current-report
 
-When must a Form 8-K generally be filed, and when does the clock start for a cybersecurity incident?
+Form 8-K deadline
 
 ???
 
@@ -191,7 +195,7 @@ Within **4 business days** of the triggering event. For a cybersecurity incident
 title: Complex capital structure
 section: earnings-per-share-eps
 
-What makes a capital structure complex, and which EPS figures does the company then report?
+Complex capital structure
 
 ???
 
@@ -201,7 +205,7 @@ It has **potentially dilutive securities**: options, warrants, convertibles, or 
 title: Preferred dividends in EPS
 section: numerator-income-available-to-common-shareholders
 
-Which preferred dividends are subtracted from net income in basic EPS?
+Basic EPS: which preferred dividends are subtracted?
 
 ???
 
@@ -212,7 +216,9 @@ Which preferred dividends are subtracted from net income in basic EPS?
 title: Loss per share
 section: net-losses-and-discontinued-operations
 
-Grizzly Inc. has a net loss of \$190,000, an undeclared \$10,000 cumulative preferred dividend for the year, and 100,000 weighted average common shares. What is its basic loss per share?
+Net loss \$190,000, undeclared cumulative preferred dividend \$10,000, 100,000 weighted average shares.
+
+Basic loss per share?
 
 ???
 
@@ -224,7 +230,9 @@ The preferred dividend is added to a loss, so the loss per share grows.
 title: Weighted average shares
 section: denominator-weighted-average-shares-outstanding
 
-A calendar-year company has 200,000 common shares on January 1, issues 60,000 on March 1, and buys back 30,000 on September 1. What are its weighted average shares?
+200,000 shares on January 1, 60,000 issued March 1, 30,000 bought back September 1.
+
+Weighted average shares?
 
 ???
 
@@ -238,7 +246,9 @@ A calendar-year company has 200,000 common shares on January 1, issues 60,000 on
 title: Stock split in EPS
 section: stock-dividends-and-stock-splits
 
-A calendar-year company has 50,000 common shares on January 1, issues 10,000 on July 1, and splits its stock 2-for-1 on October 1. What are its weighted average shares?
+50,000 shares on January 1, 10,000 issued July 1, 2-for-1 split October 1.
+
+Weighted average shares?
 
 ???
 
@@ -250,7 +260,9 @@ A split or stock dividend is treated as if it occurred at the **beginning of the
 title: If-converted bonds
 section: if-converted-method-convertible-securities
 
-Panda Industries has \$500,000 of 8% convertible bonds, issued at face, outstanding all year, and convertible into 20,000 shares. The tax rate is 25%. What are the if-converted adjustments for diluted EPS?
+\$500,000 of 8% bonds, issued at face, convertible into 20,000 shares all year; 25% tax rate.
+
+If-converted adjustments?
 
 ???
 
@@ -263,7 +275,9 @@ Conversion is assumed at the beginning of the period, or at issuance if later.
 title: If-converted preferred
 section: if-converted-method-convertible-securities
 
-Kodiak has 5,000 shares of \$4 convertible preferred stock, each convertible into 3 common shares. The tax rate is 25%. What are the if-converted adjustments for diluted EPS?
+5,000 shares of \$4 preferred, each convertible into 3 common shares; 25% tax rate.
+
+If-converted adjustments?
 
 ???
 
@@ -276,7 +290,9 @@ There is **no tax adjustment**, because preferred dividends are not tax-deductib
 title: Convertible bond discount
 section: bonds-issued-at-a-discount-or-premium
 
-Convertible bonds paid \$40,000 of cash interest this year, and \$8,000 of their discount was amortized. The tax rate is 25%. What amount does diluted EPS add back?
+Convertible bonds: \$40,000 cash interest, \$8,000 discount amortized, 25% tax rate.
+
+Diluted EPS add-back?
 
 ???
 
@@ -288,7 +304,9 @@ The add-back is after-tax **interest expense**, not the cash coupon. For bonds i
 title: Options in diluted EPS
 section: treasury-stock-method-options-and-warrants
 
-Bear Co. has 12,000 options with an exercise price of \$30, and the average market price is \$40. How many shares do they add to diluted EPS?
+12,000 options, exercise price \$30, average market price \$40.
+
+Shares added to diluted EPS?
 
 ???
 
@@ -300,7 +318,9 @@ The numerator does not change. Options are dilutive only when the exercise price
 title: Diluted EPS with one security
 section: antidilution
 
-Basic EPS is \$3.00. The only potentially dilutive security would add \$40,000 to the numerator and 10,000 shares to the denominator. What is diluted EPS?
+Basic EPS \$3.00. One potentially dilutive security would add \$40,000 to the numerator and 10,000 shares.
+
+Diluted EPS?
 
 ???
 
@@ -310,7 +330,7 @@ Basic EPS is \$3.00. The only potentially dilutive security would add \$40,000 t
 title: Order of testing dilution
 section: antidilution
 
-A company has several potentially dilutive securities. In what order do they enter diluted EPS, and when do you stop?
+Diluted EPS: order of dilutive securities
 
 ???
 
@@ -320,7 +340,7 @@ From the **lowest incremental EPS** (most dilutive) to the highest, one at a tim
 title: Options with a continuing operations loss
 section: antidilution
 
-A company has a loss from continuing operations, but a gain on discontinued operations makes net income positive. How do its stock options affect diluted EPS?
+Continuing operations loss, positive net income: do options dilute?
 
 ???
 
@@ -330,7 +350,9 @@ A company has a loss from continuing operations, but a gain on discontinued oper
 title: Conversion during the year
 section: securities-converted-or-exercised-during-the-year
 
-On September 1, holders convert all of a calendar-year company's convertible bonds, which are dilutive, into 12,000 shares. How many weighted shares go into basic EPS, and how many more does diluted EPS add?
+Dilutive bonds converted into 12,000 shares on September 1 (calendar year).
+
+Weighted shares in basic EPS? Added in diluted?
 
 ???
 
@@ -342,7 +364,7 @@ Diluted EPS also adds back the after-tax interest recognized before the conversi
 title: EPS presentation
 section: eps-disclosure-requirements
 
-For which income amounts must EPS be on the face of the income statement, and where may EPS for discontinued operations go?
+Income amounts that need EPS on the face
 
 ???
 

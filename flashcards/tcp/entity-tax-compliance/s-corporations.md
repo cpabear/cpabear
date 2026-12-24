@@ -6,7 +6,7 @@ chapter: tcp-s-corporations
 title: S and C short years
 section: the-s-and-c-short-years
 
-A calendar-year corporation's S election terminates on September 1. What dates do the S short year and the C short year cover, and when are the two returns due?
+Calendar-year S election ends September 1: S and C short years
 
 ???
 
@@ -19,7 +19,7 @@ Both returns are due on the due date of the **C short-year return**, including e
 title: Splitting income when the election ends
 section: the-s-and-c-short-years
 
-An S election terminates partway through the year. What is the default way to split the year's income between the S and C short years, and when is closing the books required instead?
+S election ends midyear: default income split
 
 ???
 
@@ -31,7 +31,7 @@ Otherwise it is elective, with the consent of everyone who was a shareholder dur
 title: Order of stock basis adjustments
 section: adjustments-and-their-order
 
-In what order do a year's items adjust an S corporation shareholder's stock basis?
+S corp stock basis: order of adjustments
 
 ???
 
@@ -46,7 +46,9 @@ Basis never goes below zero. Losses come last, so a distribution is tested befor
 title: Computing the loss allowed
 section: adjustments-and-their-order
 
-An S corporation shareholder has \$20,000 of stock basis and no debt basis. This year brings \$35,000 of income, \$45,000 of distributions, \$4,000 of nondeductible expenses, and a \$10,000 loss. How much of the loss is allowed?
+S corp stock basis \$20,000, no debt basis. Income \$35,000, distributions \$45,000, nondeductible \$4,000, loss \$10,000.
+
+Loss allowed?
 
 ???
 
@@ -61,7 +63,7 @@ An S corporation shareholder has \$20,000 of stock basis and no debt basis. This
 title: Property the corporation gives to charity
 section: adjustments-and-their-order
 
-An S corporation gives appreciated property to charity. By what amount does each shareholder's stock basis fall?
+S corp gives appreciated property to charity: stock basis reduction
 
 ???
 
@@ -73,7 +75,9 @@ The charitable deduction that passes through generally reflects FMV, so the appr
 title: Contributed property with a large liability
 section: contributions-of-noncash-property
 
-Jordan, who owns all of Bear Co., an S corporation, contributes equipment (FMV \$100,000, adjusted basis \$30,000). Bear Co. assumes its \$42,000 liability. Find Jordan's gain, the stock basis added, and Bear Co.'s basis in the equipment.
+Jordan gives wholly owned S corp Bear Co. equipment: basis \$30,000, liability assumed \$42,000.
+
+Gain, stock basis added, Bear's basis?
 
 ???
 
@@ -87,7 +91,7 @@ A liability assumed always reduces stock basis, even when it is below the proper
 title: Sources of debt basis
 section: debt-basis
 
-Which of these give an S corporation shareholder debt basis: a bank loan to the corporation, the shareholder's guarantee of that loan, a payment on the guarantee, and the shareholder's own loan to the corporation?
+S corp debt basis: bank loan, guarantee, payment on it, shareholder's loan?
 
 ???
 
@@ -102,7 +106,9 @@ Partners get basis from entity debt; S corporation shareholders do not.
 title: Loss above stock basis
 section: using-debt-basis-to-deduct-losses
 
-An S corporation shareholder has \$15,000 of stock basis and \$20,000 of debt basis. The shareholder's share of the year's loss is \$50,000. How much clears the basis limit, and what bases are left?
+S corp shareholder: stock basis \$15,000, debt basis \$20,000, share of loss \$50,000.
+
+Loss clearing the basis limit, and bases left?
 
 ???
 
@@ -114,7 +120,9 @@ The \$35,000 must still clear the at-risk and passive activity limits.
 title: Partial repayment with reduced debt basis
 section: restoring-debt-basis-and-repayments
 
-Losses cut a shareholder's basis in a \$50,000 note from an S corporation to \$30,000. The corporation has no net income this year and repays \$20,000. What does the shareholder recognize?
+S corp's \$50,000 note to a shareholder, debt basis cut to \$30,000. No net income, \$20,000 repaid.
+
+Shareholder recognizes?
 
 ???
 
@@ -126,7 +134,7 @@ The trap is treating the \$20,000 as a tax-free recovery of the \$30,000 basis. 
 title: Character of gain on loan repayment
 section: restoring-debt-basis-and-repayments
 
-An S corporation repays a shareholder loan whose basis was reduced by losses. When is the shareholder's gain capital, and when is it ordinary?
+S corp repays a reduced-basis shareholder loan: capital or ordinary?
 
 ???
 
@@ -139,7 +147,7 @@ A shareholder's open advances and repayments are treated as a single debt while 
 title: Layers of a cash distribution
 section: cash-distributions
 
-An S corporation has accumulated E&P from its C corporation years. In what order do its cash distributions come out, and how is each layer taxed?
+S corp with AE&P: order of distribution layers
 
 ???
 
@@ -154,7 +162,9 @@ With no AE&P, distributions are simply tax-free up to stock basis, then capital 
 title: Distribution through all four layers
 section: cash-distributions
 
-After adding the year's income, an S corporation has AAA of \$25,000 and AE&P of \$10,000, and its sole shareholder has a \$30,000 stock basis. It distributes \$45,000 of cash. How is it taxed?
+S corp after income: AAA \$25,000, AE&P \$10,000, sole shareholder's basis \$30,000. Distributes \$45,000 cash.
+
+How is it taxed?
 
 ???
 
@@ -169,7 +179,7 @@ The dividend does **not** reduce stock basis, because the shareholder is taxed o
 title: Items that change basis but not AAA
 section: what-aaa-leaves-out
 
-Which two kinds of items change an S corporation shareholder's stock basis but never enter the accumulated adjustments account (AAA)?
+Changes S corp stock basis but not AAA: two kinds of items
 
 ???
 
@@ -182,7 +192,7 @@ So a distribution that stock basis covers in full can still be partly a dividend
 title: AAA below zero
 section: what-aaa-leaves-out
 
-Can an S corporation's accumulated adjustments account (AAA) go below zero?
+Can an S corp's AAA go below zero?
 
 ???
 
@@ -192,7 +202,9 @@ Can an S corporation's accumulated adjustments account (AAA) go below zero?
 title: Distribution of appreciated property
 section: distributions-of-noncash-property
 
-An S corporation with no accumulated E&P distributes land (FMV \$80,000, basis \$30,000) to its sole shareholder, whose stock basis is \$45,000. Find the ending stock basis and the shareholder's basis in the land.
+S corp, no AE&P, distributes land (FMV \$80,000, basis \$30,000). Sole shareholder's stock basis \$45,000.
+
+Ending stock basis, land basis?
 
 ???
 
@@ -204,7 +216,9 @@ A loss on depreciated property is not recognized.
 title: Shareholder's gain in a liquidation
 section: liquidating-distributions
 
-An S corporation liquidates by distributing a debt-free building (FMV \$250,000, basis \$150,000) to its sole shareholder, whose stock basis is \$120,000. What gain does the shareholder report in total?
+S corp liquidates: debt-free building, FMV \$250,000, basis \$150,000. Sole shareholder's stock basis \$120,000.
+
+Shareholder's total gain?
 
 ???
 
@@ -219,7 +233,9 @@ Check: \$250,000 value - \$120,000 original basis = \$130,000.
 title: Mortgage larger than the property's value
 section: liabilities-in-a-liquidation
 
-A liquidating S corporation distributes a building (FMV \$70,000, basis \$50,000) subject to a \$90,000 nonrecourse mortgage. What gain does the corporation recognize?
+Liquidating S corp distributes a building: FMV \$70,000, basis \$50,000, nonrecourse mortgage \$90,000.
+
+Corporation's gain?
 
 ???
 
@@ -229,7 +245,9 @@ A liquidating S corporation distributes a building (FMV \$70,000, basis \$50,000
 title: Mortgaged property received in liquidation
 section: liabilities-in-a-liquidation
 
-In a liquidation, an S corporation shareholder receives a building (FMV \$300,000) and takes it subject to a \$100,000 mortgage. What is the shareholder's amount realized on the stock, and basis in the building?
+S corp liquidation: shareholder receives a building, FMV \$300,000, subject to a \$100,000 mortgage.
+
+Amount realized, building's basis?
 
 ???
 
@@ -239,7 +257,9 @@ In a liquidation, an S corporation shareholder receives a building (FMV \$300,00
 title: Income split when stock is sold
 section: allocating-income-after-a-shareholder-sells
 
-An S corporation earns \$365,000 in a 365-day year. Its sole shareholder sells all of the stock to a buyer on the 100th day. How much income goes to each, by default?
+S corp earns \$365,000 in 365 days. Sole shareholder sells all the stock on day 100.
+
+Income to each, by default?
 
 ???
 
@@ -249,7 +269,7 @@ An S corporation earns \$365,000 in a 365-day year. Its sole shareholder sells a
 title: Electing to close the books on a sale
 section: allocating-income-after-a-shareholder-sells
 
-When a shareholder sells S corporation stock during the year, when can actual results before and after the sale be used instead of the daily method, and who must agree?
+S corp stock sold midyear: when can the books be closed?
 
 ???
 
@@ -261,7 +281,9 @@ A partnership works the other way: closing the books is its default, and daily p
 title: Seller's gain on S corporation stock
 section: the-sellers-and-the-buyers-basis
 
-A shareholder sells all of an S corporation's stock for \$100,000. Basis was \$40,000 on January 1. The seller received \$5,000 of distributions this year and is allocated \$25,000 of income through the sale date. What is the gain?
+S corp stock, basis \$40,000 on January 1, sold for \$100,000. Seller's distributions \$5,000, income share \$25,000.
+
+Gain?
 
 ???
 
@@ -273,7 +295,7 @@ The buyer's basis starts at cost and changes with the items allocated after the 
 title: When to attach Form 7203
 section: who-must-attach-form-7203
 
-In which four situations must an S corporation shareholder attach Form 7203 to the return?
+Form 7203: four situations that require it
 
 ???
 
@@ -286,7 +308,7 @@ In which four situations must an S corporation shareholder attach Form 7203 to t
 title: Basis records in quiet years
 section: who-must-attach-form-7203
 
-An S corporation shareholder has nothing this year that requires Form 7203. Must the shareholder still work out stock and debt basis?
+No Form 7203 required: must an S corp shareholder still track basis?
 
 ???
 

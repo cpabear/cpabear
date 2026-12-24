@@ -6,7 +6,7 @@ chapter: aud-litigation-claims-and-assessments
 title: Evidence needed for each legal matter
 section: what-the-auditor-is-evaluating
 
-About what three things does the auditor need evidence for each lawsuit, claim, or assessment?
+Each lawsuit or claim: three things needing evidence
 
 ???
 
@@ -20,7 +20,9 @@ A matter that arose from events before year-end can require an accrual even if t
 title: Accrual at the middle of a range
 section: what-the-auditor-is-evaluating
 
-A loss on a lawsuit is probable, between \$1,000,000 and \$4,000,000, with no amount a better estimate than any other. Management accrued \$2,500,000. What adjustment does the auditor propose?
+Lawsuit loss probable, \$1,000,000 to \$4,000,000, no better estimate. Accrued: \$2,500,000.
+
+Adjustment?
 
 ???
 
@@ -30,7 +32,7 @@ A loss on a lawsuit is probable, between \$1,000,000 and \$4,000,000, with no am
 title: First question for an unasserted claim
 section: unasserted-claims-and-assessments
 
-No one has made a claim, and the potential claimant shows no awareness of it. Before evaluating the loss, what question comes first, and what if the answer is no?
+Unasserted claim, claimant unaware: first question
 
 ???
 
@@ -42,7 +44,7 @@ If not, nothing is accrued or disclosed, however large the potential loss.
 title: Defect no customer has reported
 section: unasserted-claims-and-assessments
 
-Koala Co. knows of a product defect that no customer has reported. Assertion of claims is probable, and a loss is reasonably possible. What does Koala do in its financial statements?
+Claim assertion probable, loss reasonably possible: accrue or disclose?
 
 ???
 
@@ -52,7 +54,9 @@ Koala Co. knows of a product defect that no customer has reported. Assertion of 
 title: Settlement before issuance
 section: settlements-and-rulings-after-year-end
 
-Polar Inc. accrued \$200,000 at December 31 for a pending lawsuit. In February, before the statements are issued, it settles for \$275,000. What does the auditor expect at December 31?
+Lawsuit accrual \$200,000 at December 31. Settled for \$275,000 in February, before issuance.
+
+December 31 reporting?
 
 ???
 
@@ -62,7 +66,7 @@ Polar Inc. accrued \$200,000 at December 31 for a pending lawsuit. In February, 
 title: Favorable verdict on appeal
 section: settlements-and-rulings-after-year-end
 
-The client, a plaintiff, wins a verdict in January, before its statements are issued. The defendant is appealing. Can the client record the gain at December 31?
+Client wins January verdict, on appeal: record year-end gain?
 
 ???
 
@@ -74,7 +78,7 @@ With gains, the auditor's concern is that management records them too early.
 title: Reviewing legal expense
 section: procedures-to-detect-litigation
 
-What two things can the auditor learn from lawyers' invoices when searching for litigation?
+Litigation search: two things lawyers' invoices reveal
 
 ???
 
@@ -85,7 +89,7 @@ What two things can the auditor learn from lawyers' invoices when searching for 
 title: Procedures to find legal matters
 section: procedures-to-detect-litigation
 
-Besides asking management for a list and its evaluation of each matter, what three kinds of documents does the auditor read or examine to find litigation?
+Finding litigation: three kinds of documents to read
 
 ???
 
@@ -97,7 +101,7 @@ Besides asking management for a list and its evaluation of each matter, what thr
 title: Purpose of the inquiry letter
 section: the-letter-of-audit-inquiry
 
-What is the letter of audit inquiry to the client's lawyers for?
+Letter of audit inquiry to lawyers: purpose
 
 ???
 
@@ -109,7 +113,7 @@ The auditor seeks direct communication with each external lawyer the entity cons
 title: Preparing and sending the letter
 section: the-letter-of-audit-inquiry
 
-Who prepares the letter of audit inquiry, who sends it (nonissuer vs. issuer), and to whom does the lawyer reply?
+Audit inquiry letter: who prepares, sends, gets the reply
 
 ???
 
@@ -121,7 +125,7 @@ Who prepares the letter of audit inquiry, who sends it (nonissuer vs. issuer), a
 title: What the lawyer is asked
 section: what-the-letter-contains
 
-For each pending or threatened matter on management's list, what three things is the lawyer asked to describe? What is the lawyer asked about the list itself?
+Audit inquiry letter: three points per matter
 
 ???
 
@@ -135,7 +139,7 @@ The lawyer also **identifies any matter missing from the list**, or states that 
 title: Unasserted claims management lists
 section: what-the-letter-contains
 
-Which unasserted claims does management list in a letter of audit inquiry?
+Unasserted claims to list in an audit inquiry letter
 
 ???
 
@@ -145,7 +149,7 @@ Those it considers **probable of assertion** and that, if asserted, would have a
 title: Unlisted unasserted claims
 section: what-the-letter-contains
 
-A lawyer knows of an unasserted claim that management left off its list. Is the lawyer asked to report it to the auditor?
+Unlisted unasserted claim: lawyer asked to tell the auditor?
 
 ???
 
@@ -155,7 +159,7 @@ A lawyer knows of an unasserted claim that management left off its list. Is the 
 title: Effective date of the response
 section: what-the-letter-contains
 
-To what date should the effective date of a lawyer's response be close, and what if significant time passes afterward?
+Lawyer's response: effective date close to what?
 
 ???
 
@@ -165,7 +169,7 @@ The **date of the auditor's report**. If significant time passes before the repo
 title: Acceptable limits on a response
 section: limits-on-the-lawyers-response
 
-What two limits may a lawyer place on its response without creating a scope limitation?
+Lawyer's response: two acceptable limits
 
 ???
 
@@ -176,7 +180,7 @@ What two limits may a lawyer place on its response without creating a scope limi
 title: In-house vs. outside counsel
 section: limits-on-the-lawyers-response
 
-In-house counsel is responsible for the entity's legal matters and answers the auditor's inquiry letter. Can that reply replace a letter to outside counsel?
+Can in-house counsel's reply replace outside counsel's?
 
 ???
 
@@ -186,7 +190,7 @@ In-house counsel is responsible for the entity's legal matters and answers the a
 title: Lawyer who resigned
 section: limits-on-the-lawyers-response
 
-The client's lawyer resigned during the year. Why does the auditor consider asking for the reason?
+Client's lawyer resigned: why ask the reason
 
 ???
 
@@ -196,23 +200,19 @@ A lawyer **may be required to resign** when the client disregards the lawyer's a
 title: Wording that supports remote
 section: reading-the-lawyers-evaluation
 
-Which wording from a lawyer supports treating a loss as remote?
-
-- **A:** The company "will be able to assert meritorious defenses."
-- **B:** The plaintiff's case "is without merit."
-- **C:** The company has "a substantial chance of prevailing."
+Supports a remote loss: "without merit" or "meritorious defenses"?
 
 ???
 
-**B.** It says clearly that the claim has no merit.
+**"Without merit."** It says clearly that the claim has no merit.
 
-A means only that the defenses will not be dismissed out of hand, and C admits more uncertainty than an opinion that the company will prevail.
+"Meritorious defenses" means only that the defenses will not be dismissed out of hand. "A substantial chance of prevailing" also falls short, because it admits real uncertainty.
 
 ## unclear-evaluation
 title: Unclear evaluation by the lawyer
 section: reading-the-lawyers-evaluation
 
-A lawyer's evaluation of a case is unclear. What does the auditor do, and what if the lawyer still cannot give a clear evaluation?
+Lawyer's evaluation unclear: first step
 
 ???
 
@@ -224,7 +224,7 @@ If it stays unclear, the matter is an **inherent uncertainty**. The auditor eval
 title: Management's word vs. the lawyer's
 section: managements-written-representations
 
-Management represents in writing that it has disclosed all known litigation and claims. Does this replace the lawyer's response?
+Can management's representation replace the lawyer's response?
 
 ???
 
@@ -234,7 +234,7 @@ Management represents in writing that it has disclosed all known litigation and 
 title: Management refuses the inquiry
 section: effect-on-the-auditors-report
 
-For a nonissuer, management will not let the auditor communicate with the entity's lawyer. What is the effect on the report?
+Nonissuer bars contact with its lawyer: effect on report
 
 ???
 
@@ -244,7 +244,7 @@ A **scope limitation imposed by management**. The opinion must be modified, and 
 title: Lawyer refuses to respond
 section: effect-on-the-auditors-report
 
-The client's lawyer refuses to furnish the requested information, and no other procedure can supply the evidence. What opinion results?
+Lawyer refuses to respond, no other evidence: opinion
 
 ???
 
@@ -254,7 +254,7 @@ The client's lawyer refuses to furnish the requested information, and no other p
 title: Outcome the lawyer cannot predict
 section: effect-on-the-auditors-report
 
-A lawyer replies in full but says the outcome of a case is too uncertain to evaluate. Is this a scope limitation?
+Lawyer can't predict the outcome: scope limitation?
 
 ???
 
@@ -264,7 +264,7 @@ A lawyer replies in full but says the outcome of a case is too uncertain to eval
 title: Legal matters in an integrated audit
 section: issuers
 
-In an issuer's integrated audit, what does the auditor add to its procedures on litigation?
+Issuer's integrated audit: added work on litigation
 
 ???
 
@@ -276,7 +276,7 @@ A large, judgmental litigation reserve is also a common critical audit matter.
 title: Lawsuit that threatens survival
 section: litigation-that-threatens-going-concern
 
-A nonissuer is sued for more than its total assets. Substantial doubt about going concern remains after management's plans, and the notes disclose it adequately. What does the audit report look like?
+Nonissuer, substantial doubt adequately disclosed: report
 
 ???
 

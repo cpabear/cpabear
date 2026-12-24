@@ -6,7 +6,7 @@ chapter: bar-general-and-proprietary-long-term-liabilities
 title: General vs. proprietary long-term liabilities
 section: general-vs-proprietary-long-term-liabilities
 
-In which statements does a government report its general long-term liabilities, and in which its proprietary long-term liabilities?
+General vs. proprietary long-term liabilities
 
 ???
 
@@ -18,7 +18,7 @@ In which statements does a government report its general long-term liabilities, 
 title: General obligation bonds for a utility
 section: general-vs-proprietary-long-term-liabilities
 
-A city issues general obligation bonds to expand its water utility and expects to repay them from water charges. Whose liability are they?
+General obligation bonds repaid from water charges: whose liability?
 
 ???
 
@@ -28,7 +28,7 @@ The **water enterprise fund's**, and so business-type activities'. What decides 
 title: Bond anticipation notes
 section: types-of-long-term-liabilities
 
-A capital projects fund borrows on bond anticipation notes. When are they general long-term liabilities instead of fund liabilities?
+Bond anticipation notes as long-term liabilities: two conditions
 
 ???
 
@@ -43,7 +43,9 @@ Tax anticipation notes are fund liabilities.
 title: Lawsuit loss estimated as a range
 section: claims-and-judgments
 
-A county will probably lose a lawsuit, at a cost between \$200,000 and \$500,000, with no amount in the range better than any other. What liability does it recognize in the government-wide statements?
+County will probably lose a lawsuit: \$200,000 to \$500,000, no better estimate in the range.
+
+Government-wide liability?
 
 ???
 
@@ -55,7 +57,9 @@ A loss that is only reasonably possible is disclosed, not recognized.
 title: Self-insured claims
 section: claims-and-judgments
 
-A self-insured city's General Fund has \$30,000 of settled claims due but unpaid, \$200,000 of other reported claims, and \$70,000 of estimated claims incurred but not reported. What liability is reported government-wide and in the General Fund?
+Self-insured city: \$30,000 of settled claims due, \$200,000 other reported, \$70,000 incurred but not reported.
+
+Government-wide vs. General Fund liability?
 
 ???
 
@@ -66,7 +70,9 @@ A self-insured city's General Fund has \$30,000 of settled claims due but unpaid
 title: Interest on bonds sold at a discount
 section: bonds-government-wide-entries
 
-A city sells \$2,000,000 of 5%, 10-year general obligation bonds at 98, with interest paid semiannually. Using straight-line amortization, what is the government-wide entry for the first interest payment?
+City sells \$2,000,000 of 5%, 10-year bonds at 98, semiannual interest, straight-line.
+
+Government-wide entry, first payment?
 
 ???
 
@@ -84,7 +90,9 @@ Straight-line is allowed only when the results are not materially different from
 title: Effective interest on a premium
 section: the-effective-interest-method
 
-A city's \$1,000,000 of 5% bonds, sold to yield 4%, have a carrying amount of \$1,050,000 at the start of the year. Interest is paid annually. What are government-wide interest expense and the ending carrying amount?
+\$1,000,000 of 5% city bonds sold to yield 4%, carrying amount \$1,050,000, annual interest.
+
+Expense and ending carrying amount?
 
 ???
 
@@ -96,7 +104,7 @@ A city's \$1,000,000 of 5% bonds, sold to yield 4%, have a carrying amount of \$
 title: Rates in the effective interest method
 section: the-effective-interest-method
 
-Under the effective interest method, which amount and which rate give a bond's interest expense, and which give the cash paid?
+Effective interest method: expense vs. cash paid
 
 ???
 
@@ -109,7 +117,9 @@ The difference is the premium or discount amortized.
 title: Issuing bonds at a premium
 section: bonds-governmental-fund-entries
 
-A city issues \$1,000,000 of general obligation bonds at 103. What does the capital projects fund record?
+City issues \$1,000,000 of general obligation bonds at 103.
+
+Capital projects fund entry?
 
 ???
 
@@ -125,7 +135,9 @@ A discount would be an other financing **use**.
 title: Bond premium in government-wide entries
 section: bonds-government-wide-entries
 
-A city issues \$1,000,000 of general obligation bonds at 103. What is the government-wide entry?
+City issues \$1,000,000 of general obligation bonds at 103.
+
+Government-wide entry?
 
 ???
 
@@ -141,7 +153,9 @@ The debt is a liability here, not an other financing source.
 title: Computing net general long-term debt
 section: complete-worked-example
 
-A city issued \$4,000,000 of 10-year general obligation bonds at 102. It amortizes the premium straight-line over 20 semiannual periods. After 2 years it has repaid \$800,000 of principal. What is the net general long-term debt for this issue?
+\$4,000,000 of bonds sold at 102, premium straight-line over 20 semiannual periods. \$800,000 repaid after 2 years.
+
+Net general long-term debt?
 
 ???
 
@@ -154,7 +168,9 @@ A city issued \$4,000,000 of 10-year general obligation bonds at 102. It amortiz
 title: Bonds in total indebtedness
 section: calculating-total-indebtedness
 
-A county has \$10,000,000 of general obligation bonds with a \$100,000 unamortized discount, and \$4,000,000 of revenue bonds with a \$50,000 unamortized premium. How much do the bonds add to its total indebtedness?
+County general obligation bonds \$10,000,000, discount \$100,000. Revenue bonds \$4,000,000, premium \$50,000.
+
+Added to total indebtedness?
 
 ???
 
@@ -164,7 +180,7 @@ A county has \$10,000,000 of general obligation bonds with a \$100,000 unamortiz
 title: Items in total indebtedness
 section: calculating-total-indebtedness
 
-Which belong in a county's government-wide total indebtedness besides its general obligation bonds: enterprise fund revenue bonds, lease liabilities, compensated absences, and the net pension liability?
+County's total indebtedness: enterprise bonds, leases, leave, net pension?
 
 ???
 
@@ -174,7 +190,9 @@ Which belong in a county's government-wide total indebtedness besides its genera
 title: Amount due within one year
 section: amounts-due-within-one-year
 
-Next year a city will pay \$500,000 of bond principal, \$100,000 on a lease (\$15,000 of it interest), and an expected \$200,000 of accumulated leave. What long-term liabilities does it report as due within one year?
+City pays next year: bonds \$500,000, lease \$100,000 (\$15,000 interest), accumulated leave \$200,000.
+
+Liabilities due within one year?
 
 ???
 
@@ -184,7 +202,7 @@ Next year a city will pay \$500,000 of bond principal, \$100,000 on a lease (\$1
 title: Interest and amounts due next year
 section: amounts-due-within-one-year
 
-A city computes its long-term liabilities due within one year. Does it include interest accrued on its bonds, or the interest that will accrue next year?
+Debt due within one year: include accrued interest or next year's interest?
 
 ???
 
@@ -194,7 +212,7 @@ A city computes its long-term liabilities due within one year. Does it include i
 title: Net pension liability
 section: recognition
 
-What is a government employer's net pension liability for a plan administered through a qualifying trust?
+Net pension liability
 
 ???
 
@@ -204,7 +222,7 @@ What is a government employer's net pension liability for a plan administered th
 title: Total pension liability
 section: recognition
 
-What does a government's total pension liability measure?
+Total pension liability
 
 ???
 
@@ -214,7 +232,7 @@ The **actuarial present value of projected benefit payments** attributed to empl
 title: Pension discount rate
 section: measurement
 
-What discount rate does a government use to measure its total pension liability for a plan in a qualifying trust?
+Government pension plan with a trust: discount rate
 
 ???
 
@@ -227,7 +245,7 @@ A **single blended rate** that uses:
 title: Pension cost method and measurement date
 section: measurement
 
-Under GASB 68, which actuarial cost method attributes pension benefits to service, and as of what date may a government employer measure the net pension liability?
+GASB 68: actuarial cost method and earliest measurement date
 
 ???
 
@@ -239,7 +257,7 @@ The date can be **no earlier than the end of the employer's prior fiscal year**.
 title: Pension items that are deferred
 section: pension-expense
 
-Which three changes in a government's net pension liability are deferred rather than recognized at once in pension expense, and over what period is each recognized?
+Government pensions: three deferred items
 
 ???
 
@@ -253,7 +271,9 @@ Changes of benefit terms are recognized immediately.
 title: Computing pension expense
 section: pension-expense
 
-Service cost is \$800,000, interest \$1,500,000, projected earnings \$1,200,000, employee contributions \$300,000, and administrative expense \$50,000. With nothing deferred, what is a city's pension expense under GASB 68?
+Service cost \$800,000, interest \$1,500,000, projected earnings \$1,200,000, employee contributions \$300,000, admin \$50,000.
+
+GASB 68 pension expense?
 
 ???
 
@@ -266,7 +286,9 @@ Service cost is \$800,000, interest \$1,500,000, projected earnings \$1,200,000,
 title: Pension earnings below projection
 section: pension-expense
 
-A city pension plan projected earnings of \$1,200,000 and actually earned \$1,000,000. How does the shortfall affect this year's pension expense, and where does the rest go?
+City pension plan: projected earnings \$1,200,000, actual \$1,000,000.
+
+Effect on this year's expense? The rest?
 
 ???
 
@@ -276,7 +298,7 @@ A city pension plan projected earnings of \$1,200,000 and actually earned \$1,00
 title: Pension deferred outflows vs. inflows
 section: pension-expense
 
-Is each a deferred outflow or a deferred inflow in a government's pension reporting: earnings above projected, an experience loss, an assumption change that raises the liability, and employer contributions after the measurement date?
+Government pensions: deferred outflows vs. deferred inflows
 
 ???
 
@@ -290,7 +312,9 @@ Unfavorable surprises are outflows; favorable ones are inflows.
 title: Change in the net pension liability
 section: changes-in-the-net-pension-liability
 
-A net pension liability starts at \$5,000,000. Service cost is \$400,000, interest \$900,000, contributions \$800,000, plan earnings \$700,000, administrative expense \$20,000, and benefits paid \$1,000,000. What is the ending balance?
+Net pension liability \$5,000,000. Service \$400,000, interest \$900,000, contributions \$800,000, earnings \$700,000, admin \$20,000, benefits \$1,000,000.
+
+Ending?
 
 ???
 
@@ -305,7 +329,7 @@ Benefits paid have **no effect**: they reduce the total liability and the plan's
 title: OPEB trust criteria
 section: opeb-liabilities-gasb-75
 
-What three criteria must a trust meet before a government can subtract its assets in measuring an OPEB liability?
+Qualifying OPEB trust: three criteria
 
 ???
 
@@ -317,7 +341,9 @@ What three criteria must a trust meet before a government can subtract its asset
 title: OPEB money in a reserve
 section: opeb-liabilities-gasb-75
 
-A city sets aside \$600,000 for retiree health benefits in a reserve within its own General Fund. Does the reserve reduce its OPEB liability?
+City reserves \$600,000 for retiree health benefits in its General Fund.
+
+Does it reduce the OPEB liability?
 
 ???
 
@@ -327,7 +353,7 @@ A city sets aside \$600,000 for retiree health benefits in a reserve within its 
 title: OPEB with and without a trust
 section: opeb-liabilities-gasb-75
 
-How do the OPEB liability and the discount rate differ between a government plan in a qualifying trust and one that is pay-as-you-go?
+OPEB liability and discount rate: trust vs. pay-as-you-go
 
 ???
 
@@ -342,7 +368,9 @@ The blended rate uses the expected return on investments while plan assets cover
 title: Pay-as-you-go OPEB expense
 section: example-opeb-plan-not-administered-through-a-trust
 
-A county's OPEB plan has no trust. Service cost is \$300,000, interest \$120,000, and benefits paid \$250,000. An assumption change adds \$400,000, recognized over 8 years. What are OPEB expense government-wide and the General Fund's expenditure?
+OPEB, no trust: service cost \$300,000, interest \$120,000, benefits paid \$250,000, assumption change +\$400,000 over 8 years.
+
+Expense? Fund expenditure?
 
 ???
 
@@ -353,7 +381,7 @@ A county's OPEB plan has no trust. Service cost is \$300,000, interest \$120,000
 title: Retirees in the employee health plan
 section: implicit-rate-subsidies
 
-A county lets early retirees stay in its employee health plan at the same blended premium as active employees, and the retirees pay all of it. Does the county have an OPEB liability?
+Retirees pay the full blended premium: OPEB liability?
 
 ???
 
@@ -363,7 +391,7 @@ A county lets early retirees stay in its employee health plan at the same blende
 title: Criteria for accruing unused leave
 section: recognition-1
 
-Under GASB 101, what three conditions make leave that has not been used a compensated absences liability in the government-wide statements?
+GASB 101: three conditions for accruing unused leave
 
 ???
 
@@ -377,7 +405,7 @@ So sick leave that employees are expected to use as time off is a liability, eve
 title: Leave recognized only when it begins or is used
 section: recognition-1
 
-Under GASB 101, which three types of leave does a government recognize only when the leave commences, and which two only when used?
+GASB 101 leave: recognized when commenced vs. when used
 
 ???
 
@@ -389,7 +417,9 @@ Under GASB 101, which three types of leave does a government recognize only when
 title: Measuring a compensated absences liability
 section: measurement-1
 
-Employees have 14,000 hours of accumulated sick leave, and 10,000 are more likely than not to be used or paid. The year-end pay rate is \$30, and employer payroll taxes are 8%. What is the government-wide liability?
+14,000 sick leave hours, 10,000 more likely than not to be used or paid. Pay \$30 an hour, payroll taxes 8%.
+
+Government-wide liability?
 
 ???
 

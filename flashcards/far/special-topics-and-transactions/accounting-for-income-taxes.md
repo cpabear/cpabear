@@ -6,7 +6,7 @@ chapter: far-accounting-for-income-taxes
 title: Permanent vs. temporary
 section: permanent-vs-temporary-differences
 
-How do permanent and temporary differences each affect deferred taxes and the effective tax rate?
+Permanent vs. temporary differences
 
 ???
 
@@ -17,7 +17,7 @@ How do permanent and temporary differences each affect deferred taxes and the ef
 title: Permanent difference examples
 section: permanent-differences
 
-What four common items are permanent differences between book and taxable income?
+Four common permanent differences
 
 ???
 
@@ -30,7 +30,7 @@ What four common items are permanent differences between book and taxable income
 title: DTL or DTA
 section: temporary-differences
 
-How do you tell whether a temporary difference creates a deferred tax liability or a deferred tax asset?
+Temporary difference: how to tell a DTL from a DTA
 
 ???
 
@@ -43,7 +43,7 @@ Ask what it will do **when it reverses**.
 title: Accelerated depreciation and installment sales
 section: temporary-differences
 
-Do accelerated tax depreciation and installment sales create a DTA or a DTL, and why?
+Accelerated depreciation, installment sales: DTA or DTL?
 
 ???
 
@@ -53,7 +53,7 @@ Do accelerated tax depreciation and installment sales create a DTA or a DTL, and
 title: Warranties, credit losses, and advance rent
 section: temporary-differences
 
-Do a warranty accrual, an allowance for credit losses, and rent collected in advance create a DTA or a DTL, and why?
+Accrued warranty, credit losses, advance rent: DTA or DTL?
 
 ???
 
@@ -63,7 +63,9 @@ Do a warranty accrual, an allowance for credit losses, and rent collected in adv
 title: Estimated tax payments
 section: computing-tax-expense
 
-A company's current tax expense is \$70,000, and it made \$55,000 of estimated tax payments during the year. What does its year-end balance sheet report?
+Current tax expense \$70,000, estimated tax payments \$55,000.
+
+Year-end balance sheet?
 
 ???
 
@@ -73,7 +75,7 @@ A company's current tax expense is \$70,000, and it made \$55,000 of estimated t
 title: Deferred tax expense
 section: computing-tax-expense
 
-Under the balance sheet approach, how is deferred tax expense for the year computed?
+Deferred tax expense: formula
 
 ???
 
@@ -90,7 +92,9 @@ First measure the balances that should exist at year-end, each temporary differe
 title: Intraperiod allocation
 section: intraperiod-tax-allocation
 
-Pretax income from continuing operations is \$500,000, and discontinued operations have a pretax loss of \$80,000. The tax rate is 25%, with no differences. What do the income tax expense line and the discontinued operations line report?
+Pretax: continuing operations \$500,000, discontinued operations loss \$80,000. Tax rate 25%.
+
+Income tax expense and discontinued operations lines?
 
 ???
 
@@ -103,7 +107,9 @@ Do not net the benefit into income tax expense and report \$105,000.
 title: Tax on an unrealized AFS gain
 section: intraperiod-tax-allocation
 
-Available-for-sale debt securities rise \$60,000 in fair value, a gain taxed only on sale. The tax rate is 25%. Record the increase and its tax effect.
+AFS debt securities up \$60,000 in fair value, taxed only on sale. Tax rate 25%.
+
+Entry, including the tax effect?
 
 ???
 
@@ -119,7 +125,9 @@ The tax follows the gain into **OCI**. None of it goes to income tax expense.
 title: Inventory costs for tax
 section: inventory-basis-differences
 
-Grizzly Inc.'s inventory costs \$300,000 in its books, less a \$20,000 obsolescence reserve. For tax, the reserve is not deductible, and another \$10,000 of costs was capitalized. The tax rate is 25%. What deferred tax balance results?
+Book inventory \$300,000, less \$20,000 obsolescence reserve. For tax: no reserve, \$10,000 more cost capitalized. Rate 25%.
+
+Deferred tax balance?
 
 ???
 
@@ -129,7 +137,9 @@ Grizzly Inc.'s inventory costs \$300,000 in its books, less a \$20,000 obsolesce
 title: Taxable income
 section: comprehensive-example
 
-Pretax book income is \$400,000. It includes \$30,000 of municipal bond interest and a \$20,000 warranty accrual not yet paid. Tax depreciation exceeds book depreciation by \$50,000. What is current tax expense at a 25% rate?
+Pretax book income \$400,000, with \$30,000 muni interest and \$20,000 unpaid warranty accrual. Tax depreciation \$50,000 over book. Rate 25%.
+
+Current tax?
 
 ???
 
@@ -142,7 +152,9 @@ Pretax book income is \$400,000. It includes \$30,000 of municipal bond interest
 title: Provision entry
 section: comprehensive-example
 
-Current tax is \$60,000 with no estimated payments made. During the year the DTL rises by \$9,000 and the DTA by \$4,000. Record income taxes.
+Current tax \$60,000, no estimated payments. DTL up \$9,000, DTA up \$4,000.
+
+Income tax entry?
 
 ???
 
@@ -159,7 +171,7 @@ Total expense is current plus deferred: \$60,000 + (\$9,000 - \$4,000).
 title: Valuation allowance threshold
 section: valuation-allowance
 
-When does a deferred tax asset need a valuation allowance, and for how much?
+Valuation allowance on a DTA: when needed?
 
 ???
 
@@ -171,7 +183,9 @@ Recent cumulative losses are negative evidence that is hard to overcome.
 title: Valuation allowance entry
 section: valuation-allowance
 
-Kodiak has an \$80,000 DTA, with no allowance yet, and decides that only \$50,000 is more likely than not to be realized. Record the adjustment.
+\$80,000 DTA, no allowance yet. Only \$50,000 is more likely than not to be realized.
+
+Entry?
 
 ???
 
@@ -186,7 +200,7 @@ The allowance is reassessed every period. If the evidence later improves, it is 
 title: Four sources of taxable income
 section: valuation-allowance
 
-What four sources of taxable income can support realizing a deferred tax asset?
+Realizing a DTA: four sources of taxable income
 
 ???
 
@@ -199,7 +213,9 @@ What four sources of taxable income can support realizing a deferred tax asset?
 title: Rate change
 section: enacted-tax-rate-changes
 
-A company has a \$150,000 taxable temporary difference when a law is enacted that cuts the tax rate for all future years from 25% to 20%. Record the effect.
+\$150,000 taxable temporary difference. New law cuts the rate for all future years from 25% to 20%.
+
+Entry at enactment?
 
 ???
 
@@ -214,7 +230,9 @@ The DTL falls by \$150,000 × 5%. The entire effect goes to income tax expense f
 title: Scheduled reversals
 section: reversals-at-different-enacted-rates
 
-At the end of Year 1, a \$60,000 taxable temporary difference will reverse \$20,000 in Year 2 and \$40,000 in Year 3. Enacted rates are 20% for Year 2 and 25% for Year 3. What is the DTL?
+\$60,000 taxable temporary difference reverses \$20,000 in Year 2 (enacted rate 20%), \$40,000 in Year 3 (25%).
+
+DTL at end of Year 1?
 
 ???
 
@@ -226,7 +244,7 @@ Each reversal is measured at the rate enacted for its own year. The Year 1 rate 
 title: NOL rules
 section: net-operating-losses
 
-Under current federal law, how far back and forward can a new net operating loss be carried, and how much income can it offset in a year?
+NOL rules: carryback, carryforward, and annual limit
 
 ???
 
@@ -238,7 +256,9 @@ Under current federal law, how far back and forward can a new net operating loss
 title: NOL computation
 section: net-operating-losses
 
-Sloth Security has a \$90,000 NOL carryforward from last year. This year's taxable income before the NOL deduction is \$100,000, and the tax rate is 25%. What are taxable income and the DTA that remains?
+\$90,000 NOL carryforward. Taxable income before the NOL deduction \$100,000, tax rate 25%.
+
+Taxable income and remaining DTA?
 
 ???
 
@@ -249,7 +269,7 @@ Sloth Security has a \$90,000 NOL carryforward from last year. This year's taxab
 title: Credit vs. NOL carryforward
 section: tax-credit-carryforwards
 
-At a 25% tax rate, what deferred tax asset does a \$16,000 NOL carryforward create, and what does a \$16,000 tax credit carryforward create?
+DTA at a 25% tax rate: \$16,000 NOL carryforward vs. \$16,000 tax credit carryforward
 
 ???
 
@@ -262,7 +282,7 @@ Both are subject to a valuation allowance.
 title: Uncertain tax position steps
 section: uncertain-tax-positions
 
-What two steps decide how much benefit of an uncertain tax position is recognized?
+Uncertain tax position: two steps
 
 ???
 
@@ -273,7 +293,9 @@ What two steps decide how much benefit of an uncertain tax position is recognize
 title: Position that fails the first step
 section: uncertain-tax-positions
 
-A \$21,000 tax benefit claimed on the return is **not** more likely than not to be sustained on examination. How much of it is recognized, and how much is a liability?
+\$21,000 tax benefit **not** more likely than not to be sustained on examination.
+
+Amount recognized, and liability?
 
 ???
 
@@ -285,7 +307,7 @@ The test assumes that the tax authority will examine the position with all the r
 title: Measuring an uncertain tax position
 section: uncertain-tax-positions
 
-These are the possible outcomes of a \$50,000 tax benefit that passes the recognition step. How much is recognized?
+\$50,000 tax benefit that passes the recognition step: amount recognized?
 
 | Benefit realized | Probability |
 |--:|--:|
@@ -304,7 +326,7 @@ The other \$20,000 is a liability.
 title: Later changes to an uncertain position
 section: later-changes-in-uncertain-tax-positions
 
-A tax position failed the more-likely-than-not test. What three events allow its benefit to be recognized later?
+Unrecognized tax benefit: three events that allow it later
 
 ???
 
@@ -318,7 +340,7 @@ The benefit goes through income tax expense in the period the event occurs. Earl
 title: Deferred tax classification
 section: balance-sheet-presentation
 
-How are deferred tax assets and liabilities classified and netted on the balance sheet?
+DTAs and DTLs: classification and netting
 
 ???
 
@@ -328,7 +350,9 @@ All are **noncurrent**. Within each tax-paying component and tax jurisdiction, D
 title: Deferred tax on an equity investee
 section: investee-undistributed-earnings
 
-Polar Co. uses the equity method for its 30% stake in an investee that earned \$100,000 and paid \$40,000 of dividends. The tax rate is 25%. Ignoring any dividends-received deduction, what deferred tax does the year create?
+Polar's 30% equity method investee earns \$100,000, pays \$40,000 of dividends. Tax rate 25%, no dividends-received deduction.
+
+Deferred tax?
 
 ???
 
@@ -338,7 +362,7 @@ Polar Co. uses the equity method for its 30% stake in an investee that earned \$
 title: Indefinite reversal
 section: investee-undistributed-earnings
 
-Which undistributed earnings can qualify for the indefinite reversal exception, so that no DTL is recorded?
+Indefinite reversal exception: which earnings qualify?
 
 ???
 
@@ -348,7 +372,7 @@ Those of **foreign subsidiaries and foreign corporate joint ventures** that are 
 title: Rate reconciliation
 section: income-tax-disclosures-asu-2023-09
 
-Who must present a tabular tax rate reconciliation, and which reconciling items must it show separately?
+Tabular tax rate reconciliation: who must present it?
 
 ???
 

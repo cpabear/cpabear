@@ -6,7 +6,7 @@ chapter: aud-fraud-risk
 title: Responsibility for fraud
 section: what-fraud-is
 
-Who is primarily responsible for preventing and detecting fraud, and what is the auditor's responsibility?
+Who is primarily responsible for preventing fraud?
 
 ???
 
@@ -18,7 +18,7 @@ The auditor plans and performs the audit to obtain **reasonable assurance** that
 title: Fraud vs. error
 section: what-fraud-is
 
-What distinguishes fraud from error?
+Fraud vs. error
 
 ???
 
@@ -30,7 +30,7 @@ The auditor does not make legal determinations of whether fraud occurred. The co
 title: Detecting management fraud
 section: what-fraud-is
 
-Why is fraud by management harder to detect than fraud by employees?
+Why management fraud is harder to detect
 
 ???
 
@@ -42,7 +42,7 @@ All fraud is harder to detect than error because it is concealed, sometimes thro
 title: Two types of fraud
 section: two-types-of-fraud
 
-What are the two types of fraud that matter to an audit, and who usually commits each?
+Two types of fraud
 
 ???
 
@@ -53,7 +53,7 @@ What are the two types of fraud that matter to an audit, and who usually commits
 title: Classifying a fraud
 section: two-types-of-fraud
 
-Kodiak Corp.'s controller leaves a \$900,000 liability off the books so that the company appears to meet a debt covenant. Which type of fraud is this?
+\$900,000 liability hidden to meet a debt covenant: type of fraud?
 
 ???
 
@@ -63,7 +63,7 @@ Kodiak Corp.'s controller leaves a \$900,000 liability off the books so that the
 title: The fraud triangle
 section: the-fraud-triangle
 
-What three conditions are generally present when fraud occurs?
+Fraud triangle: three conditions
 
 ???
 
@@ -75,7 +75,7 @@ What three conditions are generally present when fraud occurs?
 title: Controls and the fraud triangle
 section: the-fraud-triangle
 
-Which side of the fraud triangle do internal controls mainly act on?
+Fraud triangle: side that controls act on
 
 ???
 
@@ -85,7 +85,7 @@ Which side of the fraud triangle do internal controls mainly act on?
 title: Matching facts to the triangle
 section: the-fraud-triangle
 
-At Panda Industries, the CFO's bonus depends on earnings, the board rarely meets, and the CFO says "everyone smooths earnings." Match each fact to a condition of the fraud triangle.
+Fraud triangle: earnings bonus, idle board, "everyone smooths earnings"
 
 ???
 
@@ -97,7 +97,7 @@ At Panda Industries, the CFO's bonus depends on earnings, the board rarely meets
 title: Team discussion of fraud
 section: 2-discuss-fraud-risks-as-a-team
 
-Who takes part in the required fraud discussion (brainstorming), and what does it cover?
+Fraud brainstorming: who takes part?
 
 ???
 
@@ -109,7 +109,7 @@ They discuss how and where the statements could be materially misstated due to f
 title: Fraud inquiries
 section: 3-gather-information-to-identify-fraud-risks
 
-When gathering information about fraud risk, of whom does the auditor inquire?
+Fraud risk inquiries: of whom?
 
 ???
 
@@ -121,7 +121,7 @@ When gathering information about fraud risk, of whom does the auditor inquire?
 title: How assessed fraud risks are treated
 section: 4-identify-and-assess-fraud-risks
 
-How is an assessed fraud risk classified, and what must the auditor therefore evaluate?
+Assessed fraud risk: classified as what?
 
 ???
 
@@ -131,7 +131,7 @@ As a **significant risk**. The auditor must evaluate the design and implementati
 title: Overall responses to fraud risk
 section: 5-respond-to-the-assessed-risks
 
-What three overall responses does the auditor make to assessed fraud risks?
+Three overall responses to assessed fraud risks
 
 ???
 
@@ -143,7 +143,7 @@ What three overall responses does the auditor make to assessed fraud risks?
 title: Two levels of fraud response
 section: 5-respond-to-the-assessed-risks
 
-In response to fraud risk, an auditor assigns more experienced staff and confirms contract terms with customers, not only balances. Which response is overall, and which is at the assertion level?
+Fraud response: overall vs. assertion level
 
 ???
 
@@ -154,7 +154,7 @@ In response to fraud risk, an auditor assigns more experienced staff and confirm
 title: Diverted customer payments
 section: responding-to-the-risk-of-misappropriation
 
-The auditor worries that a clerk is stealing customer payments and hiding the loss with false credit memos. Which procedure fits the scheme?
+Theft hidden by false credit memos: which procedure?
 
 ???
 
@@ -166,7 +166,7 @@ The response should fit the scheme. Observing inventory would not find this one.
 title: Search for fictitious payees
 section: responding-to-the-risk-of-misappropriation
 
-What computer searches look for fictitious vendors, and for fictitious employees?
+Searches for fictitious vendors and employees
 
 ???
 
@@ -177,7 +177,7 @@ What computer searches look for fictitious vendors, and for fictitious employees
 title: Misstatement that may be intentional
 section: 6-evaluate-the-evidence
 
-The auditor finds a misstatement that may be intentional. What does the auditor reconsider, and why?
+Possibly intentional misstatement: reconsider what?
 
 ???
 
@@ -189,7 +189,7 @@ If the matter raises doubt about continuing the audit, the auditor considers its
 title: Small theft by an employee
 section: 7-communicate
 
-The auditor finds that a warehouse worker, who has no significant role in internal control, stole an immaterial amount of goods. To whom does the auditor report it?
+Small theft, worker with no control role: tell whom?
 
 ???
 
@@ -201,7 +201,7 @@ It would go to those charged with governance if it involved management or an emp
 title: Fraud risk factors
 section: fraud-risk-factors
 
-A fraud risk factor is present at Polar Co. Does that mean fraud has occurred?
+Does a fraud risk factor mean fraud has occurred?
 
 ???
 
@@ -213,7 +213,7 @@ The auditor must still consider each one.
 title: Assets most open to theft
 section: opportunities-for-misappropriation
 
-Bear Co. holds computer chips, steel plate, and factory buildings. Which is most susceptible to misappropriation, and what makes it so?
+Most open to theft: computer chips, steel, or buildings?
 
 ???
 
@@ -225,7 +225,7 @@ Weak controls over the asset, such as poor supervision at a remote site, raise t
 title: Revenue recognition presumption
 section: revenue-recognition-a-presumed-fraud-risk
 
-What must the auditor presume about revenue recognition, and can the presumption be overcome?
+Revenue recognition: auditor's presumption
 
 ???
 
@@ -237,7 +237,7 @@ The presumption is **rebuttable**, but only when the auditor concludes it does n
 title: Naming revenue fraud schemes
 section: revenue-recognition-a-presumed-fraud-risk
 
-Name each scheme: pushing customers to take goods early, recording next period's sales this period, and a separate arrangement that changes the terms of a sale.
+Schemes: goods pushed early, next period's sales, separate terms
 
 ???
 
@@ -249,7 +249,7 @@ Name each scheme: pushing customers to take goods early, recording next period's
 title: After rebutting the revenue presumption
 section: management-override-a-fraud-risk-in-every-audit
 
-A landlord earns one type of simple rental revenue, and the auditor documents why the presumed fraud risk in revenue does not apply. Which fraud risk must the auditor still address?
+Revenue presumption rebutted: which fraud risk remains?
 
 ???
 

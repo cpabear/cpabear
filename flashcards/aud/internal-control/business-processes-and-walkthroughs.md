@@ -6,7 +6,7 @@ chapter: aud-business-processes-and-walkthroughs
 title: Stages of a transaction flow
 section: what-a-business-process-is-to-the-auditor
 
-What five stages does a transaction pass through in a business process, from the economic event to the financial statements?
+Five stages of a transaction flow
 
 ???
 
@@ -20,7 +20,7 @@ What five stages does a transaction pass through in a business process, from the
 title: Information-processing controls
 section: what-a-business-process-is-to-the-auditor
 
-What are information-processing (transaction-level) controls, and which three qualities of information do they protect?
+Information-processing controls
 
 ???
 
@@ -32,7 +32,7 @@ Entity-level controls, such as the tone at the top, work indirectly, by making t
 title: Direct vs. indirect data flows
 section: direct-and-indirect-data-flows
 
-At Koala Co., invoices post to revenue every night, and a table of customer credit limits drives the credit check on each order. Which is a direct data flow, and which an indirect one?
+Direct or indirect data flow? Invoices, credit limit table
 
 ???
 
@@ -44,7 +44,7 @@ At Koala Co., invoices post to revenue every night, and a table of customer cred
 title: Hand-offs
 section: direct-and-indirect-data-flows
 
-What is a hand-off in a business process, and what can happen to transactions there?
+Hand-off in a business process
 
 ???
 
@@ -56,7 +56,7 @@ Transactions can be **lost, duplicated, or changed** there, so the auditor maps 
 title: Process significant in every audit
 section: the-financial-close-and-journal-entry-process
 
-Which business process is significant in every audit, and why are its journal entries singled out?
+Business process significant in every audit
 
 ???
 
@@ -68,7 +68,7 @@ Management override usually works through entries made outside the normal flow o
 title: Three inputs to an estimate
 section: processes-behind-accounting-estimates
 
-Three things are wrong with an allowance for credit losses: a broken spreadsheet formula, an aging report that omits some invoices, and loss rates that ignore a coming slowdown. Name the input to the estimate that each one affects.
+Estimate input affected? Broken formula, incomplete aging, outdated loss rates
 
 ???
 
@@ -80,7 +80,7 @@ Three things are wrong with an allowance for credit losses: a broken spreadsheet
 title: Controls over an estimate's inputs
 section: processes-behind-accounting-estimates
 
-A well-designed estimation process has a control over the method, the data, and the assumptions. What is a typical control over each?
+Estimate controls: method vs. data vs. assumptions
 
 ???
 
@@ -94,7 +94,7 @@ Comparing last year's estimate with what actually happened shows how good the wh
 title: Forms of process documentation
 section: documenting-a-process
 
-Which form of process documentation best fits each case: a simple process at a small entity, a need to see sequence and decisions at a glance, and a process that crosses several departments and systems?
+Narrative, flowchart, or process diagram: when to use each
 
 ???
 
@@ -108,7 +108,7 @@ A narrative is easy to write but hard to scan, so gaps can hide in it.
 title: Flowchart symbols
 section: documenting-a-process
 
-In a flowchart, what do a rectangle, a diamond, a parallelogram, a cylinder, and a rounded box stand for?
+Flowchart symbols: rectangle, diamond, parallelogram, cylinder, rounded box
 
 ???
 
@@ -122,7 +122,7 @@ In a flowchart, what do a rectangle, a diamond, a parallelogram, a cylinder, and
 title: Walkthrough
 section: what-the-standards-require
 
-What is a walkthrough, and which four procedures does it usually combine?
+Walkthrough
 
 ???
 
@@ -134,7 +134,7 @@ It usually combines inquiry, observation, inspection of relevant documentation, 
 title: Controls a nonissuer's auditor identifies
 section: what-the-standards-require
 
-For a nonissuer, which four groups of controls must the auditor identify within the control activities component?
+Nonissuer: four groups of controls the auditor must identify
 
 ???
 
@@ -147,7 +147,7 @@ For a nonissuer, which four groups of controls must the auditor identify within 
 title: When testing a control is unavoidable
 section: what-the-standards-require
 
-For a nonissuer, substantive procedures alone cannot address the risk in a high-volume electronic process. What does this mean for the controls over that risk?
+Substantive procedures alone not enough: what about controls?
 
 ???
 
@@ -157,7 +157,7 @@ The auditor plans to **test their operating effectiveness**, so they are among t
 title: Design and implementation
 section: what-the-standards-require
 
-For a nonissuer, what two conclusions must the auditor reach about each identified control, and what evidence is not enough?
+Nonissuer: two conclusions on each identified control
 
 ???
 
@@ -169,7 +169,7 @@ Whether the control is **designed effectively**, and whether it has been **imple
 title: Walkthroughs for a nonissuer
 section: what-the-standards-require
 
-Is a walkthrough required in the audit of a nonissuer?
+Nonissuer audit: is a walkthrough required?
 
 ???
 
@@ -181,7 +181,7 @@ A walkthrough that goes beyond inquiry is ordinarily sufficient for both.
 title: Walkthroughs in an integrated audit
 section: what-the-standards-require
 
-In an integrated audit of an issuer, the auditor must understand the flow of transactions and find where a material misstatement could arise. Is a walkthrough required, and who must do the work?
+Integrated audit: is a walkthrough required?
 
 ???
 
@@ -193,7 +193,7 @@ The auditor must do the work personally or **supervise** those providing direct 
 title: Placed in operation
 section: what-the-standards-require
 
-What does it mean that a control has been placed in operation, and what do current standards call it?
+Control placed in operation
 
 ???
 
@@ -205,7 +205,7 @@ It does not mean the control operated effectively throughout the period.
 title: Where a walkthrough starts
 section: steps-and-probing-questions
 
-An auditor walks one sale through Polar Inc.'s order-to-cash process. Where does the walkthrough start, and where does it end?
+Walkthrough of a sale: start and end
 
 ???
 
@@ -217,7 +217,7 @@ It ends at the line item and disclosure in the financial statements, after the g
 title: Probing questions
 section: steps-and-probing-questions
 
-In a walkthrough, why does the auditor ask questions such as "What do you do if the documents do not match?"
+Walkthrough: purpose of probing questions
 
 ???
 
@@ -229,7 +229,7 @@ The auditor asks them at each point where important processing occurs.
 title: Operating effectiveness for a nonissuer
 section: what-a-walkthrough-can-and-cannot-show
 
-For a nonissuer, when can a walkthrough also serve as evidence that a control operated effectively?
+Nonissuer: can a walkthrough show operating effectiveness?
 
 ???
 
@@ -241,7 +241,7 @@ Seeing a manual control performed once says nothing about the rest of the period
 title: Operating effectiveness for an issuer
 section: what-a-walkthrough-can-and-cannot-show
 
-Under PCAOB standards, when might a walkthrough be enough evidence of a control's operating effectiveness?
+PCAOB: when might a walkthrough show operating effectiveness?
 
 ???
 
@@ -253,7 +253,7 @@ AICPA standards draw the line differently: only an automated control can qualify
 title: System change during the year
 section: when-the-process-changes-during-the-year
 
-Kodiak Inc. replaced its billing system on September 1. Its auditor walks one November sale through the new system. What is missing?
+New billing system September 1, walkthrough of one November sale: what is missing?
 
 ???
 
@@ -265,7 +265,7 @@ The auditor also looks at the changeover itself.
 title: Conversion controls
 section: when-the-process-changes-during-the-year
 
-When data moves from an old system to a new one, what four controls typically guard against records being lost, duplicated, or changed?
+Data conversion to a new system: four controls
 
 ???
 
@@ -278,7 +278,7 @@ When data moves from an old system to a new one, what four controls typically gu
 title: Supervisor's account of a control
 section: what-the-standards-require
 
-A supervisor explains in detail how she investigates every invoice the three-way match rejects, and the auditor writes it up. Has the auditor determined that the control is implemented?
+Supervisor explains a control in detail: implemented?
 
 ???
 
@@ -288,7 +288,7 @@ A supervisor explains in detail how she investigates every invoice the three-way
 title: Duplicate check seen in a walkthrough
 section: what-a-walkthrough-can-and-cannot-show
 
-In a nonissuer's walkthrough, the auditor inspects the ERP's setup and watches it reject a duplicate invoice. General IT controls were tested and are effective for the year. Can this serve as the test of operating effectiveness?
+Nonissuer: automated check seen once, ITGCs effective; proof for the year?
 
 ???
 
@@ -298,7 +298,7 @@ In a nonissuer's walkthrough, the auditor inspects the ERP's setup and watches i
 title: Monthly review seen in a walkthrough
 section: what-a-walkthrough-can-and-cannot-show
 
-In a nonissuer's walkthrough, the auditor watches a supervisor review one month's vendor statement reconciliations. Is that enough evidence that the review operated effectively all year?
+Nonissuer: manual review seen once; proof it operated all year?
 
 ???
 
@@ -308,7 +308,7 @@ In a nonissuer's walkthrough, the auditor watches a supervisor review one month'
 title: Points where misstatements can arise
 section: what-could-go-wrong
 
-At which kinds of points in a process does the auditor look for what could go wrong?
+Points in a process where misstatements can arise
 
 ???
 
@@ -320,7 +320,7 @@ Each thing that could go wrong is then tied to an assertion.
 title: Matching errors to assertions
 section: what-could-go-wrong
 
-In a purchasing process, which assertion is affected by each: goods bought without authorization, goods received but never recorded, and a purchase coded to the wrong account?
+Assertion affected? Purchases unauthorized, unrecorded, or miscoded
 
 ???
 
@@ -332,7 +332,7 @@ In a purchasing process, which assertion is affected by each: goods bought witho
 title: Nonroutine transactions
 section: nonroutine-transactions
 
-What are nonroutine transactions, and why are they more likely to be misstated?
+Nonroutine transactions
 
 ???
 
@@ -344,7 +344,7 @@ They involve more management intervention, more manual handling of data, and mor
 title: Control over a nonroutine transaction
 section: nonroutine-transactions
 
-Grizzly Inc. has strong automated controls over sales, and this year it sold its headquarters building. Which control should the auditor evaluate for the building sale?
+One-time building sale: which control to evaluate?
 
 ???
 
@@ -356,7 +356,7 @@ The controls over routine sales never touch the building sale, which is usually 
 title: Clerk who can release blocked invoices
 section: what-could-go-wrong
 
-An automated three-way match blocks invoices that do not match, but an AP clerk can release them by entering a reason code. No one reviews the releases. Is the control effectively designed?
+Unreviewed clerk overrides of three-way match: effective design?
 
 ???
 
@@ -366,7 +366,7 @@ An automated three-way match blocks invoices that do not match, but an AP clerk 
 title: Assertions at risk from an override
 section: what-could-go-wrong
 
-An AP clerk can release invoices that fail the three-way match, with no review. What could go wrong, and which two assertions about purchases are affected?
+Unreviewed three-way match overrides: two assertions affected
 
 ???
 
@@ -376,7 +376,7 @@ The clerk could release payment for goods never received, at the wrong price, or
 title: What a matched status proves
 section: what-could-go-wrong
 
-An ERP marks invoices as "matched," but a clerk can release invoices that failed the match, and no one reviews the releases. Can the auditor rely on the "matched" status as data?
+"Matched" status with unreviewed overrides: reliable data?
 
 ???
 

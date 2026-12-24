@@ -6,7 +6,7 @@ chapter: far-accounting-changes-and-error-corrections
 title: Treatment by type of change
 section: the-four-types-at-a-glance
 
-How is each of these applied: a change in estimate, a change in principle, a change in reporting entity, and an error correction?
+Accounting changes and errors: how each is applied
 
 ???
 
@@ -21,7 +21,9 @@ Only a change in estimate leaves prior periods alone.
 title: Useful life change
 section: changes-in-accounting-estimate
 
-Bear Co. depreciates \$90,000 of equipment straight-line over 9 years with no salvage value. After 3 years, it cuts the total useful life to 7 years. What is depreciation in Year 4?
+\$90,000 equipment, straight-line over 9 years, no salvage value. After 3 years, total life cut to 7.
+
+Year 4 depreciation?
 
 ???
 
@@ -33,7 +35,7 @@ The first 3 years are not restated. The trap is dividing by the new total life i
 title: Depreciation method change
 section: changes-in-accounting-estimate
 
-A company switches from double-declining balance to straight-line depreciation. What type of change is this, and how is it applied?
+Double-declining to straight-line: type of change
 
 ???
 
@@ -45,7 +47,9 @@ Because it is also a change in principle, the new method must be preferable.
 title: Method change computation
 section: changes-in-accounting-estimate
 
-Panda Industries buys a \$50,000 machine (5-year life, no salvage value) and uses double-declining balance, 40% a year, for two years. It then switches to straight-line. What is Year 3 depreciation?
+\$50,000 machine, 5-year life, no salvage value. Double-declining (40%) for two years, then straight-line.
+
+Year 3 depreciation?
 
 ???
 
@@ -55,7 +59,7 @@ Panda Industries buys a \$50,000 machine (5-year life, no salvage value) and use
 title: Estimate disclosure
 section: changes-in-accounting-estimate
 
-What does a company disclose about a change in estimate that affects several future periods, such as a change in useful life?
+Change in estimate affecting future periods: disclosure
 
 ???
 
@@ -65,7 +69,7 @@ Its effect on **income from continuing operations, net income, and per-share amo
 title: Estimate vs. error
 section: change-in-estimate-or-error
 
-An amount recorded last year turns out to be off. What decides whether the fix is a change in estimate or an error correction?
+Change in estimate vs. error correction: what decides?
 
 ???
 
@@ -78,7 +82,9 @@ Whether last year's statements **used the facts available when they were prepare
 title: Settling an accrued lawsuit
 section: change-in-estimate-or-error
 
-In Year 1, Grizzly Inc. accrued \$200,000 for a lawsuit, its attorneys' best estimate at the time. In Year 2 the suit settles for \$240,000 in cash. Record the settlement.
+\$200,000 lawsuit accrual in Year 1, the best estimate then. Settled for \$240,000 cash in Year 2.
+
+Settlement entry?
 
 ???
 
@@ -94,7 +100,7 @@ The extra \$40,000 is a change in estimate, so it is a Year 2 loss. Year 1 is no
 title: Voluntary principle change
 section: changes-in-accounting-principle
 
-When may a company change an accounting principle voluntarily, and how does it apply a change that a new FASB standard requires?
+Voluntary vs. required change in principle
 
 ???
 
@@ -104,7 +110,7 @@ Voluntarily, only if the new principle is **preferable**, and it discloses why. 
 title: Retrospective application
 section: changes-in-accounting-principle
 
-Under retrospective application of a change in principle, what happens to the prior periods presented, and where does the cumulative effect on earlier periods go?
+Retrospective application: prior periods and cumulative effect
 
 ???
 
@@ -114,7 +120,9 @@ The prior periods presented are **restated** as if the new principle had always 
 title: Entry for a change in principle
 section: changes-in-accounting-principle
 
-On January 1, Year 3, Polar Co. changes from weighted-average to FIFO. Inventory at that date would be \$18,000 higher under FIFO. Ignoring income taxes, record the change.
+Weighted-average to FIFO on January 1, Year 3. Inventory \$18,000 higher under FIFO; ignore taxes.
+
+Entry?
 
 ???
 
@@ -129,7 +137,7 @@ Higher inventory means that past cost of goods sold would have been lower, so re
 title: Change to LIFO
 section: changes-in-accounting-principle
 
-How is a change to LIFO from another inventory method applied, and why is it an exception?
+Change to LIFO: how applied?
 
 ???
 
@@ -139,7 +147,7 @@ How is a change to LIFO from another inventory method applied, and why is it an 
 title: Royalties based on reported income
 section: changes-in-accounting-principle
 
-A change in principle also changes the royalties a company owes, because they are based on reported income. When is the royalty effect recognized?
+Royalty change caused by a change in principle: when recognized?
 
 ???
 
@@ -149,7 +157,7 @@ A change in principle also changes the royalties a company owes, because they ar
 title: Impracticable situations
 section: when-retrospective-application-is-impracticable
 
-In what three situations is retrospective application considered impracticable?
+Impracticable retrospective application: three situations
 
 ???
 
@@ -161,7 +169,7 @@ In what three situations is retrospective application considered impracticable?
 title: Cost of retrospective application
 section: when-retrospective-application-is-impracticable
 
-A company says that applying a new accounting principle to prior years would be expensive and inconvenient. Does that make retrospective application impracticable?
+Costly retrospective application: is it impracticable?
 
 ???
 
@@ -171,7 +179,7 @@ A company says that applying a new accounting principle to prior years would be 
 title: Impracticable treatment
 section: when-retrospective-application-is-impracticable
 
-Retrospective application is impracticable. What does a company do if it can determine the cumulative effect on prior periods, and what if it cannot?
+Retrospective impracticable: can vs. cannot determine cumulative effect
 
 ???
 
@@ -182,7 +190,7 @@ Retrospective application is impracticable. What does a company do if it can det
 title: Reporting entity change
 section: changes-in-reporting-entity
 
-What are two examples of a change in reporting entity, and how are prior periods treated?
+Change in reporting entity: two examples
 
 ???
 
@@ -195,7 +203,7 @@ All prior periods presented are **restated** as if the new entity structure had 
 title: Acquisitions and the reporting entity
 section: changes-in-reporting-entity
 
-Is acquiring a subsidiary, or gaining enough ownership to use the equity method, a change in reporting entity?
+Acquisition or move to equity method: change in reporting entity?
 
 ???
 
@@ -205,7 +213,7 @@ Is acquiring a subsidiary, or gaining enough ownership to use the equity method,
 title: Error in prior-period statements
 section: error-corrections
 
-Where is a material error in prior-period statements corrected, and where must it never go?
+Material prior-period error: where corrected?
 
 ???
 
@@ -217,7 +225,7 @@ It never runs through current-year income.
 title: Cash-to-accrual change
 section: error-corrections
 
-A company switches from the cash basis to the accrual basis. What type of change is this?
+Cash basis to accrual basis: type of change?
 
 ???
 
@@ -227,7 +235,9 @@ An **error correction.** The cash basis is not GAAP, so moving to a GAAP method 
 title: Error correction entry with tax
 section: error-corrections
 
-In Year 3, Grizzly Inc. finds that it never recorded \$20,000 of Year 1 depreciation in its books, though it deducted it on the tax return. The tax rate is 25%. Record the correction.
+Found in Year 3: \$20,000 of Year 1 depreciation never booked, but deducted on the tax return. Tax rate 25%.
+
+Correcting entry?
 
 ???
 
@@ -243,7 +253,9 @@ The tax return was right, so the tax effect corrects the overstated deferred tax
 title: Ending inventory error
 section: counterbalancing-errors
 
-Year 1 ending inventory is overstated by \$12,000, and the error is never corrected. Ignoring taxes, how are net income and ending retained earnings misstated in Year 1 and Year 2?
+Year 1 ending inventory overstated \$12,000, never corrected. Ignore taxes.
+
+Effect on net income and ending retained earnings, Years 1 and 2?
 
 ???
 
@@ -258,7 +270,7 @@ Year 1's ending inventory is Year 2's beginning inventory, so the error reverses
 title: Inventory error found later
 section: counterbalancing-errors
 
-A Year 1 ending inventory error is found in Year 2 or later. When is a correcting entry needed, and when is it not?
+Year 1 ending inventory error: when is a correcting entry needed?
 
 ???
 
@@ -271,7 +283,7 @@ Either way, misstated years are restated if they are presented for comparison.
 title: Which errors counterbalance
 section: counterbalancing-errors
 
-Which errors counterbalance over two periods, and which do not?
+Counterbalancing vs. non-counterbalancing errors
 
 ???
 
@@ -283,7 +295,9 @@ Which errors counterbalance over two periods, and which do not?
 title: Asset charged to expense
 section: correcting-an-asset-charged-to-expense
 
-Bear Co. bought a \$50,000 machine on January 1, Year 1 (5-year life, no salvage value), and charged it to expense. It finds the error in Year 3, before closing. Ignoring taxes, record the correction as of January 1, Year 3.
+\$50,000 machine (5-year life, no salvage value) expensed January 1, Year 1. Found in Year 3; ignore taxes.
+
+Correcting entry as of January 1, Year 3?
 
 ???
 
@@ -293,4 +307,4 @@ Cr. Accumulated depreciation[ca] 20,000
 Cr. Retained earnings[e] 30,000
 ```
 
-Two years of depreciation at \$10,000 should have been recorded, so retained earnings is understated by \$50,000 - \$20,000. Bear then records Year 3 depreciation as usual.
+Two years of depreciation at \$10,000 should have been recorded, so retained earnings is understated by \$50,000 - \$20,000. Year 3 depreciation is then recorded as usual.

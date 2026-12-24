@@ -6,7 +6,9 @@ chapter: reg-determination-of-basis
 title: Cost basis of purchased equipment
 section: cost-basis
 
-Bear Co. buys a machine by paying \$40,000 cash and assuming the seller's \$25,000 loan. It also pays \$3,000 of sales tax and \$2,000 to install the machine. What is its cost basis?
+Machine: \$40,000 cash, seller's \$25,000 loan assumed, \$3,000 sales tax, \$2,000 installation.
+
+Cost basis?
 
 ???
 
@@ -16,7 +18,9 @@ Bear Co. buys a machine by paying \$40,000 cash and assuming the seller's \$25,0
 title: Land and building bought together
 section: cost-basis
 
-Polar Co. pays \$600,000 for land worth \$160,000 and a building worth \$480,000. What is the building's basis?
+\$600,000 paid for land worth \$160,000 and a building worth \$480,000.
+
+Building's basis?
 
 ???
 
@@ -28,7 +32,7 @@ The split matters because the building can be depreciated and the land cannot.
 title: Which digital asset units are sold
 section: digital-assets
 
-An investor holds units of one cryptocurrency bought at different prices in two wallets, and sells some from one wallet without identifying which. Which units are treated as sold?
+Crypto sold from one of two wallets: default units
 
 ???
 
@@ -40,7 +44,9 @@ The investor could instead have chosen units by specific identification.
 title: Common stock dividend on common
 section: stock-dividends-and-stock-splits
 
-A shareholder paid \$10,000 for 400 shares of common stock and receives a nontaxable 25% common stock dividend. What is the basis per share?
+400 common shares bought for \$10,000. Nontaxable 25% common stock dividend.
+
+Basis per share?
 
 ???
 
@@ -52,7 +58,7 @@ The new shares' holding period includes the time the shareholder held the old on
 title: Preferred stock dividend on common
 section: stock-dividends-and-stock-splits
 
-A shareholder receives a nontaxable dividend of preferred stock on common stock. How is basis assigned to the preferred shares?
+Nontaxable preferred stock dividend on common: basis
 
 ???
 
@@ -64,7 +70,7 @@ Dividing the total basis by the number of shares works only when the new shares 
 title: Building costs, capitalize or expense
 section: capitalize-or-expense
 
-A company replaces its building's HVAC system, repaints the lobby, patches a wall, and puts on a new roof. Which costs are capitalized?
+Capitalize: new HVAC, repainting, patching, new roof?
 
 ???
 
@@ -76,7 +82,7 @@ Painting and patching only keep the property in its ordinary operating condition
 title: Materials and supplies rule
 section: capitalize-or-expense
 
-An item of materials and supplies may be deducted if it meets either of what two tests?
+Deducting materials and supplies: two tests
 
 ???
 
@@ -87,7 +93,9 @@ An item of materials and supplies may be deducted if it meets either of what two
 title: De minimis safe harbor
 section: capitalize-or-expense
 
-A company with no applicable financial statement elects the de minimis safe harbor and buys 10 tablets at \$3,000 each. How much may it deduct under the safe harbor?
+De minimis safe harbor, no applicable financial statement. 10 tablets at \$3,000 each.
+
+Deductible?
 
 ???
 
@@ -99,7 +107,9 @@ With one, such as audited statements, the limit is **\$5,000**, so \$3,000 table
 title: Gift tax added to basis
 section: when-fmv-is-at-least-the-donors-basis
 
-A donor gives stock with a \$30,000 basis and a \$90,000 fair market value. The taxable gift is \$75,000, and the donor pays \$15,000 of gift tax. What is the donee's basis?
+Gift of stock: basis \$30,000, FMV \$90,000, taxable gift \$75,000. Donor pays \$15,000 of gift tax.
+
+Donee's basis?
 
 ???
 
@@ -113,7 +123,9 @@ If no gift tax were paid, the basis would simply carry over at \$30,000.
 title: Gift worth less than the donor's basis
 section: when-fmv-is-below-the-donors-basis-the-dual-basis-rule
 
-An aunt gives her nephew stock with a \$20,000 basis when it is worth \$14,000. What gain or loss does he have if he sells it for \$23,000, for \$17,000, or for \$11,000?
+Gift of stock worth \$14,000, donor's basis \$20,000.
+
+Gain or loss if sold for \$23,000? \$17,000? \$11,000?
 
 ???
 
@@ -129,7 +141,7 @@ Use the donor's basis for a gain and the FMV at the date of the gift for a loss.
 title: Holding period of a gift
 section: when-fmv-is-below-the-donors-basis-the-dual-basis-rule
 
-When does a donee's holding period include the donor's, and when does it start on the date of the gift?
+Donee's holding period for a gift
 
 ???
 
@@ -141,7 +153,9 @@ When the FMV at the gift date is used to compute a loss, the holding period star
 title: Loss property sold to a spouse
 section: transfers-between-spouses
 
-Kai sells stock with a \$40,000 basis to their spouse for its \$28,000 value. The spouse later sells it to an unrelated buyer for \$25,000. What loss does each recognize?
+Kai sells stock (basis \$40,000) to a spouse for \$28,000. Spouse sells to an outsider for \$25,000.
+
+Loss for each?
 
 ???
 
@@ -153,7 +167,9 @@ The dual basis rule for gifts does not apply, so the built-in loss carries over.
 title: Inherited property
 section: basis-is-fmv-at-death
 
-A decedent paid \$50,000 for land that was worth \$45,000 at death. What is the heir's basis, and what happens to the \$5,000 decline?
+Land cost the decedent \$50,000; worth \$45,000 at death.
+
+Heir's basis, and the \$5,000 decline?
 
 ???
 
@@ -165,7 +181,7 @@ The heir's holding period is always **long-term**, however briefly anyone held t
 title: Alternative valuation date
 section: alternative-valuation-date
 
-When may an executor elect the alternative valuation date, and when is each asset then valued?
+Alternative valuation date: when allowed
 
 ???
 
@@ -177,7 +193,7 @@ Each asset is valued at the earlier of **6 months after death** or the date it i
 title: Income in respect of a decedent
 section: income-in-respect-of-a-decedent
 
-An heir inherits a traditional IRA and unpaid wages. Does the fair market value at death become the heir's basis?
+Inherited traditional IRA, wages: basis FMV at death?
 
 ???
 
@@ -187,7 +203,9 @@ An heir inherits a traditional IRA and unpaid wages. Does the fair market value 
 title: Surviving spouse's basis in joint property
 section: property-owned-jointly-by-spouses
 
-A married couple bought land for \$120,000 as joint tenants with right of survivorship. It is worth \$500,000 when one spouse dies. What is the survivor's basis?
+Married joint tenants' land: cost \$120,000, worth \$500,000 when one dies.
+
+Survivor's basis?
 
 ???
 
@@ -199,7 +217,9 @@ If the land had been **community property**, both halves would get a new basis, 
 title: Wash sale with fewer shares rebought
 section: stock-acquired-in-a-wash-sale
 
-An investor sells 300 shares at a \$6,000 loss and 20 days later buys back 100 identical shares for \$3,500. What loss is recognized, and what is the basis of the new shares?
+300 shares sold at a \$6,000 loss; 100 rebought 20 days later for \$3,500.
+
+Loss recognized, and new basis?
 
 ???
 
@@ -212,7 +232,7 @@ The holding period of the old shares tacks on to the new ones.
 title: Replacement shares bought in an IRA
 section: replacement-shares-bought-in-an-ira
 
-An individual sells stock at a loss in a brokerage account, and their IRA buys the same stock 10 days later. What happens to the loss?
+Loss on stock the seller's IRA rebuys 10 days later
 
 ???
 
@@ -222,7 +242,7 @@ It is disallowed and **lost for good**. A purchase by a traditional or Roth IRA 
 title: Depreciating a converted home
 section: property-converted-from-personal-to-business-use
 
-A taxpayer converts a personal residence to a rental. On what basis is the building depreciated?
+Home converted to a rental: depreciable basis
 
 ???
 
@@ -234,7 +254,9 @@ Any land must be separated out first.
 title: Selling a converted home
 section: property-converted-from-personal-to-business-use
 
-A building with a \$240,000 adjusted basis was worth \$200,000 when its owner converted it from a home to a rental. After \$20,000 of depreciation, the owner sells it for \$190,000. What is the gain or loss?
+Home (basis \$240,000, FMV \$200,000) becomes a rental. \$20,000 of depreciation, sold for \$190,000.
+
+Gain or loss?
 
 ???
 
@@ -249,7 +271,9 @@ A price between the two gives neither.
 title: Allocating the price of a business
 section: allocating-the-price-of-a-business
 
-Polar Co. pays \$800,000 for a business with cash of \$30,000, inventory worth \$120,000, equipment worth \$300,000, and a customer list worth \$150,000. How much is allocated to goodwill?
+\$800,000 business. FMVs: cash \$30,000, inventory \$120,000, equipment \$300,000, customer list \$150,000.
+
+Goodwill?
 
 ???
 
@@ -261,7 +285,7 @@ Both the buyer and the seller report the allocation on Form 8594.
 title: Costs before a business opens
 section: organizational-and-start-up-costs
 
-A new corporation pays for its charter, a market study, training employees before opening, and underwriting commissions on its stock. How is each cost classified?
+Organizational or start-up: charter, market study, training, underwriting?
 
 ???
 
@@ -273,7 +297,9 @@ A new corporation pays for its charter, a market study, training employees befor
 title: Start-up cost phase-out
 section: organizational-and-start-up-costs
 
-A business incurs \$52,000 of start-up costs and no organizational costs. How much may it deduct immediately in the year it begins, before any amortization?
+Start-up costs \$52,000.
+
+Immediate deduction?
 
 ???
 
@@ -285,7 +311,9 @@ Organizational costs would have their own \$5,000 allowance and phase-out.
 title: First-year organizational cost deduction
 section: organizational-and-start-up-costs
 
-A calendar-year corporation has \$41,000 of organizational costs and begins business on September 1. What is its total first-year deduction for them?
+\$41,000 of organizational costs, business begins September 1, calendar year.
+
+First-year deduction?
 
 ???
 
@@ -295,7 +323,7 @@ A calendar-year corporation has \$41,000 of organizational costs and begins busi
 title: Loan costs
 section: loan-costs
 
-How does a business recover the fees it pays to obtain a loan, and what happens if it pays the loan off early?
+Fees to obtain a business loan: tax treatment
 
 ???
 

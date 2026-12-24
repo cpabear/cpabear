@@ -6,7 +6,7 @@ chapter: far-notes-to-financial-statements
 title: Policies note purpose
 section: note-1-summary-of-significant-accounting-policies
 
-What is the main job of the summary of significant accounting policies, and what should it not contain?
+Summary of significant accounting policies: purpose
 
 ???
 
@@ -18,7 +18,7 @@ It describes methods, not amounts, and should not repeat details shown elsewhere
 title: Debt maturities note
 section: long-term-debt-and-leases
 
-For how many years after the balance sheet date does the debt note show the maturities of long-term debt?
+Long-term debt maturities note: how many years?
 
 ???
 
@@ -30,7 +30,7 @@ The first year's amount should equal the current portion of long-term debt on th
 title: Lease maturity analysis
 section: long-term-debt-and-leases
 
-A lessee's maturity analysis shows undiscounted payments that total more than the lease liability on the balance sheet. What is the difference?
+Lessee: undiscounted payments minus lease liability
 
 ???
 
@@ -40,7 +40,7 @@ A lessee's maturity analysis shows undiscounted payments that total more than th
 title: Fair value levels
 section: fair-value-measurements
 
-What inputs define Level 1, Level 2, and Level 3 of the fair value hierarchy?
+Fair value hierarchy: Levels 1, 2, and 3
 
 ???
 
@@ -52,7 +52,7 @@ What inputs define Level 1, Level 2, and Level 3 of the fair value hierarchy?
 title: Level 3 disclosures
 section: fair-value-measurements
 
-What two extra disclosures do recurring Level 3 measurements carry?
+Recurring Level 3 measurements: two extra disclosures
 
 ???
 
@@ -63,7 +63,9 @@ What two extra disclosures do recurring Level 3 measurements carry?
 title: Bonds payable and their fair value
 section: fair-value-disclosed-for-instruments-at-amortized-cost
 
-A public business entity's bonds payable have a carrying amount of \$2,000,000 and a fair value of \$1,900,000. What does it report on the balance sheet and in the notes?
+Public business entity's bonds payable: carrying amount \$2,000,000, fair value \$1,900,000.
+
+Balance sheet and notes?
 
 ???
 
@@ -77,7 +79,7 @@ An entity that is not a public business entity need not disclose the fair value.
 title: Loss contingency treatment
 section: contingencies
 
-How is a loss contingency treated when the loss is probable, reasonably possible, and remote?
+Loss contingency: treatment by likelihood
 
 ???
 
@@ -89,7 +91,7 @@ How is a loss contingency treated when the loss is probable, reasonably possible
 title: Gain contingency treatment
 section: contingencies
 
-A company will probably win a lawsuit and collect \$200,000. What does it accrue and disclose?
+Probable \$200,000 lawsuit win: what to accrue and disclose?
 
 ???
 
@@ -99,7 +101,9 @@ A company will probably win a lawsuit and collect \$200,000. What does it accrue
 title: Probable loss entry
 section: contingencies
 
-Kodiak Corp.'s counsel considers a loss from a pending lawsuit probable and estimates it at \$90,000. What does Kodiak record, and does it still disclose the claim?
+Probable lawsuit loss, estimated at \$90,000.
+
+Entry, and is the claim still disclosed?
 
 ???
 
@@ -114,7 +118,7 @@ Cr. Estimated liability from litigation[l] 90,000
 title: Income tax note for all entities
 section: income-taxes-asu-2023-09
 
-Under ASU 2023-09, what three income tax breakdowns must all entities, public or not, disclose each year?
+ASU 2023-09: three tax breakdowns for all entities
 
 ???
 
@@ -126,7 +130,7 @@ Under ASU 2023-09, what three income tax breakdowns must all entities, public or
 title: Rate reconciliation form
 section: income-taxes-asu-2023-09
 
-How does the income tax rate reconciliation of a public business entity differ from that of other entities?
+Tax rate reconciliation: public vs. other entities
 
 ???
 
@@ -138,7 +142,9 @@ A **public business entity** presents a **table**, in both percentages and dolla
 title: Rate reconciliation threshold
 section: income-taxes-asu-2023-09
 
-A public business entity has pretax income of \$2,000,000 and a 21% statutory rate. At what amount must a reconciling item in its tax rate reconciliation be shown separately by its nature?
+Public business entity: pretax income \$2,000,000, statutory rate 21%.
+
+Threshold to show a rate reconciliation item separately?
 
 ???
 
@@ -150,7 +156,7 @@ The threshold is 5% of pretax income times the statutory rate, not 5% of pretax 
 title: Income tax disclosures no longer required
 section: income-taxes-asu-2023-09
 
-Which two older income tax disclosures did ASU 2023-09 remove?
+Two income tax disclosures ASU 2023-09 removed
 
 ???
 
@@ -161,7 +167,7 @@ Which two older income tax disclosures did ASU 2023-09 remove?
 title: Related party disclosures
 section: related-parties
 
-What four things must an entity disclose about related party transactions?
+Related party transactions: four disclosures
 
 ???
 
@@ -176,7 +182,9 @@ It may say the terms were equivalent to an arm's-length transaction only if it c
 title: Related party transaction or not
 section: exclusions-and-common-control
 
-Officers' salaries, a parent's sales to its subsidiary in consolidated statements, and purchases from a vendor that supplies 40% of a company's materials: which are related party disclosures?
+Officers' salaries, parent-subsidiary sales in consolidated statements, buying 40% of materials from one vendor.
+
+Which are related party disclosures?
 
 ???
 
@@ -190,7 +198,7 @@ Officers' salaries, a parent's sales to its subsidiary in consolidated statement
 title: Common control disclosure
 section: exclusions-and-common-control
 
-Two companies are under common control but had no transactions with each other this year. When must the relationship be disclosed anyway?
+Common control, no transactions: when must it be disclosed?
 
 ???
 
@@ -200,7 +208,7 @@ When the control **could make the entity's operating results or financial positi
 title: Contract balance disclosures
 section: revenue-from-contracts-with-customers
 
-Besides the opening and closing balances of receivables, contract assets, and contract liabilities, what amount completes the contract balances disclosure?
+Contract balances note: amount besides opening and closing
 
 ???
 
@@ -212,7 +220,9 @@ An entity that is not a public business entity may elect to give only the openin
 title: Remaining performance obligation
 section: revenue-from-contracts-with-customers
 
-On January 1, Year 1, Bear Co. signs a three-year, \$300,000 service contract, satisfied evenly over time, and collects \$120,000. What remaining performance obligation does its December 31, Year 1, note disclose?
+Three-year, \$300,000 service contract, earned evenly from January 1, Year 1. \$120,000 collected.
+
+Remaining performance obligation at end of Year 1?
 
 ???
 
@@ -224,7 +234,7 @@ It is all the contracted revenue still to come, whether or not billed or collect
 title: Four ASC 275 disclosures
 section: risks-and-uncertainties-asc-275
 
-What four kinds of disclosure does ASC 275, on risks and uncertainties, require?
+Risks and uncertainties (ASC 275): four disclosures
 
 ???
 
@@ -239,7 +249,7 @@ The use-of-estimates statement is required in every set of GAAP financial statem
 title: Significant estimate test
 section: risks-and-uncertainties-asc-275
 
-What two conditions require disclosure of the uncertainty in a significant estimate?
+Disclosing an estimate's uncertainty: two conditions
 
 ???
 
@@ -250,7 +260,7 @@ What two conditions require disclosure of the uncertainty in a significant estim
 title: Loss of major customer
 section: labor-and-foreign-operations-concentrations
 
-One customer provides 40% of revenue, and management sees no sign that it will leave. Can the company skip the concentration disclosure because the loss is unlikely?
+Customer is 40% of revenue, loss unlikely: can the concentration disclosure be skipped?
 
 ???
 
@@ -262,7 +272,9 @@ The same goes for a disruption of operations outside the home country.
 title: Labor concentration percentages
 section: labor-and-foreign-operations-concentrations
 
-Polar Co. has 1,000 employees. Union contracts cover 700, and a contract covering 200 of them expires eight months after year-end. Which two percentages does its concentration note give?
+1,000 employees: 700 under union contracts, 200 of them under one that expires in eight months.
+
+Percentages in the concentration note?
 
 ???
 
@@ -273,7 +285,7 @@ Polar Co. has 1,000 employees. Union contracts cover 700, and a contract coverin
 title: Substantial doubt test
 section: going-concern
 
-When does substantial doubt about an entity's ability to continue as a going concern exist, and over what period?
+Substantial doubt: when, and over what period?
 
 ???
 
@@ -285,7 +297,7 @@ The year runs from the issuance date, not the balance sheet date.
 title: When management's plans count
 section: going-concern
 
-What two conditions must management's plans meet before they count as mitigating substantial doubt?
+Management's going concern plans: two conditions to count
 
 ???
 
@@ -296,7 +308,7 @@ What two conditions must management's plans meet before they count as mitigating
 title: Substantial doubt that is not alleviated
 section: going-concern
 
-Management's plans do not alleviate substantial doubt. What must the notes state that they would not state if the plans did alleviate it?
+Going concern doubt not alleviated: notes must state what?
 
 ???
 
@@ -308,7 +320,7 @@ In both cases the notes disclose the principal conditions, management's evaluati
 title: Subsequent event types
 section: subsequent-events-asc-855
 
-What separates a recognized subsequent event from a nonrecognized one, and how is each treated?
+Recognized vs. nonrecognized subsequent events
 
 ???
 
@@ -321,7 +333,9 @@ Whether the condition **existed at the balance sheet date**.
 title: Customer bankruptcy entry
 section: subsequent-events-asc-855
 
-After year-end but before issuance, a customer that owed \$40,000 at year-end goes bankrupt because of financial trouble it already had then. The allowance does not cover the account. Record the year-end adjustment.
+Customer owes \$40,000, not in the allowance. Already in trouble at year-end, it goes bankrupt before issuance.
+
+Year-end entry?
 
 ???
 
@@ -336,7 +350,7 @@ Cr. Allowance for credit losses[ca] 40,000
 title: What depreciation expense ties to
 section: reviewing-the-notes-against-the-statements
 
-Depreciation expense in the property, plant, and equipment note should agree with which two other amounts in the statements?
+PP&E note's depreciation: two amounts it ties to
 
 ???
 
@@ -347,7 +361,7 @@ Depreciation expense in the property, plant, and equipment note should agree wit
 title: Disclosure vs. recognition
 section: reviewing-the-notes-against-the-statements
 
-A probable, estimable loss is fully described in the notes but not accrued. Are the statements correct?
+Probable, estimable loss disclosed, not accrued: correct?
 
 ???
 

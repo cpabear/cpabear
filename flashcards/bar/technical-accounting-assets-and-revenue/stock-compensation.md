@@ -6,7 +6,7 @@ chapter: bar-stock-compensation
 title: Measuring equity vs. liability awards
 section: the-framework
 
-When is the fair value of a share-based award measured if it is classified as equity? If it is classified as a liability?
+Share-based award measurement date: equity vs. liability
 
 ???
 
@@ -20,7 +20,7 @@ Either way, the cost is recognized over the requisite service period, usually th
 title: Market vs. performance condition
 section: vesting-conditions
 
-Employees provide all the required service but miss the target that their options need to vest. What happens to cost already recognized if it was a revenue target? If it was a share price target?
+Missed vesting target, cost reversal: revenue vs. share price
 
 ???
 
@@ -32,7 +32,9 @@ Employees provide all the required service but miss the target that their option
 title: Performance target becomes probable
 section: vesting-conditions
 
-Bear Co. grants 3,000 restricted stock units worth \$20 each. They vest after 3 years if a revenue target is met. Meeting it is not probable in Year 1 but becomes probable in Year 2. What is Year 2 expense, with no forfeitures?
+3,000 RSUs at \$20 vest after 3 years if a revenue target is met: not probable in Year 1, probable in Year 2.
+
+Year 2 expense?
 
 ???
 
@@ -42,7 +44,7 @@ Bear Co. grants 3,000 restricted stock units worth \$20 each. They vest after 3 
 title: Awards to nonemployees
 section: awards-to-nonemployees
 
-A company pays a supplier with fully vested stock options, classified as equity. At what amount does it record the goods, and how does it decide between an asset and an expense?
+Supplier paid in vested stock options: amount recorded
 
 ???
 
@@ -54,7 +56,7 @@ It recognizes the cost in the **same period and manner as if it had paid cash**:
 title: Noncompensatory purchase plan
 section: employee-stock-purchase-plans
 
-What three conditions must an employee stock purchase plan meet to be noncompensatory, so that no cost is recognized?
+Noncompensatory stock purchase plan: three conditions
 
 ???
 
@@ -66,7 +68,7 @@ What three conditions must an employee stock purchase plan meet to be noncompens
 title: Look-back in a purchase plan
 section: employee-stock-purchase-plans
 
-An employee stock purchase plan offers no discount but sets its price from the lower of the share price at the start and at the end of the offering period. Is the plan compensatory?
+Stock purchase plan at the lower of start or end price: compensatory?
 
 ???
 
@@ -76,7 +78,9 @@ An employee stock purchase plan offers no discount but sets its price from the l
 title: Stock purchase plan at a discount
 section: employee-stock-purchase-plans
 
-Under a stock purchase plan, employees buy 4,000 shares at a 10% discount when the share price is \$50. Avoided issuance costs do not justify the discount. What is compensation cost?
+Employees buy 4,000 shares at 10% off a \$50 price. Avoided issuance costs do not justify the discount.
+
+Compensation cost?
 
 ???
 
@@ -86,7 +90,9 @@ Under a stock purchase plan, employees buy 4,000 shares at a 10% discount when t
 title: Annual option expense
 section: example-bear-co-stock-options
 
-On January 1, Year 1, Polar Inc. grants 6,000 stock options that cliff-vest after 3 years. Each has a fair value of \$9 at grant and \$14 at the end of Year 1. No forfeitures are expected. Record Year 1 cost.
+6,000 options granted January 1, Year 1, 3-year cliff vesting. Fair value \$9 at grant, \$14 at year-end.
+
+Year 1 entry?
 
 ???
 
@@ -101,7 +107,9 @@ Use the **grant-date** value: 6,000 × \$9 = \$54,000, ÷ 3 years. The later inc
 title: Exercise of stock options
 section: example-bear-co-stock-options
 
-Employees exercise 1,000 vested options to buy \$1 par stock at \$20 a share. The options' grant-date fair value was \$6 each. The share price is now \$35. Record the exercise.
+1,000 options exercised at \$20, \$1 par stock. Grant-date fair value \$6, share price now \$35.
+
+Entry?
 
 ???
 
@@ -118,7 +126,7 @@ The current share price does not enter the entry.
 title: Vested options that expire
 section: example-bear-co-stock-options
 
-Vested stock options expire unexercised because the share price stayed below the exercise price. What happens to the compensation cost already recognized?
+Vested options expire: what happens to recognized cost?
 
 ???
 
@@ -128,7 +136,9 @@ It is **not reversed**. The balance in the stock option account is moved to ordi
 title: Restricted stock unit cost
 section: example-bear-co-restricted-stock-units
 
-An executive receives 2,000 restricted stock units that vest after 3 years. The share price is \$30 at the grant and \$45 at vesting. What is total compensation cost?
+2,000 restricted stock units, 3-year vesting. Share price \$30 at grant, \$45 at vesting.
+
+Total compensation cost?
 
 ???
 
@@ -138,7 +148,9 @@ An executive receives 2,000 restricted stock units that vest after 3 years. The 
 title: Graded vesting computation
 section: graded-vesting
 
-An \$80,000 award with only a service condition vests half after Year 1 and half after Year 2. What is Year 1 expense under straight-line, and under graded attribution?
+\$80,000 service-only award vests half after Year 1, half after Year 2.
+
+Year 1 expense: straight-line vs. graded?
 
 ???
 
@@ -151,7 +163,7 @@ Straight-line may be elected only for awards with **service conditions alone**. 
 title: Deferred tax on stock options
 section: income-tax-effects
 
-While a company recognizes the cost of stock options, for which kind does it also record a deferred tax asset: nonqualified options or incentive stock options? At what amount?
+Deferred tax asset: nonqualified or incentive stock options?
 
 ???
 
@@ -163,7 +175,9 @@ Incentive stock options ordinarily give the employer no deduction, so no deferre
 title: Tax deduction larger than cost
 section: income-tax-effects
 
-A company recognized \$100,000 of cost on nonqualified options. At exercise, its tax deduction is \$160,000, and the tax rate is 25%. What is the excess tax benefit, and where is it reported?
+Nonqualified options: cost recognized \$100,000, tax deduction \$160,000, tax rate 25%.
+
+Excess tax benefit, and where reported?
 
 ???
 
@@ -175,7 +189,7 @@ A deduction smaller than the cost creates a tax deficiency, which increases inco
 title: Shares an employee can sell back
 section: liability-classified-awards
 
-Employees can put shares received under an award back to the company for cash within six months after the shares are issued. How is the award classified, and why?
+Award shares puttable for cash within six months: classification
 
 ???
 
@@ -185,7 +199,9 @@ As a **liability**. The employees never bear the **risks and rewards of ownershi
 title: Cash-settled SARs in Year 2
 section: example-polar-inc-cash-settled-sars
 
-Grizzly Inc. grants 3,000 cash-settled stock appreciation rights (SARs) that cliff-vest after 3 years. Fair value per SAR is \$5 at grant, \$6 at the end of Year 1, and \$9 at the end of Year 2. What is Year 2 expense?
+3,000 cash-settled SARs, 3-year cliff vesting. Fair value \$5 at grant, \$6 after Year 1, \$9 after Year 2.
+
+Year 2 expense?
 
 ???
 
@@ -201,7 +217,9 @@ The grant-date value plays no role.
 title: Vested SARs still outstanding
 section: example-polar-inc-cash-settled-sars
 
-At year-end, 2,000 cash-settled stock appreciation rights (SARs) that vested last year are still outstanding. Their fair value fell from \$12 to \$9 each this year. Record the change.
+2,000 cash-settled SARs, vested last year, still outstanding. Fair value fell from \$12 to \$9 each.
+
+Entry?
 
 ???
 
@@ -216,7 +234,7 @@ Remeasurement continues **after vesting, until settlement**, and every change go
 title: Choice of cash or shares
 section: settlement-choices-and-share-withholding
 
-An award can be settled in cash or in shares. How is it classified if the employee chooses? If the employer chooses?
+Cash-or-shares award: employee vs. employer chooses
 
 ???
 
@@ -228,7 +246,7 @@ An award can be settled in cash or in shares. How is it classified if the employ
 title: Shares withheld for taxes
 section: settlement-choices-and-share-withholding
 
-An employer keeps some of an employee's vested shares and pays the employee's income tax in cash. When does this feature make the award a liability, and where does the payment go in the statement of cash flows?
+Shares withheld for taxes: when is the award a liability?
 
 ???
 
@@ -240,7 +258,7 @@ The payment is a **financing** outflow, because in substance the employer is rep
 title: Inputs to option value
 section: valuation-inputs
 
-Of the six Black-Scholes-Merton inputs, which two lower an option's value when they increase?
+Option value: two inputs that lower it when they rise
 
 ???
 
@@ -252,7 +270,7 @@ The other four raise it: current share price, expected term, risk-free interest 
 title: Choosing a valuation model
 section: valuation-inputs
 
-Which valuation model suits an award with a market condition, such as a total shareholder return target? Which handles early exercise and assumptions that change over time?
+Award valuation model: market condition vs. early exercise
 
 ???
 
@@ -266,7 +284,7 @@ Black-Scholes-Merton assumes a single exercise date and constant inputs.
 title: Nonpublic entity expedients
 section: practical-expedients-for-nonpublic-entities
 
-For which four measurements may a nonpublic entity elect a practical expedient when it values share-based awards?
+Nonpublic share-based awards: four practical expedients
 
 ???
 
@@ -279,7 +297,7 @@ For which four measurements may a nonpublic entity elect a practical expedient w
 title: Volatility of a private company
 section: practical-expedients-for-nonpublic-entities
 
-A nonpublic entity cannot reasonably estimate the expected volatility of its own shares. What may it use to value its stock options?
+Nonpublic entity cannot estimate its volatility: use what?
 
 ???
 
@@ -289,7 +307,7 @@ The **historical volatility of an appropriate industry sector index**. The resul
 title: Share price of a private company
 section: practical-expedients-for-nonpublic-entities
 
-As a practical expedient, what may a nonpublic entity use as the current share price when it values equity-classified awards?
+Nonpublic expedient: current share price
 
 ???
 
@@ -299,7 +317,7 @@ A valuation by methods that the **tax rules for deferred compensation** (Section
 title: Expected term expedient
 section: practical-expedients-for-nonpublic-entities
 
-As a practical expedient, how may a nonpublic entity estimate the expected term of a simple at-the-money option with a service condition?
+Nonpublic expedient: expected term of a simple option
 
 ???
 
@@ -309,7 +327,7 @@ As the **midpoint** between the vesting date and the end of the contractual term
 title: Intrinsic value for private companies
 section: practical-expedients-for-nonpublic-entities
 
-A nonpublic entity elects intrinsic value for its liability-classified awards. Can it choose award by award, and does it still remeasure them?
+Nonpublic intrinsic value election: scope and remeasurement
 
 ???
 
@@ -319,7 +337,7 @@ The election covers **all** of its liability-classified awards, and they are sti
 title: Forfeiture policy choices
 section: forfeitures
 
-What two policies may a company choose between for forfeitures of employee stock awards?
+Employee stock award forfeitures: two policies
 
 ???
 
@@ -332,7 +350,9 @@ Awards to **customers** have no choice: forfeitures must be estimated.
 title: Change in expected forfeitures
 section: example-forfeiture-true-up
 
-A company estimates forfeitures on 5,000 options (grant-date fair value \$6, 3-year cliff vesting). In Year 1 it expects 4,500 to vest. In Year 2 it lowers that to 4,000. What is Year 2 expense?
+5,000 options worth \$6 at grant, 3-year cliff vesting. Expected to vest: 4,500 in Year 1, 4,000 in Year 2.
+
+Year 2 expense?
 
 ???
 
@@ -346,7 +366,9 @@ A company estimates forfeitures on 5,000 options (grant-date fair value \$6, 3-y
 title: Repricing unvested options
 section: modifications
 
-With 2 years left to vest and \$30,000 of cost not yet recognized, a company lowers the exercise price on 10,000 options that were expected to vest. Each is worth \$3 just before the change and \$5 just after. What is annual expense from now on?
+10,000 unvested options repriced: worth \$3 before, \$5 after. Unrecognized cost \$30,000, 2 years left.
+
+Annual expense now?
 
 ???
 
@@ -358,7 +380,9 @@ If the options were already **vested**, the \$20,000 would be expensed at once.
 title: Scope for profits interests
 section: profits-interests
 
-An LLC grants two kinds of phantom units. One pays cash equal to the value of its equity units when the company is sold. The other pays 1% of the prior year's net income and shares in no sale proceeds. Which is a share-based payment?
+Phantom units: one pays equity value on a sale, one pays 1% of net income.
+
+Which is a share-based payment?
 
 ???
 
@@ -370,7 +394,7 @@ The second is based on an operating metric and can never be settled in equity, s
 title: Award that vests on a sale
 section: profits-interests
 
-A manager's equity units vest only if the company is sold. When is compensation cost recognized?
+Award vests only if the company is sold: cost when?
 
 ???
 

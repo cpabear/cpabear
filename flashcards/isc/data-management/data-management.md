@@ -6,7 +6,7 @@ chapter: isc-data-management
 title: Three steps of ETL
 section: data-extraction-methods-and-techniques
 
-What are the three steps of ETL, in order, and what happens in each?
+ETL: three steps
 
 ???
 
@@ -18,7 +18,7 @@ What are the three steps of ETL, in order, and what happens in each?
 title: Full vs. incremental extraction
 section: data-extraction-methods-and-techniques
 
-How does a full extraction differ from an incremental extraction, and what is the weakness of each?
+Full vs. incremental extraction
 
 ???
 
@@ -31,7 +31,7 @@ Change data capture avoids that gap by reading the database's own log of changes
 title: Checking an extract
 section: data-extraction-methods-and-techniques
 
-An auditor receives a file of journal entries that someone else extracted. What two checks come before relying on it?
+Data extracted by someone else: two checks first
 
 ???
 
@@ -44,7 +44,7 @@ A file can look complete and still be missing a whole batch of records.
 title: ETL vs. ELT
 section: etl-and-elt
 
-Where is data transformed under ETL and under ELT, and what does the target end up holding?
+ETL vs. ELT
 
 ???
 
@@ -55,7 +55,7 @@ Where is data transformed under ETL and under ELT, and what does the target end 
 title: Control risk of ELT
 section: etl-and-elt
 
-What control risk does ELT add, and what three controls address it?
+ELT: added control risk
 
 ???
 
@@ -69,7 +69,7 @@ What control risk does ELT add, and what three controls address it?
 title: One customer under two names
 section: data-extraction-methods-and-techniques
 
-After a nightly ETL load, a data warehouse lists one customer twice, as "Bear Co." and "Bear Company". At which ETL step should this be fixed?
+Duplicate "Bear Co." and "Bear Company": which ETL step fixes it?
 
 ???
 
@@ -79,7 +79,7 @@ After a nightly ETL load, a data warehouse lists one customer twice, as "Bear Co
 title: Corrections made by a script
 section: data-extraction-methods-and-techniques
 
-Each night, a warehouse pulls only journal entries whose LastModified timestamp is new. A script corrects some entries without updating LastModified. What does the warehouse show?
+Incremental extract, corrections not timestamped: shows what?
 
 ???
 
@@ -89,7 +89,7 @@ The **uncorrected entries**. An incremental extraction recognizes changed record
 title: Finding changes an extraction missed
 section: data-extraction-methods-and-techniques
 
-What two checks would reveal that an incremental extraction has missed changed records?
+Changes missed by incremental extraction: two checks
 
 ???
 
@@ -100,7 +100,7 @@ What two checks would reveal that an incremental extraction has missed changed r
 title: Data warehouse vs. data lake
 section: data-storage-types
 
-What is the key difference between a data warehouse and a data lake?
+Data warehouse vs. data lake: key difference
 
 ???
 
@@ -110,7 +110,7 @@ What is the key difference between a data warehouse and a data lake?
 title: Data mart
 section: data-storage-types
 
-What is a data mart?
+Data mart
 
 ???
 
@@ -120,7 +120,7 @@ A **subset of a data warehouse** focused on one function or department, such as 
 title: Choosing a storage type
 section: data-storage-types
 
-Grizzly Inc. wants to keep web logs, scanned contracts, and product photos in their native formats, for machine learning projects it has not designed yet. Which storage type fits?
+Raw web logs, scans, photos, uses undecided: storage type?
 
 ???
 
@@ -130,7 +130,7 @@ Grizzly Inc. wants to keep web logs, scanned contracts, and product photos in th
 title: OLTP vs. OLAP
 section: operational-databases-and-data-warehouses
 
-Compare the databases built for OLTP and OLAP: which is which, and what kind of work does each do?
+OLTP vs. OLAP databases
 
 ???
 
@@ -145,7 +145,7 @@ Compare the databases built for OLTP and OLAP: which is which, and what kind of 
 title: Moving analysis off the operational database
 section: operational-databases-and-data-warehouses
 
-What are three reasons to run a five-year sales analysis on a data warehouse rather than on the operational database?
+Why not analyze the operational database: three reasons
 
 ???
 
@@ -157,7 +157,7 @@ What are three reasons to run a five-year sales analysis on a data warehouse rat
 title: Storage for monthly reporting
 section: data-storage-types
 
-Bear Co.'s controller needs consistent monthly reports that combine data from several systems. Does a data warehouse or a data lake fit better, and why?
+Consistent monthly reports: data warehouse or data lake?
 
 ???
 
@@ -167,7 +167,7 @@ A **data warehouse**. Its data is structured, cleaned, and integrated **before**
 title: Fact table vs. dimension table
 section: database-schemas
 
-In a data warehouse schema, what does a fact table hold, and what does a dimension table hold?
+Fact table vs. dimension table
 
 ???
 
@@ -178,7 +178,7 @@ In a data warehouse schema, what does a fact table hold, and what does a dimensi
 title: Star vs. snowflake schema
 section: database-schemas
 
-What is the structural difference between a star schema and a snowflake schema?
+Star schema vs. snowflake schema: structure
 
 ???
 
@@ -188,7 +188,7 @@ In a **star** schema, each dimension is a single denormalized table joined direc
 title: Star and snowflake trade-offs
 section: database-schemas
 
-Which schema, star or snowflake, gives faster queries, and which stores data more efficiently?
+Star vs. snowflake schema
 
 ???
 
@@ -198,7 +198,7 @@ Which schema, star or snowflake, gives faster queries, and which stores data mor
 title: Grain of a fact table
 section: the-grain-of-a-fact-table
 
-What is the grain of a fact table, and in which direction can the data be regrouped?
+Fact table grain
 
 ???
 
@@ -208,7 +208,7 @@ The **level of detail that one row represents**, such as one row per sales line.
 title: Matching the grain to the question
 section: the-grain-of-a-fact-table
 
-A fact table holds one row per store per day, with total sales. Which of these can it report: sales by store by month, sales by customer, sales by product?
+One fact row per store per day: sales by month, customer, product?
 
 ???
 
@@ -218,7 +218,7 @@ A fact table holds one row per store per day, with total sales. Which of these c
 title: Stages of the data life cycle
 section: the-data-life-cycle
 
-What are the five stages of the data life cycle, in order?
+Data life cycle: five stages in order
 
 ???
 
@@ -234,7 +234,7 @@ Each stage needs its own controls: input validation at creation, for example, an
 title: Deleting a file at disposition
 section: the-data-life-cycle
 
-Why does deleting a file usually not dispose of its data?
+Why deleting a file doesn't dispose of its data
 
 ???
 
@@ -244,7 +244,7 @@ Deletion usually removes **only the pointer to the file**. The data can often be
 title: Data owner vs. data steward
 section: the-data-life-cycle
 
-In data governance, how does a data owner differ from a data steward?
+Data owner vs. data steward
 
 ???
 
@@ -257,7 +257,7 @@ For general ledger data, the owner is typically the controller.
 title: Archive vs. backup
 section: archives-backups-and-legal-holds
 
-Koala Co. keeps old sales records only on backups that are overwritten every 90 days. Why does this not count as an archive?
+Backup vs. archive
 
 ???
 
@@ -269,7 +269,7 @@ Rotating backups are not a way to keep records for years.
 title: Legal hold
 section: archives-backups-and-legal-holds
 
-When must a company suspend the scheduled destruction of data, and until when?
+When is a legal hold on data required?
 
 ???
 
@@ -281,7 +281,7 @@ Destroying data under a hold can bring court sanctions, even if the destruction 
 title: Data integration challenges
 section: data-integration
 
-What five kinds of differences have to be resolved when data from different sources is integrated?
+Data integration: five kinds of differences to resolve
 
 ???
 
@@ -295,7 +295,7 @@ What five kinds of differences have to be resolved when data from different sour
 title: Data integration methods
 section: data-integration
 
-Which data integration method leaves the data in place and presents a combined view, and which carries the highest risk of error?
+Data integration method that leaves data in place
 
 ???
 
@@ -307,7 +307,9 @@ The other two methods are ETL into a central repository, the most common, and AP
 title: Reconciling an integrated data set
 section: data-integration
 
-Panda Industries combines \$2,400,000 of online sales with \$5,100,000 of wholesale sales. The combined file, joined through a customer mapping table, totals \$7,350,000. What does that show?
+Sales: online \$2,400,000, wholesale \$5,100,000. Combined via a customer mapping table: \$7,350,000.
+
+What does that show?
 
 ???
 
@@ -317,7 +319,7 @@ Panda Industries combines \$2,400,000 of online sales with \$5,100,000 of wholes
 title: Data quality dimensions
 section: data-quality-dimensions
 
-What six dimensions of data quality are widely used?
+Six dimensions of data quality
 
 ???
 
@@ -332,7 +334,7 @@ What six dimensions of data quality are widely used?
 title: Data quality of a payment term
 section: data-quality-dimensions
 
-A payment term of 30 days is keyed as 60 days, and the system accepts it because 60 is within the allowed range. Which data quality dimension failed, and what would catch the error?
+30-day term keyed as 60, within range: which data quality dimension failed?
 
 ???
 

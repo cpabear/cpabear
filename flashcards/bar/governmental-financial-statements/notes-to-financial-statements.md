@@ -6,7 +6,7 @@ chapter: bar-notes-to-financial-statements
 title: Status of the notes vs. RSI
 section: where-the-notes-fit
 
-Which are part of a government's basic financial statements: the notes, required supplementary information (RSI), both, or neither?
+Part of a government's basic statements: notes or RSI?
 
 ???
 
@@ -18,7 +18,7 @@ RSI, such as MD&A and budgetary comparison schedules, is required but sits outsi
 title: Availability period disclosure
 section: summary-of-significant-accounting-policies
 
-What does a government disclose about the availability period for property taxes and for other governmental fund revenues?
+Availability period: property taxes vs. other revenues
 
 ???
 
@@ -29,7 +29,7 @@ What does a government disclose about the availability period for property taxes
 title: Contents of the capital asset note
 section: capital-assets-and-infrastructure
 
-What does the capital asset rollforward in a government's notes show for each major class?
+Government's capital asset rollforward: what it shows
 
 ???
 
@@ -41,7 +41,9 @@ It is separate for governmental and business-type activities. Assets that are no
 title: Completed project in the rollforward
 section: capital-assets-and-infrastructure
 
-A city finishes a \$900,000 building this year that was in construction in progress at the start of the year. How does the capital asset rollforward show the completion?
+\$900,000 building finished this year, in construction in progress at the start.
+
+How shown in the capital asset rollforward?
 
 ???
 
@@ -51,7 +53,7 @@ As a **\$900,000 decrease in construction in progress** and a **\$900,000 increa
 title: Depreciation in the capital asset note
 section: capital-assets-and-infrastructure
 
-Beyond the rollforward, what must a government's capital asset note report about depreciation expense?
+Government's capital asset note: depreciation expense detail
 
 ???
 
@@ -61,7 +63,7 @@ The amount **charged to each function** in the statement of activities, such as 
 title: Leased building in the note
 section: capital-assets-and-infrastructure
 
-A county owns five buildings and leases a sixth as lessee. May its capital asset note report all six in one buildings class?
+Capital asset note: owned and leased buildings in one class?
 
 ???
 
@@ -71,7 +73,7 @@ A county owns five buildings and leases a sixth as lessee. May its capital asset
 title: Capital assets held for sale
 section: capital-assets-and-infrastructure
 
-When is a government's capital asset held for sale, and what do the notes disclose about it?
+Government's capital asset held for sale
 
 ???
 
@@ -83,7 +85,7 @@ The asset stays in its major class. The notes disclose the historical cost and a
 title: Disclosure for a noncapitalized collection
 section: collections-not-capitalized
 
-A city museum's art collection meets the conditions for not being capitalized, and the city leaves it out of its capital assets. What must the notes say?
+City's noncapitalized art collection: note disclosures
 
 ???
 
@@ -93,7 +95,9 @@ They must **describe the collection** and give the **reasons it is not capitaliz
 title: Idle impaired assets
 section: impaired-and-idle-capital-assets
 
-A county closes a clinic with a carrying amount of \$4,000,000 and has evidence it will reopen in two years. The impairment is temporary, and the clinic is idle at year-end. What does the county report?
+County clinic, \$4,000,000 carrying amount, idle at year-end. Impairment is temporary.
+
+What does the county report?
 
 ???
 
@@ -105,7 +109,7 @@ That disclosure covers impaired capital assets idle at year-end whether the impa
 title: Contents of the long-term liability note
 section: long-term-liabilities
 
-What does the long-term liability rollforward in a government's notes show beyond beginning balance, increases, decreases, and ending balance?
+Long-term liability rollforward: beyond balances and changes
 
 ???
 
@@ -115,7 +119,7 @@ The **amount due within one year** for each type of liability. It is how a reade
 title: Compensated absences in the rollforward
 section: long-term-liabilities
 
-How does the disclosure of compensated absences in a government's long-term liability rollforward differ from that of bonds?
+Long-term liability rollforward: compensated absences vs. bonds
 
 ???
 
@@ -125,7 +129,7 @@ The government may disclose only the **net change** in the liability, as long as
 title: Debt service to maturity
 section: long-term-liabilities
 
-For which periods do a government's notes show debt service requirements to maturity?
+Government's debt service to maturity: periods shown
 
 ???
 
@@ -135,7 +139,9 @@ Principal and interest for **each of the next five years**, then in **five-year 
 title: Tying the debt schedules together
 section: long-term-liabilities
 
-A city's notes show general obligation bonds of \$20,000,000 (\$1,500,000 due within one year) and revenue bonds of \$8,000,000 (\$500,000 due within one year). In the bonds' debt service schedule, what are first-year principal and total principal?
+Bonds: \$20,000,000 general obligation (\$1,500,000 due in a year), \$8,000,000 revenue (\$500,000).
+
+Debt service schedule: first-year and total principal?
 
 ???
 
@@ -145,7 +151,7 @@ A city's notes show general obligation bonds of \$20,000,000 (\$1,500,000 due wi
 title: Covenant violations and debt margin
 section: long-term-liabilities
 
-A city violated a bond covenant this year and also computes its legal debt margin. Which belongs in the notes?
+City's notes: covenant violation or legal debt margin?
 
 ???
 
@@ -157,7 +163,9 @@ The legal debt margin is reported in the **statistical section**, not the notes.
 title: Interest on variable-rate debt
 section: variable-rate-and-short-term-debt
 
-A city has \$10,000,000 of variable-rate bonds, with no principal due for four years. The rate averaged 3.5% this year, is 4% at the statement date, and is forecast at 4.5%. What interest does the debt service schedule show for next year?
+\$10,000,000 of variable-rate bonds, none due soon. Rate: 3.5% average, 4% at statement date, 4.5% forecast.
+
+Next year's interest in the notes?
 
 ???
 
@@ -169,7 +177,9 @@ Interest requirements use the **rate in effect at the statement date**, not a fo
 title: Short-term debt repaid by year-end
 section: variable-rate-and-short-term-debt
 
-A county issues \$3,000,000 of tax anticipation notes in the fall and repays them before year-end. What must its notes show?
+County issues \$3,000,000 of tax anticipation notes and repays them before year-end.
+
+What must the notes show?
 
 ???
 
@@ -181,7 +191,7 @@ It is required even if nothing is outstanding at year-end. Short-term debt never
 title: Liability for conduit debt
 section: conduit-debt-obligations
 
-When does a government that issues conduit debt report a liability related to it?
+Conduit debt: when does the issuer report a liability?
 
 ???
 
@@ -193,7 +203,9 @@ The third party receives the proceeds and is primarily liable for repaying the d
 title: Disclosing conduit debt
 section: conduit-debt-obligations
 
-A city issues \$15,000,000 of bonds for a nonprofit hospital, with only a commitment to keep them tax-exempt. The hospital has repaid \$3,000,000 of principal. What does the city report?
+City's \$15,000,000 of conduit bonds for a hospital, \$3,000,000 repaid. Only commitment: keep them tax-exempt.
+
+What does the city report?
 
 ???
 
@@ -203,7 +215,7 @@ A city issues \$15,000,000 of bonds for a nonprofit hospital, with only a commit
 title: Note on an error correction
 section: other-required-disclosures
 
-A county corrects a material error in its prior-year statements by restating beginning balances. What must the notes show?
+Government's prior-year error correction: note disclosures
 
 ???
 
@@ -215,7 +227,7 @@ A change in accounting principle needs the same table. A change in estimate does
 title: Concentration vs. constraint
 section: other-required-disclosures
 
-For a government's risk disclosures, what separates a concentration from a constraint?
+Concentration vs. constraint in a government's notes
 
 ???
 
@@ -226,7 +238,7 @@ For a government's risk disclosures, what separates a concentration from a const
 title: Timing test for risk disclosures
 section: other-required-disclosures
 
-A concentration makes a city vulnerable to a substantial impact. How likely, and how soon, must the triggering event be before the notes disclose it?
+City's concentration disclosure: how likely and soon must the event be?
 
 ???
 
@@ -238,7 +250,7 @@ The notes describe the concentration, the event, and the actions the city has ta
 title: Note on unusual or infrequent items
 section: other-required-disclosures
 
-What two facts must a government's notes give for each unusual or infrequent item displayed in its statements?
+Unusual or infrequent item: two facts in a government's notes
 
 ???
 
@@ -249,7 +261,7 @@ What two facts must a government's notes give for each unusual or infrequent ite
 title: Recognized subsequent event
 section: other-required-disclosures
 
-After a county's year-end, but before its statements are available to be issued, a customer's bankruptcy shows that a receivable was already doubtful. What does the county do?
+Bankruptcy after year-end, receivable already doubtful: what to do?
 
 ???
 
@@ -259,7 +271,7 @@ It **adjusts the estimates in the statements**. This is a recognized event, beca
 title: Bonds issued after year-end
 section: other-required-disclosures
 
-After its year-end, but before its statements are available to be issued, a county issues significant new bonds. What does it report in the statements for the year just ended?
+County issues bonds just after year-end: what to report?
 
 ???
 
@@ -269,7 +281,7 @@ It is a **nonrecognized event**, so nothing is recorded. The **notes** describe 
 title: Date to disclose for subsequent events
 section: other-required-disclosures
 
-What date must a government's notes disclose about its subsequent events?
+Subsequent events: date a government discloses
 
 ???
 
@@ -279,7 +291,7 @@ The date **through which subsequent events were evaluated**.
 title: Tax abatement defined
 section: tax-abatements
 
-A city cuts its property tax rate for every owner and separately agrees to forgo half of Kodiak Co.'s property taxes if Kodiak builds a plant. Which is a tax abatement for disclosure purposes?
+Tax abatement: general rate cut, or taxes forgone if Kodiak builds a plant?
 
 ???
 
@@ -291,7 +303,9 @@ A general rate cut has no agreement and no promise.
 title: Amount of an abatement to disclose
 section: tax-abatements
 
-A city agrees to abate 40% of Panda Industries' property taxes. Without the abatement, Panda's tax this year would be \$500,000. What amount do the city's notes disclose?
+City abates 40% of Panda's property taxes. Without the abatement: \$500,000 this year.
+
+Amount to disclose?
 
 ???
 

@@ -6,7 +6,7 @@ chapter: tcp-health-accounts-deductions-and-estimated-tax
 title: Health FSA election and unspent money
 section: flexible-spending-accounts
 
-When can an employee spend a health FSA election, and what happens to money left at year end?
+Health FSA: when funds are available
 
 ???
 
@@ -18,7 +18,7 @@ Unspent amounts are generally **forfeited** at year end, although a plan may all
 title: FSA balance vs. HSA balance
 section: flexible-spending-accounts
 
-An employee changes jobs with money left in both a health FSA and an HSA. How do the two accounts differ in what happens to an unspent balance?
+Unspent balance: HSA vs. health FSA
 
 ???
 
@@ -30,7 +30,9 @@ An employee changes jobs with money left in both a health FSA and an HSA. How do
 title: Dependent care FSA and the credit
 section: flexible-spending-accounts
 
-A couple with two children pays \$9,000 for day care and excludes \$4,000 of it through a dependent care FSA. The credit's expense cap is \$6,000, and their credit rate is 20%. What is the child and dependent care credit?
+\$9,000 of day care for two children, \$4,000 excluded through an FSA. Credit cap \$6,000, rate 20%.
+
+Dependent care credit?
 
 ???
 
@@ -42,7 +44,7 @@ The \$5,000 paid outside the FSA does not all count, because it is over the redu
 title: HSA tax advantages
 section: health-savings-accounts
 
-What three tax advantages does an HSA have, and what does a nonqualified distribution cost?
+HSA: three tax advantages
 
 ???
 
@@ -56,7 +58,7 @@ A nonqualified distribution is taxable and, before age 65, also bears a **20% pe
 title: Who can contribute to an HSA
 section: health-savings-accounts
 
-What three requirements must a person meet to contribute to an HSA?
+HSA eligibility: three requirements
 
 ???
 
@@ -68,7 +70,9 @@ What three requirements must a person meet to contribute to an HSA?
 title: HSA limit for a partial year
 section: partial-year-eligibility-and-the-last-month-rule
 
-Avery has self-only HDHP coverage from January through August, then moves to a plan that is not an HDHP. The annual HSA limit is \$4,500. How much can Avery contribute for the year?
+Self-only HDHP coverage from January through August only. Annual HSA limit \$4,500.
+
+Maximum contribution?
 
 ???
 
@@ -80,7 +84,7 @@ The contribution can be made until April 15 of the next year.
 title: HSA last-month rule
 section: partial-year-eligibility-and-the-last-month-rule
 
-Under the HSA last-month rule, what makes a person eligible for the full annual contribution, and what must the person do afterward?
+HSA last-month rule: how to qualify
 
 ???
 
@@ -92,7 +96,7 @@ The price is a **testing period**: the person must stay eligible through Decembe
 title: Failing the HSA testing period
 section: partial-year-eligibility-and-the-last-month-rule
 
-A person contributes the full annual HSA amount under the last-month rule, then drops HDHP coverage during the testing period. What are the tax consequences, and in which year?
+HSA testing period failed: tax consequences
 
 ???
 
@@ -104,7 +108,7 @@ Contributions the person's own months of coverage supported are not affected.
 title: Leaving HDHP coverage without a cost
 section: partial-year-eligibility-and-the-last-month-rule
 
-After using the HSA last-month rule, for what two reasons can a person lose eligibility during the testing period with no income or additional tax?
+HSA testing period: two exceptions
 
 ???
 
@@ -114,7 +118,7 @@ After using the HSA last-month rule, for what two reasons can a person lose elig
 title: Temporary deductions for 2025-2028
 section: temporary-deductions-for-2025-2028
 
-Name the four temporary individual deductions for 2025 through 2028. Do they reduce AGI, and does the taxpayer have to itemize?
+Four temporary individual deductions, 2025-2028
 
 ???
 
@@ -129,7 +133,9 @@ They are taken **after AGI**, so they reduce taxable income but not AGI, and the
 title: Qualified overtime deduction
 section: temporary-deductions-for-2025-2028
 
-An employee whose regular rate is \$30 an hour works 200 overtime hours at \$45 an hour, as the Fair Labor Standards Act requires. MAGI is below the phase-out. How much is qualified overtime for the temporary deduction?
+Regular rate \$30 an hour, 200 required overtime hours at \$45, MAGI below the phase-out.
+
+Qualified overtime for the deduction?
 
 ???
 
@@ -141,7 +147,9 @@ The overtime remains subject to FICA.
 title: Phase-out of the tips deduction
 section: temporary-deductions-for-2025-2028
 
-A single server has \$12,000 of qualified tips and MAGI of \$180,000. The deduction phases out by \$100 for each \$1,000 of MAGI over \$150,000. What is the deduction?
+Single server: \$12,000 of qualified tips, MAGI \$180,000. Phase-out: \$100 per \$1,000 of MAGI over \$150,000.
+
+Tips deduction?
 
 ???
 
@@ -153,7 +161,7 @@ The most any return can deduct is \$25,000. The overtime deduction phases out th
 title: Car loan interest deduction
 section: temporary-deductions-for-2025-2028
 
-What must be true of the loan and the vehicle for car loan interest to qualify for the temporary deduction?
+Car loan interest deduction: requirements
 
 ???
 
@@ -168,7 +176,7 @@ The maximum is \$10,000 a year, before an income phase-out.
 title: Senior deduction
 section: temporary-deductions-for-2025-2028
 
-How much is the temporary senior deduction, who gets it, and how does it phase out?
+Temporary senior deduction: amount and phase-out
 
 ???
 
@@ -180,7 +188,9 @@ A married taxpayer must file jointly to claim it.
 title: SALT cap phase-down
 section: itemized-deductions
 
-A single taxpayer has MAGI of \$560,000 and pays \$36,000 of state and local taxes. The SALT cap is \$40,000, reduced by 30% of MAGI over \$500,000. What is the SALT deduction?
+Single: MAGI \$560,000, state and local taxes \$36,000. SALT cap \$40,000, cut by 30% of MAGI over \$500,000.
+
+SALT deduction?
 
 ???
 
@@ -192,7 +202,7 @@ The reduction comes off the **cap**, not off the taxes paid. The cap never falls
 title: AGI floors for itemized deductions
 section: itemized-deductions
 
-What percentage-of-AGI floor applies to each itemized deduction: medical expenses, personal casualty losses, and charitable gifts?
+AGI floors: medical, personal casualty, charitable
 
 ???
 
@@ -208,7 +218,7 @@ A personal casualty loss must come from a federally declared disaster (or, from 
 title: Wagering losses
 section: itemized-deductions
 
-For years after 2025, how much of a taxpayer's wagering losses can be deducted as an itemized deduction?
+Wagering losses after 2025: amount deductible
 
 ???
 
@@ -218,7 +228,9 @@ For years after 2025, how much of a taxpayer's wagering losses can be deducted a
 title: The 2/37 limit
 section: itemized-deductions
 
-A couple has \$111,000 of itemized deductions. Their taxable income plus itemized deductions is \$74,000 above the start of the 37% bracket. By how much does the 2/37 limit reduce their itemized deductions?
+Itemized deductions \$111,000. Taxable income plus itemized: \$74,000 above the 37% bracket's start.
+
+2/37 limit reduction?
 
 ???
 
@@ -230,7 +242,7 @@ It holds the value of a deduction to about 35 cents per dollar and applies after
 title: Bunching itemized deductions
 section: standard-deduction-or-itemize-bunching
 
-A client's itemized deductions fall a little short of the standard deduction every year. What is bunching, and how does it help?
+Bunching itemized deductions
 
 ???
 
@@ -240,7 +252,7 @@ It concentrates **two or more years of discretionary deductions**, such as chari
 title: Charitable gifts of a non-itemizer
 section: standard-deduction-or-itemize-bunching
 
-From 2026, what can a client who takes the standard deduction still deduct for charitable gifts?
+Non-itemizer's charitable deduction from 2026
 
 ???
 
@@ -250,7 +262,7 @@ Up to **\$1,000 (\$2,000 on a joint return)** of **cash** gifts to **public char
 title: Underpayment penalty safe harbors
 section: estimated-tax-payments
 
-What must an individual pay during the year, through withholding and estimates, to avoid the underpayment penalty?
+Individual underpayment penalty: safe harbor
 
 ???
 
@@ -265,7 +277,9 @@ The prior-year test needs a filed return for a full 12-month year. No penalty ap
 title: Sizing quarterly estimates
 section: estimated-tax-payments
 
-Morgan's tax last year was \$50,000 on AGI of \$180,000. This year Morgan projects tax of \$70,000 and even withholding of \$35,000. What quarterly estimate avoids the underpayment penalty?
+Morgan last year: tax \$50,000, AGI \$180,000. This year: tax \$70,000, withholding \$35,000.
+
+Quarterly estimate to avoid a penalty?
 
 ???
 
@@ -281,7 +295,9 @@ The safe harbor avoids the penalty, not the tax. Morgan still owes \$15,000 with
 title: Annualized income installment method
 section: the-annualized-income-installment-method
 
-A taxpayer who itemizes has \$15,000 of taxable income for January through March, taxed at an assumed flat 20%. Regular installments are \$8,000. What is the first installment under the annualized income method?
+Itemizer's January-March taxable income \$15,000, 20% rate. Regular installments \$8,000.
+
+First annualized installment?
 
 ???
 
@@ -293,7 +309,7 @@ The required installment is the lesser of the annualized amount or the regular o
 title: Long-term stock given to charity
 section: charitable-contributions-of-noncash-property
 
-For long-term capital gain property given to a public charity, what are the deduction and the AGI limit, and what can the donor elect instead?
+Long-term gain property to a public charity: deduction, limit
 
 ???
 
@@ -305,7 +321,9 @@ Cash has a 60% limit. Deductions over a limit carry forward 5 years.
 title: Tangible property given to charity
 section: charitable-contributions-of-noncash-property
 
-A donor gives a painting held 5 years, with a \$20,000 basis and a \$90,000 FMV, to a hospital, which will sell it. What is the deduction, before any AGI limit?
+Painting held 5 years (basis \$20,000, FMV \$90,000), given to a hospital that will sell it.
+
+Deduction before any AGI limit?
 
 ???
 
@@ -317,7 +335,9 @@ The same limit applies to ordinary income property, such as inventory and proper
 title: Loss property and a charitable gift
 section: charitable-contributions-of-noncash-property
 
-A client wants to give \$30,000 to charity and holds stock with a \$45,000 basis and a \$30,000 FMV. What should the client do with the stock, and why?
+Client wants to give \$30,000 to charity and holds stock with basis \$45,000, FMV \$30,000.
+
+Best use of the stock, and why?
 
 ???
 
@@ -329,7 +349,9 @@ Giving the stock itself yields a deduction of only its \$30,000 FMV, and the bui
 title: Bargain sale to charity
 section: bargain-sales-to-charity
 
-A client sells land with a \$60,000 basis and a \$200,000 FMV to a public charity for \$50,000. What are the gift and the recognized gain?
+Land (basis \$60,000, FMV \$200,000) sold to a public charity for \$50,000.
+
+Gift, and recognized gain?
 
 ???
 
@@ -341,7 +363,9 @@ Debt the charity takes over counts as an amount realized.
 title: Appreciated stock to a private foundation
 section: gifts-to-private-foundations
 
-A donor gives a private nonoperating foundation stock held 4 years, with a \$15,000 basis and a \$60,000 FMV. What is the deduction if the stock is publicly traded, and if it is closely held?
+Stock held 4 years (basis \$15,000, FMV \$60,000) given to a private nonoperating foundation.
+
+Deduction: publicly traded vs. closely held?
 
 ???
 

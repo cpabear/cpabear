@@ -6,7 +6,7 @@ chapter: bar-managements-discussion-and-analysis
 title: Placement and status of MD&A
 section: purpose-and-nature-of-mda
 
-Where does management's discussion and analysis (MD&A) go in a government's annual report, and is it part of the basic financial statements?
+Government's MD&A: placement and status
 
 ???
 
@@ -18,7 +18,7 @@ It is the only RSI that comes before the statements.
 title: Comparison and focus of MD&A
 section: purpose-and-nature-of-mda
 
-What periods does a government's MD&A compare, and which part of the reporting entity does it focus on?
+Government's MD&A: periods compared and focus
 
 ???
 
@@ -29,7 +29,7 @@ What periods does a government's MD&A compare, and which part of the reporting e
 title: Audit report when MD&A is omitted
 section: when-mda-is-omitted
 
-A city issues statements that are otherwise fairly presented but leaves out MD&A. What happens to the auditor's opinion on the basic financial statements?
+City omits MD&A: effect on the auditor's opinion
 
 ???
 
@@ -39,7 +39,7 @@ A city issues statements that are otherwise fairly presented but leaves out MD&A
 title: Component units in MD&A
 section: component-units-and-special-purpose-governments
 
-What two factors guide management's judgment on whether a city's MD&A should discuss a particular discretely presented component unit?
+Discussing a component unit in MD&A: two factors
 
 ???
 
@@ -52,7 +52,7 @@ MD&A can refer readers to the component unit's own statements rather than analyz
 title: Report of a water authority
 section: component-units-and-special-purpose-governments
 
-A water authority is a special-purpose government engaged only in business-type activities. What does its financial report contain?
+Business-type-only government: financial report contents
 
 ???
 
@@ -67,7 +67,7 @@ MD&A is required of special-purpose governments as well as cities and counties.
 title: Sections of the ACFR
 section: where-mda-fits-in-the-acfr
 
-What are the three sections of a government's annual comprehensive financial report (ACFR), and which holds MD&A?
+ACFR: three sections, and which holds MD&A
 
 ???
 
@@ -79,7 +79,7 @@ What are the three sections of a government's annual comprehensive financial rep
 title: MD&A vs. letter of transmittal
 section: where-mda-fits-in-the-acfr
 
-How does a government's letter of transmittal differ from its MD&A in location, status, and the auditor's work?
+Government's letter of transmittal vs. MD&A
 
 ???
 
@@ -93,7 +93,7 @@ How does a government's letter of transmittal differ from its MD&A in location, 
 title: Categories of the statistical section
 section: the-statistical-section
 
-What five categories of schedules make up the statistical section of a government's annual report?
+Government's statistical section: five categories
 
 ???
 
@@ -109,7 +109,7 @@ Most present ten-year trends. The section is neither RSI nor part of the basic f
 title: Placing property tax information
 section: the-statistical-section
 
-Where in a county's annual report does each belong: (1) ten years of property tax levies and collections, and (2) why property tax revenue rose this year?
+Where in the ACFR? (1) Ten years of tax levies, (2) why tax revenue rose
 
 ???
 
@@ -120,7 +120,7 @@ Where in a county's annual report does each belong: (1) ten years of property ta
 title: Required sections of MD&A
 section: the-five-required-sections
 
-Under GASB 103, what five sections does a government's MD&A contain?
+GASB 103: five sections of MD&A
 
 ???
 
@@ -136,7 +136,7 @@ These replaced the eight topics of GASB 34.
 title: Topics moved out of MD&A
 section: the-five-required-sections
 
-Which two topics did GASB 103 move out of a government's MD&A, and where did they go?
+GASB 103: two topics moved out of MD&A
 
 ???
 
@@ -149,7 +149,7 @@ Both are now in the **notes to RSI**.
 title: Source of the financial summary
 section: section-2-financial-summary
 
-Which statements does the financial summary in a government's MD&A condense, and for which activities and periods?
+Government MD&A: which statements the summary condenses
 
 ???
 
@@ -161,7 +161,9 @@ It does not condense the fund statements.
 title: Computing the change for MD&A
 section: section-2-financial-summary
 
-Governmental activities begin with net position of \$40,000,000. Revenues are \$12,000,000, expenses \$11,000,000, and transfers to business-type activities \$200,000. By what amount and percentage does net position change?
+Beginning net position \$40,000,000, revenues \$12,000,000, expenses \$11,000,000, transfers out \$200,000.
+
+Change in net position, amount and percentage?
 
 ???
 
@@ -174,7 +176,9 @@ Governmental activities begin with net position of \$40,000,000. Revenues are \$
 title: What the detailed analyses must add
 section: section-3-detailed-analyses
 
-A city's MD&A says only that "public safety expenses rose \$700,000, or 8%." What does the detailed analyses section still need?
+City's MD&A says only "public safety expenses rose \$700,000, or 8%."
+
+What do the detailed analyses still need?
 
 ???
 
@@ -184,7 +188,7 @@ A city's MD&A says only that "public safety expenses rose \$700,000, or 8%." Wha
 title: Fund analysis in MD&A
 section: section-3-detailed-analyses
 
-Which funds must a government's MD&A analyze individually?
+Funds a government's MD&A must analyze
 
 ???
 
@@ -196,7 +200,7 @@ Nonmajor funds need no analysis.
 title: Matching items to MD&A sections
 section: section-4-significant-capital-asset-and-long-term-financing-activity
 
-Which section of a city's MD&A covers each: (1) this year's new bond issue, (2) an upgrade in the city's credit rating, and (3) a new labor contract that will raise next year's costs?
+City's MD&A section: (1) new bonds, (2) credit upgrade, (3) labor contract raising next year's costs
 
 ???
 
@@ -207,7 +211,7 @@ Which section of a city's MD&A covers each: (1) this year's new bond issue, (2) 
 title: Currently known fact vs. forecast
 section: section-5-currently-known-facts-decisions-or-conditions
 
-What makes something a currently known fact or decision that a government's MD&A may discuss, rather than a forecast it may not?
+Government's MD&A: currently known fact vs. forecast
 
 ???
 
@@ -219,7 +223,7 @@ It may not project results from assumptions about conditions not yet known, such
 title: Tax increase effective next year
 section: section-5-currently-known-facts-decisions-or-conditions
 
-In Year 1 a city council approves a tax rate increase that takes effect in Year 2. Is it a subsequent event in the Year 1 report, and does it belong in MD&A?
+Tax increase approved in Year 1, effective in Year 2: subsequent event or MD&A topic?
 
 ???
 
@@ -229,7 +233,7 @@ In Year 1 a city council approves a tax rate increase that takes effect in Year 
 title: Information outside the MD&A topics
 section: limits-on-mda-content
 
-A city wants to publish information that does not relate to any of the five MD&A sections. Where may it go?
+Information outside the five MD&A topics: where may it go?
 
 ???
 

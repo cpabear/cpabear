@@ -6,7 +6,7 @@ chapter: aud-auditing-receivables-and-revenue
 title: Matching documents in billing
 section: controls-in-the-revenue-cycle
 
-In the revenue cycle, which two documents does billing match before it invoices a customer?
+Billing: two documents to match before invoicing
 
 ???
 
@@ -16,7 +16,7 @@ The **sales order** and the **shipping document** (bill of lading). The match ke
 title: Timing of credit approval
 section: controls-in-the-revenue-cycle
 
-At what point in the revenue cycle should a customer's credit be approved?
+When to approve customer credit
 
 ???
 
@@ -26,7 +26,7 @@ At what point in the revenue cycle should a customer's credit be approved?
 title: Approving write-offs
 section: controls-in-the-revenue-cycle
 
-Who should approve the write-off of an uncollectible account, and what theft does this prevent?
+Who should approve receivable write-offs?
 
 ???
 
@@ -38,7 +38,7 @@ Otherwise a clerk could write off a balance and pocket the customer's payment, a
 title: Responding to the revenue fraud risk
 section: revenue-is-a-presumed-fraud-risk
 
-What four procedures typically respond to the presumed risk of fraud in revenue recognition?
+Presumed revenue fraud risk: four responses
 
 ???
 
@@ -51,7 +51,7 @@ What four procedures typically respond to the presumed risk of fraud in revenue 
 title: Evidence for a bill-and-hold sale
 section: bill-and-hold-arrangements
 
-Koala Co. bills a customer in December for goods still in Koala's warehouse. Koala's sales staff proposed the arrangement to meet a target, and the goods are mixed into general stock. Can revenue be recognized in December?
+Seller-requested bill-and-hold, goods in general stock: revenue?
 
 ???
 
@@ -63,7 +63,7 @@ The auditor would look for the customer's written request and goods set apart an
 title: Inspecting bill-and-hold goods
 section: bill-and-hold-arrangements
 
-The auditor inspects goods in the client's warehouse that were sold under a bill-and-hold arrangement. What three things should the inspection show?
+Inspecting bill-and-hold goods: three things to see
 
 ???
 
@@ -75,7 +75,7 @@ The auditor also reads the customer's written request and the contract, confirms
 title: Vouching vs. tracing sales
 section: testing-in-both-directions
 
-Which assertion does each sample test: sales picked from the sales journal and compared with shipping documents, or bills of lading traced to the sales journal?
+Vouching vs. tracing sales: assertions
 
 ???
 
@@ -88,7 +88,7 @@ Ask where the sample came from. A sample of recorded items cannot show what was 
 title: Sale recorded before shipment
 section: cutoff
 
-Polar Inc. ships goods FOB shipping point on January 3 but records the sale on December 31. What is misstated at year-end?
+Sale booked December 31, shipped January 3 FOB shipping point: misstatements
 
 ???
 
@@ -98,7 +98,7 @@ Polar Inc. ships goods FOB shipping point on January 3 but records the sale on D
 title: Testing sales cutoff
 section: cutoff
 
-What does the auditor examine to test sales cutoff at year-end?
+Sales cutoff test: what to examine
 
 ???
 
@@ -110,7 +110,7 @@ The auditor also reviews credit memos and returns recorded after year-end.
 title: Consignment shipment recorded as a sale
 section: consignment-shipments
 
-A client ships goods on consignment and records a sale at shipment. What is misstated until the dealer sells the goods?
+Consignment shipment booked as a sale: misstatements
 
 ???
 
@@ -120,7 +120,9 @@ A client ships goods on consignment and records a sale at shipment. What is miss
 title: Correcting a consignment sale
 section: consignment-shipments
 
-Bear Co. ships goods priced at \$80,000, costing \$48,000, on consignment and records an \$80,000 sale. By year-end the dealer has sold a quarter of them. What adjustments does the auditor propose?
+Bear books a consignment shipment as a sale: price \$80,000, cost \$48,000. Dealer has sold a quarter by year-end.
+
+Adjustments?
 
 ???
 
@@ -133,7 +135,7 @@ Bear keeps \$20,000 of revenue.
 title: Finding consignment shipments
 section: consignment-shipments
 
-A cutoff test that compares only shipping dates and terms can miss a consignment shipment. What three things does the auditor do to find one?
+Three ways to find consignment shipments
 
 ???
 
@@ -145,7 +147,7 @@ A cutoff test that compares only shipping dates and terms can miss a consignment
 title: What a receivable confirmation proves
 section: confirming-receivables
 
-Which assertion does a customer's confirmation of a receivable support strongly, and which only weakly?
+Receivable confirmation: strong vs. weak assertion
 
 ???
 
@@ -155,7 +157,7 @@ Strong for **existence**, because it comes from an independent outside party. We
 title: Confirming receivables, nonissuer vs. issuer
 section: when-confirmation-is-expected
 
-How do the AICPA and PCAOB standards differ in how they frame the expectation that the auditor confirms receivables?
+Expectation to confirm receivables: AICPA vs. PCAOB
 
 ???
 
@@ -166,7 +168,7 @@ How do the AICPA and PCAOB standards differ in how they frame the expectation th
 title: Low risk as a reason to skip confirmation
 section: when-confirmation-is-expected
 
-A nonissuer's receivables are material, and customers usually reply to requests. The auditor assesses the risk of material misstatement as low. Is low risk alone enough to skip confirmation?
+Nonissuer: skip confirming receivables on low RMM alone?
 
 ???
 
@@ -176,7 +178,7 @@ A nonissuer's receivables are material, and customers usually reply to requests.
 title: Best evidence of collectibility
 section: the-allowance-for-credit-losses
 
-What is direct evidence that a year-end receivable was collectible?
+Direct evidence of a receivable's collectibility
 
 ???
 
@@ -188,7 +190,7 @@ For balances still unpaid, the auditor tests the aging schedule, evaluates loss 
 title: Testing the aging schedule
 section: the-allowance-for-credit-losses
 
-How does the auditor test the accuracy of a client's receivables aging schedule?
+Testing a receivables aging schedule
 
 ???
 
@@ -198,7 +200,9 @@ How does the auditor test the accuracy of a client's receivables aging schedule?
 title: Credit loss expense from a rollforward
 section: rolling-the-allowance-forward
 
-Grizzly Inc.'s allowance began the year at \$30,000. It wrote off \$25,000 and recovered \$4,000 of earlier write-offs. The year-end estimate of expected credit losses is \$40,000. What should credit loss expense be?
+Allowance: beginning \$30,000, write-offs \$25,000, recoveries \$4,000, year-end estimate \$40,000.
+
+Credit loss expense?
 
 ???
 
@@ -210,7 +214,7 @@ Check: \$30,000 + \$31,000 - \$25,000 + \$4,000 = \$40,000.
 title: Effect of a write-off
 section: rolling-the-allowance-forward
 
-Under the allowance method, what does writing off a specific customer's account do to net receivables and to expense?
+Allowance method write-off: net receivables and expense
 
 ???
 
@@ -222,7 +226,7 @@ An allowance rollforward that does not reconcile can reveal write-offs charged d
 title: Receivables pledged, factored, or sold
 section: presentation-and-disclosure
 
-A client has factored some of its receivables. Besides presentation and disclosure, which assertion does this bear on?
+Factored receivables: assertion besides presentation
 
 ???
 
@@ -234,7 +238,9 @@ The notes should also cover related party receivables and concentrations of cred
 title: Credit balances in customer accounts
 section: credit-balances-in-customer-accounts
 
-An aged trial balance nets \$12,000 of customer credit balances against \$250,000 of debit balances. If the credit balances are material, what entry does the auditor propose?
+Aged trial balance: \$12,000 of customer credit balances (material) netted against \$250,000 of debit balances.
+
+Proposed entry?
 
 ???
 

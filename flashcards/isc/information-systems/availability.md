@@ -6,7 +6,7 @@ chapter: isc-availability
 title: BCP vs. DRP
 section: business-resiliency-continuity-and-disaster-recovery
 
-How does a business continuity plan (BCP) differ from a disaster recovery plan (DRP)?
+Business continuity plan (BCP) vs. disaster recovery plan (DRP)
 
 ???
 
@@ -19,7 +19,7 @@ The DRP is usually a component of the BCP.
 title: Ways to test a recovery plan
 section: business-resiliency-continuity-and-disaster-recovery
 
-What four kinds of test can a recovery plan go through, from the least to the most realistic?
+Recovery plan tests: four kinds, least to most realistic
 
 ???
 
@@ -34,7 +34,7 @@ A plan that has never been tested gives false comfort, however well it is writte
 title: Hot, warm, and cold sites
 section: alternate-processing-sites
 
-What does each kind of recovery site have in place, and how long does it take to resume processing there: hot, warm, and cold?
+Hot vs. warm vs. cold site
 
 ???
 
@@ -50,7 +50,7 @@ Cost runs the other way: the hot site costs the most and the cold site the least
 title: Cloud-based recovery
 section: alternate-processing-sites
 
-How does cloud-based disaster recovery work, and what does the organization mainly pay for until it is used?
+Cloud-based disaster recovery: how it works
 
 ???
 
@@ -62,7 +62,7 @@ It can resume processing in minutes to hours, depending on the setup.
 title: UPS vs. backup generator
 section: protecting-the-primary-site
 
-Why does a data center need both an uninterruptible power supply (UPS) and a backup generator?
+Data center: why both a UPS and a generator?
 
 ???
 
@@ -75,7 +75,7 @@ The UPS covers the gap until the generator is running.
 title: Synchronous vs. asynchronous replication
 section: mirroring-and-replication
 
-Which kind of replication can lose the most recent changes if the primary fails, synchronous or asynchronous, and why would a company still choose it?
+Synchronous or asynchronous replication: which can lose data?
 
 ???
 
@@ -87,7 +87,7 @@ Synchronous replication confirms each change at the secondary before the transac
 title: Mirroring vs. backup
 section: mirroring-and-replication
 
-Kodiak Corp. mirrors its database in real time to a second data center and takes no backups. Ransomware encrypts the primary. Why does the mirror not save the data?
+Why doesn't a real-time mirror protect against ransomware?
 
 ???
 
@@ -99,7 +99,7 @@ Only a backup taken before the event lets the company go back in time. The same 
 title: Disk failures each RAID level survives
 section: redundant-disks-raid
 
-How many disk failures does each level survive: RAID 0, RAID 1, RAID 5, and RAID 6?
+Disk failures survived: RAID 0, 1, 5, and 6
 
 ???
 
@@ -114,7 +114,7 @@ While a RAID 5 array rebuilds a failed disk, it has no protection left, so a sec
 title: Usable space in a RAID array
 section: redundant-disks-raid
 
-An array has eight 2 TB disks. How much usable space does it have as RAID 5, as RAID 6, and as RAID 10?
+Eight 2 TB disks: usable space in RAID 5, 6, and 10?
 
 ???
 
@@ -126,7 +126,7 @@ An array has eight 2 TB disks. How much usable space does it have as RAID 5, as 
 title: Business impact analysis
 section: business-impact-analysis-bia
 
-What does a business impact analysis (BIA) identify and estimate, and what does it drive?
+Business impact analysis (BIA)
 
 ???
 
@@ -138,7 +138,7 @@ It drives the rest of availability planning: the recovery objectives, what to re
 title: RTO vs. RPO
 section: business-impact-analysis-bia
 
-What does each measure: recovery time objective (RTO) and recovery point objective (RPO)?
+Recovery time objective (RTO) vs. recovery point objective (RPO)
 
 ???
 
@@ -151,7 +151,7 @@ The RPO sets how often to back up or replicate. The RTO sets how fast the recove
 title: RTO and maximum tolerable downtime
 section: business-impact-analysis-bia
 
-What is maximum tolerable downtime (MTD), and how must the recovery time objective (RTO) compare with it?
+Maximum tolerable downtime (MTD) vs. RTO
 
 ???
 
@@ -163,7 +163,9 @@ The RTO can be **no longer than the MTD**, and is usually set shorter, so that r
 title: Availability percentage
 section: measures-of-system-availability
 
-An SLA covers business hours only, 200 hours this month. The system was down 3 hours on a business day and 8 hours on a Sunday, outside business hours. What is its availability?
+SLA covers 200 business hours. Down 3 of them, plus 8 hours on a Sunday.
+
+Availability?
 
 ???
 
@@ -175,7 +177,7 @@ Availability is (agreed service time - downtime) ÷ agreed service time. Only do
 title: Downtime an SLA allows
 section: measures-of-system-availability
 
-A cloud provider promises 99.5% availability, around the clock. How many hours may the system be down in a 30-day month?
+99.5% availability, around the clock: hours of downtime allowed in a 30-day month?
 
 ???
 
@@ -185,7 +187,7 @@ A cloud provider promises 99.5% availability, around the clock. How many hours m
 title: MTBF vs. MTTR
 section: measures-of-system-availability
 
-What do MTBF and MTTR measure, and which direction is better for each?
+MTBF vs. MTTR
 
 ???
 
@@ -196,7 +198,7 @@ What do MTBF and MTTR measure, and which direction is better for each?
 title: Availability from MTBF and MTTR
 section: availability-from-mtbf-and-mttr
 
-A system runs an average of 285 hours between failures and takes an average of 15 hours to restore. What is its availability?
+MTBF 285 hours, MTTR 15 hours: availability?
 
 ???
 
@@ -212,7 +214,7 @@ The denominator is uptime plus repair time, not MTBF alone.
 title: Incremental vs. differential backup
 section: data-backup-types
 
-What does each copy: an incremental backup and a differential backup?
+Incremental vs. differential backup: what each copies
 
 ???
 
@@ -223,7 +225,7 @@ What does each copy: an incremental backup and a differential backup?
 title: Backup speed vs. restore speed
 section: data-backup-types
 
-Among full, incremental, and differential backups, which is the quickest to take, and which is the quickest to restore?
+Backup types: quickest to take vs. quickest to restore
 
 ???
 
@@ -237,7 +239,7 @@ Differential falls in between on both.
 title: Backup sets needed for a restore
 section: data-backup-types
 
-Panda Industries takes a full backup on Saturday night and a partial backup every other night. The system fails on Wednesday morning. Which backups does it restore if the partials are incremental, and if they are differential?
+Saturday full, nightly partials, Wednesday crash: incremental vs. differential restore
 
 ???
 
@@ -248,7 +250,7 @@ Panda Industries takes a full backup on Saturday night and a partial backup ever
 title: Backup schedule vs. RPO
 section: recovery-considerations
 
-Grizzly Inc. sets a 4-hour RPO for its order system and backs it up every night at midnight. The backup has never failed. What is wrong, and what kind of deficiency is it?
+4-hour RPO, nightly backups that never fail: what deficiency?
 
 ???
 
@@ -258,7 +260,7 @@ Up to 24 hours of data could be lost, far more than the 4-hour RPO allows. It is
 title: The 3-2-1 rule
 section: backup-retention-and-the-3-2-1-rule
 
-What do the three numbers in the 3-2-1 backup rule stand for?
+3-2-1 backup rule: meaning of each number
 
 ???
 
@@ -272,7 +274,7 @@ Many organizations also keep one copy offline or immutable, because ransomware l
 title: Backup retention
 section: backup-retention-and-the-3-2-1-rule
 
-Koala Co. keeps only its last 10 daily backups. Data was corrupted 16 days ago and is noticed today. Can Koala restore clean data?
+10 daily backups kept, corruption 16 days old: can clean data be restored?
 
 ???
 
@@ -284,7 +286,7 @@ A grandfather-father-son rotation helps: it keeps daily, weekly, and monthly bac
 title: Differential backups a restore skips
 section: data-backup-types
 
-Bear Co. takes a full backup on Sunday and a differential backup every other day. The system crashes on Friday morning. Why are Monday's through Wednesday's backups not needed?
+Sunday full, daily differentials, Friday morning crash: why skip Monday to Wednesday?
 
 ???
 
@@ -294,7 +296,7 @@ Each differential holds everything changed since the last **full** backup, so **
 title: Recovery plan with no recent test
 section: recovery-considerations
 
-A financial reporting system has an 8-hour RTO, but its disaster recovery plan has not been tested in two years. Why is that a deficiency?
+8-hour RTO, recovery plan untested: why a deficiency?
 
 ???
 
@@ -304,7 +306,7 @@ There is **no evidence** that the system can be restored within 8 hours. An unte
 title: Where backups are kept
 section: recovery-considerations
 
-Bear Co. backs up its financial system every night to a separate server in the same building. What risk remains?
+Backups kept in the same building: remaining risk
 
 ???
 
@@ -314,7 +316,7 @@ A fire or flood could destroy **both the system and its backups**. At least one 
 title: Availability criteria in SOC 2®
 section: availability-controls-in-a-soc-2-engagement
 
-What does each of the three availability criteria (A1.1, A1.2, A1.3) in the trust services criteria cover?
+Availability criteria A1.1, A1.2, and A1.3
 
 ???
 
@@ -326,7 +328,7 @@ What does each of the three availability criteria (A1.1, A1.2, A1.3) in the trus
 title: Quarterly recovery tests missed
 section: availability-controls-in-a-soc-2-engagement
 
-A cloud provider's plan requires a recovery test every quarter, but only one was performed in the year. Is this a design deficiency or an operating deviation, and what would make it the other?
+Quarterly recovery tests, only one done: design or operating failure?
 
 ???
 

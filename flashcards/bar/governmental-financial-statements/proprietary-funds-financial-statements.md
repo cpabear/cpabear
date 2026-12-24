@@ -6,7 +6,7 @@ chapter: bar-proprietary-funds-financial-statements
 title: Bonds with a full faith and credit pledge
 section: enterprise-funds-and-internal-service-funds
 
-An airport's bonds are payable from its net revenues and are also backed by the city's full faith and credit. Does this debt require the city to report the airport as an enterprise fund?
+Revenue bonds also backed by full faith and credit: enterprise fund required?
 
 ???
 
@@ -18,7 +18,7 @@ An enterprise fund may still be required, if laws or the city's pricing policies
 title: Internal service funds in the fund statements
 section: enterprise-funds-and-internal-service-funds
 
-How are internal service funds shown in a government's proprietary fund statements, and can one be a major fund?
+Internal service funds: columns in the fund statements
 
 ???
 
@@ -30,7 +30,7 @@ By contrast, each major enterprise fund has its own column, and nonmajor enterpr
 title: Major enterprise fund test
 section: enterprise-funds-and-internal-service-funds
 
-Against which two totals are an enterprise fund's assets, liabilities, revenues, or expenses tested to see whether it is a major fund?
+Major enterprise fund: two percentage tests
 
 ???
 
@@ -45,7 +45,7 @@ Assets include deferred outflows, and liabilities include deferred inflows. A go
 title: Segment of an enterprise fund
 section: segment-information
 
-What two conditions make an activity, reported as or within an enterprise fund, a segment?
+Segment of an enterprise fund: two conditions
 
 ???
 
@@ -56,7 +56,7 @@ What two conditions make an activity, reported as or within an enterprise fund, 
 title: Activity management tracks separately
 section: segment-information
 
-A city's utility fund has revenue bonds backed by sewer fees. No outside party requires separate accounts for the sewer system, but management tracks it separately. Is the sewer system a segment?
+Revenue-bond activity tracked only by management: a segment?
 
 ???
 
@@ -66,7 +66,7 @@ A city's utility fund has revenue bonds backed by sewer fees. No outside party r
 title: Segment disclosure
 section: segment-information
 
-What does a government disclose about each segment of its enterprise funds, and when is no disclosure needed?
+Enterprise fund segment: disclosures
 
 ???
 
@@ -78,7 +78,9 @@ None is needed when a fund is itself the segment and is reported as a **major fu
 title: Excess self-insurance charges
 section: internal-service-funds-for-self-insurance
 
-A city's self-insurance internal service fund bills departments \$1,200,000. The actuarial amount plus a reasonable provision for catastrophe losses is \$1,050,000. How does the internal service fund report the \$1,200,000?
+Self-insurance internal service fund bills \$1,200,000. Actuarial amount plus catastrophe provision: \$1,050,000.
+
+How is the \$1,200,000 reported?
 
 ???
 
@@ -91,7 +93,7 @@ The paying funds report the \$150,000 as transfers out, not as an expenditure or
 title: Basis of the landfill liability
 section: landfill-closure-and-postclosure-care-costs
 
-In an enterprise fund, how much of a landfill's closure and postclosure care cost has been recognized by the end of a given year?
+Landfill closure and postclosure cost recognized to date
 
 ???
 
@@ -103,7 +105,9 @@ The year's expense is that cumulative amount less what was recognized before, so
 title: Landfill expense computation
 section: landfill-closure-and-postclosure-care-costs
 
-A county's landfill enterprise fund has capacity of 1,000,000 tons. It used 100,000 tons in Year 1 and recognized \$800,000. In Year 2 it uses 150,000 tons, and total current cost is now estimated at \$8,400,000. What is Year 2 expense?
+Landfill capacity 1,000,000 tons. Year 1: 100,000 used, \$800,000 recognized. Year 2: 150,000 more, total current cost \$8,400,000.
+
+Year 2 expense?
 
 ???
 
@@ -117,7 +121,7 @@ A county's landfill enterprise fund has capacity of 1,000,000 tons. It used 100,
 title: Landfill in a governmental fund
 section: landfill-closure-and-postclosure-care-costs
 
-A city reports its landfill in a governmental fund instead of an enterprise fund. How does the reporting of closure and postclosure care costs change?
+Landfill closure costs in a governmental fund
 
 ???
 
@@ -127,7 +131,7 @@ The fund reports only the part it will pay with **current financial resources**.
 title: Format of the statement of net position
 section: statement-of-net-position
 
-What format must a proprietary fund's statement of net position use, and does the government-wide statement have to use it?
+Net position statement format: proprietary fund vs. government-wide
 
 ???
 
@@ -137,7 +141,7 @@ A **classified** format, separating current from noncurrent assets and liabiliti
 title: Gain or loss on a refunding
 section: deferred-amounts-from-debt-refundings
 
-A proprietary fund retires bonds with the proceeds of new bonds. How does it report a difference between the reacquisition price and the old bonds' net carrying amount?
+Proprietary fund refunding: difference from carrying amount
 
 ???
 
@@ -150,7 +154,9 @@ It is recognized in **interest expense** over the **shorter** of the old debt's 
 title: Entry for a refunding
 section: deferred-amounts-from-debt-refundings
 
-A water utility fund uses \$4,120,000 from new 12-year revenue bonds to defease old revenue bonds with a net carrying amount of \$4,000,000 and 8 years left. Record the defeasance, and give the annual straight-line amortization.
+Utility fund defeases bonds carried at \$4,000,000, 8 years left, with \$4,120,000 from new 12-year bonds.
+
+Entry and annual amortization?
 
 ???
 
@@ -166,7 +172,7 @@ Cr. Cash[a] 4,120,000
 title: Nonoperating categories
 section: operating-and-nonoperating-items-under-gasb-103
 
-Under GASB 103, what five categories of a proprietary fund's revenues and expenses are nonoperating?
+Proprietary fund: five nonoperating categories
 
 ???
 
@@ -180,7 +186,7 @@ Under GASB 103, what five categories of a proprietary fund's revenues and expens
 title: Exception to the nonoperating list
 section: operating-and-nonoperating-items-under-gasb-103
 
-When is an item on GASB 103's list of nonoperating categories reported as operating instead?
+Proprietary fund: when is a nonoperating category operating?
 
 ???
 
@@ -190,7 +196,7 @@ When it is part of the proprietary fund's **principal ongoing operations**.
 title: Operating or nonoperating
 section: operating-and-nonoperating-items-under-gasb-103
 
-In an electric utility enterprise fund, classify each as operating or nonoperating: depreciation, interest on the bonds that built the plant, and a gain on selling old equipment.
+Utility fund, operating or not: depreciation, bond interest, equipment gain
 
 ???
 
@@ -202,7 +208,7 @@ In an electric utility enterprise fund, classify each as operating or nonoperati
 title: Interest earned by a home loan fund
 section: operating-and-nonoperating-items-under-gasb-103
 
-An enterprise fund makes home loans to first-time buyers. Is the interest it earns on those loans operating or nonoperating revenue?
+Home loan enterprise fund: loan interest operating or nonoperating?
 
 ???
 
@@ -212,7 +218,7 @@ An enterprise fund makes home loans to first-time buyers. Is the interest it ear
 title: Transfers and capital grants
 section: operating-and-nonoperating-items-under-gasb-103
 
-On an enterprise fund's operating statement, where do (1) a transfer out to the general fund and (2) a federal grant to build a facility go?
+Enterprise fund's operating statement: (1) transfer out, (2) federal facility grant
 
 ???
 
@@ -225,7 +231,9 @@ A transfer **restricted for capital assets** goes with the second group.
 title: Computing the required subtotals
 section: the-required-format
 
-An enterprise fund has operating income of \$1,500,000, a transfer in for operations of \$200,000, interest expense of \$300,000, and a capital grant of \$500,000. What are its next required subtotal and its increase in net position?
+Enterprise fund: operating income \$1,500,000, operating transfer in \$200,000, interest \$300,000, capital grant \$500,000.
+
+Next subtotal? Net position rise?
 
 ???
 
@@ -236,7 +244,7 @@ An enterprise fund has operating income of \$1,500,000, a transfer in for operat
 title: Connection fees vs. capacity fees
 section: example
 
-A water utility fund charges new customers a fee that only recovers the cost of hooking them up, and a second fee that helps pay for system capacity. How is each classified?
+Utility fund: hookup-cost fee vs. capacity fee
 
 ???
 
@@ -247,7 +255,7 @@ A water utility fund charges new customers a fee that only recovers the cost of 
 title: Categories of cash flows
 section: statement-of-cash-flows
 
-What four categories does a proprietary fund's statement of cash flows use, and which method is required for operating activities?
+Proprietary fund cash flows: four categories
 
 ???
 
@@ -262,7 +270,7 @@ The **direct method** is required, with a reconciliation of operating income to 
 title: Interest in the statement of cash flows
 section: statement-of-cash-flows
 
-Where does a proprietary fund's statement of cash flows report interest received on investments, interest paid on bonds that built its plant, and interest paid on debt not related to capital assets?
+Proprietary fund cash flows: interest received vs. paid
 
 ???
 
@@ -276,7 +284,9 @@ A business reports all three as operating.
 title: Capital and related financing cash flow
 section: statement-of-cash-flows
 
-A transit fund buys buses for \$900,000 with help from \$600,000 of bonds and a \$250,000 capital grant. It pays \$80,000 of interest on the bonds. What is net cash from capital and related financing activities?
+Transit fund: buses \$900,000, bonds \$600,000, capital grant \$250,000, bond interest \$80,000.
+
+Capital and related financing cash flow?
 
 ???
 
@@ -286,7 +296,7 @@ A transit fund buys buses for \$900,000 with help from \$600,000 of bonds and a 
 title: Transfer out in the cash flows
 section: statement-of-cash-flows
 
-An enterprise fund transfers \$100,000 of cash to the general fund, not for capital purposes. In which category of its statement of cash flows does the payment go?
+Enterprise fund cash flows: category for a \$100,000 noncapital transfer to the general fund?
 
 ???
 
@@ -296,7 +306,9 @@ An enterprise fund transfers \$100,000 of cash to the general fund, not for capi
 title: Operating cash flow reconciliation
 section: reconciliation-of-operating-income-to-operating-cash-flows
 
-A water fund has operating income of \$600,000, depreciation of \$250,000, interest expense of \$90,000, a \$70,000 increase in receivables, and a \$30,000 increase in accounts payable. What is net cash from operating activities?
+Water fund: operating income \$600,000, depreciation \$250,000, interest expense \$90,000, receivables +\$70,000, payables +\$30,000.
+
+Operating cash flow?
 
 ???
 
@@ -308,7 +320,7 @@ The reconciliation starts from **operating income**, not the change in net posit
 title: Maturity of a cash equivalent
 section: cash-and-cash-equivalents
 
-At year-end an enterprise fund holds a three-year Treasury note bought two months before it matures and a one-year certificate of deposit bought 11 months ago. Which is a cash equivalent?
+Cash equivalent: T-note bought two months before maturity, or one-year CD bought 11 months ago?
 
 ???
 
@@ -318,7 +330,7 @@ At year-end an enterprise fund holds a three-year Treasury note bought two month
 title: Restricted cash in the cash flow statement
 section: cash-and-cash-equivalents
 
-Does a proprietary fund's statement of cash flows include cash restricted for debt service in its beginning and ending totals?
+Proprietary fund cash flow totals: include restricted cash?
 
 ???
 
@@ -328,7 +340,9 @@ Does a proprietary fund's statement of cash flows include cash restricted for de
 title: Cash flows on program loans
 section: program-loans
 
-A state student loan enterprise fund lends \$900,000 to students, collects \$400,000 of principal and \$90,000 of interest on its loans, and earns \$10,000 on Treasury bills, all in cash. How are these cash flows classified?
+Student loan fund: lends \$900,000, collects \$400,000 principal and \$90,000 interest, earns \$10,000 on T-bills.
+
+Cash flow categories?
 
 ???
 
@@ -341,7 +355,9 @@ In most proprietary funds, making and collecting loans is investing.
 title: Entry for issuing revenue bonds
 section: journal-entries
 
-A sewer enterprise fund issues \$2,000,000 of revenue bonds at par to build a treatment plant. Record the issue in the fund.
+Sewer enterprise fund issues \$2,000,000 of revenue bonds at par.
+
+Entry in the fund?
 
 ???
 

@@ -6,7 +6,7 @@ chapter: reg-book-tax-differences
 title: Schedule M-1 vs. Schedule M-3
 section: schedule-m-1-or-schedule-m-3
 
-What decides whether a corporation must file Schedule M-3 rather than Schedule M-1?
+Corporation's Schedule M-3 filing threshold
 
 ???
 
@@ -18,7 +18,7 @@ Schedule M-3 splits each difference into temporary and permanent parts.
 title: Permanent vs. temporary difference
 section: permanent-differences
 
-What separates a permanent book-tax difference from a temporary one, and which creates deferred taxes?
+Permanent vs. temporary book-tax difference
 
 ???
 
@@ -29,7 +29,7 @@ What separates a permanent book-tax difference from a temporary one, and which c
 title: Which expense is a permanent difference
 section: permanent-differences
 
-A corporation's books show a warranty accrual, a fine paid to a city, an increase in the allowance for bad debts, and interest over the business interest limit. Which is a permanent difference?
+Permanent difference: warranty, city fine, bad debts, excess interest?
 
 ???
 
@@ -41,7 +41,9 @@ The other three are only delayed: warranties until paid, bad debts until written
 title: Meals and entertainment
 section: permanent-differences
 
-Bear Co.'s books include \$18,000 of business meals, 50% deductible, and \$6,000 of client entertainment. What does it add back on Schedule M-1?
+Business meals \$18,000 (50% deductible), client entertainment \$6,000.
+
+Schedule M-1 addback?
 
 ???
 
@@ -53,7 +55,7 @@ From 2026, meals at an on-site eating facility or for the employer's convenience
 title: Life insurance on an officer
 section: permanent-differences
 
-A corporation is the beneficiary of a life insurance policy on its president. How do the premiums and the proceeds affect Schedule M-1?
+Key-person life insurance on M-1: premiums vs. proceeds
 
 ???
 
@@ -66,7 +68,9 @@ Both are permanent differences.
 title: Municipal bonds bought with a loan
 section: permanent-differences
 
-A corporation earns \$12,000 of municipal bond interest and pays \$5,000 of interest on the loan it used to buy the bonds. What is the net Schedule M-1 adjustment?
+\$12,000 of municipal bond interest; \$5,000 of interest on the loan that bought them.
+
+Net M-1 adjustment?
 
 ???
 
@@ -78,7 +82,7 @@ Both are permanent.
 title: Incentive vs. nonqualified options
 section: stock-options
 
-A corporation records book expense for stock options that are still vesting. Which kind of difference arises for incentive stock options, and which for nonqualified options?
+Book-tax difference: ISO vs. nonqualified options
 
 ???
 
@@ -91,7 +95,7 @@ Both are added back on Schedule M-1 while the options vest.
 title: Deferred tax asset or liability
 section: temporary-differences
 
-A temporary difference makes taxable income higher than book income this year. Does it create a deferred tax asset or a deferred tax liability?
+Taxable income temporarily above book: DTA or DTL?
 
 ???
 
@@ -103,7 +107,9 @@ When taxable income is lower now and higher later, as with accelerated depreciat
 title: Bonus depreciation in the first year
 section: temporary-differences
 
-Panda Industries buys equipment for \$80,000, claims 100% bonus depreciation, and records \$8,000 of book depreciation this year. What are the Schedule M-1 adjustment and the deferred tax effect?
+\$80,000 of equipment: 100% bonus, \$8,000 of book depreciation.
+
+M-1 adjustment and deferred tax effect?
 
 ???
 
@@ -113,7 +119,7 @@ Panda Industries buys equipment for \$80,000, claims 100% bonus depreciation, an
 title: Installment sale difference
 section: temporary-differences
 
-A corporation sells property at a gain on an installment note. In the year of sale, how does taxable income compare with book income, and why?
+Year of installment sale: taxable vs. book income
 
 ???
 
@@ -125,7 +131,9 @@ It is a temporary difference that reverses as the note is collected.
 title: Advance payment for services
 section: temporary-differences
 
-An accrual-method corporation receives \$36,000 for a three-year service contract. Its books recognize \$6,000 in Year 1, \$12,000 in Year 2, and the rest later. Under the deferral method, what is taxable in each year?
+\$36,000 for three years' service. Books: \$6,000 Year 1, \$12,000 Year 2, rest later.
+
+Taxable by year (deferral method)?
 
 ???
 
@@ -135,7 +143,7 @@ An accrual-method corporation receives \$36,000 for a three-year service contrac
 title: Rent received in advance
 section: temporary-differences
 
-In December, a corporation receives \$24,000 for next year's rent on a building it leases out. When is the rent taxed?
+Next year's \$24,000 rent received in December: taxed when?
 
 ???
 
@@ -147,7 +155,7 @@ Taxable income is higher than book income in the year received, a temporary diff
 title: Contributions below the 1% floor
 section: temporary-differences
 
-For a corporation, when is the part of charitable contributions below the 1% floor a permanent difference?
+Corporate gifts below the 1% floor: when a permanent difference?
 
 ???
 
@@ -159,7 +167,9 @@ It carries forward only from a year in which contributions also exceeded the 10%
 title: Stock carried at fair value, then sold
 section: investments-carried-at-fair-value
 
-Kodiak Inc. buys stock for \$80,000 in Year 1, carries it at its \$95,000 fair value at year end, and sells it for \$90,000 in Year 2. What are the Schedule M-1 adjustments?
+Stock cost \$80,000, fair value \$95,000 at end of Year 1, sold for \$90,000 in Year 2.
+
+M-1 adjustments?
 
 ???
 
@@ -170,7 +180,9 @@ Kodiak Inc. buys stock for \$80,000 in Year 1, carries it at its \$95,000 fair v
 title: Equity method investment
 section: equity-method-investments
 
-Grizzly Inc. owns 25% of Polar Inc. and uses the equity method. Polar earns \$400,000 and pays \$80,000 of dividends. What does Grizzly adjust on Schedule M-1?
+Grizzly owns 25% of Polar (equity method). Polar earns \$400,000, pays \$80,000 of dividends.
+
+M-1 adjustments?
 
 ???
 
@@ -183,7 +195,9 @@ This is a temporary difference. The dividends-received deduction comes later, ou
 title: Purchased goodwill
 section: goodwill
 
-In January, a public company buys a business's assets, including \$450,000 of goodwill. In December, its books record a \$50,000 impairment loss on the goodwill. What are the Schedule M-1 adjustments this year?
+Public company buys \$450,000 of goodwill in January, impairs \$50,000 in December.
+
+M-1 adjustments?
 
 ???
 
@@ -196,7 +210,9 @@ Both are temporary differences.
 title: Schedule M-1 computation
 section: schedule-m-1-format
 
-Net income per books, after tax, is \$300,000. Federal income tax expense is \$80,000, fines \$5,000, tax-exempt interest \$10,000, and tax depreciation exceeds book by \$35,000. What is taxable income?
+Net income \$300,000, federal tax \$80,000, fines \$5,000, exempt interest \$10,000, excess tax depreciation \$35,000.
+
+Taxable income?
 
 ???
 
@@ -209,7 +225,7 @@ Net income per books, after tax, is \$300,000. Federal income tax expense is \$8
 title: Book income before or after tax
 section: walkthrough-example
 
-When a question asks you to go from book income to taxable income, when do you **not** add back federal income tax expense?
+When is federal income tax **not** added back to book income?
 
 ???
 
@@ -219,7 +235,7 @@ When the question starts with book income **before** tax. Schedule M-1 itself st
 title: A fine on Schedule M-3
 section: schedule-m-3-format
 
-A corporation's books include a \$10,000 nondeductible fine. What goes in columns (a) through (d) of the expense line on Schedule M-3?
+\$10,000 nondeductible fine: Schedule M-3 columns (a) through (d)
 
 ???
 
@@ -236,7 +252,7 @@ Expenses are entered as positive amounts, so a smaller tax deduction is a **nega
 title: Interest expense on a trial balance
 section: reviewing-a-trial-balance-for-book-tax-differences
 
-A reviewer of a corporation's trial balance checks interest expense for book-tax differences. What two differences could it hold, and is each temporary or permanent?
+Interest expense: two book-tax differences
 
 ???
 
@@ -247,7 +263,9 @@ A reviewer of a corporation's trial balance checks interest expense for book-tax
 title: Bad debt adjustment from the allowance
 section: reviewing-a-trial-balance-for-book-tax-differences
 
-A corporation's allowance for doubtful accounts rises from \$30,000 to \$42,000, and it writes off \$9,000 of specific accounts. What is the Schedule M-1 adjustment?
+Bad debt allowance rises from \$30,000 to \$42,000; \$9,000 written off.
+
+M-1 adjustment?
 
 ???
 
@@ -259,7 +277,7 @@ The addback equals the growth in the allowance, a temporary difference.
 title: State vs. federal income tax expense
 section: common-exam-traps
 
-How does a corporation's state income tax expense differ from its federal income tax expense on Schedule M-1?
+State vs. federal income tax on Schedule M-1
 
 ???
 

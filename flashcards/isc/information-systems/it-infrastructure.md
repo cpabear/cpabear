@@ -6,7 +6,7 @@ chapter: isc-it-infrastructure
 title: Controls in the operating system
 section: operating-systems
 
-What three control functions does an operating system perform that matter to an auditor?
+Operating system: three control functions
 
 ???
 
@@ -20,7 +20,7 @@ An unpatched operating system, or one left on default settings, can expose every
 title: Hypervisor risk
 section: servers
 
-What is a hypervisor, and why does virtualization concentrate risk?
+Hypervisor, and why it concentrates risk
 
 ???
 
@@ -32,7 +32,7 @@ A failure or compromise of the host or the hypervisor reaches **every virtual ma
 title: Virtual machine vs. container
 section: containers
 
-What is the main difference between a virtual machine and a container?
+Virtual machine vs. container
 
 ???
 
@@ -43,7 +43,7 @@ What is the main difference between a virtual machine and a container?
 title: Isolation of containers
 section: containers
 
-Which is better isolated, a virtual machine or a container, and why?
+Better isolated: virtual machine or container?
 
 ???
 
@@ -53,7 +53,7 @@ The **virtual machine**. Containers on a host share its kernel, so a flaw in the
 title: Patching containers
 section: containers
 
-A vulnerability is found in a library that Polar Inc.'s running containers use. How is it normally fixed?
+Vulnerable library in running containers: usual fix
 
 ???
 
@@ -65,7 +65,7 @@ That is why container controls focus on the images: use a trusted source, scan f
 title: Network devices
 section: network-infrastructure
 
-What does each network device do: router, switch, firewall, and load balancer?
+Router, switch, firewall, load balancer
 
 ???
 
@@ -78,7 +78,7 @@ What does each network device do: router, switch, firewall, and load balancer?
 title: Middleware
 section: middleware-and-the-technology-stack
 
-What is middleware, and which kind matters most to an accountant?
+Middleware
 
 ???
 
@@ -90,7 +90,7 @@ The most important kind is the **database management system (DBMS)**, which stor
 title: Database administrator access
 section: middleware-and-the-technology-stack
 
-Bear Co.'s ledger application has strong input controls, but a database administrator can change data directly in the DBMS. What is the risk, and what controls address it?
+Database administrator edits ledger data directly: risk
 
 ???
 
@@ -102,7 +102,7 @@ When reviewing who can change the ledger, list administrator rights at every lay
 title: Essential characteristics of cloud computing
 section: cloud-computing
 
-What are the five essential characteristics of cloud computing in NIST's definition?
+NIST: five characteristics of cloud computing
 
 ???
 
@@ -116,11 +116,11 @@ What are the five essential characteristics of cloud computing in NIST's definit
 title: Matching NIST cloud characteristics
 section: cloud-computing
 
-Which of NIST's cloud characteristics does each describe?
+NIST cloud characteristic?
 
-- A store's capacity grows automatically for a holiday sale, then shrinks.
-- Many customers share the provider's hardware.
-- The bill follows how much storage the customer used.
+- Capacity grows and shrinks
+- Shared hardware
+- Billing by use
 
 ???
 
@@ -132,7 +132,7 @@ Which of NIST's cloud characteristics does each describe?
 title: IaaS, PaaS, and SaaS
 section: cloud-service-models
 
-What does the cloud provider supply under each service model: IaaS, PaaS, and SaaS?
+IaaS, PaaS, SaaS: what the provider supplies
 
 ???
 
@@ -146,11 +146,11 @@ To spot the model in a scenario, ask who manages what.
 title: Choosing a cloud service model
 section: choosing-a-service-model
 
-Which cloud service model suits each need?
+Cloud service model?
 
-1. Install and run an old database version.
-2. Write custom applications without managing servers or operating systems.
-3. Run standard payroll with a packaged application.
+1. Run an old database version
+2. Write apps without managing servers
+3. Use packaged payroll
 
 ???
 
@@ -162,7 +162,7 @@ Which cloud service model suits each need?
 title: Cloud deployment models
 section: cloud-deployment-models
 
-Who uses the infrastructure under each deployment model: public, private, community, and hybrid?
+Public vs. private vs. community vs. hybrid cloud
 
 ???
 
@@ -175,7 +175,7 @@ Who uses the infrastructure under each deployment model: public, private, commun
 title: Hybrid cloud vs. multi-cloud
 section: multi-cloud
 
-Grizzly Inc. runs its ERP system on one public cloud provider and its data warehouse on another. It has no private cloud. Is it hybrid, multi-cloud, or both?
+Two public clouds, no private: hybrid, multi-cloud, or both?
 
 ???
 
@@ -190,7 +190,7 @@ An organization can be one, the other, or both.
 title: Multi-cloud and vendor lock-in
 section: multi-cloud
 
-When does using several cloud providers fail to reduce a company's dependence on one of them?
+Multi-cloud: when is there still vendor lock-in?
 
 ???
 
@@ -202,7 +202,7 @@ Each added provider also brings its own responsibility split, security settings,
 title: Security of the cloud vs. in the cloud
 section: the-shared-responsibility-model
 
-Under the shared responsibility model, who handles security **of** the cloud and who handles security **in** the cloud, and what does each cover?
+Security **of** vs. **in** the cloud
 
 ???
 
@@ -213,7 +213,7 @@ Under the shared responsibility model, who handles security **of** the cloud and
 title: Who patches and secures each layer
 section: the-shared-responsibility-model
 
-Moving from IaaS to PaaS to SaaS, at which model does the provider take over operating system patching, and at which application security?
+Cloud model where provider takes over OS patching vs. app security
 
 ???
 
@@ -224,7 +224,7 @@ Moving from IaaS to PaaS to SaaS, at which model does the provider take over ope
 title: Responsibilities under every model
 section: the-shared-responsibility-model
 
-Which two responsibilities stay with the customer under every cloud service model, even SaaS?
+SaaS: two responsibilities the customer keeps
 
 ???
 
@@ -237,7 +237,7 @@ So a request for administrator access to a SaaS accounting application is the cu
 title: Carve-out of a cloud host
 section: reading-a-providers-soc-report
 
-Panda Industries relies on a SaaS provider whose SOC report carves out the IaaS provider that hosts the application. What more does Panda need, and where does it usually get it?
+SOC report carves out the IaaS host: what more is needed?
 
 ???
 
@@ -249,7 +249,7 @@ Under the carve-out method, a subservice organization's controls are left out of
 title: Bridge letter
 section: reading-a-providers-soc-report
 
-A cloud provider's Type 2 report ends three months before its customer's year-end. What is a bridge letter, and why is it weaker evidence than the report?
+Bridge letter vs. Type 2 report
 
 ???
 
@@ -261,7 +261,7 @@ It is weaker because **the service auditor does not examine it**, so the custome
 title: Duties of a cloud provider
 section: role-and-responsibilities-of-the-cloud-service-provider
 
-What five responsibilities does a cloud service provider usually have, whatever the service model?
+Five usual duties of a cloud provider
 
 ???
 
@@ -275,7 +275,7 @@ What five responsibilities does a cloud service provider usually have, whatever 
 title: Own application on a provider's platform
 section: cloud-service-models
 
-A cloud provider supplies the hardware, operating system, and middleware. Illini Security builds and deploys its own reporting application on top. Which cloud service model is this?
+Illini's app on a provider's OS and middleware: which cloud model?
 
 ???
 
@@ -285,7 +285,7 @@ A cloud provider supplies the hardware, operating system, and middleware. Illini
 title: Administrator rights in a SaaS application
 section: the-shared-responsibility-model
 
-A new employee at Polar Inc. asks for administrator rights in its SaaS accounting application. Who decides, Polar or the cloud provider?
+SaaS admin rights: does Polar or the provider decide?
 
 ???
 
@@ -295,7 +295,7 @@ A new employee at Polar Inc. asks for administrator rights in its SaaS accountin
 title: Assurance over a cloud provider
 section: reading-a-providers-soc-report
 
-Bear Co. wants assurance that its cloud provider's security and availability controls were well designed and worked over the past year. Which report should it request?
+Which report: cloud provider's controls worked all year?
 
 ???
 
@@ -305,7 +305,7 @@ A **SOC 2® Type 2 report**. It gives an opinion on the design and operating eff
 title: Accountability for cloud use
 section: coso-guidance-on-cloud-computing-governance
 
-Under COSO's guidance on enterprise risk management for cloud computing, who is accountable for governing the entity's use of the cloud once a provider operates it?
+COSO: who is accountable for an entity's cloud use?
 
 ???
 
@@ -317,7 +317,7 @@ The guidance applies COSO's enterprise risk management framework, with its five 
 title: Shadow IT
 section: coso-guidance-on-cloud-computing-governance
 
-What is shadow IT in cloud governance?
+Shadow IT
 
 ???
 

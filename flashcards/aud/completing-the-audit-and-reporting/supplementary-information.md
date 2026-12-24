@@ -6,7 +6,7 @@ chapter: aud-supplementary-information
 title: Required supplementary information
 section: required-supplementary-information
 
-What makes information required supplementary information (RSI), and is it part of the financial statements?
+Required supplementary information (RSI)
 
 ???
 
@@ -16,7 +16,7 @@ A designated **accounting standard setter**, such as the GASB or the FASB, requi
 title: RSI in a government's report
 section: required-supplementary-information
 
-What three kinds of RSI most often accompany a state or local government's basic financial statements?
+Government RSI: three usual kinds
 
 ???
 
@@ -28,7 +28,7 @@ What three kinds of RSI most often accompany a state or local government's basic
 title: Procedures on RSI
 section: limited-procedures
 
-What three limited procedures does the auditor apply to RSI?
+Three limited procedures on RSI
 
 ???
 
@@ -42,7 +42,7 @@ These procedures provide no assurance.
 title: Report paragraph on RSI
 section: reporting-on-rsi
 
-A nonissuer's RSI is in order. What does the auditor's report say about it, and in what kind of paragraph?
+Nonissuer's RSI in order: what the report says
 
 ???
 
@@ -56,7 +56,7 @@ An **other-matter paragraph** identifies the RSI and states that:
 title: Exceptions reported about RSI
 section: reporting-on-rsi
 
-What four problems with RSI must the auditor's report describe?
+Four RSI problems the report must describe
 
 ???
 
@@ -69,7 +69,7 @@ What four problems with RSI must the auditor's report describe?
 title: Omitted MD&A
 section: reporting-on-rsi
 
-A city leaves out its management's discussion and analysis (MD&A), which is RSI. The basic financial statements are fairly presented. Which opinion do they receive?
+City omits MD&A: opinion on the basic statements
 
 ???
 
@@ -79,7 +79,7 @@ A city leaves out its management's discussion and analysis (MD&A), which is RSI.
 title: When the report mentions RSI
 section: reporting-on-rsi
 
-When does the auditor's report mention RSI for a nonissuer, and when for an issuer?
+When the report mentions RSI: nonissuer vs. issuer
 
 ???
 
@@ -90,7 +90,7 @@ When does the auditor's report mention RSI for a nonissuer, and when for an issu
 title: Management will not discuss RSI
 section: when-the-limited-procedures-cannot-be-completed
 
-A nonissuer's management refuses to explain how it prepared the RSI, so the auditor cannot complete the limited procedures. Whom does the auditor inform, and does the opinion on the statements change?
+Management blocks RSI procedures: whom to inform
 
 ???
 
@@ -102,7 +102,7 @@ The opinion **does not change**. The RSI paragraph says the procedures could not
 title: Opinion on supplementary information
 section: supplementary-information-in-relation-to-the-financial-statements-as-a-whole
 
-An auditor is engaged to report on a consolidating schedule that accompanies the financial statements. What opinion does it give?
+Reporting on a consolidating schedule: opinion given
 
 ???
 
@@ -114,7 +114,7 @@ This is narrower than an opinion on the schedule by itself.
 title: Conditions for the opinion
 section: supplementary-information-in-relation-to-the-financial-statements-as-a-whole
 
-What five conditions must hold before a nonissuer's auditor can give an "in relation to" opinion on supplementary information?
+"In relation to" opinion: five conditions
 
 ???
 
@@ -128,7 +128,7 @@ What five conditions must hold before a nonissuer's auditor can give an "in rela
 title: Materiality for supplementary information
 section: procedures
 
-What materiality does the auditor use for supplementary information it reports on "in relation to" the financial statements as a whole?
+"In relation to" opinion: materiality to use
 
 ???
 
@@ -138,7 +138,7 @@ The **same materiality as in the audit** of the financial statements. The proced
 title: Where the opinion appears
 section: reporting
 
-In what two places may a nonissuer's auditor report its "in relation to" opinion on supplementary information?
+"In relation to" opinion: two places to report it
 
 ???
 
@@ -149,7 +149,7 @@ In what two places may a nonissuer's auditor report its "in relation to" opinion
 title: Misstated supplementary schedule
 section: reporting
 
-A nonissuer's supplementary schedule is materially misstated, and management will not revise it. What does the auditor do?
+Uncorrected misstated supplementary schedule: response
 
 ???
 
@@ -159,7 +159,7 @@ It **modifies the "in relation to" opinion** and describes the misstatement. If 
 title: Readily available statements
 section: reporting-separately-from-the-financial-statements
 
-Supplementary information goes to a lender without the audited statements, which the company will send on request. Are the statements "readily available"?
+Audited statements sent on request: "readily available"?
 
 ???
 
@@ -169,7 +169,7 @@ Supplementary information goes to a lender without the audited statements, which
 title: Separate report's link to the audit
 section: reporting-separately-from-the-financial-statements
 
-What does a separate report on supplementary information say about the audit of the financial statements?
+Separate supplementary report: what it says about the audit
 
 ???
 
@@ -179,7 +179,9 @@ It states that the auditor audited the statements and refers to the auditor's re
 title: Date of a separate report
 section: reporting-separately-from-the-financial-statements
 
-The report on Polar Co.'s financial statements is dated March 10. On May 6, the auditor completes its procedures on a supplementary schedule. What is the earliest date for the separate report on the schedule?
+Audit report dated March 10, supplementary schedule work done May 6.
+
+Separate report's earliest date?
 
 ???
 
@@ -189,7 +191,7 @@ The report on Polar Co.'s financial statements is dated March 10. On May 6, the 
 title: Schedule after an adverse opinion
 section: issuers-and-brokers-and-dealers
 
-The opinion on the financial statements is adverse or a disclaimer. What can the auditor say about supplementary information under AICPA standards, and under PCAOB standards?
+Supplementary information after an adverse opinion: AICPA vs. PCAOB
 
 ???
 
@@ -200,7 +202,7 @@ The opinion on the financial statements is adverse or a disclaimer. What can the
 title: Two questions for sorting information
 section: comparing-the-three-categories
 
-What two questions, in order, sort information that accompanies audited financial statements into its category?
+Information with audited statements: two sorting questions
 
 ???
 
@@ -213,7 +215,7 @@ If neither, and it is in the annual report, it is **other information**.
 title: Work and assurance by category
 section: comparing-the-three-categories
 
-Compare the auditor's work and assurance for RSI, supplementary information it is engaged to report on, and other information in the annual report.
+RSI vs. supplementary vs. other information
 
 ???
 
@@ -227,7 +229,7 @@ Compare the auditor's work and assurance for RSI, supplementary information it i
 title: Combining fund statements
 section: sorting-a-governments-annual-comprehensive-financial-report
 
-A government's annual comprehensive financial report includes combining statements for its nonmajor funds. Which category are they in, and what does the auditor usually report?
+Combining fund statements: category and usual report
 
 ???
 

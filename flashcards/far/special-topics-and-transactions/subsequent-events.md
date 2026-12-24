@@ -6,7 +6,7 @@ chapter: far-subsequent-events
 title: Evaluation end date
 section: the-evaluation-period
 
-Through what date does an SEC filer evaluate subsequent events, and through what date does an entity that is not an SEC filer?
+Subsequent events end date: SEC filer vs. others
 
 ???
 
@@ -17,7 +17,7 @@ Through what date does an SEC filer evaluate subsequent events, and through what
 title: "Available to be issued"
 section: the-evaluation-period
 
-What two things must be true for financial statements to be available to be issued?
+Statements "available to be issued": two conditions
 
 ???
 
@@ -28,7 +28,7 @@ What two things must be true for financial statements to be available to be issu
 title: Evaluation date disclosure
 section: the-evaluation-period
 
-Which entities must disclose the date through which they evaluated subsequent events?
+Subsequent events evaluation date: who must disclose it?
 
 ???
 
@@ -38,7 +38,7 @@ Entities that are **not SEC filers**. They also disclose whether that date is th
 title: Government evaluation period
 section: the-evaluation-period
 
-Under GASB rules, through what date does a state or local government evaluate subsequent events, and does it disclose that date?
+GASB: subsequent events through what date, and disclosed?
 
 ???
 
@@ -48,7 +48,7 @@ Through the date the statements are **available to be issued**, and **yes**, it 
 title: Recognized vs. nonrecognized
 section: type-i-recognized-subsequent-events
 
-What test separates a recognized (Type I) subsequent event from a nonrecognized (Type II) one, and what happens to the statements in each case?
+Type I vs. Type II subsequent event: the test
 
 ???
 
@@ -61,7 +61,9 @@ What test separates a recognized (Type I) subsequent event from a nonrecognized 
 title: Lawsuit settled before issuance
 section: type-i-recognized-subsequent-events
 
-Bear Co. accrued \$90,000 at year-end for a suit over an accident during the year. Before the statements are issued, it settles for \$140,000. What does it record at year-end?
+\$90,000 accrued at year-end for a suit over an accident that year. Settled for \$140,000 before issuance.
+
+Year-end entry?
 
 ???
 
@@ -78,7 +80,7 @@ The settlement is evidence about an obligation that existed at the balance sheet
 title: Suit filed after year-end
 section: type-i-recognized-subsequent-events
 
-An accident happens in December, and the injured party sues in January, before the company's December 31 statements are issued. Which type of subsequent event is the suit?
+December accident, January suit: which type of subsequent event?
 
 ???
 
@@ -88,7 +90,7 @@ An accident happens in December, and the injured party sues in January, before t
 title: Inventory sale vs. investment decline
 section: type-ii-nonrecognized-subsequent-events
 
-After year-end, a company sells inventory below cost, and the market value of its investments falls. Which event adjusts the year-end statements?
+Adjusting event: inventory sold below cost or investments' decline?
 
 ???
 
@@ -100,7 +102,7 @@ The fall in the investments' value reflects new market conditions, so it is Type
 title: Type II disclosure
 section: type-ii-nonrecognized-subsequent-events
 
-A fire destroys an uninsured warehouse after year-end but before the statements are issued. What two things does the note tell readers?
+Warehouse burns after year-end: two things the note gives
 
 ???
 
@@ -112,7 +114,7 @@ The year-end statements still report the warehouse. The loss belongs to the new 
 title: Customer bankruptcy
 section: type-ii-nonrecognized-subsequent-events
 
-A customer goes bankrupt after year-end but before the statements are issued. When does the company adjust its year-end allowance, and when does it only disclose?
+Customer bankrupt after year-end: adjust vs. only disclose
 
 ???
 
@@ -125,7 +127,7 @@ Ask **why** the customer failed.
 title: Tax settlement after year-end
 section: type-ii-nonrecognized-subsequent-events
 
-After year-end but before the statements are issued, a company settles a dispute with the tax authority about a prior-year position. Is the settlement recognized in the year-end statements?
+Tax dispute settled after year-end: recognize at year-end?
 
 ???
 
@@ -137,7 +139,9 @@ The same goes for a tax rate enacted after year-end.
 title: Pro forma data
 section: pro-forma-financial-data
 
-Bear Co. has \$3,000,000 of liabilities at December 31, then issues \$2,000,000 of bonds in January. What total liabilities appear on its December 31 balance sheet, and in pro forma data?
+\$3,000,000 of liabilities at December 31. \$2,000,000 of bonds issued in January.
+
+Total liabilities: balance sheet vs. pro forma?
 
 ???
 
@@ -149,7 +153,7 @@ Pro forma data sit alongside the historical statements, not in place of them. Th
 title: Stock dividend after year-end
 section: classifying-events-in-practice
 
-Panda Industries declares a 10% stock dividend after year-end but before issuing its statements. Which number in those statements changes?
+10% stock dividend declared after year-end, before issuance: which number changes?
 
 ???
 
@@ -161,7 +165,9 @@ The declaration is otherwise a Type II event, which is disclosed.
 title: Gain settled after year-end
 section: gain-contingencies-resolved-after-year-end
 
-Grizzly Inc. is the plaintiff in a Year 1 patent suit. On February 5, Year 2, before its Year 1 statements are issued, the defendant settles for \$450,000. What does Grizzly report in Year 1?
+Grizzly is plaintiff in a Year 1 patent suit. Defendant settles for \$450,000 on February 5, Year 2, before issuance.
+
+Year 1 reporting?
 
 ???
 
@@ -173,7 +179,9 @@ Had Grizzly been the **defendant**, it would have adjusted its Year 1 accrual.
 title: Cash dividend after year-end
 section: cash-dividends-declared-after-year-end
 
-Bear Co. has 100,000 shares. It declares a \$0.50 dividend on December 18, Year 1, payable January 12, and another \$0.50 on January 28, Year 2, before its statements are issued. What are dividends payable at December 31, Year 1?
+100,000 shares. \$0.50 dividend declared December 18, payable January 12; another \$0.50 declared January 28.
+
+Dividends payable, December 31?
 
 ???
 
@@ -185,7 +193,7 @@ Unlike a stock dividend, it does not restate earnings per share.
 title: Plan to sell after year-end
 section: plans-to-sell-an-asset-after-year-end
 
-A warehouse first meets the held-for-sale criteria after year-end but before the statements are issued. How is it reported in the year-end balance sheet?
+Held-for-sale criteria met after year-end: balance sheet
 
 ???
 
@@ -197,7 +205,7 @@ The notes describe the planned sale. The asset is reclassified in the period the
 title: Reissued statements
 section: reissued-and-revised-financial-statements
 
-When statements are reissued, are events between the original issuance date and the reissuance date recognized in them?
+Reissued statements: recognize events after original issuance?
 
 ???
 
@@ -207,7 +215,7 @@ When statements are reissued, are events between the original issuance date and 
 title: Revised statement dates
 section: reissued-and-revised-financial-statements
 
-An entity that is not an SEC filer revises its statements to correct an error. Which two evaluation dates does it disclose in the revised statements?
+Non-SEC filer's revised statements: two evaluation dates
 
 ???
 

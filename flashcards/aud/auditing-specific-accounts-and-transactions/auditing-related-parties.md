@@ -6,7 +6,7 @@ chapter: aud-auditing-related-parties
 title: Principal owner
 section: who-is-a-related-party
 
-What share of the voting interests makes an owner a principal owner, and so a related party?
+Principal owner (related party): voting share
 
 ???
 
@@ -18,7 +18,7 @@ Management and their immediate families are also related parties.
 title: Which party is related
 section: who-is-a-related-party
 
-Which is a related party of Bear Co.: a customer that buys half its output, a bank that lends to it on ordinary terms, or a company controlled by its CFO?
+Bear's related party: big customer, bank, or CFO's company?
 
 ???
 
@@ -30,7 +30,7 @@ Importance alone does not make a party related. The customer and the bank would 
 title: Contents of a related party note
 section: who-is-a-related-party
 
-What four things must the notes disclose about material related party transactions?
+Material related party transactions: four disclosures
 
 ???
 
@@ -43,7 +43,7 @@ What four things must the notes disclose about material related party transactio
 title: Disclosing arm's-length terms
 section: who-is-a-related-party
 
-When may a note say that a related party transaction was made on terms equivalent to an arm's-length transaction?
+When a related party note may claim arm's-length terms
 
 ???
 
@@ -53,7 +53,7 @@ Only if **management can substantiate the claim**.
 title: Transactions that need no disclosure
 section: disclosure-exceptions-and-control-relationships
 
-Which of these must a consolidated company disclose if material: sales to its subsidiary, officers' salaries, or sales to an equity method investee?
+Related party note: sales to subsidiary, to equity investee, or salaries?
 
 ???
 
@@ -65,7 +65,7 @@ Sales to a subsidiary are eliminated in consolidation, and compensation arrangem
 title: Common control without transactions
 section: disclosure-exceptions-and-control-relationships
 
-One person owns and runs both Koala Co. and Polar Inc., which did no business with each other this year. That control could make Koala's results significantly different. What do Koala's notes disclose?
+Common control, no transactions: what to disclose
 
 ???
 
@@ -75,7 +75,7 @@ One person owns and runs both Koala Co. and Polar Inc., which did no business wi
 title: What to ask management
 section: identifying-related-parties-and-their-transactions
 
-What three things does the auditor ask management to identify about related parties, and why is inquiry alone not enough?
+Related party inquiries: three topics
 
 ???
 
@@ -89,7 +89,7 @@ The risk is precisely that management will leave something out, so the auditor s
 title: Sources that reveal relationships
 section: identifying-related-parties-and-their-transactions
 
-Which source may reveal officers' outside business interests, and which may reveal a guarantee of an officer's personal debt?
+Finding officers' outside interests vs. debt guarantees
 
 ???
 
@@ -100,7 +100,7 @@ Which source may reveal officers' outside business interests, and which may reve
 title: Significant unusual transactions
 section: identifying-related-parties-and-their-transactions
 
-What makes a transaction a significant unusual transaction, and what does the auditor evaluate about it?
+Significant unusual transaction
 
 ???
 
@@ -112,7 +112,7 @@ The auditor evaluates its **business purpose**. One with no sensible rationale m
 title: Executive officers of an issuer
 section: identifying-related-parties-and-their-transactions
 
-For an issuer, what must the auditor understand about the company's executive officers?
+Issuer's executive officers: what to understand
 
 ???
 
@@ -124,7 +124,7 @@ This holds even though ordinary compensation is excluded from related party disc
 title: Warning signs of a hidden relationship
 section: identifying-related-parties-and-their-transactions
 
-What three features of transactions warn of an undisclosed related party?
+Undisclosed related party: three warning signs
 
 ???
 
@@ -136,7 +136,7 @@ What three features of transactions warn of an undisclosed related party?
 title: Effect of dominant influence
 section: related-parties-with-dominant-influence
 
-A founder owns a controlling stake in a nonissuer and still runs it, exercising dominant influence. How does this affect the auditor's risk assessment?
+Nonissuer founder's dominant influence: effect on risk
 
 ???
 
@@ -148,7 +148,7 @@ It is not wrongdoing in itself.
 title: Signs of dominant influence
 section: related-parties-with-dominant-influence
 
-Ownership alone does not show that a related party dominates an entity. What four behaviors do?
+Related party dominance: four behaviors
 
 ???
 
@@ -161,7 +161,7 @@ Ownership alone does not show that a related party dominates an entity. What fou
 title: Reading a related party agreement
 section: responding-to-related-party-transactions
 
-When the auditor reads the agreement behind a significant related party transaction, what three things does it evaluate?
+Related party agreement: three things to evaluate
 
 ???
 
@@ -173,7 +173,7 @@ When the auditor reads the agreement behind a significant related party transact
 title: Large balance owed by a related party
 section: responding-to-related-party-transactions
 
-The CEO's own company owes the client a large balance at year-end. Beyond confirming the amount, what does the auditor consider, and how?
+CEO's company owes the client: what to check beyond amount
 
 ???
 
@@ -183,7 +183,7 @@ The related party's **ability to pay**, for example by obtaining its **financial
 title: Finding an undisclosed related party
 section: responding-to-related-party-transactions
 
-The auditor finds a related party that management never disclosed. What four things does the auditor do first?
+Undisclosed related party found: four first steps
 
 ???
 
@@ -196,7 +196,7 @@ The auditor finds a related party that management never disclosed. What four thi
 title: Related party hidden on purpose
 section: responding-to-related-party-transactions
 
-Management's failure to disclose a related party to the auditor appears intentional. What does the auditor evaluate?
+Related party seems hidden on purpose: what to evaluate
 
 ???
 
@@ -206,7 +206,7 @@ The implications for **fraud** and for the reliability of management's **other r
 title: Unsupported arm's-length claim
 section: responding-to-related-party-transactions
 
-A note claims arm's-length terms for a material related party sale. Management cannot support the claim and will not remove it. What opinion results, and why?
+Unsupported arm's-length claim kept in the notes: opinion
 
 ???
 
@@ -216,7 +216,9 @@ A note claims arm's-length terms for a material related party sale. Management c
 title: Large transactions, fully disclosed
 section: effect-on-the-auditors-report
 
-Panda Industries sells 60% of its output to a company owned by its CEO, and accounts for and discloses the sales properly. What opinion does the auditor express?
+60% of sales go to the CEO's company, properly accounted for and disclosed.
+
+Opinion?
 
 ???
 
@@ -228,7 +230,7 @@ The auditor may add an **emphasis-of-matter paragraph** (an emphasis paragraph f
 title: Related party records withheld
 section: effect-on-the-auditors-report
 
-Management will not provide records of its transactions with a company the CEO owns, and the auditor cannot get the evidence another way. What opinion results?
+Related party records withheld, no other evidence: opinion
 
 ???
 
@@ -240,7 +242,7 @@ The auditor also tells those charged with governance and considers what the refu
 title: Representations about related parties
 section: representations-and-communications
 
-What two things does management represent in writing about related parties?
+Related parties: two written representations
 
 ???
 
@@ -251,7 +253,7 @@ What two things does management represent in writing about related parties?
 title: Issuer communications on related parties
 section: representations-and-communications
 
-For an issuer, what evaluation about related parties must the auditor communicate to those charged with governance?
+Issuer: related party evaluation to tell governance
 
 ???
 

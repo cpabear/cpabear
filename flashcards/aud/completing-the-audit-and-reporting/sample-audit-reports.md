@@ -6,7 +6,7 @@ chapter: aud-sample-audit-reports
 title: Signature on the report
 section: unmodified-opinion
 
-In whose name is an auditor's report signed, and what two items accompany the signature on a nonissuer's report?
+Audit report signature: in whose name?
 
 ???
 
@@ -18,7 +18,7 @@ An issuer's report also states auditor tenure.
 title: Issuer without an ICFR audit
 section: unmodified-opinion
 
-A smaller issuer is not required to have an audit of internal control over financial reporting (ICFR). What does the auditor's report on its financial statements say about ICFR?
+Issuer exempt from an ICFR audit: what the report says
 
 ???
 
@@ -30,7 +30,7 @@ A larger public company's report instead refers to the auditor's report on ICFR.
 title: Where the reason goes
 section: qualified-opinion-material-misstatement
 
-Where does the auditor explain the reason for a qualified opinion in a nonissuer's report, and where in an issuer's?
+Where the reason for qualifying goes: nonissuer vs. issuer
 
 ???
 
@@ -41,7 +41,9 @@ Where does the auditor explain the reason for a qualified opinion in a nonissuer
 title: Effects of two years' write-downs
 section: qualified-opinion-material-misstatement
 
-Polar Co. omits inventory write-downs of \$100,000 needed at the end of Year 1 and \$300,000 needed at the end of Year 2. None was needed earlier. The tax rate is 25%. By how much are Year 2 net income and year-end equity overstated?
+Omitted inventory write-downs: \$100,000 at end of Year 1, \$300,000 at end of Year 2. Tax rate 25%.
+
+Year 2 net income and equity overstated by?
 
 ???
 
@@ -52,7 +54,7 @@ Polar Co. omits inventory write-downs of \$100,000 needed at the end of Year 1 a
 title: Supplying an omitted disclosure
 section: omitted-disclosures-and-statements
 
-An issuer omits a required disclosure. Under PCAOB standards, when is it "practicable" for the auditor to provide the information in its report?
+PCAOB: when supplying an omitted disclosure is "practicable"
 
 ???
 
@@ -65,7 +67,7 @@ When both are true:
 title: Missing statement of cash flows
 section: omitted-disclosures-and-statements
 
-An issuer presents its balance sheets and income statements but declines to present statements of cash flows. Which opinion is normal, and must the auditor prepare the missing statement?
+Issuer omits cash flow statements: opinion
 
 ???
 
@@ -75,7 +77,7 @@ A **qualified** opinion, "except that the omission of a statement of cash flows 
 title: Misstatement in only one year
 section: different-opinions-for-different-years
 
-Comparative statements cover Year 1 and Year 2. Only the Year 2 statements have a material, nonpervasive misstatement. What does the auditor's report say about each year?
+Material, nonpervasive misstatement in Year 2 only: opinions on both years
 
 ???
 
@@ -85,7 +87,7 @@ An **unmodified opinion on Year 1** and a **qualified opinion on Year 2**, with 
 title: Effects vs. possible effects
 section: qualified-opinion-scope-limitation
 
-In a nonissuer's qualified opinion, when does the auditor write "except for the effects of," and when "except for the possible effects of"?
+Qualified opinion: "effects of" vs. "possible effects of"
 
 ???
 
@@ -98,7 +100,7 @@ The exception is always for effects on the statements, never for the limitation 
 title: Scope limitation wording by standard
 section: qualified-opinion-scope-limitation
 
-The opinion is qualified for a scope limitation. How does the statement that the audit followed the auditing standards read in an issuer's report, and in a nonissuer's?
+Scope limitation, standards sentence: issuer vs. nonissuer
 
 ???
 
@@ -109,7 +111,7 @@ The opinion is qualified for a scope limitation. How does the statement that the
 title: Restriction by an issuer's management
 section: restrictions-imposed-by-the-client
 
-An issuer's own management imposes restrictions that significantly limit the scope of the audit. Which opinion should the auditor generally issue under PCAOB standards?
+Issuer's management restricts the scope: opinion
 
 ???
 
@@ -119,7 +121,7 @@ A **disclaimer of opinion**. For a nonissuer, the result instead follows the pos
 title: Wording of an adverse opinion
 section: adverse-opinion
 
-Besides "do not present fairly" and a reference to the reason, what two changes does an adverse opinion make to the wording of the standard opinion sentence?
+Adverse opinion: two wording changes besides "do not present fairly"
 
 ???
 
@@ -130,7 +132,7 @@ Besides "do not present fairly" and a reference to the reason, what two changes 
 title: Opening words of a disclaimer
 section: disclaimer-of-opinion
 
-What replaces "We have audited" and the opinion sentence when an auditor disclaims an opinion?
+Disclaimer: wording that replaces "We have audited"
 
 ???
 
@@ -142,7 +144,7 @@ An adverse report, by contrast, still opens with "We have audited."
 title: Procedures missing from a disclaimer
 section: disclaimer-of-opinion
 
-Why does an issuer's report that disclaims an opinion leave out the usual description of the audit procedures?
+Why an issuer's disclaimer omits the audit procedures
 
 ???
 
@@ -154,7 +156,7 @@ A nonissuer's report makes a similar cut: the section on the auditor's responsib
 title: Disclaimer despite a known misstatement
 section: disclaimer-of-opinion
 
-The auditor believes the financial statements are materially misstated, and management asks for a disclaimer instead of an adverse opinion. Is that acceptable?
+Known material misstatement: disclaimer instead of adverse?
 
 ???
 
@@ -164,7 +166,7 @@ The auditor believes the financial statements are materially misstated, and mana
 title: Statement about the evidence
 section: comparing-the-reports
 
-Which types of opinion come with a statement that the audit evidence is sufficient and appropriate (or, for an issuer, that the audits provide a reasonable basis)?
+Opinion types that state the evidence is sufficient
 
 ???
 

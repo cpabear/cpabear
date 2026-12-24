@@ -6,7 +6,7 @@ chapter: tcp-passive-activity-and-at-risk-loss-limitations
 title: Order of the loss limits
 section: the-order-of-the-limits
 
-In what order do the four loss limits apply to an individual's loss from a partnership or an S corporation?
+Partnership or S corp loss: order of four limits
 
 ???
 
@@ -21,7 +21,7 @@ Only the amount that clears one limit moves on to the next. A loss that fails a 
 title: What counts as at risk
 section: at-risk-rules-irc-465
 
-Besides cash contributed, the basis of property contributed, and income allocated, which debts increase a taxpayer's amount at risk?
+Debts that increase the amount at risk
 
 ???
 
@@ -35,7 +35,7 @@ Other nonrecourse debt is not at risk, even though it increases a partner's basi
 title: Qualified nonrecourse financing
 section: at-risk-rules-irc-465
 
-What makes a nonrecourse mortgage qualified nonrecourse financing, so that it counts as at risk, and can seller financing qualify?
+Qualified nonrecourse financing
 
 ???
 
@@ -47,7 +47,9 @@ A nonrecourse loan **from the person who sold the property never qualifies**.
 title: Basis limit vs. at-risk limit
 section: at-risk-rules-irc-465
 
-A limited partner contributes \$50,000 cash and has a \$30,000 share of partnership nonrecourse debt that is not qualified nonrecourse financing. The partner's share of the loss is \$70,000. How much clears the basis limit and the at-risk limit?
+Limited partner: \$50,000 cash, \$30,000 of nonqualified nonrecourse debt, \$70,000 loss.
+
+Loss clearing the basis limit? The at-risk limit?
 
 ???
 
@@ -59,7 +61,9 @@ A limited partner contributes \$50,000 cash and has a \$30,000 share of partners
 title: At-risk recapture
 section: when-the-amount-at-risk-falls-below-zero
 
-An investor has \$5,000 at risk in an activity after deducting \$40,000 of its losses in earlier years. This year the activity breaks even and distributes \$12,000 to the investor. What is the at-risk result?
+\$5,000 at risk after \$40,000 of losses deducted. Activity breaks even and distributes \$12,000 to the investor.
+
+At-risk result?
 
 ???
 
@@ -71,7 +75,7 @@ The \$7,000 becomes a deduction from the activity in the next year, subject to t
 title: What makes an activity passive
 section: passive-activity-loss-rules-irc-469
 
-What two kinds of activity are passive?
+Two kinds of passive activity
 
 ???
 
@@ -82,7 +86,7 @@ What two kinds of activity are passive?
 title: Homes rented by the night
 section: passive-activity-loss-rules-irc-469
 
-An owner rents a vacation home to guests who stay four nights on average. Is it a rental activity, which is passive regardless of participation?
+Vacation home rented four nights on average: rental activity?
 
 ???
 
@@ -92,7 +96,7 @@ An owner rents a vacation home to guests who stay four nights on average. Is it 
 title: Passive losses and portfolio income
 section: passive-activity-loss-rules-irc-469
 
-An investor has a passive loss and no passive income, but earns dividends and interest without doing any work. Can the loss offset them?
+Can a passive loss offset dividends and interest?
 
 ???
 
@@ -102,7 +106,7 @@ An investor has a passive loss and no passive income, but earns dividends and in
 title: Part-time owner's participation
 section: material-participation-tests
 
-An owner works 130 hours a year in a small business. Two part-time employees work 125 hours and 90 hours. Does the owner materially participate?
+Owner works 130 hours, employees 125 and 90: material participation?
 
 ???
 
@@ -114,7 +118,7 @@ If either employee had worked over 130 hours, the owner would need another test,
 title: Limited partner's participation tests
 section: material-participation-tests
 
-Which three material participation tests can a limited partner generally use?
+Limited partner: three material participation tests
 
 ???
 
@@ -126,7 +130,7 @@ Which three material participation tests can a limited partner generally use?
 title: Hours spent reviewing finances
 section: material-participation-tests
 
-An owner spends 200 hours a year reviewing the business's financial statements and preparing analyses for personal use. When do those hours count as participation?
+When does reviewing financial statements count as participation?
 
 ???
 
@@ -136,7 +140,7 @@ Only if the owner is **also directly involved in day-to-day management or operat
 title: Grouping activities
 section: grouping-activities
 
-When may a taxpayer treat two businesses as one activity, what does that do for material participation, and can a rental join the group?
+Grouping two businesses as one activity: when allowed?
 
 ???
 
@@ -148,7 +152,9 @@ A rental generally **cannot** be grouped with a business, unless one is insubsta
 title: Allocating a suspended passive loss
 section: netting-passive-gains-and-losses
 
-An investor's passive activities this year are A, \$20,000 of income; B, a \$30,000 loss; and C, a \$10,000 loss. How much is suspended, and to which activities?
+Passive activities: A \$20,000 income, B \$30,000 loss, C \$10,000 loss.
+
+Amount suspended, and to which activities?
 
 ???
 
@@ -160,7 +166,7 @@ Activity A gets none. Each share is released when that activity is sold.
 title: Self-rental rule
 section: property-rented-to-the-owners-business
 
-An owner leases a building to a business in which the owner materially participates. Is the net rental income passive? What about a net rental loss?
+Self-rental rule: income vs. loss
 
 ???
 
@@ -172,7 +178,7 @@ It applies whether the business is a sole proprietorship, a partnership, or a co
 title: Active participation in a rental
 section: exception-1-the-25000-allowance-for-active-participation
 
-What does an individual need to qualify for the \$25,000 rental real estate loss allowance?
+\$25,000 rental real estate loss allowance: two requirements
 
 ???
 
@@ -185,7 +191,7 @@ This is a much lower standard than material participation.
 title: Property managers and limited partners
 section: exception-1-the-25000-allowance-for-active-participation
 
-Can each of these actively participate in a rental: a sole owner who approves tenants and rents but hires a property manager, and a limited partner in a partnership that owns apartments?
+Rental active participation: owner with a manager? Limited partner?
 
 ???
 
@@ -197,7 +203,9 @@ Can each of these actively participate in a rental: a sole owner who approves te
 title: Phase-out of the rental allowance
 section: exception-1-the-25000-allowance-for-active-participation
 
-A single owner actively participates in a rental house that produces a \$22,000 loss. The owner's MAGI is \$130,000, with no passive income. How much of the loss is deductible?
+Single active participant: \$22,000 rental loss, MAGI \$130,000, no passive income.
+
+Deductible loss?
 
 ???
 
@@ -209,7 +217,7 @@ The allowance is gone at \$150,000 of MAGI. These amounts are not indexed.
 title: Real estate professional tests
 section: exception-2-real-estate-professionals
 
-What two tests must a taxpayer meet in a year to be a real estate professional, and can spouses combine their hours to meet them?
+Real estate professional: two tests
 
 ???
 
@@ -222,7 +230,7 @@ What two tests must a taxpayer meet in a year to be a real estate professional, 
 title: Real estate professional's rental losses
 section: exception-2-real-estate-professionals
 
-A taxpayer qualifies as a real estate professional. What else is needed before a rental loss is nonpassive, and what election helps?
+Real estate professional: second step for a nonpassive rental loss
 
 ???
 
@@ -234,7 +242,9 @@ A spouse's hours count toward this step, though not toward the two qualifying te
 title: Rental allowance with passive income
 section: limits-on-the-25000-allowance
 
-An active participant in a rental house with a \$35,000 loss also has \$12,000 of other passive income. After the MAGI phase-out, the allowance is \$20,000. How much of the rental loss is used this year?
+Rental loss \$35,000, other passive income \$12,000, allowance after phase-out \$20,000.
+
+Rental loss used this year?
 
 ???
 
@@ -246,7 +256,9 @@ Passive income uses up the loss before the allowance does, but it does not reduc
 title: Former passive activity
 section: when-an-activity-stops-being-passive
 
-An owner with \$40,000 of suspended passive losses from an LLC begins materially participating in it. This year the owner's share of its income is \$15,000, and the owner earns \$90,000 of wages elsewhere. How are the suspended losses used?
+\$40,000 of suspended LLC losses, owner now materially participates. LLC income \$15,000, wages \$90,000.
+
+Use of the losses?
 
 ???
 
@@ -256,7 +268,9 @@ An owner with \$40,000 of suspended passive losses from an LLC begins materially
 title: Excess business loss
 section: excess-business-loss-limitation-irc-461l
 
-A couple filing jointly has a \$650,000 sole proprietorship loss that clears the at-risk and passive limits, no other business income, and \$800,000 of wages. The threshold for the year is \$500,000. What happens to the loss?
+Joint filers: \$650,000 business loss past the at-risk and passive limits, wages \$800,000, threshold \$500,000.
+
+Treatment of the loss?
 
 ???
 
@@ -268,7 +282,7 @@ Wages, interest, and dividends are not business income, so they do not raise the
 title: Using an excess business loss carryforward
 section: the-carryforward-as-a-net-operating-loss
 
-An individual's excess business loss carries forward as a net operating loss (NOL). What limits the deduction next year, and what income can it offset?
+Excess business loss carried forward: limit
 
 ???
 
@@ -280,7 +294,9 @@ It can offset **any income, including wages** and investment income. It is not c
 title: Selling a passive activity
 section: disposition-of-a-passive-activity
 
-An investor sells an entire limited partnership interest to an unrelated buyer at a \$25,000 gain. Suspended passive losses from it are \$60,000, and the investor has no other passive income. How are they used?
+Entire passive interest sold to an unrelated buyer: \$25,000 gain, \$60,000 of suspended losses.
+
+Use of the losses?
 
 ???
 
@@ -292,7 +308,7 @@ It takes a **fully taxable** disposition of the **entire interest** to an **unre
 title: Passive activity sold to related party
 section: disposition-of-a-passive-activity
 
-An owner sells an entire interest in a passive activity to a related party. When are the suspended losses released?
+Passive activity sold to a related party: suspended losses
 
 ???
 
@@ -302,7 +318,9 @@ Not on the sale. They **stay suspended until the related buyer disposes of the i
 title: Suspended passive losses at death
 section: disposition-of-a-passive-activity
 
-An investor dies holding a passive activity with a \$100,000 basis, a \$130,000 FMV, and \$45,000 of suspended losses. How much of the losses is deductible on the final return?
+Owner dies with a passive activity: basis \$100,000, FMV \$130,000, suspended losses \$45,000.
+
+Deductible on the final return?
 
 ???
 
@@ -312,7 +330,7 @@ An investor dies holding a passive activity with a \$100,000 basis, a \$130,000 
 title: Giving away a passive activity
 section: the-donees-basis-after-a-gift
 
-What happens to suspended passive losses when the owner gives away the interest?
+Gift of a passive activity: what happens to suspended losses?
 
 ???
 
@@ -324,7 +342,7 @@ A fully taxable sale would have released them.
 title: Passive activity worth less than basis
 section: the-donees-basis-after-a-gift
 
-An owner gives away a passive activity whose value is less than its basis, after suspended losses are added to that basis. Why can the suspended losses be wasted?
+Gifted passive activity worth less than basis: how suspended losses are wasted
 
 ???
 

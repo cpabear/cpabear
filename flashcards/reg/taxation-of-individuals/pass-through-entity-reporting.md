@@ -6,7 +6,7 @@ chapter: reg-pass-through-entity-reporting
 title: Two single-member LLCs
 section: types-of-pass-through-entities
 
-An individual owns two single-member LLCs that have not elected corporate status. One runs a bakery, the other owns a rental house. Where does each LLC's income go, and which is self-employment income?
+Single-member LLC, bakery vs. rental house: which schedule?
 
 ???
 
@@ -19,7 +19,9 @@ A disregarded entity files no income tax return of its own. Each activity goes w
 title: Share of income vs. cash distributed
 section: why-items-are-separately-stated
 
-A 25% partner's partnership earns \$200,000 of ordinary business income and distributes \$12,000 of cash to the partner, who has ample basis. What does the partner include in income?
+25% partner, ample basis: partnership earns \$200,000, distributes \$12,000 cash to the partner.
+
+Partner's income?
 
 ???
 
@@ -31,7 +33,9 @@ The \$12,000 distribution appears on the K-1 but is not income. It reduces the p
 title: Selling all S corporation stock midyear
 section: why-items-are-separately-stated
 
-An S corporation earns \$73,000 for a 365-day year. A 10% shareholder sells all of the stock on day 100. Without any agreement, how much of the income does the seller report?
+S corp earns \$73,000 in 365 days. A 10% shareholder sells all stock on day 100, no agreement.
+
+Seller's income?
 
 ???
 
@@ -43,7 +47,9 @@ The alternative, closing the books on the sale date, needs the agreement of the 
 title: Section 1231 gain on a K-1
 section: netting-section-1231-items-at-the-owner-level
 
-A K-1 reports a \$15,000 net Section 1231 gain. The owner's own sole proprietorship has a \$22,000 Section 1231 loss. What does the owner report?
+K-1: \$15,000 net Section 1231 gain. Owner's own business: \$22,000 Section 1231 loss.
+
+Owner reports?
 
 ???
 
@@ -55,7 +61,7 @@ A net gain would be long-term capital gain, except to the extent of the owner's 
 title: K-1 items and the 1040 schedules
 section: where-k-1-items-go-on-form-1040
 
-To which schedule of Form 1040 does an individual carry each K-1 item: ordinary business income, interest and dividends, capital gains, charitable contributions?
+K-1 business income, interest, capital gains, charity: which Form 1040 schedules?
 
 ???
 
@@ -70,7 +76,7 @@ Rental income and guaranteed payments join ordinary business income on Schedule 
 title: K-1 items that need their own form
 section: where-k-1-items-go-on-form-1040
 
-On which form does an individual owner first report each K-1 item: Section 1231 gains and losses, the Section 179 deduction, and foreign taxes claimed as a credit?
+K-1 Section 1231 items, Section 179, foreign taxes: first form for each?
 
 ???
 
@@ -84,7 +90,7 @@ Foreign taxes can be deducted on Schedule A instead.
 title: Tax-exempt interest on a K-1
 section: where-k-1-items-go-on-form-1040
 
-A K-1 shows \$3,000 of municipal bond interest. How does it affect the owner's Form 1040 and the owner's basis in the entity?
+K-1 shows \$3,000 of municipal bond interest: effect on Form 1040 and on basis
 
 ???
 
@@ -96,7 +102,9 @@ Without the basis increase, the owner would be taxed on it later, when selling t
 title: QBI of a sole proprietor
 section: deductions-that-reduce-qualified-business-income
 
-A sole proprietor has \$80,000 of net profit. The business's deductions on Schedule 1 are \$5,650 for half of self-employment tax, \$4,350 for health insurance, and \$10,000 for a SEP. What is qualified business income (QBI)?
+Sole proprietor: net profit \$80,000, half of self-employment tax \$5,650, health insurance \$4,350, SEP \$10,000.
+
+QBI?
 
 ???
 
@@ -106,7 +114,9 @@ A sole proprietor has \$80,000 of net profit. The business's deductions on Sched
 title: Guaranteed payment larger than profit
 section: guaranteed-payments
 
-A partnership has \$30,000 of ordinary income before a \$50,000 guaranteed payment for services to a 40% partner. What does that partner report from the partnership?
+Partnership income \$30,000 before a \$50,000 guaranteed payment to a 40% partner.
+
+That partner reports?
 
 ???
 
@@ -116,7 +126,7 @@ A partnership has \$30,000 of ordinary income before a \$50,000 guaranteed payme
 title: Self-employment income by type of owner
 section: self-employment-tax-by-entity
 
-Each of these owners has a \$50,000 share of ordinary business income: a sole proprietor, a general partner, a passive limited partner, and an S corporation shareholder. For whom is it self-employment income?
+Self-employment income: proprietor, general or limited partner, S corp owner?
 
 ???
 
@@ -129,7 +139,7 @@ Each of these owners has a \$50,000 share of ordinary business income: a sole pr
 title: Qualified joint venture for spouses
 section: spouses-who-own-a-business-together
 
-Spouses can elect to treat a business they own together as a qualified joint venture instead of a partnership. What four conditions must be met, and what is filed?
+Spouses' qualified joint venture: four conditions
 
 ???
 
@@ -144,7 +154,9 @@ Each spouse then files a separate Schedule C and Schedule SE for his or her shar
 title: Fiscal-year partnership, calendar-year partner
 section: timing-entity-year-vs-owner-year
 
-A partnership's tax year ends January 31, Year 2. In November of Year 1 it makes a guaranteed payment to a calendar-year partner. On which year's return does the partner report the payment?
+Guaranteed payment in November, Year 1; partnership year ends January 31, Year 2.
+
+Calendar-year partner reports it when?
 
 ???
 
@@ -154,7 +166,7 @@ A partnership's tax year ends January 31, Year 2. In November of Year 1 it makes
 title: Tax years of pass-through entities
 section: timing-entity-year-vs-owner-year
 
-What tax year must an S corporation generally use, and what year must a partnership generally use?
+Required tax year: S corp vs. partnership
 
 ???
 
@@ -167,7 +179,9 @@ A partnership may elect a fiscal year instead, limited to a **three-month deferr
 title: Partner who sells out midyear
 section: when-a-partners-entire-interest-ends
 
-A partnership's year ends June 30. A calendar-year partner sells the entire interest on October 31, Year 1. How many months of partnership income go on the partner's Year 1 return?
+Partnership year ends June 30. Calendar-year partner sells out October 31, Year 1.
+
+Months of income on the Year 1 return?
 
 ???
 

@@ -6,7 +6,7 @@ chapter: aud-reporting-on-internal-control
 title: Management's vs. the auditor's duty
 section: when-an-integrated-audit-is-required
 
-Under SOX, which public companies' management must assess internal control over financial reporting (ICFR), and which companies' auditors must attest to it?
+SOX ICFR: who must assess vs. who needs attestation
 
 ???
 
@@ -19,7 +19,7 @@ A nonissuer can also engage its auditor for an integrated audit.
 title: Time covered by each opinion
 section: when-an-integrated-audit-is-required
 
-In an integrated audit, what time does each of the two opinions cover?
+Integrated audit: time covered by each opinion
 
 ???
 
@@ -30,7 +30,7 @@ In an integrated audit, what time does each of the two opinions cover?
 title: What the auditor opines on
 section: when-an-integrated-audit-is-required
 
-In an integrated audit, does the auditor give an opinion on management's assessment of ICFR?
+Does the ICFR auditor opine on management's assessment?
 
 ???
 
@@ -40,7 +40,7 @@ In an integrated audit, does the auditor give an opinion on management's assessm
 title: Steps of the top-down approach
 section: the-top-down-risk-based-approach
 
-What are the five steps of the top-down approach to an audit of ICFR, in order?
+Top-down ICFR audit: five steps in order
 
 ???
 
@@ -54,7 +54,7 @@ What are the five steps of the top-down approach to an audit of ICFR, in order?
 title: Spotting entity-level controls
 section: the-top-down-risk-based-approach
 
-Which of these are entity-level controls: (a) controls over the period-end financial reporting process, (b) matching each vendor invoice to a receiving report, (c) controls over management override?
+Entity-level control? (a) period-end reporting, (b) invoice matching, (c) override
 
 ???
 
@@ -66,7 +66,7 @@ Which of these are entity-level controls: (a) controls over the period-end finan
 title: Timing and strength of evidence
 section: timing-of-tests-and-changes-in-controls
 
-In an audit of ICFR, how do the length of the period tested and its closeness to year-end affect the evidence from a test of controls?
+ICFR test evidence: period length and timing
 
 ???
 
@@ -76,7 +76,7 @@ A **longer** period gives more evidence than a short one, and testing **closer t
 title: Controls tested at an interim date
 section: timing-of-tests-and-changes-in-controls
 
-An issuer's auditor tests a control in August for its opinion on ICFR as of December 31. What must it determine next, and when is less needed?
+Control tested in August, ICFR opinion December 31: what to determine
 
 ???
 
@@ -88,7 +88,7 @@ It needs less for a low-risk control with clean interim results and a short rema
 title: Testing a superseded control
 section: timing-of-tests-and-changes-in-controls
 
-An issuer replaces a control before year-end. When can the auditor skip testing the old control for the ICFR opinion?
+ICFR: when to skip testing a replaced control
 
 ???
 
@@ -100,7 +100,9 @@ The auditor still tests the old control if its control risk assessment in the fi
 title: Weakness fixed before year-end
 section: timing-of-tests-and-changes-in-controls
 
-In May, an issuer's auditor finds what would be a material weakness. A new control starts in August, and the auditor tests it in the fourth quarter and finds it effective. With no other weakness, what is the ICFR opinion as of December 31?
+Material weakness in May, new control tested effective in the fourth quarter.
+
+December 31 ICFR opinion?
 
 ???
 
@@ -110,7 +112,7 @@ In May, an issuer's auditor finds what would be a material weakness. A new contr
 title: Meaning of reasonable possibility
 section: classifying-control-deficiencies
 
-In the definition of a material weakness, when is there a "reasonable possibility" of a material misstatement?
+Material weakness: "reasonable possibility"
 
 ???
 
@@ -120,7 +122,9 @@ When the likelihood is either **reasonably possible or probable**, as those term
 title: Small balance, missing completeness control
 section: likelihood-magnitude-and-compensating-controls
 
-Controls over the completeness of an issuer's warranty liability do not work. The recorded balance is \$50,000, and materiality is \$400,000. Does the small balance rule out a material weakness?
+Warranty liability \$50,000, completeness controls failed, materiality \$400,000.
+
+Does the small balance rule out a material weakness?
 
 ???
 
@@ -130,7 +134,9 @@ Controls over the completeness of an issuer's warranty liability do not work. Th
 title: Compensating for a failed control
 section: likelihood-magnitude-and-compensating-controls
 
-At an issuer, a control over purchases fails. Each month the CFO investigates expense variances above \$1,000,000. Materiality is \$300,000. Does the review compensate for the failed control?
+Purchases control fails. CFO investigates variances above \$1,000,000. Materiality \$300,000.
+
+Does the review compensate?
 
 ???
 
@@ -140,7 +146,7 @@ At an issuer, a control over purchases fails. Each month the CFO investigates ex
 title: Prudent officials test
 section: likelihood-magnitude-and-compensating-controls
 
-What does it indicate if a control deficiency might keep prudent officials from concluding that they have reasonable assurance that transactions are recorded as GAAP requires?
+Prudent officials test failed: what it indicates
 
 ???
 
@@ -150,7 +156,7 @@ It is an **indicator of a material weakness**. The auditor asks what would satis
 title: Who is told of each deficiency
 section: communicating-deficiencies
 
-In an audit of an issuer's ICFR, to whom must the auditor communicate each level of deficiency in writing?
+Issuer's ICFR deficiencies: who is told, by severity
 
 ???
 
@@ -166,7 +172,7 @@ Material weaknesses are communicated before the ICFR report is issued. The audit
 title: Ineffective audit committee
 section: communicating-deficiencies
 
-In an integrated audit of an issuer, the auditor concludes that the audit committee's oversight of financial reporting is ineffective. Whom does the auditor tell, and how?
+Ineffective audit committee oversight: whom to tell
 
 ???
 
@@ -176,7 +182,7 @@ The **board of directors, in writing**.
 title: Reporting no lesser deficiencies
 section: communicating-deficiencies
 
-After an audit of ICFR, may an issuer's auditor report that it noted no deficiencies less severe than a material weakness?
+ICFR audit: may it report no lesser deficiencies?
 
 ???
 
@@ -186,7 +192,7 @@ After an audit of ICFR, may an issuer's auditor report that it noted no deficien
 title: Possible opinions on ICFR
 section: the-opinion-on-internal-control
 
-Which opinion on ICFR follows from (a) significant deficiencies only, (b) one material weakness, and (c) a restriction on scope?
+ICFR opinion: (a) significant deficiencies, (b) material weakness, (c) scope limit
 
 ???
 
@@ -200,7 +206,7 @@ There is no qualified opinion on ICFR.
 title: Content of an adverse ICFR report
 section: the-opinion-on-internal-control
 
-What three things does an adverse report on ICFR say about material weaknesses?
+Adverse ICFR report: three statements on material weaknesses
 
 ???
 
@@ -214,7 +220,7 @@ If management's assessment leaves out a weakness the auditor found, the report s
 title: Definition and limitations section
 section: what-the-report-contains
 
-The auditor's report on ICFR has a section on the definition and limitations of ICFR. What two warnings does it give?
+ICFR report's limitations section: two warnings
 
 ???
 
@@ -225,7 +231,7 @@ The auditor's report on ICFR has a section on the definition and limitations of 
 title: Corrective actions after year-end
 section: what-the-report-contains
 
-Management's report on ICFR describes the corrective actions it has taken since year-end. How does the auditor's report treat that information?
+Later fixes in management's ICFR report: auditor's treatment
 
 ???
 
@@ -235,7 +241,7 @@ The auditor **disclaims an opinion** on it.
 title: Management's report on ICFR
 section: managements-report-on-icfr
 
-What four elements must management's report on ICFR contain for a company whose auditor must attest?
+Management's ICFR report: four elements
 
 ???
 
@@ -248,7 +254,7 @@ What four elements must management's report on ICFR contain for a company whose 
 title: Management's conclusion with a weakness
 section: managements-report-on-icfr
 
-One material weakness exists at year-end. May management conclude that ICFR is "effective, except for" that weakness?
+One material weakness: ICFR "effective, except for" it?
 
 ???
 
@@ -258,7 +264,7 @@ One material weakness exists at year-end. May management conclude that ICFR is "
 title: Effect on the financial statement opinion
 section: how-the-two-opinions-relate
 
-Does an adverse opinion on ICFR require a modified opinion on the financial statements?
+Adverse ICFR opinion: modify the statement opinion too?
 
 ???
 
@@ -268,7 +274,7 @@ Does an adverse opinion on ICFR require a modified opinion on the financial stat
 title: Combined vs. separate reports
 section: combined-or-separate-reports
 
-An auditor issues its opinions on ICFR and the financial statements in separate reports. What must be true of the two dates, and what must each report mention?
+Separate ICFR and audit reports: two requirements
 
 ???
 

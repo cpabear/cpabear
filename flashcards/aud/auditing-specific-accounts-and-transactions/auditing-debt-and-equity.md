@@ -6,7 +6,7 @@ chapter: aud-auditing-debt-and-equity
 title: Lenders with no recorded balance
 section: confirmation-and-documents
 
-Why does the auditor send debt confirmations to lenders the client did business with during the year but shows no balance for?
+Why confirm debt with lenders showing no balance
 
 ???
 
@@ -16,7 +16,7 @@ To find an **unrecorded borrowing**. A reply from a lender the client "forgot" i
 title: Terms confirmed with lenders
 section: confirmation-and-documents
 
-What five things does an auditor ask a lender or bond trustee to confirm about the client's debt?
+Confirming debt with a lender: five items
 
 ???
 
@@ -30,7 +30,7 @@ What five things does an auditor ask a lender or bond trustee to confirm about t
 title: Authorization of borrowings
 section: confirmation-and-documents
 
-Where does the auditor look for evidence that new borrowings, refinancings, and early repayments were authorized?
+Evidence that borrowings were authorized
 
 ???
 
@@ -40,7 +40,9 @@ The **board minutes**. The loan agreements and bond indentures show the terms, i
 title: Recalculating accrued interest
 section: recalculation-and-cutoff
 
-Koala Co. has a \$1,200,000 loan at 5% outstanding all year. Interest was last paid through October 31. What interest expense and year-end accrual does the auditor expect at December 31?
+\$1,200,000 loan at 5%, outstanding all year. Interest paid through October 31.
+
+Year's expense and December 31 accrual?
 
 ???
 
@@ -51,7 +53,7 @@ Koala Co. has a \$1,200,000 loan at 5% outstanding all year. Interest was last p
 title: Covenant violation and classification
 section: covenants-and-classification
 
-A borrower violates a covenant, and the lender can demand repayment of long-term debt. When may the debt stay noncurrent?
+Covenant violation: when debt may stay noncurrent
 
 ???
 
@@ -66,7 +68,7 @@ Otherwise the debt is reclassified as current.
 title: Testing covenant compliance
 section: covenants-and-classification
 
-How does the auditor test whether a borrower met a loan covenant ratio?
+Testing compliance with a loan covenant ratio
 
 ???
 
@@ -78,7 +80,7 @@ A violation can change the debt's classification and can also bear on the going 
 title: Short-term debt to be refinanced
 section: short-term-debt-expected-to-be-refinanced
 
-What two things must an entity show to exclude a short-term obligation from current liabilities because it will be refinanced?
+Short-term debt refinancing exception: two requirements
 
 ???
 
@@ -91,7 +93,7 @@ Intent is easy to assert, so most of the audit work goes into ability.
 title: Qualifying financing agreement
 section: short-term-debt-expected-to-be-refinanced
 
-An entity relies on a financing agreement to keep short-term debt noncurrent. What five conditions must the agreement meet?
+Qualifying refinancing agreement: five conditions
 
 ???
 
@@ -105,7 +107,9 @@ An entity relies on a financing agreement to keep short-term debt noncurrent. Wh
 title: Amount excluded from current liabilities
 section: short-term-debt-expected-to-be-refinanced
 
-Kodiak's \$600,000 note is due in April. Before issuing its statements, Kodiak signs a qualifying five-year agreement to borrow up to \$450,000 to refinance it. How is the note classified?
+\$600,000 note due in April. Qualifying five-year refinancing agreement, signed before issuance, allows \$450,000.
+
+Classification?
 
 ???
 
@@ -115,7 +119,7 @@ Kodiak's \$600,000 note is due in April. Before issuing its statements, Kodiak s
 title: Note repaid before new financing
 section: short-term-debt-expected-to-be-refinanced
 
-After year-end, a company repays a short-term note from its own cash, then issues long-term bonds before its statements are issued. How is the note classified at year-end?
+Note repaid from cash after year-end, then bonds issued: classification
 
 ???
 
@@ -125,7 +129,7 @@ After year-end, a company repays a short-term note from its own cash, then issue
 title: Interest expense above expectation
 section: analytical-procedures-on-interest-expense
 
-Recorded interest expense is well above the auditor's expectation. What might that mean? What if it is well below?
+Interest expense well above vs. well below expectation
 
 ???
 
@@ -136,7 +140,9 @@ Recorded interest expense is well above the auditor's expectation. What might th
 title: Expected interest expense
 section: analytical-procedures-on-interest-expense
 
-Panda Industries had \$1,000,000 of notes outstanding all year and borrowed \$800,000 more on October 1, all at 5%. It recorded \$90,000 of interest expense. What does the auditor expect, and what does the difference suggest?
+5% notes: \$1,000,000 all year, \$800,000 more from October 1. Recorded interest \$90,000.
+
+Expected amount, and what the gap suggests?
 
 ???
 
@@ -148,7 +154,7 @@ The \$30,000 excess is about a year's interest on \$600,000 of 5% debt, so the a
 title: Board minutes vs. articles of incorporation
 section: authorization-and-documents
 
-What does the auditor of stockholders' equity learn from the board minutes, and what from the articles of incorporation?
+Equity audit: board minutes vs. articles of incorporation
 
 ???
 
@@ -159,7 +165,7 @@ What does the auditor of stockholders' equity learn from the board minutes, and 
 title: Transfer agent and registrar
 section: authorization-and-documents
 
-A company uses an independent transfer agent and registrar. What does the auditor confirm with the agent, and what does that replace?
+Transfer agent: what to confirm
 
 ???
 
@@ -169,7 +175,7 @@ The **shares authorized, issued, and outstanding**, and dividends paid. The conf
 title: Entries in retained earnings
 section: retained-earnings-and-restrictions
 
-When analyzing the change in retained earnings, which entries deserve a close look, and why?
+Retained earnings entries to question
 
 ???
 
@@ -181,7 +187,9 @@ The auditor also looks for restrictions, such as a loan covenant that limits div
 title: Auditing a stock issuance
 section: retained-earnings-and-restrictions
 
-Polar Inc. issues 10,000 shares of \$2 par common stock at \$30 per share. What entry should the auditor find?
+10,000 shares of \$2 par common stock issued at \$30 per share.
+
+Entry?
 
 ???
 
@@ -197,7 +205,9 @@ The auditor vouches the issuance to the board resolution and traces the \$300,00
 title: Recalculating a dividend
 section: testing-dividends
 
-Bear Co. declares a \$0.50 per share cash dividend. On the record date, 200,000 shares are issued and 20,000 of them are in treasury. What total does the auditor expect?
+\$0.50 per share dividend. On the record date, 200,000 shares issued, 20,000 of them in treasury.
+
+Total dividend?
 
 ???
 
@@ -209,7 +219,7 @@ Use the shares **outstanding on the record date**. Treasury shares are issued bu
 title: When a dividend becomes a liability
 section: testing-dividends
 
-When does a cash dividend become a liability, and what if the board declares it after year-end?
+Cash dividend: when it becomes a liability
 
 ???
 
@@ -221,7 +231,7 @@ One declared after year-end is not, though it may need disclosure as a subsequen
 title: Ghost employees
 section: the-payroll-cycle
 
-What is a ghost employee, and what is the main defense?
+Ghost employee: meaning and main defense
 
 ???
 
@@ -233,7 +243,7 @@ A fictitious or former employee left on the payroll so that someone can collect 
 title: Tests for ghost employees
 section: the-payroll-cycle
 
-To test whether everyone paid is a real, authorized employee, in which direction does the auditor trace, and what can data analytics add?
+Ghost employee test: tracing direction
 
 ???
 
@@ -245,7 +255,9 @@ Analytics over the whole payroll file can find employees who share a bank accoun
 title: Accrued payroll at year-end
 section: accrued-payroll
 
-Grizzly Inc.'s first payroll of Year 2 covers 10 working days, 3 of them in Year 1, and totals \$150,000 of gross pay. What accrual does the auditor expect at the end of Year 1?
+First Year 2 payroll: 10 working days, 3 of them in Year 1, gross pay \$150,000.
+
+Accrual at end of Year 1?
 
 ???
 

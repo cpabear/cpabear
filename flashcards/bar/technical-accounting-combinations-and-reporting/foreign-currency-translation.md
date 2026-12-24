@@ -6,7 +6,7 @@ chapter: bar-foreign-currency-translation
 title: Functional currency
 section: functional-currency
 
-What is a foreign subsidiary's functional currency, and how does it differ from its local currency?
+Functional currency vs. local currency
 
 ???
 
@@ -18,7 +18,7 @@ The **local currency** is the one it keeps its books in. The two are usually the
 title: Functional currency indicators
 section: functional-currency
 
-What six economic indicators help determine a subsidiary's functional currency?
+Six indicators of functional currency
 
 ???
 
@@ -35,7 +35,7 @@ No single indicator decides. When they are mixed, management uses judgment to pi
 title: Judging the functional currency
 section: functional-currency
 
-A Japanese subsidiary of a U.S. parent keeps its books in yen. It buys its components from the parent, sells mainly to U.S. customers at prices set by world markets, and is financed by the parent. What is its functional currency?
+Subsidiary in Japan buys, sells, and is financed in the U.S.: functional currency?
 
 ???
 
@@ -47,7 +47,7 @@ A business with local customers, local costs, and local financing would have a l
 title: Choosing translation or remeasurement
 section: functional-currency
 
-A foreign subsidiary's functional currency can be its local currency or its parent's reporting currency. Which method applies to each, and where does the resulting adjustment go?
+Functional currency local vs. parent's: conversion method
 
 ???
 
@@ -60,7 +60,7 @@ If the functional currency is a third currency, both methods apply.
 title: Change in functional currency
 section: changing-the-functional-currency
 
-A subsidiary's functional currency changes from the U.S. parent's dollar to its local currency. How are its nonmonetary assets restated, and where does the adjustment go?
+Functional currency goes from dollar to local: nonmonetary assets
 
 ???
 
@@ -72,7 +72,7 @@ The change is prospective. Earlier periods are not restated.
 title: Euro books, dollar functional currency
 section: functional-currency
 
-A French subsidiary keeps its books in euros, but it buys from its U.S. parent, sells to U.S. customers at dollar prices, and is financed by the parent. Which method converts its statements into dollars, and where does the gain or loss go?
+Euro books, but trades and is financed in dollars: conversion method?
 
 ???
 
@@ -82,7 +82,7 @@ A French subsidiary keeps its books in euros, but it buys from its U.S. parent, 
 title: Rates under the current rate method
 section: translation-the-current-rate-method
 
-Under the current rate method, which exchange rate applies to assets and liabilities, common stock, revenues and expenses, and dividends?
+Current rate method: rates for assets, stock, revenues, dividends
 
 ???
 
@@ -95,7 +95,7 @@ Under the current rate method, which exchange rate applies to assets and liabili
 title: Translating retained earnings
 section: translation-the-current-rate-method
 
-At what rate are a subsidiary's ending retained earnings translated under the current rate method?
+Current rate method: rate for ending retained earnings?
 
 ???
 
@@ -105,7 +105,7 @@ At what rate are a subsidiary's ending retained earnings translated under the cu
 title: Direction of the translation adjustment
 section: translation-the-current-rate-method
 
-A subsidiary has positive net assets and a local functional currency. That currency weakens against the dollar. Is the translation adjustment a gain or a loss, and where is it reported?
+Translation, positive net assets, local currency weakens: gain or loss?
 
 ???
 
@@ -117,7 +117,9 @@ If the foreign currency strengthens, it is a gain.
 title: Translation adjustment as the plug
 section: example-bear-co-translates-grizzly-ltd
 
-A subsidiary's translated net assets are \$550,000. Its translated common stock is \$300,000 and retained earnings \$280,000. Its CTA began the year as a \$12,000 debit. What are the ending CTA and the year's adjustment in OCI?
+Translated: net assets \$550,000, stock \$300,000, retained earnings \$280,000. Beginning CTA \$12,000 debit.
+
+Ending CTA and year's OCI?
 
 ???
 
@@ -129,7 +131,9 @@ The CTA is what makes equity equal net assets: \$550,000 - \$580,000 = -\$30,000
 title: Translation adjustment computed directly
 section: example-bear-co-translates-grizzly-ltd
 
-A subsidiary with a euro functional currency starts the year with net assets of €300,000, earns €40,000, and pays no dividends. The euro is \$1.10 on January 1, \$1.13 on average, and \$1.15 at year-end. What is the translation adjustment?
+Opening net assets €300,000, income €40,000, no dividends. Euro \$1.10 opening, \$1.13 average, \$1.15 year-end.
+
+Translation adjustment?
 
 ???
 
@@ -144,7 +148,9 @@ As a check, €340,000 × \$1.15 = \$391,000, less \$330,000 of opening net asse
 title: Gain recognized on one date
 section: reading-and-choosing-exchange-rates
 
-A subsidiary with a euro functional currency has a €20,000 gain on a land sale made when the euro was worth \$1.15. The average for the year was \$1.10, and the year-end rate was \$1.08. At what amount is the gain translated?
+Translating a €20,000 gain on land sold at \$1.15. Average \$1.10, year-end \$1.08.
+
+Dollar amount?
 
 ???
 
@@ -156,7 +162,9 @@ The weighted average is only a stand-in for items spread across the period.
 title: Translation adjustment from net assets
 section: example-bear-co-translates-grizzly-ltd
 
-A euro subsidiary's net assets rise from €400,000 to €450,000, all from net income. The euro is \$1.10 on January 1, \$1.12 on average, and \$1.15 at year-end. What are translated net income and the translation adjustment?
+Net assets €400,000 to €450,000, all from income. Euro \$1.10 opening, \$1.12 average, \$1.15 year-end.
+
+Translated income and adjustment?
 
 ???
 
@@ -167,7 +175,7 @@ A euro subsidiary's net assets rise from €400,000 to €450,000, all from net 
 title: Presenting the translation adjustment
 section: presenting-the-translation-adjustment
 
-In which statements may a company present the year's translation adjustment, and where may it not appear alone?
+Year's translation adjustment: where presented
 
 ???
 
@@ -179,7 +187,9 @@ It is shown net of tax, or before tax with the tax effect on its own line.
 title: NCI's share of the adjustment
 section: when-the-subsidiary-is-not-wholly-owned
 
-A parent owns 75% of a foreign subsidiary with translated net income of \$100,000 and a \$20,000 translation loss. What comprehensive income is attributable to the NCI, and how much of the loss appears in consolidated OCI?
+75%-owned foreign subsidiary: income \$100,000, translation loss \$20,000.
+
+NCI's comprehensive income, and loss in consolidated OCI?
 
 ???
 
@@ -191,7 +201,7 @@ Consolidated OCI shows the **full \$20,000** loss. The split happens only in the
 title: NCI's share of the CTA balance
 section: when-the-subsidiary-is-not-wholly-owned
 
-On the consolidated balance sheet, where is the noncontrolling interest's share of a foreign subsidiary's cumulative translation adjustment?
+NCI's share of CTA: where on the balance sheet?
 
 ???
 
@@ -201,7 +211,7 @@ In the **NCI balance** within equity. The AOCI line in the parent's equity holds
 title: Net investment hedge instruments
 section: hedging-a-net-investment
 
-What can a parent designate as a hedge of its net investment in a foreign operation, besides a derivative?
+Net investment hedge: what besides a derivative qualifies?
 
 ???
 
@@ -213,7 +223,9 @@ The loan's exchange gains and losses then go to OCI, but its interest is still a
 title: Net investment hedge entry
 section: hedging-a-net-investment
 
-A U.S. parent owes €200,000 on a loan it designated as a hedge of its net investment in a euro subsidiary. During the year, the euro falls from \$1.20 to \$1.15. Record the year-end entry on the loan.
+€200,000 loan hedges a net investment in a euro subsidiary. Euro falls from \$1.20 to \$1.15.
+
+Year-end entry?
 
 ???
 
@@ -230,7 +242,9 @@ Without the designation, the gain would go to net income.
 title: Foreign equity method investee
 section: a-foreign-investee-under-the-equity-method
 
-An investor holds 25% of a foreign investee under the equity method. The investee's translated statements show net income of \$120,000 and a \$40,000 translation gain. Record the investor's share.
+25% of a foreign investee, equity method: translated income \$120,000, translation gain \$40,000.
+
+Investor's entry?
 
 ???
 
@@ -248,7 +262,7 @@ The share of the translation adjustment goes to the investor's own **OCI**.
 title: Rates in a translated cash flow statement
 section: translating-the-statement-of-cash-flows
 
-At what rate are a foreign subsidiary's cash flows translated, and where does the effect of exchange rate changes on cash appear?
+Foreign subsidiary's cash flows: translation rate
 
 ???
 
@@ -260,7 +274,9 @@ The effect of rate changes is a **separate line in the reconciliation of the cha
 title: Exchange rate effect on cash
 section: translating-the-statement-of-cash-flows
 
-A euro subsidiary's cash rises from €50,000 to €70,000, all from operations. The euro is \$1.20 on January 1, \$1.15 on average, and \$1.10 at year-end. What is the effect of exchange rate changes on cash?
+Cash €50,000 to €70,000, all from operations. Euro \$1.20 opening, \$1.15 average, \$1.10 year-end.
+
+Exchange rate effect on cash?
 
 ???
 
@@ -272,7 +288,9 @@ As a check, (€50,000 × \$0.10) + (€20,000 × \$0.05) = \$6,000.
 title: Consolidated comprehensive income
 section: when-the-subsidiary-is-not-wholly-owned
 
-Bear Co. earns \$600,000 on its own and owns 75% of a foreign subsidiary with translated net income of \$200,000 and a \$40,000 translation loss. There are no intercompany items. What is consolidated comprehensive income?
+Bear's own income \$600,000. Its 75% foreign subsidiary: income \$200,000, translation loss \$40,000.
+
+Consolidated comprehensive income?
 
 ???
 
@@ -284,7 +302,9 @@ All of the subsidiary's income and all of its translation loss are included. The
 title: Parent's share of comprehensive income
 section: when-the-subsidiary-is-not-wholly-owned
 
-Bear Co. earns \$600,000 on its own and owns 75% of a foreign subsidiary with translated net income of \$200,000 and a \$40,000 translation loss. What comprehensive income is attributable to Bear Co.?
+Bear's own income \$600,000. Its 75% foreign subsidiary: income \$200,000, translation loss \$40,000.
+
+Bear's share of comprehensive income?
 
 ???
 
@@ -297,7 +317,7 @@ Bear Co. earns \$600,000 on its own and owns 75% of a foreign subsidiary with tr
 title: Events that release the CTA
 section: releasing-the-cumulative-translation-adjustment
 
-What three events release **all** of a foreign subsidiary's cumulative translation adjustment into net income?
+Release of **all** CTA into net income: three events
 
 ???
 
@@ -311,7 +331,7 @@ Dividends, and sales of assets or a business within the entity short of liquidat
 title: CTA on a partial sale
 section: releasing-the-cumulative-translation-adjustment
 
-How much CTA is released into net income when a company sells part of (1) a foreign subsidiary it still controls and (2) a foreign equity method investment?
+CTA released, partial sale: (1) subsidiary still controlled, (2) equity method investment
 
 ???
 
@@ -322,7 +342,9 @@ How much CTA is released into net income when a company sells part of (1) a fore
 title: Entry for selling a foreign subsidiary
 section: releasing-the-cumulative-translation-adjustment
 
-Polar Co. sells its wholly owned foreign subsidiary for \$900,000 in cash. In consolidation, its net assets are carried at \$850,000 and its CTA is a \$70,000 debit. Record the sale.
+Polar sells its foreign subsidiary for \$900,000 cash. Net assets \$850,000, CTA \$70,000 debit.
+
+Entry?
 
 ???
 
@@ -339,7 +361,9 @@ Cr. AOCI (Translation Adjustment)[e] 70,000
 title: OCI in the year of sale
 section: releasing-the-cumulative-translation-adjustment
 
-A company sells a foreign subsidiary whose CTA is a \$25,000 credit. What appears in OCI for the year of the sale because of the release, and why?
+Foreign subsidiary with a \$25,000 credit CTA is sold.
+
+Effect on OCI that year, and why?
 
 ???
 
@@ -349,7 +373,9 @@ A **\$25,000 reduction of OCI**, a reclassification adjustment. The accumulated 
 title: Result of selling a foreign subsidiary
 section: releasing-the-cumulative-translation-adjustment
 
-Bear Co. sells its wholly owned German subsidiary for \$480,000. In consolidation, the subsidiary's net assets are carried at \$500,000 and its CTA is a \$30,000 credit. What gain or loss does Bear Co. report?
+Bear sells its German subsidiary for \$480,000. Net assets \$500,000, CTA \$30,000 credit.
+
+Gain or loss?
 
 ???
 
@@ -359,7 +385,9 @@ Bear Co. sells its wholly owned German subsidiary for \$480,000. In consolidatio
 title: Comprehensive income in a subsidiary's sale
 section: releasing-the-cumulative-translation-adjustment
 
-Bear Co. reports a \$10,000 gain on selling a foreign subsidiary, after releasing its \$30,000 credit CTA. What is the sale's net effect on comprehensive income?
+Foreign subsidiary sold at a \$10,000 gain, after releasing a \$30,000 credit CTA.
+
+Net effect on comprehensive income?
 
 ???
 
@@ -369,7 +397,9 @@ Bear Co. reports a \$10,000 gain on selling a foreign subsidiary, after releasin
 title: CTA when the parent keeps control
 section: releasing-the-cumulative-translation-adjustment
 
-A wholly owned foreign subsidiary has a \$30,000 credit CTA. The parent sells 30% of its shares and keeps control. What happens to the CTA?
+Parent sells 30% of a wholly owned foreign subsidiary, keeps control. CTA \$30,000 credit.
+
+What happens to the CTA?
 
 ???
 
@@ -379,7 +409,9 @@ A wholly owned foreign subsidiary has a \$30,000 credit CTA. The parent sells 30
 title: CTA when the parent keeps 40%
 section: releasing-the-cumulative-translation-adjustment
 
-A parent sells 60% of a wholly owned foreign subsidiary with a \$30,000 credit CTA. The 40% it keeps gives it significant influence. How much of the CTA is recognized in net income?
+Parent sells 60% of a wholly owned foreign subsidiary, keeps 40%. CTA \$30,000 credit.
+
+CTA recognized in net income?
 
 ???
 

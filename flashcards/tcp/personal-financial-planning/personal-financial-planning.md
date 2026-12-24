@@ -6,7 +6,9 @@ chapter: tcp-personal-financial-planning
 title: Early IRA withdrawal for education
 section: traditional-ira
 
-A 45-year-old withdraws \$20,000 from a traditional IRA funded with deductible contributions, and pays \$12,000 of a child's qualified higher education expenses that year. What is taxed, and what is the additional tax?
+Age 45: \$20,000 from a pretax IRA, \$12,000 spent on a child's qualified college costs.
+
+Taxable amount, and additional tax?
 
 ???
 
@@ -18,7 +20,7 @@ No exception to the 10% tax changes the income tax.
 title: Qualified Roth IRA distribution
 section: roth-ira
 
-What two conditions make a Roth IRA distribution fully tax-free as a qualified distribution?
+Qualified Roth IRA distribution: two conditions
 
 ???
 
@@ -29,7 +31,9 @@ What two conditions make a Roth IRA distribution fully tax-free as a qualified d
 title: Order of Roth IRA withdrawals
 section: roth-ira
 
-A 45-year-old's Roth IRA holds \$30,000 of contributions and \$12,000 of earnings, with no conversions. The owner withdraws \$35,000, and no exception applies. What is taxed?
+Age 45, Roth IRA: \$30,000 contributions, \$12,000 earnings, no conversions. Withdraws \$35,000, no exception.
+
+What is taxed?
 
 ???
 
@@ -39,7 +43,7 @@ A 45-year-old's Roth IRA holds \$30,000 of contributions and \$12,000 of earning
 title: Withdrawing converted Roth money
 section: roth-conversions
 
-An owner converts a pretax traditional IRA to a Roth IRA and withdraws the converted money 2 years later, still under 59½. What tax applies at each step?
+Roth conversion withdrawn 2 years later, under 59½: tax at each step
 
 ???
 
@@ -51,7 +55,7 @@ An owner converts a pretax traditional IRA to a Roth IRA and withdraws the conve
 title: Accounts and lifetime RMDs
 section: 401k-plans
 
-Which retirement accounts have no required minimum distributions (RMDs) during the owner's lifetime, and who can put off RMDs from a traditional 401(k)?
+Accounts with no lifetime RMDs
 
 ???
 
@@ -63,7 +67,9 @@ An employee who is **not a 5% owner** can generally wait until retiring from tha
 title: Plan distribution paid to the employee
 section: rollovers-and-mandatory-withholding
 
-A 401(k) plan pays an \$80,000 pretax balance to a departing employee, age 45. The employee deposits the check in an IRA within 60 days and adds nothing. What is the tax result?
+Age 45: \$80,000 pretax 401(k) balance paid by check, deposited in an IRA within 60 days, nothing added.
+
+Tax result?
 
 ???
 
@@ -75,7 +81,7 @@ Replacing the \$16,000 from other money, or using a direct rollover, avoids both
 title: 401(k) vs. IRA for an early retiree
 section: rollovers-and-mandatory-withholding
 
-A 56-year-old retires and will need retirement money soon. Why might it be better to leave the balance in the employer's 401(k) than to roll it to an IRA?
+Retiring at 56: why leave money in the 401(k), not an IRA?
 
 ???
 
@@ -85,7 +91,9 @@ An employee who leaves the job **in or after the year of turning 55** owes no 10
 title: Annuity exclusion ratio
 section: annuities
 
-A retiree paid \$120,000 of after-tax money for an annuity that pays \$1,000 a month for life. The expected return is \$200,000. How much of each payment is taxable?
+Annuity bought for \$120,000 after tax pays \$1,000 a month for life. Expected return \$200,000.
+
+Taxable part of each payment?
 
 ???
 
@@ -97,7 +105,7 @@ Once the full \$120,000 is recovered, every later payment is fully taxable.
 title: Defined contribution vs. defined benefit
 section: employer-plans-defined-contribution-versus-defined-benefit
 
-Who bears the investment risk in a defined contribution plan and in a defined benefit plan, and what sets the benefit in each?
+Defined contribution vs. defined benefit plan
 
 ???
 
@@ -109,7 +117,7 @@ Who bears the investment risk in a defined contribution plan and in a defined be
 title: Funding a SEP
 section: sep-and-simple-iras
 
-Who contributes to a SEP, and what must the employer contribute each year?
+SEP: who contributes, and yearly requirement
 
 ???
 
@@ -119,7 +127,7 @@ Who contributes to a SEP, and what must the employer contribute each year?
 title: Funding a SIMPLE IRA
 section: sep-and-simple-iras
 
-Which employers can offer a SIMPLE IRA, and what must the employer contribute each year on top of the employees' own deferrals?
+SIMPLE IRA: eligible employers, required contribution
 
 ???
 
@@ -132,7 +140,9 @@ Employers with **100 or fewer employees**. The employer must make one of these e
 title: Pretax vs. Roth 401(k)
 section: preparing-a-retirement-plan-comparison-schedule
 
-An employee can put \$10,000 of salary in a traditional or a Roth 401(k). The tax rate is 22% now and 32% at withdrawal, and investments double. What does each leave after tax?
+\$10,000 of salary into a 401(k), then doubles. Tax rate 22% now, 32% at withdrawal.
+
+After tax: traditional vs. Roth?
 
 ???
 
@@ -144,7 +154,7 @@ The Roth wins when the rate at withdrawal will be higher than today's, the preta
 title: Interest rate vs. reinvestment risk
 section: types-of-investment-risk
 
-What is the difference between interest rate risk and reinvestment risk for a bond investor?
+Interest rate risk vs. reinvestment risk
 
 ???
 
@@ -156,7 +166,7 @@ What is the difference between interest rate risk and reinvestment risk for a bo
 title: Taxes on bond interest
 section: comparing-investments
 
-Which bond interest is generally subject to federal income tax and which to state income tax: U.S. Treasury, in-state municipal, out-of-state municipal, and corporate?
+Bond interest, by type of bond: federal and state tax
 
 ???
 
@@ -173,7 +183,9 @@ Interest on private activity municipal bonds is also an AMT preference.
 title: Tax-equivalent yield
 section: return-on-investment-net-of-tax
 
-An investor in the 24% bracket compares a municipal bond yielding 3.8% with a corporate bond yielding 4.5%. What is the municipal bond's tax-equivalent yield, and which bond is better after tax?
+24% bracket: municipal bond yielding 3.8%, corporate bond yielding 4.5%.
+
+Tax-equivalent yield, and better bond after tax?
 
 ???
 
@@ -185,7 +197,9 @@ The 3.8% net investment income tax does not apply to tax-exempt interest, so it 
 title: Nonqualified 529 distribution
 section: qualified-tuition-programs-529-plans
 
-A 529 account worth \$40,000 includes \$10,000 of earnings. The owner withdraws \$8,000 for a nonqualified purpose. What is the tax result?
+529 account of \$40,000, including \$10,000 of earnings. \$8,000 withdrawn for a nonqualified purpose.
+
+Tax result?
 
 ???
 
@@ -197,7 +211,7 @@ The additional tax is waived to the extent of tax-free scholarships, and on the 
 title: Trump account vs. 529 plan
 section: trump-accounts
 
-A parent is saving for a child's college. Why is a 529 plan usually a better tool than a Trump account?
+Saving for college: 529 plan vs. Trump account
 
 ???
 
@@ -207,7 +221,7 @@ Qualified 529 withdrawals are **entirely tax-free**. Trump account withdrawals a
 title: Money in a Trump account
 section: trump-accounts
 
-What kind of account is a Trump account, and when can money first be distributed from it?
+Trump account
 
 ???
 
@@ -217,7 +231,9 @@ It is a **traditional IRA for a child**, with no distributions before the **year
 title: 529 plan with an education credit
 section: coordinating-529-plans-with-education-credits
 
-A full-time student has \$10,000 of tuition, \$9,000 of qualified room and board, and a \$3,000 tax-free scholarship. The parents use \$4,000 of tuition for the American opportunity credit. How much can come out of a 529 plan tax-free?
+Tuition \$10,000, room and board \$9,000, tax-free scholarship \$3,000, \$4,000 used for American opportunity credit.
+
+Tax-free 529 amount?
 
 ???
 
@@ -229,7 +245,9 @@ The same expenses cannot support both benefits.
 title: Savings bond interest for education
 section: us-savings-bonds-for-education
 
-An owner redeems Series EE bonds for \$10,000, including \$4,000 of interest, and pays \$7,500 of a dependent's tuition that year. Income is below the phase-out. How much interest is excluded?
+Series EE bonds redeemed for \$10,000, \$4,000 of it interest. Dependent's tuition \$7,500, no phase-out.
+
+Interest excluded?
 
 ???
 
@@ -241,7 +259,7 @@ Only **tuition and required fees** count, not room and board or books. The owner
 title: Life insurance and the gross estate
 section: life-insurance
 
-When are life insurance proceeds included in the insured's gross estate, and how does an irrevocable life insurance trust keep them out?
+Life insurance: when in the insured's gross estate?
 
 ???
 
@@ -253,7 +271,7 @@ Transferring the policy to the trust keeps the proceeds out if the insured **sur
 title: Withdrawals from insurance contracts
 section: life-insurance
 
-What comes out first, basis or earnings, when money is withdrawn from a whole life policy, a modified endowment contract (MEC), and a nonqualified annuity before annuitization?
+Basis or earnings first: whole life, MEC, nonqualified annuity
 
 ???
 
@@ -269,7 +287,9 @@ For the last two, the taxable part also bears a 10% additional tax before 59½. 
 title: Buying someone else's life insurance
 section: selling-a-policy-the-transfer-for-value-rule
 
-An investor buys a \$500,000 policy on an unrelated person's life for \$40,000 and pays \$20,000 of premiums before the insured dies. How much of the death benefit is income?
+\$500,000 policy on an unrelated life bought for \$40,000, then \$20,000 of premiums paid. Insured dies.
+
+Taxable amount?
 
 ???
 
@@ -279,7 +299,7 @@ An investor buys a \$500,000 policy on an unrelated person's life for \$40,000 a
 title: Exempt transfers for value
 section: selling-a-policy-the-transfer-for-value-rule
 
-A life insurance policy is sold. Which four kinds of buyer keep the death benefit fully excluded from income?
+Transfer-for-value rule: four exempt buyers
 
 ???
 
@@ -292,7 +312,7 @@ A life insurance policy is sold. Which four kinds of buyer keep the death benefi
 title: Policy sold to a co-shareholder
 section: selling-a-policy-the-transfer-for-value-rule
 
-To set up a cross-purchase agreement, a corporation sells its policy on one shareholder's life to the other shareholder. The two are not partners. Is the death benefit still tax-free to the buyer?
+Policy sold to a co-shareholder, not a partner: death benefit tax-free?
 
 ???
 
@@ -302,7 +322,7 @@ To set up a cross-purchase agreement, a corporation sells its policy on one shar
 title: Life insurance policy received by gift
 section: selling-a-policy-the-transfer-for-value-rule
 
-A parent gives a policy on the parent's life to a child. Does the transfer-for-value rule make part of the death benefit taxable?
+Gifted life policy: does the transfer-for-value rule apply?
 
 ???
 
@@ -312,7 +332,7 @@ A parent gives a policy on the parent's life to a child. Does the transfer-for-v
 title: Personal insurance premiums
 section: long-term-care-insurance
 
-Which of these premiums can an individual count as a medical expense: qualified long-term care, personal disability income, or umbrella liability?
+Medical expense: long-term care, disability, or umbrella premiums?
 
 ???
 
@@ -324,7 +344,9 @@ Disability premiums pay for lost earnings, not medical care, and umbrella premiu
 title: Taxing disability benefits
 section: disability-insurance
 
-An employer pays 70% of group disability premiums, excluded from employees' income, and employees pay 30% with after-tax dollars. A disabled employee receives \$50,000 of benefits. How much is taxable?
+Disability premiums: 70% employer (excluded from income), 30% employee after-tax. Benefits \$50,000.
+
+Taxable amount?
 
 ???
 
@@ -336,7 +358,7 @@ Premiums an employee pays with **pretax salary through a cafeteria plan** count 
 title: Joint tenancy vs. tenancy in common
 section: forms-of-ownership
 
-How does a co-owner's share pass at death under a joint tenancy with right of survivorship and under a tenancy in common?
+Joint tenancy with survivorship vs. tenancy in common
 
 ???
 
@@ -348,7 +370,7 @@ How does a co-owner's share pass at death under a joint tenancy with right of su
 title: Joint tenancy in the gross estate
 section: forms-of-ownership
 
-Property is held in joint tenancy with right of survivorship. How much is in the first owner's gross estate if the owners are spouses, and if they are not?
+Joint tenancy in the gross estate: spouses vs. others
 
 ???
 
@@ -360,7 +382,9 @@ Property is held in joint tenancy with right of survivorship. How much is in the
 title: Community property basis at death
 section: forms-of-ownership
 
-Spouses paid \$200,000 for land worth \$1,000,000 when one of them dies. What is the survivor's basis if it was held in joint tenancy with right of survivorship, and if it was community property?
+Spouses' land: cost \$200,000, worth \$1,000,000 when one dies.
+
+Survivor's basis: joint tenancy vs. community property?
 
 ???
 
@@ -372,7 +396,7 @@ Only half is in the gross estate either way, but both halves of community proper
 title: Beneficiary form vs. will
 section: beneficiary-designations
 
-A client's will leaves everything to the children, but the client's 401(k) form still names a former spouse. Who receives the 401(k) at death, and does it go through probate?
+401(k) form names former spouse, will names children: who gets it?
 
 ???
 
@@ -384,7 +408,7 @@ Assets that pass by beneficiary designation, survivorship, or payable-on-death a
 title: Inherited IRA payout period
 section: inherited-iras
 
-By when must most individual beneficiaries empty an inherited IRA?
+Inherited IRA: payout deadline for most individuals
 
 ???
 
@@ -394,7 +418,7 @@ By the end of the **tenth year** after the year of the owner's death. If the own
 title: Exceptions to the 10-year payout
 section: inherited-iras
 
-Which five beneficiaries of an IRA can take distributions over their own life expectancy instead of within 10 years?
+Five IRA beneficiaries exempt from the 10-year payout
 
 ???
 
@@ -408,7 +432,7 @@ Which five beneficiaries of an IRA can take distributions over their own life ex
 title: IRA left to a grandchild
 section: inherited-iras
 
-An IRA owner names a healthy 12-year-old grandchild as beneficiary. Can the grandchild take distributions over life expectancy as a minor child?
+Healthy minor grandchild inherits an IRA: life expectancy payout?
 
 ???
 
@@ -418,7 +442,7 @@ An IRA owner names a healthy 12-year-old grandchild as beneficiary. Can the gran
 title: Surviving spouse's IRA choice
 section: inherited-iras
 
-Why might a surviving spouse under 59½ keep an inherited IRA as inherited instead of rolling it into the spouse's own IRA?
+Surviving spouse under 59½: why keep the IRA as inherited?
 
 ???
 

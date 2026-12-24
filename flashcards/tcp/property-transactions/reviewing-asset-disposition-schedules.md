@@ -6,7 +6,9 @@ chapter: tcp-reviewing-asset-disposition-schedules
 title: Selling costs on land and building
 section: solution
 
-A sole proprietor sells an office building and its land for \$500,000, which an appraisal splits \$400,000 to the building and \$100,000 to the land. Selling costs are \$30,000, and the land cost \$70,000. What is the gain on the land?
+Property sold for \$500,000: \$400,000 building, \$100,000 land. Selling costs \$30,000, land cost \$70,000.
+
+Gain on the land?
 
 ???
 
@@ -18,7 +20,7 @@ The land goes in Part I of Form 4797, and the building, if it has a gain, in Par
 title: Depreciation on a vacant rental
 section: solution
 
-A rental building stands vacant for a year while a broker lists it for rent, and the owner claims no depreciation. Does the building's basis fall for that year?
+Vacant rental still listed, no depreciation claimed: does basis fall?
 
 ???
 
@@ -28,7 +30,7 @@ A rental building stands vacant for a year while a broker lists it for rent, and
 title: Recovering missed depreciation
 section: solution
 
-A client sells a building after missing allowable depreciation on two consecutive returns. How can the client generally recover the deduction, and what happens if nothing is done?
+Missed depreciation, building now sold: how to recover it
 
 ???
 
@@ -40,7 +42,9 @@ Without it, the deduction is lost, but the basis reduction stands.
 title: Basis of equipment after a trade-in
 section: solution
 
-A business trades in a fully depreciated machine that cost \$50,000 for a new one priced at \$90,000, with a \$25,000 allowance and \$65,000 of cash. The software recorded a like-kind exchange. What are the correct gain and the new machine's basis?
+Fully depreciated machine (cost \$50,000) traded for a \$90,000 one: \$25,000 allowance, \$65,000 cash.
+
+Gain, and new machine's basis?
 
 ???
 
@@ -52,7 +56,9 @@ Like-kind treatment would wrongly show no gain and a \$65,000 basis.
 title: Trade-in gain and self-employment income
 section: solution
 
-Correcting a sole proprietor's truck trade-in adds \$20,000 of recapture on Form 4797 and \$20,000 of bonus depreciation on Schedule C. How do taxable income and self-employment income change?
+Correction adds \$20,000 of recapture on Form 4797, \$20,000 of depreciation on Schedule C.
+
+Effect on taxable and self-employment income?
 
 ???
 
@@ -64,7 +70,9 @@ The extra depreciation reduces Schedule C income, but gain reported on Form 4797
 title: Installment sale of expensed equipment
 section: solution
 
-A business sells fully expensed equipment that cost \$60,000 for \$36,000, payable \$12,000 a year for three years. The draft reports \$12,000 of Section 1231 gain each year. What should it report?
+Fully expensed equipment (cost \$60,000) sold for \$36,000, payable \$12,000 a year for three years.
+
+Gain to report, and when?
 
 ???
 
@@ -76,7 +84,7 @@ The gain is less than the \$60,000 of depreciation, so all of it is §1245 recap
 title: Lookback after a software change
 section: solution
 
-After a firm changes tax software, a client's Form 4797 shows a net Section 1231 gain and no nonrecaptured losses. No message appears. How does the reviewer check the lookback, and what else changes if a loss is found?
+Section 1231 lookback after a tax software change: how to check
 
 ???
 
@@ -88,7 +96,9 @@ For an individual, the correction makes part of the net gain ordinary and also s
 title: Machine sale on a draft schedule
 section: solution-1
 
-Panda Industries sells a machine for \$190,000. It cost \$250,000, with 100% bonus depreciation for tax and \$50,000 of book depreciation. The draft shows a \$10,000 loss. What should it show?
+Machine sold for \$190,000: cost \$250,000, 100% bonus for tax, \$50,000 book depreciation. Draft: \$10,000 loss.
+
+Correct result?
 
 ???
 
@@ -100,7 +110,9 @@ The draft used book depreciation. Cost and depreciation come from the tax fixed-
 title: Sales price above cash received
 section: solution-1
 
-Software warns that an \$800,000 sales price exceeds the \$450,000 of cash received at closing. The closing statement shows the buyer assumed the seller's \$350,000 mortgage. What does the reviewer correct?
+Software flags an \$800,000 price over \$450,000 cash at closing. Buyer assumed the seller's \$350,000 mortgage.
+
+What to correct?
 
 ???
 
@@ -110,7 +122,9 @@ Software warns that an \$800,000 sales price exceeds the \$450,000 of cash recei
 title: Insurance on fully expensed equipment
 section: solution-1
 
-A fire destroys a fully expensed machine that cost \$45,000. Insurance pays \$30,000, and the owner will not replace it. What are the amount and character of the gain?
+Fire destroys a fully expensed machine (cost \$45,000). Insurance \$30,000, no replacement.
+
+Amount and character of the gain?
 
 ???
 
@@ -122,7 +136,9 @@ Nothing above recapture is left for the casualty netting. With no replacement, t
 title: Building and land sold to a shareholder
 section: solution-1
 
-Grizzly Inc. sells an office building at an \$80,000 gain and its land at a \$50,000 loss to its 90% shareholder, who will rent them out. The draft nets the two to a \$30,000 Section 1231 gain. What should it report?
+Grizzly Inc. sells its 90% shareholder a building to rent out (\$80,000 gain) and its land (\$50,000 loss).
+
+What to report?
 
 ???
 
@@ -135,7 +151,9 @@ Grizzly Inc. sells an office building at an \$80,000 gain and its land at a \$50
 title: Gain character and a loss carryover
 section: solution-1
 
-A C corporation has a \$200,000 capital loss carryover. Its draft shows a \$200,000 net Section 1231 gain, but \$60,000 of that is really recapture. How does the correction change taxable income?
+C corp: \$200,000 capital loss carryover. \$60,000 of its \$200,000 net Section 1231 gain is really recapture.
+
+Effect on taxable income?
 
 ???
 
@@ -147,7 +165,7 @@ The carryover now offsets \$140,000 and leaves \$60,000 to carry forward, while 
 title: Depreciated building in Part I
 section: review-checklist
 
-A draft puts a building sold at a gain, with straight-line depreciation, in Part I of Form 4797. What computation is probably missing if the seller is an individual, and if it is a C corporation?
+Depreciated building gain in Form 4797 Part I: what is missing, individual vs. C corp?
 
 ???
 

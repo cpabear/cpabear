@@ -6,7 +6,9 @@ chapter: reg-reviewing-form-1040
 title: Schedule SE does not match the K-1
 section: solution
 
-A general partner's K-1 reports \$90,000 of ordinary business income and \$150,000 of net earnings from self-employment. The draft return has \$90,000 on both Schedule E and Schedule SE. What did the preparer most likely miss?
+General partner's K-1: \$90,000 business income, \$150,000 self-employment earnings. Draft Schedules E and SE: \$90,000 each.
+
+What was missed?
 
 ???
 
@@ -18,7 +20,9 @@ The fix also raises the deduction for half of self-employment tax.
 title: HSA contributions through payroll
 section: solution
 
-Form 5498-SA shows \$5,000 of HSA contributions for the year. Form W-2, box 12, code W shows \$3,000 contributed through the employer, and the employee deposited the rest. All of it is within the limit. How much is an adjustment to income?
+HSA contributions \$5,000, of which \$3,000 is W-2 box 12, code W. All within the limit.
+
+Adjustment to income?
 
 ???
 
@@ -28,7 +32,9 @@ Form 5498-SA shows \$5,000 of HSA contributions for the year. Form W-2, box 12, 
 title: IRA contribution above the phase-out
 section: solution
 
-A taxpayer whose MAGI is above the IRA deduction phase-out makes a \$6,000 traditional IRA contribution. The draft shows no IRA deduction. What else must the return include, and why?
+\$6,000 traditional IRA contribution, MAGI above the phase-out, no deduction taken.
+
+What else must be filed, and why?
 
 ???
 
@@ -38,7 +44,7 @@ A taxpayer whose MAGI is above the IRA deduction phase-out makes a \$6,000 tradi
 title: Zero QBI deduction flagged
 section: solution
 
-The software flags a zero QBI deduction for a partner in a law firm whose taxable income is far above the phase-in range. What should the reviewer do?
+Zero QBI deduction flagged for a high-income law partner: what to do?
 
 ???
 
@@ -50,7 +56,9 @@ A message says where to look, not that the item is wrong.
 title: Errors that offset each other
 section: solution
 
-A draft includes \$80,000 of life insurance received in a lump sum at a parent's death and omits \$75,000 of guaranteed payments. By how much is total income misstated, and what would find the errors?
+Draft includes \$80,000 of lump-sum life insurance, omits \$75,000 of guaranteed payments.
+
+Net misstatement, and how to find it?
 
 ???
 
@@ -62,7 +70,7 @@ Comparing the total with last year's would show nothing wrong. Only **tracing ea
 title: When a correction raises AGI
 section: solution
 
-A correction raises an itemizer's AGI. The year's gifts are far below the percentage-of-AGI limits. What happens to the medical and charitable deductions?
+AGI rises, gifts under the limits: effect on medical and charitable deductions
 
 ???
 
@@ -72,7 +80,9 @@ A correction raises an itemizer's AGI. The year's gifts are far below the percen
 title: SALT cap after an AGI correction
 section: solution
 
-A joint return's MAGI is already above the SALT phase-down threshold. A correction raises it by \$40,000. How does the SALT cap change?
+Joint MAGI, already above the SALT phase-down threshold, rises by \$40,000.
+
+Effect on the SALT cap?
 
 ???
 
@@ -82,7 +92,9 @@ It falls by **\$12,000**, or 30% of the added MAGI, but never below the **\$10,0
 title: Wash sale reported by the broker
 section: solution-1
 
-A Form 1099-B shows a \$3,000 loss on stock and \$3,000 of wash sale loss disallowed. How is the sale reported?
+Form 1099-B: \$3,000 stock loss, \$3,000 wash sale loss disallowed.
+
+How is the sale reported?
 
 ???
 
@@ -94,7 +106,9 @@ The basis of the replacement shares goes up by \$3,000.
 title: Capital loss copied to Form 1040
 section: solution-1
 
-A single taxpayer's Schedule D shows a \$20,000 net capital loss, and the draft deducts all of it on Form 1040. By how much does the correction change AGI?
+Single: \$20,000 net capital loss, all deducted on the draft Form 1040.
+
+AGI change when corrected?
 
 ???
 
@@ -104,7 +118,9 @@ It **raises AGI by \$17,000**. Only \$3,000 of a net capital loss is deductible 
 title: Carryover on the wrong line
 section: solution-1
 
-A taxpayer's net capital loss is far above \$3,000. The draft enters last year's long-term carryover as short-term. Does correcting it change this year's taxable income?
+Net capital loss far above \$3,000, long-term carryover entered as short-term.
+
+Does fixing it change this year's taxable income?
 
 ???
 
@@ -116,7 +132,9 @@ It still matters. A short-term carryforward would be netted next year against sh
 title: Character of the next carryforward
 section: solution-1
 
-A single taxpayer has a \$5,000 net short-term gain, an \$8,000 long-term loss, and a \$10,000 long-term carryover from last year. What is deducted this year, and what carries forward?
+Single: \$5,000 net short-term gain, \$8,000 long-term loss, \$10,000 long-term carryover.
+
+Deducted now, and carried forward?
 
 ???
 
@@ -128,7 +146,9 @@ Nothing carries forward as short-term, because the short-term group ended with a
 title: Hobby reported on Schedule C
 section: solution-1
 
-A draft reports a photography hobby on Schedule C with \$4,000 of fees and \$7,000 of expenses, none of them cost of goods sold. By how much does the correction change AGI?
+Hobby on Schedule C: \$4,000 of fees, \$7,000 of expenses, no cost of goods sold.
+
+AGI change when corrected?
 
 ???
 
@@ -140,7 +160,7 @@ Hobby income is not self-employment income, so Schedule SE is not needed.
 title: Forms behind an S corporation loss
 section: review-checklist
 
-An S corporation shareholder deducts a loss from the K-1. Which form supports each of the first three loss limits?
+S corp shareholder's three loss limits: form for each
 
 ???
 

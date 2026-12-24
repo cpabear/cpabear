@@ -6,7 +6,7 @@ chapter: far-property-plant-and-equipment
 title: PPE definition
 section: what-qualifies-as-ppe
 
-What three features make an asset property, plant, and equipment?
+PP&E: three defining features
 
 ???
 
@@ -20,7 +20,7 @@ Land held as a speculative investment fails the first test, so it is reported wi
 title: Costs capitalized at acquisition
 section: initial-measurement-historical-cost
 
-What is the test for including a cost in the initial cost of PP&E?
+Test for including a cost in PP&E's initial cost
 
 ???
 
@@ -32,7 +32,9 @@ Repairing damage caused by careless installation fails it, so that cost is expen
 title: Cost of land
 section: land-and-land-improvements
 
-Koala Co. pays \$400,000 for land, plus \$6,000 of closing costs, \$4,000 of assumed back taxes, \$20,000 to demolish an old building, and \$15,000 for a fence. It sells scrap from the building for \$5,000. What is the cost of the land?
+Land \$400,000, closing \$6,000, back taxes \$4,000, demolition \$20,000, scrap sold \$5,000, fence \$15,000.
+
+Cost of land?
 
 ???
 
@@ -44,7 +46,9 @@ Demolition cost, net of salvage proceeds, belongs to the land. The fence is a **
 title: Basket purchase
 section: basket-lump-sum-purchases
 
-Polar Co. pays \$600,000 for land appraised at \$200,000 and a building appraised at \$600,000. How much of the cost goes to each?
+\$600,000 paid for land appraised at \$200,000 and a building appraised at \$600,000.
+
+Cost of each?
 
 ???
 
@@ -54,7 +58,7 @@ Polar Co. pays \$600,000 for land appraised at \$200,000 and a building appraise
 title: Donated asset
 section: donated-assets
 
-How does a for-profit business record a building donated to it by a private foundation?
+Building donated to a for-profit business, fair value \$300,000. Entry?
 
 ???
 
@@ -69,7 +73,7 @@ Cr. Contribution revenue[r] 300,000
 title: Assets that qualify for interest capitalization
 section: constructed-assets-and-capitalized-interest
 
-For which assets is construction interest capitalized, and for which is it not?
+Interest capitalization: assets that qualify vs. do not
 
 ???
 
@@ -81,7 +85,7 @@ For which assets is construction interest capitalized, and for which is it not?
 title: Avoidable interest
 section: constructed-assets-and-capitalized-interest
 
-What are the three steps for computing the interest to capitalize on a self-constructed asset?
+Computing capitalized interest: three steps
 
 ???
 
@@ -93,7 +97,9 @@ What are the three steps for computing the interest to capitalize on a self-cons
 title: Avoidable interest computation
 section: constructed-assets-and-capitalized-interest
 
-For a warehouse under construction all year, weighted-average accumulated expenditures are \$500,000. Debt is a \$300,000, 10% construction loan and other loans averaging 8%. Interest incurred is \$90,000. How much is capitalized?
+WAAE \$500,000. Construction loan \$300,000 at 10%, other loans 8%. Interest incurred \$90,000.
+
+Interest capitalized?
 
 ???
 
@@ -105,7 +111,9 @@ That is below the cap, the \$90,000 of interest incurred. The other \$44,000 is 
 title: Weighted-average accumulated expenditures
 section: constructed-assets-and-capitalized-interest
 
-Kodiak spends \$400,000 on January 1 and \$200,000 on July 1 building a warehouse that is still under construction at year-end. What are its weighted-average accumulated expenditures?
+Construction spending: \$400,000 January 1, \$200,000 July 1. Unfinished at year-end.
+
+Weighted-average accumulated expenditures?
 
 ???
 
@@ -117,7 +125,7 @@ Each payment is weighted by the part of the year it was outstanding.
 title: Capitalization period
 section: when-capitalization-begins-and-ends
 
-What three conditions must be present for interest capitalization to begin, and when does it end?
+Interest capitalization: three conditions to begin
 
 ???
 
@@ -133,7 +141,7 @@ What three conditions must be present for interest capitalization to begin, and 
 title: Unspent loan proceeds
 section: when-capitalization-begins-and-ends
 
-A company earns interest by investing construction loan proceeds it has not yet spent. How does that affect the interest it capitalizes?
+Does interest earned on unspent loan funds cut capitalized interest?
 
 ???
 
@@ -143,7 +151,7 @@ Generally, **it does not**. Under U.S. GAAP, the interest earned is reported as 
 title: Interest on land under development
 section: when-capitalization-begins-and-ends
 
-Land is being prepared as the site of a new building. Which asset's cost includes the interest on the land expenditures?
+Interest on a building site: land's or building's cost?
 
 ???
 
@@ -153,7 +161,9 @@ Land is being prepared as the site of a new building. Which asset's cost include
 title: Noninterest-bearing purchase
 section: assets-bought-on-deferred-payment-terms
 
-Panda Industries buys equipment with a \$50,000 noninterest-bearing note due in two years. The note's present value at the market rate is \$41,000. Record the purchase.
+Equipment bought with a \$50,000 noninterest-bearing two-year note, present value \$41,000.
+
+Entry?
 
 ???
 
@@ -171,7 +181,7 @@ The discount becomes interest expense over the note's term. If the cash price of
 title: Costs incurred after acquisition
 section: costs-after-acquisition
 
-Which costs incurred after an asset is in service are expensed, and which are capitalized?
+Costs after PP&E is in service: expense vs. capitalize
 
 ???
 
@@ -183,7 +193,9 @@ Which costs incurred after an asset is in service are expensed, and which are ca
 title: Sum-of-the-years'-digits depreciation
 section: depreciation
 
-Equipment costs \$66,000, with a \$6,000 salvage value and a three-year life. What is Year 2 depreciation under sum-of-the-years'-digits?
+Sum-of-the-years'-digits: cost \$66,000, salvage \$6,000, three-year life.
+
+Year 2 depreciation?
 
 ???
 
@@ -195,7 +207,9 @@ The numerator is the remaining life, and the base is cost less salvage value.
 title: Double-declining-balance depreciation
 section: depreciation
 
-Equipment costs \$50,000, with a \$5,000 salvage value and a four-year life. What is depreciation in Years 1 and 2 under the double-declining-balance method?
+Double-declining-balance: cost \$50,000, salvage \$5,000, four-year life.
+
+Depreciation in Years 1 and 2?
 
 ???
 
@@ -203,11 +217,27 @@ Equipment costs \$50,000, with a \$5,000 salvage value and a four-year life. Wha
 
 Salvage value is ignored in the yearly charge, but the asset is never depreciated below it.
 
+## units-of-production
+title: Units-of-production depreciation
+section: depreciation
+
+Machine: cost \$55,000, salvage value \$5,000, lifetime output 100,000 units, Year 1 output 12,000 units.
+
+Units-of-production depreciation for Year 1?
+
+???
+
+**\$6,000.** The rate is (\$55,000 - \$5,000) ÷ 100,000 = \$0.50 a unit, and 12,000 × \$0.50 = \$6,000.
+
+This method follows **use, not time**, so the useful life in years is not needed.
+
 ## ddb-partial-year
 title: Double-declining-balance with a partial year
 section: comparing-the-methods
 
-On April 1, Year 1, Bear Co. buys an \$80,000 machine with a five-year life. Using double-declining-balance to the nearest month, what is depreciation in Years 1 and 2?
+Double-declining-balance to the nearest month: \$80,000 machine bought April 1, Year 1, five-year life.
+
+Depreciation in Years 1 and 2?
 
 ???
 
@@ -222,7 +252,7 @@ After the partial year, apply the full rate to the book value at the start of ea
 title: Composite retirement
 section: component-and-composite-depreciation
 
-Under composite (group) depreciation, how is the retirement of an individual asset recorded?
+Composite depreciation: retiring one asset
 
 ???
 
@@ -232,7 +262,9 @@ With **no gain or loss**. Remove the asset's cost, record any proceeds, and take
 title: Depletion per unit
 section: depletion-of-natural-resources
 
-Grizzly Inc. pays \$3,000,000 for a mine and \$400,000 to develop it. Restoration costs have a present value of \$200,000, and residual value is \$100,000. The mine holds 1,000,000 tons. What is depletion per ton?
+Mine \$3,000,000, development \$400,000, restoration PV \$200,000, residual value \$100,000, 1,000,000 tons.
+
+Depletion per ton?
 
 ???
 
@@ -244,7 +276,7 @@ Development and restoration costs go into the depletion base, and residual value
 title: When depletion reaches income
 section: depletion-of-natural-resources
 
-A mining company records depletion on the ore it extracts. When does that depletion reach the income statement?
+Depletion on mined ore: when does it reach income?
 
 ???
 
@@ -254,7 +286,7 @@ A mining company records depletion on the ore it extracts. When does that deplet
 title: Two steps of the impairment test
 section: impairment-of-assets-held-for-use
 
-After a triggering event, what are the two steps of the impairment test for a long-lived asset held for use?
+Impairment of a held-for-use asset: two steps
 
 ???
 
@@ -267,7 +299,9 @@ Undiscounted cash flows decide whether there is a loss; fair value decides how m
 title: Impairment loss computation
 section: impairment-of-assets-held-for-use
 
-An asset held for use has a carrying amount of \$500,000, undiscounted future cash flows of \$520,000, and a fair value of \$430,000. What impairment loss is recognized?
+Held for use: carrying amount \$500,000, undiscounted cash flows \$520,000, fair value \$430,000.
+
+Impairment loss?
 
 ???
 
@@ -277,7 +311,7 @@ An asset held for use has a carrying amount of \$500,000, undiscounted future ca
 title: Level of the impairment test
 section: impairment-of-assets-held-for-use
 
-At what level is an asset tested for impairment when it does not produce cash flows on its own, such as one machine on a production line?
+Asset with no cash flows of its own: impairment test level
 
 ???
 
@@ -287,7 +321,9 @@ As part of its **asset group**: the lowest level at which cash flows are largely
 title: Allocating an asset group's loss
 section: allocating-an-impairment-loss-to-an-asset-group
 
-An asset group has inventory of \$50,000, Machine A of \$400,000, and Machine B of \$200,000. Its impairment loss is \$90,000, and only Machine B's fair value, \$180,000, can be determined. How is the loss allocated?
+Impairment loss \$90,000. Inventory \$50,000, Machine A \$400,000, Machine B \$200,000 (fair value \$180,000; A's unknown).
+
+Allocation?
 
 ???
 
@@ -299,7 +335,7 @@ Only long-lived assets absorb the loss, pro rata by carrying amount: \$60,000 to
 title: Held-for-sale criteria
 section: assets-held-for-sale
 
-What six criteria must all be met to classify an asset as held for sale?
+Asset held for sale: six criteria
 
 ???
 
@@ -314,7 +350,9 @@ What six criteria must all be met to classify an asset as held for sale?
 title: Held-for-sale measurement
 section: assets-held-for-sale
 
-A building newly classified as held for sale has a carrying amount of \$300,000, a fair value of \$290,000, and estimated costs to sell of \$15,000. At what amount is it reported, and what happens to depreciation?
+Newly held for sale: carrying amount \$300,000, fair value \$290,000, costs to sell \$15,000.
+
+Amount reported, and depreciation?
 
 ???
 
@@ -326,7 +364,7 @@ The write-down of an asset held for use, by contrast, stops at fair value, with 
 title: Recovery after an impairment
 section: assets-held-for-sale
 
-After an impairment write-down, fair value recovers. Can the loss be reversed for an asset held for use? For an asset held for sale?
+Impairment reversal: held for use vs. held for sale
 
 ???
 
@@ -338,7 +376,7 @@ After an impairment write-down, fair value recovers. Can the loss be reversed fo
 title: Asset returned to held and used
 section: changes-to-a-plan-of-sale
 
-A company decides to keep an asset it had classified as held for sale. At what amount does the asset return to held for use?
+Held for sale back to held for use: at what amount?
 
 ???
 
@@ -353,7 +391,9 @@ Any adjustment goes to income from continuing operations.
 title: Disposal gain or loss
 section: disposals
 
-Equipment that cost \$80,000 has accumulated depreciation of \$50,000 on January 1 and is depreciated by \$12,000 a year. It is sold on July 1 for \$20,000. What is the gain or loss?
+Equipment cost \$80,000, January 1 accumulated depreciation \$50,000, \$12,000 a year. Sold July 1 for \$20,000.
+
+Gain or loss?
 
 ???
 
@@ -370,7 +410,7 @@ Cr. Equipment[a] 80,000
 title: Involuntary conversion
 section: disposals
 
-A fire destroys a machine, and the insurance proceeds exceed its book value. The company reinvests the proceeds in a replacement. Is the gain recognized under U.S. GAAP?
+Insurance gain, proceeds reinvested: recognized under GAAP?
 
 ???
 
@@ -380,7 +420,7 @@ A fire destroys a machine, and the insurance proceeds exceed its book value. The
 title: Asset to be abandoned
 section: assets-to-be-abandoned
 
-A company commits to scrapping a machine two years from now, before its useful life ends. How is the machine classified and depreciated until then?
+Asset to be abandoned: classification and depreciation
 
 ???
 
@@ -392,7 +432,9 @@ A machine that is only temporarily idle just keeps its normal depreciation.
 title: PPE rollforward
 section: rollforwards-and-subledger-reconciliations
 
-Gross PP&E went from \$500,000 to \$570,000, with \$120,000 of purchases. Accumulated depreciation went from \$200,000 to \$225,000, with \$60,000 of depreciation expense. What was the book value of the assets disposed of?
+PP&E \$500,000 to \$570,000, purchases \$120,000. Accumulated depreciation \$200,000 to \$225,000, expense \$60,000.
+
+Book value disposed of?
 
 ???
 

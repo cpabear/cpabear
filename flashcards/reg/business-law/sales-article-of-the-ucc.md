@@ -6,7 +6,7 @@ chapter: reg-sales-article-of-the-ucc
 title: Contracts for goods and services
 section: overview
 
-A contract covers both goods and services. How do courts decide whether Article 2 or the common law governs?
+Contract for goods and services: test for governing law
 
 ???
 
@@ -18,7 +18,9 @@ Under the 2022 amendments, adopted by most states, when services predominate, th
 title: Merchant status
 section: merchants
 
-Grizzly Inc., a furniture dealer, sells a desk from its showroom and then its old delivery truck. Is it a merchant in each sale?
+Furniture dealer Grizzly sells a showroom desk, then its old truck.
+
+Merchant?
 
 ???
 
@@ -28,7 +30,7 @@ Grizzly Inc., a furniture dealer, sells a desk from its showroom and then its ol
 title: Term a sales contract must state
 section: open-terms
 
-Which term generally must be stated for a sale of goods contract to form, and what is the exception?
+The one term a goods contract must state
 
 ???
 
@@ -40,7 +42,7 @@ Which term generally must be stated for a sale of goods contract to form, and wh
 title: Irrevocable offer for goods
 section: merchants-firm-offer
 
-What makes an offer to sell goods irrevocable without consideration, and for how long at most?
+Offer for goods irrevocable without consideration: when?
 
 ???
 
@@ -52,7 +54,7 @@ This **firm offer** stays open for the time stated, or a reasonable time if none
 title: Additional terms between merchants
 section: acceptance-and-the-battle-of-the-forms
 
-Between merchants, additional terms in an acceptance become part of the contract unless one of three things is true. What are they?
+Added terms between merchants: three exclusions
 
 ???
 
@@ -64,7 +66,7 @@ Between merchants, additional terms in an acceptance become part of the contract
 title: Additional terms with a nonmerchant
 section: acceptance-and-the-battle-of-the-forms
 
-A consumer accepts a dealer's offer to sell goods but adds a term. Is there a contract, and what happens to the added term?
+Consumer's acceptance adds a term: UCC contract?
 
 ???
 
@@ -76,7 +78,7 @@ Because one party is not a merchant, the added term is only a **proposal**, whic
 title: Shipping nonconforming goods
 section: acceptance-by-shipment
 
-A seller responds to an order for prompt shipment by shipping the wrong model. What is the legal effect, and how can the seller change it?
+Wrong goods shipped to fill an order: legal effect
 
 ???
 
@@ -88,7 +90,9 @@ If the seller notifies the buyer that it is only an **accommodation**, the shipm
 title: Modifying a sales contract
 section: modifications
 
-The parties to a contract for goods agree in good faith to raise the price from \$400 to \$650. Is new consideration needed, and is a writing needed?
+Goods contract price raised in good faith from \$400 to \$650.
+
+New consideration needed? Writing needed?
 
 ???
 
@@ -100,7 +104,7 @@ The parties to a contract for goods agree in good faith to raise the price from 
 title: UCC Statute of Frauds exceptions
 section: statute-of-frauds
 
-What four exceptions (SWAP) make an oral contract for goods of \$500 or more enforceable?
+UCC Statute of Frauds: four exceptions (SWAP)
 
 ???
 
@@ -113,7 +117,9 @@ What four exceptions (SWAP) make an oral contract for goods of \$500 or more enf
 title: Oral contract partly performed
 section: statute-of-frauds
 
-Under an oral contract for 100 chairs at \$50 each, the buyer has received and accepted 30 chairs. Nothing else has happened. For how many chairs is the contract enforceable?
+Oral contract for 100 chairs at \$50 each. Buyer has received and accepted 30.
+
+Enforceable for how many?
 
 ???
 
@@ -125,7 +131,9 @@ An admission in court works the same way, up to the quantity admitted.
 title: Writing with the wrong quantity
 section: statute-of-frauds
 
-Two parties orally agree on 600 units at \$10. The signed writing says 400 units and omits the price. To what extent is the contract enforceable?
+Oral agreement: 600 units at \$10. Signed writing: 400 units, no price.
+
+Enforceable to what extent?
 
 ???
 
@@ -137,7 +145,9 @@ Other terms, including the price, may be missing.
 title: Written confirmation between merchants
 section: statute-of-frauds
 
-Two merchants agree orally on a \$7,000 sale of goods. The seller promptly sends a signed confirmation. The buyer reads it and does nothing. Can the seller enforce the contract?
+Oral \$7,000 sale between merchants. Prompt signed confirmation, read and ignored.
+
+Can the seller enforce it?
 
 ???
 
@@ -147,7 +157,7 @@ Two merchants agree orally on a \$7,000 sale of goods. The seller promptly sends
 title: Time limit to sue on a sales contract
 section: other-defenses
 
-How long does a party have to sue for breach of a sales contract, when does a warranty claim start to run, and can the parties change the period?
+UCC time limit to sue for breach
 
 ???
 
@@ -159,7 +169,7 @@ The parties may shorten it to as little as **1 year** but may not lengthen it.
 title: Impracticability and rising costs
 section: commercial-impracticability
 
-A seller's material costs double after it signs a contract to sell goods. Is it excused from delivering?
+Material costs double: is the seller excused?
 
 ???
 
@@ -171,7 +181,7 @@ Impracticability needs an event whose **nonoccurrence was a basic assumption** o
 title: Shipment vs. destination contract
 section: delivery-terms
 
-Is each of these a shipment or a destination contract: FOB shipping point, FOB destination, and CIF? Which type is presumed if a carrier is involved and the contract is silent?
+FOB shipping point, FOB destination, CIF: contract type?
 
 ???
 
@@ -184,7 +194,7 @@ A **shipment** contract is presumed.
 title: Risk of loss with a carrier
 section: risk-of-loss
 
-When does the risk of loss pass to the buyer in a shipment contract, and in a destination contract?
+Risk of loss: shipment vs. destination contract
 
 ???
 
@@ -197,7 +207,7 @@ The parties can agree otherwise.
 title: Risk of loss when the buyer picks up
 section: risk-of-loss
 
-A buyer is told that goods are ready for pickup. They are destroyed that night, before pickup, without anyone's fault. Who bears the loss if the seller is a merchant, and if not?
+Risk of loss before pickup: merchant vs. non-merchant seller
 
 ???
 
@@ -208,7 +218,7 @@ A buyer is told that goods are ready for pickup. They are destroyed that night, 
 title: Risk of loss after a seller's breach
 section: risk-of-loss
 
-A seller ships nonconforming goods under a shipment contract, and they are damaged in transit. Who bears the loss?
+Risk of loss on nonconforming goods, shipment contract
 
 ???
 
@@ -218,7 +228,7 @@ A seller ships nonconforming goods under a shipment contract, and they are damag
 title: Sale on approval vs. sale or return
 section: sale-on-approval-and-sale-or-return
 
-How do a sale on approval and a sale or return differ in purpose and in who bears the risk of loss?
+Sale on approval vs. sale or return
 
 ???
 
@@ -233,7 +243,7 @@ The buyer's creditors can reach the goods only in a sale or return, or after app
 title: Express warranty vs. puffery
 section: express-warranties
 
-Which statement by a seller creates an express warranty: "This pump moves 50 gallons a minute," or "This is the best pump on the market"?
+Express warranty: "50 gallons a minute" or "best pump"?
 
 ???
 
@@ -245,7 +255,7 @@ The seller need not say "warrant," and the buyer does not have to prove reliance
 title: Merchantability vs. fitness warranty
 section: implied-warranty-of-fitness-for-a-particular-purpose
 
-How do the implied warranties of merchantability and fitness for a particular purpose differ in who gives them and what they promise?
+Warranty of merchantability vs. fitness
 
 ???
 
@@ -256,7 +266,7 @@ How do the implied warranties of merchantability and fitness for a particular pu
 title: Effect of an as-is sale
 section: disclaimers
 
-Goods are sold "as is." Which warranties does that phrase disclaim, and which survive?
+"As is" sale: which warranties are disclaimed?
 
 ???
 
@@ -269,7 +279,7 @@ Title can be disclaimed only by specific language or by circumstances showing th
 title: Disclaiming the implied warranties
 section: disclaimers
 
-Without "as is" wording, what must a disclaimer of merchantability contain, what must a disclaimer of fitness be, and which can be oral?
+Wording to disclaim merchantability vs. fitness
 
 ???
 
@@ -280,7 +290,7 @@ Without "as is" wording, what must a disclaimer of merchantability contain, what
 title: Grounds for insecurity
 section: anticipatory-repudiation-and-adequate-assurance
 
-A buyer has reasonable grounds to doubt that its seller will perform. What may it do, and what if the seller does not respond?
+Buyer reasonably doubts seller's performance: rights
 
 ???
 
@@ -292,7 +302,9 @@ Failure to provide assurance within a reasonable time, not more than **30 days**
 title: Seller's damages after resale
 section: sellers-remedies
 
-A buyer repudiates a \$20,000 contract for goods. The seller properly resells them for \$16,500, with \$400 of incidental damages and \$300 of expenses saved. What are the seller's damages?
+\$20,000 contract repudiated. Goods resold for \$16,500; incidental damages \$400, expenses saved \$300.
+
+Seller's damages?
 
 ???
 
@@ -302,7 +314,7 @@ A buyer repudiates a \$20,000 contract for goods. The seller properly resells th
 title: Seller's action for the price
 section: sellers-remedies
 
-In what three situations may a seller recover the full contract price from a breaching buyer?
+Seller's suit for the full price: three cases
 
 ???
 
@@ -316,7 +328,7 @@ Otherwise, the seller is limited to damages based on the resale or market price.
 title: Reclaiming goods from an insolvent buyer
 section: reclaiming-goods-from-an-insolvent-buyer
 
-A seller learns that a buyer received goods on credit while insolvent. By when must it demand them back, and when does that limit not apply?
+Reclaiming goods from an insolvent buyer: deadline
 
 ???
 
@@ -328,7 +340,9 @@ Goods already resold to a buyer in the ordinary course or another good-faith pur
 title: Buyer's damages after cover
 section: buyers-remedies
 
-A seller fails to deliver goods priced at \$8,000. The buyer promptly buys substitutes in good faith for \$9,500 and pays \$200 of extra shipping. What can the buyer recover?
+\$8,000 of goods not delivered. Buyer covers for \$9,500 plus \$200 of extra shipping.
+
+Buyer's damages?
 
 ???
 
@@ -338,7 +352,7 @@ A seller fails to deliver goods priced at \$8,000. The buyer promptly buys subst
 title: Perfect tender vs. installment contracts
 section: installment-contracts
 
-When may a buyer reject goods under an ordinary sales contract, and when may it reject one lot under an installment contract?
+Rejecting goods: ordinary vs. installment contract
 
 ???
 
@@ -349,7 +363,9 @@ When may a buyer reject goods under an ordinary sales contract, and when may it 
 title: Entrusting goods to a merchant
 section: entrusting
 
-An owner leaves a watch for repair at a jeweler that also sells watches. The jeweler sells it by mistake to a customer buying in good faith. Who owns the watch?
+Watch dealer sells one left for repair to a good-faith customer.
+
+Who owns it?
 
 ???
 
@@ -361,7 +377,7 @@ A shop that only repairs watches would have no such power.
 title: Stolen goods vs. a bad check
 section: voidable-title
 
-A good-faith buyer pays value for goods. Can the original owner recover them if the seller had stolen them, and if the seller had bought them with a check that bounced?
+Can owner recover from good-faith buyer: stolen? Bad check?
 
 ???
 

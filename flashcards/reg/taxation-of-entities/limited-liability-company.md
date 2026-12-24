@@ -6,7 +6,7 @@ chapter: reg-limited-liability-company
 title: Default classification of an LLC
 section: default-classification-rules
 
-How is a domestic LLC that makes no election classified for federal income tax?
+LLC default tax classification
 
 ???
 
@@ -21,7 +21,7 @@ It is never a corporation by default.
 title: Single-member LLC with a corporate owner
 section: default-classification-rules
 
-Bear Co., a C corporation, owns 100% of an LLC that has made no election. Where are the LLC's income and deductions reported?
+Bear (C corp) owns 100% of an LLC, no election: income reported where?
 
 ???
 
@@ -33,7 +33,7 @@ The LLC is ignored only for federal income tax. It keeps its liability protectio
 title: Change in the number of members
 section: when-the-number-of-members-changes
 
-An LLC taxed as a partnership by default drops to one member. An LLC that elected corporate classification does too. How is each taxed afterward?
+LLC drops to one member: partnership vs. corporation
 
 ???
 
@@ -44,7 +44,7 @@ An LLC taxed as a partnership by default drops to one member. An LLC that electe
 title: How a second member comes in
 section: when-the-number-of-members-changes
 
-A second member joins a single-member LLC, either by contributing cash to the LLC or by buying part of the owner's interest. Which one is taxable to the original owner?
+Joining a single-member LLC, taxable: contribution or purchase?
 
 ???
 
@@ -56,7 +56,9 @@ With a contribution to the LLC, both are treated as contributing to a new partne
 title: Selling a share of a disregarded LLC
 section: when-the-number-of-members-changes
 
-Dana owns 100% of a disregarded LLC whose only asset is land with a basis of \$100,000 and a fair market value of \$160,000. A new member buys 25% of the LLC from Dana for \$40,000. How much gain does Dana recognize?
+Dana's disregarded LLC holds land (basis \$100,000). New member buys 25% from Dana for \$40,000.
+
+Dana's gain?
 
 ???
 
@@ -68,7 +70,7 @@ Had the new member put the \$40,000 into the LLC instead, Dana would recognize n
 title: Form 8832 vs. Form 2553
 section: elections
 
-Which form does an LLC file to be taxed as a C corporation, and which to be taxed as an S corporation?
+LLC election form: C corp vs. S corp
 
 ???
 
@@ -79,7 +81,7 @@ Which form does an LLC file to be taxed as a C corporation, and which to be taxe
 title: 60-month limit on changes
 section: elections
 
-An LLC elects a new tax classification. How soon can it elect another change, and which first election does not count?
+LLC reclassification: wait before another change
 
 ???
 
@@ -89,7 +91,7 @@ Generally not for **60 months**. An election that takes effect on the date the L
 title: S election with a preferred return
 section: llcs-that-cannot-elect-s-status
 
-An LLC's two members are U.S. citizens. Its operating agreement gives one of them a preferred return on distributions. What stands in the way of an S election?
+S election obstacle: LLC with a preferred return
 
 ???
 
@@ -101,7 +103,7 @@ Differences in voting or management rights alone are allowed.
 title: S corporation LLC admits a partnership
 section: llcs-that-cannot-elect-s-status
 
-An LLC that elected S status admits a partnership as a member. How is the LLC taxed from that date?
+S-electing LLC admits a partnership member: taxed how?
 
 ???
 
@@ -111,7 +113,7 @@ An LLC that elected S status admits a partnership as a member. How is the LLC ta
 title: Moving into vs. out of corporate status
 section: tax-effect-of-changing-classification
 
-For an LLC, which change of classification is usually tax free and which is usually taxable: partnership to corporation, or corporation to partnership?
+LLC into vs. out of corporate tax status: taxable?
 
 ???
 
@@ -122,7 +124,9 @@ For an LLC, which change of classification is usually tax free and which is usua
 title: Gain on leaving corporate status
 section: tax-effect-of-changing-classification
 
-An LLC taxed as a C corporation elects to be taxed as a partnership. Its assets have a fair market value of \$500,000 and an adjusted basis of \$350,000. What gain does the LLC recognize, and are its members taxed too?
+C corp LLC elects partnership status. Assets: FMV \$500,000, basis \$350,000.
+
+LLC's gain? Members taxed?
 
 ???
 
@@ -134,7 +138,7 @@ An LLC taxed as a C corporation elects to be taxed as a partnership. Its assets 
 title: Pay for a member who works
 section: how-classification-drives-the-analysis
 
-A member works full time in an LLC's business. How is the member paid for services if the LLC is taxed as a partnership, and if it is taxed as an S corporation?
+Working LLC member's pay: partnership vs. S corp
 
 ???
 
@@ -145,7 +149,9 @@ A member works full time in an LLC's business. How is the member paid for servic
 title: LLC debt and the members' basis
 section: how-classification-drives-the-analysis
 
-Two equal members each contribute \$20,000 to an LLC, which borrows \$50,000 from a bank with no guarantee from either. What is each member's basis if the LLC is taxed as a partnership, and if it is taxed as an S corporation?
+Two equal LLC members put in \$20,000 each; it borrows \$50,000, unguaranteed.
+
+Basis if a partnership? If an S corp?
 
 ???
 

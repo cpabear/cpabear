@@ -6,7 +6,9 @@ chapter: reg-gross-income
 title: Filing requirement for a side business
 section: who-must-file
 
-A single taxpayer's gross income is far below the standard deduction, but it includes \$700 of net self-employment earnings. Is a return required?
+Gross income below the standard deduction, with \$700 of net self-employment earnings.
+
+Return required?
 
 ???
 
@@ -18,7 +20,9 @@ A married taxpayer filing separately must file with gross income of just \$5.
 title: Pay received in property
 section: wages-salaries-bonuses-and-tips
 
-Honey Inc. pays an employee a bonus in stock worth \$4,000. A year and a half later the employee sells it for \$5,500. How much is compensation, and how much is gain?
+Stock bonus worth \$4,000, sold a year and a half later for \$5,500.
+
+Compensation and gain?
 
 ???
 
@@ -28,7 +32,9 @@ Honey Inc. pays an employee a bonus in stock worth \$4,000. A year and a half la
 title: Group-term life insurance
 section: group-term-life-insurance-above-50000
 
-An employer provides \$130,000 of group-term life coverage all year. The IRS Table I rate for the employee's age is \$0.10 a month per \$1,000 of coverage. How much is taxable wages?
+\$130,000 of employer group-term life all year. Table I rate \$0.10 a month per \$1,000.
+
+Taxable wages?
 
 ???
 
@@ -40,7 +46,9 @@ Use the Table I rate, not what the employer actually pays for the policy, and su
 title: Employee discounts
 section: qualified-employee-discounts
 
-A store with a 40% gross profit percentage sells an employee merchandise priced at \$500 for \$200. How much of the discount is taxable?
+40% gross profit percentage. Employee pays \$200 for \$500 merchandise.
+
+Taxable discount?
 
 ???
 
@@ -52,7 +60,7 @@ For services, the limit is 20% of the customer price.
 title: Municipal vs. Treasury interest
 section: interest
 
-How are interest on municipal bonds and interest on U.S. Treasury obligations each treated on a federal return, and what is different about Treasury interest at the state level?
+Municipal bond interest vs. Treasury interest
 
 ???
 
@@ -63,7 +71,9 @@ How are interest on municipal bonds and interest on U.S. Treasury obligations ea
 title: Bond bought between interest dates
 section: bonds-bought-between-interest-dates
 
-On April 1, Juniper buys a \$50,000, 8% bond at par plus \$1,000 of interest accrued since January 1. The bond pays \$2,000 each June 30 and December 31. How much interest does Juniper report for the year, and what is the basis of the bond?
+Juniper buys a \$50,000, 8% bond April 1 at par plus \$1,000 accrued interest, collects \$4,000 by year-end.
+
+Interest income and basis?
 
 ???
 
@@ -75,7 +85,7 @@ The seller reports the \$1,000 as interest income.
 title: Holding period for qualified dividends
 section: dividends
 
-How long must a shareholder hold stock for its dividends to be qualified, and what do they gain?
+Qualified dividends: holding period
 
 ???
 
@@ -87,7 +97,9 @@ Qualified dividends are taxed at the long-term capital gain rates of 0%, 15%, or
 title: Advance rent and security deposits
 section: rents
 
-In December of Year 1, a new tenant pays an accrual-method landlord \$2,000 for December, \$2,000 for the last month of the lease, and a \$2,000 refundable security deposit. What is the landlord's Year 1 rental income?
+December, Year 1: \$2,000 for December, \$2,000 for the lease's last month, \$2,000 refundable deposit. Accrual landlord.
+
+Year 1 rental income?
 
 ???
 
@@ -99,7 +111,7 @@ A deposit the landlord must return is not income. Any part kept for a broken lea
 title: Tax-free Roth distributions
 section: retirement-income-and-social-security
 
-What two conditions make a distribution of earnings from a Roth account tax free?
+Tax-free Roth earnings: two conditions
 
 ???
 
@@ -110,7 +122,7 @@ What two conditions make a distribution of earnings from a Roth account tax free
 title: Provisional income
 section: retirement-income-and-social-security
 
-What three amounts make up provisional income, and what is the largest share of Social Security benefits that can be taxable?
+Provisional income: three parts
 
 ???
 
@@ -124,7 +136,9 @@ At most **85%** of the benefits is taxable. Tax-exempt interest is the item most
 title: Computing taxable Social Security
 section: retirement-income-and-social-security
 
-Orson is single, with \$20,000 of pension income, \$3,000 of tax-exempt interest, and \$12,000 of Social Security benefits. The base amounts for a single taxpayer are \$25,000 and \$34,000. How much of the benefits is taxable?
+Single: pension \$20,000, tax-exempt interest \$3,000, Social Security \$12,000. Base amounts \$25,000 and \$34,000.
+
+Taxable benefits?
 
 ???
 
@@ -137,7 +151,9 @@ Orson is single, with \$20,000 of pension income, \$3,000 of tax-exempt interest
 title: Annuity exclusion ratio
 section: annuities-and-the-exclusion-ratio
 
-A retiree pays \$60,000 for a commercial annuity that pays \$500 a month for life. Life expectancy under the IRS tables is 20 years. How much of a full year's payments is taxable?
+\$60,000 annuity pays \$500 a month for life. Life expectancy 20 years.
+
+Taxable part of a full year's payments?
 
 ???
 
@@ -149,7 +165,7 @@ Once the whole \$60,000 has been recovered, every later payment is fully taxable
 title: Early distributions, IRA vs. employer plan
 section: exceptions-to-the-10-additional-tax
 
-Which three exceptions to the 10% additional tax on early distributions apply only to IRAs, and which two apply only to employer plans?
+10% early distribution tax: three exceptions only for IRAs, two only for employer plans
 
 ???
 
@@ -168,7 +184,9 @@ Which three exceptions to the 10% additional tax on early distributions apply on
 title: Damages from a lawsuit
 section: other-common-inclusions
 
-A jury awards a plaintiff \$200,000 for a broken back, \$90,000 of punitive damages, and, in a separate claim against an employer, \$40,000 of back pay. How much is gross income?
+\$200,000 for a broken back, \$90,000 punitive damages, \$40,000 back pay.
+
+Gross income?
 
 ???
 
@@ -180,7 +198,9 @@ Damages for emotional distress not caused by a physical injury are taxable too.
 title: Canceled debt outside bankruptcy
 section: other-common-inclusions
 
-A lender cancels \$50,000 of a taxpayer's debt outside of bankruptcy. Just before, the taxpayer had assets of \$300,000 and liabilities of \$330,000. How much is gross income?
+\$50,000 debt canceled outside bankruptcy. Assets \$300,000, liabilities \$330,000 just before.
+
+Gross income?
 
 ???
 
@@ -192,7 +212,7 @@ A discharge in a Title 11 bankruptcy case has its own exclusion. A taxpayer who 
 title: Digital assets received as income
 section: digital-assets
 
-How is each of these reported: tokens paid to an employee, tokens paid to an independent contractor, and staking rewards?
+How tokens are reported: employee, contractor, staking
 
 ???
 
@@ -206,7 +226,9 @@ Each is measured at **fair market value** when received, and that value becomes 
 title: Life insurance paid in installments
 section: major-exclusions
 
-A \$100,000 life insurance benefit is paid to the beneficiary as 10 annual installments of \$12,000. How much of each payment is taxable?
+\$100,000 life insurance benefit paid as 10 annual installments of \$12,000.
+
+Taxable part of each?
 
 ???
 
@@ -216,7 +238,9 @@ A \$100,000 life insurance benefit is paid to the beneficiary as 10 annual insta
 title: Taxable part of a scholarship
 section: major-exclusions
 
-A degree candidate receives a \$30,000 scholarship: \$22,000 for tuition, \$1,000 for required books, and \$7,000 for room and board. How much is gross income?
+Degree candidate's scholarship: \$22,000 tuition, \$1,000 required books, \$7,000 room and board.
+
+Gross income?
 
 ???
 
@@ -226,7 +250,7 @@ A degree candidate receives a \$30,000 scholarship: \$22,000 for tuition, \$1,00
 title: Holiday gifts from an employer
 section: gifts-and-awards-from-an-employer
 
-At year-end, an employer gives each employee a holiday turkey and a \$25 grocery gift card. Which is taxable?
+Employer's holiday turkey and \$25 grocery gift card: which is taxable?
 
 ???
 
@@ -238,7 +262,7 @@ The turkey is a de minimis fringe, so it is excluded. The general exclusion for 
 title: Employee achievement awards
 section: gifts-and-awards-from-an-employer
 
-For what two reasons can an employee achievement award be excluded from income, in what form must it be given, and up to what amounts?
+Excludable employee achievement award: reasons and form
 
 ???
 
@@ -250,7 +274,7 @@ The exclusion is limited to **\$400** a year per employee, or **\$1,600** in tot
 title: Constructive receipt
 section: constructive-receipt
 
-A cash-method employee's bonus check is ready for pickup on December 29 of Year 1, but the employee waits until January 4 of Year 2 to collect it. In which year is it income?
+Cash-method bonus check ready December 29, Year 1, picked up January 4: income when?
 
 ???
 
@@ -262,7 +286,7 @@ A bonus approved in December that cannot be paid or drawn on until Year 2 is Yea
 title: Assignment of income
 section: assignment-of-income
 
-A consultant tells a client to pay a \$10,000 fee directly to the consultant's adult son. Who is taxed on the fee?
+Consultant has a client pay a \$10,000 fee to the consultant's son: who is taxed?
 
 ???
 
@@ -272,7 +296,9 @@ A consultant tells a client to pay a \$10,000 fee directly to the consultant's a
 title: Taxable state income tax refund
 section: the-tax-benefit-rule
 
-A single taxpayer receives a \$1,200 state income tax refund. Last year's itemized deductions, which were not limited by the SALT cap, exceeded the standard deduction by \$700. How much of the refund is taxable?
+\$1,200 state tax refund. Last year's itemized deductions, not SALT-capped, exceeded the standard deduction by \$700.
+
+Taxable refund?
 
 ???
 
@@ -284,7 +310,9 @@ Had the taxpayer taken the standard deduction last year, none of the refund woul
 title: Paycheck received after death
 section: income-in-the-year-of-death
 
-A cash-method employee dies on August 10. The final \$3,000 paycheck is paid to the estate on August 25. Who reports the \$3,000, and what is it called?
+Cash-method employee dies August 10. Final \$3,000 paycheck goes to the estate August 25.
+
+Who reports it, and as what?
 
 ???
 

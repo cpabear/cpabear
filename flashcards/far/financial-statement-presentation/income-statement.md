@@ -6,7 +6,7 @@ chapter: far-income-statement
 title: Gross vs. net reporting
 section: elements-of-the-income-statement
 
-Of the four income statement elements, which are reported gross and which net?
+Income statement elements: gross vs. net
 
 ???
 
@@ -18,7 +18,7 @@ A sale of equipment shows one gain or loss, not the proceeds as revenue and the 
 title: Revenue vs. gain
 section: elements-of-the-income-statement
 
-What separates a gain from revenue?
+Revenue vs. gain
 
 ???
 
@@ -30,7 +30,9 @@ Expenses and losses divide the same way.
 title: Equipment sale entry
 section: elements-of-the-income-statement
 
-Panda Industries sells equipment for \$32,000. It cost \$80,000 and has accumulated depreciation of \$55,000. Record the sale.
+Equipment sold for \$32,000: cost \$80,000, accumulated depreciation \$55,000.
+
+Entry?
 
 ???
 
@@ -47,7 +49,7 @@ Cr. Gain on sale of equipment[g] 7,000
 title: Multiple-step subtotals
 section: single-step-and-multiple-step-formats
 
-Which two subtotals does a multiple-step income statement show that a single-step one does not?
+Multiple-step income statement: two extra subtotals
 
 ???
 
@@ -59,7 +61,7 @@ A single-step statement groups all revenues and gains, then subtracts all expens
 title: Lines after operating income
 section: single-step-and-multiple-step-formats
 
-On a multiple-step income statement, what comes after operating income, in order?
+Five lines after operating income, in order
 
 ???
 
@@ -73,7 +75,7 @@ On a multiple-step income statement, what comes after operating income, in order
 title: Where a gain on PPE goes
 section: single-step-and-multiple-step-formats
 
-A multiple-step statement presents operating income. Is a gain on the sale of equipment reported above or below that subtotal?
+Equipment sale gain: above or below operating income?
 
 ???
 
@@ -85,7 +87,7 @@ The usual items below the line are interest, dividends, and gains and losses on 
 title: Unusual or infrequent items
 section: income-from-continuing-operations
 
-A company suffers a large, unusual, and infrequent earthquake loss. Where is it reported, and before or net of tax?
+Unusual and infrequent loss: where reported?
 
 ???
 
@@ -97,7 +99,9 @@ GAAP no longer has an "extraordinary items" category. Discontinued operations ar
 title: Net sales
 section: net-sales-and-cost-of-goods-sold
 
-Gross sales are \$500,000, sales returns and allowances \$12,000, sales discounts \$8,000, and freight-out \$5,000. What are net sales?
+Gross sales \$500,000, returns and allowances \$12,000, sales discounts \$8,000, freight-out \$5,000.
+
+Net sales?
 
 ???
 
@@ -109,7 +113,7 @@ Freight-out is a selling expense, not a reduction of sales.
 title: Freight in vs. freight out
 section: net-sales-and-cost-of-goods-sold
 
-Where do freight-in and freight-out go on the income statement?
+Freight-in vs. freight-out
 
 ???
 
@@ -121,7 +125,9 @@ Where do freight-in and freight-out go on the income statement?
 title: Periodic cost of goods sold
 section: net-sales-and-cost-of-goods-sold
 
-Under a periodic system, beginning inventory is \$60,000, purchases \$400,000, freight-in \$20,000, purchase returns \$6,000, purchase discounts \$4,000, and ending inventory \$70,000. What is cost of goods sold?
+Beginning inventory \$60,000, purchases \$400,000, freight-in \$20,000, returns \$6,000, discounts \$4,000, ending inventory \$70,000.
+
+Periodic COGS?
 
 ???
 
@@ -135,7 +141,7 @@ Under a periodic system, beginning inventory is \$60,000, purchases \$400,000, f
 title: Disposal as a discontinued operation
 section: what-qualifies
 
-When is the disposal of a component of an entity reported as a discontinued operation?
+Disposal of a component: when a discontinued operation?
 
 ???
 
@@ -147,7 +153,7 @@ The component must also have been disposed of or be classified as held for sale.
 title: Three disposals compared
 section: what-qualifies
 
-Which of these is usually **not** a strategic shift: selling a major line of business, leaving a major geographical area, or closing one store in a large chain?
+**Not** a strategic shift: exiting a major line, major region, or one store?
 
 ???
 
@@ -157,7 +163,7 @@ Which of these is usually **not** a strategic shift: selling a major line of bus
 title: Held-for-sale criteria met after year-end
 section: criteria-met-after-year-end
 
-A component first meets the held-for-sale criteria after year-end but before the statements are issued. How do the year-end statements treat it?
+Held-for-sale criteria met after year-end: year-end treatment
 
 ???
 
@@ -167,7 +173,7 @@ As **held and used**. Its results stay in income from continuing operations, its
 title: Prior years in a discontinued operation
 section: criteria-met-after-year-end
 
-A component becomes a discontinued operation in Year 3. How does it appear in the Year 2 column of the comparative income statement?
+Component discontinued in Year 3: comparative Year 2 column
 
 ???
 
@@ -177,7 +183,7 @@ Its Year 2 results are **reclassified to discontinued operations** too, so every
 title: Two parts of discontinued operations
 section: measuring-and-presenting-the-results
 
-What two amounts make up the results of a discontinued operation?
+Discontinued operation's results: two parts
 
 ???
 
@@ -190,7 +196,7 @@ Each is reported net of tax, below income from continuing operations.
 title: Held-for-sale measurement
 section: measuring-and-presenting-the-results
 
-At what amount is a component held for sale measured, and where does any write-down go?
+Component held for sale: measurement
 
 ???
 
@@ -200,7 +206,9 @@ At the **lower of its carrying amount or fair value less costs to sell**. For a 
 title: Discontinued operations computation
 section: measuring-and-presenting-the-results
 
-Bear Co.'s division, held for sale, is a discontinued operation. It lost \$40,000 from operations. It is carried at \$500,000, and its fair value less costs to sell is \$420,000. At a 25% tax rate, what does Bear report for the division?
+Discontinued operation, held for sale: \$40,000 operating loss, carried at \$500,000, fair value less costs to sell \$420,000, 25% tax.
+
+Amount reported?
 
 ???
 
@@ -214,7 +222,9 @@ Bear Co.'s division, held for sale, is a discontinued operation. It lost \$40,00
 title: Recovery of a held-for-sale component
 section: measuring-and-presenting-the-results
 
-A held-for-sale component was written down from \$300,000 to \$260,000. Its fair value less costs to sell later rises to \$310,000. How much gain is recognized?
+Held-for-sale component written down from \$300,000 to \$260,000. Fair value less costs to sell is now \$310,000.
+
+Gain?
 
 ???
 
@@ -224,7 +234,9 @@ A held-for-sale component was written down from \$300,000 to \$260,000. Its fair
 title: Depreciation of held-for-sale assets
 section: depreciation-interest-and-overhead
 
-A calendar-year company's division has annual depreciation of \$120,000 and is classified as held for sale on September 1. How much depreciation is recorded for the year?
+Division held for sale from September 1. Annual depreciation \$120,000, calendar year.
+
+Depreciation this year?
 
 ???
 
@@ -236,7 +248,7 @@ Interest and other expenses on the disposal group's liabilities continue to be a
 title: Interest in discontinued operations
 section: depreciation-interest-and-overhead
 
-Which interest must be allocated to discontinued operations?
+Interest that must go to discontinued operations
 
 ???
 
@@ -248,7 +260,7 @@ Allocating other interest is permitted but not required.
 title: Corporate overhead in discontinued operations
 section: depreciation-interest-and-overhead
 
-A division that qualifies as a discontinued operation has always been charged \$50,000 a year of general corporate overhead. Where does the \$50,000 go this year?
+General corporate overhead of a discontinued division: where?
 
 ???
 
@@ -258,7 +270,7 @@ In **continuing operations**. General corporate overhead is never allocated to d
 title: Expense disaggregation categories
 section: expense-disaggregation-disclosures-asu-2024-03
 
-Under ASU 2024-03, which five amounts must be disclosed for each relevant expense caption?
+ASU 2024-03: five amounts per relevant expense caption
 
 ???
 
@@ -274,7 +286,7 @@ The entity also discloses its total selling expenses.
 title: Expense disaggregation scope
 section: expense-disaggregation-disclosures-asu-2024-03
 
-Which entities make the ASU 2024-03 expense disaggregation disclosures, and where do they appear?
+ASU 2024-03 expense disaggregation: who discloses?
 
 ???
 
@@ -284,7 +296,7 @@ Which entities make the ASU 2024-03 expense disaggregation disclosures, and wher
 title: Foreign currency balances at year-end
 section: foreign-currency-transactions
 
-Which items denominated in a foreign currency are remeasured at the balance sheet date, and at what rate?
+Foreign currency items remeasured at year-end
 
 ???
 
@@ -296,7 +308,7 @@ Nonmonetary items, such as the inventory bought, stay at the historical rate.
 title: Effect of a weaker dollar
 section: foreign-currency-transactions
 
-The U.S. dollar weakens against the euro. What is the effect on a U.S. company's euro payable and on its euro receivable?
+Weaker dollar: euro payable vs. euro receivable
 
 ???
 
@@ -310,7 +322,9 @@ A strengthening dollar reverses both.
 title: Foreign payable across year-end
 section: foreign-currency-transactions
 
-Polar Co. buys goods for €50,000 on credit when the spot rate is \$1.10. The rate is \$1.16 at the Year 1 year-end and \$1.14 at settlement in Year 2. What gain or loss does Polar report each year?
+€50,000 credit purchase at \$1.10. Rate \$1.16 at Year 1 year-end, \$1.14 at Year 2 settlement.
+
+Gain or loss each year?
 
 ???
 
@@ -324,7 +338,9 @@ The change is measured from the last balance sheet date, not from the purchase d
 title: Foreign receivable at year-end
 section: foreign-currency-transactions
 
-Kodiak Corp. sells goods for €200,000 on credit when the spot rate is \$1.05. At year-end the rate is \$1.08 and the receivable is unpaid. Record the year-end adjustment.
+Kodiak Corp. makes a €200,000 credit sale at \$1.05. Still unpaid at year-end, rate \$1.08.
+
+Year-end entry?
 
 ???
 
@@ -339,7 +355,9 @@ Cr. Foreign currency transaction gain[g] 6,000
 title: Foreign payable in U.S. dollars
 section: which-transactions-produce-gains-and-losses
 
-A U.S. company, whose functional currency is the dollar, owes a French supplier \$80,000, payable in U.S. dollars. The euro strengthens before payment. What gain or loss does the company report?
+Functional currency is the dollar. \$80,000 owed to a French supplier in U.S. dollars; the euro strengthens.
+
+Gain or loss?
 
 ???
 
@@ -349,7 +367,7 @@ A U.S. company, whose functional currency is the dollar, owes a French supplier 
 title: Where an FX loss goes
 section: which-transactions-produce-gains-and-losses
 
-A foreign currency receivable from a sale loses value before it is collected. Does the loss reduce sales revenue?
+Does an FX loss on a receivable reduce sales revenue?
 
 ???
 

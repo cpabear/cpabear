@@ -6,7 +6,9 @@ chapter: bar-investment-alternatives
 title: Ordinary annuity vs. annuity due
 section: annuities
 
-The present value factor for an ordinary annuity of 4 payments at 10% is 3.169865. What is the present value of \$1,000 a year for 4 years, with the first payment today?
+\$1,000 a year for 4 years at 10%, first payment today. Ordinary annuity factor 3.169865.
+
+Present value?
 
 ???
 
@@ -18,7 +20,9 @@ Using the factor as given (\$3,170) treats the payments as coming at the end of 
 title: Terminal value of growing cash flows
 section: perpetuities
 
-A business's cash flow is \$200,000 in Year 4 and will grow 2% a year forever. At a 12% discount rate, what are the cash flows from Year 5 on worth, and as of when?
+Cash flow \$200,000 in Year 4, then 2% growth forever. Discount rate 12%.
+
+Value of cash flows from Year 5 on, and as of when?
 
 ???
 
@@ -30,7 +34,9 @@ It is a Year 4 value, so it must still be discounted four years to bring it to t
 title: Computing net present value
 section: net-present-value-npv
 
-A \$35,000 machine brings in \$10,000 a year after tax for 5 years. The required return is 10%, and the ordinary annuity factor is 3.790787. What is the net present value, and should the company buy?
+Cost \$35,000, after-tax inflows \$10,000 a year for 5 years. Annuity factor at the required 10%: 3.790787.
+
+NPV, and buy or not?
 
 ???
 
@@ -42,7 +48,7 @@ A positive NPV means the project earns more than the required return. At zero, i
 title: Items that belong in NPV
 section: net-present-value-npv
 
-Which of these belong in a project's NPV: a feasibility study already paid for, depreciation, added working capital, and salvage value?
+Belongs in NPV? Paid study, depreciation, working capital, salvage
 
 ???
 
@@ -55,7 +61,9 @@ Which of these belong in a project's NPV: a feasibility study already paid for, 
 title: Annual after-tax cash flow
 section: estimating-the-cash-flows
 
-A project adds \$150,000 of cash revenue, \$70,000 of cash expenses, and \$40,000 of depreciation a year. The tax rate is 25%. What is its annual after-tax cash flow?
+Cash revenue \$150,000, cash expenses \$70,000, depreciation \$40,000, tax rate 25%.
+
+Annual after-tax cash flow?
 
 ???
 
@@ -67,7 +75,7 @@ Check: net income of \$30,000 (\$40,000 pretax × 75%) + depreciation of \$40,00
 title: Accelerated tax depreciation and NPV
 section: tax-depreciation-and-the-timing-of-tax-savings
 
-How does using accelerated instead of straight-line depreciation on the tax return change a project's total tax savings and its NPV?
+Accelerated vs. straight-line tax depreciation: effect on NPV
 
 ???
 
@@ -79,7 +87,7 @@ Book depreciation does not matter. Only the tax return's depreciation creates th
 title: Internal rate of return
 section: internal-rate-of-return-irr
 
-What is a project's internal rate of return, and when is the project accepted under it?
+Internal rate of return
 
 ???
 
@@ -89,7 +97,7 @@ The discount rate that makes the project's **NPV exactly zero**. Accept the proj
 title: When NPV and IRR disagree
 section: internal-rate-of-return-irr
 
-NPV and internal rate of return rank two mutually exclusive projects differently. Which one do you follow, and why?
+Mutually exclusive projects, NPV and IRR conflict: follow which?
 
 ???
 
@@ -101,7 +109,9 @@ The rankings can differ when the projects differ in size or in the timing of the
 title: Projects with unequal lives
 section: mutually-exclusive-projects-with-unequal-lives
 
-At 10%, Machine A has an NPV of \$25,000 over 3 years (annuity factor 2.486852), and Machine B has \$35,000 over 6 years (factor 4.355261). The job is ongoing. Which machine is better?
+Ongoing job. Machine A: NPV \$25,000, 3 years, factor 2.486852. B: \$35,000, 6 years, factor 4.355261.
+
+Better machine?
 
 ???
 
@@ -114,7 +124,9 @@ At 10%, Machine A has an NPV of \$25,000 over 3 years (annuity factor 2.486852),
 title: Payback period
 section: payback-period
 
-A \$50,000 project returns \$20,000 in Year 1, \$20,000 in Year 2, and \$40,000 in Year 3. What is its simple payback period, and what two things does the method ignore?
+Cost \$50,000. Returns \$20,000, \$20,000, then \$40,000 in Year 3.
+
+Simple payback period, and two things it ignores?
 
 ???
 
@@ -126,7 +138,9 @@ It ignores cash flows **after payback** and the **time value of money**. Discoun
 title: Accounting rate of return
 section: accounting-rate-of-return-arr
 
-Equipment costs \$90,000 and has a \$10,000 salvage value. Average annual net income is \$6,000. What is the accounting rate of return on average investment?
+Equipment \$90,000, salvage \$10,000, average net income \$6,000 a year.
+
+Accounting rate of return on average investment?
 
 ???
 
@@ -138,7 +152,9 @@ Equipment costs \$90,000 and has a \$10,000 salvage value. Average annual net in
 title: Profitability index
 section: profitability-index-pi
 
-A project costs \$150,000 and has an NPV of \$30,000. What is its profitability index?
+Project cost \$150,000, NPV \$30,000.
+
+Profitability index?
 
 ???
 
@@ -150,7 +166,9 @@ An index above 1.0 is the same as a positive NPV.
 title: Choosing projects under a budget
 section: profitability-index-pi
 
-A company can spend \$500,000 on projects that cannot be split: A (cost \$300,000, NPV \$90,000), B (\$250,000, \$60,000), and C (\$250,000, \$55,000). Which should it fund?
+Budget \$500,000, no splitting. Cost, NPV: A \$300,000, \$90,000; B \$250,000, \$60,000; C \$250,000, \$55,000.
+
+Which to fund?
 
 ???
 
@@ -162,7 +180,9 @@ The goal is the largest **total NPV** the budget can buy, not the highest ratio.
 title: Economic value added
 section: economic-value-added-eva
 
-Operating income is \$800,000, interest expense \$100,000, invested capital \$4,000,000, the weighted average cost of capital 10%, and the tax rate 25%. What is economic value added?
+Operating income \$800,000, interest \$100,000, invested capital \$4,000,000, WACC 10%, tax rate 25%.
+
+Economic value added?
 
 ???
 
@@ -174,7 +194,9 @@ Do **not** deduct interest. The capital charge already covers the return lenders
 title: EVA vs. return on investment
 section: eva-versus-return-on-investment
 
-A division earns a 20% return on investment, and the company's cost of capital is 10%. A new project would earn 14%. What would a manager judged on return on investment do, and one judged on economic value added?
+Division ROI 20%, cost of capital 10%, new project 14%.
+
+Manager's choice if judged on ROI, and on economic value added?
 
 ???
 
@@ -186,7 +208,7 @@ The company is better off with the project, so economic value added promotes **g
 title: Matching the method to the purpose
 section: comparison-of-capital-budgeting-methods
 
-Which method fits each purpose: choosing between mutually exclusive projects, ranking when capital is limited, screening for liquidity, and judging existing operations?
+Best method: mutually exclusive, limited capital, liquidity, existing operations
 
 ???
 
@@ -199,7 +221,9 @@ Which method fits each purpose: choosing between mutually exclusive projects, ra
 title: Relevant cost to make
 section: relevant-costs-make-buy-or-replace
 
-A part costs \$6 in materials, \$9 in labor, \$3 in variable overhead, and \$8 in fixed overhead, of which \$2 is avoidable. A supplier offers it for \$21. Should the company make it or buy it?
+Unit cost: materials \$6, labor \$9, variable overhead \$3, fixed overhead \$8 (\$2 avoidable). Supplier's price \$21.
+
+Make or buy?
 
 ???
 
@@ -211,7 +235,9 @@ The other \$6 of fixed overhead continues either way. Comparing \$21 with the fu
 title: Highest price to pay a supplier
 section: relevant-costs-make-buy-or-replace
 
-The relevant cost to make a part is \$20 a unit, and 10,000 units are needed a year. Buying would free space that rents for \$30,000 a year. What is the highest price the company could pay without lowering operating income?
+Relevant cost to make \$20 a unit, 10,000 units a year. Buying frees space that rents for \$30,000 a year.
+
+Highest price to pay?
 
 ???
 
@@ -221,7 +247,7 @@ The relevant cost to make a part is \$20 a unit, and 10,000 units are needed a y
 title: Book value of a replaced asset
 section: relevant-costs-make-buy-or-replace
 
-In a decision to replace an old system, how does the old system's book value matter?
+Old asset's book value in a replacement decision
 
 ???
 
@@ -231,7 +257,9 @@ It is a **sunk cost** and does not matter, **except for the tax effect** of sell
 title: Annual cash flow of a replacement
 section: annual-and-terminal-cash-flows-in-a-replacement-decision
 
-A new machine saves \$60,000 of cash costs a year. Its depreciation is \$50,000 a year; the old machine's would have been \$10,000. The tax rate is 25%. What is the annual incremental cash flow?
+New machine saves \$60,000 cash a year. Depreciation \$50,000, old machine's \$10,000. Tax rate 25%.
+
+Annual incremental cash flow?
 
 ???
 
@@ -243,7 +271,9 @@ Only the **increase** in depreciation adds to the tax shield. Counting all \$50,
 title: Discount rate for lease or buy
 section: lease-or-buy-decisions
 
-A company can lease equipment or buy it with an 8% loan. Its tax rate is 25%. What discount rate does the analysis usually use, and how is the choice made?
+Lease, or buy with an 8% loan. Tax rate 25%.
+
+Discount rate, and how to choose?
 
 ???
 
@@ -255,7 +285,7 @@ Discount the after-tax cash flows of each alternative and choose the **lower pre
 title: Inputs that move a call's value
 section: black-scholes-option-pricing-model
 
-Of the six inputs to the Black-Scholes model, which raise a call option's value when they increase, and which lower it?
+Black-Scholes: inputs that raise vs. lower a call's value
 
 ???
 
@@ -267,7 +297,7 @@ Of the six inputs to the Black-Scholes model, which raise a call option's value 
 title: Volatility and interest rates on puts
 section: black-scholes-option-pricing-model
 
-How does an increase in volatility change the value of a call and of a put? How about an increase in the risk-free rate?
+Higher volatility, higher risk-free rate: call vs. put value
 
 ???
 
@@ -279,7 +309,9 @@ How does an increase in volatility change the value of a call and of a put? How 
 title: Intrinsic value and time value
 section: intrinsic-value-and-time-value
 
-A stock trades at \$35. A call with a \$30 exercise price sells for \$7. What are its intrinsic value and time value, and what is each at expiration if the stock is still at \$35?
+Stock \$35. Call at \$7, exercise price \$30.
+
+Intrinsic and time value now, and at expiration with the stock still at \$35?
 
 ???
 
@@ -291,7 +323,7 @@ A stock trades at \$35. A call with a \$30 exercise price sells for \$7. What ar
 title: Cash flows most exposed to the rate
 section: worked-example-grizzly-industries
 
-Two projects have the same cost and the same NPV. One returns most of its cash early, the other most of its cash late. Which NPV falls more when the required return rises?
+Higher discount rate: which NPV falls more, early or late cash?
 
 ???
 

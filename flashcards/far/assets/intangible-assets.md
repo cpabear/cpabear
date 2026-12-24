@@ -6,7 +6,7 @@ chapter: far-intangible-assets
 title: Internally generated intangibles
 section: recognizing-intangible-assets
 
-How does a company account for the cost of building its own goodwill, brands, and customer lists?
+Internally generated goodwill and brands: accounting
 
 ???
 
@@ -18,7 +18,7 @@ Purchased brands and customer lists are capitalized, and goodwill is recorded on
 title: Internally developed patent
 section: recognizing-intangible-assets
 
-A company develops and patents its own invention. Which costs are capitalized to the patent, and which are expensed?
+Internally developed patent: capitalize vs. expense
 
 ???
 
@@ -30,7 +30,7 @@ A company develops and patents its own invention. Which costs are capitalized to
 title: Patent defense costs
 section: recognizing-intangible-assets
 
-How are the legal costs of defending a patent in court accounted for?
+Legal costs of defending a patent in court
 
 ???
 
@@ -42,7 +42,7 @@ How are the legal costs of defending a patent in court accounted for?
 title: Asset acquisition vs. business combination
 section: intangibles-bought-with-other-assets
 
-How does buying a group of assets differ from a business combination in the amount recorded, the transaction costs, and goodwill?
+Asset acquisition vs. business combination
 
 ???
 
@@ -56,7 +56,9 @@ How does buying a group of assets differ from a business combination in the amou
 title: Asset acquisition allocation
 section: intangibles-bought-with-other-assets
 
-Kodiak Partners pays \$290,000, plus \$10,000 of legal fees, for a patent worth \$300,000 and a machine worth \$100,000. The purchase is not a business. At what amount is the patent recorded?
+\$290,000 plus \$10,000 legal fees for a patent worth \$300,000 and a machine worth \$100,000, not a business.
+
+Patent recorded at?
 
 ???
 
@@ -68,7 +70,9 @@ The machine gets the other \$75,000. An asset acquisition never creates goodwill
 title: Amortization period
 section: finite-lived-intangibles-amortization
 
-Bear Co. buys a patent for \$90,000 and pays \$6,000 to register it. Its remaining legal life is 15 years, and Bear expects to use it for 8. What is annual amortization?
+Patent \$90,000, registration \$6,000, legal life 15 years, expected use 8 years.
+
+Annual amortization?
 
 ???
 
@@ -78,7 +82,9 @@ Bear Co. buys a patent for \$90,000 and pays \$6,000 to register it. Its remaini
 title: Revised useful life
 section: finite-lived-intangibles-amortization
 
-A \$100,000 patent has been amortized for four years of an expected 10-year life. The company now expects it to last only three more years. What is annual amortization from now on?
+\$100,000 patent, 10-year life, amortized four years. Now expected to last three more.
+
+New annual amortization?
 
 ???
 
@@ -90,7 +96,7 @@ It is a change in estimate, applied prospectively, so past amortization is not r
 title: Intangible residual value
 section: residual-value
 
-What is the presumed residual value of a finite-lived intangible, and when may a company use a different amount?
+Finite-lived intangible: presumed residual value
 
 ???
 
@@ -105,7 +111,9 @@ Management's own estimate of a selling price is not enough.
 title: Finite-lived impairment
 section: impairment-of-finite-lived-intangibles
 
-After a triggering event, a patent has a carrying amount of \$90,000, undiscounted future cash flows of \$70,000, and a fair value of \$55,000. What is the impairment loss?
+Patent after a triggering event: carrying amount \$90,000, undiscounted cash flows \$70,000, fair value \$55,000.
+
+Impairment loss?
 
 ???
 
@@ -117,7 +125,7 @@ This is the same two-step test used for PP&E, and the loss is never reversed for
 title: Indefinite life definition
 section: indefinite-lived-intangibles-and-goodwill
 
-When does an intangible asset have an indefinite life?
+Indefinite-lived intangible asset
 
 ???
 
@@ -129,7 +137,7 @@ Examples are a trademark the company intends and is able to renew indefinitely, 
 title: Indefinite-lived impairment
 section: indefinite-lived-intangibles-and-goodwill
 
-How often is an indefinite-lived intangible (other than goodwill) tested for impairment, and what is compared?
+Indefinite-lived intangible: impairment test
 
 ???
 
@@ -141,7 +149,7 @@ It is not amortized. The undiscounted cash flow test belongs to finite-lived int
 title: Indefinite life becomes finite
 section: indefinite-lived-intangibles-and-goodwill
 
-An indefinite-lived trademark's life becomes finite. What does the company do?
+Trademark's indefinite life becomes finite: what to do?
 
 ???
 
@@ -153,7 +161,9 @@ An impairment loss alone does not make the life finite: the written-down asset k
 title: Goodwill computation
 section: indefinite-lived-intangibles-and-goodwill
 
-Panda Industries pays \$900,000 for a business whose identifiable assets have a fair value of \$1,500,000 and whose liabilities have a fair value of \$800,000. What is goodwill?
+Business bought for \$900,000. Fair values: identifiable assets \$1,500,000, liabilities \$800,000.
+
+Goodwill?
 
 ???
 
@@ -165,7 +175,7 @@ Use fair values, not book values. Goodwill arises only in a business combination
 title: Goodwill amortization
 section: indefinite-lived-intangibles-and-goodwill
 
-Is goodwill amortized by a public company? By a private company?
+Goodwill amortization: public vs. private company
 
 ???
 
@@ -177,7 +187,9 @@ Is goodwill amortized by a public company? By a private company?
 title: Purchased software cost
 section: purchased-software
 
-Polar Co. buys internal-use software for \$40,000. It pays a consultant \$15,000 to configure and test it, and spends \$4,000 on training and \$6,000 on data conversion. How much is capitalized?
+Internal-use software \$40,000, configuring and testing \$15,000, training \$4,000, data conversion \$6,000.
+
+Capitalized cost?
 
 ???
 
@@ -189,7 +201,9 @@ Training and data conversion are **expensed as incurred**, because they prepare 
 title: Bundled software allocation
 section: software-bought-with-maintenance-and-training
 
-Grizzly Inc. pays \$80,000 for a software license bundled with a year of maintenance and training. Sold separately, they cost \$75,000, \$15,000, and \$10,000. How is each part recorded?
+\$80,000 software bundle. Separate prices: license \$75,000, year of maintenance \$15,000, training \$10,000.
+
+How is each recorded?
 
 ???
 
@@ -203,7 +217,7 @@ Each gets 80% of its separate price (\$80,000 ÷ \$100,000):
 title: Cloud software: license or service
 section: cloud-computing-arrangements
 
-What two conditions must both be met for a cloud computing arrangement to include a software license?
+Software license in a cloud arrangement: two conditions
 
 ???
 
@@ -216,7 +230,7 @@ Otherwise, the arrangement is a **service contract**, and the subscription fees 
 title: Cloud implementation stages
 section: cloud-computing-arrangements
 
-Under the stage model for a hosting arrangement that is a service contract, which implementation costs are capitalized, and which are expensed?
+Hosting implementation costs: capitalize vs. expense
 
 ???
 
@@ -228,7 +242,7 @@ Under the stage model for a hosting arrangement that is a service contract, whic
 title: Cloud implementation presentation
 section: cloud-computing-arrangements
 
-Capitalized implementation costs of a hosting service contract: where do they go on the balance sheet, over what period are they amortized, and to which expense line?
+Capitalized hosting implementation costs: where and how long?
 
 ???
 
@@ -240,7 +254,7 @@ Capitalized implementation costs of a hosting service contract: where do they go
 title: Hosting arrangement cash flows
 section: cash-flows-of-a-hosting-arrangement
 
-In the statement of cash flows, how are payments for the implementation costs of a hosting service contract classified? Payments for a purchased software license?
+Cash flows: hosting implementation vs. software purchase
 
 ???
 
@@ -252,7 +266,9 @@ In the statement of cash flows, how are payments for the implementation costs of
 title: Franchise fee
 section: franchises
 
-Koala Co. pays \$10,000 down on an initial franchise fee and signs a \$30,000 noninterest-bearing note with a present value of \$26,000. Record the franchise.
+Franchise fee: \$10,000 down plus a \$30,000 noninterest-bearing note, present value \$26,000.
+
+Entry?
 
 ???
 
@@ -271,7 +287,7 @@ It is amortized over the period of expected benefit, usually the franchise term.
 title: Start-up costs
 section: costs-that-are-always-expensed
 
-How are start-up and organization costs, such as the cost of forming a new corporation, treated for financial reporting?
+Start-up and organization costs: book treatment
 
 ???
 
@@ -281,7 +297,7 @@ How are start-up and organization costs, such as the cost of forming a new corpo
 title: Research equipment
 section: costs-that-are-always-expensed
 
-A company buys equipment for a research project. When is the cost capitalized?
+Equipment bought for research: when capitalized?
 
 ???
 
@@ -293,7 +309,7 @@ With no alternative future use, the full cost is R&D expense when the equipment 
 title: Advertising production costs
 section: advertising-costs
 
-What two policies may a company choose between for the costs of producing advertising, such as filming a commercial?
+Advertising production costs: two policy choices
 
 ???
 
@@ -305,7 +321,9 @@ Under neither policy are the costs spread over the months the advertising runs.
 title: Advertising expense computation
 section: advertising-costs
 
-Bear Co. expenses production costs when an ad first runs. In Year 1 it pays \$18,000 to make a commercial that first airs in December, \$15,000 for December airtime, and \$30,000 for January airtime. What is Year 1 advertising expense?
+Expense at first showing. Paid in Year 1: \$18,000 commercial first airing December; airtime \$15,000 December, \$30,000 January.
+
+Year 1 expense?
 
 ???
 
@@ -317,7 +335,7 @@ Airtime is expensed when the advertising runs, not when it is paid for. The \$30
 title: Crypto asset measurement
 section: crypto-assets
 
-Bear Co. holds bitcoin. What kind of asset is it, how is it measured, and where do changes in value go?
+Bitcoin: type of asset and measurement
 
 ???
 
@@ -329,7 +347,7 @@ It is not cash, a financial instrument, or tangible property. Crypto assets at f
 title: Non-fungible tokens (NFTs)
 section: crypto-assets
 
-How is a non-fungible token (NFT) measured, and why does it differ from bitcoin?
+Non-fungible token (NFT): measurement
 
 ???
 

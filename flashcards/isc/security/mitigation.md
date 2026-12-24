@@ -6,7 +6,13 @@ chapter: isc-mitigation
 title: Choosing a segmentation technique
 section: segmentation-and-isolation
 
-Which network segmentation technique fits each need: (a) web servers that face the internet, (b) an industrial control system that must touch no other network, (c) guest Wi-Fi sharing the office's physical network?
+Segmentation technique?
+
+(a) Public web servers
+
+(b) Fully isolated system
+
+(c) Guest Wi-Fi
 
 ???
 
@@ -22,7 +28,7 @@ All three limit lateral movement, an attacker's spread from one zone to another.
 title: VPN types and split tunneling
 section: virtual-private-networks-vpns
 
-How does a remote access VPN differ from a site-to-site VPN, and why is split tunneling a risk?
+Remote access vs. site-to-site VPN
 
 ???
 
@@ -34,7 +40,7 @@ How does a remote access VPN differ from a site-to-site VPN, and why is split tu
 title: Weak wireless protections
 section: wireless-network-security
 
-Which two common wireless security measures are easily defeated and should never be the main control?
+Two easily defeated wireless security measures
 
 ???
 
@@ -46,7 +52,7 @@ The strong measures are WPA3 encryption, 802.1X authentication of each user or d
 title: System hardening
 section: system-hardening
 
-What does system hardening do, and what are three typical steps?
+System hardening, and three typical steps
 
 ???
 
@@ -62,7 +68,7 @@ Hardening is a **preventive** control.
 title: IDS vs. IPS
 section: intrusion-detection-and-prevention
 
-An attack is in progress. What does an intrusion detection system (IDS) do about it, and what does an intrusion prevention system (IPS) do?
+IDS vs. IPS during an attack
 
 ???
 
@@ -74,7 +80,7 @@ An attack is in progress. What does an intrusion detection system (IDS) do about
 title: Signature vs. anomaly detection
 section: intrusion-detection-and-prevention
 
-Which detection method can catch some zero-day attacks, signature-based or anomaly-based, and what does it cost?
+Catches some zero-days: signature or anomaly detection?
 
 ???
 
@@ -86,7 +92,7 @@ Signature-based detection compares traffic with known attack patterns, so it wor
 title: Packet-filtering vs. stateful firewalls
 section: firewall-types
 
-What can a stateful inspection firewall do that a packet-filtering firewall cannot, and what can neither do?
+Stateful vs. packet-filtering firewall
 
 ???
 
@@ -98,7 +104,7 @@ A **stateful** firewall tracks the state of each connection, so it can admit rep
 title: Firewall for a web form attack
 section: firewall-types
 
-An attacker types database commands into Koala Co.'s public order form, and the network firewall lets the traffic through. Which type of firewall could stop it, and why?
+Database commands typed in a web form: which firewall stops them?
 
 ???
 
@@ -110,7 +116,7 @@ The network firewall must leave the web server's port open to customers, and the
 title: Patching behind an IPS
 section: intrusion-detection-and-prevention
 
-Bear Co. has an intrusion prevention system (IPS) that blocks attacks. Why does prompt patching still matter?
+Why patch if an IPS blocks attacks?
 
 ???
 
@@ -120,7 +126,7 @@ An IPS **may miss an exploit it has no signature for**. A patch fixes the weakne
 title: Vulnerability management cycle
 section: vulnerability-management
 
-What are the five steps of the vulnerability management cycle, in order?
+Vulnerability management cycle: five steps
 
 ???
 
@@ -136,7 +142,7 @@ You cannot scan what you do not know about, so discovery comes first.
 title: Vulnerability scan vs. penetration test
 section: vulnerability-management
 
-How does a vulnerability scan differ from a penetration test in method and in frequency?
+Vulnerability scan vs. penetration test
 
 ???
 
@@ -148,7 +154,7 @@ How does a vulnerability scan differ from a penetration test in method and in fr
 title: CVE vs. CVSS
 section: vulnerability-management
 
-What does a CVE tell you about a vulnerability, and what does a CVSS score tell you? How severe is a score of 7.4?
+CVE vs. CVSS, and the severity of a 7.4 score
 
 ???
 
@@ -160,7 +166,7 @@ A 7.4 is **High**: Low is 0.1-3.9, Medium 4.0-6.9, High 7.0-8.9, and Critical 9.
 title: Two types of vulnerability scan
 section: credentialed-and-uncredentialed-scans
 
-Which type of vulnerability scan finds missing patches in desktop software, and which shows what an outside attacker would see?
+Credentialed vs. uncredentialed vulnerability scan
 
 ???
 
@@ -174,7 +180,9 @@ The scanner's account is privileged and needs that level of protection.
 title: Breach through a known flaw
 section: vulnerability-management
 
-An attacker exploits a known flaw (CVSS 9.2) whose patch had been available for 45 days. The IT director says the intrusion detection system (IDS) should have prevented it. What two problems does this show?
+Flaw (CVSS 9.2) exploited after 45 days unpatched. IT director: "The IDS should have prevented it."
+
+Two problems?
 
 ???
 
@@ -185,7 +193,7 @@ An attacker exploits a known flaw (CVSS 9.2) whose patch had been available for 
 title: Defense in depth
 section: layered-security-and-defense-in-depth
 
-Bear Co. installs a second firewall from the same vendor with the same rules. Why does this add little defense in depth?
+Second, identical firewall: why little defense in depth?
 
 ???
 
@@ -197,25 +205,24 @@ A firewall plus encryption plus monitoring adds much more.
 title: Physical, technical, or administrative
 section: layered-security-and-defense-in-depth
 
-Classify each control as physical, technical, or administrative: (a) background checks, (b) a badge reader on a server room, (c) anti-malware software, (d) segregation of duties.
+Physical, technical, or administrative: background check, badge reader, anti-malware?
 
 ???
 
-(a) **Administrative**
+- **Background check:** administrative
+- **Badge reader:** physical
+- **Anti-malware software:** technical (also called logical)
 
-(b) **Physical**
-
-(c) **Technical** (also called logical)
-
-(d) **Administrative**
-
-Administrative controls are policies, procedures, and controls over people, so background checks and segregation of duties belong there.
+Administrative controls are policies, procedures, and controls over people, so segregation of duties is administrative too.
 
 ## least-privilege-vs-need-to-know
 title: Two principles that limit access
 section: least-privilege-zero-trust-allowlisting-and-need-to-know
 
-Which principle limits a payables clerk to entering invoices but not approving payments, and which keeps an accountant from seeing clients' files outside the accountant's work?
+Which principle?
+
+- Clerk enters, cannot approve
+- Accountant sees only own clients' files
 
 ???
 
@@ -227,7 +234,7 @@ Which principle limits a payables clerk to entering invoices but not approving p
 title: Allowlist vs. denylist
 section: least-privilege-zero-trust-allowlisting-and-need-to-know
 
-Which can stop malware that no one has ever seen before, an allowlist or a denylist, and why?
+Stops never-seen malware: allowlist or denylist?
 
 ???
 
@@ -239,7 +246,7 @@ A denylist blocks known-bad items and lets everything else through, including ma
 title: Zero trust
 section: zero-trust
 
-What three ideas does zero trust rest on?
+Zero trust: three core ideas
 
 ???
 
@@ -251,7 +258,7 @@ What three ideas does zero trust rest on?
 title: Zero trust vs. castle and moat
 section: zero-trust
 
-How does zero trust differ from the traditional "castle and moat" approach to security?
+Zero trust vs. "castle and moat"
 
 ???
 
@@ -263,7 +270,7 @@ How does zero trust differ from the traditional "castle and moat" approach to se
 title: Buying zero trust
 section: zero-trust
 
-A vendor tells Kingfisher Industries that buying its software will give the company zero trust. What is wrong with that claim?
+What is wrong with a claim to sell zero trust?
 
 ???
 
@@ -273,7 +280,7 @@ Zero trust is an **approach to architecture**, not a product a company can buy. 
 title: Containerization on personal phones
 section: byod-and-mobile-devices
 
-Under a bring your own device (BYOD) policy, what does containerization do, and what does it allow when an employee leaves?
+BYOD containerization
 
 ???
 
@@ -285,7 +292,7 @@ That makes a **selective wipe** possible: the organization erases the work conta
 title: COSO ERM applied to cyber risk
 section: coso-frameworks-for-cyber-risk
 
-COSO's guide on managing cyber risk applies the five components of its enterprise risk management (ERM) framework. What are they?
+COSO ERM: five components
 
 ???
 
@@ -299,7 +306,7 @@ COSO's guide on managing cyber risk applies the five components of its enterpris
 title: Components of two COSO frameworks
 section: coso-frameworks-for-cyber-risk
 
-Does each component belong to COSO's enterprise risk management (ERM) framework or to its internal control framework?
+COSO ERM or internal control?
 
 1. Strategy and objective-setting
 2. Control activities
@@ -317,7 +324,7 @@ Does each component belong to COSO's enterprise risk management (ERM) framework 
 title: COSO risk responses
 section: choosing-a-risk-response
 
-Name COSO ERM's five risk responses. Which one is buying cyber insurance?
+COSO ERM: five risk responses
 
 ???
 
@@ -329,7 +336,17 @@ Sharing moves part of the financial consequences, not the responsibility. "Pursu
 title: Preventive, detective, or corrective
 section: preventive-detective-and-corrective-controls
 
-Give the primary classification of each control as preventive, detective, or corrective: (a) log analysis, (b) patches, (c) encryption, (d) virus quarantining, (e) security awareness training.
+Prevent, detect, correct?
+
+(a) Logs
+
+(b) Patches
+
+(c) Encryption
+
+(d) Quarantine
+
+(e) Training
 
 ???
 
@@ -349,7 +366,7 @@ Patches are the trap: they are corrective because they fix a known flaw, though 
 title: What a SIEM system adds
 section: log-analysis-and-siem
 
-What does a security information and event management (SIEM) system do that separate system logs cannot?
+SIEM: what it does that separate logs cannot
 
 ???
 
@@ -361,7 +378,13 @@ It is a **detective** control, and works as one only if someone, or something, a
 title: What counts as multi-factor
 section: identification-and-authentication
 
-Which is multi-factor authentication: (a) a password and a PIN, (b) a smart card and a PIN, or (c) a fingerprint and an iris scan?
+Which is MFA?
+
+(a) Password and PIN
+
+(b) Smart card and PIN
+
+(c) Fingerprint and iris scan
 
 ???
 
@@ -373,7 +396,7 @@ A password and a PIN are both something you know. A fingerprint and an iris scan
 title: Single sign-on trade-off
 section: identification-and-authentication
 
-What does single sign-on (SSO) give users, what new risk does it create, and what should it be paired with?
+Single sign-on (SSO): benefit and risk
 
 ???
 
@@ -383,7 +406,9 @@ One authentication opens many applications, so users have **fewer passwords** to
 title: Biometric error rates
 section: identification-and-authentication
 
-A fingerprint reader wrongly admits 10 of 1,000 unauthorized attempts and wrongly refuses 20 of 500 authorized ones. What are its false acceptance and false rejection rates, and what is the crossover error rate?
+Reader admits 10 of 1,000 unauthorized tries, refuses 20 of 500 authorized.
+
+False acceptance and rejection rates? Meaning of the crossover error rate?
 
 ???
 
@@ -397,7 +422,7 @@ The **crossover error rate** is the point where the two rates are equal. The low
 title: Shared accounts
 section: unique-user-ids-and-accountability
 
-Four employees post entries under one shared user ID. Which link in the access control chain does this break, and what is the fix?
+Shared user ID: which access control link does it break?
 
 ???
 
@@ -409,7 +434,7 @@ Where a system requires a shared account, keep its password in a vault, have eac
 title: Phishing-resistant MFA
 section: phishing-resistant-mfa
 
-Which second factors resist a fake sign-in page: text message codes, authenticator app codes, push approvals, FIDO2 security keys, or PKI smart cards?
+Two MFA factors that resist a fake sign-in page
 
 ???
 
@@ -421,7 +446,7 @@ A user can type a code into a fake page, and repeated push requests can wear a u
 title: DAC, RBAC, and MAC
 section: authorization-models
 
-Who or what decides access under discretionary (DAC), role-based (RBAC), and mandatory (MAC) access control?
+DAC vs. RBAC (role-based) vs. MAC
 
 ???
 
@@ -433,7 +458,7 @@ Who or what decides access under discretionary (DAC), role-based (RBAC), and man
 title: Role-based vs. rule-based access
 section: rule-based-and-attribute-based-access-control
 
-No one, whatever their job, may sign in to the payroll system on weekends. Is this role-based or rule-based access control?
+No payroll sign-ins on weekends: role-based or rule-based?
 
 ???
 
@@ -445,7 +470,7 @@ Role-based control depends on the user's job. Both are sometimes abbreviated RBA
 title: Access model for invoice approvals
 section: rule-based-and-attribute-based-access-control
 
-A manager may approve an invoice only for the manager's own department, under a set limit, from a company-managed device. Which access control model fits, and why not role-based?
+Access model that weighs department, amount, and device
 
 ???
 
@@ -457,7 +482,9 @@ Role-based control would need a separate role for every combination of departmen
 title: Access model for an ERP system
 section: authorization-models
 
-Bear Co. is setting up an ERP system for 200 users in 15 departments, each with defined job functions. Which authorization model fits best, and why?
+Bear Co.'s ERP: 200 users, defined job functions.
+
+Best access model?
 
 ???
 
@@ -467,7 +494,7 @@ Bear Co. is setting up an ERP system for 200 users in 15 departments, each with 
 title: Segregation of duties through roles
 section: authorization-models
 
-A company uses role-based access control. What two things should it do to enforce segregation of duties?
+Role-based access: two steps to segregate duties
 
 ???
 

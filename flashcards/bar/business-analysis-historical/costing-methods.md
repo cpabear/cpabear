@@ -6,7 +6,7 @@ chapter: bar-costing-methods
 title: Prime cost vs. conversion cost
 section: product-costs-and-the-flow-of-costs
 
-What costs make up prime cost, and what costs make up conversion cost?
+Prime cost vs. conversion cost
 
 ???
 
@@ -19,7 +19,9 @@ Direct labor is in both, so the two do not add up to total product cost.
 title: Cost of goods manufactured
 section: product-costs-and-the-flow-of-costs
 
-For the year, Bear Co. adds \$100,000 of direct materials, \$80,000 of direct labor, and \$60,000 of applied overhead. Work in process was \$40,000 at the start and \$50,000 at the end. What is the cost of goods manufactured?
+Materials \$100,000, labor \$80,000, applied overhead \$60,000. WIP: beginning \$40,000, ending \$50,000.
+
+Cost of goods manufactured?
 
 ???
 
@@ -31,7 +33,7 @@ This is the cost of the goods **finished**, not the goods sold.
 title: Overtime premium
 section: overtime-premium-and-idle-time
 
-Where is a factory worker's overtime premium usually charged, and what is the exception?
+Factory overtime premium: charged where?
 
 ???
 
@@ -43,7 +45,9 @@ The exception is a **rush order**: when one customer's demand for early delivery
 title: Splitting pay for overtime and idle time
 section: overtime-premium-and-idle-time
 
-A furniture maker earns \$30 an hour and works 44 hours, 4 of them general overtime at time and a half, with 3 idle hours. How much of the pay is direct labor, and how much is manufacturing overhead?
+\$30 an hour, 44 hours: 4 of general overtime at time and a half, 3 idle.
+
+Direct labor vs. overhead?
 
 ???
 
@@ -58,7 +62,7 @@ Total pay is (44 × \$30) + (4 × \$15) = \$1,380.
 title: Normal costing
 section: job-order-costing
 
-Under normal costing, which product costs are charged to jobs at actual amounts, and which are not?
+Normal costing
 
 ???
 
@@ -70,7 +74,7 @@ A standard costing system charges standard amounts for all three.
 title: Estimates in the overhead rate
 section: the-predetermined-overhead-rate
 
-In computing and applying a predetermined overhead rate, which amounts are estimated and which is actual?
+Applied overhead: estimated vs. actual amounts
 
 ???
 
@@ -83,7 +87,9 @@ Actual overhead is in neither step.
 title: Entry for materials requisitioned
 section: journal-entries-for-the-flow-of-costs
 
-The storeroom issues \$50,000 of direct materials to jobs and \$4,000 of glue and sandpaper to the factory floor. Record the requisitions.
+Storeroom issues \$50,000 of direct materials to jobs, \$4,000 of glue and sandpaper to the factory.
+
+Entry?
 
 ???
 
@@ -99,7 +105,9 @@ Indirect materials go to Manufacturing Overhead, not Work in Process. They reach
 title: Overapplied or underapplied overhead
 section: overapplied-and-underapplied-overhead
 
-Kodiak Corp. estimated \$500,000 of overhead and 25,000 machine hours. It used 26,000 machine hours and incurred \$530,000 of overhead. How much is overhead over- or underapplied?
+Estimated: \$500,000 overhead, 25,000 machine hours. Actual: \$530,000, 26,000 hours.
+
+Over- or underapplied by?
 
 ???
 
@@ -111,7 +119,7 @@ Compare actual overhead with **applied** overhead, not with the estimate.
 title: Debit balance in the overhead account
 section: overapplied-and-underapplied-overhead
 
-Manufacturing Overhead has a debit balance at year-end. What does it mean, and what does closing it to cost of goods sold do to income?
+Debit balance in Manufacturing Overhead: meaning
 
 ???
 
@@ -123,7 +131,7 @@ A credit balance is overapplied overhead, with the opposite effect.
 title: Disposing of the overhead balance
 section: overapplied-and-underapplied-overhead
 
-At year-end, how does a company dispose of an immaterial over- or underapplied overhead balance, and how a material one?
+Over- or underapplied overhead: immaterial vs. material
 
 ???
 
@@ -136,7 +144,9 @@ The most accurate basis for proration is the applied overhead in each account's 
 title: Entry to prorate overapplied overhead
 section: overapplied-and-underapplied-overhead
 
-Overhead is overapplied by \$30,000, a material amount. Of the year's applied overhead, 10% is in Work in Process, 20% in Finished Goods, and 70% in Cost of Goods Sold. Record the proration.
+Overhead overapplied by \$30,000 (material). Applied overhead: 10% in WIP, 20% finished goods, 70% cost of goods sold.
+
+Proration entry?
 
 ???
 
@@ -153,7 +163,7 @@ Overapplied overhead is a credit balance, so the entry debits the overhead accou
 title: Departmental vs. plantwide rates
 section: plantwide-and-departmental-rates
 
-When do departmental overhead rates cost jobs more accurately than one plantwide rate?
+When departmental rates beat a plantwide rate
 
 ???
 
@@ -165,7 +175,9 @@ If every job uses the departments in about the same proportions, the two approac
 title: Direct vs. step-down method
 section: allocating-service-department-costs
 
-Maintenance costs \$80,000 and serves Personnel 2,000 hours, Machining 3,000, and Assembly 5,000. How much of it goes from Maintenance to Machining under the direct method, and under the step-down method with Maintenance first?
+Maintenance \$80,000. Hours: Personnel 2,000, Machining 3,000, Assembly 5,000.
+
+To Machining: direct vs. step-down, Maintenance first?
 
 ???
 
@@ -178,7 +190,9 @@ Under step-down, nothing comes back to a department already allocated.
 title: Computing applied overhead
 section: the-predetermined-overhead-rate
 
-Sun Bear Co. estimated \$900,000 of overhead and 60,000 machine hours for the year, and actually used 58,000 machine hours. How much overhead did it apply?
+Estimated: \$900,000 overhead, 60,000 machine hours. Actual hours: 58,000.
+
+Applied overhead?
 
 ???
 
@@ -190,7 +204,9 @@ If actual overhead was \$880,000, overhead is underapplied by \$10,000.
 title: Entry to prorate underapplied overhead
 section: overapplied-and-underapplied-overhead
 
-Overhead is underapplied by \$10,000, a material amount. Applied overhead for the year is 20% in Work in Process, 30% in Finished Goods, and 50% in Cost of Goods Sold. Record the proration.
+Overhead underapplied by \$10,000 (material). Applied overhead: 20% in WIP, 30% finished goods, 50% cost of goods sold.
+
+Proration entry?
 
 ???
 
@@ -207,7 +223,7 @@ Underapplied overhead is a debit balance, so a credit clears it.
 title: Costing a shipyard's contracts
 section: job-order-costing
 
-A shipyard is building three ferries, each under its own contract. Should it use job order or process costing, and why?
+Three ferry contracts: job order or process costing?
 
 ???
 
@@ -217,7 +233,7 @@ A shipyard is building three ferries, each under its own contract. Should it use
 title: Job order or process costing
 section: process-costing
 
-Would each use job order or process costing: a law firm, a paint manufacturer, a bridge builder, and a soft drink bottler?
+Job order or process costing? Law firm, paint maker, bridge builder, bottler
 
 ???
 
@@ -228,7 +244,7 @@ Would each use job order or process costing: a law firm, a paint manufacturer, a
 title: Weighted average vs. FIFO process costing
 section: the-production-cost-report
 
-How do the weighted average and FIFO methods of process costing treat beginning work in process?
+Beginning WIP: weighted average vs. FIFO
 
 ???
 
@@ -241,7 +257,9 @@ This is the only way the two methods differ.
 title: Weighted average equivalent units
 section: weighted-average
 
-A department completed 8,000 units and ended with 2,000 units, 50% converted. Materials go in at the start. What are weighted average equivalent units for materials and for conversion?
+8,000 units completed; ending 2,000, 50% converted; materials added at start.
+
+Weighted average equivalent units: materials, conversion?
 
 ???
 
@@ -254,7 +272,9 @@ The stage of beginning work in process does not matter under weighted average.
 title: FIFO equivalent units
 section: fifo
 
-A department completed 8,000 units, including 1,000 from beginning work in process that were already 30% converted. Ending work in process is 2,000 units, 50% converted. What are FIFO equivalent units of conversion?
+8,000 units completed, 1,000 of them 30% converted at the start; ending 2,000, 50% converted.
+
+FIFO equivalent units of conversion?
 
 ???
 
@@ -268,7 +288,9 @@ A department completed 8,000 units, including 1,000 from beginning work in proce
 title: Cost per equivalent unit
 section: fifo
 
-Beginning work in process holds \$12,000 of conversion cost, and \$88,000 is added this month. Equivalent units are 10,000 under weighted average and 8,000 under FIFO. What is conversion cost per equivalent unit under each?
+Conversion cost: beginning \$12,000, added \$88,000. Equivalent units: 10,000 weighted average, 8,000 FIFO.
+
+Cost per unit under each?
 
 ???
 
@@ -281,7 +303,7 @@ FIFO divides only this period's costs by this period's work.
 title: Costs from the department before
 section: fifo
 
-In process costing, how does a department treat the cost of units it receives from the department before it?
+Process costing: costs from the prior department
 
 ???
 
@@ -291,7 +313,7 @@ As **transferred-in cost**, treated like a material added at the **start** of it
 title: Converting weighted average units to FIFO
 section: why-the-two-methods-differ
 
-What single step turns weighted average equivalent units into FIFO equivalent units?
+Weighted average to FIFO equivalent units: one step
 
 ???
 
@@ -303,7 +325,7 @@ Watch whether a question gives the percentage already done or the percentage rem
 title: Process costing for judging performance
 section: why-the-two-methods-differ
 
-Which process costing method, weighted average or FIFO, is the better measure of the current month's performance, and why?
+Process costing performance measure: weighted average or FIFO?
 
 ???
 
@@ -313,7 +335,7 @@ Which process costing method, weighted average or FIFO, is the better measure of
 title: Normal vs. abnormal spoilage
 section: spoiled-units-in-process-costing
 
-In process costing, where does the cost of normal spoilage go, and where does the cost of abnormal spoilage go?
+Normal vs. abnormal spoilage
 
 ???
 
@@ -326,7 +348,9 @@ Normal spoilage is what an efficient process produces anyway.
 title: Entry with spoiled units
 section: spoiled-units-in-process-costing
 
-Inspection is at the end of the last process. Of 10,500 units, 10,000 pass and 500 are spoiled. Normal spoilage is 3% of good units, and cost is \$10 per equivalent unit. Record the transfer out of Work in Process.
+10,000 of 10,500 units pass final inspection. Normal spoilage 3% of good units, cost \$10 per equivalent unit.
+
+Entry out of WIP?
 
 ???
 
@@ -344,7 +368,9 @@ Finished Goods takes the cost of the 10,000 good units plus the 300 normal spoil
 title: Joint cost allocation by NRV
 section: joint-products-and-by-products
 
-A process has joint costs of \$90,000. Product A sells for \$100,000 after \$20,000 of further processing. Product B sells at split-off for \$40,000. How much joint cost does each receive by net realizable value?
+Joint cost \$90,000. A sells for \$100,000 after \$20,000 more processing; B for \$40,000 at split-off.
+
+NRV allocation?
 
 ???
 
@@ -356,7 +382,9 @@ The other bases are physical units and relative sales value at split-off.
 title: Sell at split-off or process further
 section: joint-products-and-by-products
 
-A joint product allocated \$40,000 of joint cost sells for \$50,000 at split-off, or for \$68,000 after \$15,000 of further processing. Should the company process it further?
+Sells for \$50,000 at split-off, or \$68,000 after \$15,000 more processing. Joint cost \$40,000.
+
+Process further?
 
 ???
 
@@ -368,7 +396,7 @@ The \$40,000 is irrelevant: joint costs are sunk by the time the products split 
 title: Accounting for a by-product
 section: joint-products-and-by-products
 
-How do the production method and the sales method account for a by-product?
+By-product: production method vs. sales method
 
 ???
 
@@ -379,7 +407,9 @@ How do the production method and the sales method account for a by-product?
 title: FIFO equivalent units for materials
 section: fifo
 
-Materials are added at the start of the process. A department began with 2,000 units in process, started 10,000, and completed 10,500. What are FIFO equivalent units for materials, and why?
+Materials added at start. Beginning WIP 2,000 units, started 10,000, completed 10,500.
+
+FIFO equivalent units for materials, and why?
 
 ???
 
@@ -389,7 +419,9 @@ Materials are added at the start of the process. A department began with 2,000 u
 title: Conversion units under both methods
 section: why-the-two-methods-differ
 
-Beginning work in process is 2,000 units, 30% complete. A department completes 10,500 units and ends with 1,500, 60% complete. What are equivalent units of conversion under weighted average and FIFO?
+Beginning WIP 2,000 units, 30% complete; completed 10,500; ending 1,500, 60% complete.
+
+Conversion units: weighted average vs. FIFO?
 
 ???
 
@@ -402,7 +434,9 @@ The 600 difference is the work already done on beginning units.
 title: Conversion cost in ending inventory
 section: fifo
 
-A department added \$54,000 of conversion costs, and its FIFO equivalent units of conversion are 10,800. Ending work in process is 1,500 units, 60% converted. How much conversion cost is in ending work in process?
+Conversion cost added \$54,000; 10,800 FIFO equivalent units. Ending WIP 1,500 units, 60% converted.
+
+Conversion cost in ending WIP?
 
 ???
 

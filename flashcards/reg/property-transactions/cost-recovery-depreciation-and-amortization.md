@@ -6,7 +6,7 @@ chapter: reg-cost-recovery-depreciation-and-amortization
 title: Common MACRS recovery periods
 section: recovery-periods
 
-Under MACRS (GDS), what is the recovery period for computers, for office furniture, and for a parking lot?
+MACRS life: computers, office furniture, parking lot
 
 ???
 
@@ -20,7 +20,9 @@ The land under the parking lot is never depreciable.
 title: Building with shops and apartments
 section: residential-or-nonresidential-the-80-test
 
-Grizzly Inc.'s building earns \$120,000 of rent from apartments and \$40,000 from ground-floor shops this year. Over what period is the building depreciated under MACRS (GDS)?
+Building's rent: \$120,000 from apartments, \$40,000 from shops.
+
+MACRS recovery period?
 
 ???
 
@@ -32,7 +34,7 @@ The test looks at rent, not floor space, and the building is never split between
 title: MACRS depreciation methods
 section: methods
 
-Which MACRS method applies to 3- to 10-year property, to 15- and 20-year property, and to buildings?
+MACRS method: 3- to 10-year, 15- and 20-year, buildings
 
 ???
 
@@ -46,7 +48,9 @@ The trap is qualified improvement property: it has a 15-year period but uses str
 title: Second-year MACRS computation
 section: depreciation-after-the-first-year
 
-Kodiak Inc. places 5-year property costing \$50,000 in service in Year 1, elects out of bonus depreciation, and uses the half-year convention. What is its Year 2 MACRS depreciation?
+\$50,000 of 5-year property, Year 1. Half-year convention, no bonus.
+
+Year 2 MACRS depreciation?
 
 ???
 
@@ -61,7 +65,7 @@ The table rate gives the same answer: \$50,000 × 32%.
 title: Basis for a table rate
 section: depreciation-after-the-first-year
 
-To what amount do you apply an IRS MACRS percentage table rate in an asset's third year?
+Third-year MACRS table rate: applied to what?
 
 ???
 
@@ -73,7 +77,7 @@ Never apply it to the basis left after earlier years' depreciation. The table ha
 title: When ADS is required
 section: the-alternative-depreciation-system
 
-In what four cases must a taxpayer use the Alternative Depreciation System (ADS), which is straight-line over longer periods?
+Four cases that require ADS depreciation
 
 ???
 
@@ -88,7 +92,7 @@ A taxpayer may also elect ADS for any class of property.
 title: Half-year convention
 section: half-year-convention
 
-Which property uses the half-year convention by default, and when is it treated as placed in service?
+Half-year convention: default for which property?
 
 ???
 
@@ -100,7 +104,7 @@ The asset is treated as placed in service, or disposed of, at the **midpoint of 
 title: Mid-quarter convention trigger
 section: mid-quarter-convention
 
-When must a taxpayer use the mid-quarter convention, and to which assets does it apply?
+Mid-quarter convention: trigger
 
 ???
 
@@ -112,7 +116,9 @@ It then applies to **all** such property placed in service that year, not only t
 title: Mid-quarter first-year computation
 section: mid-quarter-convention
 
-Polar Co. places \$80,000 of 5-year property in service in November and must use the mid-quarter convention. It takes no Section 179 or bonus depreciation. What is its first-year depreciation?
+\$80,000 of 5-year property in November. Mid-quarter, no Section 179 or bonus.
+
+First-year depreciation?
 
 ???
 
@@ -124,7 +130,9 @@ Property placed in service in the first quarter would get 10.5 months.
 title: First-year depreciation on a building
 section: mid-month-convention
 
-Panda Industries places an office building in service on August 20. The building cost \$468,000, not counting the land. What is its first-year MACRS depreciation?
+\$468,000 office building (without land) placed in service August 20.
+
+First-year MACRS depreciation?
 
 ???
 
@@ -134,7 +142,7 @@ Panda Industries places an office building in service on August 20. The building
 title: Bonus depreciation rates
 section: the-rule
 
-What bonus depreciation rate applies to property acquired after January 19, 2025, and what rates apply to property acquired earlier?
+Bonus rate: acquired after January 19, 2025 vs. earlier
 
 ???
 
@@ -147,7 +155,7 @@ Property counts as acquired earlier if a written binding contract for it was ent
 title: Electing bonus depreciation
 section: the-rule
 
-Must a taxpayer make an election to claim bonus depreciation?
+Must a taxpayer elect bonus depreciation?
 
 ???
 
@@ -159,7 +167,7 @@ Section 179 is the opposite: elected, and asset by asset.
 title: Property eligible for bonus depreciation
 section: eligible-property
 
-Which MACRS property is eligible for bonus depreciation, judged by its recovery period?
+Bonus depreciation: eligible recovery periods
 
 ???
 
@@ -171,7 +179,7 @@ Buildings (27.5- and 39-year) do not, apart from the separate elective allowance
 title: Qualified production property
 section: eligible-property
 
-What is qualified production property, which can get an elective 100% allowance even though it is part of a building?
+Qualified production property (elective 100% allowance)
 
 ???
 
@@ -183,7 +191,7 @@ Offices and other non-production space do not qualify, and the deduction is reca
 title: Bonus depreciation vs. Section 179 limits
 section: eligible-property
 
-Which can create or increase a net operating loss: bonus depreciation or the Section 179 deduction?
+Can create an NOL: bonus depreciation or Section 179?
 
 ???
 
@@ -195,7 +203,7 @@ Section 179 has both: a dollar cap with a phase-out, and a limit equal to the ta
 title: Section 179 building improvements
 section: the-election
 
-Which four improvements to a nonresidential building qualify for Section 179 but generally not for bonus depreciation?
+Section 179 but not bonus: four building improvements
 
 ???
 
@@ -210,7 +218,9 @@ The exception is an interior improvement that is **qualified improvement propert
 title: Section 179 dollar limit phase-out
 section: the-limits
 
-Assume the Section 179 cap is \$2,500,000 and the investment threshold is \$4,000,000. Grizzly Inc. places \$4,300,000 of Section 179 property in service. What is its maximum deduction before the business income limit?
+Section 179 cap \$2,500,000, threshold \$4,000,000; \$4,300,000 placed in service.
+
+Maximum before the income limit?
 
 ???
 
@@ -222,7 +232,9 @@ The deduction then also cannot exceed business income, and any amount disallowed
 title: Business income limit for an individual
 section: wages-and-the-business-income-limit
 
-A sole proprietor's business earns \$40,000 before Section 179. The owner also has \$25,000 of wages as an employee and \$6,000 of interest, and elects to expense \$80,000 of equipment. What is the deduction?
+Sole proprietor: business income \$40,000, wages \$25,000, interest \$6,000. Elects \$80,000.
+
+Section 179 deduction?
 
 ???
 
@@ -234,7 +246,9 @@ Wages count, because working as an employee is treated as an active trade or bus
 title: Order of first-year deductions
 section: combining-section-179-bonus-and-macrs
 
-Bear Co. buys \$120,000 of 5-year equipment, expenses \$20,000 under Section 179, and elects out of bonus depreciation. The first-year MACRS rate is 20%. What is its total first-year deduction?
+\$120,000 of equipment: \$20,000 under Section 179, no bonus, 20% first-year MACRS rate.
+
+Total deduction?
 
 ???
 
@@ -250,7 +264,7 @@ The order is always:
 title: Listed property business use test
 section: listed-property-and-vehicles
 
-What happens to depreciation on listed property, such as a car, when business use is 50% or less?
+Listed property at 50% or less business use: depreciation
 
 ???
 
@@ -262,7 +276,9 @@ Whatever the business use, only the business-use percentage of the cost is depre
 title: Auto cap with partial business use
 section: partial-business-use-and-recapture
 
-A sole proprietor buys a \$60,000 passenger automobile and uses it 75% for business. Assume the first-year cap with bonus depreciation is \$20,000 and the bonus rate is 100%. What is the first-year deduction?
+\$60,000 passenger car, 75% business use. First-year cap \$20,000, bonus rate 100%.
+
+First-year deduction?
 
 ???
 
@@ -274,7 +290,9 @@ The deduction is the smaller of that and depreciation on the business portion, \
 title: Listed property recapture computation
 section: partial-business-use-and-recapture
 
-In Year 1, a taxpayer claimed \$40,000 of bonus depreciation on the business portion of a heavy SUV. In Year 2, business use falls to 40%. ADS straight-line would have allowed \$4,000 in Year 1. What is the Year 2 consequence?
+Heavy SUV: \$40,000 of bonus in Year 1 (ADS: \$4,000). Business use falls to 40% in Year 2.
+
+Year 2 consequence?
 
 ???
 
@@ -286,7 +304,9 @@ The SUV is depreciated under ADS from then on.
 title: First-year amortization of goodwill
 section: section-197-intangibles
 
-On October 1, calendar-year Cub Records buys a business and allocates \$360,000 of the price to goodwill. What is its first-year amortization?
+\$360,000 of goodwill bought October 1, calendar year.
+
+First-year tax amortization?
 
 ???
 
@@ -296,7 +316,7 @@ On October 1, calendar-year Cub Records buys a business and allocates \$360,000 
 title: Loss on one acquired intangible
 section: section-197-intangibles
 
-A company abandons a customer list at a loss but keeps the goodwill acquired in the same business purchase. How is the loss treated?
+One Section 197 intangible abandoned, others kept: loss?
 
 ???
 
@@ -306,7 +326,7 @@ It is **not deductible**. The loss is added to the basis of the Section 197 inta
 title: Domestic vs. foreign research costs
 section: research-and-experimental-expenditures
 
-For tax years beginning after 2024, how does a business recover domestic research costs, and how does it recover foreign research costs?
+Research costs after 2024: domestic vs. foreign
 
 ???
 

@@ -6,7 +6,7 @@ chapter: aud-planning-the-audit
 title: Preliminary engagement activities
 section: preliminary-engagement-activities
 
-What three preliminary activities does the auditor perform at the start of each engagement?
+Three preliminary engagement activities
 
 ???
 
@@ -18,7 +18,7 @@ What three preliminary activities does the auditor perform at the start of each 
 title: Audit strategy vs. audit plan
 section: overall-audit-strategy-and-audit-plan
 
-How does the overall audit strategy differ from the audit plan?
+Overall audit strategy vs. audit plan
 
 ???
 
@@ -31,7 +31,7 @@ Both are documented, and both are updated as the audit progresses.
 title: Contents of the audit plan
 section: audit-plan
 
-What three things does the audit plan describe?
+Audit plan: three things it describes
 
 ???
 
@@ -43,7 +43,7 @@ What three things does the audit plan describe?
 title: Sorting planning decisions
 section: audit-plan
 
-Which of these belong in the overall audit strategy, and which in the audit plan: assigning an IT specialist, confirming 60 receivables at year-end, including a foreign plant in scope, and testing the cutoff of 30 shipments?
+Strategy or plan: IT specialist, confirmations, foreign plant, cutoff
 
 ???
 
@@ -54,7 +54,7 @@ Which of these belong in the overall audit strategy, and which in the audit plan
 title: Direction, supervision, and review
 section: planning-direction-supervision-and-review
 
-What is the difference between direction, supervision, and review of an engagement team?
+Direction vs. supervision vs. review
 
 ???
 
@@ -66,7 +66,7 @@ What is the difference between direction, supervision, and review of an engageme
 title: Factors in planning supervision
 section: planning-direction-supervision-and-review
 
-What four factors determine how much direction, supervision, and review the auditor plans?
+Direction, supervision, and review: four factors
 
 ???
 
@@ -81,7 +81,7 @@ Risk is the main driver. Higher risk ordinarily calls for more extensive and tim
 title: Using the prior-year audit plan
 section: planning-materials-starting-from-last-year
 
-May the auditor start from last year's audit plan on a recurring engagement?
+Start from last year's audit plan?
 
 ???
 
@@ -91,7 +91,7 @@ May the auditor start from last year's audit plan on a recurring engagement?
 title: Client assistance request list
 section: planning-materials-starting-from-last-year
 
-What is a client assistance request list, or PBC list?
+Client assistance (PBC) request list
 
 ???
 
@@ -101,7 +101,7 @@ A list of the schedules, reconciliations, and documents **the client will provid
 title: Audit time budget
 section: planning-materials-starting-from-last-year
 
-From what are the hours in an audit time budget built?
+Audit time budget: basis for the hours
 
 ???
 
@@ -111,7 +111,7 @@ From what are the hours in an audit time budget built?
 title: Engagement partner's responsibility
 section: engagement-partner-responsibilities
 
-A senior picks a sample that is too small for the assessed risk. Who is responsible for the evidence being sufficient?
+Senior's sample too small: who is responsible?
 
 ???
 
@@ -123,7 +123,7 @@ The partner may assign tasks to others but cannot assign away that responsibilit
 title: Planning a first-year audit
 section: factors-that-shape-planning
 
-What extra work does a first-year audit need that a recurring audit does not?
+First-year audit: extra work needed
 
 ???
 
@@ -133,7 +133,7 @@ What extra work does a first-year audit need that a recurring audit does not?
 title: Choosing locations in an issuer audit
 section: locations-and-business-units-in-an-issuer-audit
 
-In an issuer audit, what decides how much attention a location or business unit gets?
+Issuer audit: basis for attention to a location
 
 ???
 
@@ -145,7 +145,7 @@ Locations that, alone or combined with others, present no reasonable possibility
 title: Unusual sale at a small branch
 section: locations-and-business-units-in-an-issuer-audit
 
-Kodiak Corp., an issuer, has a branch with 1% of revenue. In the last days of the year, the branch records an unusually large sale. Does the auditor need to consider the branch?
+Small branch, unusual year-end sale: consider it?
 
 ???
 
@@ -155,7 +155,7 @@ Kodiak Corp., an issuer, has a branch with 1% of revenue. In the last days of th
 title: Current file vs. permanent file
 section: audit-documentation-basics
 
-Which go in the current file and which in the permanent file: the bylaws, this year's trial balance, a 10-year debt agreement, receivable confirmations, and the representation letter?
+Current vs. permanent file
 
 ???
 
@@ -168,7 +168,7 @@ The permanent file holds information of **continuing significance** from year to
 title: Assertions for transactions vs. balances
 section: financial-statement-assertions
 
-For a nonissuer, which assertions apply only to classes of transactions, and which only to account balances?
+Nonissuer: transaction-only vs. balance-only assertions
 
 ???
 
@@ -181,7 +181,7 @@ Completeness, accuracy, classification, and presentation apply to both. For bala
 title: PCAOB assertions
 section: financial-statement-assertions
 
-What five assertions do PCAOB standards use?
+PCAOB: five assertions
 
 ???
 
@@ -195,7 +195,7 @@ What five assertions do PCAOB standards use?
 title: Matching errors to assertions
 section: financial-statement-assertions
 
-Which assertion does each error violate: a sale shipped January 3, Year 2, but recorded in Year 1; receivables still on the books after being sold to a bank; and a recorded sale to a customer that does not exist?
+Assertion: wrong year's sale, sold receivables, fake customer
 
 ???
 
@@ -207,7 +207,7 @@ Which assertion does each error violate: a sale shipped January 3, Year 2, but r
 title: Assertions about disclosures
 section: assertions-about-disclosures
 
-Which assertion does each problem in the notes violate: a wrong amount in the debt maturity table, a purchase commitment left out, and a covenant note no reader can understand?
+Disclosure assertion: wrong amount, omission, unclear note
 
 ???
 
@@ -219,7 +219,7 @@ Which assertion does each problem in the notes violate: a wrong amount in the de
 title: Finding omitted disclosures
 section: assertions-about-disclosures
 
-Why can vouching not find an omitted disclosure, and where does the auditor look instead?
+Omitted disclosure: why vouching misses it
 
 ???
 

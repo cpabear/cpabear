@@ -6,7 +6,7 @@ chapter: isc-incident-response
 title: Security event vs. security incident
 section: security-events-and-security-incidents
 
-What separates a security incident from a security event?
+Security event vs. security incident
 
 ???
 
@@ -17,7 +17,7 @@ What separates a security incident from a security event?
 title: Classifying two occurrences
 section: security-events-and-security-incidents
 
-At Koala Co., a firewall blocks a port scan, and malware on a laptop starts contacting an outside server. Which is only an event, and which is an incident?
+Event or incident: blocked port scan, active malware
 
 ???
 
@@ -28,7 +28,7 @@ At Koala Co., a firewall blocks a port scan, and malware on a laptop starts cont
 title: Criteria for escalating an event
 section: security-events-and-security-incidents
 
-What five criteria help an organization decide whether to escalate a security event?
+Escalating a security event: five criteria
 
 ???
 
@@ -42,7 +42,7 @@ What five criteria help an organization decide whether to escalate a security ev
 title: From anomaly to recovery in SOC 2®
 section: security-events-and-security-incidents
 
-Four common criteria in the trust services criteria (CC7.2 to CC7.5) trace the path from anomaly to recovery. What does the entity do under each?
+Common criteria CC7.2 to CC7.5
 
 ???
 
@@ -55,7 +55,7 @@ Four common criteria in the trust services criteria (CC7.2 to CC7.5) trace the p
 title: Ransomware with no data taken
 section: incidents-and-breaches
 
-Ransomware encrypts Panda Industries' customer database, but no record leaves the network. Is it a personal data breach under the GDPR?
+Ransomware locks Panda's customer data, none leaves: GDPR breach?
 
 ???
 
@@ -67,7 +67,9 @@ An attack that only takes down a public website holding no personal data is an i
 title: Failed logins, then a success
 section: security-events-and-security-incidents
 
-A SIEM shows 3,000 failed logins to the payroll system in ten minutes, then a successful one from an unknown IP address. Is this an event or an incident?
+3,000 failed payroll logins in ten minutes, then a success from an unknown IP address.
+
+Event or incident?
 
 ???
 
@@ -77,7 +79,7 @@ An **incident**. The pattern points to a brute-force or credential-stuffing atta
 title: First-party vs. third-party coverage
 section: cyber-insurance
 
-In a cyber insurance policy, what does each cover: first-party coverage and third-party coverage?
+Cyber insurance: first-party vs. third-party
 
 ???
 
@@ -88,7 +90,7 @@ In a cyber insurance policy, what does each cover: first-party coverage and thir
 title: Security controls an insurer requires
 section: cyber-insurance
 
-Polar Inc. paid every cyber insurance premium on time but never turned on the multi-factor authentication its policy requires. After a ransomware attack, can the insurer deny the claim?
+Required MFA never on: can a cyber insurer deny the claim?
 
 ???
 
@@ -100,7 +102,7 @@ Late notice of the incident can also jeopardize coverage, so the incident respon
 title: Terms that reduce an insurance payout
 section: retentions-sub-limits-and-waiting-periods
 
-In a cyber insurance policy, what do a retention, a sub-limit, and a waiting period each do?
+Cyber insurance: retention, sub-limit, waiting period
 
 ???
 
@@ -112,7 +114,9 @@ In a cyber insurance policy, what do a retention, a sub-limit, and a waiting per
 title: Computing a cyber insurance payment
 section: retentions-sub-limits-and-waiting-periods
 
-A cyber policy has a \$40,000 retention on costs and an 8-hour waiting period for lost income. An attack costs \$190,000 in forensic work and a 20-hour outage at \$5,000 of income an hour. What does the insurer pay, if no limit applies?
+Cyber policy: \$40,000 retention on costs, 8-hour waiting period. Loss: \$190,000 of forensics, 20-hour outage at \$5,000 an hour.
+
+Insurer pays?
 
 ???
 
@@ -127,7 +131,7 @@ The insured bears the other \$80,000.
 title: Keeping cyber insurance coverage
 section: cyber-insurance
 
-An insurer can deny a cyber claim when a control the policy requires was missing or notice came late. What two steps protect an organization's coverage?
+Cyber insurance: two steps that protect coverage
 
 ???
 
@@ -138,7 +142,7 @@ An insurer can deny a cyber claim when a control the policy requires was missing
 title: Incident commander vs. team lead
 section: roles-and-responsibilities
 
-In an incident response plan, how does the incident commander's role differ from the response team lead's?
+Incident commander vs. response team lead
 
 ???
 
@@ -149,7 +153,7 @@ In an incident response plan, how does the incident commander's role differ from
 title: Communicating during an email compromise
 section: out-of-band-communication
 
-An attacker has administrator access to Grizzly Inc.'s email server. How should the response team communicate, and why?
+Attacker controls email: how should responders communicate?
 
 ???
 
@@ -161,7 +165,9 @@ The attacker may be reading email and chat, and could see when to hide or strike
 title: When the HIPAA notice clock starts
 section: when-the-hipaa-clock-starts
 
-A clerk at Koala Clinic causes a breach of unsecured health information on May 1. A coworker notices it on May 5, and the privacy officer hears on May 20. From which date does HIPAA's 60-day limit run?
+Clerk causes a HIPAA breach May 1, coworker notices May 5, privacy officer hears May 20.
+
+60 days run from?
 
 ???
 
@@ -173,7 +179,7 @@ A breach also counts as discovered when reasonable diligence would have found it
 title: GDPR notice with incomplete facts
 section: what-the-notice-to-the-authority-contains
 
-A controller is 70 hours into its 72-hour GDPR deadline and still does not know how many people a breach affected. What should it do?
+GDPR breach, 72-hour deadline near, facts incomplete: do what?
 
 ???
 
@@ -185,7 +191,7 @@ Whether or not it notifies, the controller must document every breach.
 title: Lost laptop with an encrypted drive
 section: encrypted-data-and-the-duty-to-notify
 
-A clinic's laptop holding patient records is lost. Its drive was encrypted as HHS guidance specifies. What one more fact decides whether HIPAA requires breach notices?
+Lost encrypted laptop: what fact decides HIPAA notice?
 
 ???
 
@@ -197,7 +203,7 @@ If the key was lost with the laptop, the drive is treated as unencrypted.
 title: Four phases of incident response
 section: phases-of-incident-response
 
-What are the four phases of incident response in the widely taught NIST SP 800-61, Revision 2 model?
+NIST SP 800-61, Revision 2: four response phases
 
 ???
 
@@ -212,11 +218,7 @@ The phases loop in practice: findings during containment often send the team bac
 title: Containment, eradication, or recovery
 section: phases-of-incident-response
 
-Which part of incident response is each?
-
-- Patching the flaw the attacker used
-- Restoring data from verified clean backups
-- Disconnecting the infected server from the network
+Incident response part: patching, restoring, disconnecting
 
 ???
 
@@ -230,7 +232,7 @@ Containment comes first, then eradication, then recovery.
 title: Response phases and CSF 2.0 Functions
 section: phases-of-incident-response
 
-NIST SP 800-61, Revision 3 organizes incident response around the CSF 2.0 Functions. Which Functions are preparation, and which are the incident response itself?
+CSF 2.0 Functions: preparation vs. incident response
 
 ???
 
@@ -243,7 +245,7 @@ Lessons learned feed the Improvement category of **Identify**, at any time rathe
 title: Order of collecting evidence
 section: preserving-evidence
 
-A responder finds malware on a running server. What evidence should be captured first, and how should the server be contained in the meantime?
+Malware on a running server: first evidence to capture
 
 ???
 
@@ -255,7 +257,7 @@ Contain the server by **disconnecting it from the network**, not by shutting it 
 title: Forensic image and its hash
 section: preserving-evidence
 
-What is a forensic image, and why is its hash recorded when it is made?
+Forensic image
 
 ???
 
@@ -265,7 +267,7 @@ An **exact bit-for-bit copy** of a disk. Analysts work on copies of the image, a
 title: Chain of custody
 section: preserving-evidence
 
-What does a chain of custody record, and what happens if it has a gap?
+Chain of custody
 
 ???
 
@@ -277,7 +279,7 @@ A gap lets an opposing party argue that the evidence could have been altered, wh
 title: Testing whether a plan was followed
 section: testing-whether-the-entity-followed-its-plan
 
-What is the CPA's basic approach to testing whether an entity responded to incidents in accordance with its incident response plan?
+CPA's basic test of incident response plan compliance
 
 ???
 
@@ -289,7 +291,9 @@ Reading the plan alone shows only how the response was designed.
 title: Findings from a slow response
 section: testing-whether-the-entity-followed-its-plan
 
-Kodiak Corp.'s plan requires escalation within 1 hour. One incident took 6 hours because the on-call manager was unreachable and the plan names no backup. What two findings should the CPA report?
+Escalation due in 1 hour took 6: manager unreachable, no backup named.
+
+CPA's two findings?
 
 ???
 
@@ -300,7 +304,7 @@ Kodiak Corp.'s plan requires escalation within 1 hour. One incident took 6 hours
 title: Period with no incidents
 section: when-no-incident-occurred
 
-In a SOC 2® Type 2 examination, no security incident occurred during the period. How does the service auditor report on a control that operates only when one occurs?
+SOC 2® Type 2: reporting an incident control with no incidents
 
 ???
 
@@ -312,7 +316,7 @@ The auditor still tests related controls that did operate, such as daily alert m
 title: Empty incident log
 section: when-no-incident-occurred
 
-A company's incident log is empty for the year. How does the auditor confirm that no incidents really occurred?
+Empty incident log: confirming no incidents occurred
 
 ???
 
@@ -324,10 +328,7 @@ An empty log may only mean that incidents went unrecognized or unrecorded.
 title: Evidence that a plan was followed
 section: testing-whether-the-entity-followed-its-plan
 
-A CPA tests whether a company followed its incident response plan after a breach. What evidence would show each?
-
-1. The response steps taken
-2. Their timing, and the notices sent
+Incident response evidence: (1) steps taken, (2) timing and notices
 
 ???
 
@@ -338,7 +339,7 @@ A CPA tests whether a company followed its incident response plan after a breach
 title: Testing the post-incident review
 section: testing-whether-the-entity-followed-its-plan
 
-What should a CPA confirm when inspecting a company's post-incident review, and what evidence shows it?
+Post-incident review: what the CPA confirms
 
 ???
 
@@ -348,7 +349,7 @@ That the **root cause was identified** and the **plan was updated**. The evidenc
 title: Interviewing the response team
 section: testing-whether-the-entity-followed-its-plan
 
-When testing whether an incident response plan was followed, what does a CPA learn from interviewing the response team?
+Interviewing the response team: what the CPA learns
 
 ???
 

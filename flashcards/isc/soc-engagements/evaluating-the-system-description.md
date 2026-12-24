@@ -6,7 +6,7 @@ chapter: isc-evaluating-the-system-description
 title: First step in the comparison
 section: comparing-the-description-to-the-criteria
 
-When comparing management's draft system description with the criteria, what does the service auditor do before mapping the draft, and why?
+SOC 2®: first step before mapping a draft description
 
 ???
 
@@ -18,7 +18,7 @@ Comparing the draft with those expectations is how omissions show up.
 title: Kinds of description misstatement
 section: comparing-the-description-to-the-criteria
 
-What four kinds of description misstatement does the SOC 2® guide list?
+SOC 2® description misstatements: four kinds
 
 ???
 
@@ -31,7 +31,7 @@ What four kinds of description misstatement does the SOC 2® guide list?
 title: Advertising in a description
 section: comparing-the-description-to-the-criteria
 
-A draft SOC 2® description says the system has "unmatched, military-grade protection." Which kind of description misstatement is this, and why?
+"Military-grade protection" in a SOC 2® description: kind of misstatement?
 
 ???
 
@@ -43,7 +43,7 @@ If management refuses, the service auditor modifies the opinion on the descripti
 title: Materiality of a description misstatement
 section: materiality-and-the-effect-on-the-report
 
-What question decides whether a misstatement in a system description is material?
+Material system description misstatement: deciding question
 
 ???
 
@@ -55,7 +55,7 @@ The answer is mostly qualitative, because the description is mostly narrative.
 title: Which omission is material
 section: materiality-and-the-effect-on-the-report
 
-Which omission from a SOC 2® description is material: the CSOCs for a carved-out vendor that runs the back office, or the physical controls over a site that stores encrypted backup tapes?
+Material SOC 2® omission: vendor's CSOCs or physical controls over encrypted tapes?
 
 ???
 
@@ -65,7 +65,7 @@ Which omission from a SOC 2® description is material: the CSOCs for a carved-ou
 title: Qualified vs. adverse on the description
 section: materiality-and-the-effect-on-the-report
 
-Management refuses to correct a material misstatement in the system description. When is the opinion on the description qualified, and when is it adverse?
+SOC description misstatement: qualified vs. adverse
 
 ???
 
@@ -76,7 +76,7 @@ Management refuses to correct a material misstatement in the system description.
 title: Undisclosed subservice organization
 section: materiality-and-the-effect-on-the-report
 
-Management refuses to disclose a subservice organization in its SOC 2® description. Why is this misstatement often pervasive, and what opinion on the description would follow?
+SOC 2®: undisclosed subservice organization. Why often pervasive?
 
 ???
 
@@ -86,7 +86,7 @@ It distorts the system components (DC3), the controls (DC5), and the subservice 
 title: Omitted Trust Services criterion
 section: materiality-and-the-effect-on-the-report
 
-Management leaves out a Trust Services criterion that applies to its system and refuses to add it. What does the service auditor do?
+Refusal to add an applicable Trust Services criterion: response
 
 ???
 
@@ -96,7 +96,7 @@ Management leaves out a Trust Services criterion that applies to its system and 
 title: Effect of one opinion on the others
 section: materiality-and-the-effect-on-the-report
 
-A SOC 2® Type 2 report gives opinions on the description, design, and operating effectiveness. What happens to the other two if the opinion on the description is qualified, and what if it is adverse?
+SOC 2® description opinion qualified vs. adverse: effect on the other two
 
 ???
 
@@ -107,7 +107,7 @@ A SOC 2® Type 2 report gives opinions on the description, design, and operating
 title: Intentional misstatement
 section: intentional-misstatements
 
-Management deletes a system incident from the draft description to protect contract renewals. How does intent affect whether the omission is material?
+System description omission: effect of intent on materiality
 
 ???
 
@@ -117,7 +117,7 @@ It makes the omission **more likely to be material** than the same omission made
 title: Response to a deliberate omission
 section: intentional-misstatements
 
-Management deliberately left an incident out of its system description. Beyond the omission itself, what does the service auditor reconsider, and what further steps might it take?
+Deliberate description omission: what the auditor reconsiders
 
 ???
 
@@ -129,7 +129,7 @@ It considers **extending its procedures** or, if the doubt is serious enough, **
 title: Lost records behind a disclosure
 section: scope-limitations-on-the-description
 
-Four months of help desk records were lost, and no other evidence shows whether the incident disclosures are complete. Is this a description misstatement, and which opinions can result?
+Four months of incident records lost: description misstatement?
 
 ???
 
@@ -142,7 +142,7 @@ Four months of help desk records were lost, and no other evidence shows whether 
 title: Corrected before the report is issued
 section: when-management-corrects-the-description
 
-Before a SOC 2® Type 2 report is issued, management corrects an omission in the description and fixes a control that had deviations. Which of the two does the service auditor's report still mention?
+SOC 2® Type 2: still reported after a fix, a description omission or deviations?
 
 ???
 
@@ -154,7 +154,9 @@ The corrected omission leaves no trace, because the opinion addresses the descri
 title: Overstated backup frequency
 section: comparing-the-description-to-the-criteria
 
-A draft description says customer data is backed up hourly. Backups actually run every 24 hours. What kind of description misstatement is this, and is it likely to be material?
+Description says hourly backups; they run every 24 hours.
+
+Kind of misstatement?
 
 ???
 
@@ -166,7 +168,9 @@ It is **likely material**, because backup frequency determines how much data cus
 title: Refusal to correct the description
 section: materiality-and-the-effect-on-the-report
 
-Management will not correct a material misstatement about how often backups run. The rest of its SOC 2® description is accurate. Which opinion is modified, and what does the service auditor evaluate separately?
+SOC 2® description misstates only backup frequency, uncorrected.
+
+Which opinion is modified?
 
 ???
 
@@ -178,7 +182,7 @@ Separately, the service auditor evaluates whether the backups as they really run
 title: Missed commitment and DC2
 section: solution
 
-A provider's SOC 2® description states its uptime commitment, but an outage caused it to miss that commitment. Is DC2, on service commitments, still met?
+Is DC2 met if a disclosed uptime commitment was missed?
 
 ???
 
@@ -190,7 +194,7 @@ The outage belongs in the description under DC4, and the service auditor evaluat
 title: Licensed software and the boundaries
 section: solution
 
-Customers report outages through a help desk portal that Kodiak licenses from another software company. Is the portal inside the boundaries of Kodiak's system?
+Licensed outage-reporting portal: inside the system boundaries?
 
 ???
 
@@ -200,7 +204,9 @@ Customers report outages through a help desk portal that Kodiak licenses from an
 title: Measuring a missed availability commitment
 section: solution
 
-Koala Co. commits to 99.5% availability each month. In a 30-day month (720 hours), its platform was down for 18 hours. What was its availability, and how much downtime did the commitment allow?
+99.5% monthly availability commitment; 720-hour month; 18 hours down.
+
+Actual availability, and downtime allowed?
 
 ???
 
@@ -212,7 +218,7 @@ At five times the downtime allowed, this is likely a significant failure to meet
 title: Control that exists only in policy
 section: solution
 
-A SOC 2® description says the network team reviews firewall rules every month. The review is written into policy, but it has never been performed. Is this an operating deviation?
+Described control never once performed: operating deviation?
 
 ???
 
@@ -224,7 +230,7 @@ The statement comes out, and the service auditor then judges whether the criteri
 title: Customers who use their own sign-in
 section: solution
 
-Some customers sign in to a provider's application through their own identity provider, which bypasses the application's multi-factor authentication. What should the provider's SOC 2® description add?
+SOC 2® description: what to add if customers' own sign-in bypasses the app's MFA
 
 ???
 
@@ -234,7 +240,9 @@ A **complementary user entity control (CUEC)**: those customers enforce strong a
 title: Support console left out
 section: conclusions-and-report-effect
 
-Management refuses to include its support console in the system boundaries, though 15 agents use it to view customer data. The rest of the SOC 2® description meets the criteria. What is the opinion on the description?
+SOC 2® description omits only a support console showing customer data, uncorrected.
+
+Opinion on the description?
 
 ???
 
@@ -244,7 +252,9 @@ Management refuses to include its support console in the system boundaries, thou
 title: Services a SOC 1® description covers
 section: a-shorter-soc-1-comparison-bear-co
 
-Grizzly Inc. calculates and files sales taxes for its clients, and it also sells them training videos. Which service must its SOC 1® description cover, and what else must be included for that service?
+SOC 1®: Grizzly files clients' sales taxes and sells them training videos.
+
+Service to describe?
 
 ???
 
@@ -256,7 +266,7 @@ A service with no effect on clients' accounting may stay out.
 title: IT objectives in a SOC 1® description
 section: control-objectives-for-it-general-controls
 
-Why does the SOC 1® description of a heavily automated service usually need control objectives for logical access and program changes?
+SOC 1®, automated service: why access and program change objectives?
 
 ???
 

@@ -6,7 +6,7 @@ chapter: bar-fund-balances-and-components
 title: Five fund balance classifications
 section: the-five-classifications
 
-What are the five classifications of a governmental fund's fund balance, from most to least constrained?
+Fund balance: five classifications
 
 ???
 
@@ -22,7 +22,7 @@ The first is about the form of the resource. The other four, together called spe
 title: Nonspendable fund balance
 section: nonspendable
 
-What two kinds of amounts in a governmental fund are nonspendable fund balance?
+Nonspendable fund balance: two kinds
 
 ???
 
@@ -35,7 +35,7 @@ Nonspendable means not spendable now, not "never spent."
 title: Long-term receivables in fund balance
 section: nonspendable
 
-A city's General Fund holds a \$50,000 long-term loan receivable. How is the related fund balance classified, and what changes if a grantor restricts how the collections may be used?
+General Fund long-term receivable: fund balance class? If restricted?
 
 ???
 
@@ -45,7 +45,7 @@ A city's General Fund holds a \$50,000 long-term loan receivable. How is the rel
 title: Sources of restricted fund balance
 section: restricted
 
-Who or what can make a governmental fund's fund balance restricted?
+Restricted fund balance: who or what can restrict it
 
 ???
 
@@ -56,7 +56,7 @@ Who or what can make a governmental fund's fund balance restricted?
 title: Committed fund balance
 section: committed
 
-What makes a governmental fund's fund balance committed, and what must happen by year-end?
+Committed fund balance: what it takes
 
 ???
 
@@ -68,7 +68,7 @@ The action must be taken **before year-end**, though the exact amount may be det
 title: Assigned fund balance
 section: assigned
 
-What makes a General Fund amount assigned, and who may assign it?
+Assigned fund balance: what it takes
 
 ???
 
@@ -80,7 +80,9 @@ The governing body may express the intent, or a body or official **it has delega
 title: Fund balance used in next year's budget
 section: assigned
 
-A city's next-year General Fund budget has revenues of \$5,000,000 and expenditures of \$5,200,000, using existing fund balance to cover the gap. How is that fund balance classified at this year-end?
+Next year's General Fund budget: revenues \$5,000,000, expenditures \$5,200,000, gap covered by fund balance.
+
+Classified now as?
 
 ???
 
@@ -92,7 +94,7 @@ An assignment can never push unassigned fund balance below zero, so less is assi
 title: Residual in other governmental funds
 section: assigned
 
-A capital projects fund has resources that are not nonspendable, restricted, or committed. How are they classified?
+Residual fund balance, capital projects fund
 
 ???
 
@@ -102,7 +104,7 @@ A capital projects fund has resources that are not nonspendable, restricted, or 
 title: Unassigned fund balance by fund
 section: unassigned
 
-Which governmental funds can report a positive unassigned fund balance, and which a negative one?
+Unassigned fund balance: which funds positive, which negative?
 
 ???
 
@@ -114,7 +116,7 @@ Another governmental fund can report unassigned fund balance only as a **negativ
 title: Default spending order
 section: spending-order
 
-Which parts of the fund balance spending order does GASB 54 set by default, and which does it leave to the government?
+GASB 54 spending order: default vs. government's choice
 
 ???
 
@@ -126,7 +128,9 @@ Which parts of the fund balance spending order does GASB 54 set by default, and 
 title: Applying the spending order
 section: spending-order
 
-A \$100,000 General Fund expenditure qualifies for \$30,000 of restricted, \$50,000 of committed, and \$60,000 of assigned fund balance. The city spends restricted amounts first and has no other policy. How much of each does it use?
+\$100,000 spent. Available: \$30,000 restricted, \$50,000 committed, \$60,000 assigned. Restricted goes first, no other policy.
+
+Amount of each used?
 
 ???
 
@@ -136,7 +140,7 @@ A \$100,000 General Fund expenditure qualifies for \$30,000 of restricted, \$50,
 title: Permanent fund classifications
 section: fund-balance-by-fund-type
 
-How does a permanent fund classify its principal and its spendable earnings?
+Permanent fund: principal vs. spendable earnings
 
 ???
 
@@ -148,7 +152,7 @@ How does a permanent fund classify its principal and its spendable earnings?
 title: Foundation of a special revenue fund
 section: special-revenue-funds
 
-Under GASB 54, what must be the foundation of a special revenue fund?
+Special revenue fund: required foundation
 
 ???
 
@@ -160,7 +164,7 @@ Assigned resources and transfers may also flow in, but they cannot be the founda
 title: Program funded mainly by transfers
 section: special-revenue-funds
 
-A city's arts program is financed mainly by General Fund transfers that the finance director assigns to it. Can the city report the program in a special revenue fund?
+Program funded mainly by assigned transfers: special revenue fund?
 
 ???
 
@@ -172,7 +176,9 @@ The same follows when a dedicated grant that supported a special revenue fund en
 title: Informal rainy day amount
 section: stabilization-arrangements
 
-A city manager informally earmarks \$400,000 of the General Fund as a "rainy day" amount, with no conditions for its use. How is it classified?
+City manager informally earmarks \$400,000 for a rainy day, no conditions for use.
+
+Fund balance classification?
 
 ???
 
@@ -182,7 +188,7 @@ A city manager informally earmarks \$400,000 of the General Fund as a "rainy day
 title: Stabilization amount set by ordinance
 section: stabilization-arrangements
 
-A council creates a General Fund stabilization amount by ordinance. What must be true of its conditions for use before it can be committed, and does "to offset an anticipated revenue shortfall" qualify?
+Committed stabilization amount: conditions for its use
 
 ???
 
@@ -194,7 +200,9 @@ An anticipated revenue shortfall **does not qualify**, because shortfalls can be
 title: Minimum fund balance policy
 section: minimum-fund-balance-policies-and-disclosures
 
-A county's policy requires General Fund fund balance of at least \$3,000,000. How does the policy affect the fund balance classifications?
+Policy requires General Fund fund balance of at least \$3,000,000.
+
+Effect on classifications?
 
 ???
 
@@ -204,7 +212,9 @@ A county's policy requires General Fund fund balance of at least \$3,000,000. Ho
 title: Year-end reclassification entry
 section: adjusting-classifications-at-year-end
 
-All of a General Fund's activity was closed to unassigned. Nonspendable fund balance must now rise \$15,000, and committed must fall \$80,000. What entry adjusts the classifications?
+General Fund activity closed to unassigned. Nonspendable must rise \$15,000, committed must fall \$80,000.
+
+Reclassification entry?
 
 ???
 
@@ -220,7 +230,9 @@ Total fund balance does not change.
 title: Year-end changes in classifications
 section: adjusting-classifications-at-year-end
 
-A General Fund began the year with \$40,000 nonspendable for supplies and \$200,000 committed to a trail. It spent \$80,000 on the trail, and supplies are now \$55,000. How does each classification change?
+General Fund: \$40,000 nonspendable supplies, \$200,000 committed to a trail. Trail spending \$80,000, supplies now \$55,000.
+
+Change in each?
 
 ???
 
@@ -233,7 +245,9 @@ Bring each balance to its year-end amount.
 title: Computing unassigned fund balance
 section: comprehensive-example
 
-A General Fund has fund balance of \$1,000,000, including \$30,000 for inventory, \$150,000 of an unspent state grant, \$300,000 set aside by ordinance, and \$70,000 assigned by the finance director. How much is unassigned?
+General Fund \$1,000,000: inventory \$30,000, unspent state grant \$150,000, set by ordinance \$300,000, assigned \$70,000.
+
+Unassigned?
 
 ???
 
@@ -243,7 +257,7 @@ A General Fund has fund balance of \$1,000,000, including \$30,000 for inventory
 title: Nonspendable amounts in net position
 section: fund-balance-vs-net-position
 
-How are a governmental fund's nonspendable inventory and a permanent fund's principal reported in government-wide net position?
+Net position: nonspendable inventory vs. permanent fund principal
 
 ???
 

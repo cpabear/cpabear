@@ -6,7 +6,7 @@ chapter: isc-sql-joins-and-query-review
 title: Inner join
 section: inner-joins
 
-Which rows does an inner join return, and what is the completeness risk?
+Inner join: rows returned
 
 ???
 
@@ -16,7 +16,9 @@ Only rows with a match in **both** tables. Rows with no match are **dropped with
 title: Reconciling a joined result
 section: inner-joins
 
-A list of open invoices, inner joined to Customers for the names, totals \$91,500. The Invoices table alone shows \$96,000 open. What is the likely cause?
+Open invoices inner joined to Customers total \$91,500. Invoices alone shows \$96,000 open.
+
+Likely cause?
 
 ???
 
@@ -26,7 +28,9 @@ A list of open invoices, inner joined to Customers for the names, totals \$91,50
 title: Joining invoices to a contacts table
 section: inner-joins
 
-Koala Co. has 3 invoices totaling \$25,000 and two rows in a CustomerContacts table. Invoices is inner joined to CustomerContacts on CustomerID. How many rows does Koala get, and what do its amounts total?
+One customer's 3 invoices, totaling \$25,000, are inner joined to its two contact rows.
+
+Rows returned, and total?
 
 ???
 
@@ -36,7 +40,9 @@ Koala Co. has 3 invoices totaling \$25,000 and two rows in a CustomerContacts ta
 title: Missing join condition
 section: missing-join-conditions
 
-A query lists Invoices (10 rows, \$80,000) and Customers (4 rows) in `FROM` with nothing relating them. How many rows come back, what does `SUM(Amount)` show, and what is the result called?
+Invoices (10 rows, \$80,000) and Customers (4 rows) in `FROM`, no join condition.
+
+Rows, `SUM(Amount)`, and name of the result?
 
 ???
 
@@ -46,7 +52,7 @@ A query lists Invoices (10 rows, \$80,000) and Customers (4 rows) in `FROM` with
 title: Left join
 section: left-joins-and-finding-unmatched-records
 
-Which rows does a left join return, and what appears where there is no match?
+Left join: rows returned
 
 ???
 
@@ -74,7 +80,7 @@ WHERE i.InvoiceID IS NULL;
 title: Counting matches in a left join
 section: left-joins-and-finding-unmatched-records
 
-Vendors is left joined to Payments and grouped by vendor. For a vendor with no payments, what do `COUNT(*)` and `COUNT(p.PaymentID)` show?
+Left join, vendor with no payments: `COUNT(*)` vs. `COUNT(p.PaymentID)`
 
 ???
 
@@ -87,7 +93,7 @@ To count matches, count a column from the right table.
 title: ON vs. WHERE in left joins
 section: left-joins-and-finding-unmatched-records
 
-Why does this query leave out customers with no open invoices, and how is it fixed?
+Why does this omit customers with no open invoices?
 
 ```sql
 SELECT c.CustomerName, i.Amount
@@ -107,7 +113,7 @@ WHERE i.Status = 'Open';
 title: Join for a two-way comparison
 section: right-and-full-outer-joins
 
-Which join suits a two-way comparison, such as reconciling a subledger to a bank file, and why?
+Two-way comparison, subledger to bank file: which join?
 
 ???
 
@@ -117,7 +123,9 @@ A **full outer join**. It keeps every row from both tables, matched where possib
 title: Row counts by join type
 section: right-and-full-outer-joins
 
-Payments has three rows, for vendors V1, V2, and V9. Vendors has one row each for V1, V2, and V3. Joined on vendor, how many rows does each return: an inner join, a left join from Payments, a full outer join?
+Payments to vendors V1, V2, V9. Vendors: V1, V2, V3. One row each.
+
+Rows: inner, left from Payments, full outer?
 
 ???
 
@@ -129,13 +137,15 @@ Payments has three rows, for vendors V1, V2, and V9. Vendors has one row each fo
 title: NOT IN with a subquery
 section: subqueries
 
-One UserID in the AuthUsers table is NULL. What does this query return, and how is it fixed?
+One UserID in AuthUsers is NULL.
 
 ```sql
 SELECT EntryID FROM Entries
 WHERE PostedBy NOT IN
   (SELECT UserID FROM AuthUsers);
 ```
+
+What does this return?
 
 ???
 
@@ -147,7 +157,7 @@ Add `WHERE UserID IS NOT NULL` inside the subquery, or rewrite the test as a lef
 title: Benchmark set by a subquery
 section: subqueries-that-return-one-value
 
-The open invoices are 3000 and 5000, and the only paid one is 10000. Which does this query return?
+Open invoices: 3000 and 5000. Paid: 10000. Which does this return?
 
 ```sql
 SELECT ID FROM Invoices
@@ -165,7 +175,7 @@ WHERE Status = 'Open'
 title: EXISTS vs. a join
 section: exists-and-not-exists
 
-A vendor has five payments. How many times is the vendor returned by a query that tests `EXISTS` on Payments, and by one that inner joins to Payments?
+Vendor with five payments: rows from `EXISTS` vs. inner join
 
 ???
 
@@ -176,7 +186,9 @@ A vendor has five payments. How many times is the vendor returned by a query tha
 title: UNION vs. UNION ALL
 section: stacking-results-with-union
 
-Two divisions each paid vendor 40 \$6,000. An analyst stacks the two payment files, selecting only VendorID and Amount. What do `UNION` and `UNION ALL` return?
+Two files each show vendor 40 paid \$6,000. Stack VendorID and Amount.
+
+`UNION` vs. `UNION ALL` result?
 
 ???
 
@@ -189,7 +201,7 @@ For a population, use `UNION ALL`, and reconcile the count to the sum of the two
 title: How UNION matches columns
 section: stacking-results-with-union
 
-When `UNION ALL` stacks two queries, how are their columns matched, and what error can that hide?
+`UNION ALL`: how columns are matched
 
 ???
 
@@ -199,7 +211,7 @@ When `UNION ALL` stacks two queries, how are their columns matched, and what err
 title: Vendor totals by type of join
 section: left-joins-and-finding-unmatched-records
 
-Vendors holds four vendors, one of them with no payments. A query joins it to Payments and totals the payments by vendor. What does a left join from Vendors return, and what does an inner join return?
+Four vendors, one without payments: left vs. inner join rows
 
 ???
 
@@ -210,7 +222,7 @@ Vendors holds four vendors, one of them with no payments. A query joins it to Pa
 title: Payments report for vendor cleanup
 section: left-joins-and-finding-unmatched-records
 
-A report of total payments by vendor will also be used to spot inactive vendors that should be removed. Which join does it need, and why?
+Payments report to spot inactive vendors: which join?
 
 ???
 
@@ -220,7 +232,7 @@ A **left join from Vendors to Payments**. It shows the whole vendor master file,
 title: Payroll joined to employees
 section: left-joins-and-finding-unmatched-records
 
-To find payments to terminated employees, an analyst inner joins Payroll to Employees. What improper payment can this never find, and what would find it?
+Payroll inner joined to Employees: which payment is missed?
 
 ???
 
@@ -230,7 +242,7 @@ A payment to someone **not in Employees at all**, such as a ghost employee. The 
 title: Cleaning text before matching
 section: string-functions
 
-A test joins vendor addresses to employee addresses with `v.Address = e.Address` and finds no matches. Why might it still have missed some, and which two functions help?
+`v.Address = e.Address` finds nothing: why might it miss some?
 
 ???
 
@@ -258,7 +270,7 @@ What does each return?
 title: Keyword search on descriptions
 section: searching-descriptions-for-keywords
 
-A journal entry search uses `UPPER(Description) LIKE 'REVERS%'`. Which does it find: "Reversal of accrual", "accrual reversal"?
+`UPPER(Description) LIKE 'REVERS%'`: "Reversal of accrual" or "accrual reversal"?
 
 ???
 
@@ -270,7 +282,7 @@ No keyword search finds entries with blank or uninformative descriptions, so it 
 title: Categories of SQL commands
 section: commands-that-change-data-or-structure
 
-Classify these commands as data manipulation (DML), data definition (DDL), or data control (DCL): `DROP`, `GRANT`, `UPDATE`, `ALTER`, `DELETE`, `REVOKE`.
+DML vs. DDL vs. DCL
 
 ???
 
@@ -282,7 +294,7 @@ Classify these commands as data manipulation (DML), data definition (DDL), or da
 title: Direct data changes in production
 section: commands-that-change-data-or-structure
 
-Why should `INSERT`, `UPDATE`, and `DELETE` run directly on production data be restricted, approved, and logged?
+Why restrict direct DML on production data?
 
 ???
 
@@ -292,7 +304,7 @@ They **bypass the application's edit checks and approvals**. They also act on ev
 title: COMMIT vs. ROLLBACK
 section: transactions-commit-and-rollback
 
-In a database transaction, what do `COMMIT` and `ROLLBACK` do, and what does atomicity mean?
+`COMMIT`, `ROLLBACK`, and atomicity
 
 ???
 
@@ -304,7 +316,7 @@ In a database transaction, what do `COMMIT` and `ROLLBACK` do, and what does ato
 title: Autocommit mode
 section: transactions-commit-and-rollback
 
-An administrator runs an `UPDATE` with no `WHERE` clause in a tool set to autocommit. Can the administrator roll it back?
+`UPDATE` in autocommit mode: can it be rolled back?
 
 ???
 
@@ -314,7 +326,7 @@ An administrator runs an `UPDATE` with no `WHERE` clause in a tool set to autoco
 title: Developer deleting paid invoices
 section: commands-that-change-data-or-structure
 
-To clean up old records, a developer deletes every paid invoice directly in the production database. What three control weaknesses does this show?
+Developer deletes invoices in production: three weaknesses
 
 ???
 
@@ -326,7 +338,7 @@ To clean up old records, a developer deletes every paid invoice directly in the 
 title: Limiting production database changes
 section: commands-that-change-data-or-structure
 
-Developers can run `UPDATE` and `DELETE` in a production database. What three steps would control this?
+Developers can change production data: three fixes
 
 ???
 
@@ -338,7 +350,7 @@ Developers can run `UPDATE` and `DELETE` in a production database. What three st
 title: Relevant vs. complete data set
 section: examining-a-query-for-relevance-and-completeness
 
-When examining a SQL query, what makes the data set it retrieves relevant, and what makes it complete?
+Query data set: relevant vs. complete
 
 ???
 
@@ -349,7 +361,7 @@ When examining a SQL query, what makes the data set it retrieves relevant, and w
 title: First and last query review steps
 section: examining-a-query-for-relevance-and-completeness
 
-In reviewing a query for relevance and completeness, what comes before reading the SQL, and what comes last?
+Query review: first and last steps
 
 ???
 
@@ -361,7 +373,7 @@ In reviewing a query for relevance and completeness, what comes before reading t
 title: Sign conventions in a revenue query
 section: example-revenue-journal-entries
 
-A system stores debits as positive amounts and credits as negative ones. An auditor's query for all revenue entries includes `Amount > 0`. What does it return?
+Credits stored as negatives: what does `Amount > 0` find in revenue?
 
 ???
 
@@ -371,7 +383,7 @@ A system stores debits as positive amounts and credits as negative ones. An audi
 title: Duplicate payments query
 section: example-duplicate-payments
 
-Text is compared exactly. This query groups payments by Vendor, InvoiceNo, and Amount with `HAVING COUNT(*) > 1`. Which duplicates does it find?
+Exact text, grouped by all columns, `HAVING COUNT(*) > 1`: duplicates found?
 
 | Vendor | InvoiceNo | Amount |
 |---:|---|---:|
@@ -388,7 +400,7 @@ Text is compared exactly. This query groups payments by Vendor, InvoiceNo, and A
 title: Self-join for near duplicates
 section: near-duplicates-with-a-self-join
 
-A query joins Payments to itself, as p1 and p2, on the same vendor and amount. What two jobs does the added condition `p1.PaymentID < p2.PaymentID` do?
+Self-join: two jobs of `p1.PaymentID < p2.PaymentID`
 
 ???
 
@@ -401,7 +413,7 @@ Writing `<>` instead does only the first, so every pair appears twice.
 title: Counting pairs from a self-join
 section: near-duplicates-with-a-self-join
 
-Four payments share one vendor and amount. How many rows does a self-join on vendor and amount return for them, with `p1.PaymentID < p2.PaymentID`?
+Four matching payments, self-join with `p1.PaymentID < p2.PaymentID`: rows?
 
 ???
 
@@ -411,7 +423,7 @@ Four payments share one vendor and amount. How many rows does a self-join on ven
 title: Gaps in a credit limit report
 section: example-customers-over-their-credit-limit
 
-A report inner joins Customers to unpaid Invoices and keeps customers `HAVING SUM(Amount) > CreditLimit`. Which two groups that credit control needs to see can it never show?
+Inner join, `HAVING SUM(Amount) > CreditLimit`: two groups never shown
 
 ???
 
@@ -422,7 +434,7 @@ A report inner joins Customers to unpaid Invoices and keeps customers `HAVING SU
 title: NULL termination dates
 section: examining-a-query-for-relevance-and-completeness
 
-A payroll test keeps rows where `TerminationDate < PayDate`. The date is NULL for current employees. Which terminated employees does it miss?
+`TerminationDate < PayDate`: which terminated staff are missed?
 
 ???
 
@@ -432,7 +444,7 @@ A payroll test keeps rows where `TerminationDate < PayDate`. The date is NULL fo
 title: LIMIT and TOP
 section: dialect-differences
 
-A query for the ten largest payments ends with `LIMIT 10` (or uses `TOP 10`) and has no `ORDER BY`. What does it return?
+`LIMIT 10` without `ORDER BY` returns what?
 
 ???
 

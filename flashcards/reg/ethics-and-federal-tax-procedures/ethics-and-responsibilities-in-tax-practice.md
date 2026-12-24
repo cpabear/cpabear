@@ -6,7 +6,7 @@ chapter: reg-ethics-and-responsibilities-in-tax-practice
 title: Unlimited practice before the IRS
 section: who-may-practice
 
-Which three kinds of practitioners may represent any client on any matter before the IRS?
+Unlimited practice before the IRS: who has it?
 
 ???
 
@@ -18,7 +18,7 @@ Enrolled actuaries and enrolled retirement plan agents are limited to retirement
 title: Annual Filing Season Program rights
 section: who-may-practice
 
-An unenrolled preparer completes the IRS's Annual Filing Season Program. Which clients may the preparer represent, and before whom?
+Annual Filing Season Program: representation rights
 
 ???
 
@@ -30,7 +30,7 @@ A paid preparer without the program may not represent clients at all.
 title: Employee who represents a corporation
 section: limited-practice-without-enrollment
 
-A corporation's full-time controller is not a CPA, attorney, or enrolled agent. May the controller represent the corporation before IRS Appeals, and may the controller represent its shareholders?
+Unlicensed full-time controller at Appeals: corporation? Shareholders?
 
 ???
 
@@ -42,7 +42,7 @@ An outside bookkeeper paid by the hour would not qualify.
 title: Error on a client's prior return
 section: duties-of-every-practitioner
 
-Under Circular 230, what must a practitioner do on discovering an error on a client's prior return, and must the IRS be told?
+Error on a client's prior return: Circular 230 duty
 
 ???
 
@@ -54,7 +54,7 @@ If the error would carry into a return being prepared now, the return-position r
 title: Relying on client information
 section: duties-of-every-practitioner
 
-A client gives a CPA a list of deductions. Must the CPA verify it, and when must the CPA ask questions?
+Client's list of deductions: must the CPA verify it?
 
 ???
 
@@ -66,7 +66,7 @@ The CPA must inquire when the information looks **incorrect, inconsistent, or in
 title: Going ahead despite a conflict
 section: conflicts-of-interest
 
-Under Circular 230, what three conditions let a practitioner represent clients despite a conflict of interest?
+Circular 230 conflict of interest: three conditions
 
 ???
 
@@ -78,7 +78,7 @@ Under Circular 230, what three conditions let a practitioner represent clients d
 title: Timing of a conflict consent
 section: conflicts-of-interest
 
-A client gives informed consent to a conflict of interest orally. By when must it be confirmed in writing, and how long must the practitioner keep the writing?
+Oral conflict consent: deadline for the writing
 
 ???
 
@@ -88,7 +88,7 @@ Within a reasonable time, and **no later than 30 days** after the consent. The p
 title: When contingent fees are allowed
 section: fees-records-and-advertising
 
-A practitioner generally may not charge a contingent fee for a matter before the IRS. What three kinds of services are exceptions?
+Contingent fees before the IRS: three exceptions
 
 ???
 
@@ -100,7 +100,7 @@ A practitioner generally may not charge a contingent fee for a matter before the
 title: Client records in a fee dispute
 section: fees-records-and-advertising
 
-A client who has not paid asks for its records back. Under Circular 230, what must the practitioner return, and what may it withhold?
+Circular 230, unpaid fee: records to return vs. withhold
 
 ???
 
@@ -111,7 +111,7 @@ A client who has not paid asks for its records back. Under Circular 230, what mu
 title: Keeping records under state law
 section: fees-records-and-advertising
 
-State law lets a practitioner keep an unpaid client's records. What does Circular 230 still require the practitioner to do?
+State law lets CPA keep client's records: Circular 230 duty
 
 ???
 
@@ -121,7 +121,9 @@ Return the records the client must **attach to its return**, and give the client
 title: Honoring a published fee
 section: publishing-fees-and-soliciting-clients
 
-A tax firm's advertised fixed fee last ran on March 10. A client asks for the service on April 2. Must the firm honor the fee?
+Fixed-fee ad last ran March 10; client asks April 2.
+
+Must the firm honor it?
 
 ???
 
@@ -131,7 +133,7 @@ A tax firm's advertised fixed fee last ran on March 10. A client asks for the se
 title: Best practices vs. compliance procedures
 section: procedures-to-ensure-compliance
 
-Under Circular 230, which failure can lead to discipline: not following the best practices for tax advisors, or a tax practice leader's reckless failure to adopt compliance procedures?
+Circular 230 discipline: ignoring best practices or lacking procedures?
 
 ???
 
@@ -143,7 +145,7 @@ Best practices are aspirations, so failing to follow them does not, by itself, l
 title: Circular 230 sanctions
 section: sanctions
 
-What four sanctions may the IRS Office of Professional Responsibility impose under Circular 230?
+Four sanctions under Circular 230
 
 ???
 
@@ -156,7 +158,7 @@ What four sanctions may the IRS Office of Professional Responsibility impose und
 title: Circular 230 monetary penalty
 section: sanctions
 
-What is the most a Circular 230 monetary penalty can be, and can it be combined with another sanction, such as suspension?
+Circular 230 monetary penalty: maximum
 
 ???
 
@@ -166,7 +168,7 @@ Up to the **gross income derived from the conduct**. It can be imposed alone or 
 title: Tax return preparer
 section: who-is-a-tax-return-preparer
 
-What makes someone a tax return preparer under the Internal Revenue Code?
+Tax return preparer
 
 ???
 
@@ -178,7 +180,7 @@ Someone who prepares a friend's return for free is not a preparer. Every paid pr
 title: Helpers who are not preparers
 section: who-is-a-tax-return-preparer
 
-What three kinds of people are not tax return preparers, even though they are paid and work on a return?
+Paid, but not a tax return preparer: three kinds
 
 ???
 
@@ -190,7 +192,9 @@ What three kinds of people are not tax return preparers, even though they are pa
 title: Substantial portion safe harbor
 section: who-is-a-tax-return-preparer
 
-A nonsigning advisor is paid for advice on one \$30,000 item on an individual's return that shows AGI of \$200,000. Is the item a substantial portion of the return?
+Nonsigning advisor's \$30,000 item; individual's AGI \$200,000.
+
+Substantial portion of the return?
 
 ???
 
@@ -200,7 +204,9 @@ A nonsigning advisor is paid for advice on one \$30,000 item on an individual's 
 title: Who signs a return
 section: signing-and-nonsigning-preparers
 
-At a firm, a senior spends 20 paid hours on a substantial portion of a return, and a manager spends 3 hours with primary responsibility for its overall accuracy. Who is the signing preparer, and what is the other?
+Senior: 20 hours on a return. Manager: 3 hours, primary responsibility.
+
+Signing preparer?
 
 ???
 
@@ -212,7 +218,7 @@ The senior is a **nonsigning preparer**, still subject to preparer penalties.
 title: Confidence level a preparer needs
 section: understatements-due-to-unreasonable-positions-6694a
 
-To avoid the penalty for an unreasonable position, what level of confidence does a preparer need for an undisclosed position, a disclosed position, and a tax shelter position?
+Preparer standard: undisclosed, disclosed, tax shelter
 
 ???
 
@@ -224,7 +230,9 @@ To avoid the penalty for an unreasonable position, what level of confidence does
 title: Penalty for an unreasonable position
 section: understatements-due-to-unreasonable-positions-6694a
 
-A preparer earns \$1,500 for a return with an undisclosed position that the preparer should have known lacked substantial authority. The position causes an understatement. What is the preparer penalty?
+Preparer earns \$1,500 for a return with an unreasonable position.
+
+Preparer penalty?
 
 ???
 
@@ -236,7 +244,9 @@ It does not apply if the preparer shows reasonable cause and good faith.
 title: Penalty for willful or reckless conduct
 section: willful-or-reckless-conduct-6694b
 
-A preparer earns \$8,000 for a return with a fabricated deduction and has already paid a \$4,000 unreasonable-position penalty on it. How much more does the willful conduct penalty add?
+Preparer earns \$8,000, fabricates a deduction, already paid \$4,000 for the unreasonable position.
+
+Added willful penalty?
 
 ???
 
@@ -246,7 +256,7 @@ A preparer earns \$8,000 for a return with a fabricated deduction and has alread
 title: Client's refund check
 section: compliance-failures-6695
 
-A client owes a preparer a fee and offers to have the preparer endorse the client's refund check and deposit it in a client trust account. May the preparer do so?
+May a preparer endorse a client's refund check?
 
 ???
 
@@ -256,7 +266,7 @@ A client owes a preparer a fee and offers to have the preparer endorse the clien
 title: Scope of preparer due diligence
 section: due-diligence-for-credits-and-head-of-household-status
 
-Which three credits and which filing status trigger a paid preparer's special due diligence requirements, including Form 8867?
+Paid preparer due diligence: four triggers
 
 ???
 
@@ -271,7 +281,7 @@ The child and dependent care credit is not on the list.
 title: Counting due diligence penalties
 section: due-diligence-for-credits-and-head-of-household-status
 
-A preparer does no due diligence on a head of household return that claims the earned income credit and the child and dependent care credit. How many due diligence penalties apply?
+Due diligence penalty count: head of household, EIC, dependent care
 
 ???
 
@@ -281,7 +291,7 @@ A preparer does no due diligence on a head of household return that claims the e
 title: Aiding an understatement
 section: other-penalties
 
-Who can owe the penalty for aiding and abetting an understatement of tax, and how much is it for a document on an individual's tax and on a corporation's tax?
+Penalty for aiding an understatement: who owes it?
 
 ???
 
@@ -294,7 +304,7 @@ Who can owe the penalty for aiding and abetting an understatement of tax, and ho
 title: Disclosing client tax information
 section: other-penalties
 
-A preparer knowingly gives a client's tax information to a mortgage broker without consent. What civil and criminal consequences apply?
+Unauthorized disclosure by a preparer: penalties
 
 ???
 
@@ -305,7 +315,7 @@ A preparer knowingly gives a client's tax information to a mortgage broker witho
 title: Injunction against a preparer
 section: injunctions-and-criminal-prosecution
 
-When may a court bar a person from acting as a tax return preparer at all, rather than only order the preparer to stop specific conduct?
+When a court can bar a preparer entirely
 
 ???
 
@@ -317,7 +327,7 @@ Covered conduct includes preparer penalty violations and guaranteeing a refund.
 title: Helping prepare a false return
 section: injunctions-and-criminal-prosecution
 
-A preparer willfully helps prepare a return that is false as to a material matter, and the client does not know. What crime is it, and what is the maximum prison term?
+Willfully aiding a false return: maximum prison term
 
 ???
 

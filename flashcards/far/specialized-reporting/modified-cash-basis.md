@@ -6,7 +6,7 @@ chapter: far-modified-cash-basis
 title: Special purpose framework titles
 section: presentation-rules-and-statement-titles
 
-Why may a company that reports on the modified cash basis not call its statement a "balance sheet," and what is a typical title instead?
+Modified cash basis: why not title it "balance sheet"?
 
 ???
 
@@ -16,7 +16,7 @@ The unmodified title **suggests GAAP**. A typical title is **Statement of Assets
 title: Cash-basis statement titles
 section: presentation-rules-and-statement-titles
 
-What are the typical titles of the balance sheet and income statement equivalents under the pure cash basis?
+Pure cash basis: two statement titles
 
 ???
 
@@ -27,7 +27,7 @@ What are the typical titles of the balance sheet and income statement equivalent
 title: Statement that is not required
 section: presentation-rules-and-statement-titles
 
-Which basic GAAP statement is not required under a special purpose framework, and how are changes in owners' equity shown?
+Special purpose framework: statement not required
 
 ???
 
@@ -37,7 +37,7 @@ The **statement of cash flows** is not required. Changes in owners' equity accou
 title: Basis disclosure
 section: presentation-rules-and-statement-titles
 
-What must the notes to special purpose framework statements say about the basis of accounting?
+Special purpose framework: notes on the basis
 
 ???
 
@@ -47,7 +47,7 @@ They describe the **basis** and **how it differs from GAAP**. The effects of the
 title: Test for a modification
 section: cash-basis-and-modified-cash-basis
 
-What test must each modification to the cash basis pass?
+Cash basis modification: required test
 
 ???
 
@@ -57,7 +57,7 @@ It must have **substantial support**, which generally means it applies the **GAA
 title: Common modifications
 section: cash-basis-and-modified-cash-basis
 
-What are the five most common modifications to the cash basis?
+Five common modifications to the cash basis
 
 ???
 
@@ -71,7 +71,9 @@ What are the five most common modifications to the cash basis?
 title: Modified cash income
 section: example-preparing-modified-cash-basis-statements
 
-A firm's modified cash basis capitalizes equipment and records loans as liabilities. It collects \$180,000 of fees, pays \$110,000 of expenses, borrows \$25,000, and buys equipment for \$40,000. Depreciation is \$8,000. What income does it report?
+Modified cash basis: fees \$180,000, expenses \$110,000, loan liability \$25,000, capitalized equipment \$40,000, depreciation \$8,000.
+
+Income?
 
 ???
 
@@ -83,7 +85,7 @@ The loan is a liability, not revenue. The equipment is an asset, so only its dep
 title: Cash-to-accrual signs
 section: converting-cash-basis-to-accrual-basis
 
-To convert cash collected to accrual revenue, do you add or subtract an increase in accounts receivable, and an increase in unearned revenue?
+Cash to accrual revenue: rise in receivables, unearned revenue
 
 ???
 
@@ -96,7 +98,9 @@ Decreases go the other way.
 title: Accrual revenue
 section: converting-cash-basis-to-accrual-basis
 
-Polar Co. collected \$500,000 from customers. Accounts receivable rose from \$40,000 to \$55,000, and unearned revenue fell from \$20,000 to \$12,000. What is accrual-basis revenue?
+Collected \$500,000. Receivables rose from \$40,000 to \$55,000, unearned revenue fell from \$20,000 to \$12,000.
+
+Accrual revenue?
 
 ???
 
@@ -108,7 +112,9 @@ The rise in receivables was earned but not yet collected. The fall in unearned r
 title: Accrual expense
 section: converting-cash-basis-to-accrual-basis
 
-Bear Co. paid \$90,000 for salaries and insurance. Salaries payable fell from \$7,000 to \$4,000, and prepaid insurance rose from \$5,000 to \$9,000. What is accrual-basis expense?
+Paid \$90,000. Salaries payable fell from \$7,000 to \$4,000, prepaid insurance rose from \$5,000 to \$9,000.
+
+Accrual expense?
 
 ???
 
@@ -120,7 +126,9 @@ The \$3,000 paid down last year's salaries, and the \$4,000 pays for future insu
 title: Cost of goods sold from payments
 section: cost-of-goods-sold-from-cash-payments
 
-Grizzly Inc. paid suppliers \$300,000. Accounts payable to suppliers fell from \$40,000 to \$30,000, and inventory rose from \$50,000 to \$65,000. What is accrual-basis cost of goods sold?
+Paid suppliers \$300,000. Payables fell from \$40,000 to \$30,000, inventory rose from \$50,000 to \$65,000.
+
+Accrual cost of goods sold?
 
 ???
 
@@ -133,7 +141,9 @@ Grizzly Inc. paid suppliers \$300,000. Accounts payable to suppliers fell from \
 title: Write-offs in the revenue conversion
 section: receivables-written-off
 
-Kodiak collected \$200,000 from customers. Gross accounts receivable rose from \$30,000 to \$35,000, after \$3,000 of accounts were written off. What is accrual-basis revenue?
+Collected \$200,000. Gross receivables rose from \$30,000 to \$35,000, after \$3,000 of write-offs.
+
+Accrual revenue?
 
 ???
 
@@ -145,7 +155,9 @@ Add back write-offs when receivables are stated gross: the sale was revenue, but
 title: Converting net income
 section: converting-net-income-and-equity
 
-Modified cash basis income is \$70,000. During the year, receivables rose \$12,000, unearned revenue rose \$5,000, and accrued wages fell \$2,000. What is accrual-basis net income?
+Modified cash income \$70,000. Receivables rose \$12,000, unearned revenue rose \$5,000, accrued wages fell \$2,000.
+
+Accrual net income?
 
 ???
 
@@ -157,7 +169,9 @@ Add increases in receivables and prepaids. Subtract increases in accrued liabili
 title: Converting equity
 section: converting-net-income-and-equity
 
-Year-end modified cash basis equity is \$150,000. At year-end, unrecorded receivables are \$30,000, prepaids \$4,000, accrued wages \$9,000, and unearned revenue \$5,000. What is accrual-basis equity?
+Modified cash equity \$150,000. Unrecorded: receivables \$30,000, prepaids \$4,000, accrued wages \$9,000, unearned revenue \$5,000.
+
+Accrual equity?
 
 ???
 
@@ -169,7 +183,7 @@ Equity converts with **ending balances**, not the year's changes, because accrua
 title: Tax-basis deferred taxes
 section: income-tax-basis
 
-What deferred income taxes appear in income tax basis statements, and why?
+Income tax basis statements: which deferred taxes?
 
 ???
 
@@ -179,7 +193,7 @@ What deferred income taxes appear in income tax basis statements, and why?
 title: Tax basis: credit losses and warranties
 section: income-tax-basis
 
-Under the income tax basis, when are credit losses and warranty costs deducted?
+Income tax basis: credit losses and warranty costs
 
 ???
 
@@ -190,7 +204,7 @@ Under the income tax basis, when are credit losses and warranty costs deducted?
 title: Tax-basis nontaxable items
 section: income-tax-basis
 
-Do income tax basis statements leave out municipal bond interest and fines, which never affect taxable income?
+Tax basis statements: omit municipal interest and fines?
 
 ???
 
@@ -200,7 +214,9 @@ Do income tax basis statements leave out municipal bond interest and fines, whic
 title: GAAP to tax basis
 section: income-tax-basis
 
-Panda Industries' GAAP pretax income is \$200,000, after \$30,000 of depreciation and \$8,000 of credit loss expense. Its accrual-method tax return deducts \$50,000 of depreciation and \$3,000 of write-offs. What is pretax income on the tax basis?
+GAAP pretax income \$200,000. Depreciation: \$30,000 GAAP, \$50,000 tax. Credit losses: \$8,000 GAAP, \$3,000 tax.
+
+Tax-basis pretax income?
 
 ???
 
@@ -210,7 +226,9 @@ Panda Industries' GAAP pretax income is \$200,000, after \$30,000 of depreciatio
 title: Tax basis: advance rent
 section: advance-rent-and-lawsuit-losses
 
-A landlord on the accrual method of tax accounting collects \$24,000 in December, Year 1, for rent covering January through June, Year 2. How do its income tax basis statements report it in Year 1?
+Accrual-method landlord collects \$24,000 of Year 2 rent in December, Year 1.
+
+Year 1 income tax basis reporting?
 
 ???
 
@@ -220,7 +238,9 @@ As **\$24,000 of revenue in Year 1, with no liability**. Rent received in advanc
 title: Tax basis: lawsuit loss
 section: advance-rent-and-lawsuit-losses
 
-In Year 1, a company judges a \$70,000 lawsuit loss probable and estimable. In Year 2, it settles and pays \$65,000. When, and at what amount, do its income tax basis statements report the loss?
+Lawsuit loss probable at \$70,000 in Year 1, settled and paid at \$65,000 in Year 2.
+
+Income tax basis: when, and how much?
 
 ???
 

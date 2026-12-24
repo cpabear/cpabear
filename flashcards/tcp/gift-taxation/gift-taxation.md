@@ -6,7 +6,9 @@ chapter: tcp-gift-taxation
 title: Bargain sale to a relative
 section: what-is-a-gift
 
-Alex sells land worth \$300,000 to a sibling for \$220,000, with no intent to make a gift. The annual exclusion is \$20,000. What is Alex's taxable gift?
+Alex sells a sibling land worth \$300,000 for \$220,000, with no gift intended. Annual exclusion \$20,000.
+
+Taxable gift?
 
 ???
 
@@ -18,7 +20,7 @@ A gift is any transfer for less than adequate and full consideration. Intent to 
 title: When a gift is complete
 section: what-is-a-gift
 
-When is a transfer complete, so that it counts as a gift?
+When a transfer is a completed gift
 
 ???
 
@@ -28,7 +30,7 @@ When the donor **gives up dominion and control** over the property. A transfer t
 title: Who must file Form 709
 section: what-is-a-gift
 
-What three situations require a donor to file a gift tax return (Form 709)?
+Form 709: three filing triggers
 
 ???
 
@@ -40,7 +42,7 @@ What three situations require a donor to file a gift tax return (Form 709)?
 title: Filing and paying gift tax
 section: what-is-a-gift
 
-Who files the gift tax return and pays the tax, the donor or the donee, and when is the return due?
+Gift tax return: who files, and when due?
 
 ???
 
@@ -50,7 +52,9 @@ Who files the gift tax return and pays the tax, the donor or the donee, and when
 title: Valuing a gift of traded stock
 section: valuing-gifts-of-stock
 
-Pat gives a nephew 500 shares of Kodiak Corp. that cost \$20 a share. On the gift date the shares trade between \$36 and \$44 and close at \$43. What is the value of the gift?
+Pat gives 500 shares that cost \$20 each. On the gift date they trade between \$36 and \$44 and close at \$43.
+
+Value of the gift?
 
 ???
 
@@ -62,7 +66,7 @@ The closing price and the donor's cost do not matter.
 title: Qualified disclaimer
 section: disclaimers-and-divorce-settlements
 
-What four requirements must a refusal of property meet so that the person refusing it makes no gift?
+Qualified disclaimer: four requirements
 
 ???
 
@@ -75,7 +79,7 @@ What four requirements must a refusal of property meet so that the person refusi
 title: Nine-month period for a disclaimer
 section: disclaimers-and-divorce-settlements
 
-A person has 9 months to make a qualified disclaimer. When does the period start, and when can it start later?
+Qualified disclaimer: when do the 9 months start?
 
 ???
 
@@ -85,7 +89,7 @@ It starts with the **transfer that created the interest**, such as the donor's g
 title: Disclaimer by a surviving spouse
 section: disclaimers-and-divorce-settlements
 
-A surviving spouse disclaims property, which then passes to a trust that pays income to the same spouse. Can the disclaimer still be qualified?
+Surviving spouse disclaims but gets trust income: qualified?
 
 ???
 
@@ -95,7 +99,7 @@ A surviving spouse disclaims property, which then passes to a trust that pays in
 title: Transfers under a divorce settlement
 section: disclaimers-and-divorce-settlements
 
-When is a transfer between spouses under a written agreement settling their marital and property rights not a gift, even if made after the divorce?
+Divorce settlement transfers: when not a gift
 
 ???
 
@@ -107,7 +111,7 @@ This matters most after the divorce, when the marital deduction is no longer ava
 title: Annual exclusion requirement
 section: the-annual-exclusion
 
-What kind of interest must a donee receive for a gift to qualify for the annual exclusion, and how many donees may a donor use it for?
+Gift tax annual exclusion: type of interest required
 
 ???
 
@@ -119,7 +123,7 @@ The exclusion applies to each donee every year, with no limit on the number of d
 title: Crummey power
 section: the-annual-exclusion
 
-What is a Crummey power, and what does it do for a gift in trust?
+Crummey power
 
 ???
 
@@ -129,7 +133,7 @@ A beneficiary's **temporary right to withdraw each contribution** to the trust. 
 title: Trust for a minor
 section: gifts-to-minors
 
-A trust gives a child no withdrawal right. What three terms let gifts to it qualify for the annual exclusion as a trust for a minor?
+Trust for a minor: three terms for the annual exclusion
 
 ???
 
@@ -141,7 +145,7 @@ A trust gives a child no withdrawal right. What three terms let gifts to it qual
 title: Trust that pays out at 30
 section: gifts-to-minors
 
-A parent gives money to a trust that accumulates income and pays it all to a child at age 30. The child has no right to withdraw contributions. Does the gift qualify for the annual exclusion?
+Trust pays all to child at 30, no withdrawal right: annual exclusion?
 
 ???
 
@@ -151,7 +155,7 @@ A parent gives money to a trust that accumulates income and pays it all to a chi
 title: Electing gift splitting
 section: gift-splitting
 
-What are the conditions for a couple to split gifts, and which gifts does the election cover?
+Gift splitting: conditions
 
 ???
 
@@ -163,7 +167,9 @@ The election covers **all** gifts either spouse makes to third parties that year
 title: Taxable gifts after splitting
 section: gift-splitting
 
-Sam gives \$50,000 to each of two children. Sam's spouse, Pat, gives nothing, and they elect to split gifts. The annual exclusion is \$20,000. What are each spouse's taxable gifts?
+Sam gives \$50,000 to each of two children and splits gifts with Pat. Annual exclusion \$20,000.
+
+Each spouse's taxable gifts?
 
 ???
 
@@ -175,7 +181,7 @@ Without splitting, Sam alone would have \$30,000 × 2 = \$60,000 of taxable gift
 title: Tuition and medical payments
 section: tuition-and-medical-payments
 
-When is paying someone else's tuition or medical bills not a gift, and what does the tuition rule leave out?
+Paying another's tuition or medical bills: when not a gift
 
 ???
 
@@ -187,7 +193,7 @@ The rule covers tuition only, not books, room, or board. A check to the student 
 title: Gifts to a spouse
 section: marital-deduction
 
-How does the gift tax treat gifts to a spouse who is a U.S. citizen, and to one who is not?
+Gifts to a spouse: U.S. citizen vs. noncitizen
 
 ???
 
@@ -199,7 +205,7 @@ How does the gift tax treat gifts to a spouse who is a U.S. citizen, and to one 
 title: Life estate given to a spouse
 section: marital-deduction
 
-A donor gives a U.S. citizen spouse a life estate. Does it qualify for the marital deduction?
+Life estate to a U.S. citizen spouse: marital deduction?
 
 ???
 
@@ -211,7 +217,7 @@ It qualifies if the donor elects to treat it as **qualified terminable interest 
 title: How gift and estate tax connect
 section: one-rate-schedule-one-credit
 
-How do a donor's lifetime taxable gifts affect the estate tax at death?
+Lifetime taxable gifts: effect on estate tax
 
 ???
 
@@ -223,7 +229,9 @@ Gift and estate tax share one rate schedule, with a top rate of 40%, and one cre
 title: Portability of the unused exclusion
 section: one-rate-schedule-one-credit
 
-When the exclusion is \$15,000,000, a spouse dies with a taxable estate and lifetime taxable gifts totaling \$5,000,000. The estate elects portability. The survivor's own exclusion later is \$16,000,000. How much can the survivor shelter?
+First spouse: \$15,000,000 exclusion, \$5,000,000 used, portability elected. Survivor's own: \$16,000,000.
+
+Total the survivor can shelter?
 
 ???
 
@@ -233,7 +241,7 @@ When the exclusion is \$15,000,000, a spouse dies with a taxable estate and life
 title: Making the portability election
 section: one-rate-schedule-one-credit
 
-How is portability of a deceased spouse's unused exclusion elected, and what if the survivor remarries and outlives a second spouse?
+Portability election: how made?
 
 ???
 
@@ -243,7 +251,9 @@ It is elected on a **timely estate tax return** for the deceased spouse. Only th
 title: Computing taxable gifts
 section: taxable-gifts
 
-The annual exclusion is \$20,000. Morgan gives \$70,000 to a child, \$300,000 to a U.S. citizen spouse, and \$50,000 to a qualified charity, and pays \$30,000 of a niece's tuition directly to the college. What are Morgan's taxable gifts?
+Morgan gives a child \$70,000, citizen spouse \$300,000, charity \$50,000; pays a college \$30,000 for a niece's tuition. Exclusion \$20,000.
+
+Taxable gifts?
 
 ???
 
@@ -255,7 +265,9 @@ The marital and charitable deductions, neither limited in amount, cover what the
 title: Gift tax after prior gifts
 section: gift-tax-owed
 
-A donor made \$14,000,000 of taxable gifts in earlier years, with no tax due, and makes \$3,000,000 more this year. The basic exclusion amount is \$15,000,000 and the rate on the top dollars is 40%. How much gift tax is due?
+Prior taxable gifts \$14,000,000, this year's \$3,000,000. Basic exclusion \$15,000,000, top rate 40%.
+
+Gift tax due?
 
 ???
 
@@ -267,7 +279,7 @@ The full computation is the tentative tax on all taxable gifts, less the tentati
 title: Donee's basis in appreciated property
 section: giving-appreciated-property
 
-What basis does a donee generally take in appreciated property, and what can increase it?
+Donee's basis in appreciated property
 
 ???
 
@@ -283,7 +295,7 @@ Net appreciation is FMV less the donor's basis. The amount of the gift is FMV le
 title: Giving now vs. holding until death
 section: giving-appreciated-property
 
-A donor owns low-basis property. When does holding it until death usually save the family more tax than giving it away?
+Low-basis property: when does holding until death beat a gift?
 
 ???
 
@@ -295,7 +307,9 @@ If the estate is likely to exceed the exclusion, a gift can save 40% estate tax 
 title: Donee's sale of loss property
 section: giving-property-with-a-loss
 
-A donor gives stock with a \$50,000 basis and a \$30,000 FMV. What does the donee recognize on a sale for \$55,000, for \$40,000, or for \$25,000?
+Gift of stock: donor's basis \$50,000, FMV \$30,000.
+
+Donee's gain or loss on a sale for \$55,000, \$40,000, or \$25,000?
 
 ???
 
@@ -309,7 +323,7 @@ The \$20,000 decline before the gift is usually wasted. The donor should sell, d
 title: Choosing property to give
 section: choosing-property-to-reduce-a-future-estate
 
-A donor's estate will exceed the exclusion. Of several assets with equal values today, which should the donor give away to reduce the future estate, and why?
+Estate over the exclusion, assets of equal value: which to give?
 
 ???
 
@@ -321,7 +335,9 @@ Compare the estate tax saved with the income tax the donee will owe on built-in 
 title: Minority interest in a family business
 section: gifts-of-minority-interests-in-a-family-business
 
-Lee owns all of an LLC worth \$2,000,000 and gives a child a 20% interest. An appraiser supports a combined 25% discount, and the annual exclusion is \$20,000. What is the taxable gift?
+Lee gives a child 20% of a \$2,000,000 LLC. Combined discount 25%, annual exclusion \$20,000.
+
+Taxable gift?
 
 ???
 
@@ -333,7 +349,9 @@ The discounts are for **lack of control** and **lack of marketability**. They ap
 title: Gift tax vs. estate tax base
 section: paying-gift-tax-instead-of-estate-tax
 
-A donor who has used up the exclusion pays transfer tax at 40% and has \$700,000 to pass on, tax included. How much reaches the child by gift now, and how much at death?
+Donor with no exclusion left has \$700,000 to pass on, tax included, at 40%.
+
+Child receives how much: gift now vs. at death?
 
 ???
 
@@ -345,7 +363,7 @@ The gift tax is **tax-exclusive**, figured only on what the donee receives. The 
 title: Death soon after a gift
 section: paying-gift-tax-instead-of-estate-tax
 
-A donor pays gift tax on a cash gift and dies 2 years later. What is added to the gross estate?
+Donor pays gift tax, dies 2 years after the gift: what joins the gross estate?
 
 ???
 

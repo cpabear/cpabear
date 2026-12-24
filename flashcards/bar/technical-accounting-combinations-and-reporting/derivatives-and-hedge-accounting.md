@@ -6,7 +6,7 @@ chapter: bar-derivatives-and-hedge-accounting
 title: Characteristics of a derivative
 section: what-is-a-derivative
 
-What three characteristics must a contract have to be a derivative?
+Derivative: three characteristics
 
 ???
 
@@ -20,7 +20,7 @@ If any one is missing, the contract is not a derivative.
 title: Contract to buy raw materials
 section: what-is-a-derivative
 
-A manufacturer signs a fixed-price contract to buy steel that it will take delivery of and use in production. Is the contract accounted for as a derivative?
+Fixed-price contract for steel to use in production: derivative?
 
 ???
 
@@ -30,7 +30,7 @@ A manufacturer signs a fixed-price contract to buy steel that it will take deliv
 title: Scope exception new for 2027
 section: what-is-a-derivative
 
-Under the scope exception new for 2027, which contract that is not exchange-traded is excluded from derivative accounting: one that pays based on a party's own EBITDA, or one that pays based on a market index?
+2027 derivative exception: pays on a party's own EBITDA or a market index?
 
 ???
 
@@ -40,7 +40,7 @@ Under the scope exception new for 2027, which contract that is not exchange-trad
 title: Option vs. forward
 section: common-derivatives
 
-How does a purchased option differ from a forward contract?
+Purchased option vs. forward contract
 
 ???
 
@@ -52,7 +52,7 @@ A forward is a privately negotiated agreement that commits both sides to a set p
 title: When to separate an embedded derivative
 section: freestanding-and-embedded-derivatives
 
-What three conditions must all be met before an embedded derivative is separated from its host contract?
+Separating an embedded derivative: three conditions
 
 ???
 
@@ -64,7 +64,7 @@ What three conditions must all be met before an embedded derivative is separated
 title: Hybrid carried at fair value
 section: freestanding-and-embedded-derivatives
 
-A bond pays interest tied to a share price index. Its holder already measures the whole bond at fair value through earnings. Must the index feature be separated?
+Index-linked bond at fair value through earnings: separate the feature?
 
 ???
 
@@ -74,7 +74,9 @@ A bond pays interest tied to a share price index. Its holder already measures th
 title: Issuing a note with a bifurcated feature
 section: measuring-a-bifurcated-embedded-derivative
 
-Polar Co. issues a \$3,000,000 note at par with a gold-price feature it must bifurcate. The feature is a liability with a fair value of \$120,000. Record the issuance.
+\$3,000,000 note issued at par with a gold-price feature to bifurcate, a liability worth \$120,000.
+
+Issuance entry?
 
 ???
 
@@ -92,7 +94,7 @@ The \$120,000 discount is amortized to interest expense, and later changes in th
 title: Derivative with no hedge designation
 section: derivatives-without-hedge-accounting
 
-How is a derivative that is not designated as a hedge measured, and where do its gains and losses go?
+Derivative not designated as a hedge: accounting
 
 ???
 
@@ -102,7 +104,7 @@ At **fair value** on the balance sheet, with every change in **earnings** in the
 title: Requirements for hedge accounting
 section: qualifying-for-hedge-accounting
 
-Hedge accounting is elective. What four requirements must an entity meet to use it?
+Hedge accounting: four requirements
 
 ???
 
@@ -115,7 +117,7 @@ Hedge accounting is elective. What four requirements must an entity meet to use 
 title: Eligible forecasted transaction
 section: qualifying-for-hedge-accounting
 
-A forecasted transaction can be the hedged item only in which kind of hedge, and how likely must it be?
+Forecasted transaction as hedged item: which hedge?
 
 ???
 
@@ -127,7 +129,7 @@ A fair value hedge covers a recognized asset or liability, or a firm commitment.
 title: Late hedge documentation
 section: qualifying-for-hedge-accounting
 
-A public company enters a swap on January 1 but does not document the hedge until March. What is the result for the period before March?
+Public company swap on January 1, hedge documented in March: accounting until then?
 
 ???
 
@@ -139,7 +141,7 @@ Private companies that are not financial institutions get some relief on timing,
 title: Shortcut method
 section: assessing-effectiveness-and-the-shortcut-method
 
-What does the shortcut method let an entity assume about an interest rate swap hedge, and what must the swap's notional amount and fair value be at inception?
+Shortcut method: what it assumes about a swap hedge
 
 ???
 
@@ -151,7 +153,7 @@ It still needs formal designation and documentation at inception.
 title: Three kinds of hedges
 section: three-kinds-of-hedges
 
-Where does the change in the derivative's fair value go in a fair value hedge, a cash flow hedge, and a net investment hedge?
+Where derivative gains go: fair value, cash flow, net investment hedges
 
 ???
 
@@ -163,7 +165,7 @@ Where does the change in the derivative's fair value go in a fair value hedge, a
 title: Hedged item's carrying amount
 section: fair-value-hedges
 
-In which kind of hedge, fair value or cash flow, is the carrying amount of the hedged item adjusted, and for what?
+Hedged item's carrying amount: adjusted in which hedge?
 
 ???
 
@@ -173,7 +175,9 @@ In which kind of hedge, fair value or cash flow, is the carrying amount of the h
 title: Swap entry in fair value hedge
 section: fair-value-hedges
 
-Kodiak Co. designates a receive-fixed, pay-variable swap as a fair value hedge of its fixed-rate note. Market rates fall, and the swap's fair value rises from zero to \$12,000. Record the change.
+Fair value hedge of a fixed-rate note: the receive-fixed swap rises from zero to \$12,000.
+
+Entry for the swap?
 
 ???
 
@@ -188,7 +192,9 @@ The swap is now an asset, and its gain goes to **earnings**.
 title: Hedged note in fair value hedge
 section: fair-value-hedges
 
-Kodiak Co.'s fixed-rate note is the hedged item in a fair value hedge. A fall in market rates, the hedged risk, raises the note's fair value by \$12,000. Record the change.
+Fair value hedge: a fall in market rates raises the hedged fixed-rate note's fair value by \$12,000.
+
+Entry for the note?
 
 ???
 
@@ -203,7 +209,9 @@ The note is a larger liability. Its loss goes to **earnings**, where it offsets 
 title: Interest cost with a fair value hedge
 section: fair-value-hedges
 
-Grizzly Inc. has a \$2,000,000 note at 6% fixed and a swap for the same notional amount that receives 6% and pays SOFR. SOFR for the year is 4.5%. What is the total interest cost for the year?
+\$2,000,000 note at 6% fixed. Matching swap receives 6%, pays SOFR. SOFR for the year is 4.5%.
+
+Total interest cost?
 
 ???
 
@@ -215,7 +223,9 @@ The cost equals SOFR × \$2,000,000. The fixed-rate debt now behaves like variab
 title: Hedged available-for-sale bonds
 section: hedging-an-available-for-sale-debt-security
 
-A company hedges the benchmark rate risk of its available-for-sale bonds in a fair value hedge. The bonds lose \$50,000 from a rise in the benchmark rate and \$20,000 from a wider credit spread. Where does each loss go?
+AFS bonds, benchmark rate risk in a fair value hedge. Losses: \$50,000 from the benchmark rate, \$20,000 from credit spread.
+
+Where does each go?
 
 ???
 
@@ -228,7 +238,9 @@ The bonds are carried at fair value either way.
 title: Cash flow hedge entry when rates fall
 section: cash-flow-hedges
 
-Panda Industries has a pay-fixed, receive-variable swap designated as a cash flow hedge of its variable-rate loan. Rates fall, and the swap goes from a fair value of zero to a \$15,000 liability. Record the change.
+Cash flow hedge of a variable-rate loan: the pay-fixed swap goes from zero to a \$15,000 liability.
+
+Entry?
 
 ???
 
@@ -243,7 +255,9 @@ The **entire** change goes to OCI, other than any components excluded from the e
 title: Interest cost with a cash flow hedge
 section: cash-flow-hedges
 
-Bear Co. has a \$1,000,000 loan at SOFR and a swap for the same notional amount that pays 5% fixed and receives SOFR, designated as a cash flow hedge. SOFR for the year is 7%. What is net interest expense for the year?
+\$1,000,000 loan at SOFR, cash flow hedge swap pays 5% and receives SOFR. SOFR for the year is 7%.
+
+Net interest expense?
 
 ???
 
@@ -255,7 +269,7 @@ The cost is locked in at 5%.
 title: Matching the swap to the debt
 section: comparing-the-two-interest-rate-swap-hedges
 
-A borrower hedges its own debt with an interest rate swap. Which swap, and which kind of hedge, goes with fixed-rate debt, and which with variable-rate debt?
+Swap and hedge type: fixed-rate vs. variable-rate debt
 
 ???
 
@@ -268,7 +282,9 @@ The swap receives what the borrower owes on the debt.
 title: Hedge of a forecasted purchase
 section: hedging-a-forecasted-purchase
 
-A forward designated as a cash flow hedge of a copper purchase produced an \$80,000 gain in AOCI. By year-end, the company has sold products that used 25% of the copper. What is reclassified, and where?
+Cash flow hedge of a copper purchase: \$80,000 gain in AOCI. Products using 25% of the copper are sold.
+
+Reclassified amount, and where?
 
 ???
 
@@ -280,7 +296,9 @@ Under U.S. GAAP, the gain does not adjust the inventory's cost, which stays at t
 title: Intrinsic value and time value
 section: options-intrinsic-value-and-time-value
 
-A call option covers 1,000 units at a strike price of \$50. The underlying sells for \$53, and the option's fair value is \$4,200. How much is intrinsic value and how much is time value?
+Call option on 1,000 units: strike \$50, underlying \$53, option fair value \$4,200.
+
+Intrinsic value? Time value?
 
 ???
 
@@ -290,7 +308,7 @@ A call option covers 1,000 units at a strike price of \$50. The underlying sells
 title: Excluded time value of an option
 section: options-intrinsic-value-and-time-value
 
-An option's time value is excluded from the assessment of hedge effectiveness. What are the two ways it can reach earnings?
+Option's excluded time value: two ways it reaches earnings
 
 ???
 
@@ -301,7 +319,7 @@ An option's time value is excluded from the assessment of hedge effectiveness. W
 title: Discontinued fair value hedge
 section: discontinuing-hedge-accounting
 
-A company removes the designation of a fair value hedge of its debt. What happens to the adjustments already made to the debt's carrying amount?
+Fair value hedge of debt ends: past basis adjustments
 
 ???
 
@@ -311,7 +329,7 @@ They **stay in the carrying amount** and are amortized to earnings over the debt
 title: Discontinued cash flow hedge
 section: discontinuing-hedge-accounting
 
-When a cash flow hedge is discontinued, what happens to the amount in AOCI, and what is the exception?
+Cash flow hedge discontinued: amount in AOCI
 
 ???
 

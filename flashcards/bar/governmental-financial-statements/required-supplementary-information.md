@@ -6,7 +6,7 @@ chapter: bar-required-supplementary-information
 title: RSI that follows the notes
 section: where-rsi-fits
 
-Which kinds of required supplementary information (RSI) come after the notes in a government's annual report?
+Government RSI that comes after the notes
 
 ???
 
@@ -20,7 +20,7 @@ All RSI except MD&A, which comes before the basic financial statements:
 title: Limited procedures on RSI
 section: where-rsi-fits
 
-What does the auditor do with a government's RSI?
+Auditor's work on a government's RSI
 
 ???
 
@@ -34,7 +34,7 @@ The auditor expresses **no opinion** on RSI.
 title: Information outside the statements
 section: rsi-versus-other-supplementary-information
 
-For a government's annual report, what is the auditor's responsibility for RSI, for other supplementary information, and for other information?
+Auditor's responsibility: RSI vs. other supplementary vs. other information
 
 ???
 
@@ -46,7 +46,9 @@ For a government's annual report, what is the auditor's responsibility for RSI, 
 title: Classifying items in the annual report
 section: rsi-versus-other-supplementary-information
 
-Classify each item in a city's annual report as RSI, other supplementary information, or other information: (1) combining statements for nonmajor funds, (2) the schedule of changes in the net pension liability, (3) the statistical section.
+RSI, other supplementary, or other information?
+
+(1) nonmajor combining statements, (2) net pension liability changes, (3) statistical section
 
 ???
 
@@ -60,7 +62,7 @@ Only the first can carry an in-relation-to opinion.
 title: Pension schedules of a single employer
 section: pension-schedules-gasb-67-and-68
 
-What two 10-year pension schedules does a single or agent employer government present as RSI?
+Single employer's pension RSI: two 10-year schedules
 
 ???
 
@@ -71,7 +73,7 @@ What two 10-year pension schedules does a single or agent employer government pr
 title: Building up ten years of data
 section: pension-schedules-gasb-67-and-68
 
-This is the third year a county has applied the pension standard. How many years do its 10-year RSI schedules show, and does it restate earlier years when an actuarial assumption changes?
+Third year under the pension standard: years in its 10-year RSI
 
 ???
 
@@ -83,7 +85,9 @@ Earlier years are **not restated** for later changes in benefit terms or assumpt
 title: Rolling the net pension liability forward
 section: example-schedule-of-changes-in-net-pension-liability-three-years-accumulated
 
-A total pension liability starts at \$30,000,000. Service cost is \$1,500,000, interest \$2,000,000, and benefit payments \$1,500,000. The plan's ending fiduciary net position is \$24,000,000. What is the ending net pension liability?
+Opening total pension liability \$30,000,000, service \$1,500,000, interest \$2,000,000, benefits \$1,500,000. Ending net position \$24,000,000.
+
+Net liability?
 
 ???
 
@@ -93,7 +97,9 @@ A total pension liability starts at \$30,000,000. Service cost is \$1,500,000, i
 title: Net pension liability to covered payroll
 section: example-schedule-of-changes-in-net-pension-liability-three-years-accumulated
 
-A city's total pension liability is \$32,000,000, plan fiduciary net position is \$24,000,000, and covered payroll is \$10,000,000. What percentage of covered payroll does its pension schedule show?
+Total pension liability \$32,000,000, plan net position \$24,000,000, covered payroll \$10,000,000.
+
+Percentage of payroll shown in RSI?
 
 ???
 
@@ -103,7 +109,7 @@ A city's total pension liability is \$32,000,000, plan fiduciary net position is
 title: Benefit payments in the pension schedule
 section: example-schedule-of-changes-in-net-pension-liability-three-years-accumulated
 
-In a government's schedule of changes in the net pension liability, why do benefit payments appear twice?
+Net pension liability schedule: why benefit payments appear twice
 
 ???
 
@@ -113,7 +119,9 @@ Because they reduce **both the total pension liability and the plan's fiduciary 
 title: Contribution deficiency computation
 section: the-schedule-of-employer-contributions
 
-A city's actuarially determined contribution is \$1,800,000. The city contributes \$1,500,000, and employees contribute \$400,000. What deficiency does its schedule of employer contributions show?
+Actuarially determined contribution \$1,800,000. City pays \$1,500,000, employees \$400,000.
+
+Contribution deficiency?
 
 ???
 
@@ -123,7 +131,9 @@ A city's actuarially determined contribution is \$1,800,000. The city contribute
 title: Contributions as a percentage of payroll
 section: the-schedule-of-employer-contributions
 
-Covered payroll is \$12,000,000. The actuarially determined contribution is \$1,800,000, and the city actually contributes \$1,500,000. What percentage of covered payroll does its schedule of employer contributions show?
+Covered payroll \$12,000,000, actuarially determined contribution \$1,800,000, city paid \$1,500,000.
+
+Contributions as % of payroll in RSI?
 
 ???
 
@@ -133,7 +143,7 @@ Covered payroll is \$12,000,000. The actuarially determined contribution is \$1,
 title: Dates of the two pension schedules
 section: the-schedule-of-employer-contributions
 
-As of what date is each pension RSI schedule measured: changes in the net pension liability, and employer contributions?
+Pension RSI dates: liability changes vs. employer contributions
 
 ???
 
@@ -144,7 +154,7 @@ As of what date is each pension RSI schedule measured: changes in the net pensio
 title: Pension details in notes to RSI
 section: the-schedule-of-employer-contributions
 
-What do a government's notes to RSI explain about its pension schedules?
+Pension schedules: what the notes to RSI explain
 
 ???
 
@@ -155,7 +165,7 @@ What do a government's notes to RSI explain about its pension schedules?
 title: Pension discount rate sensitivity
 section: the-schedule-of-employer-contributions
 
-Do the net pension liability amounts at a discount rate 1 percentage point higher and lower go in the notes to RSI or the notes to the financial statements?
+Pension discount rate sensitivity: notes to RSI or to the statements?
 
 ???
 
@@ -165,7 +175,7 @@ In the **notes to the financial statements**, along with the plan description an
 title: Schedules of a cost-sharing employer
 section: schedules-for-cost-sharing-employers
 
-How do the pension RSI schedules of a government in a cost-sharing plan differ from those of a single employer?
+Pension RSI schedules: cost-sharing vs. single employer
 
 ???
 
@@ -177,7 +187,9 @@ It also presents a schedule of employer contributions, as a single employer does
 title: Proportionate share of a pension plan
 section: schedules-for-cost-sharing-employers
 
-A town's proportion of a cost-sharing plan is 0.5%. The collective net pension liability is \$300,000,000, and the town's covered payroll is \$2,000,000. What are its share and its share as a percentage of covered payroll?
+Cost-sharing plan: town's proportion 0.5%, collective net pension liability \$300,000,000, covered payroll \$2,000,000.
+
+Share, and % of payroll?
 
 ???
 
@@ -188,7 +200,7 @@ A town's proportion of a cost-sharing plan is 0.5%. The collective net pension l
 title: Funded ratio in a cost-sharing schedule
 section: schedules-for-cost-sharing-employers
 
-In a cost-sharing pension plan, whose funded ratio does each employer's proportionate share schedule show?
+Cost-sharing pension schedule: whose funded ratio?
 
 ???
 
@@ -198,7 +210,7 @@ That of **the plan as a whole**, so it is the same for every employer in the pla
 title: First OPEB schedule, trust or no trust
 section: opeb-schedules-gasb-74-and-75
 
-What does a government's first 10-year OPEB schedule show when the plan is administered through a qualifying trust, and when it is not?
+First 10-year OPEB schedule: trust vs. no trust
 
 ???
 
@@ -209,7 +221,7 @@ What does a government's first 10-year OPEB schedule show when the plan is admin
 title: RSI for a pay-as-you-go OPEB plan
 section: opeb-schedules-gasb-74-and-75
 
-A county pays retiree health benefits from its general fund as bills come due, with no trust. Does it present an OPEB contribution schedule, and what must the note to its OPEB schedule say?
+Pay-as-you-go OPEB: RSI contribution schedule?
 
 ???
 
@@ -221,7 +233,7 @@ The note must state that **no assets are accumulated in a trust** that meets GAS
 title: OPEB sensitivity analysis
 section: opeb-schedules-gasb-74-and-75
 
-A government recalculates its OPEB liability with two rates each 1 percentage point higher and lower. Which two rates, and where does it report the results?
+OPEB liability sensitivity: which two rates?
 
 ???
 
@@ -231,7 +243,7 @@ The **discount rate** and the **health care cost trend rate**, in the **notes to
 title: Schedules under the modified approach
 section: modified-approach-schedules-for-infrastructure
 
-What two RSI schedules does a government present for each infrastructure network under the modified approach, and how much history does each cover?
+Modified approach: two RSI schedules
 
 ???
 
@@ -244,7 +256,7 @@ They are required only when the government uses the modified approach.
 title: Failing the modified approach
 section: modified-approach-schedules-for-infrastructure
 
-A city stops preserving its road network at the condition level it set under the modified approach. How does its accounting for the network change?
+Modified approach: effect of missing the condition level
 
 ???
 

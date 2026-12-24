@@ -6,7 +6,7 @@ chapter: isc-evaluating-soc-2-controls
 title: Suitability of design
 section: suitability-of-design
 
-In a SOC 2® engagement, when is a control suitably designed, and what does that test assume about CUECs and CSOCs?
+SOC 2®: suitably designed control
 
 ???
 
@@ -18,7 +18,7 @@ The test assumes that the CUECs and CSOCs in the description are performed.
 title: No record of performance
 section: operating-effectiveness
 
-A manager says a weekly log review was always done, but one of the sampled weeks has no record of it. How does the service auditor treat that week?
+Sampled review with no record, only a manager's word: treatment?
 
 ???
 
@@ -28,7 +28,7 @@ A manager says a weekly log review was always done, but one of the sampled weeks
 title: Findings in a Type 1 report
 section: type-1-and-type-2-engagements
 
-Which kind of finding cannot arise in a SOC 2® Type 1 engagement: a design deficiency or an operating deviation?
+Cannot arise in a SOC 2® Type 1: design deficiency or operating deviation?
 
 ???
 
@@ -38,7 +38,7 @@ Which kind of finding cannot arise in a SOC 2® Type 1 engagement: a design defi
 title: Opinions a design deficiency affects
 section: type-1-and-type-2-engagements
 
-In a SOC 2® Type 2 report, a criterion is not met because of a design deficiency. Which opinions on the controls are modified?
+SOC 2® Type 2: design deficiency fails a criterion. Opinions modified?
 
 ???
 
@@ -48,7 +48,7 @@ In a SOC 2® Type 2 report, a criterion is not met because of a design deficienc
 title: Design deficiency vs. operating deviation
 section: telling-them-apart
 
-What one question tells a design deficiency from an operating deviation?
+Design deficiency vs. operating deviation: the deciding question
 
 ???
 
@@ -62,7 +62,9 @@ What one question tells a design deficiency from an operating deviation?
 title: Classifying a monthly scan
 section: telling-them-apart
 
-Kodiak commits to fixing critical vulnerabilities within 7 days of their release. Its only control for finding them is a monthly scan, run on schedule every month. Design deficiency, operating deviation, or neither?
+Must fix critical flaws in 7 days; only scan is monthly, always run.
+
+Design deficiency, operating deviation, or neither?
 
 ???
 
@@ -72,7 +74,7 @@ Kodiak commits to fixing critical vulnerabilities within 7 days of their release
 title: Contractors who kept access
 section: telling-them-apart
 
-Three sampled contractors kept access after leaving because contractor departures are never entered in the HR system, which triggers removal. Design deficiency or operating deviation?
+Contractor exits never reach HR, so access stays: design deficiency or deviation?
 
 ???
 
@@ -82,7 +84,7 @@ Three sampled contractors kept access after leaving because contractor departure
 title: Control that never had to operate
 section: when-the-control-never-had-to-operate
 
-No emergency changes occurred during the period, so the emergency approval control never operated. What do the SOC 2® test results say?
+SOC 2® results: emergency change control never had to operate
 
 ???
 
@@ -94,7 +96,11 @@ Management's word is only inquiry, so the service auditor corroborates it from t
 title: Encryption gap and scanning gap
 section: telling-them-apart
 
-Design deficiency or operating deviation: (a) required backup encryption was turned off for 6 weeks during a tool upgrade, (b) the vulnerability scanning procedure leaves out the container images the platform runs on?
+Design deficiency or operating deviation?
+
+(a) Required backup encryption off for 6 weeks
+
+(b) Scan procedure omits container images
 
 ???
 
@@ -106,7 +112,7 @@ Design deficiency or operating deviation: (a) required backup encryption was tur
 title: Customer that skipped its control
 section: telling-them-apart
 
-A customer never removed its departed bookkeeper's access to Polar Inc.'s platform, a step Polar's SOC 2® description lists as a CUEC. Is this a design deficiency or an operating deviation for Polar?
+Customer skips a CUEC: design deficiency, operating deviation, or neither?
 
 ???
 
@@ -116,7 +122,9 @@ A customer never removed its departed bookkeeper's access to Polar Inc.'s platfo
 title: Backups in the same region
 section: suitability-of-design
 
-Panda Industries commits to recovering from the loss of a cloud region within 4 hours, but copies its backups only within the same region as production. What is the finding under A1.2, and why?
+Promises 4-hour recovery from loss of a cloud region; backups stay in that region.
+
+Type of finding under A1.2?
 
 ???
 
@@ -126,7 +134,7 @@ Panda Industries commits to recovering from the loss of a cloud region within 4 
 title: Design finding in Type 1
 section: type-1-and-type-2-engagements
 
-In a SOC 2® Type 1 examination, a design deficiency leaves one criterion unmet. Which opinion on the controls is modified, and how?
+SOC 2® Type 1, one criterion unmet by design: which opinion is modified?
 
 ???
 
@@ -138,7 +146,7 @@ A Type 1 report has no tests of operation, so there is no opinion on operating e
 title: Deviation caused by fraud
 section: investigating-deviations
 
-A deviation turns out to have been caused by fraud by service organization personnel. What must the service auditor do beyond investigating it?
+Deviation caused by fraud: service auditor's added step
 
 ???
 
@@ -148,7 +156,7 @@ A deviation turns out to have been caused by fraud by service organization perso
 title: Isolated vs. systematic deviations
 section: isolated-or-systematic
 
-How does the service auditor's next step differ for an isolated deviation and a systematic one?
+Isolated vs. systematic deviation: next step
 
 ???
 
@@ -159,7 +167,7 @@ How does the service auditor's next step differ for an isolated deviation and a 
 title: Deviations that cluster
 section: isolated-or-systematic
 
-All the deviations in a service auditor's sample come from one location in one month. Does that point to an isolated or a systematic cause?
+Deviations all in one location and month: isolated or systematic?
 
 ???
 
@@ -169,7 +177,7 @@ All the deviations in a service auditor's sample come from one location in one m
 title: Relying on another control
 section: other-controls-that-address-the-criterion
 
-A control had deviations. What three conditions must a redundant or compensating control meet before it can help show the criterion was met?
+SOC 2®: three conditions to rely on a compensating control
 
 ???
 
@@ -183,7 +191,7 @@ A quarterly access review, for example, comes too late to make up for a failure 
 title: Deviations with no harm
 section: is-the-criterion-still-met
 
-Five former employees kept access for two weeks past the deadline, but logs show that none of them used it. Does the lack of harm mean the criterion was met?
+Late access removals caused no harm: criterion met?
 
 ???
 
@@ -193,7 +201,7 @@ Five former employees kept access for two weeks past the deadline, but logs show
 title: Deviations outside the sample
 section: deviations-found-outside-the-sample
 
-The service auditor's sample of 25 is clean, but an internal audit report shows that the same control failed 3 times during the period. Do the 3 failures count?
+Clean sample of 25, but internal audit found 3 failures: do they count?
 
 ???
 
@@ -205,7 +213,7 @@ The service auditor investigates them, weighs them in its conclusion, and report
 title: Tickets late only overnight
 section: isolated-or-systematic
 
-Security tickets must be escalated within 1 hour, but no one watches the queue overnight, and two sampled tickets were late. What does the cause suggest, and what does the service auditor do?
+Tickets late because no one watches overnight: isolated or systematic?
 
 ???
 
@@ -217,7 +225,7 @@ It also considers whether this is really a **design deficiency**, since the cont
 title: Factors that set the sample size
 section: tolerable-deviations-and-sample-sizes
 
-In a test of controls, how does each of these change the sample size: a lower tolerable rate of deviation, a higher expected rate, and a control that operates more often?
+Sample size: lower tolerable rate, higher expected rate, more frequent control?
 
 ???
 
@@ -227,7 +235,7 @@ In a test of controls, how does each of these change the sample size: a lower to
 title: Miss in a quarterly control
 section: tolerable-deviations-and-sample-sizes
 
-A control operates quarterly. The service auditor tests 2 quarters and finds that one was missed. What does it conclude about the control?
+Quarterly control: 2 quarters tested, one missed. Conclusion?
 
 ???
 
@@ -239,7 +247,9 @@ Another tested control may still let the criterion be met.
 title: Deviation rate after extending a sample
 section: tolerable-deviations-and-sample-sizes
 
-A sample of 30 finds 1 deviation with an isolated cause. The service auditor tests 20 more items and finds none. What deviation rate does it evaluate, and is the deviation still reported?
+1 isolated deviation in 30 items; 20 more are clean.
+
+Deviation rate?
 
 ???
 
@@ -251,7 +261,7 @@ A sample of 30 finds 1 deviation with an isolated cause. The service auditor tes
 title: Clean results last year
 section: tolerable-deviations-and-sample-sizes
 
-Last year's SOC 2® Type 2 tests of a control found no deviations. May the service auditor test fewer items this year?
+SOC 2® Type 2: may last year's clean tests cut this year's testing?
 
 ???
 
@@ -261,7 +271,7 @@ Last year's SOC 2® Type 2 tests of a control found no deviations. May the servi
 title: Testing an automated control
 section: testing-automated-controls
 
-When can a single test of each condition support a conclusion on an automated control for the whole period?
+Automated control: when one test covers the whole period
 
 ???
 
@@ -271,7 +281,7 @@ When the **general IT controls** around it operated effectively all period: chan
 title: When one test falls short
 section: testing-automated-controls
 
-The general IT controls around an automated control did not operate effectively during the period. What does one successful test of the automated control show, and what more is needed?
+General IT controls failed: what one test of an automated control shows
 
 ???
 
@@ -283,7 +293,7 @@ The service auditor needs **direct evidence about the rest of the period**, such
 title: Completeness of the population
 section: is-the-population-complete
 
-To test whether a list of terminated employees is complete before sampling from it, does the service auditor trace from the list to payroll records, or from payroll records to the list?
+Termination list completeness: trace from the list or from payroll?
 
 ???
 
@@ -293,7 +303,7 @@ To test whether a list of terminated employees is complete before sampling from 
 title: Items management chooses
 section: selecting-the-items
 
-Management offers 25 well-documented change tickets for the service auditor to test. Why can they not serve as the sample?
+Why can't management pick the sample?
 
 ???
 
@@ -303,7 +313,9 @@ They show **only the items management chose to show**. The service auditor selec
 title: Two missed days in a sample
 section: tolerable-deviations-and-sample-sizes
 
-A firm's method supports a daily control only if a sample of 40 has at most 1 deviation. The service auditor finds 2. What is the sample deviation rate, and did the control operate effectively?
+Daily control: sample of 40 allows 1 deviation; 2 found.
+
+Deviation rate? Effective?
 
 ???
 
@@ -315,7 +327,7 @@ At 90% confidence, 2 in 40 leaves open a population rate as high as 12.8%, above
 title: Reporting a deviation in the results
 section: writing-the-test-result
 
-When a test finds deviations, what must the results in a SOC 2® Type 2 report state?
+SOC 2® test with deviations: what the results must state
 
 ???
 
@@ -328,7 +340,7 @@ The cause helps users too, where the service auditor has identified it. Words su
 title: Deviation that changes nothing
 section: writing-the-test-result
 
-A test finds one deviation, and the service auditor concludes that the criterion was still met. Must the SOC 2® report disclose the deviation?
+SOC 2® criterion still met: must a deviation be disclosed?
 
 ???
 
@@ -338,7 +350,7 @@ A test finds one deviation, and the service auditor concludes that the criterion
 title: Using internal audit's work
 section: using-internal-audits-work
 
-What three things about an internal audit function does the service auditor evaluate before using its work as evidence?
+Using internal audit's work: three things to evaluate
 
 ???
 
@@ -352,7 +364,7 @@ The service auditor also tests the work itself, for example by reperforming some
 title: Internal audit in the report
 section: using-internal-audits-work
 
-The service auditor used internal audit's work in a SOC 2® Type 2 engagement. Which part of the report describes that, and which part never mentions it?
+SOC 2® Type 2: where is internal audit's work described?
 
 ???
 
@@ -364,7 +376,7 @@ The **opinion** never mentions it. Internal auditors are not independent of the 
 title: Opinion after a failed daily review
 section: when-the-opinion-is-modified
 
-A daily review of failed sign-ins (CC7.2) did not operate effectively. When can the SOC 2® opinion still be unmodified, and what is it otherwise?
+Control for CC7.2 failed: when is the SOC 2® opinion still unmodified?
 
 ???
 
@@ -376,7 +388,9 @@ Otherwise, it is **qualified** for CC7.2. Either way, the results report the dev
 title: Results entry for late escalations
 section: writing-the-test-result
 
-Security tickets must be escalated within 1 hour. Of 25 sampled, 2 took 3 and 5 hours. The support manager says both came overnight, when no one watches the queue. Write the results entry.
+Of 25 tickets, 2 were escalated after 3 and 5 hours, not within 1. Support manager: both overnight, queue unwatched.
+
+Results entry?
 
 ???
 
@@ -386,7 +400,7 @@ Security tickets must be escalated within 1 hour. Of 25 sampled, 2 took 3 and 5 
 title: Control failure at a vendor
 section: deviations-at-an-included-subservice-organization
 
-A subservice organization skips one of its controls. How does the service auditor treat the failure under the inclusive method, and how under the carve-out method?
+Failed subservice control: inclusive vs. carve-out
 
 ???
 

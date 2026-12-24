@@ -6,7 +6,9 @@ chapter: tcp-tax-planning-for-partnerships
 title: Allocating gain on contributed land
 section: appreciated-property-and-704c
 
-Jordan contributes land (FMV \$180,000, basis \$120,000) to Kodiak Partners for a 50% interest. Dana contributes \$180,000 of cash for the other 50%. Kodiak later sells the land for \$200,000. How much gain goes to each partner?
+Equal partners: Jordan gives land (FMV \$180,000, basis \$120,000), Dana cash. Land sells for \$200,000.
+
+Gain to each?
 
 ???
 
@@ -19,7 +21,7 @@ Jordan contributes land (FMV \$180,000, basis \$120,000) to Kodiak Partners for 
 title: Three methods for built-in gain
 section: section-704c-methods
 
-A partner who contributed cash gets less tax depreciation than book depreciation on contributed property. How does each of the three Section 704(c) methods treat the shortfall?
+Section 704(c) depreciation shortfall: three methods
 
 ???
 
@@ -31,7 +33,7 @@ A partner who contributed cash gets less tax depreciation than book depreciation
 title: Method that always cures a shortfall
 section: section-704c-methods
 
-Under the ceiling rule, a cash partner's tax depreciation can fall short of book depreciation. Which Section 704(c) method always eliminates the shortfall, and why can the curative method fail to?
+Section 704(c) method that always cures a shortfall
 
 ???
 
@@ -43,7 +45,9 @@ Curative allocations need **other actual partnership tax items** of the same cha
 title: Ceiling rule computation
 section: section-704c-methods
 
-Sam contributes equipment and Pat contributes cash to an equal partnership. Each year, the equipment has \$30,000 of book depreciation but only \$10,000 of tax depreciation. How much does Pat get for tax under the traditional method?
+Equal partners: Sam gives equipment, Pat cash. Depreciation: \$30,000 book, \$10,000 tax.
+
+Pat's tax share, traditional method?
 
 ???
 
@@ -55,7 +59,9 @@ The ceiling rule allows no more, because a partnership cannot allocate tax items
 title: Remedial allocation computation
 section: section-704c-methods
 
-Under the ceiling rule, Pat's tax depreciation on equipment Sam contributed is \$5,000 short of Pat's book share. What does the remedial method allocate to each partner to fix it?
+Ceiling rule leaves Pat \$5,000 short of tax depreciation on Sam's contributed equipment.
+
+Remedial allocation to each?
 
 ???
 
@@ -65,7 +71,9 @@ Under the ceiling rule, Pat's tax depreciation on equipment Sam contributed is \
 title: Allocating loss on contributed property
 section: depreciated-property
 
-Alex contributes equipment (FMV \$70,000, basis \$90,000) to an equal two-person partnership with Sam. The partnership later sells it for \$60,000. Ignoring depreciation, how much of the loss does each partner report?
+Equal partners Alex and Sam. Alex's contributed equipment (FMV \$70,000, basis \$90,000) sells for \$60,000.
+
+Loss to each, ignoring depreciation?
 
 ???
 
@@ -78,7 +86,7 @@ Alex contributes equipment (FMV \$70,000, basis \$90,000) to an equal two-person
 title: Planning for loss property
 section: planning-points-for-contributions
 
-A partner wants to contribute investment land worth less than its basis. What plan gives the partner the loss now, and when does selling the land to the partnership itself fail?
+Partner with built-in loss land: how to deduct it now
 
 ???
 
@@ -90,7 +98,7 @@ A loss on a sale to a partnership in which the seller owns **more than 50%** is 
 title: Character of contributed property
 section: character-of-contributed-property-724
 
-A partnership sells property that a partner contributed. For which three kinds of property does Section 724 keep the contributor's character, and for how long?
+Section 724: three property types that keep their character
 
 ???
 
@@ -104,7 +112,9 @@ A partnership sells property that a partner contributed. For which three kinds o
 title: Investment land contributed to a dealer
 section: character-of-contributed-property-724
 
-Sam contributes investment land (FMV \$50,000, basis \$65,000) to a partnership that sells lots to customers. Two years later it sells the land for \$45,000. What is the character of the \$20,000 loss, and who reports it?
+Sam gives investment land (FMV \$50,000, basis \$65,000) to a lot dealer partnership. Sold two years later for \$45,000.
+
+Loss character, and whose?
 
 ???
 
@@ -117,7 +127,7 @@ Contributing the land does not turn Sam's capital loss into an ordinary one.
 title: Guaranteed payments and the QBI deduction
 section: guaranteed-payments-707c
 
-Does a guaranteed payment for services count as qualified business income (QBI) to the partner, and does a distributive share of the partnership's business income?
+Is it QBI: guaranteed payment? Distributive share?
 
 ???
 
@@ -130,7 +140,7 @@ So replacing part of a distributive share with a guaranteed payment gives the pa
 title: Self-employment income by type of partner
 section: guaranteed-payments-707c
 
-A partnership's business earns ordinary income. What is self-employment income to a general partner, and to a limited partner?
+Self-employment income: general vs. limited partner
 
 ???
 
@@ -143,7 +153,9 @@ Cash distributions bear no self-employment tax for either one.
 title: Contributed property given to another partner
 section: nonliquidating-distributions
 
-Jordan contributes land with a \$90,000 built-in gain. Four years later, when the land has appreciated another \$40,000, the partnership distributes it to Dana. What does Jordan recognize?
+Jordan contributes land with a \$90,000 built-in gain. Four years later, up another \$40,000, it is distributed to Dana.
+
+Jordan's gain?
 
 ???
 
@@ -155,7 +167,9 @@ Jordan's outside basis and the partnership's basis in the land each rise by \$90
 title: Contributor who receives other property
 section: receiving-other-property-within-7-years-737
 
-Three years after contributing land with a \$50,000 built-in gain, Riley receives equipment (FMV \$100,000) from the partnership, which still holds the land. Riley's outside basis is \$70,000. How much gain does Riley recognize?
+Riley contributed land (\$50,000 built-in gain), receives \$100,000 of equipment three years later. Outside basis \$70,000.
+
+Riley's gain?
 
 ???
 
@@ -168,7 +182,7 @@ Three years after contributing land with a \$50,000 built-in gain, Riley receive
 title: When the receipt rule stops applying
 section: receiving-other-property-within-7-years-737
 
-A partner who contributed appreciated property can owe tax on receiving other property from the partnership. When does that rule stop applying, and does it cover getting the contributed property itself back?
+Contributing partner's gain on receiving other property: time limit
 
 ???
 
@@ -178,7 +192,9 @@ It ends **7 years** after the contribution. Getting back the **contributed prope
 title: Gain on the sale of an interest
 section: the-sellers-tax
 
-A partner sells an interest for \$50,000 of cash. The partner's share of partnership liabilities is \$40,000, and outside basis is \$65,000. What is the gain?
+Partnership interest sold for \$50,000 cash. Share of liabilities \$40,000, outside basis \$65,000.
+
+Gain?
 
 ???
 
@@ -190,7 +206,7 @@ A partner whose basis was used up by debt-financed losses can owe tax while rece
 title: Hot assets on a sale of an interest
 section: hot-assets-751
 
-What two kinds of hot assets produce ordinary income when a partner sells an interest, and must inventory be substantially appreciated to count?
+Partnership interest sale: two kinds of hot assets
 
 ???
 
@@ -203,7 +219,9 @@ The "substantially appreciated" test applies only to certain **distributions**, 
 title: Splitting the gain on a sale
 section: hot-assets-751
 
-Morgan sells a partnership interest with a \$60,000 basis for \$90,000. Morgan's share of the assets includes cash-method receivables worth \$12,000 and \$8,000 of depreciation recapture. There are no liabilities. How is the gain split?
+Morgan's partnership interest (basis \$60,000) sells for \$90,000. Share of cash-method receivables \$12,000, recapture \$8,000.
+
+Gain split?
 
 ???
 
@@ -213,7 +231,9 @@ Morgan sells a partnership interest with a \$60,000 basis for \$90,000. Morgan's
 title: Hot assets when the interest is sold at a loss
 section: ordinary-income-on-a-sale-at-a-loss
 
-A partner sells an interest with a \$90,000 outside basis for \$70,000. There are no liabilities. The partner's share of gain in the partnership's hot assets is \$15,000. What does the partner report?
+Partnership interest (basis \$90,000) sold for \$70,000. Seller's share of hot asset gain: \$15,000.
+
+What does the seller report?
 
 ???
 
@@ -225,7 +245,7 @@ Do not report just a \$20,000 capital loss.
 title: Installment sale of an interest
 section: planning-a-sale
 
-A partner sells an interest for payments spread over five years. Which part of the gain can be deferred under the installment method, and which part cannot?
+Installment sale of a partnership interest: deferrable gain
 
 ???
 
@@ -237,7 +257,7 @@ The **ordinary income from hot assets** (receivables, recapture, and inventory) 
 title: Disguised sale presumption
 section: disguised-sales-707a2b
 
-A partner contributes property and later receives a related distribution of cash. What presumption applies if the two are within 2 years of each other, and what if they are more than 2 years apart?
+Partner's contribution, then cash distribution: two-year presumptions
 
 ???
 
@@ -250,7 +270,9 @@ The facts can rebut either presumption.
 title: Computing a partial disguised sale
 section: disguised-sales-707a2b
 
-Sam contributes property (FMV \$200,000, basis \$80,000) and receives \$100,000 of cash from the partnership 3 months later. The transfers are treated as a disguised sale. How much gain does Sam recognize?
+Sam contributes property (FMV \$200,000, basis \$80,000) and gets \$100,000 cash 3 months later, a disguised sale.
+
+Sam's gain?
 
 ???
 
@@ -262,7 +284,7 @@ The trap is subtracting the full \$80,000 basis.
 title: Payments to a retiring partner
 section: payments-to-a-retiring-or-deceased-partner-736
 
-A partnership buys out a retiring partner. How do Section 736(b) payments and Section 736(a) payments differ in what they are for and how they are taxed?
+Section 736(b) vs. Section 736(a) payments
 
 ???
 
@@ -273,7 +295,7 @@ A partnership buys out a retiring partner. How do Section 736(b) payments and Se
 title: Goodwill in a retiring partner's buyout
 section: payments-to-a-retiring-or-deceased-partner-736
 
-A service partnership, where capital is not a material income-producing factor, pays a retiring general partner for goodwill. How is the payment taxed if the agreement provides for it, and if the agreement is silent?
+Retiring general partner's goodwill, service partnership: in agreement vs. silent
 
 ???
 
@@ -284,7 +306,7 @@ A service partnership, where capital is not a material income-producing factor, 
 title: Goodwill where capital produces income
 section: payments-to-a-retiring-or-deceased-partner-736
 
-Capital is a material income-producing factor in a partnership, and its agreement does not mention goodwill. How is a payment to a retiring partner for goodwill treated?
+Retiring partner's goodwill, capital a material factor, agreement silent: tax?
 
 ???
 

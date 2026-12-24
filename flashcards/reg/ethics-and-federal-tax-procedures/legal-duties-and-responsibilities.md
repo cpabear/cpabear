@@ -6,7 +6,9 @@ chapter: reg-legal-duties-and-responsibilities
 title: Damages for a missed filing deadline
 section: breach-of-contract
 
-A CPA breaches an engagement letter by filing a client's return late. The client owes \$60,000 of tax and \$8,000 of late-filing penalties. What can the client generally recover?
+CPA files late, breaching the contract. Client owes \$60,000 of tax, \$8,000 of late-filing penalties.
+
+Recoverable?
 
 ???
 
@@ -16,7 +18,7 @@ A CPA breaches an engagement letter by filing a client's return late. The client
 title: Elements of negligence
 section: negligence
 
-What four elements must a client prove to win a negligence claim against a CPA?
+Negligence claim against a CPA: four elements
 
 ???
 
@@ -29,7 +31,9 @@ What four elements must a client prove to win a negligence claim against a CPA?
 title: Tax from a missed election
 section: negligence
 
-A CPA negligently fails to make an election, and the client pays \$9,000 more tax than it would have. Can the client recover the tax?
+CPA negligently misses an election, costing the client \$9,000 of extra tax.
+
+Can the client recover the tax?
 
 ???
 
@@ -41,7 +45,7 @@ Contrast tax the client owed anyway, which generally is not damages.
 title: Fraud vs. constructive fraud
 section: fraud-and-constructive-fraud
 
-What state of mind separates actual fraud from constructive fraud in a claim against a CPA?
+CPA's fraud vs. constructive fraud
 
 ???
 
@@ -52,7 +56,7 @@ What state of mind separates actual fraud from constructive fraud in a claim aga
 title: Ordinary vs. gross negligence
 section: fraud-and-constructive-fraud
 
-How does a CPA's gross negligence differ from ordinary negligence?
+CPA's ordinary vs. gross negligence
 
 ???
 
@@ -63,7 +67,7 @@ How does a CPA's gross negligence differ from ordinary negligence?
 title: Consequences of fraud
 section: fraud-and-constructive-fraud
 
-What two consequences does a CPA's fraud carry that ordinary negligence does not?
+CPA fraud: two consequences beyond negligence
 
 ???
 
@@ -74,7 +78,7 @@ What two consequences does a CPA's fraud carry that ordinary negligence does not
 title: Client who gave false information
 section: defenses
 
-A client gave its CPA false information and then sues the CPA for negligence. How does the client's own fault affect recovery?
+Client's own fault in a negligence suit against its CPA
 
 ???
 
@@ -86,7 +90,7 @@ The CPA's other usual defenses are no breach, no causation, and the statute of l
 title: Signs of theft outside the engagement
 section: the-scope-of-the-engagement
 
-A CPA is engaged only to prepare a tax return and notices missing invoices that suggest theft. What is the CPA's duty?
+Tax-only CPA notices signs of theft: duty?
 
 ???
 
@@ -98,7 +102,7 @@ A CPA engaged only for returns generally has no duty to **search** for theft, bu
 title: Third parties who can sue for negligence
 section: liability-to-third-parties
 
-Rank the three approaches to a CPA's negligence liability to third parties from narrowest to broadest, and name the majority approach.
+CPA negligence to third parties: three approaches
 
 ???
 
@@ -110,7 +114,7 @@ Rank the three approaches to a CPA's negligence liability to third parties from 
 title: Lender the CPA could not name
 section: liability-to-third-parties
 
-A client tells its CPA that it will show its tax returns to "a lender," not yet chosen. A lender relies on a negligent error. Can it sue the CPA under the Restatement approach, and under Ultramares?
+Expected but unnamed lender suing the CPA: Restatement? Ultramares?
 
 ???
 
@@ -121,7 +125,7 @@ A client tells its CPA that it will show its tax returns to "a lender," not yet 
 title: Third parties harmed by fraud
 section: liability-to-third-parties
 
-Which third parties can sue a CPA for fraud or constructive fraud?
+Third parties who can sue a CPA for fraud
 
 ???
 
@@ -131,7 +135,7 @@ Which third parties can sue a CPA for fraud or constructive fraud?
 title: Safeguarding client data
 section: duties-to-protect-client-information
 
-Under federal privacy law, what written document must a tax preparer maintain, and when must it notify the FTC of a data breach?
+Tax preparer's data security: required document
 
 ???
 
@@ -143,7 +147,7 @@ The preparer must notify the FTC **within 30 days** of discovering a breach that
 title: Federal tax practitioner privilege
 section: privileged-communications
 
-A CPA writes a memo of tax advice and prepares the client's return. In a noncriminal IRS examination, what does the federally authorized tax practitioner privilege protect?
+Federal tax practitioner privilege: what it covers
 
 ???
 
@@ -158,7 +162,7 @@ There is no general accountant-client privilege under federal law.
 title: Kovel arrangement
 section: privilege-through-the-clients-attorney
 
-When does the attorney-client privilege cover a CPA's work, and what is its advantage over the federal tax practitioner privilege?
+Kovel arrangement: when it applies
 
 ???
 
@@ -170,7 +174,7 @@ Its advantage: it applies in **criminal** matters as well as civil ones.
 title: Owner of working papers
 section: working-papers
 
-Who owns the working papers a CPA prepares during an engagement, and may the CPA release them to others?
+CPA's working papers: who owns them?
 
 ???
 
@@ -182,7 +186,7 @@ The client's own records, such as ledgers and source documents, are different an
 title: IRS summons for audit workpapers
 section: irs-summonses-for-working-papers
 
-The IRS summons the tax accrual workpapers that a company's independent auditor prepared. Can the company or the auditor refuse on the ground of privilege?
+Auditor's tax accrual workpapers: privileged from the IRS?
 
 ???
 
@@ -194,7 +198,7 @@ Privileges that do exist, such as the one for tax advice in a noncriminal matter
 title: Fifth Amendment and records held by a CPA
 section: irs-summonses-for-working-papers
 
-A taxpayer gave business records to a CPA. Can the taxpayer use the privilege against self-incrimination to stop the IRS from summoning them from the CPA?
+Taxpayer's records held by a CPA: Fifth Amendment privilege?
 
 ???
 

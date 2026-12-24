@@ -6,7 +6,7 @@ chapter: tcp-year-end-planning-for-investments-and-retirement
 title: Value of a harvested loss
 section: investments-losses-gains-and-the-niit
 
-Against which gains is a harvested capital loss worth the most, and against which is it worth nothing?
+Harvested capital loss: where worth most, where nothing
 
 ???
 
@@ -20,7 +20,7 @@ Losses offset gains first, then up to \$3,000 of ordinary income, and the rest c
 title: Purchases that cause a wash sale
 section: investments-losses-gains-and-the-niit
 
-A client sells a fund at a loss. Purchases of substantially identical shares by whom, and when, disallow the loss?
+Wash sale: whose purchases count, and when?
 
 ???
 
@@ -32,7 +32,9 @@ The usual fix is to buy a similar but not identical fund, or to wait 31 days.
 title: Room for tax-free gains
 section: investments-losses-gains-and-the-niit
 
-A couple has \$70,000 of ordinary taxable income, after deductions, plus \$8,000 of qualified dividends. The 0% capital gain band ends at \$100,000 of taxable income. How much long-term gain can they realize tax-free?
+Couple: \$70,000 of ordinary taxable income, \$8,000 of qualified dividends. 0% gain band ends at \$100,000.
+
+Tax-free long-term gain?
 
 ???
 
@@ -44,7 +46,9 @@ They can buy the shares right back at a higher basis. The gain still raises AGI,
 title: Computing and cutting the NIIT
 section: investments-losses-gains-and-the-niit
 
-A married couple filing jointly has \$40,000 of net investment income and MAGI of \$270,000. What is their net investment income tax (NIIT), and what kind of move would cut it?
+Joint filers: net investment income \$40,000, MAGI \$270,000.
+
+NIIT, and what kind of move would cut it?
 
 ???
 
@@ -56,7 +60,7 @@ Here MAGI is the limit, so **anything that lowers MAGI** helps, such as a pretax
 title: Buying a mutual fund in December
 section: investments-losses-gains-and-the-niit
 
-What is the tax trap in buying a mutual fund in a taxable account just before its annual capital gain distribution?
+Buying a fund just before its capital gain distribution
 
 ???
 
@@ -66,7 +70,9 @@ The client is **taxed on the distribution**, even though the fund earned those g
 title: Short-term vs. long-term loss
 section: which-loss-to-harvest
 
-A client pays 32% on ordinary income and 15% on long-term gains, with no NIIT, and has realized a \$10,000 short-term gain and a \$30,000 long-term gain. What does harvesting a \$10,000 short-term loss save, compared with a \$10,000 long-term loss?
+Rates 32% ordinary, 15% long-term. Gains: \$10,000 short-term, \$30,000 long-term.
+
+Saved by a \$10,000 short-term vs. long-term loss?
 
 ???
 
@@ -78,7 +84,9 @@ Only a net loss left in one group crosses over to the other.
 title: Appreciated shares given to family
 section: gifts-of-appreciated-shares-to-family
 
-Parents who pay 18.8% on long-term gains give a 28-year-old child shares with a \$4,000 basis and an \$18,000 value, held 3 years. The child sells them the next week and stays within the 0% capital gain band. What is the result?
+Parents (18.8% rate) give shares (basis \$4,000, value \$18,000, held 3 years) to a child, 28, in the 0% gain band.
+
+Child sells: result?
 
 ???
 
@@ -90,7 +98,9 @@ The kiddie tax would defeat this for a child under 18, and often for an 18-year-
 title: Material participation and the NIIT
 section: material-participation-and-the-niit
 
-A joint filer with MAGI of \$400,000 expects an \$80,000 share of an S corporation's business income and \$10,000 of other investment income. How much NIIT does material participation save?
+Joint MAGI \$400,000, \$80,000 of S corp business income, \$10,000 of other investment income.
+
+NIIT saved by material participation?
 
 ???
 
@@ -102,7 +112,7 @@ Passive business income is net investment income. Income from a business in whic
 title: Participation and self-employment tax
 section: material-participation-and-the-niit
 
-An S corporation shareholder begins to materially participate, so the share of business income escapes the NIIT. Does it now bear self-employment tax instead?
+Material participation in an S corp: self-employment tax?
 
 ???
 
@@ -112,7 +122,9 @@ An S corporation shareholder begins to materially participate, so the share of b
 title: Basis after a wash sale
 section: investments-losses-gains-and-the-niit
 
-On December 15, a client sells shares with a \$20,000 basis for \$12,000. On January 5, the client buys the same number of shares back for \$12,500. How much loss is allowed, and what is the basis of the new shares?
+Shares (basis \$20,000) sold December 15 for \$12,000, bought back January 5 for \$12,500.
+
+Loss allowed, and basis of the new shares?
 
 ???
 
@@ -122,7 +134,7 @@ On December 15, a client sells shares with a \$20,000 basis for \$12,000. On Jan
 title: Earliest safe repurchase date
 section: investments-losses-gains-and-the-niit
 
-A client sells stock at a loss on December 15, 2026, and wants to own it again. What is the first day the client can buy it back and keep the loss?
+Stock sold at a loss December 15, 2026: first day to rebuy safely?
 
 ???
 
@@ -134,7 +146,7 @@ A client who does not want to wait can buy a similar but **not substantially ide
 title: Deadlines for retirement and health moves
 section: retirement-and-health-accounts
 
-By what date must each be done to count for the current year: a 401(k) deferral, a Roth conversion, a traditional IRA contribution, an HSA contribution, and a SEP-IRA contribution?
+Current-year deadlines: 401(k), Roth conversion, IRA, HSA, SEP-IRA
 
 ???
 
@@ -150,7 +162,9 @@ By what date must each be done to count for the current year: a 401(k) deferral,
 title: Catch-up contributions of high earners
 section: retirement-and-health-accounts
 
-An employee, age 55, had \$200,000 of FICA wages from the employer last year. In a year after 2025, how must the employee's 401(k) catch-up contributions be made, and why does it matter?
+After 2025: age 55, \$200,000 of FICA wages from the employer last year.
+
+How are 401(k) catch-ups made, and why does it matter?
 
 ???
 
@@ -160,7 +174,9 @@ As **Roth** contributions, which do **not reduce taxable income**. The rule appl
 title: Tax saved by a health FSA
 section: retirement-and-health-accounts
 
-An employee in the 22% bracket, with wages below the Social Security wage base, uses all of a \$2,000 health FSA election. How much federal tax does it save?
+22% bracket, wages below the Social Security wage base, \$2,000 health FSA election fully used.
+
+Federal tax saved?
 
 ???
 
@@ -172,7 +188,9 @@ For an employee whose wages exceed the wage base even after the reduction, the p
 title: HSA room left at year end
 section: retirement-and-health-accounts
 
-An employee, age 60, has family HDHP coverage all year. The family limit is \$9,000. The employer put in \$2,000, and the employee put in \$5,500 through the cafeteria plan. How much more can the employee contribute for the year?
+Age 60, family HDHP coverage all year, family limit \$9,000. Employer put in \$2,000, employee \$5,500.
+
+HSA room left?
 
 ???
 
@@ -184,7 +202,7 @@ The deadline is April 15 of the next year. Eligibility ends when Medicare begins
 title: Timing a Roth conversion
 section: retirement-and-health-accounts
 
-When does a Roth conversion make the most sense, and how does it affect the NIIT?
+Roth conversion: best time
 
 ???
 
@@ -196,7 +214,7 @@ IRA income is **not** net investment income, but it raises MAGI, so it can still
 title: Computing a required minimum distribution
 section: required-minimum-distributions
 
-How is a traditional IRA's required minimum distribution (RMD) computed, and at what age do RMDs start?
+Traditional IRA RMD: formula
 
 ???
 
@@ -208,7 +226,7 @@ RMDs start at **73** for people born from 1951 through 1959 and at **75** for pe
 title: Delaying the first RMD
 section: required-minimum-distributions
 
-How long can an IRA owner put off the first required minimum distribution, and what is the cost of waiting?
+First RMD: how long can it wait?
 
 ???
 
@@ -220,7 +238,9 @@ The second is also a little larger, because the first is still in the prior year
 title: Missed RMD
 section: required-minimum-distributions
 
-A client's required minimum distribution was \$40,000, but the client took only \$10,000. What is the excise tax, and how can it be reduced?
+RMD was \$40,000, only \$10,000 taken.
+
+Excise tax, and how to reduce it?
 
 ???
 
@@ -232,7 +252,7 @@ It drops to **10%** (\$3,000) if the client takes the missed amount and files Fo
 title: Roth conversion by an older IRA owner
 section: required-minimum-distributions
 
-A 76-year-old wants to convert part of a traditional IRA to a Roth IRA this December. What must happen first?
+Roth conversion at age 76: what comes first?
 
 ???
 
@@ -242,7 +262,9 @@ The client must **take the year's RMD**. The first dollars distributed in a year
 title: Pro rata rule for IRA conversions
 section: converting-nondeductible-ira-contributions
 
-A client contributes \$6,000 to a traditional IRA, deducts none of it, and converts it to a Roth IRA. The client's SEP-IRA, all pretax, holds \$24,000 at December 31. How much of the conversion is taxable?
+\$6,000 nondeductible IRA contribution converted to Roth. Pretax SEP-IRA: \$24,000 at December 31.
+
+Taxable amount?
 
 ???
 
@@ -254,7 +276,7 @@ The unused \$4,800 of basis carries forward.
 title: Making a backdoor Roth nontaxable
 section: converting-nondeductible-ira-contributions
 
-A client with a large pretax IRA wants to convert a nondeductible IRA contribution tax-free. What can the client do by December 31, and why does it work?
+Backdoor Roth with a large pretax IRA: year-end fix
 
 ???
 
@@ -266,7 +288,9 @@ Only pretax dollars can go into the plan, so the basis stays behind.
 title: Curing missed estimated payments
 section: paying-enough-during-the-year
 
-A client's required annual payment is \$60,000. Withholding will total \$40,000, and no estimates were paid. In December, how can the client avoid any underpayment penalty?
+Required annual payment \$60,000, withholding \$40,000, no estimates paid.
+
+How to avoid any underpayment penalty in December?
 
 ???
 
@@ -278,7 +302,9 @@ A \$20,000 estimate on January 15 would leave the first three installments short
 title: Finding the required annual payment
 section: paying-enough-during-the-year
 
-In December, a client projects 2026 tax of \$90,000. The client's 2025 tax was \$60,000 on AGI of \$300,000. What is the least the client can pay in for 2026, evenly over the year, without an underpayment penalty?
+Projected 2026 tax \$90,000. 2025: tax \$60,000, AGI \$300,000.
+
+Least to pay in evenly for 2026 with no underpayment penalty?
 
 ???
 
@@ -291,7 +317,9 @@ In December, a client projects 2026 tax of \$90,000. The client's 2025 tax was \
 title: Sizing extra December withholding
 section: paying-enough-during-the-year
 
-A client's required annual payment is \$66,000. Withholding will total \$40,000, no estimates were paid, and projected tax is \$90,000. How much more should be withheld in December, and what will still be due with the return?
+Required payment \$66,000, withholding \$40,000, no estimates, projected tax \$90,000.
+
+Extra December withholding, and due with return?
 
 ???
 
@@ -303,7 +331,7 @@ The return still shows **\$24,000** due (\$90,000 - \$66,000). The safe harbor a
 title: Deferring self-employment income
 section: where-the-next-dollar-lands
 
-When does moving self-employment income from one year to the next change the total self-employment tax?
+When does deferring income change total self-employment tax?
 
 ???
 
@@ -315,7 +343,9 @@ If earnings stay below the base in both years, deferral only delays the tax.
 title: Combining planning moves
 section: comparing-the-options
 
-Deferring income saves a client \$2,000 on its own, and harvesting a loss saves \$4,000 on its own. Why might doing both save less than \$6,000?
+Alone, deferring income saves \$2,000 and harvesting a loss saves \$4,000.
+
+Why might both save less than \$6,000?
 
 ???
 

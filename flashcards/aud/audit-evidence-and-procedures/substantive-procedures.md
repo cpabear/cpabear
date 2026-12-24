@@ -6,7 +6,7 @@ chapter: aud-substantive-procedures
 title: Purpose of substantive procedures
 section: why-substantive-procedures-are-always-required
 
-What are substantive procedures designed to do, and how does that differ from tests of controls?
+Substantive procedures vs. tests of controls
 
 ???
 
@@ -18,7 +18,7 @@ Tests of controls ask whether the client's safeguards work. Substantive procedur
 title: Substantive work when controls are strong
 section: why-substantive-procedures-are-always-required
 
-Tests show that a client's controls over a material account are highly effective. Can the auditor skip substantive procedures for it?
+Material account, strong controls: skip substantive work?
 
 ???
 
@@ -30,7 +30,7 @@ There are two reasons: the risk assessment is a judgment that could be wrong, an
 title: Financial statement closing process
 section: why-substantive-procedures-are-always-required
 
-What two substantive procedures on the financial statement closing process are required in every audit?
+Closing process: two required substantive procedures
 
 ???
 
@@ -41,7 +41,7 @@ What two substantive procedures on the financial statement closing process are r
 title: Two kinds of substantive procedures
 section: two-kinds-of-substantive-procedures
 
-What are the two kinds of substantive procedures, and how do they work?
+Two kinds of substantive procedures
 
 ???
 
@@ -52,7 +52,7 @@ What are the two kinds of substantive procedures, and how do they work?
 title: When tests of details fit best
 section: tests-of-details
 
-What three situations make tests of details the natural choice over analytical procedures?
+Tests of details over analytics: three situations
 
 ???
 
@@ -64,7 +64,7 @@ What three situations make tests of details the natural choice over analytical p
 title: Items an analysis did not flag
 section: tests-of-details
 
-For an issuer, the auditor analyzes every sale and tests only the ones the analysis flags. What must the auditor consider about the rest?
+Issuer, analysis flags items: what about the rest?
 
 ???
 
@@ -76,7 +76,7 @@ For the items flagged, the auditor must investigate and determine whether they i
 title: One procedure with several purposes
 section: tests-of-details
 
-For an issuer, one data analysis is designed to serve as both a risk assessment procedure and a test of details. What must the auditor achieve?
+Issuer: one procedure, two purposes. Must achieve what?
 
 ???
 
@@ -86,7 +86,7 @@ For an issuer, one data analysis is designed to serve as both a risk assessment 
 title: Evaluating an exception
 section: evaluating-exceptions-in-tests-of-details
 
-A test of details finds a difference between the recorded amount and the evidence. What three things does the auditor determine about the exception?
+Test of details exception: three things to determine
 
 ???
 
@@ -100,7 +100,9 @@ Misstatements found in a sample are then projected to the population.
 title: Projecting a sample misstatement
 section: evaluating-exceptions-in-tests-of-details
 
-The auditor vouches \$200,000 of sales from a population of \$2,000,000 and finds an overstatement of \$3,000. What is the projected misstatement?
+Vouched \$200,000 of \$2,000,000 in sales, found a \$3,000 overstatement.
+
+Projected misstatement?
 
 ???
 
@@ -110,7 +112,7 @@ The auditor vouches \$200,000 of sales from a population of \$2,000,000 and find
 title: Response to a systematic error
 section: evaluating-exceptions-in-tests-of-details
 
-An exception traces to a contract price that was never entered in the price file. How does the auditor get the full amount of the misstatement, and what else does it evaluate?
+Price missing from the price file: measuring the error
 
 ???
 
@@ -122,7 +124,7 @@ It also evaluates the failure to update the price file as a possible **control d
 title: Misstatements as evidence about controls
 section: what-substantive-results-say-about-controls
 
-Substantive procedures find a misstatement that the entity's controls should have prevented or detected. What does that say about the controls?
+Misstatement that controls missed: implication
 
 ???
 
@@ -134,7 +136,7 @@ In an integrated audit of an issuer, a material misstatement found by the audito
 title: Clean substantive results and controls
 section: what-substantive-results-say-about-controls
 
-Tests of details of payroll find no misstatements. The auditor did not test payroll controls. May the auditor conclude that those controls are effective?
+No misstatements found: are untested controls effective?
 
 ???
 
@@ -146,7 +148,7 @@ Evidence that a control works comes only from testing the control.
 title: Nature, timing, and extent at higher risk
 section: nature-timing-and-extent
 
-As the assessed risk of material misstatement rises, how do the nature, timing, and extent of substantive procedures change?
+Higher RMM: nature, timing, and extent
 
 ???
 
@@ -158,7 +160,7 @@ As the assessed risk of material misstatement rises, how do the nature, timing, 
 title: Weak procedure on a larger sample
 section: nature-timing-and-extent
 
-For a high-risk assertion, the auditor plans to double the sample size of a weak procedure. Which matters more, extent or nature, and why?
+High-risk assertion: does extent or nature matter more?
 
 ???
 
@@ -168,7 +170,7 @@ For a high-risk assertion, the auditor plans to double the sample size of a weak
 title: Covering the period after an interim test
 section: nature-timing-and-extent
 
-The auditor performs substantive procedures at October 31 for a December 31 year-end. In what two ways can it cover the remaining period?
+After interim substantive work: two ways to reach year-end
 
 ???
 
@@ -181,7 +183,7 @@ Either way, the work must let the auditor reasonably extend the interim conclusi
 title: Interim vs. year-end testing
 section: nature-timing-and-extent
 
-Which three factors point toward substantive testing at an interim date rather than at year-end?
+Three factors that favor interim substantive testing
 
 ???
 
@@ -195,7 +197,7 @@ Higher risk, weak or untested controls, and volatile or judgmental balances poin
 title: Unexpected misstatements at interim
 section: misstatements-found-at-an-interim-date
 
-Interim substantive procedures find misstatements the auditor did not expect when assessing the risks. What must the auditor evaluate?
+Unexpected interim misstatements: what to evaluate
 
 ???
 
@@ -207,7 +209,7 @@ The usual result is more persuasive work for that period, such as tests of detai
 title: Matching procedures to assertions
 section: examples-by-account
 
-Which assertion does each of these mainly test: confirming receivables, searching for unrecorded liabilities, and analyzing the receivables aging?
+Assertion: confirming receivables, unrecorded liabilities, aging
 
 ???
 

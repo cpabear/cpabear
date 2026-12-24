@@ -6,7 +6,7 @@ chapter: tcp-individual-compliance-and-tax-planning
 title: Exercising an ISO
 section: incentive-stock-options-isos
 
-What happens for regular tax and for the AMT when an employee exercises an incentive stock option (ISO) and keeps the shares?
+ISO exercised, shares kept: regular tax vs. AMT
 
 ???
 
@@ -20,7 +20,7 @@ Neither tax applies at grant.
 title: ISO holding periods
 section: incentive-stock-options-isos
 
-How long must an employee hold ISO shares for the whole gain over the exercise price to be long-term capital gain?
+ISO qualifying disposition: holding periods
 
 ???
 
@@ -30,7 +30,9 @@ How long must an employee hold ISO shares for the whole gain over the exercise p
 title: ISO shares sold in the exercise year
 section: incentive-stock-options-isos
 
-Riley exercises an ISO on 1,000 shares at \$30 when the stock trades at \$45, and sells the shares later the same year for \$55. What does Riley report?
+ISO exercised on 1,000 shares at \$30 (FMV \$45), sold later the same year at \$55.
+
+What is reported?
 
 ???
 
@@ -42,7 +44,7 @@ There is no AMT adjustment, because the sale is in the same year as the exercise
 title: AMT when ISO shares are sold
 section: incentive-stock-options-isos
 
-ISO shares are sold in a qualifying disposition in a later year. How does the AMT gain compare with the regular gain, and why?
+Qualifying sale of ISO shares: AMT vs. regular gain
 
 ???
 
@@ -54,7 +56,7 @@ So check an ISO's AMT effect twice: at exercise and at sale.
 title: ISO employment requirement
 section: iso-qualification-requirements
 
-How soon after leaving the company must a former employee exercise an ISO to keep ISO treatment?
+ISO exercise deadline after leaving the company
 
 ???
 
@@ -66,7 +68,9 @@ An option exercised later is taxed as a nonqualified option, so the bargain elem
 title: ISO annual dollar limit
 section: iso-qualification-requirements
 
-Polar Inc. grants an employee ISOs on 5,000 shares at \$50, the stock's value that day. All first become exercisable in the same year, when the stock is worth \$80. How many shares keep ISO treatment?
+ISOs on 5,000 shares at \$50 grant-date value, all first exercisable in one year, when worth \$80.
+
+Shares that keep ISO treatment?
 
 ???
 
@@ -78,7 +82,9 @@ The options on the other 3,000 shares are nonqualified.
 title: Nonqualified option exercise and sale
 section: nonqualified-stock-options-nqsos
 
-An employee exercises nonqualified options on 500 shares at \$12 when the stock trades at \$20, and sells the shares 18 months later for \$26. The options had no ascertainable value at grant. What income results, and when?
+Nonqualified options, no value at grant: 500 shares at \$12, FMV \$20. Sold 18 months later at \$26.
+
+What income, and when?
 
 ???
 
@@ -90,7 +96,7 @@ An employee exercises nonqualified options on 500 shares at \$12 when the stock 
 title: Restricted stock vs. RSUs
 section: restricted-stock-and-restricted-stock-units-rsus
 
-When does an employee have ordinary income from restricted stock, and when from a restricted stock unit (RSU), if no election is made?
+Restricted stock vs. RSU, no election: when taxed
 
 ???
 
@@ -102,7 +108,7 @@ When does an employee have ordinary income from restricted stock, and when from 
 title: Section 83(b) election
 section: restricted-stock-and-restricted-stock-units-rsus
 
-What does a Section 83(b) election do, when must it be filed, and which award cannot use it?
+Section 83(b) election
 
 ???
 
@@ -114,7 +120,9 @@ File it within **30 days** after the stock is transferred. **RSUs** cannot use i
 title: Forfeiting stock after an 83(b) election
 section: restricted-stock-and-restricted-stock-units-rsus
 
-An employee makes a Section 83(b) election, reports \$5,000 of income on shares received for no payment, and then leaves before vesting and forfeits the shares. What can the employee deduct?
+Section 83(b) election: \$5,000 of income reported on shares received free, then forfeited before vesting.
+
+What is deductible?
 
 ???
 
@@ -124,7 +132,9 @@ An employee makes a Section 83(b) election, reports \$5,000 of income on shares 
 title: Qualifying ESPP sale
 section: employee-stock-purchase-plans-espps
 
-Under a qualified employee stock purchase plan, Casey buys 100 shares at \$34, which is 85% of the \$40 grant-date value, when the stock trades at \$50. After meeting both holding periods, Casey sells for \$60. What does Casey report?
+Qualified ESPP: 100 shares at \$34 (value \$40 at grant, \$50 at purchase). Qualifying sale at \$60.
+
+What is reported?
 
 ???
 
@@ -136,7 +146,7 @@ Ordinary income is the lesser of the actual gain (\$26 a share) or the discount 
 title: Disqualifying ESPP sale
 section: employee-stock-purchase-plans-espps
 
-How is ordinary income measured when shares from a qualified employee stock purchase plan are sold too early, and how does that differ from an early sale of ISO shares?
+ESPP shares sold too early: ordinary income
 
 ???
 
@@ -148,7 +158,9 @@ The employer deducts the ordinary income. It gets no deduction on a qualifying s
 title: AMT exemption phase-out
 section: the-computation
 
-A single taxpayer has AMTI of \$560,000 in a year after 2025. The AMT exemption is \$90,000 and its phase-out starts at \$500,000. What exemption is left?
+Single, after 2025: AMTI \$560,000. AMT exemption \$90,000, phase-out starting at \$500,000.
+
+Exemption left?
 
 ???
 
@@ -160,7 +172,7 @@ The rates on what remains are 26% and 28%, but long-term gains and qualified div
 title: Items added back for the AMT
 section: common-adjustments-and-preferences
 
-Which four items commonly increase AMTI above regular taxable income, apart from depreciation?
+Four common AMT add-backs besides depreciation
 
 ???
 
@@ -175,7 +187,7 @@ Depreciation can go either way: its adjustment turns negative in later years.
 title: AMT deferral vs. exclusion items
 section: the-minimum-tax-credit
 
-Which kind of AMT item creates a minimum tax credit, and which never does? Give examples of each.
+AMT items that create a minimum tax credit
 
 ???
 
@@ -187,7 +199,9 @@ Which kind of AMT item creates a minimum tax credit, and which never does? Give 
 title: Using the minimum tax credit
 section: the-minimum-tax-credit
 
-A taxpayer has a \$20,000 minimum tax credit carryforward, regular tax of \$70,000, and tentative minimum tax of \$58,000. How much credit is used this year?
+Minimum tax credit carryforward \$20,000, regular tax \$70,000, tentative minimum tax \$58,000.
+
+Credit used this year?
 
 ???
 
@@ -199,7 +213,7 @@ The other \$8,000 carries forward indefinitely. There is no carryback.
 title: Children subject to the kiddie tax
 section: tax-on-a-childs-unearned-income-kiddie-tax
 
-What ages does the kiddie tax cover, and when does a child's earned income take the child out of it?
+Kiddie tax: ages covered
 
 ???
 
@@ -211,7 +225,9 @@ The child must also have a living parent, not file a joint return, and have unea
 title: Kiddie tax computation
 section: tax-on-a-childs-unearned-income-kiddie-tax
 
-A 16-year-old has \$8,000 of taxable interest and no other income. The first two layers are \$1,500 each. The child's rate is 10% and the parent's is 35%. What is the child's tax?
+Age 16, only income \$8,000 of taxable interest. First two layers \$1,500 each; child's rate 10%, parent's 35%.
+
+Child's tax?
 
 ???
 
@@ -227,7 +243,7 @@ Earned income is always taxed at the child's own rates.
 title: Parent's election for a child's income
 section: the-parents-election
 
-What kind of income may a child have if a parent wants to report it on the parent's own return, and what is the main cost of doing so?
+Child's income on a parent's return: kinds allowed
 
 ???
 
@@ -239,7 +255,7 @@ The cost is a higher **parent's AGI**, which can shrink AGI-based deductions and
 title: Deemed transfer on a below-market loan
 section: imputed-interest-on-below-market-loans
 
-When a below-market loan is recast at the applicable federal rate, the lender is treated as transferring the forgone interest to the borrower. What is that transfer called for each kind of loan?
+Below-market loans: deemed transfer by type of loan
 
 ???
 
@@ -255,7 +271,9 @@ The borrower is then treated as paying it back as interest, so the lender always
 title: Interest-free loan to a shareholder
 section: imputed-interest-on-below-market-loans
 
-Grizzly Inc., a C corporation with ample E&P, lends its shareholder \$200,000 interest-free, payable on demand, when the applicable federal rate is 5%. What does Grizzly report for a full year?
+Grizzly Inc. (C corp, ample E&P) lends a shareholder \$200,000 interest-free, on demand. Applicable federal rate 5%.
+
+Grizzly reports what?
 
 ???
 
@@ -267,7 +285,7 @@ Had the borrower been an employee who is not a shareholder, Grizzly would deduct
 title: Qualifying for the foreign income exclusion
 section: income-earned-outside-the-us
 
-What must a U.S. citizen have abroad, and which two alternative tests can the citizen meet, to use the foreign earned income exclusion?
+Foreign earned income exclusion: requirements
 
 ???
 
@@ -280,7 +298,7 @@ A **tax home** in a foreign country, and either:
 title: What the foreign income exclusion covers
 section: income-earned-outside-the-us
 
-What income does the foreign earned income exclusion cover, and which tax does it not remove?
+Foreign earned income exclusion: income covered
 
 ???
 
@@ -292,7 +310,7 @@ It is an income tax rule only, so **self-employment tax** is still due on exclud
 title: Stacking rule
 section: income-earned-outside-the-us
 
-A taxpayer excludes most of a foreign salary. At what rates is the rest of the taxpayer's income taxed, and can foreign tax on the excluded part be credited?
+Foreign salary excluded: tax rates on other income
 
 ???
 
@@ -304,7 +322,9 @@ At the rates that would apply **if the excluded income were still included**, no
 title: Foreign housing exclusion
 section: the-foreign-housing-exclusion
 
-An employee abroad all year pays \$45,000 for housing. The maximum earned income exclusion is \$130,000. Expenses count up to 30% of it, and the base amount is 16% of it. What is the housing exclusion?
+Employee's housing abroad: \$45,000. Maximum earned income exclusion \$130,000, expense cap 30%, base 16%.
+
+Housing exclusion?
 
 ???
 
@@ -316,7 +336,7 @@ The limit applies **before** the base comes off.
 title: Housing costs of the self-employed
 section: the-foreign-housing-exclusion
 
-Two U.S. citizens working abroad have the same foreign housing amount. One is an employee, and the other is self-employed. How does each one use it?
+Foreign housing amount: employee vs. self-employed
 
 ???
 

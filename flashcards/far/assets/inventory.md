@@ -6,7 +6,7 @@ chapter: far-inventory
 title: Costs in inventory
 section: what-counts-as-inventory
 
-Which costs go into the cost of inventory, and which are expensed?
+Costs included in inventory vs. expensed
 
 ???
 
@@ -18,7 +18,7 @@ Which costs go into the cost of inventory, and which are expensed?
 title: Allocating fixed overhead
 section: what-counts-as-inventory
 
-How is fixed production overhead allocated to units when production is abnormally low?
+Abnormally low production: allocating fixed overhead
 
 ???
 
@@ -30,7 +30,7 @@ When production is abnormally high, the rate is lowered, so inventory is never c
 title: FOB shipping point
 section: ownership-of-goods
 
-Goods shipped **FOB shipping point** are in transit at year-end. Whose inventory are they?
+**FOB shipping point:** whose goods in transit?
 
 ???
 
@@ -40,7 +40,7 @@ Goods shipped **FOB shipping point** are in transit at year-end. Whose inventory
 title: FOB destination
 section: ownership-of-goods
 
-Goods shipped **FOB destination** are in transit at year-end. Whose inventory are they?
+**FOB destination:** whose goods in transit?
 
 ???
 
@@ -50,7 +50,9 @@ Goods shipped **FOB destination** are in transit at year-end. Whose inventory ar
 title: Consigned goods
 section: ownership-of-goods
 
-Panda Industries ships goods costing \$18,000 to a retailer on consignment, and they are unsold at year-end. Who reports them as inventory?
+Panda ships \$18,000 of goods to a retailer on consignment, unsold at year-end.
+
+Whose inventory?
 
 ???
 
@@ -60,7 +62,7 @@ Panda Industries ships goods costing \$18,000 to a retailer on consignment, and 
 title: Repurchase agreement
 section: repurchase-agreements-and-bill-and-hold-sales
 
-A company sells inventory and must buy it back at a price at least equal to the original selling price. How does it account for the arrangement?
+Inventory sale with required buyback at same or higher price
 
 ???
 
@@ -72,7 +74,7 @@ A repurchase price below the original selling price makes the arrangement a leas
 title: Bill-and-hold criteria
 section: repurchase-agreements-and-bill-and-hold-sales
 
-What four criteria must a bill-and-hold arrangement meet before the goods leave the seller's inventory?
+Bill-and-hold arrangement: four criteria
 
 ???
 
@@ -87,7 +89,7 @@ If any one fails, the goods stay in the seller's inventory and no revenue is rec
 title: Periodic vs. perpetual
 section: cost-flow-assumptions
 
-Which cost flow method gives the same answer under a periodic and a perpetual system?
+Same result, periodic or perpetual: which cost flow method?
 
 ???
 
@@ -97,7 +99,7 @@ Which cost flow method gives the same answer under a periodic and a perpetual sy
 title: Cost flow methods when prices rise
 section: comparing-the-methods
 
-When prices are rising, which method gives the highest ending inventory and net income, and which the lowest?
+Rising prices: methods with highest and lowest net income
 
 ???
 
@@ -109,7 +111,7 @@ When prices rise, LIFO means lowest.
 title: LIFO liquidation
 section: lifo-layers-and-dollar-value-lifo
 
-What is a LIFO liquidation, and what does it do to income when prices have been rising?
+LIFO liquidation
 
 ???
 
@@ -119,7 +121,7 @@ Selling more units than the company buys, so it dips into old LIFO layers. Their
 title: LIFO conformity and the LIFO reserve
 section: lifo-layers-and-dollar-value-lifo
 
-What are the LIFO conformity rule and the LIFO reserve?
+LIFO conformity rule and LIFO reserve
 
 ???
 
@@ -131,7 +133,9 @@ What are the LIFO conformity rule and the LIFO reserve?
 title: Dollar-value LIFO
 section: lifo-layers-and-dollar-value-lifo
 
-Grizzly Inc.'s base-year inventory is \$100,000 (index 1.00). At the end of Year 1, inventory at year-end prices is \$132,000 and the index is 1.10. What is ending inventory under dollar-value LIFO?
+Dollar-value LIFO: base-year inventory \$100,000 (index 1.00), Year 1 \$132,000 at year-end prices (index 1.10).
+
+Ending inventory?
 
 ???
 
@@ -145,7 +149,7 @@ Grizzly Inc.'s base-year inventory is \$100,000 (index 1.00). At the end of Year
 title: Which lower-of-cost rule applies
 section: subsequent-measurement
 
-Which inventory is measured at lower of cost and NRV, and which at lower of cost or market?
+Lower of cost and NRV vs. lower of cost or market
 
 ???
 
@@ -157,7 +161,7 @@ Which inventory is measured at lower of cost and NRV, and which at lower of cost
 title: Net realizable value
 section: lower-of-cost-and-net-realizable-value
 
-Define net realizable value.
+Net realizable value
 
 ???
 
@@ -174,7 +178,9 @@ $$
 title: Entry for a write-down
 section: lower-of-cost-and-net-realizable-value
 
-Bear Co.'s inventory cost \$48,000. Its estimated selling price is \$45,000, with \$2,000 of completion costs and \$1,500 of selling costs. Record the write-down.
+Inventory cost \$48,000, selling price \$45,000, completion costs \$2,000, selling costs \$1,500.
+
+Write-down entry?
 
 ???
 
@@ -189,7 +195,7 @@ Cr. Inventory[a] 6,500
 title: Reversing a write-down
 section: lower-of-cost-and-net-realizable-value
 
-Can an inventory write-down be reversed if prices recover in a later year?
+Can an inventory write-down be reversed in a later year?
 
 ???
 
@@ -199,7 +205,7 @@ Can an inventory write-down be reversed if prices recover in a later year?
 title: LCM ceiling and floor
 section: lower-of-cost-or-market
 
-Under lower of cost or market, what are the ceiling, the floor, and market?
+Lower of cost or market: ceiling, floor, and market
 
 ???
 
@@ -213,7 +219,9 @@ Then report the lower of cost and market.
 title: Lower of cost or market computation
 section: lower-of-cost-or-market
 
-An item costs \$100. Replacement cost is \$70, selling price \$110, costs to sell \$20, and normal profit margin \$15. At what amount is it reported under lower of cost or market?
+LCM: cost \$100, replacement cost \$70, selling price \$110, costs to sell \$20, normal profit \$15.
+
+Amount reported?
 
 ???
 
@@ -223,7 +231,9 @@ An item costs \$100. Replacement cost is \$70, selling price \$110, costs to sel
 title: Price drop on a purchase commitment
 section: firm-purchase-commitments
 
-Polar Co. has a noncancelable commitment to buy materials for \$90,000, and their market value falls to \$74,000 before delivery. What does Polar record, and when?
+Noncancelable \$90,000 purchase commitment, market value falls to \$74,000 before delivery.
+
+Entry, and when?
 
 ???
 
@@ -240,7 +250,7 @@ On delivery, the inventory goes on the books at \$74,000 and the liability absor
 title: Commitment decline without a loss
 section: commitments-protected-by-sales-contracts
 
-When does a decline in market price below a purchase commitment's price lead to no loss?
+Purchase commitment above market: when is there no loss?
 
 ???
 
@@ -250,7 +260,9 @@ When the amounts the company will realize from the goods are **adequately protec
 title: Gross profit method
 section: gross-profit-method
 
-Goods available for sale are \$250,000, net sales \$275,000, and the gross profit percentage 40%. Estimate ending inventory.
+Goods available \$250,000, net sales \$275,000, gross profit 40%.
+
+Estimated ending inventory?
 
 ???
 
@@ -262,7 +274,7 @@ The gross profit method is **not** acceptable for annual financial statements. I
 title: Markup to gross profit percentage
 section: gross-profit-method
 
-Convert a 25% markup on cost to a gross profit percentage on sales.
+25% markup on cost: gross profit percentage on sales?
 
 ???
 
@@ -272,7 +284,7 @@ Convert a 25% markup on cost to a gross profit percentage on sales.
 title: Conventional retail method
 section: retail-inventory-method
 
-Under the conventional retail method, which markups and markdowns go into the cost-to-retail ratio, and why?
+Conventional retail ratio: which markups and markdowns?
 
 ???
 

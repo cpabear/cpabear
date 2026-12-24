@@ -6,7 +6,7 @@ chapter: bar-governmental-funds-financial-statements
 title: Permanent fund vs. private-purpose trust fund
 section: the-five-governmental-fund-types
 
-What separates a government's permanent fund from its private-purpose trust fund?
+Permanent fund vs. private-purpose trust fund
 
 ???
 
@@ -19,7 +19,7 @@ What separates a government's permanent fund from its private-purpose trust fund
 title: Accountability in the two sets of statements
 section: measurement-focus-and-basis-of-accounting
 
-Which kind of accountability do governmental fund statements emphasize, and which do the government-wide statements emphasize?
+Accountability: governmental fund vs. government-wide statements
 
 ???
 
@@ -30,7 +30,7 @@ Which kind of accountability do governmental fund statements emphasize, and whic
 title: Cash received early, taxes vs. grants
 section: property-taxes-collected-in-advance
 
-In December, Year 1, a city's general fund collects property taxes levied for Year 2 and an advance on a reimbursement grant whose costs it has not yet incurred. How is each reported at year-end?
+Cash received early: next year's property taxes vs. grant advance
 
 ???
 
@@ -41,7 +41,9 @@ In December, Year 1, a city's general fund collects property taxes levied for Ye
 title: Entry for tax anticipation notes
 section: short-term-notes
 
-A city's general fund borrows \$1,000,000 on tax anticipation notes that it will repay in four months, when property taxes come in. Record the borrowing in the general fund.
+General fund borrows \$1,000,000 on tax anticipation notes due in four months.
+
+Entry?
 
 ???
 
@@ -56,7 +58,9 @@ Short-term borrowing is a **fund liability**, not an other financing source, bec
 title: Refinanced bond anticipation notes
 section: short-term-notes
 
-A city issues \$2,000,000 of bond anticipation notes in Year 1. In Year 2, before issuing its Year 1 statements, it sells long-term bonds and repays them. What does the capital projects fund report for Year 1?
+\$2,000,000 of bond anticipation notes in Year 1, repaid with new bonds before Year 1 statements are issued.
+
+Capital projects fund in Year 1?
 
 ???
 
@@ -66,7 +70,9 @@ A **\$2,000,000 other financing source**, with no note payable. The city showed 
 title: Notes with no refinancing arranged
 section: short-term-notes
 
-A capital projects fund issues \$2,000,000 of bond anticipation notes. The city has not arranged long-term refinancing by the time it issues its statements. How does the fund report the notes?
+\$2,000,000 of bond anticipation notes, no long-term refinancing arranged when statements are issued.
+
+Capital projects fund reports?
 
 ???
 
@@ -76,7 +82,7 @@ As a **\$2,000,000 note payable** in the fund. The cash received is not an other
 title: Governmental fund statements and columns
 section: required-financial-statements
 
-What two statements do governmental funds present, and which funds get columns?
+Governmental funds: two statements
 
 ???
 
@@ -89,7 +95,7 @@ Each has a column for every **major** fund and one aggregated column for all **n
 title: Items missing from the fund balance sheet
 section: balance-sheet-format-and-components
 
-Which four large kinds of items appear on the government-wide statement of net position but not on the governmental funds balance sheet?
+Governmental funds balance sheet: four large items it omits
 
 ???
 
@@ -104,7 +110,7 @@ The balance sheet reports only current financial resources and the liabilities t
 title: Order of the operating statement
 section: statement-of-revenues-expenditures-and-changes-in-fund-balances
 
-In the governmental funds' statement of revenues, expenditures, and changes in fund balances, what comes between total expenditures and the net change in fund balances, in order?
+Governmental funds: three lines after total expenditures
 
 ???
 
@@ -116,7 +122,7 @@ In the governmental funds' statement of revenues, expenditures, and changes in f
 title: Other financing sources and uses
 section: statement-of-revenues-expenditures-and-changes-in-fund-balances
 
-In a governmental fund, classify each as an other financing source or use: bond face amount, bond premium, transfer out, and payment to an escrow agent from refunding bond proceeds.
+Other financing source or use? Bond face, premium, transfer out, refunding escrow payment
 
 ???
 
@@ -129,7 +135,9 @@ They change fund balance, but none of them is a revenue or an expenditure.
 title: Bond issue with costs withheld
 section: statement-of-revenues-expenditures-and-changes-in-fund-balances
 
-A capital projects fund issues bonds with a face amount of \$2,000,000 and a premium of \$40,000. The underwriter withholds \$30,000 of issuance costs, so the fund receives \$2,010,000. What other financing sources and expenditures does it report?
+Bonds: face \$2,000,000, premium \$40,000, \$30,000 of issuance costs withheld, \$2,010,000 received.
+
+Fund's other financing sources and expenditures?
 
 ???
 
@@ -142,7 +150,7 @@ Do not report the net \$2,010,000 as the source.
 title: Unusual or infrequent items in the funds
 section: statement-of-revenues-expenditures-and-changes-in-fund-balances
 
-Where do unusual or infrequent items go in the governmental funds' operating statement, and can a debt refunding be one?
+Governmental funds: where do unusual or infrequent items go?
 
 ???
 
@@ -154,7 +162,9 @@ A debt refunding is **never** one in governmental funds, because it is already r
 title: Computing ending fund balance
 section: statement-of-revenues-expenditures-and-changes-in-fund-balances
 
-A general fund starts the year with fund balance of \$900,000. Revenues are \$5,000,000, expenditures \$4,600,000, transfers in \$50,000, and transfers out \$300,000. What is ending fund balance?
+Fund balance \$900,000, revenues \$5,000,000, expenditures \$4,600,000, transfers in \$50,000, transfers out \$300,000.
+
+Ending fund balance?
 
 ???
 
@@ -169,7 +179,9 @@ Transfers come after the excess, as other financing sources and uses.
 title: Lease payment from the general fund
 section: leases-paid-from-governmental-funds
 
-A city's general fund makes the first annual payment of \$13,000 on an equipment lease, one year after it began. The lease liability was \$50,000 and the discount rate is 6%. How does the fund report the payment?
+General fund makes first annual lease payment, \$13,000, after one year. Liability \$50,000, rate 6%.
+
+How reported in the fund?
 
 ???
 
@@ -184,7 +196,7 @@ The government-wide statements reduce the lease liability by the \$10,000 instea
 title: Subsidy to a component unit
 section: interfund-activity-in-the-operating-statement
 
-A city's general fund pays an operating subsidy to a component unit. How does the fund report it if the component unit is blended, and if it is discretely presented?
+General fund subsidy: blended vs. discrete component unit
 
 ???
 
@@ -195,7 +207,9 @@ A city's general fund pays an operating subsidy to a component unit. How does th
 title: Refunding paid partly with cash on hand
 section: refundings-paid-from-existing-resources
 
-A city's debt service fund deposits \$5,200,000 with an escrow agent to retire old bonds: \$5,000,000 from refunding bonds issued at par and \$200,000 of cash it already had. What does the fund report?
+\$5,200,000 to escrow to retire old bonds: \$5,000,000 from refunding bonds at par, \$200,000 of cash on hand.
+
+Debt service fund reports?
 
 ???
 
@@ -207,7 +221,7 @@ A city's debt service fund deposits \$5,200,000 with an escrow agent to retire o
 title: Major governmental fund test
 section: major-fund-reporting
 
-A governmental fund other than the general fund is major if one of its elements passes what two size tests?
+Major governmental fund: two size tests
 
 ???
 
@@ -220,7 +234,7 @@ The **same element** must be at least:
 title: Elements in the major fund test
 section: major-fund-reporting
 
-Which four elements of a governmental fund are tested to see whether it is a major fund?
+Major governmental fund: four elements tested
 
 ???
 
@@ -233,7 +247,7 @@ Which four elements of a governmental fund are tested to see whether it is a maj
 title: Major funds without a size test
 section: major-fund-reporting
 
-Which governmental funds are major without passing the 10% and 5% size tests?
+Governmental funds that are major without a size test
 
 ???
 
@@ -243,7 +257,9 @@ The **general fund**, which is always major, and any other fund that **managemen
 title: Applying the major fund test
 section: major-fund-reporting
 
-A capital projects fund's expenditures are \$900,000. Expenditures total \$8,000,000 for all governmental funds and \$20,000,000 for governmental and enterprise funds combined. No other element of the fund reaches 10%. Is the fund major?
+Expenditures: fund \$900,000, all governmental \$8,000,000, with enterprise \$20,000,000. No other element reaches 10%.
+
+Major fund?
 
 ???
 
@@ -258,7 +274,7 @@ The same element must pass both.
 title: Detail for nonmajor governmental funds
 section: major-fund-reporting
 
-The governmental fund statements combine all nonmajor funds in one column. Where does a reader find each nonmajor fund's own amounts, and what is that material's status?
+Nonmajor governmental fund's own amounts: where found
 
 ???
 

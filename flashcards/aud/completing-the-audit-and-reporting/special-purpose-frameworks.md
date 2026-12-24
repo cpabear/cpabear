@@ -6,7 +6,7 @@ chapter: aud-special-purpose-frameworks
 title: The five frameworks
 section: the-five-special-purpose-frameworks
 
-What are the five special-purpose frameworks?
+Five special-purpose frameworks
 
 ???
 
@@ -22,7 +22,7 @@ All but the contractual basis were long called other comprehensive bases of acco
 title: Regulatory vs. contractual basis
 section: the-five-special-purpose-frameworks
 
-What separates a regulatory basis of accounting from a contractual basis?
+Regulatory basis vs. contractual basis
 
 ???
 
@@ -33,7 +33,7 @@ What separates a regulatory basis of accounting from a contractual basis?
 title: Test for an other basis
 section: the-five-special-purpose-frameworks
 
-What makes a set of accounting criteria qualify as an "other basis" special-purpose framework?
+"Other basis" special-purpose framework: what qualifies
 
 ???
 
@@ -43,7 +43,9 @@ It is a **definite set of logical, reasonable criteria** that is **applied to al
 title: Cash-basis results
 section: cash-basis
 
-Koala Co. bills clients \$300,000 in Year 1 and collects \$260,000. It receives bills for \$205,000 of expenses and pays \$190,000. By how much do revenues exceed expenses on the pure cash basis?
+Billed \$300,000, collected \$260,000. Expenses billed \$205,000, paid \$190,000.
+
+Revenues over expenses, pure cash basis?
 
 ???
 
@@ -55,7 +57,7 @@ The \$40,000 of unpaid invoices and \$15,000 of unpaid bills do not appear in th
 title: Modified cash basis
 section: cash-basis
 
-What kind of accrual-basis items may a modified cash basis include? Give two examples.
+Modified cash basis: accrual items allowed
 
 ???
 
@@ -65,7 +67,7 @@ Only items with **substantial support in practice**, such as capitalizing and de
 title: Too many modifications
 section: cash-basis
 
-A company calls its statements modified cash basis, but it records revenue when earned, receivables, payables, and allowances. What framework is it really using, and what are its statements judged against?
+"Modified cash basis" with receivables and allowances: real framework
 
 ???
 
@@ -75,7 +77,7 @@ The **accrual basis**, so its statements are judged against **GAAP**. Those chan
 title: Tax basis vs. GAAP
 section: tax-basis
 
-Compare the tax basis with GAAP for depreciation, bad debts, and deferred taxes.
+Tax basis vs. GAAP: depreciation, bad debts, deferred taxes
 
 ???
 
@@ -89,7 +91,7 @@ Compare the tax basis with GAAP for depreciation, bad debts, and deferred taxes.
 title: Statements prepared under IFRS
 section: frameworks-that-are-not-special-purpose
 
-Is International Financial Reporting Standards (IFRS), as issued by the IASB, a special-purpose framework?
+Is IFRS a special-purpose framework?
 
 ???
 
@@ -99,7 +101,7 @@ Is International Financial Reporting Standards (IFRS), as issued by the IASB, a 
 title: FRF for SMEs
 section: frameworks-that-are-not-special-purpose
 
-A private company uses the AICPA's Financial Reporting Framework for Small- and Medium-Sized Entities (FRF for SMEs). How is the framework classified, and does the audit report need a Basis of Accounting paragraph or a restricted-use alert?
+FRF for SMEs: classification and report paragraphs
 
 ???
 
@@ -109,7 +111,7 @@ It is **special-purpose**, in the **other-basis** category. The report includes 
 title: What to understand at acceptance
 section: acceptance-and-performing-the-audit
 
-Before accepting an audit of special-purpose financial statements, what three things must the auditor understand?
+Accepting a special-purpose audit: three things to understand
 
 ???
 
@@ -123,7 +125,7 @@ For a contractual basis, add any significant interpretations of the contract tha
 title: Titles of cash-basis statements
 section: acceptance-and-performing-the-audit
 
-A cash-basis company titles its statements "Balance Sheet" and "Income Statement." What is wrong with that?
+Cash-basis statement titled "Balance Sheet": the problem
 
 ???
 
@@ -133,7 +135,7 @@ The titles **suggest GAAP**, so they are not suitable. A cash-basis entity uses 
 title: Describing differences from GAAP
 section: acceptance-and-performing-the-audit
 
-Must the notes to special-purpose financial statements quantify how the framework differs from GAAP?
+Must special-purpose notes quantify differences from GAAP?
 
 ???
 
@@ -143,7 +145,7 @@ Must the notes to special-purpose financial statements quantify how the framewor
 title: Disclosures for GAAP-like items
 section: acceptance-and-performing-the-audit
 
-A company's tax-basis statements report debt, as GAAP statements would. What disclosures must accompany the debt?
+Debt in tax-basis statements: required disclosures
 
 ???
 
@@ -153,7 +155,7 @@ A company's tax-basis statements report debt, as GAAP statements would. What dis
 title: When management chooses the framework
 section: what-the-report-includes
 
-Management could choose among several frameworks and picks the cash basis. What does the audit report add to its description of management's responsibilities?
+Management's choice of framework: duty the report adds
 
 ???
 
@@ -163,7 +165,7 @@ Management's responsibility for **determining that the framework is acceptable**
 title: Describing the statements' purpose
 section: what-the-report-includes
 
-For which special-purpose frameworks must the audit report describe the purpose for which the statements are prepared, or refer to a note that does?
+Special-purpose bases whose report must describe the purpose
 
 ???
 
@@ -173,7 +175,7 @@ The **regulatory** and **contractual** bases.
 title: Basis of Accounting paragraph
 section: what-the-report-includes
 
-What type of paragraph is the "Basis of Accounting" paragraph in a report on special-purpose statements, and what three things does it say?
+"Basis of Accounting" paragraph
 
 ???
 
@@ -187,7 +189,7 @@ It is an **emphasis-of-matter paragraph**. It says that:
 title: Frameworks that restrict the report
 section: when-the-report-restricts-its-use
 
-For which special-purpose frameworks must the audit report include an alert that restricts its use?
+Special-purpose bases needing a restricted-use alert
 
 ???
 
@@ -200,7 +202,7 @@ The cash, tax, and other bases need no alert. The alert goes in an **other-matte
 title: Regulatory basis for general use
 section: regulatory-basis-statements-intended-for-general-use
 
-An insurer distributes its regulatory-basis statements to the public for general use. What two opinions does the auditor's report give?
+General-use regulatory statements: two opinions
 
 ???
 
@@ -211,7 +213,7 @@ An insurer distributes its regulatory-basis statements to the public for general
 title: What a general-use report leaves out
 section: regulatory-basis-statements-intended-for-general-use
 
-Regulatory-basis statements are intended for general use rather than only for the regulator. Which two paragraphs does the audit report leave out?
+General-use regulatory statements: two paragraphs left out
 
 ???
 
@@ -222,7 +224,7 @@ Regulatory-basis statements are intended for general use rather than only for th
 title: Unmeasured differences from GAAP
 section: the-matter-giving-rise-to-the-adverse-opinion
 
-A county publishes regulatory-basis statements for general use, and the effects of the differences from GAAP cannot reasonably be determined. How can the auditor support an adverse opinion on GAAP?
+General-use regulatory basis, GAAP effects unknown: why adverse
 
 ???
 
@@ -232,7 +234,9 @@ The effects are **presumed to be material and pervasive**, and the report says s
 title: Receivables left out on the cash basis
 section: modified-opinions-on-special-purpose-statements
 
-Pure cash-basis statements leave out \$250,000 of client receivables, a material amount. The notes describe the basis and how it differs from GAAP. Which opinion fits?
+Pure cash-basis statements omit \$250,000 of receivables (material). Notes describe the basis and GAAP differences.
+
+Opinion?
 
 ???
 
@@ -242,7 +246,7 @@ Pure cash-basis statements leave out \$250,000 of client receivables, a material
 title: Departure from the tax basis
 section: modified-opinions-on-special-purpose-statements
 
-Statements described as tax basis report straight-line depreciation, but the company's return deducts MACRS. The difference is material, not pervasive. What opinion does the auditor give?
+Material, nonpervasive departure from the tax basis: opinion
 
 ???
 

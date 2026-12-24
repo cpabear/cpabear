@@ -6,7 +6,7 @@ chapter: aud-emphasis-of-matter-and-other-matter-paragraphs
 title: What can be emphasized
 section: emphasis-of-matter-paragraphs-nonissuers
 
-What two things must be true of a matter before a nonissuer's auditor can cover it in an emphasis-of-matter paragraph?
+Emphasis-of-matter paragraph: two tests
 
 ???
 
@@ -19,7 +19,7 @@ It must also be a matter that does not itself require a modified opinion.
 title: Form of an emphasis paragraph
 section: emphasis-of-matter-paragraphs-nonissuers
 
-What three features must an emphasis-of-matter paragraph in a nonissuer's report have?
+Emphasis-of-matter paragraph: three features
 
 ???
 
@@ -31,7 +31,7 @@ What three features must an emphasis-of-matter paragraph in a nonissuer's report
 title: Emphasizing an undisclosed event
 section: emphasis-of-matter-paragraphs-nonissuers
 
-A flood destroys Koala Co.'s main warehouse after year-end, and Koala refuses to disclose it. Can the auditor use an emphasis-of-matter paragraph to tell readers?
+Undisclosed event: emphasis-of-matter paragraph allowed?
 
 ???
 
@@ -41,7 +41,7 @@ A flood destroys Koala Co.'s main warehouse after year-end, and Koala refuses to
 title: Matter that is also a KAM
 section: emphasis-of-matter-paragraphs-nonissuers
 
-A nonissuer's auditor is reporting key audit matters, and a matter it would like to emphasize is one of them. Where does the report describe it?
+Matter to emphasize is also a KAM: which section?
 
 ???
 
@@ -51,7 +51,7 @@ In the **key audit matters section**, instead of an emphasis-of-matter paragraph
 title: Required emphasis-of-matter paragraphs
 section: when-an-emphasis-of-matter-paragraph-is-required
 
-Which three situations require an emphasis-of-matter paragraph in a nonissuer's report?
+Emphasis-of-matter paragraph required: three situations
 
 ???
 
@@ -63,7 +63,7 @@ Which three situations require an emphasis-of-matter paragraph in a nonissuer's 
 title: Where going concern doubt goes
 section: when-an-emphasis-of-matter-paragraph-is-required
 
-In a nonissuer's audit report, does substantial doubt about going concern go in an emphasis-of-matter paragraph?
+Nonissuer's going concern doubt: emphasis-of-matter paragraph?
 
 ???
 
@@ -73,7 +73,7 @@ In a nonissuer's audit report, does substantial doubt about going concern go in 
 title: Emphasis at the auditor's choice
 section: when-it-is-the-auditors-choice
 
-Name four kinds of properly disclosed matters that an auditor may choose to emphasize, though no standard requires it.
+Optional emphasis-of-matter paragraph: four kinds of matters
 
 ???
 
@@ -86,7 +86,7 @@ Name four kinds of properly disclosed matters that an auditor may choose to emph
 title: Emphasis with a qualified opinion
 section: emphasis-alongside-a-modified-opinion
 
-Can a nonissuer's report with a qualified opinion also include an emphasis-of-matter paragraph?
+Qualified opinion: emphasis-of-matter paragraph allowed?
 
 ???
 
@@ -96,7 +96,7 @@ Can a nonissuer's report with a qualified opinion also include an emphasis-of-ma
 title: What an other-matter paragraph covers
 section: other-matter-paragraphs-nonissuers
 
-What kind of matter does an other-matter paragraph refer to?
+Other-matter paragraph: kind of matter
 
 ???
 
@@ -106,7 +106,7 @@ One that is **not presented or disclosed in the financial statements** but is re
 title: Required other-matter paragraphs
 section: when-an-other-matter-paragraph-is-required
 
-Apart from matters about a prior period, which three situations require an other-matter paragraph in a nonissuer's report?
+Required other-matter paragraph, not prior period: three cases
 
 ???
 
@@ -118,7 +118,7 @@ Apart from matters about a prior period, which three situations require an other
 title: Other-matter paragraphs about prior periods
 section: when-an-other-matter-paragraph-is-required
 
-Which three situations involving a prior period require an other-matter paragraph in a nonissuer's report?
+Other-matter paragraph on a prior period: three cases
 
 ???
 
@@ -130,7 +130,7 @@ Which three situations involving a prior period require an other-matter paragrap
 title: Letter to shareholders
 section: when-an-other-matter-paragraph-is-required
 
-A nonissuer's annual report contains a letter to shareholders along with the audited statements. In which part of the auditor's report is the letter addressed?
+Nonissuer's shareholder letter: audit report section
 
 ???
 
@@ -140,7 +140,7 @@ In a separate **Other Information** section, not an other-matter paragraph.
 title: Prior year with no CPA service
 section: prior-periods-that-were-not-audited-reviewed-or-compiled
 
-A nonissuer presents last year's internally prepared statements beside its first audited year. No CPA performed any service on them. What does the auditor's other-matter paragraph say?
+Prior year with no CPA service: other-matter wording
 
 ???
 
@@ -152,7 +152,7 @@ The statements themselves are clearly marked to show their status, for example a
 title: Emphasis of matter vs. other matter
 section: telling-them-apart
 
-What one question separates an emphasis-of-matter paragraph from an other-matter paragraph?
+Emphasis of matter vs. other matter: deciding question
 
 ???
 
@@ -167,22 +167,22 @@ Neither one modifies the opinion.
 title: Sorting four paragraphs
 section: telling-them-apart
 
-For a nonissuer's report, name the type of paragraph for each: (a) a restatement, (b) a compiled prior year, (c) statements on the tax basis, (d) a restriction on use.
+Paragraph type: restatement, compiled prior year, tax basis, restricted use
 
 ???
 
 | Matter | Paragraph |
 |---|---|
-| (a) Restatement | Emphasis of matter |
-| (b) Compiled prior year | Other matter |
-| (c) Tax basis | Emphasis of matter |
-| (d) Restriction on use | Other matter |
+| Restatement | Emphasis of matter |
+| Compiled prior year | Other matter |
+| Tax basis | Emphasis of matter |
+| Restriction on use | Other matter |
 
 ## communicating-paragraph
 title: Telling the client in advance
 section: communicating-the-paragraph-in-advance
 
-A nonissuer's auditor expects to add an emphasis-of-matter or other-matter paragraph. What must it communicate to those charged with governance, and do they have to agree?
+Planned emphasis or other-matter paragraph: what to tell governance
 
 ???
 
@@ -192,7 +192,7 @@ It communicates the **expectation** and the **proposed wording**. Their agreemen
 title: Explanatory vs. emphasis, issuers
 section: explanatory-and-emphasis-paragraphs-issuers
 
-In an issuer's audit report, what is the difference between an explanatory paragraph and an emphasis paragraph?
+Issuer: explanatory paragraph vs. emphasis paragraph
 
 ???
 
@@ -205,7 +205,7 @@ PCAOB standards do not use the terms "emphasis of matter" or "other matter."
 title: Required explanatory language, issuers
 section: explanatory-and-emphasis-paragraphs-issuers
 
-Name three situations in which PCAOB standards require explanatory language in an issuer's audit report.
+Issuer's required explanatory language: three cases
 
 ???
 
@@ -217,7 +217,7 @@ Name three situations in which PCAOB standards require explanatory language in a
 title: Predecessor's report, issuer vs. nonissuer
 section: explanatory-and-emphasis-paragraphs-issuers
 
-A company changed auditors this year. How does the prior-year audit usually reach readers if the company is an issuer?
+Issuer changed auditors: how the prior year is covered
 
 ???
 

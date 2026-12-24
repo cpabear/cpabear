@@ -6,7 +6,7 @@ chapter: bar-government-wide-financial-statements
 title: Required vs. optional total column
 section: activities-reported
 
-Which total column is required in the government-wide statements, and which is optional?
+Government-wide total columns: required vs. optional
 
 ???
 
@@ -17,7 +17,9 @@ Which total column is required in the government-wide statements, and which is o
 title: Amount owed to a fiduciary fund
 section: balances-with-fiduciary-funds
 
-At year-end a city's general fund owes its pension trust fund \$250,000 of employer contributions. How does the government-wide statement of net position report the \$250,000?
+General fund owes the city's pension trust fund \$250,000.
+
+How reported in the government-wide statement of net position?
 
 ???
 
@@ -27,7 +29,7 @@ As a **payable to an external party** in governmental activities. It is not an i
 title: Format of the statement of net position
 section: format
 
-Which format does GASB encourage for the government-wide statement of net position, and what else is allowed?
+Government-wide statement of net position: encouraged format
 
 ???
 
@@ -47,7 +49,9 @@ A balance sheet format, in which assets plus deferred outflows equal liabilities
 title: Internal balances
 section: example-bear-city-statement-of-net-position
 
-A city's general fund owes its water enterprise fund \$90,000, and the water fund owes a special revenue fund \$40,000. What internal balances appear in the government-wide statement of net position?
+General fund owes the water enterprise fund \$90,000. Water fund owes a special revenue fund \$40,000.
+
+Government-wide internal balances?
 
 ???
 
@@ -57,7 +61,9 @@ A city's general fund owes its water enterprise fund \$90,000, and the water fun
 title: Balance between two governmental funds
 section: example-bear-city-statement-of-net-position
 
-A city's general fund owes its debt service fund \$25,000. How does the government-wide statement of net position report it?
+General fund owes the debt service fund \$25,000.
+
+How reported in the government-wide statement of net position?
 
 ???
 
@@ -67,7 +73,7 @@ A city's general fund owes its debt service fund \$25,000. How does the governme
 title: Net (expense) revenue
 section: net-expense-revenue-format
 
-In the government-wide statement of activities, how is a function's net (expense) revenue computed, and what does a negative amount mean?
+A function's net (expense) revenue
 
 ???
 
@@ -77,7 +83,7 @@ In the government-wide statement of activities, how is a function's net (expense
 title: Program revenue categories
 section: net-expense-revenue-format
 
-What three categories of program revenue does the government-wide statement of activities show?
+Program revenue: three categories
 
 ???
 
@@ -89,7 +95,7 @@ What three categories of program revenue does the government-wide statement of a
 title: Tax dedicated to a program
 section: net-expense-revenue-format
 
-A city's gasoline tax is legally earmarked for road repairs. In the government-wide statement of activities, is it a program revenue of public works?
+Gas tax earmarked for roads: a program revenue?
 
 ???
 
@@ -99,7 +105,9 @@ A city's gasoline tax is legally earmarked for road repairs. In the government-w
 title: Computing a function's net expense
 section: net-expense-revenue-format
 
-A city's public works function has expenses of \$3,000,000, charges for services of \$400,000, an operating grant of \$700,000, a capital grant of \$500,000, and a dedicated gas tax of \$600,000. What is its net (expense) revenue?
+Public works: expenses \$3,000,000, charges \$400,000, operating grant \$700,000, capital grant \$500,000, dedicated gas tax \$600,000.
+
+Net (expense) revenue?
 
 ???
 
@@ -109,7 +117,7 @@ A city's public works function has expenses of \$3,000,000, charges for services
 title: Items below general revenues
 section: net-expense-revenue-format
 
-In the government-wide statement of activities, which three kinds of items follow general revenues, in order?
+Statement of activities: three items after general revenues
 
 ???
 
@@ -123,7 +131,9 @@ The change in net position comes next.
 title: Unusual or infrequent items
 section: net-expense-revenue-format
 
-A rare flood costs a city \$4,000,000 of cleanup, and the state gives it \$1,500,000 of cleanup grants. How does the government-wide statement of activities show these unusual or infrequent items?
+Rare flood: \$4,000,000 of cleanup costs, \$1,500,000 of state cleanup grants.
+
+How shown in the statement of activities?
 
 ???
 
@@ -135,7 +145,7 @@ An item qualifies if it is unusual in nature **or** infrequent in occurrence. GA
 title: Assigning program revenue to a function
 section: classifying-program-revenues
 
-In the government-wide statement of activities, what decides which function a charge for services belongs to, and which function a grant belongs to?
+Program revenue: function for a charge for services vs. a grant
 
 ???
 
@@ -146,7 +156,7 @@ In the government-wide statement of activities, what decides which function a ch
 title: Fines, permits, and special assessments
 section: classifying-program-revenues
 
-How does a city's government-wide statement of activities classify traffic fines, building permits, operating special assessments, and a neighboring county's payments to house its prisoners?
+Statement of activities: fines, permits, operating assessments, prisoner fees
 
 ???
 
@@ -156,7 +166,7 @@ All are **charges for services**, a program revenue. Fines count even though the
 title: Multipurpose grant
 section: classifying-program-revenues
 
-A state grant to a city is restricted to several programs. When is it program revenue in the government-wide statement of activities?
+Grant for several programs: when is it program revenue?
 
 ???
 
@@ -166,7 +176,7 @@ Only if the amount for each program is **identified in the grant award or the gr
 title: Investment earnings
 section: classifying-program-revenues
 
-In the government-wide statement of activities, are investment earnings program revenues or general revenues?
+Investment earnings: program or general revenues?
 
 ???
 
@@ -176,7 +186,7 @@ In the government-wide statement of activities, are investment earnings program 
 title: Depreciation of a shared building
 section: direct-and-indirect-expenses
 
-A building houses a city's police department and its parks office. Where does the government-wide statement of activities report its depreciation?
+Statement of activities: depreciation of a shared building
 
 ???
 
@@ -188,7 +198,7 @@ Only an asset that serves **all** functions, such as city hall, need not be spre
 title: Depreciation of streets and bridges
 section: direct-and-indirect-expenses
 
-How does the government-wide statement of activities report depreciation of general infrastructure, such as streets and bridges?
+Statement of activities: depreciation of streets and bridges
 
 ???
 
@@ -198,7 +208,7 @@ Either as a **direct expense of the function that builds and maintains it**, suc
 title: Interest on general long-term debt
 section: direct-and-indirect-expenses
 
-How does the government-wide statement of activities generally report interest on general long-term debt, and what is the exception?
+Statement of activities: interest on long-term debt
 
 ???
 
@@ -210,7 +220,9 @@ It goes into a function's direct expenses only when borrowing is essential to cr
 title: Converting bond proceeds
 section: step-1-convert-to-full-accrual
 
-A city's capital projects fund reported \$3,000,000 of bond proceeds. What worksheet entry converts it for the government-wide statements?
+Capital projects fund reported \$3,000,000 of bond proceeds.
+
+Government-wide worksheet entry?
 
 ???
 
@@ -225,7 +237,9 @@ It is a worksheet entry only. Nothing is posted to the fund's ledger.
 title: Deriving beginning net position
 section: step-2-statement-of-activities
 
-At the start of the year, a city's governmental funds have fund balance of \$1,500,000. The funds leave out capital assets of \$12,000,000, net, and bonds of \$7,000,000. What is the beginning net position of governmental activities?
+Governmental funds: fund balance \$1,500,000. Not in the funds: capital assets \$12,000,000 net, bonds \$7,000,000.
+
+Governmental activities' net position?
 
 ???
 
@@ -237,7 +251,9 @@ Start with fund balance, add the capital assets, and subtract the long-term debt
 title: Ending capital assets
 section: step-3-statement-of-net-position
 
-Governmental activities start the year with net capital assets of \$12,000,000. The funds report capital outlay of \$2,000,000, and depreciation is \$1,000,000. What are ending net capital assets in the government-wide statements?
+Net capital assets \$12,000,000 at the start, capital outlay \$2,000,000, depreciation \$1,000,000.
+
+Government-wide ending balance?
 
 ???
 
@@ -247,7 +263,9 @@ Governmental activities start the year with net capital assets of \$12,000,000. 
 title: Ending bonds payable
 section: step-3-statement-of-net-position
 
-Governmental activities start the year with bonds of \$7,000,000. The funds report bond proceeds of \$3,000,000 and principal payments of \$800,000. What are ending bonds payable in the government-wide statements?
+Bonds \$7,000,000 at the start, proceeds \$3,000,000, principal paid \$800,000.
+
+Government-wide ending bonds payable?
 
 ???
 
@@ -257,7 +275,9 @@ Governmental activities start the year with bonds of \$7,000,000. The funds repo
 title: Net investment from ending balances
 section: components-of-net-position
 
-Governmental activities end the year with net capital assets of \$13,000,000 and bonds of \$9,200,000. All of the bonds financed capital assets, and all the proceeds were spent. What is net investment in capital assets?
+Net capital assets \$13,000,000. Bonds \$9,200,000, all spent on capital assets.
+
+Net investment in capital assets?
 
 ???
 

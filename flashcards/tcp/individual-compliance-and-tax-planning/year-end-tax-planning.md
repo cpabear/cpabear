@@ -6,7 +6,7 @@ chapter: tcp-year-end-tax-planning
 title: Effective marginal rate
 section: the-marginal-rate-that-matters
 
-How is a client's effective marginal rate measured, and why can it be higher than the bracket rate?
+Effective marginal rate
 
 ???
 
@@ -18,7 +18,9 @@ One more dollar of income can also shrink a deduction, switch on a tax such as t
 title: Marginal rate in the SALT phase-down
 section: the-marginal-rate-that-matters
 
-A couple in the 32% bracket itemizes, and their state taxes exceed the SALT cap, which falls by 30% of MAGI over a threshold they have passed. What is the effective rate on a \$10,000 Roth conversion?
+32% bracket, itemizes, state taxes over a SALT cap falling by 30% of added income.
+
+Effective rate on a \$10,000 Roth conversion?
 
 ???
 
@@ -30,7 +32,7 @@ The zone ends where the cap reaches its \$10,000 minimum.
 title: Provisional income
 section: social-security-benefits-and-the-marginal-rate
 
-What three amounts make up provisional income, which decides how much of a retiree's Social Security benefits is taxable?
+Provisional income: three amounts
 
 ???
 
@@ -44,7 +46,9 @@ So municipal bonds do not help a retiree stay under the base amounts. Roth IRA w
 title: IRA withdrawal while benefits phase in
 section: social-security-benefits-and-the-marginal-rate
 
-A retiree in the 12% bracket is above the second Social Security base amount, but less than 85% of the benefits is taxable so far. How much tax does an extra \$2,000 traditional IRA withdrawal cost?
+12% bracket, above the second Social Security base amount, under 85% of benefits taxable.
+
+Tax on \$2,000 more from an IRA?
 
 ???
 
@@ -56,7 +60,9 @@ Once 85% of the benefits is taxable, the next dollar costs only the bracket rate
 title: SALT cap at high income
 section: the-marginal-rate-that-matters
 
-For 2026, the SALT cap is \$40,400, reduced by 30% of MAGI over \$505,000. A couple with MAGI of \$530,000 pays \$48,000 of state and local taxes. How much can they deduct?
+2026 SALT cap \$40,400, cut by 30% of MAGI over \$505,000. Couple: MAGI \$530,000, state and local taxes \$48,000.
+
+SALT deduction?
 
 ???
 
@@ -66,7 +72,9 @@ For 2026, the SALT cap is \$40,400, reduced by 30% of MAGI over \$505,000. A cou
 title: Real cost of extra interest
 section: the-marginal-rate-that-matters
 
-A couple in the 32% bracket pays more state tax than the SALT cap, which falls by 30% of any added income. They also owe the NIIT on all their investment income. How much tax does \$5,000 more interest add?
+32% bracket, state tax over a SALT cap falling by 30% of added income, NIIT applies in full.
+
+Tax on \$5,000 more interest?
 
 ???
 
@@ -79,7 +87,7 @@ A couple in the 32% bracket pays more state tax than the SALT cap, which falls b
 title: Timing when rates stay the same
 section: timing-income-and-deductions
 
-A client expects the same tax rate this year and next. Which way should income and deductions move at year end, and why?
+Same tax rate both years: income and deduction timing
 
 ???
 
@@ -91,7 +99,7 @@ When the rates differ, recognize income in the lower-rate year and take deductio
 title: Higher tax rate next year
 section: timing-income-and-deductions
 
-A client in the 24% bracket will be in the 35% bracket next year. What should the client do with income and with discretionary deductions?
+24% bracket now, 35% next year: timing of income and deductions
 
 ???
 
@@ -103,7 +111,7 @@ It is the reverse of the usual advice. A promotion or a spouse's return to work 
 title: Timing after a spouse's death
 section: timing-income-and-deductions
 
-A client's spouse died this year, and they have no dependent child. Why might the survivor accelerate income into this year?
+Spouse died this year, no dependent child: why accelerate income?
 
 ???
 
@@ -115,7 +123,7 @@ With a dependent child, the survivor can file as a qualifying surviving spouse f
 title: Year-end moves in an AMT year
 section: timing-income-and-deductions
 
-How does owing the AMT this year change the advice on prepaying state taxes and on accelerating ordinary income?
+AMT year: prepay state taxes? Accelerate income?
 
 ???
 
@@ -127,7 +135,7 @@ How does owing the AMT this year change the advice on prepaying state taxes and 
 title: Constructive receipt in December
 section: timing-income-and-deductions
 
-A cash-method consultant finishes a job in December and wants the income taxed next year. What may the consultant do, and what will not work?
+Cash method, December job: how to defer the income
 
 ???
 
@@ -137,7 +145,7 @@ The consultant **may wait until January to send the invoice**. The consultant **
 title: Prepaying state and property taxes
 section: timing-income-and-deductions
 
-When is a December payment of the fourth-quarter state income tax estimate deductible this year, and when is an early property tax payment?
+Deducting December payments: state tax estimate vs. property tax
 
 ???
 
@@ -151,7 +159,7 @@ Both help only a client who itemizes, is under the SALT cap, and is not in an AM
 title: Scheduled changes in the law
 section: changing-tax-law
 
-Under current law, what happens to the SALT cap in 2030, and what happens to the tips, overtime, car loan interest, and senior deductions after 2028?
+SALT cap in 2030, temporary deductions after 2028
 
 ???
 
@@ -163,7 +171,7 @@ By contrast, the individual brackets, the larger standard deduction, and the lar
 title: Prepaying mortgage interest
 section: prepaid-interest-and-points
 
-A homeowner who itemizes pays the January 1 and February 1 mortgage installments in December. Which interest is deductible this year?
+January 1 and February 1 mortgage payments made in December: deductible interest
 
 ???
 
@@ -175,7 +183,7 @@ The February 1 installment covers January's interest. It is prepaid, so it is de
 title: Deducting points
 section: prepaid-interest-and-points
 
-What makes points on a home loan deductible in full in the year paid?
+Points deductible in full when paid: requirements
 
 ???
 
@@ -187,7 +195,7 @@ What makes points on a home loan deductible in full in the year paid?
 title: Points on a refinance
 section: prepaid-interest-and-points
 
-A homeowner pays points to refinance a mortgage and uses part of the new loan to improve the main home. How are the points deducted?
+Refinancing points, part for main home improvement: how deducted?
 
 ???
 
@@ -199,7 +207,9 @@ Points on a second-home loan are also spread over its term.
 title: December sale paid in January
 section: deferring-a-gain-with-an-installment-sale
 
-In December, a client sells investment land with a \$120,000 basis for \$400,000: \$100,000 at closing and \$300,000 in January. How much gain is reported in each year?
+December land sale for \$400,000 (basis \$120,000): \$100,000 at closing, \$300,000 in January.
+
+Gain in each year?
 
 ???
 
@@ -211,7 +221,7 @@ The installment method applies automatically when a payment arrives after the ye
 title: Limits of the installment method
 section: deferring-a-gain-with-an-installment-sale
 
-Which three kinds of sale cannot use the installment method, and which part of any gain is taxed in the year of sale whenever the cash arrives?
+Installment method: three barred sales
 
 ???
 
@@ -225,7 +235,9 @@ Which three kinds of sale cannot use the installment method, and which part of a
 title: 401(k) choice before a promotion
 section: timing-income-and-deductions
 
-A manager in the 24% bracket will be promoted on January 1 and expects to be in the 32% bracket from then on. For the rest of this year, should 401(k) deferrals be Roth or pretax, if the plan allows both?
+24% bracket now, 32% from January 1 on.
+
+401(k) deferrals for the rest of this year: Roth or pretax?
 
 ???
 
@@ -235,7 +247,9 @@ A manager in the 24% bracket will be promoted on January 1 and expects to be in 
 title: Realizing gains before a promotion
 section: timing-income-and-deductions
 
-A manager will move from the 24% bracket to the 32% bracket next year. Long-term gains will be taxed at 15% in both years. Which is worth realizing this year rather than next: short-term gains, long-term gains, or both?
+Ordinary rate 24% now, 32% next year; long-term rate 15% both.
+
+Realize now: short-term gains, long-term gains, or both?
 
 ???
 
@@ -245,7 +259,9 @@ A manager will move from the 24% bracket to the 32% bracket next year. Long-term
 title: Deducting a donor-advised fund gift
 section: deductions-itemize-or-take-the-standard-deduction
 
-A client gives \$40,000 to a donor-advised fund in December, and the fund makes grants to charities over the next four years. When does the client deduct the gift, and what if the client does not itemize?
+\$40,000 to a donor-advised fund in December, grants made over the next four years.
+
+When deductible, and what if not itemizing?
 
 ???
 
@@ -257,7 +273,9 @@ If the client does not itemize, there is **no deduction**: donor-advised fund gi
 title: Bunching over two years
 section: deductions-itemize-or-take-the-standard-deduction
 
-A couple normally deducts \$32,000 a year: the \$30,000 standard deduction plus \$2,000 for non-itemizers. If they put two years of gifts in a donor-advised fund, they can itemize \$41,000 in Year 1. What does bunching add over two years?
+Usual deduction \$32,000 a year (\$30,000 standard + \$2,000 non-itemizer). Bunching: itemize \$41,000 in Year 1.
+
+Added over two years?
 
 ???
 
@@ -270,7 +288,7 @@ A couple normally deducts \$32,000 a year: the \$30,000 standard deduction plus 
 title: Giving stock and buying it back
 section: deductions-itemize-or-take-the-standard-deduction
 
-A client who planned a cash gift instead gives long-term appreciated stock to charity, then uses the cash to buy the same shares right away. What does this gain, and does the wash sale rule apply?
+Donating appreciated stock, then rebuying it: tax effect
 
 ???
 
@@ -282,7 +300,9 @@ The wash sale rule **does not apply**. It covers only losses.
 title: Timing elective medical care
 section: bunching-medical-expenses
 
-A couple who itemize have AGI of \$80,000 each year, so a \$6,000 medical floor. They have paid \$5,000 this year, expect \$3,000 next year, and need \$4,000 of dental work. December or January?
+Medical floor \$6,000 a year. Paid \$5,000 this year, \$3,000 expected next year, \$4,000 of dental work needed.
+
+December or January?
 
 ???
 
@@ -294,7 +314,7 @@ The floor is 7.5% of AGI. Gather costs into the year that is closest to or alrea
 title: When a medical expense counts
 section: bunching-medical-expenses
 
-In December, a client charges a completed dental procedure to a credit card and also prepays for surgery scheduled in March. Which counts as a medical expense this year?
+Medical deduction now: charged dental work vs. prepaid surgery
 
 ???
 
@@ -306,7 +326,7 @@ The **prepayment generally does not**: the deduction is for care already receive
 title: When a charitable gift is made
 section: when-a-year-end-gift-is-made
 
-On what date is a charitable gift made if it is given by mailed check, by credit card, by pledge, and by a transfer of shares held at a broker?
+Charitable gift date: check, card, pledge, broker shares
 
 ???
 
@@ -319,7 +339,7 @@ On what date is a charitable gift made if it is given by mailed check, by credit
 title: Qualified charitable distribution rules
 section: qualified-charitable-distributions
 
-What makes an IRA distribution a qualified charitable distribution (QCD), and which charities cannot receive one?
+Qualified charitable distribution (QCD): requirements
 
 ???
 
@@ -331,7 +351,7 @@ Donor-advised funds, supporting organizations, and most private foundations cann
 title: QCD vs. cash gift
 section: qualified-charitable-distributions
 
-Why does a qualified charitable distribution usually beat taking an IRA distribution in cash and deducting a gift of the same amount?
+Why a QCD usually beats withdrawing and donating
 
 ???
 
@@ -343,7 +363,9 @@ No charitable deduction is allowed for the same dollars.
 title: QCD and the required distribution
 section: qualified-charitable-distributions
 
-A client has a \$20,000 required minimum distribution and wants a \$5,000 qualified charitable distribution to count toward it. Does the order of the withdrawals matter?
+\$20,000 RMD, with a \$5,000 QCD meant to count toward it.
+
+Does the order of withdrawals matter?
 
 ???
 
@@ -355,7 +377,9 @@ Done first, it leaves only \$15,000 to take as taxable cash.
 title: Itemized total in a bunching year
 section: deductions-itemize-or-take-the-standard-deduction
 
-A couple with AGI of \$200,000 pays \$14,000 of state and local taxes and \$6,000 of mortgage interest, and gives \$20,000 to a donor-advised fund in 2026. What are their itemized deductions?
+2026, AGI \$200,000: SALT \$14,000, mortgage interest \$6,000, donor-advised fund gift \$20,000.
+
+Couple's itemized deductions?
 
 ???
 
@@ -367,7 +391,9 @@ The gifts are first reduced by the charitable floor, 0.5% of AGI, or \$1,000.
 title: Itemize or take the standard deduction
 section: deductions-itemize-or-take-the-standard-deduction
 
-For 2026, a couple's itemized deductions would be \$29,000, including \$10,000 of cash gifts to public charities. Their standard deduction is \$32,200. What is the most they can deduct?
+2026 couple: itemized \$29,000, including \$10,000 cash to public charities. Standard deduction \$32,200.
+
+Most they can deduct?
 
 ???
 
@@ -377,7 +403,9 @@ For 2026, a couple's itemized deductions would be \$29,000, including \$10,000 o
 title: Choosing stock to give to charity
 section: deductions-itemize-or-take-the-standard-deduction
 
-A client wants to give a public charity one of three stocks, each worth \$30,000: X (held 5 years, basis \$5,000), Y (held 8 months, basis \$20,000), or Z (held 3 years, basis \$45,000). Which is best to give?
+Stocks worth \$30,000 each: X (5 years, basis \$5,000), Y (8 months, basis \$20,000), Z (3 years, basis \$45,000).
+
+Best to give to charity?
 
 ???
 
@@ -390,7 +418,9 @@ A client wants to give a public charity one of three stocks, each worth \$30,000
 title: Tax avoided by giving stock
 section: deductions-itemize-or-take-the-standard-deduction
 
-A client pays 15% on long-term gains plus the 3.8% NIIT. The client gives a public charity stock held 5 years, with a \$5,000 basis and a \$30,000 value, instead of selling it. How much tax on the gain does the gift avoid?
+Stock held 5 years (basis \$5,000, value \$30,000) given to a public charity. Rates 15% + 3.8% NIIT.
+
+Tax on the gain avoided?
 
 ???
 

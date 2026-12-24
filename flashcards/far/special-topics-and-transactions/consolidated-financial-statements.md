@@ -6,7 +6,7 @@ chapter: far-consolidated-financial-statements
 title: Ownership levels
 section: when-consolidation-is-required
 
-What accounting method generally goes with owning less than 20%, 20% to 50%, and more than 50% of a company's voting stock?
+Accounting method by voting stock owned: under 20%, 20% to 50%, over 50%
 
 ???
 
@@ -18,7 +18,7 @@ What accounting method generally goes with owning less than 20%, 20% to 50%, and
 title: Majority owned but not consolidated
 section: when-consolidation-is-required
 
-When does a parent **not** consolidate a majority-owned subsidiary?
+Majority-owned but **not** consolidated: when?
 
 ???
 
@@ -30,7 +30,7 @@ Examples are a subsidiary in legal reorganization or bankruptcy, or one under fo
 title: Reasons to leave a subsidiary out
 section: when-consolidation-is-required
 
-A parent controls a subsidiary that is in a different line of business, has a large NCI, and will be sold next year. May the parent leave it out of the consolidated statements?
+Controlled subsidiary, other business, large NCI, sale planned: exclude?
 
 ???
 
@@ -40,7 +40,7 @@ A parent controls a subsidiary that is in a different line of business, has a la
 title: Consolidating a partly owned subsidiary
 section: when-consolidation-is-required
 
-A parent owns 80% of a subsidiary. What share of the subsidiary's assets, liabilities, revenues, and expenses goes into the consolidated statements?
+80%-owned subsidiary: share of its assets, liabilities, revenues, and expenses consolidated?
 
 ???
 
@@ -50,7 +50,9 @@ A parent owns 80% of a subsidiary. What share of the subsidiary's assets, liabil
 title: Eliminating an intercompany balance
 section: the-consolidation-worksheet
 
-Bear Co. owns 70% of Polar Co., which owes Bear \$40,000 on account at year-end. How much is eliminated in consolidation?
+Bear Co. owns 70% of Polar Co., which owes Bear \$40,000 on account.
+
+Amount eliminated in consolidation?
 
 ???
 
@@ -67,7 +69,7 @@ Consolidated net income does not change.
 title: Subsidiary dividends
 section: intercompany-balances-and-transactions
 
-A 75%-owned subsidiary pays \$40,000 of dividends. How are they treated in consolidation?
+75%-owned subsidiary pays \$40,000 of dividends: consolidation treatment
 
 ???
 
@@ -80,7 +82,7 @@ None of it is income in the consolidated statements.
 title: Method on the parent's books
 section: when-the-parent-uses-the-equity-method
 
-In its own books, a parent may carry a subsidiary at cost or by the equity method. How does the choice affect the consolidated statements?
+Does a parent's cost or equity method change consolidated statements?
 
 ???
 
@@ -90,7 +92,7 @@ In its own books, a parent may carry a subsidiary at cost or by the equity metho
 title: Parent's equity method net income
 section: when-the-parent-uses-the-equity-method
 
-A parent uses the equity method for its subsidiary in its own books, and there are no intercompany profits. What consolidated amount should its own net income equal?
+Parent's equity method net income equals what consolidated amount?
 
 ???
 
@@ -100,7 +102,7 @@ Consolidated net income **attributable to the parent**. Comparing the two is a u
 title: Upstream vs. downstream
 section: intercompany-inventory-transactions
 
-Who bears the elimination of unrealized profit on a downstream sale, and who on an upstream sale?
+Unrealized profit, downstream vs. upstream: who bears it?
 
 ???
 
@@ -113,7 +115,9 @@ The worksheet entries are the same either way.
 title: Intercompany inventory entries
 section: downstream-sale-parent-to-subsidiary
 
-Bear Co. sells goods costing \$90,000 to its subsidiary for \$120,000. The subsidiary still holds 30% of them at year-end. Record the elimination entries.
+Goods costing \$90,000 sold to a subsidiary for \$120,000. 30% still on hand at year-end.
+
+Elimination entries?
 
 ???
 
@@ -133,7 +137,7 @@ The first removes the intercompany sale. The second removes the unrealized profi
 title: Profit in beginning inventory
 section: upstream-sale-subsidiary-to-parent
 
-Unrealized intercompany profit was left in last year's ending inventory, and the goods are sold to outsiders this year. What does this year's worksheet do to cost of goods sold?
+Intercompany profit in beginning inventory: effect on COGS
 
 ???
 
@@ -143,7 +147,9 @@ Unrealized intercompany profit was left in last year's ending inventory, and the
 title: Markup on cost
 section: markups-on-cost-and-gross-margins-on-sales
 
-A subsidiary sells to its parent at a 20% markup on cost. The parent's ending inventory includes \$60,000 of these goods at the intercompany price. How much unrealized profit is eliminated?
+Subsidiary sells to its parent at a 20% markup on cost. \$60,000 of the goods, at that price, in ending inventory.
+
+Unrealized profit?
 
 ???
 
@@ -155,7 +161,9 @@ If 20% were the gross margin on sales, the profit would be \$60,000 × 20% = \$1
 title: Intercompany land
 section: intercompany-land-and-depreciable-assets
 
-Bear Co. sells land that cost \$70,000 to its subsidiary for \$95,000 in Year 1. In Year 4, the subsidiary sells it to an outsider for \$110,000. What gain do the consolidated statements report, and when?
+Land costing \$70,000 sold to a subsidiary for \$95,000 in Year 1, then to an outsider for \$110,000 in Year 4.
+
+Consolidated gain, and when?
 
 ???
 
@@ -167,7 +175,7 @@ The \$25,000 intercompany gain is eliminated in Year 1, and the land stays on th
 title: Intercompany land in later years
 section: intercompany-land-and-depreciable-assets
 
-A parent that uses the cost method sold land to its subsidiary at a gain last year, and the subsidiary still holds it. What does this year's worksheet debit to eliminate the gain?
+Last year's intercompany land gain, cost method: debit this year?
 
 ???
 
@@ -179,7 +187,9 @@ If the parent used the equity method, the debit would go to its investment accou
 title: Intercompany equipment entry
 section: intercompany-land-and-depreciable-assets
 
-A parent sells equipment (cost \$100,000, accumulated depreciation \$40,000) to its subsidiary for \$90,000. Record the entry that removes the gain and restores the original basis.
+Parent sells equipment (cost \$100,000, accumulated depreciation \$40,000) to its subsidiary for \$90,000.
+
+Entry to restore the original basis?
 
 ???
 
@@ -197,7 +207,9 @@ The equipment goes back to its \$100,000 cost, with its original accumulated dep
 title: Depreciation after an intercompany sale
 section: intercompany-land-and-depreciable-assets
 
-An intercompany equipment sale produced a \$30,000 gain, and the equipment has 5 years of life left. What entry does the worksheet make for depreciation each year?
+Intercompany equipment sale: \$30,000 gain, 5 years of life left.
+
+Annual worksheet entry for depreciation?
 
 ???
 
@@ -212,7 +224,9 @@ The buyer depreciates the higher price it paid, so \$30,000 ÷ 5 = \$6,000 a yea
 title: Upstream equipment sale and NCI
 section: upstream-sales-of-depreciable-assets
 
-A 70%-owned subsidiary sells equipment to its parent on January 1 at a \$25,000 gain, with 5 years of life left. The subsidiary reports net income of \$80,000, including the gain. What is the NCI's share of income for the year?
+70%-owned subsidiary: net income \$80,000, including a \$25,000 gain on equipment sold to parent January 1, 5 years left.
+
+NCI's share of income?
 
 ???
 
@@ -224,7 +238,9 @@ In each later year of the asset's life, only the \$5,000 is added.
 title: Subsidiary buys the parent's bonds
 section: intercompany-bonds
 
-A parent's bonds have a face amount of \$500,000 and a carrying amount of \$490,000. Its subsidiary buys them all from outside investors for \$480,000. What do the consolidated statements report?
+Parent's bonds: face \$500,000, carrying amount \$490,000. Subsidiary buys them all from outsiders for \$480,000.
+
+Consolidated effect?
 
 ???
 
@@ -241,7 +257,9 @@ Cr. Gain on constructive retirement[g] 10,000
 title: NCI's share of income
 section: noncontrolling-interest-in-net-income
 
-A 75%-owned subsidiary reports net income of \$120,000. Depreciation of its acquisition-date step-ups is \$15,000, and unrealized profit on its sales to the parent is \$5,000. What net income is attributable to the NCI?
+75%-owned subsidiary: net income \$120,000, step-up depreciation \$15,000, unrealized profit on sales to parent \$5,000.
+
+NCI's net income?
 
 ???
 
@@ -253,7 +271,9 @@ Adjust for fair value depreciation and amortization and for **upstream** unreali
 title: NCI rollforward
 section: noncontrolling-interest-in-net-income
 
-The 20% NCI in a subsidiary starts the year at \$90,000. The subsidiary's adjusted net income is \$60,000, and it pays \$20,000 of dividends. What is the ending NCI balance?
+20% NCI opens at \$90,000. Subsidiary's adjusted net income \$60,000, dividends \$20,000.
+
+Ending NCI?
 
 ???
 
@@ -265,7 +285,7 @@ Losses are attributed to the NCI the same way, even if they drive its balance be
 title: Ownership change while keeping control
 section: noncontrolling-interest-in-net-income
 
-A parent sells some of a subsidiary's shares but keeps control, and the price is more than the adjustment to the NCI balance. Where does the difference go?
+Subsidiary shares sold, control kept: difference goes where?
 
 ???
 
@@ -277,7 +297,7 @@ A gain or loss is recognized when the parent **loses** control.
 title: Consolidated EPS
 section: earnings-per-share
 
-Which income and which shares go into a parent's basic earnings per share?
+Parent's basic EPS: which income and which shares?
 
 ???
 
@@ -288,7 +308,7 @@ Which income and which shares go into a parent's basic earnings per share?
 title: Midyear acquisition income
 section: presenting-the-consolidated-statements
 
-A calendar-year parent acquires a subsidiary on July 1. Which months of each company's revenues and expenses go into that year's consolidated income statement?
+Subsidiary acquired July 1: income consolidated that year
 
 ???
 
@@ -298,7 +318,9 @@ The parent's for the **full year**, and 100% of the subsidiary's **from July 1 o
 title: Cash paid for acquisition
 section: presenting-the-consolidated-statements
 
-Bear Co. pays \$500,000 cash for 80% of a company that holds \$60,000 of cash on the acquisition date. What does the consolidated statement of cash flows report?
+\$500,000 cash paid for 80% of a company holding \$60,000 of cash.
+
+Consolidated statement of cash flows?
 
 ???
 
@@ -308,7 +330,7 @@ A **\$440,000 investing outflow**, the cash paid net of all the cash acquired. D
 title: NCI cash flows
 section: cash-flows-and-the-noncontrolling-interest
 
-In a consolidated statement of cash flows, how are dividends paid to noncontrolling shareholders and cash paid to buy more of their shares classified?
+NCI dividends and buying more NCI shares: cash flow section?
 
 ???
 
@@ -320,7 +342,7 @@ Under the indirect method, the reconciliation starts from consolidated net incom
 title: Pushdown accounting
 section: pushdown-accounting
 
-What does electing pushdown accounting change, and where does the offset go in the subsidiary's books?
+Pushdown accounting
 
 ???
 

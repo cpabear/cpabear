@@ -6,7 +6,7 @@ chapter: bar-budgetary-accounting-and-encumbrances
 title: Operating vs. capital budget
 section: types-of-budgets
 
-What does a city's operating budget authorize, and what does its capital budget authorize?
+Government's operating budget vs. capital budget
 
 ???
 
@@ -18,7 +18,7 @@ What does a city's operating budget authorize, and what does its capital budget 
 title: Fixed vs. flexible budget
 section: types-of-budgets
 
-Which kind of budget do governmental funds use, fixed or flexible, and which kind suits proprietary funds?
+Fixed or flexible budget: governmental vs. proprietary funds
 
 ???
 
@@ -30,7 +30,7 @@ Which kind of budget do governmental funds use, fixed or flexible, and which kin
 title: Budget recorded in the ledger
 section: types-of-budgets
 
-Which budget does a government formally record in its ledger, and for which funds?
+Which budget does a government record in its ledger?
 
 ???
 
@@ -42,7 +42,7 @@ Proprietary funds generally do not record their budgets, because the revenues th
 title: Legal level of budgetary control
 section: types-of-budgets
 
-What is a government's legal level of budgetary control?
+Legal level of budgetary control
 
 ???
 
@@ -54,7 +54,7 @@ Spending above an appropriation at that level is an overexpenditure.
 title: Normal balances of budgetary accounts
 section: budgetary-accounts-and-the-budget-entry
 
-When the General Fund records its budget, which budgetary accounts are debited and which are credited?
+Budgetary accounts: which are debited, which credited?
 
 ???
 
@@ -68,7 +68,7 @@ The plan for inflows is a debit, the opposite of actual revenues.
 title: Budgetary Fund Balance in the budget entry
 section: budgetary-accounts-and-the-budget-entry
 
-In the General Fund's budget entry, is Budgetary Fund Balance debited or credited for a planned surplus? For a planned deficit?
+Budgetary Fund Balance: planned surplus vs. deficit
 
 ???
 
@@ -80,7 +80,9 @@ In the General Fund's budget entry, is Budgetary Fund Balance debited or credite
 title: Budget entry with transfers
 section: example-original-budget-with-a-deficit-and-transfers
 
-Koala City's General Fund budget has estimated revenues of \$900,000, an expected transfer in of \$60,000, appropriations of \$950,000, and an authorized transfer out of \$40,000. Record the budget.
+General Fund: estimated revenues \$900,000, transfer in \$60,000, appropriations \$950,000, transfer out \$40,000.
+
+Budget entry?
 
 ???
 
@@ -98,7 +100,9 @@ Cr. Estimated Other Financing Uses[bud] 40,000
 title: Entry for a budget amendment
 section: budget-amendments-and-the-final-budget
 
-Midyear, a city council raises the General Fund's estimated revenues by \$40,000 and its appropriations by \$70,000. Record the amendment.
+Midyear, estimated revenues rise \$40,000 and appropriations rise \$70,000.
+
+Budget amendment entry?
 
 ???
 
@@ -114,7 +118,9 @@ Cr. Appropriations[bud] 70,000
 title: Transfer between appropriations
 section: transfers-between-appropriations
 
-A city council moves \$25,000 of General Fund spending authority from the library to the fire department. What happens to total appropriations and to Budgetary Fund Balance?
+Council moves \$25,000 of appropriations from library to fire department.
+
+Effect on total appropriations and Budgetary Fund Balance?
 
 ???
 
@@ -129,7 +135,7 @@ Cr. Appropriations (Fire)[bud] 25,000
 title: Approval to move appropriations
 section: transfers-between-appropriations
 
-A city's legal level of budgetary control is the department. Which needs council approval: moving an appropriation between line items within one department, or between departments?
+Legal control by department: council approves moves within or between?
 
 ???
 
@@ -139,7 +145,7 @@ A city's legal level of budgetary control is the department. Which needs council
 title: What an encumbrance is
 section: encumbrances
 
-What is an encumbrance in a governmental fund, and is it an expenditure or a liability?
+Encumbrance
 
 ???
 
@@ -151,7 +157,9 @@ It is a budgetary control that sets aside part of the appropriation.
 title: Available appropriation
 section: encumbrances
 
-A General Fund department has appropriations of \$500,000, expenditures to date of \$310,000, and outstanding encumbrances of \$45,000. How much may it still commit?
+Appropriations \$500,000, expenditures \$310,000, outstanding encumbrances \$45,000.
+
+How much can still be committed?
 
 ???
 
@@ -163,7 +171,9 @@ Available appropriation is appropriations less expenditures less outstanding enc
 title: Entry for a purchase order
 section: encumbrances
 
-Kodiak City's General Fund issues a purchase order for supplies estimated at \$18,000. Record it.
+General Fund issues a purchase order estimated at \$18,000.
+
+Entry?
 
 ???
 
@@ -178,7 +188,9 @@ The credit is a budgetary account, whatever a question calls it (Encumbrances Ou
 title: Invoice differs from the estimate
 section: example-goods-received-at-a-different-cost
 
-A General Fund purchase order was encumbered at \$60,000. The goods arrive with an invoice for \$61,500. Record the reversal of the encumbrance.
+General Fund order encumbered at \$60,000, invoiced at \$61,500.
+
+Entry to reverse the encumbrance?
 
 ???
 
@@ -193,7 +205,9 @@ An encumbrance is reversed at the **estimate**, the amount first recorded.
 title: Expenditure above the encumbrance
 section: example-goods-received-at-a-different-cost
 
-A General Fund order encumbered at \$60,000 arrives with an invoice for \$61,500, and the encumbrance is reversed. Record the expenditure.
+General Fund order encumbered at \$60,000, invoiced at \$61,500.
+
+Expenditure entry?
 
 ???
 
@@ -208,7 +222,9 @@ An expenditure is recorded at **actual** cost. The \$1,500 difference needs no e
 title: Partial delivery of an order
 section: partial-deliveries-and-canceled-orders
 
-A city's General Fund orders 40 desks at an estimated \$500 each. The first 25 arrive with an invoice for \$13,000. How much of the encumbrance is reversed, and how much stays open?
+40 desks ordered at an estimated \$500 each. First 25 arrive, invoiced at \$13,000.
+
+Encumbrance reversed, and still open?
 
 ???
 
@@ -220,7 +236,7 @@ The trap is reversing the \$13,000 invoice amount. That is the expenditure; the 
 title: Canceled purchase order
 section: partial-deliveries-and-canceled-orders
 
-A city cancels a General Fund purchase order that is still encumbered. What does it record?
+Encumbered purchase order canceled: what is recorded?
 
 ???
 
@@ -230,7 +246,9 @@ It **reverses the remaining encumbrance**, which makes that part of the appropri
 title: Encumbering a construction contract
 section: encumbrances-on-construction-contracts
 
-A capital projects fund signs a \$3,000,000 construction contract and is later billed \$800,000 for work done. How much is encumbered at signing, and how much after the billing?
+Capital projects fund signs a \$3,000,000 contract, then is billed \$800,000.
+
+Encumbered at signing, and after billing?
 
 ???
 
@@ -240,7 +258,9 @@ A capital projects fund signs a \$3,000,000 construction contract and is later b
 title: Retainage on a progress billing
 section: encumbrances-on-construction-contracts
 
-A city's capital projects fund receives an \$800,000 progress billing and pays it less 5% retainage. What are the expenditure, the cash paid, and the liability that remains?
+Capital projects fund: \$800,000 progress billing, 5% retainage.
+
+Expenditure, cash paid, and remaining liability?
 
 ???
 
@@ -252,7 +272,9 @@ A city's capital projects fund receives an \$800,000 progress billing and pays i
 title: Closing the budgetary accounts
 section: closing-the-budgetary-accounts
 
-A General Fund's final budget had estimated revenues of \$2,000,000 and appropriations of \$2,080,000. Record the year-end entry that closes the budgetary accounts.
+General Fund final budget: estimated revenues \$2,000,000, appropriations \$2,080,000.
+
+Year-end entry to close the budgetary accounts?
 
 ???
 
@@ -270,7 +292,7 @@ Actual revenues and expenditures are closed separately.
 title: Lapsing vs. nonlapsing appropriations
 section: outstanding-encumbrances
 
-What happens to a General Fund's open encumbrances at year-end if appropriations lapse, and if they do not?
+Year-end encumbrances: lapsing vs. nonlapsing appropriations
 
 ???
 
@@ -282,7 +304,7 @@ What happens to a General Fund's open encumbrances at year-end if appropriations
 title: Encumbrances in fund balance
 section: outstanding-encumbrances
 
-Under GASB 54, where are encumbered amounts reported in a governmental fund's fund balance?
+GASB 54: where encumbered amounts sit in fund balance
 
 ???
 
@@ -294,7 +316,9 @@ For ordinary General Fund resources it is usually **assigned**, because manageme
 title: Closing the actual accounts
 section: closing-the-actual-accounts
 
-A General Fund has revenues of \$1,200,000, expenditures of \$1,130,000, and a transfer in of \$20,000. At year-end the city assigns \$25,000 for open purchase orders. How do total, unassigned, and assigned fund balance change?
+Revenues \$1,200,000, expenditures \$1,130,000, transfer in \$20,000, \$25,000 assigned for open orders.
+
+Change in total, unassigned, assigned fund balance?
 
 ???
 
@@ -308,7 +332,9 @@ The open orders only move amounts between classifications. The budgetary account
 title: Year-end entries for an open order
 section: complete-worked-example
 
-A city's General Fund has a \$12,000 purchase order open at year-end. Appropriations lapse, but the city will honor the order. What two entries does it make?
+General Fund: \$12,000 purchase order open at year-end. Appropriations lapse, but the city will honor it.
+
+Two entries?
 
 ???
 

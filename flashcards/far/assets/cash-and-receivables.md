@@ -6,7 +6,7 @@ chapter: far-cash-and-receivables
 title: Cash equivalent test
 section: cash-and-cash-equivalents
 
-What makes an investment a cash equivalent, and what is the maturity test?
+Cash equivalent: definition and maturity test
 
 ???
 
@@ -18,7 +18,7 @@ In practice, it has an original maturity of **three months or less, measured fro
 title: Commercial paper near maturity
 section: cash-and-cash-equivalents
 
-On October 1, Koala Co. buys commercial paper that matures on February 1. On December 31, only one month remains. Is it a cash equivalent at year-end?
+Koala buys commercial paper October 1, matures February 1: a cash equivalent at December 31?
 
 ???
 
@@ -28,7 +28,9 @@ On October 1, Koala Co. buys commercial paper that matures on February 1. On Dec
 title: Cash total
 section: cash-and-cash-equivalents
 
-Polar Co. has \$30,000 in checking, \$200 of petty cash, \$15,000 of commercial paper bought one month before maturity, and a \$25,000 one-year certificate of deposit. What does it report as cash and cash equivalents?
+Checking \$30,000, petty cash \$200, commercial paper \$15,000 (bought one month from maturity), one-year CD \$25,000.
+
+Cash and equivalents?
 
 ???
 
@@ -40,7 +42,7 @@ The certificate of deposit is a short-term investment.
 title: Post-dated checks and postage stamps
 section: cash-and-cash-equivalents
 
-Where on the balance sheet do a customer's post-dated check, a customer's NSF check, and postage stamps go?
+Balance sheet: customer's post-dated and NSF checks, stamps
 
 ???
 
@@ -54,7 +56,7 @@ None of them is cash.
 title: Restricted cash
 section: restricted-cash-and-overdrafts
 
-How is a material amount of restricted cash reported on the balance sheet, and how in the statement of cash flows?
+Restricted cash: balance sheet vs. cash flow statement
 
 ???
 
@@ -66,7 +68,7 @@ How is a material amount of restricted cash reported on the balance sheet, and h
 title: Bank overdraft
 section: restricted-cash-and-overdrafts
 
-How is a bank overdraft generally reported, and when may it be netted against another cash balance?
+Bank overdraft: how reported?
 
 ???
 
@@ -76,7 +78,7 @@ As a **current liability**. It may be offset against a positive balance only in 
 title: Commercial paper as cash equivalents
 section: the-cash-equivalents-policy
 
-A company starts treating its 60-day commercial paper, always reported as short-term investments, as cash equivalents. What kind of accounting change is this, and how is it applied?
+Cash equivalents policy change: type of accounting change
 
 ???
 
@@ -88,7 +90,9 @@ Each entity sets a policy for which qualifying investments it treats as cash equ
 title: Petty cash replenishment
 section: petty-cash-funds
 
-Bear Co.'s \$300 petty cash fund holds receipts for \$180 of postage and \$75 of supplies, and \$50 of currency. Record the replenishment.
+\$300 petty cash fund: receipts \$180 postage, \$75 supplies; currency \$50.
+
+Replenishment entry?
 
 ???
 
@@ -107,7 +111,7 @@ Petty Cash itself changes only when the fund is set up or its fixed amount is ch
 title: Bank side vs. book side
 section: bank-reconciliations
 
-In a bank reconciliation, which items adjust the bank balance, and which adjust the book balance?
+Bank reconciliation: bank-side vs. book-side items
 
 ???
 
@@ -121,7 +125,7 @@ Ask who does not yet know about the item, and adjust that side.
 title: Bank reconciliation entries
 section: bank-reconciliations
 
-Which reconciling items on a bank reconciliation need journal entries?
+Bank reconciliation: which items need journal entries?
 
 ???
 
@@ -133,7 +137,9 @@ A customer's NSF check is debited back to accounts receivable, because the custo
 title: Check recording error
 section: bank-reconciliations
 
-Kodiak Co. wrote a supplier a \$720 check, which the bank paid correctly, but recorded it in its books as \$270. What adjustment does the bank reconciliation need?
+Kodiak books a \$720 check to a supplier as \$270.
+
+Bank reconciliation adjustment?
 
 ???
 
@@ -148,7 +154,9 @@ Cr. Cash[a] 450
 title: Deposits in transit rollforward
 section: finding-deposits-in-transit-and-outstanding-checks
 
-Deposits in transit were \$5,000 at the start of the month. The books show deposits of \$80,000, and the bank shows credits of \$79,000, including a \$2,000 note it collected. What are ending deposits in transit?
+Deposits in transit \$5,000, book deposits \$80,000, bank credits \$79,000 including a \$2,000 collected note.
+
+Ending deposits in transit?
 
 ???
 
@@ -160,7 +168,9 @@ Outstanding checks work the same way: beginning + checks per books - checks paid
 title: Customer credit balances
 section: credit-balances-and-nontrade-receivables
 
-Accounts receivable has customer debit balances of \$90,000 and credit balances of \$7,000 from overpayments. How are the credit balances reported?
+Receivables: customer debit balances \$90,000, credit balances \$7,000 from overpayments.
+
+Credit balances reported how?
 
 ???
 
@@ -170,7 +180,7 @@ As a **\$7,000 current liability**, not netted against the other customers' bala
 title: Nontrade receivables
 section: credit-balances-and-nontrade-receivables
 
-How are receivables from officers, employees, and affiliated companies presented on the balance sheet?
+Receivables from officers or affiliates: presentation
 
 ???
 
@@ -180,7 +190,7 @@ How are receivables from officers, employees, and affiliated companies presented
 title: CECL model
 section: the-allowance-for-credit-losses-cecl
 
-Under the CECL model, when is an allowance first recorded for a trade receivable, and for what losses?
+CECL allowance: when first recorded?
 
 ???
 
@@ -192,7 +202,7 @@ The estimate starts with historical loss experience and adjusts it for current c
 title: Direct write-off method
 section: the-allowance-for-credit-losses-cecl
 
-What is the direct write-off method, and when is it not acceptable under GAAP?
+Direct write-off method
 
 ???
 
@@ -202,7 +212,7 @@ It records credit loss expense only when a specific account proves uncollectible
 title: What an aging schedule computes
 section: estimating-the-allowance
 
-What does an aging schedule or the percentage of receivables approach compute: credit loss expense or the allowance?
+Aging schedule: what does it compute?
 
 ???
 
@@ -212,7 +222,7 @@ The **required ending balance of the allowance**. Credit loss expense is whateve
 title: Receivable from a bankrupt customer
 section: estimating-the-allowance
 
-A customer files for bankruptcy, so its balance no longer shares risk characteristics with the rest of the aging pool. How is its allowance measured?
+Bankrupt customer's balance: how is its allowance measured?
 
 ???
 
@@ -222,7 +232,7 @@ A customer files for bankruptcy, so its balance no longer shares risk characteri
 title: Current receivables expedient
 section: estimating-the-allowance
 
-For current accounts receivable, what does the practical expedient in ASU 2025-05 let any entity assume, and what must it still do?
+ASU 2025-05 expedient, current receivables: what to assume?
 
 ???
 
@@ -234,7 +244,7 @@ It must still adjust historical loss rates for **current conditions**.
 title: Cash collected after year-end
 section: estimating-the-allowance
 
-Under ASU 2025-05, which entities may consider cash collected after the balance sheet date when they estimate the allowance for current receivables?
+ASU 2025-05: who may consider cash collected after year-end?
 
 ???
 
@@ -246,7 +256,9 @@ Balances collected before the statements are available to be issued then need no
 title: Credit loss expense
 section: recording-the-allowance-write-offs-and-recoveries
 
-The allowance began the year with a \$6,000 credit balance. Write-offs were \$7,500 and recoveries \$500, and the aging requires \$8,000. What is credit loss expense?
+Allowance \$6,000 credit, write-offs \$7,500, recoveries \$500, aging requires \$8,000.
+
+Credit loss expense?
 
 ???
 
@@ -258,7 +270,7 @@ A debit balance adds to the expense; a credit balance reduces it.
 title: Write-off effect
 section: recording-the-allowance-write-offs-and-recoveries
 
-Under the allowance method, what does writing off a specific account do to credit loss expense and to net receivables?
+Allowance write-off: effect on expense and net receivables
 
 ???
 
@@ -268,7 +280,9 @@ Under the allowance method, what does writing off a specific account do to credi
 title: Recovery entries
 section: recording-the-allowance-write-offs-and-recoveries
 
-A customer pays \$800 on an account written off earlier. Record the recovery.
+Customer pays \$800 on an account written off earlier.
+
+Entries?
 
 ???
 
@@ -290,7 +304,9 @@ The recovery increases the allowance rather than going straight to income.
 title: Cash collected rollforward
 section: rollforwards-and-reconciliations
 
-Accounts receivable began the year at \$100,000 and ended at \$120,000. Credit sales were \$600,000 and write-offs \$5,000, with no recoveries. How much cash was collected from customers?
+Receivables \$100,000 to \$120,000, credit sales \$600,000, write-offs \$5,000, no recoveries.
+
+Cash collected?
 
 ???
 
@@ -302,7 +318,7 @@ Remember the write-offs: they reduce gross receivables without bringing in cash.
 title: Non-interest-bearing note
 section: notes-receivable
 
-How is a long-term note receivable measured when it states no interest or an unreasonably low rate?
+Long-term note receivable, no or low interest: measurement
 
 ???
 
@@ -314,7 +330,9 @@ Recording the full face amount would overstate sales and understate interest inc
 title: Discounted note proceeds
 section: discounting-a-note-at-a-bank
 
-Grizzly Inc. holds a \$10,000, 12%, six-month note. After two months, it discounts the note at a bank at 15% in a transfer that qualifies as a sale. What are the proceeds, and the gain or loss?
+\$10,000, 12%, six-month note, discounted at a bank at 15% after two months, as a sale.
+
+Proceeds, and gain or loss?
 
 ???
 
@@ -331,7 +349,9 @@ The bank's discount is on the maturity value, not the face value.
 title: Goods sold for a note
 section: using-the-cash-price-to-value-a-note
 
-Panda Industries sells goods with a cash price of \$20,000 for a \$24,200 non-interest-bearing note due in two years. Record the sale.
+Goods with a \$20,000 cash price sold for a \$24,200 non-interest-bearing note due in two years.
+
+Entry?
 
 ???
 
@@ -349,7 +369,7 @@ The implicit rate is 10% (\$20,000 × 1.10 × 1.10 = \$24,200), so first-year in
 title: Conditions for a sale of receivables
 section: transfers-of-receivables
 
-What three conditions must all be met for a transfer of receivables to be a sale?
+Transfer of receivables as a sale: three conditions
 
 ???
 
@@ -361,7 +381,7 @@ What three conditions must all be met for a transfer of receivables to be a sale
 title: Transfer that fails the sale conditions
 section: transfers-of-receivables
 
-A transfer of receivables fails one of the conditions for a sale. How does the company account for it?
+Receivables transfer that is not a sale: accounting
 
 ???
 
@@ -371,7 +391,7 @@ As a **secured borrowing**. The receivables stay on its balance sheet, the cash 
 title: Pledge vs. assignment
 section: transfers-of-receivables
 
-What is the difference between pledging and assigning receivables?
+Pledging vs. assigning receivables
 
 ???
 
@@ -385,7 +405,9 @@ Both are borrowings with the receivables as collateral.
 title: Factoring without recourse
 section: transfers-of-receivables
 
-Bear Co. factors \$200,000 of receivables without recourse. The factor charges a 3% fee and holds back 10% for returns. Record the transfer.
+\$200,000 of receivables factored without recourse: 3% fee, 10% held back for returns.
+
+Entry?
 
 ???
 
@@ -402,7 +424,7 @@ The holdback is an asset, not part of the loss, because the factor will pay it o
 title: Factoring with recourse
 section: transfers-of-receivables
 
-Can a factoring with recourse be a sale, and what does the recourse do to the entry?
+Can factoring with recourse be a sale?
 
 ???
 

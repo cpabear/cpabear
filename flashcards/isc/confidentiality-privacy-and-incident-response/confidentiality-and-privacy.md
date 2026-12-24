@@ -6,7 +6,7 @@ chapter: isc-confidentiality-and-privacy
 title: Symmetric vs. asymmetric encryption
 section: symmetric-and-asymmetric-encryption
 
-How do symmetric and asymmetric encryption differ in their keys, and what is each best suited to?
+Symmetric vs. asymmetric encryption
 
 ???
 
@@ -17,7 +17,7 @@ How do symmetric and asymmetric encryption differ in their keys, and what is eac
 title: Key for a confidential message
 section: symmetric-and-asymmetric-encryption
 
-Polar Inc. uses asymmetric encryption to send Bear Co. a confidential file. Which key encrypts it, and which key opens it?
+Polar sends Bear a confidential file: which asymmetric keys?
 
 ???
 
@@ -27,7 +27,7 @@ Polar Inc. uses asymmetric encryption to send Bear Co. a confidential file. Whic
 title: Key for a digital signature
 section: symmetric-and-asymmetric-encryption
 
-Which key does a sender use to sign a message digitally, and which key verifies the signature?
+Digital signature: signing and verifying keys
 
 ???
 
@@ -37,7 +37,7 @@ The **sender's private key** signs it, and anyone can verify it with the **sende
 title: Hashing vs. encryption
 section: hashing
 
-What does hashing protect, and how does it differ from encryption?
+Hashing vs. encryption
 
 ???
 
@@ -49,7 +49,7 @@ It is **one-way**: the input cannot be recovered from the hash. Encryption can b
 title: Status of hash algorithms
 section: hashing
 
-Which of these hashing algorithms are broken, and which are current standards: MD5, SHA-1, SHA-256, and SHA-3?
+MD5, SHA-1, SHA-256, SHA-3: broken vs. current
 
 ???
 
@@ -60,7 +60,7 @@ Which of these hashing algorithms are broken, and which are current standards: M
 title: Salted password hashes
 section: storing-passwords-as-salted-hashes
 
-What is a salt, and what does it protect a stolen password table against?
+Password salt
 
 ???
 
@@ -72,7 +72,7 @@ It makes every stored hash unique, so precomputed lists of hashes (**rainbow tab
 title: Storing passwords
 section: storing-passwords-as-salted-hashes
 
-Why should a system store a hash of each password rather than an encrypted copy?
+Why hash passwords instead of encrypting them?
 
 ???
 
@@ -82,7 +82,7 @@ Anyone who obtained the encryption key could **decrypt every password**. With ha
 title: Parts of a public key infrastructure
 section: public-key-infrastructure-pki
 
-In a public key infrastructure, what is the role of each: digital certificate, certificate authority (CA), registration authority (RA), and certificate revocation list (CRL)?
+PKI roles: certificate, CA, RA, CRL
 
 ???
 
@@ -95,7 +95,7 @@ In a public key infrastructure, what is the role of each: digital certificate, c
 title: How TLS encrypts data
 section: data-at-rest-and-data-in-transit
 
-How does Transport Layer Security (TLS) use both asymmetric and symmetric encryption to protect data in transit?
+TLS: role of asymmetric vs. symmetric encryption
 
 ???
 
@@ -107,7 +107,7 @@ TLS replaced SSL, which is insecure.
 title: Who controls the encryption keys
 section: key-management
 
-At Kodiak Corp., the administrators who run the encrypted customer database also control its encryption keys. What is wrong, and where should the keys be kept?
+Database administrators hold its encryption keys: problem?
 
 ???
 
@@ -119,7 +119,7 @@ Someone else should control the keys, stored apart from the data in a key manage
 title: Split knowledge vs. dual control
 section: key-management
 
-In encryption key management, what is the difference between split knowledge and dual control?
+Split knowledge vs. dual control
 
 ???
 
@@ -130,7 +130,7 @@ In encryption key management, what is the difference between split knowledge and
 title: Checking files with MD5
 section: hashing
 
-A developer wants to use MD5 hashes to show that files were not altered in transfer. Why should the security team refuse?
+Why not use MD5 to prove file integrity?
 
 ???
 
@@ -140,7 +140,7 @@ MD5 is broken: attackers can make two different files with the same hash. Use **
 title: Integrity checks and TLS
 section: data-at-rest-and-data-in-transit
 
-Bear Co. sends payment files over TLS and wants to add its own SHA-256 check. Does TLS already protect the files' integrity, and where is the extra check useful?
+Files sent over TLS: use of an extra SHA-256 check
 
 ???
 
@@ -150,7 +150,7 @@ TLS already protects integrity **in transit**. The extra check helps mainly with
 title: Confidentiality vs. privacy
 section: confidentiality-and-privacy-compared
 
-What information does each protect, confidentiality and privacy, and what does privacy cover that encryption does not address?
+Confidentiality vs. privacy
 
 ???
 
@@ -163,7 +163,7 @@ Privacy also covers notice, consent, limits on use, and people's rights to see a
 title: Which disguised data can be restored
 section: protecting-confidential-data-in-applications
 
-Which of these can be reversed, and with what: tokenization, encryption, pseudonymization, and anonymization?
+Reversible: tokenization, encryption, pseudonymization, anonymization?
 
 ???
 
@@ -176,7 +176,7 @@ Which of these can be reversed, and with what: tokenization, encryption, pseudon
 title: Static vs. dynamic masking
 section: protecting-confidential-data-in-applications
 
-What is the difference between static and dynamic data masking?
+Static vs. dynamic data masking
 
 ???
 
@@ -187,7 +187,7 @@ What is the difference between static and dynamic data masking?
 title: Tokenization vs. encryption for PCI DSS
 section: tokenization-and-pci-dss-scope
 
-Why can a segmented system that holds only tokens, and cannot exchange them for card numbers, fall outside PCI DSS scope, when one that stores encrypted card numbers stays in scope for an entity that can decrypt them?
+PCI DSS scope: tokens vs. encrypted card numbers
 
 ???
 
@@ -199,11 +199,7 @@ An encrypted card number is still cardholder data, because anyone with the key c
 title: Types of data loss prevention
 section: data-loss-prevention-dlp
 
-Which type of data loss prevention (DLP) watches each?
-
-- Email and web uploads leaving the company's network
-- Files copied to a USB drive
-- File sharing links in a SaaS platform
+DLP type: outbound email, USB files, SaaS sharing links
 
 ???
 
@@ -217,7 +213,7 @@ DLP recognizes only the kinds of data it is configured for, so its rules must tr
 title: Blind spot of network DLP
 section: what-dlp-cannot-see
 
-An employee uploads customer records to a personal site over HTTPS, and the network DLP tool raises no alert. Why, and what two tools could close the gap?
+Why network DLP misses an HTTPS upload
 
 ???
 
@@ -230,7 +226,7 @@ The session is **encrypted**, so the tool can see where the traffic is going but
 title: DLP tool that raised no alert
 section: data-loss-prevention-dlp
 
-A DLP tool has rules for credit card numbers only. An employee emails 1,000 patient health records outside the company, and no alert fires. What went wrong?
+Card-only DLP rules miss emailed health records: why?
 
 ???
 
@@ -240,7 +236,7 @@ The **rules were incomplete**. A DLP tool can block only the kinds of data it is
 title: Steps before relying on DLP
 section: data-loss-prevention-dlp
 
-What three steps should a company take so that its data loss prevention (DLP) tool covers all of its sensitive data?
+DLP rules: three setup steps
 
 ???
 
@@ -252,7 +248,9 @@ What three steps should a company take so that its data loss prevention (DLP) to
 title: Annualized loss expectancy
 section: putting-a-number-on-breach-risk
 
-A database is worth \$600,000. A breach would destroy 25% of its value and is expected once every five years. What are the single loss expectancy (SLE) and the annualized loss expectancy (ALE)?
+Database worth \$600,000. A breach destroys 25% of its value, once every five years.
+
+SLE and ALE?
 
 ???
 
@@ -263,7 +261,9 @@ A database is worth \$600,000. A breach would destroy 25% of its value and is ex
 title: Annual value of a control
 section: putting-a-number-on-breach-risk
 
-A control costing \$40,000 a year would cut Koala Co.'s annualized loss expectancy from \$90,000 to \$25,000. Is it worth adopting?
+A \$40,000-a-year control cuts annualized loss expectancy from \$90,000 to \$25,000.
+
+Worth adopting?
 
 ???
 
@@ -275,7 +275,7 @@ A control is worth its cost when it lowers the annualized loss expectancy by mor
 title: Data classification levels
 section: controls-over-confidential-and-personal-data
 
-In a common four-level data classification scheme, what are the levels, from least to most harm if disclosed?
+Four data classification levels, least to most harm
 
 ???
 
@@ -290,7 +290,7 @@ Classification comes first, because it determines how the data must be protected
 title: Clear, purge, and destroy
 section: controls-over-confidential-and-personal-data
 
-What are the three levels of media sanitization in NIST's guidance, and what does each do?
+NIST media sanitization: three levels
 
 ???
 
@@ -302,7 +302,7 @@ What are the three levels of media sanitization in NIST's guidance, and what doe
 title: Erasing solid-state drives
 section: controls-over-confidential-and-personal-data
 
-Why do degaussing and overwriting fail to sanitize a solid-state drive reliably?
+Solid-state drives: why degaussing and overwriting fail
 
 ???
 
@@ -313,7 +313,7 @@ Why do degaussing and overwriting fail to sanitize a solid-state drive reliably?
 title: Crypto-shredding
 section: controls-over-confidential-and-personal-data
 
-What is crypto-shredding, and what two conditions must hold for it to work?
+Crypto-shredding
 
 ???
 
@@ -328,7 +328,7 @@ It is often the only practical method in the cloud, where the customer cannot re
 title: Records skipped by a deletion job
 section: legal-holds
 
-In a SOC 2® examination of Grizzly Inc., the auditor finds client files kept past their retention period under an approved legal hold. Is this a deviation from the disposal criterion (C1.2)?
+Files past retention under legal hold: a SOC 2® deviation?
 
 ???
 
@@ -340,7 +340,7 @@ The hold covers only the records relevant to the matter, so other clients' files
 title: Confidentiality criteria in SOC 2®
 section: confidentiality-c1
 
-What does each of the two confidentiality criteria (C1.1 and C1.2) in the trust services criteria cover?
+Confidentiality criteria: C1.1 vs. C1.2
 
 ???
 
@@ -351,7 +351,7 @@ What does each of the two confidentiality criteria (C1.1 and C1.2) in the trust 
 title: Privacy criteria P1 to P4
 section: privacy-p1-p8
 
-What topics do the first four privacy criteria (P1 to P4) in the trust services criteria cover?
+Privacy criteria P1 to P4: topics
 
 ???
 
@@ -364,7 +364,7 @@ What topics do the first four privacy criteria (P1 to P4) in the trust services 
 title: Privacy criteria P5 to P8
 section: privacy-p1-p8
 
-What topics do the last four privacy criteria (P5 to P8) in the trust services criteria cover?
+Privacy criteria P5 to P8: topics
 
 ???
 
@@ -377,7 +377,9 @@ What topics do the last four privacy criteria (P5 to P8) in the trust services c
 title: Client files kept too long
 section: confidentiality-c1
 
-Polar Inc.'s policy and a scheduled job call for deleting client files 90 days after an engagement ends. A SOC 2® auditor finds files eight months old, with no legal hold. Is this a design deficiency or an operating deviation?
+Job deletes files at 90 days, yet some are eight months old, no legal hold.
+
+Design deficiency or operating deviation?
 
 ???
 
@@ -387,7 +389,7 @@ An **operating deviation**. The control is suitably designed but was not perform
 title: Telling others about an erasure
 section: walking-through-a-data-subject-request
 
-Under the GDPR, a controller erases a customer's data at the customer's request. Whom else must it tell?
+GDPR erasure: whom else must the controller tell?
 
 ???
 

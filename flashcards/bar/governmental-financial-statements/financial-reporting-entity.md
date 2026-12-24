@@ -6,7 +6,7 @@ chapter: bar-financial-reporting-entity
 title: Primary government criteria
 section: the-primary-government
 
-What three criteria must a special-purpose government, such as a school district, meet to be a primary government?
+Special-purpose primary government: three criteria
 
 ???
 
@@ -20,7 +20,7 @@ A special-purpose government that fails one of these tests is not a primary gove
 title: Fiscal independence
 section: the-primary-government
 
-What three things must a government be able to do without another government's approval to be fiscally independent?
+Fiscal independence: three things done without approval
 
 ???
 
@@ -32,7 +32,7 @@ What three things must a government be able to do without another government's a
 title: Legally separate organizations
 section: organizations-that-are-not-legally-separate
 
-What corporate powers make an organization legally separate from a government?
+Legally separate organization: corporate powers needed
 
 ???
 
@@ -47,7 +47,7 @@ A name, a board, and a budget of its own are not enough.
 title: Commission without corporate powers
 section: organizations-that-are-not-legally-separate
 
-A mayor appoints the board of a city Arts Commission that charges admission fees. The city charter gives it no power to sue, be sued, or own property in its own name. How does the city report it?
+City commission with no corporate powers: how reported?
 
 ???
 
@@ -57,7 +57,7 @@ As **part of the city itself**, in the city's own governmental or proprietary fu
 title: Component unit criteria
 section: component-unit-criteria
 
-Any one of three conditions makes a legally separate organization a component unit of a primary government. What are they?
+Component unit: three conditions, any one enough
 
 ???
 
@@ -69,7 +69,7 @@ Any one of three conditions makes a legally separate organization a component un
 title: Fiscal dependency by itself
 section: component-unit-criteria
 
-A city must approve a legally separate district's budget but appoints none of its board, and no financial benefit or burden exists between them. Does fiscal dependency make the district a component unit?
+Fiscal dependency alone: enough for a component unit?
 
 ???
 
@@ -79,7 +79,7 @@ A city must approve a legally separate district's budget but appoints none of it
 title: Test for tax-exempt foundations
 section: component-unit-criteria
 
-What three facts together make a legally separate, tax-exempt foundation a discretely presented component unit of a government?
+Tax-exempt foundation as a component unit: three conditions
 
 ???
 
@@ -91,7 +91,7 @@ What three facts together make a legally separate, tax-exempt foundation a discr
 title: Ability to impose will
 section: imposing-will-and-financial-benefit-or-burden
 
-Which five powers show that a primary government can impose its will on an organization?
+Imposing will on an organization: five powers
 
 ???
 
@@ -107,7 +107,7 @@ Any one is enough.
 title: Financial benefit or burden
 section: imposing-will-and-financial-benefit-or-burden
 
-What three situations create a financial benefit or burden relationship between a primary government and an organization?
+Financial benefit or burden: three situations
 
 ???
 
@@ -123,7 +123,7 @@ Any one is enough.
 title: Board members removed only for cause
 section: imposing-will-and-financial-benefit-or-burden
 
-A county appoints the whole board of a legally separate airport authority but can remove members only for misconduct. It has no other power over the authority and no financial tie to it. Is it financially accountable for the authority?
+Appoints board, removes only for cause, no financial tie: financially accountable?
 
 ???
 
@@ -133,7 +133,7 @@ A county appoints the whole board of a legally separate airport authority but ca
 title: Blending criteria
 section: blended-component-units
 
-A government's component unit is blended if it meets any one of four criteria. What are they?
+Blended component unit: four criteria, any one enough
 
 ???
 
@@ -146,7 +146,7 @@ A government's component unit is blended if it meets any one of four criteria. W
 title: Link needed besides a shared board
 section: blended-component-units
 
-A component unit's governing body is substantively the same as the primary government's. What else must be true for this criterion to require blending?
+Same governing body: what else does blending need?
 
 ???
 
@@ -159,7 +159,7 @@ Either of these links:
 title: Authority that builds city offices
 section: blended-component-units
 
-An authority is a component unit of Polar City with its own separate board. It issues bonds only to build city offices, and the city's lease payments repay them. Is it blended or discretely presented?
+Component unit builds only city offices on city-paid debt: blended or discrete?
 
 ???
 
@@ -169,7 +169,7 @@ An authority is a component unit of Polar City with its own separate board. It i
 title: Guaranteed bonds of a public marina
 section: blended-component-units
 
-A component unit of Polar City runs a public marina under its own board. The city guarantees its bonds, which marina fees repay. Is it blended or discretely presented?
+Public marina, city-guaranteed bonds repaid by fees: blended or discrete?
 
 ???
 
@@ -179,7 +179,7 @@ A component unit of Polar City runs a public marina under its own board. The cit
 title: General fund of a blended component unit
 section: blended-component-units
 
-A city's blended component unit has its own general fund. How is that fund reported in the city's fund statements?
+Blended component unit's general fund: reported as what?
 
 ???
 
@@ -189,7 +189,7 @@ As a **special revenue fund**. The primary government's general fund remains the
 title: Where component units appear
 section: discretely-presented-component-units
 
-Which statements include a government's blended, discretely presented, and fiduciary component units: government-wide, fund, or both?
+Blended, discrete, fiduciary component units: which statements?
 
 ???
 
@@ -203,7 +203,7 @@ Which statements include a government's blended, discretely presented, and fiduc
 title: Presenting major component units
 section: discretely-presented-component-units
 
-How does a government present each major, discretely presented component unit?
+Major discrete component unit: how presented
 
 ???
 
@@ -213,7 +213,7 @@ In its **own column** in the government-wide statements. If that would make them
 title: Deciding a component unit is major
 section: discretely-presented-component-units
 
-How does a government decide whether a component unit is major? Does it use the 10% and 5% size tests?
+Is a component unit major? How to decide, and do the 10% and 5% tests apply?
 
 ???
 
@@ -223,7 +223,7 @@ By **judgment** about the nature and significance of its relationship to the pri
 title: Signs of a major component unit
 section: discretely-presented-component-units
 
-What three facts, any one of which is enough, generally make a component unit major?
+Major component unit: three facts, any one enough
 
 ???
 
@@ -235,7 +235,9 @@ What three facts, any one of which is enough, generally make a component unit ma
 title: Subsidy and loan to a component unit
 section: transactions-between-the-primary-government-and-its-component-units
 
-A county pays its discretely presented hospital authority a \$900,000 operating subsidy and lends it \$300,000. What does the primary government report in the government-wide statements?
+County pays a discretely presented component unit a \$900,000 subsidy and lends it \$300,000.
+
+County's government-wide reporting?
 
 ???
 
@@ -248,7 +250,7 @@ Balances with discretely presented component units are not eliminated.
 title: Transactions with a blended component unit
 section: transactions-between-the-primary-government-and-its-component-units
 
-How are transactions between a primary government and its blended component unit reported?
+Reporting transactions with a blended component unit
 
 ???
 
@@ -258,7 +260,7 @@ Like transactions between the government's own funds: as **interfund activity** 
 title: Joint venture vs. jointly governed organization
 section: related-organizations-joint-ventures-and-jointly-governed-organizations
 
-What separates a government's joint venture from a jointly governed organization, and how is each reported?
+Joint venture vs. jointly governed organization
 
 ???
 
@@ -271,7 +273,7 @@ Both are jointly controlled. The difference is an **ongoing financial interest o
 title: Related organization
 section: related-organizations-joint-ventures-and-jointly-governed-organizations
 
-What is a related organization of a primary government, and how is it reported?
+Related organization of a primary government
 
 ???
 
@@ -283,7 +285,9 @@ It is a common distractor, because the board appointment makes it look like a co
 title: Measuring a joint venture interest
 section: reporting-an-equity-interest-in-a-joint-venture
 
-Kodiak City pays \$2,000,000 for a 25% equity interest in a joint venture. The venture's net position then rises \$800,000, and it distributes \$50,000 to the city. What investment does the city report government-wide?
+City pays \$2,000,000 for 25% of a joint venture. Venture's net position rises \$800,000, city gets a \$50,000 distribution.
+
+Investment?
 
 ???
 

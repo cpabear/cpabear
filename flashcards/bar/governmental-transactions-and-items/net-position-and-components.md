@@ -6,7 +6,7 @@ chapter: bar-net-position-and-components
 title: Three components of net position
 section: net-position-vs-fund-balance
 
-What are the three components of net position in a government's statement of net position?
+Government's net position: three components
 
 ???
 
@@ -20,7 +20,7 @@ The five fund balance classifications (nonspendable, committed, and so on) belon
 title: Deferred outflows and inflows in net position
 section: net-position-vs-fund-balance
 
-In a government's statement of net position, how do deferred outflows and deferred inflows of resources affect net position?
+Deferred outflows vs. inflows: effect on net position
 
 ???
 
@@ -32,7 +32,7 @@ Net position = assets + deferred outflows - liabilities - deferred inflows.
 title: Net investment in capital assets
 section: the-rule
 
-How does a government compute net investment in capital assets?
+Net investment in capital assets: computation
 
 ???
 
@@ -44,7 +44,7 @@ How does a government compute net investment in capital assets?
 title: Measuring capital-related debt
 section: the-rule
 
-In computing net investment in capital assets, does a government subtract its capital-related bonds at face amount or at carrying amount?
+Net investment in capital assets: bonds at face or carrying amount?
 
 ???
 
@@ -54,7 +54,7 @@ At **carrying amount**: face amount plus an unamortized premium, or less an unam
 title: Unspent bond proceeds
 section: the-rule
 
-In government-wide net position, where does the debt attributable to unspent bond proceeds go?
+Debt for unspent bond proceeds: which net position component?
 
 ???
 
@@ -64,7 +64,7 @@ In government-wide net position, where does the debt attributable to unspent bon
 title: What counts as capital-related debt
 section: the-rule
 
-Which of these reduce a county's net investment in capital assets: lease liabilities, pension obligation bonds, and bonds that built schools owned by a separate school district?
+Capital-related debt: leases, pension bonds, or bonds for another entity's schools?
 
 ???
 
@@ -76,7 +76,9 @@ Pension obligation bonds bought no capital asset, and the county does not own th
 title: Computing net investment in capital assets
 section: example-calculating-nica
 
-A city has net capital assets of \$14,000,000. Its \$9,000,000 of capital project bonds have a \$200,000 unamortized discount, and \$1,000,000 of the proceeds is unspent. What is net investment in capital assets?
+Net capital assets \$14,000,000. Related bonds \$9,000,000, discount \$200,000, unspent proceeds \$1,000,000.
+
+Net investment in capital assets?
 
 ???
 
@@ -89,7 +91,7 @@ A city has net capital assets of \$14,000,000. Its \$9,000,000 of capital projec
 title: Refunding gains and losses
 section: the-rule
 
-A city refunded capital-related bonds. How does a deferred inflow from a gain on the refunding affect net investment in capital assets? A deferred outflow from a loss?
+Net investment in capital assets: deferred refunding gain vs. loss
 
 ???
 
@@ -100,7 +102,9 @@ A city refunded capital-related bonds. How does a deferred inflow from a gain on
 title: One bond issue with two purposes
 section: mixed-purpose-debt-and-refunding-bonds
 
-A city sells \$6,000,000 of bonds and spends \$4,500,000 on a library and \$1,500,000 on a legal settlement. Which components of government-wide net position does the debt reduce?
+City spends \$6,000,000 of bonds: \$4,500,000 on a library, \$1,500,000 on a legal settlement.
+
+Net position components reduced?
 
 ???
 
@@ -113,7 +117,7 @@ Ask what the borrowed money ultimately paid for, not what kind of debt it is.
 title: Refunding bonds
 section: mixed-purpose-debt-and-refunding-bonds
 
-A government issues new bonds to pay off old ones. When are the new bonds capital-related debt in computing net investment in capital assets?
+When are refunding bonds capital-related debt?
 
 ???
 
@@ -125,7 +129,7 @@ Bonds that refund pension obligation bonds are not capital-related.
 title: Committed and assigned amounts in net position
 section: restricted-net-position
 
-A city council commits General Fund resources to a new park by ordinance. In which component of government-wide net position are they reported?
+Committed by ordinance: which net position component?
 
 ???
 
@@ -135,7 +139,7 @@ A city council commits General Fund resources to a new park by ordinance. In whi
 title: Restricted net position with an endowment
 section: restricted-net-position
 
-When a permanent endowment or permanent fund is involved, into which two parts does a government split restricted net position?
+Permanent endowment: two parts of restricted net position
 
 ???
 
@@ -145,7 +149,9 @@ When a permanent endowment or permanent fund is involved, into which two parts d
 title: Computing restricted net position
 section: liabilities-and-deferred-inflows-related-to-restricted-assets
 
-A county holds \$500,000 of unspent grant cash that the grantor restricts to health programs. It owes \$80,000 of accounts payable that will be paid from the grant. What is restricted net position in the government-wide statements?
+County has \$500,000 of unspent restricted grant cash and \$80,000 of payables to be paid from it.
+
+Restricted net position?
 
 ???
 
@@ -155,7 +161,9 @@ A county holds \$500,000 of unspent grant cash that the grantor restricts to hea
 title: Restricted grant received a year early
 section: liabilities-and-deferred-inflows-related-to-restricted-assets
 
-In Year 1 a city receives a \$250,000 state grant that is restricted to parks and may be used only in Year 2. What does it add to government-wide restricted net position at the end of Year 1?
+\$250,000 state grant for parks, received in Year 1, usable only in Year 2.
+
+Added to restricted net position at end of Year 1?
 
 ???
 
@@ -167,7 +175,7 @@ In Year 2 the deferred inflow becomes revenue, and restricted net position rises
 title: Test for enabling legislation
 section: restrictions-from-enabling-legislation
 
-A city levies a tax by ordinance and dedicates it to tourism. Under GASB 46, what must be true for the unspent tax to be restricted net position?
+City's own tax ordinance: when it restricts net position
 
 ???
 
@@ -179,7 +187,7 @@ A resolution the council can simply reverse does not qualify.
 title: Loss of legal enforceability
 section: restrictions-from-enabling-legislation
 
-A city concludes that a restriction from its own enabling legislation is no longer legally enforceable. How are the resources reported, and what does the city disclose about enabling legislation in general?
+Enabling legislation no longer legally enforceable: effect
 
 ???
 
@@ -191,7 +199,7 @@ The notes disclose the portion of total net position restricted by **enabling le
 title: Negative unrestricted net position
 section: unrestricted-net-position
 
-How is a government's unrestricted net position computed, and what usually makes it negative?
+Unrestricted net position: how computed
 
 ???
 
@@ -203,7 +211,9 @@ When it is negative, the usual cause is long-term liabilities with no related ca
 title: Borrowing and building
 section: borrowing-and-building
 
-A county issues \$3,000,000 of bonds restricted to building a jail and spends \$2,600,000 on construction by year-end. How does each component of government-wide net position change?
+County issues \$3,000,000 of bonds restricted to a jail, spends \$2,600,000 by year-end.
+
+Change in net position components?
 
 ???
 
@@ -216,7 +226,9 @@ A county issues \$3,000,000 of bonds restricted to building a jail and spends \$
 title: Restricted grant spent on a capital asset
 section: a-restricted-grant
 
-A county spends \$700,000 of restricted grant cash on a bridge that it capitalizes. How do the components of government-wide net position change?
+County spends \$700,000 of restricted grant cash on a capitalized bridge.
+
+Change in net position components?
 
 ???
 
@@ -226,7 +238,7 @@ A county spends \$700,000 of restricted grant cash on a bridge that it capitaliz
 title: Depreciation and the components
 section: depreciation
 
-A city records depreciation on its governmental capital assets. Which component of government-wide net position falls, and what happens to total net position?
+Governmental depreciation: effect on net position components
 
 ???
 
@@ -236,7 +248,9 @@ A city records depreciation on its governmental capital assets. Which component 
 title: Paying principal on capital debt
 section: paying-down-capital-debt
 
-A city pays \$200,000 of principal on library construction bonds from unrestricted cash. How do the components of government-wide net position change?
+City pays \$200,000 of principal on library bonds from unrestricted cash.
+
+Change in net position components?
 
 ???
 
@@ -249,7 +263,9 @@ Total net position does not change.
 title: Selling a capital asset
 section: selling-a-capital-asset
 
-A city sells equipment for \$120,000. It cost \$500,000, has \$350,000 of accumulated depreciation, and has no related debt. The cash is unrestricted. How do the components of government-wide net position change?
+City equipment sold for \$120,000, unrestricted. Cost \$500,000, accumulated depreciation \$350,000, no debt.
+
+Change in net position components?
 
 ???
 
@@ -262,7 +278,7 @@ Total net position falls by \$30,000, the loss on the sale.
 title: Accounting changes under GASB 100
 section: restating-beginning-net-position-gasb-100
 
-Under GASB 100, which of these restate a government's beginning net position: a change in accounting principle, an error correction, and a change in accounting estimate?
+GASB 100: restate for a change in principle, error, or estimate?
 
 ???
 
@@ -276,7 +292,9 @@ A change to or within the reporting entity adjusts beginning balances of the cur
 title: Computing unrestricted net position
 section: step-4-unrestricted-net-position
 
-Total net position is \$4,000,000. Net capital assets are \$15,000,000, capital-related bonds \$9,000,000 (all proceeds spent), and unspent grants restricted by grantors \$700,000. What is unrestricted net position?
+Net position \$4,000,000, net capital assets \$15,000,000, capital bonds \$9,000,000 (all spent), restricted grants \$700,000.
+
+Unrestricted?
 
 ???
 

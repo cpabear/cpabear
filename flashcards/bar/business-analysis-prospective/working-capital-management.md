@@ -6,7 +6,7 @@ chapter: bar-working-capital-management
 title: Denominators of the days ratios
 section: working-capital-and-how-it-is-measured
 
-Which daily figure divides each balance: receivables for days sales outstanding, inventory for days inventory outstanding, and payables for days payables outstanding?
+Days ratios: daily figure for receivables, inventory, payables
 
 ???
 
@@ -20,7 +20,9 @@ Receivables are carried at selling price; inventory and payables are carried at 
 title: Paying a current liability with cash
 section: working-capital-and-how-it-is-measured
 
-A company has current assets of \$600,000 and current liabilities of \$300,000. It pays \$100,000 of payables in cash. What happens to working capital and the current ratio?
+Current assets \$600,000, current liabilities \$300,000. Pays \$100,000 of payables.
+
+Effect on working capital and current ratio?
 
 ???
 
@@ -32,7 +34,7 @@ Subtracting the same amount from both raises a ratio above 1.0 and lowers a rati
 title: Buying inventory with cash
 section: working-capital-and-how-it-is-measured
 
-A company buys inventory with cash. What happens to its working capital, current ratio, and quick ratio?
+Inventory bought with cash: effect on current and quick ratios
 
 ???
 
@@ -42,7 +44,7 @@ Working capital and the current ratio **do not change**, because one current ass
 title: Permanent vs. temporary current assets
 section: two-decisions-how-much-to-hold-and-how-to-finance-it
 
-What is the difference between permanent and temporary (seasonal) current assets?
+Permanent vs. temporary current assets
 
 ???
 
@@ -54,7 +56,7 @@ What is the difference between permanent and temporary (seasonal) current assets
 title: Matching principle in financing
 section: two-decisions-how-much-to-hold-and-how-to-finance-it
 
-Under the matching (hedging) strategy, how are fixed assets, permanent current assets, and seasonal current assets each financed?
+Matching (hedging) working capital strategy
 
 ???
 
@@ -68,7 +70,7 @@ The principle is to finance each asset with money of **similar maturity**.
 title: Naming a working capital strategy
 section: two-decisions-how-much-to-hold-and-how-to-finance-it
 
-Polar Inc. finances its seasonal inventory and part of its permanent current assets with 90-day notes that it rolls over. Which working capital strategy is this, and how would a conservative company finance the same assets?
+Some permanent current assets financed with 90-day notes: which strategy?
 
 ???
 
@@ -80,7 +82,7 @@ A conservative company finances even its **seasonal** needs with long-term funds
 title: Ranking the three strategies
 section: reading-the-trade-off
 
-How do the conservative, matching, and aggressive working capital strategies rank on expected return, risk, and current ratio?
+Conservative, matching, aggressive strategies: return, risk, current ratio
 
 ???
 
@@ -94,7 +96,7 @@ How do the conservative, matching, and aggressive working capital strategies ran
 title: Refinancing risk
 section: reading-the-trade-off
 
-Why does an aggressive working capital strategy carry refinancing risk that a matching strategy avoids?
+Refinancing risk: aggressive vs. matching strategy
 
 ???
 
@@ -106,7 +108,9 @@ Under matching, the loan falls to **zero** each year, because the seasonal inven
 title: Effect of a rise in short-term rates
 section: reading-the-trade-off
 
-A company has \$4,000,000 of average short-term debt and a 25% tax rate. Short-term rates rise by 2 percentage points. How much does net income fall?
+Short-term debt \$4,000,000, tax rate 25%. Short-term rates rise 2 percentage points.
+
+Drop in net income?
 
 ???
 
@@ -118,7 +122,7 @@ A company with only fixed-rate long-term debt would be unaffected.
 title: Aggressive financing and the yield curve
 section: reading-the-trade-off
 
-The cost advantage of aggressive working capital financing depends on what relationship between interest rates, and what happens when the yield curve is inverted?
+Aggressive working capital: what its cost advantage depends on
 
 ???
 
@@ -128,7 +132,7 @@ It depends on **short-term rates being below long-term rates**, which is normal.
 title: Threats to an aggressive strategy
 section: reading-the-trade-off
 
-Polar Inc. finances \$2,000,000 of permanent current assets with 90-day notes that it rolls over, and it holds very little cash. What two changes in the credit market could hurt it?
+Permanent current assets on 90-day notes: two credit market threats
 
 ???
 
@@ -139,7 +143,7 @@ Polar Inc. finances \$2,000,000 of permanent current assets with 90-day notes th
 title: Moving toward the matching strategy
 section: reading-the-trade-off
 
-A company finances permanent current assets with short-term notes. What change would remove its refinancing risk, and at what cost?
+How to end refinancing risk on permanent current assets
 
 ???
 
@@ -149,7 +153,7 @@ Refinance those assets with **long-term debt or equity**, a move toward matching
 title: Operating cycle vs. cash conversion cycle
 section: the-cash-conversion-cycle
 
-What is the difference between the operating cycle and the cash conversion cycle?
+Operating cycle vs. cash conversion cycle
 
 ???
 
@@ -161,7 +165,9 @@ What is the difference between the operating cycle and the cash conversion cycle
 title: Computing the cash conversion cycle
 section: the-cash-conversion-cycle
 
-Sales are \$10,000 a day and cost of goods sold is \$5,000 a day. Receivables are \$400,000, inventory \$350,000, and payables \$175,000. What is the cash conversion cycle?
+Per day: sales \$10,000, COGS \$5,000. Receivables \$400,000, inventory \$350,000, payables \$175,000.
+
+Cash conversion cycle?
 
 ???
 
@@ -177,7 +183,9 @@ Sales are \$10,000 a day and cost of goods sold is \$5,000 a day. Receivables ar
 title: Cash freed by a shorter cycle
 section: what-each-day-is-worth
 
-Sales are \$20,000 a day and cost of goods sold is \$12,000 a day. A company collects 5 days faster and holds 10 fewer days of inventory. How much cash does it free?
+Sales \$20,000 a day, COGS \$12,000 a day. Collects 5 days faster, holds 10 fewer days of inventory.
+
+Cash freed?
 
 ???
 
@@ -189,7 +197,9 @@ A day of receivables is worth a day of **sales**. A day of inventory or payables
 title: Sales growth and cash needs
 section: sales-growth-and-the-cash-conversion-cycle
 
-Receivables plus inventory less payables is \$2,000,000. Sales and cost of goods sold grow 10%, and every days figure stays the same. How much more must the company finance, and with what kind of money?
+Receivables plus inventory less payables: \$2,000,000. Sales and COGS grow 10%, days unchanged.
+
+Added financing, and what kind?
 
 ???
 
@@ -201,7 +211,9 @@ This is how a growing company can run short of cash while every sale is profitab
 title: A retailer's cash conversion cycle
 section: sales-growth-and-the-cash-conversion-cycle
 
-A retailer holds 15 days of inventory, collects in 3 days, and pays suppliers in 40 days. What is its cash conversion cycle, and what does growth do to its cash?
+15 days of inventory, collects in 3 days, pays in 40 days.
+
+Cash conversion cycle?
 
 ???
 
@@ -211,7 +223,9 @@ A retailer holds 15 days of inventory, collects in 3 days, and pays suppliers in
 title: Cash conversion cycle from annual figures
 section: the-cash-conversion-cycle
 
-Annual credit sales are \$7,300,000 and cost of goods sold is \$5,110,000. Receivables are \$800,000, inventory \$1,120,000, and payables \$420,000. What is the cash conversion cycle?
+Annual sales \$7,300,000, COGS \$5,110,000. Receivables \$800,000, inventory \$1,120,000, payables \$420,000.
+
+Cash conversion cycle?
 
 ???
 
@@ -225,7 +239,7 @@ Annual credit sales are \$7,300,000 and cost of goods sold is \$5,110,000. Recei
 title: Collection vs. disbursement float
 section: float-and-lockbox-systems
 
-What is the difference between collection float and disbursement float, and which one helps the company?
+Collection float vs. disbursement float
 
 ???
 
@@ -237,7 +251,9 @@ What is the difference between collection float and disbursement float, and whic
 title: Deciding on a lockbox
 section: float-and-lockbox-systems
 
-A lockbox would cut collection float by 2 days. Daily receipts are \$200,000, freed cash is worth 5%, and the bank charges \$12,000 a year. Is it worth using?
+Lockbox saves 2 days of float. Receipts \$200,000 a day, freed cash earns 5%, fee \$12,000 a year.
+
+Worth using?
 
 ???
 
@@ -249,7 +265,9 @@ The benefit is the annual **return on** the freed cash, not the freed cash itsel
 title: Net float
 section: disbursement-float-and-net-float
 
-A company's checks of \$50,000 a day take 5 days to clear. Its deposits of \$60,000 a day are recorded at once but become available in 2 days. What is its net float, and which is higher, its book balance or its available bank balance?
+Checks: \$50,000 a day, clear in 5 days. Deposits: \$60,000 a day, available in 2 days.
+
+Net float, and higher balance: book or available bank?
 
 ???
 
@@ -261,7 +279,7 @@ Net float = disbursement float - collection float = \$250,000 - \$120,000.
 title: Check kiting
 section: disbursement-float-and-net-float
 
-What is check kiting, and how does it differ from using net float?
+Check kiting vs. using net float
 
 ???
 
@@ -273,7 +291,7 @@ Using net float is ordinary: the company keeps a smaller book balance because it
 title: Concentration banking vs. zero-balance accounts
 section: concentration-banking-and-zero-balance-accounts
 
-What is the difference between concentration banking and a zero-balance account?
+Concentration banking vs. zero-balance account
 
 ???
 
@@ -284,7 +302,7 @@ What is the difference between concentration banking and a zero-balance account?
 title: Investing surplus cash
 section: cash-versus-short-term-investments
 
-In what order do safety, liquidity, and yield matter when a company invests its surplus operating cash, and what instruments fit?
+Investing surplus cash: rank safety, liquidity, yield
 
 ???
 
@@ -296,7 +314,9 @@ Treasury bills, commercial paper, money market funds, and negotiable certificate
 title: Tax-exempt vs. taxable yield
 section: comparing-after-tax-yields
 
-A tax-exempt municipal fund yields 3.6%, and commercial paper of similar safety and maturity yields 4.6%. The company's tax rate is 25%. Which is better after tax?
+Tax-exempt municipal fund 3.6%, similar commercial paper 4.6%. Tax rate 25%.
+
+Better after tax?
 
 ???
 
@@ -308,7 +328,9 @@ The other way gives the same answer: the commercial paper yields 4.6% × 75% = 3
 title: Break-even float for a lockbox
 section: float-and-lockbox-systems
 
-A company receives \$50,000 a day by check and can earn 5% on freed cash. A lockbox costs \$6,000 a year. How many days of collection float must it save to break even?
+Receipts \$50,000 a day, freed cash earns 5%, lockbox costs \$6,000 a year.
+
+Days of float to save to break even?
 
 ???
 
@@ -318,7 +340,7 @@ A company receives \$50,000 a day by check and can earn 5% on freed cash. A lock
 title: Naming cash management techniques
 section: concentration-banking-and-zero-balance-accounts
 
-Name each technique: (a) customers mail payments to a nearby post office box that the bank empties; (b) regional balances are swept daily into one account; (c) the payroll account is funded only as checks are presented.
+Cash technique: (a) bank-run PO box, (b) daily sweep, (c) payroll funded as checks clear
 
 ???
 

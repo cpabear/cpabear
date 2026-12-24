@@ -6,7 +6,7 @@ chapter: isc-relational-databases
 title: Tables, records, and fields
 section: tables-records-and-fields
 
-In a relational database, what are a table, a record, and a field?
+Relational database: table, record, and field
 
 ???
 
@@ -18,7 +18,9 @@ In a relational database, what are a table, a record, and a field?
 title: Amounts stored as text
 section: data-types
 
-An Amount field is stored as text and holds 12000, 9500, 30000, and 800. In what order does a sort from largest to smallest return them?
+Amounts stored as text: 12000, 9500, 30000, 800.
+
+Sorted largest to smallest?
 
 ???
 
@@ -28,7 +30,7 @@ An Amount field is stored as text and holds 12000, 9500, 30000, and 800. In what
 title: Codes that look like numbers
 section: codes-that-look-like-numbers
 
-What test decides whether a field made of digits, such as a ZIP code or a bank routing number, belongs in a numeric type or a text type?
+Field of digits: test for numeric or text type
 
 ???
 
@@ -40,7 +42,7 @@ Stored as numbers, codes lose their leading zeros, so account 0450 comes back as
 title: Database view
 section: views
 
-What is a database view, and what data does it store?
+Database view
 
 ???
 
@@ -50,7 +52,7 @@ A **saved query** that users and programs can read as though it were a table. It
 title: Report drawn from a view
 section: views
 
-An auditor's extraction of receivables reads a view named OpenInvoices rather than the Invoices table. What should the auditor examine first?
+Extraction reads a view, not a table: examine what first?
 
 ???
 
@@ -60,7 +62,7 @@ An auditor's extraction of receivables reads a view named OpenInvoices rather th
 title: Primary key
 section: primary-and-candidate-keys
 
-What does a primary key do, and what two rules must its values meet?
+Primary key: purpose and two rules
 
 ???
 
@@ -73,7 +75,7 @@ It identifies **exactly one record** in a table. Its values must be:
 title: Candidate key vs. alternate key
 section: primary-and-candidate-keys
 
-How does a candidate key differ from an alternate key, and what constraint should an alternate key have?
+Candidate key vs. alternate key
 
 ???
 
@@ -84,7 +86,7 @@ How does a candidate key differ from an alternate key, and what constraint shoul
 title: Foreign key
 section: foreign-keys
 
-What is a foreign key, and which table is the parent and which the child?
+Foreign key
 
 ???
 
@@ -96,7 +98,7 @@ A foreign key need not be unique: one customer's ID can appear on many invoices.
 title: Primary key of a Timesheets table
 section: composite-keys
 
-A Timesheets table holds one row per employee per day, with the fields EmployeeID, WorkDate, and Hours. What is its primary key?
+One row per employee per day: primary key?
 
 ???
 
@@ -106,7 +108,7 @@ A Timesheets table holds one row per employee per day, with the fields EmployeeI
 title: Natural key vs. surrogate key
 section: natural-and-surrogate-keys
 
-What is the difference between a natural key and a surrogate key, and why do most accounting systems use surrogate keys as primary keys?
+Natural vs. surrogate key
 
 ???
 
@@ -118,7 +120,7 @@ Natural keys can change, can be missing when the record is created, and can be c
 title: Weakness of surrogate keys
 section: natural-and-surrogate-keys
 
-What problem do surrogate keys fail to prevent, and what control addresses it?
+Surrogate keys: problem they fail to prevent
 
 ???
 
@@ -128,7 +130,9 @@ What problem do surrogate keys fail to prevent, and what control addresses it?
 title: Gaps in system-assigned numbers
 section: gaps-in-system-assigned-numbers
 
-Kodiak Corp.'s system-assigned invoice numbers for the year run from 3001 to 3250. The table holds 241 invoices, and the error log shows 6 inserts that failed a constraint. How many numbers are unexplained?
+Invoice numbers 3001 to 3250: 241 in the table, 6 failed inserts.
+
+Unexplained numbers?
 
 ???
 
@@ -140,7 +144,7 @@ A system-assigned key is unique, not gapless. A gap is a lead to follow up, not 
 title: SSN or EmployeeID as the key
 section: natural-and-surrogate-keys
 
-An Employees table has EmployeeID, assigned by the payroll system, and SSN. Both are candidate keys. Why is EmployeeID the better primary key?
+Why is EmployeeID a better primary key than SSN?
 
 ???
 
@@ -150,7 +154,7 @@ An SSN is **confidential**, and as a primary key it would be copied into every t
 title: Constraint on the SSN field
 section: primary-and-candidate-keys
 
-An Employees table uses EmployeeID as its primary key and also stores SSN. What constraint should SSN have, and what payroll fraud does it help prevent?
+Non-key SSN in an Employees table: which constraint?
 
 ???
 
@@ -160,7 +164,7 @@ An Employees table uses EmployeeID as its primary key and also stores SSN. What 
 title: One-to-many relationship
 section: relationships-and-cardinality
 
-In a one-to-many relationship, such as one vendor with many purchase orders, which table holds the foreign key?
+One-to-many: which table holds the foreign key?
 
 ???
 
@@ -170,7 +174,7 @@ In a one-to-many relationship, such as one vendor with many purchase orders, whi
 title: Many-to-many relationship
 section: relationships-and-cardinality
 
-How does a relational database represent a many-to-many relationship, such as invoices and products?
+Many-to-many relationship: how it is stored
 
 ???
 
@@ -180,7 +184,7 @@ With a **junction table** (also called a bridge or associative table) that holds
 title: Three data integrity rules
 section: data-integrity-rules
 
-What do entity integrity, referential integrity, and domain integrity each require?
+Entity vs. referential vs. domain integrity
 
 ???
 
@@ -192,11 +196,11 @@ What do entity integrity, referential integrity, and domain integrity each requi
 title: Classifying integrity failures
 section: data-integrity-rules
 
-Which data integrity rule does each error break?
+Integrity rule broken?
 
-1. Two payments share number 8810.
-2. A payment is coded to vendor 77, who is not in Vendors.
-3. A payment's status is typed as "Clrd".
+1. Two payments numbered 8810
+2. Payment coded to vendor 77, not in Vendors
+3. Payment status typed as "Clrd"
 
 ???
 
@@ -208,7 +212,7 @@ Which data integrity rule does each error break?
 title: Links between two databases
 section: links-between-databases
 
-Customers are kept in a CRM system and invoices in a separate billing system. Why can a foreign key not link them directly, and what is the usual design instead?
+CRM customers, billing system invoices: why no foreign key?
 
 ???
 
@@ -218,7 +222,7 @@ A foreign key works only **inside one database**. The usual design copies the cu
 title: Referential actions on delete
 section: what-happens-when-a-parent-record-changes
 
-When someone deletes a parent record, what do `RESTRICT`, `CASCADE`, and `SET NULL` each do about its child records?
+`RESTRICT` vs. `CASCADE` vs. `SET NULL`
 
 ???
 
@@ -230,7 +234,7 @@ When someone deletes a parent record, what do `RESTRICT`, `CASCADE`, and `SET NU
 title: Delete rule for financial records
 section: what-happens-when-a-parent-record-changes
 
-Which referential action is safe between Vendors and the vendor invoices that refer to them, and where does `CASCADE` belong?
+Vendors to invoices: safe referential action
 
 ???
 
@@ -242,7 +246,7 @@ Which referential action is safe between Vendors and the vendor invoices that re
 title: Payment to an inactive vendor
 section: deactivating-instead-of-deleting
 
-A vendor record has been marked inactive with an InactiveDate. Will the foreign key from Payments to Vendors refuse a new payment to that vendor?
+Does a foreign key block payment to an inactive vendor?
 
 ???
 
@@ -252,7 +256,7 @@ A vendor record has been marked inactive with an InactiveDate. Will the foreign 
 title: CHECK and NULL values
 section: domain-integrity
 
-A field is declared `CHECK (Discount >= 0)` and nothing else. Which of these values does the database reject: -5, 0, NULL?
+`CHECK (Discount >= 0)` alone rejects which: -5, 0, NULL?
 
 ???
 
@@ -262,7 +266,7 @@ A field is declared `CHECK (Discount >= 0)` and nothing else. Which of these val
 title: Risk of a default value
 section: default-values
 
-A ReceiptDate field is declared `NOT NULL DEFAULT CURRENT_DATE`. What is the risk?
+ReceiptDate `NOT NULL DEFAULT CURRENT_DATE`: risk?
 
 ???
 
@@ -274,7 +278,7 @@ A default is sound when it states a true business rule, such as "new invoices ar
 title: NOT NULL field with no tax ID
 section: blank-is-not-null
 
-In most databases, why can a TaxID field declared `NOT NULL` still have no tax ID in it, and how does a query find those rows?
+Why can a `NOT NULL` TaxID field hold no tax ID?
 
 ???
 
@@ -291,7 +295,7 @@ WHERE TaxID IS NULL
 title: Lookup table vs. CHECK list
 section: lookup-tables
 
-How does a lookup table enforce a list of allowed values, and when is it better than a `CHECK` that lists them?
+Lookup table: how it enforces allowed values
 
 ???
 
@@ -301,7 +305,7 @@ The field is declared a **foreign key to the lookup table**, which holds one row
 title: Primary key vs. UNIQUE constraint
 section: unique-keys-nulls-and-indexes
 
-Both refuse duplicates. In what two ways does a primary key differ from a `UNIQUE` constraint?
+Primary key vs. `UNIQUE` constraint
 
 ???
 
@@ -314,7 +318,7 @@ So a required alternate key needs `NOT NULL UNIQUE`.
 title: Plain index vs. unique index
 section: unique-keys-nulls-and-indexes
 
-The dictionary calls a vendor's TIN unique, and the schema shows only a plain index on it. Does the database refuse a second vendor with the same TIN?
+Plain index on vendor TIN: are duplicates refused?
 
 ???
 
@@ -324,7 +328,7 @@ The dictionary calls a vendor's TIN unique, and the schema shows only a plain in
 title: Declared vs. enforced constraints
 section: declared-is-not-the-same-as-enforced
 
-A schema declares a foreign key, yet the data contains an orphan. How can that happen?
+Foreign key declared, yet an orphan exists: how?
 
 ???
 
@@ -336,7 +340,9 @@ Checks built only into an application screen are bypassed by imports, interfaces
 title: Deleting a customer with open invoices
 section: what-happens-when-a-parent-record-changes
 
-The foreign key from Invoices to Customers uses `ON DELETE CASCADE`. What happens when someone deletes a customer with \$75,000 of open invoices, and what rule should be used instead?
+Invoices to Customers: `ON DELETE CASCADE`. A customer with \$75,000 of open invoices is deleted.
+
+Effect, and better rule?
 
 ???
 
@@ -346,7 +352,7 @@ The delete also erases **the invoices, their lines, and their audit trail**, \$7
 title: Status values not in the dictionary
 section: domain-integrity
 
-The data dictionary allows the statuses Open, Paid, and Disputed. `SELECT DISTINCT Status` also returns Void and paid. What does this show about the database?
+Status values outside the data dictionary show what?
 
 ???
 
@@ -356,7 +362,7 @@ The data dictionary allows the statuses Open, Paid, and Disputed. `SELECT DISTIN
 title: Rows with the status "paid"
 section: domain-integrity
 
-In a database that compares text exactly, some paid invoices carry the status 'paid' rather than 'Paid'. What happens in a query that tests `Status = 'Paid'`?
+Case-sensitive `Status = 'Paid'`: effect on 'paid' rows
 
 ???
 
@@ -366,7 +372,9 @@ It **misses them**, so those invoices may be reported as unpaid. Correct the row
 title: Gap between two invoice counts
 section: entity-integrity
 
-An Invoices table has 1,200 rows, but `COUNT(DISTINCT InvoiceID)` returns 1,198. What can explain the gap, and what does it show?
+Invoices: 1,200 rows, but `COUNT(DISTINCT InvoiceID)` is 1,198.
+
+What explains the gap, and what does it show?
 
 ???
 
@@ -376,7 +384,7 @@ An Invoices table has 1,200 rows, but `COUNT(DISTINCT InvoiceID)` returns 1,198.
 title: Listing repeated invoice numbers
 section: entity-integrity
 
-InvoiceID is not enforced as a primary key. What query lists the invoice numbers that appear more than once?
+SQL to list duplicate invoice numbers
 
 ???
 
@@ -393,7 +401,7 @@ A second query, with `WHERE InvoiceID IS NULL`, lists the rows with no number.
 title: Data dictionary
 section: the-data-dictionary
 
-What is a data dictionary, and what does an examiner use it for?
+Data dictionary
 
 ???
 
@@ -403,7 +411,7 @@ A catalog of **metadata**, or data about the data: each field's meaning, type, a
 title: Active vs. passive dictionary
 section: what-a-data-dictionary-records
 
-How does an active data dictionary differ from a passive one, and what is the risk of the passive kind?
+Active vs. passive data dictionary
 
 ???
 
@@ -413,7 +421,7 @@ An **active** dictionary is built on the database's own system catalog, which up
 title: Comparing the dictionary with the schema
 section: how-an-examiner-uses-the-dictionary
 
-The dictionary says CustomerID is required, but the system catalog shows the field with IS_NULLABLE = YES. What is the finding?
+Dictionary says required, catalog says nullable: finding?
 
 ???
 
@@ -423,7 +431,7 @@ The dictionary says CustomerID is required, but the system catalog shows the fie
 title: Void status in the data
 section: how-an-examiner-uses-the-dictionary
 
-Some invoices have the status Void, which the data dictionary does not list. What are the two possible explanations, and what follows from each?
+Status in the data but not the dictionary: two explanations
 
 ???
 

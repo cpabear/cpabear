@@ -6,7 +6,7 @@ chapter: reg-federal-tax-procedures
 title: Math error notice
 section: math-error-notices
 
-The IRS corrects a clerical error and sends a math error notice. What can the taxpayer do, by when, and what must the IRS then do?
+Math error notice: taxpayer's response
 
 ???
 
@@ -18,7 +18,7 @@ For a math or clerical error, the IRS may assess the corrected tax directly, wit
 title: 30-day vs. 90-day letter
 section: appeals
 
-What does each letter let a taxpayer do: the 30-day letter and the 90-day letter? Which is legally required before the IRS assesses additional income tax?
+30-day vs. 90-day letter
 
 ???
 
@@ -29,7 +29,7 @@ What does each letter let a taxpayer do: the 30-day letter and the 90-day letter
 title: Missing the 90-day deadline
 section: appeals
 
-A taxpayer lets the 90 days after a notice of deficiency pass without filing a petition. Can the taxpayer still litigate the tax?
+Missed 90-day Tax Court deadline: can you still sue?
 
 ???
 
@@ -39,7 +39,7 @@ A taxpayer lets the 90 days after a notice of deficiency pass without filing a p
 title: Choosing a trial court
 section: trial-courts
 
-Which federal trial court hears a tax dispute without payment first, and which one offers a jury?
+Tax trial courts: no prepayment? Jury?
 
 ???
 
@@ -55,7 +55,7 @@ Which federal trial court hears a tax dispute without payment first, and which o
 title: Small tax case procedure
 section: trial-courts
 
-What is the dollar limit for the Tax Court's small tax case procedure, and what does the taxpayer give up by electing it?
+Tax Court small case: dollar limit and trade-off
 
 ???
 
@@ -65,7 +65,7 @@ What is the dollar limit for the Tax Court's small tax case procedure, and what 
 title: Appeals from the trial courts
 section: appellate-courts
 
-To which court does a taxpayer appeal a decision of the Tax Court, a district court, and the Court of Federal Claims?
+Appeal from Tax Court, district court, Federal Claims
 
 ???
 
@@ -78,7 +78,7 @@ The Supreme Court hears a tax case only if it grants a writ of certiorari.
 title: Assessment periods
 section: statute-of-limitations
 
-How long does the IRS have to assess more tax in general, when more than 25% of gross income is omitted, and when a return is fraudulent or never filed?
+Assessment period: general, over 25% omission, fraud or no return
 
 ???
 
@@ -92,7 +92,9 @@ After assessment, the IRS generally has 10 years to **collect**.
 title: Assessment period for an early return
 section: statute-of-limitations
 
-An individual files a Year 1 return on February 10, Year 2, before its April 15 due date. Until when may the IRS generally assess more tax?
+Individual's Year 1 return, due April 15, filed February 10, Year 2.
+
+Last day to assess?
 
 ???
 
@@ -102,7 +104,7 @@ An individual files a Year 1 return on February 10, Year 2, before its April 15 
 title: Deadline for a refund claim
 section: statute-of-limitations
 
-By when must a taxpayer generally file a claim for refund, and what limits a claim that relies on the shorter period?
+Tax refund claim deadline
 
 ???
 
@@ -114,7 +116,9 @@ A claim that relies on the 2-year rule can recover only the tax paid in the 2 ye
 title: Measuring the 25% omission
 section: measuring-an-omission-of-gross-income
 
-A business reports sales of \$900,000, cost of goods sold of \$600,000, and interest income of \$100,000. It omitted \$200,000 of sales and disclosed nothing. Does the 3-year or the 6-year assessment period apply?
+Reported sales \$900,000, COGS \$600,000, interest \$100,000. Omitted \$200,000 of sales.
+
+3-year or 6-year assessment period?
 
 ???
 
@@ -126,7 +130,7 @@ An item adequately disclosed on the return does not count as omitted.
 title: Ladder of confidence levels
 section: standards-for-return-positions
 
-Rank these tax return standards from lowest to highest, with the rough likelihood of success for each: substantial authority, reasonable basis, more likely than not, and not frivolous.
+Tax position confidence: four levels, low to high
 
 ???
 
@@ -141,7 +145,7 @@ The percentages are rules of thumb, not part of the regulations.
 title: Forms that disclose a position
 section: disclosing-a-position
 
-Which form discloses an uncertain position, a position contrary to a Treasury regulation, and a reportable transaction?
+Disclosure form: uncertain, contrary to regulation, reportable
 
 ???
 
@@ -153,7 +157,7 @@ Which form discloses an uncertain position, a position contrary to a Treasury re
 title: Effect of disclosing a position
 section: disclosing-a-position
 
-How does disclosure change the standard a taxpayer's position must meet, and what three things does it not protect?
+Effect of disclosing a tax position
 
 ???
 
@@ -167,7 +171,7 @@ It lowers the standard from **substantial authority to reasonable basis**. It do
 title: Documentation thresholds
 section: substantiation
 
-What documentation goes with each threshold: business expenses of \$75 or more, charitable contributions of \$250 or more, and noncash contributions over \$5,000?
+Substantiation: \$75 expense, \$250 donation, \$5,000 noncash donation
 
 ???
 
@@ -179,7 +183,7 @@ What documentation goes with each threshold: business expenses of \$75 or more, 
 title: Records for business travel
 section: substantiation
 
-A company deducts employee travel and has every hotel bill and airline receipt, but no record of why the trips were made. Is the deduction safe?
+Travel with receipts but no record of why: deductible?
 
 ???
 
@@ -189,7 +193,7 @@ A company deducts employee travel and has every hotel bill and airline receipt, 
 title: Burden of proof on a factual issue
 section: when-the-burden-of-proof-shifts-to-the-irs
 
-In court, what must a corporation show before the burden of proof on a factual tax issue shifts to the IRS?
+Corporation: shifting the burden of proof to the IRS
 
 ???
 
@@ -203,7 +207,9 @@ In court, what must a corporation show before the burden of proof on a factual t
 title: Filing and paying late
 section: filing-and-payment-penalties
 
-A taxpayer files a return 4 months late, with no extension, and pays the \$20,000 of tax due with it. What are the failure-to-pay and failure-to-file penalties?
+Return 4 months late, no extension, \$20,000 of tax paid with it.
+
+Failure-to-pay and failure-to-file penalties?
 
 ???
 
@@ -218,7 +224,9 @@ The combined rate is 5% a month, not 5.5%.
 title: Extension with a balance due
 section: extensions-and-the-failure-to-pay-penalty
 
-An individual's return shows \$50,000 of tax. The individual paid \$46,000 by the original due date, got an automatic extension, and files by the extended due date with the \$4,000 balance. What is owed besides the tax?
+Individual's tax \$50,000: \$46,000 paid on time, \$4,000 with the return by the extended date.
+
+Owed besides the tax?
 
 ???
 
@@ -230,7 +238,9 @@ An extension to file is not an extension to pay.
 title: Substantial understatement by an individual
 section: accuracy-related-penalties-6662
 
-An individual with no QBI deduction reports \$70,000 of tax. The correct tax is \$80,000. The position had no substantial authority, disclosure, or reasonable cause. What is the accuracy-related penalty?
+Individual, no QBI deduction: reported tax \$70,000, correct \$80,000. No authority or disclosure.
+
+Accuracy-related penalty?
 
 ???
 
@@ -240,7 +250,9 @@ An individual with no QBI deduction reports \$70,000 of tax. The correct tax is 
 title: Valuation misstatement
 section: accuracy-related-penalties-6662
 
-Property is correctly valued at \$200,000. What accuracy-related penalty rate applies if the taxpayer claims \$320,000, and if the taxpayer claims \$420,000?
+Property worth \$200,000.
+
+Accuracy-related penalty rate if claimed at \$320,000? At \$420,000?
 
 ???
 
@@ -251,7 +263,7 @@ Property is correctly valued at \$200,000. What accuracy-related penalty rate ap
 title: Civil fraud vs. criminal evasion
 section: fraud
 
-How do civil tax fraud and criminal tax evasion differ in penalty and in the government's burden of proof?
+Civil tax fraud vs. criminal evasion
 
 ???
 
@@ -262,7 +274,9 @@ How do civil tax fraud and criminal tax evasion differ in penalty and in the gov
 title: Underpayment that is partly fraud
 section: fraud
 
-The IRS proves that part of a \$50,000 underpayment is due to fraud. The taxpayer proves by a preponderance of the evidence that \$10,000 of it is not. What is the civil fraud penalty?
+\$50,000 underpayment. IRS proves part is fraud; taxpayer proves \$10,000 is not.
+
+Civil fraud penalty?
 
 ???
 
@@ -274,7 +288,7 @@ The accuracy-related penalty can still apply to the other \$10,000, but never to
 title: Interest on an underpayment
 section: interest-on-underpayments-and-refunds
 
-From what date does interest run on an underpayment of tax, and does reasonable cause excuse it?
+Interest on underpaid tax: start date
 
 ???
 
@@ -286,7 +300,7 @@ The IRS may abate interest only in narrow cases, such as its own unreasonable er
 title: Interest on a refund
 section: interest-on-underpayments-and-refunds
 
-When does the IRS pay no interest on a refund?
+When the IRS pays no interest on a refund
 
 ???
 
@@ -296,7 +310,7 @@ When it issues the refund **within 45 days** after the **later** of the return's
 title: Weight of administrative authority
 section: authoritative-hierarchy
 
-Whom does each of these bind: a proposed regulation, a revenue ruling, and a private letter ruling?
+Binds whom: proposed regulation, revenue ruling, PLR
 
 ???
 
@@ -310,7 +324,7 @@ Among administrative sources, final regulations carry the most weight.
 title: Sources of substantial authority
 section: authoritative-hierarchy
 
-Which of these count toward substantial authority: a private letter ruling, a tax treatise, a committee report, and a law firm's opinion letter?
+Substantial authority: PLR, treatise, committee report, legal opinion?
 
 ???
 
@@ -320,7 +334,7 @@ Which of these count toward substantial authority: a private letter ruling, a ta
 title: Tax Court opinions as precedent
 section: weighing-tax-court-decisions
 
-Rank the three forms of Tax Court decision by weight as precedent: memorandum opinion, summary opinion, and regular opinion.
+Tax Court opinions: rank three kinds as precedent
 
 ???
 
@@ -332,7 +346,9 @@ Rank the three forms of Tax Court decision by weight as precedent: memorandum op
 title: FBAR filing threshold
 section: reporting-foreign-accounts-fbar
 
-A U.S. citizen has three foreign bank accounts. On the same day during the year, they held \$4,000, \$4,500, and \$3,000. Is a Report of Foreign Bank and Financial Accounts (FBAR) required?
+U.S. citizen, three foreign accounts, same day: \$4,000, \$4,500, \$3,000.
+
+FBAR required?
 
 ???
 
@@ -342,7 +358,7 @@ A U.S. citizen has three foreign bank accounts. On the same day during the year,
 title: Filing the FBAR
 section: reporting-foreign-accounts-fbar
 
-With whom is an FBAR filed, and when is it due?
+FBAR: filed with whom, and when due
 
 ???
 
@@ -354,7 +370,9 @@ It is separate from Form 8938, which is attached to the income tax return. A tax
 title: Employee who signs on a foreign account
 section: financial-interest-and-signature-authority
 
-The controller of a privately held U.S. company can sign checks on the company's \$60,000 foreign bank account but owns none of it. Who must file an FBAR?
+Controller can sign on a private company's \$60,000 foreign account but owns none of it.
+
+Who files an FBAR?
 
 ???
 

@@ -6,7 +6,7 @@ chapter: far-introduction
 title: Liquidity vs. solvency
 section: liquidity-and-solvency
 
-What is the difference between liquidity and solvency?
+Liquidity vs. solvency
 
 ???
 
@@ -18,7 +18,9 @@ What is the difference between liquidity and solvency?
 title: A long-term lender's concern
 section: liquidity-and-solvency
 
-Grizzly Inc. has \$800,000 of current assets, \$200,000 of current liabilities, \$6,000,000 of long-term debt, and \$400,000 of stockholders' equity. Which should worry a ten-year lender more, its liquidity or its solvency?
+Grizzly: current assets \$800,000, current liabilities \$200,000, long-term debt \$6,000,000, equity \$400,000.
+
+Ten-year lender's risk: liquidity or solvency?
 
 ???
 
@@ -30,7 +32,7 @@ A company can be strong on one and weak on the other.
 title: Complete set of statements
 section: a-complete-set-of-financial-statements
 
-What five financial statements, plus the notes, make up a complete set under GAAP?
+Complete set under GAAP: five financial statements
 
 ???
 
@@ -46,7 +48,7 @@ The income statement and the statement of comprehensive income may be combined i
 title: OCI vs. AOCI
 section: a-complete-set-of-financial-statements
 
-What is the difference between OCI and AOCI, and which statement reports each?
+OCI vs. AOCI
 
 ???
 
@@ -58,7 +60,9 @@ What is the difference between OCI and AOCI, and which statement reports each?
 title: Advance receipt across statements
 section: the-financial-statements-work-together
 
-Panda Industries collects \$30,000 in advance for 10 months of service. Which statements change right away, and which changes only later?
+Panda collects \$30,000 in advance for 10 months of service.
+
+Statements that change now vs. later?
 
 ???
 
@@ -75,7 +79,7 @@ Cr. Unearned revenue[l] 30,000
 title: How statements tie
 section: how-the-statements-articulate
 
-What three links tie the financial statements to one another (how they articulate)?
+Three links that tie the statements together
 
 ???
 
@@ -87,7 +91,9 @@ What three links tie the financial statements to one another (how they articulat
 title: Net income from retained earnings
 section: how-the-statements-articulate
 
-Bear Co.'s retained earnings rose from \$300,000 to \$350,000. It declared \$30,000 of dividends and paid \$20,000 of them. Nothing else affected retained earnings. What was net income?
+Retained earnings rose from \$300,000 to \$350,000. Dividends declared \$30,000, paid \$20,000.
+
+Net income?
 
 ???
 
@@ -99,7 +105,7 @@ Use the dividends **declared**. They reduce retained earnings whether or not the
 title: Accrual accounting timing
 section: core-presentation-ideas-tested-in-far
 
-Under accrual accounting, when does an entity recognize economic events, and what common mistake does this rule out?
+Accrual accounting: when are events recognized?
 
 ???
 
@@ -121,7 +127,7 @@ Are the notes part of the financial statements?
 title: Right of setoff conditions
 section: offsetting-assets-and-liabilities
 
-Assets and liabilities are generally reported gross. What four conditions must all be met for a right of setoff that allows netting?
+Right of setoff: four conditions for netting
 
 ???
 
@@ -134,7 +140,9 @@ Assets and liabilities are generally reported gross. What four conditions must a
 title: Setoff without intent
 section: offsetting-assets-and-liabilities
 
-Kodiak owes Koala \$25,000, and Koala owes Kodiak \$60,000. Their contract gives Kodiak a legally enforceable right to settle net, but Kodiak does not intend to use it. What does Kodiak report?
+Kodiak owes Koala \$25,000; Koala owes Kodiak \$60,000. Kodiak has an enforceable right to net but no intent to.
+
+What does Kodiak report?
 
 ???
 
@@ -146,7 +154,7 @@ With intent, Kodiak could report a single \$35,000 receivable.
 title: Netting related items
 section: offsetting-assets-and-liabilities
 
-Can cash in a bond sinking fund be netted against bonds payable, or a building against the mortgage loan it secures?
+Can a sinking fund be netted against its bonds payable?
 
 ???
 
@@ -156,7 +164,9 @@ Can cash in a bond sinking fund be netted against bonds payable, or a building a
 title: Dividends and comprehensive income
 section: a-short-illustration
 
-Polar Co. reports net income of \$150,000, a \$20,000 unrealized gain on available-for-sale debt securities (net of tax), and \$35,000 of dividends declared. What is comprehensive income?
+Net income \$150,000, unrealized AFS gain \$20,000 (net of tax), dividends declared \$35,000.
+
+Comprehensive income?
 
 ???
 

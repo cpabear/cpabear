@@ -6,7 +6,7 @@ chapter: bar-budgetary-comparison-reporting
 title: Basis of the actual column
 section: purpose-and-objectives
 
-On what basis is the actual column of a government's budgetary comparison schedule measured, and why?
+Budgetary comparison: basis of the actual column
 
 ???
 
@@ -16,7 +16,7 @@ The **budgetary basis**, which may differ from GAAP. The schedule's job is to sh
 title: Funds that need a budgetary comparison
 section: which-funds-require-a-comparison
 
-For which governmental funds is a budgetary comparison schedule required?
+Governmental funds that need a budgetary comparison
 
 ???
 
@@ -28,7 +28,7 @@ Being major is not enough. A major special revenue fund without a legally adopte
 title: Sorting a city's funds
 section: which-funds-require-a-comparison
 
-Kodiak City legally adopts annual budgets for its general fund, a major special revenue fund, a nonmajor special revenue fund, and a debt service fund. Which need a budgetary comparison schedule?
+Budgetary comparison: which budgeted funds (general, special revenue, debt service)?
 
 ???
 
@@ -40,7 +40,7 @@ The debt service fund needs none even though it is budgeted. A comparison for th
 title: Where the comparison is presented
 section: presentation-under-gasb-103
 
-Where in a government's annual report is the budgetary comparison presented?
+Budgetary comparison: where in the annual report?
 
 ???
 
@@ -52,7 +52,7 @@ GASB 103 removed the older option of presenting it as a basic financial statemen
 title: Columns of the schedule
 section: presentation-under-gasb-103
 
-What five columns must a government's budgetary comparison schedule show?
+Budgetary comparison: five required columns
 
 ???
 
@@ -68,7 +68,7 @@ Both variance columns are required. Under the older GASB 34 rules, they were opt
 title: Explaining significant variances
 section: presentation-under-gasb-103
 
-Which variances in a government's budgetary comparison schedule must be explained, and where?
+Budgetary comparison: which variances to explain
 
 ???
 
@@ -78,7 +78,7 @@ Significant variances in **both** variance columns (original to final, and final
 title: Original budget
 section: original-and-final-budget-amounts
 
-What two kinds of amounts belong in a government's original budget column besides the amounts first adopted?
+Original budget column: two additions to amounts first adopted
 
 ???
 
@@ -89,7 +89,7 @@ What two kinds of amounts belong in a government's original budget column beside
 title: Amendment approved after year-end
 section: original-and-final-budget-amounts
 
-Two months after year-end, a city council approves a supplemental general fund appropriation for the year just ended. Where does it go in the budgetary comparison schedule?
+Appropriation for last year, approved after year-end: which budget column?
 
 ???
 
@@ -99,7 +99,9 @@ In the **final budget** column. The final budget includes all legally authorized
 title: Computing original and final budgets
 section: original-and-final-budget-amounts
 
-A county adopts appropriations of \$5,000,000. It adds \$150,000 before the year starts, carries over \$50,000 automatically for prior-year encumbrances, and adds \$200,000 during the year. What are the original and final budgets?
+Adopted \$5,000,000. Added \$150,000 before the year, \$50,000 of encumbrances carried over, \$200,000 during it.
+
+Original and final budgets?
 
 ???
 
@@ -110,7 +112,9 @@ A county adopts appropriations of \$5,000,000. It adds \$150,000 before the year
 title: Favorable or unfavorable variances
 section: example-budgetary-comparison-schedule
 
-A city's general fund shows a final budget of \$900,000 in revenues and \$800,000 in expenditures. Actual amounts on the budgetary basis are \$870,000 and \$760,000. Label each final-to-actual variance.
+General fund revenues and expenditures. Final budget: \$900,000, \$800,000. Actual: \$870,000, \$760,000.
+
+Variances: favorable or not?
 
 ???
 
@@ -123,7 +127,7 @@ Together, the excess of revenues over expenditures is \$10,000 better than budge
 title: Disclosing overspent appropriations
 section: example-budgetary-comparison-schedule
 
-A city's general fund expenditures exceed its appropriations. Where must the city disclose the excess?
+General fund spending over appropriations: where disclosed?
 
 ???
 
@@ -133,7 +137,9 @@ In the **notes to RSI**. If the overspending is a **significant violation of fin
 title: Overspending and the legal level
 section: legal-level-of-budgetary-control
 
-A parks department overspends salaries by \$30,000 and underspends supplies by \$45,000. Is there an excess of expenditures over appropriations if the legal level of control is the department? The object class?
+Department overspends salaries \$30,000, underspends supplies \$45,000.
+
+Excess if the legal level is the department? The object class?
 
 ???
 
@@ -144,7 +150,7 @@ A parks department overspends salaries by \$30,000 and underspends supplies by \
 title: Legal level of budgetary control
 section: legal-level-of-budgetary-control
 
-What is a government's legal level of budgetary control?
+Legal level of budgetary control
 
 ???
 
@@ -154,7 +160,7 @@ The level at which spending **may not legally exceed appropriations**, such as t
 title: Reconciling the budgetary basis to GAAP
 section: budgetary-basis-and-gaap-basis
 
-When must a government reconcile its budgetary comparison schedule to GAAP, and where can the reconciliation go?
+Budget-to-GAAP reconciliation: when required
 
 ???
 
@@ -166,7 +172,9 @@ The reconciliation is a schedule only. No journal entries are posted.
 title: Budgetary to GAAP computation
 section: example-reconciliation
 
-A general fund's budgetary basis charges encumbrances as spent and shows a \$400,000 increase in fund balance. Encumbrances were \$45,000 at the beginning of the year (goods since received) and \$60,000 at the end. What is the GAAP change?
+Budgetary basis charges encumbrances as spent: \$400,000 increase in fund balance. Encumbrances: \$45,000 beginning, \$60,000 ending.
+
+GAAP change?
 
 ???
 
@@ -176,7 +184,7 @@ A general fund's budgetary basis charges encumbrances as spent and shows a \$400
 title: Encumbrances in the reconciliation
 section: example-reconciliation
 
-A city budget charges encumbrances as spent. In reconciling the budgetary change in fund balance to GAAP, why add ending encumbrances and subtract beginning ones?
+Budget-to-GAAP: why add ending and subtract beginning encumbrances?
 
 ???
 
@@ -187,7 +195,7 @@ A city budget charges encumbrances as spent. In reconciling the budgetary change
 title: Kinds of budget-to-GAAP differences
 section: types-of-budget-to-gaap-differences
 
-What four kinds of difference can separate a government's budgetary reporting from its GAAP reporting?
+Four kinds of budget-to-GAAP differences
 
 ???
 
@@ -200,7 +208,7 @@ What four kinds of difference can separate a government's budgetary reporting fr
 title: Classifying a budget difference
 section: types-of-budget-to-gaap-differences
 
-One city's legal budget leaves out a blended component unit. Another city adopts its budget by program, and its programs cut across funds. What kind of budget-to-GAAP difference does each have?
+Budget-to-GAAP difference: omitted component unit vs. budget by program
 
 ???
 
@@ -211,7 +219,7 @@ One city's legal budget leaves out a blended component unit. Another city adopts
 title: Budget that does not follow the funds
 section: types-of-budget-to-gaap-differences
 
-A government's legally adopted budget is organized so differently that it cannot present comparisons for the general fund and each major special revenue fund. What does it present?
+Budget not organized by fund: what comparison to present?
 
 ???
 

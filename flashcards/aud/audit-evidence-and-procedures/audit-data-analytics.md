@@ -6,7 +6,7 @@ chapter: aud-audit-data-analytics
 title: Steps of the ADA process
 section: the-ada-process
 
-What are the five steps for performing an audit data analytic (ADA), in order?
+Audit data analytic (ADA): five steps
 
 ???
 
@@ -22,7 +22,7 @@ Reliability comes before the analysis is run, not after.
 title: Record vs. field
 section: relational-databases
 
-In a database table of customers, what is a record and what is a field?
+Database record vs. field
 
 ???
 
@@ -34,7 +34,7 @@ In a database table of customers, what is a record and what is a field?
 title: Primary key vs. foreign key
 section: relational-databases
 
-An invoice table has an invoice number and a customer number on each row. Which is the primary key and which is a foreign key?
+Invoice table: primary vs. foreign key
 
 ???
 
@@ -45,7 +45,7 @@ An invoice table has an invoice number and a customer number on each row. Which 
 title: Normalization
 section: relational-databases
 
-What is normalization of a database, and what does it mean for an auditor who wants to analyze the data?
+Database normalization
 
 ???
 
@@ -57,7 +57,7 @@ The practical consequence is that the auditor usually has to **join** tables thr
 title: Shipments with no matching invoice
 section: relational-databases
 
-An auditor joins the shipping table to the invoice table and lists shipments that have no invoice. Which assertion about revenue does the query test?
+Shipments with no invoice: which revenue assertion?
 
 ???
 
@@ -67,7 +67,7 @@ An auditor joins the shipping table to the invoice table and lists shipments tha
 title: Four measurement scales
 section: measurement-scales
 
-What are the four measurement scales for data, and what does each one add to the one before it?
+Four measurement scales, and what each adds
 
 ???
 
@@ -84,7 +84,7 @@ Only ratio data support all arithmetic, including ratios.
 title: Classifying fields by scale
 section: measurement-scales
 
-Classify each field by measurement scale: customer credit rating, invoice date, vendor ID, and invoice amount.
+Measurement scale: credit rating, date, vendor ID, amount
 
 ???
 
@@ -97,7 +97,7 @@ Classify each field by measurement scale: customer credit rating, invoice date, 
 title: Discrete vs. continuous data
 section: measurement-scales
 
-What is the difference between discrete and continuous data?
+Discrete vs. continuous data
 
 ???
 
@@ -109,7 +109,7 @@ What is the difference between discrete and continuous data?
 title: Data extraction request
 section: requesting-data
 
-Besides naming the source system, tables, fields, and period, what should a data extraction request ask for so the auditor can check that the extraction is complete?
+Data request: item that checks completeness
 
 ???
 
@@ -121,7 +121,7 @@ A data dictionary describing each field also helps, but its job is to help the a
 title: Extract, transform, load
 section: transforming-data
 
-What happens at each stage of extract, transform, load (ETL)?
+Extract, transform, load (ETL)
 
 ???
 
@@ -133,7 +133,7 @@ What happens at each stage of extract, transform, load (ETL)?
 title: Checking data after cleaning
 section: transforming-data
 
-An auditor cleans a client's data file before analyzing it. What two things should the auditor do about the cleaning, and why?
+Cleaning client data: two duties, and why
 
 ???
 
@@ -146,7 +146,7 @@ Cleaning can silently drop records.
 title: Structured vs. unstructured data
 section: structured-and-unstructured-data
 
-A payroll register, a set of scanned lease contracts, and a folder of emails: which are structured data, and which are unstructured?
+Structured or not: payroll register, scanned leases, emails
 
 ???
 
@@ -158,7 +158,7 @@ A payroll register, a set of scanned lease contracts, and a folder of emails: wh
 title: Four categories of analytics
 section: four-categories-of-analytics
 
-What question does each of the four categories of analytics answer?
+Four categories of analytics
 
 ???
 
@@ -173,7 +173,7 @@ Most audit analytics in use today are descriptive or diagnostic.
 title: Classifying a drill-down analysis
 section: four-categories-of-analytics
 
-Freight expense jumped 25% in the second quarter. The auditor breaks the increase down by carrier and region to find its source. Which category of analytics is this?
+Freight increase by carrier: category of analytics?
 
 ???
 
@@ -183,7 +183,7 @@ Freight expense jumped 25% in the second quarter. The auditor breaks the increas
 title: Classifying a risk score analysis
 section: four-categories-of-analytics
 
-The auditor scores each of a client's warehouses for risk and uses the scores to decide which ones to visit. Which category of analytics is this?
+Risk scores pick sites to visit: category of analytics?
 
 ???
 
@@ -193,7 +193,9 @@ The auditor scores each of a client's warehouses for risk and uses the scores to
 title: Unexpected leading digit in payments
 section: risk-assessment
 
-A Benford's Law analysis of vendor payments shows far more amounts starting with the digit 4 than expected. Payments of \$5,000 or more need a manager's approval. What risk does this suggest?
+Benford's Law: too many vendor payments start with 4. Approval needed at \$5,000 or more.
+
+Risk suggested?
 
 ???
 
@@ -203,7 +205,7 @@ A Benford's Law analysis of vendor payments shows far more amounts starting with
 title: When Benford's Law fits
 section: when-benfords-law-fits
 
-What three features make a population suitable for a Benford's Law analysis?
+Benford's Law: three population features
 
 ???
 
@@ -217,7 +219,7 @@ The amounts:
 title: When Benford's Law does not fit
 section: when-benfords-law-fits
 
-What four kinds of data do not suit a Benford's Law analysis?
+Benford's Law: four kinds of unsuitable data
 
 ???
 
@@ -232,7 +234,7 @@ In these, a departure from Benford's Law is a false alarm, not a sign of misstat
 title: Choosing a population for Benford's Law
 section: when-benfords-law-fits
 
-Which population suits a Benford's Law analysis: 20,000 vendor payments from \$30 to \$500,000, or 9,000 membership fees billed at \$45 or \$49 each?
+Benford's Law: 20,000 vendor payments from \$30 to \$500,000, or 9,000 membership fees of \$45 or \$49?
 
 ???
 
@@ -244,7 +246,9 @@ Every membership fee starts with the digit 4 because of the price list, so the t
 title: Roll-forward of a journal entry file
 section: journal-entry-analytics
 
-Accounts payable began the year at \$300,000. The journal entry file shows credits of \$900,000 and debits of \$850,000 to the account. The trial balance shows \$330,000. Is the file ready for journal entry testing?
+Accounts payable: opening \$300,000, file credits \$900,000, debits \$850,000, trial balance \$330,000.
+
+Journal entry file ready to test?
 
 ???
 
@@ -256,7 +260,7 @@ Either entries are missing from the file, or it holds entries the ledger does no
 title: Finding post-closing entries
 section: journal-entry-analytics
 
-Which dates does an auditor filter on to find journal entries made after the books closed but dated back into the year under audit?
+Backdated post-closing entries: which dates to filter?
 
 ???
 
@@ -268,7 +272,7 @@ A filter on either date alone cannot find these entries.
 title: Choosing a visualization
 section: visualizations
 
-Which visualization best shows each of these: a trend over time, outliers in a relationship, concentrations of activity, a frequency distribution, and a comparison of categories?
+Best chart: trend, outliers, concentrations, distribution, categories
 
 ???
 
@@ -282,7 +286,7 @@ Which visualization best shows each of these: a trend over time, outliers in a r
 title: Coefficient of determination
 section: judging-a-regression-model
 
-A regression model of monthly revenue has an $R^2$ of 0.90. What does that tell the auditor?
+Revenue regression with an $R^2$ of 0.90
 
 ???
 
@@ -294,7 +298,7 @@ A low $R^2$ means the expectation is too imprecise to detect much. A high one pr
 title: Choosing a regression driver
 section: judging-a-regression-model
 
-An auditor models sales using year-end receivables as the driver. Why is that a poor choice, and what would be better?
+Regression of sales on receivables: why poor?
 
 ???
 
@@ -306,7 +310,9 @@ Receivables come from the **same records** as sales. A fictitious sale raises bo
 title: Expectation from a regression model
 section: judging-a-regression-model
 
-A model gives monthly revenue = \$200,000 + (\$30 × units shipped). In March, 10,000 units shipped and recorded revenue is \$560,000. How far is recorded revenue from the expectation?
+Monthly revenue model: \$200,000 + (\$30 × units shipped). March: 10,000 units, recorded \$560,000.
+
+Difference from expectation?
 
 ???
 
@@ -316,7 +322,7 @@ A model gives monthly revenue = \$200,000 + (\$30 × units shipped). In March, 1
 title: Handling items an ADA flags
 section: evaluating-exceptions
 
-When an ADA flags exceptions, what five things does the auditor do?
+Items an ADA flags: five steps
 
 ???
 
@@ -330,7 +336,7 @@ When an ADA flags exceptions, what five things does the auditor do?
 title: ADA with no exceptions
 section: evaluating-exceptions
 
-An ADA covers every transaction in the population and finds no exceptions. Does that prove the assertion is free of misstatement?
+ADA of every item, no exceptions: assertion proven?
 
 ???
 

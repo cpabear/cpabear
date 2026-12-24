@@ -6,7 +6,7 @@ chapter: aud-auditing-property-plant-and-equipment
 title: Focus of a recurring PP&E audit
 section: starting-with-the-rollforward
 
-In a recurring audit, the auditor does not re-audit the whole PP&E balance every year. What does the work start from, and what three things does it concentrate on?
+Recurring PP&E audit: starting point and focus
 
 ???
 
@@ -16,7 +16,9 @@ It starts from the **prior year's audited balance** and concentrates on what cha
 title: Solving a PP&E rollforward
 section: starting-with-the-rollforward
 
-Koala Co.'s equipment account began the year at \$800,000 and ended at \$870,000. Additions were \$150,000. What was the cost of equipment disposed of?
+Equipment: beginning \$800,000, additions \$150,000, ending \$870,000.
+
+Cost of disposals?
 
 ???
 
@@ -28,7 +30,7 @@ Beginning balance + additions - disposals = ending balance.
 title: Vouching a significant addition
 section: vouching-additions
 
-What three kinds of evidence does the auditor examine for a significant PP&E addition?
+PP&E addition: three kinds of evidence
 
 ???
 
@@ -40,7 +42,7 @@ What three kinds of evidence does the auditor examine for a significant PP&E add
 title: Expensing a capital item
 section: vouching-additions
 
-What does expensing an item that should have been capitalized do to assets and income? What about the reverse?
+Expensing a capital item vs. capitalizing an expense
 
 ???
 
@@ -51,7 +53,7 @@ What does expensing an item that should have been capitalized do to assets and i
 title: Register items missing from the floor
 section: vouching-additions
 
-The auditor picks 20 machines from the asset register and cannot find 2 of them on the premises. Which assertion is in doubt, and how might PP&E be misstated?
+Machines on the register but not found: which assertion?
 
 ???
 
@@ -63,7 +65,7 @@ Selecting machines on the premises and finding them in the register would test c
 title: Evidence of ownership by asset type
 section: evidence-of-ownership
 
-What is the best evidence that an entity owns its land and buildings? Its vehicles? Its equipment?
+Ownership evidence: real estate, vehicles, equipment
 
 ???
 
@@ -75,7 +77,7 @@ What is the best evidence that an entity owns its land and buildings? Its vehicl
 title: What touring a building does not prove
 section: evidence-of-ownership
 
-The auditor tours a building the client reports as its own. Which assertion does the tour support, and which one still needs evidence?
+Touring a client's building: which assertion?
 
 ???
 
@@ -85,7 +87,7 @@ The tour supports **existence**. **Rights** still needs evidence, because the as
 title: Leased equipment in owned PP&E
 section: evidence-of-ownership
 
-A client includes equipment it uses under a lease in its owned PP&E. How should it be reported, and what helps the auditor find it?
+Leased equipment in owned PP&E: correct reporting
 
 ???
 
@@ -95,7 +97,9 @@ As a **right-of-use asset**, not owned PP&E. Reading lease agreements and review
 title: Entry for a disposal
 section: reviewing-disposals
 
-Bear Co. sells a machine for \$25,000. It cost \$90,000, and accumulated depreciation through the sale date is \$60,000. What entry should the auditor find?
+Machine sold for \$25,000. Cost \$90,000, accumulated depreciation \$60,000.
+
+Entry?
 
 ???
 
@@ -112,7 +116,7 @@ Cr. Equipment[a] 90,000
 title: Depreciation in the year of sale
 section: reviewing-disposals
 
-A client sells a machine midyear but does not record the current year's depreciation on it before removing it. What is misstated?
+Machine sold midyear, depreciation not updated: effect
 
 ???
 
@@ -122,7 +126,7 @@ The carrying amount at the sale is **overstated**, so the **gain or loss** is mi
 title: Finding unrecorded disposals
 section: reviewing-disposals
 
-What three procedures help find assets that were scrapped or retired but are still on the register?
+Three ways to find unrecorded disposals
 
 ???
 
@@ -136,7 +140,9 @@ Unrecorded disposals overstate PP&E.
 title: Expected depreciation for a class
 section: testing-depreciation
 
-Equipment cost \$1,000,000 at the start of the year, including \$200,000 already fully depreciated. A \$120,000 machine is added July 1. Lives are 10 years, straight-line by month, with no salvage value. What expense does the auditor expect?
+Opening equipment \$1,000,000, \$200,000 of it fully depreciated. \$120,000 added July 1. 10-year straight-line by month, no salvage.
+
+Year's depreciation?
 
 ???
 
@@ -151,7 +157,7 @@ Leave out fully depreciated assets, and prorate additions.
 title: Depreciation above expectation
 section: testing-depreciation
 
-Recorded depreciation is well above the auditor's expectation. What two client errors could explain it?
+Depreciation well above expectation: two possible errors
 
 ???
 
@@ -162,7 +168,7 @@ Recorded depreciation is well above the auditor's expectation. What two client e
 title: Pattern of gains on disposals
 section: what-disposal-gains-say-about-useful-lives
 
-A company records a gain on almost every equipment sale. What does the pattern say about its depreciation?
+Gains on nearly every equipment sale: depreciation signal
 
 ???
 
@@ -174,7 +180,9 @@ A steady pattern of losses points to lives that are too long.
 title: Revising a useful life
 section: what-disposal-gains-say-about-useful-lives
 
-A machine cost \$50,000 and has been depreciated for two years over five years, with no salvage value. The company now sets eight more years of life and a \$6,000 salvage value. What is annual depreciation, and are prior years restated?
+\$50,000 machine, depreciated two of five years, no salvage. Revised: eight more years, \$6,000 salvage.
+
+Annual depreciation? Restate prior years?
 
 ???
 
@@ -186,7 +194,7 @@ A machine cost \$50,000 and has been depreciated for two years over five years, 
 title: Searching repairs expense
 section: searching-repairs-expense-for-capital-items
 
-Why does the auditor of PP&E scan repairs and maintenance expense, and what three kinds of costs is it looking for?
+PP&E audit: why scan repairs expense?
 
 ???
 
@@ -200,7 +208,9 @@ To find costs that **should have been capitalized**, because they:
 title: Correcting a misclassified repair
 section: searching-repairs-expense-for-capital-items
 
-Repairs expense includes \$60,000 for a new roof that extends the building's life. What adjusting entry does the auditor propose?
+\$60,000 roof that extends the building's life, charged to repairs expense.
+
+Adjusting entry?
 
 ???
 
@@ -215,7 +225,7 @@ The auditor also considers depreciation on the improvement from the date it was 
 title: PP&E note disclosures
 section: impairment-cutoff-and-disclosure
 
-Besides depreciation methods, useful lives, and balances by major class, what three PP&E matters does the auditor look for in the notes?
+PP&E notes: three matters beyond depreciation and classes
 
 ???
 
@@ -227,7 +237,7 @@ Besides depreciation methods, useful lives, and balances by major class, what th
 title: Recoverability test
 section: evaluating-managements-impairment-test
 
-For assets held and used, what does the recoverability test compare, and what if the asset group passes even though its fair value is below its carrying amount?
+Recoverability test: what it compares
 
 ???
 
@@ -239,7 +249,9 @@ If those cash flows equal or exceed the carrying amount, **no impairment loss** 
 title: Correcting an impairment loss
 section: evaluating-managements-impairment-test
 
-Grizzly Inc.'s asset group has a carrying amount of \$600,000, undiscounted cash flows of \$500,000, and a fair value of \$420,000. Grizzly recorded a \$100,000 loss. What adjustment does the auditor propose?
+Asset group: carrying amount \$600,000, undiscounted cash flows \$500,000, fair value \$420,000. Grizzly recorded a \$100,000 loss.
+
+Adjustment?
 
 ???
 
@@ -251,7 +263,7 @@ Grizzly measured the loss against undiscounted cash flows instead of **fair valu
 title: Discounting in the recoverability step
 section: evaluating-managements-impairment-test
 
-Management uses discounted cash flows in the recoverability step for assets held and used. What error can that cause?
+Discounted cash flows in the recoverability test: error
 
 ???
 

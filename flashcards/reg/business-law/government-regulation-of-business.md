@@ -6,7 +6,7 @@ chapter: reg-government-regulation-of-business
 title: FICA rates
 section: fica
 
-What are the two FICA rates that an employer and an employee each pay, and which one applies only up to a wage cap?
+Two FICA rates, and which has a wage cap
 
 ???
 
@@ -19,7 +19,7 @@ Together, 7.65% from the employee and a matching 7.65% from the employer.
 title: Additional Medicare tax
 section: fica
 
-Who pays the additional 0.9% Medicare tax, and when does the employer withhold it?
+Additional 0.9% Medicare tax: who pays, and when withheld
 
 ???
 
@@ -31,7 +31,9 @@ The tax applies to wages above \$200,000 (\$250,000 on a joint return), and the 
 title: FICA on a high salary
 section: fica
 
-An employee earns \$300,000. Assume the Social Security wage base is \$200,000. How much FICA is withheld from the employee, and how much does the employer pay?
+Salary \$300,000. Assumed Social Security wage base \$200,000.
+
+FICA withheld, and FICA the employer pays?
 
 ???
 
@@ -45,7 +47,7 @@ An employee earns \$300,000. Assume the Social Security wage base is \$200,000. 
 title: Social Security withheld by two employers
 section: fica
 
-An employee with two jobs has too much Social Security tax withheld in total. Who recovers the excess, and how?
+Excess Social Security tax, two jobs: who recovers it?
 
 ???
 
@@ -57,7 +59,7 @@ Neither employer recovers any of its matching share, because each one applies th
 title: Payroll taxes on tips and overtime
 section: fica
 
-An employee qualifies for the deductions for tips and overtime. How do they affect the FICA on that pay?
+Do the tip and overtime deductions reduce FICA?
 
 ???
 
@@ -67,7 +69,9 @@ An employee qualifies for the deductions for tips and overtime. How do they affe
 title: FICA wages vs. income tax wages
 section: wages-and-benefits-subject-to-fica
 
-An employee earns \$80,000, defers \$8,000 into a 401(k) plan, and pays \$4,000 of health premiums through a cafeteria plan. What are the wages for FICA and for income tax withholding?
+Salary \$80,000, 401(k) deferral \$8,000, cafeteria plan health premiums \$4,000.
+
+FICA wages? Income tax wages?
 
 ???
 
@@ -79,7 +83,9 @@ Cafeteria plan health premiums reduce both. The **401(k) deferral** reduces only
 title: FUTA computation
 section: futa
 
-Koala Co. has ten employees. Eight earn over \$7,000 each, and two earn \$5,000 each. With the full state credit, what is Koala's FUTA tax, and who bears it?
+Koala: eight employees over \$7,000 each, two at \$5,000. Full state credit.
+
+FUTA tax, and who bears it?
 
 ???
 
@@ -93,7 +99,9 @@ Koala Co. has ten employees. Eight earn over \$7,000 each, and two earn \$5,000 
 title: Trust fund recovery penalty amount
 section: the-trust-fund-recovery-penalty
 
-A company fails to pay over \$30,000 of withheld income tax, \$12,000 of employee FICA, \$12,000 of employer FICA, and \$500 of FUTA. What trust fund recovery penalty can the IRS assess against a responsible person?
+Unpaid: \$30,000 withheld income tax, \$12,000 employee FICA, \$12,000 employer FICA, \$500 FUTA.
+
+Trust fund penalty?
 
 ???
 
@@ -103,7 +111,7 @@ A company fails to pay over \$30,000 of withheld income tax, \$12,000 of employe
 title: Who owes the trust fund penalty
 section: the-trust-fund-recovery-penalty
 
-What makes an individual personally liable for the trust fund recovery penalty?
+Trust fund recovery penalty: who is liable?
 
 ???
 
@@ -115,7 +123,7 @@ The penalty is personal, so it can be collected even if the business has failed.
 title: Monthly vs. semiweekly depositor
 section: depositing-employment-taxes
 
-What decides whether an employer deposits employment taxes monthly or semiweekly, and which schedule does a new employer follow?
+Payroll tax deposits: what sets monthly vs. semiweekly?
 
 ???
 
@@ -130,7 +138,9 @@ A new employer starts as **monthly**, because its lookback period has no taxes.
 title: Large one-day tax liability
 section: depositing-employment-taxes
 
-A monthly depositor accumulates \$100,000 of employment taxes on one day. When is the deposit due, and what happens to its schedule?
+Monthly depositor owes \$100,000 of employment taxes in one day.
+
+Due when, and schedule afterward?
 
 ???
 
@@ -140,7 +150,7 @@ A monthly depositor accumulates \$100,000 of employment taxes on one day. When i
 title: Common law control test
 section: the-common-law-control-test
 
-What does the IRS common law test ask about a worker, and what are its three categories of evidence?
+IRS common law test for worker status
 
 ???
 
@@ -156,7 +166,7 @@ No single factor decides the question.
 title: Contract that labels the worker
 section: the-common-law-control-test
 
-A contract calls a worker an independent contractor, but the business sets the hours, supplies the tools, and pays an hourly wage with benefits. How is the worker classified for employment taxes?
+"Contractor" whose hours and tools the business sets: status?
 
 ???
 
@@ -166,7 +176,7 @@ A contract calls a worker an independent contractor, but the business sets the h
 title: IRS determination of worker status
 section: the-common-law-control-test
 
-A business and its worker disagree about whether the worker is an employee for employment taxes. Who can ask the IRS to decide, and how?
+Worker status dispute: who can ask the IRS, and how?
 
 ???
 
@@ -176,7 +186,7 @@ A business and its worker disagree about whether the worker is an employee for e
 title: Taxes on a statutory employee
 section: statutory-employees-and-statutory-nonemployees
 
-A business pays a statutory employee, such as a full-time life insurance sales agent. Does it withhold FICA, and does it withhold income tax?
+Statutory employee: withhold FICA? Income tax?
 
 ???
 
@@ -186,7 +196,7 @@ A business pays a statutory employee, such as a full-time life insurance sales a
 title: Statutory nonemployees
 section: statutory-employees-and-statutory-nonemployees
 
-Which two kinds of workers are statutory nonemployees, and how are they taxed?
+Statutory nonemployees: two kinds
 
 ???
 
@@ -198,7 +208,7 @@ They are self-employed whatever the control test says: no withholding, FICA, or 
 title: What triggers an employer mandate payment
 section: the-employer-mandate
 
-An applicable large employer offers its full-time employees no health coverage. What must happen before it owes an employer shared responsibility payment?
+Employer mandate, no offer: what triggers the payment?
 
 ???
 
@@ -210,7 +220,7 @@ Full-time means averaging 30 or more hours a week.
 title: Two employer mandate payments
 section: the-employer-mandate
 
-How is each employer mandate payment measured: for failing to offer coverage, and for offering coverage that is unaffordable or below minimum value?
+Employer mandate payment: no offer? Inadequate offer?
 
 ???
 
@@ -223,7 +233,9 @@ The two payments never stack.
 title: Applicable large employer test
 section: counting-full-time-equivalents
 
-In every month of last year, Grizzly Inc. had 38 full-time employees and 30 part-time employees who worked 60 hours each. Is it an applicable large employer (ALE) this year?
+Each month last year: 38 full-time, 30 part-time at 60 hours each.
+
+Applicable large employer this year?
 
 ???
 
@@ -235,7 +247,7 @@ The mandate still covers offers of coverage to **full-time** employees only.
 title: Premium tax credit
 section: the-premium-tax-credit
 
-Is the premium tax credit refundable, and which offer of employer coverage makes a person ineligible for it?
+Premium tax credit: refundable?
 
 ???
 
@@ -247,7 +259,7 @@ The credit is for coverage bought on an exchange, and advance payments are recon
 title: Excess advance premium tax credit
 section: the-premium-tax-credit
 
-A taxpayer's income turns out higher than estimated, so the advance premium tax credit was too large. How much of the excess must be repaid for years beginning in 2026?
+Excess advance premium tax credit: repayment from 2026
 
 ???
 
@@ -257,7 +269,9 @@ A taxpayer's income turns out higher than estimated, so the advance premium tax 
 title: Small business health care credit
 section: phase-out-of-the-credit
 
-A taxable employer with 19 full-time equivalents and average wages below the indexed amount pays \$60,000 of its employees' SHOP premiums. What is its small business health care credit?
+Taxable employer, 19 FTEs, wages below the indexed amount, \$60,000 of SHOP premiums.
+
+Small business health care credit?
 
 ???
 
@@ -273,7 +287,7 @@ At 25 full-time equivalents, nothing is left.
 title: FCPA anti-bribery rule
 section: anti-bribery-provisions
 
-What do the FCPA's anti-bribery provisions prohibit?
+FCPA anti-bribery rule: what it prohibits
 
 ???
 
@@ -283,7 +297,7 @@ What do the FCPA's anti-bribery provisions prohibit?
 title: Bribe offer that is refused
 section: anti-bribery-provisions
 
-A U.S. company corruptly offers a foreign official money for a government contract. The official refuses it. Has the company violated the FCPA?
+Bribe offered but refused: FCPA violation?
 
 ???
 
@@ -293,7 +307,7 @@ A U.S. company corruptly offers a foreign official money for a government contra
 title: Payment through a consultant
 section: anti-bribery-provisions
 
-A U.S. company pays a local consultant, knowing that part of the fee will go to a foreign official to win a contract. Does the FCPA reach the payment?
+Knowingly bribing through a consultant: FCPA violation?
 
 ???
 
@@ -303,7 +317,7 @@ A U.S. company pays a local consultant, knowing that part of the fee will go to 
 title: Facilitating payment
 section: anti-bribery-provisions
 
-A U.S. company pays foreign officials \$50 to process a routine visa sooner and \$50 to steer a small contract its way. Which payment does the FCPA allow?
+\$50 to speed up a routine visa vs. \$50 to steer a small contract: which does the FCPA allow?
 
 ???
 
@@ -315,7 +329,7 @@ A payment to win a contract or a favorable decision never qualifies, no matter h
 title: FCPA bribery defenses
 section: anti-bribery-provisions
 
-Besides the facilitating payment exception, what two defenses apply to an FCPA bribery charge?
+FCPA bribery charge: two defenses
 
 ???
 
@@ -326,7 +340,7 @@ Besides the facilitating payment exception, what two defenses apply to an FCPA b
 title: Who counts as a foreign official
 section: who-is-a-foreign-official
 
-To win supply contracts, a U.S. company pays purchasing managers at a foreign state-owned utility and at a privately owned foreign retailer. Which one is a foreign official under the FCPA?
+FCPA foreign official: state utility or private firm manager?
 
 ???
 
@@ -338,7 +352,7 @@ An employee of a private foreign company is not a foreign official, although the
 title: FCPA accounting provisions
 section: accounting-provisions
 
-Which companies do the FCPA's accounting provisions cover, and what two things must those companies maintain?
+FCPA accounting provisions: who is covered?
 
 ???
 

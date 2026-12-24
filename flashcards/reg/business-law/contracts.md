@@ -6,7 +6,7 @@ chapter: reg-contracts
 title: Common law vs. the UCC
 section: introduction
 
-Which contracts does the common law govern, and which does Article 2 of the UCC govern?
+Common law vs. UCC Article 2
 
 ???
 
@@ -19,7 +19,7 @@ Settle this first, because Article 2 changes several common law rules.
 title: Void, voidable, and unenforceable
 section: types-of-contracts
 
-Classify each contract as void, voidable, or unenforceable: a contract signed by a minor, an agreement to commit a crime, and an oral contract that the Statute of Frauds requires to be in writing.
+Void, voidable, or unenforceable: minor's, criminal, and unwritten contracts?
 
 ???
 
@@ -31,7 +31,7 @@ Classify each contract as void, voidable, or unenforceable: a contract signed by
 title: Quasi-contract
 section: types-of-contracts
 
-What is a quasi-contract, and how does it differ from a contract implied in fact?
+Quasi-contract vs. contract implied in fact
 
 ???
 
@@ -39,11 +39,37 @@ A quasi-contract is **not a true contract**. A court imposes a duty to pay for a
 
 A contract implied in fact is a real contract whose terms are inferred from the parties' conduct.
 
+## valid-contract-elements
+title: What makes a contract valid
+section: formation
+
+Valid contract: four elements
+
+???
+
+1. **Mutual assent:** an offer and an acceptance.
+2. **Consideration.**
+3. **Capacity.**
+4. **Legality.**
+
+## ways-an-offer-ends
+title: End of an offer
+section: offer
+
+Four ways an offer ends
+
+???
+
+1. **Revocation** by the offeror before acceptance.
+2. **Rejection or a counteroffer** by the offeree.
+3. **Lapse** of the time stated, or of a reasonable time.
+4. **Death or incapacity** of either party, or destruction of the subject matter.
+
 ## promise-to-keep-offer-open
 title: Promise to keep an offer open
 section: offer
 
-Under common law, Kodiak offers land to Polar and promises to hold the offer open for 30 days. On day 10, may Kodiak revoke?
+Common law: may Kodiak revoke an offer it promised Polar to keep open?
 
 ???
 
@@ -53,7 +79,9 @@ Under common law, Kodiak offers land to Polar and promises to hold the offer ope
 title: Reply that changes the terms
 section: acceptance
 
-Bear Co. offers consulting services for \$9,000. The client replies, "Accepted, at \$8,500." Bear refuses, and the client then says, "Fine, \$9,000." Is there a contract?
+Bear Co. offers services at \$9,000. Client: "Accepted, at \$8,500." Bear refuses. Client: "Fine, \$9,000."
+
+Is there a contract?
 
 ???
 
@@ -63,7 +91,7 @@ Bear Co. offers consulting services for \$9,000. The client replies, "Accepted, 
 title: Mailbox rule
 section: acceptance
 
-Under the mailbox rule, when does each take effect: an acceptance, a revocation, and a rejection?
+Mailbox rule: acceptance vs. revocation and rejection
 
 ???
 
@@ -76,7 +104,7 @@ So a revocation that arrives after the acceptance was mailed comes too late.
 title: Promises that lack consideration
 section: consideration
 
-What two things do not count as consideration for a new promise?
+Two things that do not count as consideration
 
 ???
 
@@ -89,7 +117,7 @@ So under common law, raising one party's price with no new duty for the other is
 title: Promissory estoppel
 section: consideration
 
-What three elements let a court enforce a promise that has no consideration, under promissory estoppel?
+Promissory estoppel: three elements
 
 ???
 
@@ -101,7 +129,9 @@ What three elements let a court enforce a promise that has no consideration, und
 title: Accepting less in full payment
 section: settling-a-debt-for-less
 
-Grizzly Inc. owes \$12,000, undisputed and due today, for services. The creditor accepts \$9,000 cash "in full payment." How much more can the creditor recover? What if the amount had been disputed in good faith?
+Undisputed \$12,000 debt due today; creditor accepts \$9,000 "in full payment."
+
+Still recoverable? If disputed in good faith?
 
 ???
 
@@ -113,7 +143,7 @@ If the debt were **unliquidated** (honestly disputed), the settlement would be b
 title: Contracts with minors
 section: capacity-and-legality
 
-A minor disaffirms a contract. What, if anything, does the minor still owe?
+Minor disaffirms a contract: what is still owed?
 
 ???
 
@@ -125,7 +155,7 @@ Most contracts are voidable at the **minor's** option until shortly after the ag
 title: Contracts made without a license
 section: licensing-statutes-and-noncompete-agreements
 
-An unlicensed person does good work and sues for payment. When does the missing license bar recovery?
+Unlicensed work: when is payment barred?
 
 ???
 
@@ -137,7 +167,7 @@ If the license only **raises revenue**, the contract is enforceable, although th
 title: Covenant not to compete
 section: licensing-statutes-and-noncompete-agreements
 
-What two requirements must a covenant not to compete meet before a court will generally enforce it?
+Covenant not to compete: two requirements
 
 ???
 
@@ -148,7 +178,7 @@ What two requirements must a covenant not to compete meet before a court will ge
 title: Noncompetes, business sale vs. employment
 section: licensing-statutes-and-noncompete-agreements
 
-Which covenant not to compete are courts more willing to enforce: one in the sale of a business, or one in an employment contract?
+More enforceable noncompete: business sale or employment?
 
 ???
 
@@ -158,7 +188,7 @@ Which covenant not to compete are courts more willing to enforce: one in the sal
 title: Fraud in the inducement vs. execution
 section: defenses-based-on-defective-assent
 
-What is the difference between fraud in the inducement and fraud in the execution, and what does each do to the contract?
+Fraud in the inducement vs. fraud in the execution
 
 ???
 
@@ -169,7 +199,7 @@ What is the difference between fraud in the inducement and fraud in the executio
 title: Mutual vs. unilateral mistake
 section: defenses-based-on-defective-assent
 
-A contractor's bid contains an arithmetic error, and the customer accepts it. When can the contractor avoid the contract?
+When can a contractor avoid a bid with an arithmetic error?
 
 ???
 
@@ -181,7 +211,7 @@ A **mutual** mistake about a basic fact of the deal makes the contract voidable 
 title: Statute of Frauds categories
 section: the-statute-of-frauds
 
-What six kinds of contract must be evidenced by a signed writing (MY LEGS)?
+Statute of Frauds: six contracts (MY LEGS)
 
 ???
 
@@ -196,7 +226,7 @@ What six kinds of contract must be evidenced by a signed writing (MY LEGS)?
 title: Who must sign the writing
 section: the-statute-of-frauds
 
-Two parties agree orally on a sale of land. The seller then signs a writing with the terms, but the buyer signs nothing. Under the Statute of Frauds, against whom does that writing make the contract enforceable?
+Oral land sale, only the seller signs a writing: enforceable against whom?
 
 ???
 
@@ -206,7 +236,7 @@ Two parties agree orally on a sale of land. The seller then signs a writing with
 title: One-year rule
 section: the-statute-of-frauds
 
-Panda Industries orally hires a caretaker for as long as the caretaker lives. Must the contract be in writing?
+Must a lifetime contract with a caretaker be in writing?
 
 ???
 
@@ -218,7 +248,7 @@ What will probably happen does not matter, only what could.
 title: Oral contract to buy land
 section: exceptions-to-the-writing-requirement
 
-What must the buyer usually have done before a court enforces an oral contract to buy land?
+Enforcing an oral land contract: what the buyer must have done
 
 ???
 
@@ -230,7 +260,7 @@ Part payment alone is usually not enough, because the seller can simply refund i
 title: Oral promise to pay another's debt
 section: exceptions-to-the-writing-requirement
 
-When is an oral promise to pay another person's debt enforceable without a writing?
+When is an oral promise to pay another's debt enforceable?
 
 ???
 
@@ -242,7 +272,7 @@ A promise made mainly to help the debtor is an ordinary surety's promise and mus
 title: What the parol evidence rule bars
 section: the-parol-evidence-rule
 
-The parties signed a complete, final written contract. Which can be proved in court: an oral side deal made the day before that contradicts it, or an oral modification made a week later?
+Final written contract: which oral deal can be proved, earlier or later?
 
 ???
 
@@ -252,7 +282,7 @@ The parties signed a complete, final written contract. Which can be proved in co
 title: Exceptions to the parol evidence rule
 section: the-parol-evidence-rule
 
-What four things may outside evidence show despite the parol evidence rule?
+Parol evidence rule: four exceptions
 
 ???
 
@@ -265,7 +295,7 @@ What four things may outside evidence show despite the parol evidence rule?
 title: Transferring contract duties
 section: assignment-and-delegation
 
-A contractor transfers its duties to another firm, which fails to perform. When is the original contractor no longer liable?
+Contractor transfers its duties: when is it no longer liable?
 
 ???
 
@@ -277,7 +307,9 @@ A **delegation** alone leaves the delegating party liable. Duties that require p
 title: Paying after an assignment
 section: notice-of-an-assignment
 
-Koala Co. owes Cub Painting \$15,000, and Cub assigns that right to a bank. Koala pays Cub. How much does Koala owe the bank if it had no notice of the assignment, and if it had notice?
+Koala owes Cub \$15,000. Cub assigns it to a bank; Koala pays Cub.
+
+Owed to the bank without notice? With notice?
 
 ???
 
@@ -288,7 +320,9 @@ Koala Co. owes Cub Painting \$15,000, and Cub assigns that right to a bank. Koal
 title: Recovery after substantial performance
 section: conditions-and-the-standard-of-performance
 
-Under common law, a builder in good faith substantially performs a \$50,000 contract but leaves minor defects that cost \$2,000 to fix. What can the builder recover?
+Common law: \$50,000 contract substantially performed in good faith; minor defects cost \$2,000 to fix.
+
+Builder recovers?
 
 ???
 
@@ -300,7 +334,7 @@ A **material breach** instead excuses the other party from performing and gives 
 title: Agreement to a substitute performance
 section: ways-a-contract-is-discharged
 
-A creditor and debtor agree to a substitute performance. When is the original debt discharged, and what may the creditor do if the debtor never performs the new deal?
+Agreed substitute performance: when is the old debt discharged?
 
 ???
 
@@ -312,7 +346,9 @@ If the debtor fails to perform it, the creditor may sue on **either** the origin
 title: Discharge when an event is canceled
 section: ways-a-contract-is-discharged
 
-A concert is canceled by an unforeseen event. A fan had rented a nearby room only to watch it, and the room is still available. On what ground may the rental contract be discharged?
+Room rented only to watch a concert, now canceled.
+
+Ground for discharge?
 
 ???
 
@@ -324,7 +360,7 @@ A concert is canceled by an unforeseen event. A fan had rented a nearby room onl
 title: Liquidated damages clause
 section: remedies-for-breach
 
-What two conditions make a liquidated damages clause enforceable, and what is it if it fails them?
+Liquidated damages clause: two conditions
 
 ???
 
@@ -337,7 +373,7 @@ An excessive amount is **void as a penalty**.
 title: Specific performance
 section: remedies-for-breach
 
-When will a court order specific performance, and for what kind of contract is it never available?
+Specific performance: when ordered
 
 ???
 
@@ -349,7 +385,9 @@ It is not available to force someone to perform **personal services**.
 title: Damages for a painter's breach
 section: remedies-for-breach
 
-A painter breaches a \$30,000 contract before starting. The owner turns down an equally good \$33,000 bid and hires another painter for \$38,000. What are the owner's compensatory damages?
+Painter breaches a \$30,000 contract. Owner rejects an equal \$33,000 bid, hires another at \$38,000.
+
+Compensatory damages?
 
 ???
 

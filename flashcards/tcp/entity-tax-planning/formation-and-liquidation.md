@@ -6,7 +6,9 @@ chapter: tcp-formation-and-liquidation
 title: C corporation that pays out its profit
 section: the-annual-tax-comparison
 
-A C corporation earns \$100,000 and pays all of its after-tax profit as dividends. The corporate rate is 21%, and the shareholder's rate on dividends is 20%. What is the total tax?
+C corp earns \$100,000 and pays all after-tax profit as dividends. Rates: 21% corporate, 20% dividend.
+
+Total tax?
 
 ???
 
@@ -18,7 +20,9 @@ The trap is taxing the full \$100,000 to the shareholder. Only what is left afte
 title: Annual tax on a pass-through
 section: the-annual-tax-comparison
 
-An S corporation earns \$100,000 of income that qualifies for the full 20% qualified business income deduction. The sole owner's marginal rate is 30%. Ignoring payroll taxes, what is the total tax on the income?
+S corp earns \$100,000, all eligible for the full 20% QBI deduction. Owner's rate: 30%.
+
+Total tax, ignoring payroll taxes?
 
 ???
 
@@ -28,7 +32,7 @@ An S corporation earns \$100,000 of income that qualifies for the full 20% quali
 title: When a C corporation can come out ahead
 section: the-annual-tax-comparison
 
-When can a C corporation cost less in annual tax than a pass-through, and what penalty tax puts a limit on the plan?
+When a C corp costs less tax than a pass-through
 
 ???
 
@@ -40,7 +44,7 @@ Earnings kept beyond the reasonable needs of the business can draw the 20% **acc
 title: Payroll tax base for a working owner
 section: payroll-taxes-in-the-comparison
 
-An owner works full time in the business. What amount bears payroll or self-employment tax if the business is a partnership, and if it is an S corporation?
+Payroll or SE tax base: partner vs. S corp owner
 
 ???
 
@@ -53,7 +57,7 @@ The salary must be reasonable for the work done, or the IRS can treat distributi
 title: Section 1202 and the choice of entity
 section: how-obbba-changed-the-comparison
 
-Which entity must issue the stock for its owners to qualify for the Section 1202 exclusion of gain, and how much of the gain can qualify if an LLC taxed as a partnership incorporates later?
+Section 1202 exclusion: eligible stock issuer
 
 ???
 
@@ -65,7 +69,7 @@ An LLC that incorporates can issue qualifying stock, but only the gain that aris
 title: Owners that rule out an S corporation
 section: decision-factors
 
-Which three kinds of owners make an S corporation unavailable, and what entity choices are left?
+S corp: three kinds of ineligible owners
 
 ???
 
@@ -77,7 +81,7 @@ An S corporation is also limited to 100 shareholders and one class of stock, tho
 title: Entity for early losses and bank debt
 section: decision-factors
 
-A startup expects losses for several years, funded largely by bank loans. Which entity lets the owners deduct the most, and why?
+Startup losses funded by bank loans: best entity?
 
 ???
 
@@ -89,7 +93,7 @@ An S corporation's losses pass through too, but the only debt that gives its sha
 title: Default tax classification of an LLC
 section: default-classification-and-the-check-the-box-election
 
-With no election, how is a domestic LLC taxed if it has two or more owners, and if it has one owner?
+Default tax classification of an LLC
 
 ???
 
@@ -102,7 +106,7 @@ Either one can elect to be taxed as a corporation. A business incorporated under
 title: Timing of a check-the-box election
 section: default-classification-and-the-check-the-box-election
 
-How far back and how far ahead can a Form 8832 election take effect, and how soon can the entity change its classification again?
+Form 8832 election: effective date window
 
 ???
 
@@ -114,7 +118,7 @@ A new entity's election effective on the day it is formed does not count as a ch
 title: LLC that wants S status
 section: default-classification-and-the-check-the-box-election
 
-An LLC wants to be taxed as an S corporation. Which election form or forms must it file?
+LLC electing S corp status: which form or forms?
 
 ???
 
@@ -124,7 +128,7 @@ An LLC wants to be taxed as an S corporation. Which election form or forms must 
 title: One-owner LLC that elects corporate status
 section: default-classification-and-the-check-the-box-election
 
-A one-owner LLC that has been disregarded elects to be taxed as a corporation. What transaction is deemed to occur, and when does it produce gain?
+Disregarded LLC elects corporate status: deemed transaction
 
 ???
 
@@ -136,7 +140,9 @@ The owner has gain if the **liabilities exceed the basis of the assets** (Sectio
 title: Existing shareholder joining an exchange
 section: transfers-to-an-existing-corporation
 
-Kim's stock in Cub Inc. is worth \$500,000. Under the IRS's ruling guidelines, how much property must Kim transfer for new stock so that Kim's shares count toward a new investor's Section 351 control group?
+Kim owns \$500,000 of Cub Inc. stock.
+
+IRS guideline: transfer needed to count in a new investor's Section 351 control group?
 
 ???
 
@@ -146,7 +152,7 @@ Kim's stock in Cub Inc. is worth \$500,000. Under the IRS's ruling guidelines, h
 title: Control requirement by entity
 section: comparing-formations
 
-What control must the contributors of property have afterward for a tax-free contribution to a corporation, and to a partnership?
+Control requirement: Section 351 vs. Section 721
 
 ???
 
@@ -158,7 +164,9 @@ What control must the contributors of property have afterward for a tax-free con
 title: Small stake for appreciated property
 section: comparing-formations
 
-An investor alone contributes appreciated land to an existing business for a 10% stake. Is the investor usually taxed on the gain if the business is a corporation, and if it is a partnership?
+Investor alone contributes appreciated land for 10% of an existing business.
+
+Taxed on the gain: corporation vs. partnership?
 
 ???
 
@@ -170,7 +178,9 @@ An investor alone contributes appreciated land to an existing business for a 10%
 title: Gain on contributing mortgaged property
 section: comparing-formations
 
-Sam contributes land (basis \$50,000, recourse mortgage \$80,000) for half of a new entity and will bear half its losses. A cash investor takes the rest. What is Sam's gain if it is a corporation, and if it is a partnership?
+Equal owners: Sam gives land (basis \$50,000, recourse mortgage \$80,000), the other cash.
+
+Sam's gain: corporation vs. partnership?
 
 ???
 
@@ -182,7 +192,9 @@ Sam contributes land (basis \$50,000, recourse mortgage \$80,000) for half of a 
 title: Basis after contributing mortgaged property
 section: comparing-formations
 
-Sam contributes land (basis \$50,000, recourse mortgage \$80,000) for half of a new entity. A corporation would cause a \$30,000 gain. A partnership would cause none and leave Sam half the debt. What is Sam's basis in each?
+Sam's land: basis \$50,000, mortgage \$80,000. Gain \$30,000 if a corporation, \$0 if a partnership (Sam keeps half the debt).
+
+Sam's basis in each?
 
 ???
 
@@ -194,7 +206,9 @@ Sam contributes land (basis \$50,000, recourse mortgage \$80,000) for half of a 
 title: Limits on start-up and organizational costs
 section: organizational-start-up-and-syndication-costs
 
-A new corporation has \$53,000 of start-up costs and \$8,000 of organizational costs. How much of each can it deduct immediately in the year business begins, before amortization?
+New corporation: \$53,000 of start-up costs, \$8,000 of organizational costs.
+
+Immediate deduction for each?
 
 ???
 
@@ -206,7 +220,9 @@ The rest of each is amortized over 180 months.
 title: First-year organizational cost deduction
 section: organizational-start-up-and-syndication-costs
 
-A calendar-year corporation begins business on July 1 after paying \$41,000 of organizational costs. How much does it deduct for that year?
+Calendar-year corporation begins business July 1 with \$41,000 of organizational costs.
+
+First-year deduction?
 
 ???
 
@@ -216,7 +232,9 @@ A calendar-year corporation begins business on July 1 after paying \$41,000 of o
 title: Total tax on a corporate liquidation
 section: c-corporation
 
-A C corporation holds land (FMV \$400,000, basis \$300,000) and just enough cash to pay its tax. It liquidates to a sole shareholder with a \$100,000 stock basis. Rates are 21% and 20%. What is the total tax?
+C corp liquidates land (FMV \$400,000, basis \$300,000) plus cash for its tax. Stock basis \$100,000. Rates 21% and 20%.
+
+Total tax?
 
 ???
 
@@ -229,7 +247,7 @@ A C corporation holds land (FMV \$400,000, basis \$300,000) and just enough cash
 title: Minority owners when a subsidiary liquidates
 section: c-corporation
 
-A parent that owns 90% of a subsidiary liquidates it tax-free. How is property distributed to the 10% minority shareholders treated?
+Tax-free liquidation of a 90% subsidiary: property going to the minority
 
 ???
 
@@ -239,7 +257,7 @@ Only the parent gets tax-free treatment. On property distributed to the minority
 title: Character mismatch in an S liquidation
 section: s-corporation-1
 
-An investor bought all of an S corporation's stock for more than the corporation's basis in its equipment. The corporation then liquidates. What mismatch in character can the investor face?
+S corp bought above equipment's basis, then liquidated: character mismatch
 
 ???
 
@@ -251,7 +269,7 @@ There is still only one level of tax.
 title: Liquidating soon after a C-to-S conversion
 section: built-in-gains-tax-in-a-liquidation
 
-A corporation converted from C to S status 3 years ago. It liquidates and distributes appreciated land it held at conversion, instead of selling it. Does it avoid the built-in gains tax?
+S corp converted 3 years ago: does liquidating in kind avoid built-in gains tax?
 
 ???
 
@@ -263,7 +281,7 @@ The tax the corporation pays passes through to the shareholders as a loss with t
 title: Levels of tax in a liquidation
 section: comparing-liquidations
 
-How many levels of tax does distributing appreciated property in liquidation cause for a C corporation, an S corporation, and a partnership?
+Levels of tax in a liquidation, by entity
 
 ???
 
@@ -275,7 +293,7 @@ How many levels of tax does distributing appreciated property in liquidation cau
 title: Owner's basis in liquidated property
 section: comparing-liquidations
 
-An owner receives appreciated property in a complete liquidation. What basis does the owner take if the entity is a C corporation, an S corporation, or a partnership?
+Basis of property received in liquidation, by entity
 
 ???
 
@@ -286,7 +304,9 @@ An owner receives appreciated property in a complete liquidation. What basis doe
 title: Debt relief when an interest is liquidated
 section: liabilities-in-a-liquidation
 
-Riley's outside basis is \$60,000, including a \$25,000 share of partnership debts that the other partners take over. In liquidation, Riley receives \$15,000 of cash and land with an inside basis of \$50,000. What is Riley's basis in the land?
+Outside basis \$60,000, \$25,000 of it debt. Liquidation: \$15,000 cash plus land (inside basis \$50,000).
+
+Basis in the land?
 
 ???
 
@@ -298,7 +318,7 @@ If cash plus relief had exceeded \$60,000, the excess would be gain and the land
 title: LIFO reserve on an S election
 section: converting-between-entities
 
-A C corporation that uses LIFO elects S status. What happens to its LIFO reserve, and when is the extra tax paid?
+LIFO reserve on an S election
 
 ???
 
@@ -310,7 +330,7 @@ Otherwise, the conversion itself causes no immediate tax.
 title: Converting a C corporation to an LLC
 section: converting-between-entities
 
-A C corporation moves its business into an LLC taxed as a partnership. How is the conversion taxed, and what is usually a better route to pass-through treatment?
+C corp converted to a partnership LLC: how taxed?
 
 ???
 
@@ -322,7 +342,7 @@ An **S election** is usually better. It defers the corporate-level tax and elimi
 title: Selling a C corporation, stock vs. assets
 section: selling-the-business-stock-or-assets
 
-In the sale of a C corporation's business, why do the sellers usually prefer to sell stock and the buyer to buy assets?
+C corp sale: why sellers want stock, buyers want assets
 
 ???
 
@@ -333,7 +353,7 @@ In the sale of a C corporation's business, why do the sellers usually prefer to 
 title: Selling an S corporation, stock vs. assets
 section: selling-the-business-stock-or-assets
 
-Why does the choice between a stock sale and an asset sale matter less for an S corporation than for a C corporation, and what difference remains?
+S corp stock sale vs. asset sale
 
 ???
 

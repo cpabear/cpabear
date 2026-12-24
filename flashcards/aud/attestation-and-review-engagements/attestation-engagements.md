@@ -6,7 +6,7 @@ chapter: aud-attestation-engagements
 title: Subject matter, criteria, and party
 section: the-building-blocks-subject-matter-criteria-and-assertions
 
-A CPA examines whether Polar Co. complied with the terms of its franchise contract. What are the subject matter, the criteria, and the responsible party?
+Polar's contract compliance: subject matter, criteria, party
 
 ???
 
@@ -18,7 +18,7 @@ A CPA examines whether Polar Co. complied with the terms of its franchise contra
 title: Suitable criteria
 section: the-building-blocks-subject-matter-criteria-and-assertions
 
-What four attributes make criteria suitable for an attestation engagement?
+Suitable criteria: four attributes
 
 ???
 
@@ -33,7 +33,7 @@ A practitioner may accept the engagement only if the criteria are suitable. They
 title: Criteria for a limited group
 section: the-building-blocks-subject-matter-criteria-and-assertions
 
-The criteria in an examination are available only to the two parties to a contract. What must the examination report include?
+Attestation report: criteria only two parties have
 
 ???
 
@@ -43,7 +43,7 @@ An **alert that restricts its use** to those parties. The same alert is needed w
 title: Assurance by attestation engagement
 section: three-types-of-attestation-engagements
 
-What level of assurance does each attestation engagement give, and how does its report express the result?
+Examination, review, AUP: assurance and result
 
 ???
 
@@ -57,7 +57,7 @@ What level of assurance does each attestation engagement give, and how does its 
 title: Assertion-based vs. direct examination
 section: examination-engagements
 
-What is the difference between an assertion-based examination and a direct examination?
+Assertion-based vs. direct examination
 
 ???
 
@@ -70,7 +70,7 @@ Both end in an opinion.
 title: Materially misstated subject matter
 section: examination-engagements
 
-In an assertion-based examination, the subject matter is materially misstated. What opinion does the practitioner give, and on what is it stated?
+Assertion-based examination, misstated: opinion on what?
 
 ???
 
@@ -80,7 +80,7 @@ A **qualified or adverse** opinion, stated directly on the **subject matter**, n
 title: Subject matter that cannot be reviewed
 section: review-engagements
 
-For which three subject matters do the attestation standards not permit a review?
+Attestation: three subjects that cannot be reviewed
 
 ???
 
@@ -94,7 +94,7 @@ The choices are an examination or agreed-upon procedures (and, for prospective s
 title: Appropriateness of AUP procedures
 section: agreed-upon-procedures-engagements
 
-In an agreed-upon procedures engagement, who acknowledges that the procedures are appropriate, and by when?
+AUP: who acknowledges appropriate procedures?
 
 ???
 
@@ -104,7 +104,7 @@ The **engaging party**, before the **report is issued**. The practitioner may he
 title: Wording an agreed-upon procedure
 section: agreed-upon-procedures-engagements
 
-Which procedure is acceptable in an agreed-upon procedures engagement: "evaluate whether payroll appears reasonable" or "compare each pay rate to the signed employment contract"?
+AUP: "evaluate if payroll is reasonable" or "compare pay rates"?
 
 ???
 
@@ -114,7 +114,7 @@ Which procedure is acceptable in an agreed-upon procedures engagement: "evaluate
 title: Independence in an AUP engagement
 section: agreed-upon-procedures-engagements
 
-Kodiak Bank engages a CPA to perform agreed-upon procedures on the records of Koala Corp., a borrower. Of whom must the CPA be independent?
+AUP on borrower Koala for a bank: independent of whom?
 
 ???
 
@@ -124,7 +124,7 @@ Kodiak Bank engages a CPA to perform agreed-upon procedures on the records of Ko
 title: AUP assertion and use of the report
 section: agreed-upon-procedures-engagements
 
-In an agreed-upon procedures engagement, is a written assertion required, and must the report's use be restricted?
+AUP: assertion or restricted report required?
 
 ???
 
@@ -134,7 +134,9 @@ In an agreed-upon procedures engagement, is a written assertion required, and mu
 title: Materiality limit on findings
 section: findings-and-materiality-limits
 
-An engaging party agrees that differences under \$200 need not be reported. The agreed-upon procedures turn up differences of \$50, \$150, \$450, and \$1,200. What does the report include?
+AUP with an agreed \$200 reporting limit. Differences: \$50, \$150, \$450, \$1,200.
+
+Report includes?
 
 ???
 
@@ -146,7 +148,7 @@ Without an agreed limit, the report would list all four. Materiality does not ap
 title: Forecast vs. projection
 section: prospective-financial-statements
 
-What is the difference between a financial forecast and a financial projection?
+Financial forecast vs. projection
 
 ???
 
@@ -157,7 +159,7 @@ What is the difference between a financial forecast and a financial projection?
 title: Who may use prospective statements
 section: prospective-financial-statements
 
-Who may receive a forecast, and who may receive a projection?
+Forecast and projection: who may receive each
 
 ???
 
@@ -168,7 +170,7 @@ Who may receive a forecast, and who may receive a projection?
 title: Standards for compiling a forecast
 section: compiling-prospective-financial-statements
 
-Which standards govern the compilation of a financial forecast, and must the accountant be independent?
+Compiling a forecast: which standards?
 
 ???
 
@@ -180,7 +182,7 @@ An examination of a forecast falls under the attestation standards.
 title: Added wording in a compiled forecast
 section: compiling-prospective-financial-statements
 
-What two statements does the compilation report on a forecast or projection add to the usual compilation report?
+Compiled forecast report: two added statements
 
 ???
 
@@ -191,7 +193,7 @@ What two statements does the compilation report on a forecast or projection add 
 title: Required content of a projection
 section: compiling-prospective-financial-statements
 
-What three items must a projection include before an accountant will issue a compilation report on it?
+Compiling a projection: three required items
 
 ???
 
@@ -205,7 +207,7 @@ A forecast needs only the first.
 title: Services on pro forma information
 section: pro-forma-financial-information
 
-What is pro forma financial information, and which two attestation services may a practitioner perform on it?
+Pro forma financial information
 
 ???
 
@@ -217,7 +219,7 @@ An accountant can also compile it, but that is an SSARS engagement, not an attes
 title: Pro forma assurance limit
 section: pro-forma-financial-information
 
-Panda Industries (audited statements) buys Sloth Co., a significant company whose statements were reviewed. What is the highest attestation service available on the pro forma information?
+Audited buyer, reviewed target: highest pro forma service
 
 ???
 
@@ -227,7 +229,7 @@ A **review**. Assurance on pro forma information cannot exceed the assurance on 
 title: Scope of a pro forma opinion
 section: what-the-pro-forma-report-covers
 
-What three things does an examination opinion on pro forma financial information address?
+Pro forma examination opinion: three points
 
 ???
 
@@ -239,7 +241,7 @@ What three things does an examination opinion on pro forma financial information
 title: Pro forma opinion and historical amounts
 section: what-the-pro-forma-report-covers
 
-Does an examination opinion on pro forma information say whether the historical statements it starts from are fairly presented?
+Does a pro forma opinion cover historical amounts?
 
 ???
 
@@ -249,7 +251,9 @@ Does an examination opinion on pro forma information say whether the historical 
 title: Pro forma interest adjustment
 section: what-the-pro-forma-report-covers
 
-On the last day of the year, Grizzly Inc. borrows \$800,000 at 5% to buy a company. Its pro forma income statement assumes the purchase took place on the first day of the year. What interest adjustment should the practitioner expect?
+Borrowed \$800,000 at 5% at year-end to buy a company.
+
+Pro forma interest adjustment, as if bought on day one?
 
 ???
 
@@ -259,7 +263,7 @@ An increase in interest expense of **\$40,000**, a full year of interest: \$800,
 title: Participating vs. referred-to practitioner
 section: using-the-work-of-other-practitioners
 
-What is the difference between a participating practitioner and a referred-to practitioner?
+Participating vs. referred-to practitioner
 
 ???
 

@@ -6,7 +6,7 @@ chapter: far-conceptual-framework
 title: Authority of the Concepts Statements
 section: the-concepts-statements
 
-Are the FASB's Concepts Statements authoritative GAAP?
+Are FASB Concepts Statements authoritative GAAP?
 
 ???
 
@@ -16,7 +16,7 @@ Are the FASB's Concepts Statements authoritative GAAP?
 title: Objective and primary users
 section: objective-of-general-purpose-financial-reporting
 
-What is the objective of general purpose financial reporting, and who are its primary users?
+General purpose financial reporting: objective
 
 ???
 
@@ -28,7 +28,7 @@ Managers, regulators, and the general public are common wrong answers.
 title: Financial reports and entity value
 section: limits-of-general-purpose-reports
 
-Are general purpose financial reports designed to show the value of the reporting entity?
+Do financial reports aim to show the entity's value?
 
 ???
 
@@ -40,7 +40,7 @@ So a gap between equity and the market value of the shares is not a sign of an e
 title: Fundamental characteristics
 section: qualitative-characteristics-of-useful-information
 
-What are the two fundamental qualitative characteristics, and what three parts go with each?
+Two fundamental qualitative characteristics
 
 ???
 
@@ -54,7 +54,7 @@ Information without both characteristics is not useful.
 title: Predictive vs. confirmatory
 section: relevance
 
-What is the difference between predictive value and confirmatory value?
+Predictive value vs. confirmatory value
 
 ???
 
@@ -66,7 +66,7 @@ Information is relevant if it has either one or both.
 title: Materiality test
 section: relevance
 
-Under the conceptual framework, when is an omission or misstatement material?
+Conceptual framework: when is a misstatement material?
 
 ???
 
@@ -88,7 +88,9 @@ Can an estimate be "free from error"?
 title: Recording extra to be safe
 section: neutrality-and-conservatism
 
-Grizzly Inc.'s best estimate of its warranty obligation is \$70,000, but its controller records \$90,000 "to be safe." Does the conceptual framework support this, and what does it do to income?
+Warranty best estimate \$70,000, but \$90,000 recorded "to be safe."
+
+Supported by the conceptual framework? Effect on income?
 
 ???
 
@@ -100,7 +102,7 @@ This year's income is understated by \$20,000, and a later year's income is over
 title: Enhancing characteristics
 section: enhancing-characteristics
 
-What are the four enhancing qualitative characteristics?
+Four enhancing qualitative characteristics
 
 ???
 
@@ -113,7 +115,7 @@ What are the four enhancing qualitative characteristics?
 title: What verifiable means
 section: enhancing-characteristics
 
-Under the conceptual framework, what makes information verifiable, and must every observer agree completely?
+What makes information verifiable?
 
 ???
 
@@ -125,7 +127,7 @@ They need not agree completely.
 title: Comparability vs. consistency
 section: comparability-and-consistency
 
-What is the difference between comparability and consistency?
+Comparability vs. consistency
 
 ???
 
@@ -137,7 +139,7 @@ Comparability is not uniformity: forcing unlike items into one method makes diff
 title: Cost constraint
 section: the-cost-constraint
 
-What is the cost constraint, and is it a qualitative characteristic?
+Cost constraint
 
 ???
 
@@ -147,7 +149,7 @@ The benefits of reporting information should justify the costs of providing and 
 title: Asset and liability definitions
 section: balance-sheet-elements
 
-How does the current conceptual framework define an asset and a liability?
+Asset vs. liability: current definitions
 
 ???
 
@@ -161,7 +163,9 @@ The older definitions, which spoke of "probable" future benefits and sacrifices,
 title: Budget vs. customer deposit
 section: when-an-obligation-is-present
 
-At December 31, Year 1, Polar Co. has a \$90,000 repair budget for Year 2, approved by the board, and holds a \$15,000 customer deposit for goods to ship in January. Which is a liability?
+Board-approved \$90,000 repair budget for next year; \$15,000 customer deposit for goods Polar ships in January.
+
+Which is a liability?
 
 ???
 
@@ -173,7 +177,7 @@ The obligation need not be due yet, and its amount can be an estimate, but it mu
 title: Revenue vs. gain
 section: income-statement-elements
 
-What decides whether an increase in net assets from a sale is revenue or a gain?
+Revenue vs. gain on a sale: what decides?
 
 ???
 
@@ -183,7 +187,9 @@ What decides whether an increase in net assets from a sale is revenue or a gain?
 title: Comprehensive income from equity
 section: other-elements
 
-Kodiak Partners' equity rose \$90,000 during the year. Owners invested \$50,000 and received \$20,000 of distributions. What was comprehensive income?
+Equity up \$90,000. Owners invested \$50,000 and received \$20,000 of distributions.
+
+Comprehensive income?
 
 ???
 
@@ -195,7 +201,7 @@ Comprehensive income is the change in equity from **nonowner** sources, so take 
 title: Recognition criteria
 section: recognition-and-derecognition
 
-What three criteria must an item meet to be recognized in the financial statements?
+Recognizing an item: three criteria
 
 ???
 
@@ -209,7 +215,7 @@ All three are subject to the cost constraint and materiality. Relevance is no lo
 title: Recognition vs. disclosure
 section: recognition-and-derecognition
 
-What does it mean to recognize an item, and does disclosing its amount in the notes count?
+Recognition vs. note disclosure
 
 ???
 
@@ -221,7 +227,7 @@ Derecognition is the reverse: an item comes off the statements when it fails any
 title: Entry vs. exit price
 section: measurement
 
-What is the difference between an entry price and an exit price?
+Entry price vs. exit price
 
 ???
 
@@ -233,7 +239,7 @@ What is the difference between an entry price and an exit price?
 title: Entry and exit price systems
 section: measurement
 
-Both the entry price system and the exit price system start at cost. What does each do at later reporting dates?
+Entry price system vs. exit price system
 
 ???
 
@@ -245,7 +251,7 @@ Both the entry price system and the exit price system start at cost. What does e
 title: Measurement attributes
 section: measurement
 
-Which measurement attribute goes with each item: equipment at acquisition, equity securities, accounts receivable, and bonds payable at issuance?
+Measurement attributes: equipment, equities, receivables, bonds payable
 
 ???
 
@@ -260,7 +266,7 @@ Which measurement attribute goes with each item: equipment at acquisition, equit
 title: Four assumptions
 section: underlying-assumptions
 
-What four assumptions underlie financial reporting under GAAP?
+Financial reporting: four underlying assumptions
 
 ???
 
@@ -273,7 +279,7 @@ What four assumptions underlie financial reporting under GAAP?
 title: Going concern disclosure
 section: underlying-assumptions
 
-Substantial doubt exists, but management's plans alleviate it. Is disclosure still required?
+Substantial doubt alleviated: disclosure still required?
 
 ???
 
@@ -283,7 +289,7 @@ Substantial doubt exists, but management's plans alleviate it. Is disclosure sti
 title: Substantial doubt threshold
 section: evaluating-substantial-doubt
 
-When does substantial doubt about an entity's ability to continue as a going concern exist?
+Going concern: when does substantial doubt exist?
 
 ???
 
@@ -295,7 +301,9 @@ Management evaluates this for every annual and interim period.
 title: Going concern look-forward period
 section: evaluating-substantial-doubt
 
-Bear Co.'s December 31, Year 1, statements are issued on April 10, Year 2. A large loan matures on March 31, Year 3. Does the loan fall inside the going concern look-forward period?
+December 31, Year 1, statements issued April 10, Year 2. Loan due March 31, Year 3.
+
+In the going concern look-forward period?
 
 ???
 
@@ -305,7 +313,7 @@ Bear Co.'s December 31, Year 1, statements are issued on April 10, Year 2. A lar
 title: Management's plans
 section: evaluating-substantial-doubt
 
-What two things must both be probable before management's plans can alleviate substantial doubt?
+Plans that alleviate substantial doubt: two tests
 
 ???
 
@@ -318,7 +326,7 @@ Generally, a plan must have been approved before the statements are issued, so a
 title: Liquidation basis trigger
 section: evaluating-substantial-doubt
 
-Does substantial doubt move an entity to the liquidation basis of accounting?
+Does substantial doubt trigger the liquidation basis?
 
 ???
 
@@ -328,7 +336,9 @@ Does substantial doubt move an entity to the liquidation basis of accounting?
 title: Sole proprietor's personal costs
 section: economic-entity-versus-legal-entity
 
-A sole proprietorship earns \$200,000 of revenue and incurs \$130,000 of business expenses. It also pays \$10,000 on the owner's personal car loan. What is its net income?
+Sole proprietorship: revenue \$200,000, business expenses \$130,000, payments on owner's personal car loan \$10,000.
+
+Net income?
 
 ???
 
@@ -340,7 +350,7 @@ The business is a separate economic entity from its owner, even though a sole pr
 title: Expense recognition approaches
 section: expense-recognition-matching
 
-What are the three approaches to recognizing expenses, and what is an example of each?
+Recognizing expenses: three approaches
 
 ???
 
@@ -352,7 +362,9 @@ What are the three approaches to recognizing expenses, and what is an example of
 title: Cash-to-accrual revenue
 section: accrual-basis-vs-cash-basis
 
-Sloth Security collected \$200,000 from customers this year. Accounts receivable rose \$12,000, and unearned revenue rose \$4,000. What is accrual-basis revenue?
+Cash collected from customers \$200,000. Accounts receivable up \$12,000, unearned revenue up \$4,000.
+
+Accrual-basis revenue?
 
 ???
 
@@ -364,7 +376,9 @@ Add an increase in receivables (earned, not yet collected). Subtract an increase
 title: Cash-to-accrual expense
 section: accrual-basis-vs-cash-basis
 
-Panda Industries paid \$90,000 for operating costs this year. Accrued liabilities fell \$6,000, and prepaid expenses rose \$3,000. What is accrual-basis expense?
+Operating costs paid \$90,000. Accrued liabilities down \$6,000, prepaid expenses up \$3,000.
+
+Accrual-basis expense?
 
 ???
 

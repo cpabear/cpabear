@@ -6,7 +6,7 @@ chapter: aud-auditing-cash-and-investments
 title: Which banks to confirm
 section: confirming-cash
 
-To which banks does the auditor send confirmation requests, and why include one where the client closed its account?
+Bank confirmations: which banks?
 
 ???
 
@@ -16,7 +16,7 @@ To which banks does the auditor send confirmation requests, and why include one 
 title: What the standard bank form covers
 section: confirming-cash
 
-What does the standard bank confirmation form ask about, and which arrangements does the auditor confirm in separate letters?
+Standard bank confirmation form vs. separate letters
 
 ???
 
@@ -28,7 +28,7 @@ What does the standard bank confirmation form ask about, and which arrangements 
 title: Agreeing the bank reconciliation
 section: testing-the-bank-reconciliation
 
-When testing a year-end bank reconciliation, to what does the auditor agree the balance per bank and the balance per books?
+Testing a bank reconciliation: agree balances to what?
 
 ???
 
@@ -41,7 +41,7 @@ The auditor also recalculates the reconciliation.
 title: Cutoff bank statement
 section: testing-the-bank-reconciliation
 
-What is a cutoff bank statement, and who receives it?
+Cutoff bank statement
 
 ???
 
@@ -53,7 +53,7 @@ It is the key evidence for the outstanding checks and deposits in transit on the
 title: Finding omitted outstanding checks
 section: testing-the-bank-reconciliation
 
-An employee hides a cash shortage by leaving checks off the outstanding check list. Which test finds the omission?
+Test for checks left off the outstanding check list
 
 ???
 
@@ -65,7 +65,9 @@ Tracing only the checks already on the list will never find it. Omitted checks u
 title: Adjusted bank balance
 section: testing-the-bank-reconciliation
 
-Koala Co.'s balance per bank is \$260,000, outstanding checks are \$35,000, and deposits in transit are \$20,000. What balance should the general ledger show?
+Balance per bank \$260,000, outstanding checks \$35,000, deposits in transit \$20,000.
+
+Correct general ledger balance?
 
 ???
 
@@ -77,7 +79,7 @@ Subtract outstanding checks and add deposits in transit.
 title: Proof of cash
 section: proof-of-cash
 
-What does a proof of cash reveal that a year-end bank reconciliation cannot?
+Proof of cash: what a bank reconciliation misses
 
 ???
 
@@ -89,7 +91,9 @@ A proof of cash reconciles four columns: beginning balance, receipts, disburseme
 title: Receipts in a proof of cash
 section: proof-of-cash
 
-The bank credited deposits of \$400,000 in December. Deposits in transit were \$20,000 on November 30 and \$50,000 on December 31. What should December receipts per books be?
+December bank deposits \$400,000. Deposits in transit: beginning \$20,000, ending \$50,000.
+
+December receipts per books?
 
 ???
 
@@ -101,7 +105,9 @@ Subtract the beginning deposits in transit (booked last month) and add the endin
 title: Disbursements in a proof of cash
 section: proof-of-cash
 
-The bank paid \$300,000 of checks in December. Outstanding checks were \$40,000 on November 30 and \$25,000 on December 31. What should December disbursements per books be?
+December checks paid by bank \$300,000. Outstanding checks: beginning \$40,000, ending \$25,000.
+
+December disbursements per books?
 
 ???
 
@@ -113,7 +119,7 @@ Subtract the beginning outstanding checks (booked last month) and add the ending
 title: Lapping
 section: lapping
 
-What is lapping, and which combination of duties makes it possible?
+Lapping: what it is, and duties that allow it
 
 ???
 
@@ -125,7 +131,7 @@ It takes an employee who **handles cash receipts and can also post to customer a
 title: Procedures that detect lapping
 section: lapping
 
-Which comparison detects lapping, and what else can expose it?
+Procedures that detect lapping
 
 ???
 
@@ -137,7 +143,7 @@ Compare the names, dates, and amounts on **detailed deposit slips** (or the remi
 title: Kiting
 section: kiting
 
-What is kiting, and what does it do to year-end cash?
+Kiting, and its effect on year-end cash
 
 ???
 
@@ -149,11 +155,11 @@ Kiting can also conceal a shortage in one account.
 title: Reading a bank transfer schedule
 section: kiting
 
-On a bank transfer schedule, which transfer signals kiting?
+Transfer dates booked: which signals kiting?
 
-- **A:** disbursement booked 12/31, receipt booked 12/31
-- **B:** disbursement booked 1/2, receipt booked 12/30
-- **C:** disbursement booked 12/30, receipt booked 1/2
+- **A:** paid 12/31, received 12/31
+- **B:** paid 1/2, received 12/30
+- **C:** paid 12/30, received 1/2
 
 ???
 
@@ -165,7 +171,7 @@ A is fine. C understates cash: a cutoff error, not kiting.
 title: Holding checks at year-end
 section: holding-checks-at-year-end
 
-A company records checks to vendors in December but does not release them until January. What does this do to the current ratio when it is above 1 to 1?
+Recorded checks held past year-end: effect on a current ratio above 1
 
 ???
 
@@ -177,7 +183,9 @@ The correction restores both cash and accounts payable at year-end.
 title: Current ratio after correcting held checks
 section: holding-checks-at-year-end
 
-Polar Inc.'s books show current assets of \$500,000 and current liabilities of \$200,000. It recorded \$100,000 of vendor checks in December but held them until January. What is the correct current ratio?
+Current assets \$500,000, current liabilities \$200,000. Recorded vendor checks still held at year-end \$100,000.
+
+Correct current ratio?
 
 ???
 
@@ -189,7 +197,7 @@ The clue is a large amount of late-December checks still unpaid at the end of th
 title: When to inspect securities on hand
 section: existence-rights-and-classification
 
-A client keeps some securities in its own vault. When does the auditor inspect them, and why?
+Securities in the client's vault: when to inspect
 
 ???
 
@@ -201,7 +209,7 @@ Securities held by a broker, bank, or trustee are confirmed with the custodian i
 title: Evidence for held-to-maturity
 section: existence-rights-and-classification
 
-What must be true for a debt security to be carried as held-to-maturity, and what three sources of evidence does the auditor use?
+Held-to-maturity classification: three evidence sources
 
 ???
 
@@ -215,7 +223,7 @@ The entity must have the **positive intent and ability** to hold it to maturity.
 title: Equity method earnings
 section: equity-method-investments
 
-What is the main evidence for an entity's share of earnings from an equity method investee, and what if it is unaudited?
+Equity method earnings: main audit evidence
 
 ???
 
@@ -227,7 +235,7 @@ If the statements are unaudited, or the report is not satisfactory, the auditor 
 title: Audit work by fair value level
 section: fair-value-audit-considerations
 
-What is the auditor's main procedure for the fair value of a Level 1, a Level 2, and a Level 3 security?
+Auditing fair value: Level 1, Level 2, Level 3
 
 ???
 
@@ -239,7 +247,7 @@ What is the auditor's main procedure for the fair value of a Level 1, a Level 2,
 title: Testing an exchange-traded stock
 section: fair-value-audit-considerations
 
-Kodiak Co. holds shares traded on a stock exchange. What two steps test their recorded fair value at December 31?
+Exchange-traded stock: two steps to test fair value
 
 ???
 
@@ -250,7 +258,9 @@ Kodiak Co. holds shares traded on a stock exchange. What two steps test their re
 title: Market decline after year-end
 section: fair-value-audit-considerations
 
-A security's quoted price falls 30% in February, before the auditor's report is issued. Was the December 31 fair value wrong?
+Quoted price falls 30% in February, before the auditor's report.
+
+December 31 fair value wrong?
 
 ???
 
@@ -260,7 +270,7 @@ A security's quoted price falls 30% in February, before the auditor's report is 
 title: A persuasive broker quote
 section: pricing-services-and-broker-quotes
 
-What four features make a broker quote most persuasive as evidence of fair value?
+Four features of a persuasive broker quote
 
 ???
 
@@ -275,7 +285,7 @@ An indicative, nonbinding quote is weaker.
 title: Relevance of a pricing service's price
 section: pricing-services-and-broker-quotes
 
-A pricing service bases its price on market trades. Which trades make the strongest evidence of fair value?
+Pricing service: trades that are the strongest evidence
 
 ???
 
@@ -285,7 +295,7 @@ Trades of the **identical security in an active market**. Trades of similar secu
 title: Management's adjustment to an outside price
 section: pricing-services-and-broker-quotes
 
-Management takes a broker quote and subtracts a discount for lack of marketability. How does the auditor treat the adjustment?
+Management discounts a broker quote: how to treat it
 
 ???
 
@@ -295,7 +305,7 @@ As a **significant assumption**. The auditor asks why it was made, obtains evide
 title: Entire decline in a bond's value
 section: credit-losses-on-debt-securities
 
-An available-for-sale bond's fair value is below its amortized cost. When does the entire decline go to earnings?
+AFS bond: when the entire decline goes to earnings
 
 ???
 
@@ -307,7 +317,9 @@ The auditor looks for evidence in minutes, a written representation, cash flow f
 title: Splitting a bond's decline in value
 section: credit-losses-on-debt-securities
 
-Kodiak's available-for-sale bond has an amortized cost of \$500,000, a fair value of \$430,000, and expected cash flows with a present value of \$480,000. Kodiak does not intend, and will not need, to sell. Where does the decline go?
+AFS bond: amortized cost \$500,000, fair value \$430,000, PV of expected cash flows \$480,000. No intent or need to sell.
+
+Where does the decline go?
 
 ???
 

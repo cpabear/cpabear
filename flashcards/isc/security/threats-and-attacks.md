@@ -6,7 +6,7 @@ chapter: isc-threats-and-attacks
 title: Internal vs. external threats
 section: types-of-threat-agents
 
-A temporary worker's login still works two months after the job ended, and the worker uses it to copy customer lists. Is this an internal or an external threat?
+Ex-temp misuses a still-active login: internal or external threat?
 
 ???
 
@@ -18,7 +18,7 @@ A careless employee who means no harm is an internal threat too.
 title: Advanced persistent threat
 section: types-of-threat-agents
 
-What marks an advanced persistent threat (APT), and what is it usually after?
+Advanced persistent threat (APT)
 
 ???
 
@@ -30,7 +30,7 @@ At the other end are script kiddies: inexperienced attackers using ready-made to
 title: White-hat, gray-hat, and black-hat hackers
 section: types-of-threat-agents
 
-A hacker probes a company's website without permission, finds a flaw, and means no harm. Is this a white-hat, gray-hat, or black-hat hacker?
+Hacker with no permission, no ill intent: which hat?
 
 ???
 
@@ -42,7 +42,7 @@ A hacker probes a company's website without permission, finds a flaw, and means 
 title: Attack through a stolen password
 section: stolen-credentials-and-recruited-insiders
 
-An attacker phishes a controller's password and signs in with it to change records. The logs show the controller's user ID. Is the threat agent internal or external?
+Attacker uses a controller's phished password: internal or external?
 
 ???
 
@@ -54,7 +54,7 @@ If carelessness let the password go, the controller is also an unintentional int
 title: Recruited insider
 section: stolen-credentials-and-recruited-insiders
 
-A competitor pays an employee to copy trade secrets. How many threat agents are there, and how is each classified?
+Competitor pays an employee for secrets: how many threat agents?
 
 ???
 
@@ -66,7 +66,7 @@ Least privilege, segregation of duties, and background checks answer people who 
 title: Six months inside a network
 section: types-of-threat-agents
 
-For six months, a well-funded attacker has hidden in a manufacturer's network, using custom malware to copy files about a secret production process. What kind of threat agent is this, and is it likely internal or external?
+Hid six months, custom malware, copied secrets: threat agent?
 
 ???
 
@@ -78,7 +78,13 @@ The signs are the long, stealthy presence, the custom malware, the focus on inte
 title: Physical attacks and their defenses
 section: physical-attacks
 
-Name each physical attack and a defense against it: (a) following an employee through a secured door, (b) reading a password over someone's shoulder, (c) searching a company's trash.
+Physical attack?
+
+(a) Following staff in
+
+(b) Reading over shoulders
+
+(c) Searching trash
 
 ???
 
@@ -92,7 +98,7 @@ Name each physical attack and a defense against it: (a) following an employee th
 title: DDoS attack
 section: distributed-denial-of-service-ddos
 
-Which does a distributed denial of service (DDoS) attack target: confidentiality, integrity, or availability? Where does its traffic usually come from?
+DDoS: confidentiality, integrity, or availability?
 
 ???
 
@@ -104,7 +110,7 @@ The traffic usually comes from a **botnet**, a network of compromised computers 
 title: Virus, worm, and Trojan horse
 section: malware
 
-How do a virus, a worm, and a Trojan horse each spread?
+Virus vs. worm vs. Trojan horse
 
 ???
 
@@ -116,7 +122,7 @@ How do a virus, a worm, and a Trojan horse each spread?
 title: Code triggered by an event
 section: logic-bombs-and-fileless-malware
 
-A programmer hides code that deletes files if the programmer's name ever leaves the payroll. What is this called, and which controls answer it?
+Code that deletes files if its author leaves: name?
 
 ???
 
@@ -128,7 +134,7 @@ Prompt removal of access when someone leaves matters too.
 title: Fileless malware
 section: logic-bombs-and-fileless-malware
 
-Why does signature-based antivirus software miss fileless malware, and what kind of tool can catch it?
+Why does antivirus miss fileless malware?
 
 ???
 
@@ -140,7 +146,7 @@ It **writes no program file to disk**. It runs in memory through tools already i
 title: Targeted email attacks
 section: social-engineering
 
-How do spear phishing, whaling, and business email compromise differ?
+Spear phishing vs. whaling vs. business email compromise
 
 ???
 
@@ -152,7 +158,7 @@ How do spear phishing, whaling, and business email compromise differ?
 title: The executive in an email attack
 section: social-engineering
 
-What part does the executive play in a whaling attack, and what part in a business email compromise?
+Executive's part: whaling vs. business email compromise
 
 ???
 
@@ -164,7 +170,13 @@ In **business email compromise**, the executive may be the **disguise**: the att
 title: Other social engineering attacks
 section: social-engineering
 
-Name each attack: (a) a text message with a fake delivery link, (b) a phone call from a fake help desk asking for a password, (c) an infected USB drive left in a parking lot.
+Attack name?
+
+(a) Fake link by text
+
+(b) Fake help desk call
+
+(c) Infected USB left outside
 
 ???
 
@@ -180,7 +192,7 @@ An invented story used to win trust, such as the fake help desk's, is **pretexti
 title: Right address, fake site
 section: pharming-and-watering-hole-attacks
 
-A user types a bank's correct web address and lands on a fake site. What attack is this, and why does phishing training not help?
+Right address typed, fake site reached: attack?
 
 ???
 
@@ -192,7 +204,7 @@ The defenses protect the lookup: DNSSEC, control over who can change DNS records
 title: Attack through a trusted website
 section: pharming-and-watering-hole-attacks
 
-Attackers infect an industry association's website because Grizzly Inc.'s engineers visit it often. What is this attack called, and what are the main defenses?
+Infecting a site the targets often visit: attack?
 
 ???
 
@@ -206,7 +218,7 @@ In pharming, by contrast, the site the user reaches is a fake.
 title: Phone that loses service
 section: web-application-and-mobile-device-attacks
 
-An employee's phone suddenly loses mobile service while still in the employee's hand, and then the employee's accounts are taken over. What attack is this, and which login codes resist it?
+Phone loses service, then accounts are taken: attack?
 
 ???
 
@@ -218,7 +230,13 @@ Codes from an **authenticator app** or a **hardware security key** resist it, be
 title: Telling password attacks apart
 section: password-attacks
 
-Name each password attack: (a) trying every combination on one account, (b) trying one common password on thousands of accounts, (c) trying username and password pairs stolen from another site.
+Password attack?
+
+(a) All combinations
+
+(b) One password, many IDs
+
+(c) Stolen logins reused
 
 ???
 
@@ -234,7 +252,9 @@ A **dictionary attack** narrows brute force to common words and passwords and th
 title: Password spraying and lockout
 section: password-attacks
 
-Accounts lock after 5 failed attempts. An attacker tries 4 common passwords on each of 1,500 accounts, one password an hour. How many guesses does the attacker get, and how many accounts lock?
+Lockout after 5 failures. Attacker tries 4 passwords on each of 1,500 accounts, one an hour.
+
+Guesses? Lockouts?
 
 ???
 
@@ -246,7 +266,7 @@ The defenses must work across accounts: multi-factor authentication, screening n
 title: SQL injection vs. cross-site scripting
 section: cyber-attack-techniques
 
-Where does the injected code act in a SQL injection attack, and where in a cross-site scripting (XSS) attack? What prevents both?
+SQL injection vs. XSS
 
 ???
 
@@ -260,7 +280,7 @@ Where does the injected code act in a SQL injection attack, and where in a cross
 title: Buffer overflow vs. return-oriented programming
 section: cyber-attack-techniques
 
-How does a buffer overflow differ from return-oriented programming?
+Buffer overflow vs. return-oriented programming
 
 ???
 
@@ -272,7 +292,7 @@ A **buffer overflow** sends more data than a memory buffer can hold, overwriting
 title: Telling two attack techniques apart
 section: cyber-attack-techniques
 
-Which technique resends captured authentication data, and which leaks data through a path not meant for communication? What defeats the first?
+Replay attack vs. covert channel
 
 ???
 
@@ -284,7 +304,9 @@ Which technique resends captured authentication data, and which leaks data throu
 title: Simultaneous gift card orders
 section: race-conditions-in-practice
 
-A gift card holds \$80. An attacker sends four \$80 orders at once, and the store approves each before any new balance is saved. What is this flaw, and how much does the store lose?
+Gift card holds \$80. Four \$80 orders sent at once are all approved.
+
+Flaw, and store's loss?
 
 ???
 
@@ -296,7 +318,7 @@ It exploits the gap between checking a condition and acting on it. Input validat
 title: Stages of a cyber-attack
 section: stages-of-a-cyber-attack
 
-What are the six stages of a cyber-attack, in order?
+Cyber-attack: six stages in order
 
 ???
 
@@ -313,7 +335,15 @@ The earlier the defender breaks the chain, the less damage the attack does.
 title: Placing actions in attack stages
 section: stages-of-a-cyber-attack
 
-Name the stage of a cyber-attack: (a) installing a backdoor, (b) moving from a clerk's account to administrator rights, (c) collecting employee names from social media, (d) moving through the network to copy files.
+Attack stage?
+
+(a) Backdoor
+
+(b) Clerk to admin rights
+
+(c) Researches staff
+
+(d) Copies files
 
 ???
 
@@ -329,7 +359,7 @@ Name the stage of a cyber-attack: (a) installing a backdoor, (b) moving from a c
 title: Logs an attacker could erase
 section: covering-tracks-and-protecting-logs
 
-An attacker with administrator rights clears a server's log. What control, already in place, would preserve the evidence?
+Protecting logs from an attacker with admin rights
 
 ???
 
@@ -341,7 +371,7 @@ Clearing a log should also set off an alert.
 title: Log kept on its own server
 section: covering-tracks-and-protecting-logs
 
-A server's activity log is kept only on that server. Why is it weak evidence of what happened there?
+Log kept only on its own server: why weak evidence?
 
 ???
 
@@ -351,7 +381,7 @@ Whoever **controls the system controls its log**. An attacker with administrator
 title: Devices that call out for instructions
 section: stages-of-a-cyber-attack
 
-Compromised devices contact unknown outside addresses for instructions. Which step of the Cyber Kill Chain is this, and which of the six stages of a cyber-attack does it correspond to?
+Devices call out for instructions: Cyber Kill Chain step?
 
 ???
 
@@ -361,7 +391,7 @@ The **command and control** step, which corresponds to **maintaining access**.
 title: Exposed cloud storage
 section: cloud-environments
 
-Panda Industries' cloud storage holding customer records can be read by anyone on the internet. What cloud risk is this, and whose responsibility is it?
+Panda's cloud storage is open to the internet: which risk?
 
 ???
 
@@ -371,7 +401,7 @@ Panda Industries' cloud storage holding customer records can be read by anyone o
 title: Controls around IoT devices
 section: internet-of-things-iot
 
-Many Internet of Things (IoT) devices cannot run security software. What three controls protect them from the outside?
+IoT devices: three controls
 
 ???
 
@@ -381,11 +411,23 @@ Many Internet of Things (IoT) devices cannot run security software. What three c
 
 Devices left with default passwords are often drafted into botnets for DDoS attacks.
 
+## man-in-the-middle
+title: Man-in-the-middle attack
+section: mobile-technologies
+
+Man-in-the-middle attack
+
+???
+
+An attacker **intercepts traffic** between two parties, such as an employee and the company's email server.
+
+Public Wi-Fi exposes devices to it. A **VPN** protects the traffic by encrypting it.
+
 ## evil-twin
 title: Evil twin access point
 section: evil-twin-access-points
 
-A hotel's Wi-Fi has a posted password. Does that password protect a guest from an evil twin access point, and what control does?
+Does a posted hotel Wi-Fi password stop an evil twin?
 
 ???
 
@@ -397,7 +439,7 @@ An **always-on VPN** protects the guest by encrypting the traffic. On a company'
 title: Blaming the cloud provider
 section: cloud-environments
 
-Anyone with the URL can open Polar Inc.'s cloud storage of employee Social Security numbers, with no login. Polar says its cloud provider must fix this. Is Polar right?
+Polar's cloud storage needs no login: must the provider fix it?
 
 ???
 
@@ -407,7 +449,7 @@ Anyone with the URL can open Polar Inc.'s cloud storage of employee Social Secur
 title: Sensors that contact strangers
 section: internet-of-things-iot
 
-A smart building's sensors still have their factory-default passwords, and several are sending traffic to unknown outside addresses. What has likely happened?
+Default-password sensors contact unknown addresses: why?
 
 ???
 
@@ -417,7 +459,7 @@ Attackers used the **default credentials** to take over the devices and have lik
 title: STRIDE threats and what they defeat
 section: threat-modeling-and-the-threat-landscape
 
-What six types of threat does STRIDE name, and which security property does each defeat?
+STRIDE: six threats and the property each defeats
 
 ???
 
@@ -434,7 +476,7 @@ What six types of threat does STRIDE name, and which security property does each
 title: Prompt injection vs. data poisoning
 section: threat-modeling-and-the-threat-landscape
 
-Two attacks target AI tools themselves. How does prompt injection differ from data poisoning?
+Prompt injection vs. data poisoning
 
 ???
 
@@ -446,7 +488,7 @@ Two attacks target AI tools themselves. How does prompt injection differ from da
 title: Control against a deepfake payment request
 section: threat-modeling-and-the-threat-landscape
 
-On a video call, a convincing deepfake of the CFO orders an urgent wire to a new payee. What control works even if the employee is fooled?
+Control that stops a deepfake CFO's urgent wire
 
 ???
 

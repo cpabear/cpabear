@@ -6,7 +6,9 @@ chapter: tcp-reviewing-basis-schedules
 title: Losses entered before distributions
 section: solution
 
-An S corporation shareholder has \$50,000 of stock basis after the year's income, and no debt basis. The K-1 shows a \$45,000 distribution and a \$30,000 loss. A draft takes the loss first and reports a \$25,000 gain. What is correct?
+S corp stock basis \$50,000 after income, no debt basis. Distribution \$45,000, loss \$30,000.
+
+Gain and loss deduction?
 
 ???
 
@@ -18,7 +20,9 @@ The loss is limited to that \$5,000, and \$25,000 is suspended.
 title: Debt basis entered at the loan balance
 section: solution
 
-A shareholder's \$60,000 loan to an S corporation ended last year with \$35,000 of debt basis. No principal has been repaid. The draft starts this year at \$60,000. What should it start at, and what does the error do?
+S corp still owes a shareholder \$60,000. Debt basis ended last year at \$35,000, but the draft starts at \$60,000.
+
+Right start? Error's effect?
 
 ???
 
@@ -30,7 +34,9 @@ Only a net increase restores the reduction.
 title: Splitting a limited loss among items
 section: solution
 
-An S corporation shareholder has \$30,000 of stock and debt basis left for losses. The K-1 shows a \$45,000 ordinary loss and \$5,000 of charitable contributions. How much of each is allowed, and what happens to the rest?
+S corp basis left \$30,000. K-1: \$45,000 ordinary loss, \$5,000 charitable contributions.
+
+Allowed of each, and the rest?
 
 ???
 
@@ -42,7 +48,7 @@ The other \$18,000 and \$2,000 are suspended, each keeping its **character**.
 title: Stock distributed by an S corporation
 section: danas-basis-and-holding-period-in-the-distributed-stock
 
-An S corporation distributes appreciated stock of a private company to a shareholder in a nonliquidating distribution. What are the shareholder's basis and holding period in the stock?
+Appreciated stock distributed by an S corp: basis and holding period
 
 ???
 
@@ -54,7 +60,7 @@ The S corporation recognizes the built-in gain, so the shareholder starts fresh.
 title: Stock distributed by a partnership
 section: danas-basis-and-holding-period-in-the-distributed-stock
 
-A partnership distributes appreciated stock of a private company to a partner in a nonliquidating distribution. What are the partner's basis and holding period in the stock?
+Stock distributed by a partnership, nonliquidating: basis and holding period
 
 ???
 
@@ -66,7 +72,9 @@ The partnership recognizes no gain, so the gain stays in the property.
 title: Refinancing recourse with nonrecourse debt
 section: solution-1
 
-A general partner with a 40% profit share bears all the risk on a \$120,000 recourse loan. The partnership replaces it with a \$120,000 nonrecourse loan shared by profits. What goes on the partner's basis schedule?
+General partner, 40% of profits, bears all of a \$120,000 recourse loan, replaced by an equal nonrecourse loan.
+
+Basis schedule entry?
 
 ???
 
@@ -78,7 +86,9 @@ The trap is making no entry because the partnership's **total** debt did not cha
 title: Tying code D to the liability lines
 section: solution-1
 
-A partner's share of partnership liabilities in item K1 falls from \$90,000 to \$70,000. During the year the partnership also assumed \$15,000 of the partner's own debt. What deemed distribution should box 19, code D, show?
+Item K1 liabilities fall from \$90,000 to \$70,000. Partnership assumed \$15,000 of the partner's own debt.
+
+Box 19, code D amount?
 
 ???
 
@@ -90,7 +100,9 @@ If the liability lines on the basis schedule do not net to this amount, a line i
 title: Distributions that use up basis
 section: solution-1
 
-A partner with \$40,000 of basis receives \$30,000 of cash, \$18,000 of deemed cash, and land with a \$10,000 basis to the partnership, in a nonliquidating distribution. What are the partner's gain and basis in the land?
+Partner's basis \$40,000. Nonliquidating: \$30,000 cash, \$18,000 deemed cash, land (inside basis \$10,000).
+
+Gain, and basis in the land?
 
 ???
 
@@ -101,7 +113,9 @@ A partner with \$40,000 of basis receives \$30,000 of cash, \$18,000 of deemed c
 title: Excess cash in a loss year
 section: solution-1
 
-A partner's cash distributions exceed outside basis by \$8,000. The partner's share of the same year's loss is \$12,000. What gain and loss does the partner report?
+Partner's cash distributions exceed outside basis by \$8,000. Share of the year's loss \$12,000.
+
+Gain and loss reported?
 
 ???
 
@@ -113,7 +127,9 @@ Distributions claim basis before losses do, so a partner can have a gain and a s
 title: Computing a Section 734(b) adjustment
 section: the-734b-adjustment
 
-A partnership with a Section 754 election distributes cash, on which a partner recognizes a \$6,000 gain, and stock with a \$9,000 basis, which the partner takes at zero. What is the partnership's adjustment, and who benefits?
+Section 754 election. Partner has a \$6,000 gain on cash, takes stock (basis \$9,000) at zero.
+
+Partnership's adjustment, and who benefits?
 
 ???
 
@@ -125,7 +141,9 @@ It benefits **all the partners**. Without the election, that basis simply drops 
 title: Amount at risk with a seller's note
 section: solution-2
 
-A limited partner's \$70,000 basis includes \$30,000 of a nonrecourse note to the seller of the partnership's warehouse. The rest is the partner's own cash. How much is at risk?
+Limited partner's \$70,000 basis: \$30,000 of a seller's nonrecourse note on a warehouse, the rest own cash.
+
+Amount at risk?
 
 ???
 
@@ -137,7 +155,9 @@ A bank's nonrecourse mortgage on the warehouse could qualify, and would count fo
 title: Rental loss allowed to a limited partner
 section: solution-2
 
-A limited partner's \$50,000 rental loss has cleared the basis and at-risk limits. The partner also has \$20,000 of net income from a rental house and \$10,000 of interest and dividends. How much of the loss is allowed this year?
+Limited partner: \$50,000 rental loss, \$20,000 rental house income, \$10,000 interest and dividends.
+
+Loss allowed this year?
 
 ???
 
@@ -149,7 +169,9 @@ Interest and dividends are **portfolio income, never passive**. And a limited pa
 title: Computing an excess business loss
 section: solution-2
 
-A single owner has \$400,000 of business deductions left after the passive limit, \$50,000 of business income, and \$150,000 of W-2 wages. The threshold is \$256,000. What is the excess business loss, and where does it go?
+Business deductions \$400,000, business income \$50,000, W-2 wages \$150,000, threshold \$256,000.
+
+Excess business loss, and where it goes?
 
 ???
 
@@ -161,7 +183,9 @@ The excess becomes part of the **net operating loss carryforward** to next year.
 title: At-risk amount after a passive suspension
 section: solution-2
 
-A partner has \$50,000 at risk. A \$50,000 loss clears the at-risk limit, but the passive rules suspend \$35,000 of it. What is the ending amount at risk?
+\$50,000 at risk. A \$50,000 loss clears that limit, but \$35,000 of it is suspended as passive.
+
+Ending amount at risk?
 
 ???
 
@@ -173,7 +197,7 @@ Reducing it by only the \$15,000 deducted is the usual error.
 title: What releases each suspended loss
 section: solution-2
 
-A draft carries forward one line, "suspended losses". Why should it be split among the basis, at-risk, and passive limits?
+Suspended basis, at-risk, and passive losses: what releases each
 
 ???
 
@@ -187,7 +211,7 @@ Each amount comes back only under **its own limit**:
 title: Gains the K-1 does not show
 section: review-checklist
 
-What four gains can a basis review turn up that the K-1 does not report as gain?
+Basis review: four gains not on the K-1
 
 ???
 

@@ -6,7 +6,7 @@ chapter: isc-security-testing
 title: Evaluating an awareness program
 section: procedures-to-understand-and-evaluate-the-program
 
-What five procedures can a CPA use to understand and evaluate an entity's security awareness training program?
+Evaluating security awareness training: five procedures
 
 ???
 
@@ -20,7 +20,7 @@ What five procedures can a CPA use to understand and evaluate an entity's securi
 title: Reading phishing simulation results
 section: procedures-to-understand-and-evaluate-the-program
 
-In an entity's phishing simulations, what trends in the click rate and the reporting rate suggest that security awareness training is working?
+Phishing simulation trends that show training works
 
 ???
 
@@ -32,7 +32,11 @@ A flat click rate, even with high course completion, suggests the training is no
 title: Flaws in an awareness program
 section: common-deficiencies
 
-In a SOC 2® examination, (a) 12% of employees missed the year's required security training, and (b) the program has no way to test whether employees can spot phishing. How is each finding classified?
+SOC 2®: how is each finding classified?
+
+(a) 12% of staff missed required training
+
+(b) No test of whether staff can spot phishing
 
 ???
 
@@ -44,7 +48,9 @@ In a SOC 2® examination, (a) 12% of employees missed the year's required securi
 title: Training completion rate
 section: testing-completion-against-the-hr-roster
 
-A training system shows 380 of 400 enrolled people completed the course. All are current employees. HR lists 420 employees, and the policy also covers 55 contractors. What is the completion rate?
+Policy covers 420 employees and 55 contractors. 400 enrolled, 380 trained.
+
+Completion rate?
 
 ???
 
@@ -56,7 +62,7 @@ The system's 95% leaves out the 75 people who were never enrolled.
 title: Population for a training test
 section: testing-completion-against-the-hr-roster
 
-Why should a CPA compare the training system's enrollment with HR's roster and the contractor list before relying on its completion report?
+Why check training enrollment against HR's roster?
 
 ???
 
@@ -68,7 +74,7 @@ An independent list of everyone the policy covers makes the population complete.
 title: Flat phishing click rate
 section: common-deficiencies
 
-A company's phishing click rate has stayed at 22% for a year, though employees who click must take extra training. What four questions should a CPA ask about the training?
+Phishing click rate flat at 22% despite extra training: four questions to ask
 
 ???
 
@@ -81,7 +87,7 @@ A company's phishing click rate has stayed at 22% for a year, though employees w
 title: Improving a phishing program
 section: what-an-effective-program-includes
 
-Training is not lowering an entity's phishing click rate. What changes might a CPA recommend?
+Phishing click rate not falling: four training fixes
 
 ???
 
@@ -94,7 +100,7 @@ Training is not lowering an entity's phishing click rate. What changes might a C
 title: Elements of a finding
 section: security-assessment-reports
 
-What five elements should each finding in a security assessment report contain, and what question does each answer?
+Security finding: five elements
 
 ???
 
@@ -108,7 +114,13 @@ What five elements should each finding in a security assessment report contain, 
 title: Labeling parts of a finding
 section: security-assessment-reports
 
-Label each statement as a finding's condition, criteria, cause, or effect: (a) "Policy requires weekly backups to be tested," (b) "The task had no assigned owner," (c) "No test was run for five weeks."
+Finding element?
+
+(a) Weekly backup test policy
+
+(b) No task owner
+
+(c) No test in five weeks
 
 ???
 
@@ -124,7 +136,7 @@ The missing element is the effect, such as the risk that data could not be resto
 title: What a recommendation should fix
 section: writing-recommendations
 
-Testing finds three former employees with active accounts, because HR never tells IT about departures. Which recommendation is better: disable the three accounts, or have HR's system notify IT of each departure automatically?
+HR never tells IT who left: disable three old accounts or automate notices?
 
 ???
 
@@ -136,7 +148,9 @@ Where possible, replace a step that depends on memory with one the system enforc
 title: Rating a finding
 section: rating-findings-by-likelihood-and-impact
 
-Polar Co. multiplies likelihood by impact (each 1 to 5): 5-9 is medium, 10-16 high, and 20-25 critical. A weakness scores 4 and 4. Monitoring then cuts the likelihood to 2. What are the two ratings?
+Likelihood × impact: 5-9 medium, 10-16 high, 20-25 critical. 4 × 4, then monitoring cuts likelihood to 2.
+
+Both ratings?
 
 ???
 
@@ -148,7 +162,7 @@ A compensating control such as monitoring lowers **likelihood**. **Impact** depe
 title: Closing a finding
 section: following-up-on-findings
 
-Management marks the ticket for a security finding closed and says the problem is fixed. Is that enough to close the finding?
+Is management's word enough to close a finding?
 
 ???
 
@@ -160,7 +174,7 @@ Management's statement is where follow-up starts, not where it ends.
 title: Choosing items for a retest
 section: following-up-on-findings
 
-Six late access removals led to a new HR-to-IT workflow. To retest, should the auditor look at those six accounts or at departures after the workflow went live?
+Six late access removals, then a new workflow: retest those six or later departures?
 
 ???
 
@@ -172,7 +186,7 @@ A control that operates quarterly cannot be retested until at least one quarter 
 title: Steps in a walkthrough
 section: walkthroughs-of-it-security-procedures
 
-What are the six steps of a walkthrough of an IT security procedure?
+IT security walkthrough: six steps
 
 ???
 
@@ -189,7 +203,7 @@ The core of it is comparing what people do with what policy requires.
 title: When practice differs from policy
 section: walkthroughs-of-it-security-procedures
 
-A walkthrough finds that practice differs from the documented policy. What three explanations should the CPA consider before recommending a fix?
+Practice differs from policy: three explanations
 
 ???
 
@@ -203,7 +217,7 @@ Each leads to a different recommendation, so ask why the difference exists.
 title: Walking through risk management
 section: walking-through-it-risk-management
 
-What is the best starting point for a walkthrough of an entity's IT risk management process, and what does the CPA trace?
+IT risk management walkthrough: where to start
 
 ???
 
@@ -215,7 +229,7 @@ An annual assessment done on time can still miss a system that went live since t
 title: Testing removal of access
 section: choosing-where-to-start-a-trace
 
-To test whether everyone who left lost their access, should a CPA select from HR's list of departures or from IT's tickets for removed access?
+Did everyone who left lose access: sample HR's list or IT's tickets?
 
 ???
 
@@ -227,7 +241,7 @@ IT's tickets show only removals that happened. A departure that never reached IT
 title: Finding access that should not exist
 section: choosing-where-to-start-a-trace
 
-A CPA wants to find accounts that were set up outside the normal process. Where should the trace start, and what is each item matched to?
+Finding unapproved accounts: where to start tracing
 
 ???
 
@@ -239,7 +253,7 @@ Starting from HR's records would miss test accounts, vendor accounts, and contra
 title: Penetration test types
 section: using-vulnerability-scans-and-penetration-tests
 
-Penetration testers receive a standard user account and a network diagram, but no source code. What type of test is this, and what are the other two types?
+Pen test with a user account but no source code: type?
 
 ???
 
@@ -252,7 +266,7 @@ Penetration testers receive a standard user account and a network diagram, but n
 title: Criteria for scans and penetration tests
 section: using-vulnerability-scans-and-penetration-tests
 
-In the Trust Services Criteria, vulnerability scans and penetration tests appear in the points of focus of two different criteria, CC7.1 (system operations) and CC4.1 (monitoring activities). Which goes with which?
+CC7.1 or CC4.1: vulnerability scans? Penetration tests?
 
 ???
 
@@ -264,7 +278,7 @@ In the Trust Services Criteria, vulnerability scans and penetration tests appear
 title: Using the entity's scans and tests
 section: using-vulnerability-scans-and-penetration-tests
 
-A CPA usually inspects an entity's vulnerability scan and penetration test reports rather than running the tests. What four questions should the CPA ask?
+Scan and pen test reports: four questions to ask
 
 ???
 
@@ -277,7 +291,15 @@ A CPA usually inspects an entity's vulnerability scan and penetration test repor
 title: Testing remediation deadlines
 section: testing-remediation-deadlines
 
-Policy: fix high findings within 30 days. Which are deviations: (a) clean rescan on day 21, (b) ticket closed on day 25 but still in the day 40 scan, (c) open at period-end on day 12, (d) risk accepted on day 45?
+30-day fix limit: deviations?
+
+(a) Clean rescan day 21
+
+(b) Ticket closed day 25, in day 40 scan
+
+(c) Open day 12 at period-end
+
+(d) Risk accepted day 45
 
 ???
 
@@ -292,7 +314,11 @@ For (c), the deadline had not arrived by period-end.
 title: Credentials vs. access rights
 section: matching-findings-to-the-cc6-criteria
 
-Under the Trust Services Criteria, does each finding fall under CC6.2 or CC6.3: (a) a consultant's login still works after the engagement ended, (b) a clerk's role can both create and pay vendors?
+CC6.2 or CC6.3?
+
+(a) Ex-consultant's login still works
+
+(b) Clerk's role can create and pay vendors
 
 ???
 
@@ -304,7 +330,13 @@ Under the Trust Services Criteria, does each finding fall under CC6.2 or CC6.3: 
 title: CC6.1, CC6.6, and CC6.7
 section: matching-findings-to-the-cc6-criteria
 
-Match each finding to CC6.1, CC6.6, or CC6.7 of the Trust Services Criteria: (a) client files emailed unencrypted, (b) an administration port open to the whole internet, (c) a system where staff share one login.
+CC6.1, CC6.6, or CC6.7?
+
+(a) Client files emailed unencrypted
+
+(b) Admin port open to the internet
+
+(c) Staff share one login
 
 ???
 
@@ -318,7 +350,13 @@ Match each finding to CC6.1, CC6.6, or CC6.7 of the Trust Services Criteria: (a)
 title: CC6.4, CC6.5, and CC6.8
 section: matching-findings-to-the-cc6-criteria
 
-Match each finding to CC6.4, CC6.5, or CC6.8 of the Trust Services Criteria: (a) old servers sold without wiping their drives, (b) a data center door left propped open, (c) users can install any program.
+CC6.4, CC6.5, or CC6.8?
+
+(a) Servers sold with drives unwiped
+
+(b) Data center door propped open
+
+(c) Users can install any program
 
 ???
 
@@ -332,7 +370,9 @@ Match each finding to CC6.4, CC6.5, or CC6.8 of the Trust Services Criteria: (a)
 title: Late and missing access reviews
 section: design-deficiencies-and-operating-deviations
 
-Managers must review user access every quarter. Of 25 sampled reviews, 6 were done 45 days late and 2 left no evidence at all. How does a SOC 2® examination classify these findings, and which are more serious?
+Of 25 access reviews, 6 were late and 2 left no evidence.
+
+SOC 2® classification?
 
 ???
 
@@ -344,7 +384,7 @@ The **2 with no evidence** are more serious, because there is no sign the contro
 title: Following up on access review deviations
 section: matching-findings-to-the-cc6-criteria
 
-In a SOC 2® Type 2 examination, 8 of 25 sampled user access reviews (32%) were deviations. What does the service auditor do next?
+SOC 2® Type 2: 8 of 25 access reviews (32%) deviated. Service auditor's next steps?
 
 ???
 
@@ -356,7 +396,9 @@ In a SOC 2® Type 2 examination, 8 of 25 sampled user access reviews (32%) were 
 title: Termination notices by email
 section: design-deficiencies-and-operating-deviations
 
-Policy requires access to be removed within 24 hours of termination. HR tells IT by ordinary email, with no tracking and no check that access was removed. What kind of deficiency is this, and why?
+Access must end within 24 hours, but HR just emails IT, untracked.
+
+Type of deficiency?
 
 ???
 

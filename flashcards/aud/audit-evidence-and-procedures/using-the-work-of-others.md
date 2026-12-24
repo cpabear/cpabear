@@ -6,7 +6,7 @@ chapter: aud-using-the-work-of-others
 title: Using work vs. direct assistance
 section: using-the-internal-audit-function
 
-What is the difference between using the work of the internal audit function and using internal auditors for direct assistance?
+Using internal audit's work vs. direct assistance
 
 ???
 
@@ -17,7 +17,7 @@ What is the difference between using the work of the internal audit function and
 title: Evaluating the internal audit function
 section: evaluating-the-function
 
-For a nonissuer, what three things must the external auditor evaluate before using the work of the internal audit function?
+Nonissuer, internal audit's work: three things to evaluate
 
 ???
 
@@ -31,7 +31,7 @@ If any one falls short, the external auditor cannot use the function's work at a
 title: Support for internal audit objectivity
 section: evaluating-the-function
 
-What two features of an internal audit function's place in the organization support its objectivity?
+Internal audit's objectivity: two supports
 
 ???
 
@@ -44,7 +44,7 @@ Objectivity concerns the function's status and policies, while certifications an
 title: When the external auditor does more itself
 section: how-much-to-use
 
-Even with a strong internal audit function, what four conditions call for the external auditor to do more of the work directly?
+Internal audit: four reasons to do more work directly
 
 ???
 
@@ -59,7 +59,7 @@ The external auditor makes all significant judgments in any case.
 title: Procedures on internal audit's work
 section: how-much-to-use
 
-Before using the internal audit function's completed work, what must the external auditor do to that work?
+Internal audit's completed work: what to do to it
 
 ???
 
@@ -71,7 +71,7 @@ Evaluating the function's objectivity and competence is not enough by itself.
 title: Written agreements for direct assistance
 section: direct-assistance
 
-For a nonissuer, what must the entity, and what must the internal auditors, agree to in writing before direct assistance?
+Direct assistance: two written agreements
 
 ???
 
@@ -83,7 +83,7 @@ For a nonissuer, what must the entity, and what must the internal auditors, agre
 title: Work barred from direct assistance
 section: direct-assistance
 
-For a nonissuer, what four kinds of procedures may internal auditors not perform as direct assistance?
+Nonissuer direct assistance: four kinds of barred work
 
 ???
 
@@ -98,7 +98,7 @@ Those that involve or relate to:
 title: Whose work counts in an integrated audit
 section: using-the-work-of-others-in-an-integrated-audit
 
-In an integrated audit of an issuer, whose tests of controls may the auditor use besides those of internal auditors?
+Issuer: whose control tests, besides internal audit's?
 
 ???
 
@@ -111,7 +111,7 @@ How much depends on their competence and objectivity, and on the risk associated
 title: Managers who test their own controls
 section: using-the-work-of-others-in-an-integrated-audit
 
-In an integrated audit of an issuer, a highly skilled manager tests the controls that the manager personally runs. Can the auditor use those tests?
+Manager's tests of the manager's own controls: usable?
 
 ???
 
@@ -121,7 +121,7 @@ In an integrated audit of an issuer, a highly skilled manager tests the controls
 title: Definition of a specialist
 section: using-the-work-of-specialists
 
-In auditing, what field must a person's expertise be in for the person to be a specialist? Give two examples.
+Audit specialist: field of expertise
 
 ???
 
@@ -131,7 +131,7 @@ A field **other than accounting or auditing**. Examples are valuation, actuarial
 title: Two kinds of specialists
 section: using-the-work-of-specialists
 
-An actuary hired by the client measures its pension obligation, and an appraiser hired by the audit firm develops its own estimate of a building's fair value. What kind of specialist is each?
+Client's actuary vs. audit firm's appraiser
 
 ???
 
@@ -144,7 +144,7 @@ The auditor evaluates the competence, capabilities, and objectivity of both.
 title: Mentioning a specialist in the report
 section: using-the-work-of-specialists
 
-For a nonissuer, may the auditor's report refer to the work of an auditor's specialist?
+Nonissuer report: refer to an auditor's specialist?
 
 ???
 
@@ -156,7 +156,7 @@ It may in a **modified** report, if it helps explain the modification. The repor
 title: Agreement with an auditor's specialist
 section: working-with-an-auditors-specialist
 
-On what four matters does the auditor agree with an auditor's specialist, in writing when appropriate?
+Agreement with an auditor's specialist: four matters
 
 ???
 
@@ -169,7 +169,7 @@ On what four matters does the auditor agree with an auditor's specialist, in wri
 title: Evaluating a specialist's work
 section: working-with-an-auditors-specialist
 
-What three parts of an auditor's specialist's work does the auditor evaluate to decide whether it is adequate?
+Auditor's specialist's work: three parts to evaluate
 
 ???
 
@@ -181,7 +181,7 @@ What three parts of an auditor's specialist's work does the auditor evaluate to 
 title: Specialist's work that falls short
 section: working-with-an-auditors-specialist
 
-An auditor's specialist's work is not adequate for the audit. What does the auditor do before concluding that there is a scope limitation?
+Inadequate specialist's work: what to do first
 
 ???
 
@@ -191,7 +191,7 @@ An auditor's specialist's work is not adequate for the audit. What does the audi
 title: Status of the firm's IT auditors
 section: it-auditors-on-the-engagement-team
 
-An IT auditor from the audit firm tests the client's system access controls. How is this person treated for purposes of supervision and independence?
+Audit firm's IT auditor: treated as what?
 
 ???
 
@@ -201,7 +201,7 @@ As a **member of the engagement team**. The work is directed, supervised, and re
 title: Scoping a group audit
 section: key-ideas-in-sas-149
 
-For a nonissuer group audit, how does the group auditor decide what work to perform, and at which components?
+Nonissuer group audit: basis for scoping
 
 ???
 
@@ -211,7 +211,7 @@ Based on the **assessed risks of material misstatement of the group financial st
 title: Status of component auditors
 section: key-ideas-in-sas-149
 
-For a nonissuer group audit, are component auditors part of the engagement team?
+Nonissuer: component auditors on the engagement team?
 
 ???
 
@@ -223,7 +223,7 @@ A **referred-to auditor**, by contrast, is not on the engagement team.
 title: Component performance materiality
 section: key-ideas-in-sas-149
 
-In a nonissuer group audit, group performance materiality is \$600,000. Could component performance materiality be set at \$600,000 too, and why?
+Group performance materiality \$600,000: same for a component? Why?
 
 ???
 
@@ -233,7 +233,7 @@ In a nonissuer group audit, group performance materiality is \$600,000. Could co
 title: Another auditor and the group report
 section: two-ways-to-work-with-another-auditor
 
-What does the group auditor's report say when the group engagement partner (a) is involved in a component auditor's work or (b) makes reference to a referred-to auditor?
+Group report: (a) partner involved, (b) reference made
 
 ???
 
@@ -244,7 +244,7 @@ What does the group auditor's report say when the group engagement partner (a) i
 title: Conditions for making reference
 section: two-ways-to-work-with-another-auditor
 
-For a nonissuer, what three conditions must generally be met before the group report can refer to another auditor's audit of a component?
+Reference to another auditor: three conditions
 
 ???
 
@@ -258,7 +258,7 @@ Making reference is a choice, never an obligation.
 title: Naming a referred-to auditor
 section: two-ways-to-work-with-another-auditor
 
-What two conditions must be met before the group auditor's report can name the referred-to auditor?
+Naming a referred-to auditor: two conditions
 
 ???
 
@@ -269,7 +269,7 @@ What two conditions must be met before the group auditor's report can name the r
 title: Component auditor without independence
 section: when-a-component-auditor-falls-short
 
-A component auditor owns shares of the group's parent and is not independent. Can closer supervision let the group auditor use its work, or can the group auditor make reference to its audit instead?
+Component auditor not independent: supervise or refer?
 
 ???
 
@@ -279,7 +279,7 @@ A component auditor owns shares of the group's parent and is not independent. Ca
 title: Component auditor new to an industry
 section: when-a-component-auditor-falls-short
 
-A component auditor is independent and capable but has little experience in the component's industry. Can the group auditor use its work?
+Component auditor new to the industry: work usable?
 
 ???
 
@@ -291,7 +291,7 @@ Only serious concerns about competence rule out using the work.
 title: Dividing responsibility for the opinion
 section: the-auditors-responsibility-cannot-be-delegated
 
-An audit uses internal auditors, a specialist, an IT auditor, and another firm's audit of a component. For which of these can the report divide responsibility?
+Divided responsibility: specialist, IT auditor, or other firm?
 
 ???
 

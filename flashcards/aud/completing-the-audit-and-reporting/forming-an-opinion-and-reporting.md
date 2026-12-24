@@ -6,7 +6,7 @@ chapter: aud-forming-an-opinion-and-reporting
 title: Who sets the auditing standards
 section: two-sets-of-standards
 
-Which body sets auditing standards for audits of issuers, and which for audits of nonissuers?
+Who sets auditing standards: issuers vs. nonissuers
 
 ???
 
@@ -17,7 +17,7 @@ Which body sets auditing standards for audits of issuers, and which for audits o
 title: Standards for a private broker-dealer
 section: reporting-under-more-than-one-set-of-standards
 
-A broker-dealer registered with the SEC is owned by its founders and has no securities registered with the SEC. Which auditing standards does its audit follow?
+Private, SEC-registered broker-dealer: auditing standards
 
 ???
 
@@ -27,7 +27,7 @@ A broker-dealer registered with the SEC is owned by its founders and has no secu
 title: Reporting under GAAS and ISAs
 section: reporting-under-more-than-one-set-of-standards
 
-When may a nonissuer's audit report say that the audit followed both GAAS and the International Standards on Auditing (ISAs)?
+When a nonissuer's report may cite both GAAS and ISAs
 
 ???
 
@@ -37,7 +37,7 @@ Only if the auditor complied with **both sets in their entirety**. Meeting every
 title: Why assurance is not absolute
 section: purpose-and-limits-of-an-audit
 
-What three inherent limitations keep an audit's assurance reasonable rather than absolute?
+Three inherent limitations of an audit
 
 ???
 
@@ -49,7 +49,7 @@ What three inherent limitations keep an audit's assurance reasonable rather than
 title: Material misstatement missed
 section: purpose-and-limits-of-an-audit
 
-A material misstatement comes to light after a clean opinion was issued. Does this prove that the audit was not performed properly?
+Material misstatement missed: proof of a bad audit?
 
 ???
 
@@ -59,7 +59,7 @@ A material misstatement comes to light after a clean opinion was issued. Does th
 title: General requirements of every audit
 section: general-requirements-of-every-audit
 
-The memory aid SEJEC stands for what five general requirements of every audit?
+SEJEC: five general audit requirements
 
 ???
 
@@ -73,7 +73,7 @@ The memory aid SEJEC stands for what five general requirements of every audit?
 title: Split opinions in a first-year audit
 section: different-opinions-on-different-statements
 
-In a first-year audit, the auditor cannot verify opening inventory but fully supports the ending balance sheet. May it issue an unmodified opinion on the balance sheet and a disclaimer on the income statement?
+First audit: clean balance sheet, disclaimed income statement?
 
 ???
 
@@ -83,7 +83,7 @@ In a first-year audit, the auditor cannot verify opening inventory but fully sup
 title: Piecemeal opinion
 section: different-opinions-on-different-statements
 
-What is a piecemeal opinion, and is it allowed?
+Piecemeal opinion
 
 ???
 
@@ -93,7 +93,7 @@ An **unmodified opinion on a single statement or specific elements** in the same
 title: Audit of the balance sheet alone
 section: reporting-on-a-single-statement-or-element
 
-A buyer asks a CPA firm to audit only Polar Co.'s balance sheet. Access to records is not limited, and the firm performs every procedure it considers necessary. Is this a scope limitation?
+Balance sheet-only audit, full access: scope limitation?
 
 ???
 
@@ -103,7 +103,7 @@ A buyer asks a CPA firm to audit only Polar Co.'s balance sheet. Access to recor
 title: Materiality for one account
 section: reporting-on-a-single-statement-or-element
 
-A nonissuer's auditor reports on a single account. How does materiality for that engagement usually compare with materiality for the complete set of statements?
+Materiality: single account vs. complete statements
 
 ???
 
@@ -113,7 +113,7 @@ It is usually **lower**, because it is set for the element being reported on. An
 title: Opinion on an element after a disclaimer
 section: reporting-on-a-single-statement-or-element
 
-A nonissuer's complete statements received a disclaimer. What three conditions allow a separate unmodified opinion on a specific element, such as a royalty schedule?
+Clean opinion on an element after a disclaimer: three conditions
 
 ???
 
@@ -127,7 +127,7 @@ The same conditions apply after an adverse opinion.
 title: Opinion on one statement after an adverse
 section: reporting-on-a-single-statement-or-element
 
-A nonissuer's complete statements received an adverse opinion. May the auditor issue an unmodified opinion on the income statement in a separate report?
+Adverse overall: separate clean opinion on income statement?
 
 ???
 
@@ -137,7 +137,7 @@ A nonissuer's complete statements received an adverse opinion. May the auditor i
 title: Component performance materiality
 section: nonissuers-under-sas-149
 
-In a nonissuer's group audit, how is component performance materiality set relative to group performance materiality, and why?
+Component vs. group performance materiality
 
 ???
 
@@ -147,7 +147,7 @@ In a nonissuer's group audit, how is component performance materiality set relat
 title: Component vs. referred-to auditor
 section: nonissuers-under-sas-149
 
-Under current AICPA standards (SAS 149), how does a component auditor differ from a referred-to auditor?
+SAS 149: component auditor vs. referred-to auditor
 
 ???
 
@@ -161,7 +161,7 @@ Under current AICPA standards (SAS 149), how does a component auditor differ fro
 title: Deciding where to do group audit work
 section: nonissuers-under-sas-149
 
-Under current AICPA standards (SAS 149), how does the group auditor decide which components need audit work?
+SAS 149: choosing components for audit work
 
 ???
 
@@ -171,7 +171,7 @@ By a **risk-based approach**: it assesses the risks of material misstatement of 
 title: Before referring to another auditor
 section: nonissuers-under-sas-149
 
-Before making reference to a referred-to auditor, what three things does a nonissuer's group auditor confirm?
+Nonissuer group audit: three checks before making reference
 
 ???
 
@@ -183,7 +183,7 @@ Before making reference to a referred-to auditor, what three things does a nonis
 title: Effect of referring to another auditor
 section: nonissuers-under-sas-149
 
-A nonissuer's group audit report refers to another firm's audit of a subsidiary that holds 20% of consolidated assets. Is the group auditor's opinion modified?
+Group report refers to another auditor of 20% of assets: opinion modified?
 
 ???
 
@@ -195,7 +195,7 @@ The report says other auditors audited the component and indicates the portion o
 title: Naming the referred-to auditor
 section: nonissuers-under-sas-149
 
-When may a nonissuer's group audit report name the referred-to auditor?
+When a group report may name the referred-to auditor
 
 ???
 
@@ -205,7 +205,7 @@ Only when that firm **agrees** and its **report is presented with** the group au
 title: Component on a different framework
 section: nonissuers-under-sas-149
 
-A component uses a different reporting framework from the group's. What two extra conditions apply before a nonissuer's group auditor may refer to the component's auditor?
+Component on another framework: two extra conditions to refer
 
 ???
 
@@ -216,7 +216,7 @@ A component uses a different reporting framework from the group's. What two extr
 title: Report on a converted component
 section: nonissuers-under-sas-149
 
-A nonissuer's group report refers to another firm's audit of a component that uses a different reporting framework. What two extra things does the report say?
+Component on another framework: two extra report statements
 
 ???
 
@@ -227,7 +227,7 @@ A nonissuer's group report refers to another firm's audit of a component that us
 title: Dividing responsibility, issuer audit
 section: issuers
 
-An issuer's lead auditor divides responsibility with a referred-to auditor. What two things must its report state?
+Issuer's report dividing responsibility: two statements
 
 ???
 
@@ -240,7 +240,9 @@ If the lead auditor instead supervises the other firm's work, it does not make r
 title: Qualifying as lead auditor
 section: serving-as-lead-auditor
 
-A firm plans to audit an issuer's small headquarters while other firms audit subsidiaries holding 80% of its assets and its main risks. What must the engagement partner determine?
+Firm audits an issuer's headquarters, others audit 80% of its assets.
+
+What must the partner determine?
 
 ???
 

@@ -6,7 +6,7 @@ chapter: aud-limitations-of-controls-and-management-override
 title: Inherent limitations
 section: inherent-limitations-of-internal-control
 
-What five inherent limitations keep internal control from providing more than reasonable assurance?
+Five inherent limitations of internal control
 
 ???
 
@@ -22,7 +22,7 @@ No amount of design can remove them.
 title: Naming the limitation
 section: inherent-limitations-of-internal-control
 
-Name the inherent limitation: a buyer and a receiving clerk work together to steal goods, a tired reviewer misreads a report, and a vice president orders staff to skip a required approval.
+Inherent limitation? Buyer and receiver steal, misread report, VP skips approval
 
 ???
 
@@ -36,7 +36,7 @@ Collusion defeats controls that depend on separating duties.
 title: Owner's review at a small company
 section: inherent-limitations-of-internal-control
 
-At a small company, the owner reviews every reconciliation and approves all large payments. What risk does this reduce, and what risk does it add?
+Owner reviews everything: risk reduced vs. risk added
 
 ???
 
@@ -48,7 +48,7 @@ It **adds** the risk of management override, because the owner is involved in so
 title: Level of the effect on risk
 section: effect-on-the-risk-of-material-misstatement
 
-Which control weakness raises risk at the financial statement level, and which at the assertion level: a weak tone at the top, or poor segregation of duties in the revenue cycle?
+Risk level: weak tone at the top vs. poor segregation in revenue
 
 ???
 
@@ -59,7 +59,7 @@ Which control weakness raises risk at the financial statement level, and which a
 title: Management override
 section: management-override-a-risk-in-every-audit
 
-What is management override, and why can the control system not prevent it?
+Management override
 
 ???
 
@@ -71,7 +71,7 @@ The system cannot prevent it because management sits above the system.
 title: Override risk vs. revenue recognition risk
 section: management-override-a-risk-in-every-audit
 
-Both management override and improper revenue recognition are fraud risks. Which one can the auditor conclude does not apply in a particular audit?
+Which fraud risk may not apply: override or revenue recognition?
 
 ???
 
@@ -83,7 +83,7 @@ The risk of override is present in **every entity**, though its level varies. It
 title: Override vs. control deficiency
 section: management-override-a-risk-in-every-audit
 
-How does management override differ from a control deficiency?
+Management override vs. control deficiency
 
 ???
 
@@ -94,7 +94,7 @@ How does management override differ from a control deficiency?
 title: Override vs. intervention
 section: override-versus-management-intervention
 
-What separates management override from management intervention?
+Management override vs. intervention
 
 ???
 
@@ -107,7 +107,7 @@ The **purpose** of departing from prescribed policies or procedures.
 title: Payment outside the normal process
 section: override-versus-management-intervention
 
-A pipe bursts, and Panda Industries' CFO pays a repair firm the same day by a wire outside the usual process, documents the reason, and informs the audit committee. Is this override or intervention, and what shows it?
+Override or intervention? CFO's emergency wire, documented and reported
 
 ???
 
@@ -119,7 +119,7 @@ Override is usually **concealed**, comes with little explanation, and often fall
 title: Naming the method of override
 section: how-management-override-happens
 
-Name the method of override: management picks the lowest reasonable amount for every reserve, books an unsupported year-end increase to revenue, and sells land to a relative's shell company at a large gain.
+Override method? Lowest reserves, unsupported revenue entry, sale to relative's shell
 
 ???
 
@@ -133,7 +133,7 @@ Each of the three has its own required audit procedure.
 title: Bias in reasonable estimates
 section: biased-accounting-estimates
 
-Every one of Kodiak Inc.'s estimates falls within a reasonable range. What could still suggest management bias?
+Estimates all reasonable: what could still suggest bias?
 
 ???
 
@@ -145,7 +145,7 @@ Bias often shows up in the estimates taken together rather than in any single on
 title: Warning signs in unusual transactions
 section: significant-unusual-transactions
 
-What four warning signs suggest that a significant unusual transaction may be a form of management override?
+Significant unusual transaction: four warning signs
 
 ???
 
@@ -158,7 +158,9 @@ What four warning signs suggest that a significant unusual transaction may be a 
 title: Holding vendor invoices until January
 section: other-override-techniques
 
-Polar Inc. holds \$60,000 of invoices for December, Year 1, repairs and records them as Year 2 expenses. By how much is pretax income misstated in each year?
+Polar records \$60,000 of December, Year 1, repairs as Year 2 expenses.
+
+Pretax income misstated how, each year?
 
 ???
 
@@ -171,7 +173,7 @@ The error reverses over the two years, but each year's statements are misstated.
 title: Side agreements with customers
 section: other-override-techniques
 
-A secret side agreement lets a customer return goods it cannot resell. How can the auditor find it?
+Finding a customer's secret side agreement
 
 ???
 
@@ -183,7 +185,7 @@ The entity's own records will not show it, because keeping it out of them is the
 title: Required procedures for override risk
 section: required-audit-procedures
 
-What three procedures must the auditor perform on every audit in response to the risk of management override?
+Override risk: three procedures required on every audit
 
 ???
 
@@ -197,7 +199,7 @@ They cannot be skipped because management seems trustworthy or other fraud risks
 title: Which journal entries to select
 section: 1-test-the-appropriateness-of-journal-entries-and-other-adjustments
 
-In testing journal entries for management override, which entries must the auditor select, and which need only be considered?
+Journal entry testing: must select vs. must consider
 
 ???
 
@@ -208,7 +210,7 @@ In testing journal entries for management override, which entries must the audit
 title: Signs of a fraudulent entry
 section: 1-test-the-appropriateness-of-journal-entries-and-other-adjustments
 
-What five characteristics of a journal entry are associated with fraud?
+Five signs of a fraudulent journal entry
 
 ???
 
@@ -222,7 +224,7 @@ What five characteristics of a journal entry are associated with fraud?
 title: Unpredictable journal entry testing
 section: 1-test-the-appropriateness-of-journal-entries-and-other-adjustments
 
-How can the auditor keep management from predicting which journal entries will be tested?
+How to keep journal entry testing unpredictable
 
 ???
 
@@ -234,7 +236,9 @@ This is part of incorporating unpredictability into the audit.
 title: Rolling forward the journal entry listing
 section: finding-every-entry-and-adjustment
 
-An account opens at \$500,000, the journal entry listing shows net increases of \$2,300,000, and the trial balance shows \$2,950,000 at year-end. What does the auditor's roll-forward reveal?
+Opening balance \$500,000, listed entries net \$2,300,000 increase, trial balance \$2,950,000.
+
+What does the roll-forward reveal?
 
 ???
 
@@ -246,7 +250,7 @@ The listing may be **missing entries** (or hold entries that never posted), so t
 title: Population for journal entry testing
 section: finding-every-entry-and-adjustment
 
-Besides entries in the general ledger, what must the auditor's journal entry testing include, and why are these items risky?
+Journal entry testing: what else besides ledger entries
 
 ???
 
@@ -258,7 +262,7 @@ They are made late, by senior people, with little review, which is the profile o
 title: Retrospective review of estimates
 section: 2-review-accounting-estimates-for-bias
 
-In a retrospective review, what does the auditor compare, and what is the auditor looking for?
+Retrospective review of estimates
 
 ???
 
@@ -270,7 +274,9 @@ The auditor is looking for a **pattern** that suggests management is shading its
 title: Prior-year estimate vs. actual outcome
 section: 2-review-accounting-estimates-for-bias
 
-Last year Grizzly Inc. estimated warranty costs of \$200,000, and actual costs were \$230,000. Does the difference mean last year's statements were misstated?
+Last year's warranty estimate \$200,000, actual \$230,000.
+
+Were last year's statements misstated?
 
 ???
 
@@ -282,7 +288,7 @@ Shortfalls in the same direction year after year would suggest bias.
 title: Business rationale
 section: 3-evaluate-the-business-rationale-for-significant-unusual-transactions
 
-When the auditor evaluates the business rationale for a significant unusual transaction, what two improper purposes is the auditor alert to?
+Unusual transaction: two improper purposes to watch for
 
 ???
 
@@ -295,7 +301,7 @@ A missing business rationale can itself suggest one of these. The auditor also c
 title: Procedures for an unusual transaction
 section: procedures-for-significant-unusual-transactions
 
-Bear Co. sells a plant in December to a newly formed company, mostly for a note receivable. Besides asking management why, what three things does the auditor do?
+Bear's unusual plant sale for a note: three procedures besides inquiry
 
 ???
 
@@ -309,7 +315,7 @@ A sale to a buyer that has no way to pay may have no economic substance.
 title: Response to heightened override risk
 section: effect-on-the-overall-audit-strategy
 
-The auditor judges override risk to be higher than usual. How do the nature, timing, and extent of procedures change?
+Higher override risk: effect on procedures
 
 ???
 
@@ -321,7 +327,7 @@ The auditor judges override risk to be higher than usual. How do the nature, tim
 title: Relying on controls open to override
 section: effect-on-the-overall-audit-strategy
 
-The auditor finds that the entity's controls are vulnerable to management override. How may this change the auditor's reliance on controls?
+Controls vulnerable to override: auditor's approach
 
 ???
 

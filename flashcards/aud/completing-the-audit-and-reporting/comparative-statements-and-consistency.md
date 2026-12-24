@@ -6,7 +6,7 @@ chapter: aud-comparative-statements-and-consistency
 title: Factors that affect consistency
 section: what-affects-consistency
 
-Which three factors can affect the comparability or consistency of financial statements, and which of them must the auditor's report address when material?
+Three consistency factors: must the report address each?
 
 ???
 
@@ -18,7 +18,7 @@ Which three factors can affect the comparability or consistency of financial sta
 title: Justifying a voluntary change
 section: change-in-accounting-principle
 
-What must management justify when it voluntarily changes an accounting principle, and why does a change required by a new standard differ?
+Justifying a voluntary vs. required change in principle
 
 ???
 
@@ -28,7 +28,7 @@ Management must justify that the new principle is **preferable**, and the audito
 title: Change in useful life
 section: change-in-accounting-principle
 
-Koala Co. shortens the useful life of its trucks from 8 years to 5. Is this a consistency matter for the auditor's report?
+Useful life change: consistency matter for the auditor?
 
 ???
 
@@ -38,7 +38,7 @@ Koala Co. shortens the useful life of its trucks from 8 years to 5. Is this a co
 title: Change in depreciation method
 section: change-in-accounting-principle
 
-A company changes its depreciation method. How is the change accounted for, and how does the auditor treat it when evaluating consistency?
+Depreciation method change: accounting vs. consistency
 
 ???
 
@@ -49,7 +49,7 @@ A company changes its depreciation method. How is the change accounted for, and 
 title: Leaving an unacceptable principle
 section: from-an-unacceptable-principle-to-an-acceptable-one
 
-A nonissuer switches from an accounting principle that is not generally accepted to one that is. How does the auditor classify the change?
+Switch from non-GAAP to GAAP principle: how classified
 
 ???
 
@@ -61,7 +61,7 @@ If the effect on previously issued statements is material, the prior periods are
 title: Reclassifying a line item
 section: material-change-in-classification
 
-Polar Co. moves freight costs from operating expenses to cost of sales in both years it presents. Neither year was misstated. Does the auditor's report need a consistency paragraph?
+Reclassification in both years: consistency paragraph?
 
 ???
 
@@ -73,7 +73,7 @@ A "reclassification" that really corrects a misstatement or changes a principle 
 title: Paragraph for a consistency matter
 section: reporting-a-consistency-matter
 
-A change in accounting principle has a material effect on the statements and is properly accounted for. What does the auditor add to a nonissuer's report, and to an issuer's?
+Change in principle paragraph: nonissuer vs. issuer
 
 ???
 
@@ -86,7 +86,7 @@ The opinion is not modified.
 title: Paragraph after a retrospective change
 section: reporting-a-consistency-matter
 
-A change in principle is applied retrospectively to all periods presented. For how many years does the consistency paragraph stay in the auditor's report?
+Retrospective change: years with a consistency paragraph
 
 ???
 
@@ -96,7 +96,9 @@ A change in principle is applied retrospectively to all periods presented. For h
 title: Paragraph after a prospective change
 section: reporting-a-consistency-matter
 
-Grizzly Inc. presents three years of statements. In Year 4 it changes its depreciation method and applies the change prospectively. In which years' reports does the consistency paragraph appear?
+Depreciation method changed prospectively in Year 4, three years presented.
+
+Reports with a consistency paragraph?
 
 ???
 
@@ -106,7 +108,7 @@ Grizzly Inc. presents three years of statements. In Year 4 it changes its deprec
 title: When a change modifies the opinion
 section: reporting-a-consistency-matter
 
-Which four problems with a change in accounting principle lead to a qualified or adverse opinion, if the effect is material?
+Change in principle: four problems that modify the opinion
 
 ???
 
@@ -121,7 +123,7 @@ Without one of these problems, the change adds a paragraph but does not modify t
 title: Restated prior year, same auditor
 section: the-continuing-auditor-updates-the-prior-period-opinion
 
-The same firm audited both years of Panda Industries, a nonissuer. Year 1 is restated to correct a material misstatement. How does the Year 2 report treat Year 1?
+Nonissuer, same auditor, Year 1 error restated: Year 2 report on Year 1
 
 ???
 
@@ -131,7 +133,7 @@ It expresses an opinion on the **restated** Year 1 statements and includes an **
 title: Updated opinion on a prior year
 section: the-continuing-auditor-updates-the-prior-period-opinion
 
-A nonissuer's continuing auditor now expresses a different opinion on the prior year than it originally issued. Which paragraph does it add, and what four things does the paragraph say?
+Nonissuer, updated prior-year opinion differs: paragraph
 
 ???
 
@@ -146,7 +148,7 @@ An **other-matter paragraph** that gives:
 title: Asking for a reissued report
 section: a-predecessor-audited-the-prior-period
 
-A company wants the predecessor's report on the prior year to appear with the successor's report on the current year. Who asks the predecessor to reissue it?
+Who asks a predecessor to reissue its report?
 
 ???
 
@@ -156,7 +158,7 @@ A company wants the predecessor's report on the prior year to appear with the su
 title: Predecessor's steps before reissuing
 section: a-predecessor-audited-the-prior-period
 
-What three things does a predecessor auditor do before reissuing its report on the prior period?
+Predecessor reissuing its report: three steps first
 
 ???
 
@@ -168,7 +170,7 @@ What three things does a predecessor auditor do before reissuing its report on t
 title: Predecessor's report not reissued
 section: a-predecessor-audited-the-prior-period
 
-A nonissuer's prior year was audited by a predecessor whose report is not reissued. What does the successor's other-matter paragraph say about that audit?
+Predecessor not reissuing: other-matter paragraph contents
 
 ???
 
@@ -181,7 +183,7 @@ A nonissuer's prior year was audited by a predecessor whose report is not reissu
 title: Naming the predecessor
 section: a-predecessor-audited-the-prior-period
 
-When may a successor auditor name the predecessor in its other-matter paragraph?
+When a successor auditor may name the predecessor
 
 ???
 
@@ -191,7 +193,7 @@ Only when the predecessor's practice was **acquired by or merged with** the succ
 title: Successor doubts the prior year
 section: when-the-prior-period-needs-revision
 
-A nonissuer's successor auditor finds information suggesting that the statements the predecessor audited may need revision. What does it ask management to do?
+Successor doubts predecessor's year: request to management
 
 ???
 
@@ -203,7 +205,7 @@ If management refuses, or the outcome is unsatisfactory, the successor evaluates
 title: Restated prior year, new auditor
 section: when-the-prior-period-needs-revision
 
-A nonissuer restates Year 1, which a predecessor audited, to correct a material misstatement. The predecessor does not reissue its report. Which two paragraphs does the successor's Year 2 report include, and what does each say?
+Nonissuer restates Year 1, predecessor doesn't reissue: two paragraphs
 
 ???
 
@@ -214,7 +216,7 @@ A nonissuer restates Year 1, which a predecessor audited, to correct a material 
 title: Prior year reviewed or compiled
 section: the-prior-period-was-not-audited
 
-The other-matter paragraph for a prior year that was not audited describes the service performed. What does it say about a review, and what about a compilation?
+Prior year reviewed vs. compiled: other-matter wording
 
 ???
 
@@ -227,7 +229,7 @@ Either way, the auditor's opinion covers only the current period.
 title: Evidence in an initial audit
 section: initial-audits-and-opening-balances
 
-In a firm's first audit of an entity, what two things must its evidence about the opening position show?
+First audit, opening position: two things to show
 
 ???
 
@@ -240,7 +242,7 @@ Reviewing the predecessor's working papers is often the most efficient source.
 title: Problems with opening balances
 section: initial-audits-and-opening-balances
 
-In a first-year audit, how does the opinion change if opening balances cannot be verified, and if they contain an uncorrected misstatement that materially affects the current period?
+Opening balances unverifiable vs. misstated: opinion
 
 ???
 
@@ -251,7 +253,7 @@ In a first-year audit, how does the opinion change if opening balances cannot be
 title: Predecessor's qualified opinion
 section: when-the-predecessors-opinion-was-modified
 
-A predecessor qualified its Year 1 opinion because Kodiak Co. left out a material liability. In Year 2 the liability is still unpaid, unrecorded, and material. What is the successor's opinion on Year 2?
+Kodiak's Year 1 qualification, material liability still unrecorded: Year 2 opinion
 
 ???
 
@@ -263,7 +265,7 @@ Had Kodiak restated Year 1 to record the liability, the matter would call only f
 title: Comparative statements vs. information
 section: comparative-statements-and-comparative-information
 
-Which periods does the auditor's opinion cover when prior-year amounts are presented as comparative financial statements, and when they are only comparative information?
+Comparative financial statements vs. comparative information
 
 ???
 

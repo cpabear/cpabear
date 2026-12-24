@@ -6,7 +6,7 @@ chapter: bar-fiduciary-funds-financial-statements
 title: Test for a fiduciary activity
 section: identifying-a-fiduciary-activity
 
-What two questions decide whether a government's activity is fiduciary?
+Fiduciary activity: two questions that decide
 
 ???
 
@@ -17,7 +17,7 @@ What two questions decide whether a government's activity is fiduciary?
 title: Involvement in how assets are used
 section: identifying-a-fiduciary-activity
 
-A government holds assets that it uses for its own programs, or it is deeply involved in deciding how they are used. In what type of fund does the activity belong?
+Assets for a government's own programs: type of fund?
 
 ???
 
@@ -27,7 +27,7 @@ A **governmental or proprietary fund**. The activity is not fiduciary, because t
 title: Benefit assets with no trust
 section: identifying-a-fiduciary-activity
 
-Panda City sets aside \$400,000 of general fund cash for its own employees' retiree health benefits but does not put it in a trust. Is the \$400,000 reported in a fiduciary fund?
+City's retiree benefit cash, not in a trust: fiduciary fund?
 
 ???
 
@@ -39,7 +39,7 @@ Benefit plan assets are fiduciary only in a **qualifying trust**: contributions 
 title: Types of fiduciary funds
 section: types-of-fiduciary-funds
 
-What are the four types of fiduciary funds?
+Four types of fiduciary funds
 
 ???
 
@@ -54,7 +54,7 @@ The first three are used when the assets are held in a qualifying trust.
 title: Choosing the fiduciary fund type
 section: types-of-fiduciary-funds
 
-Name the fiduciary fund for each: (1) property taxes a county collects for school districts, (2) unclaimed property a state holds in trust for its owners, (3) the external portion of a county's investment pool, held in trust.
+Fiduciary fund: (1) taxes collected for schools, (2) unclaimed property in trust, (3) external portion of an investment pool in trust
 
 ???
 
@@ -66,7 +66,7 @@ Name the fiduciary fund for each: (1) property taxes a county collects for schoo
 title: Scholarship fund built from gifts
 section: types-of-fiduciary-funds
 
-A city receives donations to pay for student scholarships. Why is the fund usually not a private-purpose trust fund, and where is it reported?
+Donated scholarship fund: why not a private-purpose trust?
 
 ???
 
@@ -78,7 +78,7 @@ Older materials that call this the classic private-purpose trust predate GASB 84
 title: Custodial funds vs. agency funds
 section: types-of-fiduciary-funds
 
-Custodial funds replaced a government's old agency funds. How did the reporting change?
+Custodial funds vs. the old agency funds
 
 ???
 
@@ -88,7 +88,7 @@ Agency funds reported only assets and offsetting liabilities. Custodial funds re
 title: Measurement focus of fiduciary funds
 section: measurement-focus-and-basis-of-accounting
 
-What measurement focus and basis of accounting do a government's fiduciary funds use?
+Fiduciary funds: measurement focus and basis
 
 ???
 
@@ -98,7 +98,9 @@ The **economic resources** measurement focus and the **accrual** basis, for all 
 title: Fiduciary funds at the government-wide level
 section: measurement-focus-and-basis-of-accounting
 
-A city's custodial fund holds \$700,000 of cash and its pension trust fund holds \$30,000,000 of investments. How much of this appears in the government-wide statement of net position?
+Custodial fund cash \$700,000, pension trust fund investments \$30,000,000.
+
+Amount in the government-wide statement of net position?
 
 ???
 
@@ -108,7 +110,7 @@ A city's custodial fund holds \$700,000 of cash and its pension trust fund holds
 title: Fiduciary fund statements
 section: required-financial-statements
 
-What two statements do a government's fiduciary funds present?
+Two statements of fiduciary funds
 
 ???
 
@@ -121,7 +123,9 @@ Each has a column for each fiduciary fund type. The second reports **additions**
 title: Pension trust ending net position
 section: statement-of-changes-in-fiduciary-net-position
 
-A pension trust fund begins with net position of \$20,000,000. Contributions are \$2,200,000, net investment income \$1,300,000, benefits \$1,800,000, refunds \$100,000, and administrative expenses \$200,000. What is ending net position?
+Pension trust at \$20,000,000. Contributions \$2,200,000, investment income \$1,300,000. Benefits \$1,800,000, refunds \$100,000, admin \$200,000.
+
+Ending balance?
 
 ???
 
@@ -136,7 +140,7 @@ The net increase is \$1,400,000.
 title: Investment vs. administrative expense
 section: investment-expense-and-administrative-expense
 
-In a government pension trust fund's statement of changes in fiduciary net position, where do investment managers' fees go, and where do actuarial and audit fees go?
+Pension trust fund: investment fees vs. actuarial and audit fees
 
 ???
 
@@ -149,7 +153,9 @@ Showing investment fees as a deduction would overstate both total additions and 
 title: Computing net investment income
 section: investment-expense-and-administrative-expense
 
-A county's pension trust fund has a \$900,000 increase in the fair value of investments, \$600,000 of interest and dividends, \$100,000 of custodial and manager fees, and \$150,000 of plan staff salaries. What is net investment income?
+Pension trust. Fair value increase \$900,000, interest and dividends \$600,000, manager fees \$100,000, staff salaries \$150,000.
+
+Net investment income?
 
 ???
 
@@ -161,7 +167,9 @@ The \$150,000 of staff salaries is administrative expense, a deduction.
 title: Entry for plan contributions
 section: summary-journal-entries
 
-A city's pension trust fund earns \$500,000 of employer contributions, of which \$60,000 is still due at year-end, and collects \$200,000 of employee contributions. Record the contributions in the pension trust fund.
+Pension trust fund. Employer contributions \$500,000, \$60,000 of it still due. Employee contributions \$200,000, collected.
+
+Entry?
 
 ???
 
@@ -178,7 +186,7 @@ The fund is on the accrual basis, so the amount still due counts as an addition 
 title: Where the net pension liability appears
 section: the-plans-net-pension-liability
 
-Where does a single-employer government pension plan report the net pension liability, and where does the employer government report it?
+Where the plan vs. the employer reports net pension liability
 
 ???
 
@@ -191,7 +199,9 @@ The plan's own statements show only what it owes now, such as benefits already d
 title: Computing the net pension liability
 section: the-plans-net-pension-liability
 
-A city pension plan has a total pension liability of \$50,000,000 and fiduciary net position of \$40,000,000. What are the net pension liability and the funded percentage reported in the plan's notes?
+Total pension liability \$50,000,000, fiduciary net position \$40,000,000.
+
+Net pension liability and funded percentage?
 
 ???
 
@@ -204,7 +214,9 @@ A city pension plan has a total pension liability of \$50,000,000 and fiduciary 
 title: Custodial fund collection entry
 section: custodial-fund-example
 
-Grizzly County collects \$3,000,000 of property taxes on behalf of a school district. Record the collection in the county's custodial fund.
+County collects \$3,000,000 of property taxes for a school district.
+
+Custodial fund entry?
 
 ???
 
@@ -219,7 +231,7 @@ It is an addition, not revenue. Paying the district is a deduction, not an expen
 title: Undistributed custodial cash
 section: custodial-fund-example
 
-A county's custodial fund holds \$200,000 at year-end collected for other governments. When is it a liability, and when is it net position?
+Custodial fund cash: liability vs. net position
 
 ???
 
@@ -230,7 +242,7 @@ A county's custodial fund holds \$200,000 at year-end collected for other govern
 title: Custodial additions and deductions in total
 section: custodial-fund-example
 
-When may a government's custodial fund report its additions and deductions in total, as one line each?
+When may a custodial fund report additions and deductions in total?
 
 ???
 
@@ -240,7 +252,7 @@ When it normally holds the resources for **three months or less**.
 title: Obligated in some manner
 section: special-assessment-debt
 
-A government is obligated in some manner for special assessment debt unless one of two things is true. What are they?
+Special assessment debt: two exceptions to "obligated in some manner"
 
 ???
 
@@ -251,7 +263,7 @@ A government is obligated in some manner for special assessment debt unless one 
 title: Reporting obligated special assessment debt
 section: special-assessment-debt
 
-A city is obligated in some manner for special assessment bonds. Where does it report the liability, and which fund handles the debt service?
+Special assessment debt, city obligated in some manner: reporting
 
 ???
 
@@ -261,7 +273,9 @@ It treats the debt as its own: the **liability** goes with its other long-term d
 title: Special assessment debt, not obligated
 section: special-assessment-debt
 
-A city is not obligated in any manner for \$1,500,000 of special assessment bonds that finance sidewalks. How does it report the debt, the collections, and the construction?
+City not obligated in any manner for \$1,500,000 of special assessment bonds.
+
+Reporting of debt, collections, and construction?
 
 ???
 
@@ -273,7 +287,9 @@ A city is not obligated in any manner for \$1,500,000 of special assessment bond
 title: Pass-through grant with disallowed costs
 section: pass-through-grants
 
-A county forwards a \$300,000 state grant to a library district the state selected. The county does not monitor the spending, but it is liable to the state for any disallowed costs. Does it report the grant in a custodial fund?
+\$300,000 state grant passed to a library. County does not monitor it but is liable for disallowed costs.
+
+Custodial fund?
 
 ???
 

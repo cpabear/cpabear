@@ -6,7 +6,9 @@ chapter: far-partnerships
 title: Capital account rollforward
 section: capital-accounts-and-taxation
 
-Bear's capital account begins the year at \$90,000. Bear contributes \$10,000, withdraws \$25,000, and is allocated \$40,000 of income. What is Bear's ending capital?
+Bear's capital \$90,000, contributions \$10,000, withdrawals \$25,000, share of income \$40,000.
+
+Ending capital?
 
 ???
 
@@ -18,7 +20,7 @@ Contributions and allocated income increase a partner's capital. Drawings and al
 title: Income tax of a partnership
 section: capital-accounts-and-taxation
 
-How much federal income tax expense does a partnership report in its financial statements?
+Partnership's federal income tax expense: how much?
 
 ???
 
@@ -28,7 +30,7 @@ How much federal income tax expense does a partnership report in its financial s
 title: Loan from a partner
 section: loans-from-partners
 
-A partner lends money to the partnership at interest. How are the loan and its interest reported, and does the partner's capital change?
+Partner's loan to the partnership: accounting
 
 ???
 
@@ -40,7 +42,9 @@ Interest on capital balances is different: it is a step in dividing net income, 
 title: Contributed asset with mortgage
 section: formation
 
-Panda contributes a building to a new partnership. It cost Panda \$90,000, has a fair value of \$150,000, and carries a \$40,000 mortgage that the partnership assumes. Record the contribution.
+Panda contributes a building: cost \$90,000, fair value \$150,000, \$40,000 mortgage assumed.
+
+Partnership's entry?
 
 ???
 
@@ -58,7 +62,9 @@ Panda's original cost does not matter for the partnership's books.
 title: Bonus at formation
 section: bonus-at-formation
 
-Koala contributes \$100,000 of cash. Kodiak contributes \$40,000 of equipment and valuable experience. They agree to equal capital interests under the bonus method. What is each partner's opening capital?
+Koala contributes \$100,000 cash; Kodiak, \$40,000 of equipment plus experience. Equal interests, bonus method.
+
+Opening capital?
 
 ???
 
@@ -70,7 +76,7 @@ Experience is not an asset the partnership can record.
 title: Agreement silent on profits and losses
 section: dividing-profits-and-losses
 
-How do partners share profits when the agreement is silent? How do they share losses when it states only a profit ratio?
+Partners' shares: silent agreement vs. profit ratio only
 
 ???
 
@@ -82,7 +88,7 @@ How do partners share profits when the agreement is silent? How do they share lo
 title: Allocation steps
 section: dividing-profits-and-losses
 
-What three steps do partnership agreements commonly combine to divide net income?
+Dividing partnership net income: three common steps
 
 ???
 
@@ -94,7 +100,9 @@ What three steps do partnership agreements commonly combine to divide net income
 title: Salary and interest allowances
 section: dividing-profits-and-losses
 
-A partnership has revenues of \$300,000, operating expenses of \$200,000, and partner salary allowances of \$60,000. What is its net income?
+Partnership: revenues \$300,000, operating expenses \$200,000, partner salary allowances \$60,000.
+
+Net income?
 
 ???
 
@@ -104,7 +112,9 @@ A partnership has revenues of \$300,000, operating expenses of \$200,000, and pa
 title: Sharing income after salary allowances
 section: dividing-profits-and-losses
 
-Bear and Polar have salary allowances of \$50,000 and \$30,000 and share the remainder 60:40. Net income is \$70,000. What is each partner's share?
+Salary allowances: Bear \$50,000, Polar \$30,000. Remainder 60:40. Net income \$70,000.
+
+Each partner's share?
 
 ???
 
@@ -117,7 +127,7 @@ Bear and Polar have salary allowances of \$50,000 and \$30,000 and share the rem
 title: Partner drawings
 section: drawings
 
-How do a partner's drawings during the year affect net income and capital?
+Do a partner's drawings affect net income?
 
 ???
 
@@ -127,7 +137,9 @@ How do a partner's drawings during the year affect net income and capital?
 title: Weighted average capital
 section: bonuses-and-interest-on-average-capital
 
-Polar's capital was \$100,000 until Polar contributed \$40,000 on July 1. The agreement allows 10% interest on weighted-average capital. What is Polar's interest allowance?
+Polar's capital \$100,000, plus \$40,000 on July 1. 10% interest on weighted-average capital.
+
+Interest allowance?
 
 ???
 
@@ -139,7 +151,9 @@ Weight each **balance** by the fraction of the year it was outstanding.
 title: Bonus measured after the bonus
 section: bonuses-and-interest-on-average-capital
 
-A managing partner earns a bonus of 10% of net income **after** the bonus. Net income before the bonus is \$110,000. What is the bonus?
+Bonus: 10% of net income **after** the bonus. Net income before it: \$110,000.
+
+Bonus?
 
 ???
 
@@ -155,7 +169,9 @@ A bonus measured before the bonus would be \$11,000. Either way, it is a step in
 title: Buying an existing partner's interest
 section: admitting-a-new-partner
 
-Cub pays Grizzly \$50,000 for all of Grizzly's \$35,000 capital interest in a partnership. What does the partnership record?
+Cub pays Grizzly \$50,000 for all of Grizzly's \$35,000 partnership capital interest.
+
+Partnership's entry?
 
 ???
 
@@ -172,7 +188,7 @@ The \$50,000 goes to Grizzly personally, so partnership assets do not change, wh
 title: Bonus vs. goodwill method
 section: admitting-a-new-partner
 
-A new partner contributes assets that do not equal the share of capital received. How do the bonus and goodwill methods differ in total capital afterward?
+New partner: bonus vs. goodwill method
 
 ???
 
@@ -184,7 +200,7 @@ A new partner contributes assets that do not equal the share of capital received
 title: Who receives the bonus
 section: admitting-a-new-partner
 
-A new partner contributes more than the book value of the interest received. Who gets the bonus or goodwill? What if the new partner contributes less?
+New partner pays more vs. less than book: who benefits?
 
 ???
 
@@ -196,7 +212,9 @@ A new partner contributes more than the book value of the interest received. Who
 title: Bonus method computation
 section: bonus-method
 
-A partnership of Bear and Polar, who share profits equally, has capital of \$150,000. Cub contributes \$90,000 for a 25% interest under the bonus method. Record the admission.
+Bear and Polar, equal partners, have capital of \$150,000. Cub contributes \$90,000 for 25%, bonus method.
+
+Entry?
 
 ???
 
@@ -215,7 +233,9 @@ Take the percentage of total capital **after** the contribution.
 title: Goodwill method: admitting a partner
 section: goodwill-method
 
-Partners with total capital of \$300,000 admit Panda, who contributes \$100,000 for a 20% interest. Under the goodwill method, what goodwill is recorded, and who is credited?
+Capital \$300,000. Panda contributes \$100,000 for 20%, goodwill method.
+
+Goodwill, and who is credited?
 
 ???
 
@@ -229,7 +249,9 @@ Partners with total capital of \$300,000 admit Panda, who contributes \$100,000 
 title: Goodwill to the new partner
 section: goodwill-method
 
-Existing partners have capital of \$240,000. Sloth contributes \$60,000 for a 25% interest, and the partners agree that Sloth brings goodwill. What goodwill is recorded, and what is Sloth's capital?
+Existing capital \$240,000. Sloth contributes \$60,000 for 25% and brings goodwill.
+
+Goodwill, and Sloth's capital?
 
 ???
 
@@ -241,7 +263,7 @@ When the new partner brings the goodwill, value the business from the **existing
 title: Revaluation before admission
 section: revaluing-assets-before-admission
 
-Partnership assets are revalued just before a new partner is admitted. Who receives the gain or loss, and in what ratio?
+Revaluation before a new partner joins: who gets the gain?
 
 ???
 
@@ -253,7 +275,9 @@ The admission is then recorded, by the bonus or goodwill method, using the revis
 title: Withdrawal bonus method
 section: withdrawal-of-a-partner
 
-Bear, Polar, and Grizzly share profits 2:1:1. Grizzly withdraws with a capital balance of \$60,000 and is paid \$72,000. Record the withdrawal under the bonus method.
+Bear, Polar, and Grizzly share 2:1:1. Grizzly, capital \$60,000, is paid \$72,000 to withdraw. Bonus method.
+
+Entry?
 
 ???
 
@@ -270,7 +294,9 @@ Cr. Cash[a] 72,000
 title: Withdrawal goodwill method
 section: withdrawal-of-a-partner
 
-A partner with a 25% profit-and-loss share withdraws and is paid \$10,000 more than their capital balance. Under the goodwill method, how much goodwill is recorded, and in whose accounts?
+25% partner withdraws, paid \$10,000 above capital. Goodwill method.
+
+Goodwill recorded, and in whose accounts?
 
 ???
 
@@ -282,7 +308,7 @@ The premium is only the withdrawing partner's share of the implied goodwill, so 
 title: Liquidation steps
 section: liquidation
 
-What are the four steps of a partnership liquidation, in order?
+Partnership liquidation: four steps in order
 
 ???
 
@@ -297,7 +323,9 @@ The profit-and-loss ratio never governs the final distribution.
 title: Liquidation distribution
 section: a-simple-liquidation
 
-Bear and Polar share profits 60:40 and have capital of \$80,000 and \$70,000. In liquidation, their \$200,000 of noncash assets sell for \$150,000, and all liabilities are paid. How much cash does each partner receive?
+Bear and Polar, 60:40, capital \$80,000 and \$70,000. Noncash assets of \$200,000 sell for \$150,000, liabilities paid.
+
+Cash to each?
 
 ???
 
@@ -312,7 +340,9 @@ Each then receives the ending capital balance, not 60% and 40% of the cash.
 title: Capital deficiency
 section: capital-deficiencies
 
-Bear, Polar, and Panda share profits 50:30:20. After liquidation losses, Panda has an \$8,000 capital deficiency and cannot pay it. Who absorbs it?
+Bear, Polar, and Panda share 50:30:20. In liquidation, Panda cannot pay an \$8,000 deficiency.
+
+Who absorbs it?
 
 ???
 
@@ -324,7 +354,7 @@ If Panda could pay, Panda would contribute the \$8,000, and the others would rec
 title: Safe payment assumptions
 section: installment-liquidations
 
-In an installment liquidation, what two pessimistic assumptions determine the safe payment to each partner?
+Partners' safe payments: two pessimistic assumptions
 
 ???
 
@@ -337,7 +367,9 @@ Whatever capital remains after those hypothetical losses can be paid now.
 title: Safe payment computation
 section: installment-liquidations
 
-Creditors are paid. The partnership has \$30,000 of cash and \$60,000 of unsold assets. Bear and Polar share profits equally and have capital of \$50,000 and \$40,000. What are the safe payments?
+Creditors paid. Cash \$30,000, unsold assets \$60,000. Capital: Bear \$50,000, Polar \$40,000, sharing equally.
+
+Safe payments?
 
 ???
 

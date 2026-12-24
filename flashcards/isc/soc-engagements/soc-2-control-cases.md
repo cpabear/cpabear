@@ -6,7 +6,7 @@ chapter: isc-soc-2-control-cases
 title: File that never arrives
 section: case-1-processing-integrity
 
-Panda Industries checks the record count and dollar total of each claims file it receives. One hospital's file never arrives, and no one notices for a week. For processing integrity, is this a design deficiency or an operating deviation?
+Checks cover received files; one never arrives: design deficiency or deviation?
 
 ???
 
@@ -16,7 +16,7 @@ Panda Industries checks the record count and dollar total of each claims file it
 title: Clean test, unmet criterion
 section: case-1-processing-integrity
 
-In a SOC 2® Type 2 report, how can the results for a control read "No exceptions noted" when the criterion it addresses is not met?
+SOC 2®: no exceptions, yet the criterion is unmet. How?
 
 ???
 
@@ -28,7 +28,7 @@ The opinions on design and operating effectiveness are both modified all the sam
 title: CUEC offered as a fix
 section: case-1-processing-integrity
 
-Kodiak commits to posting transactions by the next morning but has no control to detect missing files. Management says a CUEC covers the gap: customers reconcile their accounts monthly. Does the CUEC make the design suitable?
+Next-morning posting promised: can a monthly CUEC cover missing files?
 
 ???
 
@@ -38,7 +38,7 @@ Kodiak commits to posting transactions by the next morning but has no control to
 title: Control added late in the period
 section: case-1-processing-integrity
 
-Polar Co. had no control over missing files until it added an alert on November 1. Its SOC 2® Type 2 period is the calendar year. Does the alert make the design suitable for the period?
+Missing-file alert added November 1: design suitable for a calendar-year Type 2?
 
 ???
 
@@ -50,7 +50,7 @@ The alert is also a change during the period that the system description must co
 title: Sequence check on incoming files
 section: sequence-checks-for-missing-and-duplicate-files
 
-An import job compares each file's number with the last one received from that sender. What should it do when file 31 arrives after file 29, and what when file 29 arrives a second time?
+File sequence check: file 31 after 29? File 29 again?
 
 ???
 
@@ -61,7 +61,7 @@ An import job compares each file's number with the last one received from that s
 title: Blind spot of a sequence check
 section: sequence-checks-for-missing-and-duplicate-files
 
-When does a sequence check on incoming files fail to reveal a missing file, and what control covers that gap?
+Blind spot of a file sequence check
 
 ???
 
@@ -73,7 +73,9 @@ A **schedule of expected files**, with an alert when one has not arrived by its 
 title: Skipped restore test
 section: case-2-availability
 
-Koala Co. skipped one quarterly test of restoring data from backup. That quarter, its annual recovery exercise, a separate control tested with no exceptions, restored every database. Is SOC 2® criterion A1.3, on recovery testing, met?
+Quarterly restore test skipped; annual recovery exercise clean that quarter.
+
+SOC 2® A1.3 met?
 
 ???
 
@@ -85,7 +87,9 @@ The skipped test is still an operating deviation, so it is **reported as an exce
 title: Capacity alert timing
 section: testing-capacity-monitoring
 
-A storage alert goes off at 85% of capacity, and at peak, usage grows 3 percentage points a day. The control allows 2 days to respond, and adding storage takes 4 days. Is the design suitable for managing capacity (A1.1)?
+Storage alert at 85%; usage grows 3 points a day; 2 days to respond, 4 days to add storage.
+
+Suitable design (A1.1)?
 
 ???
 
@@ -97,7 +101,9 @@ Storage would run out a day before the new capacity is ready, even if every aler
 title: Failed access removal and the opinion
 section: case-3-security
 
-An automated tool that disables departed users' access broke for three weeks. No other control would have removed the access in time, so criterion CC6.2 was not met. Which opinions in the SOC 2® Type 2 report are modified, and how?
+Type 2: access removal tool broke for three weeks, CC6.2 unmet.
+
+Which opinions are modified?
 
 ???
 
@@ -109,7 +115,9 @@ The opinion on design is not modified, because the control would meet the criter
 title: Accounts marked in an access review
 section: following-up-an-access-review
 
-In an access review, managers marked 10 accounts for removal within 5 business days. A month later, the system shows 3 of them still active. What does the service auditor conclude?
+Access review: 10 accounts to remove in 5 days, 3 still active a month later.
+
+Conclusion?
 
 ???
 
@@ -121,7 +129,7 @@ If the control as described stopped at marking accounts, the gap would be in its
 title: Data kept under a legal hold
 section: case-4-confidentiality-and-privacy
 
-A sampled customer's data was not deleted by the deadline. The manager says it was on legal hold, which the deletion control allows. What evidence makes this neither a deficiency nor a deviation?
+Data undeleted on a claimed legal hold: evidence needed
 
 ???
 
@@ -133,7 +141,7 @@ The manager's explanation alone is not enough. With that evidence, the control w
 title: One control, two criteria
 section: case-4-confidentiality-and-privacy
 
-One data deletion control addresses both a confidentiality criterion (C1.2) and a privacy criterion (P4.3). It fails for one sampled contract. How many deviations are there, and how are they evaluated?
+Control serving two criteria fails once: how many deviations?
 
 ???
 
@@ -143,7 +151,9 @@ One data deletion control addresses both a confidentiality criterion (C1.2) and 
 title: Deleting data from backups on time
 section: deletion-and-backup-copies
 
-Koala Co. commits to deleting a customer's data from all systems, backups included, within 60 days after the contract ends. It keeps nightly backups for 14 days. By what day must it delete the production data?
+Delete all data within 60 days; backups kept 14 days.
+
+Last day for production data?
 
 ???
 
@@ -155,7 +165,7 @@ A script scheduled for day 60 would leave copies until day 74, a design deficien
 title: Crypto-shredding
 section: deletion-and-backup-copies
 
-Backups cannot easily be edited to remove one customer's data. How does crypto-shredding solve the problem?
+Crypto-shredding
 
 ???
 
@@ -165,7 +175,7 @@ Each customer's data is encrypted with **that customer's own key**, and the **ke
 title: Two deletion failures
 section: deletion-and-backup-copies
 
-A provider commits to deleting all copies of a customer's data. Its deletion script (a) skipped one customer and (b) was never built to reach the backups, which outlast the deadline. Classify each problem.
+Deletion script (a) skipped a customer, (b) was never built for backups: classify each
 
 ???
 

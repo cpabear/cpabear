@@ -6,7 +6,7 @@ chapter: reg-limited-partnership
 title: Liability of each kind of partner
 section: core-legal-and-tax-profile
 
-In a limited partnership, who is personally liable for the partnership's debts, and who manages the business?
+Limited partnership: who is liable, and who manages?
 
 ???
 
@@ -18,7 +18,7 @@ Limited partners supply capital and generally risk only their investment.
 title: Sharing recourse vs. nonrecourse debt
 section: basis-and-liabilities
 
-For outside basis, which partners of a limited partnership share its recourse debt, and which share its nonrecourse debt?
+Limited partnership: recourse vs. nonrecourse debt
 
 ???
 
@@ -29,7 +29,9 @@ For outside basis, which partners of a limited partnership share its recourse de
 title: Limited partner's outside basis
 section: basis-and-liabilities
 
-A limited partner contributes \$30,000 of cash for a 20% share of profits and has no other obligation to the partnership. The partnership owes \$100,000 of recourse debt and \$200,000 of nonrecourse debt. What is the partner's outside basis?
+Limited partner: \$30,000 cash, 20% of profits. Debt: \$100,000 recourse, \$200,000 nonrecourse.
+
+Outside basis?
 
 ???
 
@@ -41,7 +43,7 @@ The recourse debt adds nothing, because a limited partner is not personally liab
 title: What counts as at risk
 section: amount-at-risk
 
-What makes up a limited partner's amount at risk?
+Limited partner's amount at risk
 
 ???
 
@@ -58,7 +60,7 @@ Ordinary nonrecourse debt adds to basis but is **not** at risk.
 title: Qualified nonrecourse financing
 section: amount-at-risk
 
-What four conditions make a partnership's nonrecourse debt qualified nonrecourse financing, which counts as at risk?
+Qualified nonrecourse financing: four conditions
 
 ???
 
@@ -73,7 +75,9 @@ A loan from the **seller** of the property does not qualify.
 title: Loss with nonrecourse equipment debt
 section: amount-at-risk
 
-A limited partner contributed \$40,000 of cash and has a \$60,000 share of the partnership's nonrecourse bank loan on equipment. The partner's share of the first year's loss is \$70,000. How much of it clears the basis and at-risk limits?
+Limited partner: \$40,000 cash, \$60,000 of nonrecourse equipment debt, \$70,000 loss.
+
+Loss past basis and at-risk limits?
 
 ???
 
@@ -85,7 +89,7 @@ The \$40,000 must still clear the passive activity limit.
 title: Material participation by limited partners
 section: passive-activity-treatment
 
-Which three of the seven material participation tests can a limited partner use?
+Limited partner material participation: three tests
 
 ???
 
@@ -99,7 +103,9 @@ A limited partner who meets none of them has a passive loss.
 title: Portfolio income on a limited partner's K-1
 section: portfolio-income-is-not-passive-income
 
-An inactive limited partner's K-1 shows a \$15,000 ordinary loss and \$4,000 of dividend income. The partner has enough basis and amount at risk, and no passive income. What does the partner report this year?
+Inactive limited partner: \$15,000 ordinary loss, \$4,000 of dividends, no passive income.
+
+Reported this year?
 
 ???
 
@@ -111,7 +117,7 @@ The \$15,000 is suspended until there is passive income or the partner disposes 
 title: Rental loss allowance for limited partners
 section: rental-real-estate-and-the-25000-allowance
 
-A limited partner with a 30% interest and modified AGI of \$80,000 is allocated a \$12,000 loss from the partnership's apartment building. Can the partner deduct it against wages under the \$25,000 rental real estate allowance?
+Can a limited partner use the \$25,000 rental loss allowance?
 
 ???
 
@@ -123,7 +129,9 @@ A general partner who owns at least 10% and takes part in management decisions c
 title: Limited partner's self-employment income
 section: self-employment-tax
 
-A limited partner who is a passive investor has a \$50,000 share of ordinary business income and also receives a \$20,000 guaranteed payment for services actually performed. How much is self-employment income?
+Limited partner: \$50,000 of ordinary income, \$20,000 guaranteed payment for services.
+
+Self-employment income?
 
 ???
 

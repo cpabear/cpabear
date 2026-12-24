@@ -6,7 +6,7 @@ chapter: bar-leases
 title: Sales-type criteria
 section: step-1-the-five-sales-type-criteria
 
-A lessor classifies a lease as sales-type if any one of five criteria is met. What are they?
+Sales-type lease: five criteria
 
 ???
 
@@ -20,7 +20,7 @@ A lessor classifies a lease as sales-type if any one of five criteria is met. Wh
 title: Benchmarks in lease classification
 section: step-1-the-five-sales-type-criteria
 
-In classifying a lease, what percentages are common benchmarks for a major part of the economic life and for substantially all of the fair value? Are they bright lines?
+Lease classification: two percentage benchmarks
 
 ???
 
@@ -30,7 +30,7 @@ In classifying a lease, what percentages are common benchmarks for a major part 
 title: Direct financing test
 section: step-2-the-direct-financing-test
 
-A lease meets none of the five sales-type criteria. What two conditions must both be true for the lessor to classify it as a direct financing lease?
+Direct financing lease: two conditions
 
 ???
 
@@ -43,7 +43,9 @@ If either fails, the lease is operating.
 title: Lease with an insured residual
 section: step-2-the-direct-financing-test
 
-A lease's payments have a present value of 70% of fair value. An unrelated insurer's residual guarantee brings that to 96%. No other sales-type criterion is met, and collection is probable. How does the lessor classify the lease?
+Payments' PV 70% of fair value, 96% with an insurer's guarantee. Collection probable, no other criterion met.
+
+Lessor's classification?
 
 ???
 
@@ -53,7 +55,7 @@ A lease's payments have a present value of 70% of fair value. An unrelated insur
 title: Variable payments and a selling loss
 section: step-3-otherwise-operating
 
-A lease has variable payments that do not depend on an index or rate. Classifying it as sales-type would produce a selling loss at commencement. How does the lessor classify it?
+Non-index variable payments would cause a sales-type loss: classification?
 
 ???
 
@@ -63,7 +65,7 @@ As an **operating lease**. The same rule applies if classifying it as direct fin
 title: Classifying a sublease
 section: subleases
 
-When an intermediate lessor classifies a sublease, which asset's remaining economic life and fair value does it use in the tests?
+Classifying a sublease: which asset is tested?
 
 ???
 
@@ -73,7 +75,7 @@ The **underlying asset**, not its own right-of-use asset. A sublease for all of 
 title: Head lease balances after a sublease
 section: subleases
 
-An intermediate lessor is not released from its head lease. What happens to its head lease right-of-use asset and lease liability if the sublease is operating, and if it is sales-type or direct financing?
+Head lease ROU asset and liability: operating vs. sales-type sublease
 
 ???
 
@@ -88,7 +90,7 @@ The liability stays either way, because the original landlord is still owed.
 title: Net investment in a lease
 section: sales-type-leases
 
-What two parts make up a lessor's net investment in a sales-type lease?
+Net investment in a sales-type lease: two parts
 
 ???
 
@@ -101,7 +103,9 @@ Both are discounted at the **rate implicit in the lease**.
 title: Lessor's first payment entry
 section: example-bear-co-sales-type-lease
 
-A lessor's net investment in a sales-type lease is \$100,000 at an implicit rate of 6%. The first annual payment of \$24,000 arrives at the end of Year 1. Record it.
+Sales-type lease: net investment \$100,000, implicit rate 6%, first payment \$24,000 at end of Year 1.
+
+Lessor's entry?
 
 ???
 
@@ -117,7 +121,9 @@ Cr. Net Investment in Lease[a] 18,000
 title: Sales-type lease with unguaranteed residual
 section: variation-an-unguaranteed-residual
 
-In a sales-type lease, a dealer's lease receivable is \$80,000, the unguaranteed residual asset \$10,000 (present value), the machine's fair value \$90,000, and its carrying amount \$65,000. Record commencement.
+Sales-type: receivable \$80,000, unguaranteed residual \$10,000 (PV), fair value \$90,000, carrying amount \$65,000.
+
+Commencement entry?
 
 ???
 
@@ -135,7 +141,7 @@ Cr. Machinery Inventory[a] 65,000
 title: Doubtful collection in a sales-type lease
 section: when-collection-is-not-probable
 
-A lease meets a sales-type criterion, but collection of the payments is not probable at commencement. What does the lessor do with the asset, any selling profit, and each payment received?
+Sales-type lease, collection not probable: lessor accounting
 
 ???
 
@@ -147,7 +153,7 @@ This lasts until collection becomes probable, or the contract ends (or the asset
 title: Profit or loss in a direct financing lease
 section: direct-financing-leases
 
-How does a lessor treat a selling profit, and how a selling loss, at the commencement of a direct financing lease?
+Direct financing lease: selling profit vs. selling loss
 
 ???
 
@@ -160,7 +166,9 @@ In a sales-type lease, both are recognized at commencement.
 title: Interest with payments in advance
 section: direct-financing-leases
 
-A lessor's net investment is \$100,000 before any payments. Annual payments of \$20,000 are due at the **start** of each year, and the implicit rate is 5%. What is Year 1 interest income?
+Net investment \$100,000 before payments, \$20,000 due at the **start** of each year, implicit rate 5%.
+
+Year 1 interest income?
 
 ???
 
@@ -170,7 +178,7 @@ A lessor's net investment is \$100,000 before any payments. Annual payments of \
 title: Lessor's operating lease accounting
 section: operating-leases
 
-In an operating lease, what does the lessor do with the underlying asset, and how does it recognize lease income?
+Operating lease: lessor's accounting
 
 ???
 
@@ -180,7 +188,7 @@ It **keeps the asset** on its balance sheet and keeps **depreciating** it. Lease
 title: Doubtful collection in an operating lease
 section: operating-leases
 
-In an operating lease, collection of the payments is not probable. How much lease income may the lessor recognize to date?
+Operating lease, collection not probable: income limit
 
 ???
 
@@ -190,7 +198,9 @@ The **lesser of** the straight-line amount and the **lease payments collected**.
 title: Lessor's income with sales-based rent
 section: variable-lease-payments-for-a-lessor
 
-A store is leased for 3 years under an operating lease at \$40,000, \$50,000, and \$60,000, plus 5% of the tenant's annual sales above \$500,000. Year 1 sales are \$700,000. What is the lessor's Year 1 lease income?
+3-year operating lease: \$40,000, \$50,000, \$60,000, plus 5% of sales above \$500,000. Year 1 sales \$700,000.
+
+Lessor's Year 1 income?
 
 ???
 
@@ -202,7 +212,7 @@ Rent based on sales is income in the period of the sales. It is never estimated 
 title: Lessor's initial direct costs
 section: comparing-the-three-lessor-classifications
 
-How does a lessor treat initial direct costs, such as commissions, in each of its three kinds of lease?
+Lessor's initial direct costs: by type of lease
 
 ???
 
@@ -214,7 +224,7 @@ How does a lessor treat initial direct costs, such as commissions, in each of it
 title: Leasebacks that are not sales
 section: sale-and-leaseback-transactions
 
-In what two common situations does the transfer in a sale and leaseback **not** qualify as a sale?
+Sale and leaseback: two situations that are **not** a sale
 
 ???
 
@@ -227,7 +237,9 @@ In both, the buyer has not obtained control.
 title: Gain on a sale and leaseback
 section: when-the-transfer-is-a-sale
 
-A company sells a building (carrying amount \$500,000) at its \$650,000 fair value and leases it back under an operating lease. The transfer qualifies as a sale. How much gain does the seller-lessee recognize at the date of sale?
+Sale and leaseback that is a sale: carrying amount \$500,000, price and fair value \$650,000.
+
+Gain recognized at sale?
 
 ???
 
@@ -237,7 +249,9 @@ A company sells a building (carrying amount \$500,000) at its \$650,000 fair val
 title: Leaseback price above fair value
 section: off-market-terms
 
-Kodiak Co. sells a building (carrying amount \$500,000, fair value \$650,000) for \$700,000 and leases it back. The transfer is a sale. Record the sale.
+Sale and leaseback, a sale: carrying amount \$500,000, fair value \$650,000, price \$700,000.
+
+Seller's entry for the sale?
 
 ???
 
@@ -254,7 +268,9 @@ Cr. Financial Liability[l] 50,000
 title: Leaseback price below fair value
 section: off-market-terms
 
-Panda Industries sells equipment (carrying amount \$300,000, fair value \$400,000) for \$380,000 in a sale and leaseback that qualifies as a sale. What gain does it recognize, and what happens to the shortfall?
+Sale and leaseback, a sale: carrying amount \$300,000, fair value \$400,000, price \$380,000.
+
+Gain, and treatment of the shortfall?
 
 ???
 
@@ -264,7 +280,7 @@ Panda Industries sells equipment (carrying amount \$300,000, fair value \$400,00
 title: Failed sale and leaseback
 section: when-the-transfer-is-not-a-sale
 
-The transfer in a sale and leaseback does not qualify as a sale. How does the seller-lessee account for the building, the cash it receives, and its later "lease" payments?
+Failed sale and leaseback: seller-lessee's accounting
 
 ???
 
@@ -274,7 +290,7 @@ It keeps the building on its books and keeps depreciating it. The cash is a **fi
 title: Buyer-lessor in a failed sale
 section: the-buyer-lessors-side
 
-In a sale and leaseback, the transfer is not a sale, but the buyer-lessor holds legal title to the asset. What does the buyer-lessor record for the cash it paid?
+Failed sale and leaseback: buyer-lessor's accounting
 
 ???
 
@@ -284,7 +300,9 @@ A **receivable** from the seller-lessee, not the asset, even though it holds tit
 title: Allocating contract consideration
 section: interpreting-a-lease-agreement-lessee
 
-A contract costs \$100,000 a year for a machine and its maintenance. Their standalone prices are \$90,000 for the machine and \$30,000 for maintenance. If the lessee separates components, how much is the annual lease payment?
+\$100,000 a year for machine and maintenance. Standalone prices \$90,000 and \$30,000.
+
+Lease payment if components are separated?
 
 ???
 
@@ -296,7 +314,9 @@ By class of asset, a lessee may elect to treat a lease and its related services 
 title: Lease term with options
 section: interpreting-a-lease-agreement-lessee
 
-A lease has a 5-year noncancelable period, then a 3-year renewal option the lessee is reasonably certain to exercise, then a 2-year renewal option it is not reasonably certain to exercise. What is the lease term?
+5 years noncancelable, 3-year renewal reasonably certain, 2-year renewal after it not.
+
+Lease term?
 
 ???
 
@@ -308,7 +328,7 @@ Periods covered by an option to **terminate** are included if the lessee is reas
 title: Evidence for reasonably certain
 section: judging-whether-an-option-is-reasonably-certain
 
-On what does the judgment that a lessee is reasonably certain to exercise a lease option rest?
+Reasonably certain to exercise a lease option: based on what?
 
 ???
 
@@ -320,7 +340,9 @@ An option at market rent gives no incentive by itself.
 title: Residual guarantee, lessee vs. lessor
 section: residual-value-guarantees-lessee-versus-lessor
 
-A lessee guarantees a residual value of \$40,000, and both parties expect the asset to be worth \$28,000 at the end of the lease. What residual amount goes into the lessor's receivable, and what into the lessee's liability, before discounting?
+Lessee guarantees a \$40,000 residual, expected value \$28,000.
+
+Before discounting: lessor's receivable vs. lessee's liability?
 
 ???
 

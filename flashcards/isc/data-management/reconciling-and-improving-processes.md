@@ -6,7 +6,7 @@ chapter: isc-reconciling-and-improving-processes
 title: Walkthrough
 section: the-walkthrough
 
-What is a walkthrough, and how are the transactions for it chosen?
+Walkthrough
 
 ???
 
@@ -16,7 +16,7 @@ Following **a real transaction through the process from start to finish**, from 
 title: Inquiry in a walkthrough
 section: the-walkthrough
 
-Why is asking people how they perform a process not enough, and what else does a walkthrough need?
+Walkthrough: why inquiry is not enough
 
 ???
 
@@ -26,7 +26,7 @@ People describe a process **the way it is supposed to work**. **Observation and 
 title: Classifying process differences
 section: deciding-what-each-difference-means
 
-What four classifications sort the differences between a documented process and the observed one?
+Documented vs. observed process: four classifications
 
 ???
 
@@ -39,7 +39,7 @@ What four classifications sort the differences between a documented process and 
 title: Control gap vs. deviation
 section: deciding-what-each-difference-means
 
-Which is a deficiency in design and which a failure in operation: a control gap or a deviation? What is the response to each?
+Control gap vs. deviation
 
 ???
 
@@ -52,10 +52,10 @@ A documented control that was never put in place, or that would fail even if per
 title: Classifying walkthrough findings
 section: deciding-what-each-difference-means
 
-A walkthrough finds two problems with controls. Classify each.
+Classify each walkthrough finding:
 
-1. Documented bank reconciliations were skipped in two months.
-2. No one, on paper or in practice, reviews credit memos.
+1. Documented bank reconciliations skipped in two months
+2. No credit memo review, on paper or in practice
 
 ???
 
@@ -66,10 +66,10 @@ A walkthrough finds two problems with controls. Classify each.
 title: Differences that weaken no control
 section: deciding-what-each-difference-means
 
-A walkthrough finds two differences that leave no risk uncovered. Classify each.
+Classify each walkthrough difference:
 
-1. Staff retype a report the system already produces.
-2. A stronger system approval has replaced a paper one.
+1. Retyping a report the system produces
+2. Stronger system approval replaced a paper one
 
 ???
 
@@ -80,7 +80,7 @@ A walkthrough finds two differences that leave no risk uncovered. Classify each.
 title: Email approval with a system override
 section: deciding-what-each-difference-means
 
-Policy requires a manager to approve large invoices in the ERP system. The manager approves by email instead, and the system lets a clerk release the invoice. How is the difference classified?
+ERP approval done by email, clerk can release anyway: classify
 
 ???
 
@@ -90,7 +90,7 @@ Policy requires a manager to approve large invoices in the ERP system. The manag
 title: Requirements for a compensating control
 section: compensating-controls
 
-What must be true of another control before it compensates for a control gap or deviation?
+Compensating control: what must be true of it
 
 ???
 
@@ -103,7 +103,7 @@ What must be true of another control before it compensates for a control gap or 
 title: Effect of a compensating control
 section: compensating-controls
 
-If a compensating control works, is the control gap still reported?
+Compensating control works: is the gap still reported?
 
 ???
 
@@ -113,7 +113,7 @@ If a compensating control works, is the control gap still reported?
 title: Budget review as a compensating control
 section: compensating-controls
 
-Small invoices are paid without a three-way match. Management compares each department's quarterly spending with its budget. Does that compensate?
+No three-way match: does a quarterly budget review compensate?
 
 ???
 
@@ -123,7 +123,7 @@ Small invoices are paid without a three-way match. Management compares each depa
 title: Limits of a walkthrough
 section: what-a-walkthrough-does-not-show
 
-A walkthrough shows a manager properly approving one invoice in November. What does that support about the control, and what does it not support?
+Walkthrough shows one proper approval: supports what?
 
 ???
 
@@ -133,7 +133,7 @@ It supports the **design and that the control has been implemented**. It does no
 title: Event log fields for process mining
 section: process-mining
 
-What three fields must each event in a log have for process mining?
+Process mining: three fields each event needs
 
 ???
 
@@ -147,7 +147,7 @@ Most logs also carry the user ID of whoever performed it.
 title: Discovery vs. conformance checking
 section: process-mining
 
-In process mining, what does discovery produce, and what does conformance checking produce?
+Process mining: discovery vs. conformance checking
 
 ???
 
@@ -158,7 +158,7 @@ In process mining, what does discovery produce, and what does conformance checki
 title: Process mining vs. a walkthrough
 section: process-mining
 
-What can process mining do that a walkthrough cannot, and what does it miss?
+Process mining vs. a walkthrough
 
 ???
 
@@ -170,7 +170,7 @@ The two complement each other: the walkthrough shows how people work and why.
 title: Credit limit review moved into ERP
 section: deciding-what-each-difference-means
 
-The narrative says the credit manager reviews orders over a credit limit before entry. The ERP system now blocks those orders until the manager approves them. How is this classified, and what should be tested?
+Narrative says manual credit review, ERP now blocks: classify
 
 ???
 
@@ -180,7 +180,7 @@ The narrative says the credit manager reviews orders over a credit limit before 
 title: Packing slips not compared
 section: deciding-what-each-difference-means
 
-Cub Supply's narrative says the warehouse compares each order with its packing slip. On two of three days observed, it shipped without comparing. How is this classified, and what comes next?
+Documented packing slip check often skipped: classify
 
 ???
 
@@ -190,7 +190,7 @@ Cub Supply's narrative says the warehouse compares each order with its packing s
 title: Shipments not compared with invoices
 section: deciding-what-each-difference-means
 
-Neither the narrative nor the staff compare shipments in the warehouse system with invoices in the ERP system. How is this classified, and what is the risk?
+Shipment-to-invoice check neither documented nor done: classify
 
 ???
 
@@ -200,7 +200,7 @@ Neither the narrative nor the staff compare shipments in the warehouse system wi
 title: Testing an automated match
 section: what-a-walkthrough-does-not-show
 
-After walking one invoice through a new automated three-way match, a manager says the match "is operating effectively". What three things must still be tested or confirmed?
+Automated match, one invoice walked through: three more tests
 
 ???
 
@@ -212,7 +212,7 @@ After walking one invoice through a new automated three-way match, a manager say
 title: Order of improvement options
 section: choosing-improvements
 
-Five ways to improve a process are outsourcing, a new system, configuring the existing ERP system, robotic process automation, and eliminating steps. In roughly what order should they be considered?
+Five process improvements, in order to consider
 
 ???
 
@@ -228,7 +228,7 @@ Before eliminating a step, confirm that it is not a control. Eliminate before au
 title: Robotic process automation
 section: choosing-improvements
 
-What kind of work suits robotic process automation (RPA), and what are its two weaknesses?
+Robotic process automation (RPA): suitable work
 
 ???
 
@@ -241,7 +241,7 @@ What kind of work suits robotic process automation (RPA), and what are its two w
 title: Controls over a software bot
 section: choosing-improvements
 
-What three controls does a robotic process automation (RPA) bot need?
+RPA bot: three controls it needs
 
 ???
 
@@ -253,7 +253,7 @@ What three controls does a robotic process automation (RPA) bot need?
 title: Controls when outsourcing a process
 section: choosing-improvements
 
-Bear Co. outsources invoice processing to a service organization. Who is responsible for the process, and what should Bear obtain and put in place?
+Bear outsources invoice processing: who is responsible?
 
 ???
 
@@ -267,7 +267,9 @@ Bear Co. outsources invoice processing to a service organization. Who is respons
 title: Saving, payback, and net benefit
 section: comparing-costs-and-benefits
 
-Matching invoices by hand costs Grizzly Inc. \$40,000 a year. A bot would cut that to \$8,000, plus a \$7,000 annual fee, and cost \$12,500 to build. What are the annual saving, the payback period, and the 3-year net benefit?
+Matching by hand costs \$40,000 a year. Bot: \$8,000 a year plus a \$7,000 fee, \$12,500 to build.
+
+Annual saving, payback, and 3-year net benefit?
 
 ???
 
@@ -279,7 +281,7 @@ Matching invoices by hand costs Grizzly Inc. \$40,000 a year. A bot would cut th
 title: Choosing among improvement options
 section: comparing-costs-and-benefits
 
-When several process changes all pay back quickly, what usually marks the best one?
+Best of several fast-payback process changes: what marks it?
 
 ???
 
@@ -289,7 +291,9 @@ It **removes the root cause and keeps the control in the system of record**, wit
 title: Benefit from early-payment discounts
 section: benefits-beyond-clerk-time
 
-Panda Industries buys \$200,000 a month on terms of 2/10, net 30 and takes no discounts. Faster approval would let it pay 75% of the invoices within 10 days. What is the annual benefit?
+\$200,000 a month on 2/10, net 30, no discounts taken. Faster approval would pay 75% in time.
+
+Annual benefit?
 
 ???
 
@@ -301,7 +305,7 @@ Count a benefit only if it follows from the change and can be estimated reasonab
 title: Blocking vs. warning controls
 section: blocking-and-warning-controls
 
-In an ERP system, how does a blocking control differ from a warning control?
+Blocking vs. warning control
 
 ???
 
@@ -312,7 +316,7 @@ In an ERP system, how does a blocking control differ from a warning control?
 title: Making a warning control effective
 section: blocking-and-warning-controls
 
-An ERP system warns of a possible duplicate invoice, but users can acknowledge the message and carry on. What two things does this control need to be effective?
+Effective warning control: two requirements
 
 ???
 
@@ -323,7 +327,7 @@ An ERP system warns of a possible duplicate invoice, but users can acknowledge t
 title: Block that a role can override
 section: blocking-and-warning-controls
 
-An ERP system blocks the release of an unapproved invoice, but the clerks' role lets them override the block. How strong is the control?
+ERP block that clerks can override: how strong?
 
 ???
 
@@ -333,7 +337,7 @@ It is in effect **a warning without a review**. A block is reliable only when no
 title: Bot using a supervisor's login
 section: choosing-improvements
 
-An RPA bot posts approved invoices under the AP supervisor's user ID, which can also approve invoices and change vendor records. What three problems does this cause?
+Posting bot uses the AP supervisor's login: three problems
 
 ???
 
@@ -345,7 +349,7 @@ An RPA bot posts approved invoices under the AP supervisor's user ID, which can 
 title: Credentials for a software bot
 section: choosing-improvements
 
-A robotic process automation (RPA) bot needs to log in to the ERP system. What kind of user ID should it have, and where should the password be kept?
+RPA bot's login: what kind of user ID?
 
 ???
 
@@ -355,7 +359,9 @@ A robotic process automation (RPA) bot needs to log in to the ERP system. What k
 title: Saving when a bot handles most
 section: comparing-costs-and-benefits
 
-Kodiak Partners reviews 2,000 expense reports a month by hand, at 9 minutes each and \$45 an hour. A bot costing \$15,000 a year would leave 20% of them to reviewers. What is the annual saving?
+2,000 expense reports a month, 9 minutes each, \$45 an hour. A \$15,000-a-year bot leaves 20% to reviewers.
+
+Annual saving?
 
 ???
 
@@ -368,7 +374,7 @@ Kodiak Partners reviews 2,000 expense reports a month by hand, at 9 minutes each
 title: Questions beyond a bot's payback
 section: comparing-costs-and-benefits
 
-A bot that approves compliant expense reports would pay back in about three months. What four other questions should be asked before adopting it?
+Expense approval bot: four questions beyond payback
 
 ???
 
@@ -381,7 +387,9 @@ A bot that approves compliant expense reports would pay back in about three mont
 title: Match skipped on small invoices
 section: solution-the-reconciliation
 
-Policy requires a three-way match of every invoice, but clerks skip those under \$2,000: 900 of the month's 1,200 invoices, worth \$500,000 of \$2,500,000. What share goes unmatched, by count and by value, and what is the fraud risk?
+Three-way match skipped under \$2,000: 900 of 1,200 invoices, \$500,000 of \$2,500,000.
+
+Unmatched share by count and by value, and fraud risk?
 
 ???
 
@@ -391,7 +399,7 @@ Policy requires a three-way match of every invoice, but clerks skip those under 
 title: Access differing from the narrative
 section: solution-the-reconciliation
 
-The narrative says accounts payable has view-only access to vendor records, but the ERP roles were never set up that way, and the clerks change them. Is this a deviation or a control gap?
+Documented access limit never set up: deviation or gap?
 
 ???
 
@@ -403,7 +411,7 @@ The risk: a clerk who can change a vendor's bank account and also record and rel
 title: Control that no longer exists
 section: solution-the-reconciliation
 
-The narrative has the controller signing checks, but the company now pays by ACH, with a second person approving each batch in the bank portal. How is the difference classified, and what work remains?
+Narrative says signed checks, now dual-approved ACH: classify
 
 ???
 
@@ -413,7 +421,7 @@ The narrative has the controller signing checks, but the company now pays by ACH
 title: Payment file sent to the bank
 section: solution-the-reconciliation
 
-An analyst exports the ERP system's ACH payment file to a shared folder and uploads it to the bank portal, where the treasurer approves it. What check is missing?
+ACH file passes through a shared folder: missing check?
 
 ???
 

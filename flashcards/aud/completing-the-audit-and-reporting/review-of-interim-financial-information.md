@@ -6,7 +6,7 @@ chapter: aud-review-of-interim-financial-information
 title: Which standards govern the review
 section: the-standards-and-when-they-apply
 
-A nonissuer wants its quarterly statements reviewed. Which standards apply if the CPA also audits its annual statements, and which if the CPA is not its auditor?
+Nonissuer interim review standards: annual auditor vs. other CPA
 
 ???
 
@@ -18,7 +18,7 @@ A nonissuer wants its quarterly statements reviewed. Which standards apply if th
 title: Conditions for the auditing standard
 section: the-standards-and-when-they-apply
 
-For a nonissuer's interim review to fall under the AICPA's auditing standards, what three conditions must hold?
+AICPA interim review standard: three conditions
 
 ???
 
@@ -30,7 +30,7 @@ For a nonissuer's interim review to fall under the AICPA's auditing standards, w
 title: Reviewer not yet reappointed
 section: the-standards-and-when-they-apply
 
-A CPA audited a nonissuer's Year 1 statements but has not been engaged for Year 2. When can its review of the first quarter of Year 2 still follow the AICPA's auditing standards?
+Year 1 auditor not yet engaged for Year 2: when GAAS covers its Q1 review
 
 ???
 
@@ -40,7 +40,7 @@ When **no other auditor's appointment** for Year 2 takes effect before the quart
 title: Form 10-Q review requirement
 section: the-standards-and-when-they-apply
 
-What does the SEC require of an independent accountant before an issuer files its Form 10-Q?
+Form 10-Q: independent accountant's work before filing
 
 ???
 
@@ -50,7 +50,7 @@ A **review of the interim financial statements** under the PCAOB's standard. The
 title: Assurance and conclusion
 section: what-a-review-is
 
-What level of assurance does a review of interim financial information provide, and how does the report word its conclusion?
+Interim review: assurance and conclusion wording
 
 ???
 
@@ -62,7 +62,7 @@ The report gives no opinion and does not say that the information is presented f
 title: Main procedures in a review
 section: what-a-review-is
 
-What two kinds of procedures make up most of a review of interim financial information, and what audit evidence is generally not obtained?
+Interim review: two main kinds of procedures
 
 ???
 
@@ -74,7 +74,7 @@ Evidence from **outside the entity**, such as confirmations, observation, and in
 title: Terms of the engagement
 section: agreeing-on-the-terms-of-the-review
 
-What four matters does the written understanding with management about an interim review cover?
+Written understanding for an interim review: four matters
 
 ???
 
@@ -89,7 +89,7 @@ It is usually in an engagement letter.
 title: Control deficiencies noticed in a review
 section: agreeing-on-the-terms-of-the-review
 
-An interim review is not designed to find control deficiencies. What must the auditor do if a significant deficiency or material weakness comes to its attention anyway?
+Interim review turns up a significant deficiency: duty
 
 ???
 
@@ -99,7 +99,7 @@ An interim review is not designed to find control deficiencies. What must the au
 title: Interim review vs. SSARS review
 section: procedures
 
-Which of these requires the CPA to understand the entity's internal control: a review of interim financial information by the annual auditor, or a review of financial statements under the SSARSs?
+Must understand internal control: interim or SSARS review?
 
 ???
 
@@ -109,7 +109,7 @@ Which of these requires the CPA to understand the entity's internal control: a r
 title: Comparisons in analytical procedures
 section: procedures
 
-In the review of a second quarter, with what does the auditor compare the interim information when it performs analytical procedures?
+Second-quarter review analytics: what to compare with
 
 ???
 
@@ -121,7 +121,7 @@ In the review of a second quarter, with what does the auditor compare the interi
 title: Corroborating management's answers
 section: evaluating-managements-answers
 
-In an interim review, must the auditor corroborate management's responses to inquiries with other evidence?
+Interim review: must management's answers be corroborated?
 
 ???
 
@@ -131,7 +131,7 @@ In an interim review, must the auditor corroborate management's responses to inq
 title: Explanation that does not fit
 section: evaluating-managements-answers
 
-In an interim review, Grizzly Inc.'s explanation for a jump in receivables conflicts with what the auditor knows about its customers. What does the auditor do?
+Interim review answer conflicts with known facts: response
 
 ???
 
@@ -143,7 +143,7 @@ It cannot issue a review report over a problem it has seen and not resolved.
 title: Steps when no one responds
 section: communications
 
-In an interim review, the auditor believes a material modification is needed, but management does not respond appropriately. What are the next steps?
+Interim review, needed modification ignored: two steps
 
 ???
 
@@ -154,7 +154,7 @@ In an interim review, the auditor believes a material modification is needed, bu
 title: Possible fraud found in a review
 section: communications
 
-During an interim review, the auditor learns of possible fraud. When must it go directly to those charged with governance?
+Interim review fraud: when to go straight to governance
 
 ???
 
@@ -164,7 +164,7 @@ When it involves **senior management** or causes a **material misstatement** of 
 title: Title of the review report
 section: the-review-report
 
-What is the title of the auditor's report on a review of interim financial information for a nonissuer, and what for an issuer?
+Interim review report title: nonissuer vs. issuer
 
 ???
 
@@ -176,7 +176,7 @@ What is the title of the auditor's report on a review of interim financial infor
 title: How the report describes a review
 section: the-review-report
 
-After naming the standards followed, what three things does an interim review report say about a review?
+Interim review report: three statements about a review
 
 ???
 
@@ -188,7 +188,7 @@ After naming the standards followed, what three things does an interim review re
 title: Date of the review report
 section: the-review-report
 
-What date does an auditor put on an interim review report?
+Date of an interim review report
 
 ???
 
@@ -198,7 +198,7 @@ The date the **review procedures were completed**.
 title: Independence for an interim review
 section: the-review-report
 
-May an auditor who is not independent issue an interim review report?
+Nonindependent auditor: interim review report allowed?
 
 ???
 
@@ -208,7 +208,7 @@ May an auditor who is not independent issue an interim review report?
 title: Uncorrected departure in a review
 section: departures-from-the-framework
 
-In an interim review, management will not correct a material departure from GAAP. How does the auditor modify the report?
+Interim review, uncorrected GAAP departure: report change
 
 ???
 
@@ -220,7 +220,9 @@ If modifying the report would not be enough, the auditor considers withdrawing.
 title: Errors from an earlier quarter
 section: evaluating-uncorrected-misstatements
 
-In a second-quarter review, Koala Co. has not accrued \$40,000 of June wages, and a \$65,000 repair bill from the first quarter was never recorded. By how much are June 30 liabilities and six-month expenses misstated?
+Second quarter: \$40,000 of June wages and a \$65,000 first-quarter repair unrecorded.
+
+Misstatement of June 30 liabilities and six-month expenses?
 
 ???
 
@@ -232,7 +234,7 @@ A misstatement from an earlier quarter does not go away on its own, so the audit
 title: Review that cannot be completed
 section: an-incomplete-review
 
-Management will not provide written representations in an interim review. What kind of report does the auditor issue?
+Interim review, no written representations: type of report
 
 ???
 
@@ -244,7 +246,7 @@ An audit opinion can be modified for a scope limitation, but a review report can
 title: Effect on the year-end audit
 section: relationship-to-the-annual-audit
 
-Do quarterly reviews reduce the evidence the auditor needs in the year-end audit?
+Do quarterly reviews reduce year-end audit evidence?
 
 ???
 
@@ -254,7 +256,7 @@ Do quarterly reviews reduce the evidence the auditor needs in the year-end audit
 title: Filing the review report
 section: interim-reviews-for-issuers
 
-When must an issuer include the accountant's review report in its Form 10-Q?
+When a Form 10-Q must include the review report
 
 ???
 
@@ -264,7 +266,7 @@ Only when the filing **states that the interim statements were reviewed** by its
 title: Engagement quality review
 section: interim-reviews-for-issuers
 
-When does an interim review need an engagement quality review, for a nonissuer and for an issuer?
+Interim engagement quality review: nonissuer vs. issuer
 
 ???
 
@@ -276,7 +278,7 @@ When does an interim review need an engagement quality review, for a nonissuer a
 title: Other information in a Form 10-Q
 section: other-information-in-the-form-10-q
 
-The MD&A in an issuer's draft Form 10-Q contradicts the reviewed interim statements, which are correct. What does the auditor do first, and what does the review report say about the MD&A?
+Draft 10-Q's MD&A contradicts reviewed statements: first step
 
 ???
 

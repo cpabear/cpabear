@@ -6,7 +6,7 @@ chapter: isc-normalization-and-database-review
 title: The test for a normalized table
 section: normalization
 
-What is the goal of normalization, and what one-sentence test does every non-key field have to pass?
+Normalization: goal and test
 
 ???
 
@@ -18,7 +18,7 @@ To store **each fact in exactly one place**. Every non-key field must depend on 
 title: Three anomalies
 section: anomalies-why-normalize
 
-What three anomalies come from storing everything in one table?
+Everything stored in one table: three anomalies
 
 ???
 
@@ -30,11 +30,11 @@ What three anomalies come from storing everything in one table?
 title: Classifying anomalies
 section: anomalies-why-normalize
 
-Koala Co. keeps vendor details only on its purchase orders. Name each anomaly:
+Vendor details only on POs. Which anomaly?
 
-1. A new vendor with no orders cannot be recorded.
-2. One vendor shows two addresses.
-3. Deleting a vendor's only order erases its address.
+1. Vendor with no orders can't be added
+2. One vendor, two addresses
+3. Deleting an order erases a vendor
 
 ???
 
@@ -48,7 +48,7 @@ A separate Vendors table, with one row per vendor, cures all three.
 title: First normal form
 section: first-normal-form
 
-What does first normal form (1NF) require?
+First normal form (1NF): requirements
 
 ???
 
@@ -62,7 +62,9 @@ Numbered columns such as Product1, Product2 are a repeating group, just like a l
 title: Numbered phone columns
 section: first-normal-form
 
-A Vendors table has the fields VendorID (the primary key), Phone1, Phone2, and Phone3. Which normal form does it break, and what is the fix?
+Vendors: VendorID (key), Phone1, Phone2, Phone3.
+
+Normal form broken?
 
 ???
 
@@ -72,7 +74,7 @@ A Vendors table has the fields VendorID (the primary key), Phone1, Phone2, and P
 title: Second normal form
 section: second-normal-form
 
-What does second normal form (2NF) require, and what is the problem it removes called?
+Second normal form (2NF)
 
 ???
 
@@ -82,7 +84,7 @@ The table is in 1NF, and every non-key field depends on the **whole** primary ke
 title: Tables with a single-field key
 section: second-normal-form
 
-A table in first normal form has one single-field key, and no other combination of fields identifies its rows. Can it break second normal form?
+Single-field key only: can second normal form be broken?
 
 ???
 
@@ -92,7 +94,9 @@ A table in first normal form has one single-field key, and no other combination 
 title: Work order parts table
 section: second-normal-form
 
-A WorkOrderParts table has the composite key (WorkOrderID, PartID) and the fields QuantityUsed and PartDescription. Which normal form does it break, and what is the fix?
+Key (WorkOrderID, PartID), QuantityUsed, PartDescription.
+
+Normal form broken?
 
 ???
 
@@ -102,7 +106,7 @@ A WorkOrderParts table has the composite key (WorkOrderID, PartID) and the field
 title: Surrogate in place of composite key
 section: second-normal-form
 
-A table with a partial dependency replaces its composite key with a system-assigned number. Is it now in second normal form?
+Does a surrogate key cure a partial dependency?
 
 ???
 
@@ -112,7 +116,7 @@ A table with a partial dependency replaces its composite key with a system-assig
 title: Price stored on an invoice line
 section: second-normal-form
 
-InvoiceLines stores UnitPrice, and Products stores ListPrice. Is the price on the invoice line redundant data that should be removed?
+UnitPrice on invoice lines, ListPrice on products: redundant?
 
 ???
 
@@ -122,7 +126,7 @@ InvoiceLines stores UnitPrice, and Products stores ListPrice. Is the price on th
 title: Third normal form
 section: third-normal-form
 
-What does third normal form (3NF) require, and what is the problem it removes called?
+Third normal form (3NF)
 
 ???
 
@@ -134,7 +138,9 @@ The table is in 2NF, and no non-key field depends on **another non-key field**. 
 title: Shipments table
 section: third-normal-form
 
-A Shipments table has the primary key ShipmentID and the fields ShipDate, CarrierID, and CarrierName. Which normal form does it break, and what is the fix?
+Shipments: ShipmentID (key), CarrierID, CarrierName.
+
+Normal form broken?
 
 ???
 
@@ -144,7 +150,7 @@ A Shipments table has the primary key ShipmentID and the fields ShipDate, Carrie
 title: Lossless split
 section: third-normal-form
 
-When a table is split into several to normalize it, what makes the split lossless?
+Lossless split in normalization
 
 ???
 
@@ -154,7 +160,9 @@ When a table is split into several to normalize it, what makes the split lossles
 title: Stored calculated field
 section: calculated-fields
 
-An invoice dated March 1 was last edited on March 21, when the system updated its stored DaysOutstanding field. What does the field show on May 30, and what is the true figure?
+Invoice dated March 1; stored DaysOutstanding last updated March 21.
+
+Shown on May 30, and true figure?
 
 ???
 
@@ -164,7 +172,7 @@ It shows **20**; the true figure is **90**. A stored value calculated from the c
 title: Judging redundancy in a design
 section: when-denormalization-is-deliberate
 
-An examiner finds data stored redundantly. What three questions decide whether that is acceptable denormalization or a deficiency?
+Redundant data acceptable or deficient: three questions
 
 ???
 
@@ -176,7 +184,7 @@ An examiner finds data stored redundantly. What three questions decide whether t
 title: Redundancy in a data warehouse
 section: when-denormalization-is-deliberate
 
-Why is repeated data acceptable in a warehouse's star schema but risky in a table that clerks edit?
+Why is repeated data acceptable in a star schema?
 
 ???
 
@@ -186,7 +194,7 @@ Warehouse tables are **loaded by a controlled ETL process and not edited by user
 title: Dependencies in sample rows
 section: finding-dependencies-in-sample-rows
 
-What can a few sample rows show about whether one field determines another, and what can they not show?
+Field dependency: what sample rows can and can't show
 
 ???
 
@@ -198,7 +206,7 @@ Confirm a dependency from the data dictionary or the data's owner.
 title: Testing a dependency on sample data
 section: finding-dependencies-in-sample-rows
 
-Which dependencies do these rows rule out: ItemCode determines Warehouse, or ItemCode determines Description?
+Ruled out: ItemCode determines Warehouse, or Description?
 
 | ItemCode | Description | Warehouse |
 |---|---|---|
@@ -216,7 +224,7 @@ ItemCode may determine Description, but the rows cannot prove it. Check the data
 title: Customer details on every order
 section: third-normal-form
 
-An Orders table, keyed by OrderID, also stores CustomerID, CustomerName, and CustomerCity. Which normal form does it break, and what goes wrong when a customer moves?
+Orders also stores customer name and city: normal form broken?
 
 ???
 
@@ -226,7 +234,7 @@ An Orders table, keyed by OrderID, also stores CustomerID, CustomerName, and Cus
 title: Linking orders to customers
 section: third-normal-form
 
-CustomerName and CustomerCity move from an Orders table to a new Customers table. What stays in Orders, and what should the database enforce?
+Customer name and city move out of Orders: what stays?
 
 ???
 
@@ -236,7 +244,7 @@ CustomerName and CustomerCity move from an Orders table to a new Customers table
 title: Timesheet table with two problems
 section: second-normal-form
 
-A timesheet table has the key (EmployeeID, ProjectID) and the fields HoursWorked, EmployeeName, and ProjectBudget. Which fields break second normal form, and where do they belong?
+Key (EmployeeID, ProjectID): where do name, budget, hours belong?
 
 ???
 
@@ -249,7 +257,7 @@ HoursWorked depends on the whole key, so it stays.
 title: Role of a normalized timesheet table
 section: second-normal-form
 
-A normalized timesheet table holds only EmployeeID, ProjectID, and HoursWorked. What kind of table is it, and what are the two IDs?
+Timesheet (EmployeeID, ProjectID, HoursWorked): kind of table?
 
 ???
 
@@ -259,7 +267,7 @@ A **junction table** for the many-to-many relationship between employees and pro
 title: Regional manager on every row
 section: when-denormalization-is-deliberate
 
-A warehouse's customer dimension table repeats the regional manager on every customer row. What four conditions make this acceptable rather than a deficiency?
+Repeated data in a dimension table: four conditions
 
 ???
 
@@ -272,7 +280,7 @@ A warehouse's customer dimension table repeats the regional manager on every cus
 title: Writing up a database finding
 section: examining-a-databases-structure
 
-An examiner finds a problem in a database's structure. What four things should the conclusion state about it?
+Database design finding: four things to state
 
 ???
 
@@ -285,11 +293,11 @@ An examiner finds a problem in a database's structure. What four things should t
 title: Limits of a CHECK constraint
 section: rules-that-span-rows-or-tables
 
-In most databases, which of these rules can a `CHECK` constraint enforce?
+Which can a `CHECK` enforce?
 
-1. Quantity × UnitCost on a line is at most \$50,000.
-2. An invoice's Amount equals the total of its lines.
-3. A payment is not dated before the invoice it pays.
+1. Quantity × UnitCost at most \$50,000
+2. Invoice Amount equals the sum of its lines
+3. Payment not dated before its invoice
 
 ???
 
@@ -299,7 +307,7 @@ In most databases, which of these rules can a `CHECK` constraint enforce?
 title: Enforcing rules that span tables
 section: rules-that-span-rows-or-tables
 
-Where is a rule applied when it compares rows in different tables, such as open invoices against a customer's credit limit, and why should an examiner still test the data?
+Rules that span tables: where are they applied?
 
 ???
 
@@ -309,7 +317,9 @@ In the **application or a trigger**. An application can be bypassed by imports a
 title: Purchase orders with no primary key
 section: solution
 
-A PurchaseOrders table declares no primary key, and PO 6120 appears twice, for two vendors. What can go wrong in the three-way match, and why can POLines not declare a foreign key to the table?
+No primary key; PO 6120 appears twice, for two vendors.
+
+Risk in the three-way match?
 
 ???
 
@@ -321,7 +331,9 @@ A foreign key must point to a **primary or unique key**, and PONumber is neither
 title: Negative line on a purchase order
 section: solution
 
-Orders of \$10,000 or more need a manager's approval. A PO has one line of 500 units at \$22 and another of -60 units at \$22. Is it routed to the manager, and what constraint is missing?
+Manager approval needed at \$10,000. PO: 500 units at \$22, and -60 units at \$22.
+
+Sent to the manager? Missing constraint?
 
 ???
 
@@ -331,7 +343,7 @@ Orders of \$10,000 or more need a manager's approval. A PO has one line of 500 u
 title: Query that groups orders by buyer
 section: solution
 
-What does this query find, and what kind of problem do its results show?
+What does this query find?
 
 ```sql
 SELECT BuyerID
@@ -349,7 +361,9 @@ HAVING
 title: Orders by vendor vs. PO lines
 section: solution
 
-PO lines total \$50,000. An \$8,000 PO points to a vendor that does not exist, and \$1,500 of lines belong to a PO number listed twice, under two vendors. What does an orders-by-vendor report built with inner joins total?
+PO lines \$50,000: \$8,000 on a PO with a nonexistent vendor, \$1,500 on a PO listed twice.
+
+Orders-by-vendor total with inner joins?
 
 ???
 

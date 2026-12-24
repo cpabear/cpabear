@@ -6,7 +6,7 @@ chapter: aud-controls-in-business-processes
 title: Naming the type of control
 section: automated-and-manual-controls-in-the-flow
 
-Name the type of transaction-level control: a budget holder approves a requisition, the system rejects an invoice from an unknown vendor, and accounting agrees vendor statements to the payables subledger.
+Control type? Budget approval, unknown vendor rejected, vendor statements agreed
 
 ???
 
@@ -20,7 +20,9 @@ The other two types are physical or logical controls and segregation of duties.
 title: Comparing two automated matches
 section: automated-and-manual-controls-in-the-flow
 
-Two companies run the same automated three-way match. Koala Co.'s accepts price differences up to 1%, and Panda Industries' up to 8%. Which control is more precise, and what should the auditor look at besides whether the match runs?
+Three-way match price tolerance: Koala 1%, Panda 8%.
+
+Which is more precise, and what should the auditor check?
 
 ???
 
@@ -32,7 +34,7 @@ The auditor looks at the control's **settings**, not only at whether it exists a
 title: Review that uses a system report
 section: automated-and-manual-controls-in-the-flow
 
-Each month, Kodiak Inc.'s controller carefully reviews a system-generated aging report. What is this kind of control called, and what besides the review itself needs evidence?
+Controller's review of a system aging report: control type
 
 ???
 
@@ -44,7 +46,7 @@ A careful review of a report that omits customers controls nothing about those c
 title: Duties of people who handle payments
 section: controls-in-the-cash-receipts-process
 
-Which two duties should be kept away from people who handle customers' payments?
+Handling customer payments: two incompatible duties
 
 ???
 
@@ -57,7 +59,7 @@ Cash is the asset most easily stolen, so this process leans hardest on segregati
 title: Lockbox
 section: controls-in-the-cash-receipts-process
 
-How does a lockbox work, and what risk does it address?
+Lockbox: how it works and risk addressed
 
 ???
 
@@ -69,7 +71,7 @@ It takes custody of the payments out of the company's own hands, since cash is t
 title: Opening mailed checks
 section: controls-in-the-cash-receipts-process
 
-Customers mail checks to a company. Who should open the mail, and what two things should that person do at once?
+Mailed customer checks: who opens them, and does what?
 
 ???
 
@@ -84,7 +86,7 @@ A stolen check is then visible before it is recorded anywhere.
 title: Routing checks and remittance advices
 section: controls-in-the-cash-receipts-process
 
-After the mail is opened, where should the checks go, and where should the remittance advices go?
+Checks vs. remittance advices: where each goes
 
 ???
 
@@ -95,7 +97,7 @@ After the mail is opened, where should the checks go, and where should the remit
 title: Comparing the remittance list
 section: controls-in-the-cash-receipts-process
 
-To expose lapping by a receivables clerk, what should an independent person compare the remittance list with?
+Exposing lapping: compare the remittance list with what?
 
 ???
 
@@ -107,7 +109,7 @@ In lapping, a clerk steals one customer's payment and covers it with the next cu
 title: Four payroll functions
 section: controls-in-the-payroll-process
 
-A sound payroll design keeps four functions apart. What are they, and who performs each?
+Payroll segregation of duties: four functions
 
 ???
 
@@ -122,7 +124,7 @@ A sound payroll design keeps four functions apart. What are they, and who perfor
 title: Payments to people who do not work there
 section: controls-in-the-payroll-process
 
-What three controls address the risk that payroll pays a fictitious or terminated employee, and which assertion is at stake?
+Fictitious or terminated employees on payroll: three controls
 
 ???
 
@@ -136,7 +138,7 @@ The assertion is **occurrence** of payroll expense.
 title: Pay that is wrong in amount
 section: controls-in-the-payroll-process
 
-Which two controls address the risk that real employees are paid for unapproved hours or at unauthorized rates?
+Unapproved hours or pay rates: two controls
 
 ???
 
@@ -149,7 +151,7 @@ A department manager's review of each pay run's register also catches these erro
 title: Release of raw materials
 section: controls-in-the-inventory-and-production-process
 
-What document should a storeroom require before it releases raw materials to production, and what three features should it have?
+Releasing raw materials to production: document required
 
 ???
 
@@ -161,7 +163,7 @@ Nothing then leaves the storeroom without being charged to a job.
 title: Move tickets
 section: controls-in-the-inventory-and-production-process
 
-Completed units go to the finished goods warehouse on prenumbered move tickets, and accounting accounts for the numerical sequence. What error does this guard against?
+Prenumbered move tickets: error guarded against
 
 ???
 
@@ -171,7 +173,7 @@ Completed units go to the finished goods warehouse on prenumbered move tickets, 
 title: Perpetual records and physical counts
 section: controls-in-the-inventory-and-production-process
 
-Who should keep the perpetual inventory records, and who should compare them with physical counts?
+Perpetual inventory: who keeps records, who compares to counts
 
 ???
 
@@ -184,7 +186,7 @@ Differences are investigated and approved before the records are adjusted.
 title: Fixed asset register and floor checks
 section: controls-over-property-and-equipment
 
-A company compares its fixed asset register with the assets on hand. Which assertion is tested by tracing register entries to assets, and which by tracing assets to the register?
+Fixed assets: register to asset vs. asset to register
 
 ???
 
@@ -195,7 +197,7 @@ A company compares its fixed asset register with the assets on hand. Which asser
 title: Reconciling the register to the ledger
 section: controls-over-property-and-equipment
 
-Polar Inc. scrapped a machine, but no one sent accounting a disposal notice. Will reconciling the fixed asset register to the general ledger find the error?
+Does a register-to-ledger reconciliation reveal a missed disposal?
 
 ???
 
@@ -207,7 +209,7 @@ It takes a **physical verification**, performed by someone independent of the pe
 title: Risk and control matrix
 section: the-risk-and-control-matrix
 
-What does each row of a risk and control matrix link together, and what if a relevant assertion has no control?
+Risk and control matrix: what each row links
 
 ???
 
@@ -219,7 +221,7 @@ If a relevant assertion has no control, the matrix should say so. The gap is its
 title: How many controls to test
 section: choosing-the-controls-to-test
 
-In an integrated audit, must the auditor test every control that relates to a relevant assertion?
+Integrated audit: test every control over a relevant assertion?
 
 ???
 
@@ -231,7 +233,7 @@ Redundant controls need no testing, unless redundancy is itself a control object
 title: Picking the key control
 section: choosing-the-controls-to-test
 
-Bear Co. has two controls over unauthorized overtime: a supervisor must approve each shift in the system before overtime is paid, and the CFO compares total payroll with budget each quarter. Which is the better key control to test?
+Key control over overtime: shift approval or quarterly budget comparison?
 
 ???
 
@@ -243,7 +245,7 @@ The budget comparison touches the risk only broadly and would catch only a large
 title: When to test operating effectiveness
 section: design-and-implementation-versus-operating-effectiveness
 
-Design and implementation of identified controls are evaluated on every audit. In which three situations does the auditor also test operating effectiveness?
+Testing operating effectiveness: three situations
 
 ???
 
@@ -255,7 +257,7 @@ Design and implementation of identified controls are evaluated on every audit. I
 title: Control risk after design work alone
 section: design-and-implementation-versus-operating-effectiveness
 
-An auditor finds that a control is effectively designed and implemented but does not test its operating effectiveness. At what level does control risk stay?
+Control implemented, operation not tested: control risk level
 
 ???
 
@@ -267,7 +269,7 @@ Only evidence that the control operated effectively throughout the period of rel
 title: How many items to examine
 section: design-and-implementation-versus-operating-effectiveness
 
-For a weekly manual control, how many occurrences does the auditor examine to evaluate implementation, and how many to test operating effectiveness?
+Weekly manual control: sample size, implementation vs. operation
 
 ???
 
@@ -280,7 +282,7 @@ An automated control with effective general IT controls may need only one test o
 title: One approval inspected
 section: design-and-implementation-versus-operating-effectiveness
 
-The auditor inspects one approved change to a vendor's bank account and watches another stay inactive until a manager approves it. What does this show about the manual approval, and what does it not show?
+One manual approval inspected: what it shows
 
 ???
 
@@ -290,7 +292,7 @@ It shows that the control is **implemented**, not that it **operated effectively
 title: Finding the flaw in a design
 section: is-the-control-effectively-designed
 
-Name the design problem: a review investigates only variances larger than materiality, a credit check covers only one of three sales offices, and a clerk is assigned to check the clerk's own postings.
+Design flaw: threshold over materiality, one office of three, checking own work
 
 ???
 
@@ -304,7 +306,7 @@ The other design questions cover risk, timing, information, and follow-up.
 title: Design deficiency
 section: is-the-control-effectively-designed
 
-What are the two forms of a design deficiency?
+Design deficiency: two forms
 
 ???
 
@@ -317,7 +319,7 @@ There is no benefit in testing the operation of a control that is not effectivel
 title: Policy manuals and signatures
 section: has-it-been-placed-in-operation
 
-What does a policy manual show about a control, and why can a reviewer's signature mislead?
+Policy manual and signature: limits as control evidence
 
 ???
 
@@ -329,7 +331,7 @@ A reviewer who signs without reading leaves the same mark as one who reads every
 title: Design vs. operation deficiency
 section: when-the-answer-is-no
 
-One reconciliation is assigned to a clerk with incompatible duties. Another, well designed, is performed by someone who lacks the competence to do it. Which is a deficiency in design, and which in operation?
+Design or operation deficiency? Incompatible duties; incompetent performer
 
 ???
 
@@ -340,7 +342,7 @@ One reconciliation is assigned to a clerk with incompatible duties. Another, wel
 title: Responding to a deficient control
 section: when-the-answer-is-no
 
-The auditor concludes that a control is not effectively designed or implemented. What five things does the auditor do?
+Control not effectively designed: auditor's five responses
 
 ???
 
@@ -354,7 +356,7 @@ The auditor concludes that a control is not effectively designed or implemented.
 title: Substantive work after a control fails
 section: when-the-answer-is-no
 
-A control over a relevant assertion is not effectively designed. How does the auditor change the nature, timing, and extent of substantive procedures?
+Poorly designed control: effect on substantive procedures
 
 ???
 
@@ -366,7 +368,9 @@ A control over a relevant assertion is not effectively designed. How does the au
 title: Threshold for investigating variances
 section: is-the-control-effectively-designed
 
-Polar Inc.'s controller reviews monthly revenue against budget and investigates variances over \$500,000. Materiality is \$300,000. Is the review effectively designed to detect material misstatements of revenue?
+Review investigates variances over \$500,000; materiality is \$300,000.
+
+Effectively designed?
 
 ???
 
@@ -376,7 +380,7 @@ Polar Inc.'s controller reviews monthly revenue against budget and investigates 
 title: Approving vendor bank account changes
 section: is-the-control-effectively-designed
 
-The ERP holds every change to a vendor's bank account until the AP manager, who cannot make changes, calls the vendor at the number on file and approves it. What makes this control effectively designed?
+Vendor bank changes held for manager's callback: why effective?
 
 ???
 
@@ -388,7 +392,7 @@ The ERP holds every change to a vendor's bank account until the AP manager, who 
 title: Count sheets signed without checking
 section: has-it-been-placed-in-operation
 
-A warehouse manager must compare monthly counts of high-value items with the perpetual records and sign the count sheets. Every sheet is signed, but the manager admits signing without checking. Is the control placed in operation?
+Count sheets signed without checking: control in operation?
 
 ???
 
@@ -398,7 +402,7 @@ A warehouse manager must compare monthly counts of high-value items with the per
 title: Recordkeeper who counts the goods
 section: when-the-answer-is-no
 
-The clerk who keeps the perpetual inventory records also does the monthly counts, and no one checks them. How does this affect control risk for the existence of inventory and the auditor's work?
+Perpetual records clerk also counts, unchecked: control risk?
 
 ???
 
@@ -408,7 +412,7 @@ Control risk is at the **maximum**, because no one independent compares the reco
 title: Credit check extended in December
 section: when-the-answer-is-no
 
-On December 1, Bear Co. extends its automated credit check from new customers to every customer. Can the auditor rely on it for the valuation of receivables at December 31?
+Credit check covers all customers from December 1: reliable at December 31?
 
 ???
 
@@ -418,7 +422,7 @@ On December 1, Bear Co. extends its automated credit check from new customers to
 title: Clerks who can change credit limits
 section: is-the-control-effectively-designed
 
-An automated check blocks orders over a customer's credit limit. The clerks who enter orders can also change the limits, and no one reviews the changes. Is the check effectively designed?
+Order clerks change credit limits unreviewed: effective credit check?
 
 ???
 
@@ -428,7 +432,7 @@ An automated check blocks orders over a customer's credit limit. The clerks who 
 title: Shipments never billed
 section: solution
 
-Some of Grizzly Inc.'s shipments were never invoiced. Will the monthly reconciliation of the receivables subledger to the general ledger find them, and which assertion is affected?
+Does reconciling receivables to the ledger find unbilled shipments?
 
 ???
 
@@ -440,7 +444,7 @@ The control that addresses it compares shipping records with invoices.
 title: Clerks who issue credits
 section: solution
 
-Customer service clerks can issue small credit memos without approval and also change customers' billing addresses. What fraud does this combination allow?
+Clerks issue unapproved credits, change billing addresses: possible fraud
 
 ???
 

@@ -6,7 +6,7 @@ chapter: aud-compliance-with-laws-and-regulations
 title: Laws with a direct effect
 section: two-categories-of-laws-and-regulations
 
-What is the auditor's responsibility for laws generally recognized to have a direct effect on material amounts and disclosures?
+Direct-effect laws: auditor's responsibility
 
 ???
 
@@ -18,7 +18,7 @@ These laws tell the entity how much to record or what to disclose, so breaking o
 title: Laws with no direct effect
 section: two-categories-of-laws-and-regulations
 
-What is the auditor's responsibility for laws that govern how the business operates but do not determine amounts in the statements?
+Laws with no direct effect: auditor's responsibility
 
 ???
 
@@ -30,7 +30,7 @@ The auditor is not required to design procedures to detect all noncompliance wit
 title: Classifying four laws
 section: two-categories-of-laws-and-regulations
 
-Which of these have a direct effect on the financial statements: income tax law, workplace safety rules, pension law (ERISA), and anti-corruption law (FCPA)?
+Direct-effect laws: income tax, safety, ERISA, or FCPA?
 
 ???
 
@@ -42,7 +42,7 @@ Workplace safety and anti-corruption rules govern how the business operates. The
 title: Who is responsible for compliance
 section: noncompliance-and-the-limits-of-an-audit
 
-Who is responsible for making sure an entity's operations comply with laws and regulations?
+Compliance with laws: whose responsibility?
 
 ???
 
@@ -54,7 +54,7 @@ The auditor's responsibilities support the opinion on the financial statements. 
 title: What counts as noncompliance
 section: noncompliance-and-the-limits-of-an-audit
 
-How do the auditing standards define noncompliance, and what does the definition leave out?
+Noncompliance with laws and regulations
 
 ???
 
@@ -66,7 +66,7 @@ It leaves out **personal misconduct unrelated to the entity's business**.
 title: Which act is noncompliance
 section: noncompliance-and-the-limits-of-an-audit
 
-A sales manager at Polar Co. bribes an official to win a contract for Polar. Polar's controller is caught driving without a license on vacation. Which is noncompliance by Polar?
+Polar's noncompliance: contract bribe or traffic offense?
 
 ???
 
@@ -78,7 +78,7 @@ The controller's offense is personal misconduct unrelated to Polar's business.
 title: Likelihood of recognizing noncompliance
 section: noncompliance-and-the-limits-of-an-audit
 
-How does an illegal act's distance from the transactions in the financial statements affect the auditor's chance of becoming aware of it or recognizing it as noncompliance?
+Illegal act far from the statements: chance of detection
 
 ???
 
@@ -90,7 +90,7 @@ Whether an act is noncompliance is ultimately a legal determination.
 title: Specified procedures for other laws
 section: procedures-the-auditor-performs
 
-For laws with no direct effect on the statements, what two specified procedures does the auditor perform?
+Laws with no direct effect: two specified procedures
 
 ???
 
@@ -103,7 +103,7 @@ Beyond these, the auditor stays alert for noncompliance throughout the audit.
 title: Testing compliance with grant rules
 section: procedures-the-auditor-performs
 
-Grizzly Inc. charges costs to a government grant. How does the auditor test compliance with the grant's rules on allowable costs?
+Testing compliance with a grant's allowable cost rules
 
 ???
 
@@ -115,7 +115,9 @@ Inquiry and inspection of correspondence alone are the approach for laws without
 title: Unusual commission to an agent
 section: indicators-of-possible-noncompliance
 
-Koala Co. normally pays sales agents 4%. It paid one agent 12% on a foreign government contract, and the invoice describes no services. What does the auditor conclude, and do next?
+Usual agent commission: 4%. One got 12% on a foreign government deal, services unspecified.
+
+Conclusion, and next step?
 
 ???
 
@@ -127,7 +129,7 @@ The auditor obtains an understanding of the payment and the further information 
 title: Response to suspected noncompliance
 section: when-noncompliance-is-identified-or-suspected
 
-The auditor becomes aware of possible noncompliance. What two things does the auditor do before discussing it with management?
+Possible noncompliance: first two steps
 
 ???
 
@@ -138,7 +140,7 @@ The auditor becomes aware of possible noncompliance. What two things does the au
 title: After discussing suspected noncompliance
 section: when-noncompliance-is-identified-or-suspected
 
-The auditor has discussed suspected noncompliance with management. What two steps remain?
+Noncompliance after management discussion: two steps
 
 ???
 
@@ -149,7 +151,7 @@ The auditor has discussed suspected noncompliance with management. What two step
 title: Management involved in noncompliance
 section: when-noncompliance-is-identified-or-suspected
 
-Management appears to be involved in the noncompliance. What must the auditor question, and what must the auditor consider?
+Management involved in noncompliance: question what?
 
 ???
 
@@ -159,7 +161,7 @@ The auditor must question **management's integrity and the reliability of every 
 title: Telling those charged with governance
 section: inside-the-entity
 
-Which matters of identified or suspected noncompliance does the auditor communicate to those charged with governance?
+Noncompliance: which matters go to governance?
 
 ???
 
@@ -171,7 +173,7 @@ The test is not materiality. Noncompliance the auditor believes is intentional a
 title: Suspected management involvement
 section: inside-the-entity
 
-The auditor suspects that management is involved in noncompliance. To whom does the auditor report it inside the entity?
+Management suspected of noncompliance: report to whom?
 
 ???
 
@@ -181,7 +183,7 @@ The auditor suspects that management is involved in noncompliance. To whom does 
 title: Reporting outside the entity
 section: outside-the-entity
 
-Confidentiality ordinarily bars the auditor from reporting noncompliance to outside parties. What four situations are exceptions?
+Reporting noncompliance to outsiders: four exceptions
 
 ???
 
@@ -194,7 +196,7 @@ Confidentiality ordinarily bars the auditor from reporting noncompliance to outs
 title: Section 10A report to the board
 section: section-10a-for-issuer-audits
 
-In an issuer audit, what three conditions lead the auditor to report its conclusions on an illegal act directly to the board under Section 10A?
+Section 10A report to the board: three conditions
 
 ???
 
@@ -208,7 +210,7 @@ Management and the audit committee are informed first, unless the act is clearly
 title: Section 10A notice to the SEC
 section: section-10a-for-issuer-audits
 
-An issuer's auditor has reported a material illegal act to the board under Section 10A. Who notifies the SEC, and by when?
+Section 10A: who notifies the SEC, and by when?
 
 ???
 
@@ -220,7 +222,7 @@ If the auditor does not receive the copy within that business day, **the auditor
 title: Unrecorded fine and the opinion
 section: effect-on-the-auditors-report
 
-Management refuses to record a material liability for a fine that should be accrued. What opinion does the auditor give?
+Unaccrued material fine: which opinion?
 
 ???
 
@@ -232,7 +234,7 @@ If the noncompliance had been properly recorded and disclosed, the opinion would
 title: Insufficient evidence about noncompliance
 section: effect-on-the-auditors-report
 
-The auditor cannot obtain enough evidence to evaluate whether noncompliance occurred or what its effect is. What opinion follows?
+Can't tell if noncompliance occurred: which opinion?
 
 ???
 
@@ -242,7 +244,9 @@ The auditor cannot obtain enough evidence to evaluate whether noncompliance occu
 title: Accruing a fine from a range
 section: evaluating-the-accounting-for-fines-and-penalties
 
-Kodiak Corp.'s lawyers say a fine is probable and will be between \$200,000 and \$700,000, with no amount more likely than another. Kodiak accrued \$50,000. By how much is the liability misstated, and what must be disclosed?
+Probable fine of \$200,000 to \$700,000, no amount more likely. Kodiak accrued \$50,000.
+
+Misstatement, and disclosure?
 
 ???
 
@@ -254,7 +258,7 @@ It also discloses the reasonably possible loss above the accrual, up to \$500,00
 title: Fine that is reasonably possible
 section: evaluating-the-accounting-for-fines-and-penalties
 
-A fine for noncompliance is reasonably possible but not probable. What does the entity record and disclose?
+Reasonably possible fine: accrue or disclose?
 
 ???
 

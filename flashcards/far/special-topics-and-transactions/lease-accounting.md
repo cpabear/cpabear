@@ -6,7 +6,7 @@ chapter: far-lease-accounting
 title: Controlling the use of an asset
 section: what-is-a-lease
 
-What two things must a customer have to control the use of an identified asset, so that the contract is a lease?
+Control of a leased asset's use: two requirements
 
 ???
 
@@ -19,7 +19,7 @@ A contract for deliveries by whatever trucks the supplier chooses is a service, 
 title: Supplier's right to swap assets
 section: what-is-a-lease
 
-A supplier may swap in a different asset during the period of use. When does that right mean there is no lease?
+Supplier may swap the asset: when is there no lease?
 
 ???
 
@@ -29,7 +29,7 @@ When the right is **substantive**: the supplier has the practical ability to sub
 title: Non-lease components
 section: lease-and-non-lease-components
 
-A lessee's monthly rent covers both the building and maintenance service. How does it treat the payment, and what may it elect instead?
+Rent that includes maintenance: lessee's treatment
 
 ???
 
@@ -41,7 +41,7 @@ Payments for the lessor's property taxes and insurance are not a separate compon
 title: OWNES criteria
 section: classification-finance-vs-operating-lease-ownes
 
-What does each letter of OWNES stand for? Meeting any one of the five makes a lessee's lease a finance lease.
+OWNES: the five finance lease criteria
 
 ???
 
@@ -57,7 +57,7 @@ If none is met, the lease is an operating lease.
 title: The O, W, and S criteria
 section: classification-finance-vs-operating-lease-ownes
 
-What must be true of ownership, a purchase option, or a specialized asset for each to make a lessee's lease a finance lease?
+Finance lease tests: ownership, option, specialized asset
 
 ???
 
@@ -69,7 +69,7 @@ What must be true of ownership, a purchase option, or a specialized asset for ea
 title: What the 90% test compares
 section: classification-finance-vs-operating-lease-ownes
 
-In the 90% test for a finance lease, what does the lessee compare with 90% of the asset's fair value?
+90% test for a finance lease: what is compared with 90% of fair value?
 
 ???
 
@@ -81,7 +81,7 @@ If it is at least 90% of fair value, the commonly used threshold, the lease is a
 title: Economic life test
 section: classification-finance-vs-operating-lease-ownes
 
-How long must the lease term be to meet the economic life test for a finance lease, and when is the test skipped?
+Finance lease: economic life test
 
 ???
 
@@ -93,7 +93,7 @@ Skip the test when the lease begins at or near the **end** of the asset's econom
 title: Lease term
 section: lease-term
 
-Which periods make up the lease term?
+Lease term: periods included
 
 ???
 
@@ -106,7 +106,9 @@ The **noncancelable period**, plus periods covered by:
 title: Residual value guarantee
 section: lease-payments
 
-A lessee guarantees that a machine will be worth \$25,000 at the end of the lease and expects it to be worth \$19,000. What amount goes into the lease liability, and what amount into the 90% test?
+Lessee guarantees a \$25,000 residual value, expects \$19,000.
+
+Amount in the lease liability, and in the 90% test?
 
 ???
 
@@ -117,7 +119,7 @@ A lessee guarantees that a machine will be worth \$25,000 at the end of the leas
 title: Variable payments
 section: lease-payments
 
-Which variable lease payments go into the lease liability, and which are left out?
+Variable lease payments: in vs. out of the liability
 
 ???
 
@@ -128,7 +130,7 @@ Which variable lease payments go into the lease liability, and which are left ou
 title: Lessee discount rate
 section: discount-rate
 
-Which discount rate does a lessee use to measure its lease liability?
+Lessee's discount rate
 
 ???
 
@@ -140,7 +142,7 @@ A lessee that is not a public business entity may elect a risk-free rate instead
 title: ROU asset formula
 section: the-rou-asset
 
-What three adjustments turn the lease liability into the right-of-use asset at commencement?
+Lease liability to ROU asset: three adjustments
 
 ???
 
@@ -152,7 +154,9 @@ What three adjustments turn the lease liability into the right-of-use asset at c
 title: Payment at commencement
 section: the-rou-asset
 
-Kodiak's lease has four annual payments of \$20,000, the first at commencement. At 8%, the present value of an ordinary annuity of 1 is 2.57710 for three periods and 3.31213 for four. What is the lease liability just after the first payment?
+Four annual \$20,000 lease payments, first at commencement. 8% ordinary annuity factors: 2.57710 (three), 3.31213 (four).
+
+Liability after the first?
 
 ???
 
@@ -164,7 +168,9 @@ The four-period factor assumes that the first payment comes a year from now, so 
 title: ROU asset with a first payment
 section: the-rou-asset
 
-At commencement, a lessee makes its first \$20,000 payment, which leaves a lease liability of \$51,542. It has no initial direct costs or incentives. What is the ROU asset?
+First \$20,000 payment made at commencement, leaving a \$51,542 lease liability. No direct costs or incentives.
+
+ROU asset?
 
 ???
 
@@ -174,7 +180,9 @@ At commencement, a lessee makes its first \$20,000 payment, which leaves a lease
 title: Initial direct costs
 section: what-counts-as-an-initial-direct-cost
 
-To arrange a lease, Panda Industries pays a \$9,000 broker commission due only on signing, \$4,000 of legal fees for negotiating it, and \$2,000 of its own staff's salaries. How much goes into the ROU asset?
+Arranging a lease: \$9,000 commission due only on signing, \$4,000 negotiation legal fees, \$2,000 staff salaries.
+
+Amount in the ROU asset?
 
 ???
 
@@ -184,7 +192,9 @@ To arrange a lease, Panda Industries pays a \$9,000 broker commission due only o
 title: Operating lease cost
 section: year-1-payment-and-expense
 
-An operating lease has payments of \$30,000, \$32,000, \$34,000, and \$36,000 over its four years. The lessee also pays an \$8,000 commission to obtain it. What is annual lease cost?
+Four-year operating lease: payments \$30,000, \$32,000, \$34,000, \$36,000, plus an \$8,000 commission.
+
+Annual lease cost?
 
 ???
 
@@ -196,7 +206,9 @@ An operating lease has payments of \$30,000, \$32,000, \$34,000, and \$36,000 ov
 title: Operating ROU amortization
 section: uneven-payments-and-the-rou-asset
 
-For an operating lease, straight-line lease cost is \$48,000, the lease liability at the start of the year is \$180,000, and the discount rate is 5%. The payment is made at year-end. How much is the ROU asset amortized this year?
+Operating lease: straight-line cost \$48,000, opening liability \$180,000, 5% rate, payment at year-end.
+
+ROU amortization this year?
 
 ???
 
@@ -208,7 +220,7 @@ The amortization is the plug that keeps the total cost straight-line.
 title: ROU asset vs. lease liability
 section: uneven-payments-and-the-rou-asset
 
-An operating lease's payments rise each year. After Year 1, is the ROU asset above or below the lease liability, and by how much?
+Rising operating lease payments: ROU asset above or below liability?
 
 ???
 
@@ -220,7 +232,7 @@ This ignores any unamortized initial direct costs and lease incentives, which al
 title: ROU impairment
 section: impairment-of-the-rou-asset
 
-After an operating lease's ROU asset is impaired, what happens to the lease liability and to the pattern of lease cost?
+Operating lease ROU impairment: effect on liability and cost
 
 ???
 
@@ -232,7 +244,9 @@ It is still reported as a single lease cost.
 title: Finance lease payment
 section: year-1
 
-A finance lease liability is \$100,000 at the start of the year, and the rate is 6%. The lessee pays \$25,000 at year-end. Record the payment.
+Finance lease liability \$100,000 at start of year, 6% rate. \$25,000 paid at year-end.
+
+Payment entry?
 
 ???
 
@@ -250,7 +264,7 @@ Amortization of the ROU asset is a separate entry and a separate expense.
 title: Finance lease ROU amortization period
 section: year-1
 
-Over what period does a lessee amortize the ROU asset in a finance lease?
+Finance lease: ROU asset amortization period
 
 ???
 
@@ -262,7 +276,9 @@ If ownership transfers or a purchase option is reasonably certain to be exercise
 title: Current portion of a lease liability
 section: current-and-noncurrent-portions
 
-A lease liability is \$60,000 at year-end. Next year's single payment is \$22,000, of which \$3,000 will be interest. What is the current portion?
+Lease liability \$60,000 at year-end. Next year's payment \$22,000, including \$3,000 of interest.
+
+Current portion?
 
 ???
 
@@ -272,7 +288,7 @@ A lease liability is \$60,000 at year-end. Next year's single payment is \$22,00
 title: Operating vs. finance lease cost
 section: comparison-operating-vs-finance-lease
 
-How does a lessee's income statement differ between an operating lease and a finance lease?
+Lessee's income statement: operating vs. finance lease
 
 ???
 
@@ -285,7 +301,7 @@ Total expense over the lease is the same, and both leases are on the balance she
 title: Lease cash flows
 section: comparison-operating-vs-finance-lease
 
-Where do a lessee's lease payments go in the statement of cash flows for an operating lease and for a finance lease?
+Lessee's cash flow section: operating vs. finance lease
 
 ???
 
@@ -296,7 +312,7 @@ Where do a lessee's lease payments go in the statement of cash flows for an oper
 title: Leases kept off the balance sheet
 section: short-term-lease-exception
 
-Which leases may a lessee elect to keep off its balance sheet, and how is the election made?
+Leases a lessee may keep off the balance sheet
 
 ???
 
@@ -306,7 +322,7 @@ Leases with a term of **12 months or less** at commencement and no purchase opti
 title: Leasehold improvement life
 section: leasehold-improvements-and-common-control-leases
 
-Over what period does a lessee amortize leasehold improvements, and what is the exception for leases between entities under common control?
+Leasehold improvement amortization period
 
 ???
 
@@ -318,7 +334,9 @@ Under common control, the lessee uses their useful life to the common control gr
 title: Improvement allowance from the lessor
 section: tenant-improvement-allowances
 
-Bear Co. spends \$90,000 on improvements it will own. At commencement, the landlord pays Bear a \$30,000 allowance toward them. The lease liability is \$300,000. At what amounts are the improvements and the ROU asset recorded?
+Lessee spends \$90,000 on improvements it will own. Landlord pays \$30,000 toward them. Lease liability \$300,000.
+
+Improvements and ROU asset?
 
 ???
 
@@ -331,7 +349,7 @@ The allowance is a **lease incentive**. It reduces the cost of the lease, not th
 title: Maturity analysis
 section: the-maturity-analysis
 
-What amounts does a lessee's maturity analysis show, and how do they tie to the balance sheet?
+Lessee's maturity analysis: amounts shown
 
 ???
 

@@ -6,7 +6,7 @@ chapter: aud-reporting-on-compliance
 title: Standards for compliance reporting
 section: three-settings-for-compliance-reporting
 
-What form of result does a nonissuer's CPA give on compliance in each setting: in connection with a financial statement audit, a compliance attestation, and a compliance audit of government programs?
+Nonissuer compliance reporting: three settings
 
 ???
 
@@ -20,7 +20,7 @@ What form of result does a nonissuer's CPA give on compliance in each setting: i
 title: Incidental vs. principal objective
 section: three-settings-for-compliance-reporting
 
-An auditor reports on a borrower's covenant compliance in connection with the financial statement audit. Is compliance incidental or a principal objective, and what does that mean for the work?
+Covenant report with an audit: incidental or principal?
 
 ???
 
@@ -32,7 +32,7 @@ When compliance is a principal objective (a compliance attestation or a complian
 title: Conditions for negative assurance
 section: reports-in-connection-with-an-audit-au-c-806
 
-What two conditions must hold before a nonissuer's auditor can give negative assurance on covenant compliance in connection with a financial statement audit?
+Negative assurance on covenants: two conditions
 
 ???
 
@@ -43,7 +43,7 @@ What two conditions must hold before a nonissuer's auditor can give negative ass
 title: Covenants the auditor can address
 section: reports-in-connection-with-an-audit-au-c-806
 
-Polar Co.'s loan agreement requires a debt-to-equity ratio of 2.0 or less and insurance on its warehouse. On which covenant can Polar's auditor give negative assurance in connection with the audit?
+Negative assurance: debt-to-equity or insurance covenant?
 
 ???
 
@@ -53,7 +53,7 @@ Only the **debt-to-equity ratio**, which is measured from the audited financial 
 title: Form and use of the covenant report
 section: reports-in-connection-with-an-audit-au-c-806
 
-A nonissuer's auditor gives negative assurance on covenant compliance in connection with the audit. Where can the auditor report it, and who may use it?
+Negative assurance on covenants: where reported
 
 ???
 
@@ -65,7 +65,7 @@ It includes an alert restricting its use to management, those charged with gover
 title: Reporting a broken covenant
 section: when-the-auditor-finds-noncompliance
 
-During a nonissuer's audit, the auditor finds that the client broke a net worth covenant. What does the report on compliance say about that covenant?
+Compliance report: client broke a covenant
 
 ???
 
@@ -77,7 +77,9 @@ The auditor also considers the effect on the statements: debt classification, di
 title: Classifying a callable loan
 section: when-the-auditor-finds-noncompliance
 
-A covenant violation at year-end makes Bear Co.'s \$2,000,000 loan callable. \$250,000 of principal is due next year. The bank says it does not plan to call the loan. How much is current?
+Covenant broken, \$2,000,000 loan callable, \$250,000 due next year. Bank doesn't plan to call it.
+
+Amount current?
 
 ???
 
@@ -87,7 +89,9 @@ A covenant violation at year-end makes Bear Co.'s \$2,000,000 loan callable. \$2
 title: Violation with a waiver
 section: when-the-auditor-finds-noncompliance
 
-A covenant violation at year-end makes Grizzly Inc.'s \$1,500,000 loan callable. \$100,000 is due next year. Before the statements are issued, the bank waives its right to call the loan for 15 months from year-end. How much is current?
+Covenant broken, \$1,500,000 loan callable, \$100,000 due next year. Waived before issuance, for 15 months from year-end.
+
+Amount current?
 
 ???
 
@@ -99,7 +103,7 @@ The auditor's report on compliance still describes the violation.
 title: Compliance attestation services
 section: compliance-attestation-at-c-315
 
-Under the attestation standards, which services may a practitioner perform on an entity's compliance with specified requirements, and which is not permitted?
+Compliance attestation: permitted services
 
 ???
 
@@ -111,7 +115,7 @@ Agreed-upon procedures may also cover internal control over compliance.
 title: Accepting a compliance attestation
 section: compliance-attestation-at-c-315
 
-What must the responsible party do before a practitioner accepts a compliance attestation engagement?
+Compliance attestation: responsible party's two duties
 
 ???
 
@@ -122,7 +126,7 @@ What must the responsible party do before a practitioner accepts a compliance at
 title: Refusal to provide an assertion
 section: examination-of-compliance
 
-In an examination of compliance, the client is the responsible party, and it refuses to provide the written assertion the practitioner requests. What does the practitioner ordinarily do?
+Compliance examination: written assertion refused
 
 ???
 
@@ -132,7 +136,7 @@ In an examination of compliance, the client is the responsible party, and it ref
 title: Opinions on noncompliance
 section: modified-opinions-on-compliance
 
-In an examination of compliance, what opinion follows from immaterial exceptions, from material noncompliance, and from material and pervasive noncompliance?
+Compliance opinion: immaterial, material, pervasive
 
 ???
 
@@ -144,7 +148,7 @@ In an examination of compliance, what opinion follows from immaterial exceptions
 title: Missing evidence of compliance
 section: modified-opinions-on-compliance
 
-In an examination of compliance, Koala Corp. has lost the records the CPA needs, and the CPA cannot obtain sufficient appropriate evidence. Which opinions are possible?
+Compliance examination, records lost: which opinions?
 
 ???
 
@@ -154,7 +158,7 @@ A **qualified opinion or a disclaimer**. A lack of evidence is a scope limitatio
 title: Deficiency already communicated
 section: compliance-examinations-under-government-auditing-standards
 
-In a GAGAS compliance examination, the auditor told management about a significant deficiency in internal control two months ago. Must the examination report still include it?
+GAGAS examination: report a deficiency already communicated?
 
 ???
 
@@ -164,7 +168,7 @@ In a GAGAS compliance examination, the auditor told management about a significa
 title: GAGAS report vs. major program report
 section: compliance-audits-of-government-programs-au-c-935
 
-A single audit includes a GAGAS report on compliance and a report on compliance for each major program. How do the two differ in scope and in assurance?
+Single audit: GAGAS report vs. major program report
 
 ???
 
@@ -175,7 +179,7 @@ A single audit includes a GAGAS report on compliance and a report on compliance 
 title: Audit risk of noncompliance
 section: assessing-the-risk-of-material-noncompliance
 
-In a compliance audit, on which two risks does audit risk of noncompliance depend?
+Two parts of audit risk of noncompliance
 
 ???
 
@@ -186,7 +190,7 @@ In a compliance audit, on which two risks does audit risk of noncompliance depen
 title: Risk of material noncompliance
 section: assessing-the-risk-of-material-noncompliance
 
-In a compliance audit, which two risks combine into the risk of material noncompliance?
+Risk of material noncompliance: two parts
 
 ???
 
@@ -197,7 +201,7 @@ In a compliance audit, which two risks combine into the risk of material noncomp
 title: Response to high noncompliance risk
 section: assessing-the-risk-of-material-noncompliance
 
-In a compliance audit, the auditor assesses a high risk of material noncompliance for a program's matching requirement. What happens to acceptable detection risk and to the tests of compliance?
+High risk of noncompliance: effect on detection risk
 
 ???
 
@@ -207,7 +211,7 @@ Acceptable detection risk goes **down**, so the auditor performs **more extensiv
 title: Manager unfamiliar with the grant terms
 section: assessing-the-risk-of-material-noncompliance
 
-In a compliance audit, the manager of a major program does not understand the grant's terms. Is the resulting risk limited to one compliance requirement or pervasive?
+Manager misunderstands grant: limited or pervasive risk?
 
 ???
 

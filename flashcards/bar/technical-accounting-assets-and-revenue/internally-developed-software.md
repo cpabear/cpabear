@@ -6,7 +6,7 @@ chapter: bar-internally-developed-software
 title: Internal-use software
 section: scope
 
-What two conditions make software internal-use software, rather than software to be sold?
+Internal-use software: two conditions
 
 ???
 
@@ -19,7 +19,7 @@ If a substantive plan to sell it exists or is being developed during the project
 title: Software behind an online subscription
 section: software-used-to-provide-a-hosted-service
 
-Koala Co. develops a payroll program that customers use online by subscription. They have no right to take possession of the software. Which rules cover Koala's development costs?
+Koala's online software, customers cannot possess it: which cost rules?
 
 ???
 
@@ -31,7 +31,7 @@ The rules for software to be sold apply only if customers can take possession at
 title: Internal-use software stages
 section: the-three-stages
 
-What are the three stages of an internal-use software project, and how are costs treated in each?
+Internal-use software: three stages
 
 ???
 
@@ -43,7 +43,7 @@ What are the three stages of an internal-use software project, and how are costs
 title: When internal-use capitalization begins
 section: the-three-stages
 
-What must be true before a company starts capitalizing the costs of internal-use software?
+Internal-use software: two conditions to start capitalizing
 
 ???
 
@@ -56,7 +56,7 @@ Technological feasibility is the test for software to be **sold**, not for inter
 title: Capitalized internal-use costs
 section: which-costs-are-capitalized
 
-During the application development stage of internal-use software, what three kinds of cost are capitalized?
+Internal-use software: three capitalized costs
 
 ???
 
@@ -68,7 +68,7 @@ During the application development stage of internal-use software, what three ki
 title: Costs that never qualify
 section: which-costs-are-capitalized
 
-What four costs of an internal-use software project are expensed even when they are incurred during the application development stage?
+Internal-use software: four costs expensed even in development
 
 ???
 
@@ -81,7 +81,9 @@ What four costs of an internal-use software project are expensed even when they 
 title: Data conversion costs
 section: which-costs-are-capitalized
 
-While developing an internal system, Bear Co. pays \$12,000 for software that converts its old records and \$20,000 to clerks who clean up and transfer the data. How much is capitalized?
+New internal system: \$12,000 for data conversion software, \$20,000 for clerks to clean and transfer old data.
+
+Amount capitalized?
 
 ???
 
@@ -91,7 +93,7 @@ While developing an internal system, Bear Co. pays \$12,000 for software that co
 title: Upgrades and enhancements
 section: which-costs-are-capitalized
 
-When is the cost of upgrading internal-use software capitalized?
+Internal-use software upgrade: when capitalized
 
 ???
 
@@ -101,7 +103,9 @@ Only when the upgrade **adds functionality** the software did not have before. R
 title: Internal-use cost computation
 section: example-bear-co-builds-an-erp-system
 
-While developing an internal system, Polar Inc. spends \$250,000 on consultants' coding, \$120,000 on its own programmers' direct time, \$50,000 on testing, \$40,000 on allocated overhead, and \$25,000 on training. How much is capitalized?
+Developing internal software: consultants \$250,000, own programmers \$120,000, testing \$50,000, overhead \$40,000, training \$25,000.
+
+Amount capitalized?
 
 ???
 
@@ -113,7 +117,7 @@ Overhead and training are expensed. They never qualify, even during the developm
 title: Timing of capitalization and amortization
 section: amortization
 
-Internal-use software passes its last substantial tests in October, but employees start using it in January. When does capitalization stop, and when does amortization begin?
+Internal software tested October, used January: capitalization ends? Amortization begins?
 
 ???
 
@@ -125,7 +129,9 @@ Amortization does not wait for the software to be placed in service.
 title: Software completed in modules
 section: software-completed-in-modules
 
-Kodiak capitalizes \$180,000 for a reporting module that is ready on April 1 but cannot work without a billing module, which is ready on July 1. The life is 3 years, straight-line. What is the reporting module's Year 1 amortization?
+\$180,000 software module ready April 1, unusable without another ready July 1. Life 3 years, straight-line.
+
+Year 1 amortization?
 
 ???
 
@@ -137,7 +143,9 @@ A module that works on its own is amortized from the date it is ready, even if t
 title: Impairment of internal-use software
 section: impairment-and-abandonment
 
-After a change in how it is used, internal-use software has a carrying amount of \$300,000, undiscounted future cash flows of \$260,000, and a fair value of \$220,000. What is the impairment loss?
+Internal-use software: carrying amount \$300,000, undiscounted cash flows \$260,000, fair value \$220,000.
+
+Impairment loss?
 
 ???
 
@@ -152,7 +160,9 @@ Had undiscounted cash flows been \$310,000, there would be no loss. The loss is 
 title: Abandoned software project
 section: impairment-and-abandonment
 
-A company abandons an internal-use software project before the software is ready for use, after capitalizing \$90,000. What does it record?
+Internal-use software abandoned before it is ready, \$90,000 capitalized.
+
+Entry?
 
 ???
 
@@ -167,7 +177,9 @@ The whole amount is written off, because uncompleted software is **presumed to h
 title: Licensing internal-use software later
 section: marketing-software-built-for-internal-use
 
-After finishing a system for its own use, Grizzly Inc. decides to license it to others. The system is carried at \$90,000. Grizzly licenses it for \$70,000 and pays a \$5,000 commission. How much revenue does it report?
+Internal-use software carried at \$90,000 is licensed to others for \$70,000, less a \$5,000 commission.
+
+Revenue?
 
 ???
 
@@ -179,7 +191,7 @@ Proceeds become revenue only after net proceeds and amortization together have r
 title: Technological feasibility
 section: scope-and-technological-feasibility
 
-For software to be sold, completing either of what two things establishes technological feasibility?
+Technological feasibility: two ways to establish it
 
 ???
 
@@ -190,7 +202,7 @@ For software to be sold, completing either of what two things establishes techno
 title: Milestones for software to be sold
 section: scope-and-technological-feasibility
 
-For software to be sold, what two milestones bound the period when development costs are capitalized, and how are costs treated before the first and after the second?
+Software to be sold: capitalization period
 
 ???
 
@@ -204,7 +216,9 @@ Costs are capitalized from **technological feasibility** until the product is **
 title: Buying a component to sell
 section: purchased-software-to-be-sold
 
-A software seller pays \$60,000 for a half-finished prototype to complete and sell. Technological feasibility has not been established, and the prototype has no alternative future use. How is the \$60,000 treated?
+Half-finished software bought for \$60,000 to sell: feasibility not established, no alternative future use.
+
+Treatment?
 
 ???
 
@@ -216,7 +230,7 @@ It would be capitalized if feasibility had been established when it was bought, 
 title: Product masters vs. copies
 section: which-costs-are-capitalized-1
 
-For software to be sold, how do the costs of producing product masters differ from the costs of duplicating and packaging copies?
+Software product masters vs. duplicating and packaging
 
 ???
 
@@ -228,7 +242,9 @@ For software to be sold, how do the costs of producing product masters differ fr
 title: Costs of software to be sold
 section: example-bear-co-develops-tax-software-for-sale
 
-Panda Industries, which uses no detailed program design, spends \$150,000 coding software to sell, completes a working model, then spends \$110,000 on coding, testing, and documentation before general release. How is each amount treated?
+Software to sell, no detailed program design: \$150,000 coding, then a working model, then \$110,000 coding before release.
+
+Treatment of each?
 
 ???
 
@@ -241,7 +257,7 @@ With no detailed program design, the working model establishes feasibility.
 title: Amortization of software to be sold
 section: amortization-1
 
-How is annual amortization of capitalized software to be sold computed?
+Software to be sold: annual amortization
 
 ???
 
@@ -254,7 +270,7 @@ The **greater of** two amounts, using the unamortized cost at the start of the y
 title: Amortization method for internal-use software
 section: amortization
 
-What amortization method is used for internal-use software?
+Internal-use software: amortization method
 
 ???
 
@@ -264,7 +280,9 @@ What amortization method is used for internal-use software?
 title: First-year amortization computation
 section: amortization-1
 
-Software to be sold has \$300,000 of capitalized cost and a 5-year economic life. Year 1 revenue is \$200,000, out of \$800,000 of total expected revenue. What is Year 1 amortization?
+Software to be sold: \$300,000 capitalized, 5-year life, Year 1 revenue \$200,000 of \$800,000 total expected.
+
+Year 1 amortization?
 
 ???
 
@@ -277,7 +295,9 @@ Software to be sold has \$300,000 of capitalized cost and a 5-year economic life
 title: Change in expected software revenue
 section: when-the-revenue-estimate-changes
 
-At the start of Year 2, software to be sold has \$120,000 of unamortized cost and 3 years of life left. Year 2 revenue is \$100,000. At year-end, expected revenue for later years is cut from \$200,000 to \$150,000. What is Year 2 amortization?
+Software to sell: \$120,000 unamortized, 3 years left. Year 2 revenue \$100,000, later revenue now \$150,000, not \$200,000.
+
+Year 2 amortization?
 
 ???
 
@@ -289,7 +309,9 @@ The change is prospective, so Year 1 is not restated. A lower revenue estimate s
 title: Write-down of software to be sold
 section: impairment-the-net-realizable-value-test
 
-At year-end, software to be sold has \$140,000 of unamortized cost, \$210,000 of expected future revenue, and \$95,000 of future costs to complete, dispose of, maintain, and support it. Record any write-down.
+Software to be sold: unamortized cost \$140,000, future revenue \$210,000, future costs \$95,000.
+
+Write-down entry?
 
 ???
 
@@ -306,7 +328,7 @@ This test runs at **every balance sheet date**, with no triggering event needed.
 title: Where software amortization is reported
 section: presentation
 
-In which expense line is amortization reported for internal-use software, and for software to be sold?
+Software amortization line: internal use vs. to be sold
 
 ???
 

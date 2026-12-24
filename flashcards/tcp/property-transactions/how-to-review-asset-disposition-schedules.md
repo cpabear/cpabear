@@ -6,7 +6,7 @@ chapter: tcp-how-to-review-asset-disposition-schedules
 title: Order of the review passes
 section: how-to-review-an-asset-disposition-schedule
 
-What three passes does a reviewer make through a schedule of asset dispositions, in order?
+Reviewing a disposition schedule: three passes
 
 ???
 
@@ -20,7 +20,7 @@ There is no point characterizing a gain whose amount is wrong, or checking amoun
 title: Testing a schedule for completeness
 section: completeness-find-every-disposition
 
-When testing a disposition schedule for completeness, where does the reviewer start, and why not with the schedule itself?
+Completeness test of a disposition schedule: starting point
 
 ???
 
@@ -32,7 +32,7 @@ The schedule is usually built from the book disposal report, and assets leave a 
 title: Trade-in of a business truck
 section: completeness-find-every-disposition
 
-Bear Co. trades in an old delivery truck toward a new one. How is the trade-in reported for tax, and which document shows the amount?
+Business truck trade-in: tax reporting
 
 ???
 
@@ -44,7 +44,9 @@ The purchase invoice for the new truck shows the trade-in allowance.
 title: Foreclosure on business land
 section: foreclosures-and-repossessions
 
-Kodiak Corp.'s land (adjusted basis \$200,000, FMV \$240,000) secures a \$310,000 mortgage. The lender forecloses, and Kodiak owes nothing more. What is the result if the debt is nonrecourse, and if it is recourse?
+Land (basis \$200,000, FMV \$240,000) foreclosed on a \$310,000 mortgage, nothing more owed.
+
+Result: nonrecourse vs. recourse?
 
 ???
 
@@ -56,7 +58,9 @@ Kodiak Corp.'s land (adjusted basis \$200,000, FMV \$240,000) secures a \$310,00
 title: Sales price on a closing statement
 section: accuracy-amount-realized-and-adjusted-basis
 
-A closing statement shows a \$500,000 contract price, \$30,000 of commissions, a \$180,000 payoff of the seller's mortgage, and \$290,000 of cash to seller. What gross sales price goes on Form 4797?
+Closing statement: price \$500,000, commissions \$30,000, mortgage payoff \$180,000, cash to seller \$290,000.
+
+Gross sales price on Form 4797?
 
 ???
 
@@ -68,7 +72,9 @@ The \$30,000 of commissions is added to basis in a separate column. The payoff i
 title: Depreciation the client never claimed
 section: accuracy-amount-realized-and-adjusted-basis
 
-A machine cost \$80,000. The client could have claimed \$48,000 of depreciation on it but claimed only \$36,000. What adjusted basis applies when the machine is sold?
+Machine cost \$80,000. Depreciation: \$48,000 could have been claimed, \$36,000 was.
+
+Adjusted basis at sale?
 
 ???
 
@@ -80,7 +86,9 @@ Leaving out a deduction does not help the client: the gain is the same as if it 
 title: Half-year convention in the sale year
 section: depreciation-in-the-year-of-sale
 
-Equipment placed in service three years ago under the half-year convention would have \$10,000 of depreciation for the full current year. It is sold in February. How much depreciation does it get this year?
+Half-year convention: equipment three years old, \$10,000 full-year depreciation, sold in February.
+
+Depreciation this year?
 
 ???
 
@@ -92,7 +100,7 @@ Property placed in service and disposed of in the same year gets no depreciation
 title: Mid-quarter convention in the sale year
 section: depreciation-in-the-year-of-sale
 
-Under the mid-quarter convention, what percentage of a full year's depreciation does an asset get if it is sold in the first, second, third, or fourth quarter?
+Mid-quarter convention: sale-year depreciation by quarter
 
 ???
 
@@ -104,7 +112,9 @@ Depreciation runs to the middle of the quarter of disposition: 1½, 4½, 7½, or
 title: Mid-month convention in the sale year
 section: depreciation-in-the-year-of-sale
 
-A building placed in service years ago has \$24,000 of annual depreciation and is sold in September. How much depreciation does it get in the year of sale?
+Building in service for years, \$24,000 of annual depreciation, sold in September.
+
+Depreciation in the year of sale?
 
 ???
 
@@ -114,7 +124,7 @@ A building placed in service years ago has \$24,000 of annual depreciation and i
 title: Inherited equipment on the schedule
 section: inherited-and-gifted-property
 
-An heir sells business equipment one month after the owner's death. The draft shows the decedent's cost and depreciation and a one-month holding period. What should it show?
+Inherited equipment, quick sale: basis, depreciation, holding period
 
 ???
 
@@ -126,7 +136,9 @@ An heir sells business equipment one month after the owner's death. The draft sh
 title: Sale of a mixed-use asset
 section: mixed-use-and-converted-property
 
-A pickup used 75% for business cost \$40,000, and \$24,000 of depreciation was taken on the business part. It sells for \$20,000. What gain or loss is reported?
+Pickup, 75% business use: cost \$40,000, \$24,000 of business depreciation, sold for \$20,000.
+
+Gain or loss reported?
 
 ???
 
@@ -141,7 +153,9 @@ Reporting one line would wrongly net the two to \$4,000.
 title: Loss on a home converted to rental
 section: mixed-use-and-converted-property
 
-An owner converts a home (adjusted basis \$300,000, FMV \$260,000) to a rental, claims \$20,000 of depreciation, and sells it for \$230,000. What is the loss?
+Home (basis \$300,000, FMV \$260,000) converted to a rental, then \$20,000 of depreciation. Sold for \$230,000.
+
+Loss?
 
 ???
 
@@ -153,7 +167,7 @@ For a gain, it is the ordinary adjusted basis: \$300,000 - \$20,000 = \$280,000.
 title: Allocating the price of a business
 section: selling-a-whole-business
 
-A sole proprietor sells the whole business for one price. How is the price allocated for tax, and which asset takes whatever is left?
+Whole business sold: how the price is allocated
 
 ???
 
@@ -165,7 +179,7 @@ The sale is treated as a sale of each asset, with its own character, not of one 
 title: Covenant vs. goodwill
 section: selling-a-whole-business
 
-In the sale of a whole business, what is the character of the seller's gain on a covenant not to compete, on goodwill the seller built, and on goodwill the seller bought and amortized?
+Seller's gain character: covenant not to compete, goodwill
 
 ???
 
@@ -177,7 +191,7 @@ In the sale of a whole business, what is the character of the seller's gain on a
 title: Validation check vs. diagnostic
 section: validation-checks-and-diagnostics
 
-In tax software, what does a validation check test, and what does a diagnostic flag?
+Tax software: validation check vs. diagnostic
 
 ???
 
@@ -189,7 +203,7 @@ In tax software, what does a validation check test, and what does a diagnostic f
 title: Resolving a software message
 section: validation-checks-and-diagnostics
 
-How does a reviewer work each software message about a disposition, and what should the reviewer never do to clear one?
+Software message on a disposition: how to resolve
 
 ???
 
@@ -203,7 +217,7 @@ If the item is right as reported, leave it and write a workpaper note explaining
 title: Installment sales in later years
 section: installment-sales-after-the-year-of-sale
 
-In a year after an installment sale, which gross profit percentage does the reviewer expect to see, and what is it applied to?
+Later-year installments: which gross profit percentage?
 
 ???
 
@@ -215,7 +229,9 @@ Two traps: recomputing the percentage from the gain before recapture taxes the r
 title: Rate layers across installments
 section: unrecaptured-1250-gain-comes-out-first
 
-An individual sells a building at a \$120,000 Section 1231 gain, \$70,000 of it unrecaptured Section 1250 gain, and reports \$40,000 of the gain in each of three years. How much is taxed at up to 25% each year?
+\$120,000 Section 1231 gain, \$70,000 of it unrecaptured Section 1250 gain, reported \$40,000 a year.
+
+Taxed at up to 25% each year?
 
 ???
 
@@ -227,7 +243,9 @@ The unrecaptured §1250 gain is taken into account first, not pro rata. Only aft
 title: Gain on selling an installment note
 section: selling-or-giving-away-the-note
 
-A client's installment note has a \$100,000 unpaid balance and a 60% gross profit percentage. The client sells it to a bank for \$92,000. How much gain is recognized?
+Installment note: \$100,000 unpaid balance, 60% gross profit percentage, sold to a bank for \$92,000.
+
+Gain recognized?
 
 ???
 
@@ -239,7 +257,9 @@ It has the same character as the gain on the property originally sold.
 title: Furniture in a real estate exchange
 section: personal-property-in-a-real-estate-exchange
 
-Grizzly Inc. exchanges land worth \$400,000, at a \$150,000 realized gain, for a building worth \$375,000 and its furniture, worth \$25,000. How much gain is recognized, and what is the furniture's basis?
+\$400,000 land (\$150,000 realized gain) swapped for a \$375,000 building and its \$25,000 of furniture.
+
+Gain, and furniture's basis?
 
 ???
 
@@ -251,7 +271,9 @@ A Form 8824 prepared from the deed alone would miss it.
 title: Casualty loss on business property
 section: casualties-and-thefts-on-form-4684
 
-A storm damages Bear Co.'s building (adjusted basis \$90,000). Its value drops from \$200,000 to \$140,000, and insurance pays \$45,000. What is the casualty loss?
+Storm damages Bear Co.'s building (basis \$90,000): value falls from \$200,000 to \$140,000, insurance pays \$45,000.
+
+Casualty loss?
 
 ???
 
@@ -263,7 +285,9 @@ Business property that is stolen or completely destroyed starts instead at its a
 title: Condemnation vs. casualty netting
 section: condemnations-are-not-casualties
 
-In one year, a county condemns Bear Co.'s business land at a \$30,000 gain, and a fire causes a \$20,000 uninsured loss on business equipment. Both were held more than one year. Are the two netted as casualties?
+Held over one year: business land condemned at a \$30,000 gain, equipment burned at a \$20,000 loss.
+
+Netted as casualties?
 
 ???
 
@@ -275,7 +299,7 @@ The condemnation gain goes directly on Form 4797, into the main §1231 netting.
 title: Condemned investment land
 section: condemnations-are-not-casualties
 
-A county condemns land that an individual held as an investment for 5 years, and the award is below basis. What is the character of the loss?
+Investment land held 5 years, condemned at a loss: character?
 
 ???
 
@@ -287,7 +311,7 @@ If the year's §1231 netting ends in a net loss, it is ordinary and free of the 
 title: Partnership interest vs. S corporation stock
 section: selling-a-partnership-interest-or-s-corporation-stock
 
-A pass-through entity holds equipment that would produce depreciation recapture if sold. When an owner sells the whole interest at a gain, how does character differ between a partnership interest and S corporation stock?
+Partnership interest vs. S corp stock: recapture on sale
 
 ???
 
@@ -299,7 +323,7 @@ A pass-through entity holds equipment that would produce depreciation recapture 
 title: Parts of Form 4797
 section: reference-where-each-disposition-goes
 
-Which part of Form 4797 takes each: land held over a year, equipment held over a year and sold at a gain, equipment held over a year and sold at a loss, and business property held one year or less?
+Form 4797: what goes in Parts I, II, and III
 
 ???
 

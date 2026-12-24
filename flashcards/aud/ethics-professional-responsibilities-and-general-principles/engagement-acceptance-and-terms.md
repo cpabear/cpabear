@@ -6,7 +6,7 @@ chapter: aud-engagement-acceptance-and-terms
 title: Preconditions for an audit
 section: preconditions-for-an-audit
 
-What two preconditions must an auditor establish before accepting an audit?
+Two preconditions for an audit
 
 ???
 
@@ -17,7 +17,7 @@ What two preconditions must an auditor establish before accepting an audit?
 title: What management acknowledges
 section: preconditions-for-an-audit
 
-As a precondition for an audit, what three responsibilities must management acknowledge?
+Audit precondition: three management responsibilities
 
 ???
 
@@ -29,7 +29,7 @@ As a precondition for an audit, what three responsibilities must management ackn
 title: Access promised to the auditor
 section: preconditions-for-an-audit
 
-As a precondition for an audit, management agrees to give the auditor access. What three things does that cover?
+Audit precondition: auditor's access, three parts
 
 ???
 
@@ -41,7 +41,7 @@ As a precondition for an audit, management agrees to give the auditor access. Wh
 title: Missing precondition or severe limitation
 section: preconditions-for-an-audit
 
-A prospective audit client's management will not acknowledge its responsibility for internal control. What should the auditor do?
+Missing audit precondition: auditor's response
 
 ???
 
@@ -53,7 +53,7 @@ The auditor should likewise decline if management limits the scope so severely t
 title: Special purpose framework
 section: determining-whether-the-framework-is-acceptable
 
-Kodiak Co. prepares cash basis statements for its owners and its bank. Can the cash basis meet the framework precondition for an audit?
+Cash basis: acceptable framework for an audit?
 
 ???
 
@@ -63,7 +63,7 @@ Kodiak Co. prepares cash basis statements for its owners and its bank. Can the c
 title: Frameworks presumed acceptable
 section: determining-whether-the-framework-is-acceptable
 
-For general purpose financial statements, which four standard setters' frameworks are presumed acceptable, and for whom?
+Frameworks presumed acceptable: four standard setters
 
 ???
 
@@ -73,7 +73,7 @@ Those of the **FASB, GASB, FASAB, and IASB**, each for the **kinds of entities i
 title: Acceptance decision factors
 section: deciding-whether-to-accept-the-client
 
-Beyond the preconditions, what three things does a firm consider in deciding whether to accept an audit client?
+Audit client acceptance: three factors beyond preconditions
 
 ???
 
@@ -85,7 +85,7 @@ Beyond the preconditions, what three things does a firm consider in deciding whe
 title: Contacting the predecessor auditor
 section: communicating-with-the-predecessor-auditor
 
-When an entity changes auditors, who starts the required communication between the predecessor and successor, who must authorize it, and when does it happen?
+Predecessor inquiry: who starts it, and who authorizes?
 
 ???
 
@@ -95,7 +95,7 @@ The **successor** starts it, the **client** authorizes the predecessor to respon
 title: Questions for the predecessor
 section: communicating-with-the-predecessor-auditor
 
-Before accepting an audit, what six matters does a successor auditor ask the predecessor about?
+Successor's inquiry of the predecessor: six matters
 
 ???
 
@@ -110,7 +110,7 @@ Before accepting an audit, what six matters does a successor auditor ask the pre
 title: Recording the predecessor inquiry
 section: communicating-with-the-predecessor-auditor
 
-For a nonissuer, what must the successor auditor document about its inquiries of the predecessor?
+Predecessor inquiries: what the successor documents
 
 ???
 
@@ -120,7 +120,7 @@ Both the **inquiries** it made and the predecessor's **responses**.
 title: Client blocks the predecessor's response
 section: communicating-with-the-predecessor-auditor
 
-A prospective client refuses to let the predecessor auditor respond to the successor's inquiries. What should the successor do?
+Client bars predecessor from responding: successor's response
 
 ???
 
@@ -132,7 +132,7 @@ If instead the predecessor limits its own response because of unusual circumstan
 title: Reviewing predecessor workpapers
 section: reviewing-the-predecessors-audit-documentation
 
-How does reviewing the predecessor's audit documentation differ from the inquiry of the predecessor in timing and in whether it is required?
+Predecessor inquiry vs. workpaper review
 
 ???
 
@@ -145,7 +145,7 @@ Both need the client's authorization. The predecessor decides which documentatio
 title: Successor's report and predecessor's work
 section: reviewing-the-predecessors-audit-documentation
 
-A successor auditor plans less testing of opening balances after reviewing the predecessor's workpapers. May its report refer to the predecessor's work as a partial basis for its opinion?
+Can a successor's report cite the predecessor's work as a basis?
 
 ???
 
@@ -155,7 +155,7 @@ A successor auditor plans less testing of opening balances after reviewing the p
 title: Required engagement letter elements
 section: the-engagement-letter
 
-For a nonissuer audit, what six elements must the engagement letter include?
+Nonissuer engagement letter: six required elements
 
 ???
 
@@ -170,7 +170,7 @@ For a nonissuer audit, what six elements must the engagement letter include?
 title: Required vs. optional letter terms
 section: the-engagement-letter
 
-Which of these terms must a nonissuer's audit engagement letter include, and which are only common: fees, inherent limitations, fieldwork dates, the financial reporting framework, use of specialists?
+Must be in engagement letter? Fees, dates, limitations, framework, specialists
 
 ???
 
@@ -182,7 +182,7 @@ Which of these terms must a nonissuer's audit engagement letter include, and whi
 title: Letters for recurring audits
 section: recurring-engagements
 
-Is a new engagement letter required every year for a continuing audit client that is a nonissuer? An issuer?
+Annual engagement letter: nonissuer vs. issuer
 
 ???
 
@@ -194,7 +194,7 @@ Is a new engagement letter required every year for a continuing audit client tha
 title: Triggers for a revised letter
 section: recurring-engagements
 
-For a continuing nonissuer client, what four kinds of circumstances usually call for a new or revised engagement letter?
+Nonissuer: four triggers for a revised engagement letter
 
 ???
 
@@ -207,7 +207,7 @@ For a continuing nonissuer client, what four kinds of circumstances usually call
 title: Justification for changing the engagement
 section: changes-in-the-terms-of-the-engagement
 
-Management asks to change an audit in progress to a review. What two reasons are reasonable justification?
+Changing an audit to a review: two justifications
 
 ???
 
@@ -220,7 +220,7 @@ Avoiding an unfavorable result or hiding a scope limitation is not a justificati
 title: Refusing an unjustified change
 section: changes-in-the-terms-of-the-engagement
 
-An auditor finds problems in inventory, and management then asks to convert the audit to a compilation. The auditor refuses, and management will not let the audit continue. What three things does the auditor do?
+Auditor refuses unjustified change, client blocks audit: three steps
 
 ???
 
@@ -232,7 +232,7 @@ An auditor finds problems in inventory, and management then asks to convert the 
 title: Report after a justified change
 section: changes-in-the-terms-of-the-engagement
 
-An audit is changed to a review for a justified reason. What does the review report say about the original audit engagement?
+Audit changed to a review: what the report says of the audit
 
 ???
 
@@ -242,7 +242,7 @@ An audit is changed to a review for a justified reason. What does the review rep
 title: Change to agreed-upon procedures
 section: changing-to-an-agreed-upon-procedures-engagement
 
-An audit is changed to an agreed-upon procedures engagement, and receivables confirmed during the audit are one of the agreed procedures. Does the new report describe the confirmations?
+Audit changed to AUP: does the report list agreed confirmations?
 
 ???
 

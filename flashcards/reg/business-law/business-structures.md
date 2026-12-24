@@ -6,7 +6,7 @@ chapter: reg-business-structures
 title: Sole proprietorship
 section: sole-proprietorship
 
-What must be filed to form a sole proprietorship, and how far does the owner's liability for business debts go?
+Sole proprietorship: filing and liability
 
 ???
 
@@ -16,7 +16,7 @@ What must be filed to form a sole proprietorship, and how far does the owner's l
 title: Business with nothing signed or filed
 section: formation-and-operation
 
-Two people run a shop together and split its profits, but they sign nothing and file nothing. What kind of entity do they have?
+Two people run a shop for shared profit, nothing filed: what entity?
 
 ???
 
@@ -26,7 +26,9 @@ Two people run a shop together and split its profits, but they sign nothing and 
 title: Profit sharing in a general partnership
 section: formation-and-operation
 
-Ava contributed \$90,000 and Ben \$30,000 to a general partnership with no agreement on profits. The partnership earns \$60,000. How is it shared under RUPA?
+RUPA, no agreement on profits: Ava contributed \$90,000, Ben \$30,000. Partnership earns \$60,000.
+
+How is it shared?
 
 ???
 
@@ -36,7 +38,7 @@ Ava contributed \$90,000 and Ben \$30,000 to a general partnership with no agree
 title: Sharing partnership losses
 section: formation-and-operation
 
-A general partnership agreement splits profits 70:30 and says nothing about losses. How are losses shared?
+Partnership profits 70:30, silent on losses: how are losses shared?
 
 ???
 
@@ -46,7 +48,7 @@ A general partnership agreement splits profits 70:30 and says nothing about loss
 title: Partner votes needed
 section: formation-and-operation
 
-Under RUPA's default rules, which partnership matters need a majority vote, and which need unanimous consent?
+RUPA: majority vote vs. unanimous consent
 
 ???
 
@@ -59,7 +61,7 @@ Each partner has an equal vote, whatever each contributed.
 title: Transferring a partnership interest
 section: formation-and-operation
 
-A partner in a general partnership sells her interest to an outsider without the other partners' consent. What does the outsider get?
+Partner sells an interest without consent: what the buyer gets
 
 ???
 
@@ -69,7 +71,9 @@ Only the **transferable interest**: the right to receive distributions. The outs
 title: Hidden limit on a partner's authority
 section: partners-authority-to-bind-the-partnership
 
-A partnership agreement bars any partner from buying more than \$5,000 of goods alone. A partner orders \$8,000 of goods the business regularly sells from a supplier unaware of the limit. Is the partnership bound?
+Partner limited to \$5,000 orders \$8,000 of the usual goods; supplier unaware of the limit.
+
+Partnership bound?
 
 ???
 
@@ -81,7 +85,7 @@ The partner who broke the limit is liable to the partnership for any resulting l
 title: Liability of a new partner
 section: liability
 
-What is a new partner's exposure to debts a general partnership incurred before the partner joined?
+New partner's exposure to old partnership debts
 
 ???
 
@@ -93,7 +97,9 @@ For debts after joining, all partners are jointly and severally liable without l
 title: Final payments to partners
 section: dissociation-and-dissolution
 
-Ava and Ben share profits and losses equally. Their capital accounts are \$80,000 and \$20,000. The partnership sells its assets at a \$60,000 loss and pays all creditors. What does each partner receive or owe?
+Capital: Ava \$80,000, Ben \$20,000; losses shared equally. Assets sold at a \$60,000 loss; creditors paid.
+
+Each receives or owes?
 
 ???
 
@@ -105,7 +111,7 @@ Each account absorbs \$30,000 of the loss, leaving Ava with \$50,000 and Ben wit
 title: Order of payment on winding up
 section: dissociation-and-dissolution
 
-A general partnership is winding up. Where does a partner who lent the partnership money stand in the order of payment?
+Partnership winding up: rank of a partner's loan
 
 ???
 
@@ -115,7 +121,7 @@ A general partnership is winding up. Where does a partner who lent the partnersh
 title: Dissociated partner and earlier debts
 section: liability-of-a-dissociated-partner
 
-A partner is bought out, and the remaining partners agree that the partnership will pay its debts. Can an existing creditor still collect from the departed partner?
+Can an existing creditor collect from a bought-out partner?
 
 ???
 
@@ -127,7 +133,7 @@ If the creditor collects, the partnership must repay the departed partner.
 title: Dissociated partner and later debts
 section: liability-of-a-dissociated-partner
 
-Under RUPA, how long can a departed partner be liable on new partnership transactions, to whom, and what cuts the period short?
+RUPA: how long a departed partner is liable on new debts
 
 ???
 
@@ -139,7 +145,7 @@ Filing a **statement of dissociation** cuts it short: outsiders are treated as h
 title: Limited partner's liability
 section: limited-partnership
 
-Under RULPA, when can a limited partner lose limited liability?
+RULPA: when a limited partner loses limited liability
 
 ???
 
@@ -151,7 +157,7 @@ Newer statutes based on the 2001 uniform act drop the control rule entirely.
 title: Safe activities for a limited partner
 section: limited-partnership
 
-Under RULPA, name four activities that are not participating in control of a limited partnership.
+RULPA limited partner: four safe activities
 
 ???
 
@@ -164,7 +170,9 @@ Under RULPA, name four activities that are not participating in control of a lim
 title: Profit sharing in a limited partnership
 section: profits-losses-and-distributions
 
-A limited partnership has received \$40,000 from its general partner, \$100,000 from limited partner A, and \$60,000 of the \$100,000 that limited partner B promised. The agreement is silent on profits. How is a \$50,000 profit allocated under RULPA?
+RULPA, silent agreement. Received: general partner \$40,000, A \$100,000, B \$60,000 of \$100,000 promised.
+
+Split of a \$50,000 profit?
 
 ???
 
@@ -176,7 +184,7 @@ The equal split is the default for a general partnership, not a limited one.
 title: Who can bind an LLC
 section: llc
 
-Who can bind an LLC, and who owes it fiduciary duties, when it is member-managed and when it is manager-managed?
+Member- vs. manager-managed LLC: who binds it and owes fiduciary duties
 
 ???
 
@@ -189,7 +197,7 @@ In either case, members are not personally liable for the LLC's debts.
 title: LLP partner's liability
 section: llp
 
-One partner in an LLP commits malpractice. Whose assets are exposed?
+LLP partner's malpractice: whose assets are exposed?
 
 ???
 
@@ -201,7 +209,7 @@ Each partner stays liable for the partner's **own** negligence, which includes c
 title: Articles vs. bylaws
 section: formation
 
-How do a corporation's articles of incorporation and its bylaws differ?
+Articles of incorporation vs. bylaws
 
 ???
 
@@ -212,7 +220,7 @@ How do a corporation's articles of incorporation and its bylaws differ?
 title: Contracts signed before incorporation
 section: formation
 
-A promoter signs a lease for a corporation that does not exist yet. The corporation is formed and adopts the lease. Who is liable on it?
+Promoter's lease adopted by the new corporation: who is liable?
 
 ???
 
@@ -224,7 +232,7 @@ Without adoption, only the promoter is liable.
 title: Shareholder vs. board powers
 section: owners-and-managers
 
-In a corporation, who elects the directors, who appoints the officers, and who declares dividends?
+Shareholder vs. board powers
 
 ???
 
@@ -237,7 +245,7 @@ Shareholders do not manage the business, and they have no right to a dividend un
 title: Limits on corporate dividends
 section: owners-and-managers
 
-Under the RMBCA, what two tests must a corporation still meet after paying a dividend?
+RMBCA: two tests for a lawful dividend
 
 ???
 
@@ -250,7 +258,11 @@ Directors who carelessly vote for an unlawful distribution are personally liable
 title: Derivative vs. direct suit
 section: derivative-suits
 
-A shareholder sues because (a) an officer stole corporate funds and the stock price fell, and (b) the corporation refused to pay the shareholder a declared dividend. Which claim is derivative and which is direct?
+Derivative or direct suit?
+
+(a) Officer stole corporate funds
+
+(b) Declared dividend unpaid
 
 ???
 
@@ -260,7 +272,7 @@ A shareholder sues because (a) an officer stole corporate funds and the stock pr
 title: Derivative suit steps and recovery
 section: derivative-suits
 
-Under the RMBCA, what must a shareholder do before filing a derivative suit, and who receives any recovery?
+RMBCA derivative suit: what to do before filing
 
 ???
 
@@ -272,7 +284,7 @@ The recovery goes to **the corporation**, not the shareholder who sued.
 title: Piercing the corporate veil
 section: limited-liability-and-piercing-the-veil
 
-What four situations can lead a court to pierce the corporate veil?
+Piercing the corporate veil: four situations
 
 ???
 
@@ -287,7 +299,7 @@ The shareholders are then personally liable.
 title: Ways a corporation is dissolved
 section: dissolution
 
-A corporation stops filing its annual reports, and another's directors are hopelessly deadlocked. Which kind of dissolution fits each?
+Administrative vs. judicial dissolution
 
 ???
 
@@ -300,7 +312,7 @@ A voluntary dissolution takes a board recommendation and shareholder approval.
 title: Business judgment rule
 section: fiduciary-duties-of-managers
 
-What must be true of a director's decision for the business judgment rule to protect it, even if it loses money?
+Business judgment rule: three conditions
 
 ???
 
@@ -316,7 +328,7 @@ The rule does not protect decisions tainted by a conflict of interest or made in
 title: Safe harbors for a conflict of interest
 section: conflict-of-interest-transactions
 
-Under the RMBCA, a director has a personal interest in a deal with the corporation. What three alternatives each protect the deal from challenge?
+RMBCA director conflict: three safe harbors
 
 ???
 

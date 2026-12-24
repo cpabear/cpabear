@@ -6,7 +6,7 @@ chapter: tcp-how-to-review-basis-schedules
 title: Steps of a basis review
 section: how-to-review-a-basis-schedule
 
-What are the four steps in reviewing an owner's basis schedule, in order?
+Reviewing an owner's basis schedule: four steps
 
 ???
 
@@ -21,7 +21,7 @@ The order matters because basis never goes below zero, so it decides what is tax
 title: Documents beyond the K-1
 section: how-to-review-a-basis-schedule
 
-The Schedule K-1 supports income, losses, and distributions on a basis schedule. What document supports each of these: contributed mortgaged property, a shareholder's loan, and property distributed to an owner?
+Basis support: mortgaged contribution, shareholder loan, property distribution
 
 ???
 
@@ -35,7 +35,7 @@ These lines are often keyed by hand, so they are where errors are most likely.
 title: Tying the beginning balances
 section: how-to-review-a-basis-schedule
 
-Which beginning balances should a reviewer of an owner's basis and loss limits tie to last year's ending balances, and how should each suspended loss be carried?
+Basis review: opening balances to tie to last year
 
 ???
 
@@ -47,7 +47,7 @@ Each suspended loss is carried **under the limit that suspended it**, because it
 title: Testing a partner's basis with the K-1
 section: cross-checking-a-partners-basis-with-the-k-1
 
-As a rule, which two amounts on a partner's Schedule K-1 add up to the partner's outside basis at year-end?
+Outside basis: two K-1 amounts that add up to it
 
 ???
 
@@ -59,7 +59,7 @@ Item L alone is not basis: it is a tax-basis capital account, which leaves out l
 title: Valid basis and K-1 differences
 section: cross-checking-a-partners-basis-with-the-k-1
 
-A partner's outside basis does not equal item L capital plus item K1 liabilities. What three explanations are legitimate?
+Outside basis differs from item L plus K1 liabilities: three valid reasons
 
 ???
 
@@ -73,7 +73,7 @@ The last two reduce capital in full, while basis stops at zero.
 title: Election to take losses first
 section: s-corporation-stock-basis
 
-An S corporation shareholder can elect to change the usual order of the basis decreases. What does the election change, and at what cost?
+S corp election to reorder basis decreases
 
 ???
 
@@ -85,7 +85,9 @@ The cost: nondeductible expenses that then exceed stock and debt basis **carry o
 title: Loss larger than one block's basis
 section: basis-by-share-when-part-of-the-stock-is-sold
 
-Pat owns two blocks of 50 shares in an S corporation, with bases of \$3,000 and \$20,000. The corporation allocates Pat a \$12,000 loss. What is the basis of each block afterward?
+Pat's two 50-share S corp blocks: bases \$3,000 and \$20,000. Allocated loss \$12,000.
+
+Basis of each afterward?
 
 ???
 
@@ -97,7 +99,7 @@ Form 7203 shows one total, so ask for the basis of each block when only part of 
 title: What reduces debt basis
 section: s-corporation-debt-basis
 
-Once an S corporation shareholder's stock basis is zero, which items reduce debt basis, and which decrease never does?
+S corp stock basis at zero: what reduces debt basis?
 
 ???
 
@@ -107,7 +109,9 @@ Once an S corporation shareholder's stock basis is zero, which items reduce debt
 title: Net increase and debt basis
 section: s-corporation-debt-basis
 
-A shareholder lent an S corporation \$60,000. Losses cut stock basis to zero and debt basis to \$25,000. This year's share of income is \$45,000, and distributions are \$15,000. What are the ending debt and stock bases?
+S corp loan \$60,000. Debt basis \$25,000, stock basis zero. Income \$45,000, distributions \$15,000.
+
+Ending debt and stock bases?
 
 ???
 
@@ -119,7 +123,9 @@ The trap is restoring debt basis by the full \$45,000 of income. A net increase 
 title: Loan from a related company
 section: the-lender-on-the-note
 
-Riley owns all of an S corporation and all of a C corporation. The C corporation lends the S corporation \$50,000. How much debt basis does Riley get, and what would change the answer?
+Riley's wholly owned C corp lends \$50,000 to Riley's wholly owned S corp.
+
+Riley's debt basis, and what would change it?
 
 ???
 
@@ -131,7 +137,7 @@ A **back-to-back loan** would create \$50,000 of debt basis: the C corporation l
 title: Guaranteed payments on a basis schedule
 section: partner-outside-basis
 
-A preparer adds a partner's \$30,000 guaranteed payment to outside basis as income. What is the right entry?
+Partner's \$30,000 guaranteed payment added to outside basis: right entry?
 
 ???
 
@@ -141,7 +147,7 @@ A preparer adds a partner's \$30,000 guaranteed payment to outside basis as inco
 title: Distribution codes in box 19
 section: partner-outside-basis
 
-On a partner's Schedule K-1 for 2025 and later, what do codes A, C, and D in box 19 report?
+Partnership K-1, box 19: codes A, C, and D
 
 ???
 
@@ -153,7 +159,7 @@ On a partner's Schedule K-1 for 2025 and later, what do codes A, C, and D in box
 title: Timing of a partner's draws
 section: partner-outside-basis
 
-In March, a partner draws cash against the partner's share of this year's income. When is the draw tested against outside basis?
+Partner's draw on this year's income: when tested against basis?
 
 ???
 
@@ -163,7 +169,9 @@ On the **last day of the partnership's year**, after the year's income has incre
 title: Basis of an inherited interest
 section: an-inherited-partnership-interest
 
-Morgan inherits a partnership interest valued at \$150,000 at death. The share of liabilities that comes with it is \$40,000, and \$10,000 of the value comes from the cash-method partnership's uncollected fees. What is Morgan's outside basis?
+Inherited partnership interest: value \$150,000, share of liabilities \$40,000, uncollected cash-method fees \$10,000.
+
+Outside basis?
 
 ???
 
@@ -175,7 +183,7 @@ Add the share of liabilities, because the estate's value is net of them. Subtrac
 title: Guarantee by an LLC member vs. a shareholder
 section: partnership-liabilities-752
 
-An owner guarantees the entity's bank loan, with no right to be repaid by the other owners. How does basis change if the entity is an LLC taxed as a partnership, and if it is an S corporation?
+Owner guarantees the loan, no reimbursement: basis in an LLC vs. an S corp
 
 ???
 
@@ -187,7 +195,7 @@ An owner guarantees the entity's bank loan, with no right to be repaid by the ot
 title: Constructive liquidation test
 section: recourse-debt-when-loss-and-profit-shares-differ
 
-A constructive liquidation finds each partner's share of recourse debt. What does it assume, and what is a partner's share?
+Constructive liquidation: what is assumed
 
 ???
 
@@ -199,7 +207,9 @@ A partner's share is what the partner would have to **contribute to make up a de
 title: Debt shares when ratios differ
 section: recourse-debt-when-loss-and-profit-shares-differ
 
-Kim and Dana share losses 80/20 and profits 50/50. Capital accounts are in proportion to loss shares, and each must restore a deficit. What is Kim's share of a \$100,000 recourse loan, and of a \$100,000 nonrecourse loan shared by profits?
+Kim and Dana share losses 80/20, profits 50/50, and must restore deficits. \$100,000 recourse and \$100,000 nonrecourse loans.
+
+Kim's share of each?
 
 ???
 
@@ -209,7 +219,9 @@ Kim and Dana share losses 80/20 and profits 50/50. Capital accounts are in propo
 title: Repayment of a partner's loan
 section: repaying-a-partners-loan
 
-A partnership repays the \$25,000 that Alex, a partner, lent it. Alex's outside basis was \$15,000, including the whole loan. What does Alex recognize?
+Partnership repays partner Alex's \$25,000 loan. Alex's outside basis, loan included, was \$15,000.
+
+Alex recognizes?
 
 ???
 
@@ -221,7 +233,9 @@ Do not also count the cash repaid as a distribution.
 title: Amount at risk below zero
 section: when-the-amount-at-risk-goes-negative
 
-A partner has \$50,000 of outside basis but only \$8,000 at risk, and deducted \$30,000 of losses in earlier years. The partnership breaks even this year and distributes \$20,000. What does the partner report?
+Partner: \$50,000 basis, \$8,000 at risk, \$30,000 of past losses deducted. Breaks even, \$20,000 distribution.
+
+Partner reports?
 
 ???
 
@@ -233,7 +247,7 @@ The amount at risk returns to zero, and the \$12,000 becomes a deduction next ye
 title: Order for a loss carried from last year
 section: suspended-losses-in-later-years
 
-A loss was suspended last year for lack of basis. Where does it enter this year's basis schedule, and what else does it affect for an S corporation shareholder?
+Loss suspended for basis last year: place in this year's schedule
 
 ???
 
@@ -245,7 +259,7 @@ For an S corporation shareholder, it also counts among the **decreases** when th
 title: Suspended losses when stock is sold
 section: suspended-losses-in-later-years
 
-A shareholder sells all of an S corporation's stock to an unrelated buyer in a fully taxable sale. What happens to losses suspended for lack of basis, and to losses suspended as passive?
+All S corp stock sold to an outsider: basis-suspended vs. passive losses
 
 ???
 
@@ -257,7 +271,9 @@ A shareholder sells all of an S corporation's stock to an unrelated buyer in a f
 title: Suspended passive losses on a gift
 section: gifts-and-deaths
 
-An owner gives a child an S corporation interest with a \$6,000 basis and \$15,000 of suspended passive losses. What happens to the losses?
+S corp interest given to a child: \$6,000 basis, \$15,000 of suspended passive losses.
+
+What happens to the losses?
 
 ???
 
@@ -269,7 +285,9 @@ For figuring a loss, the child's basis cannot exceed the interest's FMV at the t
 title: Suspended passive losses at death
 section: gifts-and-deaths
 
-An owner dies holding an interest with a \$10,000 basis, a \$25,000 FMV, and \$40,000 of suspended passive losses. How much is deductible on the final return?
+Owner dies: \$10,000 basis, \$25,000 FMV, \$40,000 of suspended passive losses.
+
+Deductible on the final return?
 
 ???
 

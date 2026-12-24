@@ -6,7 +6,7 @@ chapter: far-sample-financial-statements
 title: Commitments caption with no amount
 section: balance-sheets
 
-A balance sheet shows a "Commitments and contingencies" caption with no amount. What does it mean?
+"Commitments and contingencies" with no amount: meaning
 
 ???
 
@@ -16,7 +16,9 @@ It **points readers to a note** that describes the item, such as a lawsuit the c
 title: Current portion of two loans
 section: balance-sheets
 
-At December 31, Panda Industries owes \$600,000 on a term loan, payable \$60,000 each December 31, and \$150,000 on a note, payable \$15,000 each July 1. How is its debt split on the balance sheet?
+December 31 debt: \$600,000 loan, \$60,000 due each December 31; \$150,000 note, \$15,000 due each July 1.
+
+Current vs. long-term?
 
 ???
 
@@ -27,7 +29,7 @@ At December 31, Panda Industries owes \$600,000 on a term loan, payable \$60,000
 title: Where two gains go
 section: income-statements
 
-A wholesaler presents operating income. It has a gain on the sale of equipment and a gain on the sale of available-for-sale debt securities. Where does each go?
+Gain on sale of equipment vs. AFS debt: where reported?
 
 ???
 
@@ -38,7 +40,9 @@ A wholesaler presents operating income. It has a gain on the sale of equipment a
 title: Weighted average shares
 section: income-statements
 
-Koala Co. starts the year with 100,000 shares outstanding, issues 20,000 for cash on July 1, and buys 8,000 treasury shares on October 1. What are its weighted-average shares for the calendar year?
+100,000 shares on January 1. 20,000 issued July 1; 8,000 treasury shares bought October 1.
+
+Weighted-average shares?
 
 ???
 
@@ -50,7 +54,9 @@ This is the denominator of basic earnings per share, not the year-end count of 1
 title: Cash dividend and retained earnings
 section: statements-of-changes-in-stockholders-equity
 
-Grizzly Inc. has 150,000 shares issued and 10,000 in the treasury. It declares a cash dividend of \$0.50 a share. By how much do retained earnings fall?
+150,000 shares issued, 10,000 in treasury. \$0.50 per share cash dividend declared.
+
+Decrease in retained earnings?
 
 ???
 
@@ -60,7 +66,7 @@ Grizzly Inc. has 150,000 shares issued and 10,000 in the treasury. It declares a
 title: Deferred taxes in operating cash flows
 section: statements-of-cash-flows
 
-Why is deferred income tax expense added back to net income under the indirect method?
+Indirect method: why add back deferred tax expense?
 
 ???
 
@@ -70,7 +76,7 @@ It is part of tax expense that **is not owed until later years**, so it reduced 
 title: Credit loss expense in cash flows
 section: statements-of-cash-flows
 
-An indirect method statement adjusts for the change in accounts receivable, **net** of the allowance. Is credit loss expense also added back?
+Change in **net** receivables used: add back credit loss expense?
 
 ???
 
@@ -80,7 +86,9 @@ An indirect method statement adjusts for the change in accounts receivable, **ne
 title: Deferred tax expense computation
 section: selected-notes
 
-A company's deferred tax liability grows by \$12,000, of which \$2,000 is the tax on the year's unrealized gains on available-for-sale debt securities. What is deferred tax expense?
+Deferred tax liability up \$12,000, including \$2,000 on unrealized AFS debt gains.
+
+Deferred tax expense?
 
 ???
 
@@ -90,7 +98,7 @@ A company's deferred tax liability grows by \$12,000, of which \$2,000 is the ta
 title: Where net income appears next
 section: how-the-statements-tie-together
 
-Net income from the income statement reappears in which three other statements?
+Net income reappears in which three statements?
 
 ???
 
@@ -102,7 +110,7 @@ Net income from the income statement reappears in which three other statements?
 title: What ties to the balance sheet
 section: how-the-statements-tie-together
 
-Which two statements end with amounts that must equal lines on the balance sheet, and which lines?
+Two statements with ending amounts on the balance sheet
 
 ???
 
@@ -113,7 +121,9 @@ Which two statements end with amounts that must equal lines on the balance sheet
 title: Equipment purchases rollforward
 section: how-the-statements-tie-together
 
-Equipment, at cost, rose from \$800,000 to \$900,000. The company sold equipment that had cost \$100,000 and bought \$50,000 of equipment with a note payable. How much equipment did it buy for cash?
+Equipment, at cost, rose from \$800,000 to \$900,000. Sold: cost \$100,000. Bought with a note: \$50,000.
+
+Cash purchases?
 
 ???
 
@@ -125,7 +135,9 @@ Only the cash purchases are an investing outflow. The \$50,000 bought with a not
 title: Depreciation rollforward
 section: how-the-statements-tie-together
 
-Accumulated depreciation rose from \$300,000 to \$340,000. Equipment sold during the year had \$60,000 of accumulated depreciation. What was depreciation expense?
+Accumulated depreciation rose from \$300,000 to \$340,000. Equipment sold had \$60,000 of it.
+
+Depreciation expense?
 
 ???
 
@@ -137,7 +149,9 @@ A sale removes the asset's accumulated depreciation, so the change in the accoun
 title: Taxes paid rollforward
 section: how-the-statements-tie-together
 
-Income taxes payable rose from \$20,000 to \$25,000, and current tax expense was \$90,000. How much income tax was paid?
+Income taxes payable rose from \$20,000 to \$25,000. Current tax expense \$90,000.
+
+Income taxes paid?
 
 ???
 
@@ -149,7 +163,9 @@ Roll forward income taxes payable with **current** tax expense. Deferred tax exp
 title: Customer collections rollforward
 section: how-the-statements-tie-together
 
-Gross accounts receivable rose from \$200,000 to \$240,000. Sales, all on credit, were \$1,500,000, and \$10,000 of accounts were written off. How much cash was collected from customers?
+Gross receivables rose from \$200,000 to \$240,000. Credit sales \$1,500,000, write-offs \$10,000.
+
+Cash collected from customers?
 
 ???
 
@@ -161,7 +177,7 @@ Write-offs reduce gross receivables without bringing in cash.
 title: Balance sheet that does not balance
 section: how-the-statements-tie-together
 
-A set of statements you prepared has assets that do not equal liabilities plus equity. Which two accounts should you roll forward first?
+Balance sheet out of balance: two accounts to check first
 
 ???
 
@@ -171,7 +187,7 @@ A set of statements you prepared has assets that do not equal liabilities plus e
 title: Cash that does not tie
 section: how-the-statements-tie-together
 
-The statement of cash flows does not end at the balance sheet's cash. What two causes are the most likely?
+Cash flow statement does not tie to cash: two likely causes
 
 ???
 
@@ -184,7 +200,7 @@ Compare each balance sheet change with its line in the statement.
 title: Taxes paid on withheld shares
 section: apple
 
-A company pays tax authorities cash for employees whose vesting shares it withheld to cover their taxes. Which section of the statement of cash flows reports the payment?
+Paying employee taxes on withheld shares: cash flow section?
 
 ???
 
@@ -194,7 +210,9 @@ A company pays tax authorities cash for employees whose vesting shares it withhe
 title: Membership fees
 section: costco
 
-On October 1, a warehouse club collects \$120,000 for one-year memberships. What does it report for the year ended December 31?
+\$120,000 of one-year membership fees collected October 1.
+
+Amounts reported for the year ended December 31?
 
 ???
 
@@ -204,7 +222,7 @@ On October 1, a warehouse club collects \$120,000 for one-year memberships. What
 title: Exchange rate effect on cash
 section: costco
 
-Exchange rate changes alter the dollar value of the cash a company's foreign operations hold. Where does the effect appear in the statement of cash flows?
+Cash flow statement: exchange rate effect on cash
 
 ???
 
@@ -214,7 +232,7 @@ On its **own line**, after the three sections. It explains part of the change in
 title: Reading a bank's statements
 section: how-industries-differ
 
-What features mark a set of financial statements as a bank's?
+Features that mark a bank's financial statements
 
 ???
 

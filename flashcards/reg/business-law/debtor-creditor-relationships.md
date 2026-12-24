@@ -6,7 +6,7 @@ chapter: reg-debtor-creditor-relationships
 title: Surety vs. guarantor of collection
 section: definitions
 
-A debtor defaults. When may the creditor demand payment from a surety, and when from a guarantor of collection?
+Surety vs. guarantor of collection
 
 ???
 
@@ -19,7 +19,7 @@ A guarantor of **payment** is treated like a surety.
 title: Rights of a surety
 section: the-suretys-rights
 
-What four rights does a surety have, and which one does it use before paying?
+Surety's four rights
 
 ???
 
@@ -32,7 +32,7 @@ What four rights does a surety have, and which one does it use before paying?
 title: Defenses a surety cannot use
 section: the-suretys-defenses
 
-Which of the debtor's defenses are unavailable to a surety?
+Debtor's defenses a surety cannot use
 
 ???
 
@@ -44,7 +44,7 @@ Nor can the surety complain that the creditor failed to notify it of the default
 title: Modifying the debt without the surety
 section: the-suretys-defenses
 
-A creditor and debtor materially modify the debt without the surety's consent. What happens to an unpaid surety and to a paid one?
+Material change without consent: unpaid vs. paid surety
 
 ???
 
@@ -55,7 +55,9 @@ A creditor and debtor materially modify the debt without the surety's consent. W
 title: Contribution among co-sureties
 section: co-sureties
 
-Co-sureties A, B, and C guarantee a \$90,000 loan for up to \$90,000, \$60,000, and \$30,000. A pays the full \$90,000. How much can A recover from B and from C?
+\$90,000 loan. Co-surety maximums: A \$90,000, B \$60,000, C \$30,000. A pays it all.
+
+A's recovery from B and from C?
 
 ???
 
@@ -67,7 +69,9 @@ Shares follow the maximum each guaranteed: total \$180,000, so A bears 1/2, B 1/
 title: Releasing one co-surety
 section: release-of-a-co-surety
 
-Surety A guarantees a \$100,000 loan for up to \$100,000 and Surety B for up to \$25,000. The creditor releases B without A's consent, and the debtor defaults on the full amount. What does A owe the creditor?
+\$100,000 loan in default. Co-sureties: A to \$100,000, B to \$25,000. B released without A's consent.
+
+A owes?
 
 ???
 
@@ -77,7 +81,7 @@ Surety A guarantees a \$100,000 loan for up to \$100,000 and Surety B for up to 
 title: Classifying goods as collateral
 section: classifying-collateral
 
-A refrigerator is on an appliance store's sales floor, in a family's kitchen, and in a law firm's break room. How does Article 9 classify it in each place?
+Article 9 class of a refrigerator: for sale, home, office
 
 ???
 
@@ -89,7 +93,7 @@ The class depends on **how the debtor uses or holds the goods**, not on the kind
 title: Requirements for attachment
 section: attachment
 
-What three things must be true for a security interest to attach?
+Security interest attachment: three requirements
 
 ???
 
@@ -101,7 +105,7 @@ What three things must be true for a security interest to attach?
 title: Attachment vs. perfection
 section: perfection
 
-Against whom does attachment make a security interest effective, and against whom does perfection?
+Attachment vs. perfection
 
 ???
 
@@ -112,7 +116,7 @@ Against whom does attachment make a security interest effective, and against who
 title: Security interest in proceeds
 section: after-acquired-property-and-proceeds
 
-A dealer sells inventory in which its lender has a perfected security interest. The security agreement does not mention proceeds. Does the lender have an interest in the buyer's check?
+Perfected inventory lien silent on proceeds: buyer's check covered?
 
 ???
 
@@ -122,7 +126,9 @@ A dealer sells inventory in which its lender has a perfected security interest. 
 title: Filing before the loan is made
 section: perfection
 
-A bank files a financing statement on May 1. It makes the loan on May 10, when the debtor, who already owns the equipment, signs the security agreement. When is the bank's interest perfected?
+Debtor owns the equipment. Financing statement filed May 1; loan and security agreement May 10.
+
+Perfected when?
 
 ???
 
@@ -134,7 +140,7 @@ If a creditor files after attachment, its interest is perfected on the filing da
 title: Perfecting in money and deposit accounts
 section: perfection
 
-What is the only way to perfect a security interest in money, and in a deposit account as original collateral?
+Perfection: money vs. deposit account
 
 ???
 
@@ -147,7 +153,7 @@ Filing, the most common method, works for most other collateral, including inven
 title: Automatic perfection of a PMSI
 section: perfection
 
-In which kind of collateral is a purchase money security interest (PMSI) perfected with no filing, and what is the exception?
+Automatic PMSI perfection: which collateral?
 
 ???
 
@@ -159,7 +165,7 @@ In which kind of collateral is a purchase money security interest (PMSI) perfect
 title: Priority between two security interests
 section: priority
 
-Two creditors claim the same collateral, with no PMSI. Who has priority if both are perfected, and if neither is?
+Priority with no PMSI: both perfected vs. neither
 
 ???
 
@@ -172,7 +178,7 @@ If only one is perfected, it wins.
 title: PMSI priority, inventory vs. equipment
 section: priority
 
-What must a PMSI holder do to beat an earlier perfected interest in inventory, and in equipment?
+PMSI priority: inventory vs. equipment
 
 ???
 
@@ -183,7 +189,7 @@ What must a PMSI holder do to beat an earlier perfected interest in inventory, a
 title: Buyer in the ordinary course
 section: priority
 
-A customer buys a tractor from a dealer whose lender has a perfected security interest in the dealer's inventory. Does the customer take the tractor subject to it?
+Lien on a dealer's inventory: does it bind customers?
 
 ???
 
@@ -195,7 +201,7 @@ The lender's interest continues in the proceeds.
 title: Consumer buying from a consumer
 section: priority
 
-A store has an automatically perfected PMSI in a couch it sold to Ava on credit. Ava sells the couch to a neighbor for home use. When does the neighbor take it free of the store's interest?
+Consumer-to-consumer sale: when free of the store's PMSI?
 
 ???
 
@@ -207,7 +213,9 @@ Filing is the only way the store can protect itself against this buyer.
 title: Applying repossession sale proceeds
 section: default
 
-Panda Industries defaults on a \$40,000 secured loan. The bank properly repossesses and sells the collateral for \$46,000, spending \$3,000 on repossession and sale. Who gets or owes what?
+Panda defaults on a \$40,000 secured loan. Collateral sold for \$46,000, costs \$3,000.
+
+Who gets or owes what?
 
 ???
 
@@ -219,7 +227,7 @@ Had the proceeds fallen short, Panda would have owed the **deficiency**.
 title: Strict foreclosure
 section: default
 
-What is strict foreclosure, and when must a creditor sell consumer goods instead?
+Strict foreclosure
 
 ???
 
@@ -231,7 +239,7 @@ The creditor must sell consumer goods within 90 days after taking possession if 
 title: Creditors needed for an involuntary petition
 section: starting-a-case
 
-How many creditors must join an involuntary bankruptcy petition if the debtor has 12 or more creditors, and if it has fewer?
+Involuntary bankruptcy: how many creditors must join?
 
 ???
 
@@ -244,7 +252,7 @@ Either way, their unsecured claims must total at least the minimum amount. An in
 title: What the automatic stay does not stop
 section: the-automatic-stay
 
-A bankruptcy filing halts most collection efforts. What two kinds of actions does the automatic stay not stop?
+Automatic stay: two exceptions
 
 ???
 
@@ -257,7 +265,7 @@ Lawsuits, foreclosures, repossessions, wage garnishments, and collection calls a
 title: Chapters 7, 11, and 13
 section: the-three-main-chapters
 
-What kind of bankruptcy is each of these: Chapter 7, Chapter 11, and Chapter 13?
+Bankruptcy Chapters 7, 11, and 13
 
 ???
 
@@ -269,7 +277,9 @@ What kind of bankruptcy is each of these: Chapter 7, Chapter 11, and Chapter 13?
 title: Property acquired after filing
 section: the-bankruptcy-estate
 
-An individual files under Chapter 7. Within the next 180 days the debtor earns wages, wins a lottery prize on a ticket bought after filing, and becomes entitled to an inheritance. Which goes into the bankruptcy estate?
+Within 180 days after filing Chapter 7: wages, new lottery win, inheritance.
+
+Which enter the estate?
 
 ???
 
@@ -281,7 +291,7 @@ Under Chapter 13, later earnings and property come in too.
 title: Top priority among unsecured claims
 section: distribution-of-the-debtors-property
 
-Rank these unsecured bankruptcy claims from first paid to last: certain taxes, domestic support obligations, general unsecured claims, administrative expenses, and wages up to the cap.
+Bankruptcy rank: taxes, support, general, administrative, wages
 
 ???
 
@@ -297,7 +307,7 @@ Each class is paid in full before the next receives anything. Any wages above th
 title: Debts that survive discharge
 section: discharge
 
-Name six kinds of debt that a bankruptcy discharge does not wipe out.
+Nondischargeable debts: six kinds
 
 ???
 
@@ -312,7 +322,7 @@ Name six kinds of debt that a bankruptcy discharge does not wipe out.
 title: Income taxes in bankruptcy
 section: discharge
 
-Which income taxes survive a bankruptcy discharge?
+Nondischargeable income taxes: two kinds
 
 ???
 
@@ -323,7 +333,7 @@ Which income taxes survive a bankruptcy discharge?
 title: Debt left off the schedules
 section: discharge
 
-A debtor fails to list a debt in the bankruptcy schedules. Does the discharge release the debtor from it?
+Debt left off the bankruptcy schedules: discharged?
 
 ???
 
@@ -333,7 +343,9 @@ A debtor fails to list a debt in the bankruptcy schedules. Does the discharge re
 title: Rescinding a reaffirmation agreement
 section: reaffirmation-agreements
 
-A debtor's reaffirmation agreement is filed with the court on June 1. The discharge is granted on August 15. Until when may the debtor rescind the agreement?
+Reaffirmation agreement filed June 1; discharge August 15.
+
+Last day to rescind?
 
 ???
 
@@ -345,7 +357,7 @@ The agreement itself must have been made before the discharge.
 title: Elements of a preference
 section: preferences-and-fraudulent-transfers
 
-Which transfers before a bankruptcy filing can the trustee recover as preferences?
+Bankruptcy preference: four elements
 
 ???
 
@@ -362,7 +374,7 @@ Insolvency is presumed during the 90 days.
 title: Payments that are not preferences
 section: preferences-and-fraudulent-transfers
 
-Forty days before filing, an insolvent debtor pays a fully secured bank, pays cash for supplies on delivery, and pays an old unsecured supplier bill. Which payment is a preference?
+Preference: fully secured bank, COD, or old supplier bill?
 
 ???
 
@@ -375,7 +387,7 @@ Forty days before filing, an insolvent debtor pays a fully secured bank, pays ca
 title: Fraudulent transfer
 section: preferences-and-fraudulent-transfers
 
-How far back does a fraudulent transfer reach, and what two kinds of transfer count?
+Fraudulent transfer: look-back and two kinds
 
 ???
 

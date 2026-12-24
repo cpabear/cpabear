@@ -6,7 +6,7 @@ chapter: reg-reviewing-forms-1120-s-and-1065
 title: Validation check vs. diagnostic
 section: how-to-work-a-diagnostic-message
 
-In tax software, how does a validation check differ from a diagnostic?
+Tax software: validation check vs. diagnostic
 
 ???
 
@@ -19,7 +19,7 @@ Both tell you where to look, not the answer.
 title: Clearing a failed validation check
 section: how-to-work-a-diagnostic-message
 
-The Schedules K-1 do not add up to Schedule K, and the software will not e-file the return. How should the reviewer clear the message, and what should the reviewer never do?
+K-1s do not add up to Schedule K: reviewer's fix
 
 ???
 
@@ -31,7 +31,9 @@ Never override a computed amount, plug a schedule, or suppress the message.
 title: Section 179 vs. bonus depreciation
 section: classification-reference
 
-An S corporation's \$90,000 of tax depreciation is \$50,000 of §179 expense, \$30,000 of bonus depreciation, and \$10,000 of regular depreciation. How much is deducted in ordinary business income?
+S corp depreciation: \$50,000 §179, \$30,000 bonus, \$10,000 regular.
+
+In ordinary business income?
 
 ???
 
@@ -43,7 +45,9 @@ The \$50,000 of §179 expense is separately stated on Schedule K, because its do
 title: Building rent in other income
 section: rental-real-estate-and-form-8825
 
-An S corporation rents out a floor of its building for \$36,000 a year, with \$20,000 of related expenses. The draft return puts both on page 1 of Form 1120-S. What is the correction, and its effect on ordinary business income?
+Building rent (\$36,000, expenses \$20,000) on page 1 of Form 1120-S.
+
+Correction, and effect on ordinary income?
 
 ???
 
@@ -55,7 +59,9 @@ Page 1 is for trade or business items only.
 title: Classifying interest expense
 section: interest-expense-business-or-investment
 
-A partnership borrows \$200,000 secured by its building. It spends \$150,000 on inventory and \$50,000 on corporate stock held as an investment. Interest for the year is \$12,000. How is it reported?
+Partnership loan secured by its building: \$150,000 for inventory, \$50,000 for investment stock. Interest \$12,000.
+
+Reported how?
 
 ???
 
@@ -68,7 +74,9 @@ Interest follows the **use of the proceeds**, not the collateral.
 title: S corporation stock sold during the year
 section: allocations-when-ownership-changes
 
-Lee owns 50% of a calendar-year S corporation and sells all of it on day 146 of a 365-day year. The year's ordinary business income is \$73,000, and the books are not closed at the sale. What is Lee's share?
+Lee sells 50% of an S corp on day 146 of 365. Year's income \$73,000, books not closed.
+
+Lee's share?
 
 ???
 
@@ -80,7 +88,7 @@ A partnership does the opposite: it closes its books unless the partners agree t
 title: Tax capital account vs. outside basis
 section: partners-capital-accounts
 
-How does a partner's tax-basis capital account on Schedule K-1 generally differ from the partner's outside basis?
+Partner's tax capital vs. outside basis: difference
 
 ???
 
@@ -92,7 +100,9 @@ That is why tax capital can be negative while outside basis, which never goes be
 title: Late Form 1065 or 1120-S
 section: small-returns-due-dates-and-late-filing
 
-A calendar-year partnership with 3 partners files Form 1065 on May 20 with no extension. If the penalty is \$250 per partner per month, what does it owe?
+Calendar-year partnership, 3 partners, files May 20, no extension. \$250 per partner per month.
+
+Penalty?
 
 ???
 
@@ -104,7 +114,9 @@ The penalty applies even though the entity owes no income tax, unless there is r
 title: Bonus accrued to a small shareholder
 section: amounts-owed-to-owners-at-year-end
 
-An accrual-method, calendar-year S corporation accrues a bonus on December 31, Year 1, to a cash-method employee who owns 2% of its stock, and pays it on February 1, Year 2. When is it deductible?
+S corp accrues a bonus in Year 1 to a cash-method 2% shareholder, pays it February 1, Year 2.
+
+Deductible when?
 
 ???
 
@@ -116,7 +128,9 @@ Guaranteed payments to partners are excepted: they are deducted when accrued.
 title: Partner paid through payroll
 section: partners-pay-and-self-employment-earnings
 
-A draft Form 1065 includes a partner's \$45,000 of pay in salaries and wages, and the partner received a Form W-2. What does the reviewer change, and what happens to ordinary business income?
+Partner's \$45,000 of W-2 pay is in Form 1065 wages.
+
+Correction, and effect on ordinary income?
 
 ???
 
@@ -128,7 +142,9 @@ A partner cannot be an employee of his or her own partnership.
 title: Self-employment earnings with recapture
 section: partners-pay-and-self-employment-earnings
 
-A 40% general partner receives a \$30,000 guaranteed payment for services. After it, the partnership's ordinary business income is \$100,000, including \$15,000 of §1245 recapture. What are the partner's net earnings from self-employment?
+40% general partner: \$30,000 guaranteed payment for services. Partnership income after it \$100,000, including \$15,000 §1245 recapture.
+
+SE earnings?
 
 ???
 
@@ -140,7 +156,7 @@ Recapture comes out first, because gain on business property other than inventor
 title: Elections made by the entity vs. owner
 section: elections-and-limits-entity-or-owner
 
-For a partnership's income, who makes the §179 election, who elects out of bonus depreciation, and who chooses between deducting and crediting foreign income taxes?
+Partnership or partner elects: §179, bonus opt-out, foreign credit?
 
 ???
 
@@ -152,7 +168,9 @@ Almost every election that affects how a pass-through entity's income is compute
 title: Correcting page 1 deductions
 section: solution
 
-A draft Form 1120-S deducts on page 1 a \$10,000 charitable contribution and a \$4,000 penalty paid to a government. After correction, how much do ordinary business income and Schedule K's income total, which Schedule M-1 reconciles to, change?
+1120-S page 1 deducts a \$10,000 donation and a \$4,000 penalty.
+
+Fix: effect on ordinary income? Schedule K total?
 
 ???
 
@@ -165,7 +183,9 @@ Moving an item to Schedule K leaves the total alone, because the total includes 
 title: Schedule L that does not balance
 section: solution
 
-An S corporation's draft Schedule L is out of balance by \$60,000. Book income for the year was \$90,000, and distributions were \$30,000. What is the likely cause?
+S corp Schedule L off by \$60,000. Book income \$90,000, distributions \$30,000.
+
+Likely cause?
 
 ???
 
@@ -175,7 +195,7 @@ Retained earnings came from the **preclosing** trial balance, which still shows 
 title: Where a guaranteed payment appears
 section: solution-1
 
-In what three places does a guaranteed payment for services appear on Form 1065?
+Guaranteed payment for services: three Form 1065 places
 
 ???
 
@@ -189,7 +209,7 @@ It goes entirely to the partner who receives it, not by profit shares.
 title: Profit shares that total 100%
 section: solution-1
 
-A partnership's K-1 profit percentages total 100%, and the K-1s add up to Schedule K. What still has to be checked, and against what?
+K-1 shares total 100% and tie to Schedule K: what else to check?
 
 ???
 

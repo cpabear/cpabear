@@ -6,7 +6,7 @@ chapter: isc-regulations-standards-and-frameworks
 title: HIPAA covered entities
 section: who-hipaa-covers
 
-What three kinds of organizations are covered entities under HIPAA?
+HIPAA: three kinds of covered entities
 
 ???
 
@@ -18,7 +18,7 @@ What three kinds of organizations are covered entities under HIPAA?
 title: Clinic that sends nothing electronically
 section: who-hipaa-covers
 
-A small clinic never sends health information electronically in standard transactions, such as insurance claims. Is it a covered entity under HIPAA?
+Clinic with no electronic transactions: covered by HIPAA?
 
 ???
 
@@ -28,7 +28,7 @@ A small clinic never sends health information electronically in standard transac
 title: Subcontractor of a business associate
 section: who-hipaa-covers
 
-A hospital's billing company, a HIPAA business associate, hires a subcontractor to store protected health information (PHI). What is the subcontractor's status, and who must sign an agreement with it?
+Hospital billing company's PHI subcontractor: HIPAA status
 
 ???
 
@@ -40,7 +40,7 @@ The hospital needs an agreement only with the billing company.
 title: Business associate or not
 section: who-is-not-a-business-associate
 
-Which is a HIPAA business associate of a clinic: a specialist who receives records to treat a patient, a courier that carries sealed records, or a cloud host that stores encrypted records without the key?
+HIPAA business associate: treating specialist, courier, or cloud host?
 
 ???
 
@@ -52,7 +52,7 @@ A provider receiving PHI for treatment, a mere conduit, and the clinic's own wor
 title: Disclosures HIPAA requires
 section: permitted-uses-and-disclosures
 
-Under the HIPAA Privacy Rule, which two disclosures of PHI are required, rather than only permitted?
+HIPAA: two required disclosures of PHI
 
 ???
 
@@ -65,7 +65,7 @@ Every other disclosure is permitted by the rule, made with the individual's writ
 title: Uses that need no authorization
 section: permitted-uses-and-disclosures
 
-What everyday uses of PHI, known as TPO, need no authorization under the HIPAA Privacy Rule? Does marketing fall within them?
+HIPAA: uses of PHI that need no authorization (TPO)
 
 ???
 
@@ -77,7 +77,11 @@ Marketing does **not**. Like most other uses, it needs the individual's written 
 title: Minimum necessary standard
 section: permitted-uses-and-disclosures
 
-Under HIPAA, does the minimum necessary standard apply when a clinic sends PHI to (a) a surgeon who will treat the patient and (b) the clinic's billing company?
+Does HIPAA's minimum necessary standard apply?
+
+(a) Treating surgeon
+
+(b) Billing company
 
 ???
 
@@ -89,7 +93,7 @@ Under HIPAA, does the minimum necessary standard apply when a clinic sends PHI t
 title: Limited data set vs. de-identified data
 section: de-identified-information
 
-Under the HIPAA Privacy Rule, how does a limited data set differ from de-identified information?
+Limited data set vs. de-identified information
 
 ???
 
@@ -101,7 +105,7 @@ A **limited data set** is still PHI. It drops direct identifiers but may keep da
 title: Privacy Rule vs. Security Rule
 section: the-three-hipaa-rules
 
-Paper medical charts are left in an unlocked hallway. Which HIPAA rule reaches them, the Privacy Rule or the Security Rule?
+Exposed paper charts: HIPAA Privacy or Security Rule?
 
 ???
 
@@ -113,7 +117,13 @@ The Security Rule's administrative, physical, and technical safeguards apply onl
 title: HIPAA safeguard categories
 section: the-three-hipaa-rules
 
-Classify each HIPAA Security Rule measure by safeguard category: (a) a contingency plan, (b) controls over devices and media, (c) audit controls that record system activity.
+HIPAA safeguard type?
+
+(a) Contingency plan
+
+(b) Device/media controls
+
+(c) Audit controls
 
 ???
 
@@ -127,7 +137,7 @@ Classify each HIPAA Security Rule measure by safeguard category: (a) a contingen
 title: Who gets HIPAA breach notices
 section: the-three-hipaa-rules
 
-A covered entity's breach of unsecured PHI affects 900 patients. Under HIPAA, by when must it notify the patients, and by when must it notify HHS?
+HIPAA breach, 900 patients: deadlines for patients and HHS
 
 ???
 
@@ -138,7 +148,7 @@ A covered entity's breach of unsecured PHI affects 900 patients. Under HIPAA, by
 title: Media notice of a breach
 section: the-three-hipaa-rules
 
-A breach of unsecured PHI affects 620 residents of Ohio and 280 of Kentucky. In which states must the covered entity notify the media under HIPAA, and by when?
+HIPAA breach, 620 in Ohio, 280 in Kentucky: media notice where?
 
 ???
 
@@ -150,7 +160,7 @@ The deadline is the same as for individuals: without unreasonable delay and with
 title: HIPAA notice of a small breach
 section: the-three-hipaa-rules
 
-A breach of unsecured PHI affects 40 patients. By when must the covered entity report it to HHS, and by when must it notify the patients?
+HIPAA breach, 40 patients: deadlines for HHS and patients
 
 ???
 
@@ -161,7 +171,13 @@ A breach of unsecured PHI affects 40 patients. By when must the covered entity r
 title: Accounting of disclosures
 section: the-right-to-an-accounting-of-disclosures
 
-A patient requests an accounting of disclosures under HIPAA. The clinic disclosed PHI to (a) an insurer for payment, (b) a treating specialist, and (c) the police, as law required. Which appear?
+In a HIPAA accounting of disclosures?
+
+(a) Payment
+
+(b) Treatment
+
+(c) Police, by law
 
 ???
 
@@ -173,7 +189,7 @@ What remains is mostly public interest disclosures, plus any the rule did not pe
 title: Presumption of a HIPAA breach
 section: what-counts-as-a-breach
 
-Under HIPAA, an impermissible disclosure of PHI is presumed to be a breach. What must the organization show to overcome that, and what four factors does it weigh?
+HIPAA breach presumption: how to overcome it
 
 ???
 
@@ -188,7 +204,7 @@ A **low probability that the PHI has been compromised**, shown by a risk assessm
 title: Exceptions to a HIPAA breach
 section: what-counts-as-a-breach
 
-What three situations are not breaches at all under HIPAA's Breach Notification Rule?
+HIPAA: three situations that are not breaches
 
 ???
 
@@ -202,7 +218,7 @@ In the first two, it must go no further.
 title: Misaddressed letter
 section: what-counts-as-a-breach
 
-A health insurer mails a member's claim details to the wrong address, and the letter comes back from the post office unopened. Is this a breach under HIPAA?
+Misaddressed letter returned unopened: HIPAA breach?
 
 ???
 
@@ -212,7 +228,7 @@ A health insurer mails a member's claim details to the wrong address, and the le
 title: Breach at an insurer's cloud provider
 section: the-three-hipaa-rules
 
-A cloud provider that stores a health insurer's member records suffers a breach of unsecured PHI. Under HIPAA, whom must the cloud provider notify, and by when?
+Insurer's cloud provider has a PHI breach: provider notifies whom?
 
 ???
 
@@ -224,7 +240,13 @@ The insurer, as the covered entity, gives the notices to its members and HHS.
 title: Which disclosure needs authorization
 section: permitted-uses-and-disclosures
 
-Which needs the patients' written authorization under HIPAA: (a) claim data for a clinic's billing company, (b) a list of diabetes patients a drug maker will pay for to market to them, or (c) disease reports state law requires?
+Needs HIPAA authorization?
+
+(a) Billing
+
+(b) Paid marketing list
+
+(c) State-required reports
 
 ???
 
@@ -236,7 +258,7 @@ Which needs the patients' written authorization under HIPAA: (a) claim data for 
 title: HIPAA and a fitness app
 section: who-hipaa-covers
 
-Cub Fitness sells an app that records users' heart rates for Cub Fitness's own service. Does HIPAA apply to Cub Fitness?
+Does HIPAA apply to a fitness app collecting data for its maker?
 
 ???
 
@@ -248,12 +270,12 @@ Other laws may still apply to its data.
 title: Sorting Security Rule measures
 section: the-three-hipaa-rules
 
-Is each HIPAA Security Rule measure an administrative, physical, or technical safeguard?
+HIPAA safeguard category?
 
-1. Badge readers on the server room
-2. Automatic logoff on workstations
-3. Security training for staff
-4. Encryption of ePHI sent over the internet
+1. Server room badge readers
+2. Automatic logoff
+3. Staff security training
+4. Encryption of ePHI sent online
 
 ???
 
@@ -266,7 +288,7 @@ Is each HIPAA Security Rule measure an administrative, physical, or technical sa
 title: When the GDPR applies
 section: scope
 
-When does the GDPR reach (a) an organization established in the EU and (b) one outside it?
+GDPR scope: organizations (a) in the EU, (b) outside it
 
 ???
 
@@ -278,7 +300,11 @@ When does the GDPR reach (a) an organization established in the EU and (b) one o
 title: Citizens and visitors under the GDPR
 section: scope
 
-Koala Co., a U.S. company with no EU office, (a) serves Italian citizens living in Texas and (b) tracks American tourists' behavior while they are in Italy. Which brings it under the GDPR?
+U.S. firm, no EU office: GDPR?
+
+(a) Serves Italians in Texas
+
+(b) Tracks Americans in Italy
 
 ???
 
@@ -288,7 +314,7 @@ Koala Co., a U.S. company with no EU office, (a) serves Italian citizens living 
 title: Six GDPR principles
 section: principles-of-processing
 
-What are the GDPR's six principles for processing personal data?
+GDPR: six data processing principles
 
 ???
 
@@ -305,7 +331,13 @@ What are the GDPR's six principles for processing personal data?
 title: Matching a GDPR principle
 section: principles-of-processing
 
-Which GDPR principle does each break: (a) asking for a shopper's marital status to ship an order, (b) using delivery phone numbers for an unrelated, incompatible purpose, (c) keeping names years after the purpose ends?
+GDPR principle broken?
+
+(a) Needless data collected
+
+(b) Unrelated reuse
+
+(c) Kept too long
 
 ???
 
@@ -319,7 +351,7 @@ Which GDPR principle does each break: (a) asking for a shopper's marital status 
 title: Controller vs. processor
 section: key-concepts
 
-Grizzly Inc. decides what customer data to collect and why. It hires a hosting firm to process the data as instructed. Under the GDPR, who is the controller and who is the processor?
+Grizzly decides why data is collected, a host processes it: GDPR roles?
 
 ???
 
@@ -331,7 +363,7 @@ If the firm starts deciding the purposes and means for itself, it is treated as 
 title: Pseudonymized data
 section: key-concepts
 
-Polar Co. replaces customer names with codes and keeps the key in a separate system. Is the coded data still personal data under the GDPR?
+Coded data, key kept separately: personal data under GDPR?
 
 ???
 
@@ -341,7 +373,7 @@ Polar Co. replaces customer names with codes and keeps the key in a separate sys
 title: GDPR breach notification
 section: key-concepts
 
-Under the GDPR, when must a controller that learns of a personal data breach notify the supervisory authority, and when the affected individuals?
+GDPR breach notice deadlines: authority vs. individuals
 
 ???
 
@@ -355,7 +387,7 @@ A processor notifies the controller without undue delay.
 title: A processor that hires a processor
 section: when-a-processor-hires-another-processor
 
-Under the GDPR, what must a processor have before it engages another processor, and who answers to the controller if the second one fails?
+GDPR: what must a processor have to engage another?
 
 ???
 
@@ -367,7 +399,7 @@ The **initial processor** remains fully liable to the controller. HIPAA differs:
 title: Deadline for a data subject request
 section: responding-to-data-subject-requests
 
-On May 10, a controller receives a person's request under the GDPR to see their data. By when must it act, and how far can the deadline be extended?
+GDPR access request received May 10: deadline
 
 ???
 
@@ -379,7 +411,7 @@ It may add **two further months** (to August 10) for complex or numerous request
 title: U.S. seller with no EU office
 section: scope
 
-Kingfisher Industries, a U.S. manufacturer with no office in Europe, sells through its website to customers in France and Germany. Its CEO says the GDPR cannot apply. Is the CEO right?
+Kingfisher (U.S., no EU office) sells online to France: GDPR exempt?
 
 ???
 
@@ -389,7 +421,11 @@ Kingfisher Industries, a U.S. manufacturer with no office in Europe, sells throu
 title: Rights behind two requests
 section: key-concepts
 
-Which GDPR right is each customer using: (a) one who wants their data in a machine-readable format to move it to a competitor, and (b) one who wants their data deleted because it is no longer needed?
+GDPR right?
+
+(a) Moving data to a competitor
+
+(b) Deleting data no longer needed
 
 ???
 
@@ -401,7 +437,7 @@ Which GDPR right is each customer using: (a) one who wants their data in a machi
 title: What gives PCI DSS its force
 section: pci-dss
 
-Is PCI DSS a law, and how is compliance with it enforced?
+Is PCI DSS a law, and how is it enforced?
 
 ???
 
@@ -413,7 +449,7 @@ HIPAA and the GDPR are laws.
 title: Card data barred from storage
 section: scope-1
 
-Under PCI DSS, which part of account data may not be stored after a transaction is authorized, and does encrypting it help?
+PCI DSS: data never stored after authorization
 
 ???
 
@@ -425,7 +461,7 @@ Cardholder data (the account number, name, expiration date, and service code) ma
 title: Network segmentation and PCI DSS
 section: scope-1
 
-Does PCI DSS require network segmentation, and what does segmentation do for an entity's scope?
+Does PCI DSS require network segmentation?
 
 ???
 
@@ -437,7 +473,7 @@ On a flat, unsegmented network, every system is in scope.
 title: PCI DSS goals
 section: the-12-requirements-grouped-by-six-goals
 
-PCI DSS groups its 12 requirements under six goals. What are they?
+PCI DSS: six goals
 
 ???
 
@@ -452,7 +488,11 @@ PCI DSS groups its 12 requirements under six goals. What are they?
 title: PCI DSS access requirements
 section: the-12-requirements-grouped-by-six-goals
 
-PCI DSS has three requirements for strong access control. Which one is broken when (a) three clerks share a login and (b) every employee can view full card numbers?
+PCI DSS requirement broken?
+
+(a) Clerks share a login
+
+(b) Everyone sees full card numbers
 
 ???
 
@@ -466,7 +506,7 @@ The third, Requirement 9, restricts **physical** access to cardholder data.
 title: Customized approach vs. compensating control
 section: defined-and-customized-approaches
 
-Under PCI DSS v4.0.1, how does the customized approach differ from a compensating control?
+PCI DSS: customized approach vs. compensating control
 
 ???
 
@@ -477,7 +517,7 @@ Under PCI DSS v4.0.1, how does the customized approach differ from a compensatin
 title: When compensating controls are allowed
 section: defined-and-customized-approaches
 
-Under PCI DSS, what kind of reason must an entity have to use a compensating control, and can it use one under the customized approach?
+PCI DSS compensating control: what reason is valid?
 
 ???
 
@@ -489,7 +529,7 @@ It is **not** an option under the customized approach.
 title: Outsourcing and PCI DSS
 section: managing-third-party-service-providers
 
-Kodiak Co. hands its card processing to a PCI DSS compliant service provider. Is Kodiak then compliant, and how often must it check the provider's status?
+Does using a PCI DSS compliant provider make Kodiak compliant?
 
 ???
 
@@ -501,11 +541,11 @@ It must monitor the provider's compliance status **at least once every 12 months
 title: Matching findings to PCI DSS requirements
 section: the-12-requirements-grouped-by-six-goals
 
-Which PCI DSS requirement does each finding fall under?
+PCI DSS requirement?
 
-1. Terminals still use the vendor's default passwords.
-2. No one reviews logs of access to cardholder data.
-3. No penetration test has been run in two years.
+1. Vendor default passwords
+2. Access logs not reviewed
+3. No penetration test
 
 ???
 
@@ -517,7 +557,7 @@ Which PCI DSS requirement does each finding fall under?
 title: Encrypted card verification codes
 section: the-12-requirements-grouped-by-six-goals
 
-To speed up repeat purchases, a retailer keeps customers' card verification codes in encrypted form. Is this acceptable under PCI DSS, and which requirement covers it?
+PCI DSS: may encrypted card verification codes be kept?
 
 ???
 
@@ -529,7 +569,7 @@ It falls under **Requirement 3**, protect stored account data.
 title: One vendor under three sources
 section: one-organization-under-all-three
 
-A cloud company hosts a hospital's patient records, the personal data of its patients in the EU, and its card payment page. What is the company called under HIPAA, the GDPR, and PCI DSS?
+Hospital's cloud vendor: HIPAA, GDPR, and PCI DSS titles
 
 ???
 
@@ -543,7 +583,11 @@ Each label needs its own written agreement. The hospital is the covered entity, 
 title: Sources that apply to two businesses
 section: one-organization-under-all-three
 
-Which of HIPAA, the GDPR, and PCI DSS apply to (a) a U.S. dentist who bills insurers electronically, has only U.S. patients, and takes no cards, and (b) a retailer established in Germany that takes cards?
+HIPAA, GDPR, or PCI DSS?
+
+(a) U.S. dentist, e-billing, no cards
+
+(b) German store with cards
 
 ???
 
@@ -555,7 +599,7 @@ Which of HIPAA, the GDPR, and PCI DSS apply to (a) a U.S. dentist who bills insu
 title: Host of hospital records
 section: one-organization-under-all-three
 
-A U.S. company hosts electronic health records for U.S. hospitals. It has no EU customers and no card payments. Which applies to it, HIPAA, the GDPR, or PCI DSS, and in what role?
+HIPAA, GDPR, or PCI DSS: host of U.S. hospitals' records
 
 ???
 

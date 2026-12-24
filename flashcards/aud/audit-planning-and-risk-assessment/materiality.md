@@ -6,7 +6,7 @@ chapter: aud-materiality
 title: Definition of materiality
 section: what-materiality-means
 
-For a nonissuer, when is a misstatement or omission material?
+Nonissuer: when is a misstatement material?
 
 ???
 
@@ -16,7 +16,7 @@ When there is a **substantial likelihood** that, individually or in the aggregat
 title: Materiality under PCAOB standards
 section: what-materiality-means
 
-For an issuer, how do PCAOB standards define a material fact?
+PCAOB: definition of a material fact
 
 ???
 
@@ -28,7 +28,7 @@ The idea is the same as in the AICPA standards. The words come from the U.S. sec
 title: Whose viewpoint counts
 section: what-materiality-means
 
-From whose viewpoint is materiality judged?
+Materiality: judged from whose viewpoint?
 
 ???
 
@@ -38,7 +38,9 @@ From whose viewpoint is materiality judged?
 title: Small misstatement, small profit
 section: qualitative-materiality
 
-Panda Industries reports pretax income of \$20,000. Revenue is overstated by \$35,000, and overall materiality is \$300,000. Is the misstatement material?
+Pretax income \$20,000, revenue overstated by \$35,000, overall materiality \$300,000.
+
+Material?
 
 ???
 
@@ -48,7 +50,7 @@ Panda Industries reports pretax income of \$20,000. Revenue is overstated by \$3
 title: Choosing a benchmark
 section: materiality-for-the-financial-statements-as-a-whole
 
-Which benchmark is typically used for each: a profitable company with stable earnings, a company with volatile or near-zero earnings, a bank, and a not-for-profit?
+Materiality benchmark: stable or volatile earnings, bank, NFP
 
 ???
 
@@ -61,7 +63,7 @@ Which benchmark is typically used for each: a profitable company with stable ear
 title: Benchmark percentages
 section: materiality-for-the-financial-statements-as-a-whole
 
-What percentage of a benchmark do the auditing standards require the auditor to use for overall materiality?
+Overall materiality: required percentage?
 
 ???
 
@@ -71,7 +73,9 @@ What percentage of a benchmark do the auditing standards require the auditor to 
 title: Overall materiality for a not-for-profit
 section: materiality-for-the-financial-statements-as-a-whole
 
-Koala Foundation, a not-for-profit, has total revenue of \$9,000,000, total expenses of \$8,000,000, and total assets of \$20,000,000. The auditor applies 0.5% to the usual benchmark. What is overall materiality?
+Not-for-profit: revenue \$9,000,000, expenses \$8,000,000, assets \$20,000,000.
+
+Overall materiality at 0.5% of the usual benchmark?
 
 ???
 
@@ -81,7 +85,7 @@ Koala Foundation, a not-for-profit, has total revenue of \$9,000,000, total expe
 title: Materiality for particular items
 section: materiality-for-particular-items
 
-When does the auditor set a materiality level below overall materiality for a class of transactions, balance, or disclosure?
+Materiality for a particular item: when set lower?
 
 ???
 
@@ -93,7 +97,9 @@ The auditor also sets a performance materiality for the item, which is lower sti
 title: Materiality from eight months of results
 section: normalized-and-annualized-benchmarks
 
-Polar Inc. has pretax income of \$1,600,000 for the first eight months of the year, and its business is not seasonal. The auditor uses 5% of pretax income. What is planning materiality?
+Pretax income for eight months: \$1,600,000, not seasonal.
+
+Planning materiality at 5% of pretax income?
 
 ???
 
@@ -108,7 +114,7 @@ Using the eight-month figure would give only \$80,000, which does not reflect a 
 title: Benchmark in an unusual year
 section: normalized-and-annualized-benchmarks
 
-A one-time loss wipes out most of a company's pretax income this year. What figure might the auditor use as the benchmark instead?
+One-time loss wipes out pretax income: what benchmark?
 
 ???
 
@@ -118,7 +124,7 @@ A **normalized** figure, such as pretax income excluding the one-time item or an
 title: Performance materiality
 section: performance-materiality
 
-Why does the auditor set performance materiality below overall materiality?
+Performance materiality: purpose
 
 ???
 
@@ -130,7 +136,7 @@ Without the cushion, several smaller misstatements could slip through and add up
 title: Lowering performance materiality
 section: performance-materiality
 
-What three conditions lead the auditor to set performance materiality lower?
+Three conditions that lower performance materiality
 
 ???
 
@@ -142,7 +148,7 @@ What three conditions lead the auditor to set performance materiality lower?
 title: Performance vs. overall materiality
 section: performance-materiality
 
-Which amount does the auditor use to plan and perform procedures, and which to evaluate total uncorrected misstatements at the end?
+Performance vs. overall materiality
 
 ???
 
@@ -153,7 +159,7 @@ Which amount does the auditor use to plan and perform procedures, and which to e
 title: Tolerable misstatement in a sample
 section: tolerable-misstatement
 
-For a nonissuer, how does tolerable misstatement relate to performance materiality?
+Nonissuer: tolerable misstatement
 
 ???
 
@@ -165,7 +171,7 @@ It may equal performance materiality or be set lower.
 title: Issuer vs. nonissuer terms
 section: tolerable-misstatement
 
-Which term do PCAOB standards use in place of "performance materiality," and at what level is it set?
+PCAOB: term for performance materiality
 
 ???
 
@@ -187,7 +193,7 @@ Misstatements above that amount are accumulated and evaluated with the others fo
 title: Materiality in an integrated audit
 section: materiality-in-an-integrated-audit
 
-In an integrated audit of an issuer, how does materiality for the audit of internal control compare with materiality for the financial statement audit?
+Integrated audit: ICFR vs. statement materiality
 
 ???
 
@@ -199,7 +205,7 @@ The auditor also uses it to identify significant accounts and judge whether a de
 title: When to revise materiality
 section: revising-materiality-during-the-audit
 
-When must the auditor revise materiality during the audit?
+When to revise materiality during the audit
 
 ???
 
@@ -209,7 +215,9 @@ Whenever the auditor becomes aware of information that **would have led to a dif
 title: Effect of lower earnings on materiality
 section: revising-materiality-during-the-audit
 
-The auditor set materiality at 5% of estimated pretax income of \$6,000,000, and performance materiality at 70% of that. Expected pretax income falls to \$4,000,000. Compute the revised amounts and their effect on testing.
+Materiality 5% of pretax income, performance materiality 70%. Estimate cut from \$6,000,000 to \$4,000,000.
+
+New amounts and effect?
 
 ???
 
@@ -222,7 +230,7 @@ Lower materiality means **more** audit work, not less.
 title: Documenting materiality
 section: documenting-materiality
 
-For a nonissuer, what must the auditor document about materiality?
+Nonissuer: what to document about materiality
 
 ???
 

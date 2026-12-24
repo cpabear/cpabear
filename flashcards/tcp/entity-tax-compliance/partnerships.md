@@ -6,7 +6,7 @@ chapter: tcp-partnerships
 title: Outside basis vs. inside basis
 section: basis-of-a-partners-interest
 
-What is the difference between outside basis and inside basis, and what does outside basis decide?
+Outside vs. inside basis
 
 ???
 
@@ -18,7 +18,7 @@ Outside basis decides how much loss the partner can deduct (before the at-risk a
 title: Order of outside basis adjustments
 section: what-changes-outside-basis
 
-In what order are a partner's outside basis adjustments applied, and what happens to a loss larger than the basis left?
+Partner's outside basis: order of adjustments
 
 ???
 
@@ -30,7 +30,9 @@ Tax-exempt income is among the increases, and nondeductible expenses are among t
 title: Contributing mortgaged property
 section: contributions-of-property-721
 
-Morgan contributes land (FMV \$150,000, adjusted basis \$80,000) to a partnership for a 25% interest. The partnership assumes its \$60,000 recourse mortgage, and Morgan bears 25% of the risk of loss. What is Morgan's outside basis?
+Morgan contributes land (basis \$80,000, \$60,000 recourse mortgage) to a partnership, bearing 25% of the risk.
+
+Morgan's outside basis?
 
 ???
 
@@ -42,7 +44,9 @@ The whole mortgage is a deemed cash distribution, and Morgan's share of it is a 
 title: Divided holding period
 section: the-partners-holding-period
 
-Sam contributes \$20,000 of cash and Section 1231 land held for 3 years (FMV \$80,000) for a partnership interest. Six months later, Sam sells the whole interest for a \$30,000 capital gain. How much of the gain is long-term?
+Sam contributes \$20,000 cash and Section 1231 land held 3 years (FMV \$80,000), sells the interest in six months.
+
+Long-term part of \$30,000 gain?
 
 ???
 
@@ -54,7 +58,9 @@ The parts are measured by **FMV** (\$80,000 ÷ \$100,000), not basis.
 title: Sharing partnership liabilities
 section: partnership-liabilities-and-partner-loans
 
-Kim (general partner) and Pat (limited partner) share profits 60/40. The partnership borrows \$50,000 with recourse to Kim and \$100,000 on a nonrecourse mortgage. By how much does each partner's outside basis rise?
+Kim (general) and Pat (limited) share profits 60/40. Debt: \$50,000 recourse to Kim, \$100,000 nonrecourse.
+
+Rise in each outside basis?
 
 ???
 
@@ -67,7 +73,9 @@ Kim (general partner) and Pat (limited partner) share profits 60/40. The partner
 title: Loan made by a partner
 section: partnership-liabilities-and-partner-loans
 
-Pat, a limited partner with a 40% share of profits, lends the partnership \$20,000. How is that liability shared among the partners for outside basis?
+Pat, a limited partner with 40% of profits, lends the partnership \$20,000.
+
+How is the liability shared?
 
 ???
 
@@ -77,7 +85,7 @@ Pat, a limited partner with a 40% share of profits, lends the partnership \$20,0
 title: Required tax year of a partnership
 section: tax-year
 
-What three tests set a partnership's required tax year, in order?
+Partnership's required tax year: three tests
 
 ???
 
@@ -89,7 +97,7 @@ What three tests set a partnership's required tax year, in order?
 title: Choosing a different tax year
 section: tax-year
 
-A partnership wants a tax year other than its required one. What are the two ways to get it, and what limits apply to the one made by election?
+Nonrequired partnership tax year: two ways to get it
 
 ???
 
@@ -100,7 +108,7 @@ A partnership wants a tax year other than its required one. What are the two way
 title: Adjustments under a Section 754 election
 section: optional-basis-adjustment-754
 
-A Section 754 election covers transfers of an interest and distributions of property. Which inside basis does each one adjust?
+Section 754 adjustment: transfer vs. distribution
 
 ???
 
@@ -111,7 +119,7 @@ A Section 754 election covers transfers of an interest and distributions of prop
 title: How long a Section 754 election lasts
 section: optional-basis-adjustment-754
 
-Once a partnership makes a Section 754 election for one sale of an interest, which later events does it cover?
+Section 754 election for one sale: later events covered
 
 ???
 
@@ -121,7 +129,7 @@ Once a partnership makes a Section 754 election for one sale of an interest, whi
 title: Mandatory basis adjustment
 section: optional-basis-adjustment-754
 
-A partnership has no Section 754 election. What built-in loss in its property makes a basis adjustment mandatory when an interest is transferred?
+No Section 754 election: transfer that forces a basis adjustment
 
 ???
 
@@ -134,7 +142,7 @@ A **substantial built-in loss** at the time of the transfer, which means either:
 title: Mandatory adjustment after a distribution
 section: optional-basis-adjustment-754
 
-A partnership has no Section 754 election. When does a distribution to a partner still force it to adjust the basis of its remaining property?
+No Section 754 election: distribution that forces a basis adjustment
 
 ???
 
@@ -144,7 +152,7 @@ When the distribution causes a **substantial basis reduction**: decreases of **m
 title: Electing out of centralized audits
 section: other-elections
 
-Which partnerships can elect out of the centralized audit regime, and how often must they elect?
+Centralized partnership audits: who can elect out
 
 ???
 
@@ -156,7 +164,7 @@ The election is made **each year** on a timely return.
 title: Organization vs. syndication costs
 section: organization-and-syndication-costs
 
-A new partnership pays legal fees to draft its partnership agreement and commissions to a broker who sells interests in it. How is each cost treated?
+Partnership organization vs. syndication costs
 
 ???
 
@@ -167,7 +175,7 @@ A new partnership pays legal fees to draft its partnership agreement and commiss
 title: Guaranteed payment vs. Section 707(a) payment
 section: services-performed-by-a-partner
 
-A partner is paid for services. What separates a guaranteed payment from a Section 707(a) payment, and when does the partner report each one?
+Guaranteed payment vs. Section 707(a) payment
 
 ???
 
@@ -178,7 +186,9 @@ A partner is paid for services. What separates a guaranteed payment from a Secti
 title: Partner's income with a guaranteed payment
 section: services-performed-by-a-partner
 
-Sam, a 40% partner, receives a \$50,000 guaranteed payment for services. The partnership earns \$30,000 before deducting it. What is Sam's net ordinary income from the partnership?
+Sam, a 40% partner, gets a \$50,000 guaranteed payment. The partnership earns \$30,000 before it.
+
+Sam's net ordinary income?
 
 ???
 
@@ -188,7 +198,7 @@ Sam, a 40% partner, receives a \$50,000 guaranteed payment for services. The par
 title: Partnership interest received for services
 section: services-performed-by-a-partner
 
-A partner receives a partnership interest for services. How is the partner taxed on a capital interest, and how on a profits interest?
+Partnership interest for services: capital vs. profits
 
 ???
 
@@ -199,7 +209,9 @@ A partner receives a partnership interest for services. How is the partner taxed
 title: Minimum guaranteed amount
 section: minimum-guaranteed-amounts
 
-Riley is entitled to 25% of partnership income, figured before any guaranteed payment, but not less than \$60,000. The partnership earns \$160,000. How much is a guaranteed payment, and what do the other partners report?
+Riley gets 25% of partnership income before guaranteed payments, but at least \$60,000. Income \$160,000.
+
+Guaranteed payment, others' income?
 
 ???
 
@@ -211,7 +223,7 @@ The partnership deducts the \$20,000, so the other partners report \$160,000 - \
 title: Gain on a nonliquidating distribution
 section: nonliquidating-distributions
 
-When does a partner recognize gain or loss on a nonliquidating distribution, and what counts as cash?
+Nonliquidating partnership distribution: when gain or loss?
 
 ???
 
@@ -223,7 +235,9 @@ Other property generally produces no gain. The partnership recognizes nothing.
 title: Nonliquidating distribution of cash and property
 section: nonliquidating-distributions
 
-A partner's outside basis is \$45,000. In a nonliquidating distribution, the partner receives \$15,000 of cash and land with an inside basis of \$50,000 (FMV \$70,000). What are the partner's basis in the land and ending outside basis?
+Outside basis \$45,000. Nonliquidating: \$15,000 cash and land (inside basis \$50,000, FMV \$70,000).
+
+Land basis, ending outside basis?
 
 ???
 
@@ -235,7 +249,7 @@ No gain is recognized. FMV is not used.
 title: Section 734(b) increase
 section: the-partnerships-basis-after-a-distribution-734b
 
-A Section 754 election is in effect when a partnership makes a distribution. What two amounts increase the basis of its remaining property?
+Section 754 distribution adjustment: two amounts that increase basis
 
 ???
 
@@ -248,7 +262,7 @@ The opposite amounts, which arise only in a liquidating distribution, decrease t
 title: Loss on a liquidating distribution
 section: liquidating-distributions
 
-When can a partner recognize a loss on a liquidating distribution?
+Liquidating partnership distribution: when is a loss recognized?
 
 ???
 
@@ -260,7 +274,9 @@ If the partner receives any other property, it absorbs the leftover basis instea
 title: Basis of property in a liquidation
 section: liquidating-distributions
 
-In liquidation of an interest with a \$90,000 outside basis, a partner receives \$20,000 of cash, inventory with a \$10,000 inside basis, and land with a \$40,000 inside basis. What is the partner's basis in the land?
+Partner's \$90,000 basis liquidated for \$20,000 cash, inventory (inside basis \$10,000), land (inside basis \$40,000).
+
+Basis in the land?
 
 ???
 
@@ -272,7 +288,9 @@ Inventory and unrealized receivables take no more than the partnership's basis. 
 title: Spreading a basis decrease
 section: allocating-basis-among-several-properties
 
-In liquidation, a partner with a \$60,000 outside basis receives only two parcels. Parcel A has an inside basis of \$60,000 and an FMV of \$45,000. Parcel B has an inside basis of \$30,000 and an FMV of \$50,000. What basis does each parcel take?
+Partner's \$60,000 basis liquidated only for parcels A (basis \$60,000, FMV \$45,000) and B (basis \$30,000, FMV \$50,000).
+
+Basis of each?
 
 ???
 
@@ -285,7 +303,7 @@ In liquidation, a partner with a \$60,000 outside basis receives only two parcel
 title: Selling distributed ordinary income assets
 section: character-of-distributed-property-735
 
-A partner who is not a dealer sells inventory and unrealized receivables that a partnership distributed. When is the gain or loss ordinary?
+Partner sells distributed inventory and receivables: when ordinary?
 
 ???
 
@@ -298,7 +316,9 @@ For other property, the partner's holding period includes the partnership's.
 title: Income in the year an interest is sold
 section: allocating-the-years-income-when-an-interest-is-sold
 
-Alex sells a 30% interest to Dana on June 30. The partnership earns \$60,000 through June 30 and \$100,000 after. Under the default method, how much income does each report?
+Alex sells Dana a 30% interest June 30. Partnership earns \$60,000 before, \$100,000 after.
+
+Income to each, by default?
 
 ???
 
@@ -310,7 +330,9 @@ If the partners agree, they may use proration instead, which spreads the full ye
 title: Loss share after joining midyear
 section: a-new-partners-share-of-the-year
 
-Pat joins a calendar-year partnership on October 1 for 20%. By interim closing, it loses \$90,000 before then and \$30,000 after. The agreement gives Pat 20% of the full year's loss. How much is allocated to Pat for tax?
+Pat joins October 1 at 20%. Loss: \$90,000 before, \$30,000 after. Agreement gives Pat 20% of the full year's.
+
+Pat's loss for tax?
 
 ???
 
@@ -320,7 +342,9 @@ Pat joins a calendar-year partnership on October 1 for 20%. By interim closing, 
 title: Seller's gain and buyer's basis
 section: the-sellers-gain-or-loss
 
-Dana sells a partnership interest to Pat for \$70,000 of cash. The interest carries a \$15,000 share of partnership liabilities, and Dana's outside basis at the sale date is \$50,000. What are Dana's gain and Pat's starting outside basis?
+Dana sells Pat a partnership interest: \$70,000 cash, \$15,000 liability share, outside basis \$50,000.
+
+Dana's gain, Pat's basis?
 
 ???
 
@@ -332,7 +356,9 @@ Dana's basis already includes Dana's share of the year's income up to the sale.
 title: Section 743(b) adjustment
 section: basis-adjustment-for-the-buyer-743b
 
-A partnership has a Section 754 election, no liabilities, and assets with an inside basis of \$400,000. Kim buys a 20% interest for \$110,000. What is Kim's Section 743(b) adjustment?
+Section 754 election, no liabilities, inside basis \$400,000. Kim buys a 20% interest for \$110,000.
+
+Section 743(b) adjustment?
 
 ???
 
@@ -344,7 +370,7 @@ It is allocated among the assets by the built-in gain or loss in each, first bet
 title: Termination of a partnership
 section: when-a-partnership-terminates
 
-Two partners sell a combined 70% of a partnership to a new partner, and the business goes on. Does the partnership terminate?
+70% of a partnership sold to a new partner, business goes on: does the partnership terminate?
 
 ???
 
@@ -356,7 +382,7 @@ The old "technical termination" on a sale of 50% or more within 12 months was re
 title: Tax year after interests are sold
 section: when-a-partnership-terminates
 
-Several partners sell their interests, but the partnership's business continues. For which partners does its tax year close, and do its elections and depreciation schedules restart?
+Partnership interests sold: for whom does its tax year close?
 
 ???
 

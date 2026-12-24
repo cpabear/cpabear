@@ -6,7 +6,7 @@ chapter: far-balance-sheet
 title: Current or noncurrent
 section: classified-and-unclassified-balance-sheets
 
-What period divides current items from noncurrent ones on a classified balance sheet?
+Current vs. noncurrent: the dividing period
 
 ???
 
@@ -18,7 +18,7 @@ A company with a long cycle, such as a winery aging its product, uses the longer
 title: Operating cycle
 section: classified-and-unclassified-balance-sheets
 
-Define the operating cycle.
+Operating cycle
 
 ???
 
@@ -28,7 +28,7 @@ The time it takes to turn **cash into inventory, inventory into receivables, and
 title: Unclassified balance sheet
 section: classified-and-unclassified-balance-sheets
 
-Which entities often use an unclassified balance sheet, and how do they usually order its items?
+Unclassified balance sheet: who uses one?
 
 ???
 
@@ -38,7 +38,7 @@ Which entities often use an unclassified balance sheet, and how do they usually 
 title: Sinking fund cash
 section: current-assets
 
-Cash is set aside in a sinking fund to retire bonds due in five years. How is the fund classified?
+Sinking fund for bonds due in five years: classification
 
 ???
 
@@ -48,7 +48,7 @@ As a **noncurrent investment**, even though it holds cash. Cash restricted for a
 title: Installment receivables
 section: installment-receivables-and-long-term-prepayments
 
-A retailer sells on 30-month installment terms, its normal trade practice. How much of its installment receivables is current?
+Normal 30-month installment receivables: how much is current?
 
 ???
 
@@ -58,7 +58,7 @@ A retailer sells on 30-month installment terms, its normal trade practice. How m
 title: Unusual receivables
 section: installment-receivables-and-long-term-prepayments
 
-How is a receivable from an unusual transaction, such as a loan to an officer or the sale of a building, classified?
+Receivable from an officer: current or noncurrent?
 
 ???
 
@@ -68,7 +68,9 @@ It is current **only for the part expected to be collected within 12 months**. T
 title: Multiyear prepayment
 section: installment-receivables-and-long-term-prepayments
 
-On December 31, Year 1, Polar Co. pays \$40,000 for a four-year insurance policy that starts the next day. How is the prepayment classified at December 31, Year 1?
+\$40,000 paid December 31, Year 1, for four years of insurance starting the next day.
+
+Classification at that date?
 
 ???
 
@@ -78,7 +80,7 @@ On December 31, Year 1, Polar Co. pays \$40,000 for a four-year insurance policy
 title: AFS securities: current or noncurrent
 section: noncurrent-assets
 
-What decides whether an available-for-sale debt security is a current or a noncurrent asset?
+AFS debt: what decides current or noncurrent?
 
 ???
 
@@ -88,7 +90,7 @@ What decides whether an available-for-sale debt security is a current or a noncu
 title: Intangibles: amortize or test
 section: noncurrent-assets
 
-For a public business entity, which intangibles are amortized and which are not?
+Public entity's intangibles: amortized vs. not
 
 ???
 
@@ -100,7 +102,7 @@ For a public business entity, which intangibles are amortized and which are not?
 title: Electing to amortize goodwill
 section: noncurrent-assets
 
-Which entities may elect to amortize goodwill, and over what period?
+Who may elect to amortize goodwill?
 
 ???
 
@@ -110,7 +112,7 @@ Which entities may elect to amortize goodwill, and over what period?
 title: Deferred taxes classification
 section: noncurrent-assets
 
-How are deferred tax assets and liabilities classified when the temporary difference will reverse next year?
+Deferred taxes reversing next year: classification
 
 ???
 
@@ -120,7 +122,7 @@ As **noncurrent**. Deferred tax assets and liabilities are always noncurrent, wh
 title: Dividends declared but unpaid
 section: current-liabilities
 
-At year-end, a company has declared but not yet distributed a cash dividend and a stock dividend. Which one is a liability?
+Declared cash vs. stock dividend: which is a liability?
 
 ???
 
@@ -130,7 +132,7 @@ At year-end, a company has declared but not yet distributed a cash dividend and 
 title: Refinancing exception
 section: current-liabilities
 
-What two conditions let a short-term obligation be classified as noncurrent because it will be refinanced?
+Short-term debt reported as noncurrent: two conditions
 
 ???
 
@@ -143,7 +145,7 @@ Without both, the debt is current.
 title: Ability to refinance
 section: current-liabilities
 
-In what two ways can an entity demonstrate the ability to refinance a short-term obligation on a long-term basis?
+Showing ability to refinance short-term debt: two ways
 
 ???
 
@@ -156,7 +158,7 @@ Either must happen before the statements are issued (or available to be issued).
 title: Covenant violation
 section: current-liabilities
 
-A covenant violation at the balance sheet date makes long-term debt callable. In what two cases does the debt stay noncurrent?
+Covenant violated: two cases where debt stays noncurrent
 
 ???
 
@@ -169,7 +171,9 @@ Otherwise the debt becomes current.
 title: Debt due on demand
 section: demand-notes-and-acceleration-clauses
 
-Bear Co. owes \$250,000 on a note payable on demand. The bank has never called a loan, and Bear expects to repay over five years. How much is current?
+\$250,000 note payable on demand. Bear expects to repay over five years.
+
+How much is current?
 
 ???
 
@@ -179,7 +183,7 @@ Bear Co. owes \$250,000 on a note payable on demand. The bank has never called a
 title: Subjective acceleration clause
 section: demand-notes-and-acceleration-clauses
 
-Long-term debt contains a subjective acceleration clause. How is it treated when acceleration is likely, when it is remote, and in between?
+Subjective acceleration clause: likely vs. remote
 
 ???
 
@@ -193,7 +197,9 @@ The clause alone does not make the debt current.
 title: Installment note classification
 section: noncurrent-liabilities
 
-At year-end, Grizzly Inc. owes \$600,000 on a note payable in six equal annual installments, the first due in eight months. How is the note classified?
+\$600,000 note payable, six equal annual installments, first due in eight months.
+
+Classification?
 
 ???
 
@@ -203,7 +209,9 @@ At year-end, Grizzly Inc. owes \$600,000 on a note payable in six equal annual i
 title: Bonds paid from a sinking fund
 section: debt-to-be-paid-from-a-sinking-fund
 
-Kodiak Corp.'s \$500,000 of bonds are due in eight months. A bond sinking fund, reported with noncurrent investments, holds \$350,000 to retire them, and general cash will pay the rest. How are the bonds classified?
+\$500,000 of bonds due in eight months. Noncurrent sinking fund holds \$350,000, general cash pays the rest.
+
+Classification?
 
 ???
 
@@ -213,7 +221,7 @@ Kodiak Corp.'s \$500,000 of bonds are due in eight months. A bond sinking fund, 
 title: Where noncontrolling interest goes
 section: stockholders-equity
 
-Where does a consolidated balance sheet report the noncontrolling interest in a subsidiary?
+NCI: where on the balance sheet?
 
 ???
 
@@ -223,7 +231,9 @@ Where does a consolidated balance sheet report the noncontrolling interest in a 
 title: Total equity computation
 section: stockholders-equity
 
-Common stock is \$30,000, APIC \$220,000, retained earnings \$150,000, accumulated other comprehensive loss \$10,000, and treasury stock at cost \$40,000. What is total stockholders' equity?
+Common stock \$30,000, APIC \$220,000, retained earnings \$150,000, AOCI loss \$10,000, treasury stock \$40,000.
+
+Total equity?
 
 ???
 
@@ -235,7 +245,7 @@ Treasury stock and an accumulated other comprehensive loss are subtracted, not a
 title: Liquidity formulas
 section: working-capital-and-the-current-ratio
 
-Give the formulas for working capital and the current ratio.
+Working capital and current ratio formulas
 
 ???
 
@@ -256,7 +266,9 @@ Both measure short-term liquidity.
 title: Effect of reclassifying debt
 section: working-capital-and-the-current-ratio
 
-Current assets are \$600,000 and current liabilities \$300,000. A \$100,000 loan reported as noncurrent should be current. What are the corrected working capital and current ratio?
+Current assets \$600,000, current liabilities \$300,000, before moving a \$100,000 loan to current.
+
+Working capital and current ratio after?
 
 ???
 
@@ -266,7 +278,7 @@ Current assets are \$600,000 and current liabilities \$300,000. A \$100,000 loan
 title: Bank overdraft
 section: format-and-disclosures
 
-How is a bank overdraft reported?
+Bank overdraft: how reported?
 
 ???
 
@@ -276,7 +288,7 @@ As a **current liability**, not as negative cash, unless it can be offset agains
 title: Account vs. report format
 section: format-and-disclosures
 
-How do the account format and the report format of a balance sheet differ?
+Balance sheet: account vs. report format
 
 ???
 
@@ -288,7 +300,7 @@ How do the account format and the report format of a balance sheet differ?
 title: Right of setoff
 section: offsetting-assets-and-liabilities
 
-What four conditions must be met before a receivable and a payable may be reported net?
+Netting a receivable and a payable: four conditions
 
 ???
 
@@ -301,7 +313,9 @@ What four conditions must be met before a receivable and a payable may be report
 title: Setoff right, separate payments
 section: offsetting-assets-and-liabilities
 
-Polar Co. owes Bear Co. \$60,000, and Bear owes Polar \$25,000. Bear has an enforceable right of setoff but plans to collect and pay separately. What does Bear report?
+Polar owes Bear \$60,000; Bear owes Polar \$25,000. Bear can set off but plans to settle separately.
+
+Bear reports?
 
 ???
 

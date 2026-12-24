@@ -6,7 +6,7 @@ chapter: reg-venture-capital-and-emerging-growth-structures
 title: Entity type of a venture fund
 section: venture-capital-fund-structure
 
-As what kind of entity are most venture capital funds organized, and why?
+Venture capital fund: usual entity type
 
 ???
 
@@ -16,7 +16,7 @@ A **limited partnership**, or an **LLC taxed as a partnership**. Fund income is 
 title: General vs. limited partners in a fund
 section: roles-inside-the-fund
 
-In a venture capital fund, what do the general partner and the limited partners each do, and whose losses are generally passive?
+Venture fund: general partner vs. limited partners
 
 ???
 
@@ -27,7 +27,9 @@ In a venture capital fund, what do the general partner and the limited partners 
 title: Fund gain that is not distributed
 section: how-fund-income-reaches-the-partners
 
-A venture fund taxed as a partnership sells stock held for three years at a \$2,000,000 gain and distributes nothing. What does a 5% limited partner who is an individual report?
+Venture partnership sells stock held three years: \$2,000,000 gain, no distribution.
+
+Individual 5% limited partner reports?
 
 ???
 
@@ -39,7 +41,7 @@ The holding period is the **fund's**.
 title: Management fee paid by a fund
 section: how-fund-income-reaches-the-partners
 
-A venture fund that only invests passes a share of its management fee through to an individual limited partner. How is that share treated on the partner's return?
+Investment-only fund's management fee: deductible by an individual partner?
 
 ???
 
@@ -51,7 +53,7 @@ The fee does not reduce the partner's share of the fund's gains.
 title: Entity type of a venture-backed startup
 section: portfolio-company-structure
 
-As what kind of entity is a venture-backed startup usually organized, and what kind of stock does that let it offer venture investors?
+Venture-backed startup: usual entity type
 
 ???
 
@@ -63,7 +65,7 @@ It can also admit many investors of any type and offer stock options easily.
 title: Tax-exempt and foreign investors
 section: portfolio-company-structure
 
-Why do tax-exempt and foreign investors generally prefer a startup organized as a C corporation to one taxed as a partnership?
+Why tax-exempt investors prefer a C corp startup to a partnership
 
 ???
 
@@ -73,7 +75,7 @@ A partnership that runs an operating business **passes its business income throu
 title: How qualifying stock is acquired
 section: qualifying-for-the-qsbs-exclusion
 
-An investor buys a startup's shares from one of its founders. If the company otherwise qualifies, can the shares be qualified small business stock (QSBS) to the investor?
+Can shares bought from a founder be QSBS?
 
 ???
 
@@ -83,7 +85,7 @@ An investor buys a startup's shares from one of its founders. If the company oth
 title: Stock issued by an S corporation
 section: qualifying-for-the-qsbs-exclusion
 
-A company issues stock while it is an S corporation and later becomes a C corporation. Can that stock qualify for the QSBS exclusion?
+Stock issued by an S corp, later a C corp: can it be QSBS?
 
 ???
 
@@ -93,7 +95,9 @@ A company issues stock while it is an S corporation and later becomes a C corpor
 title: Timing of the gross assets test
 section: qualifying-for-the-qsbs-exclusion
 
-A startup's gross assets were \$30 million when it issued stock and \$200 million when the stock was sold. The QSBS limit at issuance was \$75 million. Does the growth disqualify the stock?
+QSBS limit \$75 million. Gross assets \$30 million at issuance, \$200 million at sale.
+
+Is the stock disqualified?
 
 ???
 
@@ -103,7 +107,7 @@ A startup's gross assets were \$30 million when it issued stock and \$200 millio
 title: Qualified business for QSBS
 section: qualifying-for-the-qsbs-exclusion
 
-Which of these C corporations could issue QSBS: a law firm, a robotics manufacturer, a bank, or a restaurant chain? What share of assets must be used in the business?
+Which can issue QSBS: law firm, robotics maker, bank, or restaurant?
 
 ???
 
@@ -115,7 +119,7 @@ Professional services, banking, investing, farming, hotels, and restaurants do n
 title: QSBS sold by a venture fund
 section: qualifying-for-the-qsbs-exclusion
 
-A venture fund taxed as a partnership sells QSBS. Which of its partners may exclude a share of the gain?
+QSBS sold by a venture partnership: which partners may exclude gain?
 
 ???
 
@@ -127,7 +131,9 @@ Corporate partners get no exclusion.
 title: Cap on eligible QSBS gain
 section: qualifying-for-the-qsbs-exclusion
 
-An individual sells QSBS with a \$1,500,000 basis at a \$20,000,000 gain. The stock gets the 100% exclusion, the dollar cap is \$10,000,000, and there was no earlier gain on this company's stock. How much is excluded?
+QSBS: \$1,500,000 basis, \$20,000,000 gain, 100% exclusion, \$10,000,000 dollar cap, no earlier gain.
+
+Amount excluded?
 
 ???
 
@@ -137,7 +143,7 @@ An individual sells QSBS with a \$1,500,000 basis at a \$20,000,000 gain. The st
 title: S corporation taking venture money
 section: s-corporation-limits
 
-An S corporation issues preferred stock to a venture fund organized as a limited partnership. What happens to its S election, and for what two reasons?
+S corp issues preferred stock to a partnership: effect on S election
 
 ???
 

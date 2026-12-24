@@ -6,7 +6,7 @@ chapter: bar-budgeting-forecasting-and-projection
 title: Cleaning vs. scrubbing data
 section: data-transformation-for-budgeting
 
-In preparing data for a budget, what is the difference between cleaning it and scrubbing it?
+Budget data: cleaning vs. scrubbing
 
 ???
 
@@ -18,7 +18,7 @@ In preparing data for a budget, what is the difference between cleaning it and s
 title: Order of the master budget
 section: the-master-budget
 
-Which budget is the starting point of the master budget, and which three budgets come from the production budget?
+Master budget: starting point
 
 ???
 
@@ -30,7 +30,9 @@ The production budget then drives the **direct materials, direct labor, and manu
 title: Units to produce
 section: the-master-budget
 
-Polar Co. expects to sell 8,000 units in May. It wants 1,200 units on hand at the end of May and starts the month with 900. How many units must it produce?
+Expected sales 8,000 units. Beginning inventory 900, desired ending inventory 1,200.
+
+Units to produce?
 
 ???
 
@@ -42,7 +44,9 @@ The trap is to reverse the two inventories, which gives 7,700.
 title: Materials to purchase
 section: the-master-budget
 
-Koala Co. will produce 5,000 units that use 3 pounds of material each. It has 4,000 pounds on hand and wants 2,500 pounds at the end of the month. How many pounds must it buy?
+Production 5,000 units at 3 pounds each. Beginning materials 4,000 pounds, desired ending 2,500.
+
+Pounds to buy?
 
 ???
 
@@ -54,7 +58,9 @@ Start from the units to be **produced**, not the units to be sold.
 title: Budgeted cash collections
 section: worked-example-bear-co-cash-budget
 
-A company collects 70% of sales in the month of sale and 25% in the next month; 5% is uncollectible. Sales are \$100,000 in January and \$200,000 in February. What are February's cash collections?
+Collections: 70% in month of sale, 25% next month, 5% never. Sales: January \$100,000, February \$200,000.
+
+February collections?
 
 ???
 
@@ -66,7 +72,9 @@ The 5% that is never collected never appears as a receipt.
 title: Depreciation in a cash budget
 section: worked-example-bear-co-cash-budget
 
-Fixed operating expenses are \$60,000 a month, including \$8,000 of depreciation. What amount goes in the cash budget's disbursements?
+Fixed operating expenses \$60,000 a month, including \$8,000 of depreciation.
+
+Cash budget disbursement?
 
 ???
 
@@ -76,7 +84,9 @@ Fixed operating expenses are \$60,000 a month, including \$8,000 of depreciation
 title: Borrowing to restore minimum cash
 section: financing-section-of-the-cash-budget
 
-Cub Co. starts the month with \$15,000 of cash, expects to collect \$90,000, and will pay \$112,000. It keeps a \$10,000 minimum balance and borrows in multiples of \$5,000. How much must it borrow?
+Cub Co.: cash \$15,000, collections \$90,000, payments \$112,000, minimum \$10,000. Borrows in multiples of \$5,000.
+
+Amount to borrow?
 
 ???
 
@@ -88,7 +98,7 @@ Ending cash is \$13,000.
 title: Loan interest in a cash budget
 section: financing-section-of-the-cash-budget
 
-A company borrows in October and repays the loan with all its interest in December. In which month does the cash budget show the interest?
+October loan, repaid with interest in December: interest in which cash budget?
 
 ???
 
@@ -98,7 +108,7 @@ A company borrows in October and repays the loan with all its interest in Decemb
 title: Static vs. flexible budget
 section: budget-approaches
 
-What activity level does a static budget use, what level does a flexible budget use, and which one belongs in variance analysis?
+Static vs. flexible budget for variance analysis
 
 ???
 
@@ -110,7 +120,7 @@ Use the **flexible budget** for variance analysis. Comparing actual costs with a
 title: Rolling budget
 section: budget-approaches
 
-What is a rolling (continuous) budget, and what is its advantage?
+Rolling (continuous) budget
 
 ???
 
@@ -120,7 +130,7 @@ A budget that **adds a new period as each period ends**, so it always covers a f
 title: Zero-based vs. incremental budget
 section: budget-approaches
 
-How do a zero-based budget and an incremental budget differ in where they start, and what is the main drawback of each?
+Zero-based vs. incremental budget
 
 ???
 
@@ -132,7 +142,9 @@ How do a zero-based budget and an incremental budget differ in where they start,
 title: Moving average forecast
 section: forecasting-techniques
 
-Sales for Months 1 to 4 were \$60,000, \$70,000, \$90,000, and \$110,000. What is the three-period moving average forecast for Month 5?
+Sales, Months 1 to 4: \$60,000, \$70,000, \$90,000, \$110,000.
+
+Three-period moving average for Month 5?
 
 ???
 
@@ -144,7 +156,9 @@ Each period counts equally, so a moving average **lags behind** a strong trend.
 title: Exponential smoothing
 section: forecasting-techniques
 
-The last forecast was \$50,000 and actual sales were \$60,000. With a smoothing constant of 0.4, what is the next forecast?
+Last forecast \$50,000, actual \$60,000, smoothing constant 0.4.
+
+Next forecast?
 
 ???
 
@@ -156,7 +170,7 @@ A constant closer to 1 reacts faster to recent changes.
 title: Correlation vs. determination
 section: forecasting-techniques
 
-What is the difference between the correlation coefficient ($r$) and the coefficient of determination ($R^2$)?
+Regression: $r$ vs. $R^2$
 
 ???
 
@@ -168,7 +182,7 @@ What is the difference between the correlation coefficient ($r$) and the coeffic
 title: Limits of a regression forecast
 section: forecasting-techniques
 
-What two cautions apply to a cost forecast built from a regression with a strong correlation?
+Strong regression forecast: two cautions
 
 ???
 
@@ -179,7 +193,9 @@ What two cautions apply to a cost forecast built from a regression with a strong
 title: Seasonalizing an annual forecast
 section: seasonal-indexes
 
-Grizzly Inc. forecasts annual sales of \$12,000,000. The seasonal index for the second quarter is 0.80. What is the second-quarter forecast?
+Annual sales forecast \$12,000,000, second-quarter seasonal index 0.80.
+
+Second-quarter forecast?
 
 ???
 
@@ -191,7 +207,9 @@ To seasonalize, **multiply** by the index.
 title: Deseasonalizing actual sales
 section: seasonal-indexes
 
-Fourth-quarter sales are \$3,900,000, and the fourth-quarter seasonal index is 1.30. What are deseasonalized sales, and what do they show?
+Fourth-quarter sales \$3,900,000, seasonal index 1.30.
+
+Deseasonalized sales, and what they show?
 
 ???
 
@@ -203,7 +221,9 @@ Deseasonalized figures strip out the normal seasonal swing, so they show whether
 title: Labor hours for added batches
 section: learning-curves
 
-The first batch takes 200 labor hours, on an 80% cumulative average-time learning curve. How many hours will batches 3 and 4 take together?
+First batch: 200 labor hours. 80% cumulative average-time learning curve.
+
+Hours for batches 3 and 4 together?
 
 ???
 
@@ -219,7 +239,7 @@ The trap is 2 × 128 = 256. The average covers **all** units made so far, so add
 title: Costs a learning curve affects
 section: learning-curves
 
-Which budgeted manufacturing costs does a learning curve reduce, and which does it leave alone?
+Learning curve: which costs does it reduce?
 
 ???
 
@@ -231,7 +251,7 @@ It does **not** apply to direct materials, which each unit uses in the same quan
 title: Forecast vs. projection
 section: projection-techniques-pro-forma-financial-statements
 
-What is the difference between a forecast and a projection?
+Forecast vs. projection
 
 ???
 
@@ -243,7 +263,9 @@ A **projection** models results under one or more **hypothetical** ("what-if") a
 title: External financing needed
 section: projection-techniques-pro-forma-financial-statements
 
-Sales will grow from \$2,000,000 to \$2,500,000 at full capacity. Assets run at 80% of sales and payables and accruals at 20%. The net margin is 10%, and 60% of net income is paid as dividends. How much external financing is needed?
+Sales \$2,000,000 to \$2,500,000, full capacity. Assets 80% of sales, payables and accruals 20%. Net margin 10%, payout 60%.
+
+External financing needed?
 
 ???
 
@@ -259,7 +281,9 @@ The first two use the **increase** in sales; retained earnings uses **total** pr
 title: Projecting the inventory balance
 section: projecting-working-capital-with-turnover-ratios
 
-Bear Co. projects sales of \$10,000,000, a gross margin of 30%, and inventory turnover of 7 times. What is projected inventory?
+Projected sales \$10,000,000, gross margin 30%, inventory turnover 7 times.
+
+Projected inventory?
 
 ???
 
@@ -271,7 +295,7 @@ Inventory is carried at cost, so it is projected from **cost of goods sold**, no
 title: Growth above the industry rate
 section: analyzing-forecasts-and-projections
 
-Kodiak projects revenue growth far above its industry's growth rate. What does that assume about market share, and what should the analyst do?
+Kodiak projects growth far above its industry: implies what?
 
 ???
 
@@ -281,7 +305,7 @@ It assumes Kodiak will **gain market share**. The analyst should look for a supp
 title: MAD vs. bias
 section: measuring-forecast-accuracy
 
-What does mean absolute deviation (MAD) tell you about a set of forecasts that bias does not, and the other way around?
+Mean absolute deviation (MAD) vs. bias
 
 ???
 
@@ -293,7 +317,9 @@ What does mean absolute deviation (MAD) tell you about a set of forecasts that b
 title: Computing MAD and bias
 section: measuring-forecast-accuracy
 
-A company forecast \$100,000 of sales in each of three months. Actual sales were \$106,000, \$97,000, and \$91,000. Compute MAD and the average error.
+Forecast \$100,000 a month for three months. Actual: \$106,000, \$97,000, \$91,000.
+
+MAD and average error?
 
 ???
 

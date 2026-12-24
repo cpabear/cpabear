@@ -6,7 +6,7 @@ chapter: aud-auditing-inventory-and-cost-of-sales
 title: Attending the physical count
 section: observing-the-physical-count
 
-When must the auditor attend the client's physical inventory count, and what two things does attendance provide evidence about?
+Inventory count: when must the auditor attend?
 
 ???
 
@@ -18,7 +18,7 @@ The auditor also performs procedures on the final inventory records to confirm t
 title: Management's vs. auditor's role in the count
 section: observing-the-physical-count
 
-At a physical inventory count, what does management do and what does the auditor do?
+Physical inventory count: management vs. auditor
 
 ???
 
@@ -30,7 +30,7 @@ Responsibility for the count and the inventory records stays with management.
 title: Count instructions
 section: observing-the-physical-count
 
-Before a physical count, the auditor reviews management's written instructions. What four features should they include?
+Inventory count instructions: four features
 
 ???
 
@@ -43,7 +43,7 @@ Before a physical count, the auditor reviews management's written instructions. 
 title: Test counts from floor to records
 section: observing-the-physical-count
 
-Which assertion does a test count address when the auditor goes from the floor to the count records? From the count records to the floor?
+Test counts: floor to records vs. records to floor
 
 ???
 
@@ -54,7 +54,7 @@ Which assertion does a test count address when the auditor goes from the floor t
 title: Document numbers noted at the count
 section: observing-the-physical-count
 
-Why does the auditor record the last receiving report and last shipping document numbers used before a physical count?
+Last receiving and shipping numbers at a count: purpose
 
 ???
 
@@ -64,7 +64,7 @@ For later **cutoff testing**: they show which purchases and sales belong before 
 title: Work after the count
 section: observing-the-physical-count
 
-After a physical count, what three things does the auditor do to test the final inventory listing?
+Final inventory listing: three audit tests
 
 ???
 
@@ -78,7 +78,7 @@ With perpetual records, the auditor also compares the count results with them an
 title: When attendance is impracticable
 section: observing-the-physical-count
 
-The client's inventory is in a remote town, and attending the count would be costly and inconvenient. Is attendance impracticable?
+Remote, costly inventory count: attendance impracticable?
 
 ???
 
@@ -90,7 +90,7 @@ A location that would be **unsafe** for the auditor, or an engagement that began
 title: Alternatives to attending the count
 section: observing-the-physical-count
 
-Attending the count is impracticable. What does the auditor do, and what if that does not produce enough evidence?
+Attending the inventory count impracticable: what to do
 
 ???
 
@@ -102,7 +102,7 @@ If none provides sufficient appropriate evidence, there is a **scope limitation*
 title: When an early count is suitable
 section: rolling-an-early-count-forward
 
-What two conditions make it suitable to count inventory before year-end?
+Counting inventory before year-end: two conditions
 
 ???
 
@@ -115,7 +115,9 @@ The auditor must also obtain evidence that changes in inventory between the coun
 title: Rolling a count forward
 section: rolling-an-early-count-forward
 
-Bear Co. counts inventory of \$500,000 on November 30. December purchases are \$200,000, and December sales are \$300,000 at a 30% gross margin. What should year-end inventory be?
+November 30 count \$500,000. December purchases \$200,000, sales \$300,000 at a 30% gross margin.
+
+Year-end inventory?
 
 ???
 
@@ -127,7 +129,7 @@ Subtract the **cost** of the goods sold, not the sales.
 title: Inventory in a public warehouse
 section: inventory-held-by-others
 
-A material part of the client's inventory is in a public warehouse. How does the auditor obtain evidence about its existence and condition?
+Inventory in a public warehouse: audit evidence
 
 ???
 
@@ -140,7 +142,7 @@ By one or both of:
 title: Going beyond a custodian's confirmation
 section: inventory-held-by-others
 
-When does the auditor usually add procedures beyond a confirmation from the custodian holding the client's inventory?
+Custodian's confirmation of inventory: when to do more
 
 ???
 
@@ -152,7 +154,7 @@ If the warehouse receipts are pledged as collateral, the auditor may also confir
 title: Consigned goods at the count
 section: inventory-held-by-others
 
-A client has goods out on consignment with a retailer and holds goods in its own warehouse for a supplier's consignment. Which belong in the client's inventory?
+Client's inventory: goods consigned out or consigned in?
 
 ???
 
@@ -162,7 +164,7 @@ A client has goods out on consignment with a retailer and holds goods in its own
 title: Evidence of net realizable value
 section: valuation
 
-How does the auditor test whether inventory cost is above net realizable value?
+Testing whether inventory cost exceeds NRV
 
 ???
 
@@ -174,7 +176,7 @@ For the cost itself, vouch unit costs to vendor invoices and check that the cost
 title: Finding obsolete inventory
 section: valuation
 
-Observation at the count is not enough to find obsolete goods. What two other procedures does the auditor use?
+Obsolete inventory: two procedures besides observation
 
 ???
 
@@ -185,7 +187,7 @@ Observation at the count is not enough to find obsolete goods. What two other pr
 title: Overhead risk in a slow year
 section: fixed-overhead-and-abnormal-capacity
 
-Production falls far below normal capacity, and the client spreads all of its fixed overhead over the units produced. How is ending inventory misstated?
+Low output absorbs all fixed overhead: ending inventory effect
 
 ???
 
@@ -195,7 +197,9 @@ Production falls far below normal capacity, and the client spreads all of its fi
 title: Splitting overhead in a slow year
 section: fixed-overhead-and-abnormal-capacity
 
-Koala Co.'s fixed overhead is \$600,000, and its normal capacity is 60,000 units. A strike cuts production to 40,000 units. How much overhead goes to the units, and how much is expensed?
+Fixed overhead \$600,000. Normal capacity 60,000 units, actual 40,000 after a strike.
+
+Overhead to units vs. expense?
 
 ???
 
@@ -205,7 +209,7 @@ Koala Co.'s fixed overhead is \$600,000, and its normal capacity is 60,000 units
 title: Purchases in transit at year-end
 section: cutoff-and-ownership
 
-At year-end, goods purchased FOB shipping point are still in transit, and the client left them out of inventory and accounts payable. What is misstated?
+Unrecorded purchases in transit, FOB shipping point: effect
 
 ???
 
@@ -217,7 +221,7 @@ An inventory cutoff error always has a partner: a purchase in the wrong period a
 title: Jump in year-end gross margin
 section: cost-of-sales
 
-Gross margin jumps in the last month of the year. What inventory misstatement can that point to?
+December gross margin jump: likely inventory misstatement
 
 ???
 
@@ -227,7 +231,7 @@ Gross margin jumps in the last month of the year. What inventory misstatement ca
 title: Opening inventory in a first-year audit
 section: opening-inventory-in-a-first-year-audit
 
-In a first-year audit, what three procedures can supply evidence about opening inventory?
+First-year audit, opening inventory: three procedures
 
 ???
 
@@ -239,7 +243,7 @@ In a first-year audit, what three procedures can supply evidence about opening i
 title: Opinion without opening inventory evidence
 section: opening-inventory-in-a-first-year-audit
 
-A new auditor cannot obtain enough evidence about opening inventory. The possible effects are material but not pervasive. What opinion can the auditor express on each statement?
+Opening inventory unsupported, not pervasive: opinion by statement
 
 ???
 
@@ -252,7 +256,7 @@ Opening inventory affects this year's activity, not the year-end balance sheet.
 title: Inventory note disclosures
 section: presentation-and-disclosure
 
-What four inventory disclosures does the auditor look for in the notes?
+Auditing inventory notes: four disclosures
 
 ???
 

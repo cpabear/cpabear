@@ -6,7 +6,7 @@ chapter: aud-sec-pcaob-and-other-independence-rules
 title: SEC general standard
 section: sec-independence-rules
 
-Under the SEC's general standard, in what two situations is an auditor not independent?
+SEC general standard: two ways an auditor isn't independent
 
 ???
 
@@ -19,7 +19,7 @@ The second covers appearance: being objective in fact is not enough.
 title: Four SEC independence principles
 section: sec-independence-rules
 
-What four things should an auditor not do under the principles behind the SEC's independence rules?
+SEC independence principles: four things not to do
 
 ???
 
@@ -32,7 +32,7 @@ What four things should an auditor not do under the principles behind the SEC's 
 title: SEC covered persons
 section: covered-persons-and-their-families
 
-Under the SEC's rules, what four groups are covered persons in the firm?
+SEC rules: four groups of covered persons
 
 ???
 
@@ -45,7 +45,7 @@ Under the SEC's rules, what four groups are covered persons in the firm?
 title: Spouse's investment in an issuer client
 section: covered-persons-and-their-families
 
-Under the SEC's rules, a covered person's spouse owns two shares of the audit client. Is that allowed?
+SEC: can a covered person's spouse own two client shares?
 
 ???
 
@@ -55,7 +55,7 @@ Under the SEC's rules, a covered person's spouse owns two shares of the audit cl
 title: Client stock in the lead partner's office
 section: covered-persons-and-their-families
 
-A tax partner and an audit manager work in the lead partner's office but have never served Polar Inc., an issuer audit client. Which of them may own Polar stock under the SEC's rules?
+SEC, off-audit in lead office: who may own client stock, partner or manager?
 
 ???
 
@@ -65,7 +65,7 @@ A tax partner and an audit manager work in the lead partner's office but have ne
 title: Close family member's job at the client
 section: covered-persons-and-their-families
 
-Under the SEC's rules, a covered person's brother works for the audit client. In which two kinds of role does his job impair the firm's independence?
+SEC: covered person's brother at the client, two impairing roles
 
 ???
 
@@ -78,7 +78,7 @@ Close family members are the immediate family plus parents, nondependent childre
 title: Services for an issuer audit client
 section: services-an-issuers-auditor-may-not-provide
 
-Which of these may an auditor provide to an issuer audit client with audit committee preapproval: actuarial services, bookkeeping, corporate tax return preparation, internal audit outsourcing, a fairness opinion?
+SOX, allowed? Actuarial, bookkeeping, tax return, internal audit, fairness opinion
 
 ???
 
@@ -90,7 +90,7 @@ For a nonissuer, the AICPA Code permits many nonaudit services if the client ass
 title: Partner pay for selling services
 section: services-an-issuers-auditor-may-not-provide
 
-An audit partner on an issuer engagement receives a bonus for selling tax services to the audit client. What is the effect under the SEC's rules?
+SEC: audit partner's bonus for selling the client tax work
 
 ???
 
@@ -100,7 +100,7 @@ An audit partner on an issuer engagement receives a bonus for selling tax servic
 title: Preapproval of services
 section: the-audit-committees-role
 
-For an issuer, which auditor services must the audit committee preapprove, and to whom may it delegate that authority?
+Audit committee preapproval: which services?
 
 ???
 
@@ -112,7 +112,9 @@ It may delegate only to **one or more of its own members**, who report back to t
 title: De minimis exception
 section: the-audit-committees-role
 
-An issuer paid its auditor \$2,000,000 in fees for the year. One \$90,000 service was not recognized as a nonaudit service when the engagement began. Can the de minimis exception to preapproval cover it?
+Issuer paid \$2,000,000 in fees; \$90,000 service not recognized as nonaudit at the outset.
+
+De minimis exception available?
 
 ???
 
@@ -124,7 +126,7 @@ The total of such services may not exceed 5% of the year's fees: \$2,000,000 × 
 title: Steps before tax services are preapproved
 section: the-audit-committees-role
 
-Under PCAOB rules, what three things must the firm do before an issuer's audit committee preapproves a tax service?
+PCAOB: three steps before preapproval of a tax service
 
 ???
 
@@ -138,7 +140,7 @@ The same steps apply to a nonaudit service related to internal control over fina
 title: Independence letter to the audit committee
 section: the-audit-committees-role
 
-Under PCAOB rules, when must a firm describe in writing to the audit committee the relationships that may bear on its independence, and what does the later communication add?
+PCAOB independence letter to the audit committee: when?
 
 ???
 
@@ -150,7 +152,7 @@ The annual communication adds a written **affirmation that the firm is independe
 title: Partner rotation
 section: partner-rotation
 
-For an issuer, how many years may each kind of audit partner serve, and how long must they stay off?
+Issuer audit partner rotation: years on and off
 
 ???
 
@@ -166,7 +168,9 @@ The AICPA requires no rotation for nonissuers, but the firm's quality management
 title: First year back after rotation
 section: partner-rotation
 
-On an issuer audit, the lead partner serves for Years 1 to 5, and another audit partner with significant responsibility for Years 1 to 7. What is the first year each may return?
+Issuer: lead partner Years 1 to 5, other audit partner Years 1 to 7.
+
+First year back for each?
 
 ???
 
@@ -178,7 +182,7 @@ On an issuer audit, the lead partner serves for Years 1 to 5, and another audit 
 title: Audit team member joins an issuer
 section: employment-cooling-off
 
-An audit team member leaves to become controller of the issuer client. What cooling-off condition must be met for the firm to stay independent?
+Team member becomes issuer client's controller: cooling-off
 
 ???
 
@@ -188,7 +192,7 @@ The individual must not have participated in the audit during the **one-year per
 title: Hours that count for cooling off
 section: employment-cooling-off
 
-The SEC's one-year cooling-off rule excludes audit team members who did little work for the issuer. How little, and which two partners are never excluded?
+SEC cooling-off rule: hours exclusion
 
 ???
 
@@ -200,7 +204,7 @@ The **lead partner** and the **engagement quality review partner** are covered h
 title: AICPA view of cooling off
 section: employment-cooling-off
 
-Does the AICPA Code, like the SEC's rules, set a fixed waiting period before an audit team member may join the client as controller?
+AICPA Code: fixed cooling-off period to join a client?
 
 ???
 
@@ -210,7 +214,7 @@ Does the AICPA Code, like the SEC's rules, set a fixed waiting period before an 
 title: Former partner's ties to the firm
 section: employment-cooling-off
 
-A former partner who never worked on the audit becomes controller of an issuer client. What three conditions must be met under the SEC's rules for the firm to be independent?
+SEC: ex-partner becomes client's controller, three conditions
 
 ???
 
@@ -222,7 +226,7 @@ A former partner who never worked on the audit becomes controller of an issuer c
 title: Aggressive tax position transactions
 section: pcaob-rules-on-tax-services
 
-Under PCAOB rules, what two kinds of transaction are aggressive tax position transactions?
+Aggressive tax position transactions: two kinds
 
 ???
 
@@ -233,7 +237,7 @@ Under PCAOB rules, what two kinds of transaction are aggressive tax position tra
 title: Barred work on tax transactions
 section: pcaob-rules-on-tax-services
 
-Under PCAOB rules, what three things may a firm not do for an issuer audit client with a confidential transaction or an aggressive tax position transaction?
+PCAOB: aggressive tax transactions, three barred acts
 
 ???
 
@@ -245,7 +249,7 @@ Under PCAOB rules, what three things may a firm not do for an issuer audit clien
 title: Personal tax returns for client executives
 section: pcaob-rules-on-tax-services
 
-Under PCAOB rules, may the auditor of an issuer prepare the personal tax return of its CFO? Of an outside director?
+PCAOB: auditor prepares personal tax return, CFO vs. outside director
 
 ???
 
@@ -257,7 +261,7 @@ Under PCAOB rules, may the auditor of an issuer prepare the personal tax return 
 title: Tax client promoted to CFO
 section: when-someone-moves-into-an-oversight-role
 
-An issuer's auditor is preparing an employee's personal tax return when the employee is promoted to CFO. Under PCAOB rules, what two conditions let the firm finish the return?
+PCAOB: finishing a newly promoted CFO's tax return, two conditions
 
 ???
 
@@ -270,7 +274,7 @@ The firm may not take on new tax work for the CFO or the CFO's immediate family.
 title: Nonaudit services under GAGAS
 section: government-auditing-standards-gao
 
-Under Government Auditing Standards, what two things must an auditor determine, and document, before providing a nonaudit service to an audited entity?
+GAGAS: two determinations before a nonaudit service
 
 ???
 
@@ -283,7 +287,7 @@ Preparing the financial statements in their entirety from the trial balance is a
 title: Threats unique to GAGAS
 section: threats-under-gagas
 
-Which two threats to independence does Government Auditing Standards name in place of the AICPA Code's adverse interest and advocacy threats?
+GAGAS: two threats replacing adverse interest and advocacy
 
 ???
 
@@ -295,7 +299,7 @@ Which two threats to independence does Government Auditing Standards name in pla
 title: Structural threat safeguards
 section: threats-under-gagas
 
-For an external government audit organization, what three arrangements does GAGAS recognize as safeguards against a structural threat?
+GAGAS external auditors: three structural threat safeguards
 
 ???
 
@@ -307,7 +311,7 @@ For an external government audit organization, what three arrangements does GAGA
 title: DOL rules vs. the AICPA Code
 section: department-of-labor-erisa-plan-audits
 
-In what three ways are the Department of Labor's independence rules for ERISA plan audits stricter than the AICPA Code?
+DOL vs. AICPA independence: three ways DOL is stricter
 
 ???
 
@@ -319,7 +323,7 @@ In what three ways are the Department of Labor's independence rules for ERISA pl
 title: Services for an ERISA plan or its sponsor
 section: department-of-labor-erisa-plan-audits
 
-Under the DOL's rules, which of these impairs a firm's independence of an ERISA plan: keeping the plan's financial records, actuarial services by the firm's actuary, or tax services for the plan sponsor?
+DOL, impairs? Plan's records, actuarial services, sponsor's tax work
 
 ???
 
@@ -331,7 +335,7 @@ Actuarial services by an actuary associated with the firm do not by themselves i
 title: Stock held by a partner in another office
 section: who-is-a-member-of-the-firm
 
-A firm's Chicago office audits Panda Co., an issuer, and Panda's ERISA plan. A Denver partner with no connection to either audit owns Panda stock. Is independence impaired under the SEC's rules? Under the DOL's?
+Denver partner, off both audits, owns client stock: impaired, SEC vs. DOL?
 
 ???
 
@@ -345,7 +349,7 @@ An uninvolved Denver staff accountant would not be a member under the DOL's rule
 title: New plan auditor and sponsor stock
 section: a-new-auditor-and-publicly-traded-sponsor-stock
 
-Partners of an ERISA plan's new auditor held the sponsor's publicly traded stock during the period under audit. What two conditions keep that holding from impairing independence under the DOL's guidance?
+DOL: new plan auditor's past sponsor stock, two conditions
 
 ???
 

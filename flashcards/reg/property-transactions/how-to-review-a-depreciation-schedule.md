@@ -6,7 +6,7 @@ chapter: reg-how-to-review-a-depreciation-schedule
 title: Rolling the schedule forward
 section: how-to-review-a-depreciation-schedule
 
-When a reviewer rolls a depreciation schedule forward, how is ending cost computed, and to what is it agreed?
+Depreciation schedule roll-forward: ending cost
 
 ???
 
@@ -18,7 +18,9 @@ An asset sold during the year must come off. An asset on the books but missing f
 title: Placed-in-service date
 section: how-to-review-a-depreciation-schedule
 
-Panda Industries orders a machine in September of Year 1, pays for it in October, and receives it in December. Installation and testing finish in January of Year 2. When is it placed in service?
+Machine received December, Year 1; installed and tested January, Year 2.
+
+Placed in service?
 
 ???
 
@@ -30,7 +32,7 @@ An asset that is ready counts even if the business has not started using it.
 title: Basis used in the 40% test
 section: how-to-review-a-depreciation-schedule
 
-When a reviewer runs the 40% test for the mid-quarter convention, at what amount does each addition count?
+40% mid-quarter test: amount counted for each addition
 
 ???
 
@@ -42,7 +44,7 @@ Leave out buildings, land, intangibles, and assets from earlier years.
 title: Month amortization begins
 section: how-to-review-a-depreciation-schedule
 
-From which month is a Section 197 intangible amortized, and from which month are start-up and organizational costs amortized?
+Amortization start: Section 197 vs. start-up costs
 
 ???
 
@@ -53,7 +55,7 @@ From which month is a Section 197 intangible amortized, and from which month are
 title: Tying the schedule to the return
 section: how-to-review-a-depreciation-schedule
 
-The total on Form 4562 should equal which amounts on a C corporation's Form 1120? Where does amortization go?
+Form 4562 total: ties to what on Form 1120?
 
 ???
 
@@ -65,7 +67,7 @@ Amortization is totaled separately and deducted with **other deductions**.
 title: Validation check vs. diagnostic
 section: validation-checks-and-diagnostics
 
-In tax software, what is the difference between a validation check and a diagnostic?
+Tax software: validation check vs. diagnostic
 
 ???
 
@@ -76,7 +78,7 @@ In tax software, what is the difference between a validation check and a diagnos
 title: Resolving a software message
 section: validation-checks-and-diagnostics
 
-A reviewer traces a software message to the source document and finds a real error. What should the reviewer change, and what should they never do to clear the message?
+Tax software flags a real error: what to correct?
 
 ???
 
@@ -88,7 +90,7 @@ Never override a computed deduction or suppress the message. If the item is righ
 title: When to correct Section 179
 section: validation-checks-and-diagnostics
 
-A depreciation schedule has several errors, one of them in the Section 179 deduction. When should the reviewer correct that one, and why?
+Several depreciation errors: when to fix Section 179
 
 ???
 
@@ -98,7 +100,7 @@ A depreciation schedule has several errors, one of them in the Section 179 deduc
 title: Amended return vs. Form 3115
 section: errors-from-earlier-years
 
-A company never depreciated a machine. How does it correct the error if one return is wrong, and how if two or more consecutive returns are wrong?
+Missed depreciation: one wrong return vs. two or more
 
 ???
 
@@ -109,7 +111,7 @@ A company never depreciated a machine. How does it correct the error if one retu
 title: Section 481(a) adjustment timing
 section: errors-from-earlier-years
 
-When a taxpayer changes its depreciation method with Form 3115, over what period is the cumulative §481(a) adjustment taken into account?
+Section 481(a) adjustment: reduces vs. increases income
 
 ???
 
@@ -120,7 +122,9 @@ When a taxpayer changes its depreciation method with Form 3115, over what period
 title: Gain after missed depreciation
 section: errors-from-earlier-years
 
-Bear Co. sells a machine for \$26,000 that cost \$50,000. It was entitled to \$30,000 of depreciation but claimed only \$18,000 and never corrected the error. What is its gain?
+Bear's machine: cost \$50,000, sold for \$26,000. Entitled to \$30,000 of depreciation, claimed \$18,000.
+
+Gain?
 
 ???
 
@@ -132,7 +136,7 @@ Bear is taxed on depreciation it never deducted.
 title: Asset not expensed in its first year
 section: correcting-a-section-179-election
 
-A company did not expense a machine under Section 179 in Year 1, when it was placed in service. In Year 2, it wishes it had. What can it do?
+Section 179 not elected in Year 1: remedy in Year 2
 
 ???
 
@@ -144,7 +148,7 @@ The fix is not Form 3115.
 title: Revoking first-year elections
 section: correcting-a-section-179-election
 
-Which needs the IRS's consent to revoke: a Section 179 election, or an election out of bonus depreciation?
+Consent to revoke: Section 179 or election out of bonus?
 
 ???
 
@@ -156,7 +160,7 @@ A Section 179 election can be made, changed, or revoked on an amended return wit
 title: Home office depreciation
 section: property-converted-from-personal-use
 
-A sole proprietor converts a room of their home to a regular and exclusive business office. What recovery period and convention apply?
+Home office depreciation: recovery period
 
 ???
 
@@ -168,7 +172,7 @@ Depreciation starts from the date of conversion, not the date of purchase, and t
 title: After listed property recapture
 section: business-use-that-falls-to-50-or-less
 
-Business use of a listed vehicle falls to 50% or less, and the owner recaptures the excess depreciation. What happens to the vehicle's basis, and how is it depreciated from then on?
+Listed property after recapture: basis and method
 
 ???
 
@@ -180,7 +184,7 @@ The recapture itself is ordinary income, figured on Form 4797.
 title: First-year deductions for a parking lot
 section: recovery-periods-and-eligibility
 
-A company paves a new parking lot beside its warehouse. Is the cost eligible for bonus depreciation, for Section 179, or for both?
+New parking lot: bonus, Section 179, or both?
 
 ???
 
@@ -190,7 +194,7 @@ A company paves a new parking lot beside its warehouse. Is the cost eligible for
 title: Qualified improvement property
 section: recovery-periods-and-eligibility
 
-What is qualified improvement property, and which three kinds of work are excluded from it?
+Qualified improvement property
 
 ???
 
@@ -204,7 +208,7 @@ An improvement to the **interior of a nonresidential building**, made after the 
 title: Section 179 purchase requirement
 section: section-179-property-must-be-purchased
 
-Section 179 covers only property acquired by purchase. What four kinds of acquisition do not count as a purchase?
+Section 179: four acquisitions that are not a purchase
 
 ???
 
@@ -219,7 +223,7 @@ Used property qualifies, as long as it was purchased.
 title: Equipment bought from family
 section: section-179-property-must-be-purchased
 
-A sole proprietor buys a used mixer from her brother and a used oven from her mother. Which can she expense under Section 179?
+Section 179: used mixer from brother, used oven from mother?
 
 ???
 
@@ -231,7 +235,7 @@ The oven gets regular MACRS, with no Section 179 and no bonus depreciation.
 title: Covenant not to compete
 section: amortization-periods
 
-Polar Co. buys a business, and the seller signs a five-year covenant not to compete. Over what period does Polar amortize the cost of the covenant?
+Five-year noncompete in a business purchase: amortization
 
 ???
 
@@ -241,7 +245,9 @@ Polar Co. buys a business, and the seller signs a five-year covenant not to comp
 title: Off-the-shelf software computation
 section: computer-software
 
-In September, a calendar-year company buys off-the-shelf software for \$7,200. It elects out of bonus depreciation and makes no Section 179 election. What is its first-year deduction?
+\$7,200 of off-the-shelf software, September, calendar year. No bonus or Section 179.
+
+First-year deduction?
 
 ???
 
@@ -253,7 +259,9 @@ It is neither 5-year property nor a 15-year Section 197 intangible, even when it
 title: Convention in the year of sale
 section: year-of-disposition
 
-A machine placed in service under the mid-quarter convention is sold in May of Year 3. A full third year's depreciation would be \$16,000, and Year 3's additions use the half-year convention. How much is deducted?
+Mid-quarter machine sold May, Year 3. Full-year depreciation \$16,000; Year 3 additions use half-year.
+
+Deduction?
 
 ???
 
@@ -265,7 +273,9 @@ The shares for the four quarters are 12.5%, 37.5%, 62.5%, and 87.5%.
 title: Bought and sold in the same year
 section: assets-bought-and-sold-in-the-same-year
 
-Kodiak buys equipment for \$45,000 in March and sells it for \$41,000 in October of the same year. What does Kodiak report?
+Kodiak buys equipment for \$45,000 in March, sells it for \$41,000 that October.
+
+What is reported?
 
 ???
 
@@ -277,7 +287,7 @@ It is also left out of the 40% test for the mid-quarter convention.
 title: Idle vs. abandoned asset
 section: idle-and-abandoned-assets
 
-How does the current year's depreciation differ for a machine that is temporarily idle all year and one that is abandoned during the year?
+Depreciation: idle vs. abandoned machine
 
 ???
 

@@ -6,7 +6,7 @@ chapter: reg-state-and-local-taxation
 title: Nexus
 section: nexus
 
-Define nexus, and say what a state cannot do without it.
+Nexus
 
 ???
 
@@ -16,7 +16,7 @@ The **minimum connection** between a taxpayer and a state that allows the state 
 title: Remote employee and out-of-state sales
 section: nexus
 
-A company has no office in either state, but one remote employee lives and works in State X, and it makes large sales into State Y. What could give each state income tax nexus?
+Nexus: remote employee in State X, large sales into State Y
 
 ???
 
@@ -27,7 +27,7 @@ A company has no office in either state, but one remote employee lives and works
 title: Public Law 86-272 protection
 section: nexus
 
-Under Public Law 86-272, a state cannot impose its net income tax on a company whose in-state activity meets what test?
+Public Law 86-272: when a seller is protected
 
 ???
 
@@ -37,7 +37,7 @@ Its **only** activity there is **soliciting orders for tangible personal propert
 title: Limits of Public Law 86-272
 section: nexus
 
-Bear Co. has nexus in a state, but Public Law 86-272 protects it from the state's net income tax. Can the state still impose a gross receipts tax on Bear?
+Public Law 86-272 applies: gross receipts tax allowed?
 
 ???
 
@@ -47,7 +47,7 @@ Bear Co. has nexus in a state, but Public Law 86-272 protects it from the state'
 title: Adding services in a protected state
 section: nexus
 
-Bear Co.'s only activity in a state was soliciting orders for goods shipped from elsewhere. It now does consulting work there too. What happens to its protection under Public Law 86-272?
+Bear adds in-state consulting: Public Law 86-272 protection?
 
 ???
 
@@ -57,7 +57,7 @@ Bear Co.'s only activity in a state was soliciting orders for goods shipped from
 title: Remote sellers and sales tax
 section: sales-and-use-taxes
 
-Since the Supreme Court's decision in *South Dakota v. Wayfair*, when may a state require an out-of-state seller to collect its sales tax?
+*Wayfair*: when must a remote seller collect sales tax?
 
 ???
 
@@ -69,7 +69,9 @@ Public Law 86-272 does not help the seller, because it limits only net income ta
 title: Use tax computation
 section: sales-and-use-taxes
 
-Grizzly Inc.'s state has a 7% sales and use tax. From an out-of-state dealer that charges no tax, it buys \$50,000 of goods for resale and \$10,000 of desks for its office. How much use tax does it owe?
+7% use tax. Bought untaxed out of state: \$50,000 of goods for resale, \$10,000 of office desks.
+
+Use tax owed?
 
 ???
 
@@ -81,7 +83,7 @@ Goods bought for resale are exempt, because the tax is collected when they are s
 title: Allocation vs. apportionment
 section: allocation-vs-apportionment
 
-Which kind of income is allocated, which is apportioned, and what does each term mean?
+State income tax: allocation vs. apportionment
 
 ???
 
@@ -92,7 +94,7 @@ Which kind of income is allocated, which is apportioned, and what does each term
 title: Where nonbusiness income goes
 section: allocation-vs-apportionment
 
-Kodiak Inc. is commercially domiciled in Illinois. It has nonbusiness rent from a Florida building and nonbusiness interest and dividends from investments. To which state is each allocated?
+Illinois domicile: nonbusiness Florida rent and dividends go where?
 
 ???
 
@@ -103,7 +105,7 @@ Kodiak Inc. is commercially domiciled in Illinois. It has nonbusiness rent from 
 title: Two tests for business income
 section: gains-on-business-property
 
-Under UDITPA, what are the transactional test and the functional test for business income?
+UDITPA: transactional vs. functional test
 
 ???
 
@@ -114,7 +116,7 @@ Under UDITPA, what are the transactional test and the functional test for busine
 title: Gain on selling a factory
 section: gains-on-business-property
 
-A manufacturer sells a factory in State C that it used in its business and vacant land in State D that it held only as an investment. How does each gain go to the states?
+Apportion or allocate: factory gain, State D investment land gain?
 
 ???
 
@@ -127,7 +129,9 @@ What decides it is how the property was used, not how unusual the sale was.
 title: Property factor values
 section: the-traditional-three-factor-formula
 
-In a state, a company owns equipment with an original cost of \$600,000 and rents a warehouse for \$50,000 a year. What amount goes into the numerator of its UDITPA property factor?
+In-state equipment cost \$600,000, warehouse rent \$50,000 a year.
+
+UDITPA property factor numerator?
 
 ???
 
@@ -137,7 +141,9 @@ In a state, a company owns equipment with an original cost of \$600,000 and rent
 title: Equally weighted three-factor formula
 section: the-traditional-three-factor-formula
 
-A state uses the equally weighted three-factor formula. A company's in-state ratios are property 20%, payroll 30%, and sales 40%, and its business income is \$1,000,000. How much business income does the state tax?
+Three equal factors: property 20%, payroll 30%, sales 40%. Business income \$1,000,000.
+
+Taxed by the state?
 
 ???
 
@@ -147,7 +153,7 @@ A state uses the equally weighted three-factor formula. A company's in-state rat
 title: Throwback rule
 section: throwback-sales
 
-Under a throwback rule, which sales of goods are added to a state's sales numerator even though they were delivered elsewhere?
+Throwback rule: sales added to the numerator
 
 ???
 
@@ -162,7 +168,7 @@ Not every state has the rule.
 title: Not taxable where goods arrive
 section: throwback-sales
 
-For the throwback rule, what are two reasons a seller may not be taxable in the state where its goods are delivered?
+Throwback: two reasons destination state cannot tax
 
 ???
 
@@ -173,7 +179,9 @@ For the throwback rule, what are two reasons a seller may not be taxable in the 
 title: Sales factor with throwback
 section: throwback-sales
 
-Polar Co. ships from State A, which has a throwback rule: \$2,000,000 of sales to State A, \$5,000,000 to State B, where it is taxable, and \$1,000,000 to State C, where it is not. What is its State A sales factor?
+Sales from State A (throwback rule): \$2,000,000 to A, \$5,000,000 to B (taxable), \$1,000,000 to C (not taxable).
+
+State A sales factor?
 
 ???
 
@@ -185,7 +193,9 @@ The State C sales are thrown back into the numerator. The denominator does not c
 title: Sourcing receipts from services
 section: sales-of-services
 
-Panda Industries earns \$500,000 for services to customers in State B, with 60% of its costs incurred in State A and 40% in State B. Where do the receipts go under cost of performance, and where under market-based sourcing?
+\$500,000 of services to State B customers; costs 60% State A, 40% State B.
+
+Cost of performance vs. market-based?
 
 ???
 
@@ -196,7 +206,9 @@ Panda Industries earns \$500,000 for services to customers in State B, with 60% 
 title: Double-weighted sales factor
 section: weighted-and-single-sales-factor-formulas
 
-A company's ratios for a state are property 20%, payroll 20%, and sales 60%. What is its apportionment percentage under a double-weighted sales formula?
+Double-weighted sales formula: property 20%, payroll 20%, sales 60%.
+
+Apportionment percentage?
 
 ???
 
@@ -206,7 +218,7 @@ A company's ratios for a state are property 20%, payroll 20%, and sales 60%. Wha
 title: Effect of a single sales factor
 section: weighted-and-single-sales-factor-formulas
 
-A state switches from an equally weighted three-factor formula to a single sales factor. Which companies does the change favor?
+Single sales factor: which companies gain?
 
 ???
 
@@ -218,7 +230,7 @@ States use it to attract in-state investment.
 title: Common state modifications
 section: computing-state-taxable-income
 
-Starting from federal taxable income, what two items do states commonly add back, and what one item do they commonly subtract?
+State modifications: two add-backs, one subtraction
 
 ???
 
@@ -229,7 +241,9 @@ Starting from federal taxable income, what two items do states commonly add back
 title: State taxable income computation
 section: computing-state-taxable-income
 
-After state modifications, a company has \$900,000 of income, including \$100,000 of nonbusiness interest. It is commercially domiciled in State A, whose apportionment percentage is 25%. What is its State A taxable income?
+Income \$900,000, \$100,000 of it nonbusiness interest. State A domicile, 25% apportionment.
+
+State A taxable income?
 
 ???
 
@@ -243,7 +257,7 @@ After state modifications, a company has \$900,000 of income, including \$100,00
 title: Unitary business
 section: combined-reporting
 
-What makes a group of related corporations a unitary business for combined reporting?
+Unitary business of related corporations: test
 
 ???
 
@@ -253,7 +267,7 @@ Their operations are **integrated, interdependent, or contribute to one another*
 title: Combined vs. separate reporting
 section: combined-reporting
 
-How does combined reporting treat a unitary group's income, and what does it prevent that separate entity reporting may not?
+Combined reporting for a unitary group
 
 ???
 
@@ -265,7 +279,9 @@ That keeps the group from **shifting income to an affiliate in a low-tax or no-t
 title: Pass-through entity tax
 section: pass-through-entity-taxes
 
-A partnership with four equal partners earns \$800,000 and elects to pay \$40,000 of state pass-through entity tax. What ordinary business income goes on each partner's Schedule K-1, and why make the election?
+Four equal partners, \$800,000 income, \$40,000 elected pass-through entity tax.
+
+Income on each K-1? Why elect?
 
 ???
 

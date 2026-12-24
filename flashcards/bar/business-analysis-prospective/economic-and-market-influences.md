@@ -6,7 +6,7 @@ chapter: bar-economic-and-market-influences
 title: Demand vs. quantity demanded
 section: shifts-in-supply-and-demand
 
-What changes the quantity demanded of a product, and what changes demand itself?
+Change in quantity demanded vs. change in demand
 
 ???
 
@@ -18,7 +18,7 @@ What changes the quantity demanded of a product, and what changes demand itself?
 title: Effect of higher input costs
 section: shifts-in-supply-and-demand
 
-Input costs rise for every producer in a market. What happens to the equilibrium price and quantity?
+Input costs rise: equilibrium price and quantity?
 
 ???
 
@@ -30,7 +30,7 @@ A change in demand works differently, because it moves price and quantity in the
 title: When both curves shift
 section: when-both-curves-shift
 
-Demand for a product increases while its supply decreases. What happens to the equilibrium price and quantity?
+Demand up, supply down: equilibrium price and quantity?
 
 ???
 
@@ -42,7 +42,9 @@ Whichever variable the two shifts push in opposite directions cannot be predicte
 title: Computing price elasticity
 section: price-elasticity-of-demand
 
-A company raises its price 10%, and quantity demanded falls 4%. What is the price elasticity of demand, and is demand elastic or inelastic?
+Price up 10%, quantity demanded down 4%.
+
+Price elasticity of demand, and elastic or inelastic?
 
 ???
 
@@ -54,7 +56,7 @@ Quantity goes on top. The trap is to divide price by quantity, which gives -2.5.
 title: Elasticity and total revenue
 section: price-elasticity-of-demand
 
-A company raises its price. What happens to total revenue if demand is elastic, inelastic, or unit elastic?
+Price increase, effect on revenue: elastic, inelastic, unit elastic
 
 ???
 
@@ -66,7 +68,9 @@ A company raises its price. What happens to total revenue if demand is elastic, 
 title: Midpoint elasticity method
 section: price-elasticity-of-demand
 
-A price rises from \$9 to \$11, and quantity demanded falls from 120 to 80 units. What is price elasticity under the midpoint (arc) method?
+Price rises from \$9 to \$11. Quantity demanded falls from 120 to 80.
+
+Price elasticity, midpoint method?
 
 ???
 
@@ -81,7 +85,7 @@ The answer is the same whether the price rises or falls.
 title: Sign of cross-price elasticity
 section: cross-price-and-income-elasticity
 
-What does a positive cross-price elasticity between two goods mean, and what does a negative one mean?
+Cross-price elasticity: positive vs. negative
 
 ???
 
@@ -93,7 +97,9 @@ What does a positive cross-price elasticity between two goods mean, and what doe
 title: Classifying a good by income elasticity
 section: necessities-and-luxuries
 
-Buyers' incomes rise 5%, and demand for a product rises 2%. What is its income elasticity, and what kind of good is it?
+Incomes up 5%, demand for a product up 2%.
+
+Income elasticity, and type of good?
 
 ???
 
@@ -107,7 +113,7 @@ Buyers' incomes rise 5%, and demand for a product rises 2%. What is its income e
 title: CPI, PPI, and GDP deflator
 section: inflation
 
-What does each measure: the Consumer Price Index, the Producer Price Index, and the GDP deflator?
+CPI vs. PPI vs. GDP deflator
 
 ???
 
@@ -119,7 +125,9 @@ What does each measure: the Consumer Price Index, the Producer Price Index, and 
 title: Real price of a product
 section: real-and-nominal-values
 
-A product cost \$80 in the base year and \$90 today, when the price index is 1.20. What is its real price today, and did it rise or fall?
+Base-year price \$80. Price today \$90, price index 1.20.
+
+Real price today, and did it rise or fall?
 
 ???
 
@@ -131,7 +139,9 @@ The real price **fell** from \$80, because the nominal price rose more slowly th
 title: Real rate of return
 section: real-and-nominal-values
 
-An investment earns a nominal 9.2%, and inflation is 4%. What are the approximate and exact real rates of return?
+Nominal return 9.2%, inflation 4%.
+
+Real return, approximate and exact?
 
 ???
 
@@ -142,7 +152,7 @@ An investment earns a nominal 9.2%, and inflation is 4%. What are the approximat
 title: Monetary vs. nonmonetary items
 section: inflation-and-the-net-monetary-position
 
-What makes an item monetary, and which of these are monetary: receivables, inventory, equipment, bonds payable?
+Monetary item? Receivables, inventory, equipment, bonds payable
 
 ???
 
@@ -154,7 +164,9 @@ Inventory and equipment are nonmonetary: they tend to rise in price along with t
 title: Purchasing power gain or loss
 section: inflation-and-the-net-monetary-position
 
-A company holds \$1,500,000 of monetary assets and owes \$500,000 of monetary liabilities. Inflation is 5%. What is its approximate purchasing power gain or loss for the year?
+Monetary assets \$1,500,000, monetary liabilities \$500,000, inflation 5%.
+
+Purchasing power gain or loss?
 
 ???
 
@@ -166,7 +178,9 @@ Net monetary **assets** lose during inflation; net monetary **liabilities** gain
 title: Duration and bond prices
 section: interest-rate-risk
 
-A bond portfolio is worth \$1,000,000 and has a duration of 5 years. Interest rates **fall** by 1 percentage point. What is the approximate change in value?
+Bond portfolio \$1,000,000, duration 5 years. Rates **fall** 1 percentage point.
+
+Approximate change in value?
 
 ???
 
@@ -178,7 +192,7 @@ Bond prices move inversely to interest rates, and a longer duration means a larg
 title: What makes duration longer
 section: what-makes-duration-longer
 
-Which maturity, coupon rate, and yield make a bond's duration longer: higher or lower?
+Longer bond duration: what maturity, coupon rate, and yield?
 
 ???
 
@@ -192,7 +206,7 @@ Anything that pushes the cash flows later lengthens duration. A zero-coupon bond
 title: Three types of currency exposure
 section: currency-exchange-risk
 
-What are the three types of currency exposure?
+Three types of currency exposure
 
 ???
 
@@ -204,7 +218,9 @@ What are the three types of currency exposure?
 title: Outcome of a forward contract
 section: hedging-with-forward-contracts
 
-Grizzly will receive €200,000 in 90 days and sells it forward at \$1.12. On the settlement date, the euro is worth \$1.20. How many dollars does Grizzly receive, and what did the hedge cost it?
+€200,000 receivable, sold forward at \$1.12. Euro at settlement: \$1.20.
+
+Dollars received, and cost of the hedge?
 
 ???
 
@@ -216,7 +232,9 @@ Without the hedge, it would have received \$240,000, so it gave up a **\$16,000*
 title: Net currency exposure
 section: measuring-net-transaction-exposure
 
-A U.S. company has €800,000 of receivables and €1,100,000 of payables, due on the same date. The euro strengthens by \$0.10. What is the gain or loss?
+Receivables €800,000, payables €1,100,000, same due date. Euro strengthens by \$0.10.
+
+Gain or loss?
 
 ???
 
@@ -228,7 +246,9 @@ A net liability position loses when the currency **strengthens**; a net asset po
 title: Measuring opportunity cost
 section: opportunity-cost
 
-A company can earn \$50,000 from Project A, \$40,000 from Project B, or \$25,000 from Project C, and can choose only one. If it picks A, what is its opportunity cost?
+Choose one: Project A \$50,000, B \$40,000, C \$25,000.
+
+Opportunity cost of picking A?
 
 ???
 
@@ -240,7 +260,9 @@ Opportunity cost never appears in the accounting records.
 title: Special order with idle capacity
 section: special-orders-and-capacity
 
-A product has \$9 of variable cost and \$3 of fixed overhead per unit. With idle capacity, a customer offers \$11 each for 10,000 units, which need a \$5,000 setup. What is the effect on operating income?
+Unit cost: \$9 variable, \$3 fixed. Idle capacity. Order: 10,000 units at \$11, with a \$5,000 setup.
+
+Effect on operating income?
 
 ???
 
@@ -252,7 +274,9 @@ The \$3 of fixed overhead is irrelevant, because it is incurred either way. The 
 title: Special order at full capacity
 section: special-orders-and-capacity
 
-A plant at full capacity sells a product for \$20 with \$9 of variable cost. A special order also needs \$1 a unit of extra packaging. What is the minimum price per unit for the order?
+Full capacity. Price \$20, variable cost \$9. Special order needs \$1 a unit of extra packaging.
+
+Minimum price per unit?
 
 ???
 
@@ -264,7 +288,7 @@ At full capacity, each unit of the order replaces a regular sale, so the lost co
 title: Diversification and vertical integration
 section: market-influences-on-business-strategy
 
-What is the difference between related diversification, unrelated diversification, and backward vertical integration?
+Related vs. unrelated diversification vs. backward integration
 
 ???
 
@@ -276,7 +300,7 @@ What is the difference between related diversification, unrelated diversificatio
 title: Porter's five forces
 section: porters-five-forces
 
-What five forces determine an industry's profitability in Porter's framework?
+Porter's five forces
 
 ???
 
@@ -292,7 +316,9 @@ High barriers to entry and weak buyer power tend to mean higher margins.
 title: Enterprise value to equity value
 section: valuing-an-acquisition-target
 
-A target has EBITDA of \$3,000,000, debt of \$4,000,000, and cash of \$500,000. Similar companies trade at 6 times EBITDA. What is the value of its equity?
+EBITDA \$3,000,000, peers at 6 times EBITDA, debt \$4,000,000, cash \$500,000.
+
+Equity value?
 
 ???
 

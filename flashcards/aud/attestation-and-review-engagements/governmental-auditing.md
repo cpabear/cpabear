@@ -6,7 +6,7 @@ chapter: aud-governmental-auditing
 title: Issuer of the Yellow Book
 section: what-gagas-is-and-when-it-applies
 
-Who issues Government Auditing Standards (GAGAS, the Yellow Book)?
+Who issues the Yellow Book (GAGAS)?
 
 ???
 
@@ -16,7 +16,7 @@ The **Comptroller General of the United States**, who heads the Government Accou
 title: When GAGAS applies
 section: what-gagas-is-and-when-it-applies
 
-What makes an auditor follow Government Auditing Standards on an engagement?
+What makes GAGAS apply to an engagement?
 
 ???
 
@@ -26,7 +26,7 @@ A **law, regulation, contract, grant agreement, or policy** that requires it. Th
 title: Standards in a GAGAS financial audit
 section: what-gagas-is-and-when-it-applies
 
-Which standards does an auditor follow in a GAGAS financial audit?
+GAGAS financial audit: which standards?
 
 ???
 
@@ -36,7 +36,7 @@ Which standards does an auditor follow in a GAGAS financial audit?
 title: Audit of a government program
 section: types-of-gagas-engagements
 
-An auditor is asked whether a city's bus program is efficient and effective. What type of GAGAS engagement is this, and which standards apply?
+GAGAS engagement type: program efficiency
 
 ???
 
@@ -48,7 +48,7 @@ Financial audits, attestation engagements, and reviews of financial statements c
 title: Nonaudit services under GAGAS
 section: ethics-and-independence
 
-Under GAGAS, what must the auditor determine before providing a nonaudit service to an audited entity?
+GAGAS: what to determine before a nonaudit service
 
 ???
 
@@ -60,7 +60,7 @@ The auditor may never assume management responsibilities.
 title: Threats that safeguards cannot reduce
 section: ethics-and-independence
 
-Under the GAGAS independence framework, safeguards cannot reduce a threat to an acceptable level. What must the auditor do?
+GAGAS: threat that safeguards can't reduce
 
 ???
 
@@ -70,7 +70,7 @@ Under the GAGAS independence framework, safeguards cannot reduce a threat to an 
 title: GAGAS CPE hours
 section: competence-and-continuing-professional-education
 
-Under GAGAS, how many CPE hours does an auditor need every two years, how many in each year, and how many related to government?
+GAGAS CPE hours: three requirements
 
 ???
 
@@ -82,7 +82,7 @@ Under GAGAS, how many CPE hours does an auditor need every two years, how many i
 title: Partial CPE exemption
 section: exemptions-and-prorated-cpe-hours
 
-A GAGAS auditor charges 15% of their time each year to GAGAS engagements and only performs engagement procedures. Which CPE hours may the audit organization waive?
+GAGAS auditor, 15% of time, procedures only: CPE that may be waived?
 
 ???
 
@@ -92,7 +92,7 @@ The **56 hours** of general CPE, but never the **24 hours** related to governmen
 title: Full CPE exemption
 section: exemptions-and-prorated-cpe-hours
 
-Who may be exempted from the GAGAS CPE requirements altogether?
+Who may be fully exempt from GAGAS CPE?
 
 ???
 
@@ -102,7 +102,9 @@ A **nonsupervisory** auditor who charges **less than 40 hours a year** to GAGAS 
 title: Prorating CPE hours
 section: exemptions-and-prorated-cpe-hours
 
-A firm's two-year GAGAS CPE period starts January 1, Year 1. An auditor is first assigned to GAGAS work in October, Year 1. Using full six-month intervals, how many CPE hours are needed, and how many must relate to government?
+Two-year GAGAS CPE period starts January 1, Year 1. Auditor first assigned October, Year 1.
+
+Hours, total and government?
 
 ???
 
@@ -114,7 +116,7 @@ The 20-hour annual minimum does not apply to a prorated period.
 title: Quality management systems under GAGAS
 section: quality-management-and-peer-review
 
-A CPA firm already follows the AICPA's quality management standards. Must it build a second system of quality management for its GAGAS work?
+GAGAS: second quality management system needed?
 
 ???
 
@@ -124,7 +126,7 @@ A CPA firm already follows the AICPA's quality management standards. Must it bui
 title: Peer review frequency
 section: quality-management-and-peer-review
 
-How often must an audit organization that performs GAGAS engagements obtain an external peer review?
+GAGAS external peer review: how often?
 
 ???
 
@@ -134,7 +136,7 @@ At least once every **three years**.
 title: Peer review ratings
 section: peer-review-ratings-and-reports
 
-What are the three ratings in a GAGAS peer review, and what does each mean?
+GAGAS peer review: three ratings
 
 ???
 
@@ -146,7 +148,7 @@ What are the three ratings in a GAGAS peer review, and what does each mean?
 title: Access to peer review reports
 section: peer-review-ratings-and-reports
 
-Who gets to see the GAGAS peer review report of a CPA firm, and who sees that of an internal audit organization?
+GAGAS peer review access: CPA firm vs. internal audit
 
 ???
 
@@ -159,7 +161,7 @@ A separate letter detailing findings and recommendations does not have to be mad
 title: Extra reporting in a GAGAS audit
 section: additional-reporting-in-a-gagas-financial-audit
 
-Besides the opinion on the financial statements, on what two matters does the auditor report in a GAGAS financial audit, and with what assurance?
+GAGAS financial audit: two extra matters reported
 
 ???
 
@@ -172,7 +174,7 @@ The auditor gives **no opinion** on either one. The report describes the scope o
 title: GAGAS report with nothing to report
 section: additional-reporting-in-a-gagas-financial-audit
 
-In a GAGAS financial audit, the auditor finds no material weaknesses and no reportable noncompliance. Is the report on internal control and compliance still issued?
+GAGAS, no findings: still report on ICFR and compliance?
 
 ???
 
@@ -182,7 +184,7 @@ In a GAGAS financial audit, the auditor finds no material weaknesses and no repo
 title: Less than material noncompliance
 section: additional-reporting-in-a-gagas-financial-audit
 
-In a GAGAS financial audit, the auditor finds noncompliance that is less than material but warrants the attention of those charged with governance. How is it communicated?
+GAGAS: communicating immaterial noncompliance
 
 ???
 
@@ -192,7 +194,7 @@ In a GAGAS financial audit, the auditor finds noncompliance that is less than ma
 title: Elements of a finding
 section: additional-reporting-in-a-gagas-financial-audit
 
-What are the four elements of a GAGAS finding?
+Four elements of a GAGAS finding
 
 ???
 
@@ -207,7 +209,7 @@ A recommendation usually follows.
 title: Classifying part of a finding
 section: additional-reporting-in-a-gagas-financial-audit
 
-A GAGAS finding says that a county paid invoices without approval because a new clerk was never trained on the approval policy. Which element of the finding is the missing training?
+GAGAS finding element: missing training behind unapproved payments
 
 ???
 
@@ -217,7 +219,7 @@ The **cause**: why it happened. The approval policy is the criteria, and paying 
 title: Unreported matter required by law
 section: reporting-findings-directly-to-outside-parties
 
-In a GAGAS audit, management fails to report fraud to a regulator as the law requires. What does the auditor do first, and what if the entity still does not report?
+GAGAS: management skips a legally required fraud report. Steps?
 
 ???
 
@@ -229,7 +231,7 @@ The duty applies even if the auditor resigns or is dismissed.
 title: No response to grant fraud
 section: reporting-findings-directly-to-outside-parties
 
-In a GAGAS audit, neither management nor the city council responds in time to a likely material fraud involving a state grant. To whom does the auditor report the failure?
+GAGAS: material grant fraud ignored. Report to whom?
 
 ???
 
@@ -239,7 +241,7 @@ The **funding agency**, directly. This applies when the fraud or noncompliance i
 title: Oral comments from officials
 section: views-of-responsible-officials
 
-Under GAGAS, responsible officials comment on the audit findings only orally. Is that acceptable, and what does the auditor do with the comments?
+GAGAS: are officials' oral comments acceptable?
 
 ???
 
@@ -249,7 +251,7 @@ Under GAGAS, responsible officials comment on the audit findings only orally. Is
 title: Officials who refuse to comment
 section: views-of-responsible-officials
 
-An audited entity refuses to comment on the findings in a draft GAGAS report. What does the auditor do?
+GAGAS: entity refuses to comment on findings
 
 ???
 
@@ -259,7 +261,9 @@ An audited entity refuses to comment on the findings in a draft GAGAS report. Wh
 title: Disputed finding
 section: views-of-responsible-officials
 
-A draft GAGAS finding cites 15 payments without support. The finance director says 6 of them were supported, and the auditor finds valid support for 4. What does the final report say?
+Draft GAGAS finding: 15 unsupported payments. Director disputes 6; support found for 4.
+
+Final report says?
 
 ???
 

@@ -6,7 +6,7 @@ chapter: far-types-of-accounts
 title: Contra-asset accounts
 section: contra-assets
 
-What does a contra-asset account do, what is its normal balance, and what are the two usual examples?
+Contra-asset account
 
 ???
 
@@ -18,7 +18,7 @@ A separate account lets the balance sheet show both the original amount and the 
 title: Contra-liability account
 section: contra-liabilities
 
-What is the usual example of a contra-liability account, and what is its normal balance?
+Contra-liability account: usual example
 
 ???
 
@@ -38,7 +38,9 @@ Is Premium on Bonds Payable a contra-liability?
 title: Stock issued above par
 section: equity
 
-Bear Co. issues 1,000 shares of \$1 par common stock for \$12 per share in cash. Record the issuance.
+1,000 shares of \$1 par common stock issued for \$12 cash each.
+
+Entry?
 
 ???
 
@@ -54,7 +56,7 @@ Cr. Additional Paid-in Capital[e] 11,000
 title: Contra-equity accounts
 section: contra-equity
 
-What is the contra-equity account in a corporation, and in a proprietorship or partnership?
+Contra-equity account: corporation vs. partnership
 
 ???
 
@@ -68,7 +70,7 @@ Both have debit balances and reduce total equity.
 title: Equation effects
 section: the-accounting-equation
 
-What happens to total assets, liabilities, and equity when a company (1) borrows cash, (2) pays a supplier it owes, and (3) buys equipment for cash?
+Accounting equation: (1) borrow cash, (2) pay a supplier, (3) buy equipment for cash
 
 ???
 
@@ -82,7 +84,9 @@ None of the three changes equity.
 title: Net income from equity changes
 section: the-accounting-equation
 
-During the year, Kodiak Partners' assets rose \$120,000 and its liabilities rose \$50,000. The partners contributed \$40,000 and withdrew \$25,000. Kodiak has no OCI. What was net income?
+Assets up \$120,000, liabilities up \$50,000, contributions \$40,000, withdrawals \$25,000, no OCI.
+
+Net income?
 
 ???
 
@@ -104,7 +108,7 @@ Is interest income revenue from operations?
 title: Contra-revenue accounts
 section: contra-revenue-accounts
 
-What are the two usual contra-revenue accounts, and what is their normal balance?
+Contra-revenue: two usual accounts
 
 ???
 
@@ -114,7 +118,9 @@ What are the two usual contra-revenue accounts, and what is their normal balance
 title: Net sales computation
 section: contra-revenue-accounts
 
-Gross sales are \$400,000, returns and allowances \$15,000, sales discounts \$5,000, freight-out \$8,000, and sales commissions \$12,000. What are net sales?
+Gross sales \$400,000, returns and allowances \$15,000, sales discounts \$5,000, freight-out \$8,000, commissions \$12,000.
+
+Net sales?
 
 ???
 
@@ -126,7 +132,9 @@ Freight-out and commissions are **expenses**. They do not reduce the price the c
 title: Sales allowance entry
 section: contra-revenue-accounts
 
-A customer agrees to keep a damaged \$3,000 credit shipment in exchange for a \$250 price reduction. What does the seller record?
+Customer keeps a damaged \$3,000 credit shipment for a \$250 price cut.
+
+Seller's entry?
 
 ???
 
@@ -141,7 +149,9 @@ The reduction goes to a contra-revenue account rather than to Sales Revenue itse
 title: Entry for an equipment sale
 section: gains-and-losses
 
-Panda Industries sells equipment with a cost of \$20,000 and accumulated depreciation of \$11,000 for \$7,500 cash. Record the sale.
+Panda sells equipment, cost \$20,000, accumulated depreciation \$11,000, for \$7,500 cash.
+
+Entry?
 
 ???
 
@@ -160,7 +170,7 @@ The result is a loss, not an expense, because the sale is outside Panda's primar
 title: OCI items
 section: other-comprehensive-income
 
-What four kinds of items commonly go to OCI rather than net income?
+Four common OCI items
 
 ???
 
@@ -173,7 +183,9 @@ What four kinds of items commonly go to OCI rather than net income?
 title: AFS debt vs. equity securities
 section: other-comprehensive-income
 
-Bear Co.'s available-for-sale debt securities rise \$7,000 in fair value, and its listed shares of another company fall \$2,000. Where does each change go?
+AFS debt securities up \$7,000, listed shares of another company down \$2,000.
+
+Where does each go?
 
 ???
 
@@ -190,7 +202,7 @@ Debt securities held for trading, like the listed shares, go through net income.
 title: Reclassification adjustment
 section: other-comprehensive-income
 
-What is a reclassification adjustment, and what does it prevent?
+Reclassification adjustment
 
 ???
 
@@ -202,7 +214,7 @@ It keeps the gain from being counted twice in comprehensive income.
 title: Temporary vs. permanent
 section: closing-entries
 
-Which accounts are temporary (nominal), and which are permanent (real)?
+Temporary vs. permanent accounts
 
 ???
 
@@ -214,7 +226,7 @@ Which accounts are temporary (nominal), and which are permanent (real)?
 title: Closing entry directions
 section: closing-entries
 
-When income statement accounts are closed, which are debited, which are credited, and where does the difference go?
+Closing entries: what is debited, what is credited
 
 ???
 
@@ -236,7 +248,9 @@ Are dividends closed through Income Summary?
 title: Retained earnings after closing
 section: closing-entries
 
-Polar Co. has revenues of \$400,000, expenses of \$330,000, a \$5,000 gain, and dividends of \$30,000. Retained earnings began the year at \$90,000. What is the balance after closing?
+Revenues \$400,000, expenses \$330,000, gain \$5,000, dividends \$30,000, beginning retained earnings \$90,000.
+
+Ending balance?
 
 ???
 
@@ -246,7 +260,7 @@ Polar Co. has revenues of \$400,000, expenses of \$330,000, a \$5,000 gain, and 
 title: DEALER and normal balances
 section: normal-balances-at-a-glance
 
-Under the DEALER memory aid, which accounts normally have debit balances, and which have credit balances?
+DEALER: normal debit vs. credit balances
 
 ???
 

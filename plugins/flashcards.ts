@@ -138,8 +138,11 @@ function headings(lines: string[]): Record<string, SectionHeading> {
 
 // A card is read at a glance, whole, on a phone. These limits keep its question
 // and answer, which show together once it is turned, to about one screen.
-/** The most characters a front and a back may have, as read. */
-const FRONT_LIMIT = 240;
+/** The most characters a front and a back may have, as read. A front is a term,
+ *  a few keywords, or a clipped question. One that gives amounts, dates, or
+ *  other figures to work with may be longer. */
+const FRONT_LIMIT = 90;
+const FIGURES_FRONT_LIMIT = 150;
 const BACK_LIMIT = 320;
 /** A row of a table, an entry, or a query, or a formula of its own, takes the
  *  room of about this many characters, and a card with any may have this many
@@ -148,8 +151,9 @@ const ROW = 45;
 const FIGURE_LIMIT = 640;
 
 /** The length of one side of a card: the characters of its words, without
- *  Markdown, and its rows of tables, entries, queries, and formulas. */
-function measure(text: string): { characters: number; rows: number } {
+ *  Markdown, its rows of tables, entries, queries, and formulas, and whether
+ *  its words give any figures. */
+function measure(text: string): { characters: number; rows: number; figures: boolean } {
   const words: string[] = [];
   let rows = 0;
   let fence = false;
@@ -177,14 +181,15 @@ function measure(text: string): { characters: number; rows: number } {
     .replace(/[*`\\[\]{}$]/g, "")
     .replace(/\s+/g, " ")
     .trim();
-  return { characters: read.length, rows };
+  return { characters: read.length, rows, figures: /\d/.test(read) };
 }
 
 /** What makes a card too long, if anything does. */
 function tooLong(front: string, back: string): string | null {
   const [f, b] = [measure(front), measure(back)];
-  if (f.characters > FRONT_LIMIT) {
-    return `the front has ${f.characters} characters, over the limit of ${FRONT_LIMIT}`;
+  const frontLimit = f.figures ? FIGURES_FRONT_LIMIT : FRONT_LIMIT;
+  if (f.characters > frontLimit) {
+    return `the front has ${f.characters} characters, over the limit of ${frontLimit}`;
   }
   if (b.characters > BACK_LIMIT) {
     return `the back has ${b.characters} characters, over the limit of ${BACK_LIMIT}`;

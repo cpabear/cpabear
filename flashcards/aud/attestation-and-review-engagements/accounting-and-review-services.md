@@ -6,7 +6,7 @@ chapter: aud-accounting-and-review-services
 title: Assurance by level of service
 section: overview-of-service-levels
 
-Under SSARSs, what assurance and what report does each level of service give: preparation, compilation, and review?
+SSARS services: assurance and report for each
 
 ???
 
@@ -22,7 +22,7 @@ SSARSs cover **nonissuers** only, never issuers.
 title: Lack of independence by service
 section: overview-of-service-levels
 
-A CPA is not independent of a nonissuer client. How does that affect a preparation, a compilation, and a review?
+Not independent: preparation, compilation, review
 
 ???
 
@@ -34,7 +34,7 @@ A CPA is not independent of a nonissuer client. How does that affect a preparati
 title: Engagement letters under SSARSs
 section: overview-of-service-levels
 
-Which of the three SSARS engagements (preparation, compilation, review) require a written engagement letter, and who signs it?
+SSARS engagement letter: which services?
 
 ???
 
@@ -46,7 +46,7 @@ Even a preparation engagement, which has no report, needs one.
 title: Legend on prepared statements
 section: preparation-engagements-ar-c-70
 
-A preparation engagement has no report. What must the financial statements carry instead, and where?
+Preparation engagement: required legend
 
 ???
 
@@ -56,7 +56,7 @@ A statement that **no assurance is provided**, on **each page** of the financial
 title: Preparation without the legend
 section: preparation-engagements-ar-c-70
 
-In a preparation engagement, the accountant cannot put the no-assurance statement on each page. What are the accountant's three choices?
+No-assurance legend impossible: three choices
 
 ???
 
@@ -68,7 +68,7 @@ In a preparation engagement, the accountant cannot put the no-assurance statemen
 title: Omitting disclosures in a preparation
 section: preparation-engagements-ar-c-70
 
-An accountant prepares historical financial statements that omit substantially all disclosures. What two conditions make that acceptable?
+Preparation that omits disclosures: two conditions
 
 ???
 
@@ -81,7 +81,7 @@ Any other known departure from the framework must be disclosed in the statements
 title: Statements from a consulting engagement
 section: statements-prepared-during-a-consulting-engagement-ssars-27
 
-Grizzly Inc. hires a CPA to redesign its budgeting process, and the CPA produces monthly financial statements along the way. Does the preparation standard (AR-C 70) apply?
+Does AR-C 70 cover statements made in consulting?
 
 ???
 
@@ -93,7 +93,7 @@ If preparing the statements were the primary objective, AR-C 70 would apply, wha
 title: Disclosure in a prepared forecast
 section: preparing-prospective-financial-information
 
-Bear Co. asks its CPA to prepare a forecast with no disclosures at all, as the CPA does with Bear's monthly statements. What must the forecast include before the CPA can prepare it?
+Prepared forecast: required disclosure
 
 ???
 
@@ -105,7 +105,7 @@ The other preparation rules carry over: no report, no assurance, and no need to 
 title: Work required in a compilation
 section: compilation-engagements-ar-c-80
 
-What must an accountant do with the financial statements in a compilation, and what work is not required?
+Compilation: work required and not required
 
 ???
 
@@ -117,7 +117,7 @@ Inquiries, analytical procedures, and verifying information are **not** required
 title: Elements of a compilation report
 section: the-compilation-report
 
-What five elements must a compilation report include?
+Compilation report: five elements
 
 ???
 
@@ -131,7 +131,7 @@ What five elements must a compilation report include?
 title: Limits stated in a compilation report
 section: the-compilation-report
 
-A compilation report tells readers its limits. What does it say the accountant did not do, was not required to do, and does not give?
+Compilation report: three limits it states
 
 ???
 
@@ -141,7 +141,7 @@ The accountant **did not audit or review** the statements, **was not required to
 title: Reasons for lacking independence
 section: independence-in-a-compilation
 
-A CPA lacks independence from a compilation client for two reasons and wants the report to mention only one of them. Is that allowed?
+Compilation: disclose only one of two independence problems?
 
 ???
 
@@ -151,7 +151,7 @@ A CPA lacks independence from a compilation client for two reasons and wants the
 title: What a review adds
 section: review-engagements-ar-c-90
 
-What three requirements set a review apart from a compilation?
+Review vs. compilation: three added requirements
 
 ???
 
@@ -163,7 +163,7 @@ What three requirements set a review apart from a compilation?
 title: Evidence in a review
 section: review-engagements-ar-c-90
 
-Where does the evidence in a SSARS review mainly come from, and which four audit steps does a review leave out?
+SSARS review evidence: two main sources
 
 ???
 
@@ -175,7 +175,7 @@ A review does not include obtaining an understanding of internal control, assess
 title: Materiality in a review
 section: review-engagements-ar-c-90
 
-Does the accountant determine materiality in a SSARS review?
+Is materiality determined in a SSARS review?
 
 ???
 
@@ -185,7 +185,7 @@ Does the accountant determine materiality in a SSARS review?
 title: Unexpected differences in a review
 section: review-procedures
 
-In a review, an analytical procedure shows gross margin well below the accountant's expectation. How does the accountant usually follow up?
+SSARS review: following up an unexpected difference
 
 ???
 
@@ -195,7 +195,7 @@ Usually with **further inquiry** of management. The accountant develops the expe
 title: Representation letter in a review
 section: written-representations
 
-In a review of comparative Year 2 and Year 1 statements, which periods must management's representation letter cover, and who usually signs it?
+Two-year review: representation letter covers which years?
 
 ???
 
@@ -207,7 +207,7 @@ A compilation or a preparation engagement needs no representation letter.
 title: Going concern doubt in a review
 section: going-concern-in-a-review
 
-In a review, substantial doubt about going concern remains, and the notes disclose it adequately. What happens to the review report?
+Review report: going concern doubt remains, disclosed
 
 ???
 
@@ -219,7 +219,7 @@ If management's plans alleviate the doubt and disclosure is adequate, an emphasi
 title: Poor going concern disclosure
 section: going-concern-in-a-review
 
-In a review, the notes do not adequately disclose conditions that threaten the entity's ability to continue as a going concern. What conclusion does the accountant give?
+Review conclusion: inadequate going concern disclosure
 
 ???
 
@@ -229,7 +229,7 @@ A **qualified or adverse conclusion**, with the reason in the basis for conclusi
 title: Supplementary information in a review
 section: supplementary-information
 
-A nonissuer adds a schedule of selling expenses to its reviewed statements. When may the accountant give limited assurance on the schedule?
+Review assurance on supplementary schedules: when?
 
 ???
 
@@ -241,7 +241,7 @@ If they were not applied, the accountant gives no opinion, conclusion, or assura
 title: Uncorrected material departure
 section: when-the-statements-are-materially-misstated
 
-Management refuses to correct a material departure from GAAP. How does the accountant's report change in a compilation and in a review?
+Uncorrected material departure: compilation vs. review
 
 ???
 
@@ -254,7 +254,7 @@ In either one, if modifying the report would not communicate the problem adequat
 title: Unsigned representation letter in a review
 section: when-the-statements-are-materially-misstated
 
-In a review, management refuses to sign the representation letter. What report does the accountant issue?
+Review, no representation letter: which report?
 
 ???
 
@@ -264,7 +264,7 @@ In a review, management refuses to sign the representation letter. What report d
 title: Facts discovered after the report date
 section: subsequent-discovery-of-facts
 
-After issuing a review report, an accountant learns of a fact that existed at the report date and might have changed the report. What does the accountant do first, and does the same duty apply to a compilation?
+Fact discovered after a review report: first step
 
 ???
 
@@ -274,7 +274,7 @@ After issuing a review report, an accountant learns of a fact that existed at th
 title: Management will not inform users
 section: subsequent-discovery-of-facts
 
-Compiled or reviewed statements need revision after the report date, but management will not inform the users likely to rely on them. What does the accountant do?
+SSARS: management won't tell users of needed revisions
 
 ???
 

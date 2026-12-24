@@ -6,7 +6,7 @@ chapter: far-statement-of-changes-in-stockholders-equity
 title: Required equity disclosure
 section: what-the-statement-must-show
 
-When an entity presents both a balance sheet and an income statement, what changes in equity must it disclose?
+Changes in equity: what must be disclosed?
 
 ???
 
@@ -18,7 +18,7 @@ A statement of retained earnings alone is not enough. The disclosure is usually 
 title: Shares issued vs. outstanding
 section: reconciling-shares-outstanding
 
-How do shares outstanding differ from shares issued?
+Shares issued vs. outstanding
 
 ???
 
@@ -30,7 +30,9 @@ Buying treasury stock reduces the shares outstanding but not the shares issued. 
 title: Year-end share counts
 section: reconciling-shares-outstanding
 
-Polar Co. starts the year with 40,000 shares issued and outstanding. It issues 5,000 shares, then splits its stock two for one, then buys 6,000 treasury shares. How many shares are issued and outstanding at year-end?
+40,000 shares issued and outstanding. Then 5,000 issued, a two-for-one split, and 6,000 treasury shares bought.
+
+Issued and outstanding now?
 
 ???
 
@@ -44,7 +46,7 @@ Polar Co. starts the year with 40,000 shares issued and outstanding. It issues 5
 title: Stock dividend share base
 section: reconciling-shares-outstanding
 
-A company with treasury stock declares a 10% stock dividend. Is the 10% applied to the shares issued or the shares outstanding?
+Stock dividend: based on shares issued or outstanding?
 
 ???
 
@@ -54,7 +56,9 @@ A company with treasury stock declares a 10% stock dividend. Is the 10% applied 
 title: Stock issuance columns
 section: what-changes-each-column
 
-Bear Co. issues 10,000 shares of \$2 par common stock for \$15 a share. Which columns change, and by how much?
+10,000 shares of \$2 par common stock issued at \$15.
+
+Equity columns that change, and amounts?
 
 ???
 
@@ -66,7 +70,9 @@ Common stock takes the par value (10,000 × \$2), and APIC takes the excess (10,
 title: Treasury reissue entry
 section: what-changes-each-column
 
-Panda Industries holds 1,000 treasury shares that cost \$30,000 and reissues them for \$36,000. Record the reissuance.
+1,000 treasury shares, cost \$30,000, reissued for \$36,000.
+
+Entry?
 
 ???
 
@@ -82,7 +88,7 @@ Total equity rises by the \$36,000 received. The \$6,000 above cost goes to APIC
 title: Dividend declared but not paid
 section: what-changes-each-column
 
-A cash dividend is declared in December, Year 1, and paid in January, Year 2. In which year does it reduce retained earnings?
+Dividend declared Year 1, paid Year 2: retained earnings falls when?
 
 ???
 
@@ -92,7 +98,7 @@ A cash dividend is declared in December, Year 1, and paid in January, Year 2. In
 title: Stock dividend columns
 section: what-changes-each-column
 
-Which columns does a small stock dividend change, which does a large one change, and what happens to total equity?
+Small vs. large stock dividend: equity columns changed
 
 ???
 
@@ -105,7 +111,7 @@ Total equity does not change.
 title: Effect of a stock split
 section: what-changes-each-column
 
-Which dollar amounts in the statement of changes in stockholders' equity does a stock split change?
+Stock split: which equity dollar amounts change?
 
 ???
 
@@ -115,7 +121,7 @@ Which dollar amounts in the statement of changes in stockholders' equity does a 
 title: Preferred vs. bond conversion
 section: conversions-and-retirements
 
-What happens to total equity when preferred stock is converted into common stock, and when bonds are converted into common stock?
+Converting preferred vs. bonds: effect on total equity
 
 ???
 
@@ -128,7 +134,9 @@ Neither appears in the statement of cash flows. Both are disclosed as noncash fi
 title: Bond conversion entry
 section: conversions-and-retirements
 
-Kodiak Corp. converts bonds with a face amount of \$100,000 and an unamortized premium of \$4,000, on their original terms, into 5,000 shares of \$1 par common stock. Record the conversion.
+\$100,000 bonds, unamortized premium \$4,000, converted on original terms into 5,000 shares of \$1 par common.
+
+Entry?
 
 ???
 
@@ -145,7 +153,7 @@ Equity takes over the bonds' \$104,000 carrying amount, and no gain or loss is r
 title: Treasury stock retirement
 section: conversions-and-retirements
 
-Which columns change when treasury stock is retired, and what happens to total equity?
+Treasury stock retired: equity columns that change
 
 ???
 
@@ -157,7 +165,7 @@ Total equity does not change.
 title: Checking the total column
 section: a-complete-statement
 
-In a columnar statement, what two amounts must the ending figure in the Total column equal?
+Equity statement's ending total: two amounts it must equal
 
 ???
 
@@ -170,7 +178,9 @@ Checking both directions is the fastest way to catch a posting error.
 title: Ending retained earnings
 section: the-retained-earnings-column
 
-Beginning retained earnings are \$300,000 and net income \$90,000. The company declared \$25,000 of cash dividends and paid \$20,000 of them. It also recorded a \$10,000 stock dividend. What are ending retained earnings?
+Beginning retained earnings \$300,000, net income \$90,000, cash dividends declared \$25,000 (\$20,000 paid), stock dividend \$10,000.
+
+Ending balance?
 
 ???
 
@@ -182,7 +192,9 @@ Use dividends **declared**, not paid. A stock dividend reduces retained earnings
 title: Prior period adjustment
 section: the-retained-earnings-column
 
-Grizzly Inc. finds that it omitted \$40,000 of depreciation in the prior year. Retained earnings at the start of this year were reported as \$600,000, and the tax rate is 25%. What is the restated opening balance?
+Prior-year depreciation of \$40,000 omitted. Opening retained earnings reported at \$600,000, tax rate 25%.
+
+Restated opening balance?
 
 ???
 
@@ -194,7 +206,7 @@ An error correction adjusts **beginning retained earnings, net of tax**. It does
 title: What adjusts the opening balance
 section: opening-balance-adjustments-in-comparative-statements
 
-Of an error correction, a change in accounting principle, and a change in accounting estimate, which adjust the opening balance of retained earnings?
+Which adjust opening retained earnings: error, new principle, new estimate?
 
 ???
 
@@ -206,7 +218,7 @@ A change in **estimate** never does. It is accounted for prospectively, in the n
 title: Depreciation method change
 section: opening-balance-adjustments-in-comparative-statements
 
-A company changes its depreciation method. Does it adjust the opening balance of retained earnings?
+Depreciation method change: adjust opening retained earnings?
 
 ???
 
@@ -216,7 +228,9 @@ A company changes its depreciation method. Does it adjust the opening balance of
 title: Comparative error correction
 section: opening-balance-adjustments-in-comparative-statements
 
-Koala Co. presents Year 2 and Year 3. In Year 3 it finds that it understated expense by \$20,000 in Year 1 and \$8,000 in Year 2. The tax rate is 25%. How does it correct each?
+Years 2 and 3 presented. Expense understated \$20,000 in Year 1, \$8,000 in Year 2; found in Year 3. Tax rate 25%.
+
+Correction of each?
 
 ???
 
@@ -229,7 +243,9 @@ The adjustment goes to the opening balance of the **earliest period presented**.
 title: Ending AOCI
 section: the-aoci-column
 
-Beginning AOCI is \$20,000. Net of tax, the year has a \$6,000 unrealized gain on AFS debt securities, a \$9,000 translation loss, and a \$2,000 gain reclassified to net income. What is ending AOCI?
+Beginning AOCI \$20,000. Net of tax: unrealized AFS gain \$6,000, translation loss \$9,000, gain reclassified to net income \$2,000.
+
+Ending AOCI?
 
 ???
 
@@ -241,7 +257,9 @@ OCI goes to the AOCI column, never to retained earnings.
 title: Noncontrolling interest rollforward
 section: noncontrolling-interest
 
-A 30% noncontrolling interest begins the year at \$60,000. The subsidiary has net income of \$50,000 and OCI of \$10,000 and pays total dividends of \$20,000. What is the ending balance?
+30% noncontrolling interest, opening \$60,000. Subsidiary: net income \$50,000, OCI \$10,000, dividends \$20,000.
+
+Ending balance?
 
 ???
 
@@ -253,7 +271,7 @@ Dividends the subsidiary pays to the parent are eliminated in consolidation and 
 title: Ties to other statements
 section: connections-to-the-other-statements
 
-For a company with no noncontrolling interest, which amounts in the statement of changes in stockholders' equity must agree with the income statement, the statement of comprehensive income, and the balance sheet?
+Equity statement: amounts that tie to other statements
 
 ???
 
@@ -267,7 +285,7 @@ With a noncontrolling interest, the retained earnings column shows only net inco
 title: Overlap with the cash flow statement
 section: connections-to-the-other-statements
 
-Which rows of the statement of changes in stockholders' equity also appear in the statement of cash flows, and in which section?
+Equity statement rows also in the cash flow statement
 
 ???
 

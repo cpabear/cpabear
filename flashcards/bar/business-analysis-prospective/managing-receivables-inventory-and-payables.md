@@ -6,7 +6,7 @@ chapter: bar-managing-receivables-inventory-and-payables
 title: Four parts of credit policy
 section: managing-receivables
 
-What are the four parts of a company's credit policy?
+Four parts of a credit policy
 
 ???
 
@@ -19,7 +19,9 @@ What are the four parts of a company's credit policy?
 title: Computing the gain from looser credit
 section: analyzing-a-change-in-credit-policy
 
-Looser credit adds \$500,000 of sales at a 30% contribution margin, with 5% bad debts on the new sales. Receivables rise \$100,000, and the company requires a 10% return on its investment in receivables. What is the change in pretax income?
+Sales up \$500,000, 30% contribution margin, 5% bad debts, receivables up \$100,000, 10% required return.
+
+Change in pretax income?
 
 ???
 
@@ -35,7 +37,7 @@ The **investment** in receivables is only the variable cost of the goods sold on
 title: Costs of longer terms for everyone
 section: analyzing-a-change-in-credit-policy
 
-A company lengthens its credit terms for every customer, and sales and contribution margin rise. What two costs must still be charged, and on which receivables?
+Longer credit terms for all customers: two costs
 
 ???
 
@@ -47,7 +49,9 @@ The classic error is to count the contribution margin and the bad debts but leav
 title: Cost of offering a cash discount
 section: analyzing-a-change-in-credit-policy
 
-A company with \$10,000,000 of credit sales offers a 2% discount for early payment. Customers buying 30% of sales take it. What does the discount cost a year?
+Credit sales \$10,000,000. 2% early-payment discount, taken on 30% of sales.
+
+Annual cost of the discount?
 
 ???
 
@@ -59,7 +63,7 @@ Weigh it against the carrying cost and bad debts saved by collecting sooner.
 title: Pledging vs. factoring receivables
 section: financing-with-receivables-factoring-versus-a-line-of-credit
 
-What is the difference between pledging and factoring receivables, and who bears the credit losses in each?
+Pledging vs. factoring receivables
 
 ???
 
@@ -71,7 +75,9 @@ What is the difference between pledging and factoring receivables, and who bears
 title: Effective cost of factoring
 section: financing-with-receivables-factoring-versus-a-line-of-credit
 
-A factor charges a 2% fee on \$12,000,000 of receivables a year and 8% interest on an average advance of \$1,000,000. Factoring saves \$200,000 of credit costs and bad debts. What is its effective annual cost?
+Factor: 2% fee on \$12,000,000, 8% interest on \$1,000,000 advanced. Saves \$200,000 of credit costs.
+
+Effective annual cost?
 
 ???
 
@@ -83,7 +89,9 @@ Leaving out the savings gives 32%, a common error. The reserve the factor holds 
 title: Loan with a compensating balance
 section: financing-with-receivables-factoring-versus-a-line-of-credit
 
-A bank lends at 9% and requires a 10% compensating balance in a non-interest-bearing account. The borrower keeps no other money there. What is the effective rate, and how much must it borrow to have \$90,000 to use?
+Loan at 9%, 10% compensating balance, no other money at the bank.
+
+Effective rate, and loan needed to use \$90,000?
 
 ???
 
@@ -95,7 +103,9 @@ If the borrower would keep that balance at the bank anyway, it costs nothing ext
 title: Discounted loan
 section: financing-with-receivables-factoring-versus-a-line-of-credit
 
-A one-year loan at 8% is discounted (interest is deducted up front) and requires a 12% compensating balance. What is the effective annual rate?
+One-year discounted loan at 8%, 12% compensating balance.
+
+Effective annual rate?
 
 ???
 
@@ -107,7 +117,7 @@ Effective rate is always annual cost ÷ the money the borrower can actually **us
 title: Five Cs of credit
 section: setting-credit-standards-the-five-cs-of-credit
 
-What are the five Cs of credit?
+Five Cs of credit
 
 ???
 
@@ -123,7 +133,9 @@ A spotless payment record shows character, not capacity.
 title: Days sales outstanding in a seasonal business
 section: monitoring-receivables-aging-schedules-and-seasonal-sales
 
-Every customer pays in exactly 30 days, but sales in the last month of the year run at 1.5 times the average daily rate. What does days sales outstanding read at year-end, using average daily sales for the year?
+Customers pay in 30 days; last month's sales ran 1.5 times the year's daily average.
+
+Year-end days sales outstanding?
 
 ???
 
@@ -135,7 +147,9 @@ In a seasonal business, compare receivables with the **recent sales that produce
 title: Face amount of a discounted loan
 section: financing-with-receivables-factoring-versus-a-line-of-credit
 
-Polar Inc. needs \$100,000 to use for one year. Its bank offers a discounted loan at 8% with a 10% compensating balance. What face amount must Polar borrow, and what is the effective rate?
+Polar needs \$100,000 for one year. Discounted loan at 8%, 10% compensating balance.
+
+Face amount and effective rate?
 
 ???
 
@@ -148,7 +162,9 @@ The bank keeps back the interest and the balance, so Polar can use only 82% of t
 title: Investment in added receivables
 section: analyzing-a-change-in-credit-policy
 
-Looser credit standards would raise receivables by \$160,000. The contribution margin ratio is 25%, and the company requires a 12% return on its investment in receivables. What is the annual carrying cost?
+Receivables up \$160,000. Contribution margin ratio 25%, required return 12%.
+
+Annual carrying cost?
 
 ???
 
@@ -158,7 +174,9 @@ Looser credit standards would raise receivables by \$160,000. The contribution m
 title: Deciding whether to loosen credit
 section: analyzing-a-change-in-credit-policy
 
-Looser credit adds \$600,000 of sales at a 25% contribution margin. Bad debts are 4% of the new sales, and carrying the added receivables costs \$14,400 a year. Should the company loosen its standards?
+Looser credit: sales up \$600,000, 25% contribution margin, 4% bad debts, carrying cost \$14,400 a year.
+
+Loosen standards?
 
 ???
 
@@ -168,7 +186,9 @@ Looser credit adds \$600,000 of sales at a 25% contribution margin. Bad debts ar
 title: Economic order quantity
 section: economic-order-quantity
 
-Annual demand is 10,000 units, each order costs \$50, and holding a unit for a year costs \$4. What is the economic order quantity?
+Annual demand 10,000 units, \$50 per order, \$4 a year to hold a unit.
+
+Economic order quantity?
 
 ???
 
@@ -184,7 +204,9 @@ At this quantity, ordering cost **equals** holding cost: 20 orders × \$50 = \$1
 title: Quantity discount on larger orders
 section: economic-order-quantity
 
-A supplier offers 2% off \$500,000 of annual purchases for orders larger than the economic order quantity. The larger orders raise total ordering and holding costs from \$9,000 to \$13,000. Should the company take the offer?
+2% off \$500,000 of purchases for larger orders. Ordering and holding costs rise from \$9,000 to \$13,000.
+
+Take the offer?
 
 ???
 
@@ -196,7 +218,7 @@ The economic order quantity assumes no quantity discounts. When the price depend
 title: How order quantity responds to demand
 section: how-the-eoq-responds-to-change
 
-If annual demand quadruples and other inputs stay the same, what happens to the economic order quantity?
+Demand quadruples: effect on EOQ
 
 ???
 
@@ -208,7 +230,7 @@ A **higher holding cost** lowers it; a lower cost per order also lowers it, whic
 title: Reorder point
 section: reorder-point-and-safety-stock
 
-A company uses 60 units a day. Its supplier takes 8 days to deliver, and it keeps 100 units of safety stock. At what inventory level should it reorder?
+60 units a day, 8-day lead time, 100 units of safety stock: reorder point?
 
 ???
 
@@ -220,7 +242,7 @@ The order size (economic order quantity) does not affect the reorder point.
 title: How much safety stock to hold
 section: reorder-point-and-safety-stock
 
-What rule tells a company when to stop adding safety stock?
+Safety stock: rule for when to stop adding
 
 ???
 
@@ -232,7 +254,7 @@ If a stockout means a lost sale rather than a small rush charge, more safety sto
 title: Just-in-time trade-off
 section: just-in-time
 
-What does a just-in-time inventory system save, and what does it cost in exchange?
+Just-in-time inventory: savings vs. costs
 
 ???
 
@@ -244,7 +266,9 @@ In exchange, it brings **higher ordering costs** and **more exposure to supply d
 title: ABC inventory classes
 section: abc-inventory-control
 
-Item X costs \$500 and sells 200 units a year. Item Y costs \$10 and sells 50,000 units a year. Under ABC analysis, which deserves tighter control?
+ABC analysis. Item X: \$500 cost, 200 units a year. Item Y: \$10 cost, 50,000 units a year.
+
+Which gets tighter control?
 
 ???
 
@@ -256,7 +280,7 @@ Item X costs \$500 and sells 200 units a year. Item Y costs \$10 and sells 50,00
 title: Three ways to borrow on inventory
 section: financing-with-inventory
 
-How do a blanket lien, a trust receipt, and a warehouse receipt differ in what the lender has a claim on or controls?
+Blanket lien vs. trust receipt vs. warehouse receipt
 
 ???
 
@@ -268,7 +292,7 @@ How do a blanket lien, a trust receipt, and a warehouse receipt differ in what t
 title: Lender protection in inventory loans
 section: financing-with-inventory
 
-Among a blanket lien, a trust receipt, and a warehouse receipt, which gives an inventory lender the least protection, which the most, and why?
+Inventory loan types: least vs. most lender protection
 
 ???
 
@@ -279,7 +303,9 @@ Among a blanket lien, a trust receipt, and a warehouse receipt, which gives an i
 title: Orders and costs at the EOQ
 section: economic-order-quantity
 
-Annual demand is 18,000 units, and the economic order quantity is 600. Each order costs \$40, and holding a unit for a year costs \$4. How many orders are placed a year, and what do ordering and holding cost?
+Annual demand 18,000 units, EOQ 600, \$40 per order, \$4 a year to hold a unit.
+
+Orders a year, ordering cost, and holding cost?
 
 ???
 
@@ -289,7 +315,9 @@ Annual demand is 18,000 units, and the economic order quantity is 600. Each orde
 title: Reorder point from annual demand
 section: reorder-point-and-safety-stock
 
-Grizzly Inc. uses 18,000 units a year, evenly over 360 days. Lead time is 6 days, and safety stock is 150 units. What is the reorder point?
+Annual usage 18,000 units over 360 days, lead time 6 days, safety stock 150.
+
+Reorder point?
 
 ???
 
@@ -299,7 +327,7 @@ Grizzly Inc. uses 18,000 units a year, evenly over 360 days. Lead time is 6 days
 title: Cost of skipping a trade discount
 section: the-cost-of-skipping-a-trade-discount
 
-A supplier's terms are 2/10, net 40. What is the simple annual cost of skipping the discount and paying on day 40, using a 360-day year?
+Terms 2/10, net 40, 360-day year: simple annual cost of skipping the discount?
 
 ???
 
@@ -315,7 +343,7 @@ Two traps: the rate per period is 2 ÷ **98**, not 2%, and the period is the 30 
 title: Borrowing to take a discount
 section: the-cost-of-skipping-a-trade-discount
 
-When should a company borrow from its bank to take a supplier's trade discount?
+When to borrow to take a trade discount
 
 ???
 
@@ -327,7 +355,7 @@ Skipping 2/10, net 30 costs about 37% a year, far more than a typical bank line.
 title: Best day to pay a supplier
 section: paying-on-the-right-day
 
-A supplier's terms are 2/10, net 30. On what day should a company pay if it takes the discount, and on what day if it does not?
+Terms 2/10, net 30: best payment day with and without discount
 
 ???
 
@@ -337,7 +365,7 @@ A supplier's terms are 2/10, net 30. On what day should a company pay if it take
 title: Stretching payables
 section: stretching-payables
 
-A company skips a trade discount and pays after the due date. What happens to the formula's cost of skipping the discount, and what does the formula leave out?
+Paying late: effect on the formula cost of a skipped discount
 
 ???
 
@@ -349,7 +377,7 @@ It leaves out the real costs of paying late: late fees, loss of the discount pri
 title: Commercial paper
 section: comparing-short-term-financing-sources
 
-What is commercial paper, how soon does it usually mature, and who can issue it?
+Commercial paper
 
 ???
 
@@ -359,7 +387,7 @@ What is commercial paper, how soon does it usually mature, and who can issue it?
 title: Line of credit vs. revolver
 section: lines-of-credit-and-revolving-credit-agreements
 
-What is the difference between a line of credit and a revolving credit agreement in how firmly the bank is bound?
+Line of credit vs. revolving credit agreement
 
 ???
 
@@ -371,7 +399,7 @@ What is the difference between a line of credit and a revolving credit agreement
 title: Clean-up period
 section: lines-of-credit-and-revolving-credit-agreements
 
-What does a clean-up period on a line of credit require, and what does it show?
+Clean-up period on a line of credit
 
 ???
 
@@ -381,7 +409,9 @@ The borrower must pay the balance down **to zero for 30 to 60 days each year**. 
 title: Trade discount or bank line
 section: the-cost-of-skipping-a-trade-discount
 
-Terms are 1/15, net 45. Kodiak Partners can borrow at 7% with a 15% compensating balance it would not otherwise keep. Should it borrow to take the discount? Use a 365-day year.
+Terms 1/15, net 45. Bank loan at 7%, 15% compensating balance not otherwise kept. 365-day year.
+
+Borrow to take the discount?
 
 ???
 
@@ -394,7 +424,9 @@ Terms are 1/15, net 45. Kodiak Partners can borrow at 7% with a 15% compensating
 title: Factoring to take a trade discount
 section: the-cost-of-skipping-a-trade-discount
 
-A supplier offers 2/10, net 30, and a company's only source of funds is factoring at an effective 9.57% a year. Should it still take the discount?
+Terms 2/10, net 30. Only source of funds: factoring at an effective 9.57% a year.
+
+Take the discount?
 
 ???
 

@@ -6,7 +6,7 @@ chapter: bar-non-financial-and-non-gaap-measures
 title: EBITDA vs. operating cash flow
 section: ebitda
 
-EBITDA is not a substitute for operating cash flow. What three demands on a company's cash does EBITDA ignore?
+Three demands on cash that EBITDA ignores
 
 ???
 
@@ -20,7 +20,9 @@ It is also not a GAAP measure.
 title: EBITDA and Adjusted EBITDA
 section: adjusted-ebitda
 
-Net income is \$150,000 after interest of \$20,000, taxes of \$50,000, depreciation of \$80,000, restructuring of \$40,000, and stock compensation of \$10,000. What are EBITDA and Adjusted EBITDA, which excludes the last two items?
+Net income \$150,000, interest \$20,000, taxes \$50,000, depreciation \$80,000. Excluded: restructuring \$40,000, stock pay \$10,000.
+
+EBITDA and Adjusted EBITDA?
 
 ???
 
@@ -31,7 +33,7 @@ Net income is \$150,000 after interest of \$20,000, taxes of \$50,000, depreciat
 title: EBITDA in a loan covenant
 section: adjusted-ebitda
 
-A loan covenant is based on Adjusted EBITDA. Why must an analyst read how the agreement defines it?
+Adjusted EBITDA covenant: why check its definition?
 
 ???
 
@@ -41,7 +43,7 @@ Because Adjusted EBITDA has **no standard definition**. Management chooses what 
 title: Excluding stock-based compensation
 section: adjusted-ebitda
 
-Why should an analyst question an Adjusted EBITDA that leaves out stock-based compensation?
+Why question Adjusted EBITDA without stock compensation?
 
 ???
 
@@ -51,7 +53,9 @@ Because it **recurs every year** and is a real cost of paying employees. The tes
 title: Net debt and net leverage
 section: net-debt-and-net-leverage
 
-A company has total debt of \$900,000, cash and cash equivalents of \$100,000, and EBITDA of \$400,000. What is its net leverage, and what does paying a cash dividend do to it?
+Total debt \$900,000, cash \$100,000, EBITDA \$400,000.
+
+Net leverage, and effect of paying a cash dividend?
 
 ???
 
@@ -63,7 +67,9 @@ Paying a dividend **raises** it: cash falls, so net debt rises even though nothi
 title: Free cash flow
 section: free-cash-flow-fcf
 
-Cash flow from operations is \$700,000, capital expenditures are \$250,000, and dividends paid are \$100,000. What is free cash flow?
+Operating cash flow \$700,000, capital expenditures \$250,000, dividends paid \$100,000.
+
+Free cash flow?
 
 ???
 
@@ -75,7 +81,9 @@ Dividends are not subtracted. Free cash flow is what is left for debt and equity
 title: Adjusted net income
 section: core-earnings-and-adjusted-net-income
 
-GAAP net income is \$200,000. It includes a \$50,000 pretax gain on a building sale and a \$30,000 pretax restructuring charge, neither expected to recur. The tax rate is 20%. What is adjusted net income?
+Net income \$200,000, after a \$50,000 gain and \$30,000 charge, both pretax and nonrecurring. Tax rate 20%.
+
+Adjusted net income?
 
 ???
 
@@ -87,7 +95,9 @@ Adjustments are made **net of tax**, so the result is still a bottom-line figure
 title: Same-store sales growth
 section: same-store-sales-comparable-store-sales
 
-A chain's sales rose from \$8.0 million to \$9.4 million, including \$1.0 million from stores opened this year. All other stores were open for all of both years. What is same-store sales growth?
+Chain's sales rose from \$8.0 million to \$9.4 million, \$1.0 million from new stores.
+
+Same-store sales growth?
 
 ???
 
@@ -99,7 +109,7 @@ Count only stores open in **both** periods, which isolates organic growth.
 title: Status of same-store sales
 section: same-store-sales-comparable-store-sales
 
-Is same-store sales a non-GAAP financial measure under the SEC's definition when the underlying sales are measured under GAAP?
+SEC: are GAAP-based same-store sales a non-GAAP measure?
 
 ???
 
@@ -111,7 +121,7 @@ Regulation G and Item 10(e) therefore do not apply to it.
 title: Regulation G vs. Item 10(e)
 section: sec-rules-on-non-gaap-measures
 
-When does Regulation G apply to a public company's non-GAAP measure, and when does Item 10(e) of Regulation S-K apply?
+Regulation G vs. Item 10(e)
 
 ???
 
@@ -124,7 +134,7 @@ Both require the most directly comparable GAAP measure and a quantitative reconc
 title: Prominence and purpose in a filing
 section: sec-rules-on-non-gaap-measures
 
-In an SEC filing, how prominently must the comparable GAAP measure be presented, and what must the company explain about the non-GAAP measure?
+SEC filing: prominence of GAAP vs. non-GAAP measure
 
 ???
 
@@ -134,7 +144,7 @@ The GAAP measure needs **equal or greater prominence** than the non-GAAP measure
 title: Limits on non-GAAP liquidity measures
 section: sec-rules-on-non-gaap-measures
 
-In an SEC filing, what charges may a non-GAAP liquidity measure not exclude, and may free cash flow be presented per share?
+SEC: non-GAAP liquidity measure may not exclude what?
 
 ???
 
@@ -146,7 +156,7 @@ A liquidity measure, such as free cash flow, may **not** be presented per share.
 title: Removing a nonrecurring item
 section: sec-rules-on-non-gaap-measures
 
-In an SEC filing, when may a performance measure not remove an item described as non-recurring, infrequent, or unusual?
+SEC: when a "nonrecurring" item can't be excluded
 
 ???
 
@@ -156,7 +166,7 @@ When a similar item is **reasonably likely to recur within two years**, or **occ
 title: Labeling a measure EBITDA
 section: sec-rules-on-non-gaap-measures
 
-A public company adds back restructuring charges and calls the result "EBITDA." What is wrong with that under the SEC staff's view?
+SEC staff: "EBITDA" that adds back restructuring charges
 
 ???
 
@@ -166,7 +176,7 @@ A measure called EBITDA must be calculated **exactly as the acronym says**, star
 title: Placement of non-GAAP measures
 section: sec-rules-on-non-gaap-measures
 
-In an SEC filing, where may a non-GAAP measure not be presented?
+SEC filing: where may a non-GAAP measure not appear?
 
 ???
 
@@ -176,7 +186,7 @@ On the **face of the financial statements** or in the **notes**. Its title also 
 title: Non-GAAP measures in earnings releases
 section: sec-rules-on-non-gaap-measures
 
-An earnings release is furnished to the SEC on Form 8-K rather than filed. Which three Item 10(e) requirements must its non-GAAP measures still meet?
+Form 8-K earnings release: three Item 10(e) requirements
 
 ???
 
@@ -188,7 +198,9 @@ An earnings release is furnished to the SEC on Form 8-K rather than filed. Which
 title: Adjusting for gains and charges
 section: adjustments-that-can-make-a-measure-misleading
 
-Operating income of \$12 million includes a nonrecurring \$4 million gain and a nonrecurring \$3 million charge. Management reports adjusted operating income of \$15 million. What is wrong, and what would be balanced?
+Operating income \$12 million, with a nonrecurring \$4 million gain and \$3 million charge. Reported as adjusted: \$15 million.
+
+Problem and fix?
 
 ???
 
@@ -198,7 +210,7 @@ It is **one-sided**: it adds back the charge but keeps the gain, which can make 
 title: Adjusted revenue based on billings
 section: adjustments-that-can-make-a-measure-misleading
 
-A public company's adjusted revenue counts subscriptions when customers are billed, though GAAP recognizes them ratably over time. Why does the SEC staff object?
+SEC objection to adjusted revenue based on billings
 
 ???
 
@@ -210,7 +222,7 @@ Switching between gross and net revenue, or from the accrual to the cash basis, 
 title: Performance indicators in MD&A
 section: key-performance-indicators-in-mda
 
-When a public company presents a key performance indicator in MD&A, what three disclosures does the SEC generally expect with it?
+SEC: three disclosures with a KPI in MD&A
 
 ???
 
@@ -222,7 +234,9 @@ When a public company presents a key performance indicator in MD&A, what three d
 title: Customer retention rate
 section: common-non-financial-measures
 
-A company began the quarter with 1,000 customers, gained 200 new ones, and ended with 1,050. What is its customer retention rate?
+Customers: 1,000 at the start, 200 gained, 1,050 at the end.
+
+Customer retention rate?
 
 ???
 
@@ -234,7 +248,9 @@ Subtract new customers, because they were not there to retain, and divide by the
 title: Net promoter score
 section: common-non-financial-measures
 
-In a customer survey, 55% are promoters, 30% are neutral, and 15% are detractors. What is the net promoter score?
+Survey: 55% promoters, 30% neutral, 15% detractors.
+
+Net promoter score?
 
 ???
 
@@ -244,7 +260,7 @@ In a customer survey, 55% are promoters, 30% are neutral, and 15% are detractors
 title: Partial vs. total factor productivity
 section: partial-and-total-factor-productivity
 
-How do partial productivity and total factor productivity differ, and at what prices are inputs measured when total factor productivity is compared across two periods?
+Partial vs. total factor productivity
 
 ???
 
@@ -257,7 +273,7 @@ Measure both periods' inputs at the **same prices**, usually the current period'
 title: Balanced scorecard perspectives
 section: the-balanced-scorecard
 
-What are the four perspectives of the balanced scorecard?
+Balanced scorecard: four perspectives
 
 ???
 
@@ -272,7 +288,7 @@ The purpose is balance: strong financial results can hide weakening customer, pr
 title: Classifying scorecard measures
 section: the-balanced-scorecard
 
-Under which balanced scorecard perspective does each measure belong: order fulfillment time, employee training hours, economic value added, and on-time delivery percentage?
+Scorecard perspective: fulfillment time, training hours, EVA, on-time delivery
 
 ???
 
@@ -285,7 +301,7 @@ Under which balanced scorecard perspective does each measure belong: order fulfi
 title: Scorecard cause-and-effect chain
 section: linking-the-perspectives
 
-In what order does the balanced scorecard's cause-and-effect chain run through its four perspectives?
+Balanced scorecard: cause-and-effect order
 
 ???
 
@@ -295,7 +311,7 @@ In what order does the balanced scorecard's cause-and-effect chain run through i
 title: Types of benchmarking
 section: benchmarking
 
-Name the type of benchmarking: a bank compares its own branches, a hotel chain compares its margin with the industry median, and a hospital studies an airline's scheduling.
+Benchmarking type: own branches, industry median, hospital vs. airline scheduling
 
 ???
 
@@ -307,7 +323,9 @@ Name the type of benchmarking: a bank compares its own branches, a hotel chain c
 title: EBITDAR
 section: normalizing-for-lease-accounting
 
-Polar Inc. rents its stores under operating leases costing \$90,000 a year. It has EBITDA of \$300,000 on revenue of \$1,500,000. What EBITDAR margin compares fairly with a competitor that owns its stores?
+Polar Inc.: EBITDA \$300,000, revenue \$1,500,000, operating lease cost \$90,000.
+
+EBITDAR margin?
 
 ???
 
@@ -319,7 +337,7 @@ Operating lease cost reduces EBITDA. The owner's depreciation and interest do no
 title: Net income down, Adjusted EBITDA up
 section: limitations-of-non-gaap-measures
 
-GAAP net income is falling while adjusted EBITDA is rising. What should an analyst examine first, and what is the red flag?
+Net income falling, adjusted EBITDA rising: examine what?
 
 ???
 

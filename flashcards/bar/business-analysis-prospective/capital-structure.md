@@ -6,7 +6,7 @@ chapter: bar-capital-structure
 title: Debt as the cheapest source
 section: sources-of-capital
 
-What two reasons usually make debt a company's cheapest source of capital?
+Two reasons debt is usually the cheapest capital
 
 ???
 
@@ -19,7 +19,9 @@ The catch: each added dollar of debt raises the risk of financial distress, whic
 title: After-tax cost of debt
 section: cost-of-debt-after-tax
 
-Bear Co. has old bonds with a 10% coupon that now trade at a price that yields 8%. Its marginal tax rate is 25%. What is its after-tax cost of debt?
+Old bonds with a 10% coupon now yield 8%. Tax rate 25%.
+
+After-tax cost of debt?
 
 ???
 
@@ -31,7 +33,9 @@ Use the **yield lenders require today**, not the coupon on bonds issued years ag
 title: Cost of equity under CAPM
 section: cost-of-common-equity
 
-The risk-free rate is 4%, the expected market return is 9%, and a company's beta is 1.4. What is its cost of equity under the capital asset pricing model?
+Risk-free rate 4%, market return 9%, beta 1.4.
+
+Cost of equity under CAPM?
 
 ???
 
@@ -43,7 +47,9 @@ The trap is to multiply beta by the full 9% market return. Beta applies to the m
 title: Dividend growth model
 section: cost-of-common-equity
 
-A company just paid a \$2.00 dividend. Dividends grow 5% a year, and the stock trades at \$42. What is the cost of common equity under the dividend growth model?
+Dividend just paid \$2.00, growth 5%, stock price \$42.
+
+Cost of equity, dividend growth model?
 
 ???
 
@@ -57,7 +63,9 @@ $$
 title: New shares vs. retained earnings
 section: cost-of-common-equity
 
-A stock trades at \$40, next year's dividend is \$3.80, and dividends grow 3% a year. Flotation costs on new shares are 5%. What do newly issued shares cost, and why more than retained earnings?
+Stock price \$40, next dividend \$3.80, growth 3%, flotation costs 5%.
+
+Cost of new shares, and why above retained earnings?
 
 ???
 
@@ -69,7 +77,9 @@ Retained earnings cost less (\$3.80 ÷ \$40 + 3% = 12.5%) because they carry **n
 title: Cost of preferred stock
 section: cost-of-preferred-stock
 
-A preferred share pays \$4.50 a year and sells for \$52, with \$2 of issuance costs. The tax rate is 25%. What is the cost of preferred stock?
+Preferred share: \$4.50 annual dividend, \$52 price, \$2 issuance costs. Tax rate 25%.
+
+Cost of preferred stock?
 
 ???
 
@@ -81,7 +91,9 @@ The tax rate is not used. Preferred dividends are not tax-deductible.
 title: Computing WACC
 section: weighted-average-cost-of-capital-wacc
 
-Market values are debt \$3 million, preferred stock \$1 million, and common equity \$6 million. Costs are 8% pretax for debt, 8% for preferred, and 12% for common. The tax rate is 25%. What is WACC?
+Market values: debt \$3 million, preferred \$1 million, common \$6 million. Costs: 8% pretax, 8%, 12%. Tax rate 25%.
+
+WACC?
 
 ???
 
@@ -97,7 +109,9 @@ Only debt gets a tax adjustment. Use **market value** weights unless the questio
 title: Marginal cost of capital break point
 section: the-marginal-cost-of-capital
 
-Polar Inc. targets 40% debt and 60% common equity and expects \$2,400,000 of retained earnings this year. How much total capital can it raise before its WACC steps up, and why does it step up?
+Target: 40% debt, 60% common equity. Retained earnings \$2,400,000.
+
+Capital raised before WACC steps up, and why it does?
 
 ???
 
@@ -109,7 +123,7 @@ Beyond that, the equity part must come from **new shares**, which cost more than
 title: One hurdle rate for every project
 section: adjusting-for-project-risk
 
-What goes wrong when a company uses its overall WACC as the hurdle rate for projects of every risk level?
+One WACC hurdle rate for every project: what goes wrong?
 
 ???
 
@@ -121,7 +135,7 @@ WACC is the right rate only for a project with about the same risk as the busine
 title: Pure-play method
 section: adjusting-for-project-risk
 
-How does the pure-play method set the discount rate for a project in a new line of business?
+Pure-play method
 
 ???
 
@@ -133,7 +147,9 @@ How does the pure-play method set the discount rate for a project in a new line 
 title: Degree of operating leverage
 section: operating-and-financial-leverage
 
-A company's contribution margin is \$500,000 and its fixed operating costs are \$300,000. What is its degree of operating leverage, and how much does EBIT change if sales rise 10%?
+Contribution margin \$500,000, fixed operating costs \$300,000.
+
+Degree of operating leverage, and EBIT change if sales rise 10%?
 
 ???
 
@@ -145,7 +161,9 @@ A high degree of operating leverage means a large share of operating costs are f
 title: Financial and total leverage
 section: operating-and-financial-leverage
 
-Contribution margin is \$400,000, EBIT is \$160,000, and interest expense is \$60,000. What are the degrees of financial leverage and total leverage?
+Contribution margin \$400,000, EBIT \$160,000, interest \$60,000.
+
+Degrees of financial and total leverage?
 
 ???
 
@@ -156,7 +174,9 @@ Contribution margin is \$400,000, EBIT is \$160,000, and interest expense is \$6
 title: Preferred dividends in financial leverage
 section: financial-leverage-with-preferred-stock
 
-A company pays \$90,000 of preferred dividends, and its tax rate is 25%. What amount goes in the denominator of the degree of financial leverage for them?
+Preferred dividends \$90,000, tax rate 25%.
+
+Amount in the denominator of the degree of financial leverage?
 
 ???
 
@@ -166,7 +186,7 @@ A company pays \$90,000 of preferred dividends, and its tax rate is 25%. What am
 title: New long-term debt and liquidity
 section: solvency-and-liquidity-measures
 
-A company borrows long term and later spends the proceeds on equipment. What happens to its current ratio at first, and then?
+Long-term loan, later spent on equipment: current ratio?
 
 ???
 
@@ -178,7 +198,9 @@ Look at the repayment schedule of new debt, not just its total.
 title: Debt service coverage ratio
 section: debt-service-coverage
 
-EBIT is \$500,000, depreciation and amortization \$100,000, interest \$100,000, and scheduled principal payments \$300,000. Compute the debt service coverage ratio, using EBITDA as cash available.
+EBIT \$500,000, depreciation and amortization \$100,000, interest \$100,000, principal due \$300,000.
+
+Debt service coverage ratio (EBITDA basis)?
 
 ???
 
@@ -190,7 +212,7 @@ Times interest earned is 5.0 for the same company, because it ignores principal.
 title: Three types of loan covenant
 section: loan-covenants
 
-What are the three types of loan covenant?
+Three types of loan covenant
 
 ???
 
@@ -202,7 +224,7 @@ What are the three types of loan covenant?
 title: Broken covenant with payments current
 section: loan-covenants
 
-Kodiak has made every loan payment on time but breaks a financial covenant. What is this called, and what may the lender do?
+Covenant broken, payments current: what is it called?
 
 ???
 
@@ -212,7 +234,7 @@ A **technical default**. The lender may accelerate the loan (make the full balan
 title: Classifying debt after a covenant violation
 section: loan-covenants
 
-A covenant violation at the balance sheet date makes long-term debt callable. How is the debt classified, and what two situations are the exception?
+Debt callable after a covenant violation: classification
 
 ???
 
@@ -225,7 +247,9 @@ As **current**, unless:
 title: EPS indifference point
 section: comparing-debt-and-equity-eps-analysis
 
-A company with no debt can borrow, with \$100,000 of annual interest and 400,000 shares outstanding, or issue stock and have 500,000 shares outstanding. At what EBIT is EPS the same?
+No existing debt. Borrow: \$100,000 interest, 400,000 shares. Or issue stock: 500,000 shares.
+
+EBIT at which EPS is equal?
 
 ???
 
@@ -237,7 +261,7 @@ A company with no debt can borrow, with \$100,000 of annual interest and 400,000
 title: When added debt raises ROE
 section: effects-on-the-financial-statements
 
-When does financing new assets with more debt increase return on equity?
+When does added debt raise return on equity?
 
 ???
 
@@ -249,7 +273,9 @@ Either way, times interest earned falls and net income becomes more variable.
 title: Entry for converting bonds
 section: converting-debt-to-equity
 
-Holders convert bonds with a \$1,000,000 carrying amount, under their original terms, into 40,000 shares of \$1 par common stock with a market price of \$30. Record the conversion.
+Bonds carried at \$1,000,000 convert, under original terms, into 40,000 shares, \$1 par, \$30 market price.
+
+Conversion entry?
 
 ???
 
@@ -265,7 +291,9 @@ The entry uses the bonds' **carrying amount**. There is no gain or loss, and the
 title: EPS effect of converting bonds
 section: converting-debt-to-equity
 
-All of a company's \$1,000,000 of 6% convertible bonds, carried at face value, convert into 50,000 shares. The tax rate is 25%. When does the conversion lower EPS?
+\$1,000,000 of 6% bonds, carried at face, convert into 50,000 shares. Tax rate 25%.
+
+When does conversion lower EPS?
 
 ???
 
@@ -277,7 +305,7 @@ After-tax interest saved is \$60,000 × 75% = \$45,000, or \$0.90 per new share.
 title: Modigliani-Miller propositions
 section: modigliani-miller-and-the-trade-off-theory
 
-What do the Modigliani-Miller propositions conclude about capital structure without taxes, and with corporate taxes?
+Modigliani-Miller: without vs. with corporate taxes
 
 ???
 
@@ -289,7 +317,7 @@ What do the Modigliani-Miller propositions conclude about capital structure with
 title: Trade-off theory
 section: modigliani-miller-and-the-trade-off-theory
 
-Under the trade-off theory, what is weighed against the tax benefit of debt, and where is the optimal capital structure?
+Trade-off theory: what offsets debt's tax benefit?
 
 ???
 
@@ -301,7 +329,7 @@ The optimum is where the marginal benefit of the tax shield **equals** the margi
 title: Pecking order theory
 section: the-pecking-order-theory
 
-Under the pecking order theory, in what order does a company raise money, and why does common stock come where it does?
+Pecking order theory
 
 ???
 

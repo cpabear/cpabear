@@ -6,7 +6,7 @@ chapter: aud-auditing-payables-and-expenses
 title: Duties in the expenditure cycle
 section: controls-in-the-expenditure-cycle
 
-In the expenditure cycle, what does each of these prepare or do: purchasing, receiving, accounts payable, and the treasurer?
+Expenditure cycle: purchasing, receiving, payables, treasurer
 
 ???
 
@@ -19,7 +19,7 @@ In the expenditure cycle, what does each of these prepare or do: purchasing, rec
 title: Three-way match
 section: controls-in-the-expenditure-cycle
 
-Which three documents does accounts payable compare before approving an invoice for payment, and what does each show?
+Three-way match: three documents
 
 ???
 
@@ -33,7 +33,9 @@ All three must agree on items, quantities, and prices.
 title: Billed for more than arrived
 section: controls-in-the-expenditure-cycle
 
-Koala Co. orders 200 units at \$25 each. The receiving report shows 190 units, and the vendor bills for 200. What amount should accounts payable approve?
+Ordered 200 units at \$25. Receiving report shows 190, vendor bills for 200.
+
+Amount to approve?
 
 ???
 
@@ -45,7 +47,7 @@ Pay for the units actually received, after resolving the 10-unit difference with
 title: Canceling supporting documents
 section: controls-in-the-expenditure-cycle
 
-Who cancels the invoice and its supporting documents, when, and what does this prevent?
+Who cancels paid invoice documents, and when?
 
 ???
 
@@ -55,7 +57,7 @@ The **treasurer**, on signing or releasing the payment. Stamping or perforating 
 title: Vendor master file changes
 section: controls-in-the-expenditure-cycle
 
-What control over the vendor master file keeps an employee from setting up a fictitious vendor and paying it?
+Vendor master file control against fictitious vendors
 
 ???
 
@@ -65,7 +67,7 @@ Adding a vendor, or changing its address or bank account, **requires approval**,
 title: Search for unrecorded liabilities
 section: the-search-for-unrecorded-liabilities
 
-What four steps make up the search for unrecorded liabilities?
+Search for unrecorded liabilities: four steps
 
 ???
 
@@ -78,7 +80,7 @@ What four steps make up the search for unrecorded liabilities?
 title: Where the search for liabilities starts
 section: the-search-for-unrecorded-liabilities
 
-Why can't the auditor find an unrecorded liability by sampling the accounts payable ledger?
+Unrecorded liabilities: why not sample the payables ledger
 
 ???
 
@@ -88,7 +90,9 @@ Why can't the auditor find an unrecorded liability by sampling the accounts paya
 title: Entry for an unrecorded liability
 section: the-search-for-unrecorded-liabilities
 
-In February, Polar Inc. pays a \$40,000 legal bill for services received in December. Nothing was accrued. What December 31 adjusting entry does the auditor propose?
+\$40,000 legal bill for December services, paid in February, never accrued.
+
+December 31 adjusting entry?
 
 ???
 
@@ -115,7 +119,7 @@ Confirming payables is most useful when controls are weak, vendor statements are
 title: List used to select vendors
 section: confirming-accounts-payable
 
-From which list does the auditor select vendors for accounts payable confirmations, and why not from the year-end payables listing?
+Selecting vendors to confirm: from which list?
 
 ???
 
@@ -127,7 +131,7 @@ The year-end listing leaves out every vendor with no recorded balance, which is 
 title: Payable vs. receivable confirmations
 section: confirming-accounts-payable
 
-How do confirmations of accounts payable differ from those of accounts receivable in main risk, assertion, and form?
+Payables vs. receivables confirmations
 
 ???
 
@@ -141,7 +145,7 @@ How do confirmations of accounts payable differ from those of accounts receivabl
 title: Vendor statement vs. confirmation
 section: vendor-statements
 
-Why is a vendor's monthly statement weaker evidence than a confirmation from the vendor?
+Why a vendor statement is weaker than a confirmation
 
 ???
 
@@ -151,7 +155,9 @@ The statement is **mailed to the client**, which could alter it or hold back one
 title: Reconciling a vendor statement
 section: vendor-statements
 
-Bear Co. shows \$30,000 owed to a supplier, whose statement shows \$45,000. Bear mailed an \$8,000 check December 29 and has not recorded a \$7,000 invoice for goods shipped FOB shipping point December 30. What should the payable be?
+Bear's payable: books \$30,000, vendor statement \$45,000. In transit: \$8,000 check, unrecorded \$7,000 FOB shipping point purchase.
+
+Correct payable?
 
 ???
 
@@ -163,7 +169,7 @@ Bear owned the goods once they shipped, so the invoice is a misstatement. The ch
 title: Vouching recorded payables
 section: other-procedures-for-payables-and-expenses
 
-Vouching recorded payables to purchase orders, receiving reports, and invoices tests which assertion?
+Vouching recorded payables: which assertion?
 
 ???
 
@@ -173,7 +179,7 @@ Vouching recorded payables to purchase orders, receiving reports, and invoices t
 title: Reviewing the repairs account
 section: other-procedures-for-payables-and-expenses
 
-The auditor reviews repairs expense for capital expenditures. Which assertion does this test?
+Capital items in repairs expense: which assertion?
 
 ???
 
@@ -183,7 +189,7 @@ The auditor reviews repairs expense for capital expenditures. Which assertion do
 title: Data analytic for duplicate payments
 section: testing-expenses
 
-Which fields should match when a data analytic scans a year's disbursements for duplicate payments?
+Duplicate payment analytic: fields to match
 
 ???
 
@@ -193,7 +199,7 @@ Which fields should match when a data analytic scans a year's disbursements for 
 title: Debit balances in accounts payable
 section: debit-balances-in-accounts-payable
 
-The accounts payable listing includes vendors with debit balances. How are they reported?
+Vendor debit balances in payables: how reported
 
 ???
 
@@ -205,7 +211,9 @@ Common causes are a duplicate payment, a payment in advance, or goods returned a
 title: Reclassifying vendor debit balances
 section: debit-balances-in-accounts-payable
 
-Panda Industries' accounts payable listing totals \$290,000 after netting \$15,000 of vendor debit balances. What should Panda report?
+Accounts payable \$290,000, net of \$15,000 of vendor debit balances.
+
+Correct amounts to report?
 
 ???
 
@@ -217,7 +225,7 @@ Netting understates both the liability and the asset.
 title: Finding purchase commitments
 section: purchase-commitments
 
-A purchase commitment leaves no trace in the payables records. What four other places does the auditor look for one?
+Finding purchase commitments: four places to look
 
 ???
 
@@ -232,7 +240,9 @@ The auditor may also confirm the terms of significant contracts with the vendors
 title: Auditing a purchase commitment at year-end
 section: purchase-commitments
 
-Kodiak has a firm, noncancelable, unhedged commitment to buy 5,000 units of inventory at \$12. At year-end the market price is \$10. What should the auditor expect in the financial statements? What if the price had risen instead?
+Firm, noncancelable, unhedged commitment: 5,000 units at \$12. Year-end market price \$10.
+
+Expected reporting? If the price had risen?
 
 ???
 

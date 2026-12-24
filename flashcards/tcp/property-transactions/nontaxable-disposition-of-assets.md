@@ -6,7 +6,7 @@ chapter: tcp-nontaxable-disposition-of-assets
 title: Property that qualifies as like-kind
 section: qualifying-property
 
-Which of these business or investment trades can be a like-kind exchange: a U.S. office building for U.S. farmland, one delivery truck for another, U.S. land for foreign land, one cryptocurrency for another?
+Which is like-kind: office for farmland, trucks, U.S. for foreign land, crypto?
 
 ???
 
@@ -18,7 +18,9 @@ Personal property and digital assets never qualify, and U.S. real property is no
 title: Netting liabilities and cash as boot
 section: boot
 
-In a like-kind exchange, Sam receives \$20,000 of cash, the other party assumes Sam's \$100,000 mortgage, and Sam assumes a \$130,000 mortgage. How much boot does Sam receive?
+Like-kind exchange: Sam gets \$20,000 cash, sheds a \$100,000 mortgage, and assumes a \$130,000 mortgage.
+
+Boot received?
 
 ???
 
@@ -30,7 +32,7 @@ Boot received is cash, other property that is not like-kind, and **net** relief 
 title: Boot given in an exchange
 section: boot
 
-In a like-kind exchange of real property, what is the tax result of giving cash as boot, and of giving appreciated stock as boot?
+Like-kind boot given: cash vs. appreciated stock
 
 ???
 
@@ -42,7 +44,9 @@ In a like-kind exchange of real property, what is the tax result of giving cash 
 title: Exchange with cash received
 section: gain-recognition-deferral-and-basis
 
-Jordan exchanges investment land with a \$120,000 basis for a building worth \$250,000 plus \$40,000 of cash. What are the recognized gain and the building's basis?
+Investment land (basis \$120,000) exchanged for a \$250,000 building plus \$40,000 cash.
+
+Recognized gain, and building's basis?
 
 ???
 
@@ -58,7 +62,9 @@ Check: \$250,000 FMV - \$130,000 deferred gain = \$120,000.
 title: Exchange of property at a loss
 section: gain-recognition-deferral-and-basis
 
-Panda Industries exchanges land with a \$180,000 basis for other business land worth \$140,000, with no boot. What loss does it recognize, and what is the new land's basis?
+Business land (basis \$180,000) exchanged for business land worth \$140,000, no boot.
+
+Loss recognized, and new basis?
 
 ???
 
@@ -70,7 +76,7 @@ A taxpayer who wants the loss should sell for cash and buy the replacement separ
 title: Holding period after an exchange
 section: gain-recognition-deferral-and-basis
 
-After a like-kind exchange, when does the holding period start for the replacement real property, and when for boot property received?
+Like-kind holding period: replacement vs. boot property
 
 ???
 
@@ -82,7 +88,9 @@ After a like-kind exchange, when does the holding period start for the replaceme
 title: Exchange with mortgages on both sides
 section: example-4-liabilities-on-both-sides
 
-Priya exchanges a rental building (basis \$150,000, mortgage \$120,000) for a building worth \$300,000 with a \$70,000 mortgage. Each party assumes the other's mortgage. What are Priya's recognized gain and new basis?
+Priya exchanges a rental building (basis \$150,000, mortgage \$120,000) for one worth \$300,000 (mortgage \$70,000).
+
+Gain, and new basis?
 
 ???
 
@@ -98,7 +106,7 @@ Check: \$300,000 - \$150,000 deferred gain = \$150,000.
 title: Related party exchange holding rule
 section: related-party-exchanges
 
-Two siblings make a like-kind exchange. How long must they hold the property received, and what happens if one of them sells too soon?
+Like-kind exchange between siblings: holding rule
 
 ???
 
@@ -110,7 +118,7 @@ Exceptions: a disposition after either party's death, an involuntary conversion,
 title: Deferred exchange deadlines
 section: deferred-starker-exchanges
 
-What two deadlines must a deferred like-kind exchange meet, counted from the transfer of the relinquished property?
+Deferred like-kind exchange: two deadlines
 
 ???
 
@@ -123,7 +131,9 @@ Miss either one, and the transfer is a taxable sale.
 title: Exchange started late in the year
 section: deferred-starker-exchanges
 
-Riley transfers a building on December 10 in a deferred exchange. Riley's return for that year is due April 15, and Riley does not extend it. By what date must the replacement property be received?
+Riley's deferred exchange: transfer December 10, return due April 15, no extension.
+
+Replacement deadline?
 
 ???
 
@@ -135,7 +145,7 @@ Extending the return would give Riley the full 180 days.
 title: Identifying more than one replacement
 section: deferred-starker-exchanges
 
-In a deferred exchange, what two alternative rules limit how many replacement properties a taxpayer may identify?
+Deferred exchange: two limits on properties identified
 
 ???
 
@@ -146,7 +156,7 @@ In a deferred exchange, what two alternative rules limit how many replacement pr
 title: Cash sale followed by a purchase
 section: deferred-starker-exchanges
 
-Reese sells investment land for cash and 30 days later uses all of the cash to buy other investment land. Can Reese defer the gain as a like-kind exchange?
+Reese sells investment land for cash, buys other land 30 days later: like-kind deferral?
 
 ???
 
@@ -158,7 +168,7 @@ In a deferred exchange, a **qualified intermediary** must hold the proceeds, so 
 title: Reverse exchange
 section: reverse-exchanges
 
-In a reverse exchange, who holds title to the parked replacement property, and what must happen within 45 days and within 180 days?
+Reverse exchange: who holds title, and two deadlines
 
 ???
 
@@ -171,7 +181,7 @@ An independent **exchange accommodation titleholder** holds it. Counting from th
 title: Intermediary buying from a relative
 section: related-parties-and-qualified-intermediaries
 
-Harper transfers a low-basis building through a qualified intermediary to an unrelated buyer. The intermediary uses the cash to buy the replacement from Harper's brother, who keeps the money. What is the result for Harper?
+Deferred exchange, replacement bought from Harper's brother for cash: result?
 
 ???
 
@@ -183,7 +193,9 @@ The related party cashed out, which is the same result as a related party swap f
 title: Exchange expenses
 section: exchange-expenses
 
-Bear Co. exchanges land (basis \$150,000) for land worth \$380,000 plus \$25,000 of cash, and pays \$15,000 of commissions and closing costs. What are the realized and recognized gains?
+Land (basis \$150,000) exchanged for land worth \$380,000 plus \$25,000 cash. Expenses \$15,000.
+
+Realized and recognized gains?
 
 ???
 
@@ -198,7 +210,9 @@ Expenses reduce boot, but not below zero. Any left over are added to the new pro
 title: Splitting basis between building and land
 section: allocating-basis-among-properties-received
 
-In a like-kind exchange with no boot, Ursa Security gives up property with a \$200,000 basis and receives a building worth \$300,000 and its land, worth \$100,000. How much of the basis is depreciable?
+Like-kind exchange, no boot: property with a \$200,000 basis for a \$300,000 building and its \$100,000 land.
+
+Depreciable basis?
 
 ???
 
@@ -208,7 +222,7 @@ In a like-kind exchange with no boot, Ursa Security gives up property with a \$2
 title: Events that are involuntary conversions
 section: the-rule
 
-What four events count as an involuntary conversion?
+Involuntary conversion: four events
 
 ???
 
@@ -223,7 +237,7 @@ The threat must be real: the owner has been notified or has reasonable grounds t
 title: Mandatory vs. elective deferral
 section: the-rule
 
-Is deferral mandatory or elective for a like-kind exchange, and for the gain on proceeds of an involuntary conversion?
+Is deferral mandatory: like-kind exchange vs. involuntary conversion?
 
 ???
 
@@ -235,7 +249,9 @@ Is deferral mandatory or elective for a like-kind exchange, and for the gain on 
 title: Condemned building replaced in kind
 section: direct-conversion-versus-proceeds-received
 
-A city condemns Polar Inc.'s building (adjusted basis \$320,000) and gives Polar a replacement building worth \$500,000 instead of cash. What are the gain and the new building's basis?
+City condemns a building (basis \$320,000), gives a replacement worth \$500,000 instead of cash.
+
+Gain, and new basis?
 
 ???
 
@@ -245,7 +261,7 @@ A city condemns Polar Inc.'s building (adjusted basis \$320,000) and gives Polar
 title: Replacement standards and periods
 section: replacement-property-requirements
 
-For an involuntary conversion, what are the replacement standard and period under the general rule, and for condemned real property held for business or investment?
+Involuntary conversion: general rule vs. condemned real property
 
 ???
 
@@ -254,13 +270,15 @@ For an involuntary conversion, what are the replacement standard and period unde
 | Standard | Similar or related in service or use | Like-kind |
 | Period | 2 years | 3 years |
 
-Each period runs from the close of the tax year in which gain is first realized. A principal residence in a federally declared disaster area gets 4 years.
+The second column is for real property held for business or investment. Each period runs from the close of the tax year in which gain is first realized. A principal residence in a federally declared disaster area gets 4 years.
 
 ## conversion-partial-reinvestment
 title: Proceeds partly reinvested
 section: gain-recognition-and-basis
 
-Fire destroys Kodiak Corp.'s warehouse (adjusted basis \$220,000). Insurance pays \$500,000, and Kodiak elects deferral and buys a similar warehouse in time for \$460,000. What are the recognized gain and the new basis?
+Fire destroys a warehouse (basis \$220,000). Insurance \$500,000, similar replacement \$460,000, deferral elected.
+
+Gain, and new basis?
 
 ???
 
@@ -274,7 +292,9 @@ Fire destroys Kodiak Corp.'s warehouse (adjusted basis \$220,000). Insurance pay
 title: Mortgage paid from insurance proceeds
 section: mortgages-and-borrowed-money
 
-An insurer pays \$400,000 for a destroyed building: \$100,000 to the mortgage lender and \$300,000 to the owner. How much must the replacement cost to defer all of the gain, and can the owner borrow to buy it?
+Destroyed building: insurer pays \$100,000 to the lender, \$300,000 to the owner.
+
+Replacement cost to defer all gain, and can the owner borrow?
 
 ???
 
@@ -286,7 +306,9 @@ The test compares total proceeds with the replacement's cost, including borrowed
 title: Large shortfall in reinvestment
 section: example-7-unreinvested-proceeds-exceed-the-gain
 
-A storm destroys Morgan's rental property (adjusted basis \$140,000). Insurance pays \$200,000, and Morgan spends \$120,000 on similar property. What are the recognized gain and the new basis?
+Storm destroys Morgan's rental (basis \$140,000). Insurance \$200,000, similar property bought for \$120,000.
+
+Gain, and new basis?
 
 ???
 
@@ -298,7 +320,9 @@ Nothing is deferred, so the new basis is simply cost.
 title: Counting the replacement period
 section: timing-of-the-replacement-and-the-election
 
-Fire destroys Polar Inc.'s factory in November, Year 1. The insurer pays more than the adjusted basis in February, Year 2. Polar uses a calendar year. When does the replacement period start, and when does it end?
+Fire November, Year 1; insurance gain February, Year 2 (calendar year).
+
+Replacement period?
 
 ???
 
@@ -310,7 +334,7 @@ In a condemnation, it can start earlier, when condemnation was first threatened.
 title: Replacement that falls short
 section: timing-of-the-replacement-and-the-election
 
-An owner elects to defer an involuntary conversion gain. In a later year, the owner buys replacement property that costs less than the proceeds. In which year is the resulting gain taxed?
+Conversion gain deferred, replacement falls short: taxed in which year?
 
 ???
 
@@ -320,7 +344,7 @@ An owner elects to defer an involuntary conversion gain. In a later year, the ow
 title: Replacement bought from a related party
 section: replacement-property-from-a-related-party
 
-Which three kinds of taxpayers generally cannot defer an involuntary conversion gain if they buy the replacement property from a related person?
+Involuntary conversion, related-party replacement: three barred taxpayers
 
 ???
 
@@ -334,7 +358,9 @@ The exception is property the related person itself bought from an unrelated per
 title: Qualified opportunity fund deferral
 section: qualified-opportunity-fund-deferral
 
-In a year after 2026, Casey sells stock for \$500,000 at a \$200,000 capital gain. How much must go into a qualified opportunity fund to defer all of the gain, and how much is taxed after a 5-year holding?
+After 2026, stock sold for \$500,000 at a \$200,000 gain.
+
+Opportunity fund: amount to defer it all, and gain taxed after 5 years?
 
 ???
 
@@ -346,7 +372,9 @@ In a year after 2026, Casey sells stock for \$500,000 at a \$200,000 capital gai
 title: Destroyed principal residence
 section: a-framework-for-reviewing-transactions
 
-A single owner's home (adjusted basis \$100,000) is destroyed, and insurance pays \$500,000. The owner qualifies for the full \$250,000 home sale exclusion. How much must be reinvested to defer the remaining gain?
+Single owner's home (basis \$100,000) destroyed, insurance \$500,000, full \$250,000 exclusion.
+
+Reinvestment to defer the remaining gain?
 
 ???
 
@@ -358,7 +386,7 @@ Of the \$400,000 realized gain, \$250,000 is excluded and \$150,000 can be defer
 title: Rental from an exchange turned home
 section: a-framework-for-reviewing-transactions
 
-A client receives a rental house in a like-kind exchange and later makes it a principal residence. What extra waiting period applies before a sale can qualify for the home sale exclusion?
+Like-kind rental turned home: wait for the sale exclusion
 
 ???
 

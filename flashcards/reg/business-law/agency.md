@@ -6,7 +6,7 @@ chapter: reg-agency
 title: Capacity and consideration in an agency
 section: formation-of-an-agency
 
-To form an agency, who needs legal capacity, and is consideration required?
+Agency: who needs legal capacity?
 
 ???
 
@@ -30,7 +30,7 @@ Otherwise, an oral agency agreement is generally enough. A written grant of auth
 title: Express vs. implied authority
 section: actual-authority
 
-What are the two types of actual authority, and how do they differ?
+Actual authority: two types
 
 ???
 
@@ -43,7 +43,7 @@ Both come from the principal and both bind the principal.
 title: Source of apparent authority
 section: apparent-authority
 
-An agent with no actual authority tells a vendor, "I am authorized to sign for Panda Industries." Panda has said and done nothing. Does the agent have apparent authority?
+Agent claims authority, principal silent: apparent authority?
 
 ???
 
@@ -53,7 +53,7 @@ An agent with no actual authority tells a vendor, "I am authorized to sign for P
 title: Requirements for ratification
 section: ratification
 
-What four things must be true for a principal to ratify an agent's unauthorized act?
+Ratification: four requirements
 
 ???
 
@@ -66,7 +66,7 @@ What four things must be true for a principal to ratify an agent's unauthorized 
 title: Ratifying without saying so
 section: ratification
 
-An agent signs an unauthorized contract in Panda Industries' name. Panda learns all the material facts, says nothing, and accepts the contract's benefits. Has Panda ratified it?
+Knowingly accepting an unauthorized contract's benefits: ratified?
 
 ???
 
@@ -76,7 +76,7 @@ An agent signs an unauthorized contract in Panda Industries' name. Panda learns 
 title: Third party withdraws before ratification
 section: timing-and-effect-of-ratification
 
-Without authority, an agent signs a contract for Grizzly Inc. on March 1. The third party withdraws on March 8, and Grizzly tries to ratify on March 10. Is there a contract?
+Third party withdraws before Grizzly ratifies: is there a contract?
 
 ???
 
@@ -88,7 +88,7 @@ Once ratification takes effect, though, it binds both sides, whether or not the 
 title: Effect of ratification on the agent
 section: timing-and-effect-of-ratification
 
-After a principal ratifies an unauthorized contract, what is the agent's remaining liability to the third party and to the principal?
+After ratification: agent's liability to third party and principal
 
 ???
 
@@ -98,7 +98,7 @@ After a principal ratifies an unauthorized contract, what is the agent's remaini
 title: Duties an agent owes
 section: the-agents-duties
 
-What five duties does an agent owe the principal?
+Five duties an agent owes the principal
 
 ???
 
@@ -112,7 +112,7 @@ What five duties does an agent owe the principal?
 title: Duties a principal owes
 section: the-principals-duties
 
-What four duties does a principal owe an agent?
+Four duties a principal owes an agent
 
 ???
 
@@ -125,7 +125,9 @@ What four duties does a principal owe an agent?
 title: Amount a principal owes its agent
 section: reimbursement-and-indemnification
 
-An agent signs an authorized contract for an undisclosed principal. The third party collects \$12,000 on it from the agent, who also spent \$700 on authorized travel. How much does the principal owe the agent?
+Agent for an undisclosed principal pays \$12,000 on an authorized contract, plus \$700 of authorized travel.
+
+Principal owes agent?
 
 ???
 
@@ -135,7 +137,7 @@ An agent signs an authorized contract for an undisclosed principal. The third pa
 title: Agent's speeding ticket
 section: reimbursement-and-indemnification
 
-An agent gets a \$200 speeding ticket on a trip for the principal. Must the principal repay the agent?
+Must the principal repay an agent's \$200 speeding ticket from a business trip?
 
 ???
 
@@ -145,7 +147,7 @@ An agent gets a \$200 speeding ticket on a trip for the principal. Must the prin
 title: Contract liability by type of principal
 section: contracts
 
-An agent signs a contract with actual authority. For each type of principal (disclosed, partially disclosed, undisclosed), is the agent also liable to the third party?
+Disclosed, partially disclosed, undisclosed principal: is the agent liable?
 
 ???
 
@@ -161,7 +163,7 @@ The principal is liable in all three cases, because the agent had actual authori
 title: Partially disclosed principal
 section: contracts
 
-What does the third party know when a principal is partially disclosed?
+Partially disclosed principal: what the third party knows
 
 ???
 
@@ -173,7 +175,7 @@ With an undisclosed principal, the third party knows nothing and believes the ag
 title: Authority that binds an undisclosed principal
 section: contracts
 
-Which kind of authority can bind an undisclosed principal, and which cannot?
+Authority that can bind an undisclosed principal
 
 ???
 
@@ -183,7 +185,7 @@ Which kind of authority can bind an undisclosed principal, and which cannot?
 title: Whom the third party may pursue
 section: contracts
 
-A third party learns that the agent it contracted with was acting for an undisclosed principal. Whom may it hold liable?
+Undisclosed principal revealed: who can be held liable?
 
 ???
 
@@ -193,7 +195,7 @@ A third party learns that the agent it contracted with was acting for an undiscl
 title: Agent with no authority at all
 section: contracts
 
-An agent signs a contract in a principal's name with no actual or apparent authority, and the principal does not ratify. Who is liable to the third party, and on what theory?
+No authority, no ratification: who is liable to the third party?
 
 ???
 
@@ -203,7 +205,7 @@ An agent signs a contract in a principal's name with no actual or apparent autho
 title: Respondeat superior
 section: torts
 
-When is an employer liable for an employee's torts under respondeat superior, and does the employee escape liability?
+Respondeat superior: when is the employer liable?
 
 ???
 
@@ -215,7 +217,7 @@ The employee **remains personally liable too**. An employer is generally not lia
 title: Detour vs. frolic
 section: torts
 
-What is the difference between a detour and a frolic, and which one makes the employer liable for the employee's tort?
+Detour vs. frolic: employer's liability
 
 ???
 
@@ -226,7 +228,7 @@ What is the difference between a detour and a frolic, and which one makes the em
 title: Intentional torts by employees
 section: intentional-torts-and-misrepresentations
 
-A Kodiak store guard wrongly detains a shopper suspected of theft. The same week, a Kodiak cashier punches a coworker over a private quarrel during a shift. For which act is Kodiak liable?
+Employer liable: guard's wrongful detention or cashier's private fight?
 
 ???
 
@@ -238,7 +240,7 @@ The cashier acted for purely personal reasons, even though it was during working
 title: Misrepresentation by a nonemployee agent
 section: intentional-torts-and-misrepresentations
 
-An independent sales agent, authorized to sell a principal's goods, lies to a buyer about them. The principal never knew. Is the principal liable?
+Is an unaware principal liable for an independent sales agent's lies?
 
 ???
 
@@ -248,7 +250,7 @@ An independent sales agent, authorized to sell a principal's goods, lies to a bu
 title: Employee vs. contractor for tort liability
 section: employees-and-independent-contractors
 
-An employer answers for an employee's torts but generally not for an independent contractor's. What central question separates the two?
+Employee vs. independent contractor: key test
 
 ???
 
@@ -260,7 +262,7 @@ Supporting factors: who provides the tools, who sets the schedule, and whether p
 title: Liability for an independent contractor's torts
 section: employees-and-independent-contractors
 
-A principal is generally not liable for an independent contractor's torts. What are the three exceptions?
+Principal liable for an independent contractor's torts: three cases
 
 ???
 
@@ -272,7 +274,7 @@ A principal is generally not liable for an independent contractor's torts. What 
 title: Ending an agency early
 section: by-the-parties
 
-A principal revokes an agency before its agreed term is up. Does the revocation work, and what is the consequence?
+Revoking an agency before its term ends: effective?
 
 ???
 
@@ -282,7 +284,7 @@ A principal revokes an agency before its agreed term is up. Does the revocation 
 title: Agency coupled with an interest
 section: by-operation-of-law
 
-What is an agency coupled with an interest, and how does its termination differ from that of other agencies?
+Agency coupled with an interest
 
 ???
 
@@ -294,7 +296,7 @@ The principal **cannot revoke it**, and it survives the principal's death or inc
 title: Notice that an agency has ended
 section: notice-to-third-parties
 
-A principal fires an agent. What notice must the principal give to cut off the agent's apparent authority?
+Fired agent: notice to end apparent authority
 
 ???
 

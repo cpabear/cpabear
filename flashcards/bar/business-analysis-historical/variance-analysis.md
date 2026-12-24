@@ -6,7 +6,7 @@ chapter: bar-variance-analysis
 title: Static vs. flexible budget
 section: the-variance-framework
 
-For what volume is a static budget set, and for what volume is a flexible budget set?
+Static vs. flexible budget
 
 ???
 
@@ -19,7 +19,7 @@ When a company makes fewer units than planned, its variable costs look favorable
 title: Volume vs. flexible budget variance
 section: the-variance-framework
 
-Which two amounts does the sales volume variance compare, and which two does the flexible budget variance compare?
+Sales volume vs. flexible budget variance
 
 ???
 
@@ -30,7 +30,9 @@ Which two amounts does the sales volume variance compare, and which two does the
 title: Splitting an operating income variance
 section: worked-example-polar-inc
 
-A static budget has 5,000 units, contribution margin of \$20 a unit, and fixed costs of \$60,000. The company sells 6,000 units and earns \$52,000. What are the sales volume variance and flexible budget variance in operating income?
+Budget: 5,000 units, \$20 contribution margin, \$60,000 fixed. Actual: 6,000 units, \$52,000 income.
+
+Sales volume and flexible budget variances?
 
 ???
 
@@ -43,7 +45,7 @@ A static budget has 5,000 units, contribution margin of \$20 a unit, and fixed c
 title: Fixed costs in the flexible budget
 section: the-variance-map
 
-Within the relevant range, what is the sales volume variance for fixed costs, and why?
+Sales volume variance for fixed costs
 
 ???
 
@@ -55,7 +57,9 @@ The fixed overhead production volume variance is different: it arises only when 
 title: Step costs in a flexible budget
 section: step-costs-in-the-flexible-budget
 
-A department budgets \$5 a unit plus supervision of \$10,000 up to 4,000 units and \$16,000 above that. The static budget is 3,800 units. It makes 5,000 units at a cost of \$42,000. What is the flexible budget variance?
+Budget: \$5 a unit, plus \$10,000 up to 4,000 units or \$16,000 above. Made 5,000 units for \$42,000.
+
+Flexible budget variance?
 
 ???
 
@@ -67,7 +71,9 @@ Using \$10,000 of supervision would charge the manager for a cost the plan itsel
 title: Parts of the flexible budget variance
 section: worked-example-polar-inc
 
-Bear Co. sold 5,400 units at \$78, with variable cost of \$51 a unit and fixed costs of \$98,000. It had budgeted \$80, \$50, and \$100,000. What is its flexible budget variance in operating income?
+Actual: 5,400 units, price \$78, variable cost \$51, fixed \$98,000. Budget: \$80, \$50, \$100,000.
+
+Flexible budget variance in operating income?
 
 ???
 
@@ -81,7 +87,7 @@ Bear Co. sold 5,400 units at \$78, with variable cost of \$51 a unit and fixed c
 title: Attainable vs. ideal standards
 section: standard-costs
 
-Why are standards usually set at attainable (practical) levels rather than ideal levels?
+Attainable vs. ideal standards
 
 ???
 
@@ -91,7 +97,9 @@ Attainable standards allow for **normal waste, breaks, and machine downtime**. I
 title: Standard quantity allowed
 section: the-standard-cost-card-panda-industries
 
-Panda planned 2,500 units and made 2,200. Each unit's standard is 4 pounds of material. What standard quantity does the materials quantity variance use?
+Planned 2,500 units, made 2,200. Standard: 4 pounds a unit.
+
+Standard quantity in the materials quantity variance?
 
 ???
 
@@ -101,7 +109,9 @@ Panda planned 2,500 units and made 2,200. Each unit's standard is 4 pounds of ma
 title: Standard hours with work in process
 section: output-measured-in-equivalent-units
 
-A department began with 200 units, 50% converted, completed 1,000, and ended with 100 units, 40% converted. The standard is 2 labor hours a unit. What standard hours are allowed for the period?
+Beginning 200 units, 50% converted. Completed 1,000. Ending 100, 40% converted. Standard: 2 hours a unit.
+
+Standard hours allowed this period?
 
 ???
 
@@ -113,7 +123,9 @@ Using 1,000 completed units would credit the department for last period's work.
 title: Materials price and quantity variances
 section: direct-materials-variances
 
-Bear Co. bought 8,000 pounds at \$4.10 and used 7,500. The standard price is \$4.00, and 7,200 pounds are allowed for actual output. What are the materials price variance at purchase and the materials quantity variance?
+Bought 8,000 pounds at \$4.10, used 7,500. Standard: \$4.00, 7,200 pounds allowed.
+
+Price variance at purchase, and quantity variance?
 
 ???
 
@@ -126,7 +138,7 @@ The quantity variance is priced at **standard**, so market price changes stay ou
 title: Price variance at purchase vs. at use
 section: direct-materials-variances
 
-Is the materials price variance the better control when measured at purchase or at use, and why?
+Materials price variance: measure at purchase or at use?
 
 ???
 
@@ -138,7 +150,9 @@ Measured at use, it uses the quantity **used**, which matches the variance to pr
 title: Entry for materials at standard
 section: direct-materials-variances
 
-Polar Co. buys 5,000 pounds of material on account at \$1.90. The standard price is \$2.00, and the price variance is recorded at purchase. Record the purchase.
+Bought 5,000 pounds on account at \$1.90. Standard price \$2.00, variance recorded at purchase.
+
+Purchase entry?
 
 ???
 
@@ -154,7 +168,9 @@ Raw Materials goes in at standard cost, and the liability at the actual price. A
 title: Labor rate and efficiency variances
 section: direct-labor-variances
 
-A crew worked 2,100 hours at \$19. The standard rate is \$20, and 2,000 hours are allowed for actual output. What are the labor rate and labor efficiency variances?
+Worked 2,100 hours at \$19. Standard: \$20, 2,000 hours allowed.
+
+Labor rate and efficiency variances?
 
 ???
 
@@ -167,7 +183,9 @@ The rate variance uses **actual** hours, and the efficiency variance uses the **
 title: Solving for actual hours
 section: direct-labor-variances
 
-Standard hours allowed are 3,000, the standard rate is \$15, and the labor efficiency variance is \$1,500 favorable. How many hours were actually worked?
+Standard: 3,000 hours at \$15. Labor efficiency variance \$1,500 F.
+
+Actual hours?
 
 ???
 
@@ -177,7 +195,9 @@ Standard hours allowed are 3,000, the standard rate is \$15, and the labor effic
 title: Entry for labor at standard
 section: recording-labor-variances
 
-A crew works 950 hours at \$22. The standard rate is \$20, and 1,000 hours are allowed for actual output. Record direct labor with its variances.
+Worked 950 hours at \$22. Standard: \$20, 1,000 hours allowed.
+
+Direct labor entry with variances?
 
 ???
 
@@ -194,7 +214,7 @@ Work in Process gets standard hours allowed × standard rate, and the liability 
 title: Meaning of variable overhead efficiency
 section: variable-overhead-variances
 
-Variable overhead is applied on labor hours. What does an unfavorable variable overhead efficiency variance tell a manager?
+Unfavorable variable overhead efficiency variance (labor-hour base)
 
 ???
 
@@ -206,7 +226,9 @@ Paying more for supplies and power, or using more of them per hour, shows in the
 title: Variable overhead variances
 section: variable-overhead-variances
 
-Actual variable overhead is \$10,400. The crew worked 2,000 hours, 1,900 are allowed for actual output, and the standard rate is \$5 an hour. What are the variable overhead spending and efficiency variances?
+Actual variable overhead \$10,400. Hours: 2,000 worked, 1,900 allowed. Standard rate \$5 an hour.
+
+Spending and efficiency variances?
 
 ???
 
@@ -219,7 +241,9 @@ The spending variance compares actual cost with the rate times **actual** hours.
 title: Fixed overhead variances
 section: fixed-overhead-variances
 
-Budgeted fixed overhead is \$48,000 on a denominator of 4,000 hours. Actual fixed overhead is \$47,000, and 3,500 hours are allowed for actual output. What are the spending and production volume variances?
+Fixed overhead: budget \$48,000 on 4,000 hours, actual \$47,000. Hours allowed: 3,500.
+
+Spending and production volume variances?
 
 ???
 
@@ -232,7 +256,7 @@ The volume variance never uses actual fixed overhead.
 title: Meaning of the volume variance
 section: fixed-overhead-variances
 
-What does an unfavorable production volume variance signal, and is it an overspending of fixed costs?
+Unfavorable production volume variance: what it signals
 
 ???
 
@@ -244,7 +268,7 @@ Overspending shows in the fixed overhead spending variance.
 title: Effect of the denominator level
 section: the-denominator-level-and-variable-costing
 
-A company sets its fixed overhead rate on practical capacity instead of a lower level of expected demand. Output falls short of both. What happens to the rate and to the unfavorable production volume variance?
+Overhead rate on practical capacity, not expected demand: effect
 
 ???
 
@@ -256,7 +280,7 @@ The spending variance does not change.
 title: Fixed overhead variances in variable costing
 section: the-denominator-level-and-variable-costing
 
-Which fixed overhead variance exists under variable costing, and which does not?
+Variable costing: which fixed overhead variance exists?
 
 ???
 
@@ -266,7 +290,7 @@ Only the **spending (budget) variance** exists. There is **no production volume 
 title: Two-way, three-way, and four-way analysis
 section: two-way-three-way-and-four-way-analysis
 
-Starting from the four overhead variances, which ones combine in a three-way analysis, and which in a two-way analysis?
+Three-way vs. two-way overhead variance analysis
 
 ???
 
@@ -279,7 +303,9 @@ The volume variance stays separate, and unchanged, in every version.
 title: Two-way budget variance
 section: two-way-three-way-and-four-way-analysis
 
-Actual overhead is \$50,000. Budgeted fixed overhead is \$30,000, and the variable rate is \$4 an hour. The crew worked 4,700 hours, and 4,500 are allowed for actual output. What is the two-way budget (controllable) variance?
+Actual overhead \$50,000. Budget: \$30,000 fixed plus \$4 an hour. Hours: 4,700 worked, 4,500 allowed.
+
+Two-way budget variance?
 
 ???
 
@@ -291,7 +317,7 @@ The two-way variance uses **standard hours allowed**. The three-way spending var
 title: Disposing of variances at year-end
 section: disposing-of-variances-at-period-end
 
-At year-end, how are immaterial standard cost variances usually closed, and how are material ones?
+Closing standard cost variances: immaterial vs. material
 
 ???
 
@@ -304,7 +330,9 @@ A materials price variance recorded at purchase is prorated to Raw Materials as 
 title: Income effect of a prorated variance
 section: disposing-of-variances-at-period-end
 
-A \$50,000 unfavorable labor efficiency variance is material. The year's standard labor cost is 10% in work in process, 20% in finished goods, and 70% in cost of goods sold. By how much does it reduce this year's income?
+Material \$50,000 U labor efficiency variance. Standard labor: 10% in WIP, 20% finished goods, 70% COGS.
+
+Reduction in this year's income?
 
 ???
 
@@ -316,7 +344,9 @@ If the variance were immaterial and closed to cost of goods sold, all \$50,000 w
 title: Setup cost variances
 section: variances-for-batch-level-costs
 
-Setups are budgeted at 4 hours per batch of 300 units and \$50 an hour. The plant makes 3,000 units, using 46 setup hours at a cost of \$2,400. What are the setup efficiency and spending variances?
+Standard: 4 setup hours per 300-unit batch, \$50 an hour. Actual: 3,000 units, 46 hours, \$2,400.
+
+Setup efficiency and spending variances?
 
 ???
 
@@ -329,7 +359,9 @@ Smaller batches than planned raise setup hours, so check the batch size before b
 title: Price variance under both timings
 section: direct-materials-variances
 
-Sun Bear Co. bought 10,000 pounds at \$3.10 and used 9,200. The standard price is \$3.00. What is the materials price variance if measured at purchase, and if measured at use?
+Bought 10,000 pounds at \$3.10, used 9,200. Standard price \$3.00.
+
+Materials price variance at purchase, and at use?
 
 ???
 
@@ -342,7 +374,9 @@ The \$80 difference is the price variance on the 800 pounds still in inventory.
 title: Labor rate variance from total payroll
 section: direct-labor-variances
 
-A crew worked 3,900 hours, and total payroll was \$79,950. The standard rate is \$20 an hour, and 4,000 hours are allowed for actual output. What is the labor rate variance?
+Payroll \$79,950 for 3,900 hours. Standard: \$20 an hour, 4,000 hours allowed.
+
+Labor rate variance?
 
 ???
 
@@ -352,7 +386,9 @@ A crew worked 3,900 hours, and total payroll was \$79,950. The standard rate is 
 title: Explaining underapplied fixed overhead
 section: fixed-overhead-variances
 
-Fixed overhead is budgeted at \$60,000 on 12,000 machine hours. Actual fixed overhead is \$61,200, and 11,000 hours are allowed for actual output. How much is underapplied, and which variances explain it?
+Fixed overhead: budget \$60,000 on 12,000 hours, actual \$61,200. Hours allowed: 11,000.
+
+Amount underapplied, and which variances explain it?
 
 ???
 
@@ -365,7 +401,7 @@ Fixed overhead is budgeted at \$60,000 on 12,000 machine hours. Actual fixed ove
 title: Responsibility for fixed overhead variances
 section: fixed-overhead-variances
 
-Both fixed overhead variances are unfavorable. Which one should the production manager answer for, and why not the other?
+Which fixed overhead variance is the production manager's?
 
 ???
 

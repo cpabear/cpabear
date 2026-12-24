@@ -65,7 +65,7 @@ export default function PickerPage({ catalog }: { catalog: FlashcardCatalog }): 
         <PageHead
           section={section.id}
           title="Flashcards"
-          lead="The key ideas of every chapter, a question on the front and its answer on the back. Study a whole section, a few chapters, or just one."
+          lead="The key ideas of every chapter, a term or a short question on the front and its answer on the back. Study a whole section, a few chapters, or just one."
         />
         <SectionTabs
           current={section.id}

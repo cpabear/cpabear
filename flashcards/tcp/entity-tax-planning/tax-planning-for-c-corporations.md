@@ -6,7 +6,9 @@ chapter: tcp-tax-planning-for-c-corporations
 title: Tax saved by an NOL
 section: net-operating-losses
 
-Bear Co., a C corporation, has a \$900,000 post-2017 net operating loss carryforward and expects \$500,000 of taxable income before the NOL deduction. How much tax does the NOL save this year at 21%?
+C corp: \$900,000 post-2017 NOL carryforward, \$500,000 of income before the NOL, 21% rate.
+
+Tax saved this year?
 
 ???
 
@@ -18,7 +20,9 @@ To use an NOL faster, accelerate income or slow discretionary deductions, as by 
 title: Two limits on an acquired NOL
 section: section-382-planning
 
-After an ownership change, a loss corporation's Section 382 limitation is \$150,000 a year. Its taxable income before the NOL deduction is \$160,000. How much of its post-2017, pre-change NOL can it deduct?
+Section 382 limitation \$150,000. Taxable income before the NOL \$160,000.
+
+Deductible post-2017, pre-change NOL?
 
 ???
 
@@ -28,7 +32,9 @@ After an ownership change, a loss corporation's Section 382 limitation is \$150,
 title: What a target's NOLs save
 section: section-382-planning
 
-A buyer acquires all of Polar Inc., which has \$3,000,000 of NOLs, when its stock is worth \$4,000,000 and the long-term tax-exempt rate is 3%. What is the most tax the NOLs can save a year at 21%?
+Polar Inc. acquired: NOLs \$3,000,000, stock worth \$4,000,000, long-term tax-exempt rate 3%.
+
+Most tax the NOLs save a year at 21%?
 
 ???
 
@@ -38,7 +44,7 @@ A buyer acquires all of Polar Inc., which has \$3,000,000 of NOLs, when its stoc
 title: Paying for a target's NOLs
 section: section-382-planning
 
-A corporation is buying a target with large NOLs, in an ownership change. How should it value the NOLs when it sets the price?
+Valuing a target's NOLs in an ownership change
 
 ???
 
@@ -48,7 +54,7 @@ At the **present value** of the tax saved by the deductions it can actually take
 title: Using an expiring capital loss
 section: capital-loss-carryovers
 
-A C corporation has a net capital loss from Year 1 that it could not carry back. What is the last year it can use the loss, and what two kinds of gain can it plan to recognize by then?
+C corp's Year 1 net capital loss: last year usable, against which gains?
 
 ???
 
@@ -61,7 +67,9 @@ A C corporation has a net capital loss from Year 1 that it could not carry back.
 title: Selling at a gain and buying back
 section: harvesting-gains-without-giving-up-the-investment
 
-A corporation sells stock at an \$80,000 gain to use an expiring capital loss carryforward and buys the same stock back the next day. Does the wash sale rule block the plan?
+Stock sold at an \$80,000 gain to use a capital loss carryforward, bought back the next day.
+
+Does the wash sale rule block this?
 
 ???
 
@@ -73,7 +81,9 @@ A **loss** is disallowed if substantially identical stock is bought within 30 da
 title: Two apportionment formulas compared
 section: apportionment
 
-State A has 20% of a corporation's sales, 70% of its payroll, and 60% of its property. What share of its income does State A tax under an equally weighted three-factor formula, and under a single sales factor?
+State A: 20% of sales, 70% of payroll, 60% of property.
+
+Share of income taxed: equal three-factor vs. single sales factor?
 
 ???
 
@@ -85,7 +95,7 @@ State A has 20% of a corporation's sales, 70% of its payroll, and 60% of its pro
 title: Moving payroll out of a state
 section: apportionment
 
-A corporation plans to move payroll out of a state to cut the income that state taxes. Does the move work under an equally weighted three-factor formula, and under a single sales factor?
+Does moving payroll out cut state tax: three-factor vs. single sales factor?
 
 ???
 
@@ -97,7 +107,9 @@ A corporation plans to move payroll out of a state to cut the income that state 
 title: Throwback vs. throwout
 section: sourcing-sales-for-the-sales-factor
 
-A company ships \$1,000,000 of goods from State A: \$400,000 within State A, \$400,000 to states that tax it, and \$200,000 to a state that cannot. What is State A's sales factor under a throwback rule, and under a throwout rule?
+State A shipments: \$400,000 in state, \$400,000 to states that tax it, \$200,000 to one that cannot.
+
+Sales factor: throwback vs. throwout?
 
 ???
 
@@ -110,7 +122,7 @@ With neither rule, the factor is 40%.
 title: Sourcing sales of services
 section: sourcing-sales-for-the-sales-factor
 
-A consulting firm has its whole staff in State A and customers in 20 states. Which state gets its receipts under the cost-of-performance rule, and which under market-based sourcing?
+Consultants in State A, clients in 20 states: cost of performance vs. market-based sourcing
 
 ???
 
@@ -123,7 +135,7 @@ Most states now use market-based sourcing.
 title: Purpose of a pass-through entity tax
 section: pass-through-entity-taxes
 
-How does a state pass-through entity tax (PTET) election help the individual owners of a partnership or S corporation on their federal returns?
+Pass-through entity tax (PTET): federal benefit
 
 ???
 
@@ -135,7 +147,9 @@ A C corporation has no need for one, since it already deducts its state income t
 title: Timing before a rate increase
 section: the-basic-rule
 
-The corporate rate will rise from 21% to 25% next year. Bear Co. can report \$200,000 of income in either year and pay \$100,000 of expenses in either year. What should it do, and how much tax does it save?
+Corporate rate: 21% now, 25% next year. Movable: \$200,000 of income, \$100,000 of expenses.
+
+Best timing, and tax saved?
 
 ???
 
@@ -150,7 +164,7 @@ It saves **\$12,000**. When rates are going down, do the opposite.
 title: Deducting accrued year-end bonuses
 section: timing-tools
 
-An accrual-method corporation accrues year-end bonuses. When can it deduct a bonus to an unrelated employee, and one to an employee who owns more than 50% of its stock?
+Accrued year-end bonus, deductible when: unrelated employee vs. more-than-50% owner
 
 ???
 
@@ -161,7 +175,9 @@ An accrual-method corporation accrues year-end bonuses. When can it deduct a bon
 title: Installment sale before a rate increase
 section: installment-sales
 
-A C corporation sells investment land at a \$500,000 gain and will collect 20% of the price this year and the rest later. Its rate rises from 21% to 25% next year. How much tax does electing out of the installment method save?
+Corporate installment sale: \$500,000 gain, 20% collected this year. Rate 21% now, 25% next year.
+
+Tax saved by electing out?
 
 ???
 
@@ -173,7 +189,9 @@ The cost is paying that tax years earlier. Electing out also makes sense when a 
 title: 12-month rule for prepaid expenses
 section: prepaid-expenses-and-the-12-month-rule
 
-On November 1, Year 1, a calendar-year corporation pays \$12,000 for a one-year insurance policy that begins February 1, Year 2. How much can it deduct in Year 1?
+Calendar-year corporation pays \$12,000 on November 1, Year 1, for one-year insurance starting February 1, Year 2.
+
+Year 1 deduction?
 
 ???
 
@@ -185,7 +203,9 @@ The cost is capitalized: \$11,000 is deducted in Year 2 and \$1,000 in Year 3.
 title: Bunching corporate charitable gifts
 section: the-corporate-charitable-floor
 
-For tax years beginning after 2025, a corporation has \$1,000,000 of taxable income every year. How much more does it deduct by giving \$60,000 to charity in one year instead of \$30,000 in each of two years?
+Corporation's taxable income: \$1,000,000 a year, after 2025.
+
+Extra deduction: one \$60,000 gift vs. \$30,000 in each of two years?
 
 ???
 
@@ -200,7 +220,7 @@ Bunching meets the floor once instead of twice.
 title: Gifts below the 1% floor
 section: the-corporate-charitable-floor
 
-A corporation's charitable contributions can fall below the 1% floor or above the 10% cap. Which amounts carry forward?
+Corporate gifts below 1% floor vs. above 10% cap: carryforward
 
 ???
 
@@ -211,7 +231,7 @@ A corporation's charitable contributions can fall below the 1% floor or above th
 title: Required annual estimated payment
 section: required-installments
 
-Apart from the annualized method, a corporation that is not a large corporation avoids an estimated tax penalty by paying the lesser of what two amounts, and when can it not use the second?
+Estimated tax, corporation not large: two safe amounts
 
 ???
 
@@ -224,7 +244,9 @@ Each of the four installments is 25% of the lesser amount.
 title: Installments of a large corporation
 section: required-installments
 
-Grizzly Inc., a large corporation, owed \$200,000 last year and expects to owe \$320,000 this year. What are its lowest first and second installments without a penalty, ignoring annualization?
+Large corporation: tax \$200,000 last year, \$320,000 this year.
+
+Lowest first and second installments?
 
 ???
 
@@ -236,7 +258,7 @@ The second is 25% × \$320,000 = \$80,000 plus the \$30,000 the first one fell s
 title: Periods for annualized installments
 section: annualized-income-installment-method
 
-Under the standard periods of the annualized income installment method, how many months of income does a corporation annualize for each of its four installments?
+Corporate annualized income method: months per installment
 
 ???
 
@@ -248,7 +270,9 @@ The cumulative share of the annualized tax due by each date is 25%, 50%, 75%, an
 title: Catching up to regular installments
 section: returning-to-the-regular-installment
 
-A corporation's regular installments are \$40,000. The annualized method let it pay only \$15,000 for each of the first two. The annualized amount for the third is \$130,000. What must it pay?
+Corporate installments: regular \$40,000 each; annualized \$15,000, \$15,000, \$130,000.
+
+Third payment?
 
 ???
 
@@ -260,7 +284,9 @@ The annualized method postpones payments. It does not forgive them.
 title: Contributing property worth less than basis
 section: contributing-property
 
-In a Section 351 transfer, a shareholder contributes only land with a \$100,000 basis and a \$70,000 FMV. What are the corporation's basis in the land and the shareholder's basis in the new stock, and what can an election change?
+Section 351 transfer of land: basis \$100,000, FMV \$70,000.
+
+Land basis, stock basis, and what can an election change?
 
 ???
 
@@ -272,7 +298,9 @@ The shareholder and the corporation can elect the reverse: stock basis drops to 
 title: Getting a current deduction for loss property
 section: contributing-property
 
-A shareholder who owns 85% of a C corporation holds land worth less than its basis and wants the corporation to have its value. How can the shareholder deduct the loss now?
+An 85% shareholder's land is worth less than its basis.
+
+How to deduct the loss now and still give the C corp the value?
 
 ???
 
@@ -284,7 +312,9 @@ Contributing the land defers the loss. Selling it to the corporation disallows t
 title: Section 1244 and later capital contributions
 section: adding-capital-later
 
-Morgan, who is single, paid \$40,000 for Section 1244 stock and later contributed \$10,000 to the corporation's capital without taking new shares. The stock becomes worthless. What is the character of Morgan's \$50,000 loss?
+Morgan, single: \$40,000 of Section 1244 stock, then \$10,000 to capital, no new shares. All worthless.
+
+Character of the \$50,000 loss?
 
 ???
 
@@ -296,7 +326,9 @@ Taking **newly issued shares** for the \$10,000 could have made the whole loss o
 title: Substantially disproportionate redemption
 section: stock-redemptions
 
-Alex owns 50 of a C corporation's 100 shares; an unrelated investor owns the rest. The corporation redeems 20 of Alex's shares. Is the redemption an exchange or a dividend?
+C corp redeems 20 of Alex's 50 shares. An unrelated investor owns the other 50.
+
+Exchange or dividend?
 
 ???
 
@@ -311,7 +343,7 @@ The trap is dividing by the original 100 shares.
 title: Family attribution in redemptions
 section: stock-redemptions
 
-When a redemption is tested for exchange treatment, which family members' stock is attributed to the shareholder, and which close relatives are left out?
+Family attribution in a redemption: which relatives?
 
 ???
 
@@ -323,7 +355,7 @@ If attribution makes the redemption fail every test, the whole amount is a divid
 title: Waiving family attribution
 section: stock-redemptions
 
-A corporation redeems all of a parent's stock while a child stays on as a shareholder. What three conditions let the parent waive family attribution and treat the redemption as a complete termination?
+Waiving family attribution: three conditions
 
 ???
 
@@ -335,7 +367,7 @@ A corporation redeems all of a parent's stock while a child stays on as a shareh
 title: Life insurance and buy-sell agreements
 section: stock-redemptions
 
-A closely held corporation owns insurance on an owner's life to fund its obligation to redeem the owner's stock at death. How do the proceeds affect the stock's estate tax value, and what arrangement avoids the result?
+Insurance proceeds funding a redemption: effect on stock's estate value
 
 ???
 
@@ -347,7 +379,7 @@ A **cross-purchase agreement**, in which the owners insure each other, avoids th
 title: Redemption in partial liquidation
 section: partial-liquidations
 
-A corporation sells one of its two long-held businesses and distributes the proceeds pro rata in redemption of stock. Which shareholders can treat the redemption as an exchange, and why can a pro rata one qualify?
+Partial liquidation: who gets exchange treatment?
 
 ???
 
@@ -357,7 +389,7 @@ A corporation sells one of its two long-held businesses and distributes the proc
 title: Partial liquidation safe harbor
 section: partial-liquidations
 
-What three things must a corporation do to meet the safe harbor for a partial liquidation?
+Partial liquidation safe harbor: three requirements
 
 ???
 

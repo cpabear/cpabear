@@ -6,7 +6,7 @@ chapter: aud-audit-evidence
 title: Evidence beyond risk assessment
 section: evidence-and-the-flow-of-the-audit
 
-Risk assessment procedures are not enough on their own to support the opinion. What two kinds of further audit procedures supply the rest of the evidence?
+Further audit procedures: two kinds
 
 ???
 
@@ -17,7 +17,7 @@ Risk assessment procedures are not enough on their own to support the opinion. W
 title: Substantive evidence from a prior audit
 section: evidence-from-earlier-audits
 
-How much evidence do last year's substantive procedures usually provide for this year's audit, and what is the exception?
+Last year's substantive evidence: value this year
 
 ???
 
@@ -29,7 +29,7 @@ The exception is a matter that has not changed, such as a legal opinion on an ar
 title: Information produced by the entity
 section: sources-of-audit-evidence
 
-Before using a report prepared by the entity, such as an aged receivables listing, what two things does the auditor evaluate?
+Entity-produced report: two things to evaluate
 
 ???
 
@@ -40,7 +40,7 @@ Before using a report prepared by the entity, such as an aged receivables listin
 title: Evidence from the audit team's own tool
 section: information-generated-using-technology-and-ai
 
-The audit team uses its firm's AI tool to summarize contracts. What must the team do before relying on the summaries as evidence?
+Auditor's own AI tool: three duties
 
 ???
 
@@ -52,7 +52,7 @@ The trap is assuming that information is reliable because software produced it.
 title: Sufficiency vs. appropriateness
 section: sufficiency-and-appropriateness
 
-What is the difference between the sufficiency and the appropriateness of audit evidence?
+Sufficiency vs. appropriateness of evidence
 
 ???
 
@@ -64,7 +64,7 @@ What is the difference between the sufficiency and the appropriateness of audit 
 title: How much evidence is needed
 section: sufficiency-how-much-evidence
 
-What two things increase the quantity of audit evidence the auditor needs?
+Quantity of evidence needed: two things that raise it
 
 ???
 
@@ -77,7 +77,7 @@ There is a limit, though: a larger quantity cannot make up for evidence that is 
 title: Cost of obtaining evidence
 section: persuasive-evidence-and-the-cost-of-obtaining-it
 
-The only procedure that would give sufficient appropriate evidence is very expensive. May the auditor skip it because of its cost?
+Only suitable procedure is costly: may it be skipped?
 
 ???
 
@@ -89,7 +89,7 @@ Cost may decide between two procedures only when both would give evidence of sim
 title: Relevance vs. reliability
 section: appropriateness-relevance-and-reliability
 
-What is the difference between the relevance and the reliability of audit evidence?
+Relevance vs. reliability of audit evidence
 
 ???
 
@@ -103,7 +103,7 @@ Evidence can be one without the other: a customer's confirmation is highly relia
 title: What makes evidence more reliable
 section: appropriateness-relevance-and-reliability
 
-In general, which kind of evidence is more reliable on each of these five factors: source, internal controls, how it was obtained, form, and original vs. copy?
+More reliable evidence: five factors
 
 ???
 
@@ -119,7 +119,7 @@ Each is general guidance, subject to exceptions.
 title: Ranking evidence about cash
 section: appropriateness-relevance-and-reliability
 
-Rank these from most to least reliable as evidence of a cash balance: the controller's oral statement, a confirmation the bank sends directly to the auditor, and a bank statement handed over by the client's staff.
+Rank reliability: oral statement, bank statement, confirmation
 
 ???
 
@@ -131,7 +131,7 @@ Rank these from most to least reliable as evidence of a cash balance: the contro
 title: Authenticating documents
 section: appropriateness-relevance-and-reliability
 
-Is the auditor required to authenticate the documents it uses as evidence?
+Must the auditor authenticate documents?
 
 ???
 
@@ -143,7 +143,7 @@ But if conditions suggest that a document may not be authentic, or that its term
 title: Evidence about a different assertion
 section: evidence-about-one-assertion-cannot-replace-another
 
-The auditor's observation of an inventory count found no problems. Which inventory assertion does that support, and does it reduce the evidence needed for valuation?
+Clean inventory count: assertion? Less valuation evidence?
 
 ???
 
@@ -153,7 +153,7 @@ It supports **existence**, and **no**. Strong evidence about one assertion is ne
 title: Inconsistent evidence
 section: evaluating-evidence-with-skepticism
 
-Evidence from one source is inconsistent with evidence from another. What must the auditor do?
+Inconsistent evidence: auditor's duty
 
 ???
 
@@ -165,7 +165,7 @@ The auditor evaluates evidence whether it corroborates or contradicts management
 title: Evidence that cannot be obtained
 section: evaluating-evidence-with-skepticism
 
-The auditor lacks sufficient appropriate evidence in a material area and cannot obtain more. What is the result?
+Sufficient evidence unobtainable in a material area
 
 ???
 
@@ -175,29 +175,29 @@ A **scope limitation**, which leads to a **qualified opinion or a disclaimer**.
 title: Recalculation vs. reperformance
 section: audit-procedures-for-obtaining-evidence
 
-An auditor (a) recomputes the totals on an inventory listing and (b) redoes the client's bank reconciliation. Which is recalculation and which is reperformance?
+Recalculation vs. reperformance
 
 ???
 
-- **(a) Recalculation:** checking the mathematical accuracy of a document or record.
-- **(b) Reperformance:** independently executing a procedure or control the entity performed.
+- **Recalculation:** checking the mathematical accuracy of a document or record.
+- **Reperformance:** independently executing a procedure or control the entity performed.
 
 ## inspection-vs-observation
 title: Naming the audit procedure
 section: audit-procedures-for-obtaining-evidence
 
-An auditor (a) watches employees open the mail and list the checks received and (b) physically examines a new machine. Which audit procedure is each?
+Observation vs. inspection
 
 ???
 
-- **(a) Observation:** watching a process performed by others.
-- **(b) Inspection:** examining records, documents, or tangible assets.
+- **Observation:** watching a process performed by others.
+- **Inspection:** examining records, documents, or tangible assets.
 
 ## inquiry-alone
 title: Sufficiency of inquiry
 section: inquiry-and-interviews
 
-The controller tells the auditor that all sales are final. Is that inquiry enough evidence that customers have no right of return?
+Controller says all sales are final: enough evidence?
 
 ???
 
@@ -209,7 +209,7 @@ Asking people outside accounting, such as sales staff, often brings out what the
 title: Three means of selecting items
 section: selecting-items-for-testing
 
-What are the three means of selecting items for testing, and what do the results of each describe?
+Three means of selecting items for testing
 
 ???
 
@@ -223,7 +223,9 @@ The auditor may use more than one in the same test.
 title: Balances below a selection cutoff
 section: selecting-items-for-testing
 
-Receivables total \$2,000,000. The auditor confirms every balance over \$50,000, which comes to \$1,500,000, and finds no errors. What does that show about the other \$500,000?
+Receivables \$2,000,000. Balances over \$50,000 all confirmed (\$1,500,000), no errors.
+
+What it shows about the other \$500,000?
 
 ???
 
@@ -235,7 +237,7 @@ If the \$500,000 could hold a material misstatement, the auditor obtains evidenc
 title: Direction of vouching
 section: direction-of-testing-vouching-and-tracing
 
-In vouching, where does the auditor start, where does the test end, and which assertion does it address?
+Vouching: start, end, and assertion tested
 
 ???
 
@@ -245,7 +247,7 @@ It starts with **recorded entries** and goes back to **supporting documents**. I
 title: Direction of tracing
 section: direction-of-testing-vouching-and-tracing
 
-In tracing, where does the auditor start, where does the test end, and which assertion does it address?
+Tracing: start, end, and assertion tested
 
 ???
 
@@ -255,7 +257,7 @@ It starts with **source documents** and goes forward to **recorded entries**. It
 title: Population for unrecorded purchases
 section: direction-of-testing-vouching-and-tracing
 
-An auditor wants to find purchases that Polar Inc. never recorded. Should the sample come from the purchases journal or the receiving reports?
+Unrecorded purchases: sample journal or receiving reports?
 
 ???
 

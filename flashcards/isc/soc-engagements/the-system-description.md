@@ -6,7 +6,7 @@ chapter: isc-the-system-description
 title: Drafting the system description
 section: what-the-description-is-and-who-relies-on-it
 
-Who prepares the system description in a SOC engagement, and why should the service auditor not draft it?
+System description: who prepares it?
 
 ???
 
@@ -18,7 +18,7 @@ A service auditor who drafted it would be assuming a management responsibility a
 title: Answering management's questions
 section: what-the-description-is-and-who-relies-on-it
 
-While drafting its system description, management asks the service auditor whether a vendor is a subservice organization. May the service auditor answer?
+May a service auditor answer questions about the description?
 
 ???
 
@@ -28,7 +28,7 @@ While drafting its system description, management asks the service auditor wheth
 title: Unmodified opinion on the description
 section: what-the-description-is-and-who-relies-on-it
 
-A SOC 2® report has an unmodified opinion on the system description. What does that opinion tell users about whether the controls work?
+Clean opinion on a SOC 2® description: what it says of controls
 
 ???
 
@@ -38,7 +38,7 @@ A SOC 2® report has an unmodified opinion on the system description. What does 
 title: Source of the description criteria
 section: what-the-description-is-and-who-relies-on-it
 
-Where do the criteria for the system description come from in a SOC 1® engagement, and where in a SOC 2® engagement?
+Description criteria source: SOC 1® vs. SOC 2®
 
 ???
 
@@ -49,7 +49,7 @@ Where do the criteria for the system description come from in a SOC 1® engageme
 title: Criteria with no SOC 1® counterpart
 section: what-the-description-is-and-who-relies-on-it
 
-Which three SOC 2® description criteria have no counterpart in the minimum SOC 1® criteria of AT-C section 320?
+Three SOC 2® description criteria SOC 1® lacks
 
 ???
 
@@ -63,7 +63,7 @@ SOC 1® relies instead on management's **control objectives**, which the service
 title: Evaluating control objectives
 section: the-soc-1-criteria-in-at-c-section-320
 
-In a SOC 1® engagement, the service auditor asks whether the control objectives are reasonable in the circumstances. Why is there no such question in a SOC 2® engagement?
+Why judge control objectives for reasonableness only in SOC 1®?
 
 ???
 
@@ -73,7 +73,7 @@ In SOC 1®, **management writes its own control objectives**, so the service aud
 title: Transaction flow in a SOC 1® description
 section: transactions-errors-and-other-events
 
-A draft SOC 1® description follows each class of transactions from initiation to the user entities' reports, but only for items that process cleanly. What is missing?
+SOC 1® description covers only clean items: what is missing?
 
 ???
 
@@ -83,7 +83,7 @@ A draft SOC 1® description follows each class of transactions from initiation t
 title: Events other than transactions
 section: transactions-errors-and-other-events
 
-Polar Co. administers equipment loans for lenders. For its SOC 1® description, which is an event or condition other than a transaction: a borrower's early payoff, or a rate reset when an index moves?
+SOC 1® non-transaction event: early loan payoff or rate reset?
 
 ???
 
@@ -93,7 +93,7 @@ Polar Co. administers equipment loans for lenders. For its SOC 1® description, 
 title: Suitable criteria
 section: suitable-and-available-criteria
 
-Under the attestation standards, what four characteristics make criteria suitable?
+Suitable criteria: four characteristics
 
 ???
 
@@ -108,7 +108,7 @@ The criteria must also be **available** to the intended users.
 title: Statements that fail the criteria
 section: the-soc-2-description-criteria-one-by-one
 
-What three kinds of statements put a SOC 2® description out of accordance with the description criteria?
+SOC 2® description: three kinds of failing statements
 
 ???
 
@@ -120,7 +120,7 @@ What three kinds of statements put a SOC 2® description out of accordance with 
 title: True but incomplete description
 section: the-soc-2-description-criteria-one-by-one
 
-Everything a SOC 2® description says is true, but by oversight it leaves out information likely to be relevant to users' decisions. Is it presented in accordance with the description criteria?
+SOC 2® description true but incomplete by oversight: criteria met?
 
 ???
 
@@ -130,7 +130,7 @@ Everything a SOC 2® description says is true, but by oversight it leaves out in
 title: Commitments to disclose under DC2
 section: dc1-and-dc2-services-commitments-and-requirements
 
-Koala Co. promises every customer 99.9% uptime and promises one customer a custom monthly report. Which promise must its SOC 2® description state under DC2, and may it simply refer readers to the contracts?
+DC2: state 99.9% uptime promised to all, or one customer's custom report? Is citing the contracts enough?
 
 ???
 
@@ -142,7 +142,7 @@ It must actually be stated: referring readers to the contracts does not meet DC2
 title: Components of a system
 section: dc3-system-components-and-boundaries
 
-Under SOC 2® description criterion DC3, what five components make up a system?
+DC3: five components of a system
 
 ???
 
@@ -158,7 +158,7 @@ The specific aspects of these five that are necessary to provide the services ma
 title: Functions outside the boundaries
 section: dc3-system-components-and-boundaries
 
-Invoicing customers is legitimately outside a service organization's system, but users might assume the SOC 2® examination covered it. What must the description do?
+Users may wrongly assume invoicing was covered: SOC 2® description's duty
 
 ???
 
@@ -168,7 +168,7 @@ Invoicing customers is legitimately outside a service organization's system, but
 title: System event vs. system incident
 section: dc4-system-incidents
 
-Under the SOC 2® description criteria, when does a system event become a system incident?
+When a system event becomes a system incident
 
 ???
 
@@ -180,7 +180,7 @@ A system event is any occurrence that could disrupt operations and lead to a fai
 title: Incidents DC4 covers
 section: dc4-system-incidents
 
-Which two kinds of system incidents must a SOC 2® description disclose under DC4?
+DC4: two kinds of incidents to disclose
 
 ???
 
@@ -195,7 +195,7 @@ They are not limited to breaches: an outage that badly misses an availability co
 title: Content of an incident disclosure
 section: dc4-system-incidents
 
-What three things must a SOC 2® description give about each system incident it discloses?
+SOC 2® system incident disclosure: three items
 
 ???
 
@@ -209,7 +209,7 @@ It leaves out detail that would help an attacker.
 title: Effect of disclosing an incident
 section: dc4-system-incidents
 
-A service organization's SOC 2® description fully discloses an incident that a failed control caused. Does the disclosure settle the matter?
+Does disclosing an incident settle the failed control behind it?
 
 ???
 
@@ -219,7 +219,7 @@ A service organization's SOC 2® description fully discloses an incident that a 
 title: Describing a control
 section: dc5-and-dc6-controls-and-cuecs
 
-What four things should a SOC 2® description show about each control?
+SOC 2® description of a control: four things to show
 
 ???
 
@@ -231,7 +231,11 @@ Only controls actually implemented belong in the description.
 title: CUEC vs. user entity responsibility
 section: dc5-and-dc6-controls-and-cuecs
 
-A provider's customers must (a) supply accurate data and (b) remove their own departed users, a control the provider's access design depends on. Which is a complementary user entity control (CUEC)?
+Which is a CUEC?
+
+(a) Customers supply accurate data
+
+(b) Customers remove departed users
 
 ???
 
@@ -243,7 +247,7 @@ A provider's customers must (a) supply accurate data and (b) remove their own de
 title: Carve-out disclosures under DC7
 section: dc7-subservice-organizations
 
-Under the carve-out method, what three things does a SOC 2® description give about a subservice organization?
+SOC 2® carve-out disclosure: three items
 
 ???
 
@@ -257,7 +261,7 @@ It does not give the subservice organization's detailed processing or controls.
 title: Monitoring through a vendor's SOC report
 section: monitoring-a-subservice-organization
 
-Each year Bear Co. obtains its data center operator's SOC 2® report and files it. Is that a monitoring control?
+Bear Co. gets and files a vendor's SOC 2® report: monitoring control?
 
 ???
 
@@ -272,7 +276,7 @@ Each year Bear Co. obtains its data center operator's SOC 2® report and files i
 title: Controls in the cloud
 section: shared-responsibility-with-a-cloud-provider
 
-Kodiak runs its system on infrastructure as a service (IaaS) from a carved-out cloud provider. In its SOC 2® description, whose controls are data center security and operating system patching?
+Kodiak on carved-out IaaS: who controls data center security? OS patching?
 
 ???
 
@@ -285,7 +289,7 @@ Under platform as a service (PaaS), the provider would patch the operating syste
 title: Outsourced activity and DC8
 section: dc8-and-dc9-criteria-not-relevant-and-significant-changes
 
-A carved-out vendor destroys Panda Industries' retired storage drives. May Panda's SOC 2® description say that the criterion on disposing of storage devices is not relevant?
+Does outsourcing drive disposal make its criterion not relevant?
 
 ???
 
@@ -297,7 +301,7 @@ A policy that forbids an activity does not make a criterion irrelevant either. T
 title: Changes during the period
 section: dc8-and-dc9-criteria-not-relevant-and-significant-changes
 
-What must a SOC 2® Type 2 description say about each significant change to the system or controls, and why does a Type 1 description say nothing?
+SOC 2® Type 2: what to say of each significant change
 
 ???
 
@@ -309,7 +313,7 @@ A Type 1 description presents the system as of one date, so an earlier change si
 title: Not relevant vs. not met
 section: not-relevant-versus-not-met
 
-In a SOC 2® engagement, how does a Trust Services criterion that is not relevant differ from one that is not met?
+Trust Services criterion: not relevant vs. not met
 
 ???
 
@@ -322,7 +326,7 @@ Having no controls for a criterion never makes it irrelevant. That is a possible
 title: Criterion only for Type 2
 section: dc8-and-dc9-criteria-not-relevant-and-significant-changes
 
-Which SOC 2® description criterion does a Type 1 description never address, and why?
+Description criterion a SOC 2® Type 1 never addresses
 
 ???
 
@@ -332,7 +336,7 @@ Which SOC 2® description criterion does a Type 1 description never address, and
 title: Billing system and vulnerability scanner
 section: dc3-system-components-and-boundaries
 
-Kodiak's SOC 2® description puts both its customer billing system and the vulnerability scanner its security team runs weekly outside the system's boundaries. Which belongs inside, and why?
+Inside the system boundaries: billing or the security scanner?
 
 ???
 
@@ -344,7 +348,7 @@ Billing can be outside: invoicing is one of the criteria's own examples.
 title: Migration of new customers' data
 section: dc3-system-components-and-boundaries
 
-A separate team with its own tools migrates new customers' data into a hosting company's system. Can the SOC 2® description leave the migration outside the boundaries?
+Can a separate team's data migration be outside SOC 2® boundaries?
 
 ???
 
@@ -354,7 +358,11 @@ A separate team with its own tools migrates new customers' data into a hosting c
 title: Two events to consider under DC4
 section: dc4-system-incidents
 
-Which must a SOC 2® description disclose under DC4: (a) an attack that traffic filtering absorbed with no downtime, or (b) six hours of transactions lost when an engineer whose access should have been removed deleted a database?
+Must DC4 disclose it?
+
+(a) Attack absorbed, no downtime
+
+(b) Database deleted through access overdue for removal
 
 ???
 
@@ -366,7 +374,7 @@ In (a), the controls worked as designed and no commitment was missed, so it ordi
 title: Consent handled by employers
 section: dc8-and-dc9-criteria-not-relevant-and-significant-changes
 
-Panda Industries processes health claims for employers, which collect the personal information and obtain consent. May its SOC 2® description call the criterion on choice and consent (P2.1) not relevant?
+Employers obtain consent: can P2.1 (consent) be not relevant to their processor?
 
 ???
 
@@ -376,7 +384,7 @@ Panda Industries processes health claims for employers, which collect the person
 title: Policy against disclosures
 section: dc8-and-dc9-criteria-not-relevant-and-significant-changes
 
-A company's policy forbids disclosing personal information to third parties. May its SOC 2® description say the criteria on such disclosures are not relevant?
+Does a policy banning disclosures make their criteria not relevant?
 
 ???
 
@@ -386,7 +394,7 @@ A company's policy forbids disclosing personal information to third parties. May
 title: CUECs in a vendor's own report
 section: understanding-the-system-and-its-boundaries
 
-Bear Co. runs its servers in a vendor's data center. The vendor's own SOC 2® report lists CUECs. Who must perform them?
+CUECs in Bear Co.'s data center vendor's report: who performs them?
 
 ???
 
@@ -396,7 +404,7 @@ Bear Co. runs its servers in a vendor's data center. The vendor's own SOC 2® re
 title: Deciding what is inside the boundaries
 section: worked-example-bear-cos-payroll-system
 
-A payroll processor uses a security monitoring (SIEM) tool, an email box where clients report problems, and a system that bills clients. Which are inside its system's boundaries?
+Inside the system boundaries: SIEM tool, problem-report email box, billing?
 
 ???
 
@@ -408,7 +416,7 @@ Billing can stay outside if the description says so.
 title: HR system and the boundaries
 section: worked-example-bear-cos-payroll-system
 
-A service organization's human resources system sends IT a notice when an employee leaves. Is the HR system inside the boundaries of the system it uses to serve customers?
+HR system that notifies IT of departures: inside the system boundaries?
 
 ???
 
@@ -418,7 +426,7 @@ A service organization's human resources system sends IT a notice when an employ
 title: Rolling forward last year's description
 section: managements-process-for-preparing-the-description
 
-Management prepares a SOC 2® description by copying last year's and changing the dates. Which three disclosures is it most likely to get wrong?
+SOC 2® description copied from last year: three likely errors
 
 ???
 
@@ -434,7 +442,7 @@ A weak process calls for more corroboration by the service auditor.
 title: Records outside the logs
 section: records-that-reveal-incidents-and-changes
 
-The accounts payable file shows monthly payments to a hosting company that is not on the vendor list. Which SOC 2® description criterion does this call into question?
+Payments to an unlisted hosting company: description criterion in doubt?
 
 ???
 

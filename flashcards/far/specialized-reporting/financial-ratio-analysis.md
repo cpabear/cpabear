@@ -6,7 +6,9 @@ chapter: far-financial-ratio-analysis
 title: Paying payables: current ratio
 section: current-ratio
 
-Bear Co. has current assets of \$300,000 and current liabilities of \$200,000. It pays \$100,000 of accounts payable in cash. What happens to its current ratio and its working capital?
+Current assets \$300,000, current liabilities \$200,000. Pays \$100,000 of payables in cash.
+
+Effect on current ratio? On working capital?
 
 ???
 
@@ -18,7 +20,7 @@ Paying a current liability with cash raises a current ratio that is above 1.0.
 title: Paying payables: ratio below 1
 section: current-ratio
 
-A company's current ratio is 0.8. Which way does the ratio move if it pays accounts payable with cash, and if it borrows short-term cash?
+Current ratio of 0.8: paying payables vs. short-term borrowing
 
 ???
 
@@ -28,7 +30,7 @@ A company's current ratio is 0.8. Which way does the ratio move if it pays accou
 title: Quick ratio
 section: quick-ratio-acid-test-ratio
 
-What goes in the numerator of the quick (acid-test) ratio, and which two current assets are left out?
+Quick (acid-test) ratio
 
 ???
 
@@ -38,7 +40,7 @@ What goes in the numerator of the quick (acid-test) ratio, and which two current
 title: Operating cash flow ratio
 section: operating-cash-flow-ratio
 
-What is the operating cash flow ratio, and does it use average or ending current liabilities?
+Operating cash flow ratio
 
 ???
 
@@ -52,7 +54,9 @@ $$
 title: Cash ratio
 section: cash-ratio
 
-Polar Co. has cash of \$30,000, marketable securities of \$20,000, net receivables of \$70,000, inventory of \$90,000, and current liabilities of \$100,000. What are its quick ratio and its cash ratio?
+Cash \$30,000, securities \$20,000, receivables \$70,000, inventory \$90,000, current liabilities \$100,000.
+
+Quick and cash ratios?
 
 ???
 
@@ -65,7 +69,7 @@ The cash ratio, the strictest liquidity test, also leaves out receivables.
 title: Receivable turnover
 section: accounts-receivable-turnover
 
-What is the formula for accounts receivable turnover?
+Accounts receivable turnover: formula
 
 ???
 
@@ -79,7 +83,9 @@ Use net **credit** sales, unless the question gives only net sales. A higher num
 title: Days sales outstanding
 section: days-sales-outstanding-dso
 
-Net credit sales are \$900,000. Net accounts receivable were \$80,000 at the beginning of the year and \$100,000 at the end. What is days sales outstanding (DSO)?
+Net credit sales \$900,000. Net receivables \$80,000 at start of year, \$100,000 at end.
+
+Days sales outstanding (DSO)?
 
 ???
 
@@ -89,7 +95,9 @@ Net credit sales are \$900,000. Net accounts receivable were \$80,000 at the beg
 title: Days in inventory
 section: days-in-inventory-dii
 
-Sales are \$800,000 and cost of goods sold is \$500,000. Inventory was \$90,000 at the beginning of the year and \$110,000 at the end. What are inventory turnover and days in inventory?
+Sales \$800,000, cost of goods sold \$500,000. Inventory: \$90,000 beginning, \$110,000 ending.
+
+Turnover and days in inventory?
 
 ???
 
@@ -102,7 +110,9 @@ Inventory turnover uses **cost of goods sold** over **average** inventory. Sales
 title: Days payables outstanding
 section: days-payables-outstanding-dpo
 
-Cost of goods sold for the year is \$365,000, and accounts payable at year-end are \$40,000. What is days payables outstanding (DPO)?
+Annual cost of goods sold \$365,000, year-end accounts payable \$40,000.
+
+Days payables outstanding (DPO)?
 
 ???
 
@@ -114,7 +124,9 @@ DPO uses **ending** accounts payable over daily cost of goods sold. Some texts u
 title: Cash conversion cycle
 section: cash-conversion-cycle-ccc
 
-Days in inventory are 70, days sales outstanding 40, and days payables outstanding 35. What is the cash conversion cycle?
+Days in inventory 70, sales outstanding 40, payables outstanding 35.
+
+Cash conversion cycle?
 
 ???
 
@@ -126,7 +138,7 @@ It runs from paying suppliers to collecting from customers, so the days the comp
 title: Asset turnover ratios
 section: fixed-asset-turnover
 
-How do total asset turnover and fixed asset turnover differ?
+Total asset turnover vs. fixed asset turnover
 
 ???
 
@@ -141,7 +153,7 @@ A low fixed asset turnover may mean too much invested in plant or underused capa
 title: LIFO effect on ratios
 section: inventory-methods-and-the-ratios
 
-When prices are rising and inventory quantities are not falling, ignoring taxes, how do LIFO's inventory turnover, current ratio, and gross profit margin compare with FIFO's?
+Rising prices: LIFO's turnover, current ratio, and margin
 
 ???
 
@@ -155,7 +167,9 @@ The faster turnover comes from the cost flow assumption, not from better invento
 title: LIFO to FIFO turnover
 section: inventory-methods-and-the-ratios
 
-A LIFO company has cost of goods sold of \$610,000 and average inventory of \$80,000. Its LIFO reserve rose from \$10,000 to \$30,000. What is inventory turnover at FIFO?
+LIFO cost of goods sold \$610,000, average inventory \$80,000. LIFO reserve rose from \$10,000 to \$30,000.
+
+FIFO inventory turnover?
 
 ???
 
@@ -168,7 +182,9 @@ A LIFO company has cost of goods sold of \$610,000 and average inventory of \$80
 title: Debt ratios
 section: debt-to-equity-ratio
 
-Total assets are \$1,000,000 and total equity is \$250,000. What are the debt-to-assets ratio and the debt-to-equity ratio?
+Total assets \$1,000,000, total equity \$250,000.
+
+Debt-to-assets and debt-to-equity?
 
 ???
 
@@ -183,7 +199,7 @@ Both use **total liabilities**, not only borrowings.
 title: Equity multiplier
 section: equity-multiplier
 
-What is the equity multiplier, and what does a higher one mean?
+Equity multiplier
 
 ???
 
@@ -197,7 +213,9 @@ A higher multiplier means **more leverage**: more of the assets are financed by 
 title: Times interest earned
 section: times-interest-earned-tie-ratio
 
-Net income is \$140,000, interest expense \$30,000, and income tax expense \$40,000. What is times interest earned?
+Net income \$140,000, interest expense \$30,000, income tax expense \$40,000.
+
+Times interest earned?
 
 ???
 
@@ -209,7 +227,7 @@ The numerator is **EBIT**, not net income: \$140,000 + \$30,000 + \$40,000 = \$2
 title: Profit margins
 section: net-profit-margin
 
-How do gross profit margin and net profit margin differ?
+Gross profit margin vs. net profit margin
 
 ???
 
@@ -220,7 +238,7 @@ How do gross profit margin and net profit margin differ?
 title: ROA and ROE
 section: return-on-equity-roe
 
-What are the formulas for return on assets (ROA) and return on equity (ROE)?
+ROA and ROE: formulas
 
 ???
 
@@ -238,7 +256,9 @@ $$
 title: Return on common equity
 section: return-on-common-equity
 
-Net income is \$230,000, preferred dividends \$30,000, and common dividends \$50,000. Average total equity is \$1,500,000, including \$500,000 of preferred stock. What is return on common equity?
+Net income \$230,000. Dividends: preferred \$30,000, common \$50,000. Average equity \$1,500,000, incl. \$500,000 preferred.
+
+Return on common equity?
 
 ???
 
@@ -250,7 +270,7 @@ Preferred dividends come out of income, and preferred stock comes out of equity.
 title: DuPont components
 section: dupont-analysis
 
-Into what three ratios does the DuPont model break return on equity?
+DuPont model: three ratios that make up ROE
 
 ???
 
@@ -262,7 +282,9 @@ They stand for profitability, asset efficiency, and leverage.
 title: DuPont computation
 section: dupont-analysis
 
-Net income is \$60,000, net sales \$1,200,000, average total assets \$600,000, and average total equity \$240,000. What are the three DuPont components and return on equity?
+Net income \$60,000, net sales \$1,200,000, average assets \$600,000, average equity \$240,000.
+
+DuPont components and ROE?
 
 ???
 
@@ -276,7 +298,7 @@ Net income is \$60,000, net sales \$1,200,000, average total assets \$600,000, a
 title: DuPont effect of a buyback
 section: dupont-analysis
 
-A company borrows to buy back its own shares, with no change in total assets. Ignoring the added interest, which DuPont component changes, and what happens to return on equity?
+Debt-financed buyback, ignoring interest: DuPont effect
 
 ???
 
@@ -286,7 +308,9 @@ The **equity multiplier rises**, because equity is lower, so **ROE rises**. The 
 title: EBITDA computation
 section: ebitda
 
-Net income is \$90,000, interest \$20,000, income taxes \$30,000, and depreciation and amortization \$35,000. What is EBITDA?
+Net income \$90,000, interest \$20,000, income taxes \$30,000, depreciation and amortization \$35,000.
+
+EBITDA?
 
 ???
 
@@ -296,7 +320,9 @@ Net income is \$90,000, interest \$20,000, income taxes \$30,000, and depreciati
 title: Debt to EBITDA
 section: debt-to-ebitda
 
-At year-end, a company has accounts payable of \$60,000, a current portion of long-term debt of \$50,000, and other long-term debt of \$350,000. EBITDA is \$200,000. What is debt-to-EBITDA?
+Accounts payable \$60,000, long-term debt \$350,000 plus a \$50,000 current portion, EBITDA \$200,000.
+
+Debt-to-EBITDA?
 
 ???
 
@@ -308,7 +334,7 @@ The numerator is **interest-bearing debt**, including the current portion. Accou
 title: Price-earnings ratio
 section: price-to-earnings-pe-ratio
 
-What is the price-to-earnings (P/E) ratio, and what does a high one usually signal?
+P/E ratio
 
 ???
 
@@ -322,7 +348,9 @@ A high P/E usually signals that the market **expects strong growth**.
 title: Payout vs. yield
 section: dividend-yield
 
-A stock trades at \$50, with EPS of \$5.00 and common dividends of \$2.00 per share. What are its dividend payout ratio and its dividend yield?
+Stock price \$50, EPS \$5.00, common dividends \$2.00 per share.
+
+Dividend payout ratio and dividend yield?
 
 ???
 
@@ -335,7 +363,7 @@ Same numerator, different denominators.
 title: Effect of a new lease
 section: leases-and-the-ratios
 
-A company with a debt-to-assets ratio of 0.50 and a current ratio of 1.5 signs a five-year office lease. Which way does each ratio move?
+Debt-to-assets 0.50, current ratio 1.5: effect of a five-year lease
 
 ???
 
@@ -345,7 +373,7 @@ A company with a debt-to-assets ratio of 0.50 and a current ratio of 1.5 signs a
 title: Lease type and EBITDA
 section: leases-and-the-ratios
 
-Which lease classification gives a lessee the higher EBITDA, and why?
+Higher lessee EBITDA: operating or finance lease?
 
 ???
 
@@ -355,7 +383,7 @@ A **finance lease**. Its cost is amortization and interest, and EBITDA adds both
 title: Variance direction
 section: variance-analysis-actual-vs-plan
 
-When is a budget variance favorable for revenue, and when for a cost?
+Favorable budget variance: revenue vs. cost
 
 ???
 
@@ -368,7 +396,9 @@ Favorable means only that the variance makes income higher than planned, not tha
 title: Variance computation
 section: example-budget-variance-analysis
 
-Revenue was budgeted at \$400,000 and came in at \$430,000. Costs were budgeted at \$320,000 and came in at \$360,000. What are the revenue, cost, and operating income variances?
+Revenue: \$400,000 budget, \$430,000 actual. Costs: \$320,000 budget, \$360,000 actual.
+
+Revenue, cost, and income variances?
 
 ???
 

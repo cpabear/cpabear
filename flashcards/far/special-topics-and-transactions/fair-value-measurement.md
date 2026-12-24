@@ -6,7 +6,7 @@ chapter: far-fair-value-measurement
 title: Fair value definition
 section: what-fair-value-means
 
-Define fair value.
+Fair value
 
 ???
 
@@ -18,7 +18,7 @@ It is an exit price, not the price to buy the asset, and a forced sale or liquid
 title: Whose assumptions count
 section: what-fair-value-means
 
-Whose assumptions go into a fair value measurement, and how much do the owner's own plans for the asset matter?
+Fair value: whose assumptions count?
 
 ???
 
@@ -28,7 +28,7 @@ Those of **market participants**: independent, knowledgeable buyers and sellers 
 title: Transaction price vs. fair value
 section: transaction-price-and-fair-value
 
-In what four situations may the price paid for an asset not equal its fair value at initial recognition?
+Price paid differs from fair value: four situations
 
 ???
 
@@ -41,7 +41,9 @@ In what four situations may the price paid for an asset not equal its fair value
 title: Liability fair value
 section: the-fair-value-of-a-liability
 
-Cub Entertainment measures its \$1,000,000 face amount of bonds at fair value. Investors trade them actively at 96, and Cub could call them at 103. What is their fair value?
+\$1,000,000 face of bonds payable, actively traded at 96, callable at 103.
+
+Fair value of the liability?
 
 ???
 
@@ -51,7 +53,7 @@ Cub Entertainment measures its \$1,000,000 face amount of bonds at fair value. I
 title: Principal market
 section: principal-market-vs-most-advantageous-market
 
-When does fair value use the principal market's price, and when the most advantageous market's?
+Principal market vs. most advantageous market
 
 ???
 
@@ -61,7 +63,7 @@ If there is a **principal market**, the one with the greatest volume and level o
 title: Transaction vs. transport costs
 section: principal-market-vs-most-advantageous-market
 
-In measuring an asset's fair value, which costs are deducted: transaction costs, transport costs, or both?
+Fair value: deduct transaction costs, transport costs, or both?
 
 ???
 
@@ -73,7 +75,7 @@ Both kinds count in **choosing** the most advantageous market.
 title: Most advantageous market computation
 section: principal-market-vs-most-advantageous-market
 
-An asset trades in two markets, and neither is the principal market. What is its fair value?
+Asset trades in two markets, neither the principal one. Fair value?
 
 | Market | Price | Transaction costs | Transport costs |
 |---|--:|--:|--:|
@@ -88,7 +90,7 @@ An asset trades in two markets, and neither is the principal market. What is its
 title: Highest and best use
 section: highest-and-best-use
 
-What three tests must a use pass to be an asset's highest and best use, and to which assets does the concept apply?
+Highest and best use: three tests
 
 ???
 
@@ -100,7 +102,9 @@ It applies only to **nonfinancial assets**, such as land, buildings, and equipme
 title: Land used as a storage yard
 section: highest-and-best-use
 
-Grizzly Inc. uses land as a storage yard, worth \$800,000 in that use. Zoning permits apartments, and developers would pay \$1,100,000 for it as it stands. Grizzly plans to keep the yard. What is the land's fair value?
+Grizzly's land: \$800,000 as a storage yard, \$1,100,000 to apartment developers (zoning allows). Grizzly will keep the yard.
+
+Fair value?
 
 ???
 
@@ -110,7 +114,9 @@ Grizzly Inc. uses land as a storage yard, worth \$800,000 in that use. Zoning pe
 title: Blockage factor
 section: unit-of-account
 
-Polar Co. holds 200,000 shares of a listed stock that closes at \$30. Selling them all at once would push the price down 5%. What is their fair value?
+200,000 shares of a listed stock closing at \$30. Selling them all at once would cut the price 5%.
+
+Fair value?
 
 ???
 
@@ -120,7 +126,7 @@ Polar Co. holds 200,000 shares of a listed stock that closes at \$30. Selling th
 title: Sale restrictions
 section: unit-of-account
 
-Which restriction on selling a security lowers its fair value: one built into the security, or a lock-up the holder agreed to?
+Which lowers fair value: a security's built-in restriction or a lock-up?
 
 ???
 
@@ -130,7 +136,7 @@ Only the one **built into the security**, because it would pass to any buyer. A 
 title: Three approaches
 section: valuation-approaches
 
-What are the three approaches to measuring fair value, and what does each rest on?
+Three fair value approaches
 
 ???
 
@@ -142,7 +148,7 @@ What are the three approaches to measuring fair value, and what does each rest o
 title: Matching techniques to approaches
 section: valuation-approaches
 
-Which valuation approach does each technique belong to: matrix pricing, market multiples, and option pricing models?
+Valuation approach: matrix pricing, multiples, option pricing
 
 ???
 
@@ -154,7 +160,9 @@ Which valuation approach does each technique belong to: matrix pricing, market m
 title: Expected cash flow
 section: expected-cash-flows
 
-A contract may pay \$10,000 (30% likely), \$30,000 (50%), or \$50,000 (20%) in one year. What cash flow does the expected present value technique discount, before any risk adjustment?
+May pay \$10,000 (30%), \$30,000 (50%), or \$50,000 (20%) in one year.
+
+Expected present value technique: cash flow discounted, before risk adjustment?
 
 ???
 
@@ -166,7 +174,7 @@ Risk is then reflected **once**, either in the discount rate or as a deduction f
 title: Change in technique
 section: using-and-changing-valuation-techniques
 
-A company switches from market multiples to a discounted cash flow model to value an investment. When is that appropriate, and how is it accounted for?
+Switching valuation techniques: when appropriate
 
 ???
 
@@ -176,7 +184,7 @@ When the new measurement is **equally or more representative of fair value**. It
 title: Hierarchy levels
 section: fair-value-hierarchy
 
-What inputs define Level 1, Level 2, and Level 3 of the fair value hierarchy?
+Fair value hierarchy: Levels 1, 2, and 3
 
 ???
 
@@ -188,7 +196,7 @@ What inputs define Level 1, Level 2, and Level 3 of the fair value hierarchy?
 title: Classifying quoted prices and yield curves
 section: fair-value-hierarchy
 
-Quoted prices for similar items, quoted prices for identical items in an inactive market, and yield curves are inputs at which level?
+Fair value level: similar-item prices, inactive markets, yield curves
 
 ???
 
@@ -198,7 +206,7 @@ Quoted prices for similar items, quoted prices for identical items in an inactiv
 title: Level with mixed inputs
 section: fair-value-hierarchy
 
-A measurement uses mostly Level 2 inputs and one significant Level 3 input. How is it classified?
+Mostly Level 2 inputs, one significant Level 3 input: what level?
 
 ???
 
@@ -208,7 +216,7 @@ A measurement uses mostly Level 2 inputs and one significant Level 3 input. How 
 title: Discounted cash flow in the hierarchy
 section: fair-value-hierarchy
 
-At which level is a discounted cash flow measurement?
+Fair value level: discounted cash flows
 
 ???
 
@@ -218,7 +226,7 @@ At which level is a discounted cash flow measurement?
 title: Level 3 disclosures
 section: disclosures
 
-What two extra disclosures do Level 3 measurements require beyond those for Level 2?
+Level 3 measurements: two disclosures beyond Level 2's
 
 ???
 
@@ -231,7 +239,7 @@ Both levels describe the valuation techniques and inputs, and any change in tech
 title: NAV practical expedient
 section: scope-exceptions-and-the-nav-practical-expedient
 
-An investment in a hedge fund with no readily determinable fair value is measured at net asset value per share as a practical expedient. Where is it in the fair value hierarchy?
+Hedge fund at NAV expedient: where in fair value hierarchy?
 
 ???
 
@@ -241,7 +249,7 @@ An investment in a hedge fund with no readily determinable fair value is measure
 title: Fair value option
 section: fair-value-option
 
-How is the fair value option elected, and where do changes in fair value go?
+Fair value option: how elected?
 
 ???
 
@@ -251,7 +259,9 @@ How is the fair value option elected, and where do changes in fair value go?
 title: Own credit risk
 section: fair-value-option
 
-Cub Entertainment elected the fair value option for a note payable. Its fair value falls by \$30,000: \$20,000 from higher market interest rates and \$10,000 from Cub's weaker credit. Record the change.
+Fair value option note payable falls \$30,000: \$20,000 from market rates, \$10,000 from the issuer's weaker credit.
+
+Entry?
 
 ???
 
@@ -267,7 +277,7 @@ The part caused by instrument-specific credit risk goes to **OCI**, so a company
 title: Fair value option election dates
 section: eligible-items-and-election-dates
 
-At what three kinds of events may an entity elect the fair value option?
+Fair value option: three events that allow election
 
 ???
 
@@ -281,7 +291,7 @@ It cannot elect the option later because the price has moved.
 title: Fair value option exclusions
 section: eligible-items-and-election-dates
 
-What five kinds of items are not eligible for the fair value option?
+Fair value option: five ineligible items
 
 ???
 

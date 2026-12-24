@@ -6,7 +6,7 @@ chapter: aud-sample-accountant-reports
 title: Format of a compilation report
 section: compilation-report
 
-A review report has three formatting features that a standard compilation report lacks. What are they?
+Compilation report: three format features it lacks
 
 ???
 
@@ -20,7 +20,7 @@ The standard compilation report is a single paragraph, and it describes no proce
 title: Date of a compilation report
 section: compilation-report
 
-As of what date is a compilation report dated?
+Date of a compilation report
 
 ???
 
@@ -32,7 +32,7 @@ A review report is different: it is dated no earlier than the date the accountan
 title: Report on statements without notes
 section: omitted-disclosures-and-lack-of-independence
 
-Management omits substantially all disclosures from compiled financial statements. What two points does the added paragraph in the compilation report make?
+Compilation omits disclosures: report's two added points
 
 ???
 
@@ -45,7 +45,7 @@ The first paragraph also drops its reference to the related notes.
 title: Effects of a departure in a compilation
 section: known-departures-in-a-compilation-report
 
-A compilation report describes a known departure from GAAP whose dollar effects no one has determined. Must the accountant determine them, and what does the report say?
+Compilation: must the CPA determine a departure's effects?
 
 ???
 
@@ -57,7 +57,7 @@ It gives the effects only when management has determined them or the accountant 
 title: Order of a review report
 section: review-report
 
-Where does the conclusion appear in a review report on financial statements, and where does the opinion appear in an audit report?
+Placement: review conclusion vs. audit opinion
 
 ???
 
@@ -69,7 +69,7 @@ Before its conclusion, a review report covers the engagement, management's respo
 title: Work described in a review report
 section: review-report
 
-How does a review report on financial statements describe the accountant's work, and how does it compare that work with an audit?
+Review report: how it describes the work
 
 ???
 
@@ -81,7 +81,7 @@ A review is **substantially less in scope than an audit**, so the accountant doe
 title: Wording of a qualified conclusion
 section: qualified-conclusion
 
-What section and what phrase does a review report add when the conclusion is qualified?
+Qualified review conclusion: added section and phrase
 
 ???
 
@@ -91,7 +91,7 @@ A **"Basis for Qualified Conclusion"** section that describes the departure, and
 title: Wording of an adverse conclusion
 section: qualified-conclusion
 
-In a review, a misstatement is both material and pervasive. What does the accountant's conclusion say about the financial statements?
+Review conclusion: material and pervasive misstatement
 
 ???
 
@@ -101,7 +101,7 @@ That they are **not in accordance with GAAP**: an adverse conclusion. The "not a
 title: Going concern section by engagement
 section: going-concern-in-a-review-report
 
-Substantial doubt about going concern remains and is adequately disclosed. Which reports must address it in a section of their own: compilation, review, or audit?
+Going concern section: compilation, review, or audit?
 
 ???
 
@@ -113,7 +113,9 @@ The section says that substantial doubt **exists**, with no conditional language
 title: Dating a review report
 section: dating-the-review-report
 
-An accountant finishes review procedures March 3, resolves the last open question March 10, receives the signed representation letter March 12, and delivers the report March 18. What date do the report and the letter carry?
+Review procedures end March 3, last question March 10, representation letter March 12, delivery March 18.
+
+Date of report and letter?
 
 ???
 
@@ -125,7 +127,7 @@ Releasing the report later does not change its date.
 title: Opinion on an assertion
 section: examination-report
 
-In an examination report, how does the opinion differ when the practitioner reports on management's assertion instead of on the subject matter?
+Examination opinion: assertion vs. subject matter
 
 ???
 
@@ -137,7 +139,7 @@ An opinion on the subject matter says that the subject matter itself is presente
 title: Opinion on an examined forecast
 section: examination-report-on-a-forecast
 
-What two things does the opinion in an examination report on a financial forecast cover?
+Forecast examination opinion: two points
 
 ???
 
@@ -150,7 +152,7 @@ It does **not** say that the forecast will be achieved.
 title: Forecast that misses actual results
 section: examination-report-on-a-forecast
 
-A practitioner examined Panda Industries' forecast and gave an unmodified opinion. Months later, Panda loses a customer and falls far short of the forecast. Must the practitioner revise the report?
+Examined forecast not achieved: revise the report?
 
 ???
 
@@ -160,7 +162,7 @@ A practitioner examined Panda Industries' forecast and gave an unmodified opinio
 title: Wording of a finding
 section: agreed-upon-procedures-report
 
-Which finding belongs in an agreed-upon procedures report: "Nothing came to our attention about the invoices" or "We found no exceptions as a result of the procedures"?
+AUP: "Nothing came to our attention" or "no exceptions"?
 
 ???
 
@@ -172,7 +174,7 @@ Which finding belongs in an agreed-upon procedures report: "Nothing came to our 
 title: Key wording by report
 section: comparing-the-reports
 
-What key wording identifies a compilation, a review, an examination, and an agreed-upon procedures report?
+Key wording: compilation, review, examination, AUP
 
 ???
 

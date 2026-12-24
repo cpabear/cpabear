@@ -6,7 +6,7 @@ chapter: bar-capital-assets-and-infrastructure
 title: Capital assets not depreciated
 section: what-counts-as-a-capital-asset
 
-In the government-wide statements, which five kinds of capital assets are not depreciated or amortized?
+Government capital assets not depreciated: five kinds
 
 ???
 
@@ -20,7 +20,7 @@ In the government-wide statements, which five kinds of capital assets are not de
 title: Collections a government need not capitalize
 section: what-counts-as-a-capital-asset
 
-What three conditions must a government's art or historical collection meet before the government may choose not to capitalize it?
+Not capitalizing a government's art: three conditions
 
 ???
 
@@ -34,7 +34,9 @@ Even then, capitalizing it is encouraged, though not required.
 title: Gift to a noncapitalized collection
 section: donated-items-for-noncapitalized-collections
 
-A city museum that does not capitalize its collection is given a painting. The donor paid \$5,000 for it, and its acquisition value is \$18,000. What is the government-wide entry?
+Painting given to a city museum's noncapitalized collection: donor's cost \$5,000, acquisition value \$18,000.
+
+Government-wide entry?
 
 ???
 
@@ -51,7 +53,7 @@ If the collection were capitalized, the debit would be to a capital asset instea
 title: Statements that report capital assets
 section: where-capital-assets-are-reported
 
-Which of a government's statements report capital assets and depreciation, and which do not?
+Capital assets: which government statements report them?
 
 ???
 
@@ -63,7 +65,9 @@ Which of a government's statements report capital assets and depreciation, and w
 title: Cost of a purchased capital asset
 section: initial-measurement
 
-A city's General Fund buys a generator for \$84,000 and pays \$2,000 of freight and \$4,000 of site preparation. What do the General Fund and the government-wide statements report at purchase?
+General Fund buys a generator: \$84,000, plus freight \$2,000 and site preparation \$4,000.
+
+General Fund vs. government-wide amounts?
 
 ???
 
@@ -76,7 +80,7 @@ Historical cost includes the charges needed to put the asset in its intended loc
 title: Measuring donated capital assets
 section: initial-measurement
 
-At what amount does a government record a donated capital asset in the government-wide statements?
+Government's donated capital asset: recorded at?
 
 ???
 
@@ -88,7 +92,7 @@ Assets received in a service concession arrangement are measured the same way.
 title: Interest during construction
 section: initial-measurement
 
-How does a government's enterprise fund treat interest incurred while it builds a capital asset, and how would a business treat it?
+Interest during construction: enterprise fund vs. business
 
 ???
 
@@ -98,7 +102,9 @@ How does a government's enterprise fund treat interest incurred while it builds 
 title: Donated land
 section: example-donated-land
 
-A family gives a city park land with an acquisition value of \$500,000. What do the government-wide statements and the governmental funds record?
+Land donated to a city for a park, acquisition value \$500,000.
+
+Government-wide vs. governmental funds?
 
 ???
 
@@ -115,7 +121,7 @@ Cr. Capital Grants and Contributions[r] 500,000
 title: Where depreciation is charged
 section: depreciation
 
-In the statement of activities, where is depreciation of a police car reported, and where may depreciation of city hall be reported?
+Government-wide depreciation: police car vs. city hall
 
 ???
 
@@ -127,7 +133,9 @@ In the statement of activities, where is depreciation of a police car reported, 
 title: Change in useful life
 section: changes-in-useful-life
 
-A \$2,000,000 library has been depreciated straight-line for 10 of its 40 years, with no salvage value. The city now expects it to last only 20 more years. What is annual government-wide depreciation from now on?
+\$2,000,000 library, straight-line, no salvage, 10 of 40 years depreciated. Now expected to last 20 more years.
+
+New annual depreciation?
 
 ???
 
@@ -137,7 +145,7 @@ A \$2,000,000 library has been depreciated straight-line for 10 of its 40 years,
 title: Treatment of a new useful life
 section: changes-in-useful-life
 
-A city shortens the useful life of a building. Does it restate past depreciation in the government-wide statements?
+Government building's life shortened: restate past depreciation?
 
 ???
 
@@ -147,7 +155,7 @@ A city shortens the useful life of a building. Does it restate past depreciation
 title: Counting renewal periods in a useful life
 section: intangible-assets-with-indefinite-useful-lives
 
-When may a government count renewal periods in the useful life of a contractual right, such as a water right?
+Government's water right: when renewals count in its life
 
 ???
 
@@ -159,7 +167,9 @@ Otherwise the useful life is no longer than the term of the right.
 title: Construction in progress
 section: construction-in-progress
 
-Kodiak City spends \$900,000 on a recreation center in Year 1 and \$600,000 in Year 2, when it opens. What government-wide entry is made when it opens, and when does depreciation begin?
+City spends \$900,000 in Year 1 and \$600,000 in Year 2 on a building that then opens.
+
+Government-wide entry, and depreciation start?
 
 ???
 
@@ -174,7 +184,7 @@ Depreciation begins **when the project is placed in service**. Construction in p
 title: Lessee model under GASB vs. FASB
 section: leases-gasb-87
 
-How does a government's lessee accounting under GASB differ from a business's under FASB?
+Lessee accounting: GASB vs. FASB
 
 ???
 
@@ -184,7 +194,9 @@ GASB has a **single lessee model**, with no split between operating and finance 
 title: Measuring a lease asset
 section: leases-gasb-87
 
-A county's lease liability is \$200,000. At commencement it pays \$15,000 to the lessor and \$5,000 of necessary initial direct costs, and it receives a \$10,000 lease incentive. What is the lease asset?
+County lease: liability \$200,000, commencement payment \$15,000, initial direct costs \$5,000, incentive received \$10,000.
+
+Lease asset?
 
 ???
 
@@ -194,7 +206,9 @@ A county's lease liability is \$200,000. At commencement it pays \$15,000 to the
 title: Amortizing a lease asset
 section: leases-gasb-87
 
-A county's enterprise fund has a \$210,000 lease asset for equipment leased for 7 years. The equipment's useful life is 10 years. What is annual amortization?
+Enterprise fund lease asset \$210,000, lease term 7 years, equipment life 10 years.
+
+Annual amortization?
 
 ???
 
@@ -204,7 +218,9 @@ A county's enterprise fund has a \$210,000 lease asset for equipment leased for 
 title: New lease in a governmental fund
 section: leases-gasb-87
 
-A city's General Fund begins a 4-year equipment lease with an initial lease liability of \$150,000. What does the General Fund record at commencement?
+General Fund starts a 4-year equipment lease, initial liability \$150,000.
+
+General Fund entry?
 
 ???
 
@@ -221,7 +237,9 @@ The lease asset and lease liability appear only government-wide.
 title: Cost of a subscription asset
 section: subscription-based-it-arrangements
 
-A city's software subscription has payments with a present value of \$300,000, plus \$50,000 paid at commencement. The city also spends \$40,000 on configuration and testing. What is the subscription asset?
+City software subscription: payments' present value \$300,000, paid at commencement \$50,000, configuration and testing \$40,000.
+
+Subscription asset?
 
 ???
 
@@ -231,7 +249,9 @@ A city's software subscription has payments with a present value of \$300,000, p
 title: Vendor selection and training costs
 section: subscription-based-it-arrangements
 
-A city spends \$10,000 choosing a cloud software vendor and \$15,000 training staff to use the software. How are these costs reported government-wide?
+City cloud software: \$10,000 choosing a vendor, \$15,000 training staff.
+
+Government-wide treatment?
 
 ???
 
@@ -241,7 +261,9 @@ A city spends \$10,000 choosing a cloud software vendor and \$15,000 training st
 title: Computing net capital assets
 section: calculating-net-capital-assets
 
-Governmental activities have land of \$400,000, construction in progress of \$300,000, and other capital and lease assets that cost \$7,200,000, with accumulated depreciation and amortization of \$2,150,000. What are net capital assets?
+Land \$400,000, construction in progress \$300,000, other capital assets \$7,200,000, accumulated depreciation \$2,150,000.
+
+Net capital assets?
 
 ???
 
@@ -251,7 +273,7 @@ Governmental activities have land of \$400,000, construction in progress of \$30
 title: Errors in computing capital assets
 section: calculating-net-capital-assets
 
-What two errors are common in computing a government's net capital assets?
+Government's net capital assets: two common errors
 
 ???
 
@@ -262,7 +284,7 @@ What two errors are common in computing a government's net capital assets?
 title: Costs under the modified approach
 section: infrastructure-and-the-modified-approach
 
-Under the modified approach for infrastructure, how does a government treat preservation costs, additions that increase capacity, and depreciation in the government-wide statements?
+Modified approach: preservation, added capacity, depreciation
 
 ???
 
@@ -274,7 +296,7 @@ Under the modified approach for infrastructure, how does a government treat pres
 title: Qualifying for the modified approach
 section: infrastructure-and-the-modified-approach
 
-What two things must a government do to use the modified approach for eligible infrastructure?
+Modified approach: two requirements
 
 ???
 
@@ -285,7 +307,7 @@ What two things must a government do to use the modified approach for eligible i
 title: Parts of an asset management system
 section: infrastructure-and-the-modified-approach
 
-What three things must a government's asset management system provide under the modified approach?
+Asset management system, modified approach: three requirements
 
 ???
 
@@ -297,7 +319,7 @@ What three things must a government's asset management system provide under the 
 title: No longer qualifying as modified
 section: infrastructure-and-the-modified-approach
 
-A government using the modified approach stops meeting its requirements. What happens to its infrastructure accounting?
+Modified approach requirements no longer met: effect
 
 ???
 
@@ -307,7 +329,7 @@ It begins **depreciating the infrastructure prospectively**.
 title: When a capital asset is impaired
 section: impairment
 
-When does a government recognize an impairment loss on a capital asset?
+Government capital asset: when is it impaired?
 
 ???
 
@@ -319,7 +341,7 @@ An impairment the government can show will be temporary is not written down.
 title: Impairment approach by cause
 section: impairment
 
-Which approach measures a government's capital asset impairment caused by physical damage, by a new law or technological obsolescence, and by a construction stoppage?
+Government impairment approach: damage, new law, construction stoppage
 
 ???
 
@@ -333,7 +355,9 @@ Which approach measures a government's capital asset impairment caused by physic
 title: Restoration cost approach
 section: impairment
 
-A storm damages a county building with a carrying amount of \$5,000,000. Restoring it would cost \$900,000 today, and replacing it \$6,000,000. What is the impairment loss in the government-wide statements?
+Storm-damaged county building: carrying amount \$5,000,000, restoration \$900,000, replacement \$6,000,000.
+
+Impairment loss?
 
 ???
 
@@ -345,7 +369,9 @@ The trap is reporting the \$900,000 repair cost, which is in today's dollars, no
 title: Service units approach
 section: other-measurement-approaches
 
-A new regulation cuts the capacity of a city's treatment plant from 10 million to 8 million gallons a day. Its carrying amount is \$6,000,000. What is the impairment loss in the government-wide statements?
+Regulation cuts a city plant from 10 million to 8 million gallons a day. Carrying amount \$6,000,000.
+
+Impairment loss?
 
 ???
 
@@ -355,7 +381,9 @@ A new regulation cuts the capacity of a city's treatment plant from 10 million t
 title: Construction stoppage
 section: other-measurement-approaches
 
-A city halts a project for lack of funding, with no plan to resume it. Construction in progress is \$2,000,000, and the unfinished structure's fair value is \$700,000. What does the city report government-wide?
+City halts a project for good: construction in progress \$2,000,000, fair value \$700,000.
+
+Government-wide asset and loss?
 
 ???
 
@@ -365,7 +393,7 @@ The asset at **\$700,000**, the lower of its carrying amount or fair value, and 
 title: Classes shown separately in the note
 section: note-disclosures
 
-Under GASB 104, which four kinds of assets must a government's capital asset note show separately from its owned assets?
+GASB 104: four asset kinds shown apart from owned assets
 
 ???
 
