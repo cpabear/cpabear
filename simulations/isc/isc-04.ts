@@ -517,7 +517,7 @@ export const simulations: TbsQuestion[] = [
               "Because the identity system produces the log itself, the log is complete for every person who left Ridgeview, including contractors.",
             ],
             "Because a log of disabled accounts shows only removals that happened, we will select the terminations for our tests from HR's records and trace each one forward to the identity system.",
-            "To learn whether a control responds to every event that should set it off, the auditor starts from an independent record of those events, here HR's terminations, and follows each forward. A departure the identity team never processed has no entry in the log of disabled accounts, so it could never be selected from it. Contractors never reach HR, so neither population tests them; that gap is a matter of design, taken up in the next paragraph.",
+            "To learn whether a control responds to every event that should set it off, the auditor starts from an independent record of those events. Here that record is HR's terminations, and the auditor follows each one forward. A departure the identity team never processed is not in its log of disabled accounts, so it could never be selected from that log.",
           ),
         ),
         rp(
@@ -639,7 +639,7 @@ export const simulations: TbsQuestion[] = [
           cell("1. Test data for the new claims application"),
           technique(
             "Static data masking",
-            "Static masking permanently replaces values in the copy with realistic substitutes in the same format, so edit checks still work and nothing in the copy leads back to the real numbers. Scrambling would leave real Social Security numbers in the copy, only attached to the wrong members, and tokenization can be reversed through the token vault. Anonymization removes identifying information rather than putting valid-format substitutes in its place, so the edit checks would have nothing to work on.",
+            "Static masking permanently replaces the values in the copy with realistic substitutes in the same format. The edit checks still work, and nothing in the copy leads back to the real numbers. Scrambling would leave real Social Security numbers, only attached to the wrong members. Tokenization can be reversed through the token vault. Anonymization removes the identifying information, so the edit checks would have nothing to work on.",
           ),
         ],
         [

@@ -1801,7 +1801,7 @@ export const simulations: TbsQuestion[] = [
               "Consider it mainly qualitatively, for the description and controls",
             ],
             "Consider it mainly qualitatively, for the description and controls",
-            "In a SOC engagement, materiality relates to the subject matter, the description and the controls, not to dollar amounts in anyone's financial statements. Much of it cannot be measured in dollars, so qualitative factors carry great weight, along with tolerable rates of deviation in tests of controls. A percentage of payments, of Coalbrook's income, or of one shipper's payments is the wrong base.",
+            "In a SOC engagement, materiality relates to the description and the controls, not to dollar amounts in anyone's financial statements. Much of it cannot be measured in dollars, so qualitative factors carry great weight. Tolerable rates of deviation in tests of controls matter too. A percentage of payments, or of Coalbrook's income, is the wrong base.",
           ),
         ],
         [

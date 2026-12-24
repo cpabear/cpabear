@@ -130,7 +130,8 @@ export type ChoiceMarks = Record<string, "right" | "wrong">;
  *  choice, each opening with the choice in bold. */
 export const EXPLAIN_CHOICES_PRESET = "mcq-explain-choices";
 
-const CHOICE_LABEL = /(?:^|\n\n)\*\*([^*\n]+?)\*\*/g;
+// A label may hold inline code with an asterisk in it, as in `COUNT(*)`.
+const CHOICE_LABEL = /(?:^|\n\n)\*\*((?:`[^`\n]*`|[^*`\n])+)\*\*/g;
 
 function words(text: string): string[] {
   return text

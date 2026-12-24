@@ -206,7 +206,7 @@ Effect on income of correcting at December 31?
 
 ???
 
-**A \$8,500 decrease.** The \$10,000 moves to repairs and maintenance expense, and \$1,500 of depreciation (\$10,000 ÷ 5 × 9/12) is reversed.
+**An \$8,500 decrease.** The \$10,000 moves to repairs and maintenance expense, and \$1,500 of depreciation (\$10,000 ÷ 5 × 9/12) is reversed.
 
 ## project-left-in-cip
 title: Finished project left in CIP

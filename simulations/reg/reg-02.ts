@@ -1791,7 +1791,7 @@ export const simulations: TbsQuestion[] = [
               "Yes, and she is also personally liable to every other creditor of Cedar Ridge",
             ],
             "Yes, because she participated in control and Granite reasonably believed she was a general partner",
-            "Under RULPA, a limited partner who participates in control of the business can lose limited liability to a third party who transacts business with the partnership reasonably believing, from her conduct, that she is a general partner. Setting prices, hiring staff and signing the partnership's contracts is participating in control. It is not one of RULPA's safe harbors, such as working for the partnership as an employee, and Holt is not employed by Cedar Ridge. Granite relied on her conduct. The exposure runs only to creditors who held that belief, not to all creditors.",
+            "Under RULPA, a limited partner who participates in control can become liable to a third party that does business with the partnership. The third party must reasonably believe, from her conduct, that she is a general partner. Setting prices, hiring staff, and signing the partnership's contracts is participating in control. The safe harbor for employees does not help, because Holt is not one. Granite relied on her conduct, so she is liable to it, but not to creditors who never held that belief.",
           ),
         ],
         [

@@ -11,6 +11,7 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
+- **Shorter Ask AI answers.** We went through the saved answers to Ask AI's suggested questions, on practice questions and flashcards, and rewrote the wordy ones. They now open with the point, use plainer words, and say each thing once. Answers to your own questions follow the same style.
 - **New pages to start from.** The [textbook](/textbook) is now a shelf of six books that open a little as you point at them. [Flashcards](/flashcards) opens with a card from each section to turn over, and each section has a page of its own, such as [FAR](/flashcards/far). The top bar has one link to each, in place of the menus, and every chapter now ends with links to its practice questions and flashcards.
 - **Flashcards that follow the exam.** We went through all of the flashcards against the 2027 blueprints. Topics the exam asks about most, such as revenue recognition, leases, income taxes, fraud, and independence, have more cards, and background and near-repeats are gone. While you study, you can drag anywhere around the card, not only on it.
 - **A new blueprint guide.** The [guide to the 2027 blueprints](/blueprint/2027) is redesigned, with each section's areas and weights and links to its chapters, practice, and flashcards.

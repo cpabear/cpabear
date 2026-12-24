@@ -38,19 +38,19 @@ export const PRESETS: Preset[] = [
     id: "mcq-explain-choices",
     label: "Explain why each answer choice is right or wrong",
     prompt:
-      "Explain why each answer choice is right or wrong, in detail. Take the choices in the order they are listed. For the correct one, explain why it is right. For each wrong one, name the mistake that leads to it.",
+      "Explain why each answer choice is right or wrong. Open with the answer and the reason that decides it, in one sentence. Then take the choices in the order they are listed, with one or two short sentences for each: why the correct one is right, or the mistake that leads to a wrong one and what is true instead. End there, without a summary. Keep it to about 120 words, or 160 at most.",
   },
   {
     id: "mcq-concept",
     label: "Explain the underlying concept",
     prompt:
-      "Explain the concept this question tests: the idea in plain English, the rule, and how it applies to this question.",
+      "Explain the concept this question tests: the idea in plain English, the rule with its conditions, and in a sentence or two how it decides this question. Do not work the whole solution. Keep it to about 100 words, or 130 at most.",
   },
   {
     id: "mcq-steps",
     label: "Walk me through the solution step by step",
     prompt:
-      "Walk me through solving this question step by step, the way I should work it on the exam. Show every computation.",
+      "Walk me through solving this question step by step, the way I should work it on the exam. Use a numbered list of short steps and show every computation. Keep it to about 80 words, unless the computation is long.",
     when: "calculation",
   },
   {
@@ -113,27 +113,27 @@ export const FLASHCARD_PRESETS: FlashcardPreset[] = [
     id: "card-plain",
     label: "Explain this in plain English",
     prompt:
-      "Explain this flashcard's answer in plain English, as you would to someone new to the topic: what it means, in everyday words, before any technical term. Add to what the card says rather than repeat it. Keep it to a short paragraph or two.",
+      "Explain this flashcard's answer in plain English, as you would to someone new to the topic: what it means, in everyday words, before any technical term. Add to what the card says rather than repeat it. Keep it to about 50 words, or 70 at most.",
   },
   {
     id: "card-example",
     label: "Show me a short example",
     prompt:
-      "Show me one short example of what this flashcard tests: a small situation with one of the book's companies, with round numbers where it takes numbers, and how the card's answer applies to it. If the card already has an example, use different facts.",
+      "Show me one short example of what this flashcard tests: a small situation with one of the book's companies, with round numbers where it takes numbers, and how the card's answer applies to it. If the card already has an example, use different facts. Keep it to about 60 words, or 90 at most.",
     when: "words",
   },
   {
     id: "card-steps",
     label: "Walk me through the calculation",
     prompt:
-      "Walk me through this flashcard's calculation step by step, with the card's own numbers. Say what each step finds and why it comes next, and show every computation.",
+      "Walk me through this flashcard's calculation step by step, with the card's own numbers. Say what each step finds, and show every computation. Keep it to about 65 words, unless the computation is long.",
     when: "calculation",
   },
   {
     id: "card-matters",
     label: "Why does this matter?",
     prompt:
-      "Say why what this flashcard tests matters: the reason the rule or idea exists, and what goes wrong when it is missed, for the financial statements, the audit, the return, or whoever relies on them. Keep it to a short paragraph or two.",
+      "Say why what this flashcard tests matters: the reason the rule or idea exists, and what goes wrong when it is missed, for the financial statements, the audit, the return, or whoever relies on them. Give the one consequence that matters most, in about 50 words, or 70 at most.",
   },
 ];
 

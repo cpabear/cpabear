@@ -1296,7 +1296,7 @@ export const simulations: TbsQuestion[] = [
               "The sample deviation rate is below the 8% tolerable rate, so the nature of the deviation need not be considered.",
             ],
             "original",
-            "One deviation in 60 items is a sample rate of 1 ÷ 60 = 1.7%. For a nonstatistical sample, the auditor generally can rely on the control when the sample rate does not exceed the expected rate used to plan the sample, here 2%, after considering the nature of the deviation: a missing approval for an employee whose offer letter, tax forms and time records are on file, with no sign of a fictitious hire. A single deviation does not by itself rule out reliance, and the nature of a deviation is always considered.",
+            "One deviation in 60 items is a sample rate of 1 ÷ 60 = 1.7%. For a nonstatistical sample, the auditor generally can rely on the control when that rate does not exceed the expected rate used to plan the sample, here 2%. The nature of the deviation must always be considered first. Here one approval is missing, but the employee's other records are on file, with no sign of a fictitious hire. A single deviation does not by itself rule out reliance.",
           ),
           " ",
           segment(
@@ -2001,7 +2001,7 @@ export const simulations: TbsQuestion[] = [
               "Because Stonebridge expects to meet the covenant at December 31, Year 3, the $500,000 due in Year 3 is current and the remaining $3,500,000 is noncurrent.",
             ],
             "Because the waiver does not run for more than one year from December 31, Year 2, the whole $4,000,000 is classified as current.",
-            "Debt that the lender can demand because of a covenant violation at the balance sheet date is current unless the lender has waived that right for more than one year from the balance sheet date. Ashcombe's waiver ends March 31, Year 3, three months after year end, so the bank can demand repayment within the year and the whole $4,000,000 is current. Obtaining the waiver before issuance does not change that, and expectations about next year's ratio are not a waiver.",
+            "After a covenant violation, the debt is current unless the lender gives up its right to demand payment for more than one year from the balance sheet date. Ashcombe's waiver ends March 31, Year 3, only three months after year end. The bank could then demand the whole $4,000,000, so all of it is current. Getting the waiver before the statements were issued does not change that.",
           ),
         ),
         rp(

@@ -349,7 +349,7 @@ export const simulations: TbsQuestion[] = [
               "Mask the number on screen but keep storing it in full",
             ],
             "Replace each stored card number with a Paywell token",
-            "Wrenfield must still charge these cards, so it needs a stored value that can be charged without keeping the card number. The virtual terminal accepts a Paywell token in place of the card number, the numbers move to Paywell's vault, and index tokens are one of the methods Requirement 3.5.1 accepts for rendering stored PAN unreadable. A keyed hash or truncation also renders the number unreadable, but neither can be turned back into a card number to charge. Masking the screen meets Requirement 3.4.1 for display but leaves the full number stored in clear text, which Requirement 3.5.1 forbids.",
+            "Wrenfield must still charge these cards, so it needs a stored value that it can charge without keeping the card number. The virtual terminal accepts a Paywell token for this, and Requirement 3.5.1 accepts tokens as a way to make stored card numbers unreadable. A keyed hash or a truncated number is unreadable too, but it cannot be turned back into a number to charge. Masking the screen still leaves the full number stored in clear text.",
           ),
         ],
         [
@@ -362,7 +362,7 @@ export const simulations: TbsQuestion[] = [
               "Stop collecting passport scans and delete those already held",
             ],
             "Stop collecting passport scans and delete those already held",
-            "Data minimization (GDPR Article 5(1)(c)) limits personal data to what is adequate, relevant, and necessary for the purpose. Patients are identified by a one-time code and no one uses the scans, so collecting them serves no purpose, and storage limitation (Article 5(1)(e)) means the 300 scans already held must be deleted too, so stopping new collection alone is not enough. Encryption protects data that should not be held at all, and consent does not make unnecessary data necessary: the principles apply whatever the lawful basis.",
+            "Data minimization (GDPR Article 5(1)(c)) limits personal data to what is necessary for its purpose. Patients are identified by a one-time code and no one uses the scans, so collecting them serves no purpose. Storage limitation (Article 5(1)(e)) means the 300 scans already held must be deleted too. Encryption or consent does not help, because neither makes unnecessary data necessary.",
           ),
         ],
         [
@@ -375,7 +375,7 @@ export const simulations: TbsQuestion[] = [
               "Have Medilink delete each recording 12 months after the visit",
             ],
             "Have Medilink delete each recording once the notes are signed",
-            "Storage limitation (GDPR Article 5(1)(e)) allows personal data to be kept in identifiable form only as long as its purpose needs. A recording's only purpose is completing the visit notes, which ends when the physician signs them, and the law's retention requirement attaches to the notes, not the recordings. As controller, Wrenfield sets the retention period and instructs its processor, Medilink, to delete. Keeping the recordings as long as the notes, or for a fixed 12 months, holds them long after the notes are signed, and pseudonymized data is still personal data.",
+            "Storage limitation (GDPR Article 5(1)(e)) lets personal data be kept in identifiable form only as long as its purpose needs it. A recording's only purpose is completing the visit notes, and that ends when the physician signs them. The law's retention requirement covers the notes, not the recordings. As controller, Wrenfield sets the period and instructs its processor, Medilink, to delete. Pseudonymizing the recordings is not enough, because pseudonymized data is still personal data.",
           ),
         ],
         [
@@ -388,7 +388,7 @@ export const simulations: TbsQuestion[] = [
               "Pseudonymize her booking record and keep it for reporting",
             ],
             "Erase her data at Wrenfield and have Medilink erase its copy",
-            "Under GDPR Article 17, a controller must erase personal data without undue delay when it is no longer needed for its purpose or the data subject withdraws consent and no exception applies. The consultation was canceled, no medical record or fee exists, and nothing suggests a legal claim, so no Article 17(3) exception applies. Wrenfield is the controller, so it must have its processor, Medilink, erase its copy as well (Articles 19 and 28(3)) rather than send her to Medilink, and it must reply within one month (Article 12(3)). Pseudonymized data is still personal data.",
+            "A controller must erase personal data without undue delay when it is no longer needed or consent is withdrawn, unless an exception applies (GDPR Article 17). Her consultation was canceled, there is no medical record or fee, and nothing suggests a legal claim, so no exception applies. Wrenfield is the controller, so it must have its processor, Medilink, erase its copy too, rather than send her there. Pseudonymizing the record is not enough, because pseudonymized data is still personal data.",
           ),
         ],
         [
@@ -414,7 +414,7 @@ export const simulations: TbsQuestion[] = [
               "Ask each patient to authorize front desk access to the record",
             ],
             "Assign a front desk role limited to the data their duties need",
-            "HIPAA's minimum necessary standard applies to a covered entity's own uses of PHI for payment and health care operations: Wrenfield must identify the classes of its workforce who need access and the categories of PHI each needs, and limit access to them (45 CFR 164.514(d)(2)). Scheduling, check-in, and insurance checks do not need visit notes, biopsy results, or photographs. Being a permitted use does not lift the standard, logging views only detects access the staff should not have, and no authorization is needed for these uses.",
+            "HIPAA's minimum necessary standard applies to Wrenfield's own uses of PHI for payment and health care operations. Wrenfield must limit each class of its workforce to the categories of PHI its duties need. Scheduling, check-in, and insurance checks do not need visit notes, biopsy results, or photographs. The standard applies even though these uses are permitted without an authorization. Logging views only detects access the staff should not have.",
           ),
         ],
         [
@@ -427,7 +427,7 @@ export const simulations: TbsQuestion[] = [
               "Turn on the built-in full-disk encryption on each laptop",
             ],
             "Turn on the built-in full-disk encryption on each laptop",
-            "An addressable implementation specification is not optional. The covered entity must assess it and implement it if it is reasonable and appropriate; only if it is not may the entity document why and adopt an equivalent alternative measure, where that is reasonable and appropriate (45 CFR 164.306(d)(3)). Encryption that costs nothing extra, for a risk the risk analysis rates high, is reasonable and appropriate now, so documenting a decision to skip it does not comply, and waiting for the Year 3 risk analysis leaves a risk already rated high unaddressed. Passwords do not make the data unreadable on a stolen laptop, while encryption meeting HHS's guidance would mean a lost laptop is not a breach of unsecured PHI.",
+            "An addressable specification is not optional. Wrenfield must implement it if it is reasonable and appropriate. Only if it is not may Wrenfield document why and adopt an equivalent alternative, where that is reasonable and appropriate. This encryption costs nothing extra and the risk analysis rates the risk high, so Wrenfield must turn it on now. Documenting a decision to skip it does not comply, and neither does waiting for the Year 3 risk analysis.",
           ),
         ],
         [
@@ -917,7 +917,7 @@ export const simulations: TbsQuestion[] = [
           ),
           connectionControl(
             "Automated configuration monitoring that alerts when any storage is publicly readable",
-            "Monitoring that alerts when any storage is publicly readable flags this setting now, so the invoices can be moved to storage that is not public, and catches the setting again if a later change makes storage public; today no one is alerted. The provider's SOC 2 report covers the provider's controls, not the settings Marlow chooses for its own storage.",
+            "Monitoring would flag this setting now, so the invoices can be moved to storage that is not public. It would also catch a later change that makes storage public. Today, no one is alerted. The provider's SOC 2 report covers the provider's own controls, not the settings Marlow chooses for its storage.",
           ),
         ],
         [
@@ -1800,7 +1800,7 @@ export const simulations: TbsQuestion[] = [
               "the intrusion detection system, which reads each request and blocks the malicious ones",
             ],
             "a web application firewall, which reads the content of each request and blocks attacks such as SQL injection",
-            "A stateful firewall tracks connections but does not read what a request contains, which is why the testers' database commands passed through on the open web port. A web application firewall reads each request to the application and blocks SQL injection. A packet filter reads even less than a stateful firewall, and an intrusion detection system alerts but does not block.",
+            "A web application firewall reads each request to the application and blocks SQL injection. A stateful firewall tracks connections but does not read what a request contains. That is why the testers' database commands passed through on the open web port. An intrusion detection system sends an alert but does not block.",
           ),
           ".",
         ),
@@ -2007,7 +2007,7 @@ export const simulations: TbsQuestion[] = [
               "Of the 64 firewall rule changes made from January through June, Year 2, 16 were made without approval.",
             ],
             "Of 20 firewall rule changes selected from the 64 made from January through June, Year 2, 5 had no approval recorded before they were made.",
-            "The condition states what testing found: 5 of the 20 changes selected had no approval before they were made. The draft presents the 5 as if they were the only exceptions among all 64 changes, which were not all tested. Counting only the 3 changes never approved understates the finding, since the policy requires approval before a change, and 16 is a projection (5 ÷ 20 × 64), not what was observed.",
+            "The condition states what the testing found: 5 of the 20 changes selected had no approval before they were made. The draft presents the 5 as the only exceptions among all 64 changes, but not all 64 were tested. Counting only the 3 changes that were never approved understates the finding, because the policy requires approval before a change.",
           ),
         ),
         rp(

@@ -658,7 +658,7 @@ export const simulations: TbsQuestion[] = [
           cell("Net capital gain taxed at a maximum rate of 0%, 15% or 20%"),
           num(
             7000,
-            "The 0%/15%/20% group nets the $12,000 Token A gain and the $5,000 Mercer loss ($11,000 - $16,000) to $7,000. The short-term loss and the carryover were used up in the 28% group, so all $7,000 stays here. Check: total net capital gain is $3,500 + $7,000 = $10,500, which equals $21,000 of net long-term gain less the $10,500 net short-term loss. The staking income and the car do not enter the netting.",
+            "The 0%/15%/20% group nets the $12,000 Token A gain and the $5,000 Mercer loss ($11,000 - $16,000) to $7,000. The short-term loss and the carryover were used up in the 28% group, so all $7,000 stays here. The staking income and the car do not enter the netting.",
           ),
         ],
       ]),

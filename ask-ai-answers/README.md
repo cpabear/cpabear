@@ -28,6 +28,22 @@ A flashcard gets three suggested questions once it is turned over: "Explain this
 }
 ```
 
+- **Short and plain.** A reader should understand an answer on the first reading. Its first sentence answers what they asked; sentences are short, in plain words, with one idea to each. It says each thing once: no table or closing paragraph that repeats the text, no restating the question or the card, and no "This question tests ...". It keeps every condition, exception, and computation that the answer rests on. In words of text:
+
+  | Suggested question | Aim for | At most | Wordy above |
+  |---|---:|---:|---:|
+  | Explain why each answer choice is right or wrong | 100-140 | 160 | 220 |
+  | Explain the underlying concept | 80-120 | 130 | 200 |
+  | Walk me through the solution step by step | 60-100 | 115 | 130 |
+  | Help me remember this rule | 50-80 | 90 | 115 |
+  | A card's "Explain this in plain English" | 40-60 | 70 | 105 |
+  | A card's "Show me a short example" | 50-75 | 90 | 112 |
+  | A card's "Walk me through the calculation" | 50-80 | 95 | 115 |
+  | A card's "Why does this matter?" | 40-60 | 70 | 107 |
+
+  The first two columns are for an answer that is being written or rewritten. The last is where the December 2026 review drew the line: it rewrote the answers longer than that and left the others as they were, so some run a little past "At most". Do not rewrite an answer that reads well only to make it shorter.
+
+  A long computation, a journal entry, or a rule with many conditions may take about a third more. The prompts in `src/components/AskAI/presets.ts` and `worker/prompts.ts` ask for the same, so live answers follow it too.
 - **IDs.** Each answer's ID names its question, its suggested question, and a version: `MCQ-FAR-00012.mcq-explain-choices.v1`. Ratings of saved answers are kept in D1 by this ID (`ai_saved_feedback`), so an ID is never reused: when an answer is written again, it gets the next version, which `versions` keeps even after the answer is gone.
 - **When a question changes.** The build serves a file only while its `hash` matches the question's current hash, so a reader never gets an answer to an older version of a question. Until the script writes new answers, a changed question's suggested questions get live answers, and the build lists it. When a question stops getting a suggested question, as when its choices become amounts and it gets "Walk me through the solution step by step" in place of "Help me remember this rule", the script drops that answer the next time it writes the question's file.
 - **What the build serves.** `plugins/ask-ai-context.ts` checks each file and writes the answers, without `hash`, `written`, or `versions`, to `/ask-ai-context/answers/mcq-far-00012.json`, and a chapter's flashcards' to `/ask-ai-context/card-answers/far-inventory.json`. It adds `marks` to each "explain choices" answer: whether the choice each paragraph opens with in bold is right or wrong, from the question's own answer key. A malformed file or answer fails a production build.

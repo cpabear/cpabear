@@ -100,11 +100,11 @@ type Effort = (typeof EFFORTS)[number];
 /** Told to the model with every request, after the system prompt. */
 const SAVED_NOTE = `# This answer is saved
 
-This answer is written once, saved, and shown to every reader who asks this suggested question about this practice question. Readers who get it may not have answered yet, or may have picked any choice: do not mention or guess what they picked or whether they answered, and give the correct answer with its reasoning. Do not refer to what is on the reader's screen beyond the question and its section.`;
+This answer is written once, saved, and shown to every reader who asks this suggested question about this practice question. Readers who get it may not have answered yet, or may have picked any choice: do not mention or guess what they picked or whether they answered, and give the correct answer with its reasoning. The book already shows them a sentence or two about each choice once they answer, so make every sentence count. Do not refer to what is on the reader's screen beyond the question and its section.`;
 
 const SAVED_CARD_NOTE = `# This answer is saved
 
-This answer is written once, saved, and shown to every reader who asks this suggested question about this flashcard. They have turned the card over, so they see its question and its answer: add to them rather than repeat them. Write 50 to 110 words, or up to 170 for a long computation. Do not refer to anything else on the reader's screen.`;
+This answer is written once, saved, and shown to every reader who asks this suggested question about this flashcard. They have turned the card over, so they see its question and its answer: add to them rather than repeat them. Do not refer to anything else on the reader's screen.`;
 
 /** Every suggested question that can have a saved answer. */
 const ALL_PRESETS: SavedPreset[] = [...PRESETS, ...FLASHCARD_PRESETS];

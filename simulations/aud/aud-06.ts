@@ -415,7 +415,7 @@ const governmentIndependence: TbsQuestion = {
         cell("1. Prepare the basic financial statements from the adjusted trial balance"),
         gagasService(
           "Significant threat: provide only if safeguards reduce it to an acceptable level, and document the threat and the safeguards applied",
-          "GAGAS treats preparing an entity's financial statements in their entirety from its trial balance as a significant threat that must be documented and reduced with safeguards, or the service declined; it is not one of the lesser threats that only need evaluating. The deputy finance director can oversee the service, so the management oversight condition is met and documented as well. Audit committee preapproval is an SEC rule for issuers.",
+          "Under GAGAS, preparing an entity's financial statements in their entirety from its trial balance is a significant threat. It must be documented and reduced with safeguards, or the service must be declined. It is not a lesser threat that only needs evaluating. The deputy finance director can oversee the service, so the oversight condition is met and documented too.",
         ),
       ],
       [
@@ -849,7 +849,7 @@ const understandingEntity: TbsQuestion = {
             "Not reasonable: demand is elastic; challenge the budgeted prices used to value inventory",
           ],
           "Not reasonable: demand is elastic; challenge the budgeted prices used to value inventory",
-          "A price elasticity of 1.6 means demand is elastic: the 5% increase cuts units about 8% and net sales about 3.4%, and falling household income cuts demand a further 10%, so flat unit sales are not plausible. The budget matters to the Year 2 audit because management values the finished boats at December 31, Year 2, using its selling prices, so the team challenges those prices. Inelastic demand would need an elasticity below 1, and the 5% figure assumes the units do not fall.",
+          "A price elasticity of 1.6 means that demand is elastic. The 5% price increase cuts units by about 8% and net sales by about 3.4%. Falling household income cuts demand a further 10%, so flat unit sales are not plausible. The budget matters to the Year 2 audit because management uses its selling prices to value the finished boats at December 31, Year 2. The team therefore challenges those prices.",
         ),
       ],
     ]),
@@ -1322,7 +1322,7 @@ const reportReliability: TbsQuestion = {
         cell("Row 11, invoice 306214"),
         rowException(
           "Report exception: the report does not agree with the source; find the cause and extent before using the report",
-          "SR-210 shows 200 units but the invoice is for 160, so the report itself is inaccurate even though the amounts agree. IT traced it to a report logic flaw that affects every partial shipment, about 6% of invoices, so the error is systematic, not isolated, and the team must deal with its extent. A disagreement between a report and its source is an accuracy problem, not by itself evidence that the row was fabricated.",
+          "SR-210 shows 200 units but the invoice is for 160, so the report is inaccurate even though the amounts agree. IT traced the error to a report logic flaw that affects every partial shipment, about 6% of invoices. The error is therefore systematic, not isolated, and the team must deal with its extent. An inaccurate report is not by itself evidence that the row was fabricated.",
         ),
       ],
       [

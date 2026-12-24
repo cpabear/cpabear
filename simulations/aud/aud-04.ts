@@ -1089,7 +1089,7 @@ const litigation: TbsQuestion = {
             "Obtain a written representation from management in place of a letter to Pruitt",
           ],
           "Ask management about the matter, and seek direct communication with Pruitt through a letter of audit inquiry prepared by management",
-          "The invoices show that Coldbrook consulted Pruitt about a notice of violation from a state agency, a possible assessment that management's schedule leaves out. The team asks management about it and sends a letter of audit inquiry to Pruitt, which replies directly to the auditor. Whitford & Lane responds only on the matters it handles, and a representation cannot replace the lawyer's corroboration. The lease review by Dale Bennett is not a legal matter that calls for a letter.",
+          "The invoices show that Coldbrook consulted Pruitt about a notice of violation from a state agency. That is a possible assessment that management's schedule leaves out. The team asks management about it and sends a letter of audit inquiry to Pruitt, which replies directly to the auditor. Whitford & Lane responds only on the matters it handles. A representation from management cannot replace the lawyer's corroboration.",
         ),
       ],
     ]),

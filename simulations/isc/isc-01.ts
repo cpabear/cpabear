@@ -271,7 +271,7 @@ export const simulations: TbsQuestion[] = [
           cell("F-1: Missing operating system patch on the cost accounting servers"),
           cloudControl(
             "Apply the vendor's security patch to the operating system",
-            "Cost accounting runs on IaaS: Ostrander's IT staff installed the operating system on servers rented from Sablecrest, so patching it is Ostrander's job, and the 30-day deadline in its patch standard passed on August 29. Sablecrest's responsibility stops at the virtualization layer, so asking it to patch leaves the flaw open. An intrusion prevention system might block some attempts to exploit the flaw, but the flaw would remain, and with no change to programs or data there is nothing to restore or quarantine.",
+            "Cost accounting runs on IaaS, and Ostrander's IT staff installed the operating system on servers rented from Sablecrest. Patching it is therefore Ostrander's job, and the 30-day deadline in its patch standard passed on August 29. Sablecrest's responsibility stops at the virtualization layer, so asking it to patch leaves the flaw open. An intrusion prevention system might block some attempts to exploit the flaw, but the flaw would remain.",
           ),
           timing(
             "Corrective",
@@ -293,7 +293,7 @@ export const simulations: TbsQuestion[] = [
           cell("F-3: Database queries built from user input in the quoting application"),
           cloudControl(
             "Correct the flaw in the application's code",
-            "Under PaaS, Quenby runs the servers, operating systems, and database engine, but Ostrander's developers wrote the quoting code, so they must correct it, for example by passing user input to the database only as data. Quenby has no part in Ostrander's code. An intrusion prevention system is ruled out: customers may not install network devices on Quenby's platform, and the flaw would remain in any case. No quote was changed, so there is nothing to restore.",
+            "Under PaaS, Quenby runs the servers, operating systems, and database engine, but Ostrander's developers wrote the quoting code. They must therefore correct it, for example by passing user input to the database only as data. Quenby has no part in Ostrander's code. An intrusion prevention system would leave the flaw in place, and customers may not install network devices on Quenby's platform anyway.",
           ),
           timing(
             "Corrective",
@@ -1777,7 +1777,7 @@ export const simulations: TbsQuestion[] = [
           cell("P-0426: application servers"),
           patchResult(
             "Ticket closed without confirming installation",
-            "Section 2.3 allows a ticket to close only when a scan shows the patch on every server. This ticket closed at deployment with no scan, so for four weeks nothing showed that the patch had installed. The routine June 9 scan later found it on all 20 servers, but a later scan that happens to come out clean does not replace the validation the standard requires before closing. It was tested in staging and deployed on May 12, within the 14-day deadline of May 19.",
+            "Section 2.3 allows a ticket to close only when a scan shows the patch on every server. This ticket closed at deployment with no scan, so for four weeks nothing showed that the patch had installed. The routine June 9 scan later found it on all 20 servers. But a later scan that happens to come out clean does not replace the validation the standard requires before closing.",
           ),
         ],
         [

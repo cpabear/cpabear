@@ -130,7 +130,7 @@ const workerDeductions: TbsQuestion = {
         cell("Deduction for qualified tips"),
         num(
           22600,
-          "Qualified tips are cash and card tips paid voluntarily, in an occupation on Treasury's list, and reported on a Form W-2: $22,600. The banquet service charge is added to every bill whether or not the diner wants to pay it, so it is wages but not a tip. The $25,000 limit is not reached, and MAGI of $204,000 is under the $300,000 joint threshold, so nothing is phased out. Counting the service charges would give $26,800, capped at $25,000.",
+          "Qualified tips are cash and card tips paid voluntarily, in an occupation on Treasury's list, and reported on a Form W-2. That is $22,600 here. The banquet service charge is added to every bill whether or not the diner wants to pay it, so it is wages but not a tip. The $25,000 limit is not reached. MAGI of $204,000 is under the $300,000 joint threshold, so nothing is phased out.",
         ),
       ],
       [

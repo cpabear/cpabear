@@ -2052,7 +2052,7 @@ const subsequentEvents: TbsQuestion = {
         cell("5. Brennock Labs' flood and bankruptcy (February 27)"),
         eventTreatment(
           "Nonrecognized: disclose without adjusting Year 2 amounts",
-          "Brennock paid on time throughout Year 2, and its bankruptcy was caused by a flood after year-end. The receivable was not impaired at December 31, Year 2, so the event is disclosed with an estimate of the loss, $410,000 × 75% = $307,500. It falls before the March 2 issue date, so it is evaluated; for an entity using the February 24 date it would not be.",
+          "Brennock paid on time throughout Year 2, and its bankruptcy was caused by a flood after year-end. The receivable was therefore not impaired at December 31, Year 2. The event is disclosed with an estimate of the loss, $410,000 × 75% = $307,500. It falls before the March 2 issue date, so it is evaluated.",
         ),
       ],
       [

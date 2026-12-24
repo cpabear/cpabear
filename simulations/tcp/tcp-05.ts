@@ -318,7 +318,7 @@ const ownerExit: TbsQuestion = {
             "Offer 2, by $457,200",
           ],
           "Offer 2, by $9,144",
-          "Offer 1 nets $4,000,000 - 23.8% × ($4,000,000 - $750,000) = $3,226,500. Offer 2 nets $4,012,000 - 23.8% × ($4,012,000 - $750,000) = $3,235,644, which is $9,144 more (76.2% × the extra $12,000). $12,000 ignores the shareholders' tax, $457,200 ignores Thistledown's tax, and $130,800 in favor of Offer 1 taxes the shareholders on the whole $4,600,000 price instead of the $4,012,000 they receive.",
+          "Offer 1 nets $4,000,000 - 23.8% × ($4,000,000 - $750,000) = $3,226,500. Offer 2 nets $4,012,000 - 23.8% × ($4,012,000 - $750,000) = $3,235,644. Offer 2 is better by $9,144, which is 76.2% of the extra $12,000. Stopping at $12,000 ignores the shareholders' tax, and $457,200 ignores Thistledown's tax.",
         ),
       ],
       [
@@ -1463,7 +1463,7 @@ const businessSale: TbsQuestion = {
             "Odalys's total gain would fall by $150,000, because the covenant is taxed when the 5 years end",
           ],
           "Odalys would turn $150,000 of long-term capital gain into ordinary income, and Lattice would still amortize both amounts over 15 years",
-          "For the seller, covenant payments are ordinary income and gain on self-created goodwill is capital gain, so the change costs Odalys the rate difference on $150,000. A covenant entered into in acquiring a business is a §197 intangible, amortized over 15 years whatever its term, as is goodwill, so Lattice gains nothing. Her bookkeeper's $635,000 is her total gain, but only $435,000 of it is capital or §1231 gain.",
+          "For the seller, covenant payments are ordinary income, while gain on self-created goodwill is capital gain. The change therefore costs Odalys the rate difference on $150,000. For the buyer, a covenant entered into in acquiring a business is a §197 intangible, amortized over 15 years whatever its term. Goodwill is amortized the same way, so Lattice gains nothing.",
         ),
       ],
     ]),

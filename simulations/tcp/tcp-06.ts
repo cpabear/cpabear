@@ -1099,7 +1099,7 @@ const exemptMemo: TbsQuestion = {
             "Hollander's excise tax on net investment income for 2026 is $7,228.",
           ],
           "Hollander's excise tax on net investment income for 2026 is $1,668.",
-          "Net investment income is $90,000 of dividends + $28,000 of interest + ($30,000 - $10,000) of net gain - $18,000 of investment fees = $120,000, and 1.39% of it is $1,668. The draft left out the fees ($138,000 × 1.39% = $1,918). Ignoring the loss gives $1,807, and adding the contributions gives $7,228; contributions are not investment income, and grants paid are not deducted.",
+          "Net investment income is $90,000 of dividends + $28,000 of interest + ($30,000 - $10,000) of net gain - $18,000 of investment fees = $120,000. The tax is 1.39% of that, or $1,668. The draft left out the fees ($138,000 × 1.39% = $1,918). Contributions are not investment income, and grants paid are not deducted.",
         ),
         " ",
         segment(

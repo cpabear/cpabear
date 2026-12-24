@@ -258,7 +258,7 @@ export const simulations: TbsQuestion[] = [
           pick(
             PURGE,
             "Make the §1368(e)(3) election and distribute at least $95,000 of cash",
-            "The §1375 tax and the termination rule apply only to an S corporation with accumulated E&P. With the consent of the shareholders who receive distributions, the §1368(e)(3) election takes distributions out of AE&P first, so distributing at least $95,000 eliminates it. A distribution of AAA leaves AE&P in place, and closing the books changes nothing. Land sales add only their net gain to gross receipts, and services to the tenant could make its rent nonpassive; either might help the 25% test in a given year, but neither ends the exposure while AE&P remains.",
+            "The §1375 tax and the termination rule apply only to an S corporation with accumulated E&P (AE&P). With the consent of the shareholders who receive distributions, the §1368(e)(3) election takes distributions out of AE&P first. Distributing at least $95,000 therefore eliminates it. A distribution of AAA leaves AE&P in place, and closing the books changes nothing. Land sales or services to the tenant might help the 25% test in a given year, but the exposure remains while AE&P does.",
           ),
         ],
       ]),
@@ -552,14 +552,14 @@ export const simulations: TbsQuestion[] = [
           cell("Marcus's tax-basis capital account at December 31, 2026 (Schedule K-1, item L)"),
           num(
             -242000,
-            "A tax-basis capital account starts with the cash and the adjusted basis of property contributed and is reduced by the partner's full share of loss, including any part suspended on his own return: $30,000 + $2,000 - $274,000 = -$242,000. Unlike outside basis, it can go below zero, and it leaves out his share of liabilities. Starting from the yard's $250,000 value gives his book capital account, -$22,000, not tax capital.",
+            "Tax-basis capital starts with the yard's $30,000 tax basis, and his $2,000 share of the tax-exempt interest is added. His full share of the loss, $274,000, is then subtracted, even the part he cannot deduct yet. That leaves -$242,000. Unlike outside basis, this account can go below zero, and it leaves out his share of liabilities. Using the yard's $250,000 value instead gives book capital, not tax capital.",
           ),
         ],
         [
           cell("Elena's outside basis at December 31, 2026"),
           num(
             243000,
-            "$375,000 of cash + $3,000 (60% of the tax-exempt interest) + $276,000 (60% × $460,000 of the note) = $654,000 before the loss, enough to absorb her whole $411,000 share (60% × $685,000): $654,000 - $411,000 = $243,000. As a check, her tax capital of $375,000 + $3,000 - $411,000 = -$33,000 plus her $276,000 share of liabilities is also $243,000.",
+            "Her basis before the loss is $375,000 of cash + $3,000 (60% of the tax-exempt interest) + $276,000 (60% × $460,000 of the note) = $654,000. That is enough to absorb her whole share of the loss, 60% × $685,000 = $411,000. Her outside basis at year-end is $654,000 - $411,000 = $243,000.",
           ),
         ],
       ]),

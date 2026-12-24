@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { flashcardPresets, isCalculationCard } from "./presets";
-import { parseSavedId, savedAnswersFile, savedAnswersIn, savedId, savedKey } from "./saved";
+import { choiceMarks, parseSavedId, savedAnswersFile, savedAnswersIn, savedId, savedKey } from "./saved";
 
 describe("saved answers' IDs", () => {
   it("name a question or a flashcard, a preset, and a version", () => {
@@ -40,6 +40,30 @@ describe("saved answers' files", () => {
     expect(savedAnswersIn({ [answers.question]: answers }, answers.question)).toBe(answers);
     expect(savedAnswersIn({}, answers.question)).toBeNull();
     expect(savedAnswersIn({}, "far-inventory.constructor")).toBeNull();
+  });
+});
+
+describe("the marks on an answer that explains each choice", () => {
+  it("follow the question's key, whatever the labels leave out", () => {
+    const text = "The answer is $12,000.\n\n**$10,000.** Too low.\n\n**$12,000, net.** This is the answer.";
+    const choices = [
+      { text: "\\$10,000", correct: false },
+      { text: "\\$12,000, net of tax", correct: true },
+    ];
+    expect(choiceMarks(text, choices)).toEqual({ "$10,000.": "wrong", "$12,000, net.": "right" });
+    expect(choiceMarks(text, choices.slice(1))).toBeNull();
+  });
+
+  it("allow a label with an asterisk in its code", () => {
+    const text = "Count the rows.\n\n**`COUNT(*)`.** Every row.\n\n**`COUNT(Discount)`.** Skips NULLs.";
+    const choices = [
+      { text: "`COUNT(*)`", correct: true },
+      { text: "`COUNT(Discount)`", correct: false },
+    ];
+    expect(choiceMarks(text, choices)).toEqual({
+      "`COUNT(*)`.": "right",
+      "`COUNT(Discount)`.": "wrong",
+    });
   });
 });
 

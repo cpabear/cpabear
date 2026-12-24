@@ -623,7 +623,7 @@ export const simulations: TbsQuestion[] = [
               "Ridgeway Advisors' $3,000 fee is deductible by Celia rather than by the trust.",
             ],
             "Ridgeway Advisors' $3,000 fee is not deductible, because an individual holding the same investments would commonly pay it.",
-            "Section 67(e) covers only costs that would not commonly be incurred if the property were held by an individual. Investment advice is such a cost, so the fee is a miscellaneous itemized deduction, which the law no longer allows at all. Only an incremental fee charged because of the trust's unusual investment objective could escape that rule, and Ridgeway charges the trust its standard individual fee. The old 2% floor no longer applies, and the fee is the trust's expense, not Celia's.",
+            "Section 67(e) covers only costs that would not commonly be incurred if an individual held the property. Individuals commonly pay for investment advice too, so this fee is a miscellaneous itemized deduction, which the law no longer allows at all. Only an incremental fee charged because of the trust's unusual investment objective could escape that rule. Ridgeway charges the trust its standard individual fee. The old 2% floor no longer applies.",
           ),
         ),
         rp(
@@ -1288,7 +1288,7 @@ export const simulations: TbsQuestion[] = [
           cell("Which classification gives the lowest total of income tax, FICA, and self-employment tax for 2028?"),
           lowestTaxEntity(
             "S corporation",
-            "Adding payroll taxes: the C corporation totals $122,904 + $24,480 = $147,384; the S corporation $102,400 + $24,480 = $126,880; the partnership $92,160 + $50,866 = $143,026. The partnership has the lowest income tax, but self-employment tax on all of the partners' income more than uses up the advantage, so the S corporation is lowest in a profitable year, while the partnership gives the largest deduction for the 2026 loss.",
+            "With payroll taxes added, the S corporation has the lowest total: $102,400 + $24,480 = $126,880. The C corporation totals $122,904 + $24,480 = $147,384, and the partnership totals $92,160 + $50,866 = $143,026. The partnership has the lowest income tax, but self-employment tax on all of the partners' income more than uses up that advantage.",
           ),
         ],
       ]),
