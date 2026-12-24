@@ -30,7 +30,6 @@ Every color is set in OKLCH, a color space where equal steps in lightness look e
 | Admonition bars | 0.68 | 0.70 |
 | Admonition fills | 0.975, chroma up to about 0.03 | 0.235, chroma about 0.045 |
 | Answer fills (practice questions) | 0.96 | 0.255 |
-| Exam section colors | 0.49 to 0.535 | Same as the titles |
 | Diagram fills | 0.90 (lemon 0.955) | Same as light |
 
 ### Values
@@ -105,18 +104,17 @@ Every practice question's ID, under its label, is a pale gray, `#b4b9c1` in ligh
 
 #### Exam sections
 
-Set on the root, so any page can use them: the home page, the blueprint guide, and the book covers and index cards in the phone drawer (`src/components/SiteNav/drawer.module.css`).
+The six exam sections have no colors of their own. A section goes by its code, its full name, and its 3D bear, whose kind also tells the lines of the exam apart: a brown bear for FAR and BAR, a polar bear for AUD and ISC, and a panda for REG and TCP.
 
-| Section | Light | Dark | Variable |
+#### Book covers
+
+The six books on `/textbook` (`src/components/Bookshelf`) are bound in one gray cloth, pale in light mode and slate in dark mode. Each cover has a pattern of its own (`CoverPattern.tsx`), quiet geometric tiles like the pattern bands', in the ink color at 5.5% opacity: quarter discs for FAR, rings for AUD, half discs for REG, triangles for BAR, arcs for ISC, and leaves for TCP.
+
+| | Light | Dark | Variable |
 |---|---|---|---|
-| FAR (green) | `#007533` | `#28bc5e` | `--sec-far` |
-| AUD (azure) | `#0068a5` | `#2ea9ff` | `--sec-aud` |
-| REG (red) | `#cb0015` | `#ff786d` | `--sec-reg` |
-| BAR (purple) | `#a127c0` | `#d67ff0` | `--sec-bar` |
-| ISC (teal) | `#007268` | `#00beaf` | `--sec-isc` |
-| TCP (orange) | `#9a5200` | `#fd8a00` | `--sec-tcp` |
-
-In dark mode these are the admonition title colors (and Glacier's own purple for BAR). In light mode they are a little deeper than the titles, so a section label keeps 4.5:1 on the page background and on its own 10% tint. Solid section blocks carry white text in light mode and the dark surface color in dark mode, except FAR (green), which keeps white text in both modes.
+| Cover | `#e8eaec` | `#5d636b` | `--cpab-cover` |
+| Shade (the back cover) | `#d0d3d7` | `#464b52` | `--cpab-cover-shade` |
+| Ink | `#1c1e21` | `#f7f7f5` | `--cpab-cover-ink` |
 
 #### Diagram fills
 
@@ -131,25 +129,20 @@ Mermaid diagrams use transparent nodes with 1px borders in the text color. To ma
 
 For example: `style X fill:#b4efbf,stroke:#333`.
 
-#### Home and blueprint pages
+#### Home page
 
-The home page and the 2027 blueprint guide read every color from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, lemon for main buttons (with dark text), and the link color for kickers and links. `--land-accent` is the link color's `-dark` step in light mode, because the blueprint guide sets it on its gray page and its pale green callout; `--land-ink-4`, a step quieter than `--land-ink-3`, is for captions such as the beam diagram's chapter counts. The home page sits on the page background rather than `--land-bg` and draws its outline bears in the text color, or in `--land-art`, a quiet gray, never in the exam section colors; its 3D bears are full-color images (see 3D bears, below). Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover. The blueprint band is blueprint blue, on purpose.
+The home page reads its colors from `--land-*` tokens in `custom.css`. They follow the palette: neutral grays, and the link color for links. `--land-ink-4`, a step quieter than `--land-ink-3`, is for captions such as the beam diagram's chapter counts. The page sits on the page background rather than `--land-bg` and draws its outline bears in the text color, or in `--land-art`, a quiet gray; its 3D bears are full-color images (see 3D bears, below). Its underlines, beams, check marks, and badges use the accents. Its striped shells use black at 6% (white at 10% in dark mode) for their stripes and the link accent on hover.
 
 | Token | Light | Dark |
 |---|---|---|
 | `--land-bg` | `#f5f6f7` | `#1b1b1d` |
 | `--land-surface` | `#ffffff` | `#242526` |
-| `--land-surface-2` | `#ebedf0` | `#2c2d30` |
 | `--land-ink` | `#1c1e21` | `#f0f0f0` |
 | `--land-ink-2` | `#444950` | `#b4b9c1` |
 | `--land-ink-3` | `#606770` | `#8d949e` |
 | `--land-ink-4` | `#6e757e` | `#7d848e` |
 | `--land-line` | `#dadde1` | `#3a3c40` |
-| `--land-on-dark` | `#f2f4f7` | `#eef0f3` |
-| `--land-accent` | `#007b3a` | `#30c162` |
-| `--land-accent-soft` | `#e6f4e8` | `#182b1c` |
 | `--land-art` | `#bfc4cb` | `#50555d` |
-| `--land-blueprint` | `#1c3d6b` | `#132b4b` |
 
 #### Pattern bands
 
@@ -195,7 +188,7 @@ Every pair below was measured with the WCAG 2 contrast formula. Keep these minim
 | Right and wrong text on their fills | 4.5:1 | 4.6:1 light, 6.5:1 dark |
 | Accents on the page (shapes, not text) | 3:1 | 3.0:1 light, 7.0:1 or more dark |
 | Text and marks on an accent | 4.5:1 | 5.5:1 or more light, 7.0:1 or more dark |
-| Section colors on the page and on their 10% tint | 4.5:1 | 4.9:1 or more light, 5.7:1 or more dark |
+| Text on the book covers | 4.5:1 | 13.9:1 light, 5.6:1 dark |
 | Dark text on the highlight | 4.5:1 | 14.9:1 light, 13.2:1 dark |
 | Dark text on diagram fills | 4.5:1 | 12.2:1 or more |
 
@@ -212,9 +205,9 @@ A few rules of use go with the numbers:
 - `docusaurus.config.ts`: the announcement bar, when there is one (lemon `#fef925` with `#1c1e21` text). The site has none for now.
 - `src/theme/SearchBar/styles.module.css`: the dark page background.
 - `src/components/PatternBand/styles.module.css`: the pattern band palettes.
-- `src/components/Home/shared.tsx` (`usePalette`): the link and right accents, the line color, and the exam section colors in both modes, for the home page's canvas and SVG drawing, which cannot read a CSS variable.
+- `src/components/Home/shared.tsx` (`usePalette`): the link and right accents and the line color in both modes, for the home page's canvas and SVG drawing, which cannot read a CSS variable.
 - `worker/email.ts`: the light-mode link color, for the link in sign-in email.
-- `src/pages/brand/index.tsx`: the main colors and the exam section colors in both modes, which the brand guidelines (`/brand`) show side by side and copy. Its stylesheet repeats the page and text colors for the light and dark panels, and the link accent for the clear space lines.
+- `src/pages/brand/index.tsx`: the main colors in both modes, which the brand guidelines (`/brand`) show side by side and copy. Its stylesheet repeats the page and text colors for the light and dark panels, and the link accent for the clear space lines.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
 The other way around, `custom.css` repeats four of the exam view's colors, in the bands it paints before that screen has loaded, and the practice pages' small picture of the exam view (`src/components/Practice/thumbnails.tsx`) repeats several.
@@ -286,23 +279,26 @@ GitHub shows a transparent avatar on the page background, so in its dark theme a
 | `brand/cpa-bear-social-preview.png` | 1280 by 640, white | The repository's social preview (GitHub, Settings, General) |
 | `static/img/social-card.png` | 1200 by 630, white | The site's link preview image (`image` in `docusaurus.config.ts`) |
 
-The two cards set the wordmark across 60% of their width, centered. They are rendered from the SVG masters, so rebuild them whenever the wordmark or the profile picture changes.
+The repository's card sets the wordmark across 60% of its width, centered, and is rendered from the SVG masters, so rebuild it whenever the wordmark changes.
+
+The site's card says what the site is for, for a reader who sees a link to it: the 3D logo beside the name, as in the navbar, then "100% free CPA exam prep", what is free, and "No paywall", all in Inter, with two of the logo's variations at the right, the polar bear on skis and, overlapping it in front, the panda on its bamboo stalk. Its source is `brand/social-card.html`: open it in a window of 1200 by 630 and take a screenshot at a scale of 1.
 
 ## 3D bears
 
-The full-color bears are generated images: on the home page, the hero's two rows (`static/img/home/marquee`), the six sections and the logo bear in the beam diagram (`static/img/home/sections`), and the bento grid, the pricing table, and the frequently asked questions (`static/img/home`); the 3D logo in the navbar (`static/img/cpabear-logo-3d.webp`, with its dark-mode copy); the bears on the sign-in pages' globe (`static/img/auth`); the three building a book on the About page (`static/img/about`); and Ask AI's polar bear with a crystal ball, in the empty panel (`static/img/ask-ai`). They share one look, and new ones should match it. The rules for generating them (low quality, a transparent background, and the batch API where it is cheaper) are under Generated images in AGENTS.md.
+The full-color bears are generated images: on the home page, the hero's two rows (`static/img/home/marquee`), the six sections and the logo bear in the beam diagram (`static/img/home/sections`), and the bento grid, the pricing table, and the frequently asked questions (`static/img/home`); the 3D logo in the navbar (`static/img/cpabear-logo-3d.webp`, with its dark-mode copy); the bears on the sign-in pages' globe (`static/img/auth`); the three building a book on the About page (`static/img/about`); the three drafting a plan on the blueprint guide (`static/img/blueprint`); and Ask AI's polar bear with a crystal ball, in the empty panel (`static/img/ask-ai`). They share one look, and new ones should match it. The rules for generating them (low quality, a transparent background, and the batch API where it is cheaper) are under Generated images in AGENTS.md.
 
 - **Style.** A stylized 3D render, like a polished isometric game asset: smooth rounded forms, soft studio lighting, clean matte surfaces, and short fur suggested by shading rather than drawn strand by strand, seen from a little above and to one side.
-- **Bears.** Brown bears (a tan muzzle and a dark nose), polar bears (creamy white with a black nose), and giant pandas, mixed so that bears side by side differ, except where the same bear is the point, as in the pricing table. The logo's variations add a black bear (charcoal with gray shading and a tan muzzle). They are grown bears, not cubs or teddy bears: small dark eyes, small rounded ears, a calm or quietly happy closed-mouth expression, and no blush or pink on the face.
+- **Bears.** Brown bears (a tan muzzle and a dark nose), polar bears (creamy white with a black nose), and giant pandas, mixed so that bears side by side differ, except where the same bear is the point, as in the pricing table. A section's bear is always the same kind: brown for FAR and BAR, polar for AUD and ISC, and a panda for REG and TCP. The logo's variations add a black bear (charcoal with gray shading and a tan muzzle). They are grown bears, not cubs or teddy bears: small dark eyes, small rounded ears, a calm or quietly happy closed-mouth expression, and no blush or pink on the face.
 - **Props.** Each prop is one solid piece in one bright color: blue `#2b8cff`, cyan `#00c8f0`, green `#2fbf6e`, lemon `#fef925`, or red `#ff5b4d`, the values the prompts give, with no blend between two colors. No text, confetti, sparkles, motion lines, or steam.
 - **Ground.** The bento grid's bears stand on a small isometric tile or slab, and the three over the frequently asked questions sit at a desk on one. The hero's bears stand on nothing, so they sit in the line of text.
 - **The hero's bears** are the outline bears of `brand/bears` in the same poses, each with its prop: the bear on a bicycle, the bear taking a photo, and so on.
-- **The beam diagram's bears** each show what their section is about: FAR writes in a ledger, AUD looks through a magnifying glass, REG holds a gavel, BAR points at a rising bar chart, ISC works at a laptop beside a padlock, and TCP holds a calculator beside a stack of forms. In the middle, the logo bear rides its broomstick in a witch's hat. Each image is padded to a square, so the beams' anchors stay at the edges of its box.
+- **The beam diagram's bears** each show what their section is about: FAR writes in a ledger, AUD looks through a magnifying glass, REG holds a gavel, BAR points at a rising bar chart, ISC works at a laptop beside a padlock, and TCP holds a calculator beside a stack of forms. The same six are on the book covers, the practice pages, the flashcards, and the blueprint guide. In the middle, the logo bear rides its broomstick in a witch's hat. Each image is padded to a square, so the beams' anchors stay at the edges of its box.
 - **The pricing table's bears** are one brown bear twice, so that each column shows what it includes: the guest reads a blue book, and the member has the same book in its lap, plus the witch's hat and the crystal ball of Ask AI's art.
 - **The sign-in globe's bears** are stickers after Dataslope's, nineteen bears with what a candidate studies with or wins: a textbook, a calculator, a bar chart on an easel, a pie chart, coins, a piggy bank, a light bulb, a graduation cap and diploma, a star, an hourglass, a laptop, a clipboard, a flag on a hill, a coffee mug, a balance scale, a stack of books, a desk globe, a rocket, and a trophy. About half stand on a small isometric tile of grass and soil with a pine tree or a rock at its corner, as Dataslope's marmots do.
 - **The About page's bears** put together a giant book with a blue cover, since the book is still being written: a brown bear on a lemon stepladder smooths down a page, a giant panda sits with a green pencil, and a polar bear brings a loose page.
+- **The blueprint guide's bears** plan together around a low table with a blue drawing on it: a brown bear with a green pencil, a polar bear with a green set square, and a panda on a lemon stool with a rolled-up plan.
 - **Ask AI's art.** The empty panel's polar bear gazes into a crystal ball in the palette's blue, on a gray stand. Beside it in `static/img/ask-ai`, the witch's hat before "Ask AI about Practice Question 3" is the logo bear's hat alone, in the same 3D style but in neutral grays, with no black, white, or color, so it reads on a question's green and red rows in both color modes.
-- **Files.** A transparent background with no glow or ground shadow, trimmed to the art, at twice the largest size shown, saved as WebP with alpha. The hero's are 180px tall and shown 1.25em tall, 90px at most; the beam diagram's are 160px squares shown at 72px, and its logo bear a 180px square shown at 88px; the navbar's logo bear is 96px tall and shown at 40px; the globe's bears fit a 176px square and show in an 88px one; the About page's picture is 960px wide and shown at 448px or less; Ask AI's polar bear is 256px tall and shown at 128px, and its hat 64px wide and shown about 16px wide at the default text size.
+- **Files.** A transparent background with no glow or ground shadow, trimmed to the art, at twice the largest size shown, saved as WebP with alpha. The hero's are 180px tall and shown 1.25em tall, 90px at most; the sections' are 160px squares (FAR, AUD, and REG) or 224px squares (BAR, ISC, and TCP) shown at 60 to 112px, and its logo bear a 180px square shown at 88px; the navbar's logo bear is 96px tall and shown at 40px; the globe's bears fit a 176px square and show in an 88px one; the About page's and the blueprint guide's pictures are 960px wide and shown at 448px or less; Ask AI's polar bear is 256px tall and shown at 128px, and its hat 64px wide and shown about 16px wide at the default text size.
 
 ## Typefaces
 

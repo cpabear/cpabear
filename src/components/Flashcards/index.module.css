@@ -39,11 +39,15 @@
   list-style: none;
 }
 
+/* The stacks of a row are as tall as its tallest, so their links line up. */
 .decks li {
+  display: flex;
+  flex-direction: column;
   margin: 0;
 }
 
 .decks li > div {
+  flex: 1;
   width: 100%;
   margin: 0;
 }
