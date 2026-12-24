@@ -1,69 +1,127 @@
-import React from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import clsx from "clsx";
 import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
-import { ArrowRight } from "lucide-react";
-import type { PracticePageProps } from "@site/plugins/practice-pages";
-import { EXAM_SECTIONS, examSection } from "@site/src/components/sections";
+import useIsBrowser from "@docusaurus/useIsBrowser";
+import { useHistory, useLocation } from "@docusaurus/router";
+import ChapterPicker, {
+  Dock,
+  PageHead,
+  SectionTabs,
+  pickerStyles as picker,
+} from "@site/src/components/ChapterPicker";
+import {
+  picksName,
+  plural,
+  readPicks,
+  togglePicks,
+  writePicks,
+} from "@site/src/components/ChapterPicker/picks";
+import { examSection } from "@site/src/components/sections";
+import { newSeed } from "@site/src/components/shuffle";
 import PracticeOptions from "./PracticeOptions";
-import { useCount } from "./counts";
+import { countQuestions, sessionUrl, type PracticeCatalog, type PracticeChapter } from "./session";
+import {
+  usePracticeKind,
+  usePracticeLength,
+  useRandomOrder,
+  useTextbookQuestions,
+} from "./settings";
 import styles from "./pages.module.css";
 
+/** A section's practice page with chapters ticked, which its tabs carry from
+ *  one exam section to the next. */
+const pageUrl = (section: string, from: string) =>
+  `${examSection(section).practice}${from ? `?from=${from}` : ""}`;
+
 /**
- * /practice/<section>, from the navbar's Practice menu: how practice sets
- * open, and every chapter of the section by part of the book, each a link to
- * its practice set with the number of questions the set opens with.
+ * /practice/<section>, from the navbar's Practice menu: how to practice
+ * (PracticeOptions.tsx), then what: any chapters of the section, whole parts of
+ * the book, or all of it, from the same index as the flashcards page
+ * (src/components/ChapterPicker). Start opens a session (SessionPage.tsx).
  */
-export default function PracticeSectionPage({ section }: PracticePageProps): React.JSX.Element {
-  const { code, name } = examSection(section.id);
-  const count = useCount();
+export default function PracticeSectionPage({
+  catalog,
+  sectionId,
+}: {
+  catalog: PracticeCatalog;
+  sectionId: string;
+}): React.JSX.Element {
+  const { code, name } = examSection(sectionId);
+  const section = catalog.find((s) => s.id === sectionId)!;
+  const history = useHistory();
+  const isBrowser = useIsBrowser();
+  const { search } = useLocation();
+  // The static page has no query, and neither may the first render over it.
+  const picks = useMemo(
+    () => readPicks(catalog, isBrowser ? new URLSearchParams(search).get("from") : null),
+    [catalog, isBrowser, search],
+  );
+  const chapters = picks.flatMap((pick) => pick.chapters);
+  const picked = new Set(chapters.map((chapter) => chapter.uid));
+  const from = writePicks(catalog, picked);
+
+  // The draw and the order, picked anew each time the page opens.
+  const [seed, setSeed] = useState(1);
+  useEffect(() => setSeed(newSeed()), []);
+  const options = {
+    kind: usePracticeKind(),
+    textbook: useTextbookQuestions(),
+    count: usePracticeLength(),
+    random: useRandomOrder(),
+    seed,
+  };
+  const count = (list: PracticeChapter[]) => {
+    const { mcq, tbs } = countQuestions(list, options);
+    return mcq + tbs;
+  };
+
+  const all = count(chapters);
+  const drawn = Math.min(options.count ?? all, all);
+  const one = options.kind === "tbs" ? "simulation" : "question";
   return (
     <Layout
       title={`${code} practice questions`}
-      description={`Practice questions for ${name} (${code}) on the CPA exam, chapter by chapter.`}
+      description={`Practice questions and task-based simulations for ${name} (${code}) on the CPA exam, by chapter.`}
+      noFooter
     >
-      <main className={styles.page}>
-        <nav className={styles.tabs} aria-label="Exam sections">
-          {EXAM_SECTIONS.map((tab) => (
-            <Link
-              key={tab.id}
-              to={tab.practice}
-              className={clsx(styles.tab, tab.id === section.id && styles.tabCurrent)}
-              aria-current={tab.id === section.id ? "page" : undefined}
-              title={tab.name}
-            >
-              {tab.code}
-            </Link>
-          ))}
-        </nav>
-        <h1 className={styles.title}>{name}</h1>
+      <main className={picker.page}>
+        <PageHead
+          section={sectionId}
+          title={`Practice ${code}`}
+          lead="Tick any chapters, whole parts, or the entire section. You can mix exam sections too."
+        />
+        <SectionTabs current={sectionId} picks={picks} to={(id) => pageUrl(id, from)} />
         <PracticeOptions />
-
-        {section.parts.map((part) => (
-          <section key={part.label} className={styles.part} aria-label={part.label}>
-            <h2 className={styles.partTitle}>{part.label}</h2>
-            <ul className={styles.chapters}>
-              {part.chapters.map((chapter) => (
-                <li key={chapter.url}>
-                  <Link to={chapter.url} className={styles.row}>
-                    <span>{chapter.title}</span>
-                    <span className={styles.rowEnd}>
-                      <span className={styles.count}>
-                        {count(chapter)}
-                        <span className={styles.hidden}> questions</span>
-                      </span>
-                      <ArrowRight size={15} className={styles.arrow} aria-hidden />
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-        ))}
-
+        <ChapterPicker
+          section={section}
+          picked={picked}
+          onToggle={(list) =>
+            history.replace(pageUrl(sectionId, writePicks(catalog, togglePicks(picked, list))))
+          }
+          count={count}
+          unit={`${one}s`}
+          verb="Practice"
+          to={(list) => sessionUrl(list, options)}
+        />
         <p className={styles.note}>
           The exam view is not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
         </p>
+        <Dock
+          name={chapters.length > 0 ? picksName(catalog, picks) : null}
+          detail={drawn < all ? `${drawn} of ${plural(all, one)}` : plural(all, one)}
+          onClear={() => history.replace(pageUrl(sectionId, ""))}
+        >
+          {all > 0 ? (
+            <Link to={sessionUrl(from, options)} className={clsx(picker.button, picker.start)}>
+              Start
+            </Link>
+          ) : (
+            <span className={clsx(picker.button, picker.start)} aria-disabled="true">
+              Start
+            </span>
+          )}
+        </Dock>
       </main>
     </Layout>
   );

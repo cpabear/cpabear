@@ -106,6 +106,79 @@ export function Switch({
   );
 }
 
+/** A few ways to show the list under them, one at a time. */
+export function Tabs<T extends string | number | null>({
+  label,
+  options,
+  value,
+  onChange,
+}: {
+  label: string;
+  options: readonly { value: T; label: string }[];
+  value: T;
+  onChange: (value: T) => void;
+}): React.JSX.Element {
+  return (
+    <div className={styles.tabs} role="tablist" aria-label={label}>
+      {options.map((option) => (
+        <button
+          key={option.label}
+          type="button"
+          role="tab"
+          aria-selected={value === option.value}
+          className={clsx(styles.tab, value === option.value && styles.tabCurrent)}
+          onClick={() => onChange(option.value)}
+        >
+          {option.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+/** Previous and Next, for a list in pages. */
+export function Pager({
+  page,
+  pages,
+  busy,
+  label,
+  onChange,
+}: {
+  /** From 0. */
+  page: number;
+  pages: number;
+  busy: boolean;
+  label: string;
+  onChange: (page: number) => void;
+}): React.JSX.Element | null {
+  if (pages <= 1) return null;
+  return (
+    <nav className={styles.pager} aria-label={label}>
+      <span className={styles.count}>
+        Page {page + 1} of {pages}
+      </span>
+      <span className={styles.pagerButtons}>
+        <button
+          type="button"
+          className={styles.button}
+          disabled={page === 0 || busy}
+          onClick={() => onChange(page - 1)}
+        >
+          Previous
+        </button>
+        <button
+          type="button"
+          className={styles.button}
+          disabled={page >= pages - 1 || busy}
+          onClick={() => onChange(page + 1)}
+        >
+          Next
+        </button>
+      </span>
+    </nav>
+  );
+}
+
 /**
  * An "are you sure?" dialog for a change to someone's account. Focus starts
  * on Cancel, so a stray Enter backs out, and the dialog stays open while

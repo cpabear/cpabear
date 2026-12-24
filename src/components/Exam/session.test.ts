@@ -1,24 +1,16 @@
 import { describe, expect, it } from "vitest";
 
 import { initialSession, sessionReducer } from "./session";
-import type { Exam, Question } from "./types";
-
-const question = (id: string): Question => ({
-  id,
-  stem: "Which?",
-  summary: "Which?",
-  choices: [
-    { id: "0", text: "This", note: "" },
-    { id: "1", text: "That", note: "" },
-  ],
-  answer: "1",
-  explanation: "",
-});
+import type { Exam } from "./types";
 
 const exam: Exam = {
   title: "Test",
   durationSeconds: 60,
-  questions: [question("q1"), question("q2"), question("q3")],
+  items: [
+    { id: "q1", kind: "mcq", summary: "Which?" },
+    { id: "q2", kind: "mcq", summary: "Which?" },
+    { id: "t1", kind: "tbs", summary: "Complete the table." },
+  ],
 };
 
 const reduce = sessionReducer(exam);
@@ -30,7 +22,7 @@ describe("where a session starts", () => {
   });
 
   it("is the question asked for", () => {
-    expect(initialSession(exam, "q3").itemIndex).toBe(2);
+    expect(initialSession(exam, "t1").itemIndex).toBe(2);
   });
 
   it("is the first question when the test lacks the one asked for", () => {
@@ -49,7 +41,7 @@ describe("answers", () => {
   it("can be cleared, one question at a time, to try again", () => {
     let state = reduce(start(), { type: "answer", questionId: "q1", choiceId: "0" });
     state = reduce(state, { type: "answer", questionId: "q2", choiceId: "1" });
-    state = reduce(state, { type: "clearAnswer", questionId: "q1" });
+    state = reduce(state, { type: "clear", questionId: "q1" });
     expect(state.answers).toEqual({ q2: "1" });
     state = reduce(state, { type: "answer", questionId: "q1", choiceId: "1" });
     expect(state.answers).toEqual({ q1: "1", q2: "1" });
@@ -59,8 +51,36 @@ describe("answers", () => {
     const before = start();
     const after = reduce(before, { type: "answer", questionId: "q1", choiceId: "0" });
     expect(before.answers).toEqual({});
-    reduce(after, { type: "clearAnswer", questionId: "q1" });
+    reduce(after, { type: "clear", questionId: "q1" });
     expect(after.answers).toEqual({ q1: "0" });
+  });
+});
+
+describe("a simulation's responses", () => {
+  const respond = (changes: Record<string, string | null>) =>
+    ({ type: "respond", questionId: "t1", changes }) as const;
+
+  it("are set and removed one at a time", () => {
+    let state = reduce(start(), respond({ "g:0:1": "2" }));
+    state = reduce(state, respond({ "g:1:1": "450" }));
+    expect(state.responses).toEqual({ t1: { "g:0:1": "2", "g:1:1": "450" } });
+    state = reduce(state, respond({ "g:0:1": null }));
+    expect(state.responses).toEqual({ t1: { "g:1:1": "450" } });
+  });
+
+  it("leave no entry behind once all are removed", () => {
+    const given = reduce(start(), respond({ "g:0:1": "2" }));
+    expect(reduce(given, respond({ "g:0:1": null })).responses).toEqual({});
+  });
+
+  it("are cleared, with the opened answer, to start over", () => {
+    let state = reduce(start(), respond({ "g:0:1": "2" }));
+    state = reduce(state, { type: "reveal", questionId: "t1" });
+    expect(state.revealed).toEqual({ t1: true });
+    state = reduce(state, { type: "clear", questionId: "t1" });
+    expect(state.responses).toEqual({});
+    expect(state.revealed).toEqual({});
+    expect(state.restarts).toEqual({ t1: 1 });
   });
 });
 

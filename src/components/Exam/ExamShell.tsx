@@ -20,7 +20,10 @@ import { Toolbar } from "./components/Toolbar";
 import { ArrowIcon, BookmarkIcon } from "./icons";
 import { useSmallScreen } from "./screen";
 import { initialSession, sessionReducer } from "./session";
-import type { Exam } from "./types";
+import { SimulationItem } from "./simulation/SimulationItem";
+import { scoreSimulation, simulationAttempted } from "./simulation/responses";
+import type { ResponseChanges } from "./simulation/types";
+import type { Exam, Question } from "./types";
 
 import "./fonts.css";
 import "./reset.css";
@@ -29,8 +32,11 @@ import "./exam.css";
 /** Loaded on first use: most questions are answered without it. */
 const SpreadsheetWindow = lazy(() => import("./spreadsheet/ui/SpreadsheetWindow"));
 
-/** A floating window: one of the tools. */
-type WindowKey = "calculator" | "spreadsheet" | "help";
+/** A floating window: one of the tools, or an exhibit of a simulation. */
+type WindowKey = "calculator" | "spreadsheet" | "help" | `exhibit ${string}`;
+
+const exhibitKey = (questionId: string, exhibitId: string): WindowKey =>
+  `exhibit ${questionId} ${exhibitId}`;
 
 /** The z-index of the hindmost floating window. The Overview, which blocks the page, lies above them all. */
 const WINDOW_Z = 20;
@@ -61,26 +67,42 @@ function useCountdown(totalSeconds: number, running: boolean) {
   return remaining;
 }
 
+/** How a question went: responses right, out of those it asks for. */
+export interface QuestionResult {
+  questionId: string;
+  kind: Question["kind"];
+  correct: number;
+  total: number;
+}
+
 interface ExamShellProps {
   exam: Exam;
+  /** A question's content, or null while it loads. */
+  questionOf: (questionId: string) => Question | null;
+  /** The questions could not be loaded. */
+  failed?: boolean;
   /** False while the reader is in the CPA Bear view: the test waits, hidden, with its clock stopped. */
   visible: boolean;
   /** The id of the question to open on; the first question without it. */
   startAt?: string;
   onQuestionChange: (questionId: string) => void;
+  /** Called as a question shows its result: on a pick, or as the answer to a
+   *  simulation with responses in it is opened. */
+  onResult?: (result: QuestionResult) => void;
   onSwitchView: () => void;
   /** Leaves the test. */
   onClose: () => void;
 }
 
 /**
- * A practice test laid out like the exam's own screen. It came from the test
- * bank (github.com/cpabear/testbank, app/exam), where it also shows task-based
- * simulations; those are not here yet. Here the reader practices one question
- * at a time: picking a choice shows the result, and there is nothing to submit.
+ * A practice test laid out like the exam's own screen, with multiple-choice
+ * questions and task-based simulations. It came from the test bank
+ * (github.com/cpabear/testbank, app/exam). Here the reader practices one
+ * question at a time: picking a choice shows the result, a simulation's answer
+ * is one of its exhibits, and there is nothing to submit.
  */
 export default function ExamShell(props: ExamShellProps) {
-  const { exam, visible, onQuestionChange, onClose } = props;
+  const { exam, visible, questionOf, onQuestionChange, onResult, onClose } = props;
   const reducer = useMemo(() => sessionReducer(exam), [exam]);
   const [session, dispatch] = useReducer(reducer, undefined, () =>
     initialSession(exam, props.startAt),
@@ -109,28 +131,41 @@ export default function ExamShell(props: ExamShellProps) {
   const shell = useRef<HTMLDivElement>(null);
   const card = useRef<HTMLElement>(null);
 
-  const question = exam.questions[session.itemIndex];
-  const lastIndex = exam.questions.length - 1;
-  const hasReminder = question.id in session.reminders;
-  const selected = session.answers[question.id];
-  const answered = selected !== undefined;
+  const item = exam.items[session.itemIndex];
+  const question = questionOf(item.id);
+  const lastIndex = exam.items.length - 1;
+  const hasReminder = (id: string) => id in session.reminders;
+  const selected = session.answers[item.id];
+  /** The question shows its result. */
+  const answered = selected !== undefined || item.id in session.revealed;
+  const isAttempted = (id: string) => {
+    if (id in session.answers) return true;
+    const responses = session.responses[id];
+    const task = responses && questionOf(id);
+    return task?.kind === "tbs" && simulationAttempted(task, responses);
+  };
 
   // The clock stops while a result shows: the exam shows none, so the time
   // spent reading an explanation is not exam time. At 0:00 it stays there, and
   // the reader can go on.
   const remaining = useCountdown(exam.durationSeconds, visible && !answered);
-  useEffect(() => onQuestionChange(question.id), [question.id, onQuestionChange]);
+  useEffect(() => onQuestionChange(item.id), [item.id, onQuestionChange]);
+
+  // A simulation the reader has been to stays mounted, with its exhibits as
+  // they were left.
+  const [visited, setVisited] = useState<string[]>([]);
+  if (item.kind === "tbs" && !visited.includes(item.id)) setVisited([...visited, item.id]);
 
   // On a phone on its side the whole screen scrolls, so a new question starts
   // at the top of its card.
-  const firstQuestion = useRef(question.id);
+  const firstQuestion = useRef(item.id);
   useEffect(() => {
-    if (question.id === firstQuestion.current) return;
+    if (item.id === firstQuestion.current) return;
     firstQuestion.current = "";
     if (shell.current && shell.current.scrollHeight > shell.current.clientHeight) {
       card.current?.scrollIntoView();
     }
-  }, [question.id]);
+  }, [item.id]);
 
   const goTo = (itemIndex: number) => {
     // As in the exam, the calculator closes when the candidate moves to another
@@ -139,13 +174,40 @@ export default function ExamShell(props: ExamShellProps) {
     dispatch({ type: "goTo", itemIndex });
   };
   const tryAgain = () => {
-    dispatch({ type: "clearAnswer", questionId: question.id });
+    dispatch({ type: "clear", questionId: item.id });
     // The button goes away with the result, so keyboard focus moves to the first choice.
     card.current?.querySelector<HTMLInputElement>('input[type="radio"]')?.focus();
   };
+  const pick = (questionId: string, choiceId: string) => {
+    dispatch({ type: "answer", questionId, choiceId });
+    if (question?.kind === "mcq") {
+      const correct = choiceId === question.answer ? 1 : 0;
+      onResult?.({ questionId, kind: "mcq", correct, total: 1 });
+    }
+  };
+  const respond = useCallback(
+    (questionId: string, changes: ResponseChanges) =>
+      dispatch({ type: "respond", questionId, changes }),
+    [],
+  );
+  const reveal = (questionId: string) => {
+    if (questionId in session.revealed) return;
+    dispatch({ type: "reveal", questionId });
+    const responses = session.responses[questionId];
+    // Reading the answer first, with nothing tried, is no result.
+    if (responses && question?.kind === "tbs") {
+      onResult?.({ questionId, kind: "tbs", ...scoreSimulation(question, responses) });
+    }
+  };
+
+  // Only the windows that can show are counted, the tools and this question's
+  // exhibits, so that every window stays under the Overview.
+  const shown = stack.filter(
+    (key) => !key.startsWith("exhibit ") || key.startsWith(exhibitKey(item.id, "")),
+  );
   const zIndex = (key: WindowKey) => {
-    const index = stack.indexOf(key);
-    return WINDOW_Z + (index < 0 ? stack.length : index);
+    const index = shown.indexOf(key);
+    return WINDOW_Z + (index < 0 ? shown.length : index);
   };
 
   const itemArrows = (placement: "top" | "bottom") => (
@@ -165,9 +227,9 @@ export default function ExamShell(props: ExamShellProps) {
           {session.itemIndex + 1}
           <button
             type="button"
-            className={`exam-reminder${hasReminder ? " exam-reminder--set" : ""}`}
-            aria-pressed={hasReminder}
-            onClick={() => dispatch({ type: "toggleReminder", questionId: question.id })}
+            className={`exam-reminder${hasReminder(item.id) ? " exam-reminder--set" : ""}`}
+            aria-pressed={hasReminder(item.id)}
+            onClick={() => dispatch({ type: "toggleReminder", questionId: item.id })}
           >
             <BookmarkIcon />
             <span className="exam-sr-only">Reminder</span>
@@ -184,6 +246,16 @@ export default function ExamShell(props: ExamShellProps) {
         <ArrowIcon direction="right" />
       </button>
     </>
+  );
+
+  const retry = answered && (
+    <button type="button" className="exam-button exam-card__retry" onClick={tryAgain}>
+      {question?.kind === "tbs"
+        ? "Start Over"
+        : selected === question?.answer
+          ? "Reset Question"
+          : "Try Again"}
+    </button>
   );
 
   return (
@@ -220,28 +292,68 @@ export default function ExamShell(props: ExamShellProps) {
         }}
       />
 
-      <main className="exam-items">
-        <ItemPager questions={exam.questions} session={session} onGoTo={goTo} />
-        <section ref={card} className="exam-card" aria-label={`Question ${session.itemIndex + 1}`}>
+      <main className={`exam-items${item.kind === "tbs" ? " exam-items--tbs" : ""}`}>
+        <ItemPager
+          items={exam.items}
+          itemIndex={session.itemIndex}
+          isAttempted={isAttempted}
+          hasReminder={hasReminder}
+          onGoTo={goTo}
+        />
+        <section
+          ref={card}
+          className={`exam-card${item.kind === "tbs" ? " exam-card--tbs" : ""}`}
+          aria-label={`Question ${session.itemIndex + 1}`}
+        >
           <div className="exam-card__nav">{itemArrows("top")}</div>
-          {/* Keyed, so that each question opens scrolled to its top. */}
-          <div key={question.id} className="exam-card__body">
-            <McqItem
-              question={question}
-              selected={selected}
-              onSelect={(choiceId) =>
-                dispatch({ type: "answer", questionId: question.id, choiceId })
-              }
-            />
-          </div>
-          <div className="exam-card__footer">
-            {itemArrows("bottom")}
-            {answered && (
-              <button type="button" className="exam-button exam-card__retry" onClick={tryAgain}>
-                {selected === question.answer ? "Reset Question" : "Try Again"}
-              </button>
-            )}
-          </div>
+          {visited.map((id) => {
+            const task = questionOf(id);
+            return (
+              task?.kind === "tbs" && (
+                <SimulationItem
+                  // Starting over clears its windows and highlights too.
+                  key={`${id} ${session.restarts[id] ?? 0}`}
+                  question={task}
+                  active={id === item.id}
+                  responses={session.responses[id]}
+                  onRespond={respond}
+                  exhibitZ={(exhibitId) => zIndex(exhibitKey(id, exhibitId))}
+                  onRaiseExhibits={(exhibitIds) =>
+                    raise(exhibitIds.map((exhibitId) => exhibitKey(id, exhibitId)))
+                  }
+                  onReveal={reveal}
+                  footer={
+                    <>
+                      {itemArrows("bottom")}
+                      {retry}
+                    </>
+                  }
+                />
+              )
+            );
+          })}
+          {question?.kind !== "tbs" && (
+            <>
+              {/* Keyed, so that each question opens scrolled to its top. */}
+              <div key={item.id} className="exam-card__body">
+                {question ? (
+                  <McqItem
+                    question={question}
+                    selected={selected}
+                    onSelect={(choiceId) => pick(item.id, choiceId)}
+                  />
+                ) : (
+                  <p className="exam-card__loading" role="status">
+                    {props.failed ? "This question could not be loaded. Try reloading the page." : "Loading"}
+                  </p>
+                )}
+              </div>
+              <div className="exam-card__footer">
+                {itemArrows("bottom")}
+                {retry}
+              </div>
+            </>
+          )}
         </section>
       </main>
 
@@ -258,7 +370,7 @@ export default function ExamShell(props: ExamShellProps) {
           <Suspense fallback={null}>
             <SpreadsheetWindow
               open={visible && spreadsheetOpen}
-              front={stack[stack.length - 1] === "spreadsheet"}
+              front={shown[shown.length - 1] === "spreadsheet"}
               onActivate={() => raise(["spreadsheet"])}
               onClose={() => setSpreadsheet("closed")}
             />
@@ -279,8 +391,10 @@ export default function ExamShell(props: ExamShellProps) {
 
       {overviewOpen && (
         <Overview
-          questions={exam.questions}
-          session={session}
+          items={exam.items}
+          itemIndex={session.itemIndex}
+          isAttempted={isAttempted}
+          hasReminder={hasReminder}
           onGoTo={goTo}
           onClose={() => setOverviewOpen(false)}
         />

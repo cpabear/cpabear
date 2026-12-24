@@ -403,9 +403,7 @@ const config: Config = {
         {
           title: "Study",
           items: [
-            // The textbook has no page for all six sections, so its link leads
-            // to the first, as it does on the home and About pages.
-            { label: "Textbook", to: "/far" },
+            { label: "Textbook", to: "/textbook" },
             { label: "Practice", to: "/practice" },
             { label: "Flashcards", to: "/flashcards" },
             { label: "CPA Exam Blueprints 2027", to: "/blueprint/2027" },

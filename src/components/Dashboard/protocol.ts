@@ -10,9 +10,11 @@ export const DASHBOARD_API = {
   history: "/api/history",
   historySettings: "/api/history/settings",
   adminUsers: "/api/admin/users",
+  adminHistory: "/api/admin/history",
+  adminUsage: "/api/admin/usage",
 } as const;
 
-/** How much reading history the book keeps for each reader. */
+/** How much history the book keeps for each reader. */
 export const HISTORY = {
   /** Entries older than this are deleted. */
   retentionDays: 60,
@@ -75,9 +77,11 @@ export type HistoryKind = "chapter" | "practice";
 
 export type HistoryEntry = {
   id: number;
-  /** The page's path, such as /far/assets/inventory. */
+  /** The page's path, such as /far/assets/inventory. A practice session's
+   *  has its query. */
   path: string;
-  /** The chapter's uid; a practice set takes its chapter's. */
+  /** The chapter's uid; a practice set takes its chapter's, and a session
+   *  from several chapters is "practice-session". */
   uid: string;
   kind: HistoryKind;
   /** The exam section's code in lowercase, such as "far". */
@@ -85,8 +89,11 @@ export type HistoryEntry = {
   /** The part of the book, such as "Assets". */
   part: string | null;
   title: string;
-  /** When the reader opened it, in milliseconds since the epoch. */
+  /** When the reader opened it, or last answered a question in it, in
+   *  milliseconds since the epoch. */
   viewedAt: number;
+  /** For practice, how it went. */
+  results: PracticeResults | null;
 };
 
 export type HistoryList = {
@@ -96,7 +103,15 @@ export type HistoryList = {
   paused: boolean;
 };
 
-export type HistoryRecordRequest = { path: string };
+/** What a reader did in one run of a practice set or session. */
+export type PracticeResults = {
+  mcq: { total: number; answered: number; correct: number };
+  /** `answered` counts simulations; the rest, their responses. */
+  tbs: { total: number; answered: number; responses: number; correct: number };
+};
+
+/** A page opened, or a run of practice, whose entry each request updates. */
+export type HistoryRecordRequest = { path: string; run?: string; results?: PracticeResults };
 export type HistorySettingsRequest = { paused: boolean };
 
 export const ADMIN_FILTERS = ["all", "admins", "banned", "test"] as const;
@@ -127,6 +142,47 @@ export type AdminUser = {
 
 export type AdminUserList = {
   users: AdminUser[];
+  total: number;
+  page: number;
+  pageSize: number;
+};
+
+/** Whose entry it is, on the admin pages. */
+export type AdminReader = Pick<AdminUser, "id" | "name" | "email" | "image">;
+
+export type AdminHistoryList = {
+  entries: (HistoryEntry & { user: AdminReader })[];
+  /** Entries matching the request, across all pages. */
+  total: number;
+  /** The one reader the request asked for, if any. */
+  user: (AdminReader & { paused: boolean }) | null;
+};
+
+/** The periods the Ask AI usage page covers, in days, today included. */
+export const USAGE_DAYS = [7, 30, 90] as const;
+export type UsageDays = (typeof USAGE_DAYS)[number];
+
+export type UsageCounts = {
+  /** Questions the model answered. Saved answers cost nothing and are not
+   *  counted. */
+  questions: number;
+  /** Tokens sent to the model, cached or not, and the cached ones alone. */
+  inputTokens: number;
+  cachedTokens: number;
+  outputTokens: number;
+  /** Ratings given, of live and saved answers. */
+  up: number;
+  down: number;
+};
+
+export type AdminUsage = {
+  days: UsageDays;
+  totals: UsageCounts & { readers: number };
+  /** Every day of the period (UTC), oldest first. */
+  daily: { day: string; questions: number; readers: number }[];
+  /** Readers who asked or rated something, the most questions first. */
+  users: (AdminReader & UsageCounts & { today: number; lastDay: string | null })[];
+  /** How many readers there are, across all pages. */
   total: number;
   page: number;
   pageSize: number;

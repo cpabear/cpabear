@@ -8,15 +8,11 @@ import type { FlashcardCatalog, SectionOutline } from "@site/plugins/flashcards"
 import { outlines } from "./data";
 import {
   cardsOf,
-  deckName,
-  newSeed,
   pickerUrl,
-  readDeck,
-  readSeed,
-  shuffled,
   studyUrl,
-  writeDeck,
 } from "./session";
+import { picksName, readPicks, writePicks } from "@site/src/components/ChapterPicker/picks";
+import { newSeed, readSeed, shuffled } from "@site/src/components/shuffle";
 import Study from "./Study";
 import styles from "./study.module.css";
 
@@ -61,10 +57,10 @@ export default function StudyPage({ catalog }: { catalog: FlashcardCatalog }): R
   // the browser must too.
   const params = new URLSearchParams(isBrowser ? search : "");
   const wantedDeck = params.get("deck");
-  const picks = useMemo(() => readDeck(catalog, wantedDeck), [catalog, wantedDeck]);
+  const picks = useMemo(() => readPicks(catalog, wantedDeck), [catalog, wantedDeck]);
   const deck = useMemo(
     () =>
-      writeDeck(catalog, new Set(picks.flatMap((pick) => pick.chapters.map((chapter) => chapter.uid)))),
+      writePicks(catalog, new Set(picks.flatMap((pick) => pick.chapters.map((chapter) => chapter.uid)))),
     [catalog, picks],
   );
   const { ready, failed } = useOutlines(picks.map((pick) => pick.exam));
@@ -83,7 +79,7 @@ export default function StudyPage({ catalog }: { catalog: FlashcardCatalog }): R
   const index = Math.max(0, wanted ? order.findIndex((card) => card.key === wanted) : 0);
   const current = order[index];
 
-  const name = deckName(picks);
+  const name = picksName(catalog, picks);
   const back = pickerUrl(picks[0]?.exam ?? "far", deck);
   return (
     <Layout

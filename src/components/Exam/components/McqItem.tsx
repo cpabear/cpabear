@@ -2,10 +2,10 @@ import type { KeyboardEvent, ReactNode } from "react";
 import Link from "@docusaurus/Link";
 
 import { CheckIcon, CrossIcon } from "../icons";
-import type { Question } from "../types";
+import type { McqQuestion } from "../types";
 
 interface McqItemProps {
-  question: Question;
+  question: McqQuestion;
   /** The choice picked. The result shows, and the pick stands, as soon as there is one. */
   selected: string | undefined;
   onSelect: (choiceId: string) => void;
@@ -90,7 +90,7 @@ export function McqItem({ question, selected, onSelect }: McqItemProps) {
  * right or wrong, and where the book teaches the point. The exam
  * has nothing like it; the book's questions all come with it.
  */
-function Explanation({ question }: { question: Question }) {
+function Explanation({ question }: { question: McqQuestion }) {
   return (
     <section className="exam-explanation" aria-label="Explanation">
       <h2>Explanation</h2>

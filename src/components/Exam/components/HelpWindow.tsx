@@ -16,8 +16,9 @@ const TOPICS: Topic[] = [
     body: (
       <>
         <p>
-          A practice set is one testlet of multiple-choice questions, which you work one at a time.
-          There is nothing to submit: each question shows its result as soon as you answer it.
+          A practice test is one testlet of multiple-choice questions, task-based simulations, or
+          both, which you work one at a time. There is nothing to submit: a question shows its result
+          as soon as you answer it, and a simulation has its answer among its exhibits.
         </p>
         <p>Move between questions in any order:</p>
         <ul>
@@ -26,8 +27,9 @@ const TOPICS: Topic[] = [
           <li>Open the Overview and select any question from the list.</li>
         </ul>
         <p>
-          On the exam, a section has several testlets, and you submit each one before you go on to
-          the next. You cannot return to a testlet you have submitted.
+          On the exam, a section has several testlets, each all questions or all simulations, and
+          you submit each one before you go on to the next. You cannot return to a testlet you have
+          submitted.
         </p>
         <p>
           Close Practice Test, at the top right, takes you back to the practice page. Your answers
@@ -42,7 +44,8 @@ const TOPICS: Topic[] = [
       <>
         <p>
           The clock in the upper left counts down the time left for the whole test, in hours and
-          minutes. It keeps running while tools and dialogs are open.
+          minutes: a minute and a half for each question and 18 minutes for each simulation. It keeps
+          running while tools and dialogs are open.
         </p>
         <p>
           There is no separate limit for a question, so how you divide the time is up to you. When
@@ -50,7 +53,8 @@ const TOPICS: Topic[] = [
           test ends.
         </p>
         <p>
-          The clock stops while a question&apos;s result is showing, and while you are in the CPA Bear view.
+          The clock stops while a question&apos;s result is showing, once you have opened a
+          simulation&apos;s answer, and while you are in the CPA Bear view.
           The exam&apos;s own clock does not stop for either.
         </p>
       </>
@@ -80,6 +84,128 @@ const TOPICS: Topic[] = [
     ),
   },
   {
+    title: "Task-Based Simulations",
+    body: (
+      <>
+        <p>
+          A simulation is a longer task: documents to read, and responses to give in tables, a draft
+          document, or a journal entry. Its question number works like any other, and your responses
+          stay as you left them while you work on something else.
+        </p>
+        <ul>
+          <li>Select a cell with a list icon to choose from a list, and Accept to enter the choice.</li>
+          <li>Select a cell with a number icon to enter a number.</li>
+          <li>Reset clears a cell, and Cancel leaves it as it was.</li>
+        </ul>
+        <p>
+          When you are done, select Show Correct Answer, the last of the exhibits. It says how many of
+          your responses are right, marks each one, and explains the answers. Start Over, under the
+          task, then clears your responses. The exam has neither.
+        </p>
+        <p>
+          Each response counts on its own, so give one for every cell, even if you are not sure.
+        </p>
+      </>
+    ),
+  },
+  {
+    title: "Exhibits",
+    phoneBody: (
+      <p>
+        The documents a simulation is based on are listed above the task; swipe the list for more. Each
+        opens over the task. Close it to go back to your responses.
+      </p>
+    ),
+    body: (
+      <>
+        <p>
+          The documents a simulation is based on are listed above the task. Select one to open it in a
+          window of its own. You can have several open at once:
+        </p>
+        <ul>
+          <li>Drag a window by its title bar to move it, and by an edge or a corner to resize it.</li>
+          <li>
+            With two or more open, the buttons at the right of the exhibits bar lay them out: cascade
+            overlaps them so every title shows, and tile places them side by side.
+          </li>
+          <li>
+            Close a window with the button in its corner, or all of them with close all exhibits.
+          </li>
+        </ul>
+        <p>
+          To highlight part of an exhibit, select the text and choose Highlight from the menu that
+          appears. To remove highlighting, select any part of it and choose Remove Highlight.
+        </p>
+        <p>
+          Exhibits belong to their task. They are put away when you go to another question and are as
+          you left them, highlighting included, when you come back.
+        </p>
+      </>
+    ),
+  },
+  {
+    title: "Entering Numbers",
+    body: (
+      <>
+        <p>
+          Type digits, and a decimal point if the task asks for one. Anything else you type is
+          ignored, so 1,250 and $1250 are both read as 1250. Under the box, the formatted response
+          shows the number as it will be recorded, rounded as the task requires.
+        </p>
+        <p>
+          For a negative number, type a minus sign first or put the number in parentheses. An
+          accepted negative number is shown in parentheses.
+        </p>
+        <p>
+          A zero is a response; an empty cell is not. If the answer is zero, enter 0 rather than
+          leaving the cell blank.
+        </p>
+      </>
+    ),
+  },
+  {
+    title: "Document Review",
+    body: (
+      <>
+        <p>
+          Some simulations give you a draft to correct. Each passage you may change is underlined
+          with dashes and followed by a small tag. Select the passage to see its choices:
+        </p>
+        <ul>
+          <li>[Original text] keeps the passage as it is.</li>
+          <li>[Delete Text] removes it from the document.</li>
+          <li>Any other choice replaces it.</li>
+        </ul>
+        <p>
+          The document shows your choice at once: the passage turns bold with a check on its tag,
+          and a deleted passage is struck through. It is not a response until you select Accept.
+          Cancel puts the passage back as it was.
+        </p>
+        <p>
+          Keeping the original is a response like any other. A passage you never open is left
+          unanswered.
+        </p>
+      </>
+    ),
+  },
+  {
+    title: "Journal Entries",
+    body: (
+      <>
+        <p>
+          Each line of the table takes an account, chosen from a list, and an amount in the Debit
+          or the Credit column. Use one line for each account and leave the lines you do not need
+          empty. The order of the lines does not matter.
+        </p>
+        <p>
+          If the situation calls for no entry, check No Entry Required above the table. Checking it
+          clears and locks the table, and you are asked to confirm first if the table already holds
+          responses. Uncheck it to prepare an entry after all.
+        </p>
+      </>
+    ),
+  },
+  {
     title: "Reminders",
     body: (
       <>
@@ -99,8 +225,8 @@ const TOPICS: Topic[] = [
     body: (
       <>
         <p>
-          The Overview lists every question in the set with the start of its text. Use
-          it to see at a glance which questions you have answered and which you have flagged, then
+          The Overview lists every question in the test with the start of its text, and a
+          simulation with the start of its task. Use it to see at a glance which questions you have answered and which you have flagged, then
           select a row to go to that question.
         </p>
       </>
@@ -183,7 +309,7 @@ const TOPICS: Topic[] = [
     phoneBody: (
       <p>
         The exam has a spreadsheet for your own calculations. It needs more room than a phone has, so
-        it is not shown here. To practice with it, open this set on a computer or a tablet.
+        it is not shown here. To practice with it, open this test on a computer or a tablet.
       </p>
     ),
     body: (
@@ -192,7 +318,7 @@ const TOPICS: Topic[] = [
           Select Spreadsheet to open a blank workbook for your own calculations. Nothing in it is
           graded. Drag it by its title bar to move it, and by any edge or corner to resize it. It
           stays open as you move between questions, and one workbook serves every question in the
-          set. Save &amp; Close puts it away with its contents, which stay until you leave the
+          test. Save &amp; Close puts it away with its contents, which stay until you leave the
           practice test. On the exam, each testlet starts with a blank workbook.
         </p>
         <p>
@@ -226,7 +352,7 @@ const TOPICS: Topic[] = [
             as it can here, so look through a sheet before you delete it.
           </li>
           <li>
-            When you paste from a question, check that everything you selected has come across. If
+            When you paste from an exhibit or a question, check that everything you selected has come across. If
             anything is missing, select less at a time, and copy a table apart from the text around
             it.
           </li>
@@ -322,7 +448,7 @@ const TOPICS: Topic[] = [
           your answers and the time you had left.
         </p>
         <p>
-          Practice sets open in the view you used last. You can also choose it on the practice page
+          Practice opens in the view you used last. You can also choose it on the practice page
           of each exam section.
         </p>
       </>

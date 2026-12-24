@@ -17,7 +17,8 @@ import CardText, { settingOf } from "./CardText";
 import { chapters } from "./data";
 import Outline from "./Outline";
 import Scrubber from "./Scrubber";
-import { number, type StudyCard } from "./session";
+import { number } from "@site/src/components/ChapterPicker/picks";
+import type { StudyCard } from "./session";
 import styles from "./study.module.css";
 
 /**

@@ -55,6 +55,8 @@ export interface MultipleChoiceProps {
    *  tests, from plugins/remark-practice-set.ts. The exam view shows them. */
   testsId?: string;
   testsTitle?: string;
+  /** Called with each pick, for the reader's practice history. */
+  onAnswer?: (correct: boolean) => void;
 }
 
 function computeVerdict(
@@ -73,6 +75,7 @@ export default function MultipleChoice({
   children,
   id,
   badge = "Practice Question",
+  onAnswer,
 }: MultipleChoiceProps): React.JSX.Element {
   const { stem, options, explanation } = readParts(children);
 
@@ -95,6 +98,7 @@ export default function MultipleChoice({
     if (submitted) return;
     setSelected(index);
     setSubmitted(true);
+    onAnswer?.(Boolean(options[index].correct));
   };
 
   const retry = () => {

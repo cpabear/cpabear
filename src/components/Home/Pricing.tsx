@@ -51,11 +51,12 @@ const ASSURANCES = ["No credit card", "No trial period", "No expiry"];
 function usePlans(): Plan[] {
   const { counts } = useHomeContent();
   const questions = `${floorTo(counts.multipleChoice, 1000).toLocaleString("en-US")}+`;
+  const simulations = Object.values(counts.simulations).reduce((sum, count) => sum + count, 0);
   const shared: Feature[] = [
     { icon: BookOpen, text: "The textbook for all six sections" },
     { icon: ListChecks, text: `${questions} practice questions`, note: "An explanation for every choice" },
     { icon: PencilLine, text: "Open-ended problems and review exercises" },
-    { icon: ClipboardList, text: "Task-based simulations", note: "Coming soon" },
+    { icon: ClipboardList, text: `${simulations} task-based simulations`, note: "For every exam section" },
     { icon: HardDrive, text: "Reader settings", note: "Saved in this browser" },
   ];
   return [

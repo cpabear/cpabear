@@ -1,16 +1,17 @@
 import React, { useState } from "react";
 import Link from "@docusaurus/Link";
-import { ArrowRight, Check, RotateCcw, X, FileText } from "lucide-react";
+import { ArrowRight, Check, ClipboardList, FileText, RotateCcw, X } from "lucide-react";
 import { ShimmerBorder } from "@site/src/components/magicui/shimmer-border";
 import { SectionPicker } from "./HeroInteractive";
-import { SectionHeading, sectionById, type SectionId } from "./shared";
+import { SESSION_PATH } from "@site/src/components/Practice/session";
+import { SectionHeading, sectionById, useHomeContent, type SectionId } from "./shared";
 import { SIMULATIONS, type Simulation } from "./simulations";
 import styles from "./styles.module.css";
 
-// A preview of a task-based simulation, in place of Dataslope's "Try the
+// A short task-based simulation to try, in place of Dataslope's "Try the
 // playground": a window on a striped shell, with a light moving around its
-// border, that holds a sample simulation for the section picked above it.
-// CPA Bear has no simulations yet; the sample shows how they will work.
+// border, that holds a sample for the section picked above it. Under it, a
+// link opens the section's full simulations (simulations/).
 
 function ExhibitView({ simulation }: { simulation: Simulation }) {
   const [index, setIndex] = useState(0);
@@ -74,10 +75,6 @@ function MockSimulation({ simulation }: { simulation: Simulation }) {
 
   return (
     <div className={styles.tbs}>
-      <div className={styles.tbsNotice}>
-        <span className={styles.tbsBadge}>Coming soon</span>
-        Simulations are on their way. This sample shows how they will work.
-      </div>
       <div className={styles.tbsGrid}>
         <ExhibitView simulation={simulation} />
         <div className={styles.tbsResponse}>
@@ -170,14 +167,15 @@ export default function SimulationPreview() {
   const [linkHover, setLinkHover] = useState(false);
   const simulation = SIMULATIONS.find((s) => s.section === section) ?? SIMULATIONS[0];
   const { name } = sectionById(section);
+  const { simulations } = useHomeContent().counts;
+  const total = Object.values(simulations).reduce((sum, count) => sum + count, 0);
 
   return (
     <div className={styles.simulation}>
-      <SectionHeading id="simulations" title="Preview a simulation">
+      <SectionHeading id="simulations" title="Try a simulation">
         On the exam, a task-based simulation gives you a case with exhibits and
-        asks for a response to each part of it. Simulations are coming to
-        CPA Bear's practice environment: try a sample for any of the core
-        sections.
+        asks for a response to each part of it. Try a short one for any of the
+        core sections, then practice with {total} longer ones across all six.
       </SectionHeading>
 
       <div className={styles.simulationPicker}>
@@ -214,13 +212,15 @@ export default function SimulationPreview() {
           <span className={styles.connectorDot} data-hover={linkHover || undefined} />
         </div>
         <Link
-          to="/blueprint/2027"
+          to={`${SESSION_PATH}?from=${section}&type=tbs`}
           className={styles.connectorLink}
           onMouseEnter={() => setLinkHover(true)}
           onMouseLeave={() => setLinkHover(false)}
         >
-          <FileText size={18} aria-hidden="true" />
-          <span>See what the 2027 blueprints test</span>
+          <ClipboardList size={18} aria-hidden="true" />
+          <span>
+            Practice {simulations[section]} {section.toUpperCase()} simulations
+          </span>
           <ArrowRight size={18} className={styles.connectorArrow} aria-hidden="true" />
         </Link>
       </div>

@@ -1,7 +1,7 @@
 import { API, type Status } from "../src/components/AskAI/protocol";
 import { DASHBOARD_API } from "../src/components/Dashboard/protocol";
 import { handleAccount } from "./account";
-import { handleAdminUsers } from "./admin";
+import { handleAdminHistory, handleAdminUsage, handleAdminUsers } from "./admin";
 import { configuredProviders, currentUser, getAuth, signInReady } from "./auth";
 import { handleChat, isAvailable } from "./chat";
 import { emailConfigured } from "./email";
@@ -22,8 +22,10 @@ import { readUsage } from "./usage";
 //   /api/ask-ai/chat      ask a question; the answer streams back
 //   /api/ask-ai/feedback  rate an answer
 //   /api/account          the account page (worker/account.ts)
-//   /api/history          the reader's reading history (worker/history.ts)
-//   /api/admin/users      the admin pages' list of readers (worker/admin.ts)
+//   /api/history          the reader's reading and practice history
+//                         (worker/history.ts)
+//   /api/admin/*          the admin pages' readers, history, and Ask AI usage
+//                         (worker/admin.ts)
 //
 // See "Ask AI" and "Accounts" in AGENTS.md for the setup.
 
@@ -76,6 +78,12 @@ export default {
       }
       if (pathname === DASHBOARD_API.adminUsers && request.method === "GET") {
         return await handleAdminUsers(request, env);
+      }
+      if (pathname === DASHBOARD_API.adminHistory && request.method === "GET") {
+        return await handleAdminHistory(request, env);
+      }
+      if (pathname === DASHBOARD_API.adminUsage && request.method === "GET") {
+        return await handleAdminUsage(request, env);
       }
       if (pathname === DASHBOARD_API.history || pathname === DASHBOARD_API.historySettings) {
         if (!signInReady(request, env)) {

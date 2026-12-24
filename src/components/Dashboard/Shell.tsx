@@ -1,9 +1,17 @@
-import React, { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from "react";
+import React, {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 import clsx from "clsx";
 import Head from "@docusaurus/Head";
 import Link from "@docusaurus/Link";
 import Layout from "@theme/Layout";
-import { FlaskConical, History, LogIn, UserRound, Users, VenetianMask } from "lucide-react";
+import { ChartColumn, FlaskConical, History, LogIn, UserRound, Users, VenetianMask } from "lucide-react";
 import { request, stopImpersonating } from "./api";
 import { DASHBOARD_API, type AccountInfo } from "./protocol";
 import { Loading, Message, Spinner, styles } from "./shared";
@@ -15,12 +23,20 @@ import { Loading, Message, Spinner, styles } from "./shared";
 // signed in, sign-in not set up, or, on an admin page, not an admin. The
 // pages are personal, so search engines and the book's search skip them.
 
-export type DashboardPage = "account" | "history" | "users" | "test-users";
+export type DashboardPage =
+  | "account"
+  | "history"
+  | "users"
+  | "all-history"
+  | "usage"
+  | "test-users";
 
 const PAGES: { key: DashboardPage; label: string; to: string; icon: typeof UserRound; admin?: true }[] = [
   { key: "account", label: "Account", to: "/account", icon: UserRound },
   { key: "history", label: "History", to: "/account/history", icon: History },
   { key: "users", label: "Users", to: "/admin", icon: Users, admin: true },
+  { key: "all-history", label: "Readers' history", to: "/admin/history", icon: History, admin: true },
+  { key: "usage", label: "Ask AI usage", to: "/admin/usage", icon: ChartColumn, admin: true },
   { key: "test-users", label: "Test users", to: "/admin/test-users", icon: FlaskConical, admin: true },
 ];
 
@@ -105,6 +121,16 @@ export default function Shell({
     );
   }
 
+  // On phones the pages are one row that scrolls sideways: bring the current
+  // one into it, once the admin pages show.
+  const navRef = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const row = navRef.current;
+    const current = row?.querySelector<HTMLElement>("[aria-current]");
+    if (!row || !current || row.scrollWidth <= row.clientWidth) return;
+    row.scrollLeft = current.offsetLeft + current.offsetWidth / 2 - row.clientWidth / 2;
+  }, [page, showAdmin]);
+
   const nav = (list: typeof PAGES, className?: string) => (
     <ul className={clsx(styles.navList, className)}>
       {list.map(({ key, label, to, icon: Icon }) => (
@@ -128,7 +154,7 @@ export default function Shell({
         <meta name="robots" content="noindex, nofollow" />
       </Head>
       <div className={styles.shell} data-pagefind-ignore="all">
-        <nav className={styles.nav} aria-label="Account pages">
+        <nav ref={navRef} className={styles.nav} aria-label="Account pages">
           {nav(PAGES.filter((p) => !p.admin))}
           {showAdmin ? (
             <>
@@ -180,7 +206,7 @@ function SignedOut(): React.JSX.Element {
     <>
       <PageHeader
         title="Sign in to see your account"
-        lead="Your account holds your plan, the ways you sign in, and your reading history. The book itself needs no account."
+        lead="Your account holds your plan, the ways you sign in, and your history. The book itself needs no account."
       />
       <a href={href} className={styles.buttonPrimary}>
         <LogIn size={15} aria-hidden />

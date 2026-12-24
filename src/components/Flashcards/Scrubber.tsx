@@ -1,5 +1,6 @@
 import React, { useMemo, useRef, useState } from "react";
-import { number, type StudyCard } from "./session";
+import { number } from "@site/src/components/ChapterPicker/picks";
+import type { StudyCard } from "./session";
 import styles from "./study.module.css";
 
 /**

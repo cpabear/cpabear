@@ -1,14 +1,16 @@
 import { Children, type ReactNode } from "react";
 import type { MultipleChoiceProps } from "@site/src/components/MultipleChoice";
 import { readParts } from "@site/src/components/MultipleChoice/parts";
-import type { Exam, Question } from "@site/src/components/Exam/types";
+import {
+  durationOf,
+  type Exam,
+  type ExamItem,
+  type McqQuestion,
+} from "@site/src/components/Exam/types";
 import { headingOf, isQuestion, textOf } from "./textbook";
 
 // Reads a practice set's page as a test for the exam view: the same questions,
 // from the same rendered Markdown, so the two views never drift apart.
-
-/** Time allowed for each question, about what the exam's own timing leaves for one. */
-const SECONDS_PER_QUESTION = 90;
 
 /** The first paragraph with any text, on one line. */
 function summaryOf(stem: ReactNode): string {
@@ -16,15 +18,16 @@ function summaryOf(stem: ReactNode): string {
   return (first ?? "").replace(/\s+/g, " ").trim();
 }
 
-function readQuestion(props: MultipleChoiceProps, chapterUrl: string): Question | null {
+/** A question of the book as the exam's screen shows it. */
+export function readQuestion(props: MultipleChoiceProps, chapterUrl: string): McqQuestion | null {
   const { id, testsId, testsTitle } = props;
   const { stem, options, explanation } = readParts(props.children);
   const answer = options.findIndex((option) => option.correct);
   if (!id || answer < 0) return null;
   return {
+    kind: "mcq",
     id,
     stem,
-    summary: summaryOf(stem),
     choices: options.map(({ label, note }, index) => ({ id: String(index), text: label, note })),
     answer: String(answer),
     explanation,
@@ -41,18 +44,24 @@ interface SetInfo {
   chapterUrl: string;
 }
 
+/** A practice test, with the content of its questions. */
+export interface PracticeTest {
+  exam: Exam;
+  questions: ReadonlyMap<string, McqQuestion>;
+}
+
 /** A set's questions as a test, or null when it has none. */
-export function readExam(content: ReactNode[], { title, chapterUrl }: SetInfo): Exam | null {
-  const questions = content.flatMap((node) => {
+export function readExam(content: ReactNode[], { title, chapterUrl }: SetInfo): PracticeTest | null {
+  const questions = new Map<string, McqQuestion>();
+  const items: ExamItem[] = [];
+  for (const node of content) {
     const question = isQuestion(node) ? readQuestion(node.props, chapterUrl) : null;
-    return question ? [question] : [];
-  });
-  if (questions.length === 0) return null;
-  return {
-    title,
-    durationSeconds: questions.length * SECONDS_PER_QUESTION,
-    questions,
-  };
+    if (!question) continue;
+    questions.set(question.id, question);
+    items.push({ id: question.id, kind: "mcq", summary: summaryOf(question.stem) });
+  }
+  if (items.length === 0) return null;
+  return { exam: { title, durationSeconds: durationOf(items), items }, questions };
 }
 
 /** The question an address points to: its own anchor, or the first question

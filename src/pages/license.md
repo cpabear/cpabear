@@ -45,7 +45,7 @@ SOFTWARE.
 
 ## Book content (CC BY-NC 4.0)
 
-The book's content is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/). That covers the chapters, the multiple-choice and open-ended practice questions with their answers and explanations, the review exercises, the sample financial statements, reports, and letters, and the journal entries, tables, diagrams, and figures drawn for the chapters. It also covers the text of the site's other pages, such as this one. The code that draws a diagram or sets a statement is source code under the MIT License; the diagram or statement it produces is content under this license.
+The book's content is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/). That covers the chapters, the multiple-choice and open-ended practice questions and the task-based simulations with their answers and explanations, the review exercises, the sample financial statements, reports, and letters, and the journal entries, tables, diagrams, and figures drawn for the chapters. It also covers the text of the site's other pages, such as this one. The code that draws a diagram or sets a statement is source code under the MIT License; the diagram or statement it produces is content under this license.
 
 You are free to:
 

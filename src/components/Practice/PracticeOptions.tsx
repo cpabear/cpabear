@@ -1,59 +1,155 @@
-import React, { useId } from "react";
+import React, { useId, type ReactNode } from "react";
+import { Check } from "lucide-react";
+import { BookThumbnail, ExamThumbnail } from "./thumbnails";
+import { LENGTHS, type PracticeKind } from "./session";
 import {
+  setPracticeKind,
+  setPracticeLength,
   setPracticeView,
+  setRandomOrder,
   setTextbookQuestions,
+  usePracticeKind,
+  usePracticeLength,
   usePracticeView,
+  useRandomOrder,
   useTextbookQuestions,
   type PracticeView,
 } from "./settings";
 import styles from "./pages.module.css";
 
-const VIEWS: { id: PracticeView; label: string; title: string }[] = [
+const VIEWS: { id: PracticeView; name: string; about: string; Thumbnail: () => ReactNode }[] = [
   {
     id: "exam",
-    label: "Exam view",
-    title: "A full screen like the CPA exam's, with a clock, a calculator, and a spreadsheet",
+    name: "Exam view",
+    about: "Laid out like the CPA exam, with its tools",
+    Thumbnail: ExamThumbnail,
   },
   {
     id: "book",
-    label: "CPA Bear view",
-    title: "One page in the book's own design, with Ask AI",
+    name: "CPA Bear view",
+    about: "Like the textbook, with Ask AI",
+    Thumbnail: BookThumbnail,
   },
 ];
 
-/** How practice sets open, on one line of each section's practice page: the
- *  view, and whether they include the chapter's own questions. */
+const KINDS: [PracticeKind, string][] = [
+  ["both", "Both"],
+  ["mcq", "Multiple choice"],
+  ["tbs", "Simulations"],
+];
+
+/** How to practice: the view, picked by a small picture of each, the kind of
+ *  question, and how they are drawn. */
 export default function PracticeOptions(): React.JSX.Element {
   const view = usePracticeView();
-  const withTextbook = useTextbookQuestions();
-  const labelId = useId();
+  const kind = usePracticeKind();
+  const length = usePracticeLength();
+  const group = useId();
   return (
     <div className={styles.options}>
-      <div className={styles.views} role="group" aria-label="View">
-        {VIEWS.map((option) => (
-          <button
-            key={option.id}
-            type="button"
-            className={styles.view}
-            title={option.title}
-            aria-pressed={view === option.id}
-            onClick={() => setPracticeView(option.id)}
-          >
-            {option.label}
-          </button>
+      <div className={styles.views} role="radiogroup" aria-label="View">
+        {VIEWS.map(({ id, name, about, Thumbnail }) => (
+          <label key={id} className={styles.view}>
+            <input
+              type="radio"
+              name={`${group}-view`}
+              checked={view === id}
+              onChange={() => setPracticeView(id)}
+            />
+            <span className={styles.thumbnail}>
+              <Thumbnail />
+              <span className={styles.viewMark} aria-hidden>
+                <Check size={13} strokeWidth={3} />
+              </span>
+            </span>
+            <span className={styles.viewName}>{name}</span>
+            <span className={styles.viewAbout}>{about}</span>
+          </label>
         ))}
       </div>
-      <label className={styles.switchRow}>
-        <span id={labelId}>Include questions from the textbook</span>
-        <button
-          type="button"
-          role="switch"
-          className={styles.switch}
-          aria-checked={withTextbook}
-          aria-labelledby={labelId}
-          onClick={() => setTextbookQuestions(!withTextbook)}
+      <div className={styles.settings}>
+        <Segments
+          label="Question type"
+          options={KINDS}
+          value={kind}
+          onChange={setPracticeKind}
         />
-      </label>
+        <Segments
+          label="Number of questions"
+          options={[["all", "All"], ...LENGTHS.map((n): [string, string] => [String(n), String(n)])]}
+          value={length === null ? "all" : String(length)}
+          onChange={(value) => setPracticeLength(value === "all" ? null : Number(value))}
+        />
+        <Switch label="Random order" on={useRandomOrder()} onChange={setRandomOrder} />
+        <Switch
+          label="Include questions from the textbook"
+          on={useTextbookQuestions()}
+          onChange={setTextbookQuestions}
+          // Every simulation is outside the textbook.
+          disabled={kind === "tbs"}
+        />
+      </div>
     </div>
+  );
+}
+
+/** One of a few choices, side by side on a gray track. */
+function Segments<T extends string>({
+  label,
+  options,
+  value,
+  onChange,
+}: {
+  label: string;
+  options: [value: T, label: string][];
+  value: T;
+  onChange: (value: T) => void;
+}) {
+  const id = useId();
+  return (
+    <div className={styles.setting}>
+      <span id={id}>{label}</span>
+      <span className={styles.segments} role="radiogroup" aria-labelledby={id}>
+        {options.map(([option, text]) => (
+          <label key={option}>
+            <input
+              type="radio"
+              name={id}
+              checked={value === option}
+              onChange={() => onChange(option)}
+            />
+            <span>{text}</span>
+          </label>
+        ))}
+      </span>
+    </div>
+  );
+}
+
+function Switch({
+  label,
+  on,
+  onChange,
+  disabled = false,
+}: {
+  label: string;
+  on: boolean;
+  onChange: (on: boolean) => void;
+  disabled?: boolean;
+}) {
+  const id = useId();
+  return (
+    <label className={styles.setting} data-disabled={disabled ? "" : undefined}>
+      <span id={id}>{label}</span>
+      <button
+        type="button"
+        role="switch"
+        className={styles.switch}
+        aria-checked={on}
+        aria-labelledby={id}
+        disabled={disabled}
+        onClick={() => onChange(!on)}
+      />
+    </label>
   );
 }

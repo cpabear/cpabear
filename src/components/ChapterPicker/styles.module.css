@@ -1,14 +1,13 @@
-/* The picker (/flashcards): what to study. Laid out like a book's index: the
-   parts of the book down the left, and each part's chapters in two columns
-   beside its name. Everything but the title is one size, 0.9375rem, told
-   apart by weight and color. */
+/* The index of the book on the flashcards and practice pages: the parts of
+   the book down the left, and each part's chapters in two columns beside its
+   name. Everything is one size, 0.9375rem, told apart by weight and color. */
 
 .page {
-  --fc-quiet: var(--ifm-color-emphasis-700);
-  --fc-wash: color-mix(in srgb, var(--ifm-font-color-base) 5%, transparent);
-  --fc-rule: color-mix(in srgb, var(--ifm-font-color-base) 9%, transparent);
+  --pick-quiet: var(--ifm-color-emphasis-700);
+  --pick-wash: color-mix(in srgb, var(--ifm-font-color-base) 5%, transparent);
+  --pick-rule: color-mix(in srgb, var(--ifm-font-color-base) 9%, transparent);
   /* Text under the mouse: between the link color and the text color. */
-  --fc-hover: color-mix(in srgb, var(--ifm-link-color) 65%, var(--ifm-font-color-base));
+  --pick-hover: color-mix(in srgb, var(--ifm-link-color) 65%, var(--ifm-font-color-base));
   box-sizing: border-box;
   width: 100%;
   max-width: 72rem;
@@ -20,7 +19,7 @@
 }
 
 :global([data-theme="dark"]) .page {
-  --fc-quiet: var(--ifm-color-gray-600);
+  --pick-quiet: var(--ifm-color-gray-600);
 }
 
 .header {
@@ -28,6 +27,7 @@
   gap: 2rem;
   align-items: center;
   justify-content: space-between;
+  margin-bottom: 2rem;
 }
 
 .title {
@@ -39,11 +39,11 @@
 .lead {
   max-width: 34rem;
   margin: 0;
-  color: var(--fc-quiet);
+  color: var(--pick-quiet);
   line-height: 1.6;
 }
 
-/* The section's bear, from the home page. */
+/* The exam section's bear, from the home page. */
 .bear {
   flex: none;
   width: 7rem;
@@ -63,7 +63,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem;
-  margin: 2rem 0 1rem -0.9rem;
+  margin: 0 0 1rem -0.9rem;
 }
 
 .tab {
@@ -72,7 +72,7 @@
   border: 0;
   border-radius: 1.25rem;
   background: none;
-  color: var(--fc-quiet);
+  color: var(--pick-quiet);
   font: inherit;
   font-weight: 500;
   cursor: pointer;
@@ -83,10 +83,11 @@
 
 .tab:hover {
   color: var(--ifm-font-color-base);
+  text-decoration: none;
 }
 
 .tabCurrent {
-  background: var(--fc-wash);
+  background: var(--pick-wash);
   color: var(--ifm-font-color-base);
 }
 
@@ -101,8 +102,8 @@
   background: var(--cpab-link-accent);
 }
 
-/* A row: a checkbox and its name, and the number of cards at the end, which
-   gives way to the Study link while the row is hovered or focused. */
+/* A row: a checkbox and its name, and what it holds at the end, which gives
+   way to the link that starts it while the row is hovered or focused. */
 .row {
   display: flex;
   gap: 1rem;
@@ -124,7 +125,7 @@
   grid-template-columns: 15rem minmax(0, 1fr);
   column-gap: 3rem;
   padding: 1rem 0;
-  border-top: 1px solid var(--fc-rule);
+  border-top: 1px solid var(--pick-rule);
 }
 
 .chapters {
@@ -175,7 +176,7 @@
 
 @media (hover: hover) {
   .tick:hover {
-    color: var(--fc-hover);
+    color: var(--pick-hover);
   }
 
   .tick:hover .box {
@@ -200,7 +201,7 @@
 }
 
 .count,
-.study {
+.go {
   grid-area: 1 / 1;
   padding: 0.35rem 0;
 }
@@ -208,10 +209,14 @@
 /* Faded out, the count still lies over the link, so it lets the mouse
    through. */
 .count {
-  color: var(--fc-quiet);
+  color: var(--pick-quiet);
   font-variant-numeric: tabular-nums;
   pointer-events: none;
   transition: opacity 120ms;
+}
+
+.count[data-none] {
+  opacity: 0.6;
 }
 
 .hidden {
@@ -223,7 +228,7 @@
   white-space: nowrap;
 }
 
-.study {
+.go {
   display: inline-flex;
   gap: 0.3rem;
   align-items: center;
@@ -236,40 +241,40 @@
 }
 
 /* Its color moves a little toward the text's, and the arrow to the right. */
-.study:hover {
-  color: var(--fc-hover);
+.go:hover {
+  color: var(--pick-hover);
   text-decoration: none;
 }
 
-.study svg {
+.go svg {
   transition: transform 150ms;
 }
 
-.study:hover svg {
+.go:hover svg {
   transform: translateX(0.2rem);
 }
 
-.study:focus-visible {
+.go:focus-visible {
   opacity: 1;
 }
 
-.rowEnd:has(.study:focus-visible) .count {
+.rowEnd:has(.go:focus-visible) .count {
   opacity: 0;
 }
 
 @media (hover: hover) {
-  .row:hover .study {
+  .row:hover .go {
     opacity: 1;
   }
 
-  .row:hover .count {
+  .row:hover .count:not([data-none]) {
     opacity: 0;
   }
 }
 
 /* Touch screens tick a chapter and start it from the dock. */
 @media (hover: none) {
-  .study {
+  .go {
     display: none;
   }
 }
@@ -326,7 +331,7 @@
 
 .dockCount {
   margin-left: 0.4rem;
-  color: var(--fc-quiet);
+  color: var(--pick-quiet);
 }
 
 .button {
@@ -349,14 +354,19 @@
 
 @media (hover: hover) {
   .button:hover {
-    background: var(--fc-wash);
+    background: var(--pick-wash);
     color: var(--ifm-font-color-base);
     text-decoration: none;
   }
 }
 
 .clear {
-  color: var(--fc-quiet);
+  color: var(--pick-quiet);
+}
+
+.button[aria-disabled="true"] {
+  opacity: 0.5;
+  pointer-events: none;
 }
 
 .start {
@@ -392,10 +402,7 @@
   .header {
     gap: 1rem;
     align-items: flex-start;
-  }
-
-  .tabs {
-    margin-top: 1.25rem;
+    margin-bottom: 1.25rem;
   }
 
   .tab {
@@ -425,8 +432,13 @@
     margin-right: -1.1rem;
   }
 
-  .dock a {
+  .dock a,
+  .start {
     flex: 1;
+  }
+
+  .start:nth-child(3) {
+    margin-left: 0;
   }
 }
 
@@ -448,7 +460,7 @@
 @media (prefers-reduced-motion: reduce) {
   .bear,
   .dock,
-  .study svg {
+  .go svg {
     transition: none;
     animation: none;
   }

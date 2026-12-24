@@ -1,6 +1,6 @@
 import React, { Suspense, lazy, useEffect, useRef, useState } from "react";
 import { useLocation } from "@docusaurus/router";
-import { useActiveDoc } from "@site/src/components/activeDoc";
+import { useIsBookPage } from "@site/src/components/activeDoc";
 import { ASK_AI_FLAG, isFlagOn } from "@site/src/components/ReaderSettings";
 import Launcher from "./Launcher";
 import CornerToggle from "./Toggle";
@@ -32,7 +32,7 @@ function isAuthPage(pathname: string): boolean {
 export default function AskAIRoot(): React.JSX.Element | null {
   const { open } = useAskAI();
   const { pathname } = useLocation();
-  const activeDoc = useActiveDoc();
+  const onBookPage = useIsBookPage();
   const [mounted, setMounted] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const lastPath = useRef(pathname);
@@ -45,7 +45,7 @@ export default function AskAIRoot(): React.JSX.Element | null {
     // The tab's chat from before a reload, with the panel open again if it
     // was, on a chapter.
     const restored = restoreChat();
-    if (restored?.open && activeDoc && isFlagOn(ASK_AI_FLAG)) {
+    if (restored?.open && onBookPage && isFlagOn(ASK_AI_FLAG)) {
       openAskAI({ focus: false, keepPlace: false });
     }
     if (isFlagOn(ASK_AI_FLAG)) resumeAfterSignIn();
@@ -68,8 +68,8 @@ export default function AskAIRoot(): React.JSX.Element | null {
   useEffect(() => {
     if (pathname === lastPath.current) return;
     lastPath.current = pathname;
-    if (!activeDoc && !isAuthPage(pathname)) closeAskAI({ keepPlace: false });
-  }, [pathname, activeDoc]);
+    if (!onBookPage && !isAuthPage(pathname)) closeAskAI({ keepPlace: false });
+  }, [pathname, onBookPage]);
 
   useEffect(() => {
     if (open) setLoaded(true);
@@ -85,7 +85,7 @@ export default function AskAIRoot(): React.JSX.Element | null {
     <>
       {/* Outside the book, such as on the home page, there is nothing for
           Ask AI to read, so it has no buttons there. */}
-      {open || !activeDoc ? null : (
+      {open || !onBookPage ? null : (
         <>
           <CornerToggle />
           <Launcher />

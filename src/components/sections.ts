@@ -10,9 +10,9 @@ import {
 
 // The six exam sections as the site's menus and pickers show them: the
 // navbar's Textbook, Practice, and Flashcards menus, the practice and
-// flashcards pages, and the home page's section pickers. The practice pages also show each section's lucide
-// icon, which matches its 3D bear in the home page's beam diagram: FAR
-// writes in a ledger, AUD looks through a magnifying glass, REG holds a
+// flashcards pages, and the home page's section pickers. The phone drawer's
+// book covers also show each section's lucide icon, which matches its 3D bear
+// in the home page's beam diagram: FAR writes in a ledger, AUD looks through a magnifying glass, REG holds a
 // gavel, BAR points at a rising bar chart, ISC works beside a padlock, and
 // TCP holds a calculator.
 

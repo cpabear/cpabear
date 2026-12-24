@@ -1,32 +1,34 @@
 import React, {
   Suspense,
+  cloneElement,
   lazy,
   useCallback,
   useEffect,
   useMemo,
-  useRef,
   useState,
   type ReactNode,
 } from "react";
 import { createPortal } from "react-dom";
-import { ArrowRight } from "lucide-react";
 import useIsBrowser from "@docusaurus/useIsBrowser";
 import { useHistory, useLocation } from "@docusaurus/router";
 import { useDoc } from "@docusaurus/plugin-content-docs/client";
 import type { TOCItem } from "@docusaurus/mdx-loader";
-import useIsomorphicLayoutEffect from "@docusaurus/useIsomorphicLayoutEffect";
 import { examSection } from "@site/src/components/sections";
+import { layoutTables } from "@site/src/clientModules/tableLayout";
+import { useExamScreen } from "./examScreen";
 import { questionAt, readExam } from "./questions";
-import { setPracticeView, showExam, usePracticeView, useTextbookQuestions } from "./settings";
+import { usePracticeRecord } from "./record";
+import { setPracticeView, useTextbookQuestions } from "./settings";
 import {
-  ChapterReader,
+  PageReader,
   headingOf,
+  isQuestion,
   mergeTextbook,
   type ChapterSection,
   type PageContent,
 } from "./textbook";
 import { showContents } from "./contents";
-import styles from "./styles.module.css";
+import ViewSwitch from "./ViewSwitch";
 
 /** The exam's screen loads with the first set the reader opens in it. */
 const ExamShell = lazy(() => import("@site/src/components/Exam/ExamShell"));
@@ -53,7 +55,6 @@ interface PracticeSetProps {
  */
 export default function PracticeSet({ children, loadChapter }: PracticeSetProps): React.JSX.Element {
   const isBrowser = useIsBrowser();
-  const view = usePracticeView();
   const withTextbook = useTextbookQuestions();
   const { metadata } = useDoc();
   const history = useHistory();
@@ -67,13 +68,13 @@ export default function PracticeSet({ children, loadChapter }: PracticeSetProps)
 
   // The chapter's page, and then what was read from it. When it cannot be
   // loaded, the set goes on with its own questions.
-  const [page, setPage] = useState<ChapterPage | null>(null);
+  const [chapterPage, setChapterPage] = useState<ChapterPage | null>(null);
   const [chapter, setChapter] = useState<ChapterSection[] | null>(null);
   useEffect(() => {
     if (!isBrowser || !withTextbook) return undefined;
     let current = true;
     loadChapter().then(
-      (module) => current && setPage(module),
+      (module) => current && setChapterPage(module),
       () => current && setChapter([]),
     );
     return () => {
@@ -90,64 +91,67 @@ export default function PracticeSet({ children, loadChapter }: PracticeSetProps)
   );
   // The page's table of contents lists the headings the chapter brought too.
   useEffect(() => {
-    if (!withTextbook || !chapter?.length || !page?.toc) return undefined;
+    if (!withTextbook || !chapter?.length || !chapterPage?.toc) return undefined;
     const headings = new Set(content.map((node) => headingOf(node)?.id));
-    showContents(page.toc.filter(({ id }) => headings.has(id)).map((item) => ({ ...item, level: 2 })));
+    showContents(chapterPage.toc.filter(({ id }) => headings.has(id)).map((item) => ({ ...item, level: 2 })));
     return () => showContents(null);
-  }, [content, withTextbook, chapter, page]);
+  }, [content, withTextbook, chapter, chapterPage]);
   // The test starts once every question is in, so its length never changes.
-  const exam = useMemo(
+  const test = useMemo(
     () => (ready ? readExam(content, { title: `${section.code}: ${name}`, chapterUrl }) : null),
     [ready, content, section.code, name, chapterUrl],
   );
 
-  // The static page has the CPA Bear view, and so does the first render over
-  // it. The exam's screen covers the site while the questions load.
-  const examView = view === "exam" && (!ready || exam !== null);
-  const examShown = examView && exam !== null;
-  const [opened, setOpened] = useState(false);
-  if (examShown && !opened) setOpened(true);
+  const { shown, opened, onQuestionChange } = useExamScreen({
+    loading: !ready,
+    hasTest: test !== null,
+    showQuestion: (id) => document.getElementById(id)?.scrollIntoView(),
+  });
+  const questionOf = useCallback((id: string) => test?.questions.get(id) ?? null, [test]);
 
-  useIsomorphicLayoutEffect(() => {
-    // Until the page is running, what the script in the head set stands.
-    if (!isBrowser) return undefined;
-    showExam(examView);
-    return () => showExam(false);
-  }, [isBrowser, examView]);
-
-  // Coming back to the page, the reader lands on the question they were on.
-  const question = useRef<string | null>(null);
-  const wasExam = useRef(false);
-  useEffect(() => {
-    if (wasExam.current && !examShown && question.current) {
-      document.getElementById(question.current)?.scrollIntoView();
-    }
-    wasExam.current = examShown;
-  }, [examShown]);
-
-  const onQuestionChange = useCallback((id: string) => {
-    question.current = id;
-  }, []);
+  const total = test?.questions.size;
+  const record = usePracticeRecord(permalink, total ? { mcq: total, tbs: 0 } : null);
+  const page = useMemo(
+    () =>
+      content.map((node) =>
+        isQuestion(node) && node.props.id
+          ? cloneElement(node, {
+              onAnswer: (correct) =>
+                record({
+                  questionId: node.props.id!,
+                  kind: "mcq",
+                  correct: correct ? 1 : 0,
+                  total: 1,
+                }),
+            })
+          : node,
+      ),
+    [content, record],
+  );
+  // The chapter's questions bring tables of their own.
+  useEffect(() => layoutTables(), [page]);
   const leave = useCallback(() => history.push(section.practice), [history, section.practice]);
 
   return (
     <>
-      <p className={styles.viewSwitch} data-pagefind-ignore="all">
-        <button type="button" onClick={() => setPracticeView("exam")}>
-          {opened ? "Return to your test in the exam view" : "Switch to the exam view"}
-          <ArrowRight size={14} aria-hidden />
-        </button>
-      </p>
-      {content}
-      {page && !chapter ? <ChapterReader content={page.default} onRead={setChapter} /> : null}
-      {opened && exam
+      <ViewSwitch testOpened={opened} />
+      {page}
+      {chapterPage && !chapter ? (
+        <PageReader
+          pages={[chapterPage.default]}
+          onRead={([sections]) => setChapter(sections)}
+        />
+      ) : null}
+      {opened && test
         ? createPortal(
             <Suspense fallback={null}>
               <ExamShell
-                exam={exam}
-                visible={examShown}
+                exam={test.exam}
+                questionOf={questionOf}
+                visible={shown}
                 startAt={questionAt(content, hash)}
                 onQuestionChange={onQuestionChange}
+                onResult={record}
                 onSwitchView={() => setPracticeView("book")}
                 onClose={leave}
               />

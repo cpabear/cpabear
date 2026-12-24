@@ -165,7 +165,7 @@ In dark mode a lemon that dark turns olive, so `meadow` uses a green leaning to 
 
 #### Exam view
 
-The exam view of a practice set (`src/components/Exam`) copies the CPA exam's screen, so it stays outside the Glacier palette and looks the same in both color modes. Its colors are the `--exam-*` variables at the top of `exam.css`, and the spreadsheet's others are written out in `spreadsheet/ui/spreadsheet.css`.
+The exam view of a practice set or session (`src/components/Exam`) copies the CPA exam's screen, so it stays outside the Glacier palette and looks the same in both color modes. Its colors are the `--exam-*` variables at the top of `exam.css`, and the spreadsheet's others are written out in `spreadsheet/ui/spreadsheet.css`.
 
 | Color | Value | Used for |
 |---|---|---|
@@ -214,7 +214,7 @@ A few rules of use go with the numbers:
 - `src/pages/brand/index.tsx`: the main colors and the exam section colors in both modes, which the brand guidelines (`/brand`) show side by side and copy. Its stylesheet repeats the page and text colors for the light and dark panels, and the link accent for the clear space lines.
 - Mermaid `style` lines in `docs/`: the diagram fills.
 
-The other way around, `custom.css` repeats four of the exam view's colors, in the bands it paints before that screen has loaded.
+The other way around, `custom.css` repeats four of the exam view's colors, in the bands it paints before that screen has loaded, and the practice pages' small picture of the exam view (`src/components/Practice/thumbnails.tsx`) repeats several.
 
 ## Logo and wordmark
 
@@ -307,6 +307,6 @@ The full-color bears are generated images: on the home page, the hero's two rows
 |---|---|
 | [Inter](https://rsms.me/inter/) | Headings and interface text on the website; the wordmark (Inter Display, its large-size cut) |
 | [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website, plus breadcrumbs and search excerpts |
-| [Roboto](https://fonts.google.com/specimen/Roboto), Roboto Condensed, and [Carlito](https://fonts.google.com/specimen/Carlito) | The exam view of a practice set only: its controls, and its spreadsheet's cells |
+| [Roboto](https://fonts.google.com/specimen/Roboto), Roboto Condensed, and [Carlito](https://fonts.google.com/specimen/Carlito) | The exam view of practice sets and sessions only: its controls, and its spreadsheet's cells |
 
 Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. The exam view follows the CPA exam's screen instead. All of the typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.

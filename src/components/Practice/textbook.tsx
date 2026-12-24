@@ -17,7 +17,7 @@ import MultipleChoice, { type MultipleChoiceProps } from "@site/src/components/M
 // Both group their questions under the chapter's headings, so the two are
 // merged heading by heading.
 
-type Question = ReactElement<MultipleChoiceProps>;
+export type Question = ReactElement<MultipleChoiceProps>;
 
 /** A chapter's or a set's MDX page: a function that returns its elements. */
 export type PageContent = (props: Record<string, never>) => ReactNode;
@@ -53,16 +53,18 @@ export function headingOf(node: ReactNode): { id: string; title: string } | null
   return title ? { id, title } : null;
 }
 
-/** A page's top level, out of the fragments that hold it. */
+/** A page's top level, out of the fragments, or the <PracticeSet>, that hold
+ *  it. */
 function topLevel(node: ReactNode): ReactNode[] {
   return Children.toArray(node).flatMap((child) =>
-    isValidElement<{ children?: ReactNode }>(child) && child.type === Fragment
+    isValidElement<{ children?: ReactNode; loadChapter?: unknown }>(child) &&
+    (child.type === Fragment || child.props.loadChapter)
       ? topLevel(child.props.children)
       : [child],
   );
 }
 
-/** Every heading of a chapter, in order, with the questions right under it. */
+/** Every heading of a chapter or a set, in order, with the questions right under it. */
 function readChapter(page: ReactNode): ChapterSection[] {
   const sections: ChapterSection[] = [];
   for (const node of topLevel(page)) {
@@ -74,20 +76,37 @@ function readChapter(page: ReactNode): ChapterSection[] {
 }
 
 /**
- * Reads a chapter's page without rendering it. The page is a function that
- * takes its components from the MDX context through a hook, so it is called
- * here, in a component's own render; mount this once for a page.
+ * Reads pages of the book, chapters or practice sets, without rendering them. A
+ * page is a function that takes its components from the MDX context through a
+ * hook, so it is called here, in a component's own render; mount this once for
+ * the same pages.
  */
-export function ChapterReader({
-  content,
+export function PageReader({
+  pages,
   onRead,
 }: {
-  content: PageContent;
-  onRead: (sections: ChapterSection[]) => void;
+  pages: PageContent[];
+  onRead: (pages: ChapterSection[][]) => void;
 }): null {
-  const page = content({});
-  useIsomorphicLayoutEffect(() => onRead(readChapter(page)), []);
+  const read = pages.map((page) => page({}));
+  useIsomorphicLayoutEffect(() => onRead(read.map(readChapter)), []);
   return null;
+}
+
+/** The questions of a chapter's section, each with the section it tests. */
+export function sectionQuestions(
+  { id, title, questions }: ChapterSection,
+  chapterName: string,
+): Question[] {
+  // A question from the review set tests the chapter as a whole.
+  const review = id === REVIEW_ID;
+  return questions.map((question) =>
+    cloneElement(question, {
+      key: question.props.id,
+      testsId: review ? undefined : id,
+      testsTitle: review ? chapterName : title,
+    }),
+  );
 }
 
 interface ChapterInfo {
@@ -121,7 +140,8 @@ export function mergeTextbook(
   }
 
   const merged = [...opening];
-  for (const { id, title, questions } of chapter) {
+  for (const section of chapter) {
+    const { id, title, questions } = section;
     const own = groups.get(id);
     groups.delete(id);
     if (own) merged.push(...own);
@@ -138,15 +158,7 @@ export function mergeTextbook(
         </p>,
       );
     }
-    for (const question of questions) {
-      merged.push(
-        cloneElement(question, {
-          key: question.props.id,
-          testsId: review ? undefined : id,
-          testsTitle: review ? name : title,
-        }),
-      );
-    }
+    merged.push(...sectionQuestions(section, name));
   }
   // The build holds a set's headings to its chapter's, so nothing should be left.
   for (const rest of groups.values()) merged.push(...rest);

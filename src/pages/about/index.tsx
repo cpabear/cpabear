@@ -34,6 +34,7 @@ export default function About(): React.JSX.Element {
   const { counts } = useHomeContent();
   const chapters = Object.values(counts.chapters).reduce((sum, count) => sum + count, 0);
   const questions = floorTo(counts.multipleChoice, 1000).toLocaleString("en-US");
+  const simulations = Object.values(counts.simulations).reduce((sum, count) => sum + count, 0);
   return (
     <Layout
       title="About"
@@ -60,13 +61,14 @@ export default function About(): React.JSX.Element {
 
         <Section title="What you will find">
           <dl className={styles.items}>
-            <Item to="/far" name="Textbook">
+            <Item to="/textbook" name="Textbook">
               {chapters} chapters that explain each idea in plain English, then give the rule and a
               short worked example.
             </Item>
             <Item to="/practice" name="Practice">
-              More than {questions} multiple-choice questions, with an explanation for every
-              choice, on a screen laid out like the exam's.
+              More than {questions} multiple-choice questions and {simulations} task-based
+              simulations, drawn from any chapters you pick, on a screen laid out like the exam's.
+              Every answer has an explanation.
             </Item>
             <Item to="/flashcards" name="Flashcards">
               The key ideas of every chapter as short questions and answers.
@@ -95,7 +97,7 @@ export default function About(): React.JSX.Element {
         <Section title="Free and open source">
           <p>
             You can read every chapter and answer every question without an account. A free account
-            lets you ask Ask AI your own questions and keeps a history of what you read.
+            lets you ask Ask AI your own questions and keeps a history of what you read and how your practice went.
           </p>
           <p>
             The <Link href={REPOSITORY}>source is on GitHub</Link>. The code is under the MIT

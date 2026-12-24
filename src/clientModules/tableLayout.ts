@@ -32,7 +32,9 @@ function updateAll(tables: HTMLTableElement[]): void {
   tables.forEach(updateTable);
 }
 
-function setUp(): void {
+/** Lays out the page's tables again. A page whose content arrives after it
+ *  opens, such as a practice session, calls this for the new ones. */
+export function layoutTables(): void {
   observer?.disconnect();
   const tables = Array.from(
     // Financial statements (src/components/FinancialStatement) are always
@@ -50,7 +52,7 @@ function setUp(): void {
 
 const tableLayout: ClientModule = {
   onRouteDidUpdate() {
-    setUp();
+    layoutTables();
   },
 };
 

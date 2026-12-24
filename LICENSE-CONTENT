@@ -7,10 +7,11 @@ https://creativecommons.org/licenses/by-nc/4.0/
 
 The content is the book's text and teaching material: the chapters in docs/,
 the practice questions, answers, explanations, and review exercises, the
-sample financial statements, reports, and letters, the journal entries,
-tables, diagrams, and figures drawn for the chapters, and the text of the
-site's other pages for readers (src/pages). The code that renders it is
-source code under the MIT License (see LICENSE).
+task-based simulations in simulations/, the sample financial statements,
+reports, and letters, the journal entries, tables, diagrams, and figures
+drawn for the chapters, and the text of the site's other pages for readers
+(src/pages). The code that renders it is source code under the MIT License
+(see LICENSE).
 
 Not covered by this license or by the MIT License:
 

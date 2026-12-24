@@ -400,6 +400,24 @@
   letter-spacing: -0.5px;
 }
 
+/* A session drawn from a whole section: too many for rows, so one that scrolls. */
+.exam-pager--long {
+  width: 1056px;
+  max-width: calc(100vw - 24px);
+  height: 40px;
+  align-items: center;
+  overflow: auto hidden;
+  scrollbar-width: thin;
+}
+
+.exam-pager--long .exam-pager__item {
+  flex: none;
+}
+
+.exam .exam-pager--long .exam-pager__link--current {
+  font-size: 22px;
+}
+
 .exam-pager__flag {
   position: relative;
   top: -1px;
@@ -494,6 +512,11 @@
   min-height: 0;
   padding: 0 22px 0 9px;
   overflow: auto;
+}
+
+.exam-card__loading {
+  margin: 25px 0 0 102px;
+  color: #636363;
 }
 
 .exam-card__footer {
@@ -1186,7 +1209,17 @@
   position: fixed;
   inset: 0;
   z-index: 50;
+}
+
+.exam-backdrop--light {
   background: rgb(170 170 170 / 0.3);
+}
+
+.exam-backdrop--heavy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgb(51 51 51 / 0.8);
 }
 
 .exam-overview {
@@ -1308,6 +1341,80 @@
 
 .exam-overview__row--current .exam-overview__flag {
   margin-top: 7px;
+}
+
+/* ---- The decision box, in a journal entry ------------------------------ */
+
+.exam-confirm {
+  width: 925px;
+  max-width: calc(100vw - 32px);
+  border-left: 5px solid var(--exam-orange);
+  background: #fff;
+  box-shadow: 2px 2px 4px #333;
+}
+
+.exam-confirm:focus {
+  outline: none;
+}
+
+.exam-confirm__body {
+  padding: 0 25px 25px;
+}
+
+/* Focus lands here when the box opens, and is shown, as on the exam. */
+.exam-confirm__heading:focus {
+  outline: 1px dotted var(--exam-teal);
+}
+
+.exam-confirm__body p {
+  position: relative;
+  top: 1px;
+  margin: 0;
+  line-height: 20.8px;
+}
+
+.exam-confirm__heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+  padding: 27px 0 8px;
+  border-bottom: 1px solid #4d7381;
+  color: var(--exam-teal);
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 30px;
+}
+
+.exam-confirm__heading + p {
+  margin-top: 25px;
+}
+
+.exam-confirm__actions {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  height: 74px;
+  padding: 17px 15px 0 25px;
+  border-top: 1px solid #c6cdcf;
+  background: #d6dee0;
+}
+
+.exam .exam-confirm__actions .exam-confirm__cancel {
+  margin-top: 8.8px;
+}
+
+.exam .exam-confirm__cancel {
+  padding: 1px 6px;
+  color: var(--exam-teal);
+  font: 400 18px/20px var(--exam-condensed);
+  letter-spacing: 0.88px;
+  text-decoration: underline;
+  text-transform: uppercase;
+}
+
+.exam .exam-confirm__cancel:hover {
+  text-decoration: none;
 }
 
 /* ---- Touch screens ---------------------------------------------------- */

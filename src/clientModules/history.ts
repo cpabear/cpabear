@@ -2,19 +2,20 @@ import type { ClientModule } from "@docusaurus/types";
 import { currentStatus } from "@site/src/components/AskAI/store";
 import { DASHBOARD_API, type HistoryRecordRequest } from "@site/src/components/Dashboard/protocol";
 
-// Reading history: for a signed-in reader, each chapter or practice set they
-// stay on for a few seconds goes into their history (/account/history). The
-// Worker (worker/history.ts) checks the path against the build's list of
-// pages, so only real chapters and practice sets are kept, merges a page
-// opened again soon after, and keeps the newest entries within its limits
-// (HISTORY in src/components/Dashboard/protocol.ts). Nothing is sent for a
+// Reading history: for a signed-in reader, each chapter they stay on for a few
+// seconds goes into their history (/account/history). Practice goes there too,
+// with its results, from src/components/Practice/record.ts. The Worker
+// (worker/history.ts) checks the path against the build's list of pages, so
+// only real chapters are kept, merges a page opened again soon after, and
+// keeps the newest entries within its limits (HISTORY in
+// src/components/Dashboard/protocol.ts). Nothing is sent for a
 // reader who is not signed in, who has paused their history (the Worker
 // skips it), or while an admin browses as a reader.
 
 /** How long the reader stays on a page before it counts. */
 const DWELL_MS = 4000;
 
-const BOOK_PAGE = /^\/(?:practice\/)?(?:far|aud|reg|bar|isc|tcp)(?:\/|$)/;
+const CHAPTER = /^\/(?:far|aud|reg|bar|isc|tcp)(?:\/|$)/;
 
 let timer: number | undefined;
 
@@ -37,7 +38,7 @@ const history: ClientModule = {
     if (previousLocation && previousLocation.pathname === location.pathname) return;
     window.clearTimeout(timer);
     const path = location.pathname.replace(/\/+$/, "") || "/";
-    if (!BOOK_PAGE.test(path)) return;
+    if (!CHAPTER.test(path)) return;
     timer = window.setTimeout(() => void record(path), DWELL_MS);
   },
 };
