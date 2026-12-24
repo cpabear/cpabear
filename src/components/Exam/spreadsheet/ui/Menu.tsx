@@ -2,6 +2,8 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
 import { Check } from "lucide-react";
 
+import { examArea, onExamArea } from "../../screen";
+
 export type MenuItem =
   | {
       kind?: "item";
@@ -54,11 +56,16 @@ export function Menu(props: MenuProps) {
     const element = box.current!;
     const wide = element.offsetWidth;
     const tall = element.offsetHeight;
-    let left = place.x;
-    let top = place.y;
-    if (left + wide > window.innerWidth - 2) left = (place.flipX ?? window.innerWidth - 2) - wide;
-    if (top + tall > window.innerHeight - 2) {
-      top = place.flipY !== undefined && place.flipY - tall >= 0 ? place.flipY - tall : window.innerHeight - 2 - tall;
+    // Places come from the pointer and from buttons, counted from the browser
+    // window's corner; the menu's own place counts from the exam's.
+    const area = examArea();
+    let left = place.x - area.left;
+    let top = place.y - area.top;
+    const flipX = place.flipX === undefined ? undefined : place.flipX - area.left;
+    const flipY = place.flipY === undefined ? undefined : place.flipY - area.top;
+    if (left + wide > area.width - 2) left = (flipX ?? area.width - 2) - wide;
+    if (top + tall > area.height - 2) {
+      top = flipY !== undefined && flipY - tall >= 0 ? flipY - tall : area.height - 2 - tall;
     }
     setSpot({ left: Math.max(2, left), top: Math.max(2, top) });
   }, [place.x, place.y, place.flipX, place.flipY, props.items.length]);
@@ -75,11 +82,11 @@ export function Menu(props: MenuProps) {
     };
     document.addEventListener("pointerdown", onDown, true);
     document.addEventListener("keydown", onKey, true);
-    window.addEventListener("resize", onClose);
+    const unsubscribe = onExamArea(onClose);
     return () => {
       document.removeEventListener("pointerdown", onDown, true);
       document.removeEventListener("keydown", onKey, true);
-      window.removeEventListener("resize", onClose);
+      unsubscribe();
     };
   }, [onClose]);
 

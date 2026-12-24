@@ -25,7 +25,7 @@ import {
   scoreSimulation,
   simulationAttempted,
 } from "./responses";
-import { parseRichText, plainText } from "./richtext";
+import { parseRichText, plainText } from "./markup";
 import type { GridBlock, JournalBlock, ReviewDocument, TbsQuestion } from "./types";
 
 describe("rich text", () => {

@@ -3,6 +3,7 @@
 // API (plugins/ask-ai-context.ts). Both sides import this file, so keep it
 // free of browser and Worker APIs.
 
+import type { TbsQuestion } from "../Exam/simulation/types";
 import type { SavedTurn } from "./saved";
 
 export const API = {
@@ -30,16 +31,34 @@ export const LIMITS = {
    *  browser: a soft limit, kept in the browser (store.ts), since a saved
    *  answer costs nothing to serve. */
   guestAnswers: 20,
+  /** Responses in one simulation, and characters in one of them. */
+  responses: 200,
+  response: 200,
 } as const;
 
 /* Requests */
 
-export type QuestionRef = {
-  /** A question ID, such as MCQ-FAR-00123. */
-  id: string;
+/** What the reader has entered in a task-based simulation. */
+export type SimulationWork = {
+  /** Each response by its ID (src/components/Exam/simulation/responses.ts):
+   *  what was typed, or the index of the option chosen. */
+  responses: Record<string, string>;
+  /** Whether the simulation shows the reader its answers. */
+  checked: boolean;
+};
+
+/** What the reader has done with a question. */
+export type ReaderWork = {
   /** For a multiple-choice question, the 0-based index of the choice the
    *  reader picked, or null if they have not answered. */
   picked?: number | null;
+  /** For a task-based simulation, their responses so far. */
+  work?: SimulationWork | null;
+};
+
+export type QuestionRef = ReaderWork & {
+  /** A question ID, such as MCQ-FAR-00123. */
+  id: string;
 };
 
 export type QuoteRef = {
@@ -60,15 +79,13 @@ export type ViewSection = {
   part: ViewPart;
 };
 
-export type ViewQuestion = {
+export type ViewQuestion = ReaderWork & {
   /** A question ID, such as MCQ-FAR-00123. */
   id: string;
   /** The page's label for it, such as "Practice Question 3" or "Question 2". */
   label: string | null;
   share: number;
   part: ViewPart;
-  /** A multiple-choice question's picked choice (0-based), or null. */
-  picked?: number | null;
   /** Whether an open-ended question's answer is open. */
   answerShown?: boolean;
   /** Seconds since the reader last clicked, tapped, or typed in it, when
@@ -87,6 +104,9 @@ export type ReaderView = {
   /** A question ID or a heading ID; a section with a null ID is the
    *  chapter's opening. */
   focus: { kind: "question" | "section"; id: string | null } | null;
+  /** Whether the reader is in the exam view (src/components/Exam), which
+   *  shows one question at a time and none of the chapter. */
+  exam?: boolean;
 };
 
 export const VIEW_LIMITS = { sections: 8, questions: 4 } as const;
@@ -241,12 +261,16 @@ export type AskAiQuestion = {
     }
   | { kind: "problem"; text: string; answer: string | null }
   | { kind: "exercise"; text: string }
+  /** A task-based simulation, whole: the API writes it out for the model
+   *  (src/components/Exam/simulation/text.ts). */
+  | { kind: "simulation"; task: TbsQuestion }
 );
 
 export type AskAiMeta = { version: unknown };
 
 /** The file under ask-ai-context/questions/, without .json, that holds a
- *  question: MCQ-FAR-00123 is in mcq-far-001. */
+ *  question: MCQ-FAR-00123 is in mcq-far-001. A task-based simulation is
+ *  long, so each has a file of its own: tbs-far-00012. */
 export function questionShard(id: string): string {
-  return id.slice(0, -2).toLowerCase();
+  return (id.startsWith("TBS-") ? id : id.slice(0, -2)).toLowerCase();
 }

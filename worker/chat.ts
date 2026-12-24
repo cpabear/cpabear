@@ -3,13 +3,15 @@ import {
   LIMITS,
   VIEW_LIMITS,
   type ChatRequest,
+  type QuestionRef,
   type ReaderView,
+  type SimulationWork,
   type StreamEvent,
   type Usage,
   type ViewPart,
   type ViewQuestion,
 } from "../src/components/AskAI/protocol";
-import { presetById, type Preset } from "../src/components/AskAI/presets";
+import { presetById } from "../src/components/AskAI/presets";
 import {
   parseSavedId,
   type SavedAnswer,
@@ -76,9 +78,38 @@ type ValidRequest = TurnRequest & {
 };
 
 const ID = /^[\w-]{1,200}$/;
-const QUESTION_ID = /^(MCQ|PRB)-(FAR|AUD|REG|BAR|ISC|TCP)-\d{5}$/;
+const QUESTION_ID = /^(MCQ|PRB|TBS)-(FAR|AUD|REG|BAR|ISC|TCP)-\d{5}$/;
 const QUESTION_LABEL = /^(Practice Question|Review Question|Question) \d{1,4}$/;
 const PARTS: readonly ViewPart[] = ["all", "start", "middle", "end"];
+
+/** The choice the reader picked, or null. */
+function validPick(value: unknown): number | null {
+  return Number.isInteger(value) && (value as number) >= 0 && (value as number) < 10
+    ? (value as number)
+    : null;
+}
+
+/** The reader's responses to a simulation. The model is told only of those
+ *  the simulation asks for, in the simulation's own words (responsesText in
+ *  src/components/Exam/simulation/text.ts). */
+function validWork(value: unknown): SimulationWork | null {
+  if (!value || typeof value !== "object") return null;
+  const { responses, checked } = value as Partial<SimulationWork>;
+  if (!responses || typeof responses !== "object") return null;
+  return {
+    responses: Object.fromEntries(
+      Object.entries(responses)
+        .filter(
+          ([id, response]) =>
+            /^[\w.-]{1,100}$/.test(id) &&
+            typeof response === "string" &&
+            response.length <= LIMITS.response,
+        )
+        .slice(0, LIMITS.responses),
+    ),
+    checked: checked === true,
+  };
+}
 
 /** What is on the reader's screen, keeping only well-formed entries. */
 function validView(value: unknown): ReaderView | null {
@@ -103,8 +134,8 @@ function validView(value: unknown): ReaderView | null {
     .slice(0, VIEW_LIMITS.questions)
     .flatMap((question): ViewQuestion[] => {
       if (typeof question?.id !== "string" || !QUESTION_ID.test(question.id)) return [];
-      const picked = question.picked;
       const touched = question.touched;
+      const work = validWork(question.work);
       return [
         {
           id: question.id,
@@ -114,10 +145,8 @@ function validView(value: unknown): ReaderView | null {
               : null,
           share: share(question.share),
           part: part(question.part),
-          picked:
-            typeof picked === "number" && Number.isInteger(picked) && picked >= 0 && picked < 10
-              ? picked
-              : null,
+          picked: validPick(question.picked),
+          ...(work ? { work } : {}),
           answerShown: question.answerShown === true,
           touched:
             typeof touched === "number" && Number.isFinite(touched) && touched >= 0
@@ -133,7 +162,12 @@ function validView(value: unknown): ReaderView | null {
     (focus.id === null || (typeof focus.id === "string" && ID.test(focus.id)))
       ? { kind: focus.kind, id: focus.id }
       : null;
-  return { sections, questions, focus: validFocus };
+  return {
+    sections,
+    questions,
+    focus: validFocus,
+    ...(view.exam === true ? { exam: true } : {}),
+  };
 }
 
 function validate(body: ChatRequest | null): ValidRequest | string {
@@ -156,15 +190,14 @@ function validate(body: ChatRequest | null): ValidRequest | string {
     typeof context.section === "string" && ID.test(context.section)
       ? context.section
       : null;
-  const question =
+  const question: QuestionRef | null =
     context.question &&
     typeof context.question.id === "string" &&
     ID.test(context.question.id)
       ? {
           id: context.question.id,
-          picked: Number.isInteger(context.question.picked)
-            ? (context.question.picked as number)
-            : null,
+          picked: validPick(context.question.picked),
+          work: validWork(context.question.work),
         }
       : null;
   const quotes: Quote[] = [];
@@ -194,10 +227,7 @@ function validate(body: ChatRequest | null): ValidRequest | string {
         ? [
             {
               id: turn.id,
-              picked:
-                Number.isInteger(turn.picked) && turn.picked! >= 0 && turn.picked! < 10
-                  ? turn.picked
-                  : null,
+              picked: validPick(turn.picked),
             },
           ]
         : [],
@@ -385,7 +415,7 @@ export async function handleChat(
   const askQuestion = (
     id: string,
     at: number,
-    preset: Preset | undefined,
+    preset: TurnRequest["preset"],
     text: string,
     asked: BuiltTurn,
   ) =>

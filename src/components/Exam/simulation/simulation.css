@@ -284,7 +284,7 @@
   justify-content: center;
   padding-bottom: 81px;
   color: #dcdada;
-  font-size: min(132px, (100vw - 1012px) / 6.88);
+  font-size: min(132px, (100cqw - 1012px) / 6.88);
   font-weight: 100;
   line-height: 1;
   letter-spacing: -1px;
@@ -299,7 +299,7 @@
 }
 
 /* Too little room beside the task for the word to be anything but clutter. */
-@media (max-width: 1399px) {
+@container exam (max-width: 1399px) {
   .exam-sim__workspace {
     display: none;
   }
@@ -688,11 +688,11 @@
 
 .exam-optionlist {
   position: fixed;
-  top: calc(115px + (100dvh - 125px) / 2);
+  top: calc(115px + (100cqh - 125px) / 2);
   left: 228px;
   z-index: 45;
   width: 542px;
-  max-height: calc(100dvh - 135px);
+  max-height: calc(100cqh - 135px);
   display: flex;
   flex-direction: column;
   border: 10px solid var(--exam-teal);
@@ -1177,7 +1177,7 @@
 
 /* The exam runs only on a desktop, so this is not its layout. Repeated in
    screen.ts. */
-@media (max-width: 1010px), (max-height: 500px) {
+@container exam (max-width: 1010px) or (max-height: 500px) {
   .exam-items--tbs > nav {
     width: 100%;
   }
@@ -1234,7 +1234,7 @@
 
   .exam-optionlist {
     left: 50%;
-    max-width: calc(100vw - 16px);
+    max-width: calc(100cqw - 16px);
     transform: translate(-50%, -50%);
   }
 
@@ -1246,7 +1246,7 @@
 /* ---- Phones ------------------------------------------------------------ */
 
 /* Repeated in screen.ts. */
-@media (max-width: 700px), (max-height: 500px) {
+@container exam (max-width: 700px) or (max-height: 500px) {
   .exam-card.exam-card--tbs {
     margin: 0;
   }
@@ -1324,9 +1324,9 @@
   .exam-window.exam-exhibit {
     top: 8px !important;
     left: 8px !important;
-    width: calc(100vw - 16px) !important;
+    width: calc(100cqw - 16px) !important;
     height: auto !important;
-    max-height: calc(100dvh - 16px) !important;
+    max-height: calc(100cqh - 16px) !important;
   }
 
   .exam-exhibit__edge {
@@ -1370,7 +1370,7 @@
   .exam-optionlist {
     top: 50%;
     width: 480px;
-    max-height: calc(100dvh - 16px);
+    max-height: calc(100cqh - 16px);
     border-width: 6px;
     border-top: 0;
   }
@@ -1433,12 +1433,12 @@
   }
 
   .exam-confirm.exam-confirm--small {
-    max-width: calc(100vw - 24px);
+    max-width: calc(100cqw - 24px);
   }
 }
 
 /* The whole screen scrolls (exam.css). */
-@media (max-height: 500px) {
+@container exam (max-height: 500px) {
   .exam-sim__scroll {
     overflow: visible;
   }

@@ -6,6 +6,8 @@ import {
   type ChatContext,
   type ChatRequest,
   type FeedbackRating,
+  type ReaderWork,
+  type SimulationWork,
   type Status,
   type StreamEvent,
   type Usage,
@@ -28,6 +30,7 @@ import {
   touchQuestion,
 } from "./page";
 import { holdReadingPlace } from "./keepPlace";
+import { getAskScreen } from "./screen";
 
 // Ask AI's state, shared by the navbar button, the buttons on practice
 // questions, and the panel. It lives in this module rather than in React,
@@ -48,7 +51,7 @@ export type QuestionAttachment = {
   id: string;
   /** As the page labels it, such as "Practice Question 3" or "Question 2". */
   label: string;
-  kind: "multiple-choice" | "problem";
+  kind: "multiple-choice" | "problem" | "simulation";
   /** Whether a multiple-choice question is worked with numbers (page.ts),
    *  which decides whether a step-by-step solution is offered. Set when the
    *  panel opens. */
@@ -235,19 +238,36 @@ const keyPrefix = Math.random().toString(36).slice(2, 7);
 let keyCounter = 0;
 const nextKey = () => `m${keyPrefix}${++keyCounter}`;
 
-/* Answers to multiple-choice questions on the page */
+/* What the reader has done with the questions on the page */
 
-// Each multiple-choice question reports the choice the reader picked, so a
-// message about it says whether the reader has answered, even when they
-// answered after opening Ask AI.
-const answers = new Map<string, { picked: number | null }>();
+// Each multiple-choice question reports the choice the reader picked, and
+// each task-based simulation the reader's responses, so a message about it
+// says how far they are, even when they went on after opening Ask AI. In the
+// exam view, the screen says so itself (screen.ts).
+const works = new Map<string, ReaderWork>();
 
 export function reportAnswer(id: string, picked: number | null): void {
-  answers.set(id, { picked });
+  works.set(id, { picked });
 }
 
-export function answerTo(id: string): { picked: number | null } {
-  return answers.get(id) ?? { picked: null };
+export function reportWork(id: string, work: SimulationWork): void {
+  works.set(id, { work });
+  // "Check my responses" is offered from the first response on.
+  if (state.open) window.dispatchEvent(new Event("ask-ai-view"));
+}
+
+/** What the reader has done with a question, by ID. */
+export function workOn(id: string): ReaderWork {
+  return (
+    getAskScreen()?.workOn(id) ??
+    works.get(id) ??
+    (id.startsWith("TBS-") ? { work: null } : id.startsWith("MCQ-") ? { picked: null } : {})
+  );
+}
+
+/** Whether the reader has entered anything in a simulation. */
+export function hasResponses(id: string): boolean {
+  return Object.keys(workOn(id).work?.responses ?? {}).length > 0;
 }
 
 /* Keeping the chat in the tab */
@@ -433,7 +453,7 @@ export function updateTarget(view: ReturnType<typeof currentView>): void {
       next = state.target;
     } else {
       const found = questionOnPage(focus);
-      next = found ? withFacts({ id: focus, ...found }) : null;
+      next = found && withFacts(found);
     }
   } else if (state.target && questionReached(state.target.id)) {
     next = state.target;
@@ -446,9 +466,13 @@ export function updateTarget(view: ReturnType<typeof currentView>): void {
   }
 }
 
-/** Marks a preset as asked about a question. */
+/** Marks a preset as asked about a question. "Check my responses" is marked
+ *  for the responses it checked, so it can be asked again once they change. */
 export function usedKey(questionId: string | null | undefined, presetId: string): string {
-  return `${questionId ?? ""}/${presetId}`;
+  const key = `${questionId ?? ""}/${presetId}`;
+  if (presetId !== "tbs-check" || !questionId) return key;
+  const responses = Object.entries(workOn(questionId).work?.responses ?? {}).sort();
+  return `${key}/${JSON.stringify(responses)}`;
 }
 
 /** Asks a preset about a question on the page: the chat's question, or
@@ -647,6 +671,8 @@ type Resume = {
 type Place = { id: string; top: number } | { y: number };
 
 function placeOnPage(): Place {
+  // In the exam view the page is hidden, and the screen keeps its own place.
+  if (getAskScreen()) return { y: 0 };
   const root = state.target ? document.getElementById(state.target.id) : null;
   return root
     ? { id: state.target!.id, top: root.getBoundingClientRect().top }
@@ -686,9 +712,22 @@ function returnToPlace(place: Place): void {
   }, 1500);
 }
 
+/** What to do just before the reader leaves the page to sign in: the exam
+ *  view and practice sessions keep the reader's work, to bring back
+ *  (src/components/Practice/keptWork.ts). */
+const leaving = new Set<() => void>();
+
+export function onLeaveToSignIn(keep: () => void): () => void {
+  leaving.add(keep);
+  return () => {
+    leaving.delete(keep);
+  };
+}
+
 /** Sends the reader to the sign-in or sign-up page, then back to this page
  *  with the panel open, what they had attached, and the page where it was. */
 export function goToSignIn(page: "sign-in" | "sign-up"): void {
+  for (const keep of [...leaving]) keep();
   const resume: Resume = {
     question: state.question,
     quotes: state.quotes,
@@ -786,7 +825,7 @@ const SAVED_WAIT_MS = 2500;
 /** The saved answer to a preset about a question, if one was written. */
 async function findSaved(
   question: QuestionAttachment,
-  preset: Preset,
+  preset: Pick<Preset, "id">,
 ): Promise<SavedAnswer | null> {
   if (question.kind !== "multiple-choice") return null;
   const file = await Promise.race([
@@ -881,18 +920,12 @@ function savedSinceLastAnswer(): SavedTurn[] {
 
 /** What the reader can see now (page.ts), with their answers. */
 export function currentView() {
-  return readView((id) => answerTo(id).picked);
+  return readView(workOn);
 }
 
 function contextForRequest(view: ReturnType<typeof currentView>): ChatContext {
   const question = state.question
-    ? {
-        id: state.question.id,
-        picked:
-          state.question.kind === "multiple-choice"
-            ? answerTo(state.question.id).picked
-            : null,
-      }
+    ? { id: state.question.id, ...workOn(state.question.id) }
     : null;
   return {
     path: window.location.pathname,
@@ -904,7 +937,12 @@ function contextForRequest(view: ReturnType<typeof currentView>): ChatContext {
     })),
     // Taken away by the reader: the page goes without its view.
     view: view && !state.contextOff
-      ? { sections: view.sections, questions: view.questions, focus: view.focus }
+      ? {
+          sections: view.sections,
+          questions: view.questions,
+          focus: view.focus,
+          ...(view.exam ? { exam: true } : {}),
+        }
       : null,
   };
 }
@@ -1082,7 +1120,7 @@ export async function ask(input: {
     const saved = await findSaved(chatQuestion, preset);
     if (abort.signal.aborted) return;
     if (saved) {
-      const picked = answerTo(chatQuestion.id).picked;
+      const picked = workOn(chatQuestion.id).picked ?? null;
       updateMessage(answerKey, {
         saved: { id: saved.id, picked },
         marks: saved.marks ?? null,

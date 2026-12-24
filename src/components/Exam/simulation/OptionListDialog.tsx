@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, useState } from "react";
 
+import { boxInExam, examArea } from "../screen";
 import { ControlActions } from "./ControlActions";
 import { clampPosition } from "./layout";
 import { useDrag } from "./useDrag";
@@ -38,16 +39,10 @@ export function OptionListDialog({
   }, []);
 
   const drag = useDrag(
-    () => {
-      const box = boxRef.current!.getBoundingClientRect();
-      return { left: box.left, top: box.top, width: box.width };
-    },
+    () => boxInExam(boxRef.current!),
     (origin, dx, dy) =>
       setPosition(
-        clampPosition(origin.left + dx, origin.top + dy, origin.width, {
-          width: window.innerWidth,
-          height: window.innerHeight,
-        }),
+        clampPosition(origin.left + dx, origin.top + dy, origin.width, examArea()),
       ),
   );
 

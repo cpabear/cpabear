@@ -1,5 +1,5 @@
 /* The spotlight (Spotlight.tsx). On desktop, while the panel is open, the
-   chapter's blocks that Ask AI does not read fade back, and the panel's left
+   chapter's blocks that Ask AI does not read fade back, and the panel's inner
    edge is a bar that lights up beside what it reads. */
 
 :global(html[data-ask-ai-spotlight] article .markdown) > * {

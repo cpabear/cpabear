@@ -1,6 +1,8 @@
 import { useEffect, useReducer, useRef, useState } from "react";
 import type { PointerEvent } from "react";
 
+import { type Placement, placedStyle } from "../../placement";
+import { boxInExam, examArea } from "../../screen";
 import { newSession } from "../engine/session";
 import type { Session } from "../engine/session";
 import { Spreadsheet } from "./Spreadsheet";
@@ -57,7 +59,7 @@ export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
   const frame = useRef<HTMLDivElement>(null);
   const grip = useRef<Grip | null>(null);
   // Null until moved or resized: the stylesheet then decides where it opens.
-  const [box, setBox] = useState<Box | null>(null);
+  const [box, setBox] = useState<(Box & Placement) | null>(null);
 
   // On opening, the window takes the focus, not the cells: as in the exam,
   // keys do nothing until a cell is clicked.
@@ -65,24 +67,7 @@ export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
     if (open) frame.current?.focus({ preventScroll: true });
   }, [open]);
 
-  // Keep the window on the screen when the browser window shrinks.
-  useEffect(() => {
-    const onResize = () =>
-      setBox((now) =>
-        now && {
-          ...now,
-          left: Math.max(0, Math.min(now.left, window.innerWidth - 80)),
-          top: Math.max(0, Math.min(now.top, window.innerHeight - 40)),
-        },
-      );
-    window.addEventListener("resize", onResize);
-    return () => window.removeEventListener("resize", onResize);
-  }, []);
-
-  const measured = (): Box => {
-    const rect = frame.current!.getBoundingClientRect();
-    return { left: rect.left, top: rect.top, width: rect.width, height: rect.height };
-  };
+  const measured = (): Box => boxInExam(frame.current!);
 
   const startMove = (event: PointerEvent<HTMLDivElement>) => {
     if ((event.target as HTMLElement).closest("button")) return;
@@ -100,12 +85,14 @@ export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
   const drag = (event: PointerEvent<HTMLElement>) => {
     const held = grip.current;
     if (!held) return;
+    const room = examArea();
     if (held.kind === "move") {
       const now = measured();
       setBox({
         ...now,
-        left: Math.min(Math.max(event.clientX - held.dx, 0), Math.max(window.innerWidth - now.width, 0)),
-        top: Math.min(Math.max(event.clientY - held.dy, 0), Math.max(window.innerHeight - 40, 0)),
+        left: Math.min(Math.max(event.clientX - held.dx, 0), Math.max(room.width - now.width, 0)),
+        top: Math.min(Math.max(event.clientY - held.dy, 0), Math.max(room.height - 40, 0)),
+        room,
       });
       return;
     }
@@ -117,8 +104,8 @@ export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
     const right = from.left + from.width;
     const bottom = from.top + from.height;
     let { left, top, width, height } = from;
-    if (edges.includes("e")) width = Math.max(MIN_WIDTH, Math.min(from.width + dx, window.innerWidth - from.left));
-    if (edges.includes("s")) height = Math.max(MIN_HEIGHT, Math.min(from.height + dy, window.innerHeight - from.top));
+    if (edges.includes("e")) width = Math.max(MIN_WIDTH, Math.min(from.width + dx, room.width - from.left));
+    if (edges.includes("s")) height = Math.max(MIN_HEIGHT, Math.min(from.height + dy, room.height - from.top));
     if (edges.includes("w")) {
       left = Math.min(Math.max(from.left + dx, 0), right - MIN_WIDTH);
       width = right - left;
@@ -127,7 +114,7 @@ export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
       top = Math.min(Math.max(from.top + dy, 0), bottom - MIN_HEIGHT);
       height = bottom - top;
     }
-    setBox({ left, top, width, height });
+    setBox({ left, top, width, height, room });
   };
 
   const drop = () => {
@@ -142,7 +129,11 @@ export default function SpreadsheetWindow(props: SpreadsheetWindowProps) {
       tabIndex={-1}
       hidden={!open}
       className={`exam-window exam-window--sheet${props.front ? " exam-window--front" : ""}`}
-      style={box ? { ...box, right: "auto", bottom: "auto" } : undefined}
+      style={
+        box
+          ? { ...placedStyle(box), width: box.width, height: box.height, right: "auto", bottom: "auto" }
+          : undefined
+      }
       onPointerDownCapture={() => {
         releaseOutsideSelection(frame.current!);
         props.onActivate();

@@ -5,6 +5,7 @@ import { ASK_AI_FLAG, isFlagOn } from "@site/src/components/ReaderSettings";
 import Launcher from "./Launcher";
 import CornerToggle from "./Toggle";
 import { watchQuestions } from "./page";
+import { applySavedAskSide } from "./side";
 import { applySavedAskWidth } from "./width";
 import {
   closeAskAI,
@@ -40,8 +41,9 @@ export default function AskAIRoot(): React.JSX.Element | null {
   useEffect(() => {
     setMounted(true);
     watchQuestions();
-    // The panel's width, if the reader dragged it before.
+    // The panel's width and side, if the reader changed them before.
     applySavedAskWidth();
+    applySavedAskSide();
     // The tab's chat from before a reload, with the panel open again if it
     // was, on a chapter.
     const restored = restoreChat();

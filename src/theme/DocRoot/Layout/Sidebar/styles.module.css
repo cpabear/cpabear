@@ -112,8 +112,8 @@
     outline-offset: 2px;
   }
 
-  /* The sidebar, slid out over the page from the left edge: from the navbar
-     down, on the page background, with a hairline and a soft shadow on its
+  /* The sidebar, slid out over the page from the left edge, or from Ask AI's
+     panel when that is on the left: from the navbar down, on the page background, with a hairline and a soft shadow on its
      right, like the reader settings panel that also floats over a chapter.
      Its top leaves room for the rail's button. Hidden, it stays in the page
      for the sidebar's own scripts but is out of reach. */
@@ -121,7 +121,7 @@
     position: fixed;
     top: var(--ask-ai-top, var(--ifm-navbar-height));
     bottom: 0;
-    left: 0;
+    left: var(--ask-ai-left);
     z-index: calc(var(--ifm-z-index-fixed) - 2);
     width: var(--doc-sidebar-width);
     height: auto;

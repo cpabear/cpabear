@@ -10,8 +10,8 @@ import styles from "./buttons.module.css";
  * Navbar item registered as `custom-askAi` in
  * src/theme/NavbarItem/ComponentTypes.tsx: a round button at the right end of
  * the navbar, after search, that opens and closes the Ask AI panel. While the
- * panel is open its icon is flipped, with the bar on the side where the
- * panel sits, and it closes the panel. The corner toggle (Toggle.tsx) stands
+ * panel is open its icon has its bar on the side where the panel sits, and it
+ * closes the panel. The corner toggle (Toggle.tsx) stands
  * in for it while the navbar is scrolled away. Like the settings button, it
  * is left out of the mobile drawer, and from pages outside the book, such as
  * the home page, where Ask AI has nothing to read.
@@ -40,7 +40,7 @@ export default function AskAINavbarItem({
         data-ask-ai-toggle="navbar"
         onClick={toggleAskAI}
       >
-        <PanelIcon flipped={open} />
+        <PanelIcon open={open} />
       </button>
     </div>
   );

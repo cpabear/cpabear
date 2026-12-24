@@ -4,6 +4,7 @@ import {
   type AskAiPage,
   type AskAiQuestion,
   type AskAiSection,
+  type ReaderWork,
 } from "../src/components/AskAI/protocol";
 import {
   outlineOf,
@@ -18,6 +19,7 @@ import {
   type SavedAnswer,
   type SavedAnswers,
 } from "../src/components/AskAI/saved";
+import { responsesText, simulationText } from "../src/components/Exam/simulation/text";
 import type { PracticeCatalog } from "../src/components/Practice/session";
 import type { Env } from "./env";
 
@@ -44,7 +46,7 @@ async function readAsset<T>(env: Env, file: string): Promise<T | null> {
 }
 
 const UID = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const QUESTION_ID = /^(MCQ|PRB|EX)-(FAR|AUD|REG|BAR|ISC|TCP)-\d{5}$/;
+const QUESTION_ID = /^(MCQ|PRB|EX|TBS)-(FAR|AUD|REG|BAR|ISC|TCP)-\d{5}$/;
 
 export async function bookVersion(env: Env): Promise<string | null> {
   const meta = await readAsset<AskAiMeta>(env, "meta.json");
@@ -237,17 +239,32 @@ export function questionBlock(id: string, question: AskAiQuestion): string {
       "</question>",
     ].join("\n");
   }
+  if (question.kind === "simulation") {
+    return [
+      `<question id="${id}" kind="simulation">`,
+      simulationText(question.task),
+      "</question>",
+    ].join("\n");
+  }
   return [`<question id="${id}" kind="exercise">`, question.text, "</question>"].join(
     "\n",
   );
 }
 
-/** Whether the reader has answered a multiple-choice question, and how. */
+/** Whether the reader has answered a multiple-choice question, and how, or
+ *  their responses to a simulation. */
 export function readerAnswerBlock(
   id: string,
   question: AskAiQuestion,
-  picked: number | null | undefined,
+  { picked, work }: ReaderWork,
 ): string | null {
+  if (question.kind === "simulation") {
+    return [
+      `<reader_responses question="${attribute(id)}">`,
+      responsesText(question.task, work?.responses ?? {}, work?.checked ?? false),
+      "</reader_responses>",
+    ].join("\n");
+  }
   if (question.kind !== "multiple-choice") return null;
   const choice =
     typeof picked === "number" ? question.choices[picked] : undefined;

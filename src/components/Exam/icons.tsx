@@ -59,6 +59,18 @@ export function OverviewIcon(props: IconProps) {
   );
 }
 
+/** Two four-pointed stars, for Ask AI. */
+export function AskIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 50 50" width="50" height="50" {...base} {...props}>
+      <path
+        d="M21 9c1.6 10.4 5.6 14.4 16 16-10.4 1.6-14.4 5.6-16 16-1.6-10.4-5.6-14.4-16-16 10.4-1.6 14.4-5.6 16-16zM38 6c.7 4.6 2.4 6.3 7 7-4.6.7-6.3 2.4-7 7-.7-4.6-2.4-6.3-7-7 4.6-.7 6.3-2.4 7-7z"
+        fill="currentColor"
+      />
+    </svg>
+  );
+}
+
 export function HelpIcon(props: IconProps) {
   return (
     <svg viewBox="0 0 50 50" width="50" height="50" {...base} {...props}>

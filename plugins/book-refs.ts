@@ -148,7 +148,7 @@ type Heading = {
   line: number;
 };
 
-function hash(text: string): string {
+export function hash(text: string): string {
   const normalized = text
     .split("\n")
     .map((line) => line.trimEnd())

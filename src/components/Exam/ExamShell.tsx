@@ -18,12 +18,13 @@ import { McqItem } from "./components/McqItem";
 import { Overview } from "./components/Overview";
 import { Toolbar } from "./components/Toolbar";
 import { ArrowIcon, BookmarkIcon } from "./icons";
-import { useSmallScreen } from "./screen";
+import { examFrame, useSmallScreen } from "./screen";
 import { initialSession, sessionReducer } from "./session";
 import { SimulationItem } from "./simulation/SimulationItem";
 import { scoreSimulation, simulationAttempted } from "./simulation/responses";
 import type { ResponseChanges } from "./simulation/types";
 import type { Exam, Question } from "./types";
+import { takeTest, useAskAi } from "./useAskAi";
 
 import "./fonts.css";
 import "./reset.css";
@@ -42,13 +43,13 @@ const exhibitKey = (questionId: string, exhibitId: string): WindowKey =>
 const WINDOW_Z = 20;
 
 /**
- * Counts down against a fixed deadline rather than by subtracting a second per
+ * Counts down from the seconds it starts with, against a fixed deadline rather than by subtracting a second per
  * tick, so a throttled background tab cannot make the clock run slow. While it
  * is not running it keeps the time left, and goes on from there.
  */
-function useCountdown(totalSeconds: number, running: boolean) {
-  const [remaining, setRemaining] = useState(totalSeconds);
-  const left = useRef(totalSeconds * 1000);
+function useCountdown(startSeconds: number, running: boolean) {
+  const [remaining, setRemaining] = useState(startSeconds);
+  const left = useRef(startSeconds * 1000);
 
   useEffect(() => {
     if (!running) return;
@@ -104,8 +105,12 @@ interface ExamShellProps {
 export default function ExamShell(props: ExamShellProps) {
   const { exam, visible, questionOf, onQuestionChange, onResult, onClose } = props;
   const reducer = useMemo(() => sessionReducer(exam), [exam]);
-  const [session, dispatch] = useReducer(reducer, undefined, () =>
-    initialSession(exam, props.startAt),
+  // Back from signing in to Ask AI, the test goes on where the reader left it.
+  const [kept] = useState(() => takeTest(exam));
+  const [session, dispatch] = useReducer(
+    reducer,
+    undefined,
+    () => kept?.session ?? initialSession(exam, props.startAt),
   );
   const [calculatorOpen, setCalculatorOpen] = useState(false);
   const [helpOpen, setHelpOpen] = useState(false);
@@ -148,8 +153,13 @@ export default function ExamShell(props: ExamShellProps) {
   // The clock stops while a result shows: the exam shows none, so the time
   // spent reading an explanation is not exam time. At 0:00 it stays there, and
   // the reader can go on.
-  const remaining = useCountdown(exam.durationSeconds, visible && !answered);
+  const remaining = useCountdown(
+    kept?.secondsLeft ?? exam.durationSeconds,
+    visible && !answered,
+  );
   useEffect(() => onQuestionChange(item.id), [item.id, onQuestionChange]);
+
+  useAskAi({ exam, visible, session, question, questionOf, secondsLeft: remaining });
 
   // A simulation the reader has been to stays mounted, with its exhibits as
   // they were left.
@@ -258,147 +268,146 @@ export default function ExamShell(props: ExamShellProps) {
     </button>
   );
 
+  // The frame is the room the exam has beside the Ask AI panel (screen.ts).
   return (
-    <div
-      ref={shell}
-      className={`exam${calculatorOpen ? " exam--calculator" : ""}`}
-      hidden={!visible}
-    >
-      <HeaderRibbon
-        title={exam.title}
-        // As in the exam, this leaves at once, without asking.
-        onClose={onClose}
-        onSwitchView={props.onSwitchView}
-      />
-      <Toolbar
-        secondsRemaining={remaining}
-        calculatorOpen={calculatorOpen}
-        spreadsheetOpen={spreadsheetOpen}
-        overviewOpen={overviewOpen}
-        helpOpen={helpOpen}
-        onToggleCalculator={() => {
-          setCalculatorOpen((open) => !open);
-          raise(["calculator"]);
-        }}
-        onToggleSpreadsheet={() => {
-          setSpreadsheet((now) => (now === "open" ? "closed" : "open"));
-          raise(["spreadsheet"]);
-        }}
-        hasSpreadsheet={!small}
-        onOpenOverview={() => setOverviewOpen(true)}
-        onToggleHelp={() => {
-          setHelpOpen((open) => !open);
-          raise(["help"]);
-        }}
-      />
-
-      <main className={`exam-items${item.kind === "tbs" ? " exam-items--tbs" : ""}`}>
-        <ItemPager
-          items={exam.items}
-          itemIndex={session.itemIndex}
-          isAttempted={isAttempted}
-          hasReminder={hasReminder}
-          onGoTo={goTo}
+    <div ref={examFrame} className="exam-frame" hidden={!visible}>
+      <div ref={shell} className={`exam${calculatorOpen ? " exam--calculator" : ""}`}>
+        <HeaderRibbon
+          title={exam.title}
+          // As in the exam, this leaves at once, without asking.
+          onClose={onClose}
+          onSwitchView={props.onSwitchView}
         />
-        <section
-          ref={card}
-          className={`exam-card${item.kind === "tbs" ? " exam-card--tbs" : ""}`}
-          aria-label={`Question ${session.itemIndex + 1}`}
-        >
-          <div className="exam-card__nav">{itemArrows("top")}</div>
-          {visited.map((id) => {
-            const task = questionOf(id);
-            return (
-              task?.kind === "tbs" && (
-                <SimulationItem
-                  // Starting over clears its windows and highlights too.
-                  key={`${id} ${session.restarts[id] ?? 0}`}
-                  question={task}
-                  active={id === item.id}
-                  responses={session.responses[id]}
-                  onRespond={respond}
-                  exhibitZ={(exhibitId) => zIndex(exhibitKey(id, exhibitId))}
-                  onRaiseExhibits={(exhibitIds) =>
-                    raise(exhibitIds.map((exhibitId) => exhibitKey(id, exhibitId)))
-                  }
-                  onReveal={reveal}
-                  footer={
-                    <>
-                      {itemArrows("bottom")}
-                      {retry}
-                    </>
-                  }
-                />
-              )
-            );
-          })}
-          {question?.kind !== "tbs" && (
-            <>
-              {/* Keyed, so that each question opens scrolled to its top. */}
-              <div key={item.id} className="exam-card__body">
-                {question ? (
-                  <McqItem
-                    question={question}
-                    selected={selected}
-                    onSelect={(choiceId) => pick(item.id, choiceId)}
+        <Toolbar
+          secondsRemaining={remaining}
+          calculatorOpen={calculatorOpen}
+          spreadsheetOpen={spreadsheetOpen}
+          overviewOpen={overviewOpen}
+          helpOpen={helpOpen}
+          onToggleCalculator={() => {
+            setCalculatorOpen((open) => !open);
+            raise(["calculator"]);
+          }}
+          onToggleSpreadsheet={() => {
+            setSpreadsheet((now) => (now === "open" ? "closed" : "open"));
+            raise(["spreadsheet"]);
+          }}
+          hasSpreadsheet={!small}
+          onOpenOverview={() => setOverviewOpen(true)}
+          onToggleHelp={() => {
+            setHelpOpen((open) => !open);
+            raise(["help"]);
+          }}
+        />
+
+        <main className={`exam-items${item.kind === "tbs" ? " exam-items--tbs" : ""}`}>
+          <ItemPager
+            items={exam.items}
+            itemIndex={session.itemIndex}
+            isAttempted={isAttempted}
+            hasReminder={hasReminder}
+            onGoTo={goTo}
+          />
+          <section
+            ref={card}
+            className={`exam-card${item.kind === "tbs" ? " exam-card--tbs" : ""}`}
+            aria-label={`Question ${session.itemIndex + 1}`}
+          >
+            <div className="exam-card__nav">{itemArrows("top")}</div>
+            {visited.map((id) => {
+              const task = questionOf(id);
+              return (
+                task?.kind === "tbs" && (
+                  <SimulationItem
+                    // Starting over clears its windows and highlights too.
+                    key={`${id} ${session.restarts[id] ?? 0}`}
+                    question={task}
+                    active={id === item.id}
+                    responses={session.responses[id]}
+                    onRespond={respond}
+                    exhibitZ={(exhibitId) => zIndex(exhibitKey(id, exhibitId))}
+                    onRaiseExhibits={(exhibitIds) =>
+                      raise(exhibitIds.map((exhibitId) => exhibitKey(id, exhibitId)))
+                    }
+                    onReveal={reveal}
+                    footer={
+                      <>
+                        {itemArrows("bottom")}
+                        {retry}
+                      </>
+                    }
                   />
-                ) : (
-                  <p className="exam-card__loading" role="status">
-                    {props.failed ? "This question could not be loaded. Try reloading the page." : "Loading"}
-                  </p>
-                )}
-              </div>
-              <div className="exam-card__footer">
-                {itemArrows("bottom")}
-                {retry}
-              </div>
-            </>
-          )}
-        </section>
-      </main>
+                )
+              );
+            })}
+            {question?.kind !== "tbs" && (
+              <>
+                {/* Keyed, so that each question opens scrolled to its top. */}
+                <div key={item.id} className="exam-card__body">
+                  {question ? (
+                    <McqItem
+                      question={question}
+                      selected={selected}
+                      onSelect={(choiceId) => pick(item.id, choiceId)}
+                    />
+                  ) : (
+                    <p className="exam-card__loading" role="status">
+                      {props.failed ? "This question could not be loaded. Try reloading the page." : "Loading"}
+                    </p>
+                  )}
+                </div>
+                <div className="exam-card__footer">
+                  {itemArrows("bottom")}
+                  {retry}
+                </div>
+              </>
+            )}
+          </section>
+        </main>
 
-      <CalculatorWindow
-        open={calculatorOpen}
-        zIndex={zIndex("calculator")}
-        onActivate={() => raise(["calculator"])}
-        onClose={() => setCalculatorOpen(false)}
-      />
-
-      {spreadsheet !== "unused" && (
-        // The spreadsheet's window sets its own z-index; this layer gives it its place among the others.
-        <div className="exam-layer" style={{ zIndex: zIndex("spreadsheet") }}>
-          <Suspense fallback={null}>
-            <SpreadsheetWindow
-              open={visible && spreadsheetOpen}
-              front={shown[shown.length - 1] === "spreadsheet"}
-              onActivate={() => raise(["spreadsheet"])}
-              onClose={() => setSpreadsheet("closed")}
-            />
-          </Suspense>
-        </div>
-      )}
-
-      <FloatingWindow
-        title="Help"
-        className="exam-window--help"
-        open={helpOpen}
-        zIndex={zIndex("help")}
-        onActivate={() => raise(["help"])}
-        onClose={() => setHelpOpen(false)}
-      >
-        <HelpWindow />
-      </FloatingWindow>
-
-      {overviewOpen && (
-        <Overview
-          items={exam.items}
-          itemIndex={session.itemIndex}
-          isAttempted={isAttempted}
-          hasReminder={hasReminder}
-          onGoTo={goTo}
-          onClose={() => setOverviewOpen(false)}
+        <CalculatorWindow
+          open={calculatorOpen}
+          zIndex={zIndex("calculator")}
+          onActivate={() => raise(["calculator"])}
+          onClose={() => setCalculatorOpen(false)}
         />
-      )}
+
+        {spreadsheet !== "unused" && (
+          // The spreadsheet's window sets its own z-index; this layer gives it its place among the others.
+          <div className="exam-layer" style={{ zIndex: zIndex("spreadsheet") }}>
+            <Suspense fallback={null}>
+              <SpreadsheetWindow
+                open={visible && spreadsheetOpen}
+                front={shown[shown.length - 1] === "spreadsheet"}
+                onActivate={() => raise(["spreadsheet"])}
+                onClose={() => setSpreadsheet("closed")}
+              />
+            </Suspense>
+          </div>
+        )}
+
+        <FloatingWindow
+          title="Help"
+          className="exam-window--help"
+          open={helpOpen}
+          zIndex={zIndex("help")}
+          onActivate={() => raise(["help"])}
+          onClose={() => setHelpOpen(false)}
+        >
+          <HelpWindow />
+        </FloatingWindow>
+
+        {overviewOpen && (
+          <Overview
+            items={exam.items}
+            itemIndex={session.itemIndex}
+            isAttempted={isAttempted}
+            hasReminder={hasReminder}
+            onGoTo={goTo}
+            onClose={() => setOverviewOpen(false)}
+          />
+        )}
+      </div>
     </div>
   );
 }

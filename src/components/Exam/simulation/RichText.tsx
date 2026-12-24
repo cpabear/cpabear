@@ -1,6 +1,6 @@
 import { Fragment, type ReactNode } from "react";
 
-import { parseRichText } from "./richtext";
+import { parseRichText } from "./markup";
 import type { RichText } from "./types";
 
 /** Marked-up text as elements. */

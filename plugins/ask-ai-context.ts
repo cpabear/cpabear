@@ -8,7 +8,7 @@ import type {
   AskAiMeta,
 } from "../src/components/AskAI/protocol";
 import { questionShard } from "../src/components/AskAI/protocol";
-import { presetById } from "../src/components/AskAI/presets";
+import { PRESETS } from "../src/components/AskAI/presets";
 import { outlineOf } from "../src/components/AskAI/reading";
 import {
   parseSavedId,
@@ -327,7 +327,7 @@ export type SavedAnswersReport = {
 function savedAnswerProblem(answer: SavedAnswer, questionId: string): string | null {
   const parsed = parseSavedId(answer.id);
   if (!parsed) return `${answer.id}: not a saved answer ID`;
-  const preset = presetById(answer.preset);
+  const preset = PRESETS.find((each) => each.id === answer.preset);
   if (!preset) return `${answer.id}: no preset "${answer.preset}" in presets.ts`;
   const expected = savedId(savedKey(questionId, preset.id), parsed.version);
   if (answer.id !== expected) return `${answer.id}: should be ${expected}`;

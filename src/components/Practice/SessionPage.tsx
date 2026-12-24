@@ -13,10 +13,12 @@ import Link from "@docusaurus/Link";
 import useIsBrowser from "@docusaurus/useIsBrowser";
 import { useHistory, useLocation } from "@docusaurus/router";
 import { HtmlClassNameProvider } from "@docusaurus/theme-common";
+import { getAskState, onLeaveToSignIn } from "@site/src/components/AskAI/store";
 import { durationOf } from "@site/src/components/Exam/types";
 import { examSection } from "@site/src/components/sections";
 import { indexes } from "./data";
 import { useExamScreen } from "./examScreen";
+import { keepWork, takeWork } from "./keptWork";
 import { useQuestionStore } from "./questionStore";
 import { usePracticeRecord } from "./record";
 import {
@@ -117,8 +119,9 @@ function PracticeSession({ session }: { session: Session }): React.JSX.Element {
   }, [items]);
   const record = usePracticeRecord(session.url, total);
 
-  /** The question the page goes to, coming back from the exam view. */
-  const [target, setTarget] = useState<string | null>(null);
+  /** The question the page goes to, coming back from the exam view, or from
+   *  signing in to Ask AI. */
+  const [target, setTarget] = useState(() => takeWork<string>("place"));
   const screen = useExamScreen({
     loading: items === null && !lost,
     hasTest: exam !== null,
@@ -140,6 +143,13 @@ function PracticeSession({ session }: { session: Session }): React.JSX.Element {
   const view = usePracticeView();
   const [bookOpened, setBookOpened] = useState(false);
   if (view === "book" && !bookOpened) setBookOpened(true);
+  useEffect(() => {
+    if (view !== "book") return;
+    return onLeaveToSignIn(() => {
+      const on = getAskState().target ?? getAskState().question;
+      if (on) keepWork("place", on.id);
+    });
+  }, [view]);
 
   if (items?.length === 0) return <Nothing />;
   return (
