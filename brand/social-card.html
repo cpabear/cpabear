@@ -1,7 +1,8 @@
 <!doctype html>
 <!-- The picture link previews show (static/img/social-card.png). Open it in a
-     window of 1200 by 630 and take a screenshot. The bears are the logo
-     and, behind it, two of its variations, from static/img/brand. -->
+     window of 1200 by 630 and take a screenshot. The logo is
+     beside the name, and two of its variations at the right, all from
+     static/img/brand. -->
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -14,7 +15,7 @@
         width: 1200px;
         height: 630px;
         margin: 0;
-        padding: 88px 0 0 80px;
+        padding: 70px 0 0 80px;
         overflow: hidden;
         background: #fff;
         color: #1c1e21;
@@ -25,12 +26,18 @@
         margin: 0;
       }
       .name {
+        display: flex;
+        gap: 16px;
+        align-items: center;
         font-size: 40px;
         font-weight: 600;
       }
+      .name img {
+        width: 76px;
+      }
       .title {
         width: 640px;
-        margin-top: 44px;
+        margin-top: 34px;
         font-size: 84px;
         font-weight: 600;
         line-height: 1.05;
@@ -49,33 +56,27 @@
         font-size: 34px;
         font-weight: 600;
       }
-      img {
+      body > img {
         position: absolute;
       }
       .polar {
-        top: 56px;
-        left: 716px;
-        width: 172px;
+        top: 50px;
+        left: 684px;
+        width: 250px;
       }
       .panda {
-        top: 92px;
-        left: 978px;
-        width: 186px;
-      }
-      .logo {
-        top: 208px;
-        left: 744px;
-        width: 372px;
+        top: 286px;
+        left: 846px;
+        width: 304px;
       }
     </style>
   </head>
   <body>
-    <p class="name">CPA Bear</p>
+    <p class="name"><img src="../static/img/brand/cpa-bear-logo-3d.webp" alt="" />CPA Bear</p>
     <p class="title">100% free CPA exam prep</p>
     <p class="holds">Textbook, practice questions, simulations, and flashcards</p>
     <p class="no">No paywall</p>
     <img class="polar" src="../static/img/brand/cpa-bear-logo-polar-bear.webp" alt="" />
     <img class="panda" src="../static/img/brand/cpa-bear-logo-panda.webp" alt="" />
-    <img class="logo" src="../static/img/brand/cpa-bear-logo-3d.webp" alt="" />
   </body>
 </html>

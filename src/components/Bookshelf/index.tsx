@@ -20,17 +20,20 @@ const SHELVES = [
 
 export default function Bookshelf({
   title,
+  tabTitle,
   lead,
   description,
 }: {
   title: string;
+  /** The title in the browser's tab and in search results. */
+  tabTitle: string;
   lead: string;
   description: string;
 }): React.JSX.Element {
   const { counts } = useHomeContent();
   const { withBaseUrl } = useBaseUrlUtils();
   return (
-    <Layout title={title} description={description}>
+    <Layout title={tabTitle} description={description}>
       <main className={styles.page}>
         <h1 className={styles.title}>{title}</h1>
         <p className={styles.lead}>{lead}</p>

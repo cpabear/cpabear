@@ -9,12 +9,14 @@ import styles from "./styles.module.css";
  *  /practice. */
 export default function SectionIndex({
   title,
+  lead,
   tabTitle,
   description,
   to,
   detail,
 }: {
   title: string;
+  lead: string;
   /** The title in the browser's tab and in search results. */
   tabTitle: string;
   description: string;
@@ -26,6 +28,7 @@ export default function SectionIndex({
     <Layout title={tabTitle} description={description}>
       <main className={styles.page}>
         <h1 className={styles.title}>{title}</h1>
+        <p className={styles.lead}>{lead}</p>
         <ul className={styles.sections}>
           {EXAM_SECTIONS.map((exam) => (
             <li key={exam.id}>

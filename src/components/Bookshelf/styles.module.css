@@ -6,7 +6,7 @@
   --shelf-quiet: var(--ifm-color-emphasis-700);
   box-sizing: border-box;
   width: 100%;
-  max-width: 80rem;
+  max-width: 72rem;
   margin: 0 auto;
   padding: 3rem 2rem 0;
   font-family: var(--ifm-font-family-base);
