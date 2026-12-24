@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00005",
+  "hash": "e4981152d280",
+  "answers": [
+    {
+      "id": "TBS-FAR-00005.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A debt is current if it is due, or can be demanded, within one year of the balance sheet date and will be paid with current assets. There are conditions and exceptions.\n\n- **Refinancing.** Short-term debt can be noncurrent if, before the statements are issued, it is refinanced long term, or a qualifying agreement shows the ability to do so. Intent alone is not enough.\n- **Covenant violations.** A callable loan is current unless the lender waives its demand right for more than one year.\n- **Installments.** Only principal due within a year is current.\n- **Noncurrent funding.** Debt to be repaid from noncurrent assets stays noncurrent.\n\nTest each of Pellston's five debts against these. See [Current Liabilities](/far/financial-statement-presentation/balance-sheet#current-liabilities).",
+      "followups": [
+        "What makes a financing agreement qualify for refinancing?",
+        "How does a covenant waiver affect classification?",
+        "Why does a sinking fund matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00005.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Kestrel (B2, C2).** The Email from Treasurer shows $350,000 of 5-year notes, issued before the financial statements were. Only that refinanced amount can be noncurrent, so choose Part current and part noncurrent. The rest was paid with Pellston's own cash and stays current: $500,000 - $350,000 = 150,000.\n2. **Orland (B3, C3).** Bryce may cancel the agreement on its own judgment of a material adverse change. The agreement therefore shows no ability to refinance, whatever Pellston intends. The whole note is a Current liability, so enter 300,000.\n3. **First Meridian (B4, C4).** The covenant was broken and there is no grace period, so the loan became callable. The Letter from First Meridian Bank waives demand only until July 1, Year 3, less than a year after year end. The whole loan is a Current liability of 800,000.\n4. **Granite (B5, C5).** The Debt Schedule shows that only one installment, due June 30, Year 3, falls within a year. Choose Part current and part noncurrent, and enter 100,000 as current.\n5. **Series B bonds (B6, C6).** The bonds mature within a year, but the sinking fund holds enough to retire them. That fund is a noncurrent asset, so the bonds are a Noncurrent liability with 0 current.",
+      "followups": [
+        "What if the First Meridian waiver ran to January, Year 4?",
+        "How is the sinking fund reported?",
+        "Does the revolving credit limit matter for Orland?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00005.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Debt Schedule.** This gives each debt's due date and terms. Note the First Meridian covenant, the Granite installment pattern, and the Series B maturity. The text below it covers the sinking fund and the date the statements are issued, which both matter.\n\n**Email from Treasurer.** Use it for the Kestrel and Orland rows. For Kestrel, check what was refinanced, when, and with whose money. For Orland, read Section 9.1 closely to decide whether the agreement shows the ability to refinance.\n\n**Letter from First Meridian Bank.** This is for the term loan row. Check the grace period, and how long the waiver lasts compared with one year after the balance sheet date.",
+      "followups": [
+        "When can short-term debt be classified as noncurrent?",
+        "What happens when a loan covenant is violated?",
+        "What is the current portion of long-term debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00005.tbs-concept": 1,
+    "TBS-FAR-00005.tbs-steps": 1,
+    "TBS-FAR-00005.tbs-exhibits": 1
+  }
+}

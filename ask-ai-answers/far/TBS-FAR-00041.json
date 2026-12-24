@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00041",
+  "hash": "99efccba8108",
+  "answers": [
+    {
+      "id": "TBS-FAR-00041.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "How you account for an accounting change depends on its type. So classify each matter first.\n\n- **Change in principle.** A move from one GAAP method to another preferable one. It is usually applied retrospectively, net of tax.\n- **Change in estimate.** New information or experience revises a judgment. It is applied prospectively. A change in depreciation method is treated this way too.\n- **Change in reporting entity.** The entities in combined or consolidated statements change. Prior periods are restated. Buying a business is not such a change.\n- **Error.** This includes moving from a non-GAAP method to a GAAP one. Prior periods are restated.\n\nThe Marlow matters each fit one treatment, or are no accounting change at all. See [The Four Types at a Glance](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#the-four-types-at-a-glance).",
+      "followups": [
+        "How is a change in estimate different from an error?",
+        "Why is a change to LIFO handled differently?",
+        "What makes a new accounting method preferable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00041.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Inventory method (B2).** The Memo from Controller shows a move between two GAAP methods, so it is a change in accounting principle.\n2. **Truck depreciation (B3).** A new depreciation method reflects a new view of how benefits are used up. It is a change in estimate effected by a change in principle.\n3. **Warranty rate (B4).** New claims data revise an earlier good-faith rate, so this is a change in accounting estimate.\n4. **Crestline and Ridley (B5, B6).** Adding Crestline to the combined statements is a change in reporting entity. Buying Ridley is an acquisition, so it is not an accounting change.\n5. **Commissions (B7).** Expensing commissions only when paid is not GAAP, so moving to accrual is a correction of an error.\n6. **Inventory retained earnings (second table, B2).** Year 2 is the earliest year shown, so use the December 31, Year 1, costs. Weighted average is lower by $860,000 - $812,000 = $48,000. After 25% tax, $48,000 × 75% = $36,000, so enter -36,000.\n7. **Year 2 net income (second table, B3).** The lower beginning inventory of $48,000 reduces cost of goods sold. The lower ending inventory, $940,000 - $884,000 = $56,000, raises it. Cost of goods sold rises $56,000 - $48,000 = $8,000. After tax, income falls $8,000 × 75% = $6,000, so enter -6,000.\n8. **Year 3 depreciation (second table, B4).** The change is prospective. Start with the book value from the Delivery Fleet Record: $360,000 - $200,000 = $160,000. Subtract salvage and spread the rest over the 4 years left: ($160,000 - $20,000) ÷ 4 = $35,000.\n9. **Commissions retained earnings (second table, B5).** At January 1, Year 2, $30,000 of earned commissions were unrecorded. After tax, $30,000 × 75% = $22,500 comes out, so enter -22,500.",
+      "followups": [
+        "Why isn't the Ridley purchase a change in reporting entity?",
+        "Why aren't prior years' depreciation amounts restated?",
+        "How is a prior period adjustment presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00041.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Memo from Controller.** Each numbered matter is one row of the first table. Ask what changed and why, and whether the old method was GAAP. Note the 25% tax rate and the Year 2 comparative column. The commission balances are for the retained earnings row. Decide which date's balance belongs there.\n\n**Inventory Cost Data.** Use the difference between the two cost columns for the inventory rows. Think about which year's beginning and ending inventory feed Year 2. You do not need the Year 2 net income of $1,284,000.\n\n**Delivery Fleet Record.** This is for the Year 3 depreciation row. Use cost, life, salvage value, and accumulated depreciation at December 31, Year 2. First decide whether the new method looks backward or only forward.",
+      "followups": [
+        "Which accounting changes are applied retrospectively?",
+        "Which balance sets the opening retained earnings adjustment?",
+        "How does inventory affect cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00041.tbs-concept": 1,
+    "TBS-FAR-00041.tbs-steps": 1,
+    "TBS-FAR-00041.tbs-exhibits": 1
+  }
+}

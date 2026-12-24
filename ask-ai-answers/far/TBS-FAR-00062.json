@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00062",
+  "hash": "bd9257019b09",
+  "answers": [
+    {
+      "id": "TBS-FAR-00062.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A government picks a fund by the source of the money, what it may be used for, and whom it belongs to. The fund's category then sets how it is measured.\n\n- **Governmental funds.** General, special revenue, capital projects, debt service and permanent funds use current financial resources and modified accrual.\n- **Proprietary funds.** Enterprise and internal service funds use economic resources and accrual. Law that requires fees to recover full costs, including capital costs, requires an enterprise fund.\n- **Fiduciary funds.** Trust and custodial funds hold resources for others, and also use economic resources and accrual.\n\nFor each Larrabee activity, look for restrictions, charges to users, trust terms and any county obligation. See [Choosing the Right Fund](/far/specialized-reporting/governmental-accounting#choosing-the-right-fund).",
+      "followups": [
+        "What is modified accrual accounting?",
+        "When is an internal service fund used?",
+        "How does a permanent fund differ from a private-purpose trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00062.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **911 dispatch (B2).** The state surcharge is restricted to dispatch and supplies about 85% of the center's resources, so the county reports it in a Special revenue fund.\n2. **Justice center (B3).** Bonds and a grant restricted to construction go in a Capital projects fund.\n3. **Cedar Run (B4).** The county must advance money if assessments are delinquent, so it is obligated. Use a Debt service fund.\n4. **IT department (B5).** The department charges other departments nothing, so it is not an internal service fund. The property tax pays for it, and nothing requires a separate fund. Use the General fund.\n5. **Landfill (B6).** State law requires fees to recover full costs, including depreciation, so use an Enterprise fund.\n6. **Selwyn bequest (B7).** The will keeps the principal intact and lets only income maintain the county's own park. A gift like that goes in a Permanent fund.\n7. **Court fines (B8).** The money belongs to the state and no trust covers it, so use a Custodial fund.\n8. **Pension plan (B9).** The county administers a plan held in a qualifying trust, so use a Pension trust fund.\n9. **Governmental funds (C2, C3, C4, C5, C7).** The special revenue, capital projects, debt service, general and permanent funds all use Current financial resources; modified accrual.\n10. **Proprietary and fiduciary funds (C6, C8, C9).** The landfill, court fines and pension funds use Economic resources; accrual.",
+      "followups": [
+        "What if the county had no obligation on Cedar Run?",
+        "Why are the court fines not county revenue?",
+        "Where does the new justice center appear as an asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00062.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Memo from Finance Director.** Its eight numbered activities match the rows of the table. For each one, note where the money comes from, how much of it is restricted, and whether anyone is charged. For items 4 and 7, the way the activity is financed or held decides the fund. You can skip the county's budget total and bond rating.\n\n**Document Excerpts.** Excerpt 1 is about the surcharge, for the dispatch row. Excerpt 2 sets how landfill fees must be fixed. Excerpt 3 tells you what the county must do if Cedar Run owners fall behind. Excerpt 4 separates the bequest's principal from its income and names the use. Excerpt 5 gives the pension trust's terms. Check each against the fund types you are considering.",
+      "followups": [
+        "What are the three categories of government funds?",
+        "What makes a government obligated for special assessment debt?",
+        "What features must a pension trust have?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00062.tbs-concept": 1,
+    "TBS-FAR-00062.tbs-steps": 1,
+    "TBS-FAR-00062.tbs-exhibits": 1
+  }
+}

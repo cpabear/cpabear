@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00052",
+  "hash": "08f6d894be6b",
+  "answers": [
+    {
+      "id": "TBS-FAR-00052.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A company's SEC filing deadlines and some of its contents depend on its filer category, and public float largely sets that category.\n\n- **Public float.** This is the market value of common equity held by nonaffiliates on the last business day of the second fiscal quarter.\n- **Accelerated filer.** Its float is at least $75 million but below $700 million, unless it qualifies for the smaller reporting company revenue exception.\n- **Reports.** The 10-K is the annual report and the 10-Q the quarterly one. A Form 8-K reports certain major events currently, generally within four business days.\n\nFor Tessaly, settle the filer category first, because the deadlines and requirements follow from it. See [Filer Categories](/far/specialized-reporting/public-company-reporting#filer-categories).",
+      "followups": [
+        "What is a smaller reporting company?",
+        "What goes in Item 7 of Form 10-K?",
+        "Which events require a Form 8-K?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00052.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Public float (B2).** From Shareholder and Market Data, use nonaffiliates' shares and the June 30 price: 35,500,000 × $18.00 = $639,000,000.\n2. **Category (B3).** The float is between $75 million and $700 million, and Year 2 revenue of $188 million exceeds $100 million. Tessaly is an Accelerated filer.\n3. **Deadlines (B4, B5).** An accelerated filer has 75 days for the 10-K and 40 days for each 10-Q.\n4. **Contents (B6, B7).** The auditor's attestation on internal control is Required, since Tessaly is accelerated and not an emerging growth company. It is not a smaller reporting company, so it presents 3 years of income statements.\n5. **Data incident (B8).** The four business days run from the March 12 materiality decision, not from discovery. They end Wednesday, March 18, Year 4.\n6. **Current events (second table, B2 to B4).** From the Calendar of Events, the significant acquisition and the chief financial officer's resignation go on Form 8-K (current report). A regional sales director is not a principal officer, so select No SEC filing required.\n7. **Annual report (B5 to B7).** Audited cash flows and the auditor's report go in Form 10-K, Part II, Item 8. Management's discussion of liquidity and estimates is MD&A, Item 7. The interest rate sensitivity table is market risk, Item 7A.\n8. **Quarterly report (B8, B9).** Condensed financial statements go in Form 10-Q, Part I, Item 1. The interim MD&A on changes since the 10-K goes in Part I, Item 2.",
+      "followups": [
+        "Why is the December 31 price not used?",
+        "How do large accelerated filers' deadlines differ?",
+        "Where do quarterly market risk updates go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00052.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Shareholder and Market Data.** Use this for public float and filer category. Decide which holders' shares and which date's price to use, and which year's revenue matters. The notes below the table help with the internal control row.\n\n**Calendar of Events.** This is for the last Form 8-K date and for the current events in the second table. For the data incident, note when it was detected and when it was judged material. For the other events, decide whether each must be filed. Check the weekdays and the holiday note.\n\n**Email from Chief Accounting Officer.** It sets out your assignment: status, deadlines, and placement. You can skip the audit committee date and the new system.",
+      "followups": [
+        "How is public float measured?",
+        "When does the Form 8-K clock start?",
+        "What is the difference between Items 7 and 7A?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00052.tbs-concept": 1,
+    "TBS-FAR-00052.tbs-steps": 1,
+    "TBS-FAR-00052.tbs-exhibits": 1
+  }
+}

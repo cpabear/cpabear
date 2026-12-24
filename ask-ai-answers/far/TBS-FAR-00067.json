@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00067",
+  "hash": "2a8d89e32270",
+  "answers": [
+    {
+      "id": "TBS-FAR-00067.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A loss contingency is accrued only when a loss is probable and can be reasonably estimated. Gains wait until they are realized.\n\n- **Range.** When no amount in a range is better, accrue the minimum and disclose the possible excess.\n- **Lower likelihood.** A reasonably possible loss is disclosed, not accrued.\n- **No estimate.** A probable but inestimable loss is disclosed with that fact.\n- **Unasserted claims.** If assertion is not probable, nothing is recorded or disclosed.\n- **Guarantees.** A liability is normally recorded at inception, but common-control guarantees are excepted. Disclosure still applies.\n\nLoxley's draft note tests each of these rules. See [Loss Contingencies](/far/liabilities/contingencies-and-commitments#loss-contingencies).",
+      "followups": [
+        "What do probable and reasonably possible mean?",
+        "When is a gain contingency recognized?",
+        "What must a guarantor disclose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00067.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Kessock accrual (passage beginning \"The Company has accrued $650,000\").** No amount in the range is better, so choose \"has accrued $400,000, the minimum amount in that range.\"\n2. **Kessock excess (\"It is reasonably possible\").** The possible extra is $900,000 - $400,000 = $500,000, so Keep the original text.\n3. **Environmental fines (\"The Company has accrued $250,000\").** Another company's fine is no estimate. Choose \"No amount has been accrued because the fines cannot be reasonably estimated until the Department completes its review.\"\n4. **Employment claim (\"The Company has accrued $100,000\").** The dismissal was in Year 2, and loss is only reasonably possible. Choose the sentence giving counsel's range with nothing accrued.\n5. **Patent award (\"The Company recorded a receivable\").** The appeal is pending, so choose \"Torrance has appealed, and the Company will recognize the award only when it is realized.\"\n6. **Primer batch.** A claim is not probable, so choose Delete the text.\n7. **Guarantee liability (\"The Company recognized\").** The companies are under common control, so choose \"no liability has been recognized for it.\"\n8. **Maximum payments (\"The maximum potential amount\").** Collateral is not deducted, so Keep the original text.\n9. **Accrual (entry 1).** Only Kessock's $400,000 belongs, so reverse $600,000 of the $1,000,000 recorded.\n\n```journal\nDr. Estimated litigation and claims liability[l] 600,000\nCr. Litigation and claims expense[x] 600,000\n```\n\n10. **Award (entry 2).** The unrealized gain must come off, so reverse the recorded receivable.\n\n```journal\nDr. Gain on litigation[g] 600,000\nCr. Litigation receivable[a] 600,000\n```",
+      "followups": [
+        "Why is the midpoint of a range not used?",
+        "Why does a later lawsuit still count for Year 2?",
+        "What changes if the appeal ends before issuance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00067.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Letter from Counsel.** Check the Kessock, environmental, employment and patent passages against its likelihood ratings and estimates. Note whether each underlying event happened by year-end. The unasserted claim paragraph bears on the primer passage.\n\n**Management Memo and Guarantee.** The primer facts decide whether that paragraph belongs in the note. For the guarantee passages, note who controls Marrow Lane, the loan amount, and the collateral. The fee a bank would charge is for the passage about a guarantee liability.\n\n**Year-End Entries Recorded.** These are what entries 1 and 2 correct. Compare each amount recorded with what counsel's letter supports. The footnote says where the environmental figure came from.",
+      "followups": [
+        "When is an unasserted claim disclosed?",
+        "How are losses with a range measured?",
+        "Which guarantees are exempt from liability recognition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00067.tbs-concept": 1,
+    "TBS-FAR-00067.tbs-steps": 1,
+    "TBS-FAR-00067.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00003",
+  "hash": "206c0054e842",
+  "answers": [
+    {
+      "id": "TBS-FAR-00003.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The income statement separates continuing operations from discontinued operations, and some gains and losses bypass net income through other comprehensive income (OCI).\n\n- **Discontinued operations.** A disposed or held-for-sale component qualifies when leaving it is a strategic shift with a major effect. Its results and disposal loss are shown net of tax.\n- **Unusual or infrequent items.** They stay in continuing operations, before tax. There is no extraordinary category.\n- **Foreign currency transactions.** Amounts owed in a foreign currency are remeasured, and the change goes to net income.\n- **Translation.** Translating a foreign subsidiary's statements produces an OCI adjustment.\n\nBrennick's six items each fall under one of these rules. See [Discontinued Operations](/far/financial-statement-presentation/income-statement#discontinued-operations).",
+      "followups": [
+        "What counts as a strategic shift?",
+        "How is a transaction gain different from a translation adjustment?",
+        "Which costs can be allocated to discontinued operations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00003.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Earthquake (B2, C2).** The Memo from Chief Financial Officer calls the loss unusual and infrequent. GAAP has no extraordinary items category, so report it in Income from continuing operations. Items there are shown before tax: -150,000.\n2. **Division results (B3, C3).** Leaving the marine market is a strategic shift, so these results are Discontinued operations. From Marine Products Division Results, keep the term loan interest, because the loan had to be repaid at the sale. Leave out head office costs, because they continue after the sale. The pretax result is $1,100,000 - $820,000 - $246,000 - $40,000 - $18,000 = -$24,000. Net of the 25% tax, it is -$24,000 × (1 - 25%) = -18,000.\n3. **Sale loss (B4, C4).** The loss on disposing of the division is also part of Discontinued operations. Report it net of tax: -$90,000 × (1 - 25%) = -67,500.\n4. **Rheinwerk payable (B5, C5).** The amount is owed in euros, a foreign currency, so remeasure it at year end. The loss belongs in Income from continuing operations. The euro rose, so Brennick owes €200,000 × ($1.12 - $1.08) = $8,000 more: -8,000.\n5. **Lakeshore receivable (B6, C6).** This receivable is in U.S. dollars, which is Brennick's functional currency. Canadian dollar rates cannot change what Brennick collects, so No gain or loss is recognized: 0.\n6. **Translation (B7, C7).** Translating the Mexican subsidiary's statements produces an adjustment in Other comprehensive income. No tax is recorded on it, so report the full loss: -22,000.",
+      "followups": [
+        "Why is head office cost kept in continuing operations?",
+        "What happens to the Rheinwerk payable when it is paid?",
+        "Why is no tax recorded on the translation adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00003.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Memo from Chief Financial Officer.** Use it for the earthquake, the division's sale, and the Mexican subsidiary. Check the facts that decide whether the division is discontinued, and the tax rate. For each amount, decide whether it is shown before or net of tax.\n\n**Marine Products Division Results.** This is for the division's results row. Decide which costs belong to the division and which continue after the sale. The note under the table matters for that.\n\n**Foreign Currency Transactions.** For the Rheinwerk and Lakeshore rows, check the currency each amount is payable in against Brennick's functional currency. Use the rates for the dates each row names. The January 15, Year 3, rate does not belong in Year 2.",
+      "followups": [
+        "When is a component reported as discontinued?",
+        "What makes a transaction a foreign currency transaction?",
+        "Where do unusual items appear on the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00003.tbs-concept": 1,
+    "TBS-FAR-00003.tbs-steps": 1,
+    "TBS-FAR-00003.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00020",
+  "hash": "437b688d4940",
+  "answers": [
+    {
+      "id": "TBS-FAR-00020.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A ratio or variance means something only once you see which amounts drive it.\n\n- **Liquidity.** The current ratio uses all current assets. The quick ratio keeps only cash, marketable securities, and net receivables, so inventory growth does not help it.\n- **Averages.** A ratio comparing income statement and balance sheet figures uses the average balance, as the task directs here.\n- **Coverage.** Times interest earned divides earnings before interest and taxes by interest expense.\n- **Variances.** More revenue or less cost than budget is favorable. A cost can fall only because volume fell, so check cost per unit.\n\nThe board's questions turn on what sits behind each change. See [Quick Ratio (Acid-Test Ratio)](/far/specialized-reporting/financial-ratio-analysis#quick-ratio-acid-test-ratio).",
+      "followups": [
+        "Why can the current and quick ratios move apart?",
+        "Why use average inventory for turnover?",
+        "When is a cost variance misleading?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00020.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Current and quick (first table, B2, B3).** Divide current assets, then cash plus receivables, by current liabilities: $680,000 ÷ $325,000 = 2.09, and $250,000 ÷ $325,000 = 0.77.\n2. **Inventory turnover (B4).** Divide cost of goods sold by average inventory, $355,000: $1,104,000 ÷ $355,000 = 3.11.\n3. **Interest coverage (B5).** Operating income is earnings before interest and taxes: $188,000 ÷ $40,000 = 4.70.\n4. **Sales and cost variances (second table, B2, B3).** Sales fell short, $1,840,000 - $2,000,000 = -$160,000. Cost came in under budget, so it is favorable: $1,200,000 - $1,104,000 = $96,000.\n5. **Operating income (B4).** Actual income was below budget, so the variance is unfavorable: $188,000 - $280,000 = -$92,000.\n6. **Cost question (third table, B2).** Unit cost was $24 in both budget and actual, so choose Fewer units were sold than budgeted.\n7. **Liquidity question (B3).** The current ratio rose from 2.00 to 2.09 while the quick ratio fell from 0.88. Choose Current ratio rose and quick ratio fell, as the growth was mostly inventory.",
+      "followups": [
+        "How do operating expenses affect the operating income variance?",
+        "Did the gross profit percentage change?",
+        "What would turnover be using ending inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00020.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Comparative Balance Sheets.** Use the Year 2 current assets and current liabilities for the two liquidity ratios, and both years of inventory for turnover. Compare which current asset lines moved most for the liquidity question.\n\n**Budget and Actual Results.** These give the variances, cost of goods sold for turnover, and the figures for interest coverage. Watch whether each line is revenue or cost when you sign it. Use units sold to work out cost per unit for the board's cost question. Dividends and income taxes are not needed.\n\n**Email from CFO.** It gives last year's two ratios for comparison, defines quick assets, and says to use average balances. It also states the board's two questions. The new camping line's launch date changes no answer.",
+      "followups": [
+        "How is times interest earned computed?",
+        "Which assets count as quick assets?",
+        "How is a variance labeled favorable or unfavorable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00020.tbs-concept": 1,
+    "TBS-FAR-00020.tbs-steps": 1,
+    "TBS-FAR-00020.tbs-exhibits": 1
+  }
+}

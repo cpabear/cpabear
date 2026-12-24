@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00046",
+  "hash": "05784971ec18",
+  "answers": [
+    {
+      "id": "TBS-FAR-00046.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Income tax expense has two parts: current tax on this year's return and deferred tax on temporary differences.\n\n- **Permanent differences.** Items that are never taxed or never deductible change taxable income only.\n- **Temporary differences.** These reverse later. Future taxable amounts create a liability, and future deductions create an asset.\n- **Rate.** Current tax uses this year's rate. Deferred balances use the enacted rate for the years of reversal, not a proposed one.\n- **Rate changes.** Remeasuring old balances goes to tax expense in the period of enactment.\n\nCalloway's current tax and deferred balances therefore use different rates. See [DTL and DTA Calculations](/far/special-topics-and-transactions/accounting-for-income-taxes#dtl-and-dta-calculations).",
+      "followups": [
+        "What is a permanent difference?",
+        "When is a valuation allowance needed?",
+        "Why are proposed tax rates ignored?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00046.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Taxable income (B2).** Use the Tax Provision Workpaper. Remove exempt interest and add back fines. Deduct extra tax depreciation. Add warranty expense over claims paid, and the advance rent: $1,200,000 - $40,000 + $15,000 - $120,000 + $30,000 + $50,000 = $1,135,000.\n2. **Current tax and payable (B3, B4).** Apply this year's 21% rate: $1,135,000 × 21% = $238,350. Subtract estimated payments of $220,000, leaving $18,350 payable.\n3. **Deferred liability (B5).** The depreciation difference grows to $300,000 + $120,000 = $420,000. It reverses at the enacted 25%: $420,000 × 25% = $105,000.\n4. **Deferred asset (B6).** The warranty difference is $80,000 + $30,000 = $110,000. Add the $50,000 rent, then apply 25%: $160,000 × 25% = $40,000. No allowance is needed.\n5. **Deferred expense (B7).** The liability rose $105,000 - $63,000 = $42,000, and the asset rose $40,000 - $16,800 = $23,200. The net expense is $18,800.\n6. **Rate change (B8).** Apply the 4-point increase to the opening net difference: ($300,000 - $80,000) × 4% = $8,800.\n7. **Entry (entry 1).** Total expense is $238,350 + $18,800 = $257,150. Payable is credited for the full current tax, since payments were debited there.\n\n```journal\nDr. Income tax expense[x] 257,150\nDr. Deferred tax asset[a] 23,200\nCr. Deferred tax liability[l] 42,000\nCr. Income taxes payable[l] 238,350\n```",
+      "followups": [
+        "Why does advance rent create a deferred tax asset?",
+        "Why does the rate change affect only deferred balances now?",
+        "How do estimated payments affect the payable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00046.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Tax Provision Workpaper.** This drives the first table. For each item, decide whether it is permanent or temporary and which way it moves taxable income. Start from income before taxes. The estimated payments matter for the payable row and the entry.\n\n**Deferred Tax Balances.** These are the opening balances for the deferred rows and the entry. Note the cumulative differences, since the rate change applies to them.\n\n**Email from Tax Director.** Use the enacted date and rates to choose the rate for current and deferred amounts. Decide whether the separate bill counts. The note on future taxable income bears on any valuation allowance. Check which tax years each rate covers.",
+      "followups": [
+        "What is the difference between current and deferred tax?",
+        "How does an enacted rate change affect deferred balances?",
+        "Which differences reverse in later years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00046.tbs-concept": 1,
+    "TBS-FAR-00046.tbs-steps": 1,
+    "TBS-FAR-00046.tbs-exhibits": 1
+  }
+}

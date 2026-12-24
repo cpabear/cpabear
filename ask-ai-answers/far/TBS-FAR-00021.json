@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00021",
+  "hash": "04efc4375e4f",
+  "answers": [
+    {
+      "id": "TBS-FAR-00021.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A bank reconciliation adjusts both the bank's balance and the book balance until each shows the correct cash. Only the book-side items need journal entries.\n\n- **Bank side.** Items the books already have but the bank does not, such as deposits in transit and outstanding checks. A bank error also goes here, for the bank to correct.\n- **Book side.** Items the books have missed or recorded wrongly, such as a collection by the bank, a returned check, a fee, or a recording error.\n\nHere, compare the December statement with November's reconciliation and December's cash records. Decide for each difference whose records need to change. See [Bank Reconciliations](/far/assets/cash-and-receivables#bank-reconciliations).",
+      "followups": [
+        "What is a deposit in transit?",
+        "How do outstanding checks carry over to the next month?",
+        "Why does a bank error need no journal entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00021.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Deposits in transit (B3).** Compare December Cash Records with the December Bank Statement. Only the December 31 deposit of $6,425 is missing from the statement, so enter 6,425.\n2. **Outstanding checks (B4).** Check no. 1191 from November still has not cleared, and nos. 1198, 1199 and 1200 are not on the statement: $975 + $2,985 + $4,400 + $1,150 = $9,510. Leave out no. 1201, which was written in January.\n3. **Bank error (B5).** Check no. 2196 belongs to another depositor, so the bank's balance is too low by $1,300. Add it back.\n4. **Correct cash (B6).** Start with the bank balance, add the deposit, subtract the checks, and add the error: $70,830 + $6,425 - $9,510 + $1,300 = $69,045.\n5. **Note collection (entry 1).** The books missed this collection. Cash rises by the $6,150 the bank credited, the $30 fee is an expense, the note comes off, and the unaccrued interest is income.\n\n```journal\nDr. Cash[a] 6,150\nDr. Bank service charges expense[x] 30\nCr. Notes receivable[a] 6,000\nCr. Interest income[r] 180\n```\n\n6. **Returned check (entry 2).** The check was not good, and Harbor Light still owes the money. Debit Accounts receivable and credit Cash for $1,640. Nothing is written off, because full collection is expected.\n7. **Check no. 1196 (entry 3).** The books recorded $3,890 for a $3,980 check, a $90 understatement of the payment. Debit Accounts payable and credit Cash for $90.\n8. **Check no. 2196 (entry 4).** No Entry Required, because the error is the bank's and Ostrander's books are right.",
+      "followups": [
+        "How does the book side reach the same correct balance?",
+        "When would a returned check be written off?",
+        "What if the note's interest had been accrued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00021.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**November Bank Reconciliation.** Note the deposit in transit and the three outstanding checks. Trace each to December's statement to see whether it has cleared. This matters for deposits in transit and outstanding checks.\n\n**December Bank Statement.** Start from the closing balance. Match each deposit and check to the November reconciliation and to December's records. Any line with no match, such as a collection or a returned item, needs a decision.\n\n**December Cash Records.** Look for deposits and checks that never reached the bank. Also compare each check's recorded amount with the amount that cleared. The general ledger balance under the register gives you a book-side check on your correct cash.\n\n**Email from Treasurer.** Use it for all four entries: the note's carrying amount, interest and fee, the returned check, and checks 1196 and 2196. Check no. 1201's date decides whether it belongs at December 31. The certificate of deposit is not part of this account.",
+      "followups": [
+        "Which reconciling items belong on the book side?",
+        "How do you find deposits in transit?",
+        "Is a certificate of deposit part of cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00021.tbs-concept": 1,
+    "TBS-FAR-00021.tbs-steps": 1,
+    "TBS-FAR-00021.tbs-exhibits": 1
+  }
+}

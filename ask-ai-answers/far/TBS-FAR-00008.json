@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00008",
+  "hash": "51be859a405d",
+  "answers": [
+    {
+      "id": "TBS-FAR-00008.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Notes explain the accounting policies and disclose what the statements alone do not show, such as related parties.\n\n- **Policies.** State the methods actually used, without repeating figures shown in other notes.\n- **Estimates.** Say that actual results could differ.\n- **Related parties.** Disclose the relationship, the transaction amounts, and the balances owed. Claim arm's-length terms only if it can be proven.\n- **Common control.** Disclose it even with no transactions, if it could significantly change results.\n- **Eliminated transactions.** They need no disclosure in consolidated statements.\n\nCheck each of Ashgrove's passages against its manual and the Controller's facts. See [Related Parties](/far/financial-statement-presentation/notes-to-financial-statements#related-parties).",
+      "followups": [
+        "What makes someone a related party?",
+        "What belongs in the summary of accounting policies?",
+        "Why can't a note claim arm's-length terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00008.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"Because these estimates\".** Nothing can promise that estimates will prove right. Replace it with \"Actual results could differ from those estimates.\"\n2. **\"with original maturities\".** Section 2.1 of the Accounting Policies Manual sets a limit of three months from purchase. Choose \"purchased with original maturities of three months or less\".\n3. **\"the lower of cost and market\".** The company costs inventory by FIFO, so choose \"the lower of cost and net realizable value\".\n4. **\"At December 31\".** Note 4 already presents these inventory components, and a policy note describes methods, not amounts. Delete the text.\n5. **\"Property and equipment are\".** Stating them at cost, depreciated straight-line over 5 to 30 years with no depreciation of land, matches Section 4.1: keep the original text.\n6. **\"The Company recognizes\".** Section 5.1 says control passes on delivery to the distribution center, which the passage states. Keep the original text.\n7. **\"Payments to Cedar Hollow\".** A related party note reports the transactions and the year-end balance, not the cash paid. Choose \"Purchases from Cedar Hollow were $1,860,000 in Year 2, and the Company owed Cedar Hollow $148,000 at December 31, Year 2.\"\n8. **\"Prices paid\".** Martin set the prices and nobody compared them with other suppliers' prices. The arm's-length claim cannot be supported, so delete the text.\n9. **\"During Year 2\".** The delivery charges are between the Company and its subsidiary and are eliminated. They need no disclosure here, so delete the text.\n10. **\"The majority stockholder\".** The Email from Controller says Martin controls Brookfield and could steer orders. Choose the version saying that this control could significantly affect results, despite no transactions.",
+      "followups": [
+        "How does a change in estimate get accounted for?",
+        "When is inventory measured at lower of cost and market?",
+        "What must be disclosed about amounts due to related parties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00008.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Accounting Policies Manual.** Check the passages in Note 1 against it: cash equivalents against section 2.1, inventories against 3.1, property against 4.1, and revenue against 5.1. Consolidation is in section 6.1.\n\n**Email from Controller.** Use this for Note 9. Compare the Cedar Hollow invoices, payments, year-end balance, and pricing with that note's claims. Check which charges are eliminated, and what Martin's Brookfield ownership means. The last bullet tells you what Note 4 already shows. You can skip the tomato supplier, since no passage mentions it.",
+      "followups": [
+        "What must a related party note include?",
+        "Which transactions need no disclosure in consolidated statements?",
+        "How is the use of estimates disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00008.tbs-concept": 1,
+    "TBS-FAR-00008.tbs-steps": 1,
+    "TBS-FAR-00008.tbs-exhibits": 1
+  }
+}

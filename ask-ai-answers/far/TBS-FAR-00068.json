@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00068",
+  "hash": "53608028f671",
+  "answers": [
+    {
+      "id": "TBS-FAR-00068.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A not-for-profit records contribution revenue when a gift or promise is unconditional and belongs to it. Restrictions affect the class of net assets, not the timing.\n\n- **Condition.** A barrier plus a right of release means no revenue until the barrier is overcome.\n- **Agent.** A pass-through for a named beneficiary is a liability, unless the recipient has variance power.\n- **Services.** Recognize them only if they create a nonfinancial asset, or need specialized skills that would otherwise be bought.\n- **Nonfinancial gifts.** Report them at fair value on their own line.\n\nSorrelwood's gifts each set their own terms, so classify them one at a time. See [Conditional Promises](/far/specialized-reporting/not-for-profit-accounting#conditional-promises).",
+      "followups": [
+        "How is a restriction different from a condition?",
+        "What is variance power?",
+        "How are pledge discounts accreted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00068.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Matching promise (B2).** A barrier and release make it conditional, so choose Contribution revenue as the barrier is overcome.\n2. **Brantwood and Ostbergs (B3, B6).** A program limit is only a restriction: Contribution revenue when received or promised. The Ostberg gift names a beneficiary with no redirect power: Liability to the specified beneficiary.\n3. **Auxiliary and Neighbors (B4, B5).** The license is a barrier: Not recognized; disclosed as a conditional promise. Neighbors gifts carry variance power: Contribution revenue when received or promised.\n4. **Marketing (B7).** Sorrelwood would not have bought it, so choose Not recognized as revenue or as an asset.\n5. **Abbotsley amounts (second table, B2, B3).** New-donor gifts give $180,000 of revenue. Less $120,000 paid, the receivable is $60,000.\n6. **Brantwood release (second table, B4).** The $55,000 spent on the diabetes program meets the purpose restriction, so release that amount.\n7. **Dorrance (second table, B5, B6).** The accretion is the opening present value at the discount rate: $259,883 × 6% = $15,593. Add it and subtract the installment collected to get the receivable: $259,883 + $15,593 - $75,000 = $200,476.\n8. **Services (second table, B7).** The dentists have specialized skills that Sorrelwood would otherwise buy, so only their hours count: 320 × $140 = $44,800.\n9. **Nonfinancial total (second table, B8).** Add the dentists' $44,800, building use of 12 × $4,000 = $48,000 and supplies at $26,000 fair value: $118,800.\n10. **Accretion class (third table, B2).** Installments are due later, so it is Contribution revenue, with donor restrictions.\n11. **Presentation (third table, B3).** Contributed nonfinancial assets are shown separately, so choose On their own line, apart from contributions of cash and other financial assets.",
+      "followups": [
+        "Why are supplies not valued at Wickersham's cost?",
+        "Why is Abbotsley's receivable not discounted?",
+        "Why is the pledge accretion not interest income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00068.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Gift and Grant Summary.** The first table's first five rows come from items 1 to 5. In each, look for a barrier and release, a restriction, a named beneficiary and redirect power. Item 1 also supplies the matching gifts, payments and cap. Item 2's program costs drive the release. Item 6 and the discount factors are for the Dorrance rows; the Dorrances' board seat affects no amount.\n\n**Donated Services and Goods.** Decide for each row whether it qualifies as recognized services or as another nonfinancial gift. Use the quantities with the values listed, and check which value is fair value for the supplies. The marketing row answers the sixth item in the first table.",
+      "followups": [
+        "Which services can a not-for-profit recognize?",
+        "How is donated use of a building measured?",
+        "When is a transfer only an agency transaction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00068.tbs-concept": 1,
+    "TBS-FAR-00068.tbs-steps": 1,
+    "TBS-FAR-00068.tbs-exhibits": 1
+  }
+}

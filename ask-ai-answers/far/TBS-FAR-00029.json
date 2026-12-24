@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00029",
+  "hash": "29816f568c43",
+  "answers": [
+    {
+      "id": "TBS-FAR-00029.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Long-lived assets follow different rules depending on whether you keep them, plan to sell them, or have sold them.\n\n- **Disposal.** Depreciate to the sale date, remove cost and accumulated depreciation, and compare the proceeds with book value.\n- **Held and used.** First compare carrying amount with undiscounted cash flows. Only if it fails is a loss measured, against fair value.\n- **Held for sale.** Stop depreciating. Carry at the lower of carrying amount and fair value less costs to sell. A gain can only recover earlier losses.\n\nHere, place each asset in one of these groups. See [Impairment of Assets Held for Use](/far/assets/property-plant-and-equipment#impairment-of-assets-held-for-use).",
+      "followups": [
+        "What are the criteria for held for sale?",
+        "Why are undiscounted cash flows used first?",
+        "Can an impairment loss be reversed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00029.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Truck sale (entry 1).** Depreciation is $30,000 a year, so through June 30, Year 2, it totals $45,000. Book value is $135,000, and selling for $128,000 loses $7,000.\n\n```journal\nDr. Cash[a] 128,000\nDr. Accumulated depreciation[ca] 45,000\nDr. Loss on sale of equipment[lo] 7,000\nCr. Trucks[a] 180,000\n```\n\n2. **Terminal (entry 2).** Carrying amount is $1,500,000, above undiscounted flows of $1,320,000. The loss is $1,500,000 - $1,050,000 = $450,000. Debit Impairment loss and credit Accumulated depreciation.\n3. **Trailers (entry 3).** Flows of $700,000 exceed the $640,000 carrying amount, so choose No Entry Required.\n4. **Warehouse depreciation (B2).** Depreciation stops on October 1, when the warehouse is held for sale, leaving nine months: $48,000 × 9/12 = $36,000.\n5. **October loss (B3).** Carrying amount is $1,004,000, and fair value less costs is $922,000. The loss is $82,000.\n6. **December gain (B4).** Fair value less costs rose by $97,000 to $1,019,000, but the gain stops at the $82,000 lost.\n7. **Year-end carrying amount (B5).** Add the December gain to the October 1 amount: $922,000 + $82,000 = $1,004,000.\n8. **Terminal, Year 3 (B6).** After the loss, spread the new $1,050,000 basis over the 15 years left, which gives $70,000.",
+      "followups": [
+        "Why is the gain limited to $82,000?",
+        "Why aren't selling costs deducted for the terminal?",
+        "Why does depreciation stop for assets held for sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00029.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Fixed Asset Record: Truck 114.** For entry 1, use cost, salvage value, life, sale date, and cash price. The status line shows what has already been recorded and what has not.\n\n**Impairment Review Memo.** For each asset, gather cost, accumulated depreciation, undiscounted cash flows, and fair value. Decide whether the test is failed before measuring anything. Check the policy on which account to credit. The terminal's remaining life feeds the Year 3 depreciation row. Decide whether costs to sell apply to assets you keep.\n\n**Dalton Warehouse.** For the warehouse rows, note the approval date, the monthly depreciation, and both sets of fair value and selling costs. You can skip the expected March sale.",
+      "followups": [
+        "How is a gain or loss on disposal computed?",
+        "What is the recoverability test?",
+        "How is a held-for-sale asset measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00029.tbs-concept": 1,
+    "TBS-FAR-00029.tbs-steps": 1,
+    "TBS-FAR-00029.tbs-exhibits": 1
+  }
+}

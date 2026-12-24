@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00054",
+  "hash": "2ba75ff7ecb4",
+  "answers": [
+    {
+      "id": "TBS-FAR-00054.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Inventory includes every good the company owns at year-end, wherever it sits, and excludes goods that belong to others.\n\n- **Shipping terms.** Under FOB shipping point, the buyer owns goods once they ship. Under FOB destination, the seller owns them until they arrive.\n- **Consignment.** The consignor owns the goods until the consignee sells them.\n- **Purchase commitments.** When the market price falls below a noncancelable contract price, the loss is recognized in that period, unless firm sales contracts protect the amounts to be realized.\n\nArdley starts from a physical count, so each item is judged by ownership and by whether the count included it. See [Ownership of Goods](/far/assets/inventory#ownership-of-goods).",
+      "followups": [
+        "How does a periodic system compute cost of goods sold?",
+        "Which freight costs belong in inventory?",
+        "When is a purchase commitment loss recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00054.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Pavia tile (B2).** The Consignment Arrangements show Pavia keeps title, so remove the counted bay 13 tile: -$41,600.\n2. **Lakeshore boxes (B3).** Ardley still owns 500 - 180 = 320 boxes. Delivery freight adds $1,500 ÷ 500 = $3 to each box's $52 cost: 320 × $55 = $17,600.\n3. **Suppliers' shipments (B4, B5).** Durango shipped FOB shipping point in December, so add $36,800. Ostrava's FOB destination goods arrived in January, so enter 0.\n4. **Customers' shipments (B6, B7).** Fairmont's FOB destination goods were still Ardley's at year-end and not counted, so add $27,400. Kittredge owned its goods once shipped, so enter 0.\n5. **Inventory (B8).** Start from the count of goods on hand, then apply each adjustment above to it: $684,300 - $41,600 + $17,600 + $36,800 + $27,400 = $724,500.\n6. **Cost of goods sold (B9).** First correct purchases by adding Durango and removing Ostrava: $4,215,600 + $36,800 - $18,900 = $4,233,500. Then $702,000 + $4,233,500 - $724,500 = $4,211,000.\n7. **Year-end entry (entry 1).** The Brightline contract protects 10,000 square feet, because its $9.40 price exceeds the $6.50 cost plus $0.60. The loss on the other square feet uses the December 31 price: 30,000 × ($6.50 - $5.60) = $27,000. Debit Loss on purchase commitment and credit Estimated liability on purchase commitment.\n8. **Delivery (entry 2).** Protected tile enters inventory at contract price, $65,000. The rest enters at market, 30,000 × $5.40 = $162,000. The further price drop on unprotected tile, $6,000, is a Year 3 loss.\n\n```journal\nDr. Inventory[a] 227,000\nDr. Estimated liability on purchase commitment[l] 27,000\nDr. Loss on purchase commitment[lo] 6,000\nCr. Cash[a] 260,000\n```",
+      "followups": [
+        "Why is the February price not used at year-end?",
+        "Why does the Ostrava purchase need correcting?",
+        "What if the sales contract covered all the tile?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00054.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Physical Count and Ledger Data.** Start the first table from the count total. Note when the count was taken and what it left out. The ledger's beginning inventory and purchases are for cost of goods sold.\n\n**Shipments in Transit.** For each shipment, check the terms against the ship and arrival dates to decide who owned the goods at year-end. Also check when Ardley recorded it, which can affect purchases.\n\n**Consignment Arrangements.** This is for the Pavia and Lakeshore rows. Decide who holds title, how many boxes remain, and which costs, including freight, belong to them. The commission rates change no answer.\n\n**Memo on Purchase Commitment.** Use it for both entries. Compare the contract price with the prices on each date. Check which square feet the Brightline sale covers, and whether its price covers cost and other costs.",
+      "followups": [
+        "Who owns consigned goods?",
+        "What does FOB shipping point mean?",
+        "What makes a purchase commitment noncancelable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00054.tbs-concept": 1,
+    "TBS-FAR-00054.tbs-steps": 1,
+    "TBS-FAR-00054.tbs-exhibits": 1
+  }
+}

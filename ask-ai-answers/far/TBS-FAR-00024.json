@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00024",
+  "hash": "bf87dcbcbe13",
+  "answers": [
+    {
+      "id": "TBS-FAR-00024.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A cost flow method decides which unit costs stay in ending inventory and which go to cost of goods sold. It need not match the physical movement of the goods.\n\n- **FIFO.** The oldest costs are sold first, so the newest stay on hand.\n- **LIFO.** The newest costs are sold first. Periodic applies this once at year end. Perpetual applies it at each sale.\n- **Averages.** Periodic uses one weighted average for the year. Moving average recomputes after each purchase.\n\nHere, every method splits the same cost of goods available between inventory and cost of goods sold. See [Cost Flow Assumptions](/far/assets/inventory#cost-flow-assumptions).",
+      "followups": [
+        "Why can periodic and perpetual LIFO give different results?",
+        "Which method gives the same result under both systems?",
+        "What is the LIFO conformity rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00024.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Unit costs.** The December lot includes the freight Cinderhill paid: $38.50 + $600 ÷ 400 = $40.00, or $16,000. Goods available are $12,000 + $26,400 + $17,000 + $16,000 = $71,400 for 2,100 units. The count leaves 900, so 1,200 were sold.\n2. **FIFO (B2, C2).** The newest 900 units are the 400 December units and 500 August units: $16,000 + $17,000 = $33,000. Cost of goods sold is $71,400 - $33,000 = $38,400.\n3. **Weighted average (B3, C3).** The average cost is $71,400 ÷ 2,100 = $34. Inventory is 900 × $34 = $30,600, and cost of goods sold is 1,200 × $34 = $40,800.\n4. **Periodic LIFO (B4, C4).** The oldest units stay: 400 × $30 + 500 × $33 = $28,500. Cost of goods sold is $71,400 - $28,500 = $42,900.\n5. **Moving average (B5, C5).** After March the average is ($12,000 + $26,400) ÷ 1,200 = $32. The May sale costs $22,400, leaving $16,000. After August the average is ($16,000 + $17,000) ÷ 1,000 = $33. The October sale costs $16,500, leaving $16,500. Add December's $16,000 for inventory of $32,500. Cost of goods sold is $38,900.\n6. **Perpetual LIFO (B6, C6).** May takes 700 March units at $33, costing $23,100. October takes 500 August units at $34, costing $17,000. The sales total $40,100. What remains is $12,000 + $3,300 + $16,000 = $31,300.",
+      "followups": [
+        "Why is December's freight part of inventory cost?",
+        "Why does LIFO give the highest cost of goods sold here?",
+        "Why aren't sales commissions inventory costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00024.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Inventory Activity, Year 2.** Use the units and unit prices of every purchase and the order of purchases and sales, which matters for the perpetual methods. The year-end count gives the units on hand. You can skip the selling prices, since the task asks only for costs.\n\n**Email from Chief Financial Officer.** The note on beginning inventory confirms one cost for the opening units. The shipping notes decide which freight belongs in unit cost, so read all of that paragraph. Sales commissions, showroom rent, and the LIFO tax rule change no amount in the table.",
+      "followups": [
+        "What costs belong in inventory?",
+        "Who pays freight under FOB shipping point?",
+        "How does a perpetual system differ from a periodic one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00024.tbs-concept": 1,
+    "TBS-FAR-00024.tbs-steps": 1,
+    "TBS-FAR-00024.tbs-exhibits": 1
+  }
+}

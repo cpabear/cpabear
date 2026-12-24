@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00019",
+  "hash": "6b4a98d99f5b",
+  "answers": [
+    {
+      "id": "TBS-FAR-00019.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Income tax basis statements measure items the way the tax return does, but must not pass for GAAP statements.\n\n- **Method and measures.** Follow the return's accounting method, depreciation, and bad debt write-offs. With no book and tax differences, there are no deferred taxes.\n- **Titles.** Use titles that name the basis, not GAAP titles.\n- **All transactions.** Tax-exempt income and nondeductible expenses still appear.\n- **Disclosure.** Say the basis differs from GAAP and how. The dollar effects need not be quantified, and no cash flow statement is required.\n\nHalberd's notes should match its own return under these rules. See [Income Tax Basis](/far/specialized-reporting/modified-cash-basis#income-tax-basis).",
+      "followups": [
+        "What is a special purpose framework?",
+        "Why are GAAP statement titles avoided?",
+        "How is tax-exempt interest reported on this basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00019.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Titles (\"balance sheet\", \"income statement\").** Name the basis: choose \"statement of assets, liabilities, and stockholders' equity (income tax basis)\" and \"statement of revenues and expenses (income tax basis)\".\n2. **Method (\"the cash method\").** The email and Form 1120 show accrual: \"the accrual method of accounting that the Company uses for federal income tax purposes\".\n3. **\"which is a basis\".** Keep the original text, since this is a basis other than GAAP.\n4. **\"A statement of cash flows\".** It is not required: \"A statement of cash flows is not required under this basis and is not presented.\"\n5. **\"Depreciation is computed\".** Follow the return: \"Depreciation is computed using the methods and recovery periods allowed for federal income tax purposes, including bonus depreciation.\"\n6. **\"Accounts receivable are reported\".** Tax deducts only write-offs: \"Bad debts are deducted when specific accounts are determined to be uncollectible and are written off; no allowance is recorded.\"\n7. **\"Deferred income tax\".** No temporary differences arise, so choose Delete the text.\n8. **\"Interest on municipal bonds\".** Transactions still appear: \"Interest on municipal bonds is included in revenues, and fines and penalties are included in expenses, although neither affects taxable income.\"\n9. **\"The effects of these differences\".** Keep the original text, \"have not been quantified\", because quantifying is not required.",
+      "followups": [
+        "Why are there no deferred taxes on this basis?",
+        "Does the income tax basis require a cash flow statement?",
+        "How would cash basis titles differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00019.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Email from Controller.** Check the passages on the method, cash flows, depreciation, receivables, and tax-exempt and nondeductible items against these facts. Note the entity type, the accounting method, and which statements the package will contain.\n\n**Loan Agreement Excerpt.** Section 6.1(a) says which bases the bank accepts. Use it for the basis of presentation passages, and notice that it asks for a review. It sets no detail for depreciation, receivables, or taxes.\n\n**Tax Return Data.** Use the method checkbox for the method passage, and the depreciation and bad debt rows for those policies. The Schedule M-1 rows show items on the books that are not on the return. Decide how the statements should treat them. The dollar amounts themselves change no wording.",
+      "followups": [
+        "How should statement titles read on a tax basis?",
+        "What must the basis of presentation note say?",
+        "What is Schedule M-1 used for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00019.tbs-concept": 1,
+    "TBS-FAR-00019.tbs-steps": 1,
+    "TBS-FAR-00019.tbs-exhibits": 1
+  }
+}

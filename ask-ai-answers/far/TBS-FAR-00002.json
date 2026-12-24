@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00002",
+  "hash": "2141fd0f193c",
+  "answers": [
+    {
+      "id": "TBS-FAR-00002.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The statement of cash flows sorts each cash flow by the kind of activity behind it, and leaves noncash deals out of the statement.\n\n- **Investing.** Buying and selling long-term assets and investments, and making loans and collecting their principal.\n- **Financing.** Borrowing and repaying principal, issuing or buying back stock, and paying dividends.\n- **Operating.** Under U.S. GAAP, this includes interest paid and interest received.\n- **Noncash investing and financing.** These are disclosed separately, not reported as cash flows.\n- **Cash equivalents.** Moving money between cash and an equivalent is not a cash flow.\n\nHalden's table asks you to place each item, then total only the cash that actually moved. See [The Three Sections](/far/financial-statement-presentation/statement-of-cash-flows#the-three-sections).",
+      "followups": [
+        "What makes an investment a cash equivalent?",
+        "Why is interest paid an operating cash flow?",
+        "How are noncash activities disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00002.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Warehouse (B2, B3).** The $180,000 paid at closing is cash spent on property, so B2 is Investing activities. The $720,000 note to the seller moved no cash, so B3 is Noncash investing and financing activity (disclosed).\n2. **Mortgage payments (B4, B5).** Paying principal later repays borrowed money, so B4 is Financing activities. U.S. GAAP treats interest paid as an operating cash flow, so B5 is Operating activities.\n3. **Brackwater loan (B6).** A loan to a supplier is an investment that Halden made. Collecting its principal is therefore reported in Investing activities.\n4. **Treasury bills (B7).** The bills mature in 60 days, so they are cash equivalents. Swapping cash for them does not change the total being explained, so B7 is Not reported or disclosed.\n5. **Conversion and dividends (B8, B9).** Turning bonds into stock uses no cash, so B8 is Noncash investing and financing activity (disclosed). Cash dividends go to owners, so B9 is Financing activities.\n6. **Investing total (second table, B2).** Use the Summary of Year 2 Transactions. Add the equipment proceeds and the loan collection. Then subtract the cash paid for the warehouse, forklifts, and bonds: $85,000 + $30,000 - $180,000 - $210,000 - $140,000 = -415,000.\n7. **Financing total (second table, B3).** Issuing stock brought in 10,000 × $32 = $320,000. Dividends payable rose $10,000, so only $150,000 - $10,000 = $140,000 of the declared dividends was paid. Subtract that, the mortgage principal, and the treasury stock purchase: $320,000 - $24,000 - $140,000 - $75,000 = 81,000.",
+      "followups": [
+        "Why is the gain on the equipment left out of investing?",
+        "How is depreciation shown under the indirect method?",
+        "What would change if the Treasury bills matured in 180 days?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00002.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Summary of Year 2 Transactions.** This drives both tables. For each event, decide whether cash moved and what kind of activity it was. Watch who financed the warehouse, how the mortgage payments split, and the Treasury bills' maturity against Halden's cash equivalent policy.\n\n**Selected Account Balances.** Use the dividends payable balances with the dividends declared to find the cash paid. The other balances confirm the transactions in the summary. In the note under the table, net income, the gain, and depreciation belong to operating activities, which neither total asks for.",
+      "followups": [
+        "How are dividends paid computed from dividends declared?",
+        "Which cash flows count as investing?",
+        "Which cash flows count as financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00002.tbs-concept": 1,
+    "TBS-FAR-00002.tbs-steps": 1,
+    "TBS-FAR-00002.tbs-exhibits": 1
+  }
+}

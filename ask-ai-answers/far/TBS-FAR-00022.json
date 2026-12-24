@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00022",
+  "hash": "3c5c1ab339a5",
+  "answers": [
+    {
+      "id": "TBS-FAR-00022.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Under CECL, the allowance for credit losses is set to the amount the company now expects not to collect. Expense is whatever brings the allowance to that amount.\n\n- **Pools.** Receivables with similar risk are pooled, for example by age. Historical loss rates are adjusted for current conditions and reasonable, supportable forecasts.\n- **Individual accounts.** A receivable that no longer shares the pool's risk is evaluated on its own.\n- **Write-offs.** A write-off reduces both receivables and the allowance, so it is not an expense.\n- **Recoveries.** A recovery goes back to the allowance, not to income.\n\nHere, record the two missed items first, because they change the allowance balance before the year-end adjustment. See [Estimating the Allowance](/far/assets/cash-and-receivables#estimating-the-allowance).",
+      "followups": [
+        "Why adjust historical loss rates for forecasts?",
+        "When is a receivable evaluated on its own?",
+        "How does a write-off affect net receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00022.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Saltgrass recovery (entry 1).** A recovery belongs in the allowance, and cash was already debited. So move the credit: debit Miscellaneous income and credit Allowance for credit losses for $3,500.\n2. **Marlowe write-off (entry 2).** It was approved in Year 2, so record it in Year 2. Debit Allowance for credit losses and credit Accounts receivable for $12,000.\n3. **Pool allowance (B2).** Remove Bellwether and Marlowe from the over-90-day group: $86,000 - $34,000 - $12,000 = $40,000. Add 0.2 points to each historical rate, giving $1,240,000 × 0.5%, $310,000 × 2%, $128,000 × 6%, $56,000 × 15%, and $40,000 × 40%. The results are $6,200 + $6,200 + $7,680 + $8,400 + $16,000 = $44,480.\n4. **Bellwether (B3).** The company expects to collect 25%, so it expects to lose the other 75%: $34,000 × 75% = $25,500.\n5. **Allowance before adjustment (B4).** The ledger shows a $7,000 credit. Add the recovery and subtract the write-off: $7,000 + $3,500 - $12,000 leaves a $1,500 debit. Enter -1,500.\n6. **Credit loss expense (B5).** The required allowance is $44,480 + $25,500 = $69,980. Moving a $1,500 debit to that credit takes $69,980 + $1,500 = $71,480.\n7. **Gross receivables (B6).** Only the Marlowe write-off changes the total of receivables: $1,820,000 - $12,000 = $1,808,000.\n8. **Net receivables (B7).** Subtract the required allowance from gross receivables to get the net amount: $1,808,000 - $69,980 = $1,738,020.",
+      "followups": [
+        "Why is a recovery not income?",
+        "What if the allowance had a credit balance?",
+        "Why is credit sales percentage not used here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00022.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Aged Trial Balance.** These are the balances you apply loss rates to. The over-90-day group holds two named accounts, so decide how each should be treated before using that row. The total feeds gross receivables.\n\n**Allowance Account Detail.** Only the balance before the year-end adjustment matters, along with whether it is a debit or a credit. You can skip the individual write-offs, which are already posted.\n\n**Memo from Credit Manager.** Use the historical rates and the approved addition for the pooled allowance. The Bellwether and Marlowe paragraphs decide how those balances are handled, and the Saltgrass paragraph is for entry 1. You can skip the credit sales, the old percentage, and the bank's borrowing base.",
+      "followups": [
+        "How does an aging schedule work?",
+        "How is a recovery normally recorded?",
+        "What does a debit balance in the allowance mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00022.tbs-concept": 1,
+    "TBS-FAR-00022.tbs-steps": 1,
+    "TBS-FAR-00022.tbs-exhibits": 1
+  }
+}

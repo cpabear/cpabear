@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00012",
+  "hash": "c23677f49828",
+  "answers": [
+    {
+      "id": "TBS-FAR-00012.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A not-for-profit records a contribution as revenue once the promise is unconditional. What the donor said about purpose and timing then decides the class of net assets.\n\n- **Condition.** A promise is conditional when it has both a barrier to overcome and a right of return or release. Until the barrier is overcome, there is no revenue, and cash received is a refundable advance, a liability.\n- **Restriction.** A limit on purpose or time puts the revenue in the class with donor restrictions. A promise payable in a later year carries an implied time restriction.\n- **Donated services.** They count only if they create or enhance a nonfinancial asset, or need specialized skills that the entity would otherwise buy.\n- **Agent.** An entity that must pass a gift to a named, unrelated beneficiary records a liability.\n\nEach letter here sets its own terms, so test it on its own. See [Conditional Promises](/far/specialized-reporting/not-for-profit-accounting#conditional-promises).",
+      "followups": [
+        "How is a restriction different from a condition?",
+        "What is variance power?",
+        "When is a donor restriction released?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00012.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Ostrander pledge (B2, C2).** The letter sets no condition, but every installment is due in a later year, so the whole pledge is with donor restrictions. The Controller's Notes expect 96% to be collected: 96% × $50,000 = $48,000 a year. Its present value at 6% is $48,000 × (0.9434 + 0.8900 + 0.8396) = $128,304. Enter 0 in B2 and 128,304 in C2.\n2. **Kessler grant (B3, C3).** The new-donor goal was passed on May 20, so the full $60,000 is revenue. The $20,000 paid in June is without donor restrictions (B3). The $40,000 due in September falls in the next year, so it is with donor restrictions (C3).\n3. **Donated services (B4, C4).** From the Donated Services Log, the electrician's work enhances the shelter: 80 × $90 = $7,200. The attorney's skills would otherwise be bought: 24 × $350 = $8,400. The meal volunteers meet neither test. B4 is $7,200 + $8,400 = $15,600, and C4 is 0.\n4. **Linwood advance (entry 1).** Accreditation has not been granted, and the advance must be returned if it is not. Debit Contributions without donor restrictions and credit Refundable advance for $30,000.\n5. **Rhee gift (entry 2).** It is unconditional, restricted to counseling, and unspent. The bookkeeper's entry is right: No Entry Required.\n6. **Ferrante gift (entry 3).** Harbor Lantern cannot redirect it, so it is only an agent. Debit Contributions with donor restrictions and credit Due to Eastgate Food Bank for $25,000.\n7. **State grant (entry 4).** Revenue follows the costs incurred, not the cash received: $140,000 - $100,000 = $40,000 more. The program restriction is met as the costs are incurred, so debit Grants receivable and credit Contributions without donor restrictions for $40,000.",
+      "followups": [
+        "Why is the Ostrander pledge discounted?",
+        "What entry follows if Linwood's accreditation is granted?",
+        "Why aren't the meal volunteers' hours recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00012.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Gift and Grant Documents.** Nearly every response starts here. For the Ostrander, Kessler, and Linwood letters, look for a barrier and a right of return or release, whether the barrier was overcome by June 30, Year 2, and when the money is due. For the Rhee and Ferrante gifts, look for what the donor named and whether Harbor Lantern may redirect the money. For the state grant (entry 4), compare the costs incurred with the reimbursements received. You can skip the $64,000 raised in all.\n\n**Donated Services Log.** This is for the Donated services row. Decide which volunteers' work qualifies, then use their hours and hourly values.\n\n**Bookkeeper's Entries.** These are what your four entries correct, so start each one from the accounts used here. The line under the table matters for the state grant.\n\n**Controller's Notes.** The 96% and the 6% factors are for the Ostrander pledge. The policy on conditional contributions decides the class for the state grant.",
+      "followups": [
+        "What makes a donor's promise conditional?",
+        "Which donated services can a not-for-profit record?",
+        "How are multiyear pledges measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00012.tbs-concept": 1,
+    "TBS-FAR-00012.tbs-steps": 1,
+    "TBS-FAR-00012.tbs-exhibits": 1
+  }
+}

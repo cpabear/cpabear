@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00040",
+  "hash": "9d35d274399c",
+  "answers": [
+    {
+      "id": "TBS-FAR-00040.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Transactions in a company's own shares move amounts between cash, assets, and equity accounts. They never create a gain or loss.\n\n- **Issuance.** Credit par to common stock and the rest to additional paid-in capital. Direct issue costs reduce the proceeds. Property is recorded at the more clearly determinable fair value.\n- **Treasury stock, cost method.** Remove shares at cost. A surplus goes to treasury paid-in capital. A shortfall uses that balance first, then retained earnings.\n- **Small stock dividend.** Under about 20% to 25%, charge retained earnings at fair value on declaration.\n- **Split.** If par falls in proportion, no entry is needed.\n\nLarkfield's year runs through each of these. See [Treasury Stock](/far/equity/stockholders-equity#treasury-stock).",
+      "followups": [
+        "Why are gains on own shares never recorded?",
+        "How does a large stock dividend differ?",
+        "What is the par value method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00040.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Public issue (entry 1).** Cash is 50,000 × $18 less the $24,000 of fees, or $876,000. Common stock gets $50,000 of par, and paid-in capital gets $826,000.\n2. **Land (entry 2).** The active market price beats the appraisal: 10,000 × $20 = $200,000. Credit $10,000 of par and $190,000 of paid-in capital to balance the Land debit.\n3. **July reissue (entry 3).** Debit Cash for $78,000 and credit Treasury stock at the $22 cost, $66,000. The $12,000 excess goes to treasury paid-in capital.\n4. **September reissue (entry 4).** The shares cost $88,000 and sell for $68,000. The $20,000 shortfall uses the $12,000 treasury balance, then $8,000 of retained earnings.\n5. **Dividend (entry 5).** Outstanding shares are 460,000 issued less 1,000 in treasury, or 459,000. The 10% dividend is 45,900 shares at the $24 declaration price.\n\n```journal\nDr. Retained earnings[e] 1,101,600\nCr. Common stock dividend distributable[e] 45,900\nCr. Additional paid-in capital, common stock[e] 1,055,700\n```\n\n6. **Split (entry 6).** No entry is required, because par halves as shares double.\n7. **Common stock (B2).** Add the February, March, and dividend par amounts to the opening $400,000: $400,000 + $50,000 + $10,000 + $45,900 = $505,900.\n8. **Shares outstanding (B3).** Add 45,900 to 459,000 to get 504,900, then double it for 1,009,800.",
+      "followups": [
+        "Why is the stock dividend recorded at $24?",
+        "Why aren't treasury shares given the dividend?",
+        "Why doesn't the split change the balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00040.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Stockholders' Equity, January 1, Year 2.** These are the opening balances and shares for entries 1 through 5 and the final table. Note there was no treasury stock or treasury paid-in capital at the start.\n\n**Transfer Agent Report.** It gives shares and prices for entries 1 through 4. For the February issue, note the fees. For the land, compare the market price with the appraisal. The May purchase is already recorded but matters for later entries. Decide whether the December 1 price matters.\n\n**Board Minutes.** Use these for the dividend and split entries. Note the declaration date, the percentage, which shares participate, and the price that day. For the split, note the new par and the share ratio.",
+      "followups": [
+        "How are stock issue costs recorded?",
+        "How does the cost method handle treasury stock?",
+        "What happens to accounts in a stock split?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00040.tbs-concept": 1,
+    "TBS-FAR-00040.tbs-steps": 1,
+    "TBS-FAR-00040.tbs-exhibits": 1
+  }
+}

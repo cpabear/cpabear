@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00006",
+  "hash": "6fb8258d6d67",
+  "answers": [
+    {
+      "id": "TBS-FAR-00006.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Consolidated statements present a parent and its subsidiary as one company, so worksheet entries remove whatever happened only between them.\n\n- **Investment.** Replace the parent's investment with the subsidiary's acquisition-date equity, fair value adjustments, and goodwill.\n- **Intercompany activity.** Eliminate dividends, sales, and balances owed within the group.\n- **Unrealized profit.** Remove profit on goods the group has not yet sold to outsiders.\n- **Fair value adjustments.** Depreciate the extra amount on depreciable assets. Later appraisal increases are not recorded.\n\nHarrow uses the cost method and owns all of Selby, so there is no noncontrolling interest. See [The Consolidation Worksheet](/far/special-topics-and-transactions/consolidated-financial-statements#the-consolidation-worksheet).",
+      "followups": [
+        "Why is intercompany profit in inventory eliminated?",
+        "How would a noncontrolling interest change the first entry?",
+        "What changes if the parent uses the equity method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00006.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Investment (entry 1).** The Acquisition Memo gives Selby's equity, the equipment's extra fair value, and goodwill. Remove Selby's equity and Harrow's investment, and add the other two amounts.\n\n```journal\nDr. Common stock, Selby[e] 300,000\nDr. Additional paid-in capital, Selby[e] 200,000\nDr. Retained earnings, Selby[e] 450,000\nDr. Equipment[a] 120,000\nDr. Goodwill[a] 80,000\nCr. Investment in Selby[a] 1,150,000\n```\n\n2. **Dividends (entry 2).** Harrow recorded Selby's dividend as income under the cost method. Within the group it is only a cash transfer, so debit Dividend income and credit Dividends declared, Selby for $60,000.\n3. **Depreciation (entry 3).** The group's cost for the equipment is $120,000 higher than Selby's books show. Spread that extra cost over 8 years: $120,000 ÷ 8 = $15,000. Debit Depreciation expense and credit Accumulated depreciation.\n4. **Sales (entry 4).** The Intercompany Activity exhibit shows $240,000 of fabric sold within the group, not to outsiders. Debit Sales and credit Cost of goods sold for that amount.\n5. **Ending inventory profit (entry 5).** Harrow's gross profit rate is ($240,000 - $180,000) ÷ $240,000 = 25%. The unsold fabric therefore carries $72,000 × 25% = $18,000 of unearned profit. Debit Cost of goods sold and credit Inventory.\n6. **Balance owed (entry 6).** A group cannot owe money to itself. Debit Accounts payable and credit Accounts receivable for the $45,000 that Selby owes Harrow.\n7. **Land appraisal (entry 7).** Land was measured at fair value only at the acquisition date. A later increase in value is not recorded, so check No entry required.",
+      "followups": [
+        "Why does the dividend elimination not touch Harrow's investment?",
+        "How is this year's deferred inventory profit handled next year?",
+        "When would a bargain purchase gain be recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00006.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Acquisition Memo.** This gives everything for the first entry: the price, Selby's equity, the equipment's extra fair value, and goodwill. The remaining life drives the depreciation entry. Note that Harrow uses the cost method and bought all the shares.\n\n**Intercompany Activity.** Use the fabric sales, their cost, the fabric still in inventory, the unpaid balance, and the dividend for their entries. Decide whether the land appraisal calls for any entry. You can skip Selby's net income and the goodwill test result.\n\n**Selected Trial Balance Accounts.** This confirms the balances before elimination, such as the investment and Selby's January 1 retained earnings. Most other figures are not needed for the entries.",
+      "followups": [
+        "What entries does a consolidation worksheet need?",
+        "How is the gross profit rate on intercompany sales found?",
+        "Are consolidation entries recorded in either company's books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00006.tbs-concept": 1,
+    "TBS-FAR-00006.tbs-steps": 1,
+    "TBS-FAR-00006.tbs-exhibits": 1
+  }
+}

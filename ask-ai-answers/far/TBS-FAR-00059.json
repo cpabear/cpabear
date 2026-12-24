@@ -1,0 +1,47 @@
+{
+  "question": "TBS-FAR-00059",
+  "hash": "bbbc88020967",
+  "answers": [
+    {
+      "id": "TBS-FAR-00059.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Tax expense combines the tax on this year's return with deferred and uncertain amounts, each measured under its own rule.\n\n- **Permanent differences.** Items never deductible, like fines, create no deferred tax.\n- **Temporary differences.** They create deferred assets or liabilities at enacted rates.\n- **Valuation allowance.** It is needed when a deferred asset is not more likely than not to be realized. A capital loss needs capital gains.\n- **Uncertain positions.** Recognize the largest benefit more than 50% likely, if the position passes more likely than not.\n- **Timing.** Information obtained after year-end counts in the later period.\n\nEllery's provision and note turn on these rules. See [Valuation Allowance](/far/special-topics-and-transactions/accounting-for-income-taxes#valuation-allowance).",
+      "followups": [
+        "What is a tax-planning strategy?",
+        "How do permanent and temporary differences differ?",
+        "When is a tax law considered enacted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00059.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Taxes payable (B2).** From Tax Provision Data, add back the fines, capital loss, and warranties to pretax income, and subtract excess depreciation. Taxable income is $3,500,000, so 21% is $735,000.\n2. **Allowance (B3).** The land sale gives a $150,000 capital gain, leaving $250,000 of the loss unusable: $250,000 × 21% = $52,500.\n3. **Uncertain benefit (B4).** Cumulative probability first passes 50% at $84,000, so the liability is $126,000 - $84,000 = $42,000.\n4. **Expense and rate (B5, B6).** Current tax is $735,000 + $42,000 = $777,000. Deferred tax nets the $52,500 depreciation liability, $31,500 warranty asset, $84,000 loss asset, and $52,500 allowance: -$10,500. Expense is $766,500, and $766,500 ÷ $3,000,000 = 25.55%.\n5. **Reconciliation and warranties (\"As a public business entity\", \"The Company expects to realize\").** Keep the original text for both, because Ellery is a public entity and its ordinary income can absorb the warranty deductions.\n6. **Capital loss and fines.** For \"Because the Company has reported cumulative pretax income\", choose the revision saying the loss can be used only against capital gains. The land sale produces gains for only part of it, so there is an allowance against the rest. For \"Because the fines paid\", choose Delete the text, since fines are permanent.\n7. **Uncertain positions.** For \"For a tax position\", choose the largest amount more than 50% likely. For \"Interest and penalties\", choose the policy of interest expense and other expense. For \"Because an IRS ruling\", choose recognition in Year 3, when the information was obtained.\n8. **Presentation.** For \"Deferred tax assets and liabilities are classified\", choose noncurrent and one net amount, as there is one jurisdiction. For \"Because a bill\", choose Delete the text, because it is not enacted.",
+      "followups": [
+        "Why does the backlog not help the capital loss?",
+        "How is deferred tax expense computed here?",
+        "Why is the IRS ruling not recognized in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-FAR-00059.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Tax Provision Data.** Use this for the amounts in the first table, and for the rate reconciliation and fines passages. Sort each item as permanent or temporary, and note the capital loss limits and the company's prior gains.\n\n**Valuation Allowance Assessment.** This is for the allowance and the deferred tax asset passages. For each piece of evidence, ask which kind of income it produces and which asset that income can absorb.\n\n**Memo from Tax Counsel.** Use the outcome table for the liability and the recognition passage. Check the passage on interest and penalties against the stated policy. Note that none has accrued.\n\n**Email from Tax Director.** Check the ruling and bill passages here. Compare each date with December 31 and the February 26 issue date, and see how far the bill has gone.",
+      "followups": [
+        "What makes a benefit more likely than not?",
+        "What goes into current tax expense?",
+        "Where are deferred taxes shown on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-FAR-00059.tbs-concept": 1,
+    "TBS-FAR-00059.tbs-steps": 1,
+    "TBS-FAR-00059.tbs-exhibits": 1
+  }
+}
